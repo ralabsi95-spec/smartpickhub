@@ -2288,3 +2288,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - GitHub combined status and workflow-run lookup returned no checks/runs for the PR head. Cloudflare build-log link was identified, but authenticated log retrieval could not start because the browser automation wallet balance was -$0.472. Failure cause remains unknown.
 - **Release blocked:** PR #43 remains open/unmerged; no production deployment or GSC resubmission. No main branch, production site or Pages settings changed.
 - Next: read the Cloudflare log for `e268052`, fix only the evidenced cause, require a successful preview on the current head, validate sitemap/robots/legacy paths, then merge. After production validation, submit the single `sitemap.xml` once in GSC.
+
+
+## 29 November 2026 — Single-sitemap production release verified
+- Owner approved immediate merge. PR #43 was merged to `main` at 2026-11-29 10:20:32 UTC; merge commit `28cfd52eb9dc4ff85a31a977e3e3a7afec6480c8`.
+- Post-merge checks on the merge commit completed: Cloudflare Pages Production success; Cloudflare Workers Build success; Cloudflare Pages Preview success; GitHub `build-and-audit` success. Notification jobs were skipped/success as expected. This supersedes the earlier failed check on the pre-merge PR head.
+- Read-only production fetch confirms `https://smartpickhub.pages.dev/sitemap.xml` is served as a 29-URL sitemap: 25 approved guides plus homepage, guide index, affiliate disclosure and How We Research. The URLs use the production canonical host.
+- Production `robots.txt` content declares `https://smartpickhub.pages.dev/sitemap.xml`.
+- Initial unparameterized reads of `/sitemap-index.xml` and `/sitemap-0.xml` still returned the former sitemap content. Cache-busting reads using a verification query returned 404 for both legacy paths. This strongly suggests cached legacy responses on the unparameterized URLs; do not describe the old paths as fully purged at every edge until rechecked after cache expiry / with direct HTTP status and headers.
+- Homepage production metadata was fetched: canonical is `https://smartpickhub.pages.dev/`; robots metadata is `index, follow, max-image-preview:large`. The site is publicly crawlable.
+- GSC has NOT yet been resubmitted. Do not repeat removal/re-submission of the old sitemap. Next action: submit `https://smartpickhub.pages.dev/sitemap.xml` once in Google Search Console, then monitor its processing status and Google indexing. No content/product imports or guide edits were made.
+- Response headers/content-type were not independently captured in this verification; sitemap parsing and 29-URL extraction were confirmed by the fetch service.
