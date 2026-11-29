@@ -1,6 +1,4 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
-
 const productionSite = 'https://smartpickhub.pages.dev';
 const previewSite = 'https://smartpickhub-preview.pages.dev';
 const isPreviewBuild =
@@ -12,5 +10,4 @@ export default defineConfig({
   // (or build on a non-main Cloudflare Pages branch) for the isolated preview.
   site: process.env.PUBLIC_SITE_URL ?? (isPreviewBuild ? previewSite : productionSite),
   output: 'static',
-  integrations: [sitemap()],
 });

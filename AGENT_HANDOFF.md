@@ -1,3 +1,34 @@
+**Owner approval and release gate — 29 November 2026**
+- Owner approved proceeding with merge and production deployment of the single-sitemap remediation.
+- Created PR #43 targeting `main`: https://github.com/ralabsi95-spec/smartpickhub/pull/43. PR head is `e268052459a6b309b842162e6771cbb55d843679`; 12 commits, 6 changed files. Compare showed 12 commits ahead, 0 behind main.
+- PR Cloudflare bot reported the preview build for latest commit `e268052` failed at 2026-11-29 06:59:33 UTC. The earlier commit `f001cc0` preview had succeeded and its `/sitemap.xml` returned 29 parseable URLs; this earlier success does not clear the latest failed build.
+- GitHub combined status/workflow query returned no checks/runs for head commit. The exact Cloudflare build log URL was found in PR comment, but reading the authenticated dashboard log was blocked because the browser-automation wallet balance is negative (-$0.472); no run started. Do not infer the build failure cause.
+- **Do not merge PR #43 or deploy production while the latest preview build is failed.** Next: owner can open the Cloudflare build-log link in PR #43 comment and share the first error, or replenish browser-automation wallet and retry read-only log inspection. Fix only the confirmed cause, wait for a successful preview on the current PR head, verify `/sitemap.xml`, preview robots and old path 404s, then merge. After production deployment, verify live sitemap/robots/legacy paths and submit `sitemap.xml` once in GSC.
+- No production files, Pages settings, `main`, or GSC entries changed. PR #43 is open and unmerged.
+
+---
+
+**Preview verification update — 29 November 2026**
+- Owner screenshot confirms Cloudflare Pages Preview deployment for latest branch commit `f001cc0` completed successfully. Preview URL shown: `https://b32a1356.smartpickhub.pages.dev`.
+- Read-only fetch of that exact latest deployment confirms `/sitemap.xml` is served and parsed as a sitemap with 29 URLs. The 29 entries correspond to 25 guide URLs plus four static pages; all URLs in the preview sitemap point to `https://smartpickhub-preview.pages.dev`, consistent with the preview canonical host.
+- Both former generated paths, `/sitemap-index.xml` and `/sitemap-0.xml`, return 404 on this latest preview deployment.
+- Preview `robots.txt` returns `User-agent: * / Disallow: /`, which is expected and must remain for previews.
+- This verifies the sitemap structure/route migration at preview level. HTTP response headers and a complete local smoke-test report were not independently captured in this check; do not claim all automated QA has passed. Production `main` and `https://smartpickhub.pages.dev` remain unchanged.
+- Next: obtain owner's explicit approval before merging the branch/production deployment. After production deployment, verify `https://smartpickhub.pages.dev/sitemap.xml`, production robots.txt reference, and old paths absent; only then submit the new single sitemap in Google Search Console once.
+
+---
+
+**Latest sitemap remediation checkpoint — 29 November 2026**
+- Owner explicitly requested replacing the generated sitemap pair with one new sitemap file after Google Search Console continued to show “Sitemap could not be read” after removing/re-submitting the index.
+- Read-only live fetch confirmed the current index points to `/sitemap-0.xml`, and the child lists 29 URLs (25 approved guides plus homepage, guide library, affiliate disclosure and How We Research). `robots.txt` points to `/sitemap-index.xml`.
+- Source inspection confirmed `@astrojs/sitemap` was enabled in `astro.config.mjs`; sitemap files are build outputs, not tracked source files. Do not try to delete them as repository files.
+- Implemented on isolated branch `fix/single-sitemap-20261129` only: removed the Astro sitemap integration, added `src/pages/sitemap.xml.js` to generate one standards-based XML `urlset` with the four static routes plus only explicitly published/editorially approved guides, updated production `robots.txt` to declare `/sitemap.xml`, and extended `scripts/smoke-test.mjs` to require one sitemap, validate its namespace/URLs/count and fail if `sitemap-index.xml` or `sitemap-0.xml` reappear.
+- No changes were made to `main`, no PR was merged, and no production deployment or Search Console submission was performed. Do not claim the new sitemap is live or that the issue is fixed until the branch preview is built and tested.
+- Next: verify the latest branch preview build and inspect raw `/sitemap.xml`, `/robots.txt`, and absence of the old two sitemap paths; confirm all 29 expected URLs and XML content type. Run QA if quota permits. Only after owner review/approval should a PR be merged to `main`; then resubmit `sitemap.xml` once in GSC and monitor processing.
+- Preserve the 25-guide / 100-product catalogue and all existing content. No page/product imports or content changes.
+
+---
+
 **Latest live SEO/indexability checkpoint — 23 November 2026 06:10 UTC**  
 - Latest audit record is at the end of `MASTER_PROJECT.md`. The current public sitemap has 29 URLs: 25 guides plus homepage, guide library, affiliate disclosure and How We Research.
 - Live `robots.txt` allows wildcard crawling and declares `https://smartpickhub.pages.dev/sitemap-index.xml`.
