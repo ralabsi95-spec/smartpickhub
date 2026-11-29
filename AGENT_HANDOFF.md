@@ -1,3 +1,14 @@
+**Latest sitemap remediation checkpoint — 29 November 2026**
+- Owner explicitly requested replacing the generated sitemap pair with one new sitemap file after Google Search Console continued to show “Sitemap could not be read” after removing/re-submitting the index.
+- Read-only live fetch confirmed the current index points to `/sitemap-0.xml`, and the child lists 29 URLs (25 approved guides plus homepage, guide library, affiliate disclosure and How We Research). `robots.txt` points to `/sitemap-index.xml`.
+- Source inspection confirmed `@astrojs/sitemap` was enabled in `astro.config.mjs`; sitemap files are build outputs, not tracked source files. Do not try to delete them as repository files.
+- Implemented on isolated branch `fix/single-sitemap-20261129` only: removed the Astro sitemap integration, added `src/pages/sitemap.xml.js` to generate one standards-based XML `urlset` with the four static routes plus only explicitly published/editorially approved guides, updated production `robots.txt` to declare `/sitemap.xml`, and extended `scripts/smoke-test.mjs` to require one sitemap, validate its namespace/URLs/count and fail if `sitemap-index.xml` or `sitemap-0.xml` reappear.
+- No changes were made to `main`, no PR was merged, and no production deployment or Search Console submission was performed. Do not claim the new sitemap is live or that the issue is fixed until the branch preview is built and tested.
+- Next: verify the latest branch preview build and inspect raw `/sitemap.xml`, `/robots.txt`, and absence of the old two sitemap paths; confirm all 29 expected URLs and XML content type. Run QA if quota permits. Only after owner review/approval should a PR be merged to `main`; then resubmit `sitemap.xml` once in GSC and monitor processing.
+- Preserve the 25-guide / 100-product catalogue and all existing content. No page/product imports or content changes.
+
+---
+
 **Latest live SEO/indexability checkpoint — 23 November 2026 06:10 UTC**  
 - Latest audit record is at the end of `MASTER_PROJECT.md`. The current public sitemap has 29 URLs: 25 guides plus homepage, guide library, affiliate disclosure and How We Research.
 - Live `robots.txt` allows wildcard crawling and declares `https://smartpickhub.pages.dev/sitemap-index.xml`.
