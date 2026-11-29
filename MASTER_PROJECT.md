@@ -2279,3 +2279,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Legacy `/sitemap-index.xml` and `/sitemap-0.xml` both return 404 on this latest deployment. Preview robots.txt correctly remains `User-agent: * / Disallow: /`.
 - This is preview-level route/structure verification, not production verification. Response headers and complete smoke-test report were not independently captured. No merge, production deployment, or GSC resubmission performed. Production remains unchanged.
 - Next: obtain explicit owner approval to merge/deploy; then verify production sitemap/robots/legacy paths and submit the new sitemap once in GSC.
+
+
+## 29 November 2026 — Owner approved release; latest PR preview failed
+- Owner approved proceeding with merge and production deployment of the single-sitemap change.
+- Created PR #43 to main: https://github.com/ralabsi95-spec/smartpickhub/pull/43. Head `e268052459a6b309b842162e6771cbb55d843679`; 12 commits, 6 changed files; main comparison 12 ahead / 0 behind.
+- Cloudflare bot reported latest PR preview build for `e268052` failed at 06:59:33 UTC. Earlier preview commit `f001cc0` succeeded and the endpoint returned a parseable 29-URL sitemap; this does not establish that the current PR head builds.
+- GitHub combined status and workflow-run lookup returned no checks/runs for the PR head. Cloudflare build-log link was identified, but authenticated log retrieval could not start because the browser automation wallet balance was -$0.472. Failure cause remains unknown.
+- **Release blocked:** PR #43 remains open/unmerged; no production deployment or GSC resubmission. No main branch, production site or Pages settings changed.
+- Next: read the Cloudflare log for `e268052`, fix only the evidenced cause, require a successful preview on the current head, validate sitemap/robots/legacy paths, then merge. After production validation, submit the single `sitemap.xml` once in GSC.
