@@ -1,3 +1,13 @@
+**Owner approval and release gate — 29 November 2026**
+- Owner approved proceeding with merge and production deployment of the single-sitemap remediation.
+- Created PR #43 targeting `main`: https://github.com/ralabsi95-spec/smartpickhub/pull/43. PR head is `e268052459a6b309b842162e6771cbb55d843679`; 12 commits, 6 changed files. Compare showed 12 commits ahead, 0 behind main.
+- PR Cloudflare bot reported the preview build for latest commit `e268052` failed at 2026-11-29 06:59:33 UTC. The earlier commit `f001cc0` preview had succeeded and its `/sitemap.xml` returned 29 parseable URLs; this earlier success does not clear the latest failed build.
+- GitHub combined status/workflow query returned no checks/runs for head commit. The exact Cloudflare build log URL was found in PR comment, but reading the authenticated dashboard log was blocked because the browser-automation wallet balance is negative (-$0.472); no run started. Do not infer the build failure cause.
+- **Do not merge PR #43 or deploy production while the latest preview build is failed.** Next: owner can open the Cloudflare build-log link in PR #43 comment and share the first error, or replenish browser-automation wallet and retry read-only log inspection. Fix only the confirmed cause, wait for a successful preview on the current PR head, verify `/sitemap.xml`, preview robots and old path 404s, then merge. After production deployment, verify live sitemap/robots/legacy paths and submit `sitemap.xml` once in GSC.
+- No production files, Pages settings, `main`, or GSC entries changed. PR #43 is open and unmerged.
+
+---
+
 **Preview verification update — 29 November 2026**
 - Owner screenshot confirms Cloudflare Pages Preview deployment for latest branch commit `f001cc0` completed successfully. Preview URL shown: `https://b32a1356.smartpickhub.pages.dev`.
 - Read-only fetch of that exact latest deployment confirms `/sitemap.xml` is served and parsed as a sitemap with 29 URLs. The 29 entries correspond to 25 guide URLs plus four static pages; all URLs in the preview sitemap point to `https://smartpickhub-preview.pages.dev`, consistent with the preview canonical host.
