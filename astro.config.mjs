@@ -1,6 +1,4 @@
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
-
 const productionSite = 'https://smartpickhub.pages.dev';
 const previewSite = 'https://smartpickhub-preview.pages.dev';
 const isPreviewBuild =
