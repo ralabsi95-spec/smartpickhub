@@ -55,6 +55,33 @@ robotsTxtDisallowAll = /User-agent:\s*\*/i.test(robotsText) && /Disallow:\s*\//i
 
 if (!robotsTxtDisallowAll) errors.push('Preview robots.txt must disallow crawling (User-agent: * / Disallow: /).');
 
+// The site must publish one standards-compliant sitemap, not an index/child pair.
+const sitemapPath = path.join(root, 'sitemap.xml');
+if (!fs.existsSync(sitemapPath)) {
+  errors.push('Single sitemap dist/sitemap.xml is missing.');
+} else {
+  const sitemap = fs.readFileSync(sitemapPath, 'utf8');
+  if (!/<urlset\\b[^>]*xmlns=["']http:\\/\\/www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9["']/i.test(sitemap)) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
+  const sitemapLocs = [...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/gi)].map(match => match[1].trim());
+  const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
+  const expectedCount = approvedGuides.length + 4;
+  if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' approved/static URLs; found ' + sitemapLocs.length + '.');
+  if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
+  for (const url of sitemapLocs) {
+    try { if (new URL(url).protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url); }
+    catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
+  }
+  for (const guide of approvedGuides) {
+    if (!sitemapLocs.includes('https://smartpickhub.pages.dev/guides/' + guide.slug + '/')) errors.push('sitemap.xml is missing approved guide ' + guide.slug + '.');
+  }
+}
+for (const obsolete of ['sitemap-index.xml', 'sitemap-0.xml']) {
+  if (fs.existsSync(path.join(root, obsolete))) errors.push('Obsolete generated sitemap file remains: ' + obsolete + '.');
+}
+if (!robotsTxtDisallowAll && !/Sitemap:\\s*https:\\/\\/smartpickhub\\.pages\\.dev\\/sitemap\\.xml/i.test(robotsText)) {
+  errors.push('Production robots.txt must declare the single /sitemap.xml URL.');
+}
+
 // Pinterest must receive a parseable RSS 2.0 feed, never Atom-only or unapproved drafts.
 const rssPath = path.join(root, 'rss.xml');
 if (!fs.existsSync(rssPath)) {
