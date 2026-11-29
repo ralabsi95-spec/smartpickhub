@@ -10,5 +10,4 @@ export default defineConfig({
   // (or build on a non-main Cloudflare Pages branch) for the isolated preview.
   site: process.env.PUBLIC_SITE_URL ?? (isPreviewBuild ? previewSite : productionSite),
   output: 'static',
-  integrations: [sitemap()],
 });
