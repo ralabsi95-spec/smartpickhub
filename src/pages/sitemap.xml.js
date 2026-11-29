@@ -39,7 +39,7 @@ export function GET({ site }) {
     ...entries,
     '</urlset>',
     '',
-  ].join('\\n');
+  ].join(String.fromCharCode(10));
 
   return new Response(body, {
     headers: {
