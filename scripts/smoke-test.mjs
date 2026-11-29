@@ -61,7 +61,7 @@ if (!fs.existsSync(sitemapPath)) {
   errors.push('Single sitemap dist/sitemap.xml is missing.');
 } else {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
-  if (!/<urlset\\b[^>]*xmlns=["']http:\\/\\/www\\.sitemaps\\.org\\/schemas\\/sitemap\\/0\\.9["']/i.test(sitemap)) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
+  if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
   const sitemapLocs = [...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/gi)].map(match => match[1].trim());
   const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
   const expectedCount = approvedGuides.length + 4;
@@ -72,13 +72,15 @@ if (!fs.existsSync(sitemapPath)) {
     catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
   }
   for (const guide of approvedGuides) {
-    if (!sitemapLocs.includes('https://smartpickhub.pages.dev/guides/' + guide.slug + '/')) errors.push('sitemap.xml is missing approved guide ' + guide.slug + '.');
+    if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/guides/' + guide.slug + '/'; } catch { return false; } })) {
+      errors.push('sitemap.xml is missing approved guide ' + guide.slug + '.');
+    }
   }
 }
 for (const obsolete of ['sitemap-index.xml', 'sitemap-0.xml']) {
   if (fs.existsSync(path.join(root, obsolete))) errors.push('Obsolete generated sitemap file remains: ' + obsolete + '.');
 }
-if (!robotsTxtDisallowAll && !/Sitemap:\\s*https:\\/\\/smartpickhub\\.pages\\.dev\\/sitemap\\.xml/i.test(robotsText)) {
+if (!robotsTxtDisallowAll && !robotsText.includes('Sitemap: https://smartpickhub.pages.dev/sitemap.xml')) {
   errors.push('Production robots.txt must declare the single /sitemap.xml URL.');
 }
 
