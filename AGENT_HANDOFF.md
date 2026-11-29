@@ -1,3 +1,13 @@
+**Preview verification update — 29 November 2026**
+- Owner screenshot confirms Cloudflare Pages Preview deployment for latest branch commit `f001cc0` completed successfully. Preview URL shown: `https://b32a1356.smartpickhub.pages.dev`.
+- Read-only fetch of that exact latest deployment confirms `/sitemap.xml` is served and parsed as a sitemap with 29 URLs. The 29 entries correspond to 25 guide URLs plus four static pages; all URLs in the preview sitemap point to `https://smartpickhub-preview.pages.dev`, consistent with the preview canonical host.
+- Both former generated paths, `/sitemap-index.xml` and `/sitemap-0.xml`, return 404 on this latest preview deployment.
+- Preview `robots.txt` returns `User-agent: * / Disallow: /`, which is expected and must remain for previews.
+- This verifies the sitemap structure/route migration at preview level. HTTP response headers and a complete local smoke-test report were not independently captured in this check; do not claim all automated QA has passed. Production `main` and `https://smartpickhub.pages.dev` remain unchanged.
+- Next: obtain owner's explicit approval before merging the branch/production deployment. After production deployment, verify `https://smartpickhub.pages.dev/sitemap.xml`, production robots.txt reference, and old paths absent; only then submit the new single sitemap in Google Search Console once.
+
+---
+
 **Latest sitemap remediation checkpoint — 29 November 2026**
 - Owner explicitly requested replacing the generated sitemap pair with one new sitemap file after Google Search Console continued to show “Sitemap could not be read” after removing/re-submitting the index.
 - Read-only live fetch confirmed the current index points to `/sitemap-0.xml`, and the child lists 29 URLs (25 approved guides plus homepage, guide library, affiliate disclosure and How We Research). `robots.txt` points to `/sitemap-index.xml`.
