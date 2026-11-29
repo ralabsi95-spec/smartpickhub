@@ -2271,3 +2271,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - On isolated branch `fix/single-sitemap-20261129`, removed the integration from `astro.config.mjs`, added custom static endpoint `src/pages/sitemap.xml.js` generating one standard XML urlset from four static routes and only published + editorially approved guides, updated `src/pages/robots.txt.js` to reference `/sitemap.xml`, and added smoke-test checks for 29 expected URLs, HTTPS/uniqueness, namespace, and absence of the old index/child outputs.
 - Branch is not merged. No production deployment, live validation of the new file, or GSC resubmission occurred. The sitemap issue remains unresolved pending preview build and raw-response validation. Do not merge or deploy without owner review of preview evidence.
 - Next: inspect branch preview build; verify HTTP 200, `application/xml`, parseable XML, exactly 29 URLs, robots reference, and 404/absence for old sitemap pair. Then run available QA and request owner approval before merging.
+
+
+## 29 November 2026 — Preview confirms single sitemap route
+- Cloudflare screenshot confirms latest branch commit `f001cc0` has a successful Preview deployment at `https://b32a1356.smartpickhub.pages.dev`.
+- Read-only fetch of the exact deployment confirms `/sitemap.xml` returns a sitemap parsed as 29 URLs (25 guide pages plus four static pages). All listed URLs use the isolated preview host `smartpickhub-preview.pages.dev`.
+- Legacy `/sitemap-index.xml` and `/sitemap-0.xml` both return 404 on this latest deployment. Preview robots.txt correctly remains `User-agent: * / Disallow: /`.
+- This is preview-level route/structure verification, not production verification. Response headers and complete smoke-test report were not independently captured. No merge, production deployment, or GSC resubmission performed. Production remains unchanged.
+- Next: obtain explicit owner approval to merge/deploy; then verify production sitemap/robots/legacy paths and submit the new sitemap once in GSC.
