@@ -2728,3 +2728,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No page content href needs correction based on this evidence. The source-of-truth production host remains `https://smartpickhub.pages.dev/` without www, as documented in `astro.config.mjs` and `README.md` on `main`.
 - Remaining diagnostic question: why Ahrefs' configured/discovered seed set includes the www host and why the HTTP www host redirects to the HTTPS www host. This is not resolved by the screenshots. Review Ahrefs project crawl start URLs/settings and Cloudflare Pages/custom-domain/redirect configuration read-only before proposing a change. Do not assume the www alias is configured or change DNS/Cloudflare without owner approval and a suitable rollback/backup.
 - No code, content, redirect, DNS, Cloudflare, sitemap, robots, IndexNow, affiliate, catalogue, production, merge, deployment, or publication changes.
+
+
+## 29 November 2026 — Google Search Console indexed-pages evidence
+
+- User supplied a Google Search Console screenshot from the property `https://smartpickhub.pages.dev/`, Page indexing → Indexed pages.
+- The report shows **Affected pages: 1** and one indexed example: `https://smartpickhub.pages.dev/` (homepage), with **Last crawled: 19 Nov 2026**.
+- This confirms at least the homepage is now counted as indexed by Google in this report. It is a positive change from the earlier zero-indexed/processing screenshots.
+- It does **not** establish that the Cordless Vacuum Cleaners guide or any other content/product page is indexed. The screenshot only lists one indexed URL, the homepage.
+- The visible chart has a single green count of 1 near the end of the displayed timeline; do not infer the exact date Google first indexed the homepage. The table's Last crawled date is 19 Nov 2026.
+- No indexing request, sitemap resubmission, content/code change, robots/canonical change, Cloudflare change, merge, deployment, or publication was performed in response to this screenshot.
+- Next read-only check: inspect the Indexed pages list and Excluded pages report after Google refreshes its data; separately inspect the exact canonical guide URL `https://smartpickhub.pages.dev/guides/cordless-vacuum-cleaners-us-uk/` in URL Inspection to establish its current indexed/not-indexed state. Do not assume guide indexing from homepage status.
