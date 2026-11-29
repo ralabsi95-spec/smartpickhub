@@ -1743,3 +1743,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - GA4: existing Stream ID 16395435693, Measurement ID G-Q7XK4V953R; production tag absent in observed Network tests. PR #38 remains draft/unmerged; consent panel drafted, but no privacy/cookie notice, tracker inventory, Zaraz check, CI verification or production Realtime validation. Owner doesn't know whether other trackers are used.
 - Pinterest: RSS/image/social snippet generation exists in source; production feed ingestion, pin publication and analytics are unverified. Homepage socialImage/OG image gap remains open.
 - Before public expansion, finish Google sitemap diagnostics, Bing blocked URL discrepancy, GA4 privacy/consent/CI/release validation, Pinterest production validation, and cross-platform AI visibility/crawler baseline. Do not repeat completed setup or request duplicate screenshots. No production changes during this checkpoint.
+
+
+**Production release verification — 29 November 2026**
+- PR #43 merged successfully to `main`; merge commit `28cfd52eb9dc4ff85a31a977e3e3a7afec6480c8`.
+- Post-merge checks completed successfully: Cloudflare Pages Production, Cloudflare Workers Build, Cloudflare Pages Preview, and GitHub `build-and-audit`.
+- Production `/sitemap.xml` is live and contains 29 production-host URLs (25 approved guides + four static pages). Production `robots.txt` references the single `/sitemap.xml`.
+- Legacy `/sitemap-index.xml` and `/sitemap-0.xml` returned 404 when requested with a cache-busting query, but unparameterized requests initially returned the old sitemap contents. Treat this as likely cached legacy responses; verify again after cache expiry before declaring global purge.
+- Homepage metadata confirms canonical production URL and `index, follow`. Response headers/content-type not independently captured.
+- Google Search Console sitemap submission is still pending. Next: submit the new `https://smartpickhub.pages.dev/sitemap.xml` once, then monitor processing. Do not delete/re-submit the old sitemap repeatedly.
+- No guides/products were imported or modified in this release.
