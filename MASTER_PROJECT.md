@@ -2355,3 +2355,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Manufacturer-backed candidates documented: Ninja BN750UK/Blast/BN500UK/BN495UK family; Magimix 5200XL family; Yum Asia Panda/Sakura/Bamboo/Fuji/Hotaru families. Exact model variants, included attachments, UK electrical specifications, lifecycle and warranty remain to be verified before approval.
 - No metrics, ASINs/direct Amazon URLs, images, product records, guide drafts, QA, publication, merge or deployment. Production baseline remains 25 guides / 100 product records unchanged.
 - Next gate: batch 06 from another uncovered area, followed by consolidated deduplication and UK SERP validation across batches 01–06 before any canonical page drafting. US market validation remains separate.
+
+
+## Buyer-intent opportunity programme — batch 06 (30 November 2026)
+
+- Research-only branch: `research/buyer-intent-1000-batch-01`.
+- Added `research/BUYER_INTENT_1000_BATCH_06.md` with 90 UK candidate phrases: portable tyre inflators (30), portable jump starters (30), and 12V battery chargers/maintainers (30).
+- Cumulative raw inventory: **560/1,000 candidate phrases** across batches 01–06. This is a raw seed count before deduplication/metric qualification, not 560 validated keywords or page proposals.
+- Existing guide inventory includes automotive dash cameras but no dedicated coverage for these tyre/battery maintenance tasks. UK SERP review must determine whether these remain separate guides or merge.
+- Manufacturer evidence: NOCO GB40 and official Boost engine-size guidance; CTEK MXS 5.0 UK variants; Ring RAC830/RAC820. Ring RAC900 lifecycle status explicitly recorded as discontinued September 2026, not a current recommendation.
+- Safety gates: jump starters are not battery chargers; confirm vehicle voltage, fuel/engine size, battery chemistry/capacity and exact model; tyre inflation must follow vehicle placard and product manual. No unsafe or improvised electrical instructions.
+- No measured metrics, ASIN/direct Amazon URLs, approved images, product records, article drafts, QA, publication, merge or deployment. Production baseline remains 25 published guides / 100 product records unchanged.
+- Next gate: batch 07 from an unused category, then consolidated deduplication and UK SERP validation across batches 01–07 before any canonical guide drafting. US validation remains separate.
