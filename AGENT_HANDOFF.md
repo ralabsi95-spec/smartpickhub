@@ -1866,3 +1866,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Search volume, KD, CPC, SERP overlap, Amazon ASINs/direct links, product approval and US-specific research remain outstanding.
 - No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
 - Next: batch 11 adds 80 candidates from uncovered taxonomy to complete the raw 1,000 inventory. Then run consolidated deduplication, SERP-intent mapping, market split and metric qualification before drafting.
+
+
+## 30 November 2026 — Buyer-intent research batch 11 completed; raw target reached
+- Added `research/BUYER_INTENT_1000_BATCH_11.md` with 80 UK candidate phrases: 27 sewing machines (SW), 27 garment steamers (GS), and 26 electric shavers (ES).
+- Checked the 25-guide production catalogue and batches 01–10 before selection. The new guide intents are distinct from published electric toothbrushes and heated clothes airers, and no dedicated sewing-machine, garment-steamer or electric-shaver guide was identified in the reviewed inventory.
+- Cumulative project-declared raw seed target is now **1,000 / 1,000** (830 before batch 10, 920 before batch 11, then +80). This is a planning/count milestone only, not 1,000 validated keywords, unique intents, pages or products.
+- Manufacturer references recorded: Brother UK sewing machines/support, Philips UK garment steamers, Braun UK shaver replacement parts/SmartCare compatibility. Accessory fit and exact model-generation constraints documented.
+- A preliminary machine extraction across batch files 01–11 found **550 table rows** matching the current ID/phrase parser, 550 unique phrases and no exact duplicates within those extracted rows. It found only 523 unique IDs, indicating inconsistent ID reuse or parser/format differences in older batches. Therefore this is **not** a complete 1,000-row deduplication result. The 450-row gap and 27 repeated IDs must be reconciled by a schema-aware inventory audit before declaring the full corpus structurally validated.
+- Search volume, KD, CPC, full SERP overlap, verified Amazon UK ASINs/direct links, and independent US research remain outstanding.
+- No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
+- Next phase: reconcile all 11 batch files into one canonical row-level inventory, preserving original IDs and source provenance; identify missing/unparseable rows and repeated IDs; then exact/semantic deduplication, compare with 25 guides/100 products, UK SERP intent grouping and approved-source metrics. Do not start page or product imports until this gate is complete.
