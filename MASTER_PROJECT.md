@@ -2448,3 +2448,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - The three research-only guide drafts (sewing machines, garment steamers, electric shavers) remain drafts; 11 product candidates remain unverified for live retailer/Amazon availability, exact UK SKU bundles and US regional parity. No products were promoted or approved.
 - No changes to `main`, the production catalogue (25 guides / 100 products), production deployment, indexing settings or affiliate tags. No merge or publication occurred.
 - Next: use the canonical CSV to cluster by buyer task and SERP intent; compare clusters against all existing guides/products; qualify a limited set of page-level opportunities; verify product candidates and regional variants; run full repository validation/build/preview QA when a suitable execution environment is available; only then request owner approval.
+
+
+## 30 November 2026 — Initial UK SERP positioning review for three draft guides
+- Reviewed current UK public results for sewing machines, handheld garment steamers and electric shavers, including Which?, Good Housekeeping, The Guardian, The Independent, Men's Health and British GQ.
+- The sampled broad "best" SERPs are competitive and prominently test-led. SmartPickHub has no physical testing evidence, so the drafts were repositioned away from "Best" claims toward transparent manufacturer-specification and compatibility comparisons:
+  - Sewing Machines UK: Mechanical and Computerised Models Compared.
+  - Handheld Garment Steamers UK: Tank Size, Steam Output and Model Comparison.
+  - Electric Shavers UK: Foil vs Rotary, Replacement Heads and Cleaning Systems.
+- Recorded the sample, findings, source URLs, limitations and publishing gates in `research/DRAFT_GUIDE_SERP_REVIEW_2026-11-30.md`.
+- This is an initial qualitative head-term sample only. It does not measure search volume, KD, CPC, rank difficulty, SERP features or the opportunity of every long-tail phrase. It does not prove that any draft is publish-ready.
+- All 3 guides remain drafts, 11 products remain candidate records, and no changes were made to `main`, production content, affiliate configuration or deployment. No publication/merge/owner approval occurred.
+- Next: query-level SERP clustering for the 1,000-row canonical inventory; prioritise product/accessory compatibility intents; verify each candidate's exact UK model, current retailer listing, SKU and parts compatibility; then run full catalogue validation/build and preview QA before requesting approval.
