@@ -1834,3 +1834,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Key constraints: airline allowance varies by carrier/fare/route; include wheels/handles and expanded depth; distinguish pack litres from external dimensions; confirm backpack fit and exact packing-cube set contents.
 - No metrics, ASIN/direct Amazon UK URLs, approved images, catalogue records, guide drafts, QA, publication, merge or deployment. Existing 25 published guides / 100 product records remain unchanged.
 - Next: batch 08 from an unused category, then consolidated deduplication and UK SERP review across batches 01–08 before any page drafting.
+
+
+**Buyer-intent programme — batch 08 (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_08.md` on research branch `research/buyer-intent-1000-batch-01`: 90 UK candidate phrases across domestic pressure washers (PW-001..030), cordless leaf blowers (LB-001..030), and garden shredders (GS-001..030).
+- Cumulative raw candidate inventory: **740/1,000** (650 from batches 01–07 + 90 in batch 08); **260 remain**. This is a raw seed count, not validated search demand, measured keywords or approved page proposals. Volume/KD/CPC remain uncollected.
+- Catalogue audit confirmed no dedicated guide for these three garden-maintenance tasks; existing cordless-drill and robotic-lawn-mower coverage was preserved and not duplicated.
+- Manufacturer evidence recorded: Kärcher UK K-series; Nilfisk Core 150-10 PowerControl UK; Bosch UniversalLeafBlower 18V-130 / AdvancedLeafBlower 36V-750; STIHL BGA 50/BGA 60; Bosch AXT 25 TC / AXT Rapid 2200 / UniversalShredder 2x18V-25. Model suffixes, kit contents, compatibility and lifecycle still require per-SKU verification.
+- Accessories mapped: pressure-washer hoses/nozzles/patio cleaners/foam and water fittings; blower batteries/chargers/nozzles/vacuum bags; shredder blades/cutting units/collection accessories. Compatibility must be checked against exact product numbers.
+- No measured metrics, ASINs/direct Amazon URLs, prices, stock claims, ratings, images, catalogue entries, guide drafts, QA, publication, PR, merge or deployment. Production baseline remains 25 published guides / 100 product records unchanged.
+- Next: batch 09 from an uncovered area after checking the catalogue and previous batches. Then consolidate/deduplicate and review UK SERP overlap across batches 01–09 before any canonical page drafting. US-specific research remains outstanding.
