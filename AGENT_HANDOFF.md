@@ -1,3 +1,16 @@
+**Buyer-intent programme — batch 02 update (30 November 2026)**
+
+- Continued from the existing research branch `research/buyer-intent-1000-batch-01`; did not restart or duplicate batch 01 IDs.
+- Added `research/BUYER_INTENT_1000_BATCH_02.md`: 120 UK candidate phrases across Wi-Fi 7 mesh systems (NW-001..040), Thunderbolt/USB-C docking stations (DK-001..040), and portable SSDs (PS-001..040).
+- Combined raw candidate inventory: 200/1,000 (80 in batch 01 + 120 in batch 02). This is not 200 measured/validated keywords: all volume/KD/CPC values remain unknown/null pending a named data source.
+- Primary manufacturer evidence captured for TP-Link Deco BE65/BE65 Pro/BE25 range, ASUS ZenWiFi BQ16, CalDigit TS5 Plus, OWC Thunderbolt 5 Dock, Samsung Portable SSD T9 2TB/4TB and Crucial X10 Pro 2TB/4TB. These are candidates, not approved products or confirmed current retailer stock.
+- Mapped relevant accessories/components: mesh nodes, mounts, power adapters, Ethernet cabling and multi-gig switches; certified TB/USB-C cables, display adapters, PSUs and mounts; SSD data cables, adapters and protective cases. Exact compatibility must be model-verified.
+- Three provisional guide intents are recorded for later SERP/cannibalisation review: Wi-Fi 7 mesh, Thunderbolt/USB-C docks, portable SSDs. No guide draft or route was created.
+- No Amazon ASIN/direct link, price, stock claim, review/rating, product image, image-rights approval or paid keyword research was added. No code/catalogue/production/Cloudflare change and no deployment.
+- Next: batch 03 from existing clusters (smart-home security, smart lighting/energy, home office peripherals), preserving existing guide/product coverage and assigning new IDs only after checking previous batches.
+
+---
+
 **Latest research continuation — 30 November 2026 (branch only)**
 
 - Production/main remains unchanged. Current main baseline used for this work: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
