@@ -2333,3 +2333,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Manufacturer-backed examples recorded: Yale Linus L2/L2 Lite/Conexis L2, Nuki Smart Lock Pro 5th Gen, Yale Sync, Ring Alarm 2nd Gen, Philips Hue Matter and TP-Link Tapo L535E. Smart-plug and whole-home energy-meter models remain unverified.
 - No search volume/KD/CPC metrics, ASINs, direct Amazon product URLs, approved images, product records, guide drafts, QA, publication, merge or deployment were completed. Existing 25 published guides and 100 product records remain unchanged.
 - Next gate: consolidated deduplication + UK SERP overlap check across batches 01–03 and the existing 25 guides before drafting any canonical guide. US-specific research remains separate and outstanding.
+
+
+## Buyer-intent opportunity programme — batch 04 (30 November 2026)
+
+- Research-only branch: `research/buyer-intent-1000-batch-01`.
+- Added `research/BUYER_INTENT_1000_BATCH_04.md` with 90 UK candidate phrases: robotic lawn mowers (30), baby monitors (30), and pet technology (30).
+- Cumulative raw inventory: **380/1,000 candidate phrases** across batches 01–04. This is a raw seed count before deduplication/metric qualification, not 380 validated keywords or pages.
+- Candidate evidence from manufacturers: Husqvarna Automower 305E NERA/current range, Segway Navimow i Series, Philips Avent SCD951/26 and SCD881 family, VTech VM3250 UK compliance declaration, PETKIT Fresh Element Solo, Tractive DOG 6/CAT tracker family.
+- Specific product lifecycle and safety/compatibility cautions were recorded; these remain candidates, not approved catalogue products. All metrics and direct Amazon identifiers remain unverified.
+- No product records, page drafts, QA, publishing, merge or deployment. Existing production 25 guides / 100 product records unchanged.
+- Next gate: continue with a genuinely unused category, then consolidate and deduplicate batches 01–05 and review UK SERP overlap before any canonical page draft. US-specific research remains outstanding.
