@@ -1877,3 +1877,19 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Search volume, KD, CPC, full SERP overlap, verified Amazon UK ASINs/direct links, and independent US research remain outstanding.
 - No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
 - Next phase: reconcile all 11 batch files into one canonical row-level inventory, preserving original IDs and source provenance; identify missing/unparseable rows and repeated IDs; then exact/semantic deduplication, compare with 25 guides/100 products, UK SERP intent grouping and approved-source metrics. Do not start page or product imports until this gate is complete.
+
+
+## 30 November 2026 — Three new guide drafts prepared (research branch only)
+- Added three new guide records to `src/data/products.json` on `research/buyer-intent-1000-batch-01` only:
+  - `sewing-machines-uk-buying-guide` — 4 model candidates.
+  - `garment-steamers-uk-buying-guide` — 3 model candidates.
+  - `electric-shavers-uk-buying-guide` — 4 model candidates.
+- Each draft includes SEO title/description, summary, introduction, buyer checklist, product-specific best-for notes, advantages/limitations, source URLs and source notes. Product details are based on manufacturer sources; no hands-on testing, ranking, price, review score, stock or ASIN is claimed.
+- The 11 draft products use Amazon marketplace **search phrases**, not direct product links. The existing affiliate URL builder retains the configured UK tag `smartpickhubu-21` and US tag `smartpickh0bc-20`; exact Amazon listing availability and any direct ASIN remain unverified. US model/variant parity is not confirmed and must be checked before publication.
+- Branch catalogue now contains 28 guide records and 111 product records (25 existing published guides / 100 existing products plus 3 drafts / 11 candidates). Production `main` remains at its original 25 guides / 100 products.
+- Updated `src/pages/guides/index.astro` on the research branch to list only guides where `publicationStatus === 'published'` and `editorialStatus === 'Approved for publication'`. This prevents the three draft guides from appearing in the guide library if later merged before approval.
+- Confirmed sitemap logic already excludes non-published or unapproved guides, and `astro.config.mjs` retains preview-site isolation; preview robots disallow crawling. No production branch or deployment was changed.
+- Structural checks on the fetched JSON: valid JSON; 28 guide records; 111 products matching `_meta.productCount`; 3 draft guides; 25 published-and-approved guides; no duplicate slugs; all draft products have required fields and HTTPS manufacturer source strings; no price/rating/review/availability fields added. Full `npm run validate`, Astro build, accessibility, Lighthouse and live preview QA have **not** been run in this session.
+- Editorial gates still open: final UK SERP intent/overlap qualification and volume/KD/CPC; confirm retailer/Amazon UK listing availability and exact variants; US regional equivalent check; verify current stock and product bundle; image rights (no product images supplied); final copy/affiliate disclosure review; owner approval.
+- No publicationStatus was changed to `published`; no guide was approved, merged, deployed, indexed or promoted. Pinterest assets are not yet generated for these drafts because the image generation build script has not been run.
+- Next: run the repository's full validation and preview build in an available CI/local environment without deploying; inspect generated pages and mobile/accessibility; verify product listings and market variants; resolve any content/SEO/duplicate issues; then present the three drafts for owner review. Keep all three as drafts until explicit approval.
