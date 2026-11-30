@@ -103,3 +103,26 @@ These are **research priorities**, not approved publication decisions.
 3. Build model shortlists only from official manufacturer documentation and current UK retailer listings.
 4. Review all 3 existing drafts and run the repository's validation/build/preview checks before seeking approval.
 5. Conduct a separate US-market pass rather than assuming UK demand or model availability transfers to the US.
+
+
+## 7. Second SERP sample — priority A clusters
+
+### Cabin luggage (`CB`) and travel backpacks (`TB`)
+- Which? has a current airline allowance explainer covering British Airways, easyJet, Jet2, Ryanair and Wizz Air; its cabin-bag brand review highlights that dimensions differ by airline and can change. Source: https://www.which.co.uk/reviews/airlines/article/most-generous-airline-hand-luggage-aF9jK9M1uoMk and https://www.which.co.uk/reviews/cabin-bags/article/which-cabin-bag-brands-to-buy-akAYq0D2sy4m
+- Which? also tests backpacks for comfort, water resistance and usable volume; The Independent and Good Housekeeping have current travel-backpack roundups. Sources: https://www.which.co.uk/reviews/outdoor-accessories/article/best-backpacks-ab9mW6b07Qg4 ; https://www.independent.co.uk/extras/indybest/travel-outdoors/best-travel-backpacks-b2305919.html ; https://www.goodhousekeeping.com/uk/product-reviews/house-garden/g70952043/best-travel-backpack/
+- Editorial implication: luggage and travel backpacks should not be combined into one page by default. Cabin luggage is airline allowance and suitcase dimensions; travel backpacks are carry-on form factor, capacity, access, fit and organisation. Airline allowances must be date-stamped and checked against official airline sources immediately before publication. A standalone packing-cubes page is likely subordinate to packing/luggage intent until SERPs prove otherwise.
+
+### Tyre inflators (`TI`)
+- Which? has a 2026 tested comparison, including inflation speed, pressure accuracy, power source and portability. Source: https://www.which.co.uk/reviews/new-and-used-cars/article/best-tyre-inflators-asDyR0v04naE
+- A recent UK comparison also separates 12V, cordless and multi-use pumps and gives model-level specifications. Source: https://thecitybits.com/best/tyre-inflators/
+- Editorial implication: high competition; only proceed if a distinct buyer task (cordless vs 12V, vehicle tyre vs bicycle, auto-stop, duty cycle) can be covered accurately from primary specifications. Do not imply pressure-gauge accuracy or timed inflation performance without testing.
+
+### Car battery chargers (`BC`)
+- Current UK results include CTEK/NOCO comparisons and UK retail listings, while Ring's own UK shop documents several smart charger models and supported chemistries. Sources: https://www.batteryscout.co.uk/guides/best-car-battery-chargers-uk-2025 ; https://shop.ringautomotive.com/battery-care/smart-chargers.html ; https://www.halfords.com/motoring/battery-maintenance/battery-chargers/
+- Editorial implication: a spec-led comparison can be defensible if it carefully separates lead-acid AGM/EFB from LiFePO4, 6V from 12V, charge-current from battery capacity, and charging from maintenance ratings. Safety instructions must defer to the exact battery, vehicle and charger manuals.
+
+## 8. Fourth draft prepared — car battery chargers
+- Added `car-battery-chargers-uk-buying-guide` to the research branch catalogue with 3 candidates: CTEK MXS 5.0 UK, CTEK CT5 START/STOP UK and Ring SMARTCHARGE 6 RSC906.
+- Draft includes UK-oriented SEO metadata, comparison introduction, battery-chemistry/voltage/capacity checklist, safety boundaries, model-specific pros/cons and manufacturer source notes.
+- No price, rating, ASIN, stock or hands-on performance claim was added. Amazon identifiers are search phrases only. Product compatibility, UK plug variant, current retailer/Amazon availability and direct product URLs remain to be verified before approval.
+- All four guide drafts remain `publicationStatus: draft` and not approved.
