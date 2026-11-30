@@ -1780,3 +1780,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Homepage metadata confirms canonical production URL and `index, follow`. Response headers/content-type not independently captured.
 - Google Search Console sitemap submission is still pending. Next: submit the new `https://smartpickhub.pages.dev/sitemap.xml` once, then monitor processing. Do not delete/re-submit the old sitemap repeatedly.
 - No guides/products were imported or modified in this release.
+
+
+**Buyer-intent programme — batch 03 update (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_03.md` on the existing research-only branch; 90 UK candidate phrases across smart locks/alarms (30), smart lighting (30), and smart plugs/home energy monitoring (30).
+- Cumulative raw inventory is now **290/1,000 candidate phrases** (80 + 120 + 90). This is not 290 validated keywords or page proposals; metrics remain unknown/null and final deduplication/SERP grouping is pending.
+- Deliberately excluded smart security cameras because an existing published guide covers that subject. Also excluded home-office peripherals already covered by existing guides/taxonomy.
+- Manufacturer evidence candidates: Yale Linus L2/L2 Lite/Conexis L2, Nuki Smart Lock Pro 5th Gen, Yale Sync alarm, Ring Alarm 2nd Gen, Philips Hue Matter ecosystem and TP-Link Tapo L535E. Smart plug and whole-home energy-meter product candidates still need primary-source verification.
+- Captured critical fit/compatibility gates: UK door/cylinder and multipoint-lock fit; Matter/Thread/Wi-Fi/bridge requirements; alarm kit generation/subscription/sensor compatibility; bulb caps, dimmer/driver and hub compatibility; smart-plug load ratings and electrician requirements for mains/CT/DIN installations.
+- Metrics: none measured; ASIN/direct Amazon URLs: none verified; image rights: not assessed; product catalogue: unchanged; guide drafts/QA: not done; production/main/Cloudflare: unchanged.
+- Next: batch 04 should prioritise a fresh, non-overlapping taxonomy area after checking the remaining cluster and guide inventory. Run consolidated deduplication and UK SERP validation before any page drafting.
