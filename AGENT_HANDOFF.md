@@ -1845,3 +1845,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Accessories mapped: pressure-washer hoses/nozzles/patio cleaners/foam and water fittings; blower batteries/chargers/nozzles/vacuum bags; shredder blades/cutting units/collection accessories. Compatibility must be checked against exact product numbers.
 - No measured metrics, ASINs/direct Amazon URLs, prices, stock claims, ratings, images, catalogue entries, guide drafts, QA, publication, PR, merge or deployment. Production baseline remains 25 published guides / 100 product records unchanged.
 - Next: batch 09 from an uncovered area after checking the catalogue and previous batches. Then consolidate/deduplicate and review UK SERP overlap across batches 01–09 before any canonical page drafting. US-specific research remains outstanding.
+
+
+## 30 November 2026 — Buyer-intent research batch 09 completed
+- Added `research/BUYER_INTENT_1000_BATCH_09.md` with 90 UK candidate phrases: 30 hedge trimmers (HT), 30 chainsaws (CS), and 30 lawn scarifiers/rakers (LS).
+- Cumulative raw candidate inventory is now **830 / 1,000**; **170** remain. This is a raw research count before deduplication, SERP qualification or metrics, not 830 validated keywords or page proposals.
+- Manufacturer/technical references recorded: STIHL UK (HSA 50/60, battery working times, RLA 240), Husqvarna UK (hedge trimmer range, 225i/230i/435i), Bosch DIY UK (UniversalChain 18 and ALR 900/AVR 1100 manual).
+- Technical distinctions recorded: blade length/tooth spacing and battery runtime for hedge trimmers; bar/chain pitch/gauge/drive-link compatibility and safety for chainsaws; spring-tine versus blade systems, working depth/width and collection for scarifiers.
+- Search volume, KD, CPC, SERP overlap, Amazon ASINs/direct links, product approval and US-specific research remain outstanding.
+- No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
+- Next: batch 10 from uncovered taxonomy; after reaching 1,000 raw candidates, conduct one consolidated deduplication and SERP-intent review before guide drafting.
