@@ -2378,3 +2378,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Manufacturer evidence: Osprey Farpoint 40, CabinZero Classic 36L, Samsonite UK cabin luggage range and Eagle Creek Pack-It Reveal packing cubes. Secondary Which? 2026 airline-allowance context included with an explicit requirement to verify official carrier rules and fare allowances.
 - No search metrics, ASINs/direct Amazon URLs, approved images, product records, guide drafts, QA, publication, merge or deployment. Production remains 25 guides / 100 products unchanged.
 - Next gate: batch 08 from another unused category, then consolidated deduplication and UK SERP validation across batches 01–08 before any canonical guide drafting. US research remains separate.
+
+
+## 30 November 2026 — Buyer-intent programme batch 08
+
+- Added `research/BUYER_INTENT_1000_BATCH_08.md` on research branch `research/buyer-intent-1000-batch-01`: 90 UK candidate phrases across pressure washers, cordless leaf blowers and garden shredders.
+- Cumulative raw candidate inventory: **740/1,000** across batches 01–08; **260 remain**. These are unvalidated candidate phrases, not measured keywords or page counts; search volume/KD/CPC have not been collected.
+- Checked the existing 25-guide catalogue: no dedicated guide for these three garden-maintenance buyer tasks. Existing cordless-drill and robotic-lawn-mower coverage was preserved.
+- Primary manufacturer references recorded for Kärcher UK, Nilfisk UK, Bosch UK and STIHL UK. Exact model suffixes, kit contents, current lifecycle, accessory compatibility and retailer availability remain to be verified before product approval.
+- Recorded technical gates: pressure versus water flow for washers; airflow speed/volume/force and battery runtime for blowers; blade/roller/turbine type and branch/feedstock limits for shredders. No unsafe-use shortcuts are recommended.
+- No metrics, ASINs/direct Amazon URLs, prices, ratings, stock claims, approved images, product records, guide drafts, QA, publication, PR/merge or deployment. Production remains 25 published guides / 100 products unchanged.
+- Next: batch 09 from a genuinely uncovered category, then consolidated deduplication and UK SERP review across batches 01–09 before any canonical guide drafting. US-specific validation remains a separate outstanding track.
