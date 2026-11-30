@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import data from '../../data/products.json';
-const guides = data.guides ?? [];
+const guides = (data.guides ?? []).filter((guide) => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
 const categories = [...new Set(guides.map((guide) => guide.category).filter(Boolean))].sort((a, b) => a.localeCompare(b));
 ---
 <Layout title="Buying Guides | SmartPickHub" description="Explore research-led buying guides for US and UK shoppers. Search by topic or narrow the library by category.">
