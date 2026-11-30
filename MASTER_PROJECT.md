@@ -2389,3 +2389,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Recorded technical gates: pressure versus water flow for washers; airflow speed/volume/force and battery runtime for blowers; blade/roller/turbine type and branch/feedstock limits for shredders. No unsafe-use shortcuts are recommended.
 - No metrics, ASINs/direct Amazon URLs, prices, ratings, stock claims, approved images, product records, guide drafts, QA, publication, PR/merge or deployment. Production remains 25 published guides / 100 products unchanged.
 - Next: batch 09 from a genuinely uncovered category, then consolidated deduplication and UK SERP review across batches 01–09 before any canonical guide drafting. US-specific validation remains a separate outstanding track.
+
+
+## 30 November 2026 — Buyer-intent research batch 09 completed
+- Added `research/BUYER_INTENT_1000_BATCH_09.md` with 90 UK candidate phrases: 30 hedge trimmers (HT), 30 chainsaws (CS), and 30 lawn scarifiers/rakers (LS).
+- Cumulative raw candidate inventory is now **830 / 1,000**; **170** remain. This is a raw research count before deduplication, SERP qualification or metrics, not 830 validated keywords or page proposals.
+- Manufacturer/technical references recorded: STIHL UK (HSA 50/60, battery working times, RLA 240), Husqvarna UK (hedge trimmer range, 225i/230i/435i), Bosch DIY UK (UniversalChain 18 and ALR 900/AVR 1100 manual).
+- Technical distinctions recorded: blade length/tooth spacing and battery runtime for hedge trimmers; bar/chain pitch/gauge/drive-link compatibility and safety for chainsaws; spring-tine versus blade systems, working depth/width and collection for scarifiers.
+- Search volume, KD, CPC, SERP overlap, Amazon ASINs/direct links, product approval and US-specific research remain outstanding.
+- No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
+- Next: batch 10 from uncovered taxonomy; after reaching 1,000 raw candidates, conduct one consolidated deduplication and SERP-intent review before guide drafting.
