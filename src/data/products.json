@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 111,
+    "productCount": 114,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-11-19"
   },
@@ -2546,6 +2546,87 @@
           "verdict": "A useful rotary alternative to the Braun foil models in this guide. Compare head style and ongoing SH91/cartridge costs rather than assuming the two systems deliver the same shaving experience.",
           "source": "https://www.philips.co.uk/c-p/X9000_30/i9000-wet-dry-electric-shaver-with-skiniq",
           "sourceNote": "Philips UK documents the X9000/30 features, 50-minute runtime, USB-A charging, Quick Clean Pod, and SH91 replacement-head compatibility."
+        }
+      ]
+    },
+    {
+      "slug": "car-battery-chargers-uk-buying-guide",
+      "title": "Car Battery Chargers UK: Smart Chargers, AGM Support and Battery Maintenance",
+      "category": "Car Battery Chargers",
+      "publishedAt": "2026-11-30",
+      "publicationStatus": "draft",
+      "editorialStatus": "Draft — pending full validation, retailer checks and owner approval",
+      "seoTitle": "Car Battery Chargers UK: Smart Charger & Maintainer Guide",
+      "seoDescription": "Compare UK 12V car battery chargers by battery chemistry, charging current, AGM/EFB support, maintenance modes and safety features. Check exact battery compatibility before buying.",
+      "summary": "A UK buying guide to smart car battery chargers and maintainers. Understand lead-acid, AGM, EFB and lithium compatibility, charging current, maintenance modes and the difference between a charger and a battery support unit.",
+      "introduction": "A battery charger must match the vehicle battery's voltage and chemistry, not just the vehicle size. Start-stop vehicles may use AGM or EFB batteries, while some newer products also support LiFePO4 batteries. Charging current, supported capacity, maintenance mode and connection accessories all matter. This guide compares manufacturer-documented features and does not claim independent charge-speed or battery-recovery testing.",
+      "buyingChecklist": [
+        "Read the battery label and vehicle handbook first. Confirm nominal voltage, chemistry (for example flooded lead-acid, AGM, EFB or LiFePO4) and capacity in amp-hours before selecting a charger.",
+        "Check that the charger explicitly supports the exact chemistry. A charger that supports AGM/EFB lead-acid is not automatically suitable for lithium, and a lithium mode is not universal across lithium chemistries.",
+        "Compare charging current with battery capacity and the manufacturer's recommended charge rate. A higher amp rating is not automatically better for every battery.",
+        "Separate charging capacity from maintenance capacity. Some manufacturers specify one maximum capacity for charging and a higher figure for long-term maintenance.",
+        "Check whether the charger has a dedicated AGM/Start-Stop mode, temperature compensation, reverse-polarity protection, short-circuit protection and automatic maintenance mode.",
+        "Check plug type, mains input range, cable length, clamps and eyelet leads. UK and EU versions may have different plugs and product codes.",
+        "Follow the charger, vehicle and battery manuals. Do not charge a damaged, leaking or frozen battery, and do not use a charger outdoors or in wet conditions unless its IP rating and manual permit it.",
+        "Do not treat a recondition/repair mode as a guaranteed battery fix. It cannot restore every aged, damaged or failed battery."
+      ],
+      "products": [
+        {
+          "name": "CTEK MXS 5.0 UK Battery Charger",
+          "bestFor": "Owners of compatible 12V lead-acid batteries who want a compact automatic charger with AGM/EFB support and a maintenance mode.",
+          "us_identifier": "CTEK MXS 5.0 battery charger",
+          "uk_identifier": "CTEK MXS 5.0 UK battery charger",
+          "pros": [
+            "Manufacturer specifies 12V lead-acid support including WET, MF, Ca/Ca, AGM, EFB and GEL",
+            "5A output, eight-step automatic charging and built-in temperature compensation",
+            "IP65 protection, reverse-polarity and short-circuit protection; five-year manufacturer warranty"
+          ],
+          "cons": [
+            "Not a lithium battery charger; the documented chemistry is lead-acid",
+            "Manufacturer lists charging capacity up to 110Ah and maintenance up to 160Ah; these figures should not be conflated",
+            "The MXS 5.0 EU/NA/UK variants and accessory kits have different item codes and plug configurations"
+          ],
+          "verdict": "A candidate for owners who need a dedicated 12V lead-acid charger with AGM/EFB support and long-term maintenance. Verify the exact UK model code and battery capacity before purchase.",
+          "source": "https://ctek.com/products/mxs-5-0-eu",
+          "sourceNote": "CTEK's MXS 5.0 specification lists 12V lead-acid chemistries including AGM/EFB/GEL, 5A output, 1.2–110Ah charging, maintenance up to 160Ah, IP65 and five-year warranty. Confirm the UK plug/version at checkout."
+        },
+        {
+          "name": "CTEK CT5 START/STOP UK",
+          "bestFor": "Owners of compatible 12V start-stop vehicles using AGM or EFB lead-acid batteries who want a dedicated charger/maintainer.",
+          "us_identifier": "CTEK CT5 START STOP battery charger",
+          "uk_identifier": "CTEK CT5 START STOP UK battery charger",
+          "pros": [
+            "Designed specifically for start-stop battery charging and maintenance",
+            "3.8A output with manufacturer-listed 14–130Ah battery capacity",
+            "Supports 12V WET, MF, Ca/Ca, AGM, EFB and GEL lead-acid types; IP65 and five-year warranty"
+          ],
+          "cons": [
+            "Not a lithium charger; manufacturer specifies lead-acid chemistry",
+            "Lower 3.8A output than the MXS 5.0, so compare charging needs and battery capacity",
+            "No battery-test feature is listed on this model page"
+          ],
+          "verdict": "A focused option when the vehicle uses a compatible 12V start-stop battery. Compare the supported capacity and 3.8A output with the battery maker's charging guidance.",
+          "source": "https://ctek.com/en-uk/products/ct5-start-stop-uk",
+          "sourceNote": "CTEK UK lists CT5 START/STOP UK item 40-106, 3.8A output, 14–130Ah, 12V WET/MF/Ca-Ca/AGM/EFB/GEL, IP65 and five-year warranty."
+        },
+        {
+          "name": "Ring SMARTCHARGE 6 RSC906",
+          "bestFor": "Buyers who need a smart charger/maintainer supporting 6V and 12V batteries, including LiFePO4 lithium and common lead-acid types.",
+          "us_identifier": "Ring SMARTCHARGE 6 RSC906 battery charger",
+          "uk_identifier": "Ring SMARTCHARGE 6 RSC906 UK battery charger",
+          "pros": [
+            "Manufacturer lists 6V and 12V output with up to 6A charging current",
+            "Supports lead-acid, gel, calcium, EFB, AGM and LiFePO4 lithium batteries",
+            "Nine-stage charging, maintenance up to 160Ah, lithium support and protections documented by Ring"
+          ],
+          "cons": [
+            "The 6A maximum does not mean every battery should be charged at 6A; check battery-maker guidance",
+            "Lithium support is specifically listed as LiFePO4, not every lithium chemistry",
+            "Check the exact RSC906/UK plug variant and included accessories before ordering"
+          ],
+          "verdict": "A flexible candidate for buyers who need both 6V/12V support and LiFePO4 compatibility. Verify battery chemistry and exact product code; do not infer compatibility with other lithium types.",
+          "source": "https://shop.ringautomotive.com/rsc906-6a-smart-battery-charger-maintainer.html",
+          "sourceNote": "Ring's UK shop lists SMARTCHARGE 6 RSC906, 6V/12V, up to 6A, lead-acid/gel/calcium/EFB/AGM/LiFePO4, charge up to 110Ah and maintain up to 160Ah."
         }
       ]
     }
