@@ -2312,3 +2312,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - GSC context: owner removed the obsolete `/sitemap-index.xml` entry; current `/sitemap.xml` remains alone. Owner explicitly asked to stop spending time on sitemap diagnostics and resume the 1,000-opportunity work. Do not restart indexing troubleshooting without a request or material new evidence.
 - Next: validate the two category candidates against exact manufacturer manuals/variants, current UK retailer/Amazon search relevance, accessory compatibility and SERP overlap; then continue in bounded batches while preserving IDs DH-001..040 and HA-001..040. Keep candidate inventory separate from published routes and require QA + owner release approval.
 
+
+
+## 30 November 2026 — Buyer-intent programme batch 02
+
+- Added `research/BUYER_INTENT_1000_BATCH_02.md` on research branch `research/buyer-intent-1000-batch-01`: 120 UK candidate opportunities covering Wi-Fi 7 mesh, Thunderbolt/USB-C docks and portable SSDs.
+- Cumulative raw candidate inventory is 200/1,000 (80 batch 01 + 120 batch 02). This count is not validated search demand; measured volume/KD/CPC remain unknown/null.
+- Primary manufacturer evidence captured for TP-Link Deco BE65/BE65 Pro/BE25, ASUS ZenWiFi BQ16, CalDigit TS5 Plus, OWC Thunderbolt 5 Dock, Samsung T9 and Crucial X10 Pro. Candidate status only; exact regional SKU, retailer availability and accessory compatibility remain to be verified.
+- Mapped components/accessories and identified three provisional guide intents. No new guide drafts, product records, images, ASINs, affiliate links, routes or QA runs were created.
+- No changes to main, source code, catalogue, Cloudflare Pages, sitemap, robots or production. Research branch only; no PR or deployment.
+- Next: batch 03 from existing taxonomy (smart-home security, smart lighting/energy, home-office peripherals), then deduplicate and SERP-map batches 01–03 before choosing any page drafts.
