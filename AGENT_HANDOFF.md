@@ -1855,3 +1855,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Search volume, KD, CPC, SERP overlap, Amazon ASINs/direct links, product approval and US-specific research remain outstanding.
 - No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
 - Next: batch 10 from uncovered taxonomy; after reaching 1,000 raw candidates, conduct one consolidated deduplication and SERP-intent review before guide drafting.
+
+
+## 30 November 2026 — Buyer-intent research batch 10 completed
+- Added `research/BUYER_INTENT_1000_BATCH_10.md` with 90 UK candidate phrases: 30 stand mixers (SM), 30 bread makers (BK), and 30 microwave ovens (MW).
+- Before selection, checked the published `src/data/products.json` guide catalogue on `main`: the 25-guide baseline includes air fryers, espresso machines, blenders/food processors/rice cookers in prior research, and does not include dedicated stand-mixer, bread-maker or microwave guides. Existing published content remains unchanged.
+- Cumulative raw candidate inventory is now **920 / 1,000**; **80** remain. This is a raw seed count before deduplication, SERP qualification or metrics, not 920 validated keywords or page proposals.
+- Batch 10 has 90 unique IDs and 90 unique phrases; exact phrase comparison against extractable phrase rows from batches 01–09 returned no matches. This does not replace semantic deduplication or SERP overlap review.
+- Manufacturer references recorded: Kenwood UK, Bosch UK, KitchenAid UK and Panasonic UK. Technical gates include mixer bowl volume vs actual dough/flour limits and attachment hub compatibility; breadmaker programme/dispensers/pan/paddle variants; microwave solo/grill/convection/combination distinctions, output vs input power, cavity/installation dimensions and model-specific turntable parts.
+- Search volume, KD, CPC, SERP overlap, Amazon ASINs/direct links, product approval and US-specific research remain outstanding.
+- No product catalogue, guide draft, image, affiliate destination, production setting, PR, merge or deployment was changed. Existing 25 published guides / 100 product records remain untouched.
+- Next: batch 11 adds 80 candidates from uncovered taxonomy to complete the raw 1,000 inventory. Then run consolidated deduplication, SERP-intent mapping, market split and metric qualification before drafting.
