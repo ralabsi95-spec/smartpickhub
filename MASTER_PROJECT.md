@@ -2367,3 +2367,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Safety gates: jump starters are not battery chargers; confirm vehicle voltage, fuel/engine size, battery chemistry/capacity and exact model; tyre inflation must follow vehicle placard and product manual. No unsafe or improvised electrical instructions.
 - No measured metrics, ASIN/direct Amazon URLs, approved images, product records, article drafts, QA, publication, merge or deployment. Production baseline remains 25 published guides / 100 product records unchanged.
 - Next gate: batch 07 from an unused category, then consolidated deduplication and UK SERP validation across batches 01–07 before any canonical guide drafting. US validation remains separate.
+
+
+## Buyer-intent opportunity programme — batch 07 (30 November 2026)
+
+- Research-only branch: `research/buyer-intent-1000-batch-01`.
+- Added `research/BUYER_INTENT_1000_BATCH_07.md` with 90 UK candidate phrases: cabin luggage (30), travel backpacks (30), and packing cubes/organisers (30).
+- Cumulative raw inventory: **650/1,000 candidate phrases** across batches 01–07. This is a raw seed count before deduplication/metric qualification, not 650 validated keywords or proposed pages.
+- Existing guide audit: no dedicated luggage/backpack/packing-cube guide found in the 25-guide catalogue; portable power and USB-C charger coverage intentionally excluded.
+- Manufacturer evidence: Osprey Farpoint 40, CabinZero Classic 36L, Samsonite UK cabin luggage range and Eagle Creek Pack-It Reveal packing cubes. Secondary Which? 2026 airline-allowance context included with an explicit requirement to verify official carrier rules and fare allowances.
+- No search metrics, ASINs/direct Amazon URLs, approved images, product records, guide drafts, QA, publication, merge or deployment. Production remains 25 guides / 100 products unchanged.
+- Next gate: batch 08 from another unused category, then consolidated deduplication and UK SERP validation across batches 01–08 before any canonical guide drafting. US research remains separate.
