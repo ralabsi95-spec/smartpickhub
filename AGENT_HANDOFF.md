@@ -1802,3 +1802,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Recorded caveats: Husqvarna model/article-number lifecycle differences; robot mower Wi-Fi/GNSS/boundary and installation requirements; baby monitor local vs cloud connectivity, suffix/power/privacy/PSTI checks; pet feeder regional adapter and consumable compatibility; tracker subscription/network/weight fit.
 - No metrics, ASIN/direct Amazon UK URLs, approved images, catalogue entries, drafts, QA, publication, PR/merge or deployment. Production/main and 25 guides/100 product records remain unchanged.
 - Next: batch 05 from a further unused taxonomy area, then consolidate batches 01–05 for deduplication and UK SERP validation before any drafting. US market validation remains a separate task.
+
+
+**Buyer-intent programme — batch 05 update (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_05.md`: 90 UK candidate phrases across blenders (30), food processors (30), and rice cookers (30).
+- Cumulative raw candidate inventory: **470/1,000** (80 + 120 + 90 + 90 + 90). This is not 470 validated keywords or page proposals; metrics remain unknown/null pending approved source data and deduplication.
+- Selection checked against the current 25-guide catalogue: air fryers and espresso machines were excluded because dedicated guides already exist; blender, food processor and rice cooker are distinct uncovered buyer tasks in the current taxonomy.
+- Manufacturer evidence: Ninja BN750UK/Blast/BN500UK/BN495UK family, Magimix 5200XL family and Yum Asia Panda/Sakura/Bamboo/Fuji/Hotaru families. Exact SKU variants, current lifecycle, included accessories, regional electrical specs and warranties still require per-model validation.
+- No search metrics, ASIN/direct Amazon UK URLs, approved images, product catalogue entries, guide drafts, QA, publication, PR/merge or deployment. Existing 25 published guides and 100 product records unchanged.
+- Next: batch 06 should select another uncovered area from taxonomy and existing guide audit; later consolidate/deduplicate batches 01–06 and review UK SERPs before drafting.
