@@ -2322,3 +2322,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Mapped components/accessories and identified three provisional guide intents. No new guide drafts, product records, images, ASINs, affiliate links, routes or QA runs were created.
 - No changes to main, source code, catalogue, Cloudflare Pages, sitemap, robots or production. Research branch only; no PR or deployment.
 - Next: batch 03 from existing taxonomy (smart-home security, smart lighting/energy, home-office peripherals), then deduplicate and SERP-map batches 01–03 before choosing any page drafts.
+
+
+## Buyer-intent opportunity programme — batch 03 (30 November 2026)
+
+- Research-only branch: `research/buyer-intent-1000-batch-01`.
+- Added `research/BUYER_INTENT_1000_BATCH_03.md` with 90 UK candidate phrases: smart locks and alarms (30), smart lighting and controls (30), smart plugs and energy monitoring (30).
+- Cumulative raw inventory: **290/1,000 candidate phrases** across batches 01–03. This is a raw seed count before deduplication and metric qualification, not 290 validated keywords or proposed pages.
+- Existing coverage was checked before selecting the batch: camera-focused smart-home security and home-office peripherals were excluded to avoid duplicating published guides/topics.
+- Manufacturer-backed examples recorded: Yale Linus L2/L2 Lite/Conexis L2, Nuki Smart Lock Pro 5th Gen, Yale Sync, Ring Alarm 2nd Gen, Philips Hue Matter and TP-Link Tapo L535E. Smart-plug and whole-home energy-meter models remain unverified.
+- No search volume/KD/CPC metrics, ASINs, direct Amazon product URLs, approved images, product records, guide drafts, QA, publication, merge or deployment were completed. Existing 25 published guides and 100 product records remain unchanged.
+- Next gate: consolidated deduplication + UK SERP overlap check across batches 01–03 and the existing 25 guides before drafting any canonical guide. US-specific research remains separate and outstanding.
