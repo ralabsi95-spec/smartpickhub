@@ -48,33 +48,33 @@ The 80 phrases are candidate seeds, not measured keywords, approved products or 
 
 | ID | Candidate phrase | Intent | Buyer task / constraint |
 |---|---|---|---|
-| GS-001 | best clothes steamer UK | Commercial investigation | Compare handheld vs upright format, steam output, tank and warm-up |
-| GS-002 | best handheld garment steamer UK | Commercial investigation | Compare weight, steam rate, water capacity and continuous use |
-| GS-003 | best upright clothes steamer UK | Commercial investigation | Compare tank size, hose, pole, hanger and storage footprint |
-| GS-004 | best travel clothes steamer UK | Commercial investigation | Compare foldability, voltage compatibility, weight and water tank |
-| GS-005 | best portable garment steamer UK | Commercial investigation | Compare portability, heat-up, steam output and accessories |
-| GS-006 | best clothes steamer for delicate fabrics UK | Commercial investigation | Check manufacturer fabric guidance, soleplate and steam settings |
-| GS-007 | best clothes steamer for suits UK | Commercial investigation | Compare hanger support, steam head and garment handling |
-| GS-008 | best clothes steamer for curtains UK | Commercial investigation | Compare reach, hose length, steam delivery and upright operation |
-| GS-009 | best clothes steamer for linen UK | Commercial investigation | Compare continuous steam rate and fabric-care guidance |
-| GS-010 | best clothes steamer for dresses UK | Commercial investigation | Compare hanging support, head design and fabric suitability |
-| GS-011 | best clothes steamer for upholstery UK | Commercial investigation | Verify approved upholstery use and attachment requirements |
-| GS-012 | best clothes steamer with large water tank UK | Commercial investigation | Compare usable tank capacity and refill design |
-| GS-013 | best clothes steamer with detachable water tank UK | Commercial investigation | Compare refill access, tank sealing and capacity |
-| GS-014 | best clothes steamer with adjustable steam settings UK | Commercial investigation | Compare actual selectable settings and fabric guidance |
-| GS-015 | best clothes steamer with heated plate UK | Commercial investigation | Compare plate temperature, contact use and fabric protection claims |
-| GS-016 | best clothes steamer with crease attachment UK | Commercial investigation | Verify included crease tool and exact function |
-| GS-017 | best clothes steamer with brush attachment UK | Commercial investigation | Compare included fabric brush and material restrictions |
-| GS-018 | best clothes steamer with garment hanger UK | Commercial investigation | Compare hanger support, pole stability and included kit |
-| GS-019 | best clothes steamer with suction UK | Commercial investigation | Compare fabric tension/suction design and supported garment use |
-| GS-020 | best fast heat up clothes steamer UK | Commercial investigation | Compare manufacturer-stated warm-up time under consistent conditions |
-| GS-021 | best lightweight handheld steamer UK | Commercial investigation | Compare empty and ready-to-use weight |
-| GS-022 | best clothes steamer for small flat UK | Commercial investigation | Compare storage, footprint and tank capacity |
-| GS-023 | best clothes steamer under £50 UK | Commercial investigation | Compare entry-level steam output, capacity and warranty |
-| GS-024 | best clothes steamer under £100 UK | Commercial investigation | Compare higher-output handheld and compact upright options |
-| GS-025 | best clothes steamer for frequent use UK | Commercial investigation | Compare duty guidance, descaling, warranty and spare support |
-| GS-026 | Philips 3000 vs 5000 Series handheld steamer UK | Comparison / commercial investigation | Compare model-specific steam rate, tank, plate, weight and kit |
-| GS-027 | clothes steamer replacement water tank UK | Transactional research | Match exact model code, tank geometry and part number |
+| GMS-001 | best clothes steamer UK | Commercial investigation | Compare handheld vs upright format, steam output, tank and warm-up |
+| GMS-002 | best handheld garment steamer UK | Commercial investigation | Compare weight, steam rate, water capacity and continuous use |
+| GMS-003 | best upright clothes steamer UK | Commercial investigation | Compare tank size, hose, pole, hanger and storage footprint |
+| GMS-004 | best travel clothes steamer UK | Commercial investigation | Compare foldability, voltage compatibility, weight and water tank |
+| GMS-005 | best portable garment steamer UK | Commercial investigation | Compare portability, heat-up, steam output and accessories |
+| GMS-006 | best clothes steamer for delicate fabrics UK | Commercial investigation | Check manufacturer fabric guidance, soleplate and steam settings |
+| GMS-007 | best clothes steamer for suits UK | Commercial investigation | Compare hanger support, steam head and garment handling |
+| GMS-008 | best clothes steamer for curtains UK | Commercial investigation | Compare reach, hose length, steam delivery and upright operation |
+| GMS-009 | best clothes steamer for linen UK | Commercial investigation | Compare continuous steam rate and fabric-care guidance |
+| GMS-010 | best clothes steamer for dresses UK | Commercial investigation | Compare hanging support, head design and fabric suitability |
+| GMS-011 | best clothes steamer for upholstery UK | Commercial investigation | Verify approved upholstery use and attachment requirements |
+| GMS-012 | best clothes steamer with large water tank UK | Commercial investigation | Compare usable tank capacity and refill design |
+| GMS-013 | best clothes steamer with detachable water tank UK | Commercial investigation | Compare refill access, tank sealing and capacity |
+| GMS-014 | best clothes steamer with adjustable steam settings UK | Commercial investigation | Compare actual selectable settings and fabric guidance |
+| GMS-015 | best clothes steamer with heated plate UK | Commercial investigation | Compare plate temperature, contact use and fabric protection claims |
+| GMS-016 | best clothes steamer with crease attachment UK | Commercial investigation | Verify included crease tool and exact function |
+| GMS-017 | best clothes steamer with brush attachment UK | Commercial investigation | Compare included fabric brush and material restrictions |
+| GMS-018 | best clothes steamer with garment hanger UK | Commercial investigation | Compare hanger support, pole stability and included kit |
+| GMS-019 | best clothes steamer with suction UK | Commercial investigation | Compare fabric tension/suction design and supported garment use |
+| GMS-020 | best fast heat up clothes steamer UK | Commercial investigation | Compare manufacturer-stated warm-up time under consistent conditions |
+| GMS-021 | best lightweight handheld steamer UK | Commercial investigation | Compare empty and ready-to-use weight |
+| GMS-022 | best clothes steamer for small flat UK | Commercial investigation | Compare storage, footprint and tank capacity |
+| GMS-023 | best clothes steamer under £50 UK | Commercial investigation | Compare entry-level steam output, capacity and warranty |
+| GMS-024 | best clothes steamer under £100 UK | Commercial investigation | Compare higher-output handheld and compact upright options |
+| GMS-025 | best clothes steamer for frequent use UK | Commercial investigation | Compare duty guidance, descaling, warranty and spare support |
+| GMS-026 | Philips 3000 vs 5000 Series handheld steamer UK | Comparison / commercial investigation | Compare model-specific steam rate, tank, plate, weight and kit |
+| GMS-027 | clothes steamer replacement water tank UK | Transactional research | Match exact model code, tank geometry and part number |
 
 ## 4. Electric Shavers (26 candidate phrases)
 
