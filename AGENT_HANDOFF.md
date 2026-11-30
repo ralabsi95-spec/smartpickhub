@@ -1823,3 +1823,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Critical safety/compatibility rules recorded: distinguish jump-starting from charging (NOCO says GB40 is not a charger); check 12V/24V, fuel/engine size, battery chemistry and capacity; confirm inflator current draw, fuse, pressure range and vehicle placard; follow manufacturer manuals.
 - No metrics, ASIN/direct Amazon UK links, approved images, catalogue entries, guide drafts, QA, publication, merge or deployment. Existing 25 published guides / 100 product records remain unchanged.
 - Next: batch 07 from another uncovered area. Once batch 07 is complete, run a consolidated candidate deduplication and UK SERP review across batches 01–07 before drafting canonical guides.
+
+
+**Buyer-intent programme — batch 07 update (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_07.md`: 90 UK candidate phrases across cabin luggage (30), travel backpacks (30), and packing cubes/organisers (30).
+- Cumulative raw candidate inventory: **650/1,000** (80 + 120 + 90 + 90 + 90 + 90 + 90). This is not 650 validated keywords or page proposals; metrics remain unknown/null.
+- Existing guide inventory checked: no dedicated cabin luggage, travel backpack or packing-cube guide; existing portable-power/USB-C charging coverage was excluded.
+- Manufacturer evidence: Osprey Farpoint 40, CabinZero Classic 36L, Samsonite UK cabin range and Eagle Creek Pack-It Reveal cubes. Which? 2026 airline allowance context was recorded as secondary research only; airline rules must be verified against official carrier/fare terms before publication.
+- Key constraints: airline allowance varies by carrier/fare/route; include wheels/handles and expanded depth; distinguish pack litres from external dimensions; confirm backpack fit and exact packing-cube set contents.
+- No metrics, ASIN/direct Amazon UK URLs, approved images, catalogue records, guide drafts, QA, publication, merge or deployment. Existing 25 published guides / 100 product records remain unchanged.
+- Next: batch 08 from an unused category, then consolidated deduplication and UK SERP review across batches 01–08 before any page drafting.
