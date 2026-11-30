@@ -1,3 +1,17 @@
+**Latest research continuation — 30 November 2026 (branch only)**
+
+- Production/main remains unchanged. Current main baseline used for this work: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Created research branch `research/buyer-intent-1000-batch-01`; no PR opened and no merge/publication performed.
+- Read the latest Master Project record, Product Discovery / Buyer-Intent Scale Plan, Product Intake Playbook, existing `src/data/keyword-clusters.json`, and `src/data/products.json`. Protected baseline remains 25 published guides / 100 product records. Existing 12 keyword clusters and keyword generator are preserved; generated phrases are not measured demand.
+- Added `research/BUYER_INTENT_1000_BATCH_01.md`: 80 UK candidate buyer-intent opportunities (40 dehumidifier + 40 heated-clothes-airer), mapped to two potential category guide tasks, candidate product models, components/accessories, source register, SERP observations, evidence gaps and release gates.
+- Initial product research: MeacoDry Arete Two 12L and 20L have model-specific manufacturer specification evidence; Lakeland Dry:Soon Deluxe 3-Tier 24909 has an official instruction booklet; Minky SureDri 4 Tier 23m has a manufacturer page. Dunelm Extra Large 3 Tier has a retailer listing only; its manual/label and stock need rechecking. Meaco DD8L Pro / EcoAir DD1 and JML DriBUDDI remain incomplete candidates, not approved products.
+- All keyword metrics remain unknown/null. No paid keyword credits used. No Amazon ASINs/direct links, prices, ratings, stock assertions, product images, product records, guide drafts or public routes were added. Exact Amazon UK listing verification, SERP-overlap/cannibalisation review, image rights and full source verification remain open.
+- No source code, catalogue, affiliate settings, sitemap, robots, Cloudflare configuration or production deployment changed. Documentation exists on this research branch only; it is not yet on main.
+- Search Console context from owner: old `/sitemap-index.xml` submission removed; `/sitemap.xml` remains alone. Owner asked to pause indexing diagnostics and resume the 1,000-opportunity research stream. Do not reopen sitemap troubleshooting unless requested or new evidence requires it.
+- Next: continue batch 01 validation (exact product manuals/variants, current UK retail/Amazon search relevance, accessory compatibility and top-10 SERP overlap) before expanding the opportunity count. Preserve IDs DH-001..040 and HA-001..040; never regenerate them. Then proceed to the next category from the existing scale plan. Keep all work research-only until editorial and release gates are met.
+
+---
+
 **Owner approval and release gate — 29 November 2026**
 - Owner approved proceeding with merge and production deployment of the single-sitemap remediation.
 - Created PR #43 targeting `main`: https://github.com/ralabsi95-spec/smartpickhub/pull/43. PR head is `e268052459a6b309b842162e6771cbb55d843679`; 12 commits, 6 changed files. Compare showed 12 commits ahead, 0 behind main.
