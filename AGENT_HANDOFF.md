@@ -1812,3 +1812,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Manufacturer evidence: Ninja BN750UK/Blast/BN500UK/BN495UK family, Magimix 5200XL family and Yum Asia Panda/Sakura/Bamboo/Fuji/Hotaru families. Exact SKU variants, current lifecycle, included accessories, regional electrical specs and warranties still require per-model validation.
 - No search metrics, ASIN/direct Amazon UK URLs, approved images, product catalogue entries, guide drafts, QA, publication, PR/merge or deployment. Existing 25 published guides and 100 product records unchanged.
 - Next: batch 06 should select another uncovered area from taxonomy and existing guide audit; later consolidate/deduplicate batches 01–06 and review UK SERPs before drafting.
+
+
+**Buyer-intent programme — batch 06 update (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_06.md`: 90 UK candidate phrases across portable tyre inflators (30), portable jump starters (30), and 12V battery chargers/maintainers (30).
+- Cumulative raw candidate inventory: **560/1,000** (80 + 120 + 90 + 90 + 90 + 90). Not 560 validated keywords or page proposals; volume/KD/CPC remain unknown/null.
+- Existing catalogue checked: automotive coverage currently includes a dash-camera guide, but no dedicated guide for these tyre/battery maintenance tasks. The three intents must still be separated/merged according to UK SERP evidence.
+- Primary-source evidence: NOCO GB40 and Boost support matrix; CTEK MXS 5.0 UK variants; Ring RAC830/RAC820. Lifecycle note: Ring RAC900 was discontinued September 2026 and is explicitly not a current product candidate.
+- Critical safety/compatibility rules recorded: distinguish jump-starting from charging (NOCO says GB40 is not a charger); check 12V/24V, fuel/engine size, battery chemistry and capacity; confirm inflator current draw, fuse, pressure range and vehicle placard; follow manufacturer manuals.
+- No metrics, ASIN/direct Amazon UK links, approved images, catalogue entries, guide drafts, QA, publication, merge or deployment. Existing 25 published guides / 100 product records remain unchanged.
+- Next: batch 07 from another uncovered area. Once batch 07 is complete, run a consolidated candidate deduplication and UK SERP review across batches 01–07 before drafting canonical guides.
