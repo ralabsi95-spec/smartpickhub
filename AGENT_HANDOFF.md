@@ -1791,3 +1791,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Captured critical fit/compatibility gates: UK door/cylinder and multipoint-lock fit; Matter/Thread/Wi-Fi/bridge requirements; alarm kit generation/subscription/sensor compatibility; bulb caps, dimmer/driver and hub compatibility; smart-plug load ratings and electrician requirements for mains/CT/DIN installations.
 - Metrics: none measured; ASIN/direct Amazon URLs: none verified; image rights: not assessed; product catalogue: unchanged; guide drafts/QA: not done; production/main/Cloudflare: unchanged.
 - Next: batch 04 should prioritise a fresh, non-overlapping taxonomy area after checking the remaining cluster and guide inventory. Run consolidated deduplication and UK SERP validation before any page drafting.
+
+
+**Buyer-intent programme — batch 04 update (30 November 2026)**
+
+- Added `research/BUYER_INTENT_1000_BATCH_04.md`: 90 UK candidate phrases across robotic lawn mowers (30), baby monitors (30), and pet technology (30).
+- Cumulative raw candidate inventory: **380/1,000** (80 + 120 + 90 + 90). This is not 380 validated keywords or page proposals; all search metrics remain unknown/null pending approved source data and deduplication.
+- Existing 25-guide inventory was checked; these are new candidate subject areas. No existing catalogue item was changed.
+- Primary-source candidates: Husqvarna Automower 305E NERA/current range, Segway Navimow i Series, Philips Avent SCD951/26 and SCD881 family, VTech VM3250 compliance declaration, PETKIT Fresh Element Solo, Tractive DOG 6/CAT tracker family.
+- Recorded caveats: Husqvarna model/article-number lifecycle differences; robot mower Wi-Fi/GNSS/boundary and installation requirements; baby monitor local vs cloud connectivity, suffix/power/privacy/PSTI checks; pet feeder regional adapter and consumable compatibility; tracker subscription/network/weight fit.
+- No metrics, ASIN/direct Amazon UK URLs, approved images, catalogue entries, drafts, QA, publication, PR/merge or deployment. Production/main and 25 guides/100 product records remain unchanged.
+- Next: batch 05 from a further unused taxonomy area, then consolidate batches 01–05 for deduplication and UK SERP validation before any drafting. US market validation remains a separate task.
