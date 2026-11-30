@@ -2299,3 +2299,16 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Homepage production metadata was fetched: canonical is `https://smartpickhub.pages.dev/`; robots metadata is `index, follow, max-image-preview:large`. The site is publicly crawlable.
 - GSC has NOT yet been resubmitted. Do not repeat removal/re-submission of the old sitemap. Next action: submit `https://smartpickhub.pages.dev/sitemap.xml` once in Google Search Console, then monitor its processing status and Google indexing. No content/product imports or guide edits were made.
 - Response headers/content-type were not independently captured in this verification; sitemap parsing and 29-URL extraction were confirmed by the fetch service.
+
+
+## 30 November 2026 — 1,000 buyer-intent opportunity programme started (research branch only)
+
+- Owner directed resuming the 1,000 new buyer-intent keyword/opportunity programme, mapping each opportunity to real products, components/accessories and preparing complete evidence-backed drafts for publication only when finished and separately approved.
+- Read `MASTER_PROJECT.md`, `AGENT_HANDOFF.md`, `PRODUCT_DISCOVERY_AUTOMATION_SCALE_PLAN.md`, `PRODUCT_INGESTION_PLAYBOOK.md`, `PRODUCT_STRUCTURED_DATA_POLICY.md`, `src/data/keyword-clusters.json` and `src/data/products.json` before continuing. Existing baseline: 25 published guides / 100 product records, 12 seed clusters. No existing product records were re-imported.
+- Created research-only branch `research/buyer-intent-1000-batch-01` from main `df225f2baed8cb71a6929d983eb2b4a21d20d12d`. Added `research/BUYER_INTENT_1000_BATCH_01.md` with 80 deduplicated UK candidate phrases: 40 dehumidifier and 40 heated-clothes-airer opportunities. These are candidate phrases, not measured search demand or 80 separate page proposals.
+- Mapped product families and components/accessories. Model-specific source evidence currently covers MeacoDry Arete Two 12L/20L, Lakeland Dry:Soon Deluxe 3-Tier 24909 and Minky SureDri 4 Tier 23m. Dunelm Extra Large 3 Tier is a retailer-only candidate needing manual/label and availability verification. Meaco DD8L Pro, EcoAir DD1 and JML DriBUDDI remain incomplete candidates.
+- UK only in batch 01. US research is not yet started. Search volume/KD/CPC are all unknown; no paid keyword credits were used. Amazon UK ASIN/direct listing checks and exact product availability are not complete. No product image rights were assessed.
+- No guide draft, product catalogue record, affiliate destination, public page, sitemap entry, code change, Cloudflare setting or production deployment was created. No publication or release is authorised by this research record.
+- GSC context: owner removed the obsolete `/sitemap-index.xml` entry; current `/sitemap.xml` remains alone. Owner explicitly asked to stop spending time on sitemap diagnostics and resume the 1,000-opportunity work. Do not restart indexing troubleshooting without a request or material new evidence.
+- Next: validate the two category candidates against exact manufacturer manuals/variants, current UK retailer/Amazon search relevance, accessory compatibility and SERP overlap; then continue in bounded batches while preserving IDs DH-001..040 and HA-001..040. Keep candidate inventory separate from published routes and require QA + owner release approval.
+
