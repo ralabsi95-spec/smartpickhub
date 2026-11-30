@@ -2344,3 +2344,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Specific product lifecycle and safety/compatibility cautions were recorded; these remain candidates, not approved catalogue products. All metrics and direct Amazon identifiers remain unverified.
 - No product records, page drafts, QA, publishing, merge or deployment. Existing production 25 guides / 100 product records unchanged.
 - Next gate: continue with a genuinely unused category, then consolidate and deduplicate batches 01–05 and review UK SERP overlap before any canonical page draft. US-specific research remains outstanding.
+
+
+## Buyer-intent opportunity programme — batch 05 (30 November 2026)
+
+- Research-only branch: `research/buyer-intent-1000-batch-01`.
+- Added `research/BUYER_INTENT_1000_BATCH_05.md` with 90 UK candidate phrases: blenders (30), food processors (30), and rice cookers (30).
+- Cumulative raw inventory: **470/1,000 candidate phrases** across batches 01–05. This is a raw seed count before deduplication and metric qualification, not 470 validated keywords or page proposals.
+- Existing guide overlap checked: air fryers and espresso machines remain excluded because those dedicated guides are already in the catalogue. These three appliance categories are uncovered topics within the existing kitchen-appliance taxonomy.
+- Manufacturer-backed candidates documented: Ninja BN750UK/Blast/BN500UK/BN495UK family; Magimix 5200XL family; Yum Asia Panda/Sakura/Bamboo/Fuji/Hotaru families. Exact model variants, included attachments, UK electrical specifications, lifecycle and warranty remain to be verified before approval.
+- No metrics, ASINs/direct Amazon URLs, images, product records, guide drafts, QA, publication, merge or deployment. Production baseline remains 25 guides / 100 product records unchanged.
+- Next gate: batch 06 from another uncovered area, followed by consolidated deduplication and UK SERP validation across batches 01–06 before any canonical page drafting. US market validation remains separate.
