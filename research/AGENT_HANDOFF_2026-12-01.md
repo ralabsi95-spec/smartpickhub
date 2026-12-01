@@ -595,3 +595,33 @@ Continue larger balanced batches (50 UK + 50 US), select unused categories, dedu
 
 ### Next action
 Continue with another underrepresented category in balanced UK/US batches, check exact duplicates against the full inventory and preserve the single consolidated QA pass at the end.
+
+
+## Continuation update — 1 December 2026 (Webcams UK/US batch)
+
+### Work completed
+- Re-read all 21 existing buyer-intent CSV datasets in two batches before adding this work; reconciled pre-batch inventory to **2,140 exact-unique phrases (UK 1,360 / US 780)**.
+- Added 50 UK and 50 US webcam candidate phrases (100 total), IDs UK-WC-001..050 and US-WC-001..050.
+- Exact phrase deduplication against both halves of the existing inventory and within the new batch: **0 collisions**.
+- Created research/BUYER_INTENT_UK_WEBCAMS_BATCH_18.csv and research/BUYER_INTENT_US_WEBCAMS_BATCH_11.csv.
+- Created research/WEBCAMS_UK_US_RESEARCH_2026-12-01.md with directional market SERP evidence and editorial guardrails.
+
+### SERP disposition
+- UK broad webcam guide: **HOLD**. Sample includes UK comparison pages from October and November 2026 and TechRadar's October 2026 guide.
+- US broad webcam guide: **HOLD**. Tom's Guide (3 Nov 2026), Tom's Hardware (23 Nov 2026), PC Gamer (17 Nov 2026) and WIRED (15+ webcams tested) make the broad ranking competitive.
+- Retain narrow tasks for later query-level qualification: conferencing-app/OS compatibility, Windows Hello, USB and mounting fit, manual exposure/focus, small-room PTZ/auto-framing, and overhead document/product demonstrations. No guide approved.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,360; US 780; total 2,140.
+- New phrases: UK +50; US +50.
+- Current inventory: **UK 1,410; US 830; total 2,240 exact-unique candidate phrases**.
+- Remaining to 2,500 per market: **UK 1,090; US 1,670; combined 2,760**.
+- These are candidate phrases, not measured search volume, independently proven intents or approved page count. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide drafts, product catalogue entries, ASINs, direct Amazon URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; consolidated QA remains deferred to the agreed final stage.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue balanced UK/US batches in underrepresented categories, deduplicate against the full current inventory and preserve the consolidated QA pass for the agreed final stage.
