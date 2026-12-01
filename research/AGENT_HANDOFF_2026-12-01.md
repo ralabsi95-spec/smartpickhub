@@ -204,3 +204,11 @@ Continue with the next unused taxonomy category, preserving the 30/30 US/UK batc
 
 ### Next action
 Run a focused US/UK SERP sample for Smart Alarm Systems (DIY vs monitored, no-subscription, sensor compatibility), then move to the next unused category. Because the US seed inventory is ahead, prioritise a UK-only or UK-weighted category next, while keeping future research independent by market.
+
+
+### Batch 04 SERP disposition — Smart Alarm Systems
+- Completed a directional SERP sample in both markets and created `research/SMART_ALARM_SYSTEMS_SERP_REVIEW_2026-12-01.md`.
+- UK results already include dedicated 2026 guides from Smart Home Setup UK and Smart Hub Picks; US results include current Tom's Guide, Security.org and Consumer Reports comparisons.
+- Decision: hold a generic smart alarm buying guide in both markets. Existing pages already cover DIY vs professional monitoring, no-subscription/self-monitoring, sensor kits, backup power/cellular and ecosystem compatibility.
+- Retain UK-SA-001..030 and US-SA-001..030 as raw seeds/supporting sub-intents; no new guide or product records.
+- Monitoring and emergency-response claims require exact plan/provider/region evidence. Do not imply automatic police dispatch without proof.
