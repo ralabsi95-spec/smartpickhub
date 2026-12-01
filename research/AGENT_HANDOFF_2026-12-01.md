@@ -625,3 +625,33 @@ Continue with another underrepresented category in balanced UK/US batches, check
 
 ### Next action
 Continue balanced UK/US batches in underrepresented categories, deduplicate against the full current inventory and preserve the consolidated QA pass for the agreed final stage.
+
+
+## Continuation update — 1 December 2026 (USB Microphones UK/US batch)
+
+### Work completed
+- Re-read all 23 existing buyer-intent CSV datasets in two groups before this addition; pre-batch inventory reconciled to **2,240 exact-unique phrases (UK 1,410 / US 830)**.
+- Added 50 UK and 50 US USB-microphone candidate phrases (100 total), IDs UK-UM-001..050 and US-UM-001..050.
+- Checked exact phrase duplicates against both groups of existing datasets and within the new batch: **0 collisions**.
+- Created research/BUYER_INTENT_UK_USB_MICROPHONES_BATCH_19.csv and research/BUYER_INTENT_US_USB_MICROPHONES_BATCH_12.csv.
+- Created research/USB_MICROPHONES_UK_US_RESEARCH_2026-12-01.md with directional market SERP evidence, hold decision and editorial guardrails.
+
+### SERP disposition
+- UK broad USB-microphone guide: **HOLD**. Sample includes Compare Electronic (29 Sep 2026), Smart Pocket Deals (22 Nov 2026), Forge PC (26 Nov 2026) and MusicRadar.
+- US broad USB-microphone guide: **HOLD**. Multiple 2026 roundups already cover podcasting, streaming/gaming, voiceover and noisy-room use.
+- Retain narrower tasks for later query-level qualification: untreated/noisy-room dynamic microphone fit, two-person recording, USB/XLR workflow, device compatibility, mounting and hardware monitoring/control. No guide approved.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,410; US 830; total 2,240.
+- New phrases: UK +50; US +50.
+- Current inventory: **UK 1,460; US 880; total 2,340 exact-unique candidate phrases**.
+- Remaining to 2,500 per market: **UK 1,040; US 1,620; combined 2,660**.
+- These are candidate phrases, not measured search volume, independently proven intents or approved page count. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide drafts, product catalogue entries, ASINs, direct Amazon URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; consolidated QA remains deferred to the agreed final stage.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue balanced UK/US batches in underrepresented categories, exact-deduplicate against the full inventory and preserve the consolidated QA pass for the agreed final stage.
