@@ -121,3 +121,62 @@ The expanded sample returned multiple pages specifically targeting the same “w
 ### Evidence limitations
 
 This is a model-specific evidence sample, not a comprehensive catalogue of every US smart lock or every trim/SKU. The exact product package, hardware revision, installation template and current US availability must be rechecked before any product is approved. No Amazon ASIN, product record, price, rating, stock assertion, image or guide draft was created.
+
+
+## 7. Smart-plug SERP overlap — expanded pass (1 December 2026)
+
+### Observed competing page types
+The US results are already saturated with recently updated:
+- Broad smart-plug rankings (TechRadar, PCWorld and multiple 2026 buying guides).
+- Dedicated Matter smart-plug comparisons that separate Wi-Fi and Thread and list exact certification/model status.
+- Dedicated energy-monitoring smart-plug rankings with model, pack size, energy features and platform comparisons.
+- Dedicated outdoor smart-plug buying guides with IP ratings, outlet count, GFCI use context, load ratings and ecosystem compatibility.
+- Amazon-price/rating refresh pages updated through 25–29 November 2026.
+
+Examples from the sampled SERPs:
+- https://mattercatalog.com/guides/best-matter-smart-plugs-2026
+- https://techsilico.com/buying-guides/best-matter-smart-plugs-energy-monitoring
+- https://www.techradar.com/home/smart-plugs/best-smart-plugs
+- https://www.pcworld.com/article/583524/best-smart-plugs.html
+- https://themisreviews.com/matter-smart-plugs.html
+- https://themisreviews.com/wifi-smart-plugs.html
+- https://homegearlab.org/best-outdoor-smart-plug
+- https://www.tomsguide.com/best-picks/best-outdoor-smart-plugs
+
+### Decision
+**Do not create a standalone smart-plug guide from this batch.** Generic, Matter, Thread, energy-monitoring and outdoor buying intents already have multiple current pages. A load/compatibility guide would need a much more specific, defensible gap than a restatement of 15A/1,800W labels; it must distinguish resistive vs motor/inrush loads, exact manufacturer limits and app-level energy reporting. No safe load recommendation can be inferred from a generic amp/watt rating alone. Retain the technical findings as a possible section in a broader smart-home buying resource only if a separate SERP gap is proven.
+
+## 8. Smart-lighting SERP overlap — expanded pass (1 December 2026)
+
+### Observed competing page types
+The US SERP sample is also highly developed:
+- Broad tested smart-lighting roundups (TechRadar, WIRED and PCMag/Yahoo syndication).
+- Matter-specific bulb lists with model-level Thread vs Wi-Fi comparison and CSA certificate checks.
+- Dedicated smart-bulb lists split by A19/E26, BR30, E12, tunable white, colour and strip formats.
+- Platform/ecosystem explainers covering Matter controller and Thread border-router requirements.
+- Current 2026 product lists refreshed in October/November 2026.
+
+Examples:
+- https://www.techradar.com/news/best-smart-lighting
+- https://www.wired.com/story/best-smart-light-bulbs/
+- https://tech.yahoo.com/home/articles/best-smart-led-light-bulbs-140000102.html
+- https://mattercatalog.com/guides/best-smart-matter-lights-2026
+- https://mattercatalog.com/guides/best-matter-smart-lights-2026
+- https://themisreviews.com/matter-bulbs.html
+
+### Decision
+**Do not create a standalone Matter smart-lighting setup or generic smart-bulb guide from this batch.** Existing pages already compare protocols, certification, socket formats and hub prerequisites. Reconsider only if a later, more precise SERP sample identifies an underserved US task such as fixture/dimmer compatibility or a specific installation constraint, supported by manufacturer instructions. Do not treat A19/E26, BR30, E12, GU10 or strip-light products as interchangeable.
+
+## 9. Consolidated smart-home category decisions
+
+| Category | Current decision | Reason |
+|---|---|---|
+| Smart Locks | No standalone fit-only page; compatibility matrix may become a section in a future broader guide | Multiple fit guides and official manufacturer checkers already exist; broad buying SERPs are also competitive |
+| Smart Plugs | No standalone guide | Current broad, Matter, Thread, energy and outdoor buying guides already cover the principal intents |
+| Smart Lighting | No standalone guide | Current broad and Matter-specific guides cover bulbs, strips, protocols and ecosystems |
+| Baby Monitors | Hold | Need a demonstrably underserved device/privacy task and safe editorial scope |
+| Automatic Pet Feeders | Next category for semantic/SERP validation | Dry timed vs wet-food vs microchip/RFID are materially different buyer jobs |
+| Pressure Washers | Deprioritise broad rankings | Test-led competition; PSI alone is insufficient evidence |
+| Robot Lawn Mowers | Regulatory and model-specific hold | Exact US model authorization/market eligibility must be verified |
+
+No new guide or product record has been created by these decisions. The purpose of this stage is to remove weak page proposals before product sourcing and drafting.
