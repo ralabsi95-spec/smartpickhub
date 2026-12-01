@@ -533,3 +533,35 @@ Continue a new unused category with balanced UK/US candidate batches, verify exa
 
 ### Next action
 Continue with larger balanced candidate batches (50 UK + 50 US where the category supports them), selecting unused taxonomy topics, exact-deduplicating against the complete inventory, and recording market-specific SERP dispositions before any page mapping.
+
+
+## Continuation update — 1 December 2026 (Ergonomic Office Chairs UK/US batch)
+
+### Work completed
+- Re-read all 17 existing buyer-intent CSV datasets before adding this batch; pre-batch inventory reconciled to 1,940 exact-unique phrases (UK 1,260 / US 680).
+- Added 50 UK and 50 US ergonomic-office-chair candidate phrases, IDs UK-EC-001..050 and US-EC-001..050.
+- Exact phrase deduplication against the 1,940 existing phrases returned zero collisions.
+- Created `research/BUYER_INTENT_UK_ERGONOMIC_CHAIRS_BATCH_16.csv`.
+- Created `research/BUYER_INTENT_US_ERGONOMIC_CHAIRS_BATCH_09.csv`.
+- Created `research/ERGONOMIC_OFFICE_CHAIRS_UK_US_RESEARCH_2026-12-01.md` with current market SERP evidence, hold decision and editorial guardrails.
+
+### SERP disposition
+- UK broad guide: HOLD. Current tested competition includes Which? (16 Nov 2026), Good Housekeeping UK (6 Aug 2026), The Independent (1 Sep 2026) and Expert Reviews.
+- US broad guide: HOLD. Current competition includes TechRadar (27 Nov 2026; 100+ seats tested), WIRED (70+ chairs tested) and Tom's Guide (19 Nov 2026).
+- Keep only narrow candidate tasks for later qualification: chair spares/arm pads, size fit for unusually tall/short users, seat-depth/lumbar adjustment mechanisms and refurbished-chair inspection. No guide approved.
+- Avoid medical claims; distinguish exact model load ratings and verify certification scope, market variants, warranty and spare-part availability.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,260; US 680; total 1,940 exact-unique candidate phrases.
+- New phrases: UK +50; US +50.
+- Current inventory: **UK 1,310; US 730; total 2,040 exact-unique candidate phrases**.
+- Remaining to 2,500 each: **UK 1,190; US 1,770; total gap 2,960**.
+- These remain unmeasured candidate phrases, not proven distinct intents or approved pages. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide drafts, product catalogue entries, ASINs, direct affiliate URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; consolidated QA remains deferred to the agreed final stage.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue larger balanced batches (50 UK + 50 US), select unused categories, deduplicate against the complete current inventory, and record market-specific SERP dispositions before any guide assignment.
