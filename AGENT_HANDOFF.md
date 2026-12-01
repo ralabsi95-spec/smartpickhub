@@ -1946,3 +1946,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - **Critical release blocker:** `src/pages/guides/[slug].astro` getStaticPaths currently emits every guide record regardless of publicationStatus/editorialStatus. The index and sitemap filter drafts, but direct static routes are still generated. Production Layout robots meta is index/follow and production robots.txt allows crawling. If drafts are merged to main, direct draft URLs can be publicly generated and indexed. A production-only published+approved route filter plus a build/distribution assertion is required before merge.
 - No code or catalogue edits were made in this QA pass; no publication status, affiliate settings, production content, main branch or deployment changed. No tests/build were run. The findings are documentation and source checks only.
 - Next: request approval to implement the route-generation gate; then correct the noted source/spec mismatches and verify all 14 exact UK retailer/Amazon listing bundles. Run validation, Astro check/build, smoke and accessibility checks in isolated preview before presenting any draft for publication approval.
+
+
+## 1 December 2026 — Execution limitation and retailer verification status
+- Attempted a local shallow clone of the research branch for real npm validation/build. The runtime could not resolve `github.com` (DNS/network unavailable); no checkout was created and no npm scripts ran.
+- Queried GitHub Actions for `research/buyer-intent-1000-batch-01`; zero workflow runs were returned. No CI pass is available for the current research-branch commits.
+- Amazon UK exact-listing search did not produce reliable exact matches for all 14 candidate model/bundle codes. Search results included unrelated products; no ASIN/direct Amazon product URL was accepted. Amazon identifiers remain search phrases only.
+- Four drafts are source-reviewed but not retailer-verified or build-tested. Detailed findings and release blocker remain in `research/DRAFT_PRODUCT_SOURCE_QA_2026-12-01.md`.
+- Production route-generation blocker remains unresolved and is a hard stop for merging draft records. Code changes still require owner approval.
