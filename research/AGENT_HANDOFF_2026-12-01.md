@@ -345,3 +345,14 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Decision: **HOLD** the generic standalone tyre-inflator guide pending a query-level gap that is genuinely distinct from cordless-vs-12V comparisons already covered. Potential sub-intents (vehicle socket/fuse compatibility, cordless fallback power, exact connector/adaptor compatibility) remain hypotheses, not proven opportunities.
 - No Amazon UK ASIN/direct listing was verified. No products, links, prices, ratings, images, publication status or catalogue records were changed.
 - Guide remains draft; no QA/build, PR, merge or deployment.
+
+
+### Additional work completed — sewing-machine draft readiness
+- Created `research/SEWING_MACHINES_UK_DRAFT_READINESS_2026-12-01.md`.
+- Rechecked the four existing model candidates: Singer M2105 SKU 230213551, Brother Innov-is A16, Janome Sewist 725S and Brother Innov-is A65 against current manufacturer and UK retailer pages.
+- Recorded the seller availability split: Singer's own UK store marks M2105 unavailable while UK retailers list it; A16/A65 have UK seller listings with variable stock; Janome 725S listings include unavailable/notify/pre-order states.
+- Recorded the Janome stitch-count discrepancy (manufacturer 25 vs one retailer 24); use current manufacturer data unless resolved.
+- Current UK SERPs are strongly test-led: Which? says it tested 15 machines (2026) and The Independent's 2026 roundup covers 13 models with hands-on testing. Both overlap the candidate models, including Singer M2105 and Brother A65.
+- Decision: **HOLD** broad “best sewing machine UK/beginners” positioning. A narrower spec/accessory compatibility explainer remains a hypothesis only and needs query-level SERP confirmation.
+- Exact Amazon UK ASINs/listings were not verified. No ASINs, direct links, prices, ratings, seller stock claims, product records, catalogue data, images or publication status changed.
+- Existing sewing-machine guide remains draft; no build/tests/QA, PR, merge or deployment.
