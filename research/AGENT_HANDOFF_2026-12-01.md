@@ -403,3 +403,14 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Decision: **HOLD** the broad standalone cabin-luggage guide. Airline dimensions and product testing are already comprehensively covered. Narrow expandable-depth or exact SKU/fare-specific comparisons remain hypotheses pending query-level validation.
 - No exact Amazon UK ASIN/detail pages verified for the three candidate suitcases. No product records, guide content, affiliate links, prices, ratings, images, stock claims or publication status changed.
 - No build/tests/consolidated QA, PR, merge, deployment or production changes.
+
+
+### Additional work completed — US portable-monitor buyer-intent batch 03
+- Reconciled the US keyword inventory before expansion: existing US batches 01–02 contain 420 phrases across 14 categories; portable monitors were absent from those files and the canonical UK inventory.
+- Added `research/BUYER_INTENT_US_PORTABLE_MONITORS_BATCH_03.csv` with 30 unique US candidate phrases (US-PM-001..030). Exact phrase check against US batches 01–02 and the canonical inventory returned zero duplicates.
+- Added `research/BUYER_INTENT_US_PORTABLE_MONITORS_BATCH_03.md` with buyer-task segmentation, initial model candidates, compatibility/component checklist and current US SERP assessment.
+- Used existing `computer-accessories` taxonomy topic; no taxonomy modification.
+- Candidate model sources: ViewSonic TD1656-2K, MSI PRO MP165 E6, Dell Pro P1425 and ASUS ZenScreen MB16ACV. These are research candidates only; no product records or Amazon links/ASINs created.
+- US SERP is already strongly competitive: RTINGS (18 Sep 2026), Tom's Hardware (23 Nov 2026), WIRED (20-monitor guide), PCMag (6 Oct 2026) and TechRadar have current tested comparisons.
+- Decision: **HOLD** a broad standalone US buying guide pending evidence of a narrower underserved device-compatibility/power-delivery task. Phrases remain candidate seeds, not measured search demand.
+- No build/tests/consolidated QA, PR, merge, deployment or production changes.
