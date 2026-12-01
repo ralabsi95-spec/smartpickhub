@@ -384,3 +384,12 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - No catalogue/product records, guide content, direct affiliate links, prices, ratings, ASINs, images or publication status changed. The existing guide remains draft and unapproved.
 - No build/tests/consolidated QA, PR, merge, deployment or production changes.
 
+
+
+### Additional work completed — travel-backpack draft readiness
+- Created `research/TRAVEL_BACKPACKS_UK_DRAFT_READINESS_2026-12-01.md`.
+- Reused the existing four-model manufacturer evidence review (CabinZero Classic 36L, Osprey Farpoint 40, Thule Landmark 40L, Patagonia Black Hole Mini MLC 30L); no model records were duplicated or changed.
+- Mapped the exact dimensions against the already-recorded official UK airline matrix. Key caveats: CabinZero Classic 36L nominally fits easyJet's free small bag but exceeds Ryanair's free personal item; Osprey Farpoint 40 and Thule Landmark 40 exceed Ryanair's 20cm overhead depth; Patagonia Mini MLC 30L exceeds Ryanair's free personal-item height/width though it is within the larger overhead size by nominal dimensions.
+- Current SERP review found direct, strong overlap: The Independent's 16-model hands-on guide updated 11 Nov 2026, Which?'s tested backpack comparison (comfort, water resistance, usable capacity and airline dimensions), Good Housekeeping UK's 2026 comparison, plus other current one-bag/carry-on guides.
+- Decision: **HOLD** the broad standalone travel-backpack guide. Existing competitor coverage includes the core 30L/40L, CabinZero/Osprey models, airline-fit and comfort/organisation factors. Narrower exact-airline-fit or harness-fit angles remain hypotheses pending query-level evidence.
+- No exact Amazon UK ASIN/detail page verified. No product records, guide content, affiliate links, prices, ratings, images, stock claims or publication status changed. No build/tests/QA, PR, merge, deployment or production changes.
