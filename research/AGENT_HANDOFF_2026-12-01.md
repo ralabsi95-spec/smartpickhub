@@ -118,3 +118,32 @@ Proceed to **US Automatic Pet Feeders**: sample the SERPs for dry timed feeders,
 
 ### Next action
 Complete a targeted US top-10 SERP review for “best microchip pet feeder”, “selective access pet feeder” and “RFID pet feeder for multiple cats”. Verify exact US product bundles, manuals, microchip/RFID compatibility, Hub requirement and spare-bowl/tag availability for SureFeed. If no distinct commercial intent is established, close this category without a new guide and continue to the next category. No interim QA/build; retain the consolidated end-of-batch QA rule.
+
+
+---
+
+## Continuation update — 1 December 2026 (pet-feeder closure + Batch 03)
+
+### Closed category: US Automatic Pet Feeders
+- Completed targeted SERP sample for microchip / selective-access feeders.
+- Found multiple direct comparison pages updated in 2026 (Cats.com, WebVet, Danny's Cats, Indoor Cat Expert, Two Cat Home, The Pet Bench and BestPetFeeder).
+- Decision: close US-PT-001..030 with **no standalone guide and no product records**. Existing competitors already cover implanted-chip vs collar-tag, timed hopper vs manual bowl, Hub/app, battery and multi-pet constraints.
+- Confirmed from manufacturer pages: SureFeed standard feeder is a manually filled selective-access bowl (not a scheduled dispenser); Connect needs the separate Hub for connected features; the standard package includes bowls/mat and a collar tag, subject to exact US bundle confirmation.
+- Detailed record: `research/US_AUTOMATIC_PET_FEEDERS_RESEARCH_2026-12-01.md`.
+
+### New research inventory: Video Doorbells — Batch 03
+- Created `research/BUYER_INTENT_VIDEO_DOORBELLS_BATCH_03.csv`: 60 new phrases, 30 UK + 30 US.
+- Created `research/BUYER_INTENT_VIDEO_DOORBELLS_BATCH_03.md`: buyer-task coverage, market separation, overlap rules and evidence gates.
+- Stable IDs: UK-VD-001..030 and US-VD-001..030.
+- This is a raw candidate batch only. No volume/KD/CPC, product approval, guide assignment, ASIN, direct affiliate link or stock claim.
+- The existing Smart Home Security Cameras guide must be checked for shared storage/privacy/camera queries; do not create a duplicate. Doorbell installation/chime/transformer tasks may be distinct but need SERP evidence.
+
+### Current inventory checkpoint
+- UK raw phrase seeds: 200 previous + 30 new = **230**.
+- US raw phrase seeds: 420 previous + 30 new = **450**.
+- Combined raw seed inventory: **680**. Counts are phrase seeds, not measured keywords or publishable page count.
+- No additional guide or product records created in this continuation.
+- Production/main and Cloudflare unchanged; no build/test/QA run. Keep consolidated QA at the end of the research/content batch.
+
+### Next action
+Run a focused SERP overlap check for video doorbells in both US and UK. If the task is already saturated, close it without a guide; if a distinct install/compatibility gap exists, retain one candidate only. Then continue the next unused category from the canonical taxonomy, preserving the US/UK split and stable IDs.
