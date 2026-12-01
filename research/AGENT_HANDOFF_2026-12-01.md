@@ -147,3 +147,32 @@ Complete a targeted US top-10 SERP review for “best microchip pet feeder”, �
 
 ### Next action
 Run a focused SERP overlap check for video doorbells in both US and UK. If the task is already saturated, close it without a guide; if a distinct install/compatibility gap exists, retain one candidate only. Then continue the next unused category from the canonical taxonomy, preserving the US/UK split and stable IDs.
+
+
+---
+
+## Continuation update — 1 December 2026 (video-doorbell batch and SERP disposition)
+
+### Work completed
+- Created `research/BUYER_INTENT_VIDEO_DOORBELLS_BATCH_03.csv`: 60 raw candidate phrases, 30 UK + 30 US, IDs UK-VD-001..030 and US-VD-001..030.
+- Created `research/BUYER_INTENT_VIDEO_DOORBELLS_BATCH_03.md` with buyer-task coverage and market-separation rules.
+- Completed a directional US/UK SERP sample and created `research/VIDEO_DOORBELLS_SERP_REVIEW_2026-12-01.md`.
+- Found high competition from Which?, TechRadar and Expert Reviews in the UK, and WIRED, Tom's Guide and Consumer Reports in the US. The broad buying and no-subscription intents are already served by current test-led pages.
+- Decision: hold a standalone video-doorbell guide. Retain the seeds but do not draft a generic page. Reconsider only a narrow installation/compatibility task (chime, transformer, rental/wiring constraints) if a deeper SERP review proves a distinct gap and manufacturer manuals support it.
+- The existing Smart Home Security Cameras guide remains protected; shared camera/storage/subscription topics must not be duplicated.
+
+### Closed/held categories
+- US smart locks, smart plugs and smart lighting: no standalone guide from Batch 02 after SERP overlap review.
+- US automatic pet feeders: close US-PT-001..030 with no guide/product records after finding multiple current microchip/RFID comparison competitors.
+- US/UK video doorbells: retain 60 raw seeds, but hold a guide pending evidence of a distinct installation/compatibility gap.
+
+### Inventory checkpoint
+- UK raw candidate phrases: 230 (200 prior + 30 video doorbell).
+- US raw candidate phrases: 450 (420 prior + 30 video doorbell).
+- Combined raw candidate phrases: **680**. These are not measured search demand or 680 page proposals.
+- Search volume/KD/CPC/traffic/conversion remain uncollected.
+- No new product records, guide drafts, ASINs, direct Amazon links, prices, ratings, stock claims or images.
+- No production/main/Cloudflare/sitemap/robots/affiliate settings changed; no tests/build/QA run.
+
+### Next action
+Continue with the next unused taxonomy category, preserving the 30/30 US/UK batch balance where possible. Avoid revisiting the held categories unless new evidence materially changes their opportunity. Keep all work research-only and defer the consolidated QA pass until the content/research batch is complete.
