@@ -1966,3 +1966,20 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - **Verification status:** source files re-fetched from GitHub after commits and inspected. Local `npm run check`, build, distribution check, smoke and accessibility tests have NOT run in this environment; previous clone attempt failed because github.com DNS/network was unavailable. A successful GitHub Actions/Cloudflare Preview build has not yet been confirmed for this head. Do not mark the fix build-verified until CI/Preview completes successfully.
 - No merge, PR, deployment, production setting, indexing setting, affiliate configuration or `main` change was performed. Production remains at 25 guides / 100 products; research branch catalogue remains 29 guide records / 114 product records (4 drafts / 14 candidate products).
 - Next: verify GitHub Actions and Cloudflare Preview for the latest branch head; inspect that all 29 guide routes exist in Preview, while a production-mode build emits only the 25 approved routes and no draft routes. Then continue source corrections and retailer verification for the 14 draft candidates; do not request publication approval until all QA gates pass.
+
+
+## 1 December 2026 — Draft product source/specification corrections applied
+- Owner requested continuing implementation/content work without interrupting for repeated tests; validation/build/preview checks are deferred and will be run once as a consolidated QA pass after the current content batch is complete.
+- Updated the 14-candidate draft catalogue records with the known source/specification corrections documented in the official-source QA review:
+  - Singer M2105 now uses the current Singer UK product URL and states the documented 150 mm needle-to-tower space rather than an imprecise “full-size” workspace.
+  - Janome Sewist 725S now distinguishes Category B accessory compatibility from what is included in the retail box.
+  - Philips STH5030/20 now uses the current Philips UK URL and corrected manufacturer note: 1400 W at 240 V and 800 g; tank configuration remains SKU-dependent.
+  - Braun 9610s now links to the exact model page and is distinguished as a charging-stand bundle.
+  - Philips X9000/30 now links to its exact model page; unconfirmed runtime/USB/Quick Clean Pod bundle assertions were removed from the positive spec bullets pending exact retailer SKU evidence.
+  - CTEK MXS 5.0 candidate now represents the UK MXS 5.0 POWER KIT UK item 40-698, not the bare EU variant; unverified capacity figures are not carried across variants.
+  - CTEK CT5 source URL is aligned to the exact UK model page.
+  - Ring RSC906 current limits now distinguish 12V car up to 6A from 6V motorcycle up to 3A per the manual.
+- Detailed change log added to `research/DRAFT_PRODUCT_SOURCE_QA_2026-12-01.md`. Catalogue commit: `03ede5dd2ea061900c3f3691fd09e3c20575003a`; QA log commit: `e451589057f134ec865c4dbdce2b9352393d9f2f`.
+- The 4 guides remain drafts; the 14 products remain candidates. Exact Amazon ASIN/listing verification, live retailer SKU/bundle availability, current prices/stock and US-market parity remain open. No tests/build were run in this work block by owner instruction; batch them once at the end.
+- No changes to `main`, production catalogue, deployment, indexing, affiliate settings, guide publication status or social publishing.
+- Next: continue distinct high-intent opportunity research and product/component mapping from the canonical 1,000 inventory, prioritising UK and US separately; do not create overlapping pages for existing production categories and do not promote drafts before consolidated QA and owner review.
