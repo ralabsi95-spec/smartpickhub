@@ -565,3 +565,33 @@ Continue with larger balanced candidate batches (50 UK + 50 US where the categor
 
 ### Next action
 Continue larger balanced batches (50 UK + 50 US), select unused categories, deduplicate against the complete current inventory, and record market-specific SERP dispositions before any guide assignment.
+
+
+## Continuation update — 1 December 2026 (Desk Lamps UK/US batch)
+
+### Work completed
+- Re-read all 19 existing buyer-intent CSV datasets before this batch; reconciled pre-batch inventory: **2,040 exact-unique phrases (UK 1,310 / US 730)**.
+- Added 50 UK and 50 US desk-lamp candidate phrases (100 total), IDs UK-DL-001..050 and US-DL-001..050.
+- Exact phrase deduplication against the prior inventory and within the new batch: **0 collisions**.
+- Created research/BUYER_INTENT_UK_DESK_LAMPS_BATCH_17.csv and research/BUYER_INTENT_US_DESK_LAMPS_BATCH_10.csv.
+- Created research/DESK_LAMPS_UK_US_RESEARCH_2026-12-01.md with directional UK/US SERP competition, candidate subtopics and evidence guardrails.
+
+### SERP disposition
+- UK broad desk-lamp guide: **HOLD**; sampled results include current UK comparison/ranking pages, including November 2026 and October 2026 updates.
+- US broad desk-lamp guide: **HOLD**; sampled competition includes Good Housekeeping, Business Insider, New York Magazine Strategist and multiple 2026 comparison pages.
+- Keep only narrow tasks for later query-level qualification: clamp/desk-edge fit, monitor light-bar compatibility, replaceable light sources, specialist craft/electronics lighting and workspace-specific clearance. No guide is approved.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,310; US 730; total 2,040.
+- New phrases: UK +50; US +50.
+- Current inventory: **UK 1,360; US 780; total 2,140 exact-unique candidate phrases**.
+- Remaining to 2,500 per market: **UK 1,140; US 1,720; combined 2,860**.
+- These are candidate phrases, not measured search volume, independently proven intents or approved page count. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide drafts, product catalogue entries, ASINs, direct Amazon URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; consolidated QA remains deferred to the agreed final stage.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue with another underrepresented category in balanced UK/US batches, check exact duplicates against the full inventory and preserve the single consolidated QA pass at the end.
