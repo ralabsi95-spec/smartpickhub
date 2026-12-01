@@ -684,3 +684,34 @@ Continue balanced UK/US batches in underrepresented categories, exact-deduplicat
 - No guide/product records, ASINs, direct affiliate links, prices, ratings, images or publication actions.
 - No tests/build/QA/PR/merge/deploy; retain consolidated QA at the agreed end point.
 - Next: continue with an unused category and keep the US inventory ahead as a priority, without sacrificing market-specific SERP qualification.
+
+
+---
+
+## Continuation update — 1 December 2026 (Air Purifiers Batch 21/14)
+
+### Work completed
+- Rechecked the preceding Computer Speakers batch against all 25 pre-existing candidate CSV datasets in two groups (15 + 12); 100/100 speaker phrases had zero exact-match collisions against the 2,340 prior phrases and zero collisions within the new UK/US files. Computer Speakers therefore reconciles to UK 1,560 / US 980 / total 2,540 after this new addition.
+- Added `research/BUYER_INTENT_UK_AIR_PURIFIERS_BATCH_21.csv`: 50 UK candidate phrases, IDs UK-AP-001..050.
+- Added `research/BUYER_INTENT_US_AIR_PURIFIERS_BATCH_14.csv`: 50 US candidate phrases, IDs US-AP-001..050.
+- Added `research/AIR_PURIFIERS_UK_US_RESEARCH_2026-12-01.md` with market-specific SERP review, HOLD decision and health/specification guardrails.
+- Checked all 100 new Air Purifier phrases for exact duplicates against all 27 prior CSV datasets (25 prior datasets plus 2 Computer Speakers files), in two groups; 0 collisions. No within-batch duplicates.
+
+### SERP disposition
+- UK broad guide: HOLD. Which? (16 Nov 2026), Ideal Home (30 Nov 2026), Good Housekeeping UK (13 Oct 2026), The Guardian and The Independent already provide current tested/comparison coverage.
+- US broad guide: HOLD. Consumer Reports (7 Oct 2026), RTINGS (updates through 19 Nov 2026), Tom's Guide and Wirecutter already cover tested recommendations.
+- Keep only narrow candidates for future query-level qualification: room-size/CADR comparability, replacement-filter availability/cost, noise at sleep settings and verified filtration claims.
+- No medical/allergy/asthma/disease-prevention claims; exact filter standard, test basis, CADR method, model and regional electrical variant must be verified.
+
+### Inventory checkpoint
+- Previous verified inventory after Computer Speakers: UK 1,560 / US 980 / total 2,540.
+- Air Purifiers added: UK +50 / US +50.
+- Current inventory: UK **1,610** / US **1,030** / total **2,640** candidate phrases.
+- Remaining to 2,500 per market: UK **890** / US **1,470**; combined **2,360**.
+- Exact-dedup verified against all 27 previous datasets; 0 collisions. Candidate phrase counts are not measured search volume or approved page counts.
+
+### Project protection / next action
+- Research branch only; production/main, Cloudflare, sitemap, robots and live site unchanged.
+- No guides/products/ASINs/direct affiliate URLs/prices/ratings/images or publication actions created.
+- No build/tests/QA/PR/merge/deploy; preserve consolidated QA at the agreed end stage.
+- Next: continue with underrepresented buyer-intent categories; prioritize US phrase coverage while maintaining market-specific SERP qualification.
