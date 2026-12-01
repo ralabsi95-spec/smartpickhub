@@ -2553,3 +2553,17 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Commits: travel-backpack draft data `d2af80c211f03fbb4a2621e108028d6f6f3da8ae`; evidence report `a4808bcc4991f647a28501ce56c2e972672b51e6`; TB coverage update `3a69da85ce8c392eb09dc91ce986681f04606f31`.
 - No PR, merge, production deployment, indexing/social submission or changes to `main` occurred.
 - Next: complete official airline policy matrix for CB/TB (personal item vs overhead bag, fare restrictions, dimensions and weight), then qualify the separate cabin-luggage cluster and add products only where exact current manufacturer/retailer evidence exists. In parallel, begin US-side candidate mapping separately.
+
+
+## 1 December 2026 — Seventh draft: UK cabin luggage and airline allowances
+- Continued content work without interim tests, per owner instruction. Consolidated QA remains deferred until the content batch is complete.
+- Added `cabin-luggage-uk-airline-size-buying-guide` as a research-only draft with three exact product candidates: Samsonite C-Lite Spinner 55cm (SKU 159481-1041), Samsonite Proxis Spinner Expandable 55cm Slim (SKU 159484-1041), and American Tourister SoundBox 55cm (SKU 88472-1027).
+- Researched official airline rules checked 1 December 2026 for Ryanair, easyJet, British Airways, Jet2 and Wizz Air. Recorded free under-seat vs overhead bag dimensions, weight and fare/priority conditions in `research/CABIN_LUGGAGE_UK_AIRLINE_POLICY_REVIEW_2026-12-01.md`. The same dated matrix was added to the travel-backpack draft checklist.
+- Editorial safeguards: no universal “airline approved” claim; compare exact external dimensions including wheels/handles and expanded depth; distinguish personal item from overhead bag; recheck policy, ticket, route and partner carrier before publication/travel.
+- CB suitcase intent remains distinct from TB backpack intent. The CB draft focuses on case dimensions, wheels, shell, expandable depth, lock, interior dividers and airline allowance. TB remains focused on backpack capacity, harness, carry modes, laptop sleeve and organisation.
+- Updated `research/BUYER_INTENT_CLUSTER_COVERAGE.csv` to mark CB as a draft. The 30 phrases remain seed candidates, not 30 validated keywords or pages.
+- Research branch now contains **32 guide records / 125 products**: 25 approved baseline guides / 100 products plus 7 drafts / 25 candidate products. Production `main` remains unchanged at **25 / 100**.
+- No ASIN/direct Amazon product link, price, rating, stock promise, image or hands-on test claim was added. Exact Amazon UK listing/ASIN, retailer SKU availability, full SERP query grouping and US model/airline parity remain open. All seven drafts remain unapproved.
+- Commits: cabin-luggage draft `253ad890f85393f1060cf7cf645731b3853d9f3a`; dated airline matrix in TB `0892421ecf52c0ba65c46a16b8d4d75da8f1e26a`; research report `22c1b3f8ec0f6605a62bcdbd37bbd4b6156f25d6`; CB coverage `9e11ebb6e92b401fe88f6ec3f5d46c67cd8b19d8`.
+- No PR, merge, production deployment, indexing/social submission or changes to `main` occurred.
+- Next: continue the next unworked priority cluster from the 1,000 inventory, while beginning the separate US market pass and keeping all US model/airline assumptions independent from UK evidence. Consolidate tests only once at the end as requested.
