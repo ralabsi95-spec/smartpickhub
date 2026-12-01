@@ -776,3 +776,35 @@ A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediatel
 - Research branch only. No guide/product records, ASINs, Amazon URLs, prices, ratings, stock claims, images or publication actions.
 - No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
 - Preserve consolidated QA at the agreed final stage.
+
+
+## Inventory reconciliation — 1 December 2026 (USB-C Hubs batch)
+- Completed exact phrase deduplication for the 100 USB-C Hubs & Docking Stations additions against all 31 prior CSV datasets (four bounded groups: 1,630 + 260 + 400 + 350 rows) and within the new UK/US files.
+- Result: 0 exact collisions; 100/100 additions are unique against the full prior inventory.
+- USB-C batch totals are now confirmed: UK 1,660 / US 1,080 / combined 2,740. Remaining to 2,500 per market: UK 840 / US 1,420 / combined 2,260.
+
+## Continuation update — 1 December 2026 (Dash Cams Batch 24/17)
+
+### Work completed
+- Added 50 UK dash-cam candidate phrases (UK-DC-001..050) in `research/BUYER_INTENT_UK_DASH_CAMS_BATCH_24.csv`.
+- Added 50 US dash-cam candidate phrases (US-DC-001..050) in `research/BUYER_INTENT_US_DASH_CAMS_BATCH_17.csv`.
+- Added `research/DASH_CAMS_UK_US_RESEARCH_2026-12-01.md` with market SERP review, HOLD decision and editorial safeguards.
+- Exact phrase deduplication against all 31 previous CSV datasets was completed in four bounded groups (1,630 + 260 + 400 + 350 rows). Result: 0 collisions; 100/100 new phrases unique within the addition and against the complete previous inventory.
+
+### SERP disposition
+- UK broad guide: HOLD. Which? refreshed its tested guide 26 Nov 2026; current coverage also includes The Independent, Currys, TechRadar and other comparison pages.
+- US broad guide: HOLD. Car and Driver updated its tested guide 31 Jul 2026; Consumer Reports 14 Sep 2026; Tom's Guide 16 Nov 2026; Road & Track and MotorTrend also publish tested comparisons.
+- Keep narrow candidate tasks for model-specific hardwire/fuse-tap and voltage-cutoff fit, parking-mode power choices, rear-camera cable/mount compatibility, microSD endurance/capacity, and cloud plan requirements. No guide approved.
+- Cabin/ride-share recording requires jurisdiction-specific privacy and consent research. Avoid legal conclusions, insurance discount promises and performance claims based on resolution alone.
+
+### Inventory checkpoint
+- Previous confirmed inventory after USB-C Hubs: UK 1,660 / US 1,080 / total 2,740.
+- Dash Cams addition: UK +50 / US +50.
+- Current confirmed inventory: UK **1,710** / US **1,130** / total **2,840** exact-unique candidate phrases.
+- Remaining to 2,500 per market: UK **790** / US **1,370** / combined **2,160**.
+- These remain candidate phrases, not measured search volume, proven independent intents or approved page count.
+
+### Protection / not done
+- Research branch only. No guide drafts, product records, ASINs, Amazon affiliate URLs, prices, ratings, stock claims, images or publication actions.
+- No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
+- Preserve consolidated QA at the agreed final stage.
