@@ -94,3 +94,27 @@ Continue the smart-lock fit evidence pass with exact US manufacturer manuals and
 
 ### Next action
 Proceed to **US Automatic Pet Feeders**: sample the SERPs for dry timed feeders, refrigerated wet-food feeders, and microchip/RFID-access feeders; determine whether these produce distinct page types or one page with clearly separated sections. Then verify exact US manufacturer models, food format, portion mechanism, power backup, cleaning and replacement components. Do not create a guide or product records until the intent and evidence gates are met.
+
+
+---
+
+## Continuation update — 1 December 2026 (automatic pet feeder segmentation)
+
+### Work completed
+- Created `research/US_AUTOMATIC_PET_FEEDERS_RESEARCH_2026-12-01.md`.
+- Segmented US-PT-001..030 into three distinct buyer jobs: timed dry-food hoppers, wet-food feeders (ice-pack vs active cooling), and microchip/RFID selective-access feeders.
+- Recorded US SERP competition and manufacturer evidence for PETLIBRO Granary PLAF103 and SureFeed Microchip Feeder / Connect.
+- Identified relevant components and accessories: hopper/tank, bowl/tray, meal splitter, desiccant pack, adapter/battery backup, RFID collar tag, SureFeed bowls/mats and Connect Hub.
+- No new raw phrase IDs, product catalogue records, guide drafts, Amazon destinations, prices, ratings, images or publication actions were created.
+
+### Decision
+- Generic timed automatic feeder guide: hold; broad tested competition is established.
+- Wet-food feeder guide: hold; specialist competition is strong and claims about safe cooling duration need primary manufacturer temperature/time evidence and authoritative food-safety sources.
+- Microchip/RFID selective-access guide: retain as the only qualified candidate for a deeper SERP audit because it is a different buyer task from timed portion dispensing. It is not yet approved for drafting.
+- PETLIBRO PLAF103 is dry-food only according to manufacturer documentation; do not imply wet-food use. SureFeed Microchip Feeder is access-controlled, not a scheduled timer. Connect app monitoring requires the Sure Petcare Hub.
+
+### Updated file
+- `research/US_AUTOMATIC_PET_FEEDERS_RESEARCH_2026-12-01.md` (created and saved on the active research branch).
+
+### Next action
+Complete a targeted US top-10 SERP review for “best microchip pet feeder”, “selective access pet feeder” and “RFID pet feeder for multiple cats”. Verify exact US product bundles, manuals, microchip/RFID compatibility, Hub requirement and spare-bowl/tag availability for SureFeed. If no distinct commercial intent is established, close this category without a new guide and continue to the next category. No interim QA/build; retain the consolidated end-of-batch QA rule.
