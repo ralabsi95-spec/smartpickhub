@@ -2590,3 +2590,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Commits: US batch 02 CSV `7db2a04aecdbfc42b270f362903bae7418487b1a`; research note `92e0d9f9072bfe35a9458202edf9bfd49c801d37`.
 - No tests/build run, no PR, merge, deployment, production edit, indexing submission or social publication. Consolidated QA remains deferred until the batch is complete, as requested.
 - Next: perform semantic deduplication and US SERP sampling for priority categories; then verify US-specific manufacturer models, manuals, voltage/safety certifications, warranty, retail bundles and exact Amazon.com listings before considering any product/page draft.
+
+
+## 1 December 2026 — Initial US Batch 02 SERP screening
+- Added `research/US_BATCH_02_SERP_SCREEN_2026-12-01.md` with a preliminary US SERP screen for the seven Batch 02 categories and source URLs.
+- Findings: smart locks and baby monitors have established test-led competition; smart lighting/plugs show standards/ecosystem compatibility angles but require exact Matter/controller/load checks; pressure washers have strong hands-on test and retailer-guide competition; robot mowers have strong test-led competition and an additional FCC model-specific regulatory gate. Automatic pet feeders were not sufficiently screened; no demand/competition conclusion is drawn.
+- The FCC's 28 July 2026 Covered List addition and 9/18 September conditional-approval notices were reviewed. For any US robot mower candidate, exact-model scope, prior FCC authorisation and any applicable conditional approval must be checked; do not state a blanket ban or blanket exemption. This is a research gate, not legal advice.
+- Sources and disposition are recorded in the SERP report. No product model was approved, no page was drafted from this screen, and no prices/ASINs/direct links/search metrics were added.
+- Report commit: `bfcbdcc64e9b6a8d82cce7fe736d78b85dc53e40`.
+- Next: prioritise targeted semantic/SERP review of smart lighting and smart plugs; conduct a dedicated US pet-feeder SERP sample; hold broad pressure-washer and robot-mower page creation pending a defensible differentiation and exact-model evidence.
