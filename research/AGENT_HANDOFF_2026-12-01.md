@@ -212,3 +212,35 @@ Run a focused US/UK SERP sample for Smart Alarm Systems (DIY vs monitored, no-su
 - Decision: hold a generic smart alarm buying guide in both markets. Existing pages already cover DIY vs professional monitoring, no-subscription/self-monitoring, sensor kits, backup power/cellular and ecosystem compatibility.
 - Retain UK-SA-001..030 and US-SA-001..030 as raw seeds/supporting sub-intents; no new guide or product records.
 - Monitoring and emergency-response claims require exact plan/provider/region evidence. Do not imply automatic police dispatch without proof.
+
+
+---
+
+## Continuation update — 1 December 2026 (UK 2.5GbE switch batch 05)
+
+### Work completed
+- Added `research/BUYER_INTENT_2_5GBE_SWITCHES_UK_BATCH_05.csv`: 30 UK candidate phrases, stable IDs UK-NS-001..030.
+- Added `research/BUYER_INTENT_2_5GBE_SWITCHES_UK_BATCH_05.md`: buyer-task segmentation, candidate model families, components/accessories, evidence limits and editorial disposition.
+- Added `research/UK_2_5GBE_SWITCHES_SERP_REVIEW_2026-12-01.md`: directional UK SERP sample and competition assessment.
+- Used the existing `home-networking` taxonomy cluster; no taxonomy changes. The existing UK Wi-Fi 7 mesh seeds (NW-001..040) were checked and not duplicated; 2.5GbE Ethernet switches are a distinct wired-switch buyer task.
+- Candidate tasks cover 5/8/16-port selection, managed/unmanaged, VLAN/LACP, PoE classes and budgets, 10Gb SFP+ vs RJ45 uplinks, NAS/home-lab/small-office, noise/power, Cat5e/Cat6 and exact accessories.
+
+### SERP disposition
+- Direct UK commercial guides already exist for generic 2.5GbE switches and home-lab use (including Serverman and Forge PC); specialist pages cover NAS, PoE and managed variants, with UK retailer category listings providing assortment evidence.
+- Decision: retain UK-NS-001..030 as candidate seeds, but **hold a generic standalone guide**. Only investigate a narrow PoE-for-Wi-Fi-7-AP or compact managed 2.5GbE + 10Gb SFP+ angle if a fuller SERP review proves distinct intent and manufacturer evidence supports a real comparison.
+- No standalone page or product record was approved. Exact SKU/revision, UK PSU/plug, warranty and current manufacturer documentation remain required before product selection.
+
+### Inventory checkpoint
+- UK raw candidate phrases: **290** (260 + 30 UK 2.5GbE switch seeds).
+- US raw candidate phrases: **480** (unchanged).
+- Combined current expansion inventory: **770 / 1,000**; 230 remain.
+- These are candidate phrase seeds, not measured search demand or page count. Search volume, KD, CPC, traffic and conversion remain uncollected.
+
+### Protected scope / not done
+- Production `main` remains unchanged: 25 approved guides / 100 products.
+- Research branch baseline remains 32 guide records / 125 product records; no guide/catalogue records changed in this batch.
+- No ASINs, direct Amazon URLs, prices, ratings, stock assertions, images or affiliate destinations added.
+- No build/tests/consolidated QA, PR, merge, deployment, preview/noindex or Cloudflare changes.
+
+### Next action
+Continue with another unused UK-first buyer task, avoiding already-covered Wi-Fi 7 mesh and held smart-home categories. Check the canonical inventory for duplicates before assigning IDs. Preserve the 30-phrase UK addition and use a later US batch only where a genuinely distinct US buyer task is supported. Keep the consolidated QA pass deferred until the research/content batch is complete.
