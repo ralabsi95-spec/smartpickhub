@@ -465,3 +465,39 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Current branch baseline for content remains 32 guide records / 125 product candidates (25 approved baseline guides / 100 products + 7 unapproved drafts / 25 candidates); these keyword expansions did not create or modify guide/product records.
 - Production `main` remains unchanged. No build/tests/consolidated QA, PR, merge, deployment or production changes.
 - Next expansion should continue balanced market increments, favouring taxonomy topics not yet represented in phrase inventory (e.g. monitor arms / mechanical keyboard seeds now added; next candidates must be checked against all 13 datasets before assigning IDs). Re-evaluate SERP/query overlap before any page assignment.
+
+
+## Continuation update — 1 December 2026 (Coffee Grinders UK/US batch)
+
+### Work completed
+- Re-read all 13 existing buyer-intent CSV files on the active research branch before adding phrases.
+- Reconciled the inventory at 1,780 exact-unique phrases: UK 1,180; US 600; zero exact duplicates across the 13 source files.
+- Created a balanced Coffee Grinders candidate batch: 30 UK + 30 US, with stable IDs UK-CG-001..030 and US-CG-001..030.
+- Exact phrase deduplication against all 1,780 existing phrases returned zero collisions before creation.
+- Created `research/COFFEE_GRINDERS_UK_US_RESEARCH_2026-12-01.md` with market-separated SERP findings, primary manufacturer compatibility guardrails, sources and editorial disposition.
+
+### Files created
+- `research/BUYER_INTENT_UK_COFFEE_GRINDERS_BATCH_14.csv`
+- `research/BUYER_INTENT_US_COFFEE_GRINDERS_BATCH_07.csv`
+- `research/COFFEE_GRINDERS_UK_US_RESEARCH_2026-12-01.md`
+
+### SERP disposition
+- UK broad coffee-grinder SERP: HOLD. Current tested competition includes Which? (20 Nov 2026), BBC Good Food (19 Nov 2026) and Good Housekeeping UK (May 2026).
+- US broad coffee-grinder SERP: HOLD. Current tested competition includes Tom's Guide (3 Jun 2026), Good Housekeeping (14 Aug 2026) and WIRED (Oct 2026).
+- Retain narrow seeds for possible future qualification (espresso workflow/portafilter dosing, single dosing/low retention and brew-method fit), but no standalone guide is approved.
+- Manufacturer guardrails captured: Baratza UK lists 230V market variants; Sage UK Smart Grinder Pro states 60 grind settings and portafilter/container dosing; Fellow Ode Gen 2 is for brewed coffee and not espresso, with distinct US 120V and EU 220–240V variants.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,180; US 600; total 1,780.
+- New phrases: UK +30; US +30.
+- Current inventory: **UK 1,210; US 630; total 1,840 exact-unique phrases**.
+- Remaining to target 2,500 per market: UK 1,290; US 1,870; combined 3,160.
+- These are candidate phrases, not measured search volume, independently proven demand, or publishable page count. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide/product records or catalogue entries created or changed; no ASINs, direct affiliate URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; preserve the agreed single consolidated QA pass at the end of the research/content batch.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue a new unused category with balanced UK/US candidate batches, verify exact duplicates against the complete current inventory, and screen market-specific SERPs before proposing any guide. Keep research isolated on this branch.
