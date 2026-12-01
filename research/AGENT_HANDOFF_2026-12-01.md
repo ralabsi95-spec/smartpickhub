@@ -393,3 +393,13 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Current SERP review found direct, strong overlap: The Independent's 16-model hands-on guide updated 11 Nov 2026, Which?'s tested backpack comparison (comfort, water resistance, usable capacity and airline dimensions), Good Housekeeping UK's 2026 comparison, plus other current one-bag/carry-on guides.
 - Decision: **HOLD** the broad standalone travel-backpack guide. Existing competitor coverage includes the core 30L/40L, CabinZero/Osprey models, airline-fit and comfort/organisation factors. Narrower exact-airline-fit or harness-fit angles remain hypotheses pending query-level evidence.
 - No exact Amazon UK ASIN/detail page verified. No product records, guide content, affiliate links, prices, ratings, images, stock claims or publication status changed. No build/tests/QA, PR, merge, deployment or production changes.
+
+
+### Additional work completed — cabin-luggage draft readiness
+- Created `research/CABIN_LUGGAGE_UK_DRAFT_READINESS_2026-12-01.md`.
+- Reused the existing official airline-policy matrix and three exact product candidates: Samsonite C-Lite 55cm, Samsonite Proxis Expandable 55cm Slim and American Tourister SoundBox 55cm. No catalogue/product records were duplicated or changed.
+- Interpreted unexpanded and expanded dimensions against the dated 1 Dec 2026 airline limits. Key cautions: none of the 55cm wheeled cases is a free under-seat personal item; Proxis expanded depth 26cm exceeds easyJet's 25cm overhead limit and Wizz Air's 23cm paid overhead limit; SoundBox expanded depth 23cm exceeds Ryanair's 20cm overhead depth.
+- Current UK SERPs are strongly covered: The Independent's hands-on 9-cabin-bag review (9 Oct 2026); Which?'s airline allowance guide (10 Jul 2026) and 1,811-traveller cabin-brand survey (1 May 2026); Good Housekeeping UK's 13-case review, based on 60+ lab-tested cases (17 Apr 2026).
+- Decision: **HOLD** the broad standalone cabin-luggage guide. Airline dimensions and product testing are already comprehensively covered. Narrow expandable-depth or exact SKU/fare-specific comparisons remain hypotheses pending query-level validation.
+- No exact Amazon UK ASIN/detail pages verified for the three candidate suitcases. No product records, guide content, affiliate links, prices, ratings, images, stock claims or publication status changed.
+- No build/tests/consolidated QA, PR, merge, deployment or production changes.
