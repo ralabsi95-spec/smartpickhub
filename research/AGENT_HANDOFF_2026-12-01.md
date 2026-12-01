@@ -750,3 +750,29 @@ A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediatel
 - No guide/product records, ASINs, direct affiliate URLs, prices, ratings, images or publication actions created.
 - No build/tests/QA/PR/merge/deploy; preserve consolidated QA at the agreed end stage.
 - Next: continue unused buyer-intent categories, prioritize US coverage while retaining UK/US SERP-specific qualification.
+
+
+## Continuation update — 1 December 2026 (USB-C Hubs & Docking Stations Batch 23/16)
+
+### Work completed
+- Added 50 UK candidate phrases (UK-DH-001..050) in `research/BUYER_INTENT_UK_USB_C_HUBS_BATCH_23.csv`.
+- Added 50 US candidate phrases (US-DH-001..050) in `research/BUYER_INTENT_US_USB_C_HUBS_BATCH_16.csv`.
+- Added `research/USB_C_HUBS_DOCKING_STATIONS_UK_US_RESEARCH_2026-12-01.md` with UK/US SERP disposition and technical evidence.
+- Candidate phrases are unique within the 100-row addition. Full-inventory exact phrase collision scan remains to be completed before these rows are treated as fully deduplicated; do not represent this batch as globally collision-free yet.
+
+### SERP decision
+- UK broad guide: HOLD; current UK roundups include SmartGear Outlet, Maplin (11 June 2026) and SudoPicks.
+- US broad guide: HOLD; PCWorld refreshed its hub/dock guide on 19 November 2026 and WIRED has current comparison coverage.
+- Retain narrow research candidates around model-specific Mac multi-display support, USB-C video capability, DisplayLink driver/permission requirements, ARM/Linux host compatibility, exact resolution/refresh limits, charging budget and 2.5GbE/10GbE. No guide approved.
+- Technical guardrails: USB-C data does not imply video or charging; distinguish DP Alt Mode, MST, DisplayLink, USB4 and Thunderbolt; verify exact host, dock, OS, cable and monitor combination. Distinguish host charging from total dock power.
+
+### Inventory checkpoint
+- Previous verified inventory: UK 1,610 / US 1,030 / total 2,640.
+- New rows added: UK +50 / US +50.
+- Provisional totals before full-inventory dedup reconciliation: UK 1,660 / US 1,080 / total 2,740. Do not mark final until collision scan is completed.
+- Target gap provisionally: UK 840 / US 1,420 / combined 2,260.
+
+### Protection / not done
+- Research branch only. No guide/product records, ASINs, Amazon URLs, prices, ratings, stock claims, images or publication actions.
+- No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
+- Preserve consolidated QA at the agreed final stage.
