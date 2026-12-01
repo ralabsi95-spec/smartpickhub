@@ -2055,3 +2055,10 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Sources and disposition are recorded in the SERP report. No product model was approved, no page was drafted from this screen, and no prices/ASINs/direct links/search metrics were added.
 - Report commit: `bfcbdcc64e9b6a8d82cce7fe736d78b85dc53e40`.
 - Next: prioritise targeted semantic/SERP review of smart lighting and smart plugs; conduct a dedicated US pet-feeder SERP sample; hold broad pressure-washer and robot-mower page creation pending a defensible differentiation and exact-model evidence.
+
+
+## 1 December 2026 — US automatic pet-feeder SERP sample completed
+- Extended the Batch 02 SERP report with a targeted US pet-feeder sample. Cats.com (14 products/54 brands), WIRED (hands-on dry/wet feeder review) and Business Insider (11 tested feeders) show strong competition for broad automatic cat-feeder intent.
+- Device-type segments are visible: microchip/RFID selective-access feeders, timed dry-food hoppers, refrigerated/wet-food feeders, app/camera models and multi-pet feeders. Broad "best automatic cat feeder" is therefore not an easy gap; any future content must differentiate on exact food type, portion mechanism, RFID-vs-microchip, backup power, cleaning, app/subscription and replacement compatibility. No veterinary/nutrition or unattended-care claims.
+- Updated report commit: `a70cf7ef0ef45f4d47548a8994f0118a87394530`. No product records or guide drafts were created from this SERP sample.
+- Next: conduct a semantic/SERP overlap pass across the 14 US clusters and the existing UK inventory; prioritise only distinct US needs, with smart lighting/plugs and exact-compatibility angles as current candidates. Hold broad smart-lock, baby-monitor, pet-feeder and pressure-washer "best" guides; hold robot mowers pending exact-model FCC eligibility evidence.
