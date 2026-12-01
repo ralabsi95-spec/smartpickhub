@@ -82,3 +82,33 @@ Examples:
 ## 7. Handoff
 
 Next: complete the targeted SERP review for microchip/RFID selective feeders and check whether a model-comparison page can be differentiated from existing general automatic-feeder content. Then capture the exact US manufacturer manual and current US product bundle for SureFeed Microchip Pet Feeder and Connect. If the niche SERP is not distinct or commercially plausible, close the category with no new guide and move to the next batch category. Preserve US-PT-001..030; do not generate replacements or duplicate phrases.
+
+
+## 8. Targeted US SERP audit — microchip / selective-access feeders (1 December 2026)
+
+### SERP result
+The niche is not empty and should not be treated as an easy content gap. The current US search sample returns several dedicated, recently updated comparison pages, including:
+- Cats.com broad automatic feeder roundup (updated within the last week) with SureFeed as a featured microchip-access model: https://cats.com/best-automatic-cat-feeder
+- WebVet three-model microchip feeder comparison (19 July 2026): https://www.webvet.com/best-microchip-pet-feeders/
+- Danny's Cats five-product microchip/RFID ranking (25 November 2026): https://dannyscats.com/microchip-cat-feeders
+- Indoor Cat Expert four-model comparison (product information checked September 2026): https://indoorcatexpert.com/best-microchip-cat-feeder/
+- Two Cat Home four-model comparison with chip-format matrix: https://twocathome.com/feeding-water/best-microchip-cat-feeder/
+- The Pet Bench multi-pet microchip feeder guide (2026): https://www.thepetbench.com/articles/best-microchip-pet-feeders-for-multi-pet-homes/
+- BestPetFeeder category hub and comparison of nine selective-access products: https://www.bestpetfeeder.com/categories/microchip-rfid-feeders/
+
+These results already compare implanted-chip readers vs collar-tag-only devices, scheduled dry-food hoppers vs manually filled bowls, bowl size, Hub/app dependencies, battery types and multi-pet use. The same core buyer task is served by several pages; a new generic “best microchip pet feeder” page would duplicate current results.
+
+### Important product distinction confirmed
+- SureFeed Microchip Pet Feeder is a manually filled, selective-access bowl, not a scheduled automatic dispenser. The manufacturer says it supports common implanted microchips and its SureFlap RFID collar tag, holds 400ml, accepts wet or dry food, stores up to 32 pet identities, uses 4 × C batteries and includes bowl/mat accessories in the standard package. Official product page: https://www.surepetcare.com/en-us/pet-feeder/microchip-pet-feeder
+- SureFeed Connect adds feeding records / portion-weight features through the app, but requires the separate Sure Petcare Hub for connected operation. Official: https://www.surepetcare.com/en-us/pet-feeder/microchip-pet-feeder-connect and https://www.surepetcare.com/en-us/pet-feeder
+- Manufacturer support pages publish dimensions, manuals and cleaning/battery videos; these should be the source of truth rather than retailer descriptions: https://www.surepetcare.com/en-us/support/microchip-pet-feeder and https://www.surepetcare.com/en-us/support/microchip-pet-feeder-connect
+- Do not treat PETLIBRO One's own RFID collar tag as an implanted-microchip reader. Do not describe SureFeed as scheduled portion dispensing. Do not assume Connect includes a Hub.
+
+### Final decision
+**Close US-PT-001..030 with no standalone guide and no new product records.** The niche has direct, current comparison competitors and the strongest product's basic function is already well documented. Retain the product distinctions as reusable research notes only if a future broader pet-feeding guide is approved for a genuinely different intent. Do not reopen this category without new evidence (e.g. a materially new model or a distinct underserved buyer task).
+
+### Status
+- SERP audit: completed as a targeted sample; not a statistically exhaustive or metric-based keyword study.
+- Search volume / KD / CPC: not collected.
+- New phrases, guides, products, ASINs, Amazon links, prices, ratings, images: none.
+- Production / main / Cloudflare / sitemap / robots / affiliate settings: unchanged.
