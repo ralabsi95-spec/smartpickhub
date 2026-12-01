@@ -335,3 +335,13 @@ The earlier 800/1,000 checkpoint was a historical checkpoint, not the current to
 
 ### Next action
 Continue draft-readiness work on the next existing draft, not new UK phrase expansion. Prioritise exact source/retailer verification and query-level SERP overlap; maintain the draft status until Amazon destination checks, editorial review and owner approval are complete. Build/test once at the agreed consolidated QA stage.
+
+
+### Additional work completed — tyre-inflator draft readiness
+- Created `research/TYRE_INFLATORS_UK_DRAFT_READINESS_2026-12-01.md`.
+- Rechecked existing Ring candidates RTC1600, RTC4000 and RTI130 against current Ring Automotive pages; rechecked Halfords Rapid Digital Tyre Inflator SKU 514374 against Halfords' current UK page.
+- Recorded exact model specifications, source limitations and safety constraints. RTI130's 15A draw is material and must be explicit; Halfords still lacks a complete electrical/air-hose specification table.
+- Current SERP review found strong direct overlap: Which? current 2026 tested comparison updated 1 Dec; City Bits' six-model comparison (23 Oct); Garage Ten's 10-product ranking (28 Nov); and Auto Express' tested 12V comparison.
+- Decision: **HOLD** the generic standalone tyre-inflator guide pending a query-level gap that is genuinely distinct from cordless-vs-12V comparisons already covered. Potential sub-intents (vehicle socket/fuse compatibility, cordless fallback power, exact connector/adaptor compatibility) remain hypotheses, not proven opportunities.
+- No Amazon UK ASIN/direct listing was verified. No products, links, prices, ratings, images, publication status or catalogue records were changed.
+- Guide remains draft; no QA/build, PR, merge or deployment.
