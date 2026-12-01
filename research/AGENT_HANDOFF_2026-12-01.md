@@ -808,3 +808,34 @@ A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediatel
 - Research branch only. No guide drafts, product records, ASINs, Amazon affiliate URLs, prices, ratings, stock claims, images or publication actions.
 - No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
 - Preserve consolidated QA at the agreed final stage.
+
+
+## Inventory reconciliation — 1 December 2026 (Dash Cams batch)
+- Exact phrase deduplication for 100 Dash Cams additions completed against all 33 prior CSV datasets in four bounded groups (1,630 + 260 + 400 + 350 rows): 0 collisions; UK/US addition internally unique.
+- Confirmed inventory after Dash Cams: UK 1,710 / US 1,130 / total 2,840 exact-unique candidate phrases.
+
+## Continuation update — 1 December 2026 (NAS Systems & Storage Batch 25/18)
+
+### Work completed
+- Added 50 UK NAS candidate phrases (UK-NAS-001..050) in `research/BUYER_INTENT_UK_NAS_SYSTEMS_BATCH_25.csv`.
+- Added 50 US NAS candidate phrases (US-NAS-001..050) in `research/BUYER_INTENT_US_NAS_SYSTEMS_BATCH_18.csv`.
+- Added `research/NAS_SYSTEMS_STORAGE_UK_US_RESEARCH_2026-12-01.md` with market SERP assessment, HOLD decision, technical scope and editorial safeguards.
+- Exact phrase deduplication completed against all 35 previous CSV datasets (2,840 rows) in five bounded groups: 1,630 + 260 + 400 + 400 + 150. Result: 0 collisions; 100/100 new phrases unique within the addition and against the complete previous inventory.
+
+### SERP disposition
+- UK broad home-NAS guide: HOLD. TechRadar's guide updated 26 Nov 2026; UK-specific home/prosumer roundups refreshed 30 Nov and 1 Dec.
+- US broad guide: HOLD. WIRED tested guide (21 Jun 2026), PCMag guide (15 Nov 2026), Android Central and Newegg Insider provide current competition.
+- Keep narrow candidates only for exact drive/firmware compatibility, NVMe cache vs storage-pool support, RAM/PCIe/expansion compatibility, UPS shutdown signalling, RAID/rebuild planning and secure remote access. No guide approved.
+- Guardrails: RAID is not backup; verify exact drive model (CMR/SMR), supported capacity, NVMe use, RAM limit, expansion cards, throughput path and hardware transcoding codec/application support. No assumptions from headline specs alone.
+
+### Inventory checkpoint
+- Previous confirmed inventory after Dash Cams: UK 1,710 / US 1,130 / total 2,840.
+- NAS addition: UK +50 / US +50.
+- Current confirmed inventory: UK **1,760** / US **1,180** / total **2,940** exact-unique candidate phrases.
+- Remaining to 2,500 per market: UK **740** / US **1,320** / combined **2,060**.
+- Candidate phrases are not measured search volume, proven independent intents or approved page count.
+
+### Protection / not done
+- Research branch only. No NAS product records, ASINs, Amazon URLs, prices, ratings, stock claims, images, guide drafts or publication actions.
+- No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
+- Preserve consolidated QA at the agreed final stage.
