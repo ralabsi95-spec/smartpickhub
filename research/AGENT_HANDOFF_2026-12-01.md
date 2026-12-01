@@ -501,3 +501,35 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 
 ### Next action
 Continue a new unused category with balanced UK/US candidate batches, verify exact duplicates against the complete current inventory, and screen market-specific SERPs before proposing any guide. Keep research isolated on this branch.
+
+
+## Continuation update — 1 December 2026 (Standing Desks UK/US expanded batch)
+
+### Work completed
+- Re-read the full set of 15 buyer-intent CSV files before this addition; the current pre-batch inventory contained 1,840 exact-unique phrases.
+- Expanded the batch size from 30+30 to **50 UK + 50 US** (100 new phrases) in the standing-desks category.
+- Exact phrase deduplication against all 1,840 existing phrases returned zero collisions.
+- Created `research/BUYER_INTENT_UK_STANDING_DESKS_BATCH_15.csv` with IDs UK-SD-001..050.
+- Created `research/BUYER_INTENT_US_STANDING_DESKS_BATCH_08.csv` with IDs US-SD-001..050.
+- Created `research/STANDING_DESKS_UK_US_RESEARCH_2026-12-01.md` with current UK/US SERP competition, editorial disposition and compatibility/evidence guardrails.
+
+### SERP disposition
+- UK broad standing-desk guide: HOLD. Current competition includes Good Housekeeping UK (18 Aug 2026), The Independent (17 Jul 2026), HomeWorkspace (updated 18 Nov 2026) and NOISED (updated 10 Nov 2026).
+- US broad standing-desk guide: HOLD. Current competition includes Tom's Guide (updated 26 Nov 2026; reports 27+ desks tested) and TechRadar (updated 27 Nov 2026; reports 75+ desks tested).
+- Retain narrow candidate tasks for future query-level qualification: frame-only/custom tabletop compatibility, replacement controller/handset parts, height-fit extremes, and stability/load for multi-monitor setups. No guide is approved.
+- Editorial guardrails: distinguish dynamic lift capacity from static capacity; verify effective desk height with desktop/casters; motor count alone is not stability/noise proof; verify exact controller generation, regional voltage/plug and warranty territory.
+
+### Updated inventory checkpoint
+- Previous verified inventory: UK 1,210; US 630; total 1,840 exact-unique phrases.
+- New phrases: UK +50; US +50.
+- Current inventory: **UK 1,260; US 680; total 1,940 exact-unique candidate phrases**.
+- Remaining to target 2,500 per market: **UK 1,240; US 1,820; combined 3,060**.
+- Counts are candidate phrases, not measured search volume, proven independent intents, or approved page count. Search volume/KD/CPC/traffic/conversion remain unknown.
+
+### Project protection / work not done
+- No guide drafts, product catalogue entries, ASINs, direct Amazon affiliate URLs, prices, ratings, reviews, stock claims or images added.
+- No build/tests/QA run; retain consolidated QA at the end of the batch.
+- No PR, merge, deployment, main-branch, Cloudflare, sitemap, robots or production changes.
+
+### Next action
+Continue with larger balanced candidate batches (50 UK + 50 US where the category supports them), selecting unused taxonomy topics, exact-deduplicating against the complete inventory, and recording market-specific SERP dispositions before any page mapping.
