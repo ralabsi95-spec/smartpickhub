@@ -176,3 +176,31 @@ Run a focused SERP overlap check for video doorbells in both US and UK. If the t
 
 ### Next action
 Continue with the next unused taxonomy category, preserving the 30/30 US/UK batch balance where possible. Avoid revisiting the held categories unless new evidence materially changes their opportunity. Keep all work research-only and defer the consolidated QA pass until the content/research batch is complete.
+
+
+---
+
+## Continuation update — 1 December 2026 (Batch 04: Smart Alarm Systems)
+
+### Work completed
+- Created `research/BUYER_INTENT_SMART_ALARM_SYSTEMS_BATCH_04.csv`: 60 new candidate phrases, 30 UK + 30 US.
+- Created `research/BUYER_INTENT_SMART_ALARM_SYSTEMS_BATCH_04.md`: buyer tasks, taxonomy mapping, cannibalisation boundaries and market/safety checks.
+- Stable IDs: UK-SA-001..030 and US-SA-001..030.
+- Source taxonomy: existing `smart-home-security` cluster. This does not duplicate the published Smart Home Security Cameras guide; camera-only video/storage terms remain mapped to the existing guide.
+- No product models, product records, guide drafts, ASINs, direct affiliate URLs, prices, ratings, stock claims or images added.
+
+### Current inventory checkpoint
+- UK raw candidate phrases: **260** (230 + 30 Smart Alarm Systems).
+- US raw candidate phrases: **480** (450 + 30 Smart Alarm Systems).
+- Combined raw candidate phrases: **740 / 1,000**.
+- Market difference: US currently has 220 more raw seeds than UK; next additions should prioritise UK to restore closer balance.
+- These are unmeasured seed phrases, not confirmed search demand or page proposals. Volume/KD/CPC/traffic/conversion remain unknown.
+
+### Protected scope
+- Production: 25 published guides / 100 product records; unchanged.
+- Research branch: `research/buyer-intent-1000-batch-01`; all work remains research-only.
+- No build/tests/QA, merge, PR or deployment in this continuation.
+- Preserve the existing seven draft guides and 125 product records on research branch; no import or catalogue mutation.
+
+### Next action
+Run a focused US/UK SERP sample for Smart Alarm Systems (DIY vs monitored, no-subscription, sensor compatibility), then move to the next unused category. Because the US seed inventory is ahead, prioritise a UK-only or UK-weighted category next, while keeping future research independent by market.
