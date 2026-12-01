@@ -105,3 +105,21 @@ No code, catalogue, product data, publication status, affiliate settings, branch
 - Queried GitHub Actions for runs on `research/buyer-intent-1000-batch-01`; the API returned zero workflow runs for that branch. Therefore there is no current CI result to cite for these commits.
 - Amazon UK exact-listing searches did not return a sufficiently reliable, exact set for all 14 candidate model/bundle codes. Results included unrelated products, so no ASIN or direct Amazon product URL was accepted into the catalogue. Amazon search phrases remain search destinations only.
 - The four drafts therefore remain **source-reviewed, not retailer-verified and not build-tested**.
+
+
+## 5. Source/specification corrections applied — 1 December 2026
+
+The following corrections were applied to the four draft guide records on the research branch. This resolves known source/record mismatches; it does not mean retailer/Amazon availability or every bundle has been verified.
+
+- Singer M2105: replaced the obsolete Singer URL with the current Singer UK product page and replaced the vague “full-size sewing area” phrase with the documented 150 mm needle-to-tower space; source note now records SKU 230213551 and 750 stitches/minute.
+- Janome Sewist 725S: clarified that Category B is an accessory-foot compatibility category and is not proof that every Category B foot is included in the retail box.
+- Philips STH5030/20: replaced the old source URL with Philips' current UK product page; corrected source note from 1300 W / 0.72 kg to 1400 W at 240 V / 800 g, and retained the SKU-dependent 120/200 ml tank caveat.
+- Braun Series 9 PRO+ 9610s: changed to the exact model page and clarified the charging-stand bundle, not a SmartCare-centre bundle.
+- Philips i9000 X9000/30: changed to the exact current model URL and removed unconfirmed runtime/USB/Quick Clean Pod bundle claims from the positive specification bullets; those details now require exact retailer-SKU confirmation.
+- CTEK MXS 5.0: selected the actual UK-market MXS 5.0 POWER KIT UK (item 40-698) and its official UK product page rather than treating the bare EU MXS 5.0 page as a UK SKU. Capacity figures are deliberately not transferred between variants without the UK kit manual.
+- CTEK CT5 START/STOP: normalised the source URL to the exact UK product page.
+- Ring RSC906: corrected the current statement to distinguish up to 6 A for 12 V car batteries from up to 3 A for 6 V motorcycle batteries, as specified in the manual.
+
+Updated data file: `src/data/products.json`. Commit: `03ede5dd2ea061900c3f3691fd09e3c20575003a`.
+
+Still open: exact Amazon UK listing/ASIN verification; exact retailer model/bundle availability for all 14 candidates; current stock and pricing (not to be asserted without live evidence); US-market equivalents; source/manual checks for any remaining bundle-specific claims; and final editorial review. All four guides remain drafts. No test/build was run in this work block, per owner instruction to batch tests once after the content work is complete.
