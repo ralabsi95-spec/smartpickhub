@@ -356,3 +356,15 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Decision: **HOLD** broad “best sewing machine UK/beginners” positioning. A narrower spec/accessory compatibility explainer remains a hypothesis only and needs query-level SERP confirmation.
 - Exact Amazon UK ASINs/listings were not verified. No ASINs, direct links, prices, ratings, seller stock claims, product records, catalogue data, images or publication status changed.
 - Existing sewing-machine guide remains draft; no build/tests/QA, PR, merge or deployment.
+
+
+### Additional work completed — garment-steamer draft readiness
+- Created `research/GARMENT_STEAMERS_UK_DRAFT_READINESS_2026-12-01.md`.
+- Rechecked the existing Philips STH5030/20, Tefal AeroSteam DT9814G0 and Morphy Richards VIBE 361002 against current manufacturer information and UK editorial coverage.
+- Confirmed Philips 1400W at 240V, 24g/min, 35-second heat-up and 800g; tank size (120ml/200ml) remains SKU-dependent.
+- Confirmed Morphy Richards SKU 361002, 1200W, 0.7kg, 30-second heat-up and 3–4 minute stated use time.
+- Tefal exact DT9814G0 retail bundle remains insufficiently corroborated; do not substitute DT9810 or AeroSteam Elite data.
+- SERP overlap is strong: Good Housekeeping 15-model hands-on comparison updated 6 Oct 2026, Which? tested more than a dozen models (24 Mar 2026), and The Guardian six-month hands-on review (2 Oct 2026).
+- Decision: **HOLD** current broad handheld clothes-steamer guide. Potential narrower tank/ready-to-use-weight/SKU-compatibility angle remains a hypothesis requiring query-level SERP confirmation.
+- Exact Amazon UK ASIN/listings not verified. No product records, direct links, prices, ratings, stock claims, catalogue fields, images or publication status changed.
+- Existing guide remains draft; no build/tests/QA, PR, merge or deployment.
