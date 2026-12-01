@@ -276,3 +276,62 @@ Continue with another unused UK-first buyer task, avoiding already-covered Wi-Fi
 
 ### Next action
 Continue with a genuinely unused UK-first buyer task from the existing taxonomy. Check the canonical inventory before assigning IDs; avoid broad portable power station buying-guide terms because current UK SERPs are heavily covered. Keep the consolidated QA pass deferred until the research/content batch is complete.
+
+
+---
+
+## Continuation update — 1 December 2026 (inventory reconciliation + car-charger draft readiness)
+
+### Canonical inventory reconciliation — supersedes earlier 800/1,000 checkpoint above
+The earlier 800/1,000 checkpoint was a historical checkpoint, not the current total. The current research branch contains these seven distinct phrase CSV datasets:
+
+| Dataset | Records | Market split |
+|---|---:|---|
+| `BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` | 1,000 | UK inventory (10 phrases omit an explicit “UK” suffix but belong to this UK stream) |
+| `BUYER_INTENT_2_5GBE_SWITCHES_UK_BATCH_05.csv` | 30 | UK |
+| `BUYER_INTENT_POWER_STATION_EXPANSION_UK_BATCH_06.csv` | 30 | UK |
+| `BUYER_INTENT_SMART_ALARM_SYSTEMS_BATCH_04.csv` | 60 | 30 UK + 30 US |
+| `BUYER_INTENT_US_BATCH_01.csv` | 210 | US |
+| `BUYER_INTENT_US_BATCH_02.csv` | 210 | US |
+| `BUYER_INTENT_VIDEO_DOORBELLS_BATCH_03.csv` | 60 | 30 UK + 30 US |
+
+- Total across the seven candidate datasets: **1,600 phrase records**.
+- Market allocation: **1,120 UK / 480 US**.
+- Exact-phrase deduplication across the seven CSVs: **1,600 unique / 0 exact duplicates**. Semantic overlap still needs intent-level review.
+- These are candidate phrase records, not measured search volume, approved pages, or product demand. Search volume/KD/CPC/traffic/conversion remain uncollected.
+- The 1,000-row canonical inventory contains batches 01–11: 80, 120, 90, 90, 90, 90, 90, 90, 90, 90 and 80 records respectively. Batch 07–11 are present and must not be recreated.
+- The market split is not balanced: UK exceeds US by 640 phrases. Pause additional UK raw phrase expansion; future raw expansion should prioritise US unless the user changes the balance target.
+
+### Existing draft/content state rechecked
+- `src/data/products.json` on the research branch contains **32 guide records / 125 product candidates**: 25 published baseline guides / 100 products plus **7 draft guides / 25 candidate products**.
+- The seven drafts remain unapproved. Research-branch draft data is not production approval; `main` remains 25 published guides / 100 products.
+- Existing draft routes include sewing machines, garment steamers, electric shavers, car battery chargers, tyre inflators, travel backpacks and cabin luggage.
+- No new product record, guide record, route, image, affiliate destination or publication status was changed in this continuation.
+
+### Work completed — car battery charger draft
+- Created `research/CAR_BATTERY_CHARGERS_UK_RETAILER_VERIFICATION_2026-12-01.md`.
+- Rechecked the exact three existing UK candidates against manufacturer sources and UK retailer corroboration:
+  - CTEK MXS 5.0 POWER KIT UK, item 40-698 (not the bare MXS 5.0).
+  - CTEK CT5 START/STOP UK, item 40-106 (not CT5 TIME TO GO).
+  - Ring SMARTCHARGE 6, RSC906.
+- Confirmed the exact model-level battery chemistries and limits. Ring RSC906 explicitly supports LiFePO4; do not transfer lithium compatibility to the two CTEK candidates.
+- Retailer corroboration was found for all three; seller stock states vary and must not be presented as universal or evergreen.
+- Exact Amazon UK ASIN/product detail pages were not verified. Keep any Amazon destination as a clearly labelled search link until an exact listing is independently confirmed.
+- The existing draft remains `draft`; no publication, merge, PR, deployment or production change.
+
+### Sources captured for the car-charger verification
+- CTEK MXS 5.0 POWER KIT UK: https://ctek.com/products/mxs-5-0-power-kit-uk
+- CTEK CT5 START/STOP UK: https://ctek.com/en-uk/products/ct5-start-stop-uk
+- Ring RSC906: https://www.ringautomotive.com/en/product/RSC906
+- Ring Shop: https://shop.ringautomotive.com/rsc906-6a-smart-battery-charger-maintainer.html
+- UK retailer evidence is listed in `CAR_BATTERY_CHARGERS_UK_RETAILER_VERIFICATION_2026-12-01.md`.
+
+### Protected scope / not done
+- Production `main`: 25 published guides / 100 products; unchanged.
+- Research branch: 32 guide records / 125 product candidates; unchanged by this continuation.
+- No ASINs, direct Amazon product URLs, prices, ratings, review counts, stock claims or product images added.
+- No build/tests/consolidated QA, PR, merge, deployment, preview/noindex, sitemap, robots, Cloudflare or social posting changes.
+- The agreed consolidated QA pass remains deferred until the content batch is complete.
+
+### Next action
+Continue draft-readiness work on the next existing draft, not new UK phrase expansion. Prioritise exact source/retailer verification and query-level SERP overlap; maintain the draft status until Amazon destination checks, editorial review and owner approval are complete. Build/test once at the agreed consolidated QA stage.
