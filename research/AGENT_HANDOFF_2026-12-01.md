@@ -414,3 +414,14 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - US SERP is already strongly competitive: RTINGS (18 Sep 2026), Tom's Hardware (23 Nov 2026), WIRED (20-monitor guide), PCMag (6 Oct 2026) and TechRadar have current tested comparisons.
 - Decision: **HOLD** a broad standalone US buying guide pending evidence of a narrower underserved device-compatibility/power-delivery task. Phrases remain candidate seeds, not measured search demand.
 - No build/tests/consolidated QA, PR, merge, deployment or production changes.
+
+
+### Additional work completed — US universal travel-adapter buyer-intent batch 04
+- Added `research/BUYER_INTENT_US_TRAVEL_ADAPTERS_BATCH_04.csv` with 30 US candidate phrases (US-TA-001..030).
+- Checked exact phrase uniqueness against US batches 01–02, Smart Alarm batch 04, Video Doorbells batch 03 and the 1,000-row canonical inventory; zero exact duplicates.
+- Added `research/BUYER_INTENT_US_TRAVEL_ADAPTERS_BATCH_04.md` with buyer-task coverage, product research candidates, component map, safety/compatibility guardrails and current US SERP assessment.
+- Reused existing `travel-gear` taxonomy topic; no taxonomy modification.
+- Candidate source findings: EPICKA TA-105+ (28W), TA-105 Pro (70W) and Zendure Passport III (65W single-port maximum, power sharing reduces USB-C1 to 45W when other ports are used). Zendure's current US store marks Passport III listings sold out; manufacturer says Passport III is not grounded and is not a voltage converter. These caveats are recorded; no catalogue entries created.
+- Current US SERP competition is strong: WIRED 8-adapter comparison, Travel + Leisure's 10-model tested guide (11 Sep 2026), NBC Select and The Independent's hands-on 8-model guide.
+- Decision: **HOLD** a broad standalone guide; a narrower device-specific/safety comparison remains a hypothesis requiring query-level validation and technical review.
+- No ASINs/direct affiliate URLs, prices, ratings, images, stock claims or product records added. No build/tests/QA, PR, merge, deployment or production changes.
