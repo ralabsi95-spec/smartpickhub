@@ -16,8 +16,24 @@ type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number]
   };
 };
 
+const isPreviewBuild =
+  process.env.DEPLOYMENT_ENV === 'preview' ||
+  (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main');
+
 export function getStaticPaths() {
-  return (data.guides ?? []).map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+  const guides = data.guides ?? [];
+  // Preview keeps every draft directly reviewable; production emits only approved routes.
+  const distributableGuides = isPreviewBuild
+    ? guides
+    : guides.filter((guide) =>
+        guide.publicationStatus === 'published' &&
+        guide.editorialStatus === 'Approved for publication'
+      );
+
+  return distributableGuides.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
 }
 
 const { guide } = Astro.props;
