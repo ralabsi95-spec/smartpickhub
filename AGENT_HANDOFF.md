@@ -2023,3 +2023,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Commits: cabin-luggage draft `253ad890f85393f1060cf7cf645731b3853d9f3a`; dated airline matrix in TB `0892421ecf52c0ba65c46a16b8d4d75da8f1e26a`; research report `22c1b3f8ec0f6605a62bcdbd37bbd4b6156f25d6`; CB coverage `9e11ebb6e92b401fe88f6ec3f5d46c67cd8b19d8`.
 - No PR, merge, production deployment, indexing/social submission or changes to `main` occurred.
 - Next: continue the next unworked priority cluster from the 1,000 inventory, while beginning the separate US market pass and keeping all US model/airline assumptions independent from UK evidence. Consolidate tests only once at the end as requested.
+
+
+## 1 December 2026 — US parallel buyer-intent batch 01 added
+- Added a separate US-market seed inventory: `research/BUYER_INTENT_US_BATCH_01.csv` and its scope/qualification note `research/BUYER_INTENT_US_BATCH_01.md`.
+- Batch contains **210 US candidate phrases** across seven clusters (30 each): sewing machines, garment steamers, electric shavers, car battery chargers, portable tire inflators, travel backpacks and carry-on luggage.
+- IDs are unique within the US namespace (`US-SW`, `US-GS`, `US-ES`, `US-BC`, `US-TI`, `US-TB`, `US-CB`); exact normalized duplicate phrases in this batch: 0. Semantic/SERP overlap is not yet adjudicated.
+- Terms use US-market language (e.g. tire, carry-on, underseat, battery maintainer, USD bands) rather than mechanically replacing UK country suffixes. This is a raw seed expansion, not measured search demand, validated SERP clusters, 210 page proposals or a claim of equal market opportunity.
+- US model codes, 120V/plug requirements, warranty region, retailer/Amazon listings and US airline policies must be researched independently; UK evidence is not automatically transferable.
+- No paid SEO credits used; volume/KD/CPC remain unknown. No ASIN/direct Amazon URLs, prices, stock, ratings or product imports added.
+- Commits: US CSV `bd5f85a409945ee58930759069845db0c4270f81`; US research note `12d1fe3a371f22978e3f9f507f5bc5c5f73adca8`.
+- No changes to `main`, no merge/deployment, no publication and no interim tests. Consolidated QA remains deferred per owner instruction.
+- Next: extend US phrase research to the remaining product clusters, then conduct US-specific SERP grouping and product/retailer verification. Keep UK and US records separately attributable and do not infer parity.
