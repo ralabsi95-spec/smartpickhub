@@ -16,6 +16,36 @@ const eligible = (data.guides ?? []).filter((guide) =>
 const errors = [];
 const fail = (message) => errors.push(message);
 
+// Enforce the same route-generation policy as src/pages/guides/[slug].astro.
+// Preview may contain draft routes for review; production must contain approved routes only.
+const expectedGuideSlugs = new Set((isPreviewBuild ? (data.guides ?? []) : eligible).map((guide) => guide.slug));
+let generatedGuideSlugs = [];
+try {
+  const guideEntries = await fs.readdir('dist/guides', { withFileTypes: true });
+  for (const entry of guideEntries) {
+    if (!entry.isDirectory()) continue;
+    const indexPath = path.join('dist', 'guides', entry.name, 'index.html');
+    try {
+      await fs.access(indexPath);
+      generatedGuideSlugs.push(entry.name);
+    } catch {
+      // Ignore non-route directories under /guides.
+    }
+  }
+} catch (error) {
+  fail(`Generated guides directory is missing or unreadable: ${error.message}`);
+}
+for (const slug of expectedGuideSlugs) {
+  try {
+    await fs.access(path.join('dist', 'guides', slug, 'index.html'));
+  } catch {
+    fail(`Expected guide route was not generated: /guides/${slug}/`);
+  }
+}
+for (const slug of generatedGuideSlugs) {
+  if (!expectedGuideSlugs.has(slug)) fail(`Unexpected guide route was generated: /guides/${slug}/`);
+}
+
 // Verify the full original cover set, including draft guides not yet eligible for distribution.
 for (const guide of data.guides ?? []) {
   const coverPath = path.join('dist', 'images', 'pinterest', `${guide.slug}.png`);
