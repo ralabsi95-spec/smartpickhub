@@ -839,3 +839,41 @@ A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediatel
 - Research branch only. No NAS product records, ASINs, Amazon URLs, prices, ratings, stock claims, images, guide drafts or publication actions.
 - No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
 - Preserve consolidated QA at the agreed final stage.
+
+
+## Continuation update — 1 December 2026 (UPS Systems & Battery Backup Batch 26/19)
+
+### Work completed
+- Added `research/BUYER_INTENT_UK_UPS_SYSTEMS_BATCH_26.csv`: 50 UK candidate phrases, IDs UK-UPS-001..050.
+- Added `research/BUYER_INTENT_US_UPS_SYSTEMS_BATCH_19.csv`: 50 US candidate phrases, IDs US-UPS-001..050.
+- Added `research/UPS_SYSTEMS_BATTERY_BACKUP_UK_US_RESEARCH_2026-12-01.md` with market-specific SERP assessment, HOLD decisions and technical/editorial safeguards.
+- Exact phrase deduplication was checked against all 37 prior buyer-intent CSV datasets (2,940 rows) in four bounded groups (1,690 + 380 + 500 + 400 rows, with one repeated dataset excluded from the unique-file total). Result: 0 exact collisions against prior inventory; 0 duplicates within the new 100-row batch.
+- Re-fetched all three newly created files from the active branch and confirmed each CSV contains exactly 50 rows with the expected first/last IDs.
+
+### SERP disposition
+- UK generic UPS/home-office guide: HOLD. Current UK buyer guides from SCAN and other specialist publishers already cover home-office sizing, runtime, sockets and replacement batteries.
+- US generic UPS/home-office guide: HOLD. Current 2026 consumer comparisons from Wirecutter and Popular Mechanics plus Eaton manufacturer guidance already cover the broad buying task.
+- Generic NAS UPS guide: HOLD / avoid duplication; current NAS-specific coverage already addresses USB shutdown signalling.
+- Keep only narrow candidate tasks for deeper future qualification: UK plug/IEC output fit, router/ONT mini-UPS, exact NAS/OS/UPS shutdown interoperability, NEMA/IEC outlet fit, battery-cartridge matching and model-specific runtime.
+
+### Inventory checkpoint
+- Previous confirmed inventory after NAS: UK 1,760 / US 1,180 / total 2,940.
+- UPS addition: UK +50 / US +50.
+- Current confirmed inventory: UK **1,810** / US **1,230** / total **3,040** exact-unique candidate phrases.
+- Remaining to target 2,500 per market: UK **690** / US **1,270** / combined **1,960**.
+- These are candidate phrases only, not measured search volume, proven independent intents or approved page count. Volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Technical safeguards
+- Size by both watts and VA; check output watt limit and headroom, and use model-specific runtime curves.
+- Verify exact market voltage, frequency, input plug and outlet type (UK 230V / UK sockets vs US 120V / NEMA) and regional SKU.
+- Distinguish battery-backed outlets from surge-only outlets; do not recommend connecting laser printers or high-inrush/heating loads unless manufacturer instructions permit.
+- Verify exact NAS/UPS/firmware USB/HID/SNMP shutdown compatibility. UPS does not replace independent backups and does not guarantee broadband continuity during wider outages.
+- Match replacement batteries to the exact UPS model/cartridge; do not assume cross-model fit.
+
+### Protection / not done
+- Research branch only. No products, models approved for promotion, ASINs, direct Amazon URLs, prices, ratings, stock claims, images, guide drafts or product catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate configuration, build, tests, QA, PR, merge or deployment changes.
+- Preserve the agreed consolidated QA pass at the end of the research/content batch.
+
+### Next action
+Continue with a fresh unused category and keep the US market priority in view while maintaining the UK/US split. Deduplicate against all 39 current CSV datasets before counting new phrases. Do not revisit generic NAS or generic UPS buying guides absent materially new evidence.
