@@ -97,3 +97,11 @@ No code, catalogue, product data, publication status, affiliate settings, branch
 - Braun 9610s and Philips X9000/30 exact source URLs are aligned;
 - all 14 candidates receive exact UK retailer/Amazon listing and bundle verification;
 - catalogue validation, Astro check/build, smoke and accessibility tests run successfully in an isolated preview environment.
+
+
+## 4. Execution and retailer verification status
+
+- Attempted a local shallow clone of the research branch to run the repository scripts. The execution environment could not resolve `github.com` (DNS/network unavailable), so no local checkout was created and no npm command could be run.
+- Queried GitHub Actions for runs on `research/buyer-intent-1000-batch-01`; the API returned zero workflow runs for that branch. Therefore there is no current CI result to cite for these commits.
+- Amazon UK exact-listing searches did not return a sufficiently reliable, exact set for all 14 candidate model/bundle codes. Results included unrelated products, so no ASIN or direct Amazon product URL was accepted into the catalogue. Amazon search phrases remain search destinations only.
+- The four drafts therefore remain **source-reviewed, not retailer-verified and not build-tested**.
