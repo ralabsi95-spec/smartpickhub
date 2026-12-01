@@ -655,3 +655,32 @@ Continue balanced UK/US batches in underrepresented categories, deduplicate agai
 
 ### Next action
 Continue balanced UK/US batches in underrepresented categories, exact-deduplicate against the full inventory and preserve the consolidated QA pass for the agreed final stage.
+
+
+---
+
+## Continuation update — 1 December 2026 (Computer Speakers Batch 20/13)
+
+### Work completed
+- Added `research/BUYER_INTENT_UK_COMPUTER_SPEAKERS_BATCH_20.csv`: 50 UK candidate phrases, IDs UK-CS-001..050.
+- Added `research/BUYER_INTENT_US_COMPUTER_SPEAKERS_BATCH_13.csv`: 50 US candidate phrases, IDs US-CS-001..050.
+- Added `research/COMPUTER_SPEAKERS_UK_US_RESEARCH_2026-12-01.md` with market-specific SERP findings, hold decision, narrow future tasks and evidence guardrails.
+- Category coverage: desktop/PC speakers, connectivity, 2.0/2.1, desk fit, calls/music/gaming, inputs and controls.
+
+### SERP disposition
+- UK broad guide: HOLD. What Hi-Fi? and Expert Reviews already have dedicated PC/desktop speaker buying coverage.
+- US broad guide: HOLD. Tom's Guide (6 Nov), TechRadar (30 Nov), PC Gamer (17 Nov), Tom's Hardware (20 Nov) and WIRED (Nov) have recent tested roundups.
+- Keep only narrow potential tasks for future qualification: USB-C digital audio vs power, multi-source switching, desk/monitor clearance, input compatibility and region-specific electrical requirements.
+
+### Inventory checkpoint
+- Prior checkpoint: UK 1,460 / US 880 / total 2,340.
+- Added: UK +50 / US +50.
+- New checkpoint: UK **1,510** / US **930** / total **2,440** candidate phrases.
+- Remaining to 2,500 per market: UK **990** / US **1,570**; remaining combined **2,560**.
+- Phrase totals are candidate inventory, not measured search volume or approved page count.
+
+### Protection and next action
+- Research branch only; production/main, Cloudflare, sitemap, robots and live site unchanged.
+- No guide/product records, ASINs, direct affiliate links, prices, ratings, images or publication actions.
+- No tests/build/QA/PR/merge/deploy; retain consolidated QA at the agreed end point.
+- Next: continue with an unused category and keep the US inventory ahead as a priority, without sacrificing market-specific SERP qualification.
