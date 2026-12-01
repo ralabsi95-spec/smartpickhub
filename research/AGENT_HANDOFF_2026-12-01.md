@@ -425,3 +425,14 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Current US SERP competition is strong: WIRED 8-adapter comparison, Travel + Leisure's 10-model tested guide (11 Sep 2026), NBC Select and The Independent's hands-on 8-model guide.
 - Decision: **HOLD** a broad standalone guide; a narrower device-specific/safety comparison remains a hypothesis requiring query-level validation and technical review.
 - No ASINs/direct affiliate URLs, prices, ratings, images, stock claims or product records added. No build/tests/QA, PR, merge, deployment or production changes.
+
+
+### Target expansion approved — 2,500 candidate phrases per market
+- Owner raised the target from 1,000 to **2,500 candidate phrases per country**. Current verified starting position before this batch was 1,120 UK / 540 US; gaps were 1,380 UK / 1,960 US.
+- Continue with balanced, market-specific increments. Never treat phrase count as measured search volume, unique intent count or approved page count. Deduplicate exact phrases and separately qualify semantic overlap before page creation.
+- First new balanced increment added in this continuation: 30 UK + 30 US mechanical-keyboard candidate phrases.
+- Files: `research/BUYER_INTENT_UK_MECHANICAL_KEYBOARDS_BATCH_12.csv`, `research/BUYER_INTENT_US_MECHANICAL_KEYBOARDS_BATCH_05.csv`, and `research/MECHANICAL_KEYBOARDS_UK_US_BATCH_05_12_2026-12-01.md`.
+- Exact-phrase comparison against the previous 1,660 records returned zero duplicates for both lists. Existing `computer-accessories` taxonomy reused.
+- SERP assessment: US general category has strong test-led competition (RTINGS tested 295+ keyboards, updated 24 Nov; Tom's Guide nine-model tested guide, 16 Nov). UK has current 2026 roundups; narrow ISO-layout and compatibility queries require deeper SERP qualification.
+- Decision: hold broad buying-guide pages in both markets; retain seeds for narrow query-level review. Model candidates Keychron Q6 Ultra 8K, NuPhy Node75 and Wooting 60HE+ were documented as candidates only, not catalogue products.
+- No catalogue, guide, affiliate, production, build, QA, PR, merge or deployment changes.
