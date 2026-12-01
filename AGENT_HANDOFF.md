@@ -2035,3 +2035,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Commits: US CSV `bd5f85a409945ee58930759069845db0c4270f81`; US research note `12d1fe3a371f22978e3f9f507f5bc5c5f73adca8`.
 - No changes to `main`, no merge/deployment, no publication and no interim tests. Consolidated QA remains deferred per owner instruction.
 - Next: extend US phrase research to the remaining product clusters, then conduct US-specific SERP grouping and product/retailer verification. Keep UK and US records separately attributable and do not infer parity.
+
+
+## 1 December 2026 — US parallel buyer-intent batch 02 added
+- Added `research/BUYER_INTENT_US_BATCH_02.csv` and `research/BUYER_INTENT_US_BATCH_02.md` with **210 additional US commercial-intent candidate phrases** across seven categories (30 each): smart locks, smart lighting, smart plugs, baby monitors, automatic pet feeders, pressure washers and robot lawn mowers.
+- New ID namespaces: `US-LK`, `US-LT`, `US-SP`, `US-BM`, `US-PT`, `US-PW`, `US-RM`; 210 unique IDs and 0 exact normalized phrase duplicates within this batch. Batch 01 IDs and files were not modified.
+- Combined US seed inventory is now **420 raw candidate phrases** across 14 category clusters. These remain unvalidated seeds, not measured demand, 420 validated keywords, or 420 proposed pages. Semantic/SERP overlap between batches and against the canonical UK inventory remains open.
+- Category-specific safeguards are recorded: door/backset and lock grade for smart locks; protocol/load/neutral-wire compatibility for smart lighting/plugs; privacy and no medical claims for baby monitors; wet/dry food and portion compatibility for pet feeders; PSI/GPM/connector and bundle verification for pressure washers; navigation, slope, boundary and regional SKU verification for robot mowers.
+- Search volume/KD/CPC remain unknown/not collected; no paid SEO credits used. No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images or publication status were added.
+- Commits: US batch 02 CSV `7db2a04aecdbfc42b270f362903bae7418487b1a`; research note `92e0d9f9072bfe35a9458202edf9bfd49c801d37`.
+- No tests/build run, no PR, merge, deployment, production edit, indexing submission or social publication. Consolidated QA remains deferred until the batch is complete, as requested.
+- Next: perform semantic deduplication and US SERP sampling for priority categories; then verify US-specific manufacturer models, manuals, voltage/safety certifications, warranty, retail bundles and exact Amazon.com listings before considering any product/page draft.
