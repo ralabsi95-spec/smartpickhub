@@ -76,3 +76,48 @@ Keep the narrow **smart-lock door-fit compatibility** task in the research queue
 - TP-Link Matter setup guide: https://www.tp-link.com/us/support/faq/3520/
 - CSA TP-Link smart multicolor bulb record: https://csa-iot.org/csa_product/smart-multicolor-bulb/
 - Directional SERP sample: smart-plug Matter/energy guides, smart-lock buying/door-fit guides returned 1 December 2026; not a complete SERP audit.
+
+
+## 6. Smart-lock manufacturer fit evidence — expanded pass (1 December 2026)
+
+### Exact-model comparison matrix (US manufacturer evidence)
+
+| Model / family | Door / lock type | Door thickness | Face bore / cross bore | Edge bore | Backset | Evidence and caveats |
+|---|---|---:|---:|---:|---:|---|
+| Yale Assure Lock 2 (YRD410/420/430/450 family) | Full replacement deadbolt | 1-3/8 to 2-1/4 in | 2-1/8 in | 1 in | 2-3/8 or 2-3/4 in | Yale compatibility checker lists these measurements. Confirm exact SKU and whether special trim/variant changes included hardware. Official: https://support.shopyalehome.com/is-my-lock-compatible-Sk_Ow7pY4 |
+| Aqara Smart Lock U100 (SDL-D01) | Replaces single-cylinder deadbolt; wooden door specified | 1-3/8 to 2-11/64 in (35–55 mm) | 2-1/8 in (54 mm) | Not separately stated on cited product page | 2-3/8 or 2-3/4 in (60/70 mm) | Manufacturer warns modifications may be needed outside dimensions. Specs list American-standard deadbolt, 4 AA batteries and USB-C emergency power. Official: https://www.aqara.com/us/product/smart-lock-u100 and https://www.aqara.com/en/product/smart-lock-u100/specs/ |
+| Schlage Encode BE489 | Full replacement smart deadbolt | 1-3/8 to 1-3/4 in standard; thick-door kit supports 1-7/8 to 2-1/4 in | 2-1/8 in; installation sheet indicates 1-in edge bore | 1 in | 2-3/8 or 2-3/4 in | Door-prep sheet states lock will not fit if existing holes are larger than specified; thick-door kit availability is via Product Support. Official: https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/schlage-encode-door-prep-with-holes.pdf |
+| August Wi-Fi Smart Lock | Retrofit: fits over existing single-cylinder deadbolt; keeps existing exterior key hardware | Depends on existing deadbolt; no universal thickness range stated on current product page | Existing deadbolt preparation | Existing deadbolt preparation | Existing deadbolt preparation | Do not compare as if it were a full replacement. Manufacturer asks buyers to check exact deadbolt compatibility. Official: https://august.com/products/august-wifi-smart-lock |
+| Kwikset Halo / Aura family | Full replacement keypad/touchscreen smart deadbolt | 1-3/8 to 2 in; optional kit supports 2 to 2-1/4 in | 1-1/2 or 2-1/8 in for Halo Keypad/Touchscreen and Aura; Halo Touch fingerprint requires 2-1/8 in | 1 in (standard door preparation) | Verify per exact Halo SKU and installation manual before product approval | Kwikset troubleshooting guide gives thickness and bore ranges; this is a family-level support PDF, not a substitute for the selected SKU manual. Official: https://images.kwikset.com/is/content/Kwikset/Support/Tech%20Docs/SmartLocks_Troubleshooting_Guide.pdf |
+
+### Buyer-relevant distinctions
+
+1. **Retrofit vs full replacement is a primary decision, not a feature checkbox.** August's Wi-Fi Smart Lock mounts to an existing compatible single-cylinder deadbolt and retains the exterior key hardware. Yale Assure Lock 2, Aqara U100 and Schlage Encode are replacement deadbolt products. A comparison must not rank these as identical installation types.
+2. **The face bore is not the edge bore.** A buyer must measure the large hole through the door face and the smaller hole in the door edge separately. The common 2-1/8-in face bore and 1-in edge bore are not universal across every lock.
+3. **Thickness kits are model-specific.** Schlage's Encode thick-door kit is not automatically interchangeable with kits for other Schlage families or other brands.
+4. **Aqara's U100 page specifies a wooden door and a particular single-cylinder deadbolt installation.** Do not generalise that fit to metal doors, mortise locks, interconnected locksets or non-standard preparations.
+5. **Yale's compatibility checker explicitly excludes mortise-prepped doors for the listed Assure deadbolt path and identifies interconnected locksets as requiring replacement of the deadbolt and matching handle/lever/knob.** This is an important early disqualification question.
+6. **Handing is not necessarily a blocker.** Yale's Assure Lock FAQ says its listed Assure locks auto-detect left/right handing during setup; still verify the exact model's manual rather than generalising across the whole category.
+
+### SERP overlap and opportunity decision
+
+The expanded sample returned multiple pages specifically targeting the same “will a smart lock fit my door?” task, including current 2026 guides with model comparison tables. Yale also provides its own compatibility checker and Schlage provides an official door-preparation sheet. The narrow fit-only page therefore has substantial direct overlap and little defensible differentiation if it merely restates standard US dimensions.
+
+**Decision: do not create a standalone smart-lock door-fit guide at this stage.** Preserve the compatibility matrix as a high-value section within a future broader US smart-lock buying guide only if the broader guide survives a separate SERP review and can add value through verified model variants, installation type, exact fit, connectivity and backup-access comparison. Do not create a new guide or catalogue entry from this research pass.
+
+### Sources captured (manufacturer / official support)
+
+- Yale compatibility checker: https://support.shopyalehome.com/is-my-lock-compatible-Sk_Ow7pY4
+- Yale Assure Lock 2 pre-installation FAQ: https://support.shopyalehome.com/pre-installation-faqs-for-yale-assure-lock-2-B1z803ba9
+- Yale Assure Lock 2 installation instructions: https://support.shopyalehome.com/installation-manual-HyOjzjQZB
+- Aqara U100 US product and installation requirements: https://www.aqara.com/us/product/smart-lock-u100
+- Aqara U100 specifications: https://www.aqara.com/en/product/smart-lock-u100/specs/
+- Schlage Encode BE489 door-preparation instructions: https://www.schlage.com/content/dam/sch-us/documents/pdf/installation-manuals/schlage-encode-door-prep-with-holes.pdf
+- Schlage Encode BE489 product specifications: https://www.schlage.com/en/home/products/BE489WBGRWFFF.html
+- August Wi-Fi Smart Lock compatibility and specifications: https://august.com/products/august-wifi-smart-lock
+- Kwikset smart-lock door-preparation support PDF: https://images.kwikset.com/is/content/Kwikset/Support/Tech%20Docs/SmartLocks_Troubleshooting_Guide.pdf
+- SERP overlap examples (directional sample): https://homesystemstested.com/guides/smart-lock-buying-guide ; https://smartlivingweb.com/devices/smart-lock-door-thickness-and-backset/ ; https://www.itechguides.com/how-to-check-whether-a-smart-door-lock-will-fit-your-door/
+
+### Evidence limitations
+
+This is a model-specific evidence sample, not a comprehensive catalogue of every US smart lock or every trim/SKU. The exact product package, hardware revision, installation template and current US availability must be rechecked before any product is approved. No Amazon ASIN, product record, price, rating, stock assertion, image or guide draft was created.
