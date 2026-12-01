@@ -57,3 +57,40 @@ The existing `MASTER_PROJECT.md` header still reports an older 19 November 2026 
 ## Next action
 
 Continue the smart-lock fit evidence pass with exact US manufacturer manuals and a complete SERP-overlap sample; then proceed to smart-plug and smart-lighting SERPs. Keep the work on this research branch, preserve all IDs, do not create products/pages until a distinct intent and evidence plan survive review, and do not run interim tests.
+
+
+---
+
+## Continuation update — 1 December 2026 (smart-home SERP/evidence pass)
+
+### Work completed
+- Expanded `research/US_SMART_HOME_PRIORITY_EVIDENCE_2026-12-01.md` with exact manufacturer fit specifications for Yale Assure Lock 2, Aqara U100, Schlage Encode BE489, August Wi-Fi Smart Lock and Kwikset Halo/Aura family.
+- Added current US SERP overlap evidence for smart locks, smart plugs and smart lighting.
+- Re-read the updated GitHub file after saving; the update is committed on the active research branch.
+- No source catalogue, product record, guide source, route, image, affiliate link, production configuration or deployment was changed.
+
+### Final category dispositions after this pass
+- **Smart Locks:** reject a standalone door-fit-only guide for now. Multiple 2026 fit guides and manufacturer checkers already serve the task. Keep the verified model-fit matrix as a potential section inside a future broader guide only if the broader buying SERP shows a defensible gap.
+- **Smart Plugs:** reject a standalone guide from this batch. Current pages cover broad picks, Matter, Thread, energy monitoring and outdoor plugs, including recent November 2026 refreshes. Do not create a generic 15A/1,800W guide; exact appliance load type and manufacturer restrictions matter.
+- **Smart Lighting:** reject a standalone generic/Matter setup guide from this batch. Current results already cover bulbs, strips, protocols, certification and hub prerequisites. Revisit only for a proven, narrow fixture/dimmer installation gap.
+- **Baby Monitors:** hold pending a clearly underserved device/privacy intent; avoid medical, health, sleep-safety or clinical claims.
+- **Automatic Pet Feeders:** next category for semantic/SERP validation; keep dry timed feeders, wet-food refrigerated feeders and microchip/RFID access as separate candidate buyer jobs.
+- **Pressure Washers:** broad buying guide deprioritised due to test-led competition; PSI alone is not performance evidence.
+- **Robot Lawn Mowers:** model-specific regulatory and US market eligibility hold remains.
+
+### Model-fit facts captured (not product approvals)
+- Yale Assure Lock 2: manufacturer compatibility page lists 1-3/8 to 2-1/4 in door thickness, 2-1/8 in face bore, 1 in edge bore and 2-3/8 or 2-3/4 in backset.
+- Aqara U100: single-cylinder deadbolt replacement; manufacturer lists wooden door 35–55 mm, 54 mm face hole and 60/70 mm backset.
+- Schlage Encode BE489: standard 1-3/8 to 1-3/4 in; manufacturer door-prep sheet describes thick-door kit for 1-7/8 to 2-1/4 in.
+- August Wi-Fi: retrofit onto an existing compatible single-cylinder deadbolt, retaining exterior key hardware; do not compare as a full replacement.
+- Kwikset Halo/Aura family: support PDF gives family-level thickness and bore ranges; exact selected SKU/manual still required.
+
+### Evidence limitations and counts
+- US raw inventory remains 420 candidate phrases across 14 groups; no additional raw phrases were added.
+- No search volume, KD, CPC, traffic or conversion values collected.
+- No ASINs, direct Amazon.com links, prices, ratings, reviews, stock claims or images added.
+- No product records created and no guide drafts approved.
+- No build/tests/QA run; preserve the agreed consolidated QA window at end of the batch.
+
+### Next action
+Proceed to **US Automatic Pet Feeders**: sample the SERPs for dry timed feeders, refrigerated wet-food feeders, and microchip/RFID-access feeders; determine whether these produce distinct page types or one page with clearly separated sections. Then verify exact US manufacturer models, food format, portion mechanism, power backup, cleaning and replacement components. Do not create a guide or product records until the intent and evidence gates are met.
