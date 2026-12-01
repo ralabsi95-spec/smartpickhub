@@ -244,3 +244,35 @@ Run a focused US/UK SERP sample for Smart Alarm Systems (DIY vs monitored, no-su
 
 ### Next action
 Continue with another unused UK-first buyer task, avoiding already-covered Wi-Fi 7 mesh and held smart-home categories. Check the canonical inventory for duplicates before assigning IDs. Preserve the 30-phrase UK addition and use a later US batch only where a genuinely distinct US buyer task is supported. Keep the consolidated QA pass deferred until the research/content batch is complete.
+
+
+---
+
+## Continuation update — 1 December 2026 (UK portable power-station expansion batteries, batch 06)
+
+### Work completed
+- Added `research/BUYER_INTENT_POWER_STATION_EXPANSION_UK_BATCH_06.csv`: 30 UK candidate phrases, stable IDs UK-EB-001..030.
+- Added `research/BUYER_INTENT_POWER_STATION_EXPANSION_UK_BATCH_06.md`: buyer task, segmentation, model-family candidates, component map and evidence guardrails.
+- Added `research/UK_POWER_STATION_EXPANSION_SERP_REVIEW_2026-12-01.md`: directional UK SERP review and editorial disposition.
+- Used the existing `portable-power` taxonomy cluster; canonical inventory was checked and contained no existing expansion-battery phrases. No taxonomy schema change.
+- Separated exact host/pack compatibility, cable, native expansion vs Power Bank Mode, maximum pack count, rated Wh, cost vs second station, weight, warranty/storage and UK legacy availability intents.
+
+### SERP disposition
+- The niche is a distinct transactional/compatibility task, but direct coverage already exists: BatteryRank exact-model compatibility guide, Power Station Index expansion-vs-second-station analysis, PowerStationPilot model paths, plus UK retailer categories (CEN, VoltReady).
+- EcoFlow UK has primary product information for DELTA 3 Series supported extra batteries. Other candidate pairings (Anker SOLIX C2000 Gen 2/BP2000 Gen 2, BLUETTI AC200L/B300K, Jackery Explorer 1000 Plus/pack) still require exact current UK manufacturer manuals and cable/region verification.
+- Decision: **HOLD standalone page**. Retain UK-EB-001..030 as seeds; consider a section in a broader power-station guide only if a full SERP review proves a real gap. Do not create product records.
+
+### Inventory checkpoint
+- UK raw candidate phrases: **320** (290 + 30 UK expansion-battery seeds).
+- US raw candidate phrases: **480** (unchanged).
+- Combined current expansion inventory: **800 / 1,000**; 200 remain.
+- These are phrase seeds, not measured search demand or page count. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protected scope / not done
+- Production `main`: 25 approved guides / 100 products, unchanged.
+- Research branch baseline: 32 guide records / 125 product records, unchanged by this batch.
+- No ASINs, direct Amazon links, prices, ratings, stock assertions, images, product catalogue records, guide drafts or affiliate destinations added.
+- No build/tests/consolidated QA, PR, merge, deployment, preview/noindex or Cloudflare changes.
+
+### Next action
+Continue with a genuinely unused UK-first buyer task from the existing taxonomy. Check the canonical inventory before assigning IDs; avoid broad portable power station buying-guide terms because current UK SERPs are heavily covered. Keep the consolidated QA pass deferred until the research/content batch is complete.
