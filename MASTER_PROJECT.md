@@ -2540,3 +2540,16 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Commits: tyre inflator draft data `1ee4628dd6c3f184d0d794fecbc2e39d8b375573`; evidence report `2534424b5a84efbd32d44193417af3dfd12c9890`; TI coverage update `36a552b7fafcaf7da2d42d18eeda76cc0b0c4604`.
 - No merge, PR, production deployment, indexing/social submission or changes to `main` occurred.
 - Next: continue with the next distinct priority cluster (cabin luggage or travel backpacks) only after confirming it does not duplicate the other intent; source airline dimensions from official airline policy pages with a date stamp. Keep accessory-only terms subordinate to the main guide unless SERPs establish a separate page intent.
+
+
+## 1 December 2026 — Sixth draft: UK travel backpacks
+- Continued research/content work without interim tests, as requested. The consolidated validation/build/smoke/accessibility pass remains deferred until the content batch is complete.
+- Kept the `TB` travel-backpack intent separate from `CB` cabin suitcases: TB focuses on backpack capacity, harness, carry modes, laptop sleeve, access and organisation; CB focuses on suitcase/under-seat/overhead dimensions and airline-specific allowances. Packing cubes remain accessory coverage, not an automatic standalone page.
+- Added `travel-backpacks-uk-buying-guide` as a research-only draft with four manufacturer-documented candidates: CabinZero Classic 36L, Osprey Farpoint 40, Thule Landmark 40L (TLPM240) and Patagonia Black Hole Mini MLC 30L. Product dimensions, empty weights, carry systems and bundle caveats are recorded in `research/TRAVEL_BACKPACKS_UK_PRODUCT_REVIEW_2026-12-01.md`.
+- Draft explicitly avoids guaranteeing airline acceptance. Airline baggage rules are not yet fully checked carrier-by-carrier; they must be verified from official policy pages and date-stamped before approval. No physical comfort/durability testing is claimed.
+- Updated `research/BUYER_INTENT_CLUSTER_COVERAGE.csv` to mark TB as a draft. The 30 phrases remain seed candidates, not 30 validated keywords or pages.
+- Research branch now contains **31 guide records / 122 products**: 25 approved baseline guides / 100 products plus 6 drafts / 22 candidate products. Production `main` remains unchanged at **25 / 100**.
+- No ASIN/direct Amazon product link, price, rating, stock promise, image or test claim was added. Exact Amazon UK listings, retailer SKU/bundle confirmation, official airline rules and US-market model/airline parity remain open. All six drafts remain unapproved.
+- Commits: travel-backpack draft data `d2af80c211f03fbb4a2621e108028d6f6f3da8ae`; evidence report `a4808bcc4991f647a28501ce56c2e972672b51e6`; TB coverage update `3a69da85ce8c392eb09dc91ce986681f04606f31`.
+- No PR, merge, production deployment, indexing/social submission or changes to `main` occurred.
+- Next: complete official airline policy matrix for CB/TB (personal item vs overhead bag, fare restrictions, dimensions and weight), then qualify the separate cabin-luggage cluster and add products only where exact current manufacturer/retailer evidence exists. In parallel, begin US-side candidate mapping separately.
