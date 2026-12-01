@@ -26,8 +26,12 @@ Sources:
 - Consumer Reports buying guide: https://www.consumerreports.org/cro/baby-monitors/buying-guide.htm
 - Forbes Vetted, non-Wi-Fi monitors: https://www.forbes.com/sites/forbes-personal-shopper/article/best-non-wifi-baby-monitors/
 
-### Automatic pet feeders — not sufficiently screened
-The current sample did not return a reliable set of strong US review/buying-guide results for this category. This is **not** evidence of low competition or demand. Keep as unqualified until a targeted SERP sample covers dry-food timed feeders, microchip feeders, wet-food/refrigerated devices and multi-pet use separately.
+### Automatic pet feeders — established, highly competitive review intent
+A targeted US sample surfaced Cats.com (14 products, 54 brands vetted), WIRED's hands-on review of dry and wet feeders, and Business Insider's test of 11 feeders. The category already segments naturally into microchip/RFID access, timed dry-food dispensers, wet-food cooling, app/camera models and multi-pet feeding. Broad 'best automatic cat feeder' is competitive. A possible useful page would be a rigorous compatibility/decision guide that separates these device types and verifies food type, hopper/portion mechanism, app/subscription, backup power, bowl cleaning, RFID tag vs implanted microchip, and exact replacement parts. Do not imply that a feeder can safely replace human care or make veterinary/nutrition claims.
+Sources:
+- Cats.com, updated 25 Nov 2026: https://cats.com/best-automatic-cat-feeder
+- WIRED, updated 17 Oct 2026: https://www.wired.com/gallery/best-automatic-cat-feeders/
+- Business Insider, updated 12 Mar 2026: https://www.businessinsider.com/guides/pets/best-automatic-cat-feeder
 
 ### Pressure washers — very competitive, hands-on testing dominates
 Consumer Reports publishes a 2026 tested electric/battery ranking; Bob Vila reports testing 13 models over 45+ hours; Popular Mechanics also presents tested recommendations. Retailer guides (Lowe's and Home Depot) explain PSI and GPM. Broad "best pressure washer" is not a credible spec-only opportunity. Any guide must avoid implying cleaning performance from peak PSI alone; compare rated PSI/GPM, duty, pump/motor, hose/nozzle/accessory bundles, water temperature limits and exact connector standards. A transparent specification/fit guide is possible only if it adds materially useful compatibility data rather than copying generic buying advice.  
@@ -57,7 +61,7 @@ Sources:
 | Smart lighting | Ecosystem and standards complexity | Continue qualification; group bulbs/strips by distinct intent |
 | Smart plugs | Load, Matter, Thread and energy-monitoring distinctions | Continue qualification; potentially combine with smart-home energy only if SERPs overlap |
 | Baby monitors | Established review guides and safety/privacy sensitivity | Hold; only a tightly scoped privacy/device-type comparison |
-| Automatic pet feeders | Insufficient SERP evidence in this sample | Unqualified; targeted research required |
+| Automatic pet feeders | Strong review competition; device-type segments are clear | Hold broad guide; assess narrow device-type/compatibility structure |
 | Pressure washers | Strong hands-on testing and retail buying-guide competition | Deprioritise broad guide; no performance ranking without testing |
 | Robot lawn mowers | Very strong test-led competition plus FCC model-specific gate | Deprioritise until exact-model regulatory and market availability evidence is obtained |
 
