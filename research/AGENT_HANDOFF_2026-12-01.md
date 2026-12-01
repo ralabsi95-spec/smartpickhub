@@ -715,3 +715,38 @@ Continue balanced UK/US batches in underrepresented categories, exact-deduplicat
 - No guides/products/ASINs/direct affiliate URLs/prices/ratings/images or publication actions created.
 - No build/tests/QA/PR/merge/deploy; preserve consolidated QA at the agreed end stage.
 - Next: continue with underrepresented buyer-intent categories; prioritize US phrase coverage while maintaining market-specific SERP qualification.
+
+
+---
+
+## Inventory arithmetic correction — 1 December 2026 (authoritative CSV reconciliation)
+
+A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediately after the Air Purifiers batch. That checkpoint was overstated by 100 due to an arithmetic error; the two Air Purifier CSV files contain 50 rows each, not 100 each. A fresh row-count reconciliation across the 29 candidate CSV datasets then present gives **UK 1,560 / US 980 / total 2,540**. The earlier 1,610/1,030 figure is superseded for the pre-Ergonomic-Mice checkpoint. This correction is append-only; historical entries are preserved.
+
+## Continuation update — 1 December 2026 (Ergonomic Mice Batch 22/15)
+
+### Work completed
+- Re-read all 29 previous candidate CSV datasets in four bounded groups; 2,540 phrase rows reconciled.
+- Checked all 100 proposed Ergonomic Mice phrases against the complete prior inventory and within the new UK/US lists: **0 exact-match collisions**.
+- Added `research/BUYER_INTENT_UK_ERGONOMIC_MICE_BATCH_22.csv`: 50 UK candidate phrases, IDs UK-EM-001..050.
+- Added `research/BUYER_INTENT_US_ERGONOMIC_MICE_BATCH_15.csv`: 50 US candidate phrases, IDs US-EM-001..050.
+- Added `research/ERGONOMIC_MICE_UK_US_RESEARCH_2026-12-01.md` with directional UK/US SERP review, HOLD decision and editorial safeguards.
+
+### SERP disposition
+- UK broad guide: HOLD. Forge PC (last week), TheTechVector (9 Nov), Ranked10 (25 Nov), Frontum and Home Desk Lab already cover ergonomic/vertical mouse picks, handedness and fit.
+- US broad guide: HOLD. Recent 2026 roundups from IMATS (29 Nov), Primea (3 Nov), SimplyTheBest (22 Sep) and other specialist sites already cover vertical/ergonomic mouse selection.
+- Preserve narrower future candidates only for exact left-handed SKU availability, hand-size dimensions/return terms, adjustable-angle mechanics, trackball type/replacement-ball fit and documented software compatibility.
+- No medical/treatment/RSI prevention claims; no unverified comfort, fit or hands-on testing claims.
+
+### Inventory checkpoint (corrected)
+- Verified pre-batch inventory: UK 1,560 / US 980 / total 2,540.
+- Added: UK +50 / US +50.
+- Current reconciled inventory: UK **1,610** / US **1,030** / total **2,640** candidate phrases.
+- Remaining to 2,500 per market: UK **890** / US **1,470**; combined **2,360**.
+- Exact dedup verified against all 29 previous CSV datasets; 0 collisions. Candidate counts are not measured search volume or approved page counts.
+
+### Project protection / next action
+- Research branch only; production/main, Cloudflare, sitemap, robots and live site unchanged.
+- No guide/product records, ASINs, direct affiliate URLs, prices, ratings, images or publication actions created.
+- No build/tests/QA/PR/merge/deploy; preserve consolidated QA at the agreed end stage.
+- Next: continue unused buyer-intent categories, prioritize US coverage while retaining UK/US SERP-specific qualification.
