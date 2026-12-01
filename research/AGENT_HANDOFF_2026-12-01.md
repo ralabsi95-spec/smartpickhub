@@ -449,3 +449,19 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Decision: **HOLD** broad monitor-arm guides in both markets. Potential narrow desk-material, clamp/grommet, 49-inch ultrawide load/torque and desk-thickness queries need query-level SERP review before page assignment.
 - Product candidates only (Ergotron LX Pro/HX, BenQ Ergo Arm, ARCTIC X1-3D, Invision MX200); no product catalogue or Amazon links/ASINs added.
 - No build/tests/QA, PR, merge, deployment or production changes.
+
+
+### Reconciled checkpoint after first two balanced expansions — 1 December 2026
+- Re-read all 13 phrase CSV datasets on this branch.
+- Current total: **1,780 unique exact phrase records** across the candidate inventory.
+- Current market allocation: **1,180 UK / 600 US**.
+- Exact duplicate check across all 13 datasets: **0 duplicates**. Semantic/intent overlap still requires cluster qualification.
+- Approved target remains **2,500 UK + 2,500 US**. Remaining gap: **1,320 UK / 1,900 US** (3,220 total).
+- This is a candidate phrase inventory, not search-volume data, 1,780 distinct proven intents, 1,780 approved pages or a publication target.
+- Newly added balanced batches in this continuation:
+  - Mechanical keyboards: +30 UK / +30 US.
+  - Monitor arms: +30 UK / +30 US.
+- Earlier new US batches already included in the reconciled total: portable monitors +30 and universal travel adapters +30.
+- Current branch baseline for content remains 32 guide records / 125 product candidates (25 approved baseline guides / 100 products + 7 unapproved drafts / 25 candidates); these keyword expansions did not create or modify guide/product records.
+- Production `main` remains unchanged. No build/tests/consolidated QA, PR, merge, deployment or production changes.
+- Next expansion should continue balanced market increments, favouring taxonomy topics not yet represented in phrase inventory (e.g. monitor arms / mechanical keyboard seeds now added; next candidates must be checked against all 13 datasets before assigning IDs). Re-evaluate SERP/query overlap before any page assignment.
