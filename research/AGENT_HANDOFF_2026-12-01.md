@@ -436,3 +436,16 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - SERP assessment: US general category has strong test-led competition (RTINGS tested 295+ keyboards, updated 24 Nov; Tom's Guide nine-model tested guide, 16 Nov). UK has current 2026 roundups; narrow ISO-layout and compatibility queries require deeper SERP qualification.
 - Decision: hold broad buying-guide pages in both markets; retain seeds for narrow query-level review. Model candidates Keychron Q6 Ultra 8K, NuPhy Node75 and Wooting 60HE+ were documented as candidates only, not catalogue products.
 - No catalogue, guide, affiliate, production, build, QA, PR, merge or deployment changes.
+
+
+### Additional work completed — UK/US monitor-arm buyer-intent batches
+- Added 30 US phrases (`US-MA-001..030`) and 30 UK phrases (`UK-MA-001..030`) in:
+  - `research/BUYER_INTENT_US_MONITOR_ARMS_BATCH_06.csv`
+  - `research/BUYER_INTENT_UK_MONITOR_ARMS_BATCH_13.csv`
+- Exact phrase comparison against the 1,720 existing candidate records returned zero duplicates.
+- Added `research/MONITOR_ARMS_UK_US_BATCH_06_13_2026-12-01.md` with buyer-task segmentation, candidate product families, fit/safety checklist and SERP assessment.
+- Reused existing `home-office` taxonomy; no taxonomy edits.
+- Current SERP competition is strong in both markets: WIRED hands-on four-arm comparison (22 Aug 2026), PCWorld (6 Nov), DeskSorted UK (15 Nov), HomeWorkspace UK (23 Nov) and Forge PC (16 Nov).
+- Decision: **HOLD** broad monitor-arm guides in both markets. Potential narrow desk-material, clamp/grommet, 49-inch ultrawide load/torque and desk-thickness queries need query-level SERP review before page assignment.
+- Product candidates only (Ergotron LX Pro/HX, BenQ Ergo Arm, ARCTIC X1-3D, Invision MX200); no product catalogue or Amazon links/ASINs added.
+- No build/tests/QA, PR, merge, deployment or production changes.
