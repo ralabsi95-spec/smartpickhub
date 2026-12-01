@@ -368,3 +368,19 @@ Continue draft-readiness work on the next existing draft, not new UK phrase expa
 - Decision: **HOLD** current broad handheld clothes-steamer guide. Potential narrower tank/ready-to-use-weight/SKU-compatibility angle remains a hypothesis requiring query-level SERP confirmation.
 - Exact Amazon UK ASIN/listings not verified. No product records, direct links, prices, ratings, stock claims, catalogue fields, images or publication status changed.
 - Existing guide remains draft; no build/tests/QA, PR, merge or deployment.
+
+
+### Additional work completed — electric-shaver draft readiness
+- Created `research/ELECTRIC_SHAVERS_UK_DRAFT_READINESS_2026-12-01.md`.
+- Reviewed all four existing candidates and exact UK parts/bundle compatibility:
+  - Braun Series 5 52-N1200s → 54B cassette (Braun service compatibility explicitly lists this exact model).
+  - Braun Series 7 72-G7200cc → 74S cassette (Braun's official parts category identifies 74S for Series 7 72); exact bundle includes 4-in-1 SmartCare Center and cleaning cartridge.
+  - Braun Series 9 PRO+ 9610s → 96M head (Braun's official Series 9 head page and service list confirm compatibility); exact 9610s is a charging-stand bundle, not a SmartCare-centre model.
+  - Philips i9000 X9000/30 → SH91/50 heads; Philips lists CC12/50, CC13/50 and CC16/50 Quick Clean Pod refills, and the applicable UK bundle includes a pod and one cartridge.
+- UK retailer corroboration found for exact Braun 52-N1200s, 72-G7200cc and 9610S + 96M bundle. Philips UK product/Shop pages are the strongest source for the X9000/30 bundle; verify any third-party retailer SKU contents separately.
+- No exact Amazon UK ASIN/detail page was verified for these four candidates.
+- Current UK SERP competition is strong: Which? reports testing 38 shavers (updated 7 Oct 2026), Men's Health UK updated its hands-on guide on 30 Nov 2026, and Boots has an eight-model guide (Mar 2026).
+- Decision: **HOLD** the broad standalone electric-shaver buying guide. Model-to-head/refill mapping is useful supporting content, but the manufacturers already answer the key compatibility questions; no query-level evidence yet justifies a separate compatibility-only page.
+- No catalogue/product records, guide content, direct affiliate links, prices, ratings, ASINs, images or publication status changed. The existing guide remains draft and unapproved.
+- No build/tests/consolidated QA, PR, merge, deployment or production changes.
+
