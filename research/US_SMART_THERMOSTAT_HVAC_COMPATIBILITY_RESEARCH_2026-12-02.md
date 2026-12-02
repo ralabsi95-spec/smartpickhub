@@ -34,7 +34,7 @@ This US-only candidate batch focuses on HVAC compatibility rather than broad sma
 - 50 US raw candidate phrases, IDs US-ST-001..050.
 - Generic smart thermostat guide HOLD; narrow compatibility tasks remain candidates only.
 - Search volume, KD, CPC, traffic and conversion not collected.
-- Full exact-phrase deduplication against all current branch CSV datasets remains pending before inventory promotion.
+- Exact phrase deduplication completed against all 45 other CSV datasets in the active research branch, including the canonical inventory: zero collisions and zero internal duplicates. These are confirmed-unique candidate seeds, not measured demand or approved pages.
 - No pages or product records approved.
 
 ## Sources
