@@ -35,7 +35,9 @@
 - No search volume, KD, CPC, traffic or conversion values collected.
 - No ASINs, Amazon links, prices, ratings, inventory claims, images, product records or guide drafts created.
 - No production, main branch, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changed.
-- Batch awaits full normalized exact-phrase collision check against every pre-existing research CSV file. Do not add it to confirmed totals until the check is complete.
+- Exact normalized phrase collision check completed against all **50 pre-existing CSV datasets** in the active research directory, including canonical inventory and cluster coverage: **0 collisions**.
+- Internal duplicate phrases in Batch 29: **0**.
+- Batch 29 is confirmed as 50 exact-unique candidate phrases. This does not establish search volume, independent SERP intent or page approval.
 
 ## Next action
 Run exact phrase collision checking against every pre-existing CSV dataset, including canonical inventory and cluster coverage. If clean, close Batch 29 and update the handoff; keep generic snow blower comparison content on HOLD.
