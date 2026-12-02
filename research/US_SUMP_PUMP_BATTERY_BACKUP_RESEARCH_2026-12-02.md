@@ -37,7 +37,7 @@ Retain narrower candidates for further SERP qualification: battery size/chemistr
 - 50 US raw candidate phrases, IDs US-SB-001..050.
 - Search volume, KD, CPC, traffic and conversion not collected.
 - Broad buying guide HOLD; only narrow compatibility/installation tasks remain candidates.
-- Full exact-phrase deduplication against all current branch CSVs is pending before these phrases count toward confirmed inventory.
+- Exact phrase deduplication completed against all 44 other CSV datasets in the active research branch, including the canonical inventory: zero collisions and zero internal duplicates. These 50 phrases are confirmed-unique candidate seeds, not measured demand or approved pages.
 - No products, catalogue records, ASINs, affiliate links, images, or guide drafts created.
 
 ## Sources
