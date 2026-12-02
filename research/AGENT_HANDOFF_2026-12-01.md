@@ -877,3 +877,41 @@ A prior continuation entry reported UK 1,610 / US 1,030 / total 2,640 immediatel
 
 ### Next action
 Continue with a fresh unused category and keep the US market priority in view while maintaining the UK/US split. Deduplicate against all 39 current CSV datasets before counting new phrases. Do not revisit generic NAS or generic UPS buying guides absent materially new evidence.
+
+
+## Continuation update — 2 December 2026 (Smart Water Leak Detection Batch 27/20)
+
+### Work completed
+- Added `research/BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv`: 50 UK candidate phrases, IDs UK-WL-001..050.
+- Added `research/BUYER_INTENT_US_WATER_LEAK_DETECTION_BATCH_20.csv`: 75 US candidate phrases, IDs US-WL-001..075 (US weighted to narrow the current market gap).
+- Added `research/WATER_LEAK_DETECTION_UK_US_RESEARCH_2026-12-02.md` with market-specific SERP assessment, evidence and technical safeguards.
+- Exact phrase deduplication completed against all 39 existing buyer-intent CSV datasets (3,040 prior rows), in four bounded groups. One dataset was repeated in a group boundary but counted once in the unique inventory. Result: 0 collisions against prior inventory and 0 internal duplicates across the new 125 phrases.
+- Re-fetched the three new files from the active branch. UK CSV verified at 50 rows (UK-WL-001..050); US CSV verified at 75 rows (US-WL-001..075); research report verified with HOLD disposition and EPA WaterSense evidence notes.
+
+### SERP disposition
+- UK generic smart water leak detector guide: HOLD. Existing 2026 guides cover smart sensors, Home Assistant ecosystems and UK shutoff-valve fit.
+- US generic leak detector guide: HOLD. WIRED, Tom's Guide, PCMag and other current comparison publishers already cover spot sensors and automatic shutoff products.
+- Generic whole-home shutoff guide: HOLD pending deeper query-specific SERP and exact plumbing evidence.
+- Keep only narrow candidates for later qualification: UK 15mm/22mm stopcock/pipe fit and retrofit actuator vs inline valve; US pipe-size/valve installation and model-specific sensor-to-shutoff interoperability; plus protocol/hub, long sensing-cable and offline-alert behaviour.
+
+### Evidence and safety guardrails
+- EPA WaterSense 2026 distinguishes point-of-use moisture sensors from point-of-entry flow monitors. A spot sensor detects water at its location; a main-line monitor infers abnormal flow/pressure and may support shutoff. Neither catches every leak scenario.
+- Verify whether the exact product only alerts, triggers an automation or physically closes a compatible valve. A sensor alone does not shut off water.
+- Verify exact pipe/valve dimensions, thread standard, valve type, pressure rating, potable-water suitability, power and installation requirements. Do not transfer UK stopcock/15mm/22mm assumptions to US NPT plumbing.
+- Verify protocol/hub pairing and local alarm/notification behaviour if internet or cloud is unavailable. Cables, probes and batteries are model-specific.
+- No insurance discount, certification, mould-remediation, health or guaranteed flood-prevention claims without direct model/policy evidence.
+
+### Inventory checkpoint
+- Previous confirmed inventory after UPS: UK 1,810 / US 1,230 / total 3,040.
+- New additions: UK +50 / US +75 / total +125.
+- Current confirmed inventory: UK **1,860** / US **1,305** / total **3,165** exact-unique candidate phrases.
+- Remaining to 2,500 per market: UK **640** / US **1,195** / combined **1,835**.
+- Candidate phrases are not measured search volume, proven independent intents or approved page count. Volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- Research branch only. No product models promoted, ASINs, direct Amazon URLs, prices, ratings, stock claims, images, guide drafts or product catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Preserve the agreed consolidated QA pass at the end of the research/content batch.
+
+### Next action
+Continue with a fresh unused category and retain the US-weighted pace until the market totals move closer together. Deduplicate against all 41 current buyer-intent CSV datasets before counting further additions. Do not draft a generic leak-detector or shutoff guide without new evidence of a defensible query-level gap.
