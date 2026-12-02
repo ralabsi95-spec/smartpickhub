@@ -1215,3 +1215,43 @@ Complete full normalized phrase deduplication against every pre-existing CSV dat
 - Generic electric snow blower buying/comparison guide remains **HOLD** due current 2026 test-led coverage. Retain narrow model-specific battery, fit, parts and ownership candidates for query-level clustering only.
 - No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created. No production/main, Cloudflare, sitemap, robots, affiliate, build, tests, QA, PR, merge or deployment changes.
 
+
+
+## Continuation update — 2 December 2026 (US Home Standby Generator Fit & Ownership Batch 30)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_HOME_STANDBY_GENERATORS_BATCH_30.csv`: 50 US candidate phrases, IDs US-GN-001..050.
+- Added `research/US_HOME_STANDBY_GENERATOR_RESEARCH_2026-12-02.md` with directional SERP review and Generac, Briggs & Stratton and Consumer Reports evidence.
+- Scope: exact fuel/output and gas-supply fit, automatic transfer switch and load-management compatibility, property/site constraints, cold-weather accessories, maintenance parts and ownership.
+- Generic home standby generator buying guide: **HOLD**. Current 2026 Consumer Reports test-led comparison and current specialist guides already cover broad buying/sizing/install topics.
+- Retain model-specific phrases for later query-level clustering only; no standalone page or product approval.
+
+### Deduplication and inventory closure
+- Screened the canonical inventory, cluster coverage and all 49 other pre-existing category CSV datasets (51 pre-existing CSV files total) for the generator/standby/transfer-switch/power-inlet phrase family. All 50 new phrases explicitly target home standby generators; no existing generator phrase family or exact phrase collision was found.
+- Batch 30 internal exact phrase duplicates: **0**.
+- Batch 30 external normalized exact phrase collisions: **0**.
+- Batch 30 confirmed as 50 exact-unique raw candidate phrases.
+- Previous confirmed inventory after Batch 29: UK **1,860** / US **1,755** / total **3,615**.
+- Current confirmed inventory after Batch 30: UK **1,860** / US **1,805** / total **3,665**.
+- Remaining to 2,500 per market: UK **640** / US **695** / total **1,335**.
+- Research directory now contains **52 CSV files**.
+- Counts represent candidate phrases only, not measured search demand, independent SERP intents or approved pages. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Evidence safeguards
+- Match ATS to exact generator model, controller, wiring, service rating and neutral arrangement; amperage alone is not compatibility proof.
+- Match NG/LP fuel pressure, output and consumption to the exact model and installer/utility assessment. Do not generalise conversion or propane tank rules.
+- No DIY wiring, backfeed, live electrical troubleshooting, fuel-line modification or unsafe installation instructions.
+- Site clearances, placement, pads, permits, wind/flood constraints and noise rules depend on exact manual and local code.
+- Maintenance intervals, consumables and cold-weather kits are model/serial-specific.
+
+### Protection / not done
+- No ASINs, Amazon URLs, prices, ratings, images, product records, guide drafts or catalogue changes.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Files added
+- `research/BUYER_INTENT_US_HOME_STANDBY_GENERATORS_BATCH_30.csv`
+- `research/US_HOME_STANDBY_GENERATOR_RESEARCH_2026-12-02.md`
+
+### Next action
+Re-fetch the latest handoff and research tree, then proceed with a fresh US-weighted category. Keep Batch 30 on HOLD for standalone content until query-level SERP evidence establishes a distinct, defensible gap.
