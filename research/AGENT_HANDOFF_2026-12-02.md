@@ -976,3 +976,11 @@ Continue with an unused US-weighted category after re-reading the active handoff
 
 ### Next action
 - Complete exact phrase collision verification for US-EB-001..050 against the full current inventory. If clear, update confirmed counts. Then continue with the next unused US-weighted category.
+
+
+### Batch 22 deduplication closure — 2 December 2026
+- Checked all 50 phrases in US-EB-001..050 against **43 other CSV datasets** in the active branch, including `BUYER_INTENT_1000_CANONICAL_INVENTORY.csv`; this includes the current UK/US batches and the other taxonomy CSV. Result: **0 exact collisions**.
+- Checked the new batch internally: **0 duplicate phrases**.
+- Batch 22 is now confirmed as 50 exact-unique candidate seeds. This does not establish search volume, independent SERP intent, or page approval.
+- Updated the research report with this closure result.
+- Inventory is now UK **1,860** / US **1,405** / total **3,265**; remaining to 2,500 each: UK **640** / US **1,095** / total **1,735**.
