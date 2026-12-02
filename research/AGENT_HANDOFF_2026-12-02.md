@@ -1110,3 +1110,34 @@ Continue with a fresh US-weighted category after re-reading the latest handoff a
 
 ### Next action
 Continue with a fresh US-weighted category after re-reading this handoff and checking the full CSV inventory. Avoid generic bidet-seat content unless new query-level evidence demonstrates a defensible gap.
+
+
+## Continuation update — 2 December 2026 (US Under-Sink Reverse Osmosis Fit & Ownership Batch 27)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_UNDER_SINK_RO_SYSTEMS_BATCH_27.csv`: 50 US candidate phrases, IDs US-RO-001..050.
+- Added `research/US_UNDER_SINK_RO_SYSTEM_RESEARCH_2026-12-02.md` with current US SERP assessment, NSF/EPA evidence, manufacturer installation/parts documentation and plumbing/electrical safeguards.
+- Exact normalized phrase collision check completed in three groups against all **48 CSV datasets** present before this batch, including canonical inventory and cluster coverage: **0 collisions**. Internal duplicates: **0**.
+- Both new files were re-fetched from the active branch. CSV contains 50 data rows, IDs US-RO-001 through US-RO-050; research report confirms HOLD disposition.
+
+### SERP disposition and research evidence
+- Broad US RO buying intent is already covered by Consumer Reports, current 2026 specialist buying/comparison guides and manufacturer-led buying/install resources.
+- Decision: **HOLD** a standalone generic “best reverse osmosis system” guide and a generic RO installation guide. Retain the 50 phrases as raw candidates for later model-specific replacement mapping, narrow compatibility clusters or supporting sections only if query-level SERP review identifies a defensible gap.
+- NSF/ANSI 58 covers RO system structural/material requirements, TDS reduction and specified contaminant claims; certification must be checked for the exact model and exact contaminant claim in the current official listing. EPA WaterSense guidance also stresses matching certification to the target contaminant.
+- APEC, iSpring and Waterdrop documentation shows model-dependent fittings, dimensions, pressure, tank/power requirements and filter identifiers. Do not infer cross-model replacement compatibility.
+- Plumbing: follow the exact manual and local code for air gaps, drain saddle, P-trap and disposal connections. Do not advise prohibited or non-approved drain configurations. Electrical/outlet changes and nonstandard plumbing should be performed by qualified tradespeople.
+
+### Inventory checkpoint
+- Previous confirmed inventory after Batch 26: UK **1,860** / US **1,605** / total **3,465**.
+- Batch 27: US +50.
+- Current confirmed inventory: UK **1,860** / US **1,655** / total **3,515** exact-unique candidate phrases.
+- Remaining to 2,500 each: UK **640** / US **845** / total **1,485**.
+- Candidate phrases are not measured search volume, proven independent SERP intents or approved page counts. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created.
+- No production/main, Cloudflare, sitemap, robots or affiliate settings changed.
+- No build, tests, QA, PR, merge or deployment changes. Consolidated QA remains deferred.
+
+### Next action
+Continue with a fresh US-weighted category after re-reading this handoff and checking the full CSV inventory. Avoid generic RO guide content unless later query-level evidence demonstrates a distinct underserved intent.
