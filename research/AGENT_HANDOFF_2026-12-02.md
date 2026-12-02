@@ -1141,3 +1141,30 @@ Continue with a fresh US-weighted category after re-reading this handoff and che
 
 ### Next action
 Continue with a fresh US-weighted category after re-reading this handoff and checking the full CSV inventory. Avoid generic RO guide content unless later query-level evidence demonstrates a distinct underserved intent.
+
+
+## Continuation update — 2 December 2026 (US Portable Air Conditioner Fit & Ownership Batch 28 — provisional)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_PORTABLE_AIR_CONDITIONERS_BATCH_28.csv`: 50 US raw candidate phrases, IDs US-PA-001..050.
+- Added `research/US_PORTABLE_AIR_CONDITIONER_FIT_OWNERSHIP_RESEARCH_2026-12-02.md` with SERP disposition, DOE SACC evidence, and Midea/LG/Whynter model-manual safeguards.
+- Scope: exact window-kit fit, vent/hose routing, SACC vs ASHRAE, drainage, electrical suitability, spare parts and seasonal ownership.
+
+### SERP disposition
+- Generic US portable-air-conditioner buying guide: **HOLD**. Current 2026 comparison pages from RTINGS, Popular Mechanics, This Old House, Good Housekeeping, Bob Vila and Wirecutter already cover broad buying and tested-model intent.
+- Retain narrow candidate tasks only for later query-level gap review; these may be supporting sections rather than standalone pages.
+
+### Verification and inventory treatment
+- Candidate list contains 50 phrases and no internal exact duplicates.
+- Canonical inventory screen found no exact phrase collisions; the research directory has no existing portable-air-conditioner category CSV.
+- Full normalized phrase collision verification against all current batch CSV datasets remains outstanding. Therefore Batch 28 is **provisional and excluded from confirmed inventory totals** until that pass is complete.
+- Confirmed inventory remains UK 1,860 / US 1,655 / total 3,515; remaining UK 640 / US 845 / total 1,485.
+
+### Evidence / protections
+- DOE Appendix CC governs current portable-AC testing; SACC adjusts for duct and infiltration effects. Do not equate SACC with legacy ASHRAE box ratings.
+- Midea, LG and Whynter manuals show model-specific window-slider dimensions, clearances, drain access, hose routing and included accessories. Do not generalise fit or drainage across models.
+- No products, ASINs, direct Amazon URLs, prices, ratings, images, guide drafts or product records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+
+### Next action
+Complete full exact-normalized phrase deduplication of US-PA-001..050 against every pre-existing CSV dataset in the research directory. Promote the batch to confirmed inventory only if collision-free; otherwise revise the collisions and re-check. Continue to defer consolidated QA until the agreed final stage.
