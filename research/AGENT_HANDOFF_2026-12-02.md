@@ -1074,3 +1074,39 @@ Continue with a fresh US-weighted category after re-reading the latest handoff a
 
 ### Next action
 Continue with a fresh US-weighted category after re-reading the latest handoff and checking the complete current CSV inventory. Keep generic garage-controller rankings on HOLD unless a distinct query-level gap is demonstrated.
+
+
+## Continuation update — 2 December 2026 (US Bidet Toilet Seat Compatibility Batch 26)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_BIDET_TOILET_SEAT_COMPATIBILITY_BATCH_26.csv`: 50 US candidate phrases, IDs US-BD-001..050.
+- Added `research/US_BIDET_TOILET_SEAT_COMPATIBILITY_RESEARCH_2026-12-02.md` with US SERP disposition, manufacturer fit evidence and electrical/plumbing safeguards.
+- Exact-phrase collision check completed against all **47 CSV datasets** present in the research directory before this batch, including the canonical inventory and cluster coverage file: **0 collisions**. Internal duplicates in the new batch: **0**.
+- Both files were re-fetched from the active branch. CSV contains 50 data rows, IDs US-BD-001 through US-BD-050; report confirms HOLD disposition.
+
+### SERP disposition
+- Broad US bidet-seat buying intent is already served by recent 2026 comparison pages and expert-tested coverage.
+- Generic compatibility intent is also served by current manufacturer fit guides from Bio Bidet, Brondell and TOTO.
+- Decision: **HOLD** a standalone generic bidet-seat guide and a standalone generic compatibility guide. Keep the phrases as raw candidates for later query-level clustering or a supporting section only if a specific underserved SERP gap is demonstrated.
+- No product selection, guide assignment or publication approval follows from this batch.
+
+### Evidence and safeguards
+- Bio Bidet documents round/elongated bowl length, mounting-hole spacing, tank clearance and French-curve exceptions.
+- Brondell's 2026 fit guide specifies model-dependent mounting spacing, tank clearance and 7/8-inch T-valve requirements. Its installation FAQ documents 120V/60Hz GFCI requirements for electronic models, and approved alternative hardware for certain skirted toilets.
+- TOTO's non-TOTO fit guide and model manuals specify exact dimensions, GFCI outlet proximity, voltage and water-pressure limits. Match the exact model and fixture; do not generalise across brands.
+- Do not advise unapproved plumbing/electrical substitutions, extension cords contrary to the exact manual, or unsupported compatibility for RV, wall-hung, skirted, French-curve or integrated fixtures.
+
+### Inventory checkpoint
+- Previous confirmed inventory: UK **1,860** / US **1,555** / total **3,415**.
+- Batch 26: US +50.
+- Current confirmed inventory: UK **1,860** / US **1,605** / total **3,465** exact-unique candidate phrases.
+- Remaining to 2,500 per market: UK **640** / US **895** / total **1,535**.
+- Candidate phrases are not measured search volume, proven independent SERP intents or approved page counts. Volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created.
+- No production/main, Cloudflare, sitemap, robots or affiliate settings changed.
+- No build, tests, QA, PR, merge or deployment changes. Consolidated QA remains deferred.
+
+### Next action
+Continue with a fresh US-weighted category after re-reading this handoff and checking the full CSV inventory. Avoid generic bidet-seat content unless new query-level evidence demonstrates a defensible gap.
