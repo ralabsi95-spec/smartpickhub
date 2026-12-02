@@ -1255,3 +1255,43 @@ Complete full normalized phrase deduplication against every pre-existing CSV dat
 
 ### Next action
 Re-fetch the latest handoff and research tree, then proceed with a fresh US-weighted category. Keep Batch 30 on HOLD for standalone content until query-level SERP evidence establishes a distinct, defensible gap.
+
+
+## Continuation update — 2 December 2026 (US Tankless Water Heater Fit & Ownership Batch 31)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_TANKLESS_WATER_HEATERS_BATCH_31.csv`: 50 US candidate phrases, IDs US-TW-001..050.
+- Added `research/US_TANKLESS_WATER_HEATER_RESEARCH_2026-12-02.md` with current SERP assessment and Rinnai, Rheem, DOE and retail-guide evidence.
+- Scope: exact gas/electric service fit, altitude and gas supply, venting and condensate, recirculation, flow/temperature rise, water quality/descaling, parts, controller and warranty.
+- Generic tankless buying guide: **HOLD**. Current 2026 comparison guides and retailer buyer guides already cover broad selection.
+- Retain narrow model-specific fit and ownership phrases for query-level clustering only; no standalone page or product approval.
+
+### Deduplication and inventory closure
+- Parsed all **52 pre-existing CSV datasets** in the research directory, including canonical inventory and cluster coverage.
+- Normalized phrase comparison (case, punctuation and whitespace): **0 external exact collisions**.
+- Batch 31 internal exact duplicates: **0**.
+- Batch 31 confirmed as 50 exact-unique raw candidate phrases.
+- Previous confirmed inventory after Batch 30: UK **1,860** / US **1,805** / total **3,665**.
+- Current confirmed inventory after Batch 31: UK **1,860** / US **1,855** / total **3,715**.
+- Remaining to 2,500 per market: UK **640** / US **645** / total **1,285**.
+- Research directory now contains **53 CSV files**.
+- Counts represent candidate phrases only, not measured search demand, independent SERP intents or approved pages. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Evidence safeguards
+- Gas pressure, pipe/regulator sizing, altitude, venting, condensate and electrical work require exact model documentation and qualified trades.
+- Do not assume vent materials, neutralizers, pumps, recirculation valves, controller modules or replacement parts are interchangeable.
+- Compare flow only at a stated temperature rise; water hardness and descaling intervals are model- and water-condition-specific.
+- Freeze protection may require power; no claim of protection during outage without exact manufacturer evidence.
+- No DIY gas-line, vent, live electrical or safety-device bypass instructions.
+
+### Protection / not done
+- No ASINs, Amazon URLs, prices, ratings, images, products, guide drafts or catalogue changes.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Files added
+- `research/BUYER_INTENT_US_TANKLESS_WATER_HEATERS_BATCH_31.csv`
+- `research/US_TANKLESS_WATER_HEATER_RESEARCH_2026-12-02.md`
+
+### Next action
+Re-fetch this handoff and the research tree, then proceed with a fresh US-weighted category. Keep Batch 31 on HOLD for standalone content until query-level SERP evidence establishes a distinct gap.
