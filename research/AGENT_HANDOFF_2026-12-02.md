@@ -1373,3 +1373,42 @@ Proceed with Batch 33 using a fresh US-weighted category not already represented
 
 ### Next action
 Proceed with Batch 34 using a fresh US-weighted category not already represented. Preserve the 2,500-per-market target and complete exact normalized deduplication before counting new phrases.
+
+
+## Continuation update — 2 December 2026 (US Electric Tank Water Heater Fit & Ownership Batch 34)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_ELECTRIC_TANK_WATER_HEATERS_BATCH_34.csv`: 50 US candidate phrases, IDs US-EWT-001..050.
+- Added `research/US_ELECTRIC_TANK_WATER_HEATER_RESEARCH_2026-12-02.md` with current SERP disposition and A. O. Smith, Bradford White, Rheem and US DOE/CFR evidence.
+- Scope: conventional electric storage-tank heater sizing/FHR, replacement dimensions and clearances, 240V/element configuration fit, water connections, expansion/T&P components, anode rods, elements/thermostats, leak controls, mixing/recirculation interfaces, CTA-2045, warranty and manufactured-home suitability.
+
+### SERP decision
+- Generic US electric water heater roundup: **HOLD**. Current 2026 roundup and test-led coverage already serve broad selection intent.
+- Keep narrow fit/compatibility/ownership phrases for query-level gap analysis only. This category is conventional electric storage tanks, not the already-covered tankless category (Batch 31), and not hybrid heat-pump units unless separately identified.
+- No guide or product approval.
+
+### Deduplication and inventory closure
+- Compared all 50 phrases against all **55 pre-existing CSV datasets** in the research directory, including canonical inventory and cluster coverage, using normalized case/punctuation/whitespace matching: **0 exact collisions**.
+- Internal exact duplicates: **0**.
+- Batch 34 confirmed as 50 exact-unique raw candidate phrases.
+- Previous confirmed inventory after Batch 33: UK **1,860** / US **1,955** / total **3,815**.
+- Current confirmed inventory after Batch 34: UK **1,860** / US **2,005** / total **3,865**.
+- Remaining to 2,500 per market: UK **640** / US **495** / total **1,135**.
+- Research directory CSV count increases from **55 to 56**.
+
+### Evidence safeguards
+- Use exact model documentation for rated storage, FHR, recovery, UEF, voltage, element wattage, dimensions, connections and warranty; nominal gallons alone do not establish suitability.
+- No DIY electrical/plumbing or safety-device bypass instructions. Electrical circuits, T&P discharge, expansion control and installation must follow exact manufacturer instructions and applicable code with qualified professionals.
+- Accessory/repair compatibility is model-specific; no assumption of universal anode, element, thermostat, valve or shutoff compatibility.
+
+### Protection / not done
+- No ASINs, Amazon URLs, prices, ratings, images, products, guide drafts or catalogue changes.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Files added
+- `research/BUYER_INTENT_US_ELECTRIC_TANK_WATER_HEATERS_BATCH_34.csv`
+- `research/US_ELECTRIC_TANK_WATER_HEATER_RESEARCH_2026-12-02.md`
+
+### Next action
+Proceed with Batch 35 using a fresh US-weighted category not represented in the research tree. Preserve the 2,500-per-market target and complete normalized deduplication against every current CSV before counting new phrases.
