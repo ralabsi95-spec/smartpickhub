@@ -1013,3 +1013,34 @@ Continue with an unused US-weighted category after re-reading the active handoff
 
 ### Next action
 Continue with a fresh US-weighted category after re-reading this handoff and checking the complete current CSV inventory. Keep the generic sump-pump guide on HOLD unless a query-level SERP gap is demonstrated.
+
+
+## Continuation update — 2 December 2026 (US Smart Thermostat HVAC Compatibility Batch 24)
+
+### Work completed
+- Created `research/BUYER_INTENT_US_SMART_THERMOSTAT_COMPATIBILITY_BATCH_24.csv`: 50 US candidate phrases, IDs US-ST-001..050.
+- Created `research/US_SMART_THERMOSTAT_HVAC_COMPATIBILITY_RESEARCH_2026-12-02.md` with Google Nest, ecobee, Resideo/Honeywell and ENERGY STAR evidence.
+- Exact phrase deduplication completed against all **45 other CSV datasets** in the active branch, including canonical inventory: **0 collisions**. Internal duplicates: **0**.
+
+### SERP disposition and technical safeguards
+- Generic "best smart thermostat" guide: HOLD; batch focuses on compatibility tasks only.
+- Candidate tasks cover heat pump O/B/AUX/E staging, dual fuel, dual transformer Rc/Rh, C-wire/PEK constraints, zone relay panels, proprietary controls, line-voltage/millivolt exclusions, HVAC accessories and exact model-generation limitations.
+- Google Nest official guidance excludes certain proprietary/high-voltage configurations and advises professional setup for dual-fuel systems.
+- ecobee documentation states PEK is not compatible with heat-only or dual-transformer installations; compatibility varies by model, stage count and accessory support.
+- Resideo provides an official wiring compatibility checker; Honeywell Home T9 documentation requires 24VAC C-wire or supplied adapter and excludes line-voltage baseboard and millivolt systems.
+- No wiring advice that asks users to work on energized equipment; no installation or energy-saving claims without exact system evidence.
+
+### Inventory checkpoint
+- Previous confirmed inventory after Batch 23: UK 1,860 / US 1,455 / total 3,315.
+- Batch 24: US +50.
+- Current confirmed inventory: UK **1,860** / US **1,505** / total **3,365** exact-unique candidate phrases.
+- Remaining to 2,500 each: UK **640** / US **995** / total **1,635**.
+- Candidate phrases are not measured search volume, proven separate SERP intents or approved pages. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Next action
+Continue with a fresh US-weighted category after re-reading the latest handoff and checking all current CSV datasets. Keep generic thermostat rankings on HOLD unless query-level SERP evidence supports a distinct gap.
