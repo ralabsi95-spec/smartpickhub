@@ -1205,3 +1205,13 @@ Complete full exact-normalized phrase deduplication of US-PA-001..050 against ev
 
 ### Next action
 Complete full normalized phrase deduplication against every pre-existing CSV dataset, then confirm inventory only if no collisions. Consolidated QA remains deferred.
+
+
+### Batch 29 deduplication closure — 2 December 2026
+- Checked all 50 phrases in US-SB-001..050 against all **50 pre-existing CSV datasets** in the active research directory, including canonical inventory and cluster coverage: **0 exact normalized collisions**.
+- Internal duplicates in Batch 29: **0**.
+- Batch 29 is confirmed as 50 exact-unique candidate phrases. This does not establish search volume, independent SERP intent or page approval.
+- Inventory after Batch 29: UK **1,860** / US **1,755** / total **3,615** exact-unique candidate phrases. Remaining to 2,500 per market: UK **640** / US **745** / total **1,385**.
+- Generic electric snow blower buying/comparison guide remains **HOLD** due current 2026 test-led coverage. Retain narrow model-specific battery, fit, parts and ownership candidates for query-level clustering only.
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created. No production/main, Cloudflare, sitemap, robots, affiliate, build, tests, QA, PR, merge or deployment changes.
+
