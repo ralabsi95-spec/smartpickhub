@@ -30,11 +30,11 @@ Broad portable-power-station buying guides are not the target of this batch. Can
 - Any product-level page requires exact US SKU verification and query-level SERP review before drafting.
 
 ## Status
-- 50 US raw candidate phrases, IDs US-EB-001..050.
+- 50 confirmed-unique US raw candidate phrases, IDs US-EB-001..050.
 - No search volume, KD, CPC, traffic or conversion data collected.
 - No products, ASINs, Amazon URLs, prices, ratings, images or guide drafts created.
 - This research file is not an approval to publish.
-- Full cross-inventory phrase-collision check remains a separate verification gate before these phrases are treated as confirmed unique inventory.
+- Exact phrase deduplication completed against all 43 other CSV datasets in the active research branch, including the canonical inventory: zero collisions and zero internal duplicates. The 50 phrases are confirmed unique candidate seeds, not measured demand or approved pages.
 
 ## Sources
 - EcoFlow US Smart Extra Batteries: https://us.ecoflow.com/pages/smart-extra-batteries
