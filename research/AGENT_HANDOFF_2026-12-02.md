@@ -984,3 +984,32 @@ Continue with an unused US-weighted category after re-reading the active handoff
 - Batch 22 is now confirmed as 50 exact-unique candidate seeds. This does not establish search volume, independent SERP intent, or page approval.
 - Updated the research report with this closure result.
 - Inventory is now UK **1,860** / US **1,405** / total **3,265**; remaining to 2,500 each: UK **640** / US **1,095** / total **1,735**.
+
+
+## Continuation update — 2 December 2026 (US Battery Backup Sump Pumps Batch 23)
+
+### Work completed
+- Created `research/BUYER_INTENT_US_SUMP_PUMP_BATTERY_BACKUP_BATCH_23.csv`: 50 US candidate phrases, IDs US-SB-001..050.
+- Created `research/US_SUMP_PUMP_BATTERY_BACKUP_RESEARCH_2026-12-02.md` with SERP disposition, manufacturer documentation and technical safeguards.
+- Exact phrase deduplication completed against all **44 other CSV datasets** in the active branch, including the canonical inventory: **0 collisions**. Internal duplicates in the new batch: **0**.
+
+### SERP disposition and evidence
+- Generic "best sump pump backup systems" guide: HOLD. Consumer Reports has a 2026 expert-tested roundup (11 systems) and specialist comparison coverage also exists.
+- Retain only narrow candidate tasks for deeper query qualification: battery chemistry/group size/dimensions, charger compatibility, pit/float clearance, discharge piping and check valves, exact model fit, monitoring and runtime at stated lift/duty conditions.
+- Zoeller Aquanot Fit 508 battery case specifies Group 27/29/31 and maximum physical battery dimensions; Liberty 441 documentation specifies 12V deep-cycle battery and 1-1/4 or 1-1/2 inch discharge fit; WAYNE ESP25 documentation specifies its recommended battery and installation arrangements; Superior 92900 specifies battery sold separately and discharge/flow details.
+- Do not compare flow at different vertical heads or runtime at unstated duty cycles. Verify actual pit, pipe, float and battery fit. No guaranteed flood-prevention claims.
+
+### Inventory checkpoint
+- Previous confirmed inventory after Batch 22: UK 1,860 / US 1,405 / total 3,265.
+- Batch 23: US +50.
+- Current confirmed inventory: UK **1,860** / US **1,455** / total **3,315** exact-unique candidate phrases.
+- Remaining to 2,500 each: UK **640** / US **1,045** / total **1,685**.
+- These remain candidate phrases, not measured search volume, proven separate SERP intents or approved pages. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or product catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Next action
+Continue with a fresh US-weighted category after re-reading this handoff and checking the complete current CSV inventory. Keep the generic sump-pump guide on HOLD unless a query-level SERP gap is demonstrated.
