@@ -1168,3 +1168,14 @@ Continue with a fresh US-weighted category after re-reading this handoff and che
 
 ### Next action
 Complete full exact-normalized phrase deduplication of US-PA-001..050 against every pre-existing CSV dataset in the research directory. Promote the batch to confirmed inventory only if collision-free; otherwise revise the collisions and re-check. Continue to defer consolidated QA until the agreed final stage.
+
+
+### Batch 28 deduplication closure — 2 December 2026
+- Checked all 50 phrases in US-PA-001..050 against **all 49 pre-existing CSV datasets** in the active research directory, including the 1,000-row canonical inventory and cluster coverage file: **0 exact normalized collisions**.
+- Checked Batch 28 internally: **0 duplicate phrases**.
+- Batch 28 is confirmed as 50 exact-unique candidate seeds. This does not establish search volume, independent SERP intent or page approval.
+- Updated the research report with the closure result.
+- Inventory is now UK **1,860** / US **1,705** / total **3,565** exact-unique candidate phrases. Remaining to 2,500 per market: UK **640** / US **795** / total **1,435**.
+- Broad portable-AC buying guide remains HOLD; retain narrow fit/ownership phrases only for future query-level gap assessment.
+- No production, catalogue, product, ASIN, affiliate, build, QA, PR, merge or deployment changes.
+
