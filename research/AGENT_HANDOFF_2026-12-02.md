@@ -1044,3 +1044,33 @@ Continue with a fresh US-weighted category after re-reading this handoff and che
 
 ### Next action
 Continue with a fresh US-weighted category after re-reading the latest handoff and checking all current CSV datasets. Keep generic thermostat rankings on HOLD unless query-level SERP evidence supports a distinct gap.
+
+
+## Continuation update — 2 December 2026 (US Smart Garage Door Controller Compatibility Batch 25)
+
+### Work completed
+- Created `research/BUYER_INTENT_US_SMART_GARAGE_DOOR_CONTROLLERS_BATCH_25.csv`: 50 US candidate phrases, IDs US-GD-001..050.
+- Created `research/US_SMART_GARAGE_DOOR_CONTROLLER_COMPATIBILITY_RESEARCH_2026-12-02.md` with current SERP and Chamberlain, Meross and LiftMaster compatibility evidence.
+- Exact phrase deduplication completed against all **46 other CSV datasets** in the active branch, including canonical inventory: **0 collisions**. Internal duplicates: **0**.
+
+### SERP disposition and safeguards
+- Generic smart garage controller buying guide: HOLD. A compatibility-first guide dated 13 October 2026 and a recent 13-product comparison already serve broad intent.
+- Retain narrow candidate tasks: Security+ generation/protocol, exact opener model and required adapter, dry-contact inputs, door-state sensor fit, local/cloud and ecosystem support, Wi-Fi reach and door-type exclusions.
+- Chamberlain documentation distinguishes Security+ generations and specific accessories. Its 041A7928-3MC wall panel is for older purple/red-orange learn-button Security+ openers and is explicitly not compatible with yellow-button Security+ 2.0; that model is also excluded for one-piece/swing doors.
+- Meross advises checking exact opener model and required accessories; its support warns against attempting terminal tests when the terminals are not known.
+- Never bypass photo-eye/obstruction safety devices, short unknown terminals or claim Security+ 3.0 compatibility without exact maker confirmation.
+
+### Inventory checkpoint
+- Previous confirmed inventory after Batch 24: UK 1,860 / US 1,505 / total 3,365.
+- Batch 25: US +50.
+- Current confirmed inventory: UK **1,860** / US **1,555** / total **3,415** exact-unique candidate phrases.
+- Remaining to 2,500 each: UK **640** / US **945** / total **1,585**.
+- Candidate phrases are not measured search volume, proven separate SERP intents or approved pages. Search volume/KD/CPC/traffic/conversion remain uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Next action
+Continue with a fresh US-weighted category after re-reading the latest handoff and checking the complete current CSV inventory. Keep generic garage-controller rankings on HOLD unless a distinct query-level gap is demonstrated.
