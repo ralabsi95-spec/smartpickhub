@@ -1179,3 +1179,29 @@ Complete full exact-normalized phrase deduplication of US-PA-001..050 against ev
 - Broad portable-AC buying guide remains HOLD; retain narrow fit/ownership phrases only for future query-level gap assessment.
 - No production, catalogue, product, ASIN, affiliate, build, QA, PR, merge or deployment changes.
 
+
+
+## Continuation update — 2 December 2026 (US Electric Snow Blower Fit & Ownership Batch 29 — provisional)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_ELECTRIC_SNOW_BLOWERS_BATCH_29.csv`: 50 US candidate phrases, IDs US-SB-001..050.
+- Added `research/US_ELECTRIC_SNOW_BLOWER_RESEARCH_2026-12-02.md` with current US SERP disposition and manufacturer/consumer evidence (Consumer Reports, EGO, Toro, Snow Joe).
+- Scope: battery/charger compatibility, driveway/surface fit, snow clearing geometry, OEM replacement parts, storage, maintenance and warranty.
+
+### SERP decision
+- Generic electric snow blower buying/comparison guide: **HOLD** due current Consumer Reports buying and battery guides and Popular Mechanics' tested Nov 24, 2026 comparison.
+- Keep narrow model-specific fit, battery platform, parts and ownership tasks for query-level clustering only; do not create one URL per phrase.
+
+### Verification status
+- Batch contains 50 phrases with no internal duplicates.
+- Full exact normalized collision checking against the pre-existing research CSV inventory is pending. Batch 29 remains provisional and excluded from confirmed totals until zero-collision result is established.
+- Prior confirmed inventory: UK 1,860 / US 1,705 / total 3,565; remaining UK 640 / US 795 / total 1,435.
+
+### Guardrails / not done
+- Battery and charger fit must be checked against exact model/serial range; voltage alone is not proof of cross-brand compatibility.
+- Electrical, GFCI and extension cord guidance must follow the exact manual; no plug, wiring or safety bypass instructions.
+- No ASINs, Amazon URLs, prices, ratings, images, products, guide drafts or catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate, build, test, QA, PR, merge or deployment changes.
+
+### Next action
+Complete full normalized phrase deduplication against every pre-existing CSV dataset, then confirm inventory only if no collisions. Consolidated QA remains deferred.
