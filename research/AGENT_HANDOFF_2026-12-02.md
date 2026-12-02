@@ -1295,3 +1295,42 @@ Re-fetch the latest handoff and research tree, then proceed with a fresh US-weig
 
 ### Next action
 Re-fetch this handoff and the research tree, then proceed with a fresh US-weighted category. Keep Batch 31 on HOLD for standalone content until query-level SERP evidence establishes a distinct gap.
+
+
+## Continuation update — 2 December 2026 (US Pool Pump Fit & Ownership Batch 32)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_POOL_PUMPS_BATCH_32.csv`: 50 US candidate phrases, IDs US-PP-001..050.
+- Added `research/US_POOL_PUMP_FIT_OWNERSHIP_RESEARCH_2026-12-02.md` with 2026 SERP disposition and Pentair, Hayward and ENERGY STAR evidence.
+- Scope: exact plumbing/union fit, hydraulic sizing, voltage and circuit suitability, automation/controller compatibility, filter/heater/chlorinator flow limits, replacement parts, seasonal operation, app connectivity, warranty and WEF/certification checks.
+
+### SERP decision
+- Generic US pool-pump buying/comparison guide: **HOLD**. Current 2026 coverage already includes broad, variable-speed, inground and above-ground comparisons (The Pool Nerd, BestPoolPump and Swim University).
+- Retain the 50 narrow fit/compatibility/ownership phrases for query-level gap analysis only. No standalone page or product is approved.
+
+### Deduplication and inventory closure
+- Compared all 50 phrases against all **53 pre-existing research CSV datasets**, including canonical inventory and cluster coverage, using normalized case/punctuation/whitespace matching: **0 exact collisions**.
+- Internal exact duplicates: **0**.
+- Batch 32 confirmed as 50 exact-unique candidate phrases.
+- Previous confirmed inventory after Batch 31: UK **1,860** / US **1,855** / total **3,715**.
+- Current confirmed inventory after Batch 32: UK **1,860** / US **1,905** / total **3,765**.
+- Remaining to 2,500 per market: UK **640** / US **595** / total **1,235**.
+- Research directory CSV count increases from **53 to 54**.
+
+### Evidence safeguards
+- Size pumps using manufacturer curves, total dynamic head and every connected component's flow limits; horsepower alone is insufficient.
+- Voltage, full-load amps, union sizes, automation interfaces and replacement parts are exact-model-specific.
+- Electrical installation, GFCI, grounding and bonding must follow exact manufacturer instructions and applicable code with qualified professionals. No DIY wiring or safety-bypass content.
+- Freeze protection, app features, WEF and ENERGY STAR status require exact-model verification.
+
+### Protection / not done
+- No ASINs, Amazon URLs, prices, ratings, images, products, guide drafts or catalogue changes.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Files added
+- `research/BUYER_INTENT_US_POOL_PUMPS_BATCH_32.csv`
+- `research/US_POOL_PUMP_FIT_OWNERSHIP_RESEARCH_2026-12-02.md`
+
+### Next action
+Proceed with Batch 33 using a fresh US-weighted category not already represented in the research inventory. Preserve the 2,500-per-market target and complete exact normalized deduplication before promoting new phrases into confirmed totals.
