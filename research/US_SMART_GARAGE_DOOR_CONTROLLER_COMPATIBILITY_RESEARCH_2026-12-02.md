@@ -38,7 +38,7 @@ US-only candidate research for retrofit smart garage door controllers. The broad
 - 50 US raw candidate phrases, IDs US-GD-001..050.
 - Search volume, KD, CPC, traffic and conversion not collected.
 - Generic buying guide HOLD; narrow compatibility candidates only.
-- Full exact-phrase deduplication against all current branch CSV datasets is pending.
+- Exact phrase deduplication completed against all 46 other CSV datasets in the active research branch, including the canonical inventory: zero collisions and zero internal duplicates. These are confirmed-unique candidate seeds, not measured demand or approved pages.
 - No products, guide drafts, catalogue records or publication actions created.
 
 ## Sources
