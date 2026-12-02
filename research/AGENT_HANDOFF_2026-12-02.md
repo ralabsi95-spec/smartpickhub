@@ -1334,3 +1334,42 @@ Re-fetch this handoff and the research tree, then proceed with a fresh US-weight
 
 ### Next action
 Proceed with Batch 33 using a fresh US-weighted category not already represented in the research inventory. Preserve the 2,500-per-market target and complete exact normalized deduplication before promoting new phrases into confirmed totals.
+
+
+## Continuation update — 2 December 2026 (US Home EV Charger Fit & Ownership Batch 33)
+
+### Work completed
+- Added `research/BUYER_INTENT_US_HOME_EV_CHARGERS_BATCH_33.csv`: 50 US candidate phrases, IDs US-EV-001..050.
+- Added `research/US_HOME_EV_CHARGER_RESEARCH_2026-12-02.md` with current 2026 SERP assessment and DOE, Tesla, ChargePoint, Emporia and ENERGY STAR evidence.
+- Scope: J1772/NACS vehicle connector fit, onboard AC acceptance, electrical panel capacity, plug-in/hardwired configuration, dynamic load management, solar/utility integration, cable and outdoor fit, multi-EV power sharing, app/connectivity, permitting, certification, warranty and V2H compatibility.
+
+### SERP decision
+- Generic US home EV charger buying guide: **HOLD**. Current tested 2026 comparisons from Car and Driver and MotorTrend plus specialist buying guides already cover broad Level 2 selection and common connector/installation considerations.
+- Retain narrower compatibility and ownership phrases for query-level gap analysis only; no standalone page or product approval.
+
+### Deduplication and inventory closure
+- Compared all 50 phrases against all **54 pre-existing CSV datasets** in the active research directory, including canonical inventory and cluster coverage, using normalized case/punctuation/whitespace matching: **0 exact collisions**.
+- Internal exact duplicates: **0**.
+- Batch 33 confirmed as 50 exact-unique candidate phrases.
+- Previous confirmed inventory after Batch 32: UK **1,860** / US **1,905** / total **3,765**.
+- Current confirmed inventory after Batch 33: UK **1,860** / US **1,955** / total **3,815**.
+- Remaining to 2,500 per market: UK **640** / US **545** / total **1,185**.
+- Research directory CSV count increases from **54 to 55**.
+
+### Evidence safeguards
+- Match connector/adapters to exact vehicle year/trim, EVSE model and current rating; vehicle onboard AC acceptance can cap actual charging power.
+- Panel capacity, continuous-load calculations, circuit, wiring, receptacle, grounding, GFCI and permitting require licensed electrical professionals and local code. No DIY electrical instructions.
+- Load management depends on exact supported charger/monitor hardware, firmware and service configuration; do not guarantee that it avoids upgrades in every property.
+- Outdoor ratings, Wi-Fi, multi-unit sharing, V2H, warranties, rebates and approved-equipment lists are model- or jurisdiction-specific.
+
+### Protection / not done
+- No ASINs, Amazon URLs, prices, ratings, images, products, guide drafts or catalogue changes.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Files added
+- `research/BUYER_INTENT_US_HOME_EV_CHARGERS_BATCH_33.csv`
+- `research/US_HOME_EV_CHARGER_RESEARCH_2026-12-02.md`
+
+### Next action
+Proceed with Batch 34 using a fresh US-weighted category not already represented. Preserve the 2,500-per-market target and complete exact normalized deduplication before counting new phrases.
