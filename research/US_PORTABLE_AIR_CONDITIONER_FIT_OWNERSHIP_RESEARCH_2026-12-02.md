@@ -35,10 +35,12 @@
 
 ## Data status
 - 50 candidate phrases; IDs US-PA-001..050.
+- Exact normalized phrase collision check completed against all **49 pre-existing CSV datasets** in the active research directory, including the 1,000-row canonical inventory and cluster coverage file: **0 collisions**.
+- Internal duplicate phrases in Batch 28: **0**.
+- Batch 28 is confirmed as 50 exact-unique candidate phrases. This does not establish search volume, independent SERP intent or page approval.
 - No search volume, KD, CPC, traffic or conversion values collected.
 - No ASINs, direct Amazon URLs, prices, ratings, stock claims, images, product records or guide drafts created.
 - No production, main branch, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changed.
-- Batch remains **provisional pending full exact-phrase collision verification against all current research CSV datasets**. Canonical inventory screen: no exact collision found; the research directory contains no existing portable-air-conditioner category file. Do not add this batch to confirmed market totals until the full collision pass is complete.
 
 ## Next action
 Complete exact normalized phrase deduplication against all existing research CSV files, then either promote the 50 phrases to confirmed inventory or revise any collisions. Keep generic portable-AC guide intent on HOLD; continue only with query-level gaps that can be evidenced.
