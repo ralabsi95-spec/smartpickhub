@@ -948,3 +948,31 @@ Continue with a fresh unused category and retain the US-weighted pace until the 
 
 ### Next action
 Continue with an unused US-weighted category after re-reading the active handoff and checking all current CSVs for exact phrase collisions. Keep broad Wi-Fi 7 mesh guide on HOLD unless query-level evidence shows a defensible gap.
+
+
+## Continuation update — 2 December 2026 (US Portable Power Station Expansion Batteries Batch 22 — provisional)
+
+### Work completed
+- Created `research/BUYER_INTENT_US_PORTABLE_POWER_EXPANSION_BATCH_22.csv`: 50 US candidate phrases, IDs US-EB-001..050.
+- Created `research/US_PORTABLE_POWER_EXPANSION_RESEARCH_2026-12-02.md` with manufacturer evidence from EcoFlow, Anker SOLIX, BLUETTI and Jackery.
+- Scope is exact host-station / expansion-pack matching, cable and connector fit, pack limits, firmware prerequisites, generation boundaries, independent-use limitations, storage and warranty.
+
+### Evidence and disposition
+- EcoFlow publishes model-specific extra-battery compatibility; DELTA 3 documentation identifies supported battery families.
+- Anker distinguishes BP1000 (C1000 only) from BP2000 and legacy 760-series references; exact model naming and firmware matter.
+- BLUETTI documents B500K compatibility for specified host models and identifies expansion cables.
+- Jackery documentation differentiates Explorer 2000 V2, 2000 Plus and 2000 Pro; expansion capability is not interchangeable across the family.
+- Generic portable-power buying-guide intent remains HOLD. Narrow compatibility and accessory intents remain candidates only.
+
+### Inventory treatment / verification status
+- Previous confirmed inventory remains UK 1,860 / US 1,355 / total 3,215.
+- The 50 new US phrases are **provisional** and are not included in confirmed totals. A complete exact-collision check against all 41 current batch CSV datasets plus the canonical inventory is still required before promotion to confirmed inventory.
+- Search volume, KD, CPC, traffic and conversion remain unknown / uncollected.
+
+### Protection / not done
+- No products, ASINs, Amazon URLs, prices, ratings, images, guide drafts or product catalogue records created.
+- No production/main, Cloudflare, sitemap, robots, affiliate settings, build, tests, QA, PR, merge or deployment changes.
+- Consolidated final QA remains deferred.
+
+### Next action
+- Complete exact phrase collision verification for US-EB-001..050 against the full current inventory. If clear, update confirmed counts. Then continue with the next unused US-weighted category.
