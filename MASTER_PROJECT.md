@@ -2645,3 +2645,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Counter update: provisional arithmetic candidate totals become UK **1,910** and US **1,455**, combined **3,365**; remaining to 2,500 per market is UK **590**, US **1,045**. These remain unreconciled raw counters, not unique or validated keyword counts.
 - Commits: CSV and note, coverage, master log and handoff log are recorded in the Git history for this batch.
 - Next: continue with a distinct unworked category; defer repository-wide deduplication, SERP validation and consolidated QA until the planned batch is complete.
+
+
+## 3 December 2026 — US Batch 05: residential water filtration and treatment
+- Added `research/BUYER_INTENT_US_BATCH_05.csv` with exactly **50 US candidate phrases** (US-WT-001–050) for point-of-use and point-of-entry residential water treatment.
+- Added `research/BUYER_INTENT_US_BATCH_05.md` with NSF, CDC and EPA WaterSense evidence references and contaminant-specific qualification gates.
+- This is a new cluster not present in the current coverage inventory: under-sink/countertop RO, tankless and tank systems, pitcher/faucet/refrigerator filters, whole-house sediment/carbon, private-well treatment, UV, distillation, shower filters and replacement cartridges.
+- Official sources stress that different systems target different contaminants; certification must match the exact model and specific reduction claim. Municipal water reports or independent well testing should inform system selection. No health/safety guarantee is implied.
+- The 50 phrases are raw candidates only. Exact/semantic deduplication against all historic UK/US CSV files, search volume/KD/CPC collection and SERP validation remain pending.
+- No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Counter update: provisional arithmetic candidate totals become UK **1,910** and US **1,505**, combined **3,415**; remaining to 2,500 per market is UK **590**, US **995**. These are unreconciled raw counters, not unique or validated keyword counts.
+- Next: continue with another distinct unworked category, then perform global exact/semantic deduplication and consolidated SERP/QA at the end of the planned research batch.
