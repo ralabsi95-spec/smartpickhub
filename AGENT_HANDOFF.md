@@ -2211,3 +2211,16 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Located and fetched all 68 batch/source CSVs and checked their data-row counts; fetched the canonical inventory and coverage register. Source schemas vary; consolidate with schema-aware parsing and retain source IDs/files.
 - Global exact/semantic deduplication is NOT complete; unique total remains UNKNOWN. No phrase data was deleted, merged or modified. No production/main change, PR, merge, deployment, Actions or tests.
 - Next: consolidate the 68 CSVs plus canonical inventory as a separate source layer; exact-normalized duplicate groups; semantic near-duplicate review clusters; cross-check against 25 production guides; write keep/merge/review/exclude disposition report on research branch. Final consolidated QA only after disposition.
+
+
+---
+
+## Phrase consolidation and exact-duplicate audit — 3 December 2026
+- Created nine staging datasets under `research/audit_chunks/BUYER_INTENT_AUDIT_CHUNK_01.csv` through `..._09.csv`, preserving source file, source ID, market, original phrase and normalized phrase. All 68 CSV paths currently present in the research source inventory (including the canonical inventory) were represented; 67 are batch/source files.
+- Consolidated 5,677 rows: 4,677 batch/source rows plus 1,000 canonical inventory rows. Normalization used Unicode NFKC, lowercase, punctuation/whitespace normalization and ampersand expansion. Result: 5,670 distinct normalized phrases and 7 exact duplicate groups (7 excess rows), all in US sources; no exact UK or cross-market duplicate group was found.
+- Canonical inventory has no market column. Its 1,000 rows were assigned to UK for this audit based on its UK-first source context (989 phrases explicitly carry UK suffix; 11 are unsuffixed UK category/model comparisons). Treat this as inferred market metadata, not source-declared market.
+- Provisional current-inventory normalized unique counts: UK 2,610; US 3,060; combined 5,670. These are candidate phrases, not validated demand or publishable counts.
+- Exact duplicate source pairs and proposed keep-one disposition are in `research/BUYER_INTENT_EXACT_DUPLICATES_2026-12-03.csv`; full methodology and limitations in `research/BUYER_INTENT_PHRASE_DEDUP_AUDIT_2026-12-03.md`. No source row was deleted or modified.
+- Reconciliation flag: the earlier census stated 68 batch/source CSVs / 4,827 rows plus canonical inventory. Current recursive tree has 68 CSV paths total including canonical (67 batch/source) and 4,677 batch/source rows: discrepancy of one file and 150 rows. Preserve this as unresolved; do not invent/add records.
+- Still open: semantic near-duplicate clustering, phrase-to-25-production-guide overlap, owner disposition, reconciliation of 150-row discrepancy, and final publishable opportunity count.
+- Research branch only. No main/production changes, PR, merge, deploy, GitHub Actions or tests.
