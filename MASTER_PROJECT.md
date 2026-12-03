@@ -2965,3 +2965,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No original phrases, canonical inventory, owner disposition register, 241-pair queue, products, pages, affiliate links, URL map, main branch or production settings changed. No tests, Actions, PR, merge or deployment.
 - Cumulative SERP-proxy work logged: 4 consolidation candidates + 9 technical pairs = 13 pairs reviewed as discovery proxies; the full 241-pair SERP validation remains open.
 - Next: continue with remaining technically sensitive pairs (especially the second robot-mower pair and unresolved product/fit distinctions), then perform reproducible Google top-10 captures and compute URL overlap before canonical page mapping.
+
+
+## 3 December 2026 — UK robot mower quietness pair proxy review
+- Added `research/BUYER_INTENT_SERP_PROXY_UK_ROBOT_MOWER_QUIETNESS_2026-12-03.csv` and companion Markdown note for RM-001 vs RM-018.
+- UK manufacturer specifications and comparison pages indicate quietness is a standard comparison attribute within the general robot-mower class. Provisional treatment: one broad guide with a quietness filter/section, not a separate URL by default.
+- Accuracy guardrail: do not compare perceived sound level, sound pressure and measured/guaranteed sound power as equivalent; normalize measurement type and conditions, then verify current UK manuals.
+- Evidence remains search proxy only, not paired Google top-10 captures. No overlap percentage or final URL decision.
+- Cumulative discovery-proxy coverage: **14/241 pairs touched** (4 initial likely-same candidates + 9 technical pairs + 1 UK robot-mower quietness pair). This is not 14/241 Google-SERP-validated pairs; all 241 still await controlled paired Google captures.
+- No source phrases, canonical inventory, owner disposition register, queue, product records, page map, affiliate links, main branch or production settings changed. No tests, Actions, PR, merge or deployment.
+- Next: continue unresolved pairs by source/market, then run reproducible Google top-10 captures and calculate normalized organic URL overlap before canonical page mapping.
