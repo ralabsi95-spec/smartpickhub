@@ -2975,3 +2975,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Cumulative discovery-proxy coverage: **14/241 pairs touched** (4 initial likely-same candidates + 9 technical pairs + 1 UK robot-mower quietness pair). This is not 14/241 Google-SERP-validated pairs; all 241 still await controlled paired Google captures.
 - No source phrases, canonical inventory, owner disposition register, queue, product records, page map, affiliate links, main branch or production settings changed. No tests, Actions, PR, merge or deployment.
 - Next: continue unresolved pairs by source/market, then run reproducible Google top-10 captures and calculate normalized organic URL overlap before canonical page mapping.
+
+
+## 3 December 2026 — consolidated 5,000 buyer-intent programme status
+- Added `research/BUYER_INTENT_5000_PROGRAMME_STATUS_2026-12-03.md` as the single status snapshot for the 2,500 UK + 2,500 US target.
+- Current audited corpus: 67 batch/source CSVs / 4,677 rows plus a separate overlapping 1,000-row canonical inventory = 5,677 staged records. Exact normalization identifies 7 duplicate groups / 7 excess US rows, yielding **5,670 exact-normalized unique candidate phrases**: UK 2,610 and US 3,060. Arithmetic target variance: UK +110, US +560, combined +670 (113.4% of 5,000).
+- The canonical 1,000 inventory rows have no explicit market field; all are assigned to UK for reporting only based on source context (989 explicit UK suffixes, 11 unsuffixed UK-context comparisons). This is inferred market assignment.
+- Historical 4,827-row / 68-source-file census discrepancy was compared across Git snapshots: current and historical snapshots have the same 67 source paths and identical blobs. Reclassify as a historical census/counting-method discrepancy, not a proven missing file or source loss; do not recreate 150 rows.
+- Qualification: 495 semantic pairs dispositioned (19 merge candidates, 235 keep distinct, 241 review-only); 241/241 human-review queue categorized. Phrase routing covers all 5,677 records with zero unclassified: 1,943 existing-guide, 634 adjacent-review, 3,100 new-category candidate rows. Routes are not approvals or URL counts.
+- SERP status: 19 planning groups proxy-triaged, 0/19 paired Google top-10 overlaps verified. Current 241-pair proxy pass has 14/241 pairs with preliminary discovery evidence (4 consolidation + 9 technical + 1 mower quietness); 0/241 controlled Google top-10 captures verified.
+- Remaining: owner dispositions; controlled market-specific Google top-10 capture and URL-overlap calculation; canonical intent/page grouping; search-demand metrics and product/retailer validation. No raw source phrase rows were deleted or merged.
+- Documentation-only update. No products/pages/affiliate links, `main`, production, tests, Actions, PR, merge or deployment changed.
