@@ -2436,3 +2436,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - **Boundary:** 241/241 means semantic review is complete, not paired SERP validation. No paired top-10 overlap, volume, KD, CPC or conversion research is claimed. Do not merge/delete original rows or approve URLs based on this triage alone.
 - Original source phrase files, canonical inventory, owner disposition register and queue remain unchanged. No products, guides, ASINs, prices, affiliate links, pages, redirects, main-branch edits, PR/merge, CI tests, GitHub Actions or deployments were made/run. All work is confined to `research/buyer-intent-1000-batch-01`.
 - Next: perform the consolidated paired-SERP validation pass across all 241 pairs, beginning with the four consolidation candidates and technically sensitive compatibility pairs; then create canonical page map and draft plan only from verified evidence.
+
+
+## 3 December 2026 — SERP validation phase, initial proxy evidence only
+- Began validating the four `LIKELY_SAME_INTENT` candidates after semantic triage reached 241/241.
+- Added `research/BUYER_INTENT_SERP_PROXY_INITIAL_4_CANDIDATES_2026-12-03.csv` and companion Markdown report.
+- Preliminary observations: UK expansion-battery weight and comparison wording appear to map to one comparison task (but clarify battery-only vs station-plus-battery weight); US large-room vs large-living-room purifier results align around CADR/room area; US Alexa vs Wi-Fi+Alexa purifier results show a shared app/voice-control product set but Wi-Fi does not guarantee Alexa; UK lightweight cat GPS appears as a weight/fit filter within general cat GPS guides.
+- Critical: search discovery results are **not** controlled Google top-10 organic captures. Do not record overlap percentages or claim SERP validation complete. All four remain provisional.
+- Next exact workflow: capture top 10 organic URLs for each exact phrase with market-specific Google settings, same language/device/date window; normalize URLs; calculate intersection and overlap; inspect product/intent differences; update disposition only with evidence.
+- All original sources, canonical inventory, owner disposition register and queue remain unchanged. No product/guide records, page mapping, affiliate links, main/production changes, tests, Actions or deployments.
