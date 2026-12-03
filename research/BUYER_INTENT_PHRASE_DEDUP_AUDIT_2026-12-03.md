@@ -49,3 +49,11 @@ The earlier source census reported 68 batch/source CSVs and 4,827 batch/source r
 - No production/main file, guide, product, route, sitemap, deployment or affiliate setting changed.
 - No PR, merge, GitHub Actions run or interim test was triggered.
 - Original phrase source files remain untouched.
+
+
+## Semantic near-duplicate screening — 3 December 2026
+- Compared 5,670 exact-normalized unique phrases within the same inferred/declared market using token-set Jaccard similarity. One-character numeric tokens were retained so capacities, sizes and model distinctions are not silently erased.
+- Generated 495 candidate pairs at similarity >= 0.78 in `research/BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv`. Each row retains both phrases, source files, IDs, market and score.
+- This is a broad review queue, not 495 confirmed duplicates. High lexical similarity may represent genuine separate intents (for example different litres/GPM, dimensions, model generations, plug types, compatibility or installation formats). No pair was automatically merged or excluded.
+- Initial review signal: some obvious wording variants occur in portable air conditioners, washer-dryers, fridge-freezers, computer speakers, ergonomic mice, water heaters and sump-pump accessories. Numeric/model/fitment distinctions must be retained unless evidence proves equivalence.
+- Next: prioritize cross-source pairs and highest-similarity pairs for human review; then compare the 25 published production guide routes/topics to avoid cannibalisation. The 150-row source-census discrepancy remains unresolved.
