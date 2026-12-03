@@ -2130,3 +2130,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Counter: UK 1,910; US 1,676; total 3,586; remaining UK 590 / US 824. Provisional unreconciled candidate arithmetic only.
 - No catalogue/product/publication/production changes, no PR/merge/deployment, no GitHub Actions or interim tests.
 - Next: continue a fresh 100–200 phrase batch only after coverage screening; perform global exact/semantic deduplication and one consolidated QA pass at research-run end.
+
+
+## 3 December 2026 — US Batch 08 handoff (121 garage-door phrases)
+- Files: `research/BUYER_INTENT_US_BATCH_08.csv` and `research/BUYER_INTENT_US_BATCH_08.md`; coverage code US-GD / US-08.
+- 121 candidates across opener units (50), compatible parts/accessories (35) and smart retrofit/integration (36). IDs US-GD-001–121.
+- Normalized exact uniqueness: 121/121 within batch. Coverage inventory had no dedicated US garage-door-opener cluster. Global historic CSV exact/semantic dedupe is not yet done.
+- Sources and safety gates are in the note. Broad retailer buying guides already compete; differentiate only with exact compatibility and evidence. Verify remote radio/security generation, rails, battery model, safety sensors and 16 CFR Part 1211 / UL 325. Never advise disabling safety devices or DIY spring/electrical work.
+- Provisional counters: UK 1,910; US 1,797; total 3,707; remaining 590 UK / 703 US. Raw unreconciled arithmetic only.
+- No product/page draft, publication, production/main change, PR, merge, deployment, Actions or interim tests.
+- Next: choose another distinct US category for a 100–200 phrase batch; hold global dedupe, SERP validation and consolidated QA until the planned research run ends.
