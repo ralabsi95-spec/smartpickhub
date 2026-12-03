@@ -2829,3 +2829,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Historical source census discrepancy remains OPEN: prior snapshot 68 source CSVs / 4,827 rows; current 67 source CSVs / 4,677 rows plus the separate 1,000-row canonical inventory. Exact missing path/150 rows not identified; do not recreate or infer missing data.
 - No production/main, guides/products/catalogue, affiliate, sitemap, Cloudflare, deploy, PR, merge, Actions or tests changed. Research branch only.
 - Next: reconstruct the old source-census file/path list and compare snapshots; then owner disposition of 19 merge candidates and 241 review-required pairs, followed by SERP grouping for 3,100 new-category candidates and 634 adjacent-review records.
+
+
+## 3 December 2026 — historical source census reconciliation
+- Compared recursive Git trees at historical pre-census snapshot `0c67f3995ad142f08a877b97898a301e4520f6c7` and current research tree `0b21f57d966880c903289ae2082be54992121775`.
+- Both snapshots contain exactly the same 67 batch/source CSV paths; 0 missing, 0 added, 0 changed blob SHAs. All 67 source blobs are byte-identical by Git blob SHA.
+- The earlier census claim of 68 files / 4,827 rows is not supported by the historical tree. The previously audited 67-file / 4,677-row count is retained as the current reported figure; its per-file row arithmetic was not independently recomputed in this reconciliation. The 150-row gap is therefore classified as a historical census/counting-method discrepancy, not proven source loss.
+- No source data was edited/restored/deleted; no production/main or release surface changed. No PR, CI, Actions or tests were run.
+- Detailed evidence: `research/BUYER_INTENT_SOURCE_CENSUS_RECONCILIATION_2026-12-03.md`.
+- Next: owner disposition of 19 merge candidates and 241 review-required semantic pairs, then SERP grouping for the 3,100 new-category candidates and 634 adjacent-review rows. Keep all candidate routes pending approval.
