@@ -2623,3 +2623,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Existing official manufacturer evidence remains in `research/PORTABLE_POWER_EXPANSION_BATTERY_EVIDENCE_2026-12-03.md`. Exact US regional SKU, model/manual revision and Amazon.com listing checks remain open.
 - No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, tests, PR, merge, deployment or production changes. No GitHub Actions were run.
 - Next: inspect the complete UK/US CSV inventory, deduplicate this 50-phrase batch, then screen the strongest distinct US model-specific SERPs. Continue in batches of 50–100; consolidated QA remains deferred until the end.
+
+
+## 3 December 2026 — UK Batch 12: expansion-battery buyer intent
+- Added `research/BUYER_INTENT_UK_BATCH_12.csv` with exactly **50 UK candidate phrases** (UK-EB-001–050); commit `68c0f610587280669fa8b5c2e2feace1a5ff5668`.
+- Added scope/evidence/qualification note `research/BUYER_INTENT_UK_BATCH_12.md`; commit `bd49dd67781a9ceb4c8da896d490618992ac3bbe`.
+- Together with US Batch 03, this creates a UK/US pair of 50 expansion-battery seeds per market. They remain unvalidated candidates, not proven demand, approved keywords or page proposals.
+- Counter reconciliation: last recorded pre-this-session baseline was UK **1,860** and US **1,355** candidate phrases. After adding 50 US Batch 03 and 50 UK Batch 12, provisional raw research totals are UK **1,910**, US **1,405**, combined **3,315**. These counters are arithmetic roll-forwards, not deduplicated unique totals; repository-wide exact/semantic reconciliation is still pending.
+- Official evidence snapshot: `research/PORTABLE_POWER_EXPANSION_BATTERY_EVIDENCE_2026-12-03.md`. Exact regional SKUs/manual revisions, SERP demand and Amazon listings remain unverified.
+- No product records, ASINs, direct affiliate links, prices, ratings, stock claims, images, production edits, PR, merge, deployment, or GitHub Actions. No interim tests.
+- Next: continue in 50–100 phrase batches, prioritize a distinct unworked cluster, and complete the global deduplication plus consolidated QA once the planned research batch is finished.
