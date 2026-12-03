@@ -2111,3 +2111,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Counter update: provisional arithmetic candidate totals become UK **1,910** and US **1,505**, combined **3,415**; remaining to 2,500 per market is UK **590**, US **995**. These are unreconciled raw counters, not unique or validated keyword counts.
 - Next: continue with another distinct unworked category, then perform global exact/semantic deduplication and consolidated SERP/QA at the end of the planned research batch.
+
+
+## 3 December 2026 — US Batch 06 handoff
+- New files: `research/BUYER_INTENT_US_BATCH_06.csv` (50 rows, US-AP-001–050) and `research/BUYER_INTENT_US_BATCH_06.md`.
+- Category: US residential air purifiers and HVAC filtration. Evidence: EPA home air-cleaner guide, ENERGY STAR air-cleaner criteria/list, CARB air-cleaning-device guidance, Data.gov ENERGY STAR dataset updated 12 Nov 2026, and Consumer Reports buying guide updated 4 Jun 2026.
+- Keep distinction between particle CADR and gas/VOC filtration; check ozone/CARB status and exact-model evidence; HVAC MERV compatibility must not be generalized across systems.
+- Coverage inventory updated with US-AP / US-06. No product/guide/publication work. No production/main changes, no PR/merge/deployment, no GitHub Actions or interim tests.
+- Provisional counters: UK 1,910; US 1,555; total 3,465; remaining 590 UK / 945 US. Counters are unreconciled candidate arithmetic, not unique or validated counts.
+- Next: continue a new non-overlapping US category in a 50–100 phrase batch. Global dedupe, SERP checks and consolidated QA remain deferred until the research run ends.
