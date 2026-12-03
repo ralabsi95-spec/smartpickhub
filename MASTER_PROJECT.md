@@ -2890,3 +2890,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Safeguards: slim-depth/shallow-depth can be aliases only with the same dimensional target; stacking kits are not automatically generic installation kits; inlet and drain hoses are distinct; heat-pump drying, auto dosing, steam, short cycles, spin noise and energy use are separate attributes; preserve exact washer-dryer wash/dry capacity pairs.
 - Evidence consulted: Euronics, Currys, Electrolux, LG UK support and UK appliance energy-label examples. This is editorial triage, not paired top-10 SERP confirmation. Original queue and source CSVs remain unchanged.
 - No guide/page creation, catalogue update, publication, redirect, PR, merge, CI/Actions or production changes. Next: verify paired SERP for proposed aliases and continue with next category from the 241-pair queue.
+
+
+## 3 December 2026 — buyer-intent review progress
+- The category-first semantic review of the existing 241-pair human-review queue progressed from 110 to **191/241 pairs**. The remaining 50 are listed in `AGENT_HANDOFF.md` with market and category counts.
+- Eight additional review groups were documented on the research branch: US sump pumps (8), UK garden tools (9), UK travel/luggage (9), US water heaters (14), UK household appliances/equipment (20), UK/US ergonomic chairs (6), UK/US EcoFlow expansion capacity (2), and US garage-door / thermostat / RO installation (13). Each group has a CSV and Markdown report.
+- These are category-level/editorial dispositions, not completed paired Google SERP overlap checks or final URL/page decisions. No keyword volumes, KD or CPC were verified. Any consolidation candidate remains provisional.
+- The original phrase sources, canonical 1,000-candidate inventory, owner disposition register and 241-pair queue remain unchanged. No pages, product records, ASINs, affiliate links, redirects or production content/settings were created or modified. No Actions/tests/deployment or main-branch update occurred.
+- Current active work remains on `research/buyer-intent-1000-batch-01`. Next queue groups: UK blenders/food processors/rice cookers (6), US home generators (5), and UK baby monitors (5). Avoid repeating the 191 completed pairs.
+- Detailed review results, caveats and exact remaining queue categories: `AGENT_HANDOFF.md`.
