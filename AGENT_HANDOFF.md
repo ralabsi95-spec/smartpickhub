@@ -2062,3 +2062,9 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Device-type segments are visible: microchip/RFID selective-access feeders, timed dry-food hoppers, refrigerated/wet-food feeders, app/camera models and multi-pet feeders. Broad "best automatic cat feeder" is therefore not an easy gap; any future content must differentiate on exact food type, portion mechanism, RFID-vs-microchip, backup power, cleaning, app/subscription and replacement compatibility. No veterinary/nutrition or unattended-care claims.
 - Updated report commit: `a70cf7ef0ef45f4d47548a8994f0118a87394530`. No product records or guide drafts were created from this SERP sample.
 - Next: conduct a semantic/SERP overlap pass across the 14 US clusters and the existing UK inventory; prioritise only distinct US needs, with smart lighting/plugs and exact-compatibility angles as current candidates. Hold broad smart-lock, baby-monitor, pet-feeder and pressure-washer "best" guides; hold robot mowers pending exact-model FCC eligibility evidence.
+
+
+## 3 December 2026 — Handoff: portable power expansion-battery research
+- Research-only note added: `research/PORTABLE_POWER_EXPANSION_BATTERY_EVIDENCE_2026-12-03.md` (commit `d95c38e6bbbbc03bc5b23ab5c0041b08890b33bd`).
+- Continue by locating and semantically deduplicating against the latest UK/US candidate CSVs before creating any new phrase batch. Treat exact host-model compatibility as the core intent; preserve UK/US SKU and warranty separation.
+- No catalogue, production, deployment or test activity occurred. Do not run interim tests; retain consolidated QA for the end of the batch.
