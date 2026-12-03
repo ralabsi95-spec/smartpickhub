@@ -2818,3 +2818,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Next: resolve the 678 unmapped rows and remaining 468 semantic pairs, then reconstruct the prior census path list before any final count is certified.
 
 - Extracted the 678 unresolved route records into `research/BUYER_INTENT_UNMAPPED_PHRASE_ROUTING_REVIEW_2026-12-03.csv` (678 rows; all marked OPEN) so the remaining manual routing work is isolated and can be continued without scanning all 5,677 rows again.
+
+
+## 3 December 2026 — completed unmapped routing and semantic-pair dispositions
+- Completed phrase-level routing for all 678 records previously marked UNMAPPED_REVIEW. The review queue is preserved as `research/BUYER_INTENT_UNMAPPED_PHRASE_ROUTING_REVIEW_2026-12-03.csv`; all 678 now carry a route, target and rationale. 133 required manual category/source interpretation; none remain unclassified. All are pending editorial approval.
+- Applied those classifications back to the complete routing files: `BUYER_INTENT_PHRASE_GUIDE_ROUTING_UK_2026-12-03.csv` (2,610 rows) and `BUYER_INTENT_PHRASE_GUIDE_ROUTING_US_2026-12-03.csv` (3,067 rows).
+- Full row-level route totals: UK 907 existing-guide / 180 adjacent-review / 1,523 new-category candidate / 0 unclassified; US 1,036 / 454 / 1,577 / 0. Combined 1,943 existing-guide matches, 634 adjacent-review, 3,100 new-category candidates, 0 unclassified. These are source-record routing counts; 5,677 includes seven excess US exact-duplicate rows. Exact-normalized candidate counts remain UK 2,610 / US 3,060.
+- Dispositioned all 495 semantic candidate pairs with a rationale in `BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv`: 19 MERGE_CANDIDATE (14 cross-source + 5 within-source), 235 KEEP_DISTINCT (6 cross-source + 229 within-source), and 241 REVIEW_ONLY/HUMAN_REVIEW (7 cross-source + 234 within-source). No merge has been executed and no source phrase changed. Model, numeric, size, connector, fitment, room/use-case and compatibility distinctions are retained conservatively.
+- Detailed updated methodology and status: `research/BUYER_INTENT_PHRASE_ROUTE_AUDIT_2026-12-03.md`.
+- Historical source census discrepancy remains OPEN: prior snapshot 68 source CSVs / 4,827 rows; current 67 source CSVs / 4,677 rows plus the separate 1,000-row canonical inventory. Exact missing path/150 rows not identified; do not recreate or infer missing data.
+- No production/main, guides/products/catalogue, affiliate, sitemap, Cloudflare, deploy, PR, merge, Actions or tests changed. Research branch only.
+- Next: reconstruct the old source-census file/path list and compare snapshots; then owner disposition of 19 merge candidates and 241 review-required pairs, followed by SERP grouping for 3,100 new-category candidates and 634 adjacent-review records.
