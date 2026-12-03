@@ -2866,3 +2866,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Category assignment is heuristic routing only; it does not change any existing disposition or recommend a merge. The full source phrase, source path, IDs, existing rationale and market are preserved in the new queue.
 - Source semantic review file and original batch CSVs remain unchanged. No final semantic decisions, page creation, publishing, tests/Actions, PR, merge or production changes occurred.
 - Next: review coherent groups in batches, beginning with large appliance clusters (portable AC, refrigeration, laundry, water heaters), then sump pumps and smaller accessory/device groups. For each pair, inspect the differing qualifier and market-specific SERP before deciding consolidate/separate/hold.
+
+
+## 3 December 2026 — UK portable AC semantic review (46 pairs)
+- Completed a category-level editorial review of all 46 portable air-conditioner pairs from the 241-pair human-review queue.
+- Created research/BUYER_INTENT_UK_PORTABLE_AC_46_PAIR_REVIEW_2026-12-03.csv with pair IDs/phrases, provisional outcome, confidence, rationale and evidence status; added companion markdown report.
+- Key safeguards: portable/mobile aliases only when task and numeric capacity match; keep quietness/inverter/sleep/fan/timer/Wi-Fi attributes distinct; preserve numeric capacity and room constraints; keep brand-specific Meaco/EcoAir/ElectriQ/AEG compatibility and accessory purchases distinct; do not conflate complete units with hose/drain/filter/remote/wheel/storage accessories.
+- Provisional outcomes are editorial triage only and are not confirmed by paired top-10 SERP overlap. The original 241-row queue and all source files remain unchanged. No guide/page creation, catalogue update, publication, redirect, PR, merge, tests/Actions or production change.
+- Next: capture paired UK top-10 results for proposed aliases, then proceed to refrigeration and laundry pair groups. Verify exact part/model numbers before any accessory recommendations.
