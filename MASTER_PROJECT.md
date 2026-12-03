@@ -3008,3 +3008,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Cumulative discovery-proxy coverage is now **24/241 (10.0%)**; controlled paired Google top-10 captures remain **0/241 verified**.
 - Consolidated status report updated. No original phrases, canonical inventory, queue, disposition register, product/page data or production changed; no tests, Actions, PR, merge or deployment.
 - Next: prioritise remaining technical compatibility and manufacturer-specific spare-part pairs, then define a reproducible Google top-10 capture workflow.
+
+
+## 3 December 2026 — compatibility and door-fit proxy follow-on (29 / 241)
+- Continued from the prior 24/241 proxy coverage without revisiting completed pairs.
+- Reviewed five additional pairs: UK EcoFlow DELTA 2 vs DELTA 2 Max extra-battery compatibility (UK-EB-001/002); UK maximum expansion capacity by station model (UK-EB-012/013); US DELTA 3 vs DELTA 3 Plus extra-battery compatibility (US-EB-011/012); US DELTA 2 vs DELTA 2 Max extra-battery compatibility (US-EB-013/014); and generic front-door smart-lock vs metal-front-door smart-lock intent (US-LK-001/009).
+- Added `research/BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.csv` and companion Markdown report.
+- Four pairs are kept as distinct model-specific compatibility/capacity questions, but grouped into shared comparison/compatibility guides rather than automatically separate URLs. Front-door vs metal-front-door is treated as one purchase task with a metal-door fit section.
+- Manufacturer evidence reviewed: EcoFlow UK/US FAQs, product pages and manuals; ULTRALOQ fit guidance; Schlage installation instructions. Key caveat: cross-compatibility exists across some DELTA battery/station models, so exact battery SKU and station model must be checked; do not infer compatibility from model family names alone. Metal-door support is not universal; verify exact door construction and lock model dimensions.
+- Discovery-proxy coverage is now **29/241 (12.0%)**. Controlled paired Google top-10 captures remain **0/241 verified**; no organic URL overlap percentage is claimed.
+- Original source phrases, batch CSVs, canonical inventory, exact-duplicate register, semantic queue and owner disposition register remain unchanged. No products, guides, ASINs, affiliate URLs, page map, redirects, `main`, production, tests, Actions, PR, merge or deployment were changed/run.
+- Next: continue with the next unreviewed manufacturer/model compatibility and technical-fit pairs from the existing queue, then lock the capture schema and collect controlled market-specific Google top-10 URLs. Do not treat search discovery proxies as Google SERP validation.
