@@ -1,0 +1,90 @@
+# Consolidated 5,000 buyer-intent programme status — 3 December 2026
+
+**Repository:** `ralabsi95-spec/smartpickhub`  
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Purpose:** provide a single reconciled status snapshot for the 2,500 UK + 2,500 US candidate-phrase target.
+
+## Executive count
+
+| Measure | UK | US | Combined | Status |
+|---|---:|---:|---:|---|
+| Raw source rows including canonical layer | 2,610 | 3,067 | 5,677 | Audited row count |
+| Exact-normalized unique candidate phrases | 2,610 | 3,060 | 5,670 | 7 exact duplicate excess rows removed from count |
+| Target | 2,500 | 2,500 | 5,000 | Project target |
+| Arithmetic variance vs target | +110 | +560 | +670 | Target exceeded |
+
+**Progress:** 5,670 / 5,000 = 113.4% of the combined raw unique-candidate target. UK = 104.4% of its market target; US = 122.4%.
+
+These are candidate phrase counts, not measured search demand, validated keywords, approved page opportunities, products or publishable guides.
+
+## Source reconciliation and caveats
+
+- 67 batch/source CSV files contain 4,677 data rows.
+- The separate canonical inventory contains 1,000 rows. It overlaps the source corpus and must not be blindly added as 1,000 net-new opportunities.
+- Combined staged corpus: 5,677 source records.
+- Exact normalization (Unicode NFKC, lowercase, apostrophe normalization, ampersand expansion, punctuation/whitespace normalization) found 7 duplicate groups / 7 excess rows, all US; no exact UK or cross-market duplicate group. Result: 5,670 exact-normalized unique phrases.
+- Canonical inventory has no explicit market column. Its 1,000 rows are assigned to UK for this report because 989 have an explicit UK suffix and 11 are unsuffixed phrases in the UK-first source context. This is inferred routing metadata, not source-declared market.
+- Historical census previously claimed 68 batch/source CSVs / 4,827 rows. Tree comparison established 67 source paths and identical blobs across the compared snapshots; the 150-row discrepancy is reclassified as a historical census/counting-method discrepancy, not a confirmed missing file or deleted source. Do not invent or restore 150 rows.
+- The seven exact-duplicate groups remain traceable in `BUYER_INTENT_EXACT_DUPLICATES_2026-12-03.csv`; no source rows have been deleted.
+
+## Qualification and routing status
+
+| Workstream | Latest recorded result | Interpretation |
+|---|---:|---|
+| Exact phrase normalization | 5,670 unique | Complete for the audited current CSV corpus |
+| Exact duplicate groups | 7 | All US; proposed disposition, source rows preserved |
+| Semantic candidate pairs | 495 | Similarity-generated review universe |
+| Merge candidates | 19 | Proposed only; owner disposition required; no merges applied |
+| Keep distinct | 235 | Distinct records retained |
+| Review only / human review | 241 | Pair review queue completed 241/241; semantic classification, not SERP proof |
+| Phrase routing | 5,677 / 5,677 | All records have proposed route; zero unclassified |
+| UK routed rows | 2,610 | 907 existing-guide, 180 adjacent review, 1,523 new-category candidate |
+| US routed rows | 3,067 | 1,036 existing-guide, 454 adjacent review, 1,577 new-category candidate |
+| Combined routing | 1,943 existing-guide; 634 adjacent review; 3,100 new-category candidate | All routes remain pending editorial approval |
+
+Route totals count source records, including seven exact duplicate excess rows. Do not mistake the 3,100 new-category route labels for 3,100 approved pages. Existing-guide matches should normally be handled as sections/FAQs/updates unless SERP evidence supports a new URL.
+
+## SERP validation status
+
+- The 19 owner-approved planning pairs have preliminary proxy triage; **0/19** have verified paired Google top-10 URL overlap.
+- Four consolidation candidates have an initial discovery-proxy review.
+- Nine additional technical pairs have discovery-proxy review.
+- One further UK robot-mower quietness pair has discovery-proxy review.
+- Thus **14/241** pairs from the 241-pair human-review queue have been touched in the current proxy pass. This is not 14/241 Google-validated pairs.
+- **Controlled paired Google top-10 captures: 0/241 verified.** No overlap percentage is claimed. Search snippets and general web pages are not substitutes for paired top-10 organic URL sets.
+
+## What is complete, partial, pending, unknown
+
+### Complete / verified
+- Current source-tree census for 67 batch/source CSVs and 4,677 rows.
+- Exact normalization and 5,670 unique-phrase result for the audited corpus.
+- Seven exact duplicate groups identified and preserved for disposition.
+- 495 semantic candidate pairs have dispositions (19 merge candidates, 235 keep distinct, 241 review-only).
+- Phrase-level routing for all 5,677 source records; zero unclassified.
+- Semantic human-review queue completed 241/241.
+
+### Partial / provisional
+- Market progress exceeds the arithmetic 2,500-per-market target, but final qualified opportunity count is not established.
+- 14/241 pairs have preliminary SERP-proxy research notes.
+- 19 planning groups have preliminary intent triage, but no paired top-10 proof.
+- 3,100 new-category and 634 adjacent routes need evidence-led grouping and editorial approval.
+
+### Pending
+1. Owner review/disposition of 19 merge candidates and 241 review-only pairs.
+2. Controlled paired Google top-10 captures in each target market, URL normalization and overlap calculation.
+3. SERP-led canonical grouping for new-category and adjacent-review candidates.
+4. Final count of qualified, non-overlapping buyer intents after semantic/SERP disposition.
+5. Search volume/KD/CPC and conversion metrics from approved sources (not currently collected).
+6. Product/retailer/ASIN validation and any guide drafting/QA/publishing gates.
+
+### Unknown / not claimed
+- True search demand or number of commercially valuable keywords.
+- Number of final approved new guide URLs.
+- Number of candidates that will remain after semantic and SERP consolidation.
+- Any exact Amazon ASIN, current price, ranking, conversion or sales outcome not independently verified.
+
+## Protection and change control
+This snapshot is documentation only. Original phrase files, canonical inventory, exact-duplicate register, semantic queue, owner disposition register, route files, products, guides, affiliate links, URL map, `main` and production are not changed. No tests, GitHub Actions, PR, merge or deployment are run as part of this status update.
+
+## Next execution priority
+Continue with evidence-based SERP grouping, not more raw phrase accumulation for its own sake. Prioritize unresolved technical compatibility pairs and the 19 merge candidates; then complete controlled market-specific Google captures and derive the final canonical page map. Preserve all source records until the owner-approved disposition is recorded.
