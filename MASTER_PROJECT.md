@@ -2656,3 +2656,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Counter update: provisional arithmetic candidate totals become UK **1,910** and US **1,505**, combined **3,415**; remaining to 2,500 per market is UK **590**, US **995**. These are unreconciled raw counters, not unique or validated keyword counts.
 - Next: continue with another distinct unworked category, then perform global exact/semantic deduplication and consolidated SERP/QA at the end of the planned research batch.
+
+
+## 3 December 2026 — US Batch 06: residential air purifiers and HVAC filtration
+- Added `research/BUYER_INTENT_US_BATCH_06.csv` with exactly **50 US candidate phrases** (US-AP-001–050), covering portable room air cleaners and selected HVAC filter intents.
+- Added `research/BUYER_INTENT_US_BATCH_06.md` with EPA, ENERGY STAR, CARB, Data.gov and Consumer Reports evidence references and model/claim qualification gates.
+- This cluster is not listed in the current coverage inventory. Scope distinguishes room-air CADR from gas/VOC removal and separates portable units from HVAC/furnace filtration.
+- Key safeguards: verify exact-model CADR and room sizing; CADR does not rate gas/VOC removal; avoid ozone-generating devices and unsupported health claims; ENERGY STAR is an efficiency signal, not a health or universal pollutant-removal guarantee; MERV filter compatibility must be checked against the HVAC system.
+- Phrases remain raw candidates. Global exact/semantic deduplication, search-volume/KD/CPC, SERP validation, product-model verification and Amazon.com listing checks remain pending.
+- Counter update: provisional arithmetic candidate totals become UK **1,910**, US **1,555**, combined **3,465**; remaining to 2,500 per market is UK **590**, US **945**, combined **1,535**. These are unreconciled raw counters, not unique or validated keyword counts.
+- No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: add another distinct 50–100 phrase batch, then perform global deduplication, prioritized SERP validation and one consolidated QA pass at the end.
