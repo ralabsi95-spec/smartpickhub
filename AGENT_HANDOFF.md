@@ -2120,3 +2120,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Coverage inventory updated with US-AP / US-06. No product/guide/publication work. No production/main changes, no PR/merge/deployment, no GitHub Actions or interim tests.
 - Provisional counters: UK 1,910; US 1,555; total 3,465; remaining 590 UK / 945 US. Counters are unreconciled candidate arithmetic, not unique or validated counts.
 - Next: continue a new non-overlapping US category in a 50–100 phrase batch. Global dedupe, SERP checks and consolidated QA remain deferred until the research run ends.
+
+
+## 3 December 2026 — US Batch 07 handoff (121 phrases)
+- New files: `research/BUYER_INTENT_US_BATCH_07.csv` (121 records, US-CO-001–121) and `research/BUYER_INTENT_US_BATCH_07.md`.
+- Category: US home espresso machines, grinders and accessories. Coverage code US-CO / US-07.
+- Normalized exact phrase check: 121/121 unique within this batch. No espresso equipment category exists in the current coverage inventory; screened against the latest US Batch 06. Repository-wide historical CSV exact/semantic deduplication remains pending; do not label all 121 globally unique yet.
+- Sources: Breville US model pages and manual, Baratza specification document, WIRED 24 Nov 2026 and Tom's Guide 23 Nov 2026. Broad SERP competition is strong/test-led; require a differentiated guide angle.
+- Counter: UK 1,910; US 1,676; total 3,586; remaining UK 590 / US 824. Provisional unreconciled candidate arithmetic only.
+- No catalogue/product/publication/production changes, no PR/merge/deployment, no GitHub Actions or interim tests.
+- Next: continue a fresh 100–200 phrase batch only after coverage screening; perform global exact/semantic deduplication and one consolidated QA pass at research-run end.
