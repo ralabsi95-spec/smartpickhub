@@ -2422,3 +2422,17 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Progress: **215/241 (89.2%)**, **26 remaining**. Remaining: UK portable power/expansion batteries 2; US air purifiers 3; US water filtration 1; US portable power/expansion batteries 3; UK smart locks/access 1; UK pet GPS/trackers 1; US smart locks/access 1; US smart plugs/lighting 1; UK heated clothes airers 1; UK robot lawn mowers 2; UK network switches/Wi-Fi 3; UK ergonomic furniture/seating 1; US network switches/Wi-Fi 1; US portable monitors 1; US ergonomic furniture/seating 1; US computer peripherals/audio 1; UK home security/cameras/alarms 2.
 - Do not repeat completed pairs. Original sources, canonical inventory, owner disposition register and queue are unchanged. No product/guide data, pages, affiliate links, ASINs, redirects, PR/merge, tests, Actions or deployments were changed/run. `main` and production remain untouched.
 - Next: US computer peripherals/audio (1), then continue remaining categories; after all 241 pairs, perform the consolidated paired-SERP validation before final URL mapping.
+
+
+## 3 December 2026 — final 26 pairs completed; semantic queue 100%
+- Completed the last 26 pairs in `research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv`; cumulative progress is **241/241 (100%)**. The final batch report is `research/BUYER_INTENT_FINAL_26_PAIR_REVIEW_2026-12-03.md` with machine-readable outcomes in the companion CSV.
+- Four likely-same-intent candidates for the later SERP pass:
+  1. UK-EB-022 vs UK-EB-044 — expansion-battery weight vs weight comparison wording.
+  2. US-AP-002 vs US-AP-001 — large living room vs large room purifier.
+  3. US-AP-024 (source `BUYER_INTENT_US_AIR_PURIFIERS_BATCH_14.csv`) vs US-AP-024 (source `BUYER_INTENT_US_BATCH_06.csv`) — Alexa-compatible vs Wi-Fi Alexa-compatible air purifier.
+  4. PT-022 vs PT-026 — cat GPS tracker vs lightweight cat GPS tracker.
+- Remaining 22 pairs are kept distinct semantically for substantive model/component, filtration target, access method, fit, protocol, physical form, navigation, power class, ISP configuration, room coverage or wired/battery constraints. Many are still expected to be sections/filters rather than separate URLs; see the report.
+- Data quality: `US-AP-024` is a duplicate ID across two different source files; composite source-path + ID must be used. The original queue contains a category-label mismatch for some ergonomic-chair pairs; use the actual source phrase/category, not the stale queue label.
+- **Boundary:** 241/241 means semantic review is complete, not paired SERP validation. No paired top-10 overlap, volume, KD, CPC or conversion research is claimed. Do not merge/delete original rows or approve URLs based on this triage alone.
+- Original source phrase files, canonical inventory, owner disposition register and queue remain unchanged. No products, guides, ASINs, prices, affiliate links, pages, redirects, main-branch edits, PR/merge, CI tests, GitHub Actions or deployments were made/run. All work is confined to `research/buyer-intent-1000-batch-01`.
+- Next: perform the consolidated paired-SERP validation pass across all 241 pairs, beginning with the four consolidation candidates and technically sensitive compatibility pairs; then create canonical page map and draft plan only from verified evidence.
