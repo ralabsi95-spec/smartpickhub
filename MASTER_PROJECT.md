@@ -2613,3 +2613,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Evidence confirms model-specific compatibility limits; BLUETTI AC200L examples include up to two B210/B300 units or one B230, while EcoFlow DELTA-family extra batteries have separate host compatibility matrices. Do not infer interchangeability from brand or connector alone.
 - This is a research snapshot only. No keyword records, product records, ASINs, affiliate links, prices, ratings, stock claims, images, guide drafts, catalogue imports, production changes, tests or deployments were made.
 - Remaining: deduplicate candidate intent groups against the latest UK/US CSV inventories; perform exact-host SERP sampling; verify exact regional SKUs, retailer/Amazon destinations and current availability before any product/page proposal. Consolidated QA remains deferred until the batch is complete.
+
+
+## 3 December 2026 — US Batch 03: expansion-battery buyer intent
+- Added `research/BUYER_INTENT_US_BATCH_03.csv` with exactly **50 US candidate phrases** (US-EB-001–050) for portable power station expansion batteries; commit `29c80e508ae9bc8756635dbb035a8044eab32b94`.
+- Added `research/BUYER_INTENT_US_BATCH_03.md` documenting scope, evidence basis, market separation, validation gates and limitations; commit `b7c58501af769f300ebd15436c756574201c392f`.
+- The new cluster focuses on exact host/pack compatibility, supported count/capacity, pack comparisons, cable/setup, charging/standalone limits and ownership economics. It is distinct from the categories named in US Batches 01–02 and from UPS/standby-backup equipment.
+- These are raw candidate seeds only. No search-volume/KD/CPC or SERP validation was performed; repository-wide exact/semantic deduplication against all UK/US files remains pending. Do not count these as validated keywords or page proposals.
+- Existing official manufacturer evidence remains in `research/PORTABLE_POWER_EXPANSION_BATTERY_EVIDENCE_2026-12-03.md`. Exact US regional SKU, model/manual revision and Amazon.com listing checks remain open.
+- No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, tests, PR, merge, deployment or production changes. No GitHub Actions were run.
+- Next: inspect the complete UK/US CSV inventory, deduplicate this 50-phrase batch, then screen the strongest distinct US model-specific SERPs. Continue in batches of 50–100; consolidated QA remains deferred until the end.
