@@ -52,7 +52,8 @@ Route totals count source records, including seven exact duplicate excess rows. 
 - One further UK robot-mower quietness pair has discovery-proxy review.
 - Five additional high-priority pairs have discovery-proxy review: US narrow-pit battery backup sump pumps; UK washer/dryer stacking-kit wording; US condensing vs non-condensing tankless heaters; US water-powered vs municipal-water-powered sump backup; UK fridge-freezer replacement shelf vs hinge.
 - A further five UK appliance pairs have discovery-proxy review: portable/mobile AC synonyms (two pairs), slim-depth/shallow-depth washing-machine wording, and two washer-dryer facets (slim depth and heat-pump technology).
-- Thus **29/241 (12.0%)** pairs from the 241-pair human-review queue have been touched in the current proxy pass (4 initial consolidation + 9 technical + 1 robot-mower quietness + 5 high-priority + 5 UK appliance follow-on). This is not 14/241 Google-validated pairs.
+- Five additional compatibility/door-fit pairs have discovery-proxy review: EcoFlow DELTA 2 vs DELTA 2 Max compatibility and capacity (UK), DELTA 3 vs DELTA 3 Plus and DELTA 2 vs DELTA 2 Max compatibility (US), and generic vs metal-front-door smart-lock intent (US). See `research/BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.md`.
+- Thus **29/241 (12.0%)** pairs from the 241-pair human-review queue have been touched in the current proxy pass (4 initial consolidation + 9 technical + 1 robot-mower quietness + 5 high-priority + 5 UK appliance follow-on + 5 compatibility/door-fit). This is not 29/241 Google-validated pairs.
 - **Controlled paired Google top-10 captures: 0/241 verified.** No overlap percentage is claimed. Search snippets and general web pages are not substitutes for paired top-10 organic URL sets.
 
 ## What is complete, partial, pending, unknown
