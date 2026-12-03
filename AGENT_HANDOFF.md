@@ -2286,3 +2286,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No source data was edited/restored/deleted; no production/main or release surface changed. No PR, CI, Actions or tests were run.
 - Detailed evidence: `research/BUYER_INTENT_SOURCE_CENSUS_RECONCILIATION_2026-12-03.md`.
 - Next: owner disposition of 19 merge candidates and 241 review-required semantic pairs, then SERP grouping for the 3,100 new-category candidates and 634 adjacent-review rows. Keep all candidate routes pending approval.
+
+
+## 3 December 2026 — owner disposition for semantic consolidation candidates
+- Following the owner's instruction to choose the best decision and proceed, the 19 former `MERGE_CANDIDATE` pairs are approved for planning-level consolidation into 19 intent groups.
+- Updated `research/BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv` to `OWNER_DECISION_CONSOLIDATE_ALIAS_PENDING_SERP` for exactly 19 rows.
+- Added `research/BUYER_INTENT_SEMANTIC_OWNER_DISPOSITION_2026-12-03.csv` with 19 mappings: preferred planning phrase, paired alias, source path and source ID.
+- This is non-destructive: all original source records remain intact. No source CSV edits, deletion, dedupe execution, redirects, page creation or publication are authorised by this decision.
+- All 19 groups must pass SERP overlap validation before final page architecture or redirect decisions. The 241 review-only/human-review pairs remain unresolved pending SERP; 235 keep-distinct pairs remain separate.
+- Decision rationale: avoid duplicate guide concepts while preserving traceability and avoiding false merges where product fitment, compatibility, model, size, performance or installation intent differs.
+- Supporting decision note: `research/BUYER_INTENT_SEMANTIC_OWNER_DECISION_2026-12-03.md`.
+- Next: perform SERP overlap validation across the 19 planning groups; then cluster unresolved 241 pairs and the 3,100 new-category / 634 adjacent-review records. Maintain research-only scope and defer comprehensive QA until the agreed final pass.
