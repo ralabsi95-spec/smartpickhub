@@ -2338,3 +2338,45 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Safeguards: slim-depth/shallow-depth can be aliases only with the same dimensional target; stacking kits are not automatically generic installation kits; inlet and drain hoses are distinct; heat-pump drying, auto dosing, steam, short cycles, spin noise and energy use are separate attributes; preserve exact washer-dryer wash/dry capacity pairs.
 - Evidence consulted: Euronics, Currys, Electrolux, LG UK support and UK appliance energy-label examples. This is editorial triage, not paired top-10 SERP confirmation. Original queue and source CSVs remain unchanged.
 - No guide/page creation, catalogue update, publication, redirect, PR, merge, CI/Actions or production changes. Next: verify paired SERP for proposed aliases and continue with next category from the 241-pair queue.
+
+
+## 3 December 2026 — semantic review continuation (150 → 191 of 241 pairs)
+- Continued from the verified baseline of 110/241 without re-reviewing the three closed groups: UK portable AC (46), refrigeration (32), and laundry/installation (32).
+- Added category-level reviews for 8 US sump-pump pairs (6 KEEP_DISTINCT, 2 CONSOLIDATE_CANDIDATE); 9 UK garden-tool pairs (9 KEEP_DISTINCT, with some power/weight/noise attributes treated as facets); 9 UK travel/luggage pairs (9 KEEP_DISTINCT, with several modifiers treated as facets); 14 US water-heater pairs (14 KEEP_DISTINCT); 20 UK household appliance/equipment pairs (scarifiers, stand mixers, bread makers, microwaves, sewing machines, garment steamers, shavers; 20 KEEP_DISTINCT, with several feature variants retained as facets); 6 UK/US ergonomic-chair pairs (6 KEEP_DISTINCT; refurbished remains a distinct purchase condition/channel, premium and fabric are normally guide sections); 2 UK/US EcoFlow expansion-capacity pairs (2 KEEP_DISTINCT by exact host model); and 13 US garage-door / thermostat / RO installation pairs (9 KEEP_DISTINCT, 4 CONSOLIDATION_CANDIDATE).
+- Total category-reviewed queue entries now **191/241**; **50 remain**. The original 241-row queue is unchanged. Category-level review is not the same as paired live Google top-10 SERP validation, keyword volume/KD/CPC verification, page approval or final canonical URL decisions.
+- New output files (each CSV has one row per pair; every group also has a Markdown companion):
+  - `research/BUYER_INTENT_US_SUMP_PUMP_8_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_UK_GARDEN_9_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_UK_TRAVEL_9_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_US_WATER_HEATERS_14_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_UK_HOUSEHOLD_APPLIANCES_20_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_ERGONOMIC_CHAIRS_6_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_ECOFLOW_2_PAIR_REVIEW_2026-12-03.csv` and `.md`
+  - `research/BUYER_INTENT_US_GARAGE_THERMOSTAT_RO_13_PAIR_REVIEW_2026-12-03.csv` and `.md`
+- Remaining 50 pairs by exact queue category and market:
+  - UK blenders/food processors/rice cookers: 6
+  - US home generators: 5
+  - UK baby monitors: 5
+  - UK garden cleaning/pressure washers: 4
+  - UK computer peripherals/audio: 4
+  - US air purifiers: 3
+  - US portable power/expansion batteries: 3
+  - UK network switches/Wi-Fi: 3
+  - UK portable power/expansion batteries: 2
+  - UK robot lawn mowers: 2
+  - UK home security/cameras/alarms: 2
+  - US water filtration: 1
+  - UK smart locks/access: 1
+  - UK pet GPS/trackers: 1
+  - US smart locks/access: 1
+  - US smart plugs/lighting: 1
+  - UK heated clothes airers: 1
+  - UK ergonomic furniture/seating: 1
+  - US network switches/Wi-Fi: 1
+  - US portable monitors: 1
+  - US ergonomic furniture/seating: 1
+  - US computer peripherals/audio: 1
+- Safeguards retained: no original source phrase, candidate file, canonical inventory, owner disposition or 241-pair queue row was edited/deleted/merged. Do not merge or create pages from category-level similarity alone; model/part, capacity, installation, material, protocol, dimensions, market and buyer task differences remain explicit. Any planning consolidation is provisional pending query-specific SERP overlap evidence.
+- No new product or guide records, ASINs, prices, affiliate links, images, pages, redirects, site settings, Cloudflare deployments, PR/merge, CI tests or GitHub Actions were created/run. `main` and production were not touched.
+- Current repository/branch: `ralabsi95-spec/smartpickhub` / `research/buyer-intent-1000-batch-01`.
+- Next: review UK blenders/food processors/rice cookers (6), then US home generators (5) and UK baby monitors (5), continuing category-first without redoing any of the 191 reviewed rows. Once all 241 are categorized, proceed to paired market-specific SERP validation; only afterward build canonical page map and drafts.
