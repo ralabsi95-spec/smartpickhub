@@ -2722,3 +2722,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional arithmetic counters: UK **1,910**; US **2,417**; combined **4,327**; remaining to 2,500 per market: UK **590**, US **83**, combined **673**. Unreconciled candidate arithmetic, not globally unique/validated totals.
 - No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: finish the remaining US arithmetic gap with a carefully distinct batch if suitable, then continue UK batches; global dedupe, SERP grouping and consolidated QA remain deferred to the end.
+
+
+## 3 December 2026 — UK Batch 13: portable air conditioners (200 phrases)
+- Added `research/BUYER_INTENT_UK_BATCH_13.csv` (200 records, UK-PA-001–200) and `research/BUYER_INTENT_UK_BATCH_13.md`.
+- Four groups of 50: room/capacity/use case; UK window/hose/fitment; noise/energy/features; alternatives/maintenance/replacement parts.
+- Normalized exact uniqueness: 200/200 within this batch. Full historical exact/semantic deduplication remains pending; no global uniqueness claim.
+- Evidence references include Good Housekeeping Institute UK, Which?, Argos, AirconCompared and GOV.UK F-gas guidance. The broad “best portable AC” SERP is already competitive; differentiate on room-fit, window-kit compatibility, noise/energy evidence and accurate distinction from evaporative coolers.
+- Product gates: verify exact cooling capacity, room conditions, hose diameter/length, UK window fit, noise measurement mode, input watts, drainage, refrigerant, energy label, regional SKU and warranty. No unsupported running-cost claims or DIY refrigerant/electrical instructions.
+- No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
+- Provisional arithmetic counters after this batch: UK 2,110; US 2,417; combined 4,527 / 5,000; remaining 473 (UK 390, US 83). These are raw candidate roll-forwards, not deduplicated/validated keyword counts.
+- Next: choose a further distinct UK category after coverage screening; complete repository-wide dedupe, SERP grouping and consolidated QA at the end of the research phase.
