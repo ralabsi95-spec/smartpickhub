@@ -2508,3 +2508,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Discovery-proxy coverage is now **29/241 (12.0%)**. Controlled paired Google top-10 captures remain **0/241 verified**; no organic URL overlap percentage is claimed.
 - Original source phrases, batch CSVs, canonical inventory, exact-duplicate register, semantic queue and owner disposition register remain unchanged. No products, guides, ASINs, affiliate URLs, page map, redirects, `main`, production, tests, Actions, PR, merge or deployment were changed/run.
 - Next: continue with the next unreviewed manufacturer/model compatibility and technical-fit pairs from the existing queue, then lock the capture schema and collect controlled market-specific Google top-10 URLs. Do not treat search discovery proxies as Google SERP validation.
+
+
+## 3 December 2026 — UK 2.5GbE PoE / PoE++ pair follow-on
+- Reviewed previously unprocessed queue pair UK-NS-008 / UK-NS-010: “2.5GbE switch with PoE UK” vs “2.5GbE PoE++ switch UK”.
+- Decision: KEEP_DISTINCT at technical-intent level (high confidence). PoE++ (IEEE 802.3bt) is not a synonym for generic PoE; the standard, per-port output and total PoE budget change product eligibility. Keep as a distinct filter/section in a broader 2.5GbE PoE guide; no separate URL until paired Google top-10 evidence.
+- Manufacturer evidence: NETGEAR MS108EUP documentation distinguishes 802.3bt ports up to 60W from 802.3at ports up to 30W and specifies a shared 230W budget; TP-Link UK TL-SG105PP-M2 specifies four 2.5G PoE++ ports, up to 60W per port and 123W total. Model-specific values must not be generalized.
+- Added `research/BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report.
+- Counted queue-pair proxy coverage is now **30/241 (12.4%)**; controlled Google top-10 captures remain **0/241 verified**. The wider research directory contains category-level review batches; do not roll their raw row counts into this queue counter until composite source+ID pair reconciliation removes overlaps.
+- Original phrases and queue unchanged; no merge, page approval, production change, test, Actions, PR or deployment.
