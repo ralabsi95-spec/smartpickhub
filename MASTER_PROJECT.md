@@ -2667,3 +2667,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Counter update: provisional arithmetic candidate totals become UK **1,910**, US **1,555**, combined **3,465**; remaining to 2,500 per market is UK **590**, US **945**, combined **1,535**. These are unreconciled raw counters, not unique or validated keyword counts.
 - No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: add another distinct 50–100 phrase batch, then perform global deduplication, prioritized SERP validation and one consolidated QA pass at the end.
+
+
+## 3 December 2026 — US Batch 07: 121 espresso equipment buyer-intent candidates
+- Added `research/BUYER_INTENT_US_BATCH_07.csv` with **121 US candidate phrases** (US-CO-001–121) covering home espresso machines, espresso grinders and accessories/maintenance.
+- Added `research/BUYER_INTENT_US_BATCH_07.md` with manufacturer specification/manual references and current editorial SERP context.
+- Phrase-level normalized exact uniqueness: **121/121 unique within this batch**, zero exact normalized duplicates. Coverage inventory has no prior espresso equipment cluster; this was also screened against the preceding US air-purifier batch. This does **not** certify global uniqueness across every historical CSV; global exact/semantic deduplication remains pending.
+- The broad espresso-machine SERP is established and test-led (WIRED, 24 Nov 2026; Tom's Guide, 23 Nov 2026). Any future guide requires a differentiated evidence-led angle, exact US SKU and manual verification.
+- Qualification gates: exact US voltage/warranty/model suffix; portafilter/basket diameter; grinder adjustment and retention; accessory fit; manufacturer-approved cleaning and water guidance. Do not treat pump maximum bar rating as brew pressure or claim generic grinder espresso suitability.
+- Counter update: provisional arithmetic candidate totals become UK **1,910**, US **1,676**, combined **3,586**; remaining to 2,500 per market is UK **590**, US **824**, combined **1,414**. These are unreconciled candidate arithmetic, not globally unique or validated counts.
+- No products, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: add another distinct 100–200 candidate batch after coverage screening; reserve global dedupe, SERP validation and consolidated QA for the end of the planned research run.
