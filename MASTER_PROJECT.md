@@ -2899,3 +2899,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - The original phrase sources, canonical 1,000-candidate inventory, owner disposition register and 241-pair queue remain unchanged. No pages, product records, ASINs, affiliate links, redirects or production content/settings were created or modified. No Actions/tests/deployment or main-branch update occurred.
 - Current active work remains on `research/buyer-intent-1000-batch-01`. Next queue groups: UK blenders/food processors/rice cookers (6), US home generators (5), and UK baby monitors (5). Avoid repeating the 191 completed pairs.
 - Detailed review results, caveats and exact remaining queue categories: `AGENT_HANDOFF.md`.
+
+
+## 3 December 2026 — semantic review progress 197/241
+- Verified the original semantic review queue remains 241 pairs; 197 are now categorized (81.7%) and 44 remain.
+- Completed UK blenders / food processors / rice cookers: 6 semantic pairs, all retained as distinct records; some modifiers are guide facets pending paired SERP validation. CSV and Markdown report are in `research/`.
+- Detailed decisions and remaining category counts are recorded in `AGENT_HANDOFF.md`.
+- No original source rows, canonical inventory, queue, product/page data or production/main content was changed. No Actions, tests, merge or deployment occurred.
+- Next: US home generators (5), then UK baby monitors (5).
