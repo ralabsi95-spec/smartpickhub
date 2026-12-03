@@ -2998,3 +2998,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Updated consolidated status report: `research/BUYER_INTENT_5000_PROGRAMME_STATUS_2026-12-03.md` to reflect 19/241 proxy coverage.
 - No source phrases, canonical inventory, exact-duplicate register, semantic queue, owner disposition register, products, guides, ASINs, prices, affiliate links, pages, redirects, `main`, production, tests, Actions, PR, merge or deployment were changed/run.
 - Next: continue with the next unreviewed high-priority pairs from the queue, prioritising model/part compatibility and clear same-intent wording; then prepare a controlled Google SERP capture dataset. Never label discovery proxies as Google top-10 validation.
+
+
+## 3 December 2026 — UK appliance proxy follow-on (24 / 241)
+- Reviewed five additional unreviewed pairs from the existing queue: UK-PA-003/UK-PA-012 (portable vs mobile AC for open-plan room); UK-PA-005/UK-PA-014 (portable vs mobile AC at 3.0 kW); UK-WM-054/UK-WM-060 (slim-depth vs shallow-depth washing machine); UK-WM-102/UK-WM-121 (standard vs slim-depth washer-dryer); UK-WM-102/UK-WM-127 (standard vs heat-pump washer-dryer).
+- Added `research/BUYER_INTENT_SERP_PROXY_UK_APPLIANCES_5_PAIRS_2026-12-03.csv` and companion Markdown report.
+- Provisional outcomes: 3 likely-same-intent pairs (two portable/mobile AC wording pairs and slim-depth/shallow-depth washing-machine wording) and 2 keep-distinct facets (washer-dryer slim depth and heat-pump technology). Separate URLs remain unapproved.
+- Evidence reviewed: Which? portable AC classification, UK mobile/portable AC category terminology, Beko/Currys/Siemens dimensional guidance, and Bosch heat-pump drying explanation.
+- Cumulative discovery-proxy coverage is now **24/241 (10.0%)**; controlled paired Google top-10 captures remain **0/241 verified**.
+- Consolidated status report updated. No original phrases, canonical inventory, queue, disposition register, product/page data or production changed; no tests, Actions, PR, merge or deployment.
+- Next: prioritise remaining technical compatibility and manufacturer-specific spare-part pairs, then define a reproducible Google top-10 capture workflow.
