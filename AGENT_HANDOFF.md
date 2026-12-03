@@ -2454,3 +2454,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Cumulative proxy pass: 13/241 pairs touched (4 initial consolidation candidates + 9 technical pairs); this is not 13/241 validated Google SERPs. The remaining 228 pairs are not yet proxy-reviewed in this phase, and all 241 still await controlled paired Google captures.
 - Original phrase files, canonical inventory, owner disposition register and queue remain unchanged. No products, pages, page map, affiliate links, main/production changes, tests, Actions, PR, merge or deployment.
 - Next: continue remaining technical pairs, particularly the second robot-mower comparison, then arrange consistent market-specific Google top-10 captures and calculate normalized organic URL overlap before page-map decisions.
+
+
+## 3 December 2026 — UK robot mower quietness proxy review
+- Added `research/BUYER_INTENT_SERP_PROXY_UK_ROBOT_MOWER_QUIETNESS_2026-12-03.csv` and companion Markdown note for RM-001 vs RM-018.
+- Provisional finding: quietness is a comparison attribute within the broader robot-mower product class; likely one guide with noise filter/section. Do not compare perceived sound, sound pressure and sound power as equivalent; use like-for-like manufacturer metrics.
+- Evidence is discovery proxy only. No controlled Google top-10 captures or overlap percentages.
+- Cumulative proxy review: 14/241 pairs touched; 241/241 semantic triage remains complete; 0/241 controlled Google pair captures claimed.
+- All original inventory, source phrases, queue, products/pages and production remain unchanged. No tests, Actions, PR, merge or deployment.
+- Next: continue remaining technical/intent pairs, then conduct controlled Google SERP capture and overlap analysis.
