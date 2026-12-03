@@ -2633,3 +2633,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Official evidence snapshot: `research/PORTABLE_POWER_EXPANSION_BATTERY_EVIDENCE_2026-12-03.md`. Exact regional SKUs/manual revisions, SERP demand and Amazon listings remain unverified.
 - No product records, ASINs, direct affiliate links, prices, ratings, stock claims, images, production edits, PR, merge, deployment, or GitHub Actions. No interim tests.
 - Next: continue in 50–100 phrase batches, prioritize a distinct unworked cluster, and complete the global deduplication plus consolidated QA once the planned research batch is finished.
+
+
+## 3 December 2026 — US Batch 04: home EV charger buyer intent
+- Added `research/BUYER_INTENT_US_BATCH_04.csv` with exactly **50 US candidate phrases** (US-EV-001–050) for residential Level 2 EV charging equipment.
+- Added `research/BUYER_INTENT_US_BATCH_04.md` with official EPA, DOE/AFDC, ENERGY STAR and ChargePoint source references, plus exact-model, electrical-safety and qualification gates.
+- Coverage is distinct from the existing listed clusters: 240V Level 2 charger choice, hardwired vs NEMA receptacles, amperage/circuit fit, J1772/NACS, smart charging, solar/load management, outdoor suitability, cable/accessories and dual-vehicle power sharing.
+- Phrases are research-only raw seeds, not measured demand, validated keywords or a page proposal. Exact/semantic deduplication against every historical UK/US CSV remains pending; search volume/KD/CPC and SERP grouping were not collected.
+- Safety boundary: no DIY electrical instructions. Exact electrical service, branch circuit, receptacle, breaker, GFCI, permits and local code must be assessed by a qualified electrician. Connector compatibility, certification, weather rating and smart features require exact-model/manual verification.
+- No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, production edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Counter update: provisional arithmetic candidate totals become UK **1,910** and US **1,455**, combined **3,365**; remaining to 2,500 per market is UK **590**, US **1,045**. These remain unreconciled raw counters, not unique or validated keyword counts.
+- Commits: CSV and note, coverage, master log and handoff log are recorded in the Git history for this batch.
+- Next: continue with a distinct unworked category; defer repository-wide deduplication, SERP validation and consolidated QA until the planned batch is complete.
