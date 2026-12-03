@@ -2445,3 +2445,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Critical: search discovery results are **not** controlled Google top-10 organic captures. Do not record overlap percentages or claim SERP validation complete. All four remain provisional.
 - Next exact workflow: capture top 10 organic URLs for each exact phrase with market-specific Google settings, same language/device/date window; normalize URLs; calculate intersection and overlap; inspect product/intent differences; update disposition only with evidence.
 - All original sources, canonical inventory, owner disposition register and queue remain unchanged. No product/guide records, page mapping, affiliate links, main/production changes, tests, Actions or deployments.
+
+
+## 3 December 2026 — technical compatibility proxy review (9 pairs)
+- Added `research/BUYER_INTENT_SERP_PROXY_TECHNICAL_9_PAIRS_2026-12-03.csv` and companion Markdown report after reviewing nine technical pairs.
+- Provisional outcomes: separate model compatibility (DELTA 2 vs DELTA 2 Max); separate treatment scope (whole-house well-water vs sediment); metal-door fit as an installation compatibility facet; Zigbee hub/protocol as a smart-plug facet; GPS/RTK navigation as a robot-mower facet; PoE+ vs PoE++ as distinct power classes; Sky vs BT as separate ISP setup contexts; wireless networking vs battery power as separate doorbell dimensions. Windows portable-monitor intent likely belongs in one guide with a compatibility matrix.
+- All findings are search discovery proxies, not controlled Google top-10 organic result captures. No overlap percentages or final URL decisions are claimed.
+- Cumulative proxy pass: 13/241 pairs touched (4 initial consolidation candidates + 9 technical pairs); this is not 13/241 validated Google SERPs. The remaining 228 pairs are not yet proxy-reviewed in this phase, and all 241 still await controlled paired Google captures.
+- Original phrase files, canonical inventory, owner disposition register and queue remain unchanged. No products, pages, page map, affiliate links, main/production changes, tests, Actions, PR, merge or deployment.
+- Next: continue remaining technical pairs, particularly the second robot-mower comparison, then arrange consistent market-specific Google top-10 captures and calculate normalized organic URL overlap before page-map decisions.
