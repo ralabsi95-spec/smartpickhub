@@ -2700,3 +2700,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional arithmetic counters: UK **1,910**; US **1,917**; combined **3,827**; remaining to 2,500 per market: UK **590**, US **583**, combined **1,173**. Unreconciled candidate arithmetic only, not globally unique or validated keyword totals.
 - No product records, ASINs, direct Amazon URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: another distinct 100–200 phrase batch; global dedupe, SERP grouping and consolidated QA remain deferred until the planned research run ends.
+
+
+## 3 December 2026 — US Batch 10: residential water heaters (250 phrases)
+- Added `research/BUYER_INTENT_US_BATCH_10.csv` (US-WH-001–250) and `research/BUYER_INTENT_US_BATCH_10.md`.
+- Five groups of 50: storage tank gas/electric, tankless gas/propane/electric, heat-pump/hybrid, point-of-use/solar/indirect specialty, and compatible parts/accessories.
+- Normalized exact check: 250/250 unique within batch, zero exact duplicates. Coverage inventory had no dedicated water-heating cluster; US-WT is filtration/treatment and remains distinct. Global historical CSV exact/semantic deduplication is pending.
+- Sources: ENERGY STAR product criteria and HPWH guidance, DOE FEMP residential water-heater purchasing guidance, 2026 EPA hot-water delivery guide, Consumer Reports guide updated 25 Aug 2026, and ENERGY STAR HPWH installation/maintenance guidance.
+- Qualification gates: compare within correct product class; use UEF/FHR/flow-temperature-rise correctly; HPWH air-space/ambient/condensate/electrical fit; tankless electrical panel and gas/vent requirements; local plumbing/seismic/T&P/expansion requirements; exact parts compatibility. Professional installation; no DIY electrical/gas/plumbing safety advice.
+- Provisional arithmetic counters: UK **1,910**; US **2,167**; combined **4,077**; remaining to 2,500 per market: UK **590**, US **333**, combined **923**. Unreconciled candidate arithmetic, not globally unique or validated counts.
+- No products, ASINs, direct affiliate URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: continue with another distinct 200–400 phrase batch; global exact/semantic dedupe, SERP grouping and consolidated QA remain deferred until the end of the research run.
