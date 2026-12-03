@@ -2380,3 +2380,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No new product or guide records, ASINs, prices, affiliate links, images, pages, redirects, site settings, Cloudflare deployments, PR/merge, CI tests or GitHub Actions were created/run. `main` and production were not touched.
 - Current repository/branch: `ralabsi95-spec/smartpickhub` / `research/buyer-intent-1000-batch-01`.
 - Next: review UK blenders/food processors/rice cookers (6), then US home generators (5) and UK baby monitors (5), continuing category-first without redoing any of the 191 reviewed rows. Once all 241 are categorized, proceed to paired market-specific SERP validation; only afterward build canonical page map and drafts.
+
+
+## 3 December 2026 — continuation (197 / 241 semantic pairs)
+- Verified the canonical category queue directly: total remains **241 pairs**. Before this continuation, 191 were categorized and 50 remained.
+- Completed the UK blenders / food processors / rice cookers category: 6 pairs reviewed (2 smoothie-blender modifiers, 2 food-processor modifiers, 2 rice-cooker modifiers). All six remain distinct semantic records; compact and mini are meaningful size/capacity constraints, while family/green-smoothie and premium are normally guide facets pending SERP evidence. No synonyms merged.
+- Added: `research/BUYER_INTENT_UK_BLENDERS_FOOD_PROCESSORS_RICE_COOKERS_6_PAIR_REVIEW_2026-12-03.csv` and companion `.md`.
+- Progress is now **197/241 (81.7%)**, with **44 pairs remaining**. The queue file itself is unchanged.
+- Remaining categories by market: UK | Portable power / expansion batteries: 2; US | Air purifiers: 3; US | Water filtration: 1; US | Home generators: 5; US | Portable power / expansion batteries: 3; UK | Smart locks / access: 1; UK | Pet GPS / trackers: 1; UK | Garden cleaning / pressure washers: 4; US | Smart locks / access: 1; US | Smart plugs / lighting: 1; UK | Heated clothes airers: 1; UK | Robot lawn mowers: 2; UK | Baby monitors: 5; UK | Network switches / Wi-Fi: 3; UK | Ergonomic furniture / seating: 1; US | Network switches / Wi-Fi: 1; US | Portable monitors: 1; US | Ergonomic furniture / seating: 1; UK | Computer peripherals / audio: 4; US | Computer peripherals / audio: 1; UK | Home security / cameras / alarms: 2.
+- Category-level semantic review is not paired live SERP overlap, keyword-volume/KD/CPC validation, or final page approval. Do not convert category similarity into URL merges.
+- No original phrase/inventory/queue records changed. No product or guide records, ASINs, prices, affiliate links, site pages, redirects, production settings, main-branch changes, tests, GitHub Actions or deployments were made/run.
+- Next priority: US home generators (5), then UK baby monitors (5), continuing without revisiting the 197 categorized pairs.
