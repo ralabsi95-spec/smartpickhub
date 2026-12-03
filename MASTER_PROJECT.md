@@ -2755,3 +2755,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
 - Provisional arithmetic counters: UK 2,610; US 2,417; total 5,027 / 5,000; UK arithmetic target exceeded by 110, US short by 83. These are raw candidate roll-forwards, not deduplicated/validated counts; final reconciliation may reduce them.
 - Next: continue research only if there is a further distinct buyer-intent cluster; otherwise prioritize the planned repository-wide dedupe, SERP mapping and consolidated QA rather than padding counters.
+
+
+## 3 December 2026 — repository source census for deduplication
+- Corrected the earlier filename assumption: UK historical phrases are stored in descriptive/category-specific files and later batch numbers, not sequential UK_BATCH_01–05 files. The previous 404s reflected incorrect paths, not missing research.
+- Recursive Git tree census (not truncated) identified 68 batch/source CSV files with 4,827 raw data rows, plus the separate 1,000-row `BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` and 45-row coverage register. The canonical inventory is a separate overlapping layer and must not be added to the batch row count.
+- Located and fetched all 68 batch/source CSVs and checked their data-row counts; fetched the canonical inventory and coverage register. Source schemas vary; consolidate with schema-aware parsing and retain source IDs/files.
+- Global exact/semantic deduplication is NOT complete; unique total remains UNKNOWN. No phrase data was deleted, merged or modified. No production/main change, PR, merge, deployment, Actions or tests.
+- Next: consolidate the 68 CSVs plus canonical inventory as a separate source layer; exact-normalized duplicate groups; semantic near-duplicate review clusters; cross-check against 25 production guides; write keep/merge/review/exclude disposition report on research branch. Final consolidated QA only after disposition.
