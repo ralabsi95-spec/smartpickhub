@@ -2711,3 +2711,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional arithmetic counters: UK **1,910**; US **2,167**; combined **4,077**; remaining to 2,500 per market: UK **590**, US **333**, combined **923**. Unreconciled candidate arithmetic, not globally unique or validated counts.
 - No products, ASINs, direct affiliate URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: continue with another distinct 200–400 phrase batch; global exact/semantic dedupe, SERP grouping and consolidated QA remain deferred until the end of the research run.
+
+
+## 3 December 2026 — US Batch 11: residential sump pumps and backup ecosystem (250 phrases)
+- Added `research/BUYER_INTENT_US_BATCH_11.csv` (US-SU-001–250) and `research/BUYER_INTENT_US_BATCH_11.md`.
+- Five groups of 50: primary sump pumps; battery backup/combination systems; batteries/chargers/power accessories; water-powered backups/alarms; basins/discharge/maintenance components.
+- Normalized exact uniqueness 250/250 within batch, zero exact duplicates. No dedicated sump-pump category existed in the refreshed coverage inventory. Kept distinct from US-HG standby generators, US-EB expansion batteries and US-WT water filtration/treatment. Global historical exact/semantic dedupe remains pending.
+- Evidence: Home Depot Pro sizing/backups guide (23 Sep 2026), Consumer Reports sump pump buying guide (21 Mar 2025) and 2026 tested backup roundup, Menards buying guide, SSPMA backup overview, FEMA flood-protection guidance and NFIP Technical Bulletin 3, and ICLR sump pump systems guide.
+- Qualification gates: size by measured inflow and total dynamic head/performance curve, not HP alone; avoid short cycling; check basin/pit/discharge fit; battery runtime depends on load, chemistry, age and cycling; verify approved battery/charger/controller; water-powered systems require municipal pressure and backflow protection; monitoring does not replace inspection; sump pumps are not full floodproofing; qualified electrical/plumbing installation and code compliance.
+- Provisional arithmetic counters: UK **1,910**; US **2,417**; combined **4,327**; remaining to 2,500 per market: UK **590**, US **83**, combined **673**. Unreconciled candidate arithmetic, not globally unique/validated totals.
+- No product records, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: finish the remaining US arithmetic gap with a carefully distinct batch if suitable, then continue UK batches; global dedupe, SERP grouping and consolidated QA remain deferred to the end.
