@@ -2232,3 +2232,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Screened 5,670 exact-normalized unique phrases using within-market token-set Jaccard similarity (threshold >= 0.78; numeric tokens retained). Generated 495 candidate pairs in `research/BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv`, retaining both phrases, source files, IDs and similarity score.
 - These 495 pairs are review candidates, not confirmed duplicates. Differences in capacity, dimensions, model generation, plug type, fitment and compatibility can represent distinct buyer intent. No automatic merge/exclusion was performed.
 - Full methodology/limitations appended to `research/BUYER_INTENT_PHRASE_DEDUP_AUDIT_2026-12-03.md`. Next: prioritize cross-source/high-similarity review and compare against 25 production guide topics. The earlier census discrepancy (150 rows / one source file) remains open.
+
+
+---
+
+## Production-guide overlap review — 3 December 2026
+- Reviewed the canonical 25-guide intent map and production approval inventory on `main` without modifying them. Created `research/RESEARCH_TO_PRODUCTION_GUIDE_OVERLAP_2026-12-03.md` on the research branch.
+- High-confidence existing guide overlap includes air purifiers, Wi-Fi 7 mesh, Thunderbolt/USB-C docks, portable SSDs, espresso machines/grinders, dash cams, NAS, webcams, home-office peripherals, portable power stations/expansion batteries, noise-cancelling headphones, wireless earbuds, gaming mice, and smart-home security-adjacent products. Do not create duplicate URLs for the same dominant buyer task; use existing guides for refresh/section mapping.
+- New category candidates without an exact 25-guide match include UK washers/washer-dryers, refrigeration, portable AC; US standby generators, water heaters, sump pumps, garage door openers, bidet seats, EV chargers, pool pumps, snow blowers and under-sink RO. Travel adapters, 2.5GbE switches and security devices are adjacent cases requiring SERP review before separate URL decisions.
+- This is category-level overlap mapping, not yet a complete phrase-by-phrase route assignment. No production edits, guide/product changes, PR, merge, deployment, GitHub Actions or tests.
+- Remaining: manual semantic-pair review; phrase-level mapping against all 25 guide intents; reconcile 150-row source census discrepancy; produce corrected market/unique opportunity totals and candidate disposition queue.
