@@ -2224,3 +2224,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Reconciliation flag: the earlier census stated 68 batch/source CSVs / 4,827 rows plus canonical inventory. Current recursive tree has 68 CSV paths total including canonical (67 batch/source) and 4,677 batch/source rows: discrepancy of one file and 150 rows. Preserve this as unresolved; do not invent/add records.
 - Still open: semantic near-duplicate clustering, phrase-to-25-production-guide overlap, owner disposition, reconciliation of 150-row discrepancy, and final publishable opportunity count.
 - Research branch only. No main/production changes, PR, merge, deploy, GitHub Actions or tests.
+
+
+---
+
+## Semantic near-duplicate screening — 3 December 2026
+- Screened 5,670 exact-normalized unique phrases using within-market token-set Jaccard similarity (threshold >= 0.78; numeric tokens retained). Generated 495 candidate pairs in `research/BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv`, retaining both phrases, source files, IDs and similarity score.
+- These 495 pairs are review candidates, not confirmed duplicates. Differences in capacity, dimensions, model generation, plug type, fitment and compatibility can represent distinct buyer intent. No automatic merge/exclusion was performed.
+- Full methodology/limitations appended to `research/BUYER_INTENT_PHRASE_DEDUP_AUDIT_2026-12-03.md`. Next: prioritize cross-source/high-similarity review and compare against 25 production guide topics. The earlier census discrepancy (150 rows / one source file) remains open.
