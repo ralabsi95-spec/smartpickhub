@@ -2192,3 +2192,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
 - Provisional arithmetic counters: UK 2,360; US 2,417; total 4,777 / 5,000; remaining 223 (UK 140, US 83). These are raw candidate roll-forwards, not reconciled unique or validated counts.
 - Next: continue UK with a distinct category, then run repository-wide exact/semantic dedupe, SERP grouping and one consolidated QA pass at research-phase end.
+
+
+## 3 December 2026 — UK Batch 15: refrigeration appliances (250 phrases)
+- Added `research/BUYER_INTENT_UK_BATCH_15.csv` (250 records, UK-RF-001–250) and `research/BUYER_INTENT_UK_BATCH_15.md`.
+- Five groups of 50: fridge-freezer formats/split ratios; integrated/built-in/under-counter fit; American/French-door/side-by-side formats; separate chest/upright/garage freezers; energy/features and model-specific replacement parts.
+- Normalized exact uniqueness: 250/250 within this batch. Historical repository-wide exact/semantic deduplication and SERP grouping remain pending; no global uniqueness claim.
+- Evidence: Currys, Samsung UK, Hughes 2026, Argos, Bosch UK and John Lewis buying guides. Broad category competition exists; differentiate on niche/hinge fit, separate net capacities, annual kWh, access route and garage ambient/climate suitability.
+- Qualification gates: exact energy label and annual kWh; separate net fridge/freezer volumes; full dimensions/door swing/ventilation/access route; integrated niche and sliding/fixed hinge match; plumbed vs manual-fill dispenser; manufacturer-declared ambient range for garage/outbuilding; exact model-code match for seals, shelves, filters, hinges and sensors.
+- No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
+- Provisional arithmetic counters: UK 2,610; US 2,417; total 5,027 / 5,000; UK arithmetic target exceeded by 110, US short by 83. These are raw candidate roll-forwards, not deduplicated/validated counts; final reconciliation may reduce them.
+- Next: continue research only if there is a further distinct buyer-intent cluster; otherwise prioritize the planned repository-wide dedupe, SERP mapping and consolidated QA rather than padding counters.
