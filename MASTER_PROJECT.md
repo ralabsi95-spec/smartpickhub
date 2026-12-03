@@ -2678,3 +2678,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Counter update: provisional arithmetic candidate totals become UK **1,910**, US **1,676**, combined **3,586**; remaining to 2,500 per market is UK **590**, US **824**, combined **1,414**. These are unreconciled candidate arithmetic, not globally unique or validated counts.
 - No products, ASINs, direct Amazon links, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: add another distinct 100–200 candidate batch after coverage screening; reserve global dedupe, SERP validation and consolidated QA for the end of the planned research run.
+
+
+## 3 December 2026 — US Batch 08: residential garage door openers (121 phrases)
+- Added `research/BUYER_INTENT_US_BATCH_08.csv` (121 candidates, US-GD-001–121) and `research/BUYER_INTENT_US_BATCH_08.md`.
+- Coverage: residential opener drive types and door/rail fit, backup batteries, compatible remotes/keypads/parts/sensors, smart retrofit controllers and model-specific integrations.
+- Normalized exact check: 121/121 unique within this batch, zero exact duplicates. No dedicated US garage-door-opener cluster was present in the reviewed coverage inventory. This is not a claim of global historical or semantic uniqueness; repository-wide dedupe remains pending.
+- Evidence reviewed: Lowe's buying guide updated 28 Jul 2026; Home Depot buying guide; Overhead Door model/feature guide; Chamberlain battery backup/SB-969 information; CPSC 16 CFR Part 1211 FAQ and entrapment-protection materials. Broad guides already exist at major retailers; future content needs a compatibility-led differentiation.
+- Safety/qualification gates: exact motor/door/rail model compatibility; remote frequency and security generation; backup battery part number and local-law scope; photo-eye/inherent reversal/manual release; 16 CFR Part 1211 / UL 325 conformity. No bypassing safety devices or DIY spring/electrical work.
+- Provisional arithmetic counters: UK **1,910**; US **1,797**; combined **3,707**; remaining to 2,500 per market: UK **590**, US **703**, combined **1,293**. These are unreconciled candidate totals, not globally unique or validated keyword counts.
+- No products, ASINs, direct affiliate URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main changes, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: continue another distinct 100–200 phrase batch, then do global exact/semantic dedupe, priority SERP grouping and consolidated QA once at the end.
