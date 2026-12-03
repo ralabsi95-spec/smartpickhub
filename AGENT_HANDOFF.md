@@ -2160,3 +2160,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional counters: UK 1,910; US 2,167; total 4,077; remaining UK 590 / US 333. Arithmetic candidate totals only.
 - No catalogue/page/publication/production changes, PR, merge, deployment, Actions or interim tests.
 - Next: continue a distinct 200–400 phrase batch; perform repository-wide exact/semantic dedupe and consolidated QA at research-run end.
+
+
+## 3 December 2026 — US Batch 11 handoff (250 sump-pump phrases)
+- Files: `research/BUYER_INTENT_US_BATCH_11.csv` and `research/BUYER_INTENT_US_BATCH_11.md`; coverage US-SU / US-11.
+- 250 candidates, IDs US-SU-001–250; five groups of 50: primary pumps, battery backup/combos, batteries/power accessories, water-powered backups/alarms, basins/discharge/maintenance.
+- Normalized exact uniqueness: 250/250 within this batch. No dedicated sump-pump cluster existed in refreshed coverage. Distinct from standby generators, expansion batteries and filtration/treatment. Global historical exact/semantic dedupe pending.
+- Sources and gates in note. Size by inflow + total dynamic head and manufacturer's curve; verify basin fit, battery chemistry/charger/controller, water pressure/backflow and alarm connectivity; sump pumps are not a substitute for comprehensive floodproofing. Qualified installation for electrical/plumbing.
+- Provisional counters: UK 1,910; US 2,417; combined 4,327; remaining UK 590 / US 83 / total 673. Candidate arithmetic only.
+- No product/page/publication/production changes, PR, merge, deployment, Actions or interim tests.
+- Next: consider one final 200–400 US batch only if the category is genuinely distinct (US arithmetic gap is 83, so do not pad just to close it); then return to UK expansion. Full exact/semantic dedupe, SERP grouping and consolidated QA remain end-of-phase tasks.
