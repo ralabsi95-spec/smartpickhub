@@ -2330,3 +2330,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Safeguards: preserve plumbed vs refillable-tank distinctions; do not assume French-door/four-door/multi-door are universally equivalent; keep frost-free distinct from low-frost; separate annual kWh from noise; distinguish dispenser/ice-maker/door-alarm/counter-depth constraints; keep replacement shelves, hinges, water filters and temperature sensors as separate exact-part tasks.
 - Evidence was drawn from LG, Currys, Bosch and Euronics UK buying guides. This is editorial triage, not paired top-10 SERP confirmation. Original queue and source CSVs remain unchanged.
 - No guide/page creation, redirect, catalogue update, publication, PR, merge, CI/Actions or production changes. Next: paired SERP validation for proposed aliases, then continue with the 32 laundry pairs.
+
+
+## 3 December 2026 — UK laundry semantic review (32 pairs)
+- Reviewed all 32 laundry appliance / installation pairs in the category-first queue.
+- Added research/BUYER_INTENT_UK_LAUNDRY_32_PAIR_REVIEW_2026-12-03.csv and companion markdown report with provisional outcome, confidence and rationale.
+- Safeguards: slim-depth/shallow-depth can be aliases only with the same dimensional target; stacking kits are not automatically generic installation kits; inlet and drain hoses are distinct; heat-pump drying, auto dosing, steam, short cycles, spin noise and energy use are separate attributes; preserve exact washer-dryer wash/dry capacity pairs.
+- Evidence consulted: Euronics, Currys, Electrolux, LG UK support and UK appliance energy-label examples. This is editorial triage, not paired top-10 SERP confirmation. Original queue and source CSVs remain unchanged.
+- No guide/page creation, catalogue update, publication, redirect, PR, merge, CI/Actions or production changes. Next: verify paired SERP for proposed aliases and continue with next category from the 241-pair queue.
