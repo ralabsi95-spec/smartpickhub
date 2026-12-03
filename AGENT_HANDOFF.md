@@ -2475,3 +2475,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - SERP: 19 planning groups proxy-triaged but 0/19 verified Google top-10 overlap. 14/241 human-review pairs have proxy notes (4 consolidation + 9 technical + 1 mower quietness); 0/241 controlled paired Google top-10 captures verified.
 - Next: continue market-specific controlled SERP captures and semantic grouping, prioritizing the 19 merge candidates and technical compatibility distinctions. Do not create URLs, merge/delete source rows, or publish without the required approval/evidence gates.
 - No tests, GitHub Actions, PR, merge, production or `main` changes in this documentation update.
+
+
+## 3 December 2026 — high-priority SERP proxy follow-on (19 / 241)
+- Continued from the completed 241/241 semantic queue without repeating the previous 14 proxy-reviewed pairs.
+- Reviewed five new pairs from the unchanged human-review queue: US-SU-090/US-SB-001 (narrow-pit battery backup sump pumps); UK-WM-204/UK-WM-248 (stacking kit vs installation kit); US-WH-061/US-WH-062 (condensing vs non-condensing tankless heaters); US-SU-151/US-SU-152 (water-powered vs municipal-water-powered sump backup); UK-RF-234/UK-RF-248 (replacement shelf vs hinge).
+- Added `research/BUYER_INTENT_SERP_PROXY_HIGH_PRIORITY_5_PAIRS_2026-12-03.csv` and companion Markdown report.
+- Provisional outcomes: 3 likely-same-intent pairs (narrow-pit battery backup; washer/dryer stacking-kit wording; municipal-water-powered backup wording) and 2 keep-distinct pairs (opposite tankless heater architectures; different fridge-freezer spare-part types). These are page-treatment hypotheses, not final URL decisions.
+- Evidence: Liberty Pumps and Zoeller product/install documentation; Bosch UK accessory compatibility; PNNL/Rinnai/A.O. Smith tankless technology guidance; UK spare-parts model-identification guidance. The fridge-freezer phrases contain unrelated annual-energy-label wording and are flagged as noisy source phrases; original records remain untouched.
+- Proxy coverage is now **19/241 (7.9%)**. Controlled paired Google top-10 captures remain **0/241 verified**; no overlap percentages are claimed.
+- Updated consolidated status report: `research/BUYER_INTENT_5000_PROGRAMME_STATUS_2026-12-03.md` to reflect 19/241 proxy coverage.
+- No source phrases, canonical inventory, exact-duplicate register, semantic queue, owner disposition register, products, guides, ASINs, prices, affiliate links, pages, redirects, `main`, production, tests, Actions, PR, merge or deployment were changed/run.
+- Next: continue with the next unreviewed high-priority pairs from the queue, prioritising model/part compatibility and clear same-intent wording; then prepare a controlled Google SERP capture dataset. Never label discovery proxies as Google top-10 validation.
