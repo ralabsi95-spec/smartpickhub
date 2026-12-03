@@ -2689,3 +2689,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional arithmetic counters: UK **1,910**; US **1,797**; combined **3,707**; remaining to 2,500 per market: UK **590**, US **703**, combined **1,293**. These are unreconciled candidate totals, not globally unique or validated keyword counts.
 - No products, ASINs, direct affiliate URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main changes, PR, merge, deployment, GitHub Actions or interim tests.
 - Next: continue another distinct 100–200 phrase batch, then do global exact/semantic dedupe, priority SERP grouping and consolidated QA once at the end.
+
+
+## 3 December 2026 — US Batch 09: residential home standby generators (120 phrases)
+- Added `research/BUYER_INTENT_US_BATCH_09.csv` (US-HG-001–120) and `research/BUYER_INTENT_US_BATCH_09.md`.
+- Three groups: standby generator units (40), sizing/ATS/load-management/fuel system intent (40), compatible components/accessories/maintenance (40).
+- Normalized exact uniqueness: 120/120 within this batch, zero exact duplicates. No dedicated standby-generator cluster existed in the reviewed coverage inventory; this is distinct from UPS and portable power-station categories. Global historical CSV exact/semantic dedupe remains pending.
+- Sources: Generac sizing guide (9 Aug 2026), Generac installation guidance and FAQ, Consumer Reports generator guide (1 Oct 2026), OSHA generator safety fact sheet, and Generac standby buyer guide. Broad buying-guide competition exists; pursue only a model-/system-compatibility angle after SERP review.
+- Safety gates: no sizing from floor area alone; professional load assessment; exact ATS/service/utility match; permits and local NEC/NFPA/code compliance; qualified electrical/fuel installers; model-specific siting/clearances and accessory compatibility. No DIY wiring/gas installation advice or safety bypass.
+- Provisional arithmetic counters: UK **1,910**; US **1,917**; combined **3,827**; remaining to 2,500 per market: UK **590**, US **583**, combined **1,173**. Unreconciled candidate arithmetic only, not globally unique or validated keyword totals.
+- No product records, ASINs, direct Amazon URLs, prices, ratings, stock claims, images, guide drafts, publication, production/main edits, PR, merge, deployment, GitHub Actions or interim tests.
+- Next: another distinct 100–200 phrase batch; global dedupe, SERP grouping and consolidated QA remain deferred until the planned research run ends.
