@@ -2463,3 +2463,15 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Cumulative proxy review: 14/241 pairs touched; 241/241 semantic triage remains complete; 0/241 controlled Google pair captures claimed.
 - All original inventory, source phrases, queue, products/pages and production remain unchanged. No tests, Actions, PR, merge or deployment.
 - Next: continue remaining technical/intent pairs, then conduct controlled Google SERP capture and overlap analysis.
+
+
+## 3 December 2026 — consolidated 5,000 target status and handoff
+- Canonical status report: `research/BUYER_INTENT_5000_PROGRAMME_STATUS_2026-12-03.md`.
+- Audited corpus count: **5,670 exact-normalized unique candidate phrases** (UK 2,610; US 3,060) against 2,500 per market / 5,000 combined. This is 113.4% of the combined raw-candidate target, not 5,670 validated keywords or publishable opportunities.
+- Underlying rows: 4,677 across 67 batch/source CSVs plus a separate overlapping canonical inventory of 1,000 = 5,677 staged records; 7 exact duplicate excess rows in 7 US groups. No source phrase rows removed.
+- Canonical inventory market assignment is inferred as UK for reporting; source has no market field (989 explicit UK suffixes + 11 unsuffixed UK-context comparisons).
+- Historical census mismatch (prior claimed 68 source files / 4,827 rows vs current 67 / 4,677) is reclassified as a historical counting-method discrepancy after comparing snapshots: same 67 source paths and identical blobs. Do not restore or invent 150 rows.
+- Qualification: 495 semantic candidate pairs have dispositions: 19 merge candidates, 235 keep distinct, 241 review-only. The 241-pair human-review queue is categorized 241/241. Phrase routing: all 5,677 records routed, zero unclassified; 1,943 existing-guide, 634 adjacent review, 3,100 new-category candidate rows.
+- SERP: 19 planning groups proxy-triaged but 0/19 verified Google top-10 overlap. 14/241 human-review pairs have proxy notes (4 consolidation + 9 technical + 1 mower quietness); 0/241 controlled paired Google top-10 captures verified.
+- Next: continue market-specific controlled SERP captures and semantic grouping, prioritizing the 19 merge candidates and technical compatibility distinctions. Do not create URLs, merge/delete source rows, or publish without the required approval/evidence gates.
+- No tests, GitHub Actions, PR, merge, production or `main` changes in this documentation update.
