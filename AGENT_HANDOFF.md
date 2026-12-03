@@ -2181,3 +2181,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
 - Provisional arithmetic counters after this batch: UK 2,110; US 2,417; combined 4,527 / 5,000; remaining 473 (UK 390, US 83). These are raw candidate roll-forwards, not deduplicated/validated keyword counts.
 - Next: choose a further distinct UK category after coverage screening; complete repository-wide dedupe, SERP grouping and consolidated QA at the end of the research phase.
+
+
+## 3 December 2026 — UK Batch 14: washing machines and washer dryers (250 phrases)
+- Added `research/BUYER_INTENT_UK_BATCH_14.csv` (250 records, UK-WM-001–250) and `research/BUYER_INTENT_UK_BATCH_14.md`.
+- Five groups of 50: machine type/capacity; dimensions and compact/integrated fit; washer-dryer wash/dry capacity; energy/spin/noise/features; installation, stacking and compatible parts.
+- Normalized exact phrase uniqueness: 250/250 within this batch. Historical repository-wide exact/semantic dedupe remains pending; no global uniqueness claim.
+- Evidence: Which? washing machine and washer-dryer guides, European Commission energy-label explainer, UK legislation, Currys and Siemens UK guides. Broad test-led SERPs are established; potential differentiation is exact appliance fit, label interpretation, integrated installation and wash-vs-dry capacity.
+- Qualification gates: model-specific A–G label, kWh/100 cycles, litres/cycle, Eco 40–60 duration, spin class/noise; separate washer-dryer wash/dry ratings; exact dimensions including hoses/door protrusions/access route; integrated/freestanding fit; exact model-code compatibility for replacement parts. No unsupported savings/hygiene claims.
+- No product records, ASINs, Amazon links, prices, ratings, stock claims, images, guide drafts or publication. No main/production changes, PR, merge, deployment, GitHub Actions or interim tests.
+- Provisional arithmetic counters: UK 2,360; US 2,417; total 4,777 / 5,000; remaining 223 (UK 140, US 83). These are raw candidate roll-forwards, not reconciled unique or validated counts.
+- Next: continue UK with a distinct category, then run repository-wide exact/semantic dedupe, SERP grouping and one consolidated QA pass at research-phase end.
