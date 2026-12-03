@@ -53,7 +53,8 @@ Route totals count source records, including seven exact duplicate excess rows. 
 - Five additional high-priority pairs have discovery-proxy review: US narrow-pit battery backup sump pumps; UK washer/dryer stacking-kit wording; US condensing vs non-condensing tankless heaters; US water-powered vs municipal-water-powered sump backup; UK fridge-freezer replacement shelf vs hinge.
 - A further five UK appliance pairs have discovery-proxy review: portable/mobile AC synonyms (two pairs), slim-depth/shallow-depth washing-machine wording, and two washer-dryer facets (slim depth and heat-pump technology).
 - Five additional compatibility/door-fit pairs have discovery-proxy review: EcoFlow DELTA 2 vs DELTA 2 Max compatibility and capacity (UK), DELTA 3 vs DELTA 3 Plus and DELTA 2 vs DELTA 2 Max compatibility (US), and generic vs metal-front-door smart-lock intent (US). See `research/BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.md`.
-- Thus **29/241 (12.0%)** pairs from the 241-pair human-review queue have been touched in the current proxy pass (4 initial consolidation + 9 technical + 1 robot-mower quietness + 5 high-priority + 5 UK appliance follow-on + 5 compatibility/door-fit). This is not 29/241 Google-validated pairs.
+- One further UK network-switch pair has technical-intent review: generic 2.5GbE PoE vs explicit PoE++ (802.3bt). Keep PoE++ as a separate technical filter/section; compare standard per port, per-port power and total budget. See `research/BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.md`.
+- Thus **30/241 (12.4%)** pairs from the 241-pair human-review queue have been touched in the current proxy pass (4 initial consolidation + 9 technical + 1 robot-mower quietness + 5 high-priority + 5 UK appliance follow-on + 5 compatibility/door-fit + 1 PoE/PoE++ technical pair). This is not 29/241 Google-validated pairs.
 - **Controlled paired Google top-10 captures: 0/241 verified.** No overlap percentage is claimed. Search snippets and general web pages are not substitutes for paired top-10 organic URL sets.
 
 ## What is complete, partial, pending, unknown
@@ -68,7 +69,7 @@ Route totals count source records, including seven exact duplicate excess rows. 
 
 ### Partial / provisional
 - Market progress exceeds the arithmetic 2,500-per-market target, but final qualified opportunity count is not established.
-- 29/241 pairs have preliminary SERP-proxy research notes.
+- 30/241 pairs have preliminary SERP-proxy research notes.
 - 19 planning groups have preliminary intent triage, but no paired top-10 proof.
 - 3,100 new-category and 634 adjacent routes need evidence-led grouping and editorial approval.
 
@@ -90,4 +91,12 @@ Route totals count source records, including seven exact duplicate excess rows. 
 This snapshot is documentation only. Original phrase files, canonical inventory, exact-duplicate register, semantic queue, owner disposition register, route files, products, guides, affiliate links, URL map, `main` and production are not changed. No tests, GitHub Actions, PR, merge or deployment are run as part of this status update.
 
 ## Next execution priority
-Continue with evidence-based SERP grouping, not more raw phrase accumulation for its own sake. Latest proxy batches include the high-priority five-pair, UK-appliance five-pair, and compatibility/door-fit five-pair reviews. The newest files are `research/BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.md` and its CSV companion. Combined proxy coverage is 29/241; these remain discovery-proxy findings, not controlled Google overlap. Prioritize unresolved technical compatibility pairs and the 19 merge candidates; then complete controlled market-specific Google captures and derive the final canonical page map. Preserve all source records until the owner-approved disposition is recorded.
+Continue with evidence-based SERP grouping, not more raw phrase accumulation for its own sake. Latest proxy batches include the high-priority five-pair, UK-appliance five-pair, and compatibility/door-fit five-pair reviews. The newest files are `research/BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.md` and its CSV companion. Counted queue-pair proxy coverage is 30/241; these remain discovery-proxy findings, not controlled Google overlap. Prioritize unresolved technical compatibility pairs and the 19 merge candidates; then complete controlled market-specific Google captures and derive the final canonical page map. Preserve all source records until the owner-approved disposition is recorded.
+
+
+## Additional follow-on — UK 2.5GbE PoE / PoE++ pair
+- Reviewed queue pair UK-NS-008 vs UK-NS-010 from the existing 2.5GbE switch seed file.
+- Decision: KEEP_DISTINCT at technical-intent level (high confidence). Generic PoE can denote IEEE 802.3af/at/bt; PoE++ specifically requires 802.3bt capability and changes the compatible switch/endpoint shortlist. Treat as a distinct filter/section in a broader guide; separate URL requires paired Google SERP evidence.
+- Added `research/BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report. Manufacturer evidence: NETGEAR MS108EUP and TP-Link UK TL-SG105PP-M2 documentation.
+- Counted queue-pair proxy notes: **30/241 (12.4%)**; controlled paired Google top-10 captures remain **0/241 verified**. This counter reflects the specifically tracked queue-pair proxy ledger; category-level batch reviews elsewhere in `research/` are not added to this percentage until a full composite-key reconciliation prevents double-counting.
+- No original phrase, batch source, semantic queue, canonical inventory, owner disposition, products, pages, affiliate URLs, `main`, production, tests or Actions changed.
