@@ -2140,3 +2140,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional counters: UK 1,910; US 1,797; total 3,707; remaining 590 UK / 703 US. Raw unreconciled arithmetic only.
 - No product/page draft, publication, production/main change, PR, merge, deployment, Actions or interim tests.
 - Next: choose another distinct US category for a 100–200 phrase batch; hold global dedupe, SERP validation and consolidated QA until the planned research run ends.
+
+
+## 3 December 2026 — US Batch 09 handoff (120 standby-generator phrases)
+- Files: `research/BUYER_INTENT_US_BATCH_09.csv` and `research/BUYER_INTENT_US_BATCH_09.md`; coverage code US-HG / US-09.
+- 120 candidates: 40 generator unit intents, 40 sizing/system configuration intents, 40 ATS/components/maintenance intents. IDs US-HG-001–120.
+- Normalized exact uniqueness 120/120 within batch. Coverage inventory contained no dedicated standby generator cluster; UPS and portable power stations are separate. Global historical CSV exact/semantic dedupe still pending.
+- Evidence/safety gates documented in note: professional load assessment; exact ATS/service/fuel compatibility; permits/local code; licensed electrical/fuel installation; current siting/clearance; exact model-specific parts. No DIY wiring/gas instructions.
+- Provisional counters: UK 1,910; US 1,917; total 3,827; remaining UK 590 / US 583. Arithmetic candidate totals only.
+- No catalogue, page, publication, production/main, PR/merge/deployment, Actions or interim tests.
+- Next: continue a distinct 100–200 phrase batch; finish repository-wide dedupe and consolidated QA at end.
