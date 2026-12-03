@@ -2297,3 +2297,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Decision rationale: avoid duplicate guide concepts while preserving traceability and avoiding false merges where product fitment, compatibility, model, size, performance or installation intent differs.
 - Supporting decision note: `research/BUYER_INTENT_SEMANTIC_OWNER_DECISION_2026-12-03.md`.
 - Next: perform SERP overlap validation across the 19 planning groups; then cluster unresolved 241 pairs and the 3,100 new-category / 634 adjacent-review records. Maintain research-only scope and defer comprehensive QA until the agreed final pass.
+
+
+## 3 December 2026 — preliminary SERP intent triage (research only)
+- Reviewed all 19 owner-approved planning pairs against targeted web evidence and recorded first-pass intent classification in research/BUYER_INTENT_SERP_OVERLAP_TRIAGE_19_GROUPS_2026-12-03.csv, with rationale and source URLs per group.
+- Added research/BUYER_INTENT_SERP_OVERLAP_TRIAGE_2026-12-03.md documenting the evidence standard and next gate.
+- This is preliminary: 0/19 groups have verified top-10 URL overlap because this pass did not capture comparable first-page URL sets for both exact queries. No group is marked confirmed.
+- Most pairs are provisionally aligned as same-intent wording variants; groups 10–13 are only same-capacity wording variants and must remain distinct across 40/50/55/80-gallon capacities unless a separate size-hub decision is evidence-led.
+- Original source CSVs and owner disposition register remain unchanged. No dedupe, deletion, redirect, guide/page creation, catalogue change, PR, merge, tests/Actions, Cloudflare or production operation occurred.
+- Next: capture paired market-specific top-10 URLs for all 19 exact query pairs; record overlap/page types and make final consolidate/separate/human-review decisions. Then process the 241 human-review pairs by category.
