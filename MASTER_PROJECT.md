@@ -2874,3 +2874,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Key safeguards: portable/mobile aliases only when task and numeric capacity match; keep quietness/inverter/sleep/fan/timer/Wi-Fi attributes distinct; preserve numeric capacity and room constraints; keep brand-specific Meaco/EcoAir/ElectriQ/AEG compatibility and accessory purchases distinct; do not conflate complete units with hose/drain/filter/remote/wheel/storage accessories.
 - Provisional outcomes are editorial triage only and are not confirmed by paired top-10 SERP overlap. The original 241-row queue and all source files remain unchanged. No guide/page creation, catalogue update, publication, redirect, PR, merge, tests/Actions or production change.
 - Next: capture paired UK top-10 results for proposed aliases, then proceed to refrigeration and laundry pair groups. Verify exact part/model numbers before any accessory recommendations.
+
+
+## 3 December 2026 — UK refrigeration semantic review (32 pairs)
+- Reviewed all 32 fridge/freezer pairs in the provisional category-first queue.
+- Added research/BUYER_INTENT_UK_REFRIGERATION_32_PAIR_REVIEW_2026-12-03.csv and its companion markdown report with provisional outcomes, confidence and rationale.
+- Safeguards: preserve plumbed vs refillable-tank distinctions; do not assume French-door/four-door/multi-door are universally equivalent; keep frost-free distinct from low-frost; separate annual kWh from noise; distinguish dispenser/ice-maker/door-alarm/counter-depth constraints; keep replacement shelves, hinges, water filters and temperature sensors as separate exact-part tasks.
+- Evidence was drawn from LG, Currys, Bosch and Euronics UK buying guides. This is editorial triage, not paired top-10 SERP confirmation. Original queue and source CSVs remain unchanged.
+- No guide/page creation, redirect, catalogue update, publication, PR, merge, CI/Actions or production changes. Next: paired SERP validation for proposed aliases, then continue with the 32 laundry pairs.
