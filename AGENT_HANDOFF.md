@@ -2264,3 +2264,5 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Historical source census discrepancy remains OPEN: prior census 68 batch/source CSVs / 4,827 rows; current inventory 67 batch/source CSVs / 4,677 rows plus separate 1,000-row canonical inventory. The 150 rows / one source file have not been identified; no records invented or silently restored.
 - No production/main, guide/product/catalogue, affiliate, sitemap, Cloudflare, deployment, PR, merge, Actions or test changes. Research branch only.
 - Next: resolve the 678 unmapped rows and remaining 468 semantic pairs, then reconstruct the prior census path list before any final count is certified.
+
+- Extracted the 678 unresolved route records into `research/BUYER_INTENT_UNMAPPED_PHRASE_ROUTING_REVIEW_2026-12-03.csv` (678 rows; all marked OPEN) so the remaining manual routing work is isolated and can be continued without scanning all 5,677 rows again.
