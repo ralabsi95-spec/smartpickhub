@@ -2858,3 +2858,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Most pairs are provisionally aligned as same-intent wording variants; groups 10–13 are only same-capacity wording variants and must remain distinct across 40/50/55/80-gallon capacities unless a separate size-hub decision is evidence-led.
 - Original source CSVs and owner disposition register remain unchanged. No dedupe, deletion, redirect, guide/page creation, catalogue change, PR, merge, tests/Actions, Cloudflare or production operation occurred.
 - Next: capture paired market-specific top-10 URLs for all 19 exact query pairs; record overlap/page types and make final consolidate/separate/human-review decisions. Then process the 241 human-review pairs by category.
+
+
+## 3 December 2026 — 241-pair category-first review queue
+- Extracted exactly 241 REVIEW_ONLY/HUMAN_REVIEW pairs from the existing 495-pair semantic review file and created research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv.
+- Added research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.md with provisional category counts and a safe review order.
+- Category assignment is heuristic routing only; it does not change any existing disposition or recommend a merge. The full source phrase, source path, IDs, existing rationale and market are preserved in the new queue.
+- Source semantic review file and original batch CSVs remain unchanged. No final semantic decisions, page creation, publishing, tests/Actions, PR, merge or production changes occurred.
+- Next: review coherent groups in batches, beginning with large appliance clusters (portable AC, refrigeration, laundry, water heaters), then sump pumps and smaller accessory/device groups. For each pair, inspect the differing qualifier and market-specific SERP before deciding consolidate/separate/hold.
