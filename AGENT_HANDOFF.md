@@ -2150,3 +2150,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Provisional counters: UK 1,910; US 1,917; total 3,827; remaining UK 590 / US 583. Arithmetic candidate totals only.
 - No catalogue, page, publication, production/main, PR/merge/deployment, Actions or interim tests.
 - Next: continue a distinct 100–200 phrase batch; finish repository-wide dedupe and consolidated QA at end.
+
+
+## 3 December 2026 — US Batch 10 handoff (250 water-heater phrases)
+- Files: `research/BUYER_INTENT_US_BATCH_10.csv` and `research/BUYER_INTENT_US_BATCH_10.md`; coverage code US-WH / US-10.
+- 250 phrases in five 50-phrase groups: storage tank, tankless, heat pump/hybrid, point-of-use/specialty, and parts/accessories. IDs US-WH-001–250.
+- Normalized exact uniqueness 250/250 within batch. No dedicated water-heating cluster existed in coverage; US-WT is filtration/treatment and not overlap. Global historical exact/semantic dedupe remains pending.
+- Evidence/safety gates in note. Compare UEF only within relevant product classes; verify FHR/GPM at temperature rise, HPWH air/ambient/condensate/electrical constraints, tankless panel/fuel/venting and model-specific accessory fit. Qualified installation required.
+- Provisional counters: UK 1,910; US 2,167; total 4,077; remaining UK 590 / US 333. Arithmetic candidate totals only.
+- No catalogue/page/publication/production changes, PR, merge, deployment, Actions or interim tests.
+- Next: continue a distinct 200–400 phrase batch; perform repository-wide exact/semantic dedupe and consolidated QA at research-run end.
