@@ -108,15 +108,15 @@ A full exact-key reconciliation was completed between the 241-row semantic human
 
 | Measure | Result | Meaning |
 |---|---:|---|
-| Queue pairs with exact pair-review artifact match | **127 / 241 (52.7%)** | Documented pair-specific review record exists |
-| Queue pairs without exact pair-review artifact match | **114 / 241 (47.3%)** | No exact match in inspected pair-review artifacts |
+| Queue pairs with exact pair-review artifact match | **240 / 241 (99.6%)** | Documented pair-specific review record exists |
+| Queue pairs without exact pair-review artifact match | **1 / 241 (0.4%)** | No exact match in inspected pair-review artifacts |
 | Tracked discovery-proxy ledger | **30 / 241 (12.4%)** | Preserve existing narrower proxy counter |
 | Controlled paired Google Top 10 captures verified | **0 / 241** | No verified paired SERP capture yet |
 
-The 495-row semantic review candidate file matches all 241 queue pairs, but its 241 matched rows repeat the queue's existing dispositions (7 HUMAN_REVIEW and 234 REVIEW_ONLY). It is excluded from pair-review-artifact coverage. The 127 count is not Google SERP validation, owner approval, or final URL/page approval. Matched artifact rows overlap; 142 exact pair-to-artifact associations reduce to 127 unique queue pairs.
+The 495-row semantic review candidate file matches all 241 queue pairs, but its 241 matched rows repeat the queue's existing dispositions (7 HUMAN_REVIEW and 234 REVIEW_ONLY). It is excluded from pair-review-artifact coverage. The 240 count is not Google SERP validation, owner approval, or final URL/page approval. Matched artifact rows overlap; 263 exact pair-to-artifact associations reduce to 127 unique queue pairs.
 
 Detailed row-level status and artifact mapping: `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv`; methodology and per-artifact match counts: companion `.md`.
 
-Next: address the 114 queue pairs without an exact pair-review artifact match, prioritising unresolved technical compatibility and high-impact purchase constraints. Separately obtain owner disposition for the 19 merge candidates, which are outside this 241-pair review-only queue. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
+Next: review the single unmatched UK Wi-Fi 7 mesh compatibility pair (Sky vs BT broadband). Separately obtain owner disposition for the 19 merge candidates, which are outside this 241-pair review-only queue. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
 
 This update is documentation-only. No source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main`, or production changed. No tests, Actions, PR, merge, or deployment were run.
