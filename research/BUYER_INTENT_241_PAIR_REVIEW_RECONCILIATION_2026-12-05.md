@@ -43,7 +43,7 @@ Other review-like files were inspected but yielded no exact composite-key match 
 ## Interpretation and next action
 1. Treat 127/241 as **pair-review artifact coverage**, not completed SERP validation.
 2. Keep 30/241 as the narrower tracked discovery-proxy count until its own ledger is explicitly reconciled and redefined.
-3. Work next on the 114 unmatched queue pairs, prioritising the 19 merge candidates and high-impact technical compatibility questions.
+3. Work next on the 114 unmatched queue pairs, prioritising unresolved technical compatibility and high-impact purchase constraints. Separately obtain owner disposition for the 19 merge candidates; they are not part of this 241-pair review-only queue.
 4. Before any URL consolidation or page creation, obtain controlled market-specific Google Top 10 URL sets and calculate overlap.
 5. Preserve all original phrase rows and existing decisions; no owner disposition or page approval is implied.
 
