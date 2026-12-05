@@ -100,3 +100,23 @@ Continue with evidence-based SERP grouping, not more raw phrase accumulation for
 - Added `research/BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report. Manufacturer evidence: NETGEAR MS108EUP and TP-Link UK TL-SG105PP-M2 documentation.
 - Counted queue-pair proxy notes: **30/241 (12.4%)**; controlled paired Google top-10 captures remain **0/241 verified**. This counter reflects the specifically tracked queue-pair proxy ledger; category-level batch reviews elsewhere in `research/` are not added to this percentage until a full composite-key reconciliation prevents double-counting.
 - No original phrase, batch source, semantic queue, canonical inventory, owner disposition, products, pages, affiliate URLs, `main`, production, tests or Actions changed.
+
+
+## Reconciliation update — 5 December 2026
+
+A full exact-key reconciliation was completed between the 241-row semantic human-review queue and the pair-specific review artifacts in `research/`. Matching used market, both pair IDs and both exact source-file paths; A/B reversal was accepted. Duplicate artifact coverage was collapsed to unique queue pairs.
+
+| Measure | Result | Meaning |
+|---|---:|---|
+| Queue pairs with exact pair-review artifact match | **127 / 241 (52.7%)** | Documented pair-specific review record exists |
+| Queue pairs without exact pair-review artifact match | **114 / 241 (47.3%)** | No exact match in inspected pair-review artifacts |
+| Tracked discovery-proxy ledger | **30 / 241 (12.4%)** | Preserve existing narrower proxy counter |
+| Controlled paired Google Top 10 captures verified | **0 / 241** | No verified paired SERP capture yet |
+
+The 495-row semantic review candidate file matches all 241 queue pairs, but its 241 matched rows repeat the queue's existing dispositions (7 HUMAN_REVIEW and 234 REVIEW_ONLY). It is excluded from pair-review-artifact coverage. The 127 count is not Google SERP validation, owner approval, or final URL/page approval. Matched artifact rows overlap; 142 exact pair-to-artifact associations reduce to 127 unique queue pairs.
+
+Detailed row-level status and artifact mapping: `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv`; methodology and per-artifact match counts: companion `.md`.
+
+Next: address the 114 queue pairs without an exact pair-review artifact match, prioritising the 19 merge candidates and technical compatibility questions. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
+
+This update is documentation-only. No source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main`, or production changed. No tests, Actions, PR, merge, or deployment were run.
