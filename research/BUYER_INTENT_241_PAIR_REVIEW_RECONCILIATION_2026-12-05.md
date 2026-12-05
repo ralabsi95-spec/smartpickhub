@@ -1,26 +1,34 @@
 # 241-pair review-artifact reconciliation — 5 December 2026
 
-## Scope and method
+## Scope and matching method
 - Branch: `research/buyer-intent-1000-batch-01` only.
-- Queue source: `research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv` (241 records).
-- Matching key: exact market + pair IDs + both exact source-file paths; reversed A/B order was also accepted where applicable.
-- The 495-row `BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv` was checked separately. It matches all 241 queue records, but its matched dispositions are exactly the queue's existing classification: 7 `HUMAN_REVIEW` and 234 `REVIEW_ONLY`. It is therefore a source/queue mirror, not a new pair-review artifact, and is excluded from the 127 count.
-- The category-specific and pair-review artifacts below produced **127 unique exact queue-pair matches**. Their overlaps were deduplicated by the composite key. The remaining **114 queue pairs have no exact match in the inspected pair-review artifacts**.
-- This measures existence of a pair-specific review record, not owner approval and not controlled Google SERP validation. Review files with `CATEGORY_SOURCES_REVIEWED_SERP_OVERLAP_NOT_FULLY_VERIFIED` explicitly retain that limitation.
+- Queue source: `research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv` (241 rows).
+- Primary match: exact market + both pair IDs + both exact phrase strings after case/whitespace normalization; reversed A/B ordering was accepted.
+- Where a review artifact supplied source-file paths, those paths were also checked against the queue. Some category review CSVs do not contain source-path columns, so exact market + pair IDs + phrase text was used rather than incorrectly excluding those records.
+- Matching did not rely on pair IDs alone. The reconciliation CSV records every queue pair, its source paths and phrases, match state, artifact labels, and matching basis.
+- The 495-row `BUYER_INTENT_SEMANTIC_REVIEW_PAIRS_2026-12-03.csv` matches all 241 queue pairs but its matched dispositions exactly repeat the existing queue classification (7 `HUMAN_REVIEW`, 234 `REVIEW_ONLY`). It is a classification mirror, not a new pair-review artifact, and is excluded from the 240 count.
 
-## Results
+## Reconciled results
 - Queue pairs: **241**
-- Unique pairs with an exact pair-review artifact match: **127 / 241 (52.7%)**
-- Queue pairs without an exact pair-review artifact match: **114 / 241 (47.3%)**
-- Baseline semantic queue mirror: **241 / 241**, excluded from pair-review coverage as it repeats the existing classification.
+- Unique pairs with at least one exact pair-review artifact match: **240 / 241 (99.6%)**
+- Queue pairs without a matching pair-review artifact: **1 / 241 (0.4%)**
+- Matched artifact-row associations: **263**, deduplicated to 240 unique queue pairs.
+- Existing tracked discovery-proxy ledger: **30 / 241 (12.4%)**. Keep this narrower counter separate.
 - Controlled paired Google Top 10 captures verified: **0 / 241**.
-- Existing tracked discovery-proxy ledger remains **30 / 241 (12.4%)**. Do not replace that narrower proxy metric with the 127 pair-review-record metric.
 
-## Matched artifacts (exact composite-key matches)
-| Artifact | Exact queue-pair matches |
+## The single unmatched pair
+| Market | Pair IDs | Phrase A | Phrase B | Source |
+|---|---|---|---|---|
+| UK | `NW-024 / NW-025` | Wi-Fi 7 mesh compatible with Sky broadband UK | Wi-Fi 7 mesh compatible with BT broadband UK | `research/BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` |
+
+This is the only queue row without a matching pair-specific review artifact after matching the available pair review files. It should be reviewed next; no decision is implied by this reconciliation.
+
+## Pair-specific review artifacts and exact queue matches
+| Artifact | Matched rows |
 |---|---:|
 | `BUYER_INTENT_CROSS_SOURCE_PAIR_REVIEW_2026-12-03.csv` | 7 |
 | `BUYER_INTENT_ECOFLOW_2_PAIR_REVIEW_2026-12-03.csv` | 2 |
+| `BUYER_INTENT_ERGONOMIC_CHAIRS_6_PAIR_REVIEW_2026-12-03.csv` | 6 |
 | `BUYER_INTENT_FINAL_26_PAIR_REVIEW_2026-12-03.csv` | 25 |
 | `BUYER_INTENT_SERP_PROXY_COMPATIBILITY_5_PAIRS_2026-12-03.csv` | 5 |
 | `BUYER_INTENT_SERP_PROXY_HIGH_PRIORITY_5_PAIRS_2026-12-03.csv` | 5 |
@@ -28,24 +36,30 @@
 | `BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.csv` | 1 |
 | `BUYER_INTENT_UK_BABY_MONITORS_5_PAIR_REVIEW_2026-12-03.csv` | 5 |
 | `BUYER_INTENT_UK_BLENDERS_FOOD_PROCESSORS_RICE_COOKERS_6_PAIR_REVIEW_2026-12-03.csv` | 6 |
+| `BUYER_INTENT_UK_COMPUTER_PERIPHERALS_AUDIO_4_PAIR_REVIEW_2026-12-03.csv` | 4 |
 | `BUYER_INTENT_UK_GARDEN_9_PAIR_REVIEW_2026-12-03.csv` | 9 |
 | `BUYER_INTENT_UK_HOUSEHOLD_APPLIANCES_20_PAIR_REVIEW_2026-12-03.csv` | 20 |
+| `BUYER_INTENT_UK_LAUNDRY_32_PAIR_REVIEW_2026-12-03.csv` | 32 |
+| `BUYER_INTENT_UK_PORTABLE_AC_46_PAIR_REVIEW_2026-12-03.csv` | 46 |
 | `BUYER_INTENT_UK_PRESSURE_WASHERS_4_PAIR_REVIEW_2026-12-03.csv` | 4 |
+| `BUYER_INTENT_UK_REFRIGERATION_32_PAIR_REVIEW_2026-12-03.csv` | 32 |
 | `BUYER_INTENT_UK_TRAVEL_9_PAIR_REVIEW_2026-12-03.csv` | 9 |
 | `BUYER_INTENT_US_GARAGE_THERMOSTAT_RO_13_PAIR_REVIEW_2026-12-03.csv` | 13 |
 | `BUYER_INTENT_US_HOME_STANDBY_GENERATORS_5_PAIR_REVIEW_2026-12-03.csv` | 5 |
 | `BUYER_INTENT_US_SUMP_PUMP_8_PAIR_REVIEW_2026-12-03.csv` | 8 |
-| `BUYER_INTENT_US_WATER_HEATERS_14_PAIR_REVIEW_2026-12-03.csv` | 13 |
-| **Unique queue pairs after overlap removal** | **127** |
+| `BUYER_INTENT_US_WATER_HEATERS_14_PAIR_REVIEW_2026-12-03.csv` | 14 |
+| **Total artifact-row associations** | **263** |
+| **Unique queue pairs after overlap removal** | **240** |
 
-Other review-like files were inspected but yielded no exact composite-key match in this queue: ergonomic chairs, SERP overlap planning groups, initial SERP candidates, technical proxy nine, robot-mower quietness, computer peripherals/audio, laundry, portable AC, refrigeration, unmapped phrase routing. A zero exact match does not mean the file is invalid; it means its records cannot be safely assigned to this 241-pair queue with the specified key.
+Other inspected review-like artifacts with no exact match in this queue include SERP overlap planning groups, initial SERP candidates, technical proxy nine, robot-mower quietness, and unmapped phrase routing. A zero match means no exact queue pair was found, not that the artifact is invalid.
 
-## Interpretation and next action
-1. Treat 127/241 as **pair-review artifact coverage**, not completed SERP validation.
-2. Keep 30/241 as the narrower tracked discovery-proxy count until its own ledger is explicitly reconciled and redefined.
-3. Work next on the 114 unmatched queue pairs, prioritising unresolved technical compatibility and high-impact purchase constraints. Separately obtain owner disposition for the 19 merge candidates; they are not part of this 241-pair review-only queue.
-4. Before any URL consolidation or page creation, obtain controlled market-specific Google Top 10 URL sets and calculate overlap.
-5. Preserve all original phrase rows and existing decisions; no owner disposition or page approval is implied.
+## Interpretation and next steps
+1. The **240/241** figure is pair-review-artifact coverage, not controlled SERP validation or owner approval.
+2. Keep **30/241** as the specifically tracked discovery-proxy counter.
+3. Review the single unmatched Wi-Fi 7 mesh compatibility pair (Sky vs BT broadband).
+4. Separately retain owner disposition for the 19 merge candidates; they are not part of this 241-pair review-only queue.
+5. Obtain controlled market-specific Google Top 10 URL sets and calculate organic URL overlap before URL consolidation or page creation.
+6. Preserve all source phrase records until evidence and owner approval are recorded.
 
 ## Change control
 Reconciliation is documentation-only. No source phrase data, semantic queue, products, guides, affiliate links, URL map, `main`, or production were changed. No tests, GitHub Actions, PR, merge, or deployment were run.
