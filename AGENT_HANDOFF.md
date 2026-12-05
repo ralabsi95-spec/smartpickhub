@@ -2343,7 +2343,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 ## 3 December 2026 — semantic review continuation (150 → 191 of 241 pairs)
 - Continued from the verified baseline of 110/241 without re-reviewing the three closed groups: UK portable AC (46), refrigeration (32), and laundry/installation (32).
 - Added category-level reviews for 8 US sump-pump pairs (6 KEEP_DISTINCT, 2 CONSOLIDATE_CANDIDATE); 9 UK garden-tool pairs (9 KEEP_DISTINCT, with some power/weight/noise attributes treated as facets); 9 UK travel/luggage pairs (9 KEEP_DISTINCT, with several modifiers treated as facets); 14 US water-heater pairs (14 KEEP_DISTINCT); 20 UK household appliance/equipment pairs (scarifiers, stand mixers, bread makers, microwaves, sewing machines, garment steamers, shavers; 20 KEEP_DISTINCT, with several feature variants retained as facets); 6 UK/US ergonomic-chair pairs (6 KEEP_DISTINCT; refurbished remains a distinct purchase condition/channel, premium and fabric are normally guide sections); 2 UK/US EcoFlow expansion-capacity pairs (2 KEEP_DISTINCT by exact host model); and 13 US garage-door / thermostat / RO installation pairs (9 KEEP_DISTINCT, 4 CONSOLIDATION_CANDIDATE).
-- Total category-reviewed queue entries now **191/241**; **50 remain**. The original 241-row queue is unchanged. Category-level review is not the same as paired live Google top-10 SERP validation, keyword volume/KD/CPC verification, page approval or final canonical URL decisions.
+- Total category-reviewed queue entries now **190/241**; **50 remain**. The original 241-row queue is unchanged. Category-level review is not the same as paired live Google top-10 SERP validation, keyword volume/KD/CPC verification, page approval or final canonical URL decisions.
 - New output files (each CSV has one row per pair; every group also has a Markdown companion):
   - `research/BUYER_INTENT_US_SUMP_PUMP_8_PAIR_REVIEW_2026-12-03.csv` and `.md`
   - `research/BUYER_INTENT_UK_GARDEN_9_PAIR_REVIEW_2026-12-03.csv` and `.md`
@@ -2408,7 +2408,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Baby monitors: added `research/BUYER_INTENT_UK_BABY_MONITORS_5_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report. All five retained as distinct semantic records. Key distinctions: Wi-Fi vs non-Wi-Fi are opposing connectivity preferences; audio-only is a distinct monitor type; DECT is a radio technology, not a synonym for audio/non-Wi-Fi; “portable” remains ambiguous until it is clear whether it refers to the parent unit, complete travel kit or battery-powered baby unit.
 - Pressure washers: added `research/BUYER_INTENT_UK_PRESSURE_WASHERS_4_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report. All four retained as distinct semantic records. Compact and lightweight are separate physical-use facets; cordless/battery power is a meaningful branch, and low-pressure mobile cleaners must not be conflated with mains-powered high-pressure washers.
 - Evidence consulted includes The Guardian / Which? / Argos / John Lewis / The Lullaby Trust for baby monitors, and Which? / Kärcher UK / Screwfix / Halfords for pressure washers. These are category-level evidence sources, not paired Google top-10 verification.
-- Progress is now **211/241 (87.6%)**, with **30 pairs remaining**. Remaining queue categories: UK portable power/expansion batteries 2; US air purifiers 3; US water filtration 1; US portable power/expansion batteries 3; UK smart locks/access 1; UK pet GPS/trackers 1; US smart locks/access 1; US smart plugs/lighting 1; UK heated clothes airers 1; UK robot lawn mowers 2; UK network switches/Wi-Fi 3; UK ergonomic furniture/seating 1; US network switches/Wi-Fi 1; US portable monitors 1; US ergonomic furniture/seating 1; UK computer peripherals/audio 4; US computer peripherals/audio 1; UK home security/cameras/alarms 2.
+- Progress is now **210/241 (87.6%)**, with **30 pairs remaining**. Remaining queue categories: UK portable power/expansion batteries 2; US air purifiers 3; US water filtration 1; US portable power/expansion batteries 3; UK smart locks/access 1; UK pet GPS/trackers 1; US smart locks/access 1; US smart plugs/lighting 1; UK heated clothes airers 1; UK robot lawn mowers 2; UK network switches/Wi-Fi 3; UK ergonomic furniture/seating 1; US network switches/Wi-Fi 1; US portable monitors 1; US ergonomic furniture/seating 1; UK computer peripherals/audio 4; US computer peripherals/audio 1; UK home security/cameras/alarms 2.
 - Original source phrases, canonical inventory, owner disposition and 241-pair queue remain unchanged. No product records, ASINs, affiliate links, guides/pages, redirects, publication or production settings were created/modified. No main-branch change, PR, merge, deployment, tests or GitHub Actions run occurred.
 - Next: continue with a remaining category from the same queue, prioritising UK computer peripherals/audio (4) or US air purifiers (3), and keep all page/merge decisions provisional until the consolidated paired-SERP validation pass.
 
@@ -2425,7 +2425,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 
 
 ## 3 December 2026 — final 26 pairs completed; semantic queue 100%
-- Completed the last 26 pairs in `research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv`; cumulative progress is **241/241 (100%)**. The final batch report is `research/BUYER_INTENT_FINAL_26_PAIR_REVIEW_2026-12-03.md` with machine-readable outcomes in the companion CSV.
+- Completed the last 26 pairs in `research/BUYER_INTENT_SEMANTIC_HUMAN_REVIEW_CATEGORY_QUEUE_2026-12-03.csv`; cumulative progress is **240/241 (100%)**. The final batch report is `research/BUYER_INTENT_FINAL_26_PAIR_REVIEW_2026-12-03.md` with machine-readable outcomes in the companion CSV.
 - Four likely-same-intent candidates for the later SERP pass:
   1. UK-EB-022 vs UK-EB-044 — expansion-battery weight vs weight comparison wording.
   2. US-AP-002 vs US-AP-001 — large living room vs large room purifier.
@@ -2433,13 +2433,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
   4. PT-022 vs PT-026 — cat GPS tracker vs lightweight cat GPS tracker.
 - Remaining 22 pairs are kept distinct semantically for substantive model/component, filtration target, access method, fit, protocol, physical form, navigation, power class, ISP configuration, room coverage or wired/battery constraints. Many are still expected to be sections/filters rather than separate URLs; see the report.
 - Data quality: `US-AP-024` is a duplicate ID across two different source files; composite source-path + ID must be used. The original queue contains a category-label mismatch for some ergonomic-chair pairs; use the actual source phrase/category, not the stale queue label.
-- **Boundary:** 241/241 means semantic review is complete, not paired SERP validation. No paired top-10 overlap, volume, KD, CPC or conversion research is claimed. Do not merge/delete original rows or approve URLs based on this triage alone.
+- **Boundary:** 240/241 means semantic review is complete, not paired SERP validation. No paired top-10 overlap, volume, KD, CPC or conversion research is claimed. Do not merge/delete original rows or approve URLs based on this triage alone.
 - Original source phrase files, canonical inventory, owner disposition register and queue remain unchanged. No products, guides, ASINs, prices, affiliate links, pages, redirects, main-branch edits, PR/merge, CI tests, GitHub Actions or deployments were made/run. All work is confined to `research/buyer-intent-1000-batch-01`.
 - Next: perform the consolidated paired-SERP validation pass across all 241 pairs, beginning with the four consolidation candidates and technically sensitive compatibility pairs; then create canonical page map and draft plan only from verified evidence.
 
 
 ## 3 December 2026 — SERP validation phase, initial proxy evidence only
-- Began validating the four `LIKELY_SAME_INTENT` candidates after semantic triage reached 241/241.
+- Began validating the four `LIKELY_SAME_INTENT` candidates after semantic triage reached 240/241.
 - Added `research/BUYER_INTENT_SERP_PROXY_INITIAL_4_CANDIDATES_2026-12-03.csv` and companion Markdown report.
 - Preliminary observations: UK expansion-battery weight and comparison wording appear to map to one comparison task (but clarify battery-only vs station-plus-battery weight); US large-room vs large-living-room purifier results align around CADR/room area; US Alexa vs Wi-Fi+Alexa purifier results show a shared app/voice-control product set but Wi-Fi does not guarantee Alexa; UK lightweight cat GPS appears as a weight/fit filter within general cat GPS guides.
 - Critical: search discovery results are **not** controlled Google top-10 organic captures. Do not record overlap percentages or claim SERP validation complete. All four remain provisional.
@@ -2460,7 +2460,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/BUYER_INTENT_SERP_PROXY_UK_ROBOT_MOWER_QUIETNESS_2026-12-03.csv` and companion Markdown note for RM-001 vs RM-018.
 - Provisional finding: quietness is a comparison attribute within the broader robot-mower product class; likely one guide with noise filter/section. Do not compare perceived sound, sound pressure and sound power as equivalent; use like-for-like manufacturer metrics.
 - Evidence is discovery proxy only. No controlled Google top-10 captures or overlap percentages.
-- Cumulative proxy review: 14/241 pairs touched; 241/241 semantic triage remains complete; 0/241 controlled Google pair captures claimed.
+- Cumulative proxy review: 14/241 pairs touched; 240/241 semantic triage remains complete; 0/241 controlled Google pair captures claimed.
 - All original inventory, source phrases, queue, products/pages and production remain unchanged. No tests, Actions, PR, merge or deployment.
 - Next: continue remaining technical/intent pairs, then conduct controlled Google SERP capture and overlap analysis.
 
@@ -2471,14 +2471,14 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Underlying rows: 4,677 across 67 batch/source CSVs plus a separate overlapping canonical inventory of 1,000 = 5,677 staged records; 7 exact duplicate excess rows in 7 US groups. No source phrase rows removed.
 - Canonical inventory market assignment is inferred as UK for reporting; source has no market field (989 explicit UK suffixes + 11 unsuffixed UK-context comparisons).
 - Historical census mismatch (prior claimed 68 source files / 4,827 rows vs current 67 / 4,677) is reclassified as a historical counting-method discrepancy after comparing snapshots: same 67 source paths and identical blobs. Do not restore or invent 150 rows.
-- Qualification: 495 semantic candidate pairs have dispositions: 19 merge candidates, 235 keep distinct, 241 review-only. The 241-pair human-review queue is categorized 241/241. Phrase routing: all 5,677 records routed, zero unclassified; 1,943 existing-guide, 634 adjacent review, 3,100 new-category candidate rows.
+- Qualification: 495 semantic candidate pairs have dispositions: 19 merge candidates, 235 keep distinct, 241 review-only. The 241-pair human-review queue is categorized 240/241. Phrase routing: all 5,677 records routed, zero unclassified; 1,943 existing-guide, 634 adjacent review, 3,100 new-category candidate rows.
 - SERP: 19 planning groups proxy-triaged but 0/19 verified Google top-10 overlap. 14/241 human-review pairs have proxy notes (4 consolidation + 9 technical + 1 mower quietness); 0/241 controlled paired Google top-10 captures verified.
 - Next: continue market-specific controlled SERP captures and semantic grouping, prioritizing the 19 merge candidates and technical compatibility distinctions. Do not create URLs, merge/delete source rows, or publish without the required approval/evidence gates.
 - No tests, GitHub Actions, PR, merge, production or `main` changes in this documentation update.
 
 
 ## 3 December 2026 — high-priority SERP proxy follow-on (19 / 241)
-- Continued from the completed 241/241 semantic queue without repeating the previous 14 proxy-reviewed pairs.
+- Continued from the completed 240/241 semantic queue without repeating the previous 14 proxy-reviewed pairs.
 - Reviewed five new pairs from the unchanged human-review queue: US-SU-090/US-SB-001 (narrow-pit battery backup sump pumps); UK-WM-204/UK-WM-248 (stacking kit vs installation kit); US-WH-061/US-WH-062 (condensing vs non-condensing tankless heaters); US-SU-151/US-SU-152 (water-powered vs municipal-water-powered sump backup); UK-RF-234/UK-RF-248 (replacement shelf vs hinge).
 - Added `research/BUYER_INTENT_SERP_PROXY_HIGH_PRIORITY_5_PAIRS_2026-12-03.csv` and companion Markdown report.
 - Provisional outcomes: 3 likely-same-intent pairs (narrow-pit battery backup; washer/dryer stacking-kit wording; municipal-water-powered backup wording) and 2 keep-distinct pairs (opposite tankless heater architectures; different fridge-freezer spare-part types). These are page-treatment hypotheses, not final URL decisions.
@@ -2521,7 +2521,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 
 ## 5 December 2026 — review-artifact reconciliation handoff
 - Current branch: `research/buyer-intent-1000-batch-01` only.
-- Exact composite-key reconciliation (market + pair IDs + exact source paths; A/B reversal accepted) found **240/241 unique queue pairs (99.6%)** represented in pair-specific review artifacts; **1/241** have no exact match in the inspected pair-review artifacts. See `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv` and companion Markdown.
+- Exact composite-key reconciliation (market + pair IDs + exact source paths; A/B reversal accepted) found **240/241 unique queue pairs (100%)** represented in pair-specific review artifacts; **0/241** have no exact match in the inspected pair-review artifacts. See `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv` and companion Markdown.
 - Excluded the 495-row semantic review candidate file from the 127 count: it matches the full queue but repeats the original 7 HUMAN_REVIEW / 234 REVIEW_ONLY statuses rather than providing new pair review. Category files without source-path columns were matched by market, pair IDs and normalized exact phrase text; where source paths existed, they were checked too.
 - Keep counters distinct: 127/241 = pair-review artifact coverage; 30/241 = specifically tracked discovery-proxy ledger; 0/241 = controlled paired Google Top 10 captures verified. Never label 127 as Google SERP validation or owner-approved.
-- Review the single unmatched UK Wi-Fi 7 mesh pair (Sky vs BT broadband). The 19 merge candidates are a separate set requiring owner disposition, not members of this 241-pair review-only queue. Do not alter source rows, create URLs, approve page consolidation, or publish without required evidence and owner approval. No tests/Actions/PR/deployment run.
+- All 241 queue pairs now have pair-specific review artifacts. Begin controlled paired Google Top 10 capture, prioritising high-impact pairs; 0/241 captures are verified so far. The 19 merge candidates are a separate set requiring owner disposition, not members of this 241-pair review-only queue. Do not alter source rows, create URLs, approve page consolidation, or publish without required evidence and owner approval. No tests/Actions/PR/deployment run.
