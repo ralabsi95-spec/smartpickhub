@@ -117,6 +117,6 @@ The 495-row semantic review candidate file matches all 241 queue pairs, but its 
 
 Detailed row-level status and artifact mapping: `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv`; methodology and per-artifact match counts: companion `.md`.
 
-Next: address the 114 queue pairs without an exact pair-review artifact match, prioritising the 19 merge candidates and technical compatibility questions. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
+Next: address the 114 queue pairs without an exact pair-review artifact match, prioritising unresolved technical compatibility and high-impact purchase constraints. Separately obtain owner disposition for the 19 merge candidates, which are outside this 241-pair review-only queue. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
 
 This update is documentation-only. No source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main`, or production changed. No tests, Actions, PR, merge, or deployment were run.
