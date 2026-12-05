@@ -2517,3 +2517,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/BUYER_INTENT_UK_25GBE_POE_POEPP_PAIR_REVIEW_2026-12-03.csv` and companion Markdown report.
 - Counted queue-pair proxy coverage is now **30/241 (12.4%)**; controlled Google top-10 captures remain **0/241 verified**. The wider research directory contains category-level review batches; do not roll their raw row counts into this queue counter until composite source+ID pair reconciliation removes overlaps.
 - Original phrases and queue unchanged; no merge, page approval, production change, test, Actions, PR or deployment.
+
+
+## 5 December 2026 — review-artifact reconciliation handoff
+- Current branch: `research/buyer-intent-1000-batch-01` only.
+- Exact composite-key reconciliation (market + pair IDs + exact source paths; A/B reversal accepted) found **127/241 unique queue pairs (52.7%)** represented in pair-specific review artifacts; **114/241** have no exact match in the inspected pair-review artifacts. See `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv` and companion Markdown.
+- Excluded the 495-row semantic review candidate file from the 127 count: it matches the full queue but repeats the original 7 HUMAN_REVIEW / 234 REVIEW_ONLY statuses rather than providing new pair review.
+- Keep counters distinct: 127/241 = pair-review artifact coverage; 30/241 = specifically tracked discovery-proxy ledger; 0/241 = controlled paired Google Top 10 captures verified. Never label 127 as Google SERP validation or owner-approved.
+- Continue with the 114 unmatched pairs; prioritise 19 merge candidates and technical compatibility. Do not alter source rows, create URLs, approve page consolidation, or publish without required evidence and owner approval. No tests/Actions/PR/deployment run.
