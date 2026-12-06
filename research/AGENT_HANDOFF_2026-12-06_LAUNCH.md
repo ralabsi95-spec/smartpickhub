@@ -234,3 +234,12 @@ The prior statement that 50 water-leak-detection records were duplicates was inc
 - Full method and chunk-level counts: `research/BUYER_INTENT_HISTORICAL_AUDIT_CHUNKS_01_09_DEDUP_REPORT_2026-12-06.md`.
 - This closes the nine-audit-chunk exact-duplicate review, not the complete repository source census. Working gross 6,695 less seven known excess rows gives 6,688 provisional (UK 3,445; US 3,243); do not call this final until non-audit source CSVs are reconciled. Last fully reconciled baseline remains 6,599.
 - The 50 water-leak entries remain same-source audit mirrors and are not subtracted. No original phrase CSV, production file or environment was changed; no tests/CI/Actions/deployment/Cloudflare/DNS actions were taken.
+
+
+## 77-file candidate batch census — 6 December 2026
+- Enumerated and parsed all 77 phrase-source CSVs matching `BUYER_INTENT_*BATCH_*.csv` (excluding the historical water-leak disposition ledger); all 77 parsed successfully, including files using `candidate_phrase` as the phrase header.
+- Census: 5,727 rows, 5,720 distinct exact-normalized phrases, 7 cross-source duplicate groups / 7 excess rows. No additional exact duplicate groups beyond the seven previously documented.
+- Traceable row index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`. Full results and source/audit reconciliation: `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md`.
+- Audit reconciliation: 4,677 batch records match the nine audit chunks by source_file + source_id; 1,050 records from ten newer batches are absent from that audit snapshot; 1,000 audit rows are from the canonical inventory file. Do not sum these overlapping views.
+- The nine audit chunks are therefore an incomplete/stale snapshot against current batch sources. This does not alter the last fully reconciled official programme baseline (6,599); do not promote 6,688 or 6,695 as final. Canonical programme-ledger reconciliation remains open.
+- No original source CSV rows or IDs changed; no production/deploy/CI actions occurred.
