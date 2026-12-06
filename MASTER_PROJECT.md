@@ -3050,3 +3050,5 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No source phrases, canonical inventory, review queue, products, guides, affiliate links, URL map, `main`, or production changed. No tests, Actions, PR, merge or deployment were run.
 
 - Added `research/scripts/compare_google_serp_pairs.py` to calculate shared URL count, overlap@10, Jaccard and page-type agreement from a completed, validated ledger. It requires ten distinct organic URLs per query and does not fetch or infer search results. Script intentionally not run/tested; no test budget used.
+
+- Read-back validation confirmed the capture ledger has exactly 38 rows, 49 aligned columns per row, and all 38 rows explicitly marked `NOT_CAPTURED`; no result URL fields are populated. The calculator requires valid paired captures within 30 minutes, matching market/proxy/device, location confirmation and ten distinct organic URLs per query.
