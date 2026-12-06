@@ -110,7 +110,7 @@ Current research-branch catalogue (read from src/data/products.json):
 - Production baseline remains separately recorded as 25 guides / 100 products.
 - All 125 product records have HTTPS-shaped manufacturer source fields, source notes, US and UK marketplace search identifiers, and pros/cons fields. No identifier is 10-character ASIN-shaped. This is structural validation only; live source/listing correctness is not confirmed.
 - No product image metadata is present on the 125 records. Keep text-first product cards unless exact-model image rights are documented.
-- No About, Contact, Privacy Policy or Terms page exists under src/pages at this checkpoint. These are completion items; do not invent owner contact details or privacy/analytics behaviour.
+- An About page has since been added on the research branch and included in navigation/sitemap. Contact, Privacy Policy and Terms pages remain absent. These are completion items; do not invent owner contact details or privacy/analytics behaviour.
 
 ### Security advisory correction
 The GitHub Advisory Database entry GHSA-fc5q-39xc-vjpf / CVE-2026-112366 for picomatch was withdrawn on 18 November 2026. The advisory now explicitly states that it was withdrawn because it is not a security issue. It must no longer be treated as an open confirmed high-severity blocker, and no dependency downgrade/override should be made for this withdrawn advisory. Re-run the current dependency audit in the final consolidated QA and assess any separate findings.
