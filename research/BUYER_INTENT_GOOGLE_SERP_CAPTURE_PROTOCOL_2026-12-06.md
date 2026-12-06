@@ -77,3 +77,9 @@ A direct fetch of the exact Group 01 query on Google UK returned Google's unusua
 - [ ] Page types and SERP features classified.
 - [ ] Owner decisions recorded for all candidate consolidations.
 - [ ] Canonical URL map prepared as a proposal only; production remains untouched.
+
+## Capture ledger field requirements and calculator
+- For each rank, record the visible organic result title, raw URL and one page type: `EDITORIAL_GUIDE`, `CATEGORY_LISTING`, `PRODUCT_DETAIL`, `MANUFACTURER_SUPPORT`, `FORUM_COMMUNITY`, `RETAILER_LISTING` or `OTHER`.
+- Mark a query row `CAPTURED_VALID` only after the target country exit IP, observed Google location, signed-out/incognito state, device, date and evidence screenshot have been checked. Use `INVALID_LOCATION` or `BLOCKED` where appropriate; never mark a partial/captcha page valid.
+- After both A/B rows for a group are valid, run `research/scripts/compare_google_serp_pairs.py` against the completed ledger. It writes one pair result per group, including shared URL count, overlap@10, Jaccard and page-type agreement. It does not fetch Google or approve a consolidation.
+- The calculator's thresholds are triage signals only. Manual review and owner disposition remain required. The script was added but intentionally not executed or tested in this session.
