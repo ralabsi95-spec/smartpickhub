@@ -222,7 +222,7 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Added src/pages/about.astro with a factual overview of SmartPickHub, research approach, affiliate links and regional model checks.
 - Added About to primary navigation and the sitemap.
 - Added About to the smoke-test static-route count and accessibility route list.
-- Added an explicit private-review banner to preview builds, plus preview-specific browser titles, canonical social URL and Twitter metadata.
+- Added an explicit review-only banner to preview builds, plus preview-specific browser titles, canonical social URL and Twitter metadata.
 - Contact, Privacy Policy and Terms pages remain unbuilt because public contact details and exact data/analytics handling have not been confirmed. Do not invent these details; treat them as launch blockers.
 - No build or tests run; source changes are read back separately before the final consolidated QA.
 
