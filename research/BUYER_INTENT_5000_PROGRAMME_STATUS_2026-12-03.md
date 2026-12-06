@@ -148,3 +148,12 @@ Documentation and research-template work only. No original phrase data, semantic
 - Added `research/scripts/compare_google_serp_pairs.py` for reproducible overlap calculations after valid captures; it requires ten distinct organic URLs per query. It was not run or tested because the capture ledger is blank and the project defers tests to the final comprehensive QA stage.
 
 - Ledger read-back confirmed 38 query rows × 49 aligned columns; all remain `NOT_CAPTURED` and no result URLs are present. Controlled Google capture progress for the 19 planning groups is **0/19 pairs (0/38 query pages)**.
+
+
+
+## Follow-on — 19-group capture priority and query-quality review (6 December 2026)
+- Added `research/BUYER_INTENT_19_GROUPS_CAPTURE_PRIORITY_2026-12-06.md` to order the 19 owner-approved planning pairs for capture and identify technical/query-quality caveats.
+- First priority is model-specific expansion-battery compatibility (EcoFlow DELTA 2 Max, Group 07; BLUETTI AC200L, Group 16), followed by constrained product-fit/accessory cases, capacity-specific water heaters and lower-ambiguity wording variants.
+- Flagged, without editing source data: duplicated wording in Group 05; possible short-vs-low-clearance distinction in Group 19; hard gallon-capacity facets in Groups 10–13; suffix-only variation in Group 08; and USB-C dock compatibility facets in Group 14.
+- This is desk triage only. Google capture remains **0/19 pairs (0/38 query pages)** and **0/241 controlled queue-pair captures verified**. No Google overlap, final URL map or consolidation approval is claimed.
+- Exact query strings in the capture ledger and all original phrase sources remain unchanged.
