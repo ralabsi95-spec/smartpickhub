@@ -2559,3 +2559,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion Markdown report.
 - Counted unique discovery-proxy coverage increases **30/241 → 31/241**. Pair-specific review-artifact coverage remains **241/241**; controlled Google Top 10 captures remain **0/241**. The separate 19 planning-group capture programme remains **0/19 (0/38 queries)**.
 - Search discovery is not Google Top 10 evidence. No overlap@10/Jaccard or final URL decision is claimed. Source phrases and canonical inventory remain unchanged; no tests/Actions/PR/merge/deployment or production change.
+
+
+
+## 6 December 2026 — two additional UK discovery-proxy pairs
+- Added a new unique proxy review for heated airers `HA-001/HA-004` (broad heated-airer vs winged heated-airer). Which? and Ideal Home category guides include winged and tiered models in one broad guide; Minky/Dunelm/Lakeland specifications show the form-factor difference. Treatment: one guide with a winged subsection/filter; retain source phrases.
+- Added a new unique proxy review for baby monitors `BM-003/BM-004` (without Wi-Fi vs Wi-Fi). The Guardian and Which? UK buying guides compare both in one broad guide; Philips Avent documents a hybrid parent-unit/app model. Treatment: one broad guide with local/non-Wi-Fi, Wi-Fi/app and hybrid sections; preserve distinct connectivity intents. Safety/privacy guardrails recorded; no “hack-proof” or SIDS-prevention claims.
+- Checked all seven existing `SERP_PROXY*.csv` files for each pair before counting; neither pair was previously present. Existing semantic/category reviews were reused as context, not repeated.
+- New files: `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv/.md` and `research/BUYER_INTENT_SERP_PROXY_UK_BABY_MONITORS_1_PAIR_2026-12-06.csv/.md`.
+- Discovery-proxy coverage now **32/241 (13.3%)**, up from 30/241. Pair-review artifact coverage remains **241/241**; controlled Google Top 10 captures remain **0/241**. Separate 19 planning capture remains **0/19 (0/38 query pages)**.
+- These are search-discovery proxies, not Google top-10 overlap. No source phrases, canonical inventory, products, guides, affiliate links, `main` or production changed. No tests, Actions, PR, merge or deployment.
