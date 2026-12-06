@@ -149,4 +149,4 @@ Keep the preview project on its preview branch and confirm its output remains `n
 **Latest code commits on this branch:**
 - `127d9f7be871ec287eef4307ed8b9a9e3af7107b` — configurable production/preview site URL.
 - `4a63de2860a1c39376a48c36d3de10bfb689fd0e` — environment-based indexing mode.
-- `71172b265b674513b21bf28027c739062fa85fa8da` — corrected robots output escaping.
+- `a65407cc1a72d1fdc706b7b025936548dfc10d94` — corrected robots output generation and verified newline escaping by readback.
