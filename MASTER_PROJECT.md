@@ -3167,3 +3167,11 @@ An About page has been added to the research branch, primary navigation and site
 - Latest candidate arithmetic: UK 3,049/5,000; US 3,150/5,000; combined 6,199/10,000 (61.99%); remaining 3,801 (UK 1,951; US 1,850).
 - Candidate text only: semantic/SERP qualification, demand and editorial/page approval remain separate. Do not repeat the completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain change.
+
+
+## Research programme update — 6 December 2026 (UK residential solar PV)
+- Added 100 UK candidate phrases (UK-SPV-001..100) in research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv; evidence, coverage and exact-screening method are documented in the companion Markdown note.
+- Compared against all 9 audit chunks and the four later candidate batch files (water softeners, UK home EV chargers, UK home battery storage and UK air-source heat pumps): 6,206 source rows, 6,199 distinct normalized phrases; all 100 new candidates accepted, zero exact collisions.
+- Latest candidate arithmetic: UK 3,149/5,000; US 3,150/5,000; combined 6,299/10,000 (62.99%); remaining 3,701 (UK 1,851; US 1,850). UK/US gap is one candidate.
+- Candidate text only; semantic/SERP qualification, search demand, product validation and page approval remain separate. Do not repeat the completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
