@@ -2549,3 +2549,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Explicitly flagged Group 05's duplicated “water dispenser” wording, Group 19's potentially different “short” vs “low clearance” form factors, Groups 10–13's hard gallon-capacity facets, Group 08's suffix-only variation, and Group 14's USB-C protocol/power/display compatibility. Exact capture-ledger strings remain unchanged.
 - This is desk triage from existing project evidence, not Google SERP validation. Capture remains **0/19 pairs (0/38 query pages)**; no source phrases were edited and no consolidation decision was made.
 - Next: use the priority order when a valid UK/US-local capture environment is available. Metered live-browser/proxy use still requires explicit owner approval.
+
+
+
+## 6 December 2026 — UK heated-airer discovery-proxy follow-on
+- Reviewed queue pair `HA-001` / `HA-004`: “best heated clothes airer UK” vs “best heated winged clothes airer UK”.
+- Checked all seven existing `SERP_PROXY*.csv` ledgers for the exact pair/phrase and found no prior proxy entry; the pair had semantic review in `BUYER_INTENT_FINAL_26_PAIR_REVIEW_2026-12-03.md` only. This is a new evidence layer, not a repeated semantic review.
+- New discovery evidence: Which? and Ideal Home include winged and tiered airers in broad category guides; Minky and Dunelm identify winged-frame products and their capacities; Lakeland documents a distinct tiered form factor. Recommended page treatment: one broad UK heated-airer guide with a winged subsection/filter, while retaining the source phrase records and product-form distinction.
+- Added `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion Markdown report.
+- Counted unique discovery-proxy coverage increases **30/241 → 31/241**. Pair-specific review-artifact coverage remains **241/241**; controlled Google Top 10 captures remain **0/241**. The separate 19 planning-group capture programme remains **0/19 (0/38 queries)**.
+- Search discovery is not Google Top 10 evidence. No overlap@10/Jaccard or final URL decision is claimed. Source phrases and canonical inventory remain unchanged; no tests/Actions/PR/merge/deployment or production change.
