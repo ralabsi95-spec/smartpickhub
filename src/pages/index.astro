@@ -1,7 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import data from '../data/products.json';
-const guides = data.guides ?? [];
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
+const allGuides = data.guides ?? [];
+const guides = isPreviewBuild
+  ? allGuides
+  : allGuides.filter((guide) => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
 const guideCount = guides.length;
 const featuredGuides = guides.slice(0, 6);
 const productCount = guides.reduce((total, guide) => total + (guide.products?.length ?? 0), 0);
