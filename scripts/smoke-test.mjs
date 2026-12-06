@@ -7,7 +7,13 @@ const errors = [];
 const warnings = [];
 const routeResults = [];
 const catalogue = JSON.parse(fs.readFileSync('src/data/products.json', 'utf8'));
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
 const guides = catalogue.guides ?? [];
+const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
+const sitemapGuides = isPreviewBuild ? guides : approvedGuides;
 const expectedGuideMap = new Map(guides.map(guide => [guide.slug, guide]));
 const htmlFiles = [];
 let robotsTxtDisallowAll = false;
@@ -64,14 +70,14 @@ if (!fs.existsSync(sitemapPath)) {
   if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
   const sitemapLocs = [...sitemap.matchAll(new RegExp('<loc>([^<]+)</loc>', 'gi'))].map(match => match[1].trim());
   const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
-  const expectedCount = approvedGuides.length + 4;
+  const expectedCount = sitemapGuides.length + 5;
   if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' approved/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
   for (const url of sitemapLocs) {
     try { if (new URL(url).protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url); }
     catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
   }
-  for (const guide of approvedGuides) {
+  for (const guide of sitemapGuides) {
     if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/guides/' + guide.slug + '/'; } catch { return false; } })) {
       errors.push('sitemap.xml is missing approved guide ' + guide.slug + '.');
     }
