@@ -282,3 +282,12 @@ Run two coordinated workstreams on the research branch:
 2. Complete the website and editorial release candidate, then publish a non-indexable review build on the existing isolated preview environment after consolidated QA. Do not purchase a domain until the owner chooses an available name after reviewing the site.
 
 Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
+
+
+## Candidate expansion update — 6 December 2026 (UK/US residential water softeners)
+- Added research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv: 180 exact-normalized candidates, UK 90 (UK-WS-001..090) and US 90 (US-WS-001..090).
+- Added research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.md with source evidence, regional distinctions, method and safeguards.
+- Exact collision screening used all 9 existing audit chunks (5,677 staged rows, preserving source file/ID/market/original phrase); all 180 candidates passed. No historical source or canonical inventory row was changed.
+- Evidence reviewed: Which? UK buying guide, BWT UK Aquadial manual, Harvey UK selector and US EPA 2026 water-softener guide. UK ppm/WRAS/plumbing/block-tablet salt assumptions remain separate from US grain capacity/NSF-ANSI 44/well-vs-municipal/pellet salt.
+- Revised candidate arithmetic: UK 2,700/5,000; US 3,150/5,000; combined 5,850/10,000 (58.5%); remaining 4,150 (UK 2,300; US 1,850). This adds only the 180 exact-screened candidates to the prior 5,670 baseline.
+- Candidate phrases are not yet semantic/SERP-qualified intents or approved pages. No products, guides, production, main, Cloudflare, deployment, DNS, domain, tests or Actions changed.
