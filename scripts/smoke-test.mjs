@@ -77,9 +77,13 @@ if (!fs.existsSync(sitemapPath)) {
   const expectedCount = sitemapGuides.length + 5;
   if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' deployment-eligible/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
+  if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/about/'; } catch { return false; } })) errors.push('sitemap.xml is missing the About page.');
   for (const url of sitemapLocs) {
-    try { if (new URL(url).protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url); }
-    catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
+    try {
+      const parsed = new URL(url);
+      if (parsed.protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url);
+      if (parsed.origin !== siteUrl.origin) errors.push('sitemap.xml contains a URL on the wrong site origin: ' + url);
+    } catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
   }
   for (const guide of sitemapGuides) {
     if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/guides/' + guide.slug + '/'; } catch { return false; } })) {
@@ -158,7 +162,15 @@ for (const file of htmlFiles) {
     if (isPreviewBuild && !hasNoindex) routeErrors.push('preview page missing noindex');
     if (!isPreviewBuild && hasNoindex) routeErrors.push('production page must not retain noindex after owner-approved release');
     const canonical = linkTags.find(tag => hasToken(attr(tag, 'rel'), 'canonical'));
-    if (!canonical || !attr(canonical, 'href').startsWith('https://')) routeErrors.push('missing HTTPS canonical URL');
+    const canonicalHref = canonical ? attr(canonical, 'href') : '';
+    if (!canonicalHref.startsWith('https://')) routeErrors.push('missing HTTPS canonical URL');
+    else {
+      try {
+        if (new URL(canonicalHref).origin !== siteUrl.origin) routeErrors.push('canonical URL uses the wrong deployment host');
+      } catch { routeErrors.push('canonical URL is invalid'); }
+    }
+    const ogUrl = metaTags.find(tag => attr(tag, 'property').toLowerCase() === 'og:url');
+    if (!ogUrl || attr(ogUrl, 'content') !== canonicalHref) routeErrors.push('Open Graph URL must match the canonical URL');
   }
 
   const scriptTags = [...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/gi)].map(match => match[0]);
@@ -293,4 +305,4 @@ if (errors.length) {
   for (const error of errors) console.error('- ' + error);
   process.exit(1);
 }
-console.log('Smoke test passed: noindex, robots.txt, canonicals, internal links, required guide JSON-LD, and Amazon US/UK destinations.');
+console.log('Smoke test passed: deployment indexing policy, robots.txt, host-matched sitemap/canonicals, internal links, guide JSON-LD, and Amazon US/UK destinations.');
