@@ -1,0 +1,106 @@
+# SmartPickHub — Agent Handoff (6 December 2026, 10,000 Target / Preview-first Release)
+
+**Repository:** ralabsi95-spec/smartpickhub  
+**Active working branch:** research/buyer-intent-1000-batch-01  
+**Production branch:** main — do not modify without explicit release approval.  
+**Current production URL:** https://smartpickhub.pages.dev/  
+**Isolated preview URL:** https://smartpickhub-preview.pages.dev/ (deployment mapping/trigger not yet confirmed in this session).  
+**Owner domain decision:** no custom domain selected or purchased; preferred SmartPickHub.com is unavailable. Never assume another domain.
+
+## 1. Owner's latest priority
+
+The owner wants:
+1. A 10,000-record buyer-intent candidate phrase corpus.
+2. A complete, reviewable website and editorial release candidate.
+3. A non-indexable preview deployment on the existing environment for owner inspection.
+4. Only after acceptance, select an available domain, purchase it, and migrate the entire approved site.
+
+Do not buy a domain, change DNS/Cloudflare settings, deploy production, merge to main, or enable indexing without explicit approval.
+
+## 2. 10,000 candidate-phrase target
+
+Target: 10,000 exact-normalized unique buyer-intent candidate phrases, split 5,000 UK / 5,000 US.
+
+Latest reconciled baseline from the 3 December source census:
+- UK: 2,610 / 5,000; 2,390 net-new phrases required.
+- US: 3,060 / 5,000; 1,940 net-new phrases required.
+- Combined: 5,670 / 10,000 (56.7%); 4,330 remaining.
+
+The canonical 1,000-row inventory overlaps source CSVs and must not be added as 1,000 new records. Preserve original source rows and IDs. Use exact normalization, cross-source deduplication, semantic review and SERP qualification as separate gates.
+
+Important: 10,000 phrase candidates are not 10,000 proven search intents, search volume observations, products or pages. Qualified unique intent-cluster count remains unknown. Do not create one URL per phrase.
+
+Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
+
+## 3. Current content catalogue
+
+Research branch:
+- 32 guide records.
+- 125 product records.
+- 25 guides are marked published and editorially approved.
+- 7 additional guides remain drafts: sewing machines, garment steamers, electric shavers, car battery chargers, portable tyre inflators, travel backpacks and cabin luggage.
+
+Production baseline remains 25 guides / 100 products. Research branch is not production. Do not assume the 125 records or seven drafts are live.
+
+Seven draft records have passed a structural presence preflight (25/25 product records have HTTPS source strings, source notes, US/UK marketplace search identifiers and pros/cons lists). This is not proof that sources resolve, products are currently available, claims are accurate or drafts are approved. Continue the documented evidence/editorial audits. Do not change publication status until owner approval.
+
+## 4. Application corrections completed on research branch
+
+The following files were changed to make preview/production route eligibility consistent:
+- astro.config.mjs
+- src/layouts/Layout.astro
+- src/pages/robots.txt.js
+- src/pages/guides/[slug].astro
+- src/pages/index.astro
+- src/pages/guides/index.astro
+- src/pages/sitemap.xml.js
+- scripts/validate-distribution.mjs
+
+Expected behaviour:
+- Preview: all 32 research guide records can be reviewed, draft cards are labelled “Draft · preview only”, canonical host derives from the preview site setting, meta robots is noindex/nofollow and robots.txt returns Disallow: /.
+- Production: homepage counts/cards, guide library, generated guide routes and sitemap include only guides explicitly marked published and editorially approved.
+- Preview and production hostnames are configured independently via PREVIEW_SITE_URL and PUBLIC_SITE_URL.
+- DEPLOYMENT_ENV takes precedence; if unset, CF_PAGES_BRANCH=main is production and any other/missing branch defaults to preview.
+
+A specific bug was fixed: the homepage had previously listed all draft guides even though production route generation excluded them, creating links to routes that would not exist.
+
+## 5. Work completed in this session
+
+- Read current master project, handoff, 5,000-programme status, launch checkpoint, package scripts, catalogue and relevant application routes.
+- Reconfirmed research-branch catalogue counts: 32 guides / 125 products; 25 approved and 7 draft.
+- Defined 10,000 target and arithmetic gaps.
+- Unified environment detection and route eligibility across the eight application/distribution files above.
+- Added visible draft-only labels in preview homepage and guide library.
+- Updated README, MASTER_PROJECT, 5,000 programme status and launch checkpoint.
+- Created 10,000 programme plan and this handoff.
+- Read back source changes and documentation from GitHub.
+
+## 6. Not done
+
+- No build, tests, smoke, accessibility, CI or GitHub Actions run.
+- No deployment or live preview verification.
+- No merge, PR, main-branch change or production change.
+- No Cloudflare Pages project/environment/branch settings changed.
+- No DNS, domain purchase, redirects, GSC, Pinterest or IndexNow changes.
+- No guide publication statuses or product records changed.
+- No new phrases added in this session; the 10,000 programme baseline and execution plan were documented only.
+
+## 7. Next actions — execute in order
+
+1. Continue new 200–400 phrase batches, selecting under-covered categories from the full source census and existing coverage matrix. Current arithmetic gaps: 2,390 UK / 1,940 US.
+2. Reconcile each batch against all source CSVs, audit chunks and canonical inventory before counting. Preserve original strings, source provenance and stable IDs. Do not repeat any existing batch.
+3. Finish the seven existing draft guide audits; verify manufacturer source content, exact regional model identity, retailer/Amazon search relevance, current policy/airline/vehicle compatibility where applicable, and editorial claims.
+4. Inspect all site functionality and content without changing publication states or production.
+5. When corpus and editorial work are ready, run one consolidated QA pass on the exact release candidate, respecting GitHub Actions limits.
+6. Confirm Cloudflare preview project branch/build settings. Publish only a non-indexable preview review build to the isolated preview URL; do not use main/production.
+7. Owner reviews and accepts the site.
+8. Only then shortlist available domains for the owner to choose and purchase. Migrate the complete site with preserved paths, canonical URLs, affiliate tags, RSS/sitemap, verified domain ownership and per-path 301 redirects.
+
+## 8. Continuity and safeguards
+
+- Read this file, MASTER_PROJECT.md, README.md, the 10,000 programme plan and the launch checkpoint before continuing.
+- Keep all research and source work on research/buyer-intent-1000-batch-01.
+- Do not repeat the completed 241/241 semantic review. Latest discovery-proxy count is 40/241 (16.6%); Google Top 10 captures remain 0/241; approved capture plan 0/19 groups (0/38 exact-query pages).
+- No interim CI/test cycles. Run consolidated QA once.
+- Never invent ASINs, direct links, prices, ratings, reviews, stock, hands-on testing or product-image rights.
+- Preserve all completed work and update the dated handoff after each substantial batch.
