@@ -127,3 +127,10 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Checked all 9 existing audit chunks (5,677 staged phrase rows); all 180 passed exact collision screening. No prior source or canonical row was changed.
 - Current candidate arithmetic: 5,850/10,000 (58.5%): UK 2,700/5,000; US 3,150/5,000; remaining 4,150 (UK 2,300; US 1,850).
 - These are candidates only, not validated search-intent clusters or page approvals. No main/production, tests, Actions, deployment, Cloudflare, DNS or domain change.
+
+
+## Continuation addendum — UK home EV charger candidate batch (6 December 2026)
+- Added 89 UK candidate phrases in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv (UK-HC-001..089); source and safeguards in the companion Markdown note.
+- All 89 passed exact-normalized collision screening against the 9 existing audit chunks (5,677 staged rows). They are not yet semantic/SERP-qualified or page-approved.
+- Candidate progress: UK 2,789/5,000; US 3,150/5,000; total 5,939/10,000 (59.39%); remaining 4,061.
+- No production/main, tests, Actions, deployment, Cloudflare, DNS or domain change.
