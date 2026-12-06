@@ -152,3 +152,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Latest candidate arithmetic: UK 3,049/5,000; US 3,150/5,000; combined 6,199/10,000 (61.99%); remaining 3,801 (UK 1,951; US 1,850).
 - Candidate text only: semantic/SERP qualification, demand and editorial/page approval remain separate. Do not repeat the completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain change.
+
+
+## Continuation addendum — UK residential solar PV (6 December 2026)
+- Added 100 UK candidate phrases (UK-SPV-001..100) in research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv; evidence and method are in the companion Markdown note.
+- Exact-normalized screen covered all 9 audit chunks plus water-softener, UK home EV charger, UK home battery and UK air-source heat-pump batches: 6,206 source rows / 6,199 distinct normalized phrases. Accepted 100; zero exact collisions.
+- Latest candidate arithmetic: UK 3,149/5,000; US 3,150/5,000; total 6,299/10,000 (62.99%); remaining 3,701 (UK 1,851; US 1,850). Market gap now one phrase.
+- Candidate phrases are not validated search-intent clusters, measured demand or page approvals. Do not repeat the completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
