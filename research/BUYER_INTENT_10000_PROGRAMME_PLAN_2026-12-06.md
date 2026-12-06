@@ -197,3 +197,15 @@ Added 100 US candidates (US-SPV-001..100). Evidence includes US DOE, ENERGY STAR
 | **Total** | **6,499** | **10,000** | **3,501** |
 
 Progress is 64.99%. The 100 UK domestic ventilation candidates are recorded in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` with evidence and methodology in its companion Markdown note. Exact-normalized screening against the nine audit chunks and six post-audit candidate files found zero collisions (6,406 source rows / 6,399 distinct normalized phrases before this batch). The batch includes MVHR, PIV, MEV, decentralised/single-room heat recovery, controls and replacement parts. These remain candidate phrases, not semantic/SERP-qualified intents, measured demand, product approvals or publishable pages.
+
+
+
+## Latest programme snapshot — 6 December 2026 (after UK dehumidifier batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 3,349 | 5,000 | 1,651 |
+| US | 3,250 | 5,000 | 1,750 |
+| **Total** | **6,599** | **10,000** | **3,401** |
+
+Progress is 65.99%. Added 100 UK domestic dehumidifier candidates in `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv`; evidence and method are in its companion Markdown note. Exact-normalized screening against nine audit chunks, six post-audit candidate batches and the previous UK ventilation batch covered 6,506 source rows / 6,499 distinct normalized phrases; zero collisions. These remain candidates, not SERP-qualified intents, measured demand, product approvals or publishable pages.
