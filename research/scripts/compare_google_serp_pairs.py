@@ -129,6 +129,13 @@ def main() -> None:
 
         urls_a, types_a = read_ranked_results(a)
         urls_b, types_b = read_ranked_results(b)
+        if len(urls_a) != 10 or len(urls_b) != 10:
+            output_rows.append({
+                **base,
+                "capture_status": "INCOMPLETE_TOP10",
+                "notes": "Each query must contain ten distinct organic URLs before overlap is calculated.",
+            })
+            continue
         set_a, set_b = set(urls_a), set(urls_b)
         shared = set_a & set_b
         union = set_a | set_b
