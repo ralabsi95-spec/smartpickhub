@@ -298,3 +298,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Exact collision screen against 9 audit chunks / 5,677 staged source rows: 89 accepted, zero exact collisions.
 - Running 10,000 target: UK 2,789; US 3,150; combined 5,939 (59.39%); remaining 4,061.
 - Candidate phrases are not validated intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
+
+
+## Candidate batch update — UK residential home battery storage (6 December 2026)
+- Added 130 UK candidates (UK-HB-001..130); see research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv and companion evidence note.
+- Exact collision screen against 9 audit chunks / 5,677 staged rows plus later EV charger and water-softener candidate files: 130 accepted, zero exact collisions.
+- Latest 10,000 target arithmetic: UK 2,919; US 3,150; combined 6,069 (60.69%); remaining 3,931 (UK 2,081; US 1,850).
+- This is candidate phrase arithmetic, not validated intent clusters, search volume or page approval. Do not rerun the completed 241/241 semantic review.
+- No production/main, tests, Actions, deployment, Cloudflare, DNS or domain change.
