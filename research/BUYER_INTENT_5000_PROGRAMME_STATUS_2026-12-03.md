@@ -113,10 +113,34 @@ A full exact-key reconciliation was completed between the 241-row semantic human
 | Tracked discovery-proxy ledger | **30 / 241 (12.4%)** | Preserve existing narrower proxy counter |
 | Controlled paired Google Top 10 captures verified | **0 / 241** | No verified paired SERP capture yet |
 
-The 495-row semantic review candidate file matches all 241 queue pairs, but its 241 matched rows repeat the queue's existing dispositions (7 HUMAN_REVIEW and 234 REVIEW_ONLY). It is excluded from pair-review-artifact coverage. The 241 count is not Google SERP validation, owner approval, or final URL/page approval. Matched artifact rows overlap; 264 exact pair-to-artifact associations reduce to 127 unique queue pairs.
+The 495-row semantic review candidate file matches all 241 queue pairs, but its 241 matched rows repeat the queue's existing dispositions (7 HUMAN_REVIEW and 234 REVIEW_ONLY). It is excluded from pair-review-artifact coverage. The 241 count is not Google SERP validation, owner approval, or final URL/page approval. Matched artifact rows overlap; 264 exact pair-to-artifact associations reduce to 241 unique queue pairs.
 
 Detailed row-level status and artifact mapping: `research/BUYER_INTENT_241_PAIR_REVIEW_RECONCILIATION_2026-12-05.csv`; methodology and per-artifact match counts: companion `.md`.
 
 Next: begin controlled paired Google Top 10 capture for the 241 reviewed pairs, prioritising high-impact cases. Separately obtain owner disposition for the 19 merge candidates, which are outside this 241-pair review-only queue. Then perform controlled market-specific Google Top 10 capture and URL-overlap calculation. Keep all source phrase rows unchanged pending evidence and owner disposition.
 
 This update is documentation-only. No source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main`, or production changed. No tests, Actions, PR, merge, or deployment were run.
+
+
+## Execution update — 6 December 2026
+
+### Reconciliation correction and current counters
+- Pair-specific review-artifact coverage: **241/241 (100%)** unique queue pairs.
+- Exact artifact-row associations before overlap removal: **264**.
+- Specifically tracked discovery-proxy ledger: **30/241 (12.4%)**.
+- Controlled paired Google Top 10 captures verified: **0/241**.
+- The 495-row semantic mirror is excluded because it repeats the queue's 7 HUMAN_REVIEW / 234 REVIEW_ONLY classifications. Where review artifacts have no source-path columns, exact matching used market + pair IDs + normalized exact phrase text; source paths were additionally checked where present.
+
+### Google capture preparation for the 19 owner-approved planning pairs
+- Created a 38-query blank capture ledger (two exact queries per group) and a controlled capture SOP. The SOP specifies country-local network context, signed-out/incognito desktop capture, exact query, UTC time, observed Google location, ten organic URLs, page types, SERP features and URL normalization/overlap calculations.
+- Direct Google UK retrieval for the first query returned an unusual-traffic/sorry page. No organic result URLs could be extracted. Therefore **0/19 paired groups captured**; no snippets or non-Google results were mislabelled as Google data.
+- A metered live-browser run using UK/US proxy was not launched; no paid automation spend was initiated.
+
+### Files added
+- `research/BUYER_INTENT_GOOGLE_SERP_CAPTURE_PROTOCOL_2026-12-06.md`
+- `research/BUYER_INTENT_GOOGLE_SERP_CAPTURE_19_GROUPS_TEMPLATE_2026-12-06.csv`
+
+### Next action
+Run paired exact-query captures from valid UK/US-local network contexts, beginning with the 19 owner-approved planning pairs. Calculate overlap@10, Jaccard and page-type agreement only after both queries in a pair are captured under matched conditions. Keep owner approval and all production changes gated.
+
+Documentation and research-template work only. No original phrase data, semantic queue, products, guides, affiliate links, URL map, `main` or production changed. No tests, Actions, PR, merge or deployment were run.
