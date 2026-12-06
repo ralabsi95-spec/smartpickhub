@@ -3189,3 +3189,9 @@ An About page has been added to the research branch, primary navigation and site
 ## Research programme update — 6 December 2026
 
 Latest 10,000-candidate research arithmetic on `research/buyer-intent-1000-batch-01`: **6,499 / 10,000 (64.99%)**, comprising UK 3,249 / 5,000 and US 3,250 / 5,000. The latest batch adds 100 UK domestic ventilation candidate phrases (MVHR, PIV, MEV, decentralised/single-room heat recovery, controls and replacement components). Source CSV and evidence/method note: `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` and `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.md`. Exact-normalized screening passed with zero collisions against 6,406 prior source rows (6,399 distinct normalized phrases). These are phrase candidates only, not validated demand, SERP-qualified intent clusters, product records or approved pages. No production, main-branch, CI, Actions, PR, merge, deployment, Cloudflare, DNS or domain changes were made.
+
+
+
+## Research programme update — 6 December 2026 (continued)
+
+Latest 10,000-candidate arithmetic on `research/buyer-intent-1000-batch-01`: **6,599 / 10,000 (65.99%)**, comprising UK 3,349 / 5,000 and US 3,250 / 5,000. The latest batch adds 100 UK domestic dehumidifier candidate phrases covering compressor/desiccant technology, laundry drying, sizing, controls, drainage, specialist spaces, filtration and replacement parts. Source CSV and evidence/method note: `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` and `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.md`. Exact-normalized screening passed with zero collisions against 6,506 prior source rows (6,499 distinct normalized phrases). Candidate phrases are not validated demand, SERP-qualified clusters, product records or approved pages. No production, main, CI, Actions, PR, merge, deployment, Cloudflare, DNS or domain changes were made.
