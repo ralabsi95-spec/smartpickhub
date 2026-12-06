@@ -16,9 +16,10 @@ type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number]
   };
 };
 
-const isPreviewBuild =
-  process.env.DEPLOYMENT_ENV === 'preview' ||
-  (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main');
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
 
 export function getStaticPaths() {
   const guides = data.guides ?? [];
