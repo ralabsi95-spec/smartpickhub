@@ -160,3 +160,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Latest candidate arithmetic: UK 3,149/5,000; US 3,150/5,000; total 6,299/10,000 (62.99%); remaining 3,701 (UK 1,851; US 1,850). Market gap now one phrase.
 - Candidate phrases are not validated search-intent clusters, measured demand or page approvals. Do not repeat the completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+## Continuation addendum — US residential solar PV (6 December 2026)
+- Added 100 US candidate phrases (US-SPV-001..100) in research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv; evidence/method note is research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.md.
+- Exact-normalized screen: 9 audit chunks + 11 historical US batch CSVs (7,159 rows / 5,670 distinct phrases), plus five subsequent candidate files (629 rows / 629 distinct phrases); 100 accepted, zero exact collisions.
+- Latest candidate arithmetic: UK 3,149/5,000; US 3,250/5,000; total 6,399/10,000 (63.99%); remaining 3,601 (UK 1,851; US 1,750).
+- Candidate phrases are not measured search demand, SERP-qualified intents or page approvals. Do not repeat completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
