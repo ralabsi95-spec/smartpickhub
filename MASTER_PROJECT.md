@@ -3311,3 +3311,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Keep `LIKELY_SAME_INTENT` as provisional because the queries differ only by the article “a” and target the same home-office selection task. No separate page decision.
 - Pair 02 remains `NOT_CAPTURED`; no Google ranking, overlap@10 or Jaccard is claimed.
 - Evidence: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
+
+
+
+## SmartPickHub — Pair 03 proxy evidence, 6 December 2026
+- Pair 03 US small-computer-speaker queries reviewed; four common proxy URLs surfaced across the two searches (What Hi-Fi?, Tom's Guide, SnugSetup, TechRadar).
+- Retain `LIKELY_SAME_INTENT` provisionally. This does not establish Google SERP overlap; pair 03 remains `NOT_CAPTURED` and no ranking/overlap@10/Jaccard is claimed.
+- US model, availability and retailer validation remain separate from UK.
+- Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
