@@ -101,3 +101,9 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - Latest addition: 100 US residential solar PV candidates, IDs US-SPV-001..100. Exact-normalized screening across the 9 audit chunks, 11 historical US batch files and five subsequent candidate files found zero exact collisions.
 - Counts are candidate phrases only, not measured demand, semantic/SERP-qualified intent clusters, products or approved pages. Do not repeat completed 241/241 semantic review.
 - Details: [US solar PV candidate batch](research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv) and [evidence/method note](research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.md).
+
+
+
+## Buyer-intent research progress — 6 December 2026
+
+The research branch has reached **6,499 / 10,000 exact-normalized candidate phrases (64.99%)**: UK 3,249 / 5,000 and US 3,250 / 5,000. The latest addition is 100 UK domestic ventilation candidates (MVHR, PIV, MEV, single-room heat recovery, controls and replacement components), documented in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` and its companion evidence/method note. These are research candidates, not measured search demand, SERP-qualified intents, products or approved pages. Production and `main` remain unchanged.
