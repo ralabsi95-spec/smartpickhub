@@ -298,3 +298,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Keep `LIKELY_SAME_INTENT` provisionally because the phrases differ only by “a” and express the same home-office purifier buying task. No separate-page decision.
 - Pair 02 remains `NOT_CAPTURED` in the canonical Google capture template; no Google Top 10, ranking or overlap metric is claimed.
 - Evidence files: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
+
+
+
+## Pair 03 continuation — US small computer speakers (6 December 2026)
+- Both exact US queries received discovery-proxy review. Four common URLs were surfaced (What Hi-Fi?, Tom's Guide, SnugSetup, TechRadar).
+- Retain `LIKELY_SAME_INTENT` provisionally; no separate-page decision. Keep US catalogue/availability validation independent from UK.
+- This is not Google SERP capture; pair 03 remains `NOT_CAPTURED`, with no Google Top 10 or overlap metric claimed.
+- Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
