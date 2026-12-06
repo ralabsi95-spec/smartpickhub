@@ -17,11 +17,14 @@ export function GET({ site }) {
     { path: '/how-we-research/', lastmod: null },
   ];
 
-  // Import the same approved catalogue used to generate the public guide pages.
-  // Only explicitly published and editorially approved guides belong in the sitemap.
+  // Preview contains draft routes for owner review; production contains approved routes only.
+  const deploymentEnv = process.env.DEPLOYMENT_ENV;
+  const isPreviewBuild = deploymentEnv
+    ? deploymentEnv !== 'production'
+    : process.env.CF_PAGES_BRANCH !== 'main';
   const guides = catalogueData.guides ?? [];
   for (const guide of guides) {
-    if (guide.publicationStatus !== 'published' || guide.editorialStatus !== 'Approved for publication') continue;
+    if (!isPreviewBuild && (guide.publicationStatus !== 'published' || guide.editorialStatus !== 'Approved for publication')) continue;
     catalogue.push({
       path: `/guides/${guide.slug}/`,
       lastmod: guide.publishedAt || null,
