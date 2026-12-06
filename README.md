@@ -83,3 +83,5 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - Operational plan: [10,000 buyer-intent programme](research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md).
 - Preview/production guide filtering has been aligned across homepage, guide library, route generation, sitemap, robots and distribution validation. Drafts are preview-labelled; production emits approved pages only.
 - All work remains on the research branch. No build/tests/Actions, merge, production deployment, Cloudflare setting, DNS or domain purchase occurred.
+
+- Latest continuation handoff: [AGENT_HANDOFF_2026-12-06_LAUNCH.md](research/AGENT_HANDOFF_2026-12-06_LAUNCH.md).
