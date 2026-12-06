@@ -53,7 +53,15 @@ The phrases are divided by product/buyer task, not just superficial wording. Dis
 - Check UK Water Supply (Water Fittings) Regulations 1999 / applicable national rules and manufacturer instructions before discussing installation.
 
 ## Exact-normalized collision screening
-Pending repository-wide phrase comparison against all nine historical audit chunks, the canonical inventory and every existing candidate-batch CSV before this file can be counted. Do not infer zero collisions from topical novelty or from the fact that this CSV was created.
+
+**Status: pending full repository-wide validation; not counted toward the 10,000 target.**
+
+- CSV read-back confirmed 96 records, IDs UK-WF-001..UK-WF-096.
+- A selected comparison against the nine audit chunks plus selected later candidate files showed no exact collisions for these 96 phrases in that limited subset.
+- The selected comparison is not yet complete: 87 candidate source CSV paths were identified from the repository tree, but the GitHub connector's call quota prevented fetching and parsing all of them in this session.
+- A source-integrity issue was also discovered: `BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` contains at least 50 phrases already present in audit chunk 03. Some earlier audit-chunk duplicates were also found. These records were not changed or deleted.
+- Therefore no repository-wide zero-collision claim is made, and the 96 water-filtration rows remain **unverified / not counted** until the complete phrase-source set is compared.
+- Do not interpret the 1,000-row canonical inventory as 1,000 additive candidates; it overlaps the audit chunks.
 
 ## Status
 All 96 phrases are research candidates only. No product records, ASINs, URLs, prices, ratings, pages, editorial publication states or website routes are created by this batch. A subsequent dedupe report must state the exact screened file set and source-row count, unique-normalized source count, rejected collisions and accepted additions. Search-volume and SERP qualification remain separate gates.
