@@ -121,3 +121,7 @@ No domain purchase, DNS edit, Cloudflare setting, production deploy, indexing re
 
 ### Preview access boundary
 The existing preview protection is noindex/nofollow plus robots.txt Disallow; it is **not password protection or access control**. The preview URL may be reachable by anyone who knows it. If drafts must remain confidential, configure Cloudflare Access or another authentication layer before publishing the review build. Do not describe the preview as private or access-restricted unless that control is verified.
+
+
+## Batch log — 6 December 2026: UK/US residential water softeners
+Added 180 exact-normalized candidates (UK 90, US 90) in research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv with supporting evidence/method note research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.md. All 180 passed exact collision screening against the 9 existing audit chunks (5,677 staged phrase rows). Running count: UK 2,700; US 3,150; total 5,850/10,000 (58.5%). Remaining: UK 2,300; US 1,850; total 4,150. Candidates are not yet semantic/SERP-qualified or approved for pages.
