@@ -3175,3 +3175,11 @@ An About page has been added to the research branch, primary navigation and site
 - Latest candidate arithmetic: UK 3,149/5,000; US 3,150/5,000; combined 6,299/10,000 (62.99%); remaining 3,701 (UK 1,851; US 1,850). UK/US gap is one candidate.
 - Candidate text only; semantic/SERP qualification, search demand, product validation and page approval remain separate. Do not repeat the completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+## Research programme update — 6 December 2026 (US residential solar PV)
+- Added 100 US candidate phrases (US-SPV-001..100) in research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv; evidence, coverage and method are in the companion Markdown note.
+- Exact-normalized screening: 9 audit chunks plus 11 historical US batch CSVs (7,159 source rows / 5,670 distinct normalized phrases), then the four later UK batches and combined UK/US water-softener batch (629 rows / 629 distinct). All 100 accepted; zero exact collisions in the screened source set.
+- Latest candidate arithmetic: UK 3,149/5,000; US 3,250/5,000; combined 6,399/10,000 (63.99%); remaining 3,601 (UK 1,851; US 1,750).
+- Candidate text only; search demand, semantic/SERP qualification, product validation and page approval remain separate. Do not repeat completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
