@@ -3091,3 +3091,28 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Unique discovery-proxy queue-pair coverage: **35/241 (14.5%)**, up from 32/241. Pair-specific review-artifact coverage remains **241/241**; controlled Google Top 10 captures remain **0/241**. The separate 19 planning groups remain **0/19 (0/38 query pages)** captured.
 - No source phrases, canonical inventory, semantic queue, product catalogue, guides, affiliate links, URL map, `main` or production were changed. No tests, GitHub Actions, PR, merge, deployment or paid/metered browser session was run.
 - Next: continue with unreviewed high-value pairs from the 241 queue, prioritising model/compatibility and product-fit distinctions; keep controlled Google capture blocked until a valid country-matched route is available and separately authorised.
+
+
+## Continuation update — 6 December 2026 (three technical discovery-proxy pairs)
+
+### Completed
+- Added `research/BUYER_INTENT_SERP_PROXY_TECHNICAL_3_PAIRS_2026-12-06.csv` and its Markdown report.
+- Reviewed three additional pairs already present in the semantic/review reconciliation, without repeating semantic classification:
+  - UK `UK-NS-008/UK-NS-010`: generic 2.5GbE PoE versus 2.5GbE PoE++. Keep both facets in one guide; preserve IEEE power class, per-port output and total PoE budget.
+  - US `US-EB-011/US-EB-018`: EcoFlow DELTA 3 extra-battery compatibility versus cable compatibility. One model guide, with separate battery and cable/adapter checks.
+  - UK `UK-PA-167/UK-PA-168`: Meaco versus EcoAir portable-AC hose-free queries. Shared explanatory intent, but exact brand/model accessories remain separate; conventional portable AC must exhaust warm air outdoors.
+- Evidence: Cisco PoE standards/power availability; EcoFlow UK cable listing and DELTA 3 manual; Meaco help/manual and EcoAir portable-AC/manual guidance.
+- Checked all current SERP proxy ledgers and the older phrase-based ledgers. No exact ID-pair or exact phrase-pair collision found for these three pairs.
+
+### Counts after this batch
+- Unique Discovery Proxy coverage: **40/241 (16.6%)**, up from 37/241. Three new unique queue pairs added.
+- Pair-specific review-artifact coverage: **241/241 (100%)**.
+- Controlled Google Top 10 capture: **0/241**. Owner-approved capture plan: **0/19 paired groups (0/38 query pages)**. No overlap@10 or Jaccard values claimed.
+
+### Status and protections
+- Exact original query strings preserved; the 241-pair semantic/review reconciliation was not rewritten.
+- No canonical inventory, products, ASINs, affiliate URLs, guides, public pages, URL map, `main` or production changed.
+- No tests, GitHub Actions, PR, merge, build, Cloudflare or deployment ran. Consolidated QA remains deferred to the agreed final stage.
+
+### Next action
+Continue with a new batch of unreviewed technically meaningful pairs from the 241 queue. Before adding each batch, reconcile all proxy CSVs (ID-based and phrase-based), preserve market-specific wording, and keep Google capture metrics separate from discovery-proxy counts.
