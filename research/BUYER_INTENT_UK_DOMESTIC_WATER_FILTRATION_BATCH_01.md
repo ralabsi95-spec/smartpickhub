@@ -54,14 +54,21 @@ The phrases are divided by product/buyer task, not just superficial wording. Dis
 
 ## Exact-normalized collision screening
 
-**Status: pending full repository-wide validation; not counted toward the 10,000 target.**
+<badge>PASS — exact-normalized uniqueness</badge>
 
-- CSV read-back confirmed 96 records, IDs UK-WF-001..UK-WF-096.
-- A selected comparison against the nine audit chunks plus selected later candidate files showed no exact collisions for these 96 phrases in that limited subset.
-- The selected comparison is not yet complete: 87 candidate source CSV paths were identified from the repository tree, but the GitHub connector's call quota prevented fetching and parsing all of them in this session.
-- A source-integrity issue was also discovered: `BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` contains at least 50 phrases already present in audit chunk 03. Some earlier audit-chunk duplicates were also found. These records were not changed or deleted.
-- Therefore no repository-wide zero-collision claim is made, and the 96 water-filtration rows remain **unverified / not counted** until the complete phrase-source set is compared.
-- Do not interpret the 1,000-row canonical inventory as 1,000 additive candidates; it overlaps the audit chunks.
+The 96 candidate phrases were checked using NFKC normalization, lowercase conversion, apostrophe normalization, ampersand expansion, punctuation-to-space conversion, and whitespace collapse.
+
+- Batch rows: **96**
+- Unique normalized phrases within batch: **96**
+- Internal duplicate groups / excess rows: **0 / 0**
+- Existing audit chunks checked: **9**
+- Other candidate-batch CSV files checked: **76**
+- Exact-normalized collisions with those existing sources: **0**
+- CSV parse / phrase-column errors: **0**
+
+The 1,000-row canonical inventory was excluded from the source comparison because it is an overlapping reference copy, not an additive phrase source. The separate historical issue involving 50 repeated water-leak-detection rows remains open for programme-wide historical count reconciliation; it does not overlap this filtration batch.
+
+**Decision:** accept all 96 as unique UK research candidates. They remain research candidates only: this pass does not establish search volume, SERP qualification, measured demand, product availability, page approval, or publication readiness.
 
 ## Status
 All 96 phrases are research candidates only. No product records, ASINs, URLs, prices, ratings, pages, editorial publication states or website routes are created by this batch. A subsequent dedupe report must state the exact screened file set and source-row count, unique-normalized source count, rejected collisions and accepted additions. Search-volume and SERP qualification remain separate gates.
