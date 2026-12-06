@@ -2540,3 +2540,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/scripts/compare_google_serp_pairs.py` as a local post-capture calculator. It requires two valid rows per pair and ten distinct organic URLs for each query, then reports shared URL count, overlap@10, Jaccard and page-type agreement. It does not fetch Google or approve consolidation. Not executed or tested in this session.
 
 - Read-back validation: capture ledger = 38 query rows × 49 aligned columns; all 38 rows are `NOT_CAPTURED`, with no result URLs. Current controlled capture progress for the 19 planning groups is **0/19 pairs** (0/38 query pages).
+
+
+
+## 6 December 2026 — 19-group capture priority and query-quality review
+- Added `research/BUYER_INTENT_19_GROUPS_CAPTURE_PRIORITY_2026-12-06.md`, a derivative desk review that orders the 19 owner-approved planning pairs for controlled capture and records query-quality/technical-fit caveats.
+- Priority starts with model-specific EcoFlow DELTA 2 Max and BLUETTI AC200L compatibility (Groups 07 and 16), then capacity/accessory/fit-sensitive cases, water-heater capacity and dimensional distinctions, and finally lower-ambiguity wording variants.
+- Explicitly flagged Group 05's duplicated “water dispenser” wording, Group 19's potentially different “short” vs “low clearance” form factors, Groups 10–13's hard gallon-capacity facets, Group 08's suffix-only variation, and Group 14's USB-C protocol/power/display compatibility. Exact capture-ledger strings remain unchanged.
+- This is desk triage from existing project evidence, not Google SERP validation. Capture remains **0/19 pairs (0/38 query pages)**; no source phrases were edited and no consolidation decision was made.
+- Next: use the priority order when a valid UK/US-local capture environment is available. Metered live-browser/proxy use still requires explicit owner approval.
