@@ -21,10 +21,12 @@ Do not buy a domain, change DNS/Cloudflare settings, deploy production, merge to
 
 Target: 10,000 exact-normalized unique buyer-intent candidate phrases, split 5,000 UK / 5,000 US.
 
-Latest reconciled baseline from the 3 December source census:
-- UK: 2,610 / 5,000; 2,390 net-new phrases required.
-- US: 3,060 / 5,000; 1,940 net-new phrases required.
-- Combined: 5,670 / 10,000 (56.7%); 4,330 remaining.
+Historical 3 December source-census baseline: UK 2,610; US 3,060; combined 5,670. Subsequent separately deduplicated batches have been added below.
+
+**Latest reconciled candidate arithmetic (6 December 2026):**
+- UK: 2,919 / 5,000; 2,081 remaining.
+- US: 3,150 / 5,000; 1,850 remaining.
+- Combined: 6,069 / 10,000 (60.69%); 3,931 remaining.
 
 The canonical 1,000-row inventory overlaps source CSVs and must not be added as 1,000 new records. Preserve original source rows and IDs. Use exact normalization, cross-source deduplication, semantic review and SERP qualification as separate gates.
 
@@ -134,3 +136,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - All 89 passed exact-normalized collision screening against the 9 existing audit chunks (5,677 staged rows). They are not yet semantic/SERP-qualified or page-approved.
 - Candidate progress: UK 2,789/5,000; US 3,150/5,000; total 5,939/10,000 (59.39%); remaining 4,061.
 - No production/main, tests, Actions, deployment, Cloudflare, DNS or domain change.
+
+
+## Continuation addendum — UK residential home battery storage (6 December 2026)
+- Added 130 UK exact-normalized candidate phrases in research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv (UK-HB-001..130); evidence and method note: research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.md.
+- Compared against all 9 audit chunks (5,677 staged rows) and the later EV charger and water-softener batch files. All 130 passed exact-normalized collision screening; zero exact collisions.
+- Updated candidate arithmetic: UK 2,919/5,000; US 3,150/5,000; total 6,069/10,000 (60.69%); remaining 3,931 (UK 2,081; US 1,850).
+- This is exact-text candidate counting only, not semantic/SERP qualification, search volume or page approval.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
