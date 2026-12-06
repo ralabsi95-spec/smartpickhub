@@ -3319,3 +3319,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Retain `LIKELY_SAME_INTENT` provisionally. This does not establish Google SERP overlap; pair 03 remains `NOT_CAPTURED` and no ranking/overlap@10/Jaccard is claimed.
 - US model, availability and retailer validation remain separate from UK.
 - Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
+
+
+
+## SmartPickHub — Pairs 04–05 proxy evidence, 6 December 2026
+- Pair 04 UK 3.0 kW portable AC: proxy result sets noisy, no visible shared URL; retain same-intent provisional classification due same product class and fixed capacity. Adjacent fixed/window AC results excluded from intent conclusions.
+- Pair 05 UK non-plumbed American fridge freezer: one common category URL surfaced. Retain same-intent provisional classification; query B's duplicated wording defect is flagged without changing source phrase.
+- Both remain `NOT_CAPTURED` in Google capture template; no Google Top 10, rank, overlap@10 or Jaccard is claimed.
+- Evidence files: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
