@@ -107,3 +107,9 @@ The immediate owner priority is now to complete publishable pages and prepare th
 ## Buyer-intent research progress — 6 December 2026
 
 The research branch has reached **6,499 / 10,000 exact-normalized candidate phrases (64.99%)**: UK 3,249 / 5,000 and US 3,250 / 5,000. The latest addition is 100 UK domestic ventilation candidates (MVHR, PIV, MEV, single-room heat recovery, controls and replacement components), documented in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` and its companion evidence/method note. These are research candidates, not measured search demand, SERP-qualified intents, products or approved pages. Production and `main` remain unchanged.
+
+
+
+## Buyer-intent research progress — 6 December 2026 (continued)
+
+The research branch now contains **6,599 / 10,000 exact-normalized candidate phrases (65.99%)**: UK 3,349 / 5,000 and US 3,250 / 5,000. The latest addition is 100 UK domestic dehumidifier candidates covering compressor/desiccant types, laundry drying, sizing, controls, drainage, specialist spaces, filtration and replacement parts. See `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` and its evidence/method note. Candidate phrases are not measured search demand, SERP-qualified intents, product records or approved pages. Production and `main` remain unchanged.
