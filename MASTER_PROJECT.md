@@ -3052,3 +3052,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/scripts/compare_google_serp_pairs.py` to calculate shared URL count, overlap@10, Jaccard and page-type agreement from a completed, validated ledger. It requires ten distinct organic URLs per query and does not fetch or infer search results. Script intentionally not run/tested; no test budget used.
 
 - Read-back validation confirmed the capture ledger has exactly 38 rows, 49 aligned columns per row, and all 38 rows explicitly marked `NOT_CAPTURED`; no result URL fields are populated. The calculator requires valid paired captures within 30 minutes, matching market/proxy/device, location confirmation and ten distinct organic URLs per query.
+
+
+
+## 6 December 2026 — 19-group capture priority and query-quality review
+- Added `research/BUYER_INTENT_19_GROUPS_CAPTURE_PRIORITY_2026-12-06.md` to prioritise the 19 owner-approved planning pairs and flag query/technical caveats before controlled Google capture.
+- Highest priority: Groups 07 and 16 (model-specific expansion-battery compatibility), followed by capacity/accessory/fit-sensitive Groups 04–06, 09, 14, 17 and 19. Water-heater capacity groups 10–13 remain distinct facets pending exact SERP/product-set review.
+- Query-quality flags: Group 05 has duplicated “water dispenser” wording; Group 19 may conflate short and low-clearance form factors; Group 08 differs only by “USA”; Group 14 requires dock protocol, power and display compatibility checks. No source phrase or capture-ledger query was changed.
+- The new review is a derivative desk-priority artifact only. Controlled capture remains **0/19 pairs (0/38 query pages)**; no Google overlap or owner consolidation decision is claimed.
