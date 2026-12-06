@@ -172,3 +172,47 @@ Additional structural observations:
 - No missing source note, US/UK search identifier, pros list or cons list was found in this read-only pass.
 - This is a schema/content-presence preflight only. It does **not** prove that source URLs currently resolve, product models are in stock, retailer/Amazon search results match the exact model, SERP intent is validated, claims are fully accurate, or a guide is editorially approved.
 - No build, tests, CI, GitHub Actions, live link checking or deployment was run. These remain part of the single consolidated QA stage after the editorial work is complete.
+
+ 
+---
+
+## Owner decision superseding the earlier sequence — 6 December 2026
+
+The owner clarified that no domain is selected or purchased. The previously discussed SmartPickHub.com is unavailable and must not be assumed or used. The required sequence is now:
+
+1. Complete the 10,000 exact-normalized unique buyer-intent candidate phrase target (5,000 UK / 5,000 US).
+2. Complete the website and editorial release candidate.
+3. Run the single consolidated QA pass.
+4. Publish a **non-indexable review build** to the existing isolated preview environment for owner inspection.
+5. After owner approval, check currently available domain options; the owner purchases the selected domain.
+6. Migrate the complete approved site to that domain, preserve paths and SEO signals, and cut over only after explicit approval.
+
+### 10,000 phrase baseline
+- UK: 2,610 / 5,000; remaining 2,390.
+- US: 3,060 / 5,000; remaining 1,940.
+- Combined: 5,670 / 10,000 (56.7%); remaining 4,330.
+- These are exact-normalized candidate phrases, not qualified intent clusters, measured search demand or page count. The final qualified intent count remains unknown.
+- Do not double-count the overlapping 1,000-row canonical inventory.
+
+### Application corrections made on this branch
+The owner-review build must expose drafts without leaking them into a public production build. The following source files now use a consistent deployment-mode rule:
+- astro.config.mjs
+- src/layouts/Layout.astro
+- src/pages/robots.txt.js
+- src/pages/guides/[slug].astro
+- src/pages/index.astro
+- src/pages/guides/index.astro
+- src/pages/sitemap.xml.js
+- scripts/validate-distribution.mjs
+
+Preview behaviour: all 32 research guide records can be browsed, with seven drafts labelled “Draft · preview only”; preview meta robots is noindex/nofollow and robots.txt disallows crawling. Production behaviour: homepage, guide library, generated guide routes and sitemap include only the 25 guides explicitly marked published and editorially approved. Preview site URL remains configurable independently from production URL.
+
+A previously identified homepage issue was corrected: it had displayed draft guide links/counts even though production did not generate draft routes. The homepage and guide library now follow the same route eligibility policy.
+
+### Verification limits
+- Source files were read back from GitHub after updates.
+- No build, test, smoke test, accessibility run, CI, GitHub Actions, deployment or live preview verification has been performed.
+- No Cloudflare Pages settings, preview branch settings, production settings, DNS, redirects, indexing, GSC, Pinterest or IndexNow state was changed.
+- The expected review URL is https://smartpickhub-preview.pages.dev/ but the deployment trigger/branch mapping must be confirmed before claiming that a preview is live.
+
+Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
