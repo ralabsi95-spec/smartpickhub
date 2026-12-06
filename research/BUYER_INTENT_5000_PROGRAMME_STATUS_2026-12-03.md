@@ -181,3 +181,15 @@ Documentation and research-template work only. No original phrase data, semantic
 - Discovery-proxy unique queue-pair coverage: **32/241 (13.3%)**, up from 30/241. Pair-specific review-artifact coverage remains **241/241**. Controlled Google Top 10 captures remain **0/241**.
 - Separate owner-approved planning set remains **0/19 paired groups (0/38 query pages)** captured. Search-discovery proxies are not Google top-10 evidence; no overlap percentage is claimed.
 - Source phrases, canonical inventory, semantic queue, products, guides, affiliate URLs, `main` and production unchanged. No tests, Actions, PR, merge or deployment.
+
+
+## Execution update — 6 December 2026 (three-pair discovery-proxy batch)
+- Added three new unique semantic-queue discovery-proxy reviews in `research/BUYER_INTENT_SERP_PROXY_3_PAIRS_2026-12-06.csv` and its Markdown companion:
+  - UK smart locks: `LK-005/LK-006` (keypad vs fingerprint keypad) — one broad guide with distinct access-method filters/sections.
+  - US heat-pump water heaters: `US-WH-112/US-WH-113` (four-person vs six-person household) — one sizing guide with demand/FHR-based scenarios; household count alone is insufficient.
+  - UK car pressure washers: `PW-003/PW-024` (general vs battery-powered) — one guide with separate mains high-pressure and cordless/mobile low-/medium-pressure classes.
+- Checked all eight existing `SERP_PROXY*.csv` files for these exact pair combinations before adding; no match was found for any of the three.
+- Evidence is category/manufacturer/technical guidance discovery, not controlled Google results. No exact-query Google top-10 URLs, overlap@10 or Jaccard score was captured.
+- Unique discovery-proxy queue-pair coverage: **35/241 (14.5%)**, up from 32/241. Pair-specific review-artifact coverage remains **241/241**; controlled Google Top 10 captures remain **0/241**. The separate 19 planning groups remain **0/19 (0/38 query pages)** captured.
+- No source phrases, canonical inventory, semantic queue, product catalogue, guides, affiliate links, URL map, `main` or production were changed. No tests, GitHub Actions, PR, merge, deployment or paid/metered browser session was run.
+- Next: continue with unreviewed high-value pairs from the 241 queue, prioritising model/compatibility and product-fit distinctions; keep controlled Google capture blocked until a valid country-matched route is available and separately authorised.
