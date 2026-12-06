@@ -3302,3 +3302,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - This is **not Google SERP capture**. Canonical template remains 0/19 pairs captured; no Google Top 10, rank, overlap@10 or Jaccard is claimed. Pair 01 remains `NOT_CAPTURED` in the canonical capture workflow.
 - Evidence files: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md` and `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.csv`.
 - Next action: establish genuine, reproducible Google UK desktop signed-out capture for both exact queries without incurring paid credits absent owner approval. Continue on research branch only.
+
+
+
+## SmartPickHub — Pair 02 proxy evidence, 6 December 2026
+- Pair 02 US air-purifier queries reviewed: `best air purifier for a home office USA` and `best air purifier for home office USA`.
+- Search-provider proxy result sets differed and shared no visible URL. This does not prove zero Google SERP overlap; no controlled Google Top 10 was captured.
+- Keep `LIKELY_SAME_INTENT` as provisional because the queries differ only by the article “a” and target the same home-office selection task. No separate page decision.
+- Pair 02 remains `NOT_CAPTURED`; no Google ranking, overlap@10 or Jaccard is claimed.
+- Evidence: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
