@@ -71,7 +71,7 @@ if (!fs.existsSync(sitemapPath)) {
   const sitemapLocs = [...sitemap.matchAll(new RegExp('<loc>([^<]+)</loc>', 'gi'))].map(match => match[1].trim());
   const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
   const expectedCount = sitemapGuides.length + 5;
-  if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' approved/static URLs; found ' + sitemapLocs.length + '.');
+  if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' deployment-eligible/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
   for (const url of sitemapLocs) {
     try { if (new URL(url).protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url); }
