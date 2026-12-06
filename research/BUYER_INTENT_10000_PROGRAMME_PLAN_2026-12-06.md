@@ -331,3 +331,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - The queries differ only by the article “a” and target the same home-office purifier selection task. Retain `LIKELY_SAME_INTENT` as provisional; do not split URLs based on proxy result divergence.
 - No Google rank, Top 10, location-validated capture, overlap@10 or Jaccard is claimed. Canonical capture rows remain `NOT_CAPTURED`.
 - Evidence: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
+
+
+
+## Pair 03 discovery-proxy review — 6 December 2026
+- Reviewed both exact US queries: `best small computer speakers for desk USA` and `best computer speakers for a small desk USA`.
+- Four distinct pages were surfaced in both proxy result sets: What Hi-Fi?, Tom's Guide, SnugSetup and TechRadar. This supports a shared-task hypothesis but is not a Google Top-10 overlap measurement.
+- Keep `LIKELY_SAME_INTENT` as provisional. Both queries describe small-desk computer-speaker selection; keep US product and retailer validation separate from UK.
+- No Google Top 10, ranking, location-validated capture, overlap@10 or Jaccard is claimed. Pair 03 remains `NOT_CAPTURED` in the canonical template.
+- Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
