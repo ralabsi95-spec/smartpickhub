@@ -306,3 +306,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Retain `LIKELY_SAME_INTENT` provisionally; no separate-page decision. Keep US catalogue/availability validation independent from UK.
 - This is not Google SERP capture; pair 03 remains `NOT_CAPTURED`, with no Google Top 10 or overlap metric claimed.
 - Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
+
+
+
+## Pairs 04–05 continuation — discovery proxy (6 December 2026)
+- Pair 04 UK 3.0 kW portable AC: proxy results were noisy/no common URL; same product class and exact capacity, so retain `LIKELY_SAME_INTENT` provisionally. Some results were fixed/window AC and are marked irrelevant/adjacent in the report.
+- Pair 05 UK non-plumbed American fridge freezer: one category URL appeared in both proxy sets. Keep `LIKELY_SAME_INTENT` provisionally. Query B has a duplicated wording construction; source text is preserved and flagged, not edited.
+- Both pairs remain `NOT_CAPTURED` in the canonical Google template. No Google Top 10 or overlap metric is claimed.
+- Evidence reports/CSVs: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
