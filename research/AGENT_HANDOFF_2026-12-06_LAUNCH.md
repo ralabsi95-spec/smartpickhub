@@ -290,3 +290,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - **No Google SERP capture was completed.** The canonical capture template remains 0/19 pairs; pair 01 remains `NOT_CAPTURED`. No Google organic Top 10, rank, overlap@10 or Jaccard is claimed.
 - Artifacts: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md` and matching CSV.
 - Next: find a reproducible, genuine Google UK desktop signed-out capture workflow without paid credits or owner approval for spend. Do not repeat the 6,720 source census or 241/241 semantic review.
+
+
+
+## Pair 02 continuation — US home-office air purifier (6 December 2026)
+- Two exact queries reviewed with discovery-proxy searches. Returned visible URLs did not overlap, but this is not a controlled Google SERP result and must not be interpreted as zero SERP overlap.
+- Keep `LIKELY_SAME_INTENT` provisionally because the phrases differ only by “a” and express the same home-office purifier buying task. No separate-page decision.
+- Pair 02 remains `NOT_CAPTURED` in the canonical Google capture template; no Google Top 10, ranking or overlap metric is claimed.
+- Evidence files: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
