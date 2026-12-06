@@ -209,3 +209,19 @@ Progress is 64.99%. The 100 UK domestic ventilation candidates are recorded in `
 | **Total** | **6,599** | **10,000** | **3,401** |
 
 Progress is 65.99%. Added 100 UK domestic dehumidifier candidates in `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv`; evidence and method are in its companion Markdown note. Exact-normalized screening against nine audit chunks, six post-audit candidate batches and the previous UK ventilation batch covered 6,506 source rows / 6,499 distinct normalized phrases; zero collisions. These remain candidates, not SERP-qualified intents, measured demand, product approvals or publishable pages.
+
+
+
+## Continuation note — 6 December 2026 (repository integrity and next candidate batch)
+
+The documented candidate baseline remains **6,599 / 10,000**: UK 3,349 and US 3,250. No additions are counted in this continuation.
+
+A proposed UK domestic drinking-water filtration batch was prepared in `research/BUYER_INTENT_UK_DOMESTIC_WATER_FILTRATION_BATCH_01.csv`. GitHub read-back confirms 96 rows (`UK-WF-001..UK-WF-096`), but its companion note records a pending full repository-wide exact-normalization gate. **Do not count these 96 candidates yet.** Only a limited subset comparison was completed in this session; 87 potential batch-source CSV paths were enumerated from the tree, but not all could be fetched due to the connector's call quota. The category research is distinct from the prior residential water-softener batch and water-leak-detection category.
+
+Repository integrity findings requiring a dedicated audit:
+- `research/BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` contains at least 50 phrase entries also present in `research/audit_chunks/BUYER_INTENT_AUDIT_CHUNK_03.csv`; therefore that file must not be treated as 50 additive candidates without reconciliation.
+- The selected set of nine audit chunks and recent candidate files showed internal and cross-chunk exact duplicates (including an overlap between audit chunks 05 and 06). Preserve originals; do not delete source data to make counts match.
+- The 1,000-row canonical inventory is an overlapping reference and must not be added as 1,000 new candidates.
+- The scoped selected-set scan (not repository-wide) returned 6,656 rows / 6,599 normalized unique phrases before the proposed filtration file; it is a diagnostic only, not a replacement baseline.
+
+Next steps: complete an explicit path inventory of all phrase-source CSVs; fetch them in safe small groups; parse only phrase-source columns; normalize using the repository's NFKC/lowercase/apostrophe/ampersand/punctuation/whitespace method; produce a collision ledger preserving source path, ID and market; reconcile the water-leak duplicate file; then approve or revise the 96-row filtration batch. Keep semantic review 241/241 closed; do not repeat it. Do not run tests/Actions, modify main/production, deploy, or alter Cloudflare/DNS/domain settings.
