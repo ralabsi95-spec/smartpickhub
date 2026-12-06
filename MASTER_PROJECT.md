@@ -3060,3 +3060,12 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Highest priority: Groups 07 and 16 (model-specific expansion-battery compatibility), followed by capacity/accessory/fit-sensitive Groups 04–06, 09, 14, 17 and 19. Water-heater capacity groups 10–13 remain distinct facets pending exact SERP/product-set review.
 - Query-quality flags: Group 05 has duplicated “water dispenser” wording; Group 19 may conflate short and low-clearance form factors; Group 08 differs only by “USA”; Group 14 requires dock protocol, power and display compatibility checks. No source phrase or capture-ledger query was changed.
 - The new review is a derivative desk-priority artifact only. Controlled capture remains **0/19 pairs (0/38 query pages)**; no Google overlap or owner consolidation decision is claimed.
+
+
+
+## 6 December 2026 — UK heated-airer discovery-proxy follow-on
+- Added a new unique discovery-proxy review for `HA-001` / `HA-004` (UK heated clothes airer vs heated winged clothes airer). All seven existing `SERP_PROXY*.csv` ledgers were checked; this exact pair was not previously counted. The existing Final 26 file contained semantic review only.
+- New proxy evidence from Which?, Ideal Home, Minky, Dunelm and Lakeland supports one broad heated-airer buying guide with a distinct winged-form-factor section/filter. Winged vs tiered layout changes footprint, loading and drying-space characteristics; preserve both source phrases and do not create a separate URL without Google evidence.
+- Added `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion `.md`.
+- Discovery-proxy unique queue-pair coverage: **31/241 (12.9%)**. Pair-review artifact coverage: **241/241**. Controlled Google Top 10 captures: **0/241**. The separate 19 planning pairs: **0/19 (0/38 query pages)**.
+- This remains search-discovery proxy evidence, not Google organic overlap or owner-approved URL architecture. No source phrases, canonical inventory, products, guides, affiliate URLs, `main` or production changed; no tests/Actions/PR/merge/deployment.
