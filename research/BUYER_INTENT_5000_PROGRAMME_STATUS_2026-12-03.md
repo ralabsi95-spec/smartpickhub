@@ -330,3 +330,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Latest 10,000-target arithmetic: UK 3,149; US 3,250; combined 6,399 (63.99%); remaining 3,601 (UK 1,851; US 1,750).
 - Candidate phrase arithmetic only; not measured demand, semantic/SERP intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
 - No production/main, tests, Actions, deployment, Cloudflare, DNS, PR or merge changes.
+
+
+
+## Continuation update — 6 December 2026: UK domestic ventilation candidate batch
+
+Added 100 UK candidate phrases (UK-MV-001..100) in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv`; evidence and deduplication method are in the companion Markdown file. Scope covers MVHR, PIV, MEV, decentralised/single-room heat recovery, controls, filters and replacement components. Exact-normalized screening against the nine audit chunks and six post-audit candidate files covered 6,406 source rows / 6,399 distinct normalized phrases; all 100 candidates passed with zero exact collisions and zero within-batch duplicates.
+
+Updated 10,000-programme candidate arithmetic: UK 3,249/5,000; US 3,250/5,000; total 6,499/10,000 (64.99%); remaining 3,501 (UK 1,751; US 1,750). This is exact-normalized candidate phrase arithmetic only; it does not establish search volume, semantic/SERP qualification, product readiness or page approval. No tests, CI, Actions, main/production, PR, merge or deployment were run.
