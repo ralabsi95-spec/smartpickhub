@@ -117,3 +117,7 @@ No domain purchase, DNS edit, Cloudflare setting, production deploy, indexing re
 - Do not run repeated builds, tests or GitHub Actions between batches. Run the agreed consolidated QA once at the end.
 - Never overwrite existing research or repeat completed work.
 - Maintain a dated handoff and update this programme's counts after each substantial batch.
+
+
+### Preview access boundary
+The existing preview protection is noindex/nofollow plus robots.txt Disallow; it is **not password protection or access control**. The preview URL may be reachable by anyone who knows it. If drafts must remain confidential, configure Cloudflare Access or another authentication layer before publishing the review build. Do not describe the preview as private or access-restricted unless that control is verified.
