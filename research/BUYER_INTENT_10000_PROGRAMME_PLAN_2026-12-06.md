@@ -157,3 +157,17 @@ Progress is 61.99%. This reconciles the 5,670 exact-normalized historical baseli
 
 ### Batch log — 6 December 2026: UK domestic air-source heat pumps
 Added 130 UK candidates (UK-HP-001..130) in `research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv`; evidence/method in its companion note. Sources include Which?, Citizens Advice, Energy Saving Trust, RICS and MCS. All 130 passed exact-normalized screening against the 9 audit chunks and the three later candidate batches (6,076 rows). No semantic/SERP or product validation is claimed.
+
+
+## Latest programme snapshot — 6 December 2026 (after UK solar PV batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 3,149 | 5,000 | 1,851 |
+| US | 3,150 | 5,000 | 1,850 |
+| **Total** | **6,299** | **10,000** | **3,701** |
+
+Progress is 62.99%; the UK/US gap is one phrase. The 100 UK residential solar PV additions are documented in `research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv` and its companion evidence/method note. They passed exact-normalized collision screening against the nine audit chunks and the four later candidate batches (6,206 source rows, 6,199 distinct normalized phrases; zero collisions). Candidate phrase counts are not semantic/SERP-qualified intents, measured demand, product approvals or publishable pages.
+
+### Batch log — 6 December 2026: UK residential solar PV
+Added 100 UK candidates (UK-SPV-001..100). Evidence includes Energy Saving Trust, GOV.UK Smart Export Guarantee and UK Government Home Energy Advice. Coverage includes panel/system selection, roof suitability, inverter/optimiser components, mounting, installation, costs, warranties, maintenance, retrofit compatibility and export arrangements. Exact-normalized screen: 100 accepted, zero collisions. No semantic/SERP or product validation is claimed.
