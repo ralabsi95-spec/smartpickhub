@@ -146,3 +146,5 @@ Run paired exact-query captures from valid UK/US-local network contexts, beginni
 Documentation and research-template work only. No original phrase data, semantic queue, products, guides, affiliate links, URL map, `main` or production changed. No tests, Actions, PR, merge or deployment were run.
 
 - Added `research/scripts/compare_google_serp_pairs.py` for reproducible overlap calculations after valid captures; it requires ten distinct organic URLs per query. It was not run or tested because the capture ledger is blank and the project defers tests to the final comprehensive QA stage.
+
+- Ledger read-back confirmed 38 query rows × 49 aligned columns; all remain `NOT_CAPTURED` and no result URLs are present. Controlled Google capture progress for the 19 planning groups is **0/19 pairs (0/38 query pages)**.
