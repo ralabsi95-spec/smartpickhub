@@ -56,7 +56,7 @@ Existing routes include:
 - RSS and category RSS feeds
 - Sitemap and robots.txt
 
-No dedicated About, Contact, Privacy Policy or Terms page exists under src/pages at this checkpoint. These are required completion items for a credible public site. Do not invent a public email address, legal entity, postal address, analytics/cookie behaviour or privacy contact. The owner must supply the public contact email and approve the data-handling disclosures before those pages are finalised.
+An About page has now been added on the research branch and linked in primary navigation and sitemap. No Contact, Privacy Policy or Terms page exists yet. These remain required completion items for a credible public site. Do not invent a public email address, legal entity, postal address, analytics/cookie behaviour or privacy contact. The owner must supply the public contact email and approve the data-handling disclosures before those pages are finalised.
 
 No current GA4, Search Console, cookie-consent or affiliate-click measurement configuration has been independently verified in this source inspection. Do not claim analytics/conversion measurement is active. Site outbound clicks and Amazon Associates reporting must remain separate metrics.
 
