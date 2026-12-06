@@ -3152,3 +3152,10 @@ An About page has been added to the research branch, primary navigation and site
 - Exact-normalized collision screening compared all 89 candidates against the 9 existing phrase audit chunks (5,677 staged source rows); all 89 passed exact textual collision screening. Semantic/SERP uniqueness and demand remain unverified.
 - Updated running candidate arithmetic: UK 2,789/5,000; US 3,150/5,000; total 5,939/10,000 (59.39%); remaining 4,061 (UK 2,211; US 1,850).
 - Research-only candidates. No products, guide publication status, production, main branch, Cloudflare, DNS, deployment, tests or Actions changed.
+
+
+## Research programme update — 6 December 2026 (UK residential home battery storage)
+- Added 130 UK candidate phrases (UK-HB-001..130) in research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv and documented evidence/method in the companion Markdown note.
+- Compared against all 9 phrase audit chunks (5,677 staged rows), plus the later UK home EV charger and UK/US water-softener batch files. All 130 passed exact-normalized collision screening; zero exact collisions.
+- Latest 10,000 candidate arithmetic: UK 2,919/5,000; US 3,150/5,000; total 6,069/10,000 (60.69%); remaining 3,931 (UK 2,081; US 1,850).
+- Research-only candidate phrases; semantic/SERP qualification, search demand and page routing remain separate. No product, guide status, production, main, Cloudflare, deployment, tests or Actions changed.
