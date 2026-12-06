@@ -256,3 +256,12 @@ Do not subtract 50 from the programme count. Keep the last reconciled baseline a
 - The 50 water-leak rows remain same-source audit mirrors, not duplicate candidate records. The 96 UK water-filtration candidates remain accepted as exact-normalized unique against the 9 audit chunks and 76 other candidate-batch CSV files.
 - For transparent arithmetic only, subtracting the 7 known excess rows from the 6,695 working gross tally gives a provisional 6,688 (UK 3,445; US 3,243). **Do not promote 6,688 to the official final unique total** until the full source-to-audit reconciliation confirms that the 7 excess rows are included in the gross tally and no other historical collisions exist. Last fully reconciled baseline remains 6,599.
 - No original phrase CSV, source ID, product, guide, production branch, deployment, Cloudflare/DNS setting or domain was changed. No tests/CI/Actions were run.
+
+
+## Full nine-chunk audit read-back — 6 December 2026
+- Re-fetched and parsed all nine audit chunks (01–09), not just chunks 04–06. Confirmed the common schema and re-normalized the phrase field using NFKC/lowercase/apostrophe/ampersand/punctuation/whitespace rules.
+- Scope: 5,677 rows; 5,670 distinct normalized phrases; exactly 7 two-record cross-source duplicate groups / 7 excess rows. All seven are the already-known groups in chunks 04–06; no additional exact duplicate groups were found in chunks 01–03 or 07–09.
+- All seven groups now have documented canonical source decisions in `BUYER_INTENT_HISTORICAL_DUPLICATE_CANONICAL_DECISIONS_2026-12-06.csv`. Specialist-topic batches are canonical; original rows remain untouched.
+- Full method and chunk-level counts: `research/BUYER_INTENT_HISTORICAL_AUDIT_CHUNKS_01_09_DEDUP_REPORT_2026-12-06.md`.
+- This closes the nine-audit-chunk exact-duplicate review, not the complete repository source census. Working gross 6,695 less seven known excess rows gives 6,688 provisional (UK 3,445; US 3,243); do not call this final until non-audit source CSVs are reconciled. Last fully reconciled baseline remains 6,599.
+- The 50 water-leak entries remain same-source audit mirrors and are not subtracted. No original phrase CSV, production file or environment was changed; no tests/CI/Actions/deployment/Cloudflare/DNS actions were taken.
