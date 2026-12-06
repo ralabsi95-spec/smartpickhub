@@ -225,3 +225,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Added an explicit private-review banner to preview builds, plus preview-specific browser titles, canonical social URL and Twitter metadata.
 - Contact, Privacy Policy and Terms pages remain unbuilt because public contact details and exact data/analytics handling have not been confirmed. Do not invent these details; treat them as launch blockers.
 - No build or tests run; source changes are read back separately before the final consolidated QA.
+
+
+## 11. Release smoke-test and privacy transparency update — 6 December 2026
+- Smoke-test now checks environment-specific indexing, selected-host sitemap and canonical URLs, Open Graph URL equality, the About route and eligible guide-route set. It can validate a future custom host via PUBLIC_SITE_URL.
+- The About route is included in the sitemap and accessibility route list.
+- Amazon UK Associates Participation Requirements require accurate disclosure of data collection/use/storage/disclosure, including applicable third-party cookies/advertising technologies; a privacy policy or equivalent disclosure is needed. The existing commission disclosure is not a complete privacy statement. See https://affiliate-program.amazon.co.uk/help/operating/policies.
+- Do not claim analytics/cookies are absent without checking Cloudflare and connected services. Contact, Privacy Policy and Terms remain incomplete.
+- No tests or build run.
