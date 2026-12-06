@@ -96,3 +96,31 @@ The follow-up correction:
 - Smoke: 29 pages, zero errors/warnings. axe: 28 routes, zero violations, 27 incomplete contrast checks. Catalogue: 25/100; 0 approved images, 100 without images; 69 identical US/UK phrases flagged.
 - The audit report now expects five Lighthouse pages and fails CI if required automated coverage is missing. Security and manual accessibility remain explicitly visible.
 - Production remains disconnected and not deployed; preview freshness for this exact commit is still unverified. PR #1 remains Draft/open/unmerged.
+
+
+---
+
+## Current-state correction — 6 December 2026
+
+This document remains a historical audit of the 18 November branch and commit. Do not carry its 25-draft/zero-approved catalogue snapshot, preview branch assumptions, or open security-advisory status forward as current facts.
+
+Current research-branch catalogue (read from src/data/products.json):
+- 32 guides / 125 products.
+- 25 guides marked published and editorially approved; 7 remain drafts.
+- Production baseline remains separately recorded as 25 guides / 100 products.
+- All 125 product records have HTTPS-shaped manufacturer source fields, source notes, US and UK marketplace search identifiers, and pros/cons fields. No identifier is 10-character ASIN-shaped. This is structural validation only; live source/listing correctness is not confirmed.
+- No product image metadata is present on the 125 records. Keep text-first product cards unless exact-model image rights are documented.
+- No About, Contact, Privacy Policy or Terms page exists under src/pages at this checkpoint. These are completion items; do not invent owner contact details or privacy/analytics behaviour.
+
+### Security advisory correction
+The GitHub Advisory Database entry GHSA-fc5q-39xc-vjpf / CVE-2026-112366 for picomatch was withdrawn on 18 November 2026. The advisory now explicitly states that it was withdrawn because it is not a security issue. It must no longer be treated as an open confirmed high-severity blocker, and no dependency downgrade/override should be made for this withdrawn advisory. Re-run the current dependency audit in the final consolidated QA and assess any separate findings.
+
+Source: https://github.com/advisories/GHSA-fc5q-39xc-vjpf
+
+### Current owner priority
+The target is now 10,000 exact-normalized unique buyer-intent candidate phrases (5,000 UK / 5,000 US), currently 5,670 / 10,000 (56.7%). These are candidate phrases, not proven demand clusters or page count. The owner wants a complete website and a non-indexable review deployment on the existing preview environment before selecting and purchasing an available custom domain. See:
+- research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
+- docs/LAUNCH_READINESS_GAPS_2026-12-06.md
+- docs/LAUNCH_AND_DOMAIN_MIGRATION_CHECKPOINT_2026-12-06.md
+
+No build, test, Actions, deployment, DNS or Cloudflare configuration change was made for this current-state correction.
