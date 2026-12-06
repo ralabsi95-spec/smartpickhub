@@ -1,0 +1,152 @@
+# SmartPickHub — Launch Completion & .com Migration Checkpoint
+
+**Date:** 6 December 2026  
+**Working branch:** `research/buyer-intent-1000-batch-01`  
+**Purpose:** Prioritise completion of publishable pages and prepare a complete custom-domain migration.  
+**Execution state:** Preparation only. No production deployment, DNS change, domain purchase, merge, or indexing change has been performed.
+
+## 1. Owner's current priority
+
+The current priority supersedes further keyword-universe expansion for the immediate workstream:
+
+1. Complete and validate the existing guide pages.
+2. Prepare the complete site for publication on a custom `.com` domain.
+3. Preserve the existing site, content, affiliate tracking, URLs and SEO signals during migration.
+4. Perform one consolidated QA/release pass, then request explicit owner approval for cutover.
+
+Do not continue expanding the 5,000-phrase research programme until the launch-critical page work is ready, unless the owner changes this priority.
+
+## 2. Verified repository state
+
+On the working research branch, `src/data/products.json` currently contains:
+
+| Measure | Current branch |
+|---|---:|
+| Guide records | 32 |
+| Product records | 125 |
+| Guides marked `published` and editorially approved | 25 |
+| Guides marked `draft` | 7 |
+
+The 32 guide routes are generated dynamically from the catalogue; they are not 32 hand-maintained page files. The production build emits only records marked `published` with `editorialStatus: Approved for publication`. Preview builds can render drafts for review.
+
+The seven draft guide records are:
+
+1. Sewing Machines UK
+2. Garment Steamers UK
+3. Electric Shavers UK
+4. Car Battery Chargers UK
+5. Portable Tyre Inflators UK
+6. Travel Backpacks UK
+7. Cabin Luggage UK
+
+Their current status strings explicitly retain pending final SERP, availability, retailer/Amazon, policy or owner approval checks. They must not be silently changed to published. Complete the evidence and editorial review for each record, then request owner approval before changing publication status.
+
+The repository's root README and some older launch documents still describe earlier snapshots (25 guides / 100 products, or older zero-approval states). Use the live catalogue JSON and this dated checkpoint for the current research-branch counts; do not conflate research-branch content with the currently deployed production site.
+
+## 3. Domain migration preparation completed
+
+The original site configuration assumed `smartpickhub.pages.dev` was the only production hostname. This would incorrectly classify a new `.com` hostname as preview and emit `noindex,nofollow`.
+
+The following source changes were made on the research branch only:
+
+- `astro.config.mjs`: production hostname is configurable through `PUBLIC_SITE_URL`; preview hostname through `PREVIEW_SITE_URL`. Builds are production only when `DEPLOYMENT_ENV=production` or `CF_PAGES_BRANCH=main`; otherwise they default to the preview hostname.
+- `src/layouts/Layout.astro`: indexing mode now follows the explicit production/preview environment, not a hard-coded hostname comparison. Canonicals and social-image URLs continue to derive from `Astro.site`.
+- `src/pages/robots.txt.js`: production robots output is enabled only for an explicit production build or Cloudflare's `main` branch. Local/preview builds remain disallowed. Newline escaping was read back and corrected.
+
+These changes do not enable indexing by themselves. They prepare the source code to use a custom production hostname after Cloudflare environment configuration and owner approval.
+
+## 4. Required production environment after domain purchase
+
+Set these only in the appropriate Cloudflare Pages project/environment; do not commit secrets:
+
+| Variable | Production value |
+|---|---|
+| `PUBLIC_SITE_URL` | `https://<owner-approved-domain>.com` |
+| `DEPLOYMENT_ENV` | `production` |
+| `CF_PAGES_BRANCH` | Cloudflare supplies `main` for the production branch |
+| `PREVIEW_SITE_URL` | Keep the existing preview hostname in preview environment |
+
+Keep the preview project on its preview branch and confirm its output remains `noindex,nofollow` with `Disallow: /`.
+
+## 5. Full migration runbook
+
+### Phase A — choose and purchase the domain (owner action)
+- Confirm the exact domain spelling before purchase; do not assume availability.
+- Prefer Cloudflare Registrar if the required TLD and account eligibility permit it, to simplify DNS management; otherwise use a reputable registrar and point authoritative DNS to Cloudflare.
+- Enable registrar lock and account MFA. Keep recovery details and ownership under the site owner's control.
+- Do not cancel or remove the current Pages hostname.
+
+### Phase B — attach the domain to Cloudflare Pages
+- Add the owner-approved custom domain to the existing production Pages project `smartpickhub`, not `smartpickhub-preview`.
+- Configure apex and `www` deliberately. Choose one canonical hostname (apex or www) and make the other a single-hop 301 redirect.
+- Wait for Cloudflare domain validation and active TLS before cutover.
+- Do not change the repository production branch or disconnect the existing deployment while domain validation is pending.
+
+### Phase C — prepare the release candidate
+- Select the exact reviewed commit from the research/release branch; never deploy the research branch merely because it has the newest keyword data.
+- Confirm the release includes only owner-approved guide records.
+- Verify the Amazon UK tracking ID `smartpickhubu-21` on all UK destinations. Keep US `smartpickh0bc-20` only where the page intentionally serves US shoppers.
+- Preserve search URLs as search URLs. Do not invent or infer ASINs, prices, stock, ratings, review counts or hands-on tests.
+- Keep only images with documented commercial-use rights. Editorial cover art must not be presented as product photography.
+- Confirm legal/disclosure, contact/about information if present, RSS and all navigation routes.
+
+### Phase D — hostname, SEO and integrations
+- Set `PUBLIC_SITE_URL` to the exact approved HTTPS canonical hostname and `DEPLOYMENT_ENV=production` in the production Pages environment.
+- Confirm canonical tags, Open Graph URLs, Twitter image URLs, JSON-LD, RSS absolute links and sitemap URLs all use the new host.
+- Confirm production `robots.txt` allows crawling and references the new sitemap; confirm preview remains blocked and noindex.
+- Add/verify the custom domain in Google Search Console. A Domain property verified by DNS may cover subdomains; verify the actual property and ownership state rather than assuming it.
+- Submit the new sitemap and monitor processing. Do not promise indexing or rankings.
+- Re-verify Pinterest domain ownership for the custom domain; the existing meta verification tag is present, but ownership for the new domain is not yet confirmed.
+- Recheck IndexNow host/key verification. Do not send notifications until the new hostname's key file and host are validated.
+- Verify analytics and affiliate-click measurement on the new host. Keep website outbound clicks distinct from Amazon Associates reporting.
+
+### Phase E — redirects and preserving the old site
+- Configure a single-hop permanent 301 redirect from every old production URL on `smartpickhub.pages.dev` to the equivalent path on the chosen custom domain, preserving query strings where appropriate.
+- Redirect the old host at the Cloudflare edge using a hostname-matched redirect rule; do not rely on a path-only Pages redirect file to distinguish hostnames.
+- Preserve each guide slug and trailing-slash convention. Do not redirect all pages to the homepage.
+- Keep the old hostname active and redirecting; do not delete the Pages project.
+- Verify old-to-new mappings, canonical consistency, no redirect loops and no chains.
+
+### Phase F — consolidated acceptance and cutover
+- Run one full QA pass on the exact release candidate after the batch is complete. Avoid repetitive CI runs before then, respecting the Actions-minute constraint.
+- Build and inspect all routes; validate links, sitemap, robots, canonical, JSON-LD, mobile layout, accessibility, image assets, affiliate tags and redirect map.
+- Retain a known-good previous deployment and source commit for rollback.
+- Owner must approve the exact domain, commit SHA, Cloudflare project, indexing state and cutover window.
+- After approval, deploy, verify HTTPS and routes, enable indexing, apply redirects, submit sitemap, and record all results.
+
+## 6. Release blockers and completion criteria
+
+| Workstream | Current state | Completion evidence required |
+|---|---|---|
+| Existing 25 guides | Marked published/approved in this research catalogue | Final release-candidate audit; no re-authoring or duplicate work |
+| Seven additional guides | Draft; not approved | Evidence checks, SERP/retailer checks, editorial QA, owner approval |
+| Product records | 125 total on research branch | Identity, exact model/region, manufacturer evidence, limitations and destination checks |
+| Affiliate | IDs configured in source | Live destination checks and account/tag confirmation; no fabricated direct ASINs |
+| Product imagery | Use rights policy applies | Exact-model asset and documented rights, or retain text card |
+| Custom domain | Not purchased/selected in this checkpoint | Owner-selected domain, purchase and Cloudflare validation |
+| Canonical / sitemap / robots | Source prepared for configurable host | Production build verification on actual domain |
+| Redirects | Not configured | Per-route 301 map and loop/chain validation |
+| GSC / Pinterest / IndexNow | Existing host state does not prove new-host verification | New-host ownership and sitemap/key acceptance evidence |
+| Backup / rollback | Source history available; production rollback target not freshly verified | Named known-good deployment and restore procedure |
+| QA | No tests run in this checkpoint | One consolidated QA report on final release SHA |
+
+## 7. Explicitly not done
+
+- No domain was purchased or registered.
+- No DNS, Cloudflare Pages settings, environment variables, TLS, redirects or production deployment were changed.
+- No content, product records, guide publication statuses, affiliate identifiers or public URLs were changed.
+- No changes to `main`, no merge, PR, build, test, GitHub Actions run or indexing request was made.
+- No Amazon product listing, ASIN, price, rating, review, stock or product image was invented.
+- The seven draft guides remain drafts.
+
+## 8. Exact next actions
+
+1. Complete the seven draft guide audits in batches, preserving all existing source notes and product records.
+2. Build a release inventory showing the 25 already-published guides plus only newly approved additions.
+3. Confirm the exact `.com` domain with the owner before any purchase or DNS action.
+4. Finish the single consolidated QA and produce a signed-off migration manifest before cutover.
+
+**Latest code commits on this branch:**
+- `127d9f7be871ec287eef4307ed8b9a9e3af7107b` — configurable production/preview site URL.
+- `4a63de2860a1c39376a48c36d3de10bfb689fd0e` — environment-based indexing mode.
+- `71172b265b674513b21bf28027c739062fa85fa8da` — corrected robots output escaping.
