@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+from datetime import datetime, timezone
 from collections import defaultdict
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -105,13 +106,29 @@ def main() -> None:
                 "notes": "Both A and B query rows are required.",
             })
             continue
+        try:
+            time_a = datetime.fromisoformat(a.get("capture_date_utc", "").replace("Z", "+00:00"))
+            time_b = datetime.fromisoformat(b.get("capture_date_utc", "").replace("Z", "+00:00"))
+            if time_a.tzinfo is None:
+                time_a = time_a.replace(tzinfo=timezone.utc)
+            if time_b.tzinfo is None:
+                time_b = time_b.replace(tzinfo=timezone.utc)
+            paired_capture_within_30m = abs((time_a - time_b).total_seconds()) <= 1800
+        except (TypeError, ValueError):
+            paired_capture_within_30m = False
         valid = (
             a.get("capture_status") == "CAPTURED_VALID"
             and b.get("capture_status") == "CAPTURED_VALID"
             and a.get("observed_location_match") == "YES"
             and b.get("observed_location_match") == "YES"
+            and bool(a.get("observed_google_location", "").strip())
+            and bool(b.get("observed_google_location", "").strip())
+            and a.get("signed_out_incognito") == "YES"
+            and b.get("signed_out_incognito") == "YES"
             and a.get("target_proxy_country") == b.get("target_proxy_country")
             and a.get("device") == b.get("device")
+            and a.get("market") == b.get("market")
+            and paired_capture_within_30m
         )
         base = {
             "group_id": group_id,
