@@ -47,7 +47,7 @@ const isPreviewBuild = deploymentEnv
         </nav>
       </div>
     </header>
-    {isPreviewBuild && <div class="container"><p class="disclosure" role="status"><strong>Private review preview — not a public release.</strong> Draft guides are for owner review and are not approved for publication.</p></div>}
+    {isPreviewBuild && <div class="container"><p class="disclosure" role="status"><strong>Review preview — not a production release.</strong> This URL is not access-restricted; draft guides are for review and are not approved for publication.</p></div>}
     <main class="container"><slot /></main>
     <footer class="site-footer">
       <div class="container">
