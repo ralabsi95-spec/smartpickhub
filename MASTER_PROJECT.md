@@ -3285,3 +3285,10 @@ The nine audit chunks remain a historical snapshot with 5,677 rows: 4,677 batch-
 
 ### Next task
 Continue with SERP evidence and intent qualification, beginning with high-priority candidate clusters. Do not redo the exact-normalized source census or the completed 241/241 semantic pair review unless new source rows are added.
+
+
+## Next work queue — paired Google SERP capture
+- Read back `BUYER_INTENT_GOOGLE_SERP_CAPTURE_19_GROUPS_TEMPLATE_2026-12-06.csv` and `BUYER_INTENT_SERP_OVERLAP_TRIAGE_19_GROUPS_2026-12-03.csv`: 19 query-pairs / 38 exact queries are defined; **0/19 pairs are captured** (all template rows remain `NOT_CAPTURED`). Do not describe proxy research as Google SERP capture.
+- Existing search-proxy assessments remain distinct evidence and must not be overwritten or counted as Google top-10 captures.
+- Next priority: pair 01 (UK small computer speakers for desk) then 02–05; capture both queries under the recorded country, language, location, device and signed-out settings; record top-10 organic URLs, page types, capture date and location validation before computing overlap.
+- Exact-normalized candidate census is now closed at 6,720 / 10,000 (UK 3,470; US 3,250). Do not repeat that census or the completed 241/241 semantic pair review unless new source records arrive.
