@@ -1,0 +1,119 @@
+# SmartPickHub — 10,000 Buyer-Intent Candidate Programme
+
+**Decision date:** 6 December 2026  
+**Repository:** `ralabsi95-spec/smartpickhub`  
+**Working branch:** `research/buyer-intent-1000-batch-01`  
+**Owner priority:** Prepare a complete, reviewable site and a 10,000-record buyer-intent research corpus before choosing and purchasing a custom domain.
+
+## 1. Target definition
+
+The 10,000 target means **10,000 exact-normalized unique buyer-intent phrase candidates**, not 10,000 pages, products, measured searches or proven demand clusters.
+
+Market allocation:
+
+| Market | Current unique candidate phrases | Target | Net new candidates required |
+|---|---:|---:|---:|
+| UK | 2,610 | 5,000 | 2,390 |
+| US | 3,060 | 5,000 | 1,940 |
+| **Combined** | **5,670** | **10,000** | **4,330** |
+
+Current baseline comes from the reconciled 3 December 2026 source census: 67 source CSV files plus the overlapping canonical inventory, after exact normalization. Do not add the 1,000-row canonical inventory again as net-new data. Existing source rows remain preserved.
+
+**Important distinction:** exact-normalized phrase candidates are not the same as unique qualified search intents. The final qualified intent-cluster count remains unknown until semantic grouping, market-specific SERP evidence and editorial routing are completed. Never label all 10,000 candidate phrases as validated demand.
+
+## 2. Counting rules
+
+Count a record toward the 10,000 target only when:
+- It is assigned to UK or US using explicit source evidence or clearly documented routing.
+- Its original phrase and source provenance are preserved.
+- Its normalized phrase does not duplicate an existing record in any source CSV, audit chunk or canonical inventory.
+- It has a stable unique ID and batch/source reference.
+- It represents a plausible purchase or product-selection task; informational-only queries are not silently counted as purchase intent.
+
+Keep exact duplicates, semantic similarity and SERP overlap as separate checks. Do not delete source rows to make the count look cleaner. Record duplicate dispositions in ledgers.
+
+## 3. Batch execution to reach 10,000 quickly
+
+- Required net new: 2,390 UK and 1,940 US.
+- Use balanced, high-throughput batches of roughly 200–400 candidate phrases, grouped by a clearly defined product category or buying task.
+- Select under-covered categories from the existing source census and coverage matrix; do not repeat categories/batches already present.
+- For every batch, reconcile IDs and normalized phrases against all existing source CSVs, audit chunks and the canonical inventory before counting.
+- Prefer model fit, compatibility, sizing, installation, accessories, ownership costs, consumables, standards and regional differences where these create distinct buyer tasks.
+- Avoid creating near-duplicate phrase variants merely to increase counts.
+- Do not repeat the completed 241/241 semantic human-review queue. New candidate records may be routed to it only if an actual unresolved pair is identified and recorded.
+- Keep discovery-proxy coverage separate from controlled Google Top 10 capture. No overlap@10 or Jaccard value may be claimed without paired, country-matched organic URL captures.
+
+## 4. From candidate phrases to site architecture
+
+A phrase is not automatically a page.
+
+For each category:
+1. Cluster phrases by the actual buyer task and product class.
+2. Check whether the same search intent is already served by an existing production guide.
+3. Use distinct URLs only where the buyer task and SERP evidence justify a separate page.
+4. Route close variants into a guide section, FAQ, comparison filter or compatibility table where appropriate.
+5. Map each approved page to exact products, manufacturer sources, regional model identifiers and appropriate affiliate destinations.
+6. Keep unverified ASINs, prices, stock, ratings, review counts and hands-on testing claims out of the catalogue.
+7. Keep UK and US specifications, plugs, voltage, model variants, retailer links and tracking IDs separate.
+
+The aim is a defensible content architecture with strong pages, not 10,000 thin URLs.
+
+## 5. Website and product readiness workstream
+
+Current research-branch catalogue snapshot:
+- 32 guide records.
+- 125 product records.
+- 25 guides marked published and editorially approved.
+- 7 additional guide records remain drafts.
+- The current deployed production baseline is separately recorded as 25 guides / 100 products. Research-branch records are not live.
+
+Immediate application work:
+- Complete evidence and editorial review for the seven existing drafts; preserve their current draft state until owner approval.
+- Audit homepage, guide library, dynamic guide routes, metadata, canonical URLs, JSON-LD, sitemap, robots, RSS, affiliate disclosure, research methodology and 404 behaviour.
+- Ensure preview builds show draft pages with an explicit “Draft · preview only” label.
+- Ensure production builds emit only approved routes and never link to missing draft routes.
+- Preserve Amazon UK tracking ID `smartpickhubu-21` and US `smartpickh0bc-20`; treat non-ASIN identifiers as marketplace search phrases.
+- Keep product images optional unless exact-model identity and commercial-use rights are documented.
+- Complete mobile, accessibility, performance, internal-link, outbound-link and asset checks in one consolidated final QA pass.
+
+## 6. Preview release and domain decision
+
+The owner has explicitly deferred choosing/purchasing a domain because the preferred name is unavailable.
+
+Release sequence:
+1. Finish the 10,000 candidate-phrase target and qualify page opportunities.
+2. Finish guide/product editorial readiness and website source corrections.
+3. Run one consolidated QA against the exact release candidate, respecting the GitHub Actions-minute limit.
+4. Publish a non-indexable review build to the existing isolated preview environment, expected URL `https://smartpickhub-preview.pages.dev/`, subject to confirming the Cloudflare Pages project's branch/build settings.
+5. Owner reviews the complete site on the preview URL. No public indexing or production cutover at this stage.
+6. Only after owner acceptance, shortlist currently available domain names, confirm the exact spelling and price, and let the owner purchase the chosen domain.
+7. Configure the chosen domain on the existing Cloudflare Pages production project, update canonical host and integrations, verify TLS, create per-path 301 redirects, then request explicit cutover approval.
+8. Keep `smartpickhub.pages.dev` active until redirects and rollback are verified.
+
+No domain purchase, DNS edit, Cloudflare setting, production deploy, indexing request, merge or main-branch change is authorised by this programme document.
+
+## 7. Current counts and gates
+
+| Measure | Current | Target / gate |
+|---|---:|---:|
+| Exact-normalized candidate phrases | 5,670 | 10,000 |
+| UK candidate phrases | 2,610 | 5,000 |
+| US candidate phrases | 3,060 | 5,000 |
+| Semantic human-review queue | 241/241 | Complete; do not repeat |
+| Discovery Proxy queue pairs | 40/241 | Continue only with unreviewed unique pairs |
+| Controlled Google Top 10 captures | 0/241 | Evidence capture remains separate |
+| Owner-approved capture plan | 0/19 groups; 0/38 query pages | Pending |
+| Research-branch guide records | 32 | Finish existing drafts; add only justified guides |
+| Research-branch product records | 125 | Grow only through verified product intake |
+| Editorially approved guides on research branch | 25 | Owner-approved additions only |
+| Draft guides on research branch | 7 | Evidence review + owner approval |
+| Production guides / products | 25 / 100 | Do not alter until explicit release approval |
+
+## 8. Non-negotiable safeguards
+
+- Work only on `research/buyer-intent-1000-batch-01` unless the owner explicitly authorises a release branch or production action.
+- Do not modify `main`, deploy production, alter DNS or Cloudflare settings, buy a domain, publish content or change publication states without explicit approval.
+- Keep preview `noindex,nofollow` and `robots.txt Disallow: /`.
+- Do not run repeated builds, tests or GitHub Actions between batches. Run the agreed consolidated QA once at the end.
+- Never overwrite existing research or repeat completed work.
+- Maintain a dated handoff and update this programme's counts after each substantial batch.
