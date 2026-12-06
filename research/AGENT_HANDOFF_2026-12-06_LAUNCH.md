@@ -209,3 +209,8 @@ Resume the source integrity audit by reading the pending phrase-source CSVs in s
 - Working gross candidate tally after this accepted increment: **6,695** (UK 3,445; US 3,250). The last reconciled baseline remains 6,599; do not call 6,695 the fully reconciled unique total while the historical 50-row water-leak overlap with audit chunk 03 remains unresolved.
 - The earlier pending-dedup status in the filtration companion note is superseded. The separate historical integrity issue remains open.
 - Next: build a source-preserving collision ledger for historical overlaps, starting with the 50 water-leak rows, then reconcile programme net totals. Keep semantic review 241/241 closed. Continue on research branch only; no tests/Actions, production edits or deployment.
+
+
+
+## Correction to previous integrity note — 6 December 2026
+The prior statement that 50 water-leak-detection records were duplicates was incorrect. All 50 are exact audit mirrors of the same original file and same IDs in audit chunk 03; they are not 50 extra candidates or 50 duplicate candidate records. The mirror ledger was corrected accordingly. A distinct scan of audit chunks 04–06 found 7 genuine exact-normalized duplicate groups / 7 excess rows across different source records. See `BUYER_INTENT_HISTORICAL_TRUE_DUPLICATES_AUDIT_CHUNKS_04_06.csv`. Do not subtract 50 from the baseline. Keep 6,599 as last reconciled baseline and 6,695 as working gross tally after the accepted 96 filtration candidates, pending a complete source-to-audit reconciliation of the 7 true duplicates. Filtration batch remains accepted as 96/96 exact-unique against all 9 audit chunks and 76 other candidate-batch CSVs.
