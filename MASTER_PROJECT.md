@@ -3048,3 +3048,5 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Attempted a direct Google UK result-page retrieval for Group 01. Google returned its unusual-traffic/sorry page, not organic results. No URLs were captured or fabricated. A paid live-browser run with a country proxy was not launched and no metered automation spend was initiated.
 - Next: execute paired captures from a valid UK/US-local search environment, beginning with the 19 owner-approved pairs; then compute URL overlap and page-type agreement. Keep 0/19 verified until evidence is recorded. The 241-pair review-only queue remains a separate workstream.
 - No source phrases, canonical inventory, review queue, products, guides, affiliate links, URL map, `main`, or production changed. No tests, Actions, PR, merge or deployment were run.
+
+- Added `research/scripts/compare_google_serp_pairs.py` to calculate shared URL count, overlap@10, Jaccard and page-type agreement from a completed, validated ledger. It requires ten distinct organic URLs per query and does not fetch or infer search results. Script intentionally not run/tested; no test budget used.
