@@ -5,7 +5,12 @@ const { title, description = 'Practical buying guides and product comparisons fo
 const canonicalUrl = canonical ?? Astro.url.href;
 const socialImageUrl = socialImage ? new URL(socialImage, Astro.site).toString() : undefined;
 const pinterestVerifyCode = import.meta.env.PINTEREST_VERIFY_CODE?.trim() || 'd630453baec97d1224b9a2d33d955c49';
-const isPreviewBuild = process.env.DEPLOYMENT_ENV === 'preview' || (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main') || Astro.site?.hostname !== 'smartpickhub.pages.dev';
+// Only the explicitly configured production build (or Cloudflare's main branch)
+// may be indexable. A custom production hostname is not automatically a preview.
+const isProductionBuild =
+  process.env.DEPLOYMENT_ENV === 'production' ||
+  process.env.CF_PAGES_BRANCH === 'main';
+const isPreviewBuild = !isProductionBuild;
 ---
 <!doctype html>
 <html lang="en">
