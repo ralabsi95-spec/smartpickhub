@@ -338,3 +338,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 Added 100 UK candidate phrases (UK-MV-001..100) in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv`; evidence and deduplication method are in the companion Markdown file. Scope covers MVHR, PIV, MEV, decentralised/single-room heat recovery, controls, filters and replacement components. Exact-normalized screening against the nine audit chunks and six post-audit candidate files covered 6,406 source rows / 6,399 distinct normalized phrases; all 100 candidates passed with zero exact collisions and zero within-batch duplicates.
 
 Updated 10,000-programme candidate arithmetic: UK 3,249/5,000; US 3,250/5,000; total 6,499/10,000 (64.99%); remaining 3,501 (UK 1,751; US 1,750). This is exact-normalized candidate phrase arithmetic only; it does not establish search volume, semantic/SERP qualification, product readiness or page approval. No tests, CI, Actions, main/production, PR, merge or deployment were run.
+
+
+
+## Continuation update — 6 December 2026: UK domestic dehumidifiers
+
+Added 100 UK candidate phrases (UK-DH-001..100) in `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv`; evidence and deduplication method are in the companion Markdown file. Coverage includes compressor/refrigerant and desiccant models, laundry drying, capacity, controls, drainage, specialist spaces, integrated filtration and replacement parts. Exact-normalized screening against the nine audit chunks, six post-audit candidate files and the previous UK ventilation batch covered 6,506 source rows / 6,499 distinct normalized phrases; all 100 passed with zero exact collisions and zero within-batch duplicates.
+
+Updated 10,000-programme arithmetic: UK 3,349/5,000; US 3,250/5,000; total 6,599/10,000 (65.99%); remaining 3,401 (UK 1,651; US 1,750). Exact-text candidate count only; no search-volume, SERP qualification, product readiness or page approval is claimed. No tests, CI, Actions, main/production, PR, merge or deployment were run.
