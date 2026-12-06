@@ -312,3 +312,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Existing search-proxy assessments remain distinct evidence and must not be overwritten or counted as Google top-10 captures.
 - Next priority: pair 01 (UK small computer speakers for desk) then 02–05; capture both queries under the recorded country, language, location, device and signed-out settings; record top-10 organic URLs, page types, capture date and location validation before computing overlap.
 - Exact-normalized candidate census is now closed at 6,720 / 10,000 (UK 3,470; US 3,250). Do not repeat that census or the completed 241/241 semantic pair review unless new source records arrive.
+
+
+
+## Pair 01 discovery-proxy review — 6 December 2026
+- Reviewed both exact UK queries: `best small computer speakers for desk UK` and `best computer speakers for a small desk UK` using two independent search-provider proxy searches.
+- Three distinct pages were surfaced in both result sets: What Hi-Fi?, Audio Gear UK and What2Buy. Other one-sided results included CompareElectronic, TechRadar, Ranked10, SnugSetup, Audio Talk and SpeakerGuide.
+- Interpretation: retain `LIKELY_SAME_INTENT` as a provisional routing hypothesis; both phrases describe the same small-desk computer-speaker selection task. Do not create separate URLs on this evidence alone.
+- This was **not** Google SERP capture. Search-provider result ordering is not Google ranking; no Google Top 10, location-validated capture, overlap@10 or Jaccard score is claimed. Canonical template remains 0/19 captured and pair 01 remains `NOT_CAPTURED`.
+- Evidence report: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md`; compact ledger: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.csv`.
+- Next: establish a genuine Google UK desktop signed-out capture method before changing the canonical template; do not consume paid browser credits without owner approval.
