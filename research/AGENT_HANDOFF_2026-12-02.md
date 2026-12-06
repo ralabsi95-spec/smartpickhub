@@ -1412,3 +1412,30 @@ Proceed with Batch 34 using a fresh US-weighted category not already represented
 
 ### Next action
 Proceed with Batch 35 using a fresh US-weighted category not represented in the research tree. Preserve the 2,500-per-market target and complete normalized deduplication against every current CSV before counting new phrases.
+
+
+## Continuation update — 6 December 2026 (smart thermostat compatibility discovery-proxy batch)
+
+### Work completed
+- Added `research/BUYER_INTENT_UK_SMART_THERMOSTAT_COMPATIBILITY_BATCH_35.csv`: 25 UK research-only candidate phrases, IDs UK-ST-001..025, covering combi/system/heat-only boilers, relay vs OpenTherm, S/Y-plan zones, stored hot water, underfloor heating, district/gravity-fed heating, proprietary eBUS/EMS interfaces, thermostat generations and receiver fit.
+- Reused the existing US batch `research/BUYER_INTENT_US_SMART_THERMOSTAT_COMPATIBILITY_BATCH_24.csv` (US-ST-001..050); no US candidate phrases were recreated or re-imported.
+- Added `research/BUYER_INTENT_SMART_THERMOSTAT_COMPATIBILITY_PROXY_2_PAIRS_2026-12-06.csv` and its Markdown companion with two evidence-led market-specific pair reviews:
+  - UK-ST-001 / UK-ST-002: combi-boiler system fit versus OpenTherm protocol. Keep technical facets distinct in one broad compatibility-guide candidate.
+  - US-ST-001 / US-ST-037: two-stage heat-pump AUX versus general AUX/emergency-heat compatibility. Likely one core guide with stage/terminal details retained.
+- Checked all 25 new UK phrase IDs and normalized phrases against the 1,000-row canonical inventory; no ID or exact normalized phrase collision was found. Checked the new UK IDs against the 241-pair reconciliation and current 6 December proxy ledger; no match found. Existing US IDs US-ST-001/037 are already part of the historical reconciliation and are intentionally reused as a pair, not re-created.
+- Evidence reviewed: tado° UK compatibility and system-boiler support; Resideo UK OpenTherm/on-off product and wiring guidance; Google Nest US compatibility matrix; ecobee wire identification; ENERGY STAR smart thermostat compatibility guidance.
+
+### Research interpretation and limits
+- UK combi boiler is a boiler/system form; OpenTherm is a protocol. They are not interchangeable. Relay, OpenTherm and proprietary bus support must be checked against exact boiler and thermostat model/generation.
+- US two-stage heat-pump support must preserve O/B, AUX, E, stage count, C-wire and zone-panel constraints. Never infer compatibility from wire colour.
+- Search-discovery/manufacturer evidence only. No paired Google Top 10 URLs, overlap@10 or Jaccard scores captured. No separate URL/page decision is made.
+- Phrase count is raw candidate coverage only; no search volume/KD/CPC or demand validation is claimed.
+
+### Status / protections
+- This batch adds 25 new UK phrase candidates; existing US batch 24 is referenced, not duplicated.
+- No source phrases in the canonical inventory were modified. No product records, ASINs, Amazon direct links, prices, ratings, product images, guide drafts or public routes were created.
+- No tests, GitHub Actions, PR, merge, production, Cloudflare, sitemap, robots, affiliate settings or deployment changes.
+- Consolidated QA remains deferred to the agreed final stage.
+
+### Next action
+Continue with a fresh UK/US pair set drawn from the 241 queue, check the full reconciliation and all current proxy ledgers before selecting it, and preserve exact phrase strings. Keep Google Top 10 captures at zero until a valid country-matched capture route is available and separately authorised.
