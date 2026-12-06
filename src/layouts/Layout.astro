@@ -18,13 +18,17 @@ const isPreviewBuild = deploymentEnv
     <meta name="robots" content={isPreviewBuild ? "noindex, nofollow" : "index, follow, max-image-preview:large"} />
     <meta name="google-site-verification" content="zH0EHPDRo5BI_WTJ_OnnD-aDAMc8U0ZORttx4Xs4TCs" />
     {pinterestVerifyCode && <meta name="p:domain_verify" content={pinterestVerifyCode} />}
-    <title>{title}</title>
+    <title>{isPreviewBuild ? `${title} | Preview` : title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:card" content={socialImageUrl ? "summary_large_image" : "summary"} />
     {socialImageUrl && <meta property="og:image" content={socialImageUrl} />}
     {socialImageUrl && <meta name="twitter:card" content="summary_large_image" />}
     {socialImageUrl && <meta name="twitter:image" content={socialImageUrl} />}
@@ -43,6 +47,7 @@ const isPreviewBuild = deploymentEnv
         </nav>
       </div>
     </header>
+    {isPreviewBuild && <div class="container"><p class="disclosure" role="status"><strong>Private review preview — not a public release.</strong> Draft guides are for owner review and are not approved for publication.</p></div>}
     <main class="container"><slot /></main>
     <footer class="site-footer">
       <div class="container">
