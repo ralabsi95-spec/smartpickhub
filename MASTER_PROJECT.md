@@ -3292,3 +3292,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Existing search-proxy assessments remain distinct evidence and must not be overwritten or counted as Google top-10 captures.
 - Next priority: pair 01 (UK small computer speakers for desk) then 02–05; capture both queries under the recorded country, language, location, device and signed-out settings; record top-10 organic URLs, page types, capture date and location validation before computing overlap.
 - Exact-normalized candidate census is now closed at 6,720 / 10,000 (UK 3,470; US 3,250). Do not repeat that census or the completed 241/241 semantic pair review unless new source records arrive.
+
+
+
+## SmartPickHub — Buyer-intent SERP continuation, 6 December 2026 (pair 01)
+- Authoritative candidate counter remains **6,720 / 10,000** exact-normalized unique phrases: UK 3,470; US 3,250. This is not measured search volume or final qualified intent count.
+- Pair 01 UK exact queries were reviewed through discovery-proxy searches: `best small computer speakers for desk UK` and `best computer speakers for a small desk UK`.
+- Three distinct result URLs surfaced in both proxy result sets (What Hi-Fi?, Audio Gear UK, What2Buy). Keep `LIKELY_SAME_INTENT` as a provisional editorial hypothesis; do not create separate pages based on proxy results alone.
+- This is **not Google SERP capture**. Canonical template remains 0/19 pairs captured; no Google Top 10, rank, overlap@10 or Jaccard is claimed. Pair 01 remains `NOT_CAPTURED` in the canonical capture workflow.
+- Evidence files: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md` and `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.csv`.
+- Next action: establish genuine, reproducible Google UK desktop signed-out capture for both exact queries without incurring paid credits absent owner approval. Continue on research branch only.
