@@ -185,3 +185,18 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Exact-normalized screen: nine audit chunks + six post-audit candidate CSVs + UK domestic ventilation batch (16 files, 6,506 source rows / 6,499 distinct normalized phrases); 100 accepted, zero collisions and zero within-batch duplicates.
 - Updated arithmetic: UK 3,349/5,000; US 3,250/5,000; total 6,599/10,000 (65.99%); remaining 3,401 (UK 1,651; US 1,750).
 - Candidates only; no measured demand, SERP qualification, product validation or page approval claimed. No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+
+## Continuation addendum — 6 December 2026 (water-filtration draft and source integrity)
+- Official programme arithmetic is unchanged: **UK 3,349 / 5,000; US 3,250 / 5,000; total 6,599 / 10,000**. No new candidate rows are counted in this session.
+- Created a research-only UK domestic drinking-water filtration CSV with 96 candidate rows (`UK-WF-001..UK-WF-096`) and a companion evidence/method note. DWI and UK vendor category sources were reviewed. The CSV is not yet accepted into the programme count: full repository-wide exact-normalized comparison is pending. The limited subset comparison is not proof of zero collisions.
+- The companion note was corrected from 90 to 96 rows and now clearly marks the full exact-deduplication gate as pending.
+- A known source-integrity issue was found: at least 50 rows in `BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` duplicate phrases in audit chunk 03. Do not count those 50 as net new without reconciliation. Additional internal/cross-chunk duplicate rows were found in the selected audit files. No source rows were deleted or rewritten.
+- The canonical 1,000-row inventory overlaps the nine audit chunks and must not be added on top of them.
+- 87 potential phrase-source CSV paths were enumerated, but not all were fetched due to the GitHub connector call quota. The integrity audit remains open; no repository-wide uniqueness statement is made.
+- Semantic human review stays closed at 241/241; do not repeat it. Discovery Proxy and controlled Google Top 10 evidence remain separate queues.
+- No tests, CI, GitHub Actions, PR, merge, main/production change, deployment, Cloudflare, DNS, indexing request or domain purchase occurred.
+
+### Next handoff action
+Resume the source integrity audit by reading the pending phrase-source CSVs in small groups, identifying their actual phrase columns, preserving source path/ID/market, and producing a collision ledger. Reconcile the duplicate water-leak batch; only then accept/reject the 96 water-filtration candidates and update the official UK/US arithmetic. Do not make a new numeric progress claim before this reconciliation is complete.
