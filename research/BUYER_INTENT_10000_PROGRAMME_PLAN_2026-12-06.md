@@ -322,3 +322,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - This was **not** Google SERP capture. Search-provider result ordering is not Google ranking; no Google Top 10, location-validated capture, overlap@10 or Jaccard score is claimed. Canonical template remains 0/19 captured and pair 01 remains `NOT_CAPTURED`.
 - Evidence report: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md`; compact ledger: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.csv`.
 - Next: establish a genuine Google UK desktop signed-out capture method before changing the canonical template; do not consume paid browser credits without owner approval.
+
+
+
+## Pair 02 discovery-proxy review — 6 December 2026
+- Reviewed both exact US queries: `best air purifier for a home office USA` and `best air purifier for home office USA` through separate search-provider proxy searches.
+- Visible result sets differed; no identical URL was surfaced in both result lists. This is not evidence of zero Google SERP overlap because these are not controlled Google organic Top-10 captures and are limited provider results.
+- The queries differ only by the article “a” and target the same home-office purifier selection task. Retain `LIKELY_SAME_INTENT` as provisional; do not split URLs based on proxy result divergence.
+- No Google rank, Top 10, location-validated capture, overlap@10 or Jaccard is claimed. Canonical capture rows remain `NOT_CAPTURED`.
+- Evidence: `research/BUYER_INTENT_SERP_PROXY_US_HOME_OFFICE_AIR_PURIFIER_PAIR_02_2026-12-06.md` and matching CSV.
