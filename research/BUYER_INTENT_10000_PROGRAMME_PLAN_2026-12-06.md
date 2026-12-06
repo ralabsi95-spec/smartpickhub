@@ -143,3 +143,17 @@ Progress is 60.69%. This reconciles the historical 5,670 baseline with 180 water
 
 ### Batch log — 6 December 2026: UK residential home battery storage
 Added 130 candidates (UK-HB-001..130) in `research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv`; evidence/method in the companion Markdown file. Evidence sources: Energy Saving Trust, UK Government Home Energy Advice, MCS 2026 Installer Operating Requirements, RECC/BRE consumer guidance and MCS MIS 3012. All 130 passed exact-normalized collision screening against the 9 audit chunks (5,677 staged rows) and the later EV charger and water-softener batches. No semantic/SERP or product validation is claimed.
+
+
+## Latest programme snapshot — 6 December 2026 (after UK heat-pump batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 3,049 | 5,000 | 1,951 |
+| US | 3,150 | 5,000 | 1,850 |
+| **Total** | **6,199** | **10,000** | **3,801** |
+
+Progress is 61.99%. This reconciles the 5,670 exact-normalized historical baseline with 180 water-softener, 89 home EV charger, 130 home battery and 130 domestic heat-pump additions. All are candidate phrase counts, not semantic/SERP-qualified intents, measured demand, product approvals or publishable pages.
+
+### Batch log — 6 December 2026: UK domestic air-source heat pumps
+Added 130 UK candidates (UK-HP-001..130) in `research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv`; evidence/method in its companion note. Sources include Which?, Citizens Advice, Energy Saving Trust, RICS and MCS. All 130 passed exact-normalized screening against the 9 audit chunks and the three later candidate batches (6,076 rows). No semantic/SERP or product validation is claimed.
