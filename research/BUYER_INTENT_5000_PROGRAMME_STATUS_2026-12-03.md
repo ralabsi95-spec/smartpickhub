@@ -157,3 +157,14 @@ Documentation and research-template work only. No original phrase data, semantic
 - Flagged, without editing source data: duplicated wording in Group 05; possible short-vs-low-clearance distinction in Group 19; hard gallon-capacity facets in Groups 10–13; suffix-only variation in Group 08; and USB-C dock compatibility facets in Group 14.
 - This is desk triage only. Google capture remains **0/19 pairs (0/38 query pages)** and **0/241 controlled queue-pair captures verified**. No Google overlap, final URL map or consolidation approval is claimed.
 - Exact query strings in the capture ledger and all original phrase sources remain unchanged.
+
+
+
+## Follow-on — UK heated-airer discovery proxy (6 December 2026)
+- Added one new unique queue-pair discovery-proxy review: `HA-001` / `HA-004`, “best heated clothes airer UK” vs “best heated winged clothes airer UK”.
+- Cross-checked all seven existing `SERP_PROXY*.csv` ledgers; no prior proxy record for this exact pair. The earlier Final 26 artifact provided semantic review, not this discovery-proxy evidence.
+- Which? and Ideal Home category guides include winged and tiered models together; Minky/Dunelm winged-product specifications and Lakeland tiered-airer documentation confirm meaningful form-factor differences. Recommended treatment is one broad guide with a winged subsection/filter, preserving both phrase records.
+- Discovery-proxy ledger: **31/241 (12.9%)**, up from 30/241. Pair-specific review-artifact coverage remains **241/241**. Controlled Google Top 10 captures remain **0/241**.
+- Separate owner-approved planning set: **0/19 paired groups (0/38 exact-query pages)** captured. Search-discovery evidence is not a Google Top 10 capture; no overlap percentage is claimed.
+- New files: `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion Markdown.
+- Source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main` and production unchanged. No tests, Actions, PR, merge or deployment.
