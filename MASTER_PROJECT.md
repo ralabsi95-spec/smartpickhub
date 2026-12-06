@@ -3183,3 +3183,9 @@ An About page has been added to the research branch, primary navigation and site
 - Latest candidate arithmetic: UK 3,149/5,000; US 3,250/5,000; combined 6,399/10,000 (63.99%); remaining 3,601 (UK 1,851; US 1,750).
 - Candidate text only; search demand, semantic/SERP qualification, product validation and page approval remain separate. Do not repeat completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+
+## Research programme update — 6 December 2026
+
+Latest 10,000-candidate research arithmetic on `research/buyer-intent-1000-batch-01`: **6,499 / 10,000 (64.99%)**, comprising UK 3,249 / 5,000 and US 3,250 / 5,000. The latest batch adds 100 UK domestic ventilation candidate phrases (MVHR, PIV, MEV, decentralised/single-room heat recovery, controls and replacement components). Source CSV and evidence/method note: `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` and `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.md`. Exact-normalized screening passed with zero collisions against 6,406 prior source rows (6,399 distinct normalized phrases). These are phrase candidates only, not validated demand, SERP-qualified intent clusters, product records or approved pages. No production, main-branch, CI, Actions, PR, merge, deployment, Cloudflare, DNS or domain changes were made.
