@@ -61,3 +61,15 @@ npm run audit-report
 
 ## Research and growth plans
 - [US market, global trend radar and civil-preparedness opportunity plan](US_GLOBAL_TREND_PREPAREDNESS_PLAN.md) — separate US keyword discovery, event-led demand validation, GTA VI launch snapshot, and non-alarmist household resilience research. All unmeasured terms remain hypotheses; no paid research or product intake is implied.
+
+
+## Launch priority update — 6 December 2026
+The immediate owner priority is now to complete publishable pages and prepare the full migration to an owner-selected `.com` domain. Further keyword-universe expansion is paused for this launch workstream.
+
+- Research branch catalogue: **32 guides / 125 product records**.
+- Of these, **25 guides are marked published and editorially approved**; **7 remain drafts** and must complete their evidence/editorial checks and owner approval before publication.
+- These are dynamically generated routes from `src/data/products.json`; do not recreate pages manually or repeat the 25-guide release.
+- The current production snapshot remains separately documented as 25 guides / 100 products; do not assume research-branch records are already deployed.
+- Custom-domain source preparation and the full migration gates are documented in [Launch & Domain Migration Checkpoint](docs/LAUNCH_AND_DOMAIN_MIGRATION_CHECKPOINT_2026-12-06.md).
+- Three source files were made domain/environment-aware on this research branch only. No production deployment, DNS, Cloudflare settings, domain purchase, tests, Actions, merge or indexing changes occurred.
+- Keep preview noindex and crawl-disallowed. Production must use the owner-approved domain via `PUBLIC_SITE_URL` and an explicit production environment.
