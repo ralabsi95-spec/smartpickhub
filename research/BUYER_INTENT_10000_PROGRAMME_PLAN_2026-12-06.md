@@ -225,3 +225,13 @@ Repository integrity findings requiring a dedicated audit:
 - The scoped selected-set scan (not repository-wide) returned 6,656 rows / 6,599 normalized unique phrases before the proposed filtration file; it is a diagnostic only, not a replacement baseline.
 
 Next steps: complete an explicit path inventory of all phrase-source CSVs; fetch them in safe small groups; parse only phrase-source columns; normalize using the repository's NFKC/lowercase/apostrophe/ampersand/punctuation/whitespace method; produce a collision ledger preserving source path, ID and market; reconcile the water-leak duplicate file; then approve or revise the 96-row filtration batch. Keep semantic review 241/241 closed; do not repeat it. Do not run tests/Actions, modify main/production, deploy, or alter Cloudflare/DNS/domain settings.
+
+
+
+## Superseding update — 6 December 2026: UK domestic water filtration uniqueness passed
+
+The 96-row UK domestic drinking-water filtration batch is now accepted as **96 unique research candidates**. Validation read back all 96 CSV rows, found 96 unique phrases after NFKC/lowercase/apostrophe/ampersand/punctuation/whitespace normalization, and found zero internal duplicates. The comparison covered all nine historical audit chunks and all 76 other candidate-batch CSV files in the current research tree: zero exact-normalized collisions and zero CSV/phrase-column errors. The overlapping 1,000-row canonical inventory was intentionally excluded from the source set.
+
+This supersedes the earlier pending-dedup statement for the filtration batch only. It does not resolve the separate historical 50-row water-leak-detection overlap with audit chunk 03. Therefore keep the previously reported 6,599 baseline visible as the last reconciled baseline; the 96 accepted candidates are an additional verified increment, giving a **working gross candidate tally of 6,695** (UK 3,445; US 3,250), while the historically reconciled net programme total remains pending until the 50-row leak overlap and other historical source duplicates are reconciled. Do not present 6,695 as a fully re-baselined unique total.
+
+Research acceptance is not SERP qualification, measured demand validation, product approval, page approval, or publication approval. No tests/Actions, main/production edits, deployment, Cloudflare/DNS changes or indexing requests were performed.
