@@ -3211,3 +3211,11 @@ The session enumerated 87 potential batch/source CSV paths but did not fetch all
 The 241/241 semantic human review remains complete; do not repeat it. No new semantic review was done. No tests/CI/Actions, PR/merge, main/production changes, deploy, Cloudflare/DNS/indexing or domain purchase occurred.
 
 Next action: finish the full phrase-source CSV integrity audit in small groups, create a source-preserving exact collision ledger, reconcile the water-leak overlap, then accept/reject the 96 water-filtration candidates and revise the count only from verified unique records.
+
+
+
+## Research continuation update — 6 December 2026 (filtration batch accepted)
+
+The UK domestic drinking-water filtration batch (`BUYER_INTENT_UK_DOMESTIC_WATER_FILTRATION_BATCH_01.csv`) passed exact-normalized deduplication: 96 rows, 96 unique normalized phrases, zero internal duplicates, zero collisions against all nine audit chunks and all 76 other candidate-batch CSV files, and zero parse/phrase-column errors. The overlapping 1,000-row canonical inventory was excluded as a duplicate reference copy. All 96 are accepted as unique research candidates only; no measured search demand, SERP qualification, product/page approval, or publication approval is implied.
+
+The working gross candidate tally is now 6,695 (UK 3,445; US 3,250), adding 96 to the last reconciled baseline of 6,599. Historical net reconciliation remains open because at least 50 water-leak-detection rows duplicate audit chunk 03; do not label 6,695 as the fully reconciled unique programme total until this and other historical source overlaps are resolved. The semantic review remains closed at 241/241. No tests/Actions, production changes, deployment, Cloudflare/DNS changes, or indexing requests occurred.
