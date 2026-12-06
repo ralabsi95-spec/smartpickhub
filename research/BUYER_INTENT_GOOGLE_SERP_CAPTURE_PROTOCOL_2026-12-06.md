@@ -68,7 +68,7 @@ Use these as internal evidence, not universal Google SEO thresholds. Initial ope
 - No URL creation, redirects, guide changes, publishing or production updates without explicit owner approval.
 
 ## Current execution constraint
-The Google results endpoint could not be read through the available direct web retrieval path in this session. No Google result URLs were captured. A metered live-browser run with a UK/US proxy could perform the capture, but it was not launched; no paid automation or wallet spend was initiated. This is an access constraint, not evidence of zero search results.
+A direct fetch of the exact Group 01 query on Google UK returned Google's unusual-traffic/sorry page (rather than the results page). No organic result URLs were captured. A metered live-browser run with a UK/US country proxy could attempt the capture, but it was not launched; no paid automation or wallet spend was initiated. This is an access constraint, not evidence of zero search results.
 
 ## Completion gates
 - [ ] 38/38 exact-query captures recorded with valid market-local context.
