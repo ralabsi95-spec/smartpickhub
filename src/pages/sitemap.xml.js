@@ -12,6 +12,7 @@ export function GET({ site }) {
   const base = site ?? new URL('https://smartpickhub.pages.dev');
   const catalogue = [
     { path: '/', lastmod: null },
+    { path: '/about/', lastmod: null },
     { path: '/guides/', lastmod: null },
     { path: '/affiliate-disclosure/', lastmod: null },
     { path: '/how-we-research/', lastmod: null },
