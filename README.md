@@ -85,3 +85,5 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - All work remains on the research branch. No build/tests/Actions, merge, production deployment, Cloudflare setting, DNS or domain purchase occurred.
 
 - Latest continuation handoff: [AGENT_HANDOFF_2026-12-06_LAUNCH.md](research/AGENT_HANDOFF_2026-12-06_LAUNCH.md).
+
+- About page added on the research branch; Contact, Privacy Policy and Terms remain launch blockers pending owner contact/data-handling details. Current gaps are tracked in [Launch Readiness Gaps](docs/LAUNCH_READINESS_GAPS_2026-12-06.md).
