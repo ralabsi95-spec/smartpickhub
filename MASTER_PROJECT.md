@@ -3145,3 +3145,10 @@ An About page has been added to the research branch, primary navigation and site
 - Latest batch: 180 UK/US residential water softener candidate phrases; see research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv and its companion Markdown note. Exact dedupe checked against the 9 existing audit chunks (5,677 staged rows).
 - Candidate totals are not qualified search-intent clusters, measured demand or approved page counts. Do not repeat the completed 241/241 semantic review. Production remains 25 guides / 100 products; research branch catalogue remains 32 / 125 with 7 drafts.
 - No production/main, tests, GitHub Actions, deployment, Cloudflare, DNS or domain change occurred in this batch.
+
+
+## Research programme update — 6 December 2026 (UK home EV chargers)
+- Added 89 UK candidate phrases in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv (IDs UK-HC-001..089) and evidence/method note research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.md.
+- Exact-normalized collision screening compared all 89 candidates against the 9 existing phrase audit chunks (5,677 staged source rows); all 89 passed exact textual collision screening. Semantic/SERP uniqueness and demand remain unverified.
+- Updated running candidate arithmetic: UK 2,789/5,000; US 3,150/5,000; total 5,939/10,000 (59.39%); remaining 4,061 (UK 2,211; US 1,850).
+- Research-only candidates. No products, guide publication status, production, main branch, Cloudflare, DNS, deployment, tests or Actions changed.
