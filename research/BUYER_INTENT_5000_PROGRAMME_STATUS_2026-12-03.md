@@ -168,3 +168,16 @@ Documentation and research-template work only. No original phrase data, semantic
 - Separate owner-approved planning set: **0/19 paired groups (0/38 exact-query pages)** captured. Search-discovery evidence is not a Google Top 10 capture; no overlap percentage is claimed.
 - New files: `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion Markdown.
 - Source phrases, canonical inventory, queue, products, guides, affiliate URLs, `main` and production unchanged. No tests, Actions, PR, merge or deployment.
+
+
+
+## Follow-on — two additional UK discovery-proxy pairs (6 December 2026)
+- Added two unique queue-pair proxy reviews after checking all seven pre-existing `SERP_PROXY*.csv` ledgers for duplicates:
+  - `HA-001/HA-004`: broad heated clothes airer vs winged heated airer. UK editorial guides include both forms in one broad category; recommend a winged subsection/filter, not an automatic separate URL.
+  - `BM-003/BM-004`: non-Wi-Fi vs Wi-Fi baby monitors. UK editorial guides compare both within the broader category, and a Philips Avent hybrid example supports local parent-unit plus app connectivity. Recommend one broad guide with local/non-Wi-Fi, Wi-Fi/app and hybrid sections. Keep connectivity intents distinct; apply safety/privacy guardrails and avoid absolute security or SIDS-prevention claims.
+- New files:
+  - `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv/.md`
+  - `research/BUYER_INTENT_SERP_PROXY_UK_BABY_MONITORS_1_PAIR_2026-12-06.csv/.md`
+- Discovery-proxy unique queue-pair coverage: **32/241 (13.3%)**, up from 30/241. Pair-specific review-artifact coverage remains **241/241**. Controlled Google Top 10 captures remain **0/241**.
+- Separate owner-approved planning set remains **0/19 paired groups (0/38 query pages)** captured. Search-discovery proxies are not Google top-10 evidence; no overlap percentage is claimed.
+- Source phrases, canonical inventory, semantic queue, products, guides, affiliate URLs, `main` and production unchanged. No tests, Actions, PR, merge or deployment.
