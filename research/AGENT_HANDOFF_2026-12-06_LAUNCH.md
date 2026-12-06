@@ -144,3 +144,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Updated candidate arithmetic: UK 2,919/5,000; US 3,150/5,000; total 6,069/10,000 (60.69%); remaining 3,931 (UK 2,081; US 1,850).
 - This is exact-text candidate counting only, not semantic/SERP qualification, search volume or page approval.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+## Continuation addendum — UK domestic air-source heat pumps (6 December 2026)
+- Added 130 UK candidate phrases (UK-HP-001..130) in research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv; evidence, limitations and method are in the companion Markdown note.
+- Exact-normalized screening compared candidates against all 9 audit chunks and the later water-softener, home EV charger and home battery batches (6,076 source rows); 130 accepted, zero exact collisions.
+- Latest candidate arithmetic: UK 3,049/5,000; US 3,150/5,000; combined 6,199/10,000 (61.99%); remaining 3,801 (UK 1,951; US 1,850).
+- Candidate text only: semantic/SERP qualification, demand and editorial/page approval remain separate. Do not repeat the completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain change.
