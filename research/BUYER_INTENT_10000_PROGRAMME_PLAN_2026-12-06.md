@@ -235,3 +235,13 @@ The 96-row UK domestic drinking-water filtration batch is now accepted as **96 u
 This supersedes the earlier pending-dedup statement for the filtration batch only. It does not resolve the separate historical 50-row water-leak-detection overlap with audit chunk 03. Therefore keep the previously reported 6,599 baseline visible as the last reconciled baseline; the 96 accepted candidates are an additional verified increment, giving a **working gross candidate tally of 6,695** (UK 3,445; US 3,250), while the historically reconciled net programme total remains pending until the 50-row leak overlap and other historical source duplicates are reconciled. Do not present 6,695 as a fully re-baselined unique total.
 
 Research acceptance is not SERP qualification, measured demand validation, product approval, page approval, or publication approval. No tests/Actions, main/production edits, deployment, Cloudflare/DNS changes or indexing requests were performed.
+
+
+
+## Data-integrity correction — 6 December 2026
+
+This note supersedes earlier statements that the 50 water-leak-detection rows were duplicate candidate records. Inspection of the source lineage shows all 50 rows in `BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` are mirrored in audit chunk 03 with the **same source_file and source_id**. This is an audit-copy representation, not a second independent candidate source and not 50 duplicate candidate records. The file `BUYER_INTENT_HISTORICAL_DUPLICATE_LEDGER_UK_WATER_LEAK_BATCH_27.csv` has been corrected to label these as `SAME_SOURCE_AUDIT_MIRROR_NOT_A_DUPLICATE`.
+
+A separate audit-only comparison across chunks 04, 05 and 06 identified **7 genuine exact-normalized duplicate groups (7 excess rows)** across distinct source records. Six are within chunk 04 between the US air-purifier topic batch and US batch 06; one is between chunk 05's US batch 10 and chunk 06's US electric tank water heater batch 34. The source-preserving details are recorded in `BUYER_INTENT_HISTORICAL_TRUE_DUPLICATES_AUDIT_CHUNKS_04_06.csv`.
+
+Do not subtract 50 from the programme count. Keep the last reconciled baseline at 6,599 and the accepted filtration increment at 96 (working gross tally 6,695) until a full source-to-audit reconciliation determines whether the 7 genuine duplicate excess rows are already reflected in the baseline and whether any other source-level collisions exist. The water-filtration batch remains 96/96 unique against all 9 audit chunks and all 76 other candidate-batch CSVs, with zero internal duplicates and zero collisions.
