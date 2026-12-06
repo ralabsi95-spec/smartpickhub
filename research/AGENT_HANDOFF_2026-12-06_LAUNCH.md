@@ -24,9 +24,9 @@ Target: 10,000 exact-normalized unique buyer-intent candidate phrases, split 5,0
 Historical 3 December source-census baseline: UK 2,610; US 3,060; combined 5,670. Subsequent separately deduplicated batches have been added below.
 
 **Latest reconciled candidate arithmetic (6 December 2026):**
-- UK: 3,249 / 5,000; 1,751 remaining.
+- UK: 3,349 / 5,000; 1,651 remaining.
 - US: 3,250 / 5,000; 1,750 remaining.
-- Combined: 6,499 / 10,000 (64.99%); 3,501 remaining.
+- Combined: 6,599 / 10,000 (65.99%); 3,401 remaining.
 
 The canonical 1,000-row inventory overlaps source CSVs and must not be added as 1,000 new records. Preserve original source rows and IDs. Use exact normalization, cross-source deduplication, semantic review and SERP qualification as separate gates.
 
@@ -89,7 +89,7 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 
 ## 7. Next actions — execute in order
 
-1. Continue new 200–400 phrase batches, selecting under-covered categories from the full source census and existing coverage matrix. Current arithmetic gaps: 1,751 UK / 1,750 US.
+1. Continue new 200–400 phrase batches, selecting under-covered categories from the full source census and existing coverage matrix. Current arithmetic gaps: 1,651 UK / 1,750 US.
 2. Reconcile each batch against all source CSVs, audit chunks and canonical inventory before counting. Preserve original strings, source provenance and stable IDs. Do not repeat any existing batch.
 3. Finish the seven existing draft guide audits; verify manufacturer source content, exact regional model identity, retailer/Amazon search relevance, current policy/airline/vehicle compatibility where applicable, and editorial claims.
 4. Inspect all site functionality and content without changing publication states or production.
@@ -177,3 +177,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Updated arithmetic: UK 3,249/5,000; US 3,250/5,000; total 6,499/10,000 (64.99%); remaining 3,501 (UK 1,751; US 1,750).
 - Candidate phrases are not measured demand, SERP-qualified intents, product records or page approvals. Semantic review 241/241 remains closed and must not be repeated.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
+
+
+## Continuation addendum — UK domestic dehumidifiers (6 December 2026)
+- Added 100 UK exact-normalized candidate phrases (UK-DH-001..100) in `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv`; evidence and method note: `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.md`.
+- Coverage: compressor/refrigerant and desiccant models, indoor laundry drying, capacity, controls, drainage, specialist spaces, integrated filtration and replacement parts.
+- Exact-normalized screen: nine audit chunks + six post-audit candidate CSVs + UK domestic ventilation batch (16 files, 6,506 source rows / 6,499 distinct normalized phrases); 100 accepted, zero collisions and zero within-batch duplicates.
+- Updated arithmetic: UK 3,349/5,000; US 3,250/5,000; total 6,599/10,000 (65.99%); remaining 3,401 (UK 1,651; US 1,750).
+- Candidates only; no measured demand, SERP qualification, product validation or page approval claimed. No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain changes.
