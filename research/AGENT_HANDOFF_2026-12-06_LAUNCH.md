@@ -104,3 +104,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - No interim CI/test cycles. Run consolidated QA once.
 - Never invent ASINs, direct links, prices, ratings, reviews, stock, hands-on testing or product-image rights.
 - Preserve all completed work and update the dated handoff after each substantial batch.
+
+
+## Continuation addendum — trust pages and preview visibility
+- Added src/pages/about.astro and linked it in navigation and sitemap.
+- Added preview-only banner, preview title suffix, canonical social URL and Twitter metadata.
+- Updated smoke-test sitemap expectation and accessibility route list for About.
+- Contact, Privacy Policy and Terms remain outstanding; do not invent a public email or data-handling details. See docs/LAUNCH_READINESS_GAPS_2026-12-06.md.
+- No build, tests, CI, Actions or deployment run.
