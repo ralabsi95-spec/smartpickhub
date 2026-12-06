@@ -129,3 +129,17 @@ Added 180 exact-normalized candidates (UK 90, US 90) in research/BUYER_INTENT_UK
 
 ## Batch log — 6 December 2026: UK home EV chargers
 Added 89 UK exact-normalized candidate phrases in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv, with evidence/method note in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.md. All 89 passed exact collision screening against the 9 existing audit chunks (5,677 staged rows). Running count: UK 2,789; US 3,150; total 5,939/10,000 (59.39%). Remaining: UK 2,211; US 1,850; total 4,061. Candidates are not semantic/SERP-qualified or approved pages.
+
+
+## Latest programme snapshot — 6 December 2026 (after UK home battery batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 2,919 | 5,000 | 2,081 |
+| US | 3,150 | 5,000 | 1,850 |
+| **Total** | **6,069** | **10,000** | **3,931** |
+
+Progress is 60.69%. This reconciles the historical 5,670 baseline with 180 water-softener candidates, 89 UK home EV charger candidates and 130 UK home battery storage candidates. The new home battery batch passed exact-normalized screening against the nine audit chunks and the two later batch files. Counts remain phrase candidates, not semantic/SERP-qualified intent clusters, measured search demand, products or page approvals.
+
+### Batch log — 6 December 2026: UK residential home battery storage
+Added 130 candidates (UK-HB-001..130) in `research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv`; evidence/method in the companion Markdown file. Evidence sources: Energy Saving Trust, UK Government Home Energy Advice, MCS 2026 Installer Operating Requirements, RECC/BRE consumer guidance and MCS MIS 3012. All 130 passed exact-normalized collision screening against the 9 audit chunks (5,677 staged rows) and the later EV charger and water-softener batches. No semantic/SERP or product validation is claimed.
