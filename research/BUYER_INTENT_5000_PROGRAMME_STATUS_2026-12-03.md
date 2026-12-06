@@ -314,3 +314,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Latest candidate arithmetic: UK 3,049/5,000; US 3,150/5,000; combined 6,199/10,000 (61.99%); remaining 3,801 (UK 1,951; US 1,850).
 - Candidate text only: semantic/SERP qualification, demand and editorial/page approval remain separate. Do not repeat the completed 241/241 semantic review.
 - No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain change.
+
+
+## Continuation addendum — UK residential solar PV (6 December 2026)
+- Added 100 UK candidate phrases (UK-SPV-001..100); see research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv and its evidence/method note.
+- Exact-normalized collision screening against all 9 audit chunks plus the water-softener, UK home EV charger, UK home battery and UK air-source heat-pump batches: 6,206 source rows / 6,199 distinct normalized phrases; 100 accepted, zero exact collisions.
+- Latest 10,000-target arithmetic: UK 3,149; US 3,150; combined 6,299 (62.99%); remaining 3,701 (UK 1,851; US 1,850). Market gap is now one candidate phrase.
+- Candidate phrase arithmetic only; not validated search demand, semantic/SERP intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
+- No production/main, tests, Actions, deployment, Cloudflare, DNS, PR or merge changes.
