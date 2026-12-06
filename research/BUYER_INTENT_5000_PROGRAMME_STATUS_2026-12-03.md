@@ -291,3 +291,10 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Evidence reviewed: Which? UK buying guide, BWT UK Aquadial manual, Harvey UK selector and US EPA 2026 water-softener guide. UK ppm/WRAS/plumbing/block-tablet salt assumptions remain separate from US grain capacity/NSF-ANSI 44/well-vs-municipal/pellet salt.
 - Revised candidate arithmetic: UK 2,700/5,000; US 3,150/5,000; combined 5,850/10,000 (58.5%); remaining 4,150 (UK 2,300; US 1,850). This adds only the 180 exact-screened candidates to the prior 5,670 baseline.
 - Candidate phrases are not yet semantic/SERP-qualified intents or approved pages. No products, guides, production, main, Cloudflare, deployment, DNS, domain, tests or Actions changed.
+
+
+## Candidate batch update — UK home EV chargers (6 December 2026)
+- Added 89 UK candidates (UK-HC-001..089); see research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv and companion evidence note.
+- Exact collision screen against 9 audit chunks / 5,677 staged source rows: 89 accepted, zero exact collisions.
+- Running 10,000 target: UK 2,789; US 3,150; combined 5,939 (59.39%); remaining 4,061.
+- Candidate phrases are not validated intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
