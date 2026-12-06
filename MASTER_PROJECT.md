@@ -3195,3 +3195,19 @@ Latest 10,000-candidate research arithmetic on `research/buyer-intent-1000-batch
 ## Research programme update — 6 December 2026 (continued)
 
 Latest 10,000-candidate arithmetic on `research/buyer-intent-1000-batch-01`: **6,599 / 10,000 (65.99%)**, comprising UK 3,349 / 5,000 and US 3,250 / 5,000. The latest batch adds 100 UK domestic dehumidifier candidate phrases covering compressor/desiccant technology, laundry drying, sizing, controls, drainage, specialist spaces, filtration and replacement parts. Source CSV and evidence/method note: `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` and `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.md`. Exact-normalized screening passed with zero collisions against 6,506 prior source rows (6,499 distinct normalized phrases). Candidate phrases are not validated demand, SERP-qualified clusters, product records or approved pages. No production, main, CI, Actions, PR, merge, deployment, Cloudflare, DNS or domain changes were made.
+
+
+
+## Research continuation record — 6 December 2026 (candidate integrity checkpoint)
+
+The official 10,000-programme arithmetic remains **6,599 / 10,000**: UK 3,349 / 5,000 and US 3,250 / 5,000. This session adds no countable candidates.
+
+A UK domestic drinking-water filtration research draft was created in `research/BUYER_INTENT_UK_DOMESTIC_WATER_FILTRATION_BATCH_01.csv` with 96 rows (`UK-WF-001..UK-WF-096`) and companion methodology/evidence note. The CSV count and companion record label have been aligned at 96. The companion note explicitly marks repository-wide exact deduplication as pending; the batch is not counted toward the target. Evidence reviewed includes UK Drinking Water Inspectorate guidance and UK filtration category/vendor ranges. Candidate text is not measured demand, SERP-qualified intent, a product record or an approved page.
+
+A source-integrity review found at least 50 exact phrase overlaps between `research/BUYER_INTENT_UK_WATER_LEAK_DETECTION_BATCH_27.csv` and audit chunk 03, alongside internal/cross-chunk duplicate entries in the selected historical chunks. The canonical 1,000-row inventory is an overlapping reference to the audit chunks, not 1,000 additive candidates. No source rows were deleted or modified.
+
+The session enumerated 87 potential batch/source CSV paths but did not fetch all of them because the GitHub connector call quota was reached. The selected-set scan is diagnostic only and does not constitute repository-wide deduplication. The official baseline is therefore retained without upward or downward adjustment until a complete source reconciliation is documented.
+
+The 241/241 semantic human review remains complete; do not repeat it. No new semantic review was done. No tests/CI/Actions, PR/merge, main/production changes, deploy, Cloudflare/DNS/indexing or domain purchase occurred.
+
+Next action: finish the full phrase-source CSV integrity audit in small groups, create a source-preserving exact collision ledger, reconcile the water-leak overlap, then accept/reject the 96 water-filtration candidates and revise the count only from verified unique records.
