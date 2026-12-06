@@ -2538,3 +2538,5 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No source data, products, guides, affiliate links, `main`, production, tests, Actions, PR, merge or deployment changed/run.
 
 - Added `research/scripts/compare_google_serp_pairs.py` as a local post-capture calculator. It requires two valid rows per pair and ten distinct organic URLs for each query, then reports shared URL count, overlap@10, Jaccard and page-type agreement. It does not fetch Google or approve consolidation. Not executed or tested in this session.
+
+- Read-back validation: capture ledger = 38 query rows × 49 aligned columns; all 38 rows are `NOT_CAPTURED`, with no result URLs. Current controlled capture progress for the 19 planning groups is **0/19 pairs** (0/38 query pages).
