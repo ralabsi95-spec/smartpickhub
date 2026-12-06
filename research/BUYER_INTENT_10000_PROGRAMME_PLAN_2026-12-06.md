@@ -340,3 +340,11 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Keep `LIKELY_SAME_INTENT` as provisional. Both queries describe small-desk computer-speaker selection; keep US product and retailer validation separate from UK.
 - No Google Top 10, ranking, location-validated capture, overlap@10 or Jaccard is claimed. Pair 03 remains `NOT_CAPTURED` in the canonical template.
 - Evidence: `research/BUYER_INTENT_SERP_PROXY_US_SMALL_COMPUTER_SPEAKERS_PAIR_03_2026-12-06.md` and matching CSV.
+
+
+
+## Pairs 04–05 discovery-proxy reviews — 6 December 2026
+- Pair 04 (UK portable AC, 3.0 kW): both queries were reviewed. Proxy result sets were noisy and shared no visible URL; query A included irrelevant fixed/window AC material, while query B surfaced 2.9–3.5 kW portable products. Retain `LIKELY_SAME_INTENT` provisionally because both specify the same portable-AC class and 3.0 kW capacity. No Google overlap claim.
+- Pair 05 (UK American-style fridge freezer with non-plumbed water dispenser): one category URL appeared in both proxy result sets. Retain `LIKELY_SAME_INTENT` provisionally. Query B contains a duplicated/awkward phrase construction; preserve the source string and flag it for possible wording correction rather than silently rewriting it. Keep non-plumbed and water-only vs water-and-ice distinctions explicit.
+- Neither pair has a controlled Google capture; both remain `NOT_CAPTURED`. No Top-10, ranking, overlap@10 or Jaccard is claimed.
+- Evidence reports and CSV ledgers: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
