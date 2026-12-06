@@ -214,3 +214,14 @@ Resume the source integrity audit by reading the pending phrase-source CSVs in s
 
 ## Correction to previous integrity note — 6 December 2026
 The prior statement that 50 water-leak-detection records were duplicates was incorrect. All 50 are exact audit mirrors of the same original file and same IDs in audit chunk 03; they are not 50 extra candidates or 50 duplicate candidate records. The mirror ledger was corrected accordingly. A distinct scan of audit chunks 04–06 found 7 genuine exact-normalized duplicate groups / 7 excess rows across different source records. See `BUYER_INTENT_HISTORICAL_TRUE_DUPLICATES_AUDIT_CHUNKS_04_06.csv`. Do not subtract 50 from the baseline. Keep 6,599 as last reconciled baseline and 6,695 as working gross tally after the accepted 96 filtration candidates, pending a complete source-to-audit reconciliation of the 7 true duplicates. Filtration batch remains accepted as 96/96 exact-unique against all 9 audit chunks and 76 other candidate-batch CSVs.
+
+
+## Source-integrity reconciliation update — 6 December 2026
+
+- Reviewed the original source rows for all 7 exact-normalized duplicate groups previously found in audit chunks 04–06.
+- Resolved all 7 groups using the specialist-topic source batch as the canonical record: six air-purifier phrases remain canonical in `BUYER_INTENT_US_AIR_PURIFIERS_BATCH_14.csv` rather than the general `BUYER_INTENT_US_BATCH_06.csv`; one electric water-heater phrase remains canonical in `BUYER_INTENT_US_ELECTRIC_TANK_WATER_HEATERS_BATCH_34.csv` rather than general `BUYER_INTENT_US_BATCH_10.csv`.
+- Full decision lineage is in `research/BUYER_INTENT_HISTORICAL_DUPLICATE_CANONICAL_DECISIONS_2026-12-06.csv`. Both original records and IDs are retained; this is a counting/canonicalization decision only, not source deletion or rewrite.
+- This resolves the disposition of the 7 known groups in audit chunks 04–06. It does not certify that every phrase-source CSV in the repository has been globally reconciled; broader source-census work remains open.
+- The 50 water-leak rows remain same-source audit mirrors, not duplicate candidate records. The 96 UK water-filtration candidates remain accepted as exact-normalized unique against the 9 audit chunks and 76 other candidate-batch CSV files.
+- For transparent arithmetic only, subtracting the 7 known excess rows from the 6,695 working gross tally gives a provisional 6,688 (UK 3,445; US 3,243). **Do not promote 6,688 to the official final unique total** until the full source-to-audit reconciliation confirms that the 7 excess rows are included in the gross tally and no other historical collisions exist. Last fully reconciled baseline remains 6,599.
+- No original phrase CSV, source ID, product, guide, production branch, deployment, Cloudflare/DNS setting or domain was changed. No tests/CI/Actions were run.
