@@ -73,3 +73,13 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - Custom-domain source preparation and the full migration gates are documented in [Launch & Domain Migration Checkpoint](docs/LAUNCH_AND_DOMAIN_MIGRATION_CHECKPOINT_2026-12-06.md).
 - Three source files were made domain/environment-aware on this research branch only. No production deployment, DNS, Cloudflare settings, domain purchase, tests, Actions, merge or indexing changes occurred.
 - Keep preview noindex and crawl-disallowed. Production must use the owner-approved domain via `PUBLIC_SITE_URL` and an explicit production environment.
+
+ 
+## Owner priority update — 6 December 2026
+- New research target: **10,000 exact-normalized unique buyer-intent candidate phrases**, split 5,000 UK / 5,000 US.
+- Latest reconciled baseline: 5,670 / 10,000 (56.7%): UK 2,610; US 3,060. Remaining arithmetic: UK 2,390; US 1,940.
+- Phrase candidates are not measured search demand, qualified intent clusters, products or pages. Do not generate one URL per phrase; build pages from defensible, evidence-led topic clusters.
+- The preferred .com is unavailable; no domain has been selected or purchased. Finish the research corpus and website first, then deploy a non-indexable review build to the existing isolated preview environment for owner approval.
+- Operational plan: [10,000 buyer-intent programme](research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md).
+- Preview/production guide filtering has been aligned across homepage, guide library, route generation, sitemap, robots and distribution validation. Drafts are preview-labelled; production emits approved pages only.
+- All work remains on the research branch. No build/tests/Actions, merge, production deployment, Cloudflare setting, DNS or domain purchase occurred.
