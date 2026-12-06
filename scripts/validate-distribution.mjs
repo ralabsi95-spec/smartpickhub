@@ -5,10 +5,14 @@ import data from '../src/data/products.json' with { type: 'json' };
 
 const productionSite = 'https://smartpickhub.pages.dev';
 const previewSite = 'https://smartpickhub-preview.pages.dev';
-const isPreviewBuild =
-  process.env.DEPLOYMENT_ENV === 'preview' ||
-  (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main');
-const site = new URL(process.env.PUBLIC_SITE_URL ?? (isPreviewBuild ? previewSite : productionSite));
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
+const configuredSite = isPreviewBuild
+  ? (process.env.PREVIEW_SITE_URL ?? previewSite)
+  : (process.env.PUBLIC_SITE_URL ?? productionSite);
+const site = new URL(configuredSite);
 const eligible = (data.guides ?? []).filter((guide) =>
   guide.publicationStatus === 'published' &&
   guide.editorialStatus === 'Approved for publication'
