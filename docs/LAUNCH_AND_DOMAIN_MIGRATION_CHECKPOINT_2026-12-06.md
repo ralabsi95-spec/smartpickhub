@@ -216,3 +216,12 @@ A previously identified homepage issue was corrected: it had displayed draft gui
 - The expected review URL is https://smartpickhub-preview.pages.dev/ but the deployment trigger/branch mapping must be confirmed before claiming that a preview is live.
 
 Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
+
+
+## 10. Site trust page addition — 6 December 2026
+- Added src/pages/about.astro with a factual overview of SmartPickHub, research approach, affiliate links and regional model checks.
+- Added About to primary navigation and the sitemap.
+- Added About to the smoke-test static-route count and accessibility route list.
+- Added an explicit private-review banner to preview builds, plus preview-specific browser titles, canonical social URL and Twitter metadata.
+- Contact, Privacy Policy and Terms pages remain unbuilt because public contact details and exact data/analytics handling have not been confirmed. Do not invent these details; treat them as launch blockers.
+- No build or tests run; source changes are read back separately before the final consolidated QA.
