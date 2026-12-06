@@ -125,3 +125,7 @@ The existing preview protection is noindex/nofollow plus robots.txt Disallow; it
 
 ## Batch log — 6 December 2026: UK/US residential water softeners
 Added 180 exact-normalized candidates (UK 90, US 90) in research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv with supporting evidence/method note research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.md. All 180 passed exact collision screening against the 9 existing audit chunks (5,677 staged phrase rows). Running count: UK 2,700; US 3,150; total 5,850/10,000 (58.5%). Remaining: UK 2,300; US 1,850; total 4,150. Candidates are not yet semantic/SERP-qualified or approved for pages.
+
+
+## Batch log — 6 December 2026: UK home EV chargers
+Added 89 UK exact-normalized candidate phrases in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv, with evidence/method note in research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.md. All 89 passed exact collision screening against the 9 existing audit chunks (5,677 staged rows). Running count: UK 2,789; US 3,150; total 5,939/10,000 (59.39%). Remaining: UK 2,211; US 1,850; total 4,061. Candidates are not semantic/SERP-qualified or approved pages.
