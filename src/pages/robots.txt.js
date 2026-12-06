@@ -1,13 +1,14 @@
 export function GET(context) {
   const site = context.site ?? new URL(context.url);
-  const isPreviewBuild =
-    process.env.DEPLOYMENT_ENV === 'preview' ||
-    (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main') ||
-    site.hostname !== 'smartpickhub.pages.dev';
+  // Indexing is enabled only for an explicitly designated production build.
+  // Preview and local builds remain disallowed, regardless of their hostname.
+  const isProductionBuild =
+    process.env.DEPLOYMENT_ENV === 'production' ||
+    process.env.CF_PAGES_BRANCH === 'main';
 
-  const body = isPreviewBuild
-    ? 'User-agent: *\nDisallow: /\n'
-    : `User-agent: *\nAllow: /\n\nSitemap: ${new URL('/sitemap.xml', site).href}\n`;
+  const body = isProductionBuild
+    ? `User-agent: *\\nAllow: /\\n\\nSitemap: ${new URL('/sitemap.xml', site).href}\\n`
+    : 'User-agent: *\\nDisallow: /\\n';
 
   return new Response(body, {
     headers: {
