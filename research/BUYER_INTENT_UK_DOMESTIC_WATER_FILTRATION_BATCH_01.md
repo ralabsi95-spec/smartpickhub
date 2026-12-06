@@ -2,7 +2,7 @@
 
 **Date:** 6 December 2026  
 **Branch:** `research/buyer-intent-1000-batch-01`  
-**Records:** 90 UK candidate phrases (`UK-WF-001`–`UK-WF-090`)  
+**Records:** 96 UK candidate phrases (`UK-WF-001`–`UK-WF-096`)  
 **Status:** Research-only candidates; not approved page URLs, products, measured search demand or validated search intents.
 
 ## Scope
@@ -56,4 +56,4 @@ The phrases are divided by product/buyer task, not just superficial wording. Dis
 Pending repository-wide phrase comparison against all nine historical audit chunks, the canonical inventory and every existing candidate-batch CSV before this file can be counted. Do not infer zero collisions from topical novelty or from the fact that this CSV was created.
 
 ## Status
-All phrases are research candidates only. No product records, ASINs, URLs, prices, ratings, pages, editorial publication states or website routes are created by this batch. A subsequent dedupe report must state the exact screened file set and source-row count, unique-normalized source count, rejected collisions and accepted additions. Search-volume and SERP qualification remain separate gates.
+All 96 phrases are research candidates only. No product records, ASINs, URLs, prices, ratings, pages, editorial publication states or website routes are created by this batch. A subsequent dedupe report must state the exact screened file set and source-row count, unique-normalized source count, rejected collisions and accepted additions. Search-volume and SERP qualification remain separate gates.
