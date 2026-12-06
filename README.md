@@ -87,3 +87,10 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - Latest continuation handoff: [AGENT_HANDOFF_2026-12-06_LAUNCH.md](research/AGENT_HANDOFF_2026-12-06_LAUNCH.md).
 
 - About page added on the research branch; Contact, Privacy Policy and Terms remain launch blockers pending owner contact/data-handling details. Current gaps are tracked in [Launch Readiness Gaps](docs/LAUNCH_READINESS_GAPS_2026-12-06.md).
+
+
+## Latest buyer-intent corpus snapshot — 6 December 2026
+- Research branch candidate corpus: **6,299 / 10,000 (62.99%)** exact-normalized phrases: UK **3,149 / 5,000**, US **3,150 / 5,000**; remaining **3,701** (UK 1,851; US 1,850).
+- Latest addition: 100 UK residential solar PV candidates, IDs UK-SPV-001..100. Exact-normalized collision screening against the 9 audit chunks and four subsequent candidate batches accepted all 100 with zero exact collisions.
+- Counts represent candidate phrase text only, not validated search demand, semantic/SERP-qualified intent clusters, products or approved pages. Do not repeat the completed 241/241 semantic review.
+- Details: [UK solar PV candidate batch](research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv) and [evidence/method note](research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.md).
