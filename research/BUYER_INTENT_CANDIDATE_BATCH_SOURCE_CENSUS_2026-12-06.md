@@ -51,3 +51,34 @@ This report establishes exact normalized duplication only within the 77 named ba
 
 ## Next step
 Reconcile the canonical programme ledger and any remaining non-batch phrase-source CSV categories against the 77-file source census, using source IDs and provenance rather than adding overlapping snapshots. Only then establish an authoritative UK/US count and update the official 10,000 target counter.
+
+
+## Superseding authoritative exact-normalized census — 6 December 2026
+
+The prior 6,599 baseline and 6,695 / 6,688 provisional figures are superseded by the completed source-level census below. This is a count reconciliation only; it does not change semantic/SERP qualification or publication status.
+
+### Reconciled scope and arithmetic
+- All **77** phrase-source batch CSVs matching `BUYER_INTENT_*BATCH_*.csv` were fetched and parsed successfully: **5,727 rows**.
+- After exact normalization, those source batches contain **5,720 unique phrases** (7 cross-source duplicate excess rows removed). The seven duplicate groups are the six US air-purifier pairs and one US lowboy water-heater pair; canonical decisions are in `BUYER_INTENT_HISTORICAL_DUPLICATE_CANONICAL_DECISIONS_2026-12-06.csv`.
+- The canonical inventory contains **1,000 rows**, all exact-normalized unique. There are **zero** exact-normalized overlaps between its 1,000 phrases and the 77 batch-source set. The 990 phrases with an explicit UK suffix plus 10 country-unsuffixed comparison phrases were checked against their source references in canonical inventory batches 08–10; all ten are UK-context comparisons. Therefore the inventory contributes 1,000 UK phrases.
+- Authoritative candidate arithmetic: 5,720 batch-source unique + 1,000 canonical inventory unique = **6,720 exact-normalized unique candidate phrases**.
+
+### Current target counter
+| Market | Unique candidates | Target | Remaining |
+|---|---:|---:|---:|
+| UK | **3,470** | 5,000 | 1,530 |
+| US | **3,250** | 5,000 | 1,750 |
+| **Total** | **6,720** | **10,000** | **3,280** |
+
+Overall progress: **67.20%**. The earlier 6,599 baseline is superseded; the 96 filtration increment and 25 UK smart-thermostat compatibility candidates are included in this reconciled total. The 10,000 target remains exact-normalized unique candidate phrases, not validated search demand or qualified intent clusters.
+
+### Audit snapshot relationship
+The nine audit chunks remain a historical snapshot with 5,677 rows: 4,677 batch-source records are shared by source_file + source_id, 1,050 newer batch-source records are not represented there, and 1,000 rows are from the canonical inventory. Do not add audit rows to the current source census. The 50 water-leak records remain same-source audit mirrors, not 50 duplicate candidate records.
+
+### Files and safeguards
+- Full batch index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`.
+- Detailed census and audit mapping: `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md`.
+- No original phrase rows, source IDs, product/guide data, production branch or deployment settings were modified. No 241-pair semantic review was repeated. No CI/Actions/tests/deploy/Cloudflare/DNS/indexing/domain actions were performed.
+
+### Next task
+Continue with SERP evidence and intent qualification, beginning with high-priority candidate clusters. Do not redo the exact-normalized source census or the completed 241/241 semantic pair review unless new source rows are added.
