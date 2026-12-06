@@ -120,3 +120,10 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - The production sitemap URL check uses PUBLIC_SITE_URL rather than a hard-coded pages.dev hostname.
 - No tests were run; these are source changes only. Run them in the one consolidated QA pass after the 10,000 phrase corpus and editorial release candidate are ready.
 - Latest source commit at this handoff update: 93d9a155aa1a63fb9ce5275f690a37adffd8961d.
+
+
+## Continuation addendum — 6 December 2026 (water softener phrase expansion)
+- Added 180 exact-normalized candidates in research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv: UK 90 and US 90; IDs UK-WS-001..090 / US-WS-001..090. Evidence/method note: research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.md.
+- Checked all 9 existing audit chunks (5,677 staged phrase rows); all 180 passed exact collision screening. No prior source or canonical row was changed.
+- Current candidate arithmetic: 5,850/10,000 (58.5%): UK 2,700/5,000; US 3,150/5,000; remaining 4,150 (UK 2,300; US 1,850).
+- These are candidates only, not validated search-intent clusters or page approvals. No main/production, tests, Actions, deployment, Cloudflare, DNS or domain change.
