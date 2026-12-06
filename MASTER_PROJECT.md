@@ -3133,3 +3133,7 @@ Operational plans:
 - docs/LAUNCH_AND_DOMAIN_MIGRATION_CHECKPOINT_2026-12-06.md
 
 Preserve all prior historical records. The 5,000-target programme status is superseded by the 10,000-target decision, not deleted.
+
+
+## Website trust-page update — 6 December 2026
+An About page has been added to the research branch, primary navigation and sitemap. The preview build now carries an explicit private-review banner and draft-only labels. Contact, Privacy Policy and Terms pages remain outstanding because public contact details and actual data/analytics handling must be confirmed before writing accurate disclosures. See docs/LAUNCH_READINESS_GAPS_2026-12-06.md.
