@@ -3069,3 +3069,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Added `research/BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06.csv` and companion `.md`.
 - Discovery-proxy unique queue-pair coverage: **31/241 (12.9%)**. Pair-review artifact coverage: **241/241**. Controlled Google Top 10 captures: **0/241**. The separate 19 planning pairs: **0/19 (0/38 query pages)**.
 - This remains search-discovery proxy evidence, not Google organic overlap or owner-approved URL architecture. No source phrases, canonical inventory, products, guides, affiliate URLs, `main` or production changed; no tests/Actions/PR/merge/deployment.
+
+
+
+## 6 December 2026 — additional UK discovery-proxy work
+- Added two previously uncounted queue-pair discovery-proxy reviews after checking all seven existing `SERP_PROXY*.csv` files for duplicates:
+  - `HA-001/HA-004`: heated clothes airer vs heated winged airer. Broad UK buying guides include both winged and tiered products; keep one broad guide with a winged form-factor section/filter.
+  - `BM-003/BM-004`: baby monitor without Wi-Fi vs Wi-Fi baby monitor. The Guardian and Which? cover both in broad guides; hybrid products can support both local parent-unit and Wi-Fi/app modes. Keep one broad guide with local, Wi-Fi/app and hybrid sections, preserving the two connectivity intents. Safety/privacy editorial guardrails documented.
+- Added two CSV/Markdown pairs: `BUYER_INTENT_SERP_PROXY_UK_HEATED_AIRERS_1_PAIR_2026-12-06` and `BUYER_INTENT_SERP_PROXY_UK_BABY_MONITORS_1_PAIR_2026-12-06`.
+- Discovery-proxy unique queue-pair coverage: **32/241 (13.3%)**. Pair-review artifact coverage: **241/241**. Controlled Google Top 10 captures: **0/241**. Separate 19 planning groups: **0/19 (0/38 query pages)**.
+- These results are search-discovery proxies, not paired Google SERP captures or approved URL architecture. No original source phrases, canonical inventory, products, guides, affiliate URLs, `main` or production changed. No tests/Actions/PR/merge/deployment.
