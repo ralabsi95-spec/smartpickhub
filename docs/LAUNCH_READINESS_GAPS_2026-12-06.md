@@ -96,3 +96,12 @@ See research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md.
 - No guide publication status changed.
 - No product record, ASIN, price, rating, review, stock, product image or affiliate destination added.
 - No build, test, GitHub Actions or CI run.
+
+
+## 8. Amazon UK data-transparency requirement
+
+The current Amazon UK Associates Participation Requirements require the site to disclose accurately how the site and third parties collect, use, store and disclose visitor data, including relevant cookies and advertising technologies. Amazon allows this to be disclosed through a privacy policy or otherwise; the existing Affiliate Disclosure page covers commission relationships but is not a substitute for accurate data-handling disclosure. The product guide template already places “paid links” labels near its Amazon link groups, and the global footer carries the required Associate statement.
+
+Official source: https://affiliate-program.amazon.co.uk/help/operating/policies
+
+Before public release, document actual hosting/logging, analytics, consent, third-party affiliate and cookie behaviour, then add a clear privacy/data-use page or equivalent disclosures. Do not state that analytics or cookies are absent until Cloudflare and other deployment settings are checked.
