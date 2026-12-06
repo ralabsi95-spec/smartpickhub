@@ -253,3 +253,32 @@ Continue with a fresh UK/US pair set drawn from the 241 queue, check the full re
 
 ### Next action
 Continue with a new batch of unreviewed technically meaningful pairs from the 241 queue. Before adding each batch, reconcile all proxy CSVs (ID-based and phrase-based), preserve market-specific wording, and keep Google capture metrics separate from discovery-proxy counts.
+
+---
+
+## Owner decision update — 6 December 2026: expand target to 10,000
+
+The owner has superseded the earlier 5,000 combined candidate-phrase target with a new **10,000 exact-normalized unique buyer-intent candidate phrase** target, balanced across UK and US. This does not mean 10,000 pages or 10,000 proven search-intent clusters.
+
+| Market | Latest reconciled unique candidate phrases | New target | Remaining |
+|---|---:|---:|---:|
+| UK | 2,610 | 5,000 | 2,390 |
+| US | 3,060 | 5,000 | 1,940 |
+| **Combined** | **5,670** | **10,000** | **4,330** |
+
+The 5,670 baseline is the exact-normalized unique candidate phrase result from the 3 December source census. The 1,000-row canonical inventory overlaps the source corpus and must not be added again as new phrases.
+
+### Distinct measures — latest known state
+- Exact-normalized unique candidate phrases: **5,670 / 10,000 (56.7%)**.
+- Semantic human-review queue: **241/241 complete**. Do not repeat the completed semantic classification.
+- Unique Discovery Proxy queue pairs: **40/241 (16.6%)**.
+- Controlled Google Top 10 captures: **0/241**.
+- Owner-approved capture plan: **0/19 groups (0/38 exact-query pages)**.
+- The qualified unique search-intent cluster count remains **unknown** until semantic/SERP qualification is complete. Candidate phrase totals must not be reported as validated demand.
+
+### Revised execution priority
+Run two coordinated workstreams on the research branch:
+1. Expand and qualify the candidate-phrase corpus to 10,000 using large, deduplicated batches. Current net-new arithmetic is 2,390 UK and 1,940 US.
+2. Complete the website and editorial release candidate, then publish a non-indexable review build on the existing isolated preview environment after consolidated QA. Do not purchase a domain until the owner chooses an available name after reviewing the site.
+
+Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
