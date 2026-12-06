@@ -171,3 +171,17 @@ Progress is 62.99%; the UK/US gap is one phrase. The 100 UK residential solar PV
 
 ### Batch log — 6 December 2026: UK residential solar PV
 Added 100 UK candidates (UK-SPV-001..100). Evidence includes Energy Saving Trust, GOV.UK Smart Export Guarantee and UK Government Home Energy Advice. Coverage includes panel/system selection, roof suitability, inverter/optimiser components, mounting, installation, costs, warranties, maintenance, retrofit compatibility and export arrangements. Exact-normalized screen: 100 accepted, zero collisions. No semantic/SERP or product validation is claimed.
+
+
+## Latest programme snapshot — 6 December 2026 (after US solar PV batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 3,149 | 5,000 | 1,851 |
+| US | 3,250 | 5,000 | 1,750 |
+| **Total** | **6,399** | **10,000** | **3,601** |
+
+Progress is 63.99%. The 100 US residential solar PV additions are in `research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv`, with evidence and limitations in its companion note. Exact-normalized screening against 9 audit chunks, 11 historical US batches and five subsequent candidate files found zero exact collisions. Candidate phrase counts are not semantic/SERP-qualified intents, measured demand, product approvals or publishable pages.
+
+### Batch log — 6 December 2026: US residential solar PV
+Added 100 US candidates (US-SPV-001..100). Evidence includes US DOE, ENERGY STAR, FTC and SEIA consumer guidance. Coverage includes panels, roof suitability, system sizing, inverters, racking, installers, warranties, costs, financing, net metering and community solar. Exact-normalized screen: 100 accepted, zero collisions. No semantic/SERP or product validation is claimed.
