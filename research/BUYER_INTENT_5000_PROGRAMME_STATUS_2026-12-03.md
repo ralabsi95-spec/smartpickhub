@@ -306,3 +306,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Latest 10,000 target arithmetic: UK 2,919; US 3,150; combined 6,069 (60.69%); remaining 3,931 (UK 2,081; US 1,850).
 - This is candidate phrase arithmetic, not validated intent clusters, search volume or page approval. Do not rerun the completed 241/241 semantic review.
 - No production/main, tests, Actions, deployment, Cloudflare, DNS or domain change.
+
+
+## Continuation addendum — UK domestic air-source heat pumps (6 December 2026)
+- Added 130 UK candidate phrases (UK-HP-001..130) in research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv; evidence, limitations and method are in the companion Markdown note.
+- Exact-normalized screening compared candidates against all 9 audit chunks and the later water-softener, home EV charger and home battery batches (6,076 source rows); 130 accepted, zero exact collisions.
+- Latest candidate arithmetic: UK 3,049/5,000; US 3,150/5,000; combined 6,199/10,000 (61.99%); remaining 3,801 (UK 1,951; US 1,850).
+- Candidate text only: semantic/SERP qualification, demand and editorial/page approval remain separate. Do not repeat the completed 241/241 semantic review.
+- No tests, CI, Actions, main/production, PR, merge, deployment, Cloudflare, DNS or domain change.
