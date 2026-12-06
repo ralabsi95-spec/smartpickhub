@@ -94,3 +94,10 @@ The immediate owner priority is now to complete publishable pages and prepare th
 - Latest addition: 100 UK residential solar PV candidates, IDs UK-SPV-001..100. Exact-normalized collision screening against the 9 audit chunks and four subsequent candidate batches accepted all 100 with zero exact collisions.
 - Counts represent candidate phrase text only, not validated search demand, semantic/SERP-qualified intent clusters, products or approved pages. Do not repeat the completed 241/241 semantic review.
 - Details: [UK solar PV candidate batch](research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.csv) and [evidence/method note](research/BUYER_INTENT_UK_SOLAR_PV_BATCH_01.md).
+
+
+## Latest buyer-intent corpus snapshot — 6 December 2026
+- Research branch candidate corpus: **6,399 / 10,000 (63.99%)** exact-normalized phrases: UK **3,149 / 5,000**, US **3,250 / 5,000**; remaining **3,601** (UK 1,851; US 1,750).
+- Latest addition: 100 US residential solar PV candidates, IDs US-SPV-001..100. Exact-normalized screening across the 9 audit chunks, 11 historical US batch files and five subsequent candidate files found zero exact collisions.
+- Counts are candidate phrases only, not measured demand, semantic/SERP-qualified intent clusters, products or approved pages. Do not repeat completed 241/241 semantic review.
+- Details: [US solar PV candidate batch](research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv) and [evidence/method note](research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.md).
