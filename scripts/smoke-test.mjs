@@ -11,9 +11,13 @@ const deploymentEnv = process.env.DEPLOYMENT_ENV;
 const isPreviewBuild = deploymentEnv
   ? deploymentEnv !== 'production'
   : process.env.CF_PAGES_BRANCH !== 'main';
-const guides = catalogue.guides ?? [];
-const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
-const sitemapGuides = isPreviewBuild ? guides : approvedGuides;
+const productionSite = process.env.PUBLIC_SITE_URL ?? 'https://smartpickhub.pages.dev';
+const previewSite = process.env.PREVIEW_SITE_URL ?? 'https://smartpickhub-preview.pages.dev';
+const siteUrl = new URL(isPreviewBuild ? previewSite : productionSite);
+const allGuides = catalogue.guides ?? [];
+const approvedGuides = allGuides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
+const guides = isPreviewBuild ? allGuides : approvedGuides;
+const sitemapGuides = guides;
 const expectedGuideMap = new Map(guides.map(guide => [guide.slug, guide]));
 const htmlFiles = [];
 let robotsTxtDisallowAll = false;
@@ -59,7 +63,8 @@ const robotsPath = path.join(root, 'robots.txt');
 const robotsText = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : '';
 robotsTxtDisallowAll = /User-agent:\s*\*/i.test(robotsText) && /Disallow:\s*\//i.test(robotsText);
 
-if (!robotsTxtDisallowAll) errors.push('Preview robots.txt must disallow crawling (User-agent: * / Disallow: /).');
+if (isPreviewBuild && !robotsTxtDisallowAll) errors.push('Preview robots.txt must disallow crawling (User-agent: * / Disallow: /).');
+if (!isPreviewBuild && robotsTxtDisallowAll) errors.push('Production robots.txt must allow crawling after owner-approved release.');
 
 // The site must publish one standards-compliant sitemap, not an index/child pair.
 const sitemapPath = path.join(root, 'sitemap.xml');
@@ -69,7 +74,6 @@ if (!fs.existsSync(sitemapPath)) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
   const sitemapLocs = [...sitemap.matchAll(new RegExp('<loc>([^<]+)</loc>', 'gi'))].map(match => match[1].trim());
-  const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
   const expectedCount = sitemapGuides.length + 5;
   if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' deployment-eligible/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
@@ -86,8 +90,8 @@ if (!fs.existsSync(sitemapPath)) {
 for (const obsolete of ['sitemap-index.xml', 'sitemap-0.xml']) {
   if (fs.existsSync(path.join(root, obsolete))) errors.push('Obsolete generated sitemap file remains: ' + obsolete + '.');
 }
-if (!robotsTxtDisallowAll && !robotsText.includes('Sitemap: https://smartpickhub.pages.dev/sitemap.xml')) {
-  errors.push('Production robots.txt must declare the single /sitemap.xml URL.');
+if (!isPreviewBuild && !robotsText.includes('Sitemap: ' + new URL('/sitemap.xml', siteUrl).href)) {
+  errors.push('Production robots.txt must declare the selected production host sitemap URL.');
 }
 
 // Pinterest must receive a parseable RSS 2.0 feed, never Atom-only or unapproved drafts.
@@ -120,8 +124,10 @@ for (const file of htmlFiles) {
   const linkTags = [...html.matchAll(/<link\b[^>]*>/gi)].map(match => match[0]);
   const parts = label.split('/');
   const is404 = label === '404.html';
-  const guide = parts.length === 3 && parts[0] === 'guides' && parts[2] === 'index.html' ? expectedGuideMap.get(parts[1]) : null;
+  const isGuideRoute = parts.length === 3 && parts[0] === 'guides' && parts[2] === 'index.html';
+  const guide = isGuideRoute ? expectedGuideMap.get(parts[1]) : null;
   const routeErrors = [];
+  if (isGuideRoute && !guide) routeErrors.push('unexpected guide route is not eligible for this deployment');
   const webpImageTags = [...html.matchAll(/<img\b[^>]*src=["'][^"']*\/images\/webp\/[^"']+["'][^>]*>/gi)].map(match => match[0]);
   for (const imageTag of webpImageTags) {
     if (attr(imageTag, 'width') !== '720' || attr(imageTag, 'height') !== '1080') {
@@ -148,7 +154,9 @@ for (const file of htmlFiles) {
 
   if (!is404) {
     const robots = metaTags.find(tag => attr(tag, 'name').toLowerCase() === 'robots');
-    if (!robots || !attr(robots, 'content').toLowerCase().includes('noindex')) routeErrors.push('preview page missing noindex');
+    const hasNoindex = Boolean(robots && attr(robots, 'content').toLowerCase().includes('noindex'));
+    if (isPreviewBuild && !hasNoindex) routeErrors.push('preview page missing noindex');
+    if (!isPreviewBuild && hasNoindex) routeErrors.push('production page must not retain noindex after owner-approved release');
     const canonical = linkTags.find(tag => hasToken(attr(tag, 'rel'), 'canonical'));
     if (!canonical || !attr(canonical, 'href').startsWith('https://')) routeErrors.push('missing HTTPS canonical URL');
   }
@@ -278,7 +286,7 @@ for (const file of htmlFiles) {
 }
 
 writeReport(errors.length ? 'failed' : 'passed');
-console.log('Smoke test scanned ' + htmlFiles.length + ' HTML pages, including ' + guides.length + ' catalogue guide routes.');
+console.log('Smoke test scanned ' + htmlFiles.length + ' HTML pages, including ' + guides.length + ' deployment-eligible guide routes.');
 for (const warning of warnings) console.warn('WARNING: ' + warning);
 if (errors.length) {
   console.error('Smoke test failed:');
