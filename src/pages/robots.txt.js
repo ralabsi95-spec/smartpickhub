@@ -7,8 +7,8 @@ export function GET(context) {
     process.env.CF_PAGES_BRANCH === 'main';
 
   const body = isProductionBuild
-    ? `User-agent: *\\nAllow: /\\n\\nSitemap: ${new URL('/sitemap.xml', site).href}\\n`
-    : 'User-agent: *\\nDisallow: /\\n';
+    ? \`User-agent: *\nAllow: /\n\nSitemap: \${new URL('/sitemap.xml', site).href}\n\`
+    : 'User-agent: *\nDisallow: /\n';
 
   return new Response(body, {
     headers: {
