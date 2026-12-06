@@ -322,3 +322,11 @@ Operational source: research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
 - Latest 10,000-target arithmetic: UK 3,149; US 3,150; combined 6,299 (62.99%); remaining 3,701 (UK 1,851; US 1,850). Market gap is now one candidate phrase.
 - Candidate phrase arithmetic only; not validated search demand, semantic/SERP intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
 - No production/main, tests, Actions, deployment, Cloudflare, DNS, PR or merge changes.
+
+
+## Continuation addendum — US residential solar PV (6 December 2026)
+- Added 100 US candidate phrases (US-SPV-001..100); see research/BUYER_INTENT_US_SOLAR_PV_BATCH_01.csv and its evidence/method note.
+- Exact-normalized screening against 9 audit chunks, 11 historical US batch CSVs and five subsequent candidate files found 100 accepted, zero exact collisions.
+- Latest 10,000-target arithmetic: UK 3,149; US 3,250; combined 6,399 (63.99%); remaining 3,601 (UK 1,851; US 1,750).
+- Candidate phrase arithmetic only; not measured demand, semantic/SERP intent clusters or page approvals. Do not rerun completed 241/241 semantic review.
+- No production/main, tests, Actions, deployment, Cloudflare, DNS, PR or merge changes.
