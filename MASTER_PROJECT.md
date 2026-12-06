@@ -3137,3 +3137,11 @@ Preserve all prior historical records. The 5,000-target programme status is supe
 
 ## Website trust-page update — 6 December 2026
 An About page has been added to the research branch, primary navigation and sitemap. The preview build now carries an explicit private-review banner and draft-only labels. Contact, Privacy Policy and Terms pages remain outstanding because public contact details and actual data/analytics handling must be confirmed before writing accurate disclosures. See docs/LAUNCH_READINESS_GAPS_2026-12-06.md.
+
+
+## Research programme update — 6 December 2026
+- Active research branch: research/buyer-intent-1000-batch-01.
+- 10,000 phrase target progress: 5,850/10,000 exact-normalized candidates (58.5%); UK 2,700/5,000; US 3,150/5,000; remaining 4,150 (UK 2,300; US 1,850).
+- Latest batch: 180 UK/US residential water softener candidate phrases; see research/BUYER_INTENT_UK_US_WATER_SOFTENERS_BATCH_01.csv and its companion Markdown note. Exact dedupe checked against the 9 existing audit chunks (5,677 staged rows).
+- Candidate totals are not qualified search-intent clusters, measured demand or approved page counts. Do not repeat the completed 241/241 semantic review. Production remains 25 guides / 100 products; research branch catalogue remains 32 / 125 with 7 drafts.
+- No production/main, tests, GitHub Actions, deployment, Cloudflare, DNS or domain change occurred in this batch.
