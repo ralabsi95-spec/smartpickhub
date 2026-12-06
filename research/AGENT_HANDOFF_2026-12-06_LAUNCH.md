@@ -200,3 +200,12 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 
 ### Next handoff action
 Resume the source integrity audit by reading the pending phrase-source CSVs in small groups, identifying their actual phrase columns, preserving source path/ID/market, and producing a collision ledger. Reconcile the duplicate water-leak batch; only then accept/reject the 96 water-filtration candidates and update the official UK/US arithmetic. Do not make a new numeric progress claim before this reconciliation is complete.
+
+
+
+## Superseding handoff update — 6 December 2026
+- UK domestic water-filtration batch: **96/96 accepted as exact-normalized unique research candidates**. Internal duplicates: 0. Collisions against all 9 audit chunks and all 76 other candidate-batch CSV files: 0. Parse/phrase-column errors: 0.
+- The canonical 1,000-row inventory was excluded from source comparison because it overlaps source audit data.
+- Working gross candidate tally after this accepted increment: **6,695** (UK 3,445; US 3,250). The last reconciled baseline remains 6,599; do not call 6,695 the fully reconciled unique total while the historical 50-row water-leak overlap with audit chunk 03 remains unresolved.
+- The earlier pending-dedup status in the filtration companion note is superseded. The separate historical integrity issue remains open.
+- Next: build a source-preserving collision ledger for historical overlaps, starting with the 50 water-leak rows, then reconcile programme net totals. Keep semantic review 241/241 closed. Continue on research branch only; no tests/Actions, production edits or deployment.
