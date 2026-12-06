@@ -150,3 +150,25 @@ Keep the preview project on its preview branch and confirm its output remains `n
 - `127d9f7be871ec287eef4307ed8b9a9e3af7107b` — configurable production/preview site URL.
 - `4a63de2860a1c39376a48c36d3de10bfb689fd0e` — environment-based indexing mode.
 - `a65407cc1a72d1fdc706b7b025936548dfc10d94` — corrected robots output generation and verified newline escaping by readback.
+
+
+## 9. Draft catalogue structural preflight — 6 December 2026
+
+A read-only inspection of the seven draft guide records was completed after the launch pivot. No catalogue fields were changed.
+
+| Draft guide | Products | HTTPS source fields | Source notes | US + UK search identifiers | Pros/cons present |
+|---|---:|---:|---:|---:|---:|
+| Sewing Machines UK | 4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| Garment Steamers UK | 3 | 3/3 | 3/3 | 3/3 | 3/3 |
+| Electric Shavers UK | 4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| Car Battery Chargers UK | 3 | 3/3 | 3/3 | 3/3 | 3/3 |
+| Portable Tyre Inflators UK | 4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| Travel Backpacks UK | 4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| Cabin Luggage UK | 3 | 3/3 | 3/3 | 3/3 | 3/3 |
+| **Total** | **25** | **25/25** | **25/25** | **25/25** | **25/25** |
+
+Additional structural observations:
+- No identifier in these 25 records is a 10-character ASIN-shaped value; all remain marketplace search phrases.
+- No missing source note, US/UK search identifier, pros list or cons list was found in this read-only pass.
+- This is a schema/content-presence preflight only. It does **not** prove that source URLs currently resolve, product models are in stock, retailer/Amazon search results match the exact model, SERP intent is validated, claims are fully accurate, or a guide is editorially approved.
+- No build, tests, CI, GitHub Actions, live link checking or deployment was run. These remain part of the single consolidated QA stage after the editorial work is complete.
