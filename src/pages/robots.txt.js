@@ -1,14 +1,13 @@
 export function GET(context) {
   const site = context.site ?? new URL(context.url);
-  // Indexing is enabled only for an explicitly designated production build.
-  // Preview and local builds remain disallowed, regardless of their hostname.
-  const isProductionBuild =
-    process.env.DEPLOYMENT_ENV === 'production' ||
-    process.env.CF_PAGES_BRANCH === 'main';
+  const deploymentEnv = process.env.DEPLOYMENT_ENV;
+  const isPreviewBuild = deploymentEnv
+    ? deploymentEnv !== 'production'
+    : process.env.CF_PAGES_BRANCH !== 'main';
 
-  const body = isProductionBuild
-    ? ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + new URL('/sitemap.xml', site).href, ''].join('\n')
-    : ['User-agent: *', 'Disallow: /', ''].join('\n');
+  const body = isPreviewBuild
+    ? ['User-agent: *', 'Disallow: /', ''].join('\n')
+    : ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + new URL('/sitemap.xml', site).href, ''].join('\n');
 
   return new Response(body, {
     headers: {
