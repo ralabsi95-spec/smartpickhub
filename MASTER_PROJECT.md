@@ -3116,3 +3116,20 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 
 ### Next action
 Continue with a new batch of unreviewed technically meaningful pairs from the 241 queue. Before adding each batch, reconcile all proxy CSVs (ID-based and phrase-based), preserve market-specific wording, and keep Google capture metrics separate from discovery-proxy counts.
+
+ 
+## Owner priority update — 6 December 2026 (10,000 candidates and preview-first launch)
+
+The owner has set a new combined target of 10,000 exact-normalized unique buyer-intent candidate phrases, allocated 5,000 UK and 5,000 US. Latest reconciled baseline: UK 2,610; US 3,060; combined 5,670 (56.7%); net-new arithmetic remaining: 4,330 (UK 2,390; US 1,940). These are candidate phrase counts, not 10,000 pages, measured searches or qualified intent clusters. The qualified cluster count remains unknown pending semantic/SERP validation. Do not add the overlapping 1,000-row canonical inventory again.
+
+The owner has not selected or purchased a custom domain because the preferred name is unavailable. Do not assume SmartPickHub.com or any other domain. Complete the 10,000 candidate corpus and website release candidate first, then publish a non-indexable preview on the existing isolated preview environment for owner review. Only after owner acceptance should available domains be checked and a domain purchased.
+
+Current research branch catalogue: 32 guide records / 125 product records; 25 approved/published in the research catalogue and 7 drafts. Current production baseline remains 25 guides / 100 products. Never treat research branch records as live production.
+
+On 6 December, the preview/production environment policy was unified across Astro configuration, page route generation, homepage, guide library, sitemap, robots, and distribution validation. Draft guides are visible and labelled as preview-only in a review build; production homepage, routes and sitemap include only approved guides. Preview remains noindex and crawl-disallowed. These are source changes on research branch only; no build, tests, Actions, merge, production deploy, Cloudflare settings or DNS changes were made.
+
+Operational plans:
+- research/BUYER_INTENT_10000_PROGRAMME_PLAN_2026-12-06.md
+- docs/LAUNCH_AND_DOMAIN_MIGRATION_CHECKPOINT_2026-12-06.md
+
+Preserve all prior historical records. The 5,000-target programme status is superseded by the 10,000-target decision, not deleted.
