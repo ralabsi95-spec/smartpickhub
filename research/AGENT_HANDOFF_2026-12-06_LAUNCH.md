@@ -281,3 +281,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Existing search-proxy assessments remain distinct evidence and must not be overwritten or counted as Google top-10 captures.
 - Next priority: pair 01 (UK small computer speakers for desk) then 02–05; capture both queries under the recorded country, language, location, device and signed-out settings; record top-10 organic URLs, page types, capture date and location validation before computing overlap.
 - Exact-normalized candidate census is now closed at 6,720 / 10,000 (UK 3,470; US 3,250). Do not repeat that census or the completed 241/241 semantic pair review unless new source records arrive.
+
+
+
+## Continuation update — pair 01 discovery proxy (6 December 2026)
+- Pair 01 (UK small computer speakers for desk) received a two-query discovery-proxy review. Both exact query strings surfaced relevant UK desktop-speaker buying guides; three distinct URLs appeared in both result sets (What Hi-Fi?, Audio Gear UK, What2Buy).
+- Retain `LIKELY_SAME_INTENT` as provisional editorial routing only. No separate URL recommendation is justified by current evidence.
+- **No Google SERP capture was completed.** The canonical capture template remains 0/19 pairs; pair 01 remains `NOT_CAPTURED`. No Google organic Top 10, rank, overlap@10 or Jaccard is claimed.
+- Artifacts: `research/BUYER_INTENT_SERP_PROXY_UK_SMALL_COMPUTER_SPEAKERS_PAIR_01_2026-12-06.md` and matching CSV.
+- Next: find a reproducible, genuine Google UK desktop signed-out capture workflow without paid credits or owner approval for spend. Do not repeat the 6,720 source census or 241/241 semantic review.
