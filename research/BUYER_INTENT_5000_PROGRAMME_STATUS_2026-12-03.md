@@ -220,3 +220,11 @@ Documentation and research-template work only. No original phrase data, semantic
 
 ### Next action
 Continue with a fresh UK/US pair set drawn from the 241 queue, check the full reconciliation and all current proxy ledgers before selecting it, and preserve exact phrase strings. Keep Google Top 10 captures at zero until a valid country-matched capture route is available and separately authorised.
+
+
+## Count reconciliation — 6 December 2026 (after smart thermostat batch)
+- Latest confirmed queue-pair Discovery Proxy count: **37/241 (15.4%)**, up from **35/241**. The added two unique pair IDs are UK-ST-001/UK-ST-002 and US-ST-001/US-ST-037. This is an increment to the unique queue-pair count, not the review-artifact completion count.
+- Pair-specific review-artifact coverage remains **241/241 (100%)**.
+- Controlled Google Top 10 captures remain **0/241**; separately, the owner-approved 19-group capture plan remains **0/19 groups (0/38 exact-query pages)**. No overlap@10 or Jaccard calculation is available.
+- Candidate inventory increment: **25 new UK phrases**, no new US phrases (the existing 50-row US thermostat batch was referenced). The existing 1,000-row canonical inventory was not modified; these 25 records remain a research-batch addition, not a claim that they have been merged into the canonical inventory.
+- New files were read back from the branch and verified. Main/production, catalogue, products, guides, affiliate links and canonical phrase inventory remain unchanged. No Actions, tests, PR, merge, build or deployment ran.
