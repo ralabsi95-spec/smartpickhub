@@ -144,3 +144,5 @@ This update is documentation-only. No source phrases, canonical inventory, queue
 Run paired exact-query captures from valid UK/US-local network contexts, beginning with the 19 owner-approved planning pairs. Calculate overlap@10, Jaccard and page-type agreement only after both queries in a pair are captured under matched conditions. Keep owner approval and all production changes gated.
 
 Documentation and research-template work only. No original phrase data, semantic queue, products, guides, affiliate links, URL map, `main` or production changed. No tests, Actions, PR, merge or deployment were run.
+
+- Added `research/scripts/compare_google_serp_pairs.py` for reproducible overlap calculations after valid captures; it requires ten distinct organic URLs per query. It was not run or tested because the capture ledger is blank and the project defers tests to the final comprehensive QA stage.
