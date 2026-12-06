@@ -112,3 +112,11 @@ A specific bug was fixed: the homepage had previously listed all draft guides ev
 - Updated smoke-test sitemap expectation and accessibility route list for About.
 - Contact, Privacy Policy and Terms remain outstanding; do not invent a public email or data-handling details. See docs/LAUNCH_READINESS_GAPS_2026-12-06.md.
 - No build, tests, CI, Actions or deployment run.
+
+
+## Latest QA-script correction — 6 December 2026
+- Smoke test now derives preview/production mode and site host from the same environment rules as the app.
+- It validates preview noindex/robots disallow versus production crawlability, host-matched canonical URLs, Open Graph URL equality, sitemap origin and About-page inclusion, and deployment-eligible guide routes.
+- The production sitemap URL check uses PUBLIC_SITE_URL rather than a hard-coded pages.dev hostname.
+- No tests were run; these are source changes only. Run them in the one consolidated QA pass after the 10,000 phrase corpus and editorial release candidate are ready.
+- Latest source commit at this handoff update: 93d9a155aa1a63fb9ce5275f690a37adffd8961d.
