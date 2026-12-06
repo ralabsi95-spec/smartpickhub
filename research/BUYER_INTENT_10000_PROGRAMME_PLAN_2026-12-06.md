@@ -185,3 +185,15 @@ Progress is 63.99%. The 100 US residential solar PV additions are in `research/B
 
 ### Batch log — 6 December 2026: US residential solar PV
 Added 100 US candidates (US-SPV-001..100). Evidence includes US DOE, ENERGY STAR, FTC and SEIA consumer guidance. Coverage includes panels, roof suitability, system sizing, inverters, racking, installers, warranties, costs, financing, net metering and community solar. Exact-normalized screen: 100 accepted, zero collisions. No semantic/SERP or product validation is claimed.
+
+
+
+## Latest programme snapshot — 6 December 2026 (after UK domestic ventilation batch)
+
+| Market | Candidate phrases | Target | Remaining |
+|---|---:|---:|---:|
+| UK | 3,249 | 5,000 | 1,751 |
+| US | 3,250 | 5,000 | 1,750 |
+| **Total** | **6,499** | **10,000** | **3,501** |
+
+Progress is 64.99%. The 100 UK domestic ventilation candidates are recorded in `research/BUYER_INTENT_UK_DOMESTIC_VENTILATION_BATCH_01.csv` with evidence and methodology in its companion Markdown note. Exact-normalized screening against the nine audit chunks and six post-audit candidate files found zero collisions (6,406 source rows / 6,399 distinct normalized phrases before this batch). The batch includes MVHR, PIV, MEV, decentralised/single-room heat recovery, controls and replacement parts. These remain candidate phrases, not semantic/SERP-qualified intents, measured demand, product approvals or publishable pages.
