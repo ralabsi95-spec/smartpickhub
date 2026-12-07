@@ -2593,3 +2593,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - No candidate phrase rows/IDs, canonical inventory, product catalogue, guides, page URLs, publication status, or production data changed. No tests, CI, Actions, PR, merge, deployment, Cloudflare, DNS, domain or indexing actions occurred.
 - Main branch was not modified in this session; all writes targeted `research/buyer-intent-1000-batch-01`. The branch compares ahead of main, with no behind commits.
 - **Next action:** stop proxy-only expansion of these 19 pairs. Pursue a reproducible free country-local Google capture path only if it meets the protocol; otherwise keep 0/19 honest and move to a commercially useful next task. Do not repeat the 6,720 census or 241/241 semantic review.
+
+
+## 7 December 2026 — Manual Google capture route assessment
+- Inspected the existing Google capture protocol, 38-row ledger schema and comparison script. The script is analysis-only; it does not fetch Google. It requires both A/B rows to be valid, matching market/proxy/device/location, signed-out/incognito, paired within 30 minutes and ten distinct organic URLs each.
+- Inspected the connected desktop Google tab: it is signed in and shows Jordan. It is therefore invalid for UK/US market capture. No query was submitted and no page state was changed.
+- Reviewed no-key/free-tier third-party scraper offers as possible alternatives. No route was validated as simultaneously free, repeatable, location-verifiable and evidence-complete; do not rely on trial credits or third-party result proxies as Google capture.
+- Added `research/BUYER_INTENT_GOOGLE_SERP_MANUAL_OPERATOR_RUNBOOK_2026-12-07.md`. A manual owner-operated route is possible only if an existing legitimate UK/US VPN exit is available and Google visibly confirms the target market in a signed-out/incognito session. This is conditional, not assumed.
+- Canonical status remains **0/19 valid pairs, 0/38 valid query captures**. No template rows changed; no calculator run or overlap metric was produced. No paid automation, wallet spend, VPN purchase, tests, CI, Actions, PR, merge, production or deployment.
+- Candidate corpus remains **6,720 / 10,000** (UK 3,470; US 3,250); 241/241 semantic review remains closed.
+- Next: do not repeat proxy research. If an existing market-matched VPN is available, owner can follow the runbook for pair 01; otherwise continue with fresh candidate research in research branch only and retain 0/19 capture status.
