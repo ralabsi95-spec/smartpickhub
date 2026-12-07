@@ -359,3 +359,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - **Evidence boundary:** discovery-proxy review only. The canonical Google template remains unchanged; pairs 01–10 remain `NOT_CAPTURED`. No Google Top 10, rank, location-validated capture, overlap@10 or Jaccard was claimed or calculated.
 - Official candidate counter remains **6,720 / 10,000** (UK 3,470; US 3,250). No phrase inventory rows or IDs changed; no paid credits or metered browser automation used; 241/241 semantic review was not repeated.
 - Next: continue with pair 11 only after retaining the distinction between proxy evidence and genuine Google capture; keep working on a reproducible no-cost Google capture method.
+
+
+## Pair 11–15 discovery-proxy continuation — 7 December 2026
+- Completed discovery-proxy reviews for pairs 11–15: US 50-, 55- and 80-gallon electric water heaters; UK Lenovo ThinkPad USB-C docks; UK smart-home alarms.
+- Provisional triage retained: pairs 11–13 `SAME_CAPACITY_VARIANT_PROVISIONAL`; pairs 14–15 `LIKELY_SAME_INTENT`.
+- Important product-evidence caveats: pair 12 results frequently show 50-gallon closest matches rather than exact 55-gallon models; pair 13 mixes heat-pump/resistance and residential/commercial 80-gallon products; pair 14 requires exact ThinkPad host-port/generation verification; pair 15 may need DIY/self-monitoring versus professional-monitoring segmentation.
+- Evidence report and CSV: `research/BUYER_INTENT_SERP_PROXY_PAIRS_11_15_2026-12-07.md` and matching ledger.
+- Google capture remains separate: pairs 01–15 are still `NOT_CAPTURED`; no Google Top 10, ranking, location validation, overlap@10 or Jaccard is claimed/calculated.
+- Candidate counter unchanged at **6,720 / 10,000** (UK 3,470; US 3,250). No phrase source rows/IDs changed; no paid credits used; semantic review remains 241/241 and was not repeated.
+- Next: pairs 16–19, then resolve the free/reproducible Google capture method before reporting any SERP overlap.
