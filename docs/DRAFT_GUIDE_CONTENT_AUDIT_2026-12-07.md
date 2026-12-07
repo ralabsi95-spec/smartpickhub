@@ -145,3 +145,38 @@
 - Strong/exact UK retailer identity evidence: CabinZero Classic 36L, Patagonia 49266-BOB, American Tourister 88472-1027, Samsonite C-Lite 159481-1041; Thule TLPM240 item numbers resolved across UK colours.
 - Still open: exact current Osprey S26 retailer listing/availability; exact Samsonite Proxis Slim SKU 159484-1041 retailer match; Amazon UK exact listing/ASIN for all seven; final query-level SERP overlap/cannibalisation review.
 - No price, rating, stock assertion, ASIN, direct Amazon URL or product-data modification was made. Both guides remain Draft. No build/tests/CI, publication, merge or deployment.
+
+
+## UK product evidence — Garment Steamers (7 December 2026)
+
+**Scope:** manufacturer identity/specification verification and exact UK retailer/Amazon listing discovery for the three existing draft products. Product data was changed only where the official model page resolved a concrete ambiguity. Search snippets are used to locate sources; no current price, rating or stock claim is copied into the guide.
+
+### Philips 5000 Series Handheld Steamer STH5030/20
+
+- Philips UK product page identifies the exact model **STH5030/20** and lists 1400W, 24g/min continuous steam, 35-second heat-up, 220–240V, two steam settings, tilting head and 800g product weight. It lists **two exchangeable detachable tanks: 120ml and 200ml**, plus StyleMat and a 2-in-1 glove/pouch. Official page: https://home-appliances.philips/gb/en/p/STH5030_20
+- The previous research catalogue wording treated 120ml/200ml as configuration-dependent and asked the buyer to verify which one was supplied. This is too cautious for the exact STH5030/20 model: Philips lists both tank sizes as part of the product configuration. The catalogue entry was corrected to state both exchangeable tanks and the accessories. The 800g figure is the appliance's listed product weight; do not imply it includes water or accessories.
+- Exact Amazon UK product listing found: Philips 5000 Series handheld garment steamer, model STH5030/20, title identifies both 120ml and 200ml tanks, GlovePouch and StyleMat. Listing: https://www.amazon.co.uk/Philips-5000-Handheld-Steamer-Accessories/dp/B0D4ZJQ3W8 . **ASIN B0D4ZJQ3W8** is directly present in the listing URL. This closes the exact model/listing identity gate for this product only; it does not establish live stock, price, rating or affiliate-link approval.
+- UK independent retailer search also surfaced Stuart Westmoreland with exact model STH5030/20: https://stuartwestmoreland.co.uk/products/philips-5000-series-handheld-steamer-purple-sth5030_20 . Treat this as supporting listing identity, not a substitute for Philips' specifications.
+- Note the wattage conflict in third-party/support search extracts (1300W versus 1400W). Retain Philips UK's current official product-page value, 1400W, and do not copy the conflicting third-party figure.
+
+### Tefal AeroSteam Handheld Steamer DT9814G0
+
+- Tefal UK Shop exact model listing identifies **DT9814G0**, Sage Green, and describes patented OptiFlow suction with steam, a heated mono-temperature soleplate at 140°C, three operating modes and 30-second readiness. Official UK shop product page: https://shop.tefal.co.uk/aerosteam-dt9814-handheld-clothes-steamer-sage-green
+- Tefal's UK product/support information states a removable 100ml tank, approximately six minutes' autonomy and 2.60m cord; the exact model support record is identified as DT9814G0. Manufacturer product/support source: https://www.tefal.co.uk/consumer-services/instructions-for-use/csp/1830009473 (support route may redirect; the UK Shop product page above is the direct exact model listing).
+- Exact UK retailer listing found at Argos: Tefal AeroSteam DT9814G0 Handheld Garment Steamer, catalogue/product 829/5893. Listing: https://www.argos.co.uk/product/8295893 . Argos search result explicitly identifies the exact model; direct page fetch was bot-blocked in this pass, so do not infer details beyond the search result.
+- Tefal UK Shop and Argos establish exact product identity. The previously recorded approximately 1.55kg full-weight figure remains a manufacturer/support claim to re-open against the model manual at final copy sign-off; do not present it as independently weighed.
+
+### Morphy Richards VIBE Handheld Garment Steamer 361002
+
+- Morphy Richards UK exact product page identifies SKU **361002** and lists 70ml detachable tank, 30-second heat-up, 0.7kg product weight, 1.2kW, 1.95m cord, 12–20g/min steam rate, approximately 3–4 minutes' use, storage bag and detachable lint brush. Official manufacturer page: https://www.morphyrichards.co.uk/products/vibe-travel-garment-steamer
+- Exact UK retailer listing found at Currys: MORPHY RICHARDS 361002 VIBE Handheld Clothes Steamer, product code 10304591. Listing: https://www.currys.co.uk/products/morphy-richards-361002-vibe-handheld-clothes-steamer-green-and-black-10304591.html . Search extract confirms 70ml tank, 30-second heat-up and vertical steam; direct page fetch was bot-blocked in this pass.
+- A second exact-model retailer result surfaced at Robert Dyas: https://robertdyas.co.uk/morphy-richards-vibe-travel-garment-steamer-1 . The search snippet identifies model 361002 and included storage bag/lint brush, but its displayed weight conflicts with Morphy Richards' official 0.7kg; retain the manufacturer's weight and do not copy the retailer's inconsistent value.
+- Currys search snippet displays 20g/min while Morphy Richards' official page gives a range of 12–20g/min. Keep the manufacturer's range in the guide and do not simplify it to a fixed 20g/min without model/manual confirmation.
+
+### Gate disposition
+
+- Exact UK model identity and manufacturer specifications: confirmed for all three products at the level described above.
+- Exact UK retailer identity: Philips (Stuart Westmoreland), Tefal (Argos), and Morphy Richards (Currys; Robert Dyas additional result) located. Direct fetch restrictions affected Argos and Currys, so those matches are search-result identity evidence only.
+- Exact Amazon UK listing/ASIN: confirmed for Philips STH5030/20 only (**B0D4ZJQ3W8**). No exact Amazon listing/ASIN established for Tefal DT9814G0 or Morphy Richards 361002 in this pass.
+- Philips STH5030/20 catalogue wording corrected to reflect both included exchangeable tanks and listed accessories. No other product record changed.
+- All three guides/products remain research-only; Garment Steamers remains Draft. No prices, ratings, live availability claims, affiliate destinations, or new product URLs were added to catalogue fields. No build/tests/CI, publication, merge, production, Cloudflare, DNS or indexing action was performed.
