@@ -1,3 +1,15 @@
+# Latest authoritative checkpoint — 7 December 2026 (UK retailer identity pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; no production/main/Cloudflare/DNS/preview/publication/PR/merge/indexing action.
+- Completed a targeted UK retailer identity search for the seven products in Travel Backpacks UK and Cabin Luggage UK. Detailed evidence, URLs and caveats are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Strong/exact retailer matches: CabinZero Classic 36L at Tesco Marketplace (sold/sent by CabinZero; 36L, 45×31×20cm, 700g); Patagonia Mini MLC 30L style 49266-BOB at Consortium and Flatspot; American Tourister SoundBox SKU 88472-1027 at Wardow; Samsonite C-Lite SKU 159481-1041 on Samsonite UK. Thule TLPM240 UK colour item numbers resolved: 3205309 Darkest blue, 3205310 Deep khaki, 3205311 Hazy green; same 40L/25×33×55cm/1.4kg model.
+- Osprey Farpoint 40 S26 specs are confirmed by Osprey UK, but its page currently shows out of stock; no independent exact current UK retailer/Amazon S26 listing established. Samsonite Proxis 159484-1041 exact Slim variant remains unmatched: John Lewis search result is a 40cm-wide 40/46L Proxis variant, not the 35cm-wide 38/44L Slim candidate. Do not substitute it.
+- No exact verifiable Amazon UK product listing/ASIN was established for any of the seven; keep Amazon identifiers as search phrases. No direct links, prices, ratings or availability claims added. No product catalogue changes; both guides remain Draft.
+- No tests/build/CI run; no new keywords. Counts remain 6,783 exact-normalized candidates (UK 3,533; US 3,250); 241/241 semantic reviews and 19/19 proxy groups remain closed.
+- Next: finish query-level SERP overlap/cannibalisation review for Travel Backpacks vs Cabin Luggage using existing evidence (without rerunning closed proxy groups), then proceed to the next open guide evidence gate. Do not publish or change draft status without owner approval.
+
+---
+
 # Latest authoritative checkpoint — 7 December 2026 (travel product manufacturer verification)
 
 - Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing untouched.
