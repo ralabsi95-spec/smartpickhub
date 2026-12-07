@@ -1,3 +1,16 @@
+# Latest authoritative checkpoint — 7 December 2026 (Garment Steamers UK evidence pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing untouched.
+- Reviewed the latest handoff, audit and candidate product records before work. No keyword expansion; counts remain 6,783 exact-normalized candidates (UK 3,533; US 3,250). 241/241 semantic reviews and 19/19 proxy groups remain closed.
+- Garment Steamers UK: verified all three existing candidate models. Philips STH5030/20 official UK page lists 1400W, 24g/min, 35-second heat-up, 800g, 120ml and 200ml exchangeable tanks, StyleMat and 2-in-1 glove/pouch. Corrected only the Philips product record's inaccurate tank-configuration caveat/accessory wording.
+- Exact UK retailer identities found: Philips STH5030/20 at Stuart Westmoreland; Tefal AeroSteam DT9814G0 at Argos (direct fetch bot-blocked); Morphy Richards VIBE 361002 at Currys (direct fetch bot-blocked), with Robert Dyas as another exact model result. Manufacturer specifications remain the primary source where retailer snippets conflict.
+- Exact Amazon UK listing verified for Philips STH5030/20 only: ASIN B0D4ZJQ3W8, https://www.amazon.co.uk/Philips-5000-Handheld-Steamer-Accessories/dp/B0D4ZJQ3W8 . No exact Amazon ASIN established for Tefal or Morphy Richards. Do not add unverified identifiers or prices.
+- Detailed evidence, source URLs, caveats and remaining gates are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Garment Steamers remains Draft. No product publication state changed; no build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, indexing or social submission.
+- Next: continue with the next unresolved product-evidence gate in the remaining draft guides, without repeating closed checks. Keep the two travel-guide SERP-overlap and retailer variant gaps open; do not rerun the closed proxy groups. Do not change draft status or publish without owner approval.
+
+---
+
 # Latest authoritative checkpoint — 7 December 2026 (UK retailer identity pass)
 
 - Continued only on `research/buyer-intent-1000-batch-01`; no production/main/Cloudflare/DNS/preview/publication/PR/merge/indexing action.
