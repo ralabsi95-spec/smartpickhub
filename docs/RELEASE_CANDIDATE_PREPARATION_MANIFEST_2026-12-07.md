@@ -105,3 +105,21 @@ Not run yet. After editorial decisions and owner inputs are complete, freeze a r
 
 ## 8. Current action boundary
 No catalogue publication status, production branch, production site, Cloudflare settings, DNS, domain, sitemap submission, indexing request, Pinterest post, IndexNow request, PR, merge, build, test, CI or deployment was changed/run in this preparation update. Work remains research-only on this branch.
+
+
+## 9. Internal draft-guide audit update — 7 December 2026
+The seven draft guides / 25 product records have now received an internal content/schema review. See `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+
+- All seven draft records contain title, summary, introduction and checklist.
+- All 25 products contain the expected model name, best-for text, `uk_identifier`, `us_identifier`, pros, cons, verdict, HTTPS source URL and source note.
+- The guide template consumes the expected marketplace identifier and evidence fields. No schema mismatch was found.
+- This review did not verify live source pages, exact retail bundles, Amazon results, airline policy currency or Google SERP overlap. No draft is approved for publication by this audit.
+- Internal completeness review is closed; do not repeat it unless source data changes.
+
+### Outstanding evidence gates
+- Sewing machines: exact retailer bundle and query-level SERP grouping.
+- Garment steamers: Philips STH5030/20 tank/accessory SKU and exact retailer bundles.
+- Electric shavers: replacement-head/cleaning-station compatibility by exact type number and Philips X9000/30 bundle.
+- Battery chargers: exact CTEK 40-698 manual/accessory/capacity limits and model-specific chemistry/capacity confirmation.
+- Tyre inflators: manual duty-cycle/cooling limits, supplied accessories and electrical/socket compatibility; Halfords specifications where available.
+- Travel backpacks and cabin luggage: refresh official airline policies immediately before publication and complete cross-guide SERP overlap checks.
