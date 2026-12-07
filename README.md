@@ -121,3 +121,10 @@ The research branch now contains **6,599 / 10,000 exact-normalized candidate phr
 - Discovery-proxy reviews now cover pairs 01–10. Pair 06–10 evidence: `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.md` and CSV ledger.
 - The canonical 19-pair Google capture template remains 0/19 captured; pairs 01–10 are still `NOT_CAPTURED`. Search-provider proxies must not be described as Google Top 10, rankings, overlap@10 or Jaccard.
 - All work remains on the research branch. No main/production, tests, Actions, merge, deployment, Cloudflare, DNS, domain or indexing changes were made.
+
+
+## SERP discovery-proxy progress — 7 December 2026 (pairs 11–15)
+- Discovery-proxy reviews now cover pairs 01–15. Pair 11–15 report: `research/BUYER_INTENT_SERP_PROXY_PAIRS_11_15_2026-12-07.md` and CSV ledger.
+- Pairs 11–13 retain provisional capacity-specific classifications; keep 40/50/55/80-gallon water-heater groups distinct. Pair 14 remains a ThinkPad-specific dock task requiring host compatibility checks; pair 15 may need alarm-monitoring segmentation.
+- These are proxy observations, not Google SERP captures. The canonical Google template remains 0/19 pairs captured; pairs 01–15 remain `NOT_CAPTURED`.
+- Official candidate counter remains 6,720 / 10,000 (UK 3,470; US 3,250). No candidate source rows, products, guide publication states, main/production or deployment settings changed.
