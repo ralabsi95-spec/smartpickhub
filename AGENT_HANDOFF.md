@@ -1,4 +1,14 @@
 
+# Owner-priority update — 7 December 2026 (10,000 buyer-intent completion)
+
+- Owner explicitly renewed the priority to finish the 10,000 buyer-intent programme. This supersedes the earlier temporary instruction to pause keyword expansion, but does **not** authorise publication, production changes or fabrication of keyword metrics.
+- Recomputed `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`: 5,790 source rows = 5,783 exact-normalized unique (UK 2,533; US 3,250), with seven exact duplicate excess rows, all US and already covered by the canonical decisions file.
+- Current accepted programme total remains **6,783/10,000** (UK 3,533/5,000; US 3,250/5,000). Remaining genuine unique gap: **3,217** (UK 1,467; US 1,750).
+- The 12,467 raw appearances previously mentioned are 5,790 source-census rows + 1,000 legacy reference records + 5,677 historical audit mirrors. Audit mirrors and duplicate aliases are not new unique opportunities. Do not call the 10,000 target complete based on raw row count.
+- Full arithmetic, methods, source file paths and required work are recorded in `research/BUYER_INTENT_10K_RECONCILIATION_2026-12-07.md`. The reconciliation is complete; the 10,000 unique target is not complete. The repository census does not contain the remaining 3,217 as already-existing unique records.
+- Next execution: conduct new traceable UK and US buyer-intent research for exactly 1,467 and 1,750 net-new unique phrases respectively; create batch CSVs with stable IDs; check exact and semantic overlap against the existing 6,783 and within new batches; do not use synthetic wording permutations or invented volume/KD/CPC. Keep candidates research-only until evidence is validated.
+- No original phrase/source CSV, guide, product record or publication state was changed in this reconciliation. No tests/build/CI, PR/merge, deployment, Cloudflare, DNS, preview or indexing action.
+
 
 # Latest authoritative checkpoint — 7 December 2026 (Sewing Machines UK SERP intent review)
 
