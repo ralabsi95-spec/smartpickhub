@@ -128,3 +128,10 @@ The research branch now contains **6,599 / 10,000 exact-normalized candidate phr
 - Pairs 11–13 retain provisional capacity-specific classifications; keep 40/50/55/80-gallon water-heater groups distinct. Pair 14 remains a ThinkPad-specific dock task requiring host compatibility checks; pair 15 may need alarm-monitoring segmentation.
 - These are proxy observations, not Google SERP captures. The canonical Google template remains 0/19 pairs captured; pairs 01–15 remain `NOT_CAPTURED`.
 - Official candidate counter remains 6,720 / 10,000 (UK 3,470; US 3,250). No candidate source rows, products, guide publication states, main/production or deployment settings changed.
+
+
+## SERP proxy queue closure — 7 December 2026
+- Discovery-proxy reviews now cover all **19/19** defined query pairs. Final report: `research/BUYER_INTENT_SERP_PROXY_PAIRS_16_19_2026-12-07.md`; pairs 06–10 and 11–15 have separate dated reports/ledgers.
+- This is not Google SERP capture. The canonical Google template remains **0/19 captured** and all 38 exact queries remain `NOT_CAPTURED`. No Google Top 10, ranking, location validation, overlap@10 or Jaccard is claimed.
+- Candidate corpus remains 6,720 / 10,000 (UK 3,470; US 3,250); 241/241 semantic review remains complete. Neither the candidate census nor semantic review was repeated.
+- Next focus: a reproducible free Google desktop/signed-out capture workflow, or move to another useful project task while preserving the 0/19 Google-capture status.
