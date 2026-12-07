@@ -82,3 +82,12 @@ The nine audit chunks remain a historical snapshot with 5,677 rows: 4,677 batch-
 
 ### Next task
 Continue with SERP evidence and intent qualification, beginning with high-priority candidate clusters. Do not redo the exact-normalized source census or the completed 241/241 semantic pair review unless new source rows are added.
+
+
+## Superseding source-census update — 7 December 2026 (UK stand-mixer expansion)
+- Added one new phrase-source CSV, bringing the enumerated batch-source set from 77 to **78 files**.
+- New file: `BUYER_INTENT_UK_STAND_MIXERS_EXPANSION_BATCH_02_2026-12-07.csv`; **63 rows**, IDs `UK-SM2-001..UK-SM2-063`.
+- All 63 phrases were exact-normalized and compared against the prior 5,727-row working index and all 1,000 canonical inventory phrases; zero exact collisions. The 63 records are now appended to the canonical working index.
+- Updated source arithmetic: **5,790 batch-source rows**, **5,783 exact-normalized unique batch-source phrases** (the prior seven known cross-source duplicate groups remain unchanged); plus **1,000** canonical inventory phrases with zero exact overlap = **6,783 unique candidates**.
+- Market totals: UK **3,533**, US **3,250**. Audit chunks remain a historical snapshot and were not rewritten; the new 63 records are additional to the 1,050 newer batch rows previously absent from those chunks.
+- This is exact-text reconciliation only. It does not claim semantic uniqueness, measured search demand, Google SERP validation, qualified intent clusters or page approvals. The 241/241 semantic review is not reopened by this batch; new phrases remain unqualified research candidates.
