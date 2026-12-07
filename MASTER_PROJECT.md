@@ -3337,3 +3337,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Proxy evidence is not Google capture. Canonical Google template remains unchanged; pairs 01–10 remain `NOT_CAPTURED`; no Google Top 10, rank, overlap@10 or Jaccard is claimed.
 - No candidate source rows/IDs, semantic review, product/guide catalogue, publication status, production branch or deployment settings changed. No paid credits, tests, CI, Actions, PR, merge, Cloudflare, DNS, domain or indexing actions.
 - Next: continue with pair 11 while seeking a reproducible free Google capture method. Do not repeat the 6,720 census or 241/241 semantic review.
+
+
+## 7 December 2026 — Buyer-intent SERP proxy continuation (pairs 11–15)
+- Discovery-proxy reviews completed for pairs 11–15. Evidence files: `research/BUYER_INTENT_SERP_PROXY_PAIRS_11_15_2026-12-07.md` and matching CSV.
+- Provisional triage: pairs 11–13 `SAME_CAPACITY_VARIANT_PROVISIONAL`; pairs 14–15 `LIKELY_SAME_INTENT`.
+- Preserve 40/50/55/80-gallon water-heater capacity distinctions. Exact 55-gallon availability is uncertain; 80-gallon results mix heat-pump/resistance and residential/commercial types. Lenovo dock compatibility is host-port/generation-specific; smart-alarm intent may segment by monitoring model.
+- Canonical Google template remains unchanged; pairs 01–15 remain `NOT_CAPTURED`. No Google Top 10, ranking, location validation, overlap@10 or Jaccard claimed/calculated.
+- Official candidate count unchanged: **6,720 / 10,000** (UK 3,470; US 3,250). No phrase source rows/IDs or 241/241 semantic review changed. No paid tools, tests, CI, Actions, merge, production, deployment, Cloudflare, DNS, domain or indexing changes.
+- Next: pairs 16–19, followed by resolving the no-cost reproducible Google capture method.
