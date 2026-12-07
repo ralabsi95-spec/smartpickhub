@@ -142,3 +142,9 @@ The research branch now contains **6,599 / 10,000 exact-normalized candidate phr
 - Current connected Google session is signed in and regionally identifies Jordan; it is not valid for UK/US SERP capture. A country parameter alone is not a substitute for a matching UK/US network exit.
 - No free automated capture route has been validated as reproducible and evidence-complete. Manual capture is conditional on an already available legitimate UK/US VPN exit. No paid browser automation or wallet spend was used.
 - Google capture remains 0/19 pairs (0/38 query pages); candidate corpus remains 6,720 / 10,000 (UK 3,470; US 3,250).
+
+
+## Search Console observational note — 7 December 2026
+- Read-only view of the current `https://smartpickhub.pages.dev/` property showed 1 indexed page, 0 not-indexed pages and 0 total web search clicks in the displayed recent period (chart through 3 December 2026). This is an early snapshot, not a diagnosis.
+- A separate legacy `smartpickhub.infinityfree.me` property showed 39 not-indexed and 4 indexed pages; keep those figures out of current Cloudflare Pages reporting.
+- No Search Console settings, sitemaps, URL inspections, validation or production state were changed. Do not interpret zero clicks while pre-launch/noindex review remains in force.
