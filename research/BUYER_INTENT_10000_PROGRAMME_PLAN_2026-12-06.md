@@ -348,3 +348,14 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Pair 05 (UK American-style fridge freezer with non-plumbed water dispenser): one category URL appeared in both proxy result sets. Retain `LIKELY_SAME_INTENT` provisionally. Query B contains a duplicated/awkward phrase construction; preserve the source string and flag it for possible wording correction rather than silently rewriting it. Keep non-plumbed and water-only vs water-and-ice distinctions explicit.
 - Neither pair has a controlled Google capture; both remain `NOT_CAPTURED`. No Top-10, ranking, overlap@10 or Jaccard is claimed.
 - Evidence reports and CSV ledgers: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
+
+
+## Pair 06–10 discovery-proxy continuation — 7 December 2026
+
+- Completed paired-topic discovery-proxy reviews for pairs 06–10 (10 exact query variants): UK portable-power expansion count; US EcoFlow DELTA 2 Max battery compatibility; US expansion battery vs second station; US standby generator cold-weather kit; US 40-gallon electric water heater.
+- Provisional triage remains unchanged: pairs 06–09 `LIKELY_SAME_INTENT`; pair 10 `SAME_CAPACITY_VARIANT_PROVISIONAL`. Pair 10 remains distinct by its 40-gallon capacity facet; do not merge with 50/55/80-gallon variants.
+- Useful source-level findings: EcoFlow's official US page states DELTA 2 Max supports up to two extra batteries; Generac's official support page says cold-weather accessory fit depends on exact model/year/controller/accessory; Home Depot's US category presents multiple 40-gallon electric tank models.
+- Evidence report: `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.md`; compact ledger: `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.csv`.
+- **Evidence boundary:** discovery-proxy review only. The canonical Google template remains unchanged; pairs 01–10 remain `NOT_CAPTURED`. No Google Top 10, rank, location-validated capture, overlap@10 or Jaccard was claimed or calculated.
+- Official candidate counter remains **6,720 / 10,000** (UK 3,470; US 3,250). No phrase inventory rows or IDs changed; no paid credits or metered browser automation used; 241/241 semantic review was not repeated.
+- Next: continue with pair 11 only after retaining the distinction between proxy evidence and genuine Google capture; keep working on a reproducible no-cost Google capture method.
