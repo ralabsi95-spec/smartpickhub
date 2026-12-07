@@ -1,3 +1,15 @@
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Travel Backpacks vs Cabin Luggage SERP intent review)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; read the latest handoff, audit and `src/data/products.json` before proceeding. Production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing remain untouched.
+- Completed a qualitative UK search-result intent comparison for Travel Backpacks vs Cabin Luggage (three query families). Findings and source URLs are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Decision: **keep both guides separate**. Travel Backpacks owns backpack/rucksack, one-bag, 30–40L, harness/fit, clamshell and laptop-pack intent. Cabin Luggage owns 55cm wheeled suitcases, spinner/hard-shell/expandable case, wheels/locks/capacity and under-seat vs overhead case intent. Airline-size rules are the shared overlap zone; keep the detailed policy matrix in Cabin Luggage and only a short dated caveat in Travel Backpacks, with reciprocal contextual links.
+- Suggested differentiated H1/title framing is documented in the audit; no guide content or product records were edited. This was a qualitative search-result sample, **not** controlled Google SERP capture or GSC query analysis. Formal Google capture remains 0/19 pairs and 0/38 queries; do not mark complete.
+- Remaining: exact Osprey Farpoint 40 S26 retailer/Amazon listing; exact Samsonite Proxis Slim SKU 159484-1041 retailer match; exact Amazon UK listing/ASIN verification for the seven backpack/suitcase candidates; formal controlled SERP capture; final editorial and owner approval. Both guides remain Draft.
+- Candidate inventory remains 6,783 exact-normalized (UK 3,533; US 3,250); no new phrases. Semantic review 241/241 and proxy groups 19/19 remain closed.
+- No build/tests/CI, PR/merge, publication, production deployment, DNS, Cloudflare, preview or indexing action.
+- Next: move to the next unresolved draft-guide evidence gate after this SERP intent review, without repeating closed model/spec/retailer checks. Do not change publication status or publish without owner approval.
 # Latest authoritative checkpoint — 7 December 2026 (Electric Shavers UK evidence pass)
 
 - Worked only on `research/buyer-intent-1000-batch-01`. Production/main, Cloudflare, DNS, preview, publication states, merge/PR and indexing untouched.
