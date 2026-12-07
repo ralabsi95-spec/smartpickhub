@@ -2772,3 +2772,15 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
 - Next: continue with the next open product-evidence gate without repeating completed manufacturer, semantic, proxy or internal schema reviews. Preserve draft statuses until owner approval.
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Garment Steamers UK retailer evidence pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication status, PR/merge and indexing untouched.
+- Completed exact UK retailer model/SKU identity checks for all three Garment Steamers candidates: Philips STH5030/20 (Philips UK and NetworkDistri; Amazon UK catalogue record also names exact model); Tefal AeroSteam DT9814G0 (Costco item 981490, AO, Currys Business; comparison results also surfaced Argos, Very and Boots); Morphy Richards VIBE 361002 (Morphy Richards UK and Currys product code 445247).
+- Amazon UK: Philips ASIN B0D4ZJQ3W8 surfaced in an Amazon UK comparison catalogue with exact STH5030/20 title/model, but direct Amazon product page was not independently opened. Treat as candidate only; do not add as a confirmed direct product link yet. No exact Tefal DT9814G0 or Morphy Richards 361002 ASIN verified; keep those as search phrases.
+- Manufacturer specification review was not repeated; no product data or guide copy changed. Detailed URLs, item identifiers, bundle caveats and remaining gates are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Garment Steamers UK remains Draft. Seller-specific box contents, final query-level SERP overlap/editorial review and owner approval remain open. Do not retain volatile price/stock snippets as evergreen product facts.
+- Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+- Next recommended evidence gate: Travel Backpacks UK (4 candidates), retailer/Amazon identity only; do not repeat manufacturer specifications already in the draft. Preserve all drafts until owner approval.
