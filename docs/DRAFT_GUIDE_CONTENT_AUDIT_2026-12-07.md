@@ -219,3 +219,46 @@
 - Exact Amazon UK listing/ASIN: verified only for Braun Series 5 52-N1200s (**B0FNRG4YDD**). No exact Amazon listing established for Braun 72-G7200cc, Braun 9610s or Philips X9000/30. Nearby suffix variants were explicitly rejected.
 - No product catalogue change was needed. The current product notes already distinguish the 9610s charging-stand bundle from SmartCare-centre bundles and already mark Philips accessories/runtime as needing exact SKU confirmation.
 - Electric Shavers remains Draft. No publication state, affiliate destination, price, rating, image, ASIN field or product record changed. No build/tests/CI, merge, production, Cloudflare, DNS or indexing action was performed.
+
+
+## UK retailer and Amazon identity verification — Sewing Machines UK (7 December 2026)
+
+**Scope:** targeted exact-model search for the four existing draft candidates. Manufacturer specifications were already covered by the internal/source review; this pass focused on UK retail identity and Amazon UK evidence. Search-result snippets and comparison pages are treated as leads, not as durable proof of price, stock or bundle contents. No ASIN was added because Amazon product pages could not be independently verified in this pass.
+
+### Singer M2105 Mechanical Sewing Machine
+- Exact UK model identity found at Singer Store UK, which labels the listing **Singer M2105 Sewing Machine** and describes it as UK-spec; the Singer UK product record cited in the draft identifies SKU **230213551**. Singer Store UK listing: https://singerstore.co.uk/products/singer-m2105-sewing-machine?variant=55786285531481 . Specialist Crafts also lists the exact Singer M2105: https://www.specialistcrafts.co.uk/singer-m2105 .
+- Price-comparison results identify an Amazon UK listing named “Singer M2105 Sewing Machine, White”, but do not expose a verified ASIN. Other UK marketplace/retailer results include Very and OnBuy; OnBuy is a third-party marketplace and should not be presented as an authorised Singer dealer without further evidence.
+- **Amazon UK:** exact model result surfaced, ASIN not verified. Do not add a direct Amazon URL or ASIN.
+- **Bundle caveat:** accessory lists differ between listings. Keep the guide's instruction to check the exact retailer box contents; do not promise a fixed set of feet/covers based on a family-level page.
+
+### Brother Innov-is A16 Computerised Sewing Machine
+- Brother's official UK/EU product page and A-Series brochure support the A16 model identity and core features. Official brochure: https://sewingcraft.brother.eu/-/media/product-downloads/bsme/uk/a-series-en-2023-web.pdf .
+- UK retail evidence: BrotherSewingshop listing surfaced through Shop Smarty under the exact “Brother innov-is NV A16” name; Shop Smarty also reports an Amazon offer, but the underlying Amazon product page was not independently opened. Evidence page: https://www.shop-smarty.co.uk/product/brother-innov-is-nv-a16-computerised-sewing-machine-3-year-warranty .
+- An external specialist review reports **B07H7RK64B**, EAN **4977766789370**, part number **A16VM1** as the same A16 product across Amazon UK and other European Amazon stores. However, Amazon.co.uk direct verification was inaccessible in this pass; treat this as a lead only, not an approved ASIN.
+- **Amazon UK:** candidate ASIN reported by a secondary source, not independently verified. Keep the existing search phrase.
+- **Bundle caveat:** the Brother A-Series brochure lists the A16 soft cover; extension table is not standard according to the existing guide. Check exact dealer bundle and warranty before making a retailer-specific inclusion claim.
+
+### Janome Sewist 725S Mechanical Sewing Machine
+- Janome UK official product page identifies the exact **Sewist 725S**, 25 stitches, one-step buttonhole and hard cover: https://www.janome.co.uk/sewist-725 .
+- Exact UK retailer listings found at Fabric Mouse (listing indicates pre-order/supplier timing): https://fabricmouse.co.uk/products/janome-sewist-725s-sewing-machine ; William Gee: https://www.williamgee.co.uk/shop/janome-sewist-725s-sewing-machine/ ; Direct Sewing Machines: https://www.direct-sewingmachines.co.uk/product-page/sewist-725s-janome-sewing-machine ; and Sewing Machine World: https://www.sewingmachineworld.co.uk/collections/janome-sewing-machines . These pages identify the 725S; included feet/accessories vary in how they are described, so use the manufacturer/manual and the exact seller's box list rather than generalising.
+- **Amazon UK:** a secondary sewing-machine review reports ASIN **B07BV12833**, but the Amazon UK page could not be independently opened. Do not add this ASIN until direct Amazon listing identity is confirmed. An Amazon.com identifier reported by the same source is not relevant to the UK field.
+
+### Brother Innov-is A65 Computerised Sewing Machine
+- Brother's official A65 product page confirms the model and 60 stitches / six one-step buttonholes: https://sewingcraft.brother.eu/en/products/machines/sewing-machines/beginner-sewing-machines/innov-is-a65 .
+- Exact UK retail identity found at Sewing Machine World (SKU **A65ZU1**): https://www.sewingmachineworld.co.uk/product/brother-innov-is-a65-sewing-machine/ ; Sewing Direct: https://sewingdirect.co.uk/product/brother-innov-is-a65-sewing-machine/ ; Yandles (SKU **BROA65ZU1**, with a dealer bundle promotion): https://www.yandles.co.uk/brother/brother-innov-is-a65-sewing-machine/ ; and Sewing Machine Sales (SKU **A65ZU1**): https://www.sewingmachinesales.co.uk/sewing-machine/brother/brother-innovis-a65.html . The retailer bundle promotion is seller-specific and must not be treated as standard manufacturer contents.
+- **Amazon UK:** no exact Amazon product page/ASIN was verified in this pass. Keep the search phrase.
+
+### Evidence disposition
+| Product | Exact UK retailer identity | Amazon UK exact listing / ASIN | Action |
+|---|---|---|---|
+| Singer M2105 | Confirmed at Singer Store UK and Specialist Crafts | Search result only; ASIN unverified | Keep search phrase; preserve bundle caveat |
+| Brother Innov-is A16 | Confirmed via BrotherSewingshop listing surfaced in comparison results | Secondary-source ASIN B07H7RK64B only; direct verification unavailable | Do not add ASIN; keep search phrase |
+| Janome Sewist 725S | Confirmed at multiple UK sewing-machine retailers and Janome UK | Secondary-source ASIN B07BV12833 only; direct verification unavailable | Do not add ASIN; keep search phrase |
+| Brother Innov-is A65 | Confirmed at multiple UK specialist retailers | No exact ASIN verified | Keep search phrase |
+
+### Gate status
+- UK retailer identity: **substantially closed for all four model names**; final seller-specific bundle/box contents remain to be checked if any retailer is named in copy.
+- Amazon UK: **no ASIN approved in this pass**. Search-result evidence is not sufficient to create a direct product link; two ASIN candidates remain unverified and are intentionally excluded.
+- Manufacturer spec review was not repeated. No product record or guide copy changed. Sewing Machines UK remains Draft.
+- Query-level SERP overlap/cannibalisation review and final editorial/owner approval remain open.
+- No prices, ratings, stock claims, direct Amazon links or ASINs were added. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
