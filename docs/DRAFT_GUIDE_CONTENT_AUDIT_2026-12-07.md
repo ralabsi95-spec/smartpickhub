@@ -120,3 +120,28 @@
 - Samsonite C-Lite identity/dimensions are confirmed; re-open the exact SKU page for any detailed material, capacity, weight or warranty claim before final editorial sign-off if those fields are retained in the finished copy.
 - Exact retailer/Amazon result relevance, colour/SKU/bundle match, availability and any direct product URL/ASIN remain unverified. Current manufacturer page prices/ratings/stock are not copied into the guide.
 - Query-level SERP overlap between Travel Backpacks and Cabin Luggage remains open. Both guides remain Draft; no publication status, marketplace identifier, price, rating, image, affiliate destination or production file changed. No build/tests/CI were run.
+
+
+## UK retailer identity checks — Travel Backpacks and Cabin Luggage (7 December 2026)
+
+**Scope:** exact model/SKU retailer search. Search-engine results are treated as evidence of listing identity only where the model or product code is explicit. They are not a durable guarantee of stock or price; no marketplace direct link/ASIN was added.
+
+### Confirmed exact or strong retailer matches
+
+- **CabinZero Classic 36L:** Tesco Marketplace listing explicitly identifies CabinZero Classic Cabin Backpack 36L, states 45 × 31 × 20cm, 700g and 36L, and says sold and sent by CABINZERO. Listing: https://www.tesco.com/shop/en-GB/products/326208971 . This is a strong exact model match. It is a marketplace seller listing, not proof of Amazon availability.
+- **Patagonia Black Hole Mini MLC 30L, style 49266:** Consortium listing identifies product code 49266-BOB and describes the 30L Mini MLC; Flatspot independently identifies product code 49266-BOB and UK shipping. Listings: https://www.consortium.co.uk/patagonia-black-hole-mini-mlc-black-w-black-49266-bob.html and https://www.flatspot.com/products/patagonia-black-hole-mini-mlc-bag-black-black . Strong model/colour match, but retailer page dimensions/weight should be checked against the manufacturer before reusing those details.
+- **American Tourister SoundBox 55cm, SKU 88472-1027:** Wardow UK listing explicitly identifies manufacturer model 88472-1027, 55 × 40 × 20cm, 2.6kg, polypropylene and TSA lock. Its displayed capacity is rounded to 35L, while manufacturer lists 35.5L (and 41L expanded); retain the manufacturer's precise figure and do not treat rounded retailer capacity as a discrepancy. Retailer listing: https://uk.wardow.com/products/american-tourister-soundbox-spinner-4-wheels-88472-1027 . Exact model match supported.
+- **Samsonite C-Lite 55cm, SKU 159481-1041:** Samsonite UK official retail page exposes exact SKU, 55 × 40 × 20cm, 36L, 1.9kg, Curv woven polypropylene and limited 10-year global warranty. https://www.samsonite.co.uk/c-lite-spinner-55cm-black/159481-1041.html . Exact official listing match.
+- **Thule Landmark 40L, TLPM240:** Thule UK pages confirm the three colour-specific item numbers: 3205309 Darkest blue, 3205310 Deep khaki and 3205311 Hazy green; all share 40L, 25 × 33 × 55cm and 1.4kg. Official UK pages: https://www.thule.com/en-gb/products-_-3205309 , https://www.thule.com/en-gb/products-_-3205310 , https://www.thule.com/en-gb/products-_-3205311 . This resolves the earlier apparent US/UK ambiguity: 3205311 is also a valid UK item number for Hazy green, not a US-only code.
+
+### Not yet closed / variant mismatch
+
+- **Osprey Farpoint 40 S26:** Osprey UK page confirms current product specs (40L, 55 × 35 × 23cm, 1.48kg) but the page currently displays the colour/size as out of stock. Manufacturer page: https://www.osprey.com/gb/farpoint-40-s26 . Do not claim current availability. No independently verified live UK retailer/Amazon exact-S26 listing was established in this search pass.
+- **Samsonite Proxis 55cm Slim, SKU 159484-1041:** exact manufacturer page remains the source of the 35cm-wide Slim variant. John Lewis search results show a Proxis 55cm listing at 40cm wide and 40/46L, which is a different variant from the catalogue's 35cm-wide, 38/44L model. Do not use that retailer listing as a match. John Lewis category evidence: https://www.johnlewis.com/brand/samsonite/suitcases/expandable/_/N-1z13xfxZ1z136gqZlr2i . Exact UK retailer/Amazon match for 159484-1041 remains open.
+- **Amazon UK:** this pass did not establish an exact, verifiable Amazon UK product listing/ASIN for any of the seven candidates. Keep all Amazon identifiers as search phrases and existing Amazon links as search destinations; do not invent ASINs or convert search URLs to product links.
+
+### Gate disposition
+
+- Strong/exact UK retailer identity evidence: CabinZero Classic 36L, Patagonia 49266-BOB, American Tourister 88472-1027, Samsonite C-Lite 159481-1041; Thule TLPM240 item numbers resolved across UK colours.
+- Still open: exact current Osprey S26 retailer listing/availability; exact Samsonite Proxis Slim SKU 159484-1041 retailer match; Amazon UK exact listing/ASIN for all seven; final query-level SERP overlap/cannibalisation review.
+- No price, rating, stock assertion, ASIN, direct Amazon URL or product-data modification was made. Both guides remain Draft. No build/tests/CI, publication, merge or deployment.
