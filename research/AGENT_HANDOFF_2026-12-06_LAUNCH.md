@@ -334,3 +334,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Candidate counter remains 6,720 (UK 3,470; US 3,250); no candidate rows/IDs or 241/241 semantic review changed.
 - No paid tools, tests, CI, Actions, PR, merge, production, Cloudflare, DNS, domain or indexing action.
 - Next: review pairs 16–19 and separately identify a reproducible free Google desktop/signed-out capture method. Research branch only.
+
+
+## Final SERP proxy handoff — 7 December 2026 (pairs 16–19)
+- Completed discovery-proxy review of pairs 16–19. Artifacts: `research/BUYER_INTENT_SERP_PROXY_PAIRS_16_19_2026-12-07.md` and CSV.
+- Proxy-review queue is now **19/19 complete**. This is not Google capture or final page-routing approval.
+- Canonical Google template remains **0/19 captured**; all 38 exact-query rows remain `NOT_CAPTURED`. No Top 10, rank, location validation, overlap@10 or Jaccard claim.
+- Candidate corpus remains 6,720 / 10,000 (UK 3,470; US 3,250). Exact census and 241/241 semantic review remain closed; neither was repeated.
+- No source phrase rows/IDs, products, guides, publication statuses or production data changed. No paid credits, tests, CI, Actions, PR, merge, deployment, Cloudflare, DNS, domain or indexing actions.
+- **Next priority:** stop further proxy-only review of these 19 pairs. Establish a reproducible free Google desktop/signed-out capture workflow; otherwise keep the Google capture metric at zero and proceed to the next useful task.
