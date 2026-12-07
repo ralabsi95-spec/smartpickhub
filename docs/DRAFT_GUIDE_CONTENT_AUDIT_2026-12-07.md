@@ -303,3 +303,47 @@
 - Ring RSC906 product record source note was corrected on the research branch only to reflect the current official 110Ah charge / 160Ah maintenance distinction alongside the manual's 12V/6V mode limits. No other product record or guide copy changed.
 - CTEK 40-698 kit-specific manual remains an open evidence item from the earlier manufacturer pass. Exact seller-specific box contents and final safety/editorial review remain open.
 - No prices, ratings, stock claims, direct Amazon links or ASINs were added. No guide was promoted or published. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+
+
+## UK retailer and Amazon identity verification — Portable Tyre Inflators UK (7 December 2026)
+
+**Scope:** exact model/SKU retailer identity and Amazon UK result relevance for the four existing candidates. Manufacturer specifications were already recorded in the draft and were not rechecked. Do not infer product identity from a family name alone where the manufacturer uses multiple generations/model codes.
+
+### Ring TYREinflate GO 10 — RTC1600
+- Exact model-code retailer result found at Screwfix: product URL includes **RTC1600** and the page identifies Ring TYREinflate GO 10 / compact rechargeable tyre inflator: https://www.screwfix.com/p/ring-rtc1600-rechargeable-compact-tyre-inflator-5v/494le .
+- Ring's current shop category also lists a TYREINFLATE GO 10, but its displayed family label does not expose RTC1600 in the snippet: https://shop.ringautomotive.com/tyre-care/tyre-inflators.html .
+- Amazon UK results surfaced a Ring TYREINFLATE GO 10 listing, but the snippet did not expose RTC1600, so exact model-code identity is not proven. Do not map the Amazon result to RTC1600 without confirming the seller's product code.
+- **Amazon UK:** model-family lead only; no ASIN approved.
+
+### Ring RTC4000 Cordless Digital Tyre Inflator
+- Exact model listing found at Ring Shop: https://shop.ringautomotive.com/rtc4000-cordless-rechargeable-tyre-inflator.html .
+- Specialist retailer Driven2 Automotive lists the exact RTC4000 and describes cordless/rechargeable operation, auto-stop, 12V fallback and USB-C charging: https://www.driven2automotive.com/shop/ring-automotive-rtc4000-cordless-digital-tyre-inflator/ .
+- Amazon UK results surfaced “RING TYREINFLATE GO 4” cordless inflator, but the result did not expose RTC4000. Do not assume GO 4 is the same item without an exact product-code match.
+- **Amazon UK:** no exact RTC4000 ASIN/model-code match verified.
+
+### Ring ULTRAINFLATE 30 — RTI130
+- Ring's official product page remains the manufacturer identity source: https://www.ringautomotive.com/en/product/RTI130 .
+- Retailer evidence: BHL lists “RING Ultra Inflate 30” with manufacturer part number **RTI130T** and EAN **5055175260983**: https://bhl.co.uk/products/ultra-inflate-30-rti130t . This is a strong family/model match, but the T suffix should be reconciled with the candidate's RTI130 code before any direct retailer destination is attached.
+- Bigshopper also identifies MPN **RTI130** and EAN **5055175260952** for ULTRAINFLATE 30, but its offer is an aggregation page and does not establish the exact seller bundle: https://bigshopper.co.uk/product/ring-automotive-ultrainflate-30-rapid-digital-tyre-inflator-display-with-quick-set-auto-stop-progress-meter-1883440475.htm .
+- Amazon UK result pages surfaced the product family but did not expose an exact RTI130 model code/ASIN. Do not attach a generic Amazon listing.
+- **Amazon UK:** exact model/ASIN not verified.
+
+### Halfords Rapid Digital Tyre Inflator — SKU 514374
+- Exact Halfords retailer page confirms the product name and SKU **514374**, with 12V inflator features including digital display, auto cut-off, LED, wind-up cable storage and hose storage: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html .
+- The live product page does not expose a full current draw, hose length or pressure range table; retain the guide's caution that these details are not fully disclosed in the retailer page.
+- No exact Amazon product listing/ASIN for Halfords SKU 514374 was found. Keep the Amazon field as a search phrase only; do not substitute generic 12V inflators.
+
+### Evidence disposition
+| Product | UK retailer identity | Amazon UK exact listing / ASIN | Action |
+|---|---|---|---|
+| Ring RTC1600 / TYREinflate GO 10 | Exact model code surfaced at Screwfix | GO 10 family result only; RTC1600 not exposed | Keep search phrase; don't map family result to RTC1600 |
+| Ring RTC4000 | Exact at Ring Shop and Driven2 Automotive | GO 4 family result only; RTC4000 not exposed | Keep search phrase; no ASIN |
+| Ring RTI130 | Strong match at BHL with RTI130T; aggregator lists RTI130 | No exact model-code/ASIN match | Resolve T suffix before direct retailer use; keep search phrase |
+| Halfords SKU 514374 | Exact at Halfords | No exact listing/ASIN | Keep search phrase |
+
+### Gate status
+- UK retailer identity: confirmed for RTC1600 and RTC4000; strong but suffix-sensitive for RTI130; exact Halfords SKU confirmed.
+- Amazon UK: no exact ASIN approved. GO 10 / GO 4 family search results do not independently establish the RTC1600 / RTC4000 model code.
+- No product record or guide copy changed. Existing manufacturer specifications were not repeated.
+- Exact RTI130 vs RTI130T item mapping, Amazon model identity, and final duty-cycle/manual review remain open. Guide remains Draft; no publication state changed.
+- No prices, ratings, stock claims, direct Amazon links or ASINs were added. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
