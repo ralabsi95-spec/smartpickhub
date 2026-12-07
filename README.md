@@ -1,3 +1,13 @@
+## Release preparation checkpoint — 7 December 2026
+
+- Current owner priority is to prepare the existing catalogue for release; new keyword expansion is paused.
+- Research branch contains 32 guides / 125 products: 25 approved guides / 100 products plus 7 draft guides / 25 candidate products. The 25/100 approved baseline is preserved.
+- Internal content/schema review of all seven drafts is complete. All 25 product records have the expected UK/US marketplace search identifier fields and source notes; the page template consumes them. See `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- The seven drafts remain drafts. Exact model/bundle/manual, retailer/Amazon relevance, airline-policy and SERP checks remain open; internal completeness is not publication approval.
+- Contact, Privacy/data-use and Terms pages remain incomplete pending verified owner/operator/contact and data-handling facts.
+- Preview remains not access-restricted. Do not share draft preview content until access protection is confirmed.
+- No build, test, CI, preview deployment, production change or publication was performed in this checkpoint.
+
 # SmartPickHub
 
 UK-first, research-led affiliate buying guides, with a secondary US marketplace track.
