@@ -429,3 +429,30 @@
 - Manufacturer specs and airline-policy snapshot were not repeated. No product record, guide copy, prices, ratings or direct Amazon links changed.
 - Travel Backpacks UK remains Draft. Exact Thule variant resolution, Amazon relevance, final query-level SERP/editorial review and owner approval remain open.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+
+
+## Query-level SERP intent and cannibalisation review — Travel Backpacks vs Cabin Luggage (7 December 2026)
+
+**Method and limitation:** sampled current UK-facing organic search results using three query families: (1) “UK travel backpack buying guide cabin luggage 40L backpack”, (2) “UK cabin luggage buying guide 55cm suitcase underseat bag airline size”, and (3) “best cabin backpack UK 40L travel backpack vs cabin suitcase”. This is a qualitative search-result sample, not a controlled Google Search Console query export or the project's controlled Google SERP capture. The controlled Google capture remains 0/19 pairs and 0/38 queries; do not mark that programme complete.
+
+### Observed intent separation
+
+- **Travel Backpacks UK** has a distinct product-form intent: backpack/rucksack choice for one-bag travel, typically 30–40L, harness/back-panel fit, stowaway straps, clamshell access, laptop protection, organisation, carry comfort and empty pack weight. Results surfaced dedicated travel-backpack comparisons and guides, including Good Housekeeping's “best travel backpacks” and Coast & Fell's one-bag/carry-on backpack comparison. Sources: https://www.goodhousekeeping.com/uk/product-reviews/house-garden/g70952043/best-travel-backpack/ ; https://coastandfell.co.uk/gear/backpacks/best-travel-backpacks-uk/ ; https://www.which.co.uk/reviews/outdoor-accessories/article/best-backpacks-ab9mW6b07Qg4
+- **Cabin Luggage UK** has a distinct suitcase/allowance intent: 55cm wheeled cabin cases, hard-shell vs expandable construction, wheels, locks, usable litres, empty case weight, external dimensions including wheels/handles, and differences between free under-seat and paid/eligible overhead allowances. Results surfaced airline-size guides and cabin suitcase/brand comparisons, including Argos, Which? and Jekyll & Hide. Sources: https://www.argos.co.uk/features/luggage-size-guide ; https://www.which.co.uk/reviews/cabin-bags/article/which-cabin-bag-brands-to-buy-akAYq0D2sy4m ; https://www.jekyllandhide.co.uk/blogs/our-blog/cabin-bag-size-guide
+- **Shared/overlap zone:** generic “cabin luggage”, “hand luggage”, “carry-on”, airline size rules and under-seat dimensions. Search results for travel backpacks also discuss airline limits; cabin-luggage results include backpacks as substitutes for very small personal-item allowances. Which? explicitly discusses both backpack and suitcase forms in its cabin-bag brand coverage. This overlap is real but does not make the two product-form intents identical.
+- The “best cabin backpack” query family returns backpack-specific pages, reinforcing that “cabin backpack” belongs with Travel Backpacks; “55cm cabin suitcase” and “cabin luggage size guide” belong with Cabin Luggage. Avoid targeting the same generic head term with identical titles/H1s.
+
+### Decision and editorial boundary
+
+- **Keep both guides as separate drafts; no merge or deletion.** Their product sets and primary shopping decisions are materially different (backpack ergonomics/carry system vs wheeled suitcase construction/size).
+- Travel Backpacks should own backpack/rucksack, travel pack, one-bag travel, 30L/36L/40L, backpack harness/fit, laptop compartment, clamshell and backpack carry-on comparisons. It may include a short airline-dimension caveat, but should not become a general airline-policy or suitcase-size guide.
+- Cabin Luggage should own cabin suitcase, 55cm/56cm spinner, wheeled carry-on, hard-shell/expandable suitcase, suitcase wheels/locks/capacity, under-seat bag vs overhead case and airline allowance comparison. Keep its product shortlist focused on wheeled cases; do not add travel-backpack product cards.
+- Use concise contextual cross-links: Travel Backpacks → Cabin Luggage when the reader prefers wheels/a rigid case; Cabin Luggage → Travel Backpacks when the reader prefers carrying the load on their back. Do not duplicate full airline-policy tables; link/briefly summarise the relevant allowance and retain the dated-policy warning.
+- Suggested distinct title/H1 framing: “Best Travel Backpacks UK: 30L–40L Packs for One-Bag Trips” versus “Cabin Luggage UK: 55cm Suitcases, Underseat Bags and Airline Sizes”. These are editorial recommendations only, not edits to guide records.
+
+### Remaining caveats / disposition
+
+- This sample is useful for editorial intent separation but is not a full keyword-by-keyword overlap matrix: no GSC query data or controlled Google capture was available. Keep the formal 19-pair Google capture gate open.
+- Do not infer search volume, ranking difficulty, traffic, or ranking positions from these result pages.
+- Exact Osprey Farpoint 40 S26 current UK retailer/Amazon match and exact Samsonite Proxis Slim 159484-1041 retailer match remain open. Amazon UK exact listing/ASIN verification for the seven backpack/suitcase candidates remains open as documented above.
+- Both guides remain Draft. No guide/product record, publication status, affiliate destination, price, rating, availability claim or product data was changed. No new candidate phrases were added. No build/tests/CI, merge, PR, deployment, preview, Cloudflare, DNS or indexing action was performed.
