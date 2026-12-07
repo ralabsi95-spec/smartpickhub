@@ -113,3 +113,11 @@ The research branch has reached **6,499 / 10,000 exact-normalized candidate phra
 ## Buyer-intent research progress — 6 December 2026 (continued)
 
 The research branch now contains **6,599 / 10,000 exact-normalized candidate phrases (65.99%)**: UK 3,349 / 5,000 and US 3,250 / 5,000. The latest addition is 100 UK domestic dehumidifier candidates covering compressor/desiccant types, laundry drying, sizing, controls, drainage, specialist spaces, filtration and replacement parts. See `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` and its evidence/method note. Candidate phrases are not measured search demand, SERP-qualified intents, product records or approved pages. Production and `main` remain unchanged.
+
+
+## Buyer-intent and SERP progress update — 7 December 2026
+- Supersedes the older 6,599 counter above: the source-level census is reconciled at **6,720 / 10,000** exact-normalized unique candidate phrases (UK **3,470 / 5,000**, US **3,250 / 5,000**; 3,280 remaining).
+- These are candidate phrases, not measured search volume, qualified unique intent clusters, products or approved pages. The 241/241 semantic review remains complete; do not repeat it.
+- Discovery-proxy reviews now cover pairs 01–10. Pair 06–10 evidence: `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.md` and CSV ledger.
+- The canonical 19-pair Google capture template remains 0/19 captured; pairs 01–10 are still `NOT_CAPTURED`. Search-provider proxies must not be described as Google Top 10, rankings, overlap@10 or Jaccard.
+- All work remains on the research branch. No main/production, tests, Actions, merge, deployment, Cloudflare, DNS, domain or indexing changes were made.
