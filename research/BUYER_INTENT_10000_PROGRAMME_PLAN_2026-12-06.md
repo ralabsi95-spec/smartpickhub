@@ -369,3 +369,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Google capture remains separate: pairs 01–15 are still `NOT_CAPTURED`; no Google Top 10, ranking, location validation, overlap@10 or Jaccard is claimed/calculated.
 - Candidate counter unchanged at **6,720 / 10,000** (UK 3,470; US 3,250). No phrase source rows/IDs changed; no paid credits used; semantic review remains 241/241 and was not repeated.
 - Next: pairs 16–19, then resolve the free/reproducible Google capture method before reporting any SERP overlap.
+
+
+## Pair 16–19 discovery-proxy continuation and queue closure — 7 December 2026
+- Completed proxy reviews for the final four pairs: UK BLUETTI AC200L expansion-battery compatibility; US standby generator for a 200A service; US air purifier with low replacement-filter cost; US short electric water heater for low clearance.
+- Provisional triage retained as `LIKELY_SAME_INTENT` for all four. Evidence report/ledger: `research/BUYER_INTENT_SERP_PROXY_PAIRS_16_19_2026-12-07.md` and CSV.
+- The 19-pair discovery-proxy queue is now **19/19 reviewed**. This closes only proxy review, not Google capture or final page-routing qualification.
+- Canonical Google template remains **0/19 pairs captured**; all 38 exact-query rows remain `NOT_CAPTURED`. No Google organic Top 10, location validation, ranking, overlap@10 or Jaccard was captured or calculated.
+- Candidate corpus remains **6,720 / 10,000** exact-normalized unique phrases (UK 3,470; US 3,250). No phrase inventory rows/IDs changed; no paid research or metered browser automation used. Semantic review remains 241/241 complete and was not repeated.
+- Next: stop extending proxy-only work for this 19-pair queue. Prioritise a reproducible free Google desktop/signed-out capture method; if unavailable without paid credits/account access, retain 0/19 honestly and move to the next useful project task.
