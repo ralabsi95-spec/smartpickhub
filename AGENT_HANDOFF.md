@@ -1,3 +1,18 @@
+# Latest authoritative checkpoint — 7 December 2026 (Electric Shavers UK evidence pass)
+
+- Worked only on `research/buyer-intent-1000-batch-01`. Production/main, Cloudflare, DNS, preview, publication states, merge/PR and indexing untouched.
+- Read latest handoff, audit and product records before continuing. Candidate counts remain 6,783 exact-normalized (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new keywords.
+- Completed manufacturer and exact UK retailer identity checks for all four Electric Shavers UK draft candidates:
+  - Braun Series 5 52-N1200s: exact House of Fraser and Amazon UK listing verified; Amazon ASIN B0FNRG4YDD.
+  - Braun Series 7 72-G7200cc: exact Braun Shop, Currys, Argos and Robert Dyas listings verified; exact Amazon listing not verified. Similar suffixes 71-S7200cc / 72-N7200SI / 72-C7650cc are different variants.
+  - Braun Series 9 PRO+ 9610s: exact Robert Dyas and Currys listing identity verified. This is a charging-stand bundle, not a SmartCare-centre/cc bundle. Amazon results for 9610SI and cc models are different variants; no exact 9610s ASIN verified.
+  - Philips i9000 X9000/30: exact Argos and Very listings verified. Amazon results for X9001/30, X9000/10 and X9002/30 are different variants; no exact X9000/30 ASIN verified. Keep Quick Clean Pod/accessory claims conditional pending exact bundle confirmation.
+- Detailed source URLs and variant exclusions recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`. No product catalogue edits were needed.
+- Electric Shavers remains Draft. No price, rating, stock or affiliate destination added; no build/tests/CI, merge, production deployment, DNS, Cloudflare or indexing action.
+- Next: proceed to the next open evidence gate in the remaining draft guides. Keep existing unresolved travel-guide SERP-overlap and Proxis/Osprey retail variants open; do not repeat closed semantic or proxy work. Do not publish or change draft status without owner approval.
+
+---
+
 # Latest authoritative checkpoint — 7 December 2026 (Garment Steamers UK evidence pass)
 
 - Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing untouched.
