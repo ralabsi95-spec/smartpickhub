@@ -180,3 +180,42 @@
 - Exact Amazon UK listing/ASIN: confirmed for Philips STH5030/20 only (**B0D4ZJQ3W8**). No exact Amazon listing/ASIN established for Tefal DT9814G0 or Morphy Richards 361002 in this pass.
 - Philips STH5030/20 catalogue wording corrected to reflect both included exchangeable tanks and listed accessories. No other product record changed.
 - All three guides/products remain research-only; Garment Steamers remains Draft. No prices, ratings, live availability claims, affiliate destinations, or new product URLs were added to catalogue fields. No build/tests/CI, publication, merge, production, Cloudflare, DNS or indexing action was performed.
+
+
+## UK product evidence — Electric Shavers (7 December 2026)
+
+**Scope:** exact UK model/SKU identity, manufacturer specification confirmation, retailer listing checks and Amazon UK exact-variant checks for the four existing candidates. Bundle contents are treated as SKU-specific; search matches for adjacent suffixes are not accepted as exact. No current price, stock or review claim is copied into the guide.
+
+### Braun Series 5 Electric Shaver 52-N1200s
+
+- Braun UK exact model page: https://uk.braun.com/en-gb/male-grooming/shavers-for-men/series-5/series-5-52-n1200s . It identifies 3 Flex blades, two shave modes (Turbo and Gentle), wet/dry 100% waterproof use, up to 50 minutes' battery runtime and 5-minute quick charge. The displayed bundle includes precision trimmer attachment, Smart Plug, cleaning brush and travel case.
+- Exact UK retailer listing found at House of Fraser: https://www.houseoffraser.co.uk/brand/braun/braun-series-5-electric-shaver-52-n1200s-black-387043 . Listing title identifies 52-N1200S and its search extract confirms up to 50-minute runtime and 5-minute quick charge.
+- Exact Amazon UK model listing found: https://www.amazon.co.uk/Braun-Electric-Precision-Waterproof-52-N1200S/dp/B0FNRG4YDD . Listing title explicitly identifies 52-N1200S, black, wet/dry and up to 50 minutes. ASIN **B0FNRG4YDD** is directly present in the URL. Exact listing identity only; no price/stock assertion.
+- Braun UK is the source for specifications and bundle contents. Retain the existing source claims; no product record change required.
+
+### Braun Series 7 Electric Shaver 72-G7200cc
+
+- Braun UK exact model page: https://uk.braun.com/en-gb/male-grooming/shavers-for-men/series-7/series-7-72-g7200cc . It confirms 360° SkinFlex head, 3 Flex blades, three modes (Turbo, Gentle, Standard), wet/dry waterproof use, up to 60-minute runtime and 5-minute quick charge. Exact 72-G7200cc bundle includes the 4-in-1 SmartCare Center, precision trimmer attachment, Smart Plug, cleaning brush and travel case.
+- Exact UK retail listings found: Braun Shop https://braunshop.co.uk/p/electric-shavers/series-7-electric-shaver/series-7-72-g7200cc-smartcare-center/16741524 ; Currys https://www.currys.co.uk/products/braun-series-7-72g7200cc-wet-and-dry-foil-shaver-and-4in1-smartcare-centre-grey-10286552.html ; Argos https://www.argos.co.uk/product/7673760 ; Robert Dyas https://robertdyas.co.uk/braun-series-7-electric-shaver-smartcare-center-1-attachment-72-g7200cc-grey . Model suffix and cleaning-centre bundle are explicitly identified by Braun Shop and Currys.
+- Amazon UK search did not establish an exact 72-G7200cc listing. Results for 71-S7200cc, 72-N7200SI, 72-C7650cc and older 70-series models are different variants and must not be substituted. Keep Amazon destination as a search phrase for this SKU.
+
+### Braun Series 9 PRO+ Electric Shaver 9610s
+
+- Braun UK exact model page: https://uk.braun.com/en-gb/male-grooming/shavers-for-men/series-9/series-9-pro-plus-9610s . It confirms 5+1 shaving elements, Pro SensoAdapt, integrated ProTrimmer, 40° adaptive head, wet/dry waterproof use and up to 60-minute runtime. The exact **9610s** bundle includes the shaver, travel case, cleaning brush, charging stand and plug. It is a charging-stand bundle, **not** a SmartCare cleaning-centre/cc bundle.
+- Exact UK retailer listing found at Robert Dyas: https://www.robertdyas.co.uk/braun-series-9-pro-electric-shaver-pro-sensoadapt-charging-stand-9610s-black . It identifies 9610S / BRA9610S and the charging-stand configuration. Currys search result also identifies 9610s and the charging stand: https://business.currys.co.uk/catalogue/domestic-appliances/health-wellbeing/shavers/braun-series-9-pro-9610s-wet-dry-electric-shaver-black/N745583W .
+- Amazon UK results for 9610SI, 9677CCE, 9690CCE and other Series 9 PRO+ bundles are not the exact 9610s SKU. No exact Amazon UK listing/ASIN verified for 9610s in this pass. Do not map a nearby cc/si suffix to the catalogue model.
+
+### Philips i9000 Wet & Dry Electric Shaver X9000/30
+
+- Philips UK exact model page: https://www.philips.co.uk/c-p/X9000_30/i9000-wet-dry-electric-shaver-with-skiniq . It confirms model X9000/30, Triple Action Lift & Cut, Dual SteelPrecision blades, 360° precision flexing head, Power Adapt Sensor and SH91 replacement-head family. The exact product listing identifies the X9000/30 model; do not infer a Quick Clean Pod or other accessory as included unless the exact SKU's box contents/manual confirms it.
+- Exact UK retailer listings found: Argos https://www.argos.co.uk/product/7564783 (search result explicitly states model X9000/30 and EAN 8720689036498); Very https://www.very.co.uk/philips-shaver-i9000-x900030-wet-amp-dry-electric-shaver-with-skin-iq-technology-triple-lift-amp-cut-system-360-rotating-dual-steel-precision-razor-blades/1601150610.prd (title identifies X9000/30).
+- No exact Amazon UK X9000/30 listing was verified. Search surfaced X9001/30 (a different model/colour variant), X9000/10 and X9002/30; these are not interchangeable with X9000/30. Do not attach their ASINs to this candidate.
+- The guide's existing instruction to verify runtime, Quick Clean Pod and included accessories against the exact retailer SKU remains correct. SH91 is a compatible replacement-head family, not necessarily a box-included spare head.
+
+### Gate disposition
+
+- Manufacturer model/specification evidence: confirmed for all four candidates from exact manufacturer model pages.
+- Strong/exact UK retailer identity: Braun Series 5 52-N1200s (House of Fraser); Braun Series 7 72-G7200cc (Braun Shop, Currys, Argos, Robert Dyas); Braun Series 9 PRO+ 9610s (Robert Dyas, Currys); Philips X9000/30 (Argos, Very).
+- Exact Amazon UK listing/ASIN: verified only for Braun Series 5 52-N1200s (**B0FNRG4YDD**). No exact Amazon listing established for Braun 72-G7200cc, Braun 9610s or Philips X9000/30. Nearby suffix variants were explicitly rejected.
+- No product catalogue change was needed. The current product notes already distinguish the 9610s charging-stand bundle from SmartCare-centre bundles and already mark Philips accessories/runtime as needing exact SKU confirmation.
+- Electric Shavers remains Draft. No publication state, affiliate destination, price, rating, image, ASIN field or product record changed. No build/tests/CI, merge, production, Cloudflare, DNS or indexing action was performed.
