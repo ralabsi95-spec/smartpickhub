@@ -347,3 +347,41 @@
 - No product record or guide copy changed. Existing manufacturer specifications were not repeated.
 - Exact RTI130 vs RTI130T item mapping, Amazon model identity, and final duty-cycle/manual review remain open. Guide remains Draft; no publication state changed.
 - No prices, ratings, stock claims, direct Amazon links or ASINs were added. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+
+
+## UK retailer and Amazon identity verification — Garment Steamers UK (7 December 2026)
+
+**Scope:** retailer and Amazon model identity for the three existing handheld-steamer candidates. Manufacturer feature/specification review was already recorded in the guide and was not repeated. Prices below are search-result observations only and are intentionally not written into product records because they are volatile.
+
+### Philips 5000 Series Handheld Steamer — STH5030/20
+- Exact manufacturer UK page confirms STH5030/20 and its UK retail listing: https://www.home-appliances.philips/gb/en/p/STH5030_20 .
+- Exact model-code UK retailer result found at NetworkDistri (SKU/part number STH5030/20; EAN 8720389050091): https://www.networkdistri.co.uk/product/sth503020-b674 . Currys also surfaced as a retailer in UK comparison results, but the exact model code should be checked on the live Currys product page before attaching it as a direct retailer destination.
+- An Amazon UK catalogue/comparison record identifies the exact title/model STH5030/20 and ASIN **B0D4ZJQ3W8**, with an Amazon UK store action: https://uk.thepricemonkey.com/product/philips-handheld-garment-steamer-5000-series-24-gmin-no-burns-guaranteed-b0d4zjq3w8 . This is strong model-level Amazon evidence, but the underlying Amazon product page was not independently opened in this pass. Treat as a **candidate ASIN pending direct Amazon page check**, not a fully approved direct link.
+- Important bundle detail: Philips UK specifies two detachable tanks (120 ml and 200 ml), StyleMat and 2-in-1 glove/pouch for STH5030/20. Keep the exact suffix; do not merge with STH5030/80 or other 5000-series regional variants.
+
+### Tefal AeroSteam Handheld Steamer — DT9814G0
+- Exact manufacturer support/manual page identifies reference **DT9814G0**: https://www.tefal.co.uk/instructions-for-use/csp/1830009473 .
+- Exact UK retailer listings surfaced at Costco (item 981490, EAN 3121040094730; page currently showed out-of-stock status in its retrieved content): https://www.costco.co.uk/Home-Kitchen/Sewing-Garment-Care/Irons-Garment-Care/Tefal-DT9814G0-AeroSteam-Garment-Steamer-in-Sage-Green/p/981490 ; AO: https://ao.com/l/small_appliances-tefal-2126-in_stock/1-6-20-270/55/ ; Currys Business (DT9814G0 / internal code N661092W): https://business.currys.co.uk/catalogue/domestic-appliances/ironing/steam-generation-irons ; plus Argos, Very and Boots Kitchen Appliances surfaced in retailer comparison results. Verify exact colour/variant and live availability on seller page before using a direct product destination.
+- Amazon UK search did not produce a reliable exact DT9814G0 Amazon product page or ASIN. Do not use an AeroSteam family result or another colour/model as a substitute.
+- **Amazon UK:** no ASIN approved; retain the search phrase.
+
+### Morphy Richards VIBE Handheld Garment Steamer — 361002
+- Exact UK manufacturer page identifies SKU **361002**, with its current product details and UK purchase route: https://www.morphyrichards.co.uk/products/vibe-travel-garment-steamer .
+- Exact Currys listing identifies MORPHY RICHARDS 361002 VIBE, Currys product code **445247**, and matching key details: https://www.currys.co.uk/products/morphy-richards-361002-vibe-handheld-clothes-steamer-green-and-black-10304591.html .
+- The manufacturer product record also exposes EAN **5056765402677** and SKU 361002. These are useful identifiers for distinguishing the exact VIBE model from other Morphy Richards steamers.
+- Amazon UK exact 361002 listing/ASIN was not found. Do not substitute unrelated Morphy Richards handheld or travel steamer models.
+- **Amazon UK:** no ASIN approved; retain the search phrase.
+
+### Evidence disposition
+| Product | UK retailer identity | Amazon UK exact listing / ASIN | Action |
+|---|---|---|---|
+| Philips STH5030/20 | Confirmed on Philips UK and NetworkDistri; exact model catalogue result also links Currys offer | B0D4ZJQ3W8 surfaced in Amazon UK comparison catalogue, direct Amazon page not independently verified | Candidate ASIN only; hold direct link pending direct page check |
+| Tefal DT9814G0 | Confirmed at Costco, AO, Currys Business; comparison results list Argos, Very and Boots | No exact ASIN verified | Keep search phrase |
+| Morphy Richards VIBE 361002 | Confirmed at Morphy Richards UK and Currys | No exact ASIN verified | Keep search phrase |
+
+### Gate status
+- UK retailer model identity: **confirmed for all three candidates** using exact model/SKU evidence.
+- Amazon UK: Philips ASIN B0D4ZJQ3W8 is a strong secondary catalogue match to the exact STH5030/20 listing but awaits direct Amazon page verification. No Tefal or Morphy Richards ASIN approved.
+- No product records, guide copy, prices, ratings or direct Amazon links changed. Manufacturer specification review was not repeated.
+- Guide remains Draft. Exact seller-specific box contents, final query-level SERP overlap/editorial review and owner approval remain open. Do not treat a temporary stock/price observation as evergreen content.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
