@@ -1,5 +1,17 @@
 
 
+# Latest authoritative checkpoint — 7 December 2026 (Sewing Machines UK SERP intent review)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; latest handoff, audit and product records were read before work. No production/main, Cloudflare, DNS, preview, publication, PR/merge or indexing action.
+- Completed a qualitative UK SERP intent sample for Sewing Machines UK across broad category, exact-model and beginner/mechanical-vs-computerised queries. Detailed findings and source URLs are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Decision: retain one broad domestic sewing-machine guide. The observed results compare mechanical and computerised machines within the same category; no evidence in this sample justifies a separate computerised-only guide. Keep overlockers, coverstitch, embroidery-only and industrial machines outside the product shortlist.
+- Exact-model relevance signals surfaced Singer M2105 and Brother Innov-is A65 in The Independent, and Brother Innov-is A65 / Janome Sewist 725S in Good Housekeeping. These are editorial relevance signals only, not product availability or performance proof.
+- Remaining: formal controlled Google capture (still 0/19 pairs, 0/38 queries), exact Amazon UK page/ASIN verification for all four sewing candidates, seller-specific accessory/bundle confirmation, final editorial/owner approval. Sewing Machines remains Draft.
+- Counts remain 6,783 exact-normalized candidates (UK 3,533; US 3,250); no new phrases. Semantic 241/241 and proxy 19/19 remain closed.
+- No guide/product data, statuses, prices, ratings, stock claims or affiliate destinations changed; no build/tests/CI, PR/merge, deployment or publication.
+- Next: proceed to the next open evidence gate in the remaining draft guides; do not repeat closed model/manufacturer/retailer checks or the semantic/proxy work.
+
+
 # Latest authoritative checkpoint — 7 December 2026 (Travel Backpacks vs Cabin Luggage SERP intent review)
 
 - Continued only on `research/buyer-intent-1000-batch-01`; read the latest handoff, audit and `src/data/products.json` before proceeding. Production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing remain untouched.
