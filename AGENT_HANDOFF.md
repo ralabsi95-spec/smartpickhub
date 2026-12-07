@@ -1,3 +1,19 @@
+# Latest authoritative checkpoint — 7 December 2026
+
+This checkpoint supersedes older dated instructions below where they conflict.
+
+- Owner priority: prepare the existing site/catalogue for release now; pause new keyword expansion. Do not wait for 10,000 candidate phrases.
+- Work only on `research/buyer-intent-1000-batch-01`. Do not change `main`, production, Cloudflare, DNS, preview deployment, publication statuses, PR/merge, or indexing/social submissions without explicit owner approval.
+- Catalogue baseline: 25 approved guides / 100 products in the existing production baseline; 7 draft guides / 25 candidate products remain in research. Preserve the 25/100 unchanged.
+- Internal content/schema review of all 7 drafts / 25 products was completed and recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`. All required fields and template field names are present. This is not live source, retailer, Amazon, airline or SERP verification; all seven remain drafts.
+- Do not repeat the internal completeness scan unless source data changes. Close only the specific remaining gates listed in the audit: exact model/bundle/manual checks, retailer/Amazon search relevance, current airline policy checks, SERP overlap/editorial review.
+- The 7 December phrase count remains 6,783 exact-normalized unique candidates (UK 3,533; US 3,250). The 12,467 raw appearance count includes historical audit mirrors and is not a unique-candidate count. No new phrases are to be added during release preparation.
+- The 241/241 semantic review and 19/19 proxy groups remain closed. Controlled Google capture is still 0/19 pairs and 0/38 queries.
+- Missing public trust/legal items remain Contact (requires real public email), Privacy/data-use disclosure (requires verified hosting/logging/analytics/cookie/consent facts), and Terms (requires accurate operator/jurisdiction facts). Do not invent these.
+- Preview is not access-restricted; noindex and robots disallow are not access controls. Do not deploy/share draft preview content until access protection is confirmed.
+- Consolidated build/check/test/CI is not yet run on a frozen release candidate. Run it once after content and legal inputs are complete. Save reports and review preview desktop/mobile before asking owner to approve publication.
+- No draft was promoted, no content was published, and no production deployment was performed in this checkpoint.
+
 **Buyer-intent programme — batch 02 update (30 November 2026)**
 
 - Continued from the existing research branch `research/buyer-intent-1000-batch-01`; did not restart or duplicate batch 01 IDs.
