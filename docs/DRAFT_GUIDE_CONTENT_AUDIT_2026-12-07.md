@@ -77,11 +77,11 @@
 
 | Airline | Official policy rechecked | Confirmed published allowance |
 |---|---|---|
-| Ryanair | https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy | One small personal bag 40 × 30 × 20 cm included; 10kg overhead bag 55 × 40 × 20 cm with Priority & 2 Cabin Bags. <Cite refs={["turn283488search0"]}/> |
-| easyJet | https://www.easyjet.com/en/help/baggage/cabin-bags | One under-seat bag 45 × 36 × 20 cm included; large bag 56 × 45 × 25 cm subject to purchase/eligible fare or membership. Published sizes include handles and wheels. <Cite refs={["turn283488search5","turn283488search7"]}/> |
-| British Airways | https://www.britishairways.com/content/en/information/baggage-essentials | Hand bag 40 × 30 × 15 cm and cabin bag 56 × 45 × 25 cm; cabin bag includes wheels and handles, must be lifted into overhead compartment unassisted and may be placed in the hold. Partner-airline rules may differ. <Cite refs={["turn977794search0","turn977794search1"]}/> |
-| Jet2 | https://www.jet2.com/en/baggage/ | 10kg cabin bag 56 × 45 × 25 cm included, plus under-seat bag 40 × 30 × 20 cm. Main baggage page explicitly says cabin bag dimensions include wheels and handles; FAQ states baggage is subject to checks at check-in and boarding gates. <Cite refs={["turn283488search3","turn283488search1"]}/> |
-| Wizz Air | https://wizzair.com/en-gb/information-and-services/booking-information-and-services/baggage | Free 10kg carry-on 40 × 30 × 20 cm under seat; 10kg trolley 55 × 40 × 23 cm requires WIZZ Priority. Confirm exact wheel/handle measurement interpretation on the booking/policy before relying on marginal fit. <Cite refs={["turn283488search2"]}/> |
+| Ryanair | https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy | One small personal bag 40 × 30 × 20 cm included; 10kg overhead bag 55 × 40 × 20 cm with Priority & 2 Cabin Bags. |
+| easyJet | https://www.easyjet.com/en/help/baggage/cabin-bags | One under-seat bag 45 × 36 × 20 cm included; large bag 56 × 45 × 25 cm subject to purchase/eligible fare or membership. Published sizes include handles and wheels. |
+| British Airways | https://www.britishairways.com/content/en/information/baggage-essentials | Hand bag 40 × 30 × 15 cm and cabin bag 56 × 45 × 25 cm; cabin bag includes wheels and handles, must be lifted into overhead compartment unassisted and may be placed in the hold. Partner-airline rules may differ. |
+| Jet2 | https://www.jet2.com/en/baggage/ | 10kg cabin bag 56 × 45 × 25 cm included, plus under-seat bag 40 × 30 × 20 cm. Main baggage page explicitly says cabin bag dimensions include wheels and handles; FAQ states baggage is subject to checks at check-in and boarding gates. |
+| Wizz Air | https://wizzair.com/en-gb/information-and-services/booking-information-and-services/baggage | Free 10kg carry-on 40 × 30 × 20 cm under seat; 10kg trolley 55 × 40 × 23 cm requires WIZZ Priority. Confirm exact wheel/handle measurement interpretation on the booking/policy before relying on marginal fit. |
 
 ### Editorial changes applied
 - Updated the policy snapshot date in both Travel Backpacks and Cabin Luggage from **1 December 2026** to **7 December 2026**.
