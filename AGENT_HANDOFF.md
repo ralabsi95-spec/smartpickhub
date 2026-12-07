@@ -2760,3 +2760,15 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
 - Next: continue to the next open product-evidence gate without repeating completed manufacturer, semantic, proxy or internal schema reviews. Preserve draft statuses until owner approval.
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Portable Tyre Inflators UK retailer evidence pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication status, PR/merge and indexing untouched.
+- Completed targeted UK retailer identity checks for all four Portable Tyre Inflators candidates: Ring RTC1600 / TYREinflate GO 10 (Screwfix exact model code); Ring RTC4000 (Ring Shop and Driven2 Automotive exact); Ring ULTRAINFLATE 30 RTI130 (BHL lists RTI130T, while an aggregator lists RTI130; suffix/item mapping remains open); Halfords Rapid Digital Tyre Inflator SKU 514374 (exact Halfords page).
+- Amazon UK exact product-code matches/ASINs were not established. GO 10 and GO 4 family results do not prove RTC1600/RTC4000 identity; no generic Amazon inflator should be substituted. Keep all four marketplace fields as search phrases.
+- No product record or guide copy changed; manufacturer specifications were not repeated. Detailed sources, model-code caveats and remaining gates are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Portable Tyre Inflators UK remains Draft. RTI130/RTI130T mapping, exact Amazon model identity and final duty-cycle/manual review remain open. No prices, ratings, stock claims, direct Amazon links or ASINs were added.
+- Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+- Next: continue with the next open product-evidence gate without repeating completed manufacturer, semantic, proxy or internal schema reviews. Preserve draft statuses until owner approval.
