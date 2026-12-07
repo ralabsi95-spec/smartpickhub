@@ -1,3 +1,15 @@
+# Latest authoritative checkpoint — 7 December 2026 (travel product manufacturer verification)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication statuses, PR/merge and indexing untouched.
+- Verified manufacturer-listed identity/specifications for all seven products in Travel Backpacks UK and Cabin Luggage UK. Evidence and exact source URLs are recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- CabinZero Classic 36L, Osprey Farpoint 40 S26 and Patagonia Black Hole Mini MLC 30L style 49266 match the recorded manufacturer dimensions/capacity/weight. Thule Landmark 40L matches at model level; item/colour codes differ by market (UK result surfaced 3205310, US result 3205311 for TLPM240), so resolve exact UK variant against any eventual retailer listing. Samsonite Proxis 159484-1041 and American Tourister SoundBox 88472-1027 specifications match their UK manufacturer pages. Samsonite C-Lite 159481-1041 identity and 55×40×20cm dimensions confirmed; re-open exact SKU page for detailed material/capacity/weight/warranty claims at final copy sign-off.
+- No clear product-data error was found, so `src/data/products.json` was not changed. No ASIN, direct marketplace URL, current price, rating, availability or retailer bundle claim was added. Amazon identifiers remain search phrases.
+- Both guides remain Draft. Airline policy refresh dated 7 December remains in place. Exact retailer/Amazon search-result relevance, exact variant/bundle match, and query-level SERP overlap/cannibalisation remain open; owner approval is still required before any status change/publication.
+- No build/tests/CI run; no new keywords added. Counts remain 6,783 exact-normalized unique candidates (UK 3,533; US 3,250); semantic review 241/241 and proxy groups 19/19 remain closed.
+- Next: close exact retailer/Amazon match and query-level SERP overlap for these two guides where evidence is available, then continue to the next open guide product-evidence gate. Preserve research-only scope and do not repeat the closed internal schema audit.
+
+---
+
 # Latest authoritative checkpoint — 7 December 2026 (airline policy refresh)
 
 - Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication, PR/merge and indexing untouched.
