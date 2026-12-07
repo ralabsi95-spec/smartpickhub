@@ -1,3 +1,16 @@
+# Latest authoritative checkpoint — 7 December 2026 (car-charger evidence pass)
+
+- Owner priority remains release preparation for the existing site/catalogue; keyword expansion is paused. Work only on `research/buyer-intent-1000-batch-01`; no production/main/Cloudflare/DNS/preview deployment/publication/PR/merge action without explicit approval.
+- Do not repeat the closed 241/241 semantic review, 19/19 proxy review, or the completed seven-guide structural/schema audit.
+- Car Battery Chargers UK: completed official evidence check for all three listed models. CTEK MXS 5.0 POWER KIT UK item 40-698: official CTEK page confirms bundle and 12V lead-acid specs; official page distinguishes charge up to 110Ah from technical battery capacity 1.2–160Ah. CTEK CT5 START/STOP UK item 40-106: official UK page and linked manual confirm 3.8A, lead-acid types and 14–130Ah. Ring RSC906: official Ring manual specifies 110Ah at 12V / 50Ah at 6V; previous 160Ah statement was attributable to the larger RSC908, not RSC906.
+- Corrected the RSC906 research catalogue claim and source URL in `src/data/products.json`; no other product record changed. Detailed evidence and open gates are in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Still open for this guide: exact retailer/Amazon result and bundle match; final safety/editorial review; query-level SERP review; owner approval. Exact kit-specific manual for 40-698 should be obtained if available.
+- Next: continue evidence-first verification of the remaining draft guides, prioritising Travel Backpacks/Cabin Luggage for dated airline-policy risk, while preserving draft status. Do not run build/tests/CI until the frozen release candidate and all owner inputs are ready.
+- Counts remain 6,783 exact-normalized candidates (UK 3,533; US 3,250); this is not a verified-intent or page count. No new phrases added.
+- No publication state, main/production, deployment, preview, DNS, domain, indexing, social submission, or QA workflow changed/run.
+
+---
+
 # Latest authoritative checkpoint — 7 December 2026
 
 This checkpoint supersedes older dated instructions below where they conflict.
