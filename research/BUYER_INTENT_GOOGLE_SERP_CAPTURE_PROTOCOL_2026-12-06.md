@@ -83,3 +83,11 @@ A direct fetch of the exact Group 01 query on Google UK returned Google's unusua
 - Mark a query row `CAPTURED_VALID` only after the target country exit IP, observed Google location, signed-out/incognito state, device, date and evidence screenshot have been checked. Use `INVALID_LOCATION` or `BLOCKED` where appropriate; never mark a partial/captcha page valid.
 - After both A/B rows for a group are valid, run `research/scripts/compare_google_serp_pairs.py` against the completed ledger. It writes one pair result per group, including shared URL count, overlap@10, Jaccard and page-type agreement. It does not fetch Google or approve a consolidation.
 - The calculator's thresholds are triage signals only. Manual review and owner disposition remain required. The script was added but intentionally not executed or tested in this session.
+
+
+## Status addendum — 7 December 2026
+- Discovery-proxy assessment is now complete for all 19 planned pairs (01–19). This does not change any Google capture status.
+- Canonical template remains **0/19 pairs captured (0/38 query pages)**; every exact-query row remains `NOT_CAPTURED`.
+- The existing country-local requirements remain mandatory: UK/US exit IP, observed Google location matching the target market, signed-out/incognito desktop, same session/device/location, paired captures within 30 minutes, ten organic URLs per query, and screenshot/archive evidence.
+- Direct Google fetch for Group 01 previously returned an unusual-traffic/sorry page. No metered live-browser run or paid service was started. Do not substitute a Jordan IP, generic search-provider results or AI search summaries for Google captures.
+- Next: find a reproducible free country-local capture route. If no valid route is available without paid credits or owner approval, retain 0/19 and continue with another project task; do not claim overlap metrics.
