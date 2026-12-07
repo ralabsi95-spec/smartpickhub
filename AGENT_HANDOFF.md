@@ -2747,3 +2747,16 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
 - Next: proceed to the next open draft evidence gate, avoiding repeat manufacturer checks and the closed internal schema/semantic/proxy reviews. Preserve all draft statuses until owner approval.
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Car Battery Chargers UK retailer evidence and RSC906 reconciliation)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication status, PR/merge and indexing untouched.
+- Exact UK retailer model/item identity confirmed for all three existing Car Battery Chargers candidates: CTEK MXS 5.0 POWER KIT UK item 40-698 (Batteries on the Web, Smarter Chargers, FIXRA); CTEK CT5 START/STOP UK item 40-106 (B&Q listing sold/shipped by Batteries on the Web, plus CTEK UK); Ring SMARTCHARGE 6 RSC906 (Screwfix and Ring Shop).
+- Amazon UK exact ASINs were not verified. Amazon search/catalogue results for bare CTEK MXS 5.0 must not be mistaken for the 40-698 Power Kit bundle. CT5 40-106 has a model-level Amazon result only; RSC906 exact Amazon listing was not established. Keep all three Amazon identifiers as search phrases.
+- **Evidence reconciliation:** current official Ring Shop page explicitly states RSC906 max battery size 110Ah for charging and 160Ah for maintenance. The official manual separately lists 110Ah at 12V and 50Ah at 6V operating-mode capacities, but does not state 160Ah. Updated only the RSC906 sourceNote in `src/data/products.json` on this research branch to preserve the source distinction; 160Ah is not a charging-capacity claim. This supersedes the earlier provisional note that removed 160Ah maintenance because it was absent from the manual.
+- Detailed URLs, retailer identity and unresolved gates are recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Car Battery Chargers UK remains Draft. CTEK 40-698 kit-specific manual, exact seller box contents and final safety/editorial sign-off remain open. No prices, ratings, stock claims, direct Amazon links or ASINs were added.
+- Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+- Next: continue to the next open product-evidence gate without repeating completed manufacturer, semantic, proxy or internal schema reviews. Preserve draft statuses until owner approval.
