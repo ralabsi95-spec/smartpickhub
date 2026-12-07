@@ -456,3 +456,26 @@
 - Do not infer search volume, ranking difficulty, traffic, or ranking positions from these result pages.
 - Exact Osprey Farpoint 40 S26 current UK retailer/Amazon match and exact Samsonite Proxis Slim 159484-1041 retailer match remain open. Amazon UK exact listing/ASIN verification for the seven backpack/suitcase candidates remains open as documented above.
 - Both guides remain Draft. No guide/product record, publication status, affiliate destination, price, rating, availability claim or product data was changed. No new candidate phrases were added. No build/tests/CI, merge, PR, deployment, preview, Cloudflare, DNS or indexing action was performed.
+
+
+## Query-level SERP intent review — Sewing Machines UK (7 December 2026)
+
+**Method and limitation:** sampled UK-facing organic results for “best sewing machine UK buying guide mechanical computerised beginner”, “Singer M2105 Brother Innov-is A16 Janome Sewist 725S Brother Innov-is A65 UK comparison”, and “UK sewing machine buying guide best sewing machine for beginners computerised mechanical”. This is a qualitative sample, not GSC query data or controlled Google capture.
+
+### Findings
+- The dominant intent is a **general-purpose domestic sewing machine buying guide**, with sub-intents around beginner suitability, mechanical vs computerised controls, stitch/buttonhole functions, ease of threading, fabric handling, dressmaking and quilting. Which? and John Lewis frame the category around selecting a machine by user skill and sewing task. Sources: https://www.which.co.uk/reviews/sewing-machines/article/best-sewing-machines-arU7h1o8t5Kr ; https://www.johnlewis.com/buying-guides/sewing-machines-buying-guide ; https://www.sewingmachineworld.co.uk/pages/buyers-guide
+- Exact-model query results are aligned with the existing candidate set: The Independent surfaces Singer M2105 and Brother Innov-is A65 in its 2026 roundup; Good Housekeeping surfaces Brother Innov-is A65 and Janome Sewist 725S in its 2026 comparison. These are relevance signals only, not proof of the models' current stock, price or performance claims. Sources: https://www.independent.co.uk/extras/indybest/house-garden/household-appliances/best-sewing-machines-for-beginners-quilting-kids-curtains-leather-a9069201.html ; https://www.goodhousekeeping.com/uk/product-reviews/house-garden/g40917049/best-sewing-machines/
+- Specialist retailer guides split sewing machines by mechanical/computerised, quilting, embroidery, overlocker and coverstitch. The current four candidates are conventional domestic sewing machines, not overlockers or embroidery-only machines; keep those specialist machine types as explanatory alternatives rather than adding them to this guide's product shortlist.
+- No strong evidence in this sample that a separate “computerised sewing machines” guide is required: the broad “best sewing machines” results compare both mechanical and computerised products under one category. Preserve one guide unless GSC/controlled SERP data later shows a distinct, material cluster.
+
+### Decision / editorial boundary
+- Keep Sewing Machines UK as one broad domestic sewing-machine comparison. Organise comparison around mechanical vs computerised operation and the buyer's projects, rather than splitting by brand or control type.
+- Explicitly label Singer M2105 and Janome Sewist 725S as mechanical candidates and Brother Innov-is A16/A65 as computerised candidates only where the exact model records support that distinction.
+- Keep overlockers, coverstitch, embroidery-only and industrial machines outside the product table; explain briefly that these are specialist categories with different jobs.
+- Use a balanced comparison table and avoid implying that stitch count alone predicts sewing quality. Do not claim hands-on testing; distinguish published specifications from independent editorial testing.
+- This SERP sample supports the existing guide scope; it does not establish ranking opportunity, search volume or a final keyword cannibalisation verdict.
+
+### Remaining caveats / disposition
+- Formal controlled Google SERP capture remains 0/19 pairs and 0/38 queries; no GSC query export was available. Keep that gate open.
+- Exact Amazon UK product pages/ASINs remain unverified for all four candidates as detailed in the retailer audit; do not add the secondary-source ASIN leads.
+- Seller-specific bundle/box contents, accessory/feet/table/cover compatibility and final editorial/owner approval remain open. No product record, guide copy, publication status, price, rating, stock claim or affiliate destination was changed. No new candidate phrases; no build/tests/CI, PR/merge, deployment, preview, Cloudflare, DNS or indexing action.
