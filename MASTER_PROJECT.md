@@ -3346,3 +3346,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Canonical Google template remains unchanged; pairs 01–15 remain `NOT_CAPTURED`. No Google Top 10, ranking, location validation, overlap@10 or Jaccard claimed/calculated.
 - Official candidate count unchanged: **6,720 / 10,000** (UK 3,470; US 3,250). No phrase source rows/IDs or 241/241 semantic review changed. No paid tools, tests, CI, Actions, merge, production, deployment, Cloudflare, DNS, domain or indexing changes.
 - Next: pairs 16–19, followed by resolving the no-cost reproducible Google capture method.
+
+
+## 7 December 2026 — 19-group SERP discovery-proxy queue closed
+- Completed proxy-only review of all 19 defined query pairs. Final pair evidence: `research/BUYER_INTENT_SERP_PROXY_PAIRS_16_19_2026-12-07.md` and CSV; pairs 06–10 and 11–15 are recorded in their respective dated reports.
+- **19/19 proxy reviews complete** is distinct from **0/19 Google captures**. The canonical Google capture template remains unchanged; all 38 exact-query rows remain `NOT_CAPTURED`.
+- No Google Top 10, location validation, rank, overlap@10 or Jaccard claimed/calculated. Do not treat proxy result differences as Google overlap.
+- Exact-normalized candidate counter remains 6,720 / 10,000 (UK 3,470; US 3,250). No candidate rows/IDs or 241/241 semantic review changed.
+- Next: stop proxy-only expansion for this queue; prioritise a reproducible no-cost Google capture workflow or move to the next useful project task without misrepresenting evidence.
+- No paid tools, tests, CI, Actions, merge, production, deployment, Cloudflare, DNS, domain or indexing changes.
