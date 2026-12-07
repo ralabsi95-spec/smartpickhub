@@ -314,3 +314,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Pair 05 UK non-plumbed American fridge freezer: one category URL appeared in both proxy sets. Keep `LIKELY_SAME_INTENT` provisionally. Query B has a duplicated wording construction; source text is preserved and flagged, not edited.
 - Both pairs remain `NOT_CAPTURED` in the canonical Google template. No Google Top 10 or overlap metric is claimed.
 - Evidence reports/CSVs: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
+
+
+## Continuation handoff — 7 December 2026 (SERP pairs 06–10)
+- Read the current research-branch README, programme plan, agent handoff, Google capture template and 19-pair triage ledger before continuing. Confirmed the authoritative candidate count is 6,720 / 10,000: UK 3,470; US 3,250.
+- Reviewed pairs 06–10 through search-provider discovery proxies and recorded results in `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.md` plus CSV ledger.
+- Provisional triage retained: 06–09 `LIKELY_SAME_INTENT`; 10 `SAME_CAPACITY_VARIANT_PROVISIONAL`. Pair 10 remains a 40-gallon group; do not blend capacities.
+- Canonical Google capture template was not edited. Pairs 01–10 remain `NOT_CAPTURED`; proxy search is not Google top-10 evidence. No overlap@10/Jaccard/rank claim.
+- No new candidate phrases were counted; no source strings/IDs, 241-pair semantic review, catalogue, guides, products or publication states were changed.
+- No paid research, paid browser automation, tests, CI, Actions, PR, merge, production, Cloudflare, DNS, domain or indexing action occurred.
+- **Next:** pair 11 (US 50-gallon electric water heater) may receive the same proxy-only check; in parallel, identify a reproducible free Google desktop/signed-out capture method. Continue in research branch only and append this handoff after each substantial batch.
