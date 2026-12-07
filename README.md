@@ -135,3 +135,10 @@ The research branch now contains **6,599 / 10,000 exact-normalized candidate phr
 - This is not Google SERP capture. The canonical Google template remains **0/19 captured** and all 38 exact queries remain `NOT_CAPTURED`. No Google Top 10, ranking, location validation, overlap@10 or Jaccard is claimed.
 - Candidate corpus remains 6,720 / 10,000 (UK 3,470; US 3,250); 241/241 semantic review remains complete. Neither the candidate census nor semantic review was repeated.
 - Next focus: a reproducible free Google desktop/signed-out capture workflow, or move to another useful project task while preserving the 0/19 Google-capture status.
+
+
+## Manual Google capture operator runbook — 7 December 2026
+- Added `research/BUYER_INTENT_GOOGLE_SERP_MANUAL_OPERATOR_RUNBOOK_2026-12-07.md` with a zero-metered manual workflow, validation gates, CSV field mapping and stop/go rules.
+- Current connected Google session is signed in and regionally identifies Jordan; it is not valid for UK/US SERP capture. A country parameter alone is not a substitute for a matching UK/US network exit.
+- No free automated capture route has been validated as reproducible and evidence-complete. Manual capture is conditional on an already available legitimate UK/US VPN exit. No paid browser automation or wallet spend was used.
+- Google capture remains 0/19 pairs (0/38 query pages); candidate corpus remains 6,720 / 10,000 (UK 3,470; US 3,250).
