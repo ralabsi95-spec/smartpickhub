@@ -148,3 +148,12 @@ The research branch now contains **6,599 / 10,000 exact-normalized candidate phr
 - Read-only view of the current `https://smartpickhub.pages.dev/` property showed 1 indexed page, 0 not-indexed pages and 0 total web search clicks in the displayed recent period (chart through 3 December 2026). This is an early snapshot, not a diagnosis.
 - A separate legacy `smartpickhub.infinityfree.me` property showed 39 not-indexed and 4 indexed pages; keep those figures out of current Cloudflare Pages reporting.
 - No Search Console settings, sitemaps, URL inspections, validation or production state were changed. Do not interpret zero clicks while pre-launch/noindex review remains in force.
+
+
+## Buyer-intent expansion and launch acceleration — 7 December 2026
+- Added 63 UK stand-mixer / compatible-attachment candidate phrases in `research/BUYER_INTENT_UK_STAND_MIXERS_EXPANSION_BATCH_02_2026-12-07.csv`, IDs `UK-SM2-001..UK-SM2-063`; evidence/method note is the companion `.md` file.
+- Exact-normalized screening against the 5,727-row source working index and all 1,000 canonical inventory phrases found zero exact collisions. This is exact-text uniqueness only; semantic/SERP qualification and measured search demand remain unverified.
+- Superseding candidate total: **6,783 / 10,000 (67.83%)** — UK **3,533 / 5,000**, US **3,250 / 5,000**; remaining 3,217 (UK 1,467; US 1,750). The 10,000 figure is the first programme milestone, not a ceiling; future expansion beyond it is permitted when candidates are genuinely distinct and useful. Do not delay the review release solely to exceed 10,000.
+- The 241/241 semantic human review remains closed. The 19/19 proxy queue remains complete; controlled Google capture remains 0/19 pairs and 0/38 query captures.
+- Launch acceleration: do not rebuild or re-import the existing 25 approved guides / 100 products. Focus next on the seven draft guide evidence/editorial reviews, accurate Contact/Privacy/Terms content after owner-supplied details, one consolidated QA on the exact release candidate, and a non-indexable review build after preview-project configuration is confirmed.
+- No guide/product publication state, production branch, preview deployment, Cloudflare, DNS, domain, indexing, tests, CI, Actions, PR or merge changed in this update. All work remains research-only on this branch.
