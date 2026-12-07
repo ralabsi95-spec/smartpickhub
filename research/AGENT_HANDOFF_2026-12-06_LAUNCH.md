@@ -324,3 +324,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - No new candidate phrases were counted; no source strings/IDs, 241-pair semantic review, catalogue, guides, products or publication states were changed.
 - No paid research, paid browser automation, tests, CI, Actions, PR, merge, production, Cloudflare, DNS, domain or indexing action occurred.
 - **Next:** pair 11 (US 50-gallon electric water heater) may receive the same proxy-only check; in parallel, identify a reproducible free Google desktop/signed-out capture method. Continue in research branch only and append this handoff after each substantial batch.
+
+
+## Continuation handoff — 7 December 2026 (SERP pairs 11–15)
+- Completed proxy-only paired-topic reviews for pairs 11–15. Artifacts: `research/BUYER_INTENT_SERP_PROXY_PAIRS_11_15_2026-12-07.md` and CSV.
+- Provisional triage retained: 11–13 `SAME_CAPACITY_VARIANT_PROVISIONAL`; 14–15 `LIKELY_SAME_INTENT`.
+- Keep water-heater capacities 40/50/55/80 distinct. Pair 12 needs exact 55-gallon product validation; pair 13 must distinguish heat-pump/resistance and residential/commercial. Pair 14 requires exact ThinkPad generation/port compatibility; pair 15 may split self-monitoring from professional monitoring if SERP evidence supports it.
+- Pairs 01–15 remain `NOT_CAPTURED` in the canonical Google template. Search-provider proxy research is not Google Top 10 evidence; no rank, overlap@10 or Jaccard claimed.
+- Candidate counter remains 6,720 (UK 3,470; US 3,250); no candidate rows/IDs or 241/241 semantic review changed.
+- No paid tools, tests, CI, Actions, PR, merge, production, Cloudflare, DNS, domain or indexing action.
+- Next: review pairs 16–19 and separately identify a reproducible free Google desktop/signed-out capture method. Research branch only.
