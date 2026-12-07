@@ -385,3 +385,47 @@
 - No product records, guide copy, prices, ratings or direct Amazon links changed. Manufacturer specification review was not repeated.
 - Guide remains Draft. Exact seller-specific box contents, final query-level SERP overlap/editorial review and owner approval remain open. Do not treat a temporary stock/price observation as evergreen content.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+
+
+## UK retailer and Amazon identity verification — Travel Backpacks UK (7 December 2026)
+
+**Scope:** exact model/variant retailer identity and Amazon UK product matching for the four existing draft candidates. Manufacturer dimensions/specifications and airline policy text were not re-reviewed in this pass. No prices or stock states are copied into product records.
+
+### CabinZero Classic Cabin Backpack 36L
+- CabinZero's own UK-facing shop page lists the Classic Backpack 36L, 36L capacity, 45 × 31 × 20 cm and 700g: https://www.cabinzero.com/collections/top-sellers/products/classic-cabin-backpack-36l?variant=57003677516163 . This is an exact manufacturer/retailer product identity.
+- Amazon UK search did not surface a dependable exact Classic Cabin 36L product page or ASIN. Do not use the newer Classic Tech 36L as a substitute for the Classic Cabin 36L.
+- **Amazon UK:** no ASIN approved; retain the search phrase.
+
+### Osprey Farpoint 40 Travel Backpack
+- Osprey's UK page identifies the current Farpoint 40 S26 product and is the manufacturer-direct UK retail route: https://www.osprey.com/gb/farpoint-40-s26 .
+- UK retailer/comparison evidence surfaced Bags.co.uk, Nevisport, Millets, Go Outdoors, Ellis Brigham and Tiso listings for Farpoint 40. Shop Smarty result also lists several retailers, but its current lowest offer is Scandinavian Outdoor (not a UK retailer); use it as discovery evidence only: https://www.shop-smarty.co.uk/product/osprey-farpoint-40-travel-backpack-black-grey .
+- A UK-focused review page mentions an Amazon UK offer but does not expose an ASIN or direct Amazon listing URL: https://www.go-pac.co.uk/blog/osprey-farpoint-40-review.html . Amazon exact S26/model ASIN not verified.
+- **Amazon UK:** no ASIN approved; retain the search phrase. Ensure current S26 generation is not mixed with older Farpoint 40 revisions.
+
+### Thule Landmark 40L — model TLPM240
+- Thule's official UK page confirms the model name **TLPM240**, item/model number **3205309**, dimensions 25 × 33 × 55 cm and 1.4kg: https://www.thule.com/en-gb/backpacks/backpacking-travel-backpacks/thule-landmark-40l-_-3205309 .
+- **Important catalogue discrepancy:** the existing draft source URL ends in item **3205311**, whereas the current official page returned for the TLPM240 is item **3205309**. The model code is consistent, but the source item number/colour variant differs. Do not silently overwrite; exact 3205311-to-3205309 variant equivalence must be resolved before approval.
+- Amazon UK exact TLPM240/3205309 product page and ASIN were not verified. Do not attach another Landmark capacity or model variant.
+- **Amazon UK:** no ASIN approved; retain the search phrase.
+
+### Patagonia Black Hole Mini MLC Pack 30L — style 49266
+- Patagonia UK page identifies style **49266**, Mini MLC 30L, and manufacturer-direct UK purchase route: https://eu.patagonia.com/gb/en/product/black-hole-mini-mlc-convertible-carry-on-backpack-30-liters/49266.html .
+- Exact UK retailer SKU listings surfaced at Shore: black SKU PAT49266BOBMLC (https://www.shore.co.uk/patagonia-black-hole-mini-mlc-bag-black-1.html) and Smolder Blue SKU PA49266SMFOMLC (https://www.shore.co.uk/patagonia-black-hole-mini-mlc-bag-smolder-blue-1.html); Balsa Surf lists SKU 49266BOB (https://balsasurf.co.uk/collections/patagonia-clothing-uk/products/patagonia-black-hole-mini-mlc-black); Working Class Heroes lists code 49266-BLK-ALL (https://www.workingclassheroes.co.uk/accessories/bags/patagonia-black-hole-mini-mlc-30l-bag-black__239094?chosenAttribute=49266-BLK-ALL&currency=GBP). Cotswold Outdoor and Snow+Rock surfaced in UK price comparison results, but exact colour/SKU should be checked on the retailer page before a direct destination is added.
+- Amazon UK exact style 49266 ASIN not verified. Do not substitute the 45L Black Hole MLC or older Mini MLC variants.
+- **Amazon UK:** no ASIN approved; retain the search phrase.
+
+### Evidence disposition
+| Product | UK retailer identity | Amazon UK exact listing / ASIN | Action |
+|---|---|---|---|
+| CabinZero Classic Cabin 36L | Confirmed on CabinZero official shop | No exact ASIN | Keep search phrase; avoid Classic Tech substitution |
+| Osprey Farpoint 40 S26 | Confirmed on Osprey UK; several UK retailers surfaced | Amazon offer mentioned by secondary source, no ASIN/direct page | Keep search phrase; distinguish S26 from older versions |
+| Thule Landmark 40L TLPM240 | Official Thule page confirms TLPM240 / item 3205309 | No exact ASIN | Resolve draft source item 3205311 discrepancy before approval |
+| Patagonia Black Hole Mini MLC 30L 49266 | Confirmed on Patagonia UK and several UK retailers with colour-specific SKUs | No exact ASIN | Keep search phrase; avoid 45L and older variants |
+
+### Gate status
+- UK retailer model identity: confirmed for all four candidates at model/family level; exact Patagonia colour SKU varies by retailer and must be selected intentionally.
+- Amazon UK: no exact ASIN approved for any candidate in this pass.
+- Thule TLPM240 source item number discrepancy (3205311 in draft vs 3205309 on current official UK page) is a substantive open item. Do not update the product source URL until variant equivalence is checked.
+- Manufacturer specs and airline-policy snapshot were not repeated. No product record, guide copy, prices, ratings or direct Amazon links changed.
+- Travel Backpacks UK remains Draft. Exact Thule variant resolution, Amazon relevance, final query-level SERP/editorial review and owner approval remain open.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
