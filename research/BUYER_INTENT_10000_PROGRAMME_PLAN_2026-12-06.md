@@ -397,3 +397,25 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - The 241/241 semantic human review remains closed. The 19/19 proxy queue remains complete; controlled Google capture remains 0/19 pairs and 0/38 query captures.
 - Launch acceleration: do not rebuild or re-import the existing 25 approved guides / 100 products. Focus next on the seven draft guide evidence/editorial reviews, accurate Contact/Privacy/Terms content after owner-supplied details, one consolidated QA on the exact release candidate, and a non-indexable review build after preview-project configuration is confirmed.
 - No guide/product publication state, production branch, preview deployment, Cloudflare, DNS, domain, indexing, tests, CI, Actions, PR or merge changed in this update. All work remains research-only on this branch.
+
+
+## Owner priority superseding the previous sequence — 7 December 2026
+The owner has directed that the existing repository material be prepared for release now; do not delay website/release preparation to reach 10,000 candidate phrases. Pause external/new keyword expansion until the current release candidate is prepared and reviewed. Further research expansion can resume later.
+
+### Verified inventory and count interpretation
+- Direct parse of `src/data/products.json`: **32 guides / 125 products** on this research branch: **25 published + editorially approved guides / 100 products** already in the existing production baseline, plus **7 drafts / 25 candidate products**. Preserve the approved 25/100; do not re-import or rewrite them.
+- Seven drafts: Sewing Machines UK (4 products), Garment Steamers UK (3), Electric Shavers UK (4), Car Battery Chargers UK (3), Portable Tyre Inflators UK (4), Travel Backpacks UK (4), Cabin Luggage UK (3). All remain drafts; no publication status changed.
+- Keyword census after the 63-phrase addition: 5,790 batch-source rows; 5,783 exact-normalized unique batch-source phrases; plus 1,000 canonical inventory phrases with zero exact overlap = **6,783 exact-normalized unique candidates** (UK 3,533; US 3,250).
+- The nine historical audit chunks contain 5,677 rows, but mirror 4,677 source records plus the 1,000 canonical inventory. Raw appearances across source rows + canonical inventory + audit chunks = **12,467**, not 12,467 unique candidates. Never add historical audit mirrors to the canonical count.
+- The 241/241 semantic review and 19/19 proxy groups remain closed. Controlled Google capture remains 0/19 pairs and 0/38 queries. Do not reopen completed reviews or claim Google Top 10 evidence.
+
+### Release preparation status
+- Created `docs/RELEASE_CANDIDATE_PREPARATION_MANIFEST_2026-12-07.md` with the exact 25 approved / 7 draft inventory, per-draft remaining gates, trust/legal page blockers, preview safety and consolidated QA plan.
+- Existing code-level publication gate is present on this branch: production routes/home/index/sitemap emit only published + editorially approved guides; preview can show all 32 and marks drafts. `scripts/validate-distribution.mjs` checks the generated route set.
+- **Preview safety blocker:** `smartpickhub-preview.pages.dev` is explicitly not access-restricted. noindex and robots disallow are not privacy/access controls. Do not deploy/share draft content there until access protection is confirmed/enabled.
+- About, Affiliate Disclosure and How We Research exist. Contact, Privacy/data-use disclosure and Terms remain incomplete pending owner-supplied public contact and verified hosting/analytics/cookie/consent/operator facts. Do not invent these.
+- All seven drafts remain unapproved pending exact model/bundle, retailer/Amazon search relevance, query-level SERP/editorial and other guide-specific checks. Structural preflight is not substantive QA.
+- One consolidated QA pass is still pending on a frozen release SHA; no tests/build/CI/deployment were run in this update.
+
+### Explicit non-actions
+No publication status, product data, production/main, Cloudflare, DNS, domain, preview deployment, sitemap submission, indexing, Pinterest, IndexNow, PR, merge or production deployment changed. Work remains research-only on `research/buyer-intent-1000-batch-01`.
