@@ -2784,3 +2784,16 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
 - Next recommended evidence gate: Travel Backpacks UK (4 candidates), retailer/Amazon identity only; do not repeat manufacturer specifications already in the draft. Preserve all drafts until owner approval.
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Travel Backpacks UK retailer evidence pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication status, PR/merge and indexing untouched.
+- Retailer/model identity reviewed for all four Travel Backpacks candidates: CabinZero Classic Cabin 36L (CabinZero official shop); Osprey Farpoint 40 S26 (Osprey UK plus UK retail listings); Thule Landmark 40L TLPM240 (official Thule UK); Patagonia Black Hole Mini MLC 30L style 49266 (Patagonia UK, Shore, Balsa Surf, Working Class Heroes; other UK retailers surfaced in comparison results).
+- Amazon UK exact ASINs were not verified for any of the four products. Osprey's secondary review mentions an Amazon offer but does not provide an ASIN/direct page. Keep all marketplace fields as search phrases; do not substitute adjacent capacities, product families or older model generations.
+- **Important open discrepancy:** draft Thule source URL uses item 3205311, while the official current Thule UK page returned for TLPM240 identifies item 3205309. Model name matches, but item/colour variant equivalence is unresolved. Do not change the product record or URL until verified.
+- No product record or guide copy changed; manufacturer specifications and airline policy snapshots were not re-reviewed. Detailed retailer URLs, colour SKUs and discrepancy are recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Travel Backpacks UK remains Draft. Thule item variant, Amazon relevance, final query-level SERP/editorial review and owner approval remain open.
+- Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+- Next: proceed to Cabin Luggage UK retailer/Amazon identity checks only, without repeating existing manufacturer specs or airline policy review. Preserve all draft statuses until owner approval.
