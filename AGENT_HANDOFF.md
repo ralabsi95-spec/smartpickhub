@@ -2603,3 +2603,11 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Canonical status remains **0/19 valid pairs, 0/38 valid query captures**. No template rows changed; no calculator run or overlap metric was produced. No paid automation, wallet spend, VPN purchase, tests, CI, Actions, PR, merge, production or deployment.
 - Candidate corpus remains **6,720 / 10,000** (UK 3,470; US 3,250); 241/241 semantic review remains closed.
 - Next: do not repeat proxy research. If an existing market-matched VPN is available, owner can follow the runbook for pair 01; otherwise continue with fresh candidate research in research branch only and retain 0/19 capture status.
+
+
+## 7 December 2026 — Read-only Search Console snapshot
+- Read the already-open Search Console Overview tab; no navigation/action that changes settings, indexing, sitemap or validation state was performed.
+- For the `https://smartpickhub.pages.dev/` property, the visible Overview snapshot shows **1 indexed page**, **0 not-indexed pages**, and **0 total web search clicks** in the displayed recent period (chart labels run through 3 December 2026). This is a small/early snapshot, not proof of a tracking fault or final indexing outcome.
+- The same browser context also showed a separate legacy `smartpickhub.infinityfree.me` property with 39 not-indexed pages and 4 indexed pages; do not mix those legacy-host figures with the current Cloudflare Pages property. No inference about the current site's status should use the old property.
+- No query export, URL inspection, sitemap resubmission, validation request, property setting or production change was made. Treat this as a dated observational note only.
+- Implication: keep the current `pages.dev` property separate from the legacy InfinityFree property in future SEO reporting; because the site is still in pre-launch/noindex review, do not treat zero clicks as a performance diagnosis.
