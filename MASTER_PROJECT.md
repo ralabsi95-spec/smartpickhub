@@ -3327,3 +3327,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Pair 05 UK non-plumbed American fridge freezer: one common category URL surfaced. Retain same-intent provisional classification; query B's duplicated wording defect is flagged without changing source phrase.
 - Both remain `NOT_CAPTURED` in Google capture template; no Google Top 10, rank, overlap@10 or Jaccard is claimed.
 - Evidence files: `BUYER_INTENT_SERP_PROXY_UK_PORTABLE_AC_3KW_PAIR_04_2026-12-06.*` and `BUYER_INTENT_SERP_PROXY_UK_AMERICAN_FRIDGE_NONPLUMBED_PAIR_05_2026-12-06.*`.
+
+
+## 7 December 2026 — Buyer-intent SERP proxy continuation (pairs 06–10)
+- Research branch: `research/buyer-intent-1000-batch-01`.
+- Reconfirmed official exact-normalized candidate counter: **6,720 / 10,000** (UK 3,470; US 3,250). These are candidate phrases, not proven search demand or final qualified intents.
+- Completed discovery-proxy reviews for SERP pairs 06–10. Provisional triage remains 06–09 `LIKELY_SAME_INTENT`; pair 10 `SAME_CAPACITY_VARIANT_PROVISIONAL` (40-gallon capacity remains a hard facet).
+- Evidence artifacts: `research/BUYER_INTENT_SERP_PROXY_PAIRS_06_10_2026-12-07.md` and matching CSV.
+- Proxy evidence is not Google capture. Canonical Google template remains unchanged; pairs 01–10 remain `NOT_CAPTURED`; no Google Top 10, rank, overlap@10 or Jaccard is claimed.
+- No candidate source rows/IDs, semantic review, product/guide catalogue, publication status, production branch or deployment settings changed. No paid credits, tests, CI, Actions, PR, merge, Cloudflare, DNS, domain or indexing actions.
+- Next: continue with pair 11 while seeking a reproducible free Google capture method. Do not repeat the 6,720 census or 241/241 semantic review.
