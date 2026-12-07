@@ -2735,3 +2735,15 @@ The owner has directed that the existing repository material be prepared for rel
 
 ### Explicit non-actions
 No publication status, product data, production/main, Cloudflare, DNS, domain, preview deployment, sitemap submission, indexing, Pinterest, IndexNow, PR, merge or production deployment changed. Work remains research-only on `research/buyer-intent-1000-batch-01`.
+
+
+# Latest authoritative checkpoint — 7 December 2026 (Sewing Machines UK retailer evidence pass)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication status, PR/merge and indexing untouched.
+- Completed targeted UK retailer identity searches for all four existing Sewing Machines UK candidates: Singer M2105 (Singer Store UK, Specialist Crafts), Brother Innov-is A16 (BrotherSewingshop result), Janome Sewist 725S (Janome UK, Fabric Mouse, William Gee, Direct Sewing Machines, Sewing Machine World), and Brother Innov-is A65 (Sewing Machine World, Sewing Direct, Yandles, Sewing Machine Sales). Seller-specific bundle/box contents remain variable and must not be generalised.
+- Amazon UK exact product pages were not independently verified. Singer M2105 surfaced as an Amazon UK result without an ASIN; secondary sources report A16 B07H7RK64B and Janome 725S B07BV12833, but direct Amazon UK verification was unavailable. Neither ASIN was added. A65 ASIN remains unknown. Keep all four marketplace identifiers as search phrases.
+- Manufacturer specifications were not rechecked; no product data or guide copy changed. Detailed URLs, SKU notes, Amazon evidence limitations and bundle caveats are recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- Sewing Machines UK remains Draft. Query-level SERP overlap/cannibalisation review and final editorial/owner approval remain open. No prices, ratings, stock claims, direct Amazon links or ASINs were added.
+- Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
+- No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+- Next: proceed to the next open draft evidence gate, avoiding repeat manufacturer checks and the closed internal schema/semantic/proxy reviews. Preserve all draft statuses until owner approval.
