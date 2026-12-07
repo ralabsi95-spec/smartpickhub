@@ -69,3 +69,28 @@
 - Ring RSC906 capacity claim: corrected in research catalogue from 160Ah to model-specific manual limits.
 - Still open: live UK retailer/Amazon search relevance and bundle/SKU match for all three; final safety/editorial review; query-level SERP review; owner approval.
 - No prices, ratings, stock claims, direct Amazon links or ASINs were added. No guide was promoted or published.
+
+
+## Airline policy recheck — Travel Backpacks UK and Cabin Luggage UK (7 December 2026)
+
+**Scope:** repeat check of the five carrier allowance summaries against current official airline policy pages. This refreshes the policy snapshot only; it does not verify the listed backpack/suitcase SKUs, live retailer/Amazon listings, or route/fare-specific ticket entitlements.
+
+| Airline | Official policy rechecked | Confirmed published allowance |
+|---|---|---|
+| Ryanair | https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy | One small personal bag 40 × 30 × 20 cm included; 10kg overhead bag 55 × 40 × 20 cm with Priority & 2 Cabin Bags. <Cite refs={["turn283488search0"]}/> |
+| easyJet | https://www.easyjet.com/en/help/baggage/cabin-bags | One under-seat bag 45 × 36 × 20 cm included; large bag 56 × 45 × 25 cm subject to purchase/eligible fare or membership. Published sizes include handles and wheels. <Cite refs={["turn283488search5","turn283488search7"]}/> |
+| British Airways | https://www.britishairways.com/content/en/information/baggage-essentials | Hand bag 40 × 30 × 15 cm and cabin bag 56 × 45 × 25 cm; cabin bag includes wheels and handles, must be lifted into overhead compartment unassisted and may be placed in the hold. Partner-airline rules may differ. <Cite refs={["turn977794search0","turn977794search1"]}/> |
+| Jet2 | https://www.jet2.com/en/baggage/ | 10kg cabin bag 56 × 45 × 25 cm included, plus under-seat bag 40 × 30 × 20 cm. Main baggage page explicitly says cabin bag dimensions include wheels and handles; FAQ states baggage is subject to checks at check-in and boarding gates. <Cite refs={["turn283488search3","turn283488search1"]}/> |
+| Wizz Air | https://wizzair.com/en-gb/information-and-services/booking-information-and-services/baggage | Free 10kg carry-on 40 × 30 × 20 cm under seat; 10kg trolley 55 × 40 × 23 cm requires WIZZ Priority. Confirm exact wheel/handle measurement interpretation on the booking/policy before relying on marginal fit. <Cite refs={["turn283488search2"]}/> |
+
+### Editorial changes applied
+- Updated the policy snapshot date in both Travel Backpacks and Cabin Luggage from **1 December 2026** to **7 December 2026**.
+- Clarified BA wording: the bag must be liftable unassisted, but BA also says it may need to go in the hold.
+- Tightened Jet2 wording to match its published 10kg cabin allowance and its warning that baggage is subject to checks at check-in/boarding gates; removed the overly broad “may gate-check for operational reasons” wording.
+- Kept all guides in Draft. No product dimensions, SKUs, prices, ratings, marketplace links, publication states or production content were changed.
+
+### Remaining gates
+- Airline allowance snapshots rechecked for all five carriers; route, fare, partner-carrier and booking-specific verification remains the traveller's responsibility.
+- Exact product SKU/dimensions and current UK retailer/Amazon listing match still open for both guides.
+- Query-level SERP overlap/cannibalisation review between Travel Backpacks and Cabin Luggage remains open.
+- Owner approval remains required before any guide status change or publication.
