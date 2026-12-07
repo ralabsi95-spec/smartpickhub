@@ -378,3 +378,13 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Canonical Google template remains **0/19 pairs captured**; all 38 exact-query rows remain `NOT_CAPTURED`. No Google organic Top 10, location validation, ranking, overlap@10 or Jaccard was captured or calculated.
 - Candidate corpus remains **6,720 / 10,000** exact-normalized unique phrases (UK 3,470; US 3,250). No phrase inventory rows/IDs changed; no paid research or metered browser automation used. Semantic review remains 241/241 complete and was not repeated.
 - Next: stop extending proxy-only work for this 19-pair queue. Prioritise a reproducible free Google desktop/signed-out capture method; if unavailable without paid credits/account access, retain 0/19 honestly and move to the next useful project task.
+
+
+## Google capture route assessment — 7 December 2026
+- Reviewed the capture protocol, blank 38-query ledger and existing comparison script. The script only analyses completed captures; it does not collect Google results.
+- Current connected Google desktop tab is signed in and Google shows Jordan; it cannot be used as valid UK/US capture evidence. `gl=uk/us` does not replace a country-local network exit.
+- No free automated scraper route was validated for reproducible, verifiable Google result provenance and immutable evidence. Trial/free-tier offers are not accepted as guaranteed free capture.
+- Added operator runbook: `research/BUYER_INTENT_GOOGLE_SERP_MANUAL_OPERATOR_RUNBOOK_2026-12-07.md`. Owner-operated capture is possible only if an existing legitimate UK/US VPN exit is available, with signed-out/incognito Google and visible matching location.
+- Capture remains **0/19 valid pairs / 0/38 query pages**. Template remains untouched. No overlap@10/Jaccard or URL-routing decision.
+- No metered automation, paid credits, tests, CI, Actions, production or deployment used.
+- Next: avoid further proxy-only repetitions. If country-matched VPN access is not already available, proceed to fresh unique candidate research and keep Google capture blocked honestly.
