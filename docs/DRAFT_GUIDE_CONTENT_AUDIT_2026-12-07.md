@@ -262,3 +262,44 @@
 - Manufacturer spec review was not repeated. No product record or guide copy changed. Sewing Machines UK remains Draft.
 - Query-level SERP overlap/cannibalisation review and final editorial/owner approval remain open.
 - No prices, ratings, stock claims, direct Amazon links or ASINs were added. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
+
+
+## UK retailer and Amazon identity verification — Car Battery Chargers UK (7 December 2026)
+
+**Scope:** exact model/item retail identity for the three existing candidates. Manufacturer product/manual evidence already recorded above was not repeated. Search-result listings are not treated as proof of Amazon ASIN, seller authorisation, durable stock or suitability for an individual vehicle battery.
+
+### CTEK MXS 5.0 POWER KIT UK — item 40-698
+- Exact UK kit listing found at Batteries on the Web; title and product code identify **40-698 CTEK MXS 5.0 POWER KIT UK**, with the kit components described consistently with the manufacturer kit evidence: https://batteriesontheweb.co.uk/product/40-698-ctek-mxs-5-0-power-kit-uk-charger/ .
+- Smarter Chargers also lists the exact MXS 5.0 Power Kit UK item 40-698: https://www.smarterchargers.co.uk/ . FIXRA catalogue result also identifies the Power Kit UK and item 40-698: https://www.fixra.com/collections/vendors?q=CTEK .
+- Amazon UK results surfaced the bare MXS 5.0 charger, not a verified exact 40-698 Power Kit bundle. Do not substitute the bare charger listing for the UK Power Kit.
+- **Amazon UK:** exact 40-698 bundle/ASIN not verified. Keep the marketplace search phrase.
+
+### CTEK CT5 START/STOP UK — item 40-106
+- Exact retailer identity found at B&Q: title identifies **40-106 CTEK CT5 START/STOP UK Charger**; the listing states sold and shipped by Batteries on the Web and is online-only: https://www.diy.com/departments/40-106-ctek-ct5-start-stop-uk-charger-5-years-warranty/7340103401063_BQ.prd .
+- CTEK's current UK site lists CT5 START/STOP UK as a dedicated UK product: https://ctek.com/en-uk .
+- Amazon-related catalogue results identify CTEK **40-106** CT5 Start/Stop, but the underlying Amazon UK product page and ASIN were not independently verified. Do not create a direct link from a generic Amazon result.
+- **Amazon UK:** model-level listing lead only; ASIN not verified. Keep the search phrase.
+
+### Ring SMARTCHARGE 6 RSC906
+- Exact RSC906 model listing found at Screwfix; the page states model no. RSC906, 6A, 6V/12V, UK 3-pin plug, IP65, lead length and supported use: https://www.screwfix.com/p/ring-rsc906-6a-smart-charger-lithium-compatible-12v/371av .
+- Ring's own UK shop also lists SMARTCHARGE 6/RSC906 and identifies 6V/12V operation, 6A, LiFePO4/lead-acid-family compatibility and the included clamp/O-ring arrangement: https://shop.ringautomotive.com/rsc906-6a-smart-battery-charger-maintainer.html .
+- **Amazon UK:** no exact RSC906 Amazon listing/ASIN verified in this pass. Keep the search phrase.
+
+### Important Ring RSC906 capacity reconciliation
+- The current official Ring Shop product page explicitly separates **maximum battery size for charging: 110Ah** and **maximum battery size for maintenance: 160Ah** (both appear in its Product Details table and again in the detailed specification): https://shop.ringautomotive.com/rsc906-6a-smart-battery-charger-maintainer.html .
+- The official RSC90x manual gives the RSC906 operating-mode figures: 12V car mode up to 6A; 6V motorcycle mode up to 3A; battery-capacity table lists up to 110Ah at 12V and 50Ah at 6V. The manual does not state a 160Ah maintenance limit: https://shop.ringautomotive.com/media/catalog/product/file/900_Series_User_Guide.pdf .
+- These sources are not to be collapsed into one generic capacity figure. **160Ah is the official Ring Shop maintenance limit, not a 160Ah charging claim.** The research catalogue sourceNote was updated to preserve both sources and the distinction. This supersedes the earlier provisional audit note that had removed the 160Ah maintenance statement because it was absent from the manual.
+
+### Evidence disposition
+| Product | Exact UK retailer identity | Amazon UK exact listing / ASIN | Action |
+|---|---|---|---|
+| CTEK MXS 5.0 POWER KIT UK 40-698 | Confirmed at Batteries on the Web, Smarter Chargers and FIXRA | Bare MXS 5.0 results are not proof of the 40-698 kit; no ASIN | Keep search phrase; do not substitute bare charger |
+| CTEK CT5 START/STOP UK 40-106 | Confirmed at B&Q (seller: Batteries on the Web) and CTEK UK | 40-106 model lead only; no ASIN | Keep search phrase |
+| Ring SMARTCHARGE 6 RSC906 | Confirmed at Screwfix and Ring Shop | No exact ASIN verified | Keep search phrase; retain 110Ah charge / 160Ah maintain distinction |
+
+### Gate status
+- Exact UK retailer model/item identity: **confirmed for all three candidates**.
+- Amazon UK exact ASIN: **none approved in this pass**; keep marketplace identifiers as search phrases.
+- Ring RSC906 product record source note was corrected on the research branch only to reflect the current official 110Ah charge / 160Ah maintenance distinction alongside the manual's 12V/6V mode limits. No other product record or guide copy changed.
+- CTEK 40-698 kit-specific manual remains an open evidence item from the earlier manufacturer pass. Exact seller-specific box contents and final safety/editorial review remain open.
+- No prices, ratings, stock claims, direct Amazon links or ASINs were added. No guide was promoted or published. No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
