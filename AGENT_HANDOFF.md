@@ -1,3 +1,15 @@
+# Latest authoritative checkpoint — 7 December 2026 (airline policy refresh)
+
+- Continued only on `research/buyer-intent-1000-batch-01`; production/main, Cloudflare, DNS, preview, publication, PR/merge and indexing untouched.
+- Rechecked official baggage policy pages for Ryanair, easyJet, British Airways, Jet2 and Wizz Air. Updated the dated airline-policy snapshots in Travel Backpacks UK and Cabin Luggage UK from 1 Dec to 7 Dec 2026.
+- Editorial refinements: BA cabin bag must be liftable unassisted but may still be placed in the hold; Jet2 10kg cabin bag plus 40×30×20 under-seat item, subject to checks at check-in/boarding gates. Official sources and remaining gates are recorded in `docs/DRAFT_GUIDE_CONTENT_AUDIT_2026-12-07.md`.
+- No product SKU/dimensions, prices, ratings, marketplace links, publication statuses or production content changed. Both guides remain Draft.
+- Remaining for these guides: exact product model/SKU and current retailer/Amazon listing match; route/fare/partner-airline caveat remains; query-level SERP overlap/cannibalisation review; owner approval.
+- Prior car-charger evidence pass and Ring RSC906 correction remain committed and verified.
+- Counts remain 6,783 exact-normalized unique candidates (UK 3,533; US 3,250); no new phrases added. The 241/241 semantic reviews and 19/19 proxy groups remain closed.
+- Next: verify exact model/retailer identity and dimensional evidence for the seven backpack/suitcase products without repeating the internal structural audit; then move to remaining open product-evidence gates. Do not run consolidated build/tests/CI until the release candidate is frozen.
+---
+
 # Latest authoritative checkpoint — 7 December 2026 (car-charger evidence pass)
 
 - Owner priority remains release preparation for the existing site/catalogue; keyword expansion is paused. Work only on `research/buyer-intent-1000-batch-01`; no production/main/Cloudflare/DNS/preview deployment/publication/PR/merge action without explicit approval.
