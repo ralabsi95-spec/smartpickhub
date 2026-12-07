@@ -94,3 +94,29 @@
 - Exact product SKU/dimensions and current UK retailer/Amazon listing match still open for both guides.
 - Query-level SERP overlap/cannibalisation review between Travel Backpacks and Cabin Luggage remains open.
 - Owner approval remains required before any guide status change or publication.
+
+
+## Manufacturer specification verification — Travel Backpacks UK and Cabin Luggage UK (7 December 2026)
+
+**Scope:** checked the seven catalogue candidates against current manufacturer product pages or official product documentation. This confirms manufacturer-stated identity/specifications only. It does not prove that a particular retailer/Amazon search result, colourway, bundle or live stock listing is the same item. No product record required a factual correction in this pass.
+
+### Travel Backpacks UK
+
+- **CabinZero Classic Backpack 36L:** current CabinZero product page confirms 36L, 45 × 31 × 20 cm, 700g, device fit up to 15.6 inches, suspended laptop sleeve, clamshell opening, side compression straps, water-resistant fabric and lockable sliders with lock sold separately. Manufacturer source: https://www.cabinzero.com/products/classic-cabin-backpack-36l . The source page currently markets airline compatibility, but the guide correctly avoids treating this as a guarantee for every fare/route.
+- **Osprey Farpoint 40 S26:** Osprey UK page confirms 40L, 55 × 35 × 23 cm and 1.48kg. It documents AirScape backpanel, stowaway harness and hipbelt, adjustable sternum strap and load range 7–16kg. Manufacturer source: https://www.osprey.com/gb/farpoint-40-s26 . Current source supports the dimensions/weight in the catalogue; confirm the exact retail SKU/colour listing before attaching a retailer/Amazon destination.
+- **Thule Landmark 40L:** Thule UK page confirms 40L, 25 × 33 × 55 cm and 1.4kg. Manufacturer page: https://www.thule.com/en-gb/products/-_-3205310 . The Thule US product record for item 3205311 identifies model TLPM240 and the same nominal dimensions/weight; colour/item codes vary (UK page surfaced 3205310, US page 3205311). Do not treat 3205311 as a universal colour-independent SKU. Retain the model-level candidate but resolve exact UK colour/item code against the eventual retailer result. US product record: https://www-prod.thule.com/en-us/backpacks/backpacking-travel-backpacks/thule-landmark-40l-_-3205311 .
+- **Patagonia Black Hole Mini MLC 30L, style 49266:** Patagonia UK confirms 30L, 51 × 31 × 18 cm and 1,290g. The page describes stowable shoulder straps and a padded stowable hip belt that doubles as a shoulder strap; product details support the convertible carry description. Manufacturer source: https://eu.patagonia.com/gb/en/product/black-hole-mini-mlc-convertible-carry-on-backpack-30-liters/49266.html . Retain weather-resistant, not waterproof, wording.
+
+### Cabin Luggage UK
+
+- **Samsonite C-Lite Spinner 55cm, SKU 159481-1041:** Samsonite UK confirms the exact SKU and 55 × 40 × 20 cm dimensions on the live product page. Manufacturer source: https://www.samsonite.co.uk/c-lite-spinner-55cm-black/159481-1041.html . The current search extract did not expose every listed field in one view; dimensions and model identity are directly confirmed, while the existing 36L/1.9kg/material/warranty details should remain tied to the same exact SKU page and not be generalized to other C-Lite sizes.
+- **Samsonite Proxis Spinner expandable 55cm Slim, SKU 159484-1041:** Samsonite UK confirms 55 × 35 × 23 cm unexpanded, 55 × 35 × 26 cm expanded, 38/44L, 2.2kg, ROXKIN polypropylene, TSA lock, four wheels and 10-year limited global warranty. Manufacturer source: https://www.samsonite.co.uk/proxis-spinner--4-wheels--55cm-slim-black/159484-1041.html . The catalogue's specifications match.
+- **American Tourister SoundBox 55cm, SKU 88472-1027:** American Tourister UK confirms 55 × 40 × 20 cm unexpanded, 55 × 40 × 23 cm expanded, 35.5/41L, 2.6kg, polypropylene shell, four double wheels, fixed TSA combination lock and three-year limited global warranty. Manufacturer source: https://www.americantourister.co.uk/soundbox-spinner-4-wheels-55cm-bass-black/88472-1027.html . The catalogue's specifications match.
+
+### Gate status and follow-up
+
+- Manufacturer model identity and key dimensions/capacity/weight: confirmed for all seven candidates at the level stated above.
+- Thule colour/item number needs exact UK retailer variant resolution: UK page surfaced 3205310 while the US product record surfaced 3205311 for TLPM240; do not conflate colour-specific item numbers.
+- Samsonite C-Lite identity/dimensions are confirmed; re-open the exact SKU page for any detailed material, capacity, weight or warranty claim before final editorial sign-off if those fields are retained in the finished copy.
+- Exact retailer/Amazon result relevance, colour/SKU/bundle match, availability and any direct product URL/ASIN remain unverified. Current manufacturer page prices/ratings/stock are not copied into the guide.
+- Query-level SERP overlap between Travel Backpacks and Cabin Luggage remains open. Both guides remain Draft; no publication status, marketplace identifier, price, rating, image, affiliate destination or production file changed. No build/tests/CI were run.
