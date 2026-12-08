@@ -1,4 +1,4 @@
-# LATEST OWNER TARGET CHECKPOINT — 8 December 2026, 11:xx UTC (after US specialist sewing batch)
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after US specialist sewing batch)
 
 **Active owner target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The old 10k / 5k-per-market figures are historical milestones only; do not impose a new equal market split.
 
