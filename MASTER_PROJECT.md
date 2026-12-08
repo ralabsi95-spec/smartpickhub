@@ -3398,3 +3398,10 @@ The owner has directed that the existing repository material be prepared for rel
 
 ### Explicit non-actions
 No publication status, product data, production/main, Cloudflare, DNS, domain, preview deployment, sitemap submission, indexing, Pinterest, IndexNow, PR, merge or production deployment changed. Work remains research-only on `research/buyer-intent-1000-batch-01`.
+
+# SmartPickHub count addendum — 8 December 2026
+
+- Updated raw appearance count after the 60-row lawn-mower batch: **12,527** (5,850 source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit mirrors). Current exact-normalized unique candidates: **6,843 / 10,000**. Do not add mirrors or derived routing exports as unique phrases.
+
+---
+
