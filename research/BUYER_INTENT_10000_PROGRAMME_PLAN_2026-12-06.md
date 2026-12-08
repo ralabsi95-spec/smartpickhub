@@ -1,3 +1,20 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after built-in ovens batch 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,520 rows**, **102 distinct source CSV paths**.
+- Exact-normalized source unique: **6,513** (UK **2,898**, US **3,615**); seven known excess US duplicate rows remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000 UK-context unique phrases**, zero exact overlap with source index.
+- Programme candidate inventory: **7,513 / 12,527** (UK **3,898**, US **3,615**); **5,014 remaining** (**59.97%**).
+- New batch: **30 UK + 30 US built-in oven/wall oven candidates** (`UK-OV-001..030`, `US-OV-001..030`); zero exact-normalized collisions against the full prior source index, canonical inventory and within-batch.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_OVENS_BATCH_01.md`; source files: `research/BUYER_INTENT_UK_BUILT_IN_OVENS_BATCH_01.csv` and `research/BUYER_INTENT_US_WALL_OVENS_BATCH_01.csv`.
+- Candidate-only: no measured demand, CPC, difficulty, complete SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Only approved working branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
+The programme inventory is a candidate inventory, not a page count or publish-ready total. Semantic clustering, market-specific SERP qualification, measured demand, editorial routing, verified product/model/affiliate mapping and final site QA remain required before launch review. No production changes without explicit owner approval.
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after hobs/cooktops batch 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
