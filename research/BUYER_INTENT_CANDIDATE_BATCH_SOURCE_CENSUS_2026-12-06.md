@@ -1,3 +1,15 @@
+# LATEST CENSUS RECONCILIATION — 8 December 2026 (after built-in ovens batch 01)
+
+- Active normalized source index: **6,520 rows** across **102 distinct source CSV paths**.
+- Exact-normalized unique source records: **6,513** (UK 2,898; US 3,615); seven known excess US duplicate records remain governed by the existing duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context phrases; zero exact overlap with the updated source index.
+- Combined programme inventory: **7,513 / 12,527** (UK 3,898; US 3,615); **5,014 remaining**.
+- Latest source additions: 30 UK + 30 US built-in oven/wall oven phrases; zero exact-normalized collisions against the prior 6,460 rows, canonical inventory or each other.
+- New evidence note: `research/BUYER_INTENT_UK_US_OVENS_BATCH_01.md`.
+- Historical census below is retained as a dated prior snapshot.
+
+---
+
 # LATEST CENSUS RECONCILIATION — 8 December 2026 (after hobs/cooktops batch 01)
 
 - Active normalized source index: **6,460 rows** across **100 distinct source CSV paths**.
