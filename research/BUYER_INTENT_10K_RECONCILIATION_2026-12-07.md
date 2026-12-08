@@ -84,3 +84,21 @@ Thus the owner's recollection of **more than 11,000 appearances is correct**. Th
 - No phrase/source file, ID, guide, product, publication state or production setting was changed. This update only clarifies the repository-wide accounting and preserves the owner's >11,000 raw-appearance figure.
 
 **Disposition:** 12,467 documented raw appearances; 6,783 exact-normalized unique candidates; 3,217 more exact-normalized unique candidates required to reach the defined 10,000 target. Semantic distinctness, measured demand and final SERP qualification remain separate gates.
+
+
+## New net-new batch checkpoint — 8 December 2026
+
+The repository-wide accounting above is preserved. A separate 60-record conventional lawn-mower batch has now been added and checked:
+
+| Market | New exact-unique candidates | Previous total | Updated total | Remaining to 5,000 |
+|---|---:|---:|---:|---:|
+| UK | 30 | 3,533 | **3,563** | 1,437 |
+| US | 30 | 3,250 | **3,280** | 1,720 |
+| **Total** | **60** | **6,783** | **6,843** | **3,157** |
+
+- New source files: `research/BUYER_INTENT_UK_LAWN_MOWERS_BATCH_01.csv` and `research/BUYER_INTENT_US_LAWN_MOWERS_BATCH_01.csv`; evidence: `research/BUYER_INTENT_UK_US_LAWN_MOWERS_BATCH_01.md`.
+- Source index: 5,850 rows across 80 distinct phrase-source CSV paths; 5,843 exact-normalized unique source-batch phrases (UK 2,563; US 3,280) plus the separate 1,000-row canonical inventory = **6,843** exact-normalized unique candidates.
+- Exact collision screening: zero against the previous 5,790-row index and zero within the new batch. The seven known US duplicate groups remain unchanged.
+- The new candidates are conventional walk-behind/riding mowers, not robotic mowers. Exact uniqueness does not prove semantic/SERP uniqueness; that gate remains open.
+- Updated 10,000 target gap: **3,157** (UK 1,437; US 1,720). The 12,467 raw-appearance explanation above remains historically correct for the pre-batch checkpoint; do not add the audit mirrors again.
+- Research-only changes. No source files were rewritten, no original IDs were changed, and no guide/product/publication/production/Cloudflare/DNS/deployment/indexing state was touched.
