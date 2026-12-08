@@ -109,3 +109,8 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Source index now has **5,910 rows** across **82 distinct phrase-source CSV paths**. Exact-normalized source-batch unique total is **5,903** (UK **2,593**; US **3,310**), retaining seven known US duplicate excess rows.
 - Separate canonical inventory remains 1,000 unique, zero exact overlap. Programme total: **6,903 / 10,000** (UK **3,593 / 5,000**; US **3,310 / 5,000**). Remaining: **3,097** (UK **1,407**; US **1,690**).
 - Research-only candidate state. Semantic distinctness, controlled SERP validation, demand metrics and editorial/page approval remain open. No old source rows/IDs, guides, products, publication states or production settings changed.
+
+
+### Raw-appearance counter after the treadmill batch — 8 December 2026
+- Current source-index rows: **5,910**; canonical inventory rows: **1,000**; historical audit mirror rows: **5,677**; total tracked raw appearances: **12,587**.
+- Exact-normalized unique programme candidates: **6,903** (UK 3,593; US 3,310). The 5,677 historical audit rows and derived routing/review exports are not additive.
