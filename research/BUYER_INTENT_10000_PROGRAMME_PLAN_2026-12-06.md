@@ -490,3 +490,11 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Verified inventory after ice-maker batch: 7,093 (UK 3,688; US 3,405); remaining 5,434.
 - Added 60 exact-new ice-maker candidates with evidence and zero normalized collisions. Candidate-only; not demand or page qualification.
 - Continue selecting absent product families using the active source index; preserve provenance and approval gates. Do not repeat closed semantic/SERP work.
+
+
+## 8 December 2026 — Air-fryer inventory expansion
+- Active target: 12,527 exact-normalized unique buyer-intent candidates.
+- Verified candidate inventory after this batch: 7,173 (UK 3,728; US 3,445); 5,354 remaining.
+- Added 80 exact-new air-fryer candidates (40 per market) after checking the full active index, canonical inventory and within-batch normalization; zero collisions.
+- Candidate-only; search demand, semantic/SERP qualification, product verification and page approval remain separate gates.
+- Continue on research/buyer-intent-1000-batch-01; preserve provenance and do not repeat closed work.
