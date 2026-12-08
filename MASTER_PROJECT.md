@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after household ice-maker batch)
+
+Active target: 12,527 exact-normalized unique buyer-intent candidates.
+
+- Source index: 6,100 rows, 90 distinct source CSV paths.
+- Exact-normalized source unique: 6,093 (UK 2,688, US 3,405); seven known excess US duplicates remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context unique phrases, zero exact overlap.
+- Accepted programme inventory: 7,093 / 12,527 (UK 3,688, US 3,405); 5,434 remaining.
+- New work: 30 UK + 30 US household ice-maker candidates (UK-IM-001..030, US-IM-001..030), zero exact-normalized collisions against prior index, canonical inventory and internally.
+- Evidence note: research/BUYER_INTENT_UK_US_ICE_MAKERS_BATCH_01.md. New source CSVs and working index updated.
+- Candidate-only status: no search metrics, complete SERP review, semantic qualification, product/ASIN verification or page approval implied. No production changes.
+- Continue only on research/buyer-intent-1000-batch-01; do not repeat closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-bike batches)
 
 **Active target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined; this supersedes the former 10,000 total target.
