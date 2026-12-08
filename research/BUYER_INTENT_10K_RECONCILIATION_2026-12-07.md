@@ -1,5 +1,28 @@
 
 
+## Latest checkpoint after US specialist sewing-equipment batch — 8 December 2026
+
+The active owner target is **12,527** exact-normalized unique candidates, replacing the former 10,000 total target.
+
+| Measure | UK | US | Total |
+|---|---:|---:|---:|
+| Source index rows | 2,623 | 3,347 | **5,970** |
+| Exact-normalized source unique | 2,623 | 3,340 | **5,963** |
+| Known excess exact duplicates | 0 | 7 | **7** |
+| Canonical inventory | 1,000 | 0 | **1,000** |
+| **Accepted unique programme inventory** | **3,623** | **3,340** | **6,963** |
+
+- Target: **12,527**; remaining: **5,564**.
+- Raw appearances including historical audit mirrors: **12,647** (5,970 + 1,000 + 5,677).
+- Index covers **84 source CSV paths**.
+- Added 30 UK sewing-equipment candidates (`UK-SW-001..030`) and 30 US specialist sewing-equipment candidates (`US-SE-001..030`).
+- Both batches had zero exact-normalized collisions against the pre-batch index and zero within-batch collisions.
+- The existing 30 US domestic sewing-machine seed records were not repeated; the new US batch covers sergers, coverstitch and embroidery equipment.
+- New batch evidence notes: `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md` and `BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.md`.
+- All new candidates remain research-only; semantic/SERP, demand and editorial qualification remain pending.
+- No production or publication changes.
+
+
 ## Owner target amendment and verified checkpoint — 8 December 2026, 10:53 UTC
 
 The owner has superseded the former 10,000 total target with **12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. The former 5,000-per-market allocation is retained only as historical planning context; no unsupported equal split is imposed on the new total.
