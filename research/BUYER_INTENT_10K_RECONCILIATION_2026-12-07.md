@@ -105,3 +105,19 @@ The repository-wide accounting above is preserved. A separate 60-record conventi
 
 
 **Updated raw-appearance counter after this batch:** 5,850 current source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit-chunk rows = **12,527 raw appearances**. The 5,677 audit rows remain mirrors; exact-normalized unique candidate total is **6,843**.
+
+
+## New net-new batch checkpoint — 8 December 2026 (home treadmills)
+
+| Market | New exact-unique candidates | Previous total | Updated total | Remaining to 5,000 |
+|---|---:|---:|---:|---:|
+| UK | 30 | 3,563 | **3,593** | 1,407 |
+| US | 30 | 3,280 | **3,310** | 1,690 |
+| **Total** | **60** | **6,843** | **6,903** | **3,097** |
+
+- Added `research/BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv`, `research/BUYER_INTENT_US_TREADMILLS_BATCH_01.csv`, and evidence note `research/BUYER_INTENT_UK_US_TREADMILLS_BATCH_01.md`.
+- Treadmill family had no prior hits in the 5,850-row source-index scan for treadmill, running machine, exercise bike, rowing machine or elliptical. Walking-pad-only phrases excluded.
+- Zero exact-normalized collisions against the previous index and within the new 60-record batch. Source index now **5,910 rows / 82 distinct source files**, with **5,903 exact-normalized unique** source-batch phrases (UK 2,593; US 3,310). Add the 1,000-row canonical inventory = **6,903** unique programme candidates.
+- Updated raw-appearance arithmetic: 5,910 current index rows + 1,000 canonical-inventory rows + 5,677 historical audit mirrors = **12,587 raw appearances**. Audit mirrors remain non-additive.
+- Remaining target gap: **3,097** (UK 1,407; US 1,690). Semantic distinctness, controlled SERP validation, measured demand and editorial approval remain separate qualification gates.
+- No previous phrase/source record, ID, guide, product or publication state changed. No production/main, CI, PR/merge, deployment, Cloudflare, DNS, preview or indexing action.
