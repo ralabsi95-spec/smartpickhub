@@ -167,3 +167,12 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Added 20 UK + 20 US electric-bike candidates after confirming zero existing electric-bike category hits in the prior 6,000-row index. Exact collisions against the prior index and within each batch: zero.
 - Batch files: `BUYER_INTENT_UK_ELECTRIC_BIKES_BATCH_01.csv`, `BUYER_INTENT_US_ELECTRIC_BIKES_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_ELECTRIC_BIKES_BATCH_01.md`.
 - All additions remain research candidates; semantic/SERP, demand and editorial gates remain pending.
+
+
+## Superseding source-census update — 8 December 2026 (UK/US household ice makers)
+- Added UK_ICE_MAKERS_BATCH_01.csv (30 rows, UK-IM-001..030) and US_ICE_MAKERS_BATCH_01.csv (30 rows, US-IM-001..030); evidence note: BUYER_INTENT_UK_US_ICE_MAKERS_BATCH_01.md.
+- Scope: countertop/portable, nugget, bullet and clear/gourmet ice makers, household/home-bar and small commercial use cases.
+- All 60 phrases passed exact-normalized screening against the complete 6,040-row working index, within the new batch, and against the separate 1,000-row canonical inventory: zero collisions.
+- Source index now contains 6,100 rows across 90 source CSV paths. Exact-normalized source-batch unique count: 6,093; the prior seven known US excess duplicates remain excluded.
+- Programme candidate total: 7,093 / 12,527 (UK 3,688, US 3,405); remaining 5,434. Historical mirrors remain non-additive.
+- Exact uniqueness only; semantic/SERP qualification, measured demand, product verification and publication approval remain separate gates. No production/site/product/guide changes.
