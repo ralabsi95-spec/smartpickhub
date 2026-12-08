@@ -1,3 +1,15 @@
+# LATEST CENSUS RECONCILIATION — 8 December 2026 (after dishwasher batch 01)
+
+- Active normalized source index: **6,400 rows** across **98 distinct source CSV paths**.
+- Exact-normalized unique source records: **6,393** (UK 2,838; US 3,555); seven known excess US duplicate records remain governed by the existing duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context phrases; zero exact overlap with the updated source index.
+- Combined programme inventory: **7,393 / 12,527** (UK 3,838; US 3,555); **5,134 remaining**.
+- Latest source additions: 30 UK + 30 US dishwasher phrases; zero exact-normalized collisions against the prior 6,340 rows, canonical inventory or each other.
+- New evidence note: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`.
+- The historical 6 December 2026 census below is retained as an earlier snapshot and must not be mistaken for the current totals.
+
+---
+
 # Candidate batch source census and audit reconciliation — 6 December 2026
 
 ## Scope
