@@ -1,3 +1,36 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-bike batches)
+
+**Active target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined; this supersedes the former 10,000 total target.
+
+## Verified inventory
+
+- Source index: **6,040 rows**, **88 distinct source CSV paths**.
+- Exact-normalized source unique: **6,033** (UK **2,658**, US **3,375**); seven known excess US duplicates remain excluded through the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000** exact-unique UK-context phrases, with zero exact overlap against source index.
+- **Accepted programme inventory: 7,033 / 12,527** (UK **3,658**, US **3,375**).
+- **Remaining: 5,494**.
+- Raw appearances including historical audit mirrors: **12,717** (6,040 + 1,000 + 5,677); mirrors are not unique phrases.
+
+## New work completed
+
+- UK sewing equipment 30 (`UK-SW-001..030`).
+- US specialist sewing equipment 30 (`US-SE-001..030`).
+- UK + US workshop air compressors 15 each (`UK-AC-001..015`, `US-AC-001..015`).
+- UK + US electric bikes 20 each (`UK-EB-001..020`, `US-EB-001..020`).
+- Electric-bike category was absent from the prior 6,000-row index; the 40 phrases are market-specific, with UK EAPC/commuter language and US Class 1/2/3 language. Exact collisions against the previous index and within the new batches: zero.
+- Total net additions in this work session: **130 exact-new candidates** across four product families.
+
+New electric-bike files:
+- `research/BUYER_INTENT_UK_ELECTRIC_BIKES_BATCH_01.csv`
+- `research/BUYER_INTENT_US_ELECTRIC_BIKES_BATCH_01.csv`
+- `research/BUYER_INTENT_UK_US_ELECTRIC_BIKES_BATCH_01.md`
+
+All new records remain candidates only. Semantic/SERP qualification, measured demand, editorial routing, product/model verification and publication approval remain pending. Keep candidate count separate from validated intent clusters and pages.
+
+Continue only on `research/buyer-intent-1000-batch-01`. Preserve duplicate/rejection provenance; do not delete original source records to manipulate counts. No production, page/product, deployment, Cloudflare, DNS, indexing, CI, PR/merge or publication changes without explicit owner approval. Do not redo closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after workshop air-compressor batches)
 
 **Active target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The old 10k / 5k-per-market figures are historical only.
