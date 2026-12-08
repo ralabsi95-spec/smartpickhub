@@ -143,3 +143,15 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Added UK sewing equipment 30 candidates (`UK-SW-001..030`) and US specialist sewing equipment 30 candidates (`US-SE-001..030`). Both batches passed exact-normalized dedupe against their pre-batch indexes and internally.
 - Source notes: `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md`, `BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.md`.
 - Candidate-only; semantic/SERP, measured-demand and editorial gates remain open. No production changes.
+
+
+## Latest verified source-census checkpoint — after workshop air-compressor batches
+
+- Source index: **6,000 rows / 86 source CSV paths**.
+- Exact-normalized source unique: **5,993** (UK **2,638**, US **3,355**); seven excess US duplicate rows remain dispositioned in the existing canonical ledger.
+- Canonical inventory: **1,000** unique UK-context phrases, exact-disjoint from the source index.
+- Accepted programme inventory: **6,993 / 12,527** (UK **3,638**, US **3,355**); remaining **5,534**.
+- Raw appearances including historical audit mirrors: **12,677**; not additive unique phrases.
+- Added 15 UK + 15 US workshop air-compressor candidates. Existing portable tyre-inflator tasks were excluded from this batch. Exact collisions against the prior index and within batch: zero.
+- Batch files: `BUYER_INTENT_UK_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`, `BUYER_INTENT_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.md`.
+- All additions remain research candidates; semantic/SERP, demand and editorial gates are pending.
