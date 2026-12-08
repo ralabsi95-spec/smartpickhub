@@ -1,5 +1,23 @@
 
 
+## Latest checkpoint after UK/US electric-bike batches — 8 December 2026
+
+| Measure | UK | US | Total |
+|---|---:|---:|---:|
+| Source index rows | 2,658 | 3,382 | **6,040** |
+| Exact-normalized source unique | 2,658 | 3,375 | **6,033** |
+| Known excess exact duplicates | 0 | 7 | **7** |
+| Canonical inventory | 1,000 | 0 | **1,000** |
+| **Accepted unique programme inventory** | **3,658** | **3,375** | **7,033** |
+
+- Active owner target: **12,527**; remaining **5,494**.
+- Raw appearances including historical audit mirrors: **12,717** (6,040 + 1,000 + 5,677).
+- Source index: **6,040 rows / 88 source CSV paths**.
+- Added 20 UK + 20 US electric-bike candidates; the category was absent from the previous 6,000-row index. Exact collisions against the previous index and within batches: zero.
+- Batch evidence: `BUYER_INTENT_UK_US_ELECTRIC_BIKES_BATCH_01.md`.
+- Candidate-only; semantic/SERP, measured-demand and editorial qualification remain pending.
+
+
 ## Latest checkpoint after UK/US workshop air-compressor batches — 8 December 2026
 
 | Measure | UK | US | Total |
