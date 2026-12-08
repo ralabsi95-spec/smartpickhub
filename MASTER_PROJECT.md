@@ -1,3 +1,20 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after water-flosser batch 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,940 rows**, **118 distinct source CSV paths**.
+- Exact-normalized source unique: **6,933** (UK **3,078**, US **3,855**); seven known excess US duplicate rows remain excluded by the source duplicate-decision ledger.
+- Separate canonical inventory: **1,000 unique phrases**.
+- Cross-layer reconciliation: **7 pre-existing exact overlaps** between source index and canonical inventory, all UK (five sewing-machine phrases and two microwave phrases); none belongs to the toothbrush or water-flosser batches.
+- Combined programme candidate inventory after cross-layer deduplication: **7,926 / 12,527 (63.27%)**; **4,601 remaining** (UK **4,071**, US **3,855**).
+- New additions: **60** (UK 30 water flossers; US 30 water flossers).
+- Exact-normalized collisions between new batch and prior source index: **0**; between new batch and canonical inventory: **0**; within-batch duplicates: **0**.
+- Evidence note: `research/BUYER_INTENT_UK_US_WATER_FLOSSERS_BATCH_01.md`; source CSVs listed there.
+- Candidate-only: no measured search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Active branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-toothbrush batch 01; cross-layer reconciliation corrected)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
