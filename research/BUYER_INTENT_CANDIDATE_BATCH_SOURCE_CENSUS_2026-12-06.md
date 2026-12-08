@@ -129,3 +129,17 @@ A new UK sewing-equipment batch was added after the source index showed the exis
 - Raw appearances including historical audit mirrors: **12,617** (5,940 + 1,000 + 5,677); mirrors are not additive.
 - Dedupe: 0 exact collisions against the previous 5,910 source-index rows and 0 within the new 30-record batch.
 - Status: research candidates only; semantic/SERP, measured-demand and editorial gates remain open. No production or publication change.
+
+
+## Latest verified source-census checkpoint — 8 December 2026 (after US specialist sewing equipment)
+
+The owner target is now **12,527** accepted exact-normalized unique candidates (combined UK + US), superseding the 10,000 milestone.
+
+- Source index: **5,970 rows / 84 source CSV paths**.
+- Source exact unique: **5,963** (UK **2,623**, US **3,340**); seven excess US duplicate rows remain dispositioned in the existing ledger.
+- Canonical inventory: **1,000** unique UK-context phrases; zero exact overlap with the source index.
+- Accepted programme total: **6,963 / 12,527** (UK **3,623**, US **3,340**); remaining **5,564**.
+- Raw appearances including audit mirrors: **12,647** (5,970 + 1,000 + 5,677), not unique phrases.
+- Added UK sewing equipment 30 candidates (`UK-SW-001..030`) and US specialist sewing equipment 30 candidates (`US-SE-001..030`). Both batches passed exact-normalized dedupe against their pre-batch indexes and internally.
+- Source notes: `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md`, `BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.md`.
+- Candidate-only; semantic/SERP, measured-demand and editorial gates remain open. No production changes.
