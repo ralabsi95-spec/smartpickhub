@@ -1,3 +1,34 @@
+# NEXT-SESSION HANDOFF — authoritative checkpoint 8 December 2026 (after treadmill batch)
+
+**Read this section first.** Continue only on `research/buyer-intent-1000-batch-01`. Do not repeat prior census, 241/241 semantic pair review or 19/19 SERP-proxy groups.
+
+## Current verified counts
+- Current source index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` — **5,910 rows**, **82 distinct source CSV paths**.
+- Exact-normalized unique source-batch phrases: **5,903** (UK **2,593**, US **3,310**), with seven known US exact-duplicate excess rows retained and already recorded in the canonical duplicate-decision ledger.
+- Separate `BUYER_INTENT_1000_CANONICAL_INVENTORY.csv`: 1,000 unique candidates, zero exact overlap with the source batch.
+- Programme counter: **6,903 / 10,000 exact-normalized unique candidates**. UK **3,593 / 5,000**; US **3,310 / 5,000**. Remaining **3,097**: UK **1,407**, US **1,690**.
+- Raw appearances across source index + canonical inventory + historical audit mirrors: **12,587** (5,910 + 1,000 + 5,677). Audit chunks, routing exports and unmapped review are duplicate/derived representations, never add them to unique count.
+
+## Work completed in latest session
+- Rechecked handoff, reconciliation, source index and previous lawn-mower evidence file before starting.
+- Added conventional lawn mower candidates: UK 30 + US 30 (`UK-LM-001..030`, `US-LM-001..030`), zero exact collisions against previous 5,790 index rows and within batch. Files: `BUYER_INTENT_UK_LAWN_MOWERS_BATCH_01.csv`, `BUYER_INTENT_US_LAWN_MOWERS_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_LAWN_MOWERS_BATCH_01.md`.
+- Added home treadmill candidates: UK 30 + US 30 (`UK-TM-001..030`, `US-TM-001..030`), zero exact collisions against previous 5,850 index rows and within batch. Prior index scan showed no treadmill/running-machine/exercise-bike/rowing-machine/elliptical phrase hits. Walking-pad-only queries were excluded. Files: `BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv`, `BUYER_INTENT_US_TREADMILLS_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_TREADMILLS_BATCH_01.md`.
+- Updated source index, candidate source census, 10k reconciliation, and this handoff. Reconciliation includes raw-appearance count 12,587 and unique count 6,903.
+- New phrases remain research candidates: exact dedupe passed; semantic/SERP distinctness, measured demand and editorial approval are not claimed complete. No search volume/KD/CPC fabricated.
+
+## Next execution — do this, not a re-audit
+1. Fetch the latest source index and this handoff before editing; use current blob SHAs for every update.
+2. Select the next substantial, evidence-backed product family absent from all 82 source files. Do not reuse lawn mowers, robotic mowers, treadmills, walking pads, or categories already present.
+3. Create a market-specific batch with stable IDs, real source evidence, market/category/intent/status. Prefer balanced UK/US additions only when both markets genuinely support the product family.
+4. Exact-normalize and compare against all 5,910 current index rows and the batch itself before adding. Then separately mark semantic/SERP qualification pending; do not treat wording permutations as independent intents.
+5. Update source index + source census + reconciliation + this handoff; re-fetch each changed file to verify row counts and checkpoint. Preserve prior source records and closed audits.
+6. No publication, guide/product changes, main/production, CI, PR/merge, deployment, Cloudflare, DNS, preview or indexing without explicit owner authorization.
+
+## Known unresolved historical issue
+The old 4,827-versus-4,677 / 150-row discrepancy remains documented and unresolved. Do not invent or restore rows without provenance. The seven known US duplicate groups remain as documented. Do not redo 241/241 semantic pairs or 19/19 proxy groups.
+
+---
+
 
 # SmartPickHub owner update — 8 December 2026 (10k phrase reconciliation and new batch)
 
