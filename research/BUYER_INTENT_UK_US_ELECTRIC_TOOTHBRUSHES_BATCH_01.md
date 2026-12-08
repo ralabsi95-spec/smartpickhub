@@ -56,7 +56,7 @@ No existing source record was deleted or rewritten. No product/ASIN, price, revi
 - Source index: **6,880 rows** across **116 source CSV paths**.
 - Exact-normalized source unique: **6,873** (UK **3,048**, US **3,825**); seven known excess US duplicate rows remain excluded by the existing duplicate-decision ledger.
 - Separate canonical inventory: **1,000** unique phrases, zero exact overlap.
-- Combined programme candidate inventory: **7,873 / 12,527 (62.88%)**; **4,654 remaining**.
+- Combined programme candidate inventory: **7,866 / 12,527 (62.79%)**; **4,661 remaining**.
 - Net new additions: **60** (UK 30; US 30).
 
 ## Next action
