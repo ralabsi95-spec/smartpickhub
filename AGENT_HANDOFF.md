@@ -1,3 +1,42 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026, 11:xx UTC (after US specialist sewing batch)
+
+**Active owner target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The old 10k / 5k-per-market figures are historical milestones only; do not impose a new equal market split.
+
+## Verified inventory
+
+- Source index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` — **5,970 rows**, **84 distinct source CSV paths**.
+- Source-index exact-normalized unique phrases: **5,963** (UK **2,623**, US **3,340**); seven known excess US duplicate rows remain dispositioned in the existing canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000** exact-unique UK-context phrases, zero exact overlap with source index.
+- **Accepted programme inventory: 6,963 / 12,527** (UK **3,623**, US **3,340**).
+- **Remaining to target: 5,564**.
+- Raw appearances including historical audit mirrors: **12,647** (5,970 + 1,000 + 5,677). Mirrors and routing exports are never additive unique phrases.
+
+## New work completed since the previous checkpoint
+
+1. UK sewing-equipment batch: 30 candidates, IDs `UK-SW-001..030`, across home sewing machines, overlockers, coverstitch and embroidery machines. Exact collisions against the previous 5,910-row index: 0; within batch: 0.
+2. US specialist sewing-equipment batch: 30 candidates, IDs `US-SE-001..030`, across sergers, coverstitch and embroidery machines. It supplements rather than repeats the existing US domestic sewing-machine seed cluster. Exact collisions against the previous 5,940-row index: 0; within batch: 0.
+
+New files:
+- `research/BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.csv`
+- `research/BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md`
+- `research/BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.csv`
+- `research/BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.md`
+
+Source index, candidate census, reconciliation, programme plan, this handoff and master project file updated. UK evidence includes Which?, John Lewis, Good Housekeeping UK and specialist sewing retailers. US evidence includes Good Housekeeping US, Embroidery Machine Scout, ThreadWorks and serger comparison sources. Full URLs are in the two batch notes.
+
+All 60 new records remain research candidates only. Semantic/SERP qualification, measured demand, editorial routing, product/model verification and publication approval remain pending. Exact uniqueness is not demand validation.
+
+## Next actions
+
+- Continue only on `research/buyer-intent-1000-batch-01`.
+- Select new product families from the current index and source inventory; do not repeat categories or phrase variants.
+- Deduplicate against the complete current index and canonical inventory before accepting any batch. Record duplicates/rejections in ledgers; preserve source provenance.
+- Keep candidate inventory, qualified intent clusters, measured demand and approved pages as separate totals.
+- No website, guides/products, production, deployment, Cloudflare, DNS, indexing, merge, CI or publication changes without explicit owner approval.
+- Do not redo closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # OWNER TARGET AMENDMENT + VERIFIED CHECKPOINT — 8 December 2026, 10:53 UTC
 
 **New owner target:** **12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target; the 10,000 target and its 5,000-per-market split remain historical milestones, not the current finish line. The new target is a unique, accepted inventory count—not raw appearances, URLs, product records, measured search volume or SERP-qualified intents.
