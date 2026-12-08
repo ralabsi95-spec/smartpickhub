@@ -176,3 +176,11 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Source index now contains 6,100 rows across 90 source CSV paths. Exact-normalized source-batch unique count: 6,093; the prior seven known US excess duplicates remain excluded.
 - Programme candidate total: 7,093 / 12,527 (UK 3,688, US 3,405); remaining 5,434. Historical mirrors remain non-additive.
 - Exact uniqueness only; semantic/SERP qualification, measured demand, product verification and publication approval remain separate gates. No production/site/product/guide changes.
+
+
+## Superseding source-census update — 8 December 2026 (UK/US air fryers)
+- Added 40 UK and 40 US air-fryer candidates in `BUYER_INTENT_UK_AIR_FRYERS_BATCH_01.csv` and `BUYER_INTENT_US_AIR_FRYERS_BATCH_01.csv`; evidence and QA notes in `BUYER_INTENT_UK_US_AIR_FRYERS_BATCH_01.md`.
+- Screened all 80 against the complete 6,100-row active source index, separate 1,000-row canonical inventory and within the batch: zero exact-normalized collisions.
+- Source index now contains **6,180 rows** across **92 source CSV paths**. Exact-normalized source unique: **6,173** (UK **2,728**, US **3,445**); seven previously known duplicate excess rows remain excluded.
+- Programme candidate inventory: **7,173 / 12,527** (UK **3,728**, US **3,445**); remaining **5,354**.
+- Candidate-only status. No search metrics, completed semantic/SERP qualification, product/ASIN verification or publication approval implied. No production changes.
