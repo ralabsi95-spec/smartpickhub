@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET AMENDMENT — 12,527 (after electric-bike batches)
+
+Current verified state:
+- **7,033 / 12,527** accepted exact-normalized unique candidates.
+- UK **3,658**; US **3,375**.
+- Remaining **5,494**.
+- Source index: **6,040 rows / 88 source CSV paths**; 6,033 exact-normalized source uniques, seven known excess US duplicates.
+- Canonical inventory: 1,000 exact-unique UK-context candidates, exact-disjoint from source index.
+- Raw appearances including audit mirrors: **12,717**, not a unique count.
+- Added 20 UK + 20 US electric-bike candidates; category absent from prior index and exact-dedupe clean.
+
+The active target is a candidate phrase inventory, not a page count. Semantic clustering, market-specific SERP qualification, measured demand, editorial routing, verified product/model/affiliate mapping and final site QA remain required before launch review. No production changes without explicit owner approval.
+
+---
+
 # LATEST OWNER TARGET AMENDMENT — 12,527 (after workshop air-compressor batches)
 
 Current verified state:
