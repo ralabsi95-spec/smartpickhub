@@ -102,3 +102,6 @@ The repository-wide accounting above is preserved. A separate 60-record conventi
 - The new candidates are conventional walk-behind/riding mowers, not robotic mowers. Exact uniqueness does not prove semantic/SERP uniqueness; that gate remains open.
 - Updated 10,000 target gap: **3,157** (UK 1,437; US 1,720). The 12,467 raw-appearance explanation above remains historically correct for the pre-batch checkpoint; do not add the audit mirrors again.
 - Research-only changes. No source files were rewritten, no original IDs were changed, and no guide/product/publication/production/Cloudflare/DNS/deployment/indexing state was touched.
+
+
+**Updated raw-appearance counter after this batch:** 5,850 current source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit-chunk rows = **12,527 raw appearances**. The 5,677 audit rows remain mirrors; exact-normalized unique candidate total is **6,843**.
