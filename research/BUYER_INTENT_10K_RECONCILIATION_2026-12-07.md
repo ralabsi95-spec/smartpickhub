@@ -1,5 +1,25 @@
 
 
+## Latest checkpoint after UK/US workshop air-compressor batches — 8 December 2026
+
+| Measure | UK | US | Total |
+|---|---:|---:|---:|
+| Source index rows | 2,638 | 3,362 | **6,000** |
+| Exact-normalized source unique | 2,638 | 3,355 | **5,993** |
+| Known excess exact duplicates | 0 | 7 | **7** |
+| Canonical inventory | 1,000 | 0 | **1,000** |
+| **Accepted unique programme inventory** | **3,638** | **3,355** | **6,993** |
+
+- Active owner target: **12,527**; remaining **5,534**.
+- Raw appearances including historical audit mirrors: **12,677** (6,000 + 1,000 + 5,677).
+- Source index: **6,000 rows / 86 source CSV paths**.
+- Added UK and US workshop air-compressor batches: 15 each, IDs `UK-AC-001..015` and `US-AC-001..015`.
+- Zero exact-normalized collisions against the prior 5,970-row index and within the 30-record batch.
+- Existing four US portable tyre-inflator phrases were retained; the new batch covers workshop/garage pneumatic-tool tasks and excludes tyre-inflator-only intent.
+- Evidence note: `BUYER_INTENT_UK_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.md`.
+- Candidate-only. Semantic/SERP, demand and editorial qualification remain separate pending gates.
+
+
 ## Latest checkpoint after US specialist sewing-equipment batch — 8 December 2026
 
 The active owner target is **12,527** exact-normalized unique candidates, replacing the former 10,000 total target.
