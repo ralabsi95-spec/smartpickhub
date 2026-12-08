@@ -1,17 +1,17 @@
 # SmartPickHub — buyer-intent continuation handoff
 
-**Checkpoint:** 8 December 2026, after dishwasher batch 01  
+**Checkpoint:** 8 December 2026, after hobs/cooktops batch 01  
 **Repository:** `ralabsi95-spec/smartpickhub`  
 **Only approved working branch:** `research/buyer-intent-1000-batch-01`  
 **Production:** do not modify, publish, merge, deploy or change domain/SEO settings without explicit owner approval.
 
 ## 1. Current authoritative counts
 - Target: **12,527** exact-normalized unique candidate phrases across UK and US.
-- Active source index: **6,400 rows**, **98 source CSV paths**.
-- Source unique: **6,393** (UK **2,838**, US **3,555**); seven previously known excess US duplicate records are excluded by the canonical duplicate-decision ledger.
+- Active source index: **6,460 rows**, **100 source CSV paths**.
+- Source unique: **6,453** (UK **2,868**, US **3,585**); seven previously known excess US duplicate records are excluded by the canonical duplicate-decision ledger.
 - Separate canonical inventory: **1,000 UK-context phrases**, with zero exact overlap with source index.
-- Programme inventory: **7,393 / 12,527** (UK **3,838**, US **3,555**); **5,134 remaining** (59.02%).
-- Latest addition: 30 UK + 30 US dishwasher candidates; zero exact-normalized collisions against prior source index, canonical inventory and within batch.
+- Programme inventory: **7,453 / 12,527** (UK **3,868**, US **3,585**); **5,074 remaining** (${rate}%).
+- Latest addition: 30 UK + 30 US hob/cooktop candidates; zero exact-normalized collisions against prior source index, canonical inventory and within batch.
 
 ## 2. Read these files first, in this order
 1. `AGENT_HANDOFF.md` — latest checkpoint at the top; historical checkpoints follow.
@@ -23,6 +23,7 @@
 7. Latest batch notes: `research/BUYER_INTENT_UK_US_MICROWAVES_BATCH_01.md`, `research/BUYER_INTENT_UK_US_CLOTHES_DRYERS_BATCH_01.md`, `research/BUYER_INTENT_UK_US_AIR_FRYERS_BATCH_01.md`, and `research/BUYER_INTENT_UK_US_ICE_MAKERS_BATCH_01.md`.
 
 ## 3. Important state and closed work
+- Hobs/cooktops: 30 UK + 30 US saved and counted (batch 01); UK uses “hob”, US uses “cooktop”. Do not recreate these candidates.
 - Dishwashers: 30 UK + 30 US saved and counted (batch 01); do not recreate these candidates.
 - Ice makers: 30 UK + 30 US saved and counted.
 - Air fryers: 40 UK + 40 US saved and counted.
@@ -34,7 +35,7 @@
 - Historical mirrors/raw appearances are not additive unique inventory. Never count them as new phrases.
 
 ## 4. Candidate status — do not overstate readiness
-Keep the stages distinct: (a) normalized exact-unique candidate; (b) evidence-backed candidate; (c) search-demand and SERP validated; (d) semantic qualified and grouped; (e) product/model/SKU/ASIN verified; (f) page drafted and QA passed; (g) owner approved for publication. Current 7,393 total is programme candidate inventory, **not** 7,333 publish-ready pages. No search volume, CPC, difficulty, ASIN validation or publication approval is implied by exact dedupe.
+Keep the stages distinct: (a) normalized exact-unique candidate; (b) evidence-backed candidate; (c) search-demand and SERP validated; (d) semantic qualified and grouped; (e) product/model/SKU/ASIN verified; (f) page drafted and QA passed; (g) owner approved for publication. Current 7,453 total is programme candidate inventory, **not** 7,333 publish-ready pages. No search volume, CPC, difficulty, ASIN validation or publication approval is implied by exact dedupe.
 
 ## 5. Required process for the next agent
 1. Fetch latest file contents and blob SHAs from the exact branch before editing; never use stale SHA values.
@@ -50,9 +51,20 @@ Keep the stages distinct: (a) normalized exact-unique candidate; (b) evidence-ba
 At this checkpoint, root paths `PROJECT_STATUS_DASHBOARD.md` and `TASK_TRACKER.md` returned GitHub 404 on the approved branch. Do not assume they exist, recreate them under guessed paths, or treat their absence as project failure. Search the branch tree / repo for renamed equivalents if the relevant listing/search capability is available; otherwise maintain the canonical progress checkpoint in this file, `AGENT_HANDOFF.md`, and `MASTER_PROJECT.md`.
 
 ## 7. Next action
-Continue expanding unique, evidence-backed UK/US candidate inventory toward 12,527, prioritizing categories absent from the full source index. Current remaining gap: **5,134**. Next, audit another demonstrably sparse category from the full index and canonical inventory (for example, built-in cooking appliances or compact laundry niches), checking synonyms and market-specific terminology before selecting it. Do not repeat any category already represented.
+Continue expanding unique, evidence-backed UK/US candidate inventory toward 12,527, prioritizing categories absent from the full source index. Current remaining gap: **5,074**. Next, audit a different category with a confirmed full-index gap (for example, wall ovens/ranges or specialist coffee machines), including synonyms and both markets' terminology before drafting. Do not repeat any category already represented.
 
 ## 8. Latest batch files
+- UK: `research/BUYER_INTENT_UK_HOBS_BATCH_01.csv`
+- US: `research/BUYER_INTENT_US_COOKTOPS_BATCH_01.csv`
+- Evidence: `research/BUYER_INTENT_UK_US_HOBS_COOKTOPS_BATCH_01.md`
+
+### Previous batch files (dishwashers)
+- UK: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv`
+- US: `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`
+- Evidence: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`
+
+### Earlier batch files (microwaves)
+
 - UK: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv`
 - US: `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`
 - Evidence: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`
