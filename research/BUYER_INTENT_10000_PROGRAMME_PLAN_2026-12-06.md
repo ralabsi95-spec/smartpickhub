@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET AMENDMENT — 12,527 (after workshop air-compressor batches)
+
+Current verified state:
+- **6,993 / 12,527** accepted exact-normalized unique candidates.
+- UK **3,638**; US **3,355**.
+- Remaining **5,534**.
+- Source index: **6,000 rows / 86 source CSV paths**; 5,993 exact-normalized source uniques, seven known excess US duplicates.
+- Canonical inventory: 1,000 exact-unique UK-context candidates, exact-disjoint from source index.
+- Raw appearances including audit mirrors: **12,677**, not a unique count.
+- New workshop air-compressor batch: 15 UK + 15 US, exact-dedupe clean; tyre-inflator-only intents excluded.
+
+The active target remains a phrase inventory, not a page count. Semantic clustering, market-specific SERP qualification, measured demand, editorial routing, verified product/model/affiliate mapping and final site QA remain required before launch review. No production changes without explicit owner approval.
+
+---
+
 # LATEST OWNER TARGET AMENDMENT — 12,527 (8 December 2026)
 
 The active completion target is **12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The previous 5,000-per-market split is historical context only.
