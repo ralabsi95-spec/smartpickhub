@@ -1,3 +1,28 @@
+
+
+## Owner target amendment and verified checkpoint — 8 December 2026, 10:53 UTC
+
+The owner has superseded the former 10,000 total target with **12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. The former 5,000-per-market allocation is retained only as historical planning context; no unsupported equal split is imposed on the new total.
+
+### Updated inventory after UK sewing-equipment batch 01
+
+| Measure | UK | US | Total |
+|---|---:|---:|---:|
+| Source index rows | 2,623 | 3,317 | **5,940** |
+| Exact-normalized source unique | 2,623 | 3,310 | **5,933** |
+| Known excess exact-duplicate rows | 0 | 7 | **7** |
+| Canonical inventory | 1,000 | 0 | **1,000** |
+| **Accepted unique programme inventory** | **3,623** | **3,310** | **6,933** |
+
+- New target: **12,527**.
+- Remaining unique candidates: **5,594**.
+- Raw appearances including the 5,677 historical audit mirrors: **12,617**. The mirrors are not additive unique phrases.
+- Current index contains **5,940 rows across 83 source CSV paths**.
+- Added 30 UK candidates (`UK-SW-001..030`) in `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.csv`; exact-normalized collisions against the prior 5,910-row index: **0**; within-batch collisions: **0**.
+- Batch evidence and scope: `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md`.
+- The seven known US exact-duplicate excess rows remain excluded from accepted unique count under the existing canonical duplicate decisions; source provenance is preserved.
+- All new candidates remain research-only. Semantic/SERP qualification, measured demand, editorial approval and page routing are not implied by exact uniqueness.
+- No production, website, product, guide, publication, deployment or indexing change occurred.
 # 10,000 Buyer-Intent Programme — Exact Inventory Reconciliation (7 December 2026)
 
 **Branch:** `research/buyer-intent-1000-batch-01`  
