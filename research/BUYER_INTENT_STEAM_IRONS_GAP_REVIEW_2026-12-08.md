@@ -2,7 +2,7 @@
 
 **Date:** 8 December 2026  
 **Branch:** `research/buyer-intent-1000-batch-01`  
-**Status:** provisional source-index gap; not an approved phrase batch, guide or product set
+**Status:** gap confirmed across both inventory layers; 60 research candidates added, not approved pages or products
 
 ## 1. Scope checked
 
@@ -48,11 +48,11 @@ If the canonical check confirms a genuine gap, potential intent dimensions to ev
 
 Do not automatically create separate pages for each feature or product type. SERP overlap and the 241/241 closed semantic review must be respected; this is new candidate research, not a reason to reopen completed reviews.
 
-## 4. Blocking verification gate
+## 4. Cross-layer verification completed
 
-The path and format of the separate 1,000-phrase canonical inventory and its duplicate-decision ledger are not identified in the current handoff. Therefore the zero-match finding above applies **only to the 6,940-row source working index**. It is not proof of zero coverage across both inventory layers.
+Located and fetched `research/BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` (1,000 rows / 1,000 exact-normalized unique) and `research/BUYER_INTENT_HISTORICAL_DUPLICATE_CANONICAL_DECISIONS_2026-12-06.csv` (7 historical US alias decisions). The steam-iron phrase family returned zero matches in both the 6,940-row pre-addition source index and the canonical inventory. Exact-normalized collisions against both layers and within the new batch were zero.
 
-**Do not generate, import or append a steam-iron phrase batch until the canonical 1,000-phrase inventory and duplicate-decision ledger are located and checked using the established normalization.**
+The resulting 60-candidate UK/US batch is documented in `research/BUYER_INTENT_UK_US_STEAM_IRONS_BATCH_01.md`; it is research-only and is not page/product approval.
 
 ## 5. Non-actions
 
