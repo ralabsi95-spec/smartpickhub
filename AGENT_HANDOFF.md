@@ -2856,3 +2856,8 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Candidate count remains 6,783 / 10,000 (UK 3,533; US 3,250); semantic review 241/241 and SERP proxy groups 19/19 remain closed. No new phrases added.
 - No build/tests/CI, PR/merge, production deployment, DNS, Cloudflare, preview or indexing action was performed.
 - Next: proceed to Cabin Luggage UK retailer/Amazon identity checks only, without repeating existing manufacturer specs or airline policy review. Preserve all draft statuses until owner approval.
+
+# Raw appearance counter after 8 December batch
+
+- After adding 60 new source records, raw appearances across the three tracked layers are **12,527** (5,850 current index rows + 1,000 canonical rows + 5,677 historical audit rows). Unique exact-normalized candidate count is **6,843**; the 5,677 audit rows are mirrors, not additive candidates.
+
