@@ -50,3 +50,37 @@ The current repository source census does **not** contain another 3,217 already-
 New candidates must be sourced into traceable batch CSVs, assigned stable IDs, checked against the existing 6,783 accepted inventory and each other, and kept at candidate/research status until evidence review. Do not inflate the total with audit mirrors, duplicate aliases, synthetic wording permutations, or unsupported keyword metrics.
 
 **Disposition:** 6,783/10,000 reconciled; 3,217 genuinely missing. This reconciliation is complete; the 10,000 target itself is not complete.
+
+
+## Repository-wide file-tree revalidation — 8 December 2026
+
+The owner correctly recalled that the repository contains more than 11,000 phrase-record appearances. A fresh inventory of the active research branch clarifies why that figure is larger than the unique-candidate counter.
+
+### Files and overlapping representations checked
+- The repository root contains the project source, documentation and the dedicated `research/` directory; the research directory listing contains **287 entries**, including **133 CSV files**.
+- The current source index contains **5,790 data rows** and references **78 distinct phrase-source CSV paths**. Re-parsing the index confirms UK 2,533 rows / 2,533 exact-normalized unique and US 3,257 rows / 3,250 exact-normalized unique.
+- The separate `BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` contains **1,000 records**. The candidate census records zero exact-normalized overlap with the 78 current phrase-source CSVs; these 1,000 records are therefore additive to the source-batch unique count.
+- The nine `research/audit_chunks/BUYER_INTENT_AUDIT_CHUNK_*.csv` files contain **5,677 historical audit rows**: 4,677 source-batch records already represented in current source files plus the same 1,000 canonical-inventory records. They are a historical mirror, not a new phrase set.
+- The UK and US phrase-guide routing exports contain **2,610 + 3,067 = 5,677 rows**, a derived routing view of that earlier 5,677-record snapshot. The 678-row unmapped-routing review is a subset of the routing export, not additional phrases.
+- Other CSVs in the research directory include semantic-pair queues, duplicate ledgers, SERP capture/proxy worksheets, routing reviews and coverage registers. These are audit/qualification derivatives and are not additive phrase sources.
+
+### Correct interpretation of the >11,000 figure
+The documented raw-appearance arithmetic is:
+
+| Representation | Rows / appearances | Additive unique phrases? |
+|---|---:|---|
+| Current 78 phrase-source CSVs (working index) | 5,790 | Yes, after 7 exact duplicate excess rows: 5,783 |
+| Separate canonical inventory | 1,000 | Yes: 1,000 |
+| Historical audit chunks | 5,677 | No; mirrors 4,677 source records + 1,000 canonical records |
+| **Raw appearances across these three layers** | **12,467** | **Not 12,467 unique phrases** |
+
+Thus the owner's recollection of **more than 11,000 appearances is correct**. The current exact-normalized unique candidate corpus remains **6,783** (UK 3,533; US 3,250), because the historical audit chunks repeat earlier source records. The routing exports and unmapped review repeat the same material again and must also not be added to the total.
+
+### Validation and limitations
+- Independently re-parsed the 5,790-row working index: 78 distinct source paths, 5,783 exact-normalized unique phrases, seven duplicate groups / seven excess rows (all US).
+- Re-parsed the 1,000-row canonical inventory: 1,000 rows; the existing census records zero exact overlap with the 78 source-batch set.
+- Rechecked the repository research-directory listing, the full candidate-source census, routing exports, unmapped review, audit-chunk manifest, current programme plan, root `MASTER_PROJECT.md`, and `AGENT_HANDOFF.md` count history.
+- The old 4,827-versus-4,677 / 150-row historical census discrepancy remains an explicitly documented historical discrepancy; it is not evidence that 150 source phrases are currently missing, and no unverified rows were added.
+- No phrase/source file, ID, guide, product, publication state or production setting was changed. This update only clarifies the repository-wide accounting and preserves the owner's >11,000 raw-appearance figure.
+
+**Disposition:** 12,467 documented raw appearances; 6,783 exact-normalized unique candidates; 3,217 more exact-normalized unique candidates required to reach the defined 10,000 target. Semantic distinctness, measured demand and final SERP qualification remain separate gates.
