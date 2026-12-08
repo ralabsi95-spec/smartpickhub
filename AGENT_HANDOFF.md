@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after clothes-dryer batch)
+
+Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: 6,260 rows, 94 distinct source CSV paths.
+- Exact-normalized source unique: 6,253 (UK 2,768, US 3,485); seven known excess US duplicates remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context unique phrases, zero exact overlap.
+- Programme candidate inventory: 7,253 / 12,527 (UK 3,768, US 3,485); 5,274 remaining.
+- New batch: 40 UK tumble-dryer + 40 US clothes-dryer candidates (`UK-TD-001..040`, `US-CD-001..040`); zero exact-normalized collisions against prior source index, canonical inventory and internally.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_CLOTHES_DRYERS_BATCH_01.md`.
+- Candidate-only: no demand metrics, complete semantic/SERP qualification, model/ASIN verification or page approval claimed. No production changes.
+- Continue only on `research/buyer-intent-1000-batch-01`. Closed 241/241 semantic-pair and 19/19 SERP-proxy reviews must not be repeated.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after air-fryer batch)
 
 Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
