@@ -1,3 +1,39 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after workshop air-compressor batches)
+
+**Active target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The old 10k / 5k-per-market figures are historical only.
+
+## Verified inventory
+
+- Source index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` — **6,000 rows**, **86 distinct source CSV paths**.
+- Exact-normalized source unique phrases: **5,993** (UK **2,638**, US **3,355**); seven known excess US duplicate rows remain excluded through the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000** exact-unique UK-context phrases; zero exact overlap with source index.
+- **Accepted programme inventory: 6,993 / 12,527** (UK **3,638**, US **3,355**).
+- **Remaining to target: 5,534**.
+- Raw appearances including historical audit mirrors: **12,677** (6,000 + 1,000 + 5,677); mirrors and route exports are not additive unique phrases.
+
+## New work since the last checkpoint
+
+- UK sewing equipment: 30 (`UK-SW-001..030`).
+- US specialist sewing equipment: 30 (`US-SE-001..030`).
+- UK workshop air compressors: 15 (`UK-AC-001..015`).
+- US workshop air compressors: 15 (`US-AC-001..015`).
+- Air-compressor scope excludes tyre-inflator-only queries already represented in the US portable inflator cluster.
+- Both new 15+15 air-compressor batches passed exact-normalized checks against the prior 5,970-row index and internally: zero exact collisions.
+- All 90 new records across the three families remain candidate-only. Semantic/SERP qualification, measured demand, editorial routing, product/model verification and publication approval are pending.
+
+Files:
+- `research/BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.csv` + evidence note.
+- `research/BUYER_INTENT_US_SPECIALIST_SEWING_EQUIPMENT_BATCH_01.csv` + evidence note.
+- `research/BUYER_INTENT_UK_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`
+- `research/BUYER_INTENT_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`
+- `research/BUYER_INTENT_UK_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.md`
+
+## Next actions
+
+Continue only on `research/buyer-intent-1000-batch-01`. Select new product families from the current index and source inventory, not phrase permutations. Preserve provenance and record duplicate/rejected dispositions without deleting source evidence. Keep candidate count separate from qualified intents, measured demand and approved pages. Do not change production, website pages/products, deployment, Cloudflare, DNS, indexing, CI, PR/merge or publication without explicit owner approval. Do not redo closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after US specialist sewing batch)
 
 **Active owner target: 12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The old 10k / 5k-per-market figures are historical milestones only; do not impose a new equal market split.
