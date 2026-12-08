@@ -1,3 +1,19 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after floorcare batch 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,760 rows**, **112 distinct source CSV paths**.
+- Exact-normalized source unique: **6,753** (UK **2,988**, US **3,765**); seven known excess US duplicate rows remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000 UK-context unique phrases**, zero exact overlap with the updated source index.
+- Programme candidate inventory: **7,753 / 12,527 (61.89%)** (UK **3,988**, US **3,765**); **4,774 remaining**.
+- New additions: **120** (UK 60: robot vacuums 30, carpet/spot cleaners 15, hard-floor washers 15; US same split).
+- Exact-normalized collisions against prior 6,640-row source index: **0**; against 1,000-row canonical inventory: **0**; within six new batches: **0**.
+- Evidence note: `research/BUYER_INTENT_UK_US_FLOORCARE_BATCH_01.md`; six source CSVs listed there.
+- Candidate-only: no search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Active branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after ventilation and cooker-hood batches 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
