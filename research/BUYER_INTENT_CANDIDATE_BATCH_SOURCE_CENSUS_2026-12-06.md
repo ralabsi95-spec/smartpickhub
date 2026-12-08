@@ -184,3 +184,11 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Source index now contains **6,180 rows** across **92 source CSV paths**. Exact-normalized source unique: **6,173** (UK **2,728**, US **3,445**); seven previously known duplicate excess rows remain excluded.
 - Programme candidate inventory: **7,173 / 12,527** (UK **3,728**, US **3,445**); remaining **5,354**.
 - Candidate-only status. No search metrics, completed semantic/SERP qualification, product/ASIN verification or publication approval implied. No production changes.
+
+
+## Superseding source-census update — 8 December 2026 (UK/US clothes dryers)
+- Added 40 UK tumble-dryer and 40 US clothes-dryer candidates in `BUYER_INTENT_UK_TUMBLE_DRYERS_BATCH_01.csv` and `BUYER_INTENT_US_CLOTHES_DRYERS_BATCH_01.csv`; evidence and QA in `BUYER_INTENT_UK_US_CLOTHES_DRYERS_BATCH_01.md`.
+- All 80 screened against the complete 6,180-row active index, separate 1,000-row canonical inventory and internally: zero exact-normalized collisions.
+- Source index: **6,260 rows**, **94 distinct source CSV paths**. Exact-normalized source unique: **6,253** (UK **2,768**, US **3,485**); seven known excess US duplicate rows remain excluded by the canonical duplicate ledger.
+- Programme candidate inventory: **7,253 / 12,527** (UK **3,768**, US **3,485**); **5,274 remaining**.
+- Candidate-only status. Search metrics, semantic/SERP qualification, model/ASIN verification and page approval remain separate gates. No production changes.
