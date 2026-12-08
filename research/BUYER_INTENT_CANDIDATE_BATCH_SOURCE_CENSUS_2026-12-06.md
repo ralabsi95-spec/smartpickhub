@@ -100,3 +100,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Source index now contains **5,850 rows** across **80 distinct phrase-source CSV paths**. Exact-normalized source-batch unique count is **5,843** (UK **2,563**; US **3,280**), retaining the same seven known US duplicate excess rows.
 - The separate canonical inventory remains 1,000 unique phrases with zero exact overlap; programme candidate total is now **6,843 / 10,000** (UK **3,563 / 5,000**; US **3,280 / 5,000**). Remaining exact-normalized candidate gap: **3,157** (UK **1,437**; US **1,720**).
 - Candidate-only status: exact-text screening is complete for this batch; semantic distinctness, controlled SERP validation, measured demand and editorial/page approval remain pending. No old source row, ID, audit chunk, guide, product or production state was changed.
+
+
+## Superseding source-census update — 8 December 2026 (home treadmills)
+- Added `BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv` (30 records, `UK-TM-001..030`) and `BUYER_INTENT_US_TREADMILLS_BATCH_01.csv` (30 records, `US-TM-001..030`). Evidence and scope boundaries: `BUYER_INTENT_UK_US_TREADMILLS_BATCH_01.md`.
+- Treadmill family was absent from the prior source-index scan (no treadmill, running-machine, exercise-bike, rowing-machine or elliptical phrase hits). Walking-pad-only phrases were excluded.
+- All 60 new phrases passed exact-normalized screening against the prior 5,850-row index and within this batch; zero exact collisions.
+- Source index now has **5,910 rows** across **82 distinct phrase-source CSV paths**. Exact-normalized source-batch unique total is **5,903** (UK **2,593**; US **3,310**), retaining seven known US duplicate excess rows.
+- Separate canonical inventory remains 1,000 unique, zero exact overlap. Programme total: **6,903 / 10,000** (UK **3,593 / 5,000**; US **3,310 / 5,000**). Remaining: **3,097** (UK **1,407**; US **1,690**).
+- Research-only candidate state. Semantic distinctness, controlled SERP validation, demand metrics and editorial/page approval remain open. No old source rows/IDs, guides, products, publication states or production settings changed.
