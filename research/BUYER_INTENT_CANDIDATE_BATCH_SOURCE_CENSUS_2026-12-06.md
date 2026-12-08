@@ -91,3 +91,12 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 - Updated source arithmetic: **5,790 batch-source rows**, **5,783 exact-normalized unique batch-source phrases** (the prior seven known cross-source duplicate groups remain unchanged); plus **1,000** canonical inventory phrases with zero exact overlap = **6,783 unique candidates**.
 - Market totals: UK **3,533**, US **3,250**. Audit chunks remain a historical snapshot and were not rewritten; the new 63 records are additional to the 1,050 newer batch rows previously absent from those chunks.
 - This is exact-text reconciliation only. It does not claim semantic uniqueness, measured search demand, Google SERP validation, qualified intent clusters or page approvals. The 241/241 semantic review is not reopened by this batch; new phrases remain unqualified research candidates.
+
+
+## Superseding source-census update — 8 December 2026 (conventional lawn mowers)
+- Added two market-specific phrase-source files: `BUYER_INTENT_UK_LAWN_MOWERS_BATCH_01.csv` (30 rows, `UK-LM-001..030`) and `BUYER_INTENT_US_LAWN_MOWERS_BATCH_01.csv` (30 rows, `US-LM-001..030`). Evidence and taxonomy rationale are in `BUYER_INTENT_UK_US_LAWN_MOWERS_BATCH_01.md`.
+- Category boundary: conventional walk-behind and riding lawn mowers only; existing robotic lawn mower candidates were excluded from this new batch.
+- All 60 phrases passed exact-normalized collision screening against the prior 5,790-row index and within the new batch; zero exact collisions.
+- Source index now contains **5,850 rows** across **80 distinct phrase-source CSV paths**. Exact-normalized source-batch unique count is **5,843** (UK **2,563**; US **3,280**), retaining the same seven known US duplicate excess rows.
+- The separate canonical inventory remains 1,000 unique phrases with zero exact overlap; programme candidate total is now **6,843 / 10,000** (UK **3,563 / 5,000**; US **3,280 / 5,000**). Remaining exact-normalized candidate gap: **3,157** (UK **1,437**; US **1,720**).
+- Candidate-only status: exact-text screening is complete for this batch; semantic distinctness, controlled SERP validation, measured demand and editorial/page approval remain pending. No old source row, ID, audit chunk, guide, product or production state was changed.
