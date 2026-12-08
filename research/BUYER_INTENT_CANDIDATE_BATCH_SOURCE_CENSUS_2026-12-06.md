@@ -1,3 +1,19 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after ventilation and cooker-hood batches 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,640 rows**, **106 distinct source CSV paths**.
+- Exact-normalized source unique: **6,633** (UK **2,928**, US **3,705**); seven known excess US duplicate rows remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000 UK-context unique phrases**, zero exact overlap with the updated source index.
+- Programme candidate inventory: **7,633 / 12,527 (60.93%)** (UK **3,928**, US **3,705**); **4,894 remaining**.
+- New additions: **120** (UK 30 cooker hoods; US 30 range hoods, 30 whole-home ERV/HRV ventilation, 30 spot exhaust fans).
+- Exact-normalized collisions against the prior 6,520-row source index: **0**; against the 1,000-row canonical inventory: **0**; within all four new batches: **0**.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_VENTILATION_AND_HOODS_BATCH_01.md`; source CSVs listed in that note.
+- Candidate-only: no measured search volume, CPC, difficulty, complete SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Only approved working branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST CENSUS RECONCILIATION — 8 December 2026 (after built-in ovens batch 01)
 
 - Active normalized source index: **6,520 rows** across **102 distinct source CSV paths**.
