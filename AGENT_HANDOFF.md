@@ -1,4 +1,16 @@
 
+# Owner correction / repository-wide phrase-count revalidation — 8 December 2026
+
+- Owner correctly recalled that SmartPickHub contains more than 11,000 buyer-intent phrase-record appearances. A fresh research-tree audit confirms **12,467 raw appearances** across three overlapping layers: 5,790 current source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit-chunk rows.
+- The 5,677 audit-chunk rows are mirrors of 4,677 earlier source records plus the same 1,000 canonical-inventory records. UK/US phrase-guide routing exports (2,610 + 3,067 = 5,677) and the 678-row unmapped review are derived views of that same earlier corpus, not additional unique candidates.
+- Research directory inventory: 287 entries / 133 CSV files. Current source index: 5,790 rows across 78 distinct phrase-source CSV paths. Independently re-parsed: UK 2,533 rows / 2,533 exact-normalized unique; US 3,257 rows / 3,250 exact-normalized unique; seven duplicate groups / seven excess rows, all US.
+- Separate canonical inventory: 1,000 rows; the current census records zero exact-normalized overlap with the 78 source-batch set. Current unique candidate total therefore remains **6,783** (UK 3,533; US 3,250), not 12,467. Owner's >11,000 recollection is correct for raw appearances, not unique phrases.
+- The previous response's 3,217 gap remains valid under the programme's explicit definition of 10,000 exact-normalized unique candidates. Remaining: UK 1,467; US 1,750. Do not add audit chunks, routing exports, unmapped review, semantic pairs, duplicate ledgers or SERP worksheets as new phrases.
+- The old 4,827-versus-4,677 / 150-row historical census discrepancy remains unresolved and documented; do not fabricate or restore 150 records without provenance.
+- Detailed file scope and arithmetic appended to `research/BUYER_INTENT_10K_RECONCILIATION_2026-12-07.md`. This session made documentation-only changes on this research branch; no source phrase files/IDs, guides, products, production/main, CI, deployment, Cloudflare, DNS, preview or indexing state changed.
+- Next: continue only with traceable net-new UK/US source research (1,467 UK + 1,750 US), after confirming category gaps against the existing 78 source files. Keep candidate, semantic and SERP qualification statuses distinct.
+
+
 # Owner-priority update — 7 December 2026 (10,000 buyer-intent completion)
 
 - Owner explicitly renewed the priority to finish the 10,000 buyer-intent programme. This supersedes the earlier temporary instruction to pause keyword expansion, but does **not** authorise publication, production changes or fabrication of keyword metrics.
