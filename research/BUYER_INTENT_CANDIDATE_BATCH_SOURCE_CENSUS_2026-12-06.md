@@ -155,3 +155,15 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Added 15 UK + 15 US workshop air-compressor candidates. Existing portable tyre-inflator tasks were excluded from this batch. Exact collisions against the prior index and within batch: zero.
 - Batch files: `BUYER_INTENT_UK_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`, `BUYER_INTENT_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_WORKSHOP_AIR_COMPRESSORS_BATCH_01.md`.
 - All additions remain research candidates; semantic/SERP, demand and editorial gates are pending.
+
+
+## Latest verified source-census checkpoint — after electric-bike batches
+
+- Source index: **6,040 rows / 88 source CSV paths**.
+- Exact-normalized source unique: **6,033** (UK **2,658**, US **3,375**); seven excess US duplicate rows remain dispositioned in the canonical ledger.
+- Canonical inventory: **1,000** unique UK-context phrases, exact-disjoint from the source index.
+- Accepted programme inventory: **7,033 / 12,527** (UK **3,658**, US **3,375**); remaining **5,494**.
+- Raw appearances including historical audit mirrors: **12,717**; not additive unique phrases.
+- Added 20 UK + 20 US electric-bike candidates after confirming zero existing electric-bike category hits in the prior 6,000-row index. Exact collisions against the prior index and within each batch: zero.
+- Batch files: `BUYER_INTENT_UK_ELECTRIC_BIKES_BATCH_01.csv`, `BUYER_INTENT_US_ELECTRIC_BIKES_BATCH_01.csv`; evidence: `BUYER_INTENT_UK_US_ELECTRIC_BIKES_BATCH_01.md`.
+- All additions remain research candidates; semantic/SERP, demand and editorial gates remain pending.
