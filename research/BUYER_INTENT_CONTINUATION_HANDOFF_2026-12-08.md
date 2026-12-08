@@ -10,7 +10,7 @@
 - Active source index: **6,460 rows**, **100 source CSV paths**.
 - Source unique: **6,453** (UK **2,868**, US **3,585**); seven previously known excess US duplicate records are excluded by the canonical duplicate-decision ledger.
 - Separate canonical inventory: **1,000 UK-context phrases**, with zero exact overlap with source index.
-- Programme inventory: **7,453 / 12,527** (UK **3,868**, US **3,585**); **5,074 remaining** (${rate}%).
+- Programme inventory: **7,453 / 12,527** (UK **3,868**, US **3,585**); **5,074 remaining** (**59.50%**).
 - Latest addition: 30 UK + 30 US hob/cooktop candidates; zero exact-normalized collisions against prior source index, canonical inventory and within batch.
 
 ## 2. Read these files first, in this order
@@ -35,7 +35,7 @@
 - Historical mirrors/raw appearances are not additive unique inventory. Never count them as new phrases.
 
 ## 4. Candidate status — do not overstate readiness
-Keep the stages distinct: (a) normalized exact-unique candidate; (b) evidence-backed candidate; (c) search-demand and SERP validated; (d) semantic qualified and grouped; (e) product/model/SKU/ASIN verified; (f) page drafted and QA passed; (g) owner approved for publication. Current 7,453 total is programme candidate inventory, **not** 7,333 publish-ready pages. No search volume, CPC, difficulty, ASIN validation or publication approval is implied by exact dedupe.
+Keep the stages distinct: (a) normalized exact-unique candidate; (b) evidence-backed candidate; (c) search-demand and SERP validated; (d) semantic qualified and grouped; (e) product/model/SKU/ASIN verified; (f) page drafted and QA passed; (g) owner approved for publication. Current 7,453 total is programme candidate inventory, **not** a publish-ready page count. No search volume, CPC, difficulty, ASIN validation or publication approval is implied by exact dedupe.
 
 ## 5. Required process for the next agent
 1. Fetch latest file contents and blob SHAs from the exact branch before editing; never use stale SHA values.
@@ -54,23 +54,12 @@ At this checkpoint, root paths `PROJECT_STATUS_DASHBOARD.md` and `TASK_TRACKER.m
 Continue expanding unique, evidence-backed UK/US candidate inventory toward 12,527, prioritizing categories absent from the full source index. Current remaining gap: **5,074**. Next, audit a different category with a confirmed full-index gap (for example, wall ovens/ranges or specialist coffee machines), including synonyms and both markets' terminology before drafting. Do not repeat any category already represented.
 
 ## 8. Latest batch files
-- UK: `research/BUYER_INTENT_UK_HOBS_BATCH_01.csv`
-- US: `research/BUYER_INTENT_US_COOKTOPS_BATCH_01.csv`
+- UK hobs: `research/BUYER_INTENT_UK_HOBS_BATCH_01.csv`
+- US cooktops: `research/BUYER_INTENT_US_COOKTOPS_BATCH_01.csv`
 - Evidence: `research/BUYER_INTENT_UK_US_HOBS_COOKTOPS_BATCH_01.md`
-
-### Previous batch files (dishwashers)
-- UK: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv`
-- US: `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`
-- Evidence: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`
-
-### Earlier batch files (microwaves)
-
-- UK: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv`
-- US: `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`
-- Evidence: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`
-
-### Previous batch files (microwaves)
-
-- UK: `research/BUYER_INTENT_UK_MICROWAVES_BATCH_01.csv`
-- US: `research/BUYER_INTENT_US_MICROWAVES_BATCH_01.csv`
-- Evidence: `research/BUYER_INTENT_UK_US_MICROWAVES_BATCH_01.md`
+- UK dishwashers: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv`
+- US dishwashers: `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`
+- Dishwasher evidence: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`
+- UK microwaves: `research/BUYER_INTENT_UK_MICROWAVES_BATCH_01.csv`
+- US microwaves: `research/BUYER_INTENT_US_MICROWAVES_BATCH_01.csv`
+- Microwave evidence: `research/BUYER_INTENT_UK_US_MICROWAVES_BATCH_01.md`
