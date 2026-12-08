@@ -1,3 +1,15 @@
+
+# SmartPickHub owner update — 8 December 2026 (10k phrase reconciliation and new batch)
+
+- Reconciled the owner's >11,000 recollection against the full research-tree records. The pre-expansion corpus had **12,467 raw appearances** (5,790 current source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit-chunk mirrors). The audit mirrors repeat 4,677 earlier source records plus the same 1,000 canonical rows; route exports and unmapped review are further derived copies. Therefore raw appearances exceed 11k, but the exact-normalized unique candidate count was 6,783.
+- Added 60 new conventional lawn-mower candidates after checking the current 5,790-row index: UK 30, US 30; no exact collisions in the existing corpus or within the batch. Existing robotic lawn-mower research was not repeated or modified. Candidate semantic/SERP qualification remains pending.
+- Updated source index: 5,850 rows across 80 phrase-source paths; 5,843 exact-normalized unique source-batch phrases (UK 2,563; US 3,280) plus 1,000 canonical-inventory phrases = **6,843 / 10,000**. Remaining 3,157 (UK 1,437; US 1,720).
+- New files: `research/BUYER_INTENT_UK_LAWN_MOWERS_BATCH_01.csv`, `research/BUYER_INTENT_US_LAWN_MOWERS_BATCH_01.csv`, and `research/BUYER_INTENT_UK_US_LAWN_MOWERS_BATCH_01.md`. Updated source census, 10k reconciliation and AGENT_HANDOFF.
+- Full raw/unique accounting is detailed in `research/BUYER_INTENT_10K_RECONCILIATION_2026-12-07.md`; latest 60-record batch source evidence is in the companion batch note.
+- Research branch only. No source records deleted/rewritten; no guide/product/publication, production/main, CI, PR/merge, deployment, Cloudflare, DNS, preview or indexing action. The 4,827-vs-4,677 historical 150-row discrepancy remains unresolved and is not fabricated.
+
+---
+
 # SmartPickHub – Master Project
 
 **Repository:** https://github.com/ralabsi95-spec/smartpickhub  
