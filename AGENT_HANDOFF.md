@@ -1,4 +1,17 @@
 
+# Latest authoritative checkpoint — 8 December 2026 (repository-wide reconciliation + lawn mower batch)
+
+- Owner's recollection of >11,000 records was reconciled: **12,467 raw appearances** exist across the pre-expansion source index (5,790), canonical inventory (1,000) and historical audit chunks (5,677). The audit chunks mirror 4,677 source records + the same 1,000 canonical rows; routing exports and unmapped review are derivative copies. The raw >11k figure is real; it is not a unique-phrase count.
+- Repository research directory: 287 entries / 133 CSV files. The source index before expansion represented 78 distinct phrase-source paths and 5,790 rows; exact-normalized unique source phrases 5,783 (UK 2,533; US 3,250), with seven known US duplicate excess rows. Separate canonical inventory: 1,000 unique, zero exact overlap.
+- Added 60 net-new exact-normalized candidates for conventional lawn mowers: UK 30 and US 30. Existing robot-lawn-mower records were preserved and excluded from the new batch. Evidence/taxonomy note: `research/BUYER_INTENT_UK_US_LAWN_MOWERS_BATCH_01.md`.
+- New CSVs: `research/BUYER_INTENT_UK_LAWN_MOWERS_BATCH_01.csv` (`UK-LM-001..030`) and `research/BUYER_INTENT_US_LAWN_MOWERS_BATCH_01.csv` (`US-LM-001..030`). Zero exact collisions against the previous 5,790-row index and zero within the new batch. Semantic distinctness/SERP overlap remains unqualified.
+- Source index now: **5,850 rows / 80 distinct source paths**; exact-normalized source-batch unique 5,843 (UK 2,563; US 3,280). Add canonical 1,000 = **6,843 / 10,000 unique candidates** (UK 3,563; US 3,280). Remaining: **3,157** (UK 1,437; US 1,720).
+- Documentation updated: `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md`, `research/BUYER_INTENT_10K_RECONCILIATION_2026-12-07.md`, and this handoff. Original source records/IDs and historical audit files were preserved.
+- Old 4,827-vs-4,677 / 150-row historical discrepancy remains explicitly unresolved; do not invent or restore rows without source provenance.
+- All work remains on `research/buyer-intent-1000-batch-01`. No guide/product/publication changes, no main/production changes, no tests/CI, PR/merge, deployment, Cloudflare, DNS, preview or indexing action.
+- Next: continue new, source-grounded category batches against the 80 existing phrase-source files; maintain exact dedupe and semantic/SERP qualification as separate gates. Do not redo closed 241/241 semantic pair review or 19/19 proxy groups.
+
+
 # Owner correction / repository-wide phrase-count revalidation — 8 December 2026
 
 - Owner correctly recalled that SmartPickHub contains more than 11,000 buyer-intent phrase-record appearances. A fresh research-tree audit confirms **12,467 raw appearances** across three overlapping layers: 5,790 current source-index rows + 1,000 canonical-inventory rows + 5,677 historical audit-chunk rows.
