@@ -17,7 +17,7 @@ The phrase set covers sonic and oscillating/rotating formats, rechargeable power
 
 ## Evidence and market rationale
 
-The active source census (**6,820 rows**) and separate canonical inventory (**1,000 phrases**) contained no electric-toothbrush, sonic-toothbrush or water-flosser phrase family. This category is distinct from the existing electric-shaver inventory.
+The active source census (**6,880 rows**) and separate canonical inventory (**1,000 phrases**) contained no electric-toothbrush, sonic-toothbrush or water-flosser phrase family. A full cross-layer reconciliation found **7 pre-existing exact overlaps** between the source census and canonical inventory, all in older UK sewing-machine/microwave records; none belong to this new toothbrush batch. This category is distinct from the existing electric-shaver inventory.
 
 **UK sources**
 - The Independent, *8 best electric toothbrushes for a deeper clean, tried and tested*, 19 August 2026; discusses sonic and oscillating formats, sensitive-teeth picks, budget choices and expert input. https://www.independent.co.uk/extras/indybest/gadgets-tech/best-electric-toothbrush-uk-b3034965.html
@@ -35,11 +35,11 @@ Sources are used to identify product-choice dimensions and market vocabulary onl
 
 Normalization: Unicode NFKC, lowercase, curly-apostrophe normalization, ampersand expansion to “and”, punctuation removal and whitespace collapse.
 
-- Prior source census: **6,820 rows**.
+- Prior source census before this batch: **6,820 rows**; updated census: **6,880 rows**.
 - Separate canonical inventory: **1,000 phrases**.
 - Proposed candidates: **60** (UK 30; US 30).
 - Exact collisions with prior source census: **0**.
-- Exact collisions with canonical inventory: **0**.
+- Exact collisions between this new batch and canonical inventory: **0**. (Seven unrelated, pre-existing UK overlaps elsewhere in the full source census were discovered during reconciliation.)
 - Within-batch duplicates: **0**.
 - Accepted additions: **60**.
 
@@ -62,3 +62,8 @@ No existing source record was deleted or rewritten. No product/ASIN, price, revi
 ## Next action
 
 Select another uncovered or underrepresented product family from the live census. Continue to keep candidate inventory separate from SERP-qualified clusters, verified product records, page readiness and publication approval.
+
+
+## Cross-layer reconciliation correction (8 December 2026)
+
+A full exact-normalized join of the complete source census against the canonical inventory found **7 pre-existing overlaps**, all in older UK sewing-machine/microwave entries. These were not introduced by this batch and are not present in either toothbrush CSV. The canonical inventory has 1,000 unique phrases; the combined unique programme total is therefore 6,873 source uniques + 1,000 canonical uniques - 7 overlaps = **7,866**, not 7,873. The seven records remain preserved in both historical layers; they are counted once for programme target progress. No data was deleted.
