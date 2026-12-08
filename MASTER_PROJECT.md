@@ -1,3 +1,19 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-toothbrush batch 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,880 rows**, **116 distinct source CSV paths**.
+- Exact-normalized source unique: **6,873** (UK **3,048**, US **3,825**); seven known excess US duplicate rows remain excluded by the existing duplicate-decision ledger.
+- Separate canonical inventory: **1,000 unique phrases**, zero exact overlap with the updated source index.
+- Programme candidate inventory: **7,873 / 12,527 (62.88%)** (UK **4,048**, US **3,825**); **4,654 remaining**.
+- New additions: **60** (UK 30 electric toothbrushes; US 30 electric toothbrushes).
+- Exact-normalized collisions against prior 6,820-row source census: **0**; against 1,000-row canonical inventory: **0**; within-batch duplicates: **0**.
+- Evidence note: `research/BUYER_INTENT_UK_US_ELECTRIC_TOOTHBRUSHES_BATCH_01.md`; source CSVs listed there.
+- Candidate-only: no measured search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Active branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-blankets batch 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
