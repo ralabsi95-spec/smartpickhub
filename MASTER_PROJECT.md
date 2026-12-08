@@ -1,3 +1,21 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-toothbrush batch 01; cross-layer reconciliation corrected)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,880 rows**, **116 distinct source CSV paths**.
+- Exact-normalized source unique: **6,873** (UK **3,048**, US **3,825**); seven known excess US duplicate rows remain excluded by the existing source duplicate-decision ledger.
+- Separate canonical inventory: **1,000 unique phrases**.
+- Cross-layer reconciliation: **7 pre-existing exact overlaps** between source index and canonical inventory, all UK (five sewing-machine phrases and two microwave phrases). None belongs to the electric-toothbrush batch. These seven must not be counted twice.
+- Combined programme candidate inventory after cross-layer deduplication: **7,866 / 12,527 (62.81%)**; **4,661 remaining** (UK **4,041**, US **3,825**).
+- New additions: **60** (UK 30 electric toothbrushes; US 30 electric toothbrushes).
+- Exact-normalized collisions between new batch and prior source index: **0**; between new batch and canonical inventory: **0**; within-batch duplicates: **0**.
+- Important correction: previous handoff snapshots stated zero cross-layer overlap and therefore overstated the combined programme inventory by **7**. The canonical inventory remains intact; no rows deleted. The overlap ledger is now explicitly noted here and in the batch evidence.
+- Evidence note: `research/BUYER_INTENT_UK_US_ELECTRIC_TOOTHBRUSHES_BATCH_01.md`; source CSVs listed there.
+- Candidate-only: no measured search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Active branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after electric-toothbrush batch 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
