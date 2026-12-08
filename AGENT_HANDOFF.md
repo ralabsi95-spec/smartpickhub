@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after microwave batch)
+
+Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: 6,340 rows, 96 distinct source CSV paths.
+- Exact-normalized source unique: 6,333 (UK 2,808, US 3,525); seven known excess US duplicate rows remain excluded through the canonical duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context unique phrases; zero exact overlap with source index.
+- Programme candidate inventory: 7,333 / 12,527 (UK 3,808, US 3,525); 5,194 remaining.
+- New batch: 40 UK + 40 US microwave candidates (`UK-MW-001..040`, `US-MW-001..040`); zero exact-normalized collisions against prior source index, canonical inventory and internally.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_MICROWAVES_BATCH_01.md`.
+- Candidate-only: no demand metrics, complete semantic/SERP qualification, model/ASIN verification or page approval claimed. No production changes.
+- Continue only on `research/buyer-intent-1000-batch-01`. Do not repeat closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after clothes-dryer batch)
 
 Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
