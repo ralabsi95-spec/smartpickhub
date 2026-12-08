@@ -1,3 +1,20 @@
+# OWNER AMENDMENT — programme target raised to 12,527 (8 December 2026)
+
+The owner has expanded the completion target from 10,000 to **12,527 exact-normalized unique buyer-intent phrase candidates** across the UK and US combined. This amendment supersedes the 10,000 total as the active finish line. Historical 10,000 progress figures and the old 5,000-per-market split remain useful history, but must not be treated as the current target or used to invent a new market allocation.
+
+Latest verified state after UK sewing-equipment batch 01:
+- **6,933 / 12,527** accepted exact-normalized unique candidates.
+- UK **3,623**; US **3,310**.
+- Remaining **5,594**.
+- Source index: **5,940 rows / 83 source CSV paths**; 5,933 exact-normalized unique source phrases and seven known US excess duplicate rows.
+- Canonical inventory: 1,000 unique UK-context phrases, exact-disjoint from the source index.
+- Raw appearances including historical audit mirrors: 12,617; do not count mirrors as unique.
+- New UK sewing equipment batch: 30 candidates, exact-dedupe clean, candidate-only.
+
+Completion still requires separate semantic clustering, country-matched SERP qualification, measured demand where reliable data exists, editorial routing, verified product/model/affiliate mapping and final site QA. **12,527 candidate phrases do not mean 12,527 pages.** Do not publish or alter production without explicit owner approval.
+
+---
+
 # SmartPickHub — 10,000 Buyer-Intent Candidate Programme
 
 **Decision date:** 6 December 2026  
