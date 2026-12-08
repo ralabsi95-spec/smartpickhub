@@ -1,3 +1,20 @@
+# LATEST OWNER TARGET AMENDMENT — 12,527 (8 December 2026)
+
+The active completion target is **12,527 exact-normalized unique buyer-intent candidates** across UK and US combined. This supersedes the former 10,000 total target. The previous 5,000-per-market split is historical context only.
+
+Latest verified state after two specialist sewing-equipment batches:
+- **6,963 / 12,527** accepted exact-normalized unique candidates.
+- UK **3,623**; US **3,340**.
+- Remaining **5,564**.
+- Source index: **5,970 rows / 84 source CSV paths**; 5,963 source uniques, seven known excess US duplicates.
+- Canonical inventory: 1,000 unique UK-context candidates, exact-disjoint from source index.
+- Raw appearances including audit mirrors: 12,647; not an additive unique count.
+- Added UK sewing equipment 30 and US specialist sewing equipment 30; both exact-dedupe clean and candidate-only.
+
+The 12,527 target is a phrase inventory, not a page count. Completion still requires semantic clustering, country-matched SERP qualification, measured demand where reliable data exists, editorial routing, verified product/model/affiliate mapping and final site QA. No publication or production change without explicit owner approval.
+
+---
+
 # OWNER AMENDMENT — programme target raised to 12,527 (8 December 2026)
 
 The owner has expanded the completion target from 10,000 to **12,527 exact-normalized unique buyer-intent phrase candidates** across the UK and US combined. This amendment supersedes the 10,000 total as the active finish line. Historical 10,000 progress figures and the old 5,000-per-market split remain useful history, but must not be treated as the current target or used to invent a new market allocation.
