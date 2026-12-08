@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after air-fryer batch)
+
+Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: 6,180 rows, 92 distinct source CSV paths.
+- Exact-normalized source unique: 6,173 (UK 2,728, US 3,445); seven known excess US duplicates remain excluded through the canonical duplicate-decision ledger.
+- Separate canonical inventory: 1,000 UK-context unique phrases, zero exact overlap.
+- Accepted programme candidate inventory: 7,173 / 12,527 (UK 3,728, US 3,445); 5,354 remaining.
+- New batch: 40 UK + 40 US air-fryer candidates (`UK-AF-001..040`, `US-AF-001..040`), zero exact-normalized collisions against the previous index, canonical inventory and internally.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_AIR_FRYERS_BATCH_01.md`.
+- Candidate-only: no demand metrics, full semantic/SERP qualification, product/ASIN verification or page approval claimed. No production changes.
+- Continue only on `research/buyer-intent-1000-batch-01`. Do not repeat closed 241/241 semantic-pair review or 19/19 SERP-proxy groups.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after household ice-maker batch)
 
 Active target: 12,527 exact-normalized unique buyer-intent candidates.
