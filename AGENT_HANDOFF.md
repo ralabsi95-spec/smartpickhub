@@ -1,3 +1,18 @@
+# Continuation audit — 8 December 2026 (post water-flosser review)
+
+- Verified active research branch: `research/buyer-intent-1000-batch-01`.
+- Verified branch head before this documentation-only checkpoint: `8316e9c015d8aeb75bf052f24438d7c96c74c58c` (water-flosser handoff update).
+- Re-read `AGENT_HANDOFF.md`, `MASTER_PROJECT.md`, `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md`, the source working index, and the electric-toothbrush and water-flosser evidence notes.
+- Re-fetched and parsed `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`: 6,940 rows, 118 source CSV paths; 6,933 exact-normalized unique phrases (UK 3,078; US 3,855), with the seven existing US excess rows handled by the established duplicate-decision ledger.
+- Cross-layer count remains 6,933 + 1,000 - 7 = **7,926 / 12,527 (63.27%)**, with 4,601 remaining. Preserve the seven original overlaps; do not delete source records or count them twice.
+- Confirmed both 8 December oral-care batches exist: electric toothbrushes (60: UK 30 / US 30) and water flossers (60: UK 30 / US 30). Each evidence note reports zero exact-normalized collisions against the pre-batch source index, canonical inventory, and within its batch. All remain research candidates, not approved pages/products.
+- Additional non-mutating coverage probe: the source working index returned zero matches for the tested steam-iron/ironing-system phrase family (steam iron, steam-generator iron, ironing board/system, clothes iron, steam press, rotary iron, pressing station). Existing garment-steamer phrases are present (27 hits), so do not conflate steam irons with garment steamers.
+- **Important gate:** the exact path/format of the separate 1,000-phrase canonical inventory and its duplicate-decision ledger are not identified in the currently accessible handoff. Therefore the steam-iron family is only a *source-index gap candidate*, not a confirmed cross-layer gap. Do not create or append a phrase batch until the canonical inventory is located and checked. Do not repeat the already completed toothbrush, water-flosser, ventilation/hood, floorcare, appliance or other existing batches.
+- No candidate rows, source files, products, pages, guide status, production/main, Cloudflare, DNS, Amazon links, indexing directives, PRs, merges, CI or deployments were changed in this audit. This note is documentation only.
+- Next precise action: locate the authoritative 1,000-phrase canonical inventory and duplicate-decision ledger in this branch; then run the same exact-normalized coverage check for the steam-iron family before deciding whether a new UK/US batch is justified.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after water-flosser batch 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
