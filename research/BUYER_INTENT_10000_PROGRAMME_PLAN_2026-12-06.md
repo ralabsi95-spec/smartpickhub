@@ -505,3 +505,10 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Added 80 exact-new candidates: 40 UK tumble dryers and 40 US clothes dryers, after full index, canonical inventory and internal exact-normalized collision checks; zero collisions.
 - Candidates only; search metrics, full semantic/SERP checks, model/ASIN verification and publication approval remain outstanding.
 - Continue on research/buyer-intent-1000-batch-01; retain source provenance and do not repeat closed review work.
+
+
+## 8 December 2026 — Microwave inventory expansion
+- Candidate inventory: 7,333 / 12,527 (UK 3,808; US 3,525); 5,194 remaining.
+- Added 80 exact-new microwave candidates (40 per market), checked against complete active index, canonical inventory and within batch; zero exact-normalized collisions.
+- Candidate-only; search metrics, semantic/SERP qualification, model/ASIN verification and publication approval remain separate gates.
+- Continue on research/buyer-intent-1000-batch-01; preserve source provenance and closed review work.
