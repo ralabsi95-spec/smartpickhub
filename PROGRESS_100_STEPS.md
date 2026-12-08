@@ -1,16 +1,17 @@
-# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after UK/US steam-irons batch 01)
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after UK/US garden-tillers batch 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
 
 - Active branch: `research/buyer-intent-1000-batch-01`.
-- Source index after addition: **7,000 rows**, **120 distinct source CSV paths**.
-- Exact-normalized source unique: **6,993** (UK **3,108**, US **3,885**); seven known excess US duplicate rows remain governed by the historical duplicate-decision ledger.
+- Source index: **7,060 rows**, **122 distinct source CSV paths**.
+- Exact-normalized source unique: **7,053** (UK **3,138**, US **3,915**); seven known excess US duplicate rows remain governed by the historical duplicate-decision ledger.
 - Separate canonical inventory: **1,000 rows / 1,000 exact-normalized unique phrases**.
-- Source/canonical exact overlap: **7** pre-existing overlaps, all UK (five sewing-machine phrases and two microwave phrases). Preserve source records and do not count overlaps twice.
-- Combined programme candidate inventory: **6,993 + 1,000 - 7 = 7,986 / 12,527 (63.75%)**; **4,541 remaining**.
-- New addition: **60 steam-iron candidates** (UK 30, US 30), IDs `UK-SI-001..030` and `US-SI-001..030`.
-- Dedupe gate: steam-iron phrase family absent from both the 6,940-row pre-addition source index and 1,000-row canonical inventory; 0 exact-normalized collisions against either layer and 0 within-batch duplicates.
-- Evidence: `research/BUYER_INTENT_UK_US_STEAM_IRONS_BATCH_01.md`; CSVs `research/BUYER_INTENT_UK_STEAM_IRONS_BATCH_01.csv` and `research/BUYER_INTENT_US_STEAM_IRONS_BATCH_01.csv`.
+- Source/canonical exact overlap: **7** pre-existing overlaps, all UK (five sewing-machine phrases and two microwave phrases). Preserve all original source records; do not count overlaps twice.
+- Combined programme candidate inventory: **7,053 + 1,000 - 7 = 8,046 / 12,527 (64.23%)**; **4,481 remaining**.
+- Newest addition: **60 garden-tiller/cultivator candidates** (UK 30, US 30), IDs `UK-GT-001..030` and `US-GT-001..030`.
+- Previous addition in this session: **60 steam-iron candidates** (UK 30, US 30), IDs `UK-SI-001..030` and `US-SI-001..030`.
+- Both batches were screened against the complete source census and separate canonical inventory before append; each had 0 exact-normalized collisions against either prior layer and 0 within-batch duplicates.
+- Evidence: `research/BUYER_INTENT_UK_US_GARDEN_TILLERS_BATCH_01.md` and `research/BUYER_INTENT_UK_US_STEAM_IRONS_BATCH_01.md`; corresponding UK/US CSVs are listed in those notes.
 - Candidate-only: no measured search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed.
 - Existing 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed; do not rerun.
 - No canonical inventory row changed. No duplicate/rejected provenance deleted. No production/main, website pages/products, Cloudflare, DNS, indexing directives, Amazon links, CI, PR/merge or deployment changes.
