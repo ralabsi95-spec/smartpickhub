@@ -498,3 +498,10 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 - Added 80 exact-new air-fryer candidates (40 per market) after checking the full active index, canonical inventory and within-batch normalization; zero collisions.
 - Candidate-only; search demand, semantic/SERP qualification, product verification and page approval remain separate gates.
 - Continue on research/buyer-intent-1000-batch-01; preserve provenance and do not repeat closed work.
+
+
+## 8 December 2026 — Clothes-dryer inventory expansion
+- Candidate inventory: 7,253 / 12,527 (UK 3,768; US 3,485); 5,274 remaining.
+- Added 80 exact-new candidates: 40 UK tumble dryers and 40 US clothes dryers, after full index, canonical inventory and internal exact-normalized collision checks; zero collisions.
+- Candidates only; search metrics, full semantic/SERP checks, model/ASIN verification and publication approval remain outstanding.
+- Continue on research/buyer-intent-1000-batch-01; retain source provenance and do not repeat closed review work.
