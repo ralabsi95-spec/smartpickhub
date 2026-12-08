@@ -10,7 +10,7 @@
 - Active source index: **6,520 rows**, **102 source CSV paths**.
 - Source unique: **6,513** (UK **2,898**, US **3,615**); seven previously known excess US duplicate records are excluded by the canonical duplicate-decision ledger.
 - Separate canonical inventory: **1,000 UK-context phrases**, with zero exact overlap with source index.
-- Programme inventory: **7,513 / 12,527** (UK **3,898**, US **3,615**); **5,014 remaining** (**59.99%**).
+- Programme inventory: **7,513 / 12,527** (UK **3,898**, US **3,615**); **5,014 remaining** (**59.97%**).
 - Latest addition: 30 UK + 30 US built-in oven/wall oven candidates; zero exact-normalized collisions against prior source index, canonical inventory and within batch.
 
 ## 2. Read these files first, in this order
