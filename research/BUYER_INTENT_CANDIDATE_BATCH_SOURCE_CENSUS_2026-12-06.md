@@ -114,3 +114,18 @@ Continue with SERP evidence and intent qualification, beginning with high-priori
 ### Raw-appearance counter after the treadmill batch — 8 December 2026
 - Current source-index rows: **5,910**; canonical inventory rows: **1,000**; historical audit mirror rows: **5,677**; total tracked raw appearances: **12,587**.
 - Exact-normalized unique programme candidates: **6,903** (UK 3,593; US 3,310). The 5,677 historical audit rows and derived routing/review exports are not additive.
+
+
+## Owner target amendment and latest verified census — 8 December 2026, 10:53 UTC
+
+The owner increased the programme finish line from 10,000 to **12,527 exact-normalized unique candidates** across the UK and US combined. The former 10,000 milestone remains historical; it is no longer the completion target.
+
+A new UK sewing-equipment batch was added after the source index showed the existing 30 sewing-machine candidates were US-only and the only UK sewing-related hit was a desk-lamp use case. Batch: 30 UK candidates, IDs `UK-SW-001..030`, spanning domestic sewing machines, overlockers, coverstitch and embroidery machines. The source/evidence note is `BUYER_INTENT_UK_SEWING_EQUIPMENT_BATCH_01.md`.
+
+- Current index: **5,940 rows**, **83 source CSV paths**.
+- Exact-normalized source unique: **5,933** (UK **2,623**, US **3,310**); seven known US excess duplicates remain dispositioned in the existing canonical duplicate ledger.
+- Canonical inventory: **1,000** exact-unique UK-context candidates; zero exact overlap with source index.
+- Programme total: **6,933 / 12,527** (UK **3,623**, US **3,310**); remaining **5,594**.
+- Raw appearances including historical audit mirrors: **12,617** (5,940 + 1,000 + 5,677); mirrors are not additive.
+- Dedupe: 0 exact collisions against the previous 5,910 source-index rows and 0 within the new 30-record batch.
+- Status: research candidates only; semantic/SERP, measured-demand and editorial gates remain open. No production or publication change.
