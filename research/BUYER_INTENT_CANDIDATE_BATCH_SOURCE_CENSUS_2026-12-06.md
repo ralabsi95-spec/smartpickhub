@@ -192,3 +192,11 @@ The owner target is now **12,527** accepted exact-normalized unique candidates (
 - Source index: **6,260 rows**, **94 distinct source CSV paths**. Exact-normalized source unique: **6,253** (UK **2,768**, US **3,485**); seven known excess US duplicate rows remain excluded by the canonical duplicate ledger.
 - Programme candidate inventory: **7,253 / 12,527** (UK **3,768**, US **3,485**); **5,274 remaining**.
 - Candidate-only status. Search metrics, semantic/SERP qualification, model/ASIN verification and page approval remain separate gates. No production changes.
+
+
+## Superseding source-census update — 8 December 2026 (UK/US microwaves)
+- Added 40 UK and 40 US microwave candidates in `BUYER_INTENT_UK_MICROWAVES_BATCH_01.csv` and `BUYER_INTENT_US_MICROWAVES_BATCH_01.csv`; evidence and QA in `BUYER_INTENT_UK_US_MICROWAVES_BATCH_01.md`.
+- All 80 screened against the complete 6,260-row active source index, separate 1,000-row canonical inventory and internally: zero exact-normalized collisions.
+- Source index: **6,340 rows**, **96 distinct source CSV paths**. Exact-normalized source unique: **6,333** (UK **2,808**, US **3,525**); seven known excess US duplicates remain excluded by canonical duplicate ledger.
+- Programme candidate inventory: **7,333 / 12,527** (UK **3,808**, US **3,525**); **5,194 remaining**.
+- Candidate-only; demand metrics, full semantic/SERP qualification, product/ASIN verification and page approval remain separate gates. No production changes.
