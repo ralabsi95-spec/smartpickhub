@@ -1,3 +1,18 @@
+# LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after dishwasher batch 01)
+
+Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
+
+- Source index: **6,400 rows**, **98 distinct source CSV paths**.
+- Exact-normalized source unique: **6,393** (UK **2,838**, US **3,555**); seven known excess US duplicate rows remain excluded by the canonical duplicate-decision ledger.
+- Separate canonical inventory: **1,000 UK-context unique phrases**, zero exact overlap with source index.
+- Programme candidate inventory: **7,393 / 12,527** (UK **3,838**, US **3,555**); **5,134 remaining** (**59.02%**).
+- New batch: **30 UK + 30 US dishwasher candidates** (`UK-DW-001..030`, `US-DW-001..030`); zero exact-normalized collisions against the full prior source index, canonical inventory and within-batch.
+- Evidence/QA: `research/BUYER_INTENT_UK_US_DISHWASHERS_BATCH_01.md`; source files: `research/BUYER_INTENT_UK_DISHWASHERS_BATCH_01.csv` and `research/BUYER_INTENT_US_DISHWASHERS_BATCH_01.csv`.
+- Candidate-only: no measured demand, CPC, difficulty, complete SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed. No production changes.
+- Only approved working branch: `research/buyer-intent-1000-batch-01`. Do not touch `main`, production, Cloudflare, domain, indexing directives, Amazon links or deployment. Closed 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed.
+
+---
+
 # LATEST OWNER TARGET CHECKPOINT — 8 December 2026 (after microwave batch)
 
 Active target: 12,527 exact-normalized unique buyer-intent candidates across UK and US.
