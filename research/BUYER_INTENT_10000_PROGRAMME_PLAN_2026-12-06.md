@@ -483,3 +483,10 @@ The owner has directed that the existing repository material be prepared for rel
 
 ### Explicit non-actions
 No publication status, product data, production/main, Cloudflare, DNS, domain, preview deployment, sitemap submission, indexing, Pinterest, IndexNow, PR, merge or production deployment changed. Work remains research-only on `research/buyer-intent-1000-batch-01`.
+
+
+## 8 December 2026 — Candidate inventory expansion checkpoint
+- Owner target: 12,527 exact-normalized unique candidates across UK and US combined.
+- Verified inventory after ice-maker batch: 7,093 (UK 3,688; US 3,405); remaining 5,434.
+- Added 60 exact-new ice-maker candidates with evidence and zero normalized collisions. Candidate-only; not demand or page qualification.
+- Continue selecting absent product families using the active source index; preserve provenance and approval gates. Do not repeat closed semantic/SERP work.
