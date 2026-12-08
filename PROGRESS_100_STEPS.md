@@ -1,3 +1,24 @@
+# SUPERSEDING RESEARCH INVENTORY CHECKPOINT — 8 December 2026
+
+This note supersedes any older research-inventory counts or working-branch references elsewhere in this legacy roadmap. The roadmap below retains historical execution notes and is **not** the live buyer-intent inventory ledger.
+
+- Current research branch: `research/buyer-intent-1000-batch-01`.
+- Active candidate target: **12,527**.
+- Current programme inventory: **7,753 / 12,527 (61.89%)**; **4,774 remaining**.
+- Source census: **6,760 rows**, **112 source CSV paths**, **6,753 exact-normalized unique phrases** (UK 2,988; US 3,765), with seven known duplicate excess rows governed by the existing decision ledger.
+- Separate canonical inventory: **1,000 UK-context phrases**; no exact-normalized overlap with the source census.
+- Latest addition: **120 floorcare candidates** (UK 60; US 60) covering robot vacuums, carpet/spot cleaners and hard-floor washers. Six CSVs and an evidence note were committed and read back successfully.
+- Latest evidence note: `research/BUYER_INTENT_UK_US_FLOORCARE_BATCH_01.md`.
+- Current source index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`.
+- Current handoff/source of truth: `AGENT_HANDOFF.md` and `MASTER_PROJECT.md` (their opening checkpoint blocks were updated for this batch).
+- Exact-normalized collisions for the latest 120 candidates: **0** against the prior source index, **0** against the 1,000-row canonical inventory, **0** within the new batch.
+- All entries remain research candidates; this does **not** mean search demand, SERP qualification, semantic approval, product validation, page readiness or publication approval.
+- Do not touch `main`, production, Cloudflare, DNS, indexing or deployment. Continue only on the research branch. Do not repeat closed 241/241 semantic-pair or 19/19 SERP-proxy reviews.
+
+The historical roadmap text below is retained without reinterpretation. Where its old branch, preview, date or counts conflict with the current checkpoint above, follow the current checkpoint and the detailed handoff/census files instead.
+
+---
+
 # SmartPickHub — 100-step execution roadmap
 
 **Last updated:** 18 November 2026  
