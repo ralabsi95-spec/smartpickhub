@@ -50,3 +50,13 @@ Verified results:
 - Post-append presence of the 60 WCR phrases in the source index is expected and is not a collision. No batch rows should be deleted or counted twice.
 
 This correction supersedes the previous note claiming 60 collisions and the prior incorrect interpretation of the seven-row decision ledger. No source or canonical data was changed in this reconciliation. WCR remains research-only pending semantic/SERP and product validation. Production, main, deployment, Cloudflare, DNS and Amazon remain untouched.
+
+## Continuation checkpoint — 9 December 2026 (indoor air quality monitors batch 01)
+- Pre-batch source 7450 rows / 7443 exact unique; canonical 1000; cross-layer overlaps 5.
+- Dedicated standalone indoor air quality monitors absent in both layers; embedded sensors in air purifiers/dehumidifiers are not category coverage.
+- Added 60 candidate phrases (UK 30, US 30), IDs `UK-IAQM-001..030` and `US-IAQM-001..030`. Pre-existing source collisions 0; canonical collisions 0; intra-batch duplicates 0.
+- After append source 7510 rows / 7503 unique; canonical 1000; overlap 5; programme **8498/12,527 (67.84%)**, remaining 4029.
+- Evidence and limitations: `research/BUYER_INTENT_UK_US_INDOOR_AIR_QUALITY_MONITORS_BATCH_01.md`. Candidates only; demand/CPC, full SERP, semantic, product/ASIN, page QA and publication remain open.
+- WCR audit corrected immediately before this batch: post-append self-matches are expected; the 60 WCR phrases had zero pre-existing collisions and zero intra-batch duplicates. Do not remove or double-count them.
+- No main/production/site/Cloudflare/DNS/Amazon/CI/PR/merge/deployment. Closed 241/241 and 19/19 QA not rerun.
+- Next: continue full-index gap discovery; do not repeat WCR or indoor-air-quality monitors.
