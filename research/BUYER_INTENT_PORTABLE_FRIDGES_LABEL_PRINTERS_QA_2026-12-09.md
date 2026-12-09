@@ -227,3 +227,43 @@ Sources:
 - Label Printers: none of the IDs 001–030 are final approved; all remaining LP IDs beyond 030 do not exist in this batch (30 per market). The 001–030 table above covers all 60 label-printer candidates.
 - The Portable Fridges 031–100 range still requires the same ID-level treatment. In particular capacity increments, battery variants, controls, power inputs, vehicle fit, named brands, price thresholds, warranties and feature candidates need explicit decisions.
 - No canonical promotion or page publication is authorized by this provisional pass.
+
+
+## 9. Portable Fridges — remaining candidate-ID ranges 031–100
+
+The following disposition map covers the remaining 140 IDs (UK-PF-031–100 and US-PF-031–100). It completes the initial semantic pass over all 200 candidate records. It does not substitute for exact phrase-level SERP verification where explicitly marked HOLD.
+
+| IDs (UK and corresponding US) | Decision | Rationale / next treatment |
+|---|---|---|
+| 031–040 | MERGE capacity increments into size-selection cluster | 20/25/30/35/40/45/50/60/75L (US quart equivalents) and “large capacity” are comparison filters. Do not create one target per increment. Use practical size bands (compact, weekend, family/large) if result sets support. |
+| 041–042 | MERGE into compact/lightweight comparison | Compact and lightweight are overlapping portability/fit modifiers; compare dimensions and weight within the main guide. |
+| 043 | MERGE into portability/accessory comparison | Wheels are a real feature but not yet a distinct page intent. |
+| 044–046; 092 | MERGE battery architecture variants | Removable, built-in, battery pack and replaceable battery describe battery-equipped models; preserve replaceable vs removable as spec distinctions, not separate pages without SERP split. |
+| 047–048 | MERGE connectivity modifiers | App and Bluetooth controls commonly describe the same control path; keep app connectivity as a comparison spec unless independent SERPs emerge. |
+| 049–050 | MERGE feature modifiers | Digital display and interior light are comparison features. |
+| 051–054; 093 | MERGE power compatibility | 12V/24V, mains adapter, AC/DC and dual-input phrases are one power-source compatibility cluster. Keep market-specific mains voltage (UK 240V vs US 110V) accurate in regional content. |
+| 055–056 | MERGE off-grid power cluster | Solar and off-grid camping are use-case/power-system modifiers; explain fridge plus power-station/battery sizing together. |
+| 057–060; 071–076; 098–100 | MERGE outdoor/vehicle fit cluster | Wild/weekend/family camping, van life, overlanding, 4x4, camper conversion, touring caravan/RV, vehicle cargo fit, campervan weekend, caravan awning and off-grid van largely express context/fit. Retain only if SERPs split into distinct product forms or audiences. |
+| 061–064 | MERGE energy protection/efficiency cluster | Low power, energy efficient, battery protection and low-voltage cutoff are related selection criteria. Protection/cutoff are technical features; efficiency is measured performance. |
+| 065–066 | MERGE noise modifier | Quiet compressor/quiet camping fridge likely share one low-noise comparison intent. |
+| 067–070 | MERGE physical design/accessory modifiers | Insulated lid, basket, drain plug and tie-down points belong in product feature comparisons. |
+| 077 | HOLD marine cabin use | Could mean portable chest unit or built-in marine refrigerator; preserve only portable units and inspect exact SERP. |
+| 078–080 | HOLD events/commercial use | Outdoor events/tailgating can overlap camping/portable food storage; market-stall/mobile catering may instead be commercial catering refrigeration. Do not merge commercial equipment blindly into consumer portable fridge page. |
+| 081–086 | HOLD brand-specific cluster | Dometic, Alpicool, EcoFlow, Halfords, Outwell, BougeRV, ICECO and Anker are brand/model-family modifiers. Retain as comparison filters unless current regional listings and SERPs show a genuinely distinct brand comparison task. Check regional availability before any product shortlist. |
+| 087–090 | MERGE price/premium tiers | Under £200/£300/£500 and premium are price filters across the same product class, not automatically separate pages. Validate actual price bands and market-specific currency before content. |
+| 091 | MERGE warranty into reliability comparison | Warranty is a comparison dimension; no evidence of a standalone three-year-warranty SERP. |
+| 094 | MERGE reversible lid into design features | Feature confirmed on some chest-style models, but not a separate intent cluster. |
+| 095 | HOLD battery-status display | Battery protection/monitoring is not the same as a visible battery-percentage display. Keep unresolved until manufacturer specs and exact SERP confirm this feature is commercially represented. |
+| 096–097 | MERGE grocery/long-distance driving | These are variants of car travel and food transport, already covered by the core vehicle/travel cluster. |
+
+### Category-level conclusions after all 200 IDs
+
+1. **Core product class remains valid:** portable compressor fridge/freezers are a distinct consumer product category, separate from thermoelectric coolers and passive cool boxes.
+2. **Strongest potentially independent comparison dimensions:** compressor vs thermoelectric; dual-zone vs single-zone configuration; battery-equipped/off-grid models; portable vehicle/marine fit; industrial/commercial use only if it remains within portable consumer hardware.
+3. **Not independent by default:** every capacity number, price ceiling, trip type, vehicle synonym, accessory feature, connectivity label, warranty period or brand modifier.
+4. **Still unresolved and requiring exact SERP checks:** UK-PF/US-PF-017, 018–020, 077–080, 081–086 and 095; plus any core groups where Google returns mixed built-in/portable or thermoelectric/compressor results.
+5. **No final phrase-level rejection list yet:** all 200 are mapped to a provisional cluster or hold state; do not claim all 200 are approved opportunities. Exact SERP evidence and a final Keep/Merge/Reject table remain the closure gate.
+
+### Immediate next task
+
+Perform exact SERP checks on the HOLD IDs and the highest-value core clusters, recording market, query, date, result-page composition, dominant product type, overlap with sibling queries, decision and evidence URL. Then prepare a final deduplicated cluster register for Portable Fridges. Label Printers' all-60 provisional map is already in section 8; its unresolved office/address, portable Bluetooth and product-label branches should receive the next exact SERP pass.
