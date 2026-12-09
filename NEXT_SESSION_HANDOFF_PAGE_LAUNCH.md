@@ -293,3 +293,15 @@ Worked on the existing `electric-shavers-uk-buying-guide` draft only; no new gui
 - Important SKU boundaries: Braun 9610s charging-stand bundle differs from cc/SmartCare packages; Philips X9000/30 is not the XP94 Prestige Ultra model referenced in some tests.
 - Latest commit at the end of this work should be rechecked from branch head; no publication, merge, Research or production changes.
 Remaining: verify every spec and bundle against exact manuals, complete query-level SERP and Amazon search relevance review, then isolated technical QA and owner approval.
+
+## 18. Fourth draft advanced: Car Battery Chargers UK — 9 December 2026
+Worked on the existing `car-battery-chargers-uk-buying-guide` only; no new guide or keyword inventory created.
+- Added dated availability notes for CTEK MXS 5.0 POWER KIT UK item 40-698, CTEK CT5 START/STOP UK item 40-106, and Ring SMARTCHARGE 6 RSC906.
+- CTEK 40-698: Batteries on the Web showed exact UK kit in stock and next-working-day mainland delivery. Keep the Power Kit distinct from bare MXS 5.0 UK / MXS 5.0 T UK variants; verify box contents and kit-specific limits.
+- CTEK CT5 40-106: Nomadic Leisure showed pickup/delivery listing; CTEK direct page showed "Notify me". Official current data states 12V lead-acid WET/MF/CaCa/AGM/EFB/GEL, 3.8A, 14–130Ah, IP65, 5-year warranty. It is not lithium-compatible. CTEK support says it can also charge standard 12V lead-acid and AGM batteries outside start-stop vehicles.
+- Ring RSC906: official shop listed in stock; official page separates 110Ah charge maximum from 160Ah maintenance maximum. Manual gives 12V up to 6A/110Ah and 6V up to 3A/50Ah. Lithium support is LiFePO4/LFP only.
+- Added 4 decision sections: battery chemistry/voltage; current and Ah limits; charger vs maintainer vs support unit; connection/safety/vehicle instructions. Preserved eight checklist items and all three product records.
+- Created `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md`.
+- SERP: Auto Express 2026-labeled guide dated 24 Nov 2025 says it tested six chargers on three 12V batteries; BatteryScout updated 29 Oct 2026 targets AGM/EFB, trickle/maintenance and branded models. Broad "best car battery charger" is competitive; keep our differentiator around exact battery chemistry and separating charge vs maintenance capacity. Do not claim test or battery-recovery results.
+- Current guide state after read-back: 3 products, 3 availability notes, 8 checklist items, 4 decision sections; remains Draft.
+- Remaining: exact 40-698 kit manual/label verification, full query-level SERP, Amazon search relevance and isolated technical QA. No publication, merge, Research or production changes.
