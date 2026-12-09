@@ -308,3 +308,13 @@ Review the uploaded responsive screenshots and perform manual contrast review. T
 2. Run Lighthouse for the five deliberate representative pages.
 3. Review the 70 identical US/UK search phrases for regional suitability.
 4. Close exact-model evidence gaps, especially Tyre Inflators, before any draft approval.
+
+
+## Regional search-phrase flag review — 9 December 2026
+- Reviewed all 70 exact-equality flags (`us_identifier === uk_identifier`) across 19 guide clusters in `src/data/products.json`, the image-audit implementation and the affiliate URL builder.
+- These are not 70 broken links: the same phrase is sent to Amazon.com with `smartpickh0bc-20` for US and Amazon.co.uk with `smartpickhubu-21` for UK. Catalogue validation already passes 125 US and 125 UK URL-construction checks. Those checks do not prove exact SKU availability or regional product equivalence.
+- For identical global models, a shared model search phrase can be appropriate; do not force different terms simply to clear the flag. Keep the flag informational/manual review rather than a blocker.
+- Priority exact-model review examples include generic Nest Cam naming, Anker Prime 27,650mAh/250W without an exact model code, eero Pro 7, Apple Watch model families, Garmin Forerunner 265, UGREEN charger SKUs 40749/35539, Oral-B bundle variants, Dell regional monitor suffixes and Epson/XGIMI regional projector naming.
+- No ASINs, direct product links, prices, ratings, availability or SKU equivalence were invented. No catalogue or script changes made.
+- Full findings and group counts: `REGIONAL_SEARCH_PHRASE_REVIEW_2026-12-09.md`.
+- Next: verify the priority market-sensitive examples against manufacturer evidence and exact regional Amazon search results; close each with a reason. Keep all current drafts unpublished.
