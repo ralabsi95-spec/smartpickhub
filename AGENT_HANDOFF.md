@@ -1,21 +1,20 @@
-# LATEST OWNER TARGET CHECKPOINT — 9 December 2026 (after UK/US garden-sprayers batch 01)
+# LATEST OWNER TARGET CHECKPOINT — 9 December 2026 (after garden-sprayers and garden-hose-timers batches 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
 
 - Active branch: `research/buyer-intent-1000-batch-01`.
-- Source index: **7,120 rows**, **124 distinct source CSV paths**.
-- Exact-normalized source unique: **7,113** (UK **3,168**, US **3,945**); seven known excess US duplicate rows remain governed by the historical duplicate-decision ledger.
+- Source index: **7,180 rows**, **126 distinct source CSV paths**.
+- Exact-normalized source unique: **7,173** (UK **3,198**, US **3,975**); seven known excess US duplicate rows remain governed by the historical duplicate-decision ledger.
 - Separate canonical inventory: **1,000 rows / 1,000 exact-normalized unique phrases**.
 - Source/canonical exact overlap: **7** pre-existing overlaps, all UK (five sewing-machine phrases and two microwave phrases). Preserve all original source records; do not count overlaps twice.
-- Combined programme candidate inventory: **7,113 + 1,000 - 7 = 8,106 / 12,527 (64.71%)**; **4,421 remaining**.
-- Newest addition: **60 garden-sprayer candidates** (UK 30, US 30), IDs `UK-GSP-001..030` and `US-GSP-001..030`.
-- Garden sprayers were absent from both the pre-batch source index and canonical inventory. The few substring hits were pressure-washer nozzle or air-compressor paint-sprayer phrases, not garden sprayer buyer tasks.
-- All 60 candidates passed exact-normalized screening against the complete pre-batch source index, canonical inventory and within-batch: zero collisions.
-- Evidence: `research/BUYER_INTENT_UK_US_GARDEN_SPRAYERS_BATCH_01.md`; source CSVs: `research/BUYER_INTENT_UK_GARDEN_SPRAYERS_BATCH_01.csv` and `research/BUYER_INTENT_US_GARDEN_SPRAYERS_BATCH_01.csv`.
+- Combined programme candidate inventory: **7,173 + 1,000 - 7 = 8,166 / 12,527 (65.22%)**; **4,361 remaining**.
+- Newest additions in this session: **120 candidates**: garden sprayers (UK 30 / US 30; `UK-GSP-001..030`, `US-GSP-001..030`) and garden hose timers (UK 30 / US 30; `UK-GHT-001..030`, `US-GHT-001..030`).
+- Both families were absent from the complete pre-batch source index and canonical inventory; each batch passed exact-normalized screening against both layers and internally with zero collisions.
+- Evidence: `research/BUYER_INTENT_UK_US_GARDEN_SPRAYERS_BATCH_01.md` and `research/BUYER_INTENT_UK_US_GARDEN_HOSE_TIMERS_BATCH_01.md`; source CSVs are listed in those notes.
 - Candidate-only: no measured search volume, CPC, difficulty, full SERP qualification, semantic approval, product/model/SKU/ASIN verification, page QA or publication approval claimed.
 - Existing 241/241 semantic-pair review and 19/19 SERP-proxy review remain closed; do not rerun.
 - No canonical inventory row changed. No duplicate/rejected provenance deleted. No production/main, website pages/products, Cloudflare, DNS, indexing directives, Amazon links, CI, PR/merge or deployment changes.
-- Next: continue coverage discovery against both complete inventories; only add a new family after confirming an independent buyer task and passing full exact-normalized dedupe.
+- Next: continue category-gap discovery against both complete inventories; only add independently supported buyer tasks after exact-normalized dedupe and cross-market evidence review.
 
 ---
 
