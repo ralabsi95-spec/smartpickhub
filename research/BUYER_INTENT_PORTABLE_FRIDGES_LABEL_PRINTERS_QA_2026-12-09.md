@@ -404,3 +404,47 @@ Created:
 2. Then compare exact SERP overlap for each proposed cluster's KEEP representative against its MERGE siblings; use identical market and locale settings, record result titles/domains, and avoid treating a single vendor page as proof of an independent editorial SERP.
 3. Only after these comparisons, issue final Keep/Merge/Reject with explicit rationale and evidence. Do not rerun dedup or recreate the 260-row mapping.
 4. Keep all work on research/buyer-intent-1000-batch-01. Do not modify canonical inventory, page-build work, production, main, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployments.
+
+
+## 15. Targeted HOLD review — continuation pass (9 December 2026)
+
+### Branch and continuity checkpoint
+- Rechecked the research branch against the previously recorded head before this pass: exact match at `073fe4fecb7c85645998dedff0d41cebba13113f`; no ahead/behind changes. Work remained on `research/buyer-intent-1000-batch-01`.
+- Re-read the current provisional register, QA report and handoff. The 260 source-aligned rows and 21 HOLD queue were already present; no deduplication or register reconstruction was repeated.
+- This pass updates evidence for one row only. Other HOLD cases remain open unless explicitly adjudicated below.
+
+### UK-PF-017 — provisional KEEP
+- Exact query: `best portable fridge for truck cab UK`.
+- Targeted result: BougeRV UK, “Best Mini Fridge for Truck Drivers” — https://uk.bougerv.com/blogs/news/best-mini-fridge-for-truck-drivers
+- The UK-localised guide explicitly addresses truck drivers, cab/sleeper constraints, 12V power, battery protection and portable compressor-fridge models. This is a recognisable audience-specific shopping task rather than a generic vehicle modifier.
+- Limitation: the result is a manufacturer/vendor guide, not independent editorial evidence; generic portable-fridge sibling SERP overlap has not yet been measured.
+- Disposition: change UK-PF-017 from HOLD to provisional KEEP in cluster `PF-TRUCK`. This is a candidate cluster representative only, not canonical/page approval.
+
+### Additional evidence observed — no forced disposition
+- UK electric camping fridge: current result mix includes thermoelectric electric coolboxes and compressor portable fridges. Keep UK-PF-007 HOLD until the dominant device class and overlap with the generic electric/portable cooler terms are established.
+- UK fishing trip: available UK result was a fishing-campsite article that mentions portable electric coolboxes as packing gear, not a dedicated fridge comparison. UK-PF-020 remains HOLD; do not transfer the US fishing KEEP decision to the UK.
+- US boat refrigeration: West Marine's cooler guide distinguishes compressor and thermoelectric electric coolers for boaters, while marine retailers also list fitted/galley units. This supports a marine use case but not an independent portable-only SERP cluster. US-PF-018/019 and US-PF-077 remain HOLD pending direct query result-set overlap.
+- US Anker EverFrost: current result describes EverFrost 2 as a battery-powered compressor electric cooler/fridge with removable battery. The query is strongly branded/model-led; evidence does not establish an independent generic product class. US-PF-086 remains HOLD pending comparison with battery-powered portable-fridge terms.
+- UK retail price tags: returned marketplace/comparison results mix manual price guns, small Bluetooth label makers, 2-inch thermal sticker printers and shipping printers. UK-PF-022 remains HOLD; do not equate retail price guns with electronic product-label printers.
+- UK waterproof product labels: prominent results include label-printing services and waterproof media suppliers, not a consistent printer hardware class. UK-PF-024 remains HOLD; likely service/media intent must be distinguished from printer purchase intent.
+- UK portable Bluetooth product labels: results include 2-inch Bluetooth label makers and 4-inch shipping printers. Media width and workflow remain decisive; UK-PF-021 remains HOLD.
+- UK small-business product labels: MUNBYN UK lists both thermal retail/product-label kits and Bluetooth printers, while specialist colour/roll printing and commercial label services also appear. UK-PF-023 remains HOLD pending an exact device-class comparison.
+
+### Evidence URLs reviewed in this pass
+- https://uk.bougerv.com/blogs/news/best-mini-fridge-for-truck-drivers
+- https://ukcampingandleisure.co.uk/blogs/fishing/best-uk-fishing-campsites-with-on-site-lakes-and-rivers
+- https://www.westmarine.com/west-advisor/Buyers-Guide-to-Coolers.html
+- https://www.buyboatfridges.com/collections/portable-refrigerators
+- https://fooshya.com/2026/11/10/5-of-the-best-anker-solix-gadgets-worth-buying/
+- https://www.ebay.co.uk/shop/price-label-printer?_nkw=price+label+printer
+- https://pricespy.co.uk/s/maker-labels/
+- https://uk.munbyn.com/collections/retail-labels-barcode-printing
+- https://www.bannerprints.co.uk/label-printing/
+
+### Ledger after this pass
+- 260 rows remain source-aligned; exact dedup remains closed and was not rerun.
+- Provisional dispositions: 20 KEEP / 220 MERGE / 20 HOLD.
+- Portable Fridges: 7 KEEP / 180 MERGE / 13 HOLD.
+- Label Printers: 13 KEEP / 40 MERGE / 7 HOLD.
+- Final SERP QA is still pending for every row; this targeted review does not complete phrase-level overlap or search-volume/Amazon-fit validation.
+- Next: continue exact market-localised review of the remaining 20 HOLDs, then compare every KEEP representative against its MERGE siblings. Prioritise UK/US marine portable-only and cabin wording, UK fishing/electric camping, commercial catering scope, and label-printer media/workflow distinctions. Do not create a new batch or promote canonical records.
