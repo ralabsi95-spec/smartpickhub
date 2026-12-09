@@ -45,6 +45,11 @@ The complete source census (7,690 rows) and canonical inventory (1,000 records) 
 - 100 UK / 100 US.
 - Existing source duplicate rows and source/canonical overlaps are preserved; no historical records were removed or reclassified.
 
+## Targeted preliminary SERP checks
+- The UK and US medication-transport candidate queries were screened and returned insulin/medication-specific powered cooling cases, not the general food-and-drink portable fridge category. Those two terms were removed from this batch and replaced with battery-status-display variants; do not merge medication coolers into the camping/car fridge guide.
+- A UK reversible-lid search surfaced 12V campervan refrigerator products explicitly marketed with reversible doors/lids; use “reversible lid” for chest-style portable fridge wording rather than generic “door”.
+- Wheel-equipped portable fridge results and battery-powered portable fridge guides support these as product features, but do not establish separate search demand for every modifier.
+
 ## QA not yet performed — do not infer approval
 - Phrase-by-phrase Google SERP intent validation.
 - Semantic near-duplicate adjudication (capacity, power-input and vehicle-use modifiers may collapse into smaller intent groups).
@@ -153,8 +158,8 @@ No canonical inventory changes. No production/main, page, deployment, Cloudflare
 | UK-PF-091 | UK | best portable fridge with 3 year warranty UK |
 | UK-PF-092 | UK | best portable fridge with replaceable battery UK |
 | UK-PF-093 | UK | best portable fridge with dual power input UK |
-| UK-PF-094 | UK | best portable fridge with reversible door UK |
-| UK-PF-095 | UK | best portable fridge for medication transport UK |
+| UK-PF-094 | UK | best portable fridge with reversible lid UK |
+| UK-PF-095 | UK | best portable fridge with battery status display UK |
 | UK-PF-096 | UK | best portable fridge for keeping groceries cold in car UK |
 | UK-PF-097 | UK | best portable fridge for long distance driving UK |
 | UK-PF-098 | UK | best portable fridge for campervan weekend trips UK |
@@ -254,7 +259,7 @@ No canonical inventory changes. No production/main, page, deployment, Cloudflare
 | US-PF-092 | US | best portable refrigerator with replaceable battery US |
 | US-PF-093 | US | best portable refrigerator with dual power input US |
 | US-PF-094 | US | best portable refrigerator with reversible lid US |
-| US-PF-095 | US | best portable refrigerator for medication transport US |
+| US-PF-095 | US | best portable refrigerator with battery status display US |
 | US-PF-096 | US | best portable refrigerator for keeping groceries cold in car US |
 | US-PF-097 | US | best portable refrigerator for long distance driving US |
 | US-PF-098 | US | best portable refrigerator for weekend RV trips US |
