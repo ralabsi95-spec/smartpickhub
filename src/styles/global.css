@@ -3,6 +3,8 @@
 body { margin: 0; background: #f8fafc; color: #172033; line-height: 1.6; }
 a { color: #155eef; text-decoration: none; }
 a:hover { text-decoration: underline; }
+/* Inline article links remain distinguishable without colour alone (WCAG 1.4.1). */
+.buying-guide a:not(.button) { text-decoration: underline; text-underline-offset: .15em; }
 .container { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
 .site-header, .site-footer { background: #fff; border-color: #e5e7eb; }
 .site-header { border-bottom: 1px solid #e5e7eb; }
