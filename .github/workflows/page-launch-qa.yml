@@ -1,0 +1,82 @@
+name: Page Launch QA (isolated)
+
+on:
+  push:
+    branches:
+      - launch/page-pipeline-parallel-20261209
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'public/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'astro.config.*'
+      - 'tsconfig.json'
+      - '.github/workflows/page-launch-qa.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smartpickhub-page-launch-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  page-launch-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Astro type and content checks
+        run: npm run check
+      - name: Product intake dry-run tests
+        run: |
+          npm run import:self-test
+          npm run import:integration-test
+      - name: Validate catalogue and affiliate destinations
+        run: npm run validate
+      - name: Build static preview
+        run: npm run build
+        env:
+          DEPLOYMENT_ENV: preview
+      - name: Validate preview distribution artifacts
+        run: npm run distribution:check
+        env:
+          DEPLOYMENT_ENV: preview
+      - name: Smoke-test generated pages, SEO, JSON-LD and affiliate links
+        run: npm run smoke
+      - name: Start local preview server
+        run: |
+          (npx --yes http-server dist -p 4321 -a 127.0.0.1 -s > /tmp/smartpickhub-preview.log 2>&1 &)
+          for attempt in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:4321/ > /dev/null; then
+              echo "Preview server is ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/smartpickhub-preview.log
+          exit 1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: axe-core accessibility audit
+        run: npm run accessibility
+        env:
+          BASE_URL: http://127.0.0.1:4321
+      - name: Build consolidated audit report
+        if: always()
+        run: node scripts/build-audit-report.mjs
+      - name: Upload QA reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smartpickhub-page-launch-qa
+          path: test-reports/
+          if-no-files-found: warn
+          retention-days: 14
