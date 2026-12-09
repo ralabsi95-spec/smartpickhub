@@ -108,3 +108,9 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Both are intentional conversion touchpoints. Do not classify them as accidental duplication or remove them in cleanup. Future layout changes require conversion rationale and owner approval.
 - The prior source check that treated absence of `early-product-actions` as success is superseded. Expected state is one upper and one lower CTA group per product, with available Amazon UK/US search links in each group.
 - Template restoration commit: `91ac871a6869831016d2f04186c421a10167b67c`.
+
+## CTA position correction — 9 December 2026
+- The initial restoration placed the early CTA adjacent to the lower CTA at the end of the product card; that did not satisfy the early-access intent.
+- Moved the upper `early-product-actions` group directly below each product heading, ahead of the image and detailed content. The lower affiliate CTA remains at the end of the product details.
+- Future QA should verify placement/order, not merely count CTA groups.
+- Latest template commit: `945e772492dd7116a12472a72415599e255719e1`.
