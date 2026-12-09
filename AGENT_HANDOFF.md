@@ -4150,3 +4150,55 @@ The earlier blocks in this handoff and the companion QA notes contain inconsiste
 3. Probe UK marine equivalents and the compressor-vs-thermoelectric distinction in both markets; compare battery/dual-zone as configuration modifiers rather than automatically separate pages.
 4. Reconcile the contradictory inventory arithmetic from complete live files before reporting any updated programme total.
 5. Keep all 260 final SERP statuses PENDING until the evidence gate is met; do not start another 200-candidate batch before current batch QA is closed.
+
+# LATEST CONTINUATION OVERRIDE — 9 December 2026, 12:40 UTC
+
+This block supersedes earlier contradictory count snapshots and SERP next-step notes in this file. Historical entries remain for audit and must not be deleted.
+
+## Active research scope and latest verified evidence
+- Repository: `ralabsi95-spec/smartpickhub`; research branch: `research/buyer-intent-1000-batch-01`.
+- Role split unchanged: this track owns candidate research, inventory coverage, semantic/SERP evidence and handoff; a parallel chat owns page construction. Do not edit pages, publish or deploy.
+- Label Printers 01: 60 candidates (30 UK / 30 US). Portable Fridges 01: 200 candidates (100 UK / 100 US). Both remain research-only.
+- SERP probe ledger: **25 data rows** (11 earlier probes + 5 checkpoint-4 US probes + 9 new UK paired probes). All remain exploratory evidence; none changes the provisional decision register.
+- Provisional decision register: **260 rows**; every `final_serp_qa` remains PENDING. No PASS/FAIL adjudication was made in this checkpoint.
+
+## Latest UK paired SERP probe results
+- **UK-LP-013 — thermal-transfer barcode:** evidence distinguishes direct-thermal short-life courier labels from ribbon-based durable product, asset and warehouse labels. Retain a durable thermal-transfer class provisionally; merge asset/inventory use-case modifiers unless exact SERPs split.
+- **UK-LP-015 — warehouse inventory:** warehouse is a workflow umbrella spanning desktop, industrial and mobile form factors. Merge provisionally as a workflow phrase; do not automatically create a separate page.
+- **UK-LP-029 — industrial thermal-transfer:** specialist UK catalogues and Zebra specifications establish rugged industrial devices, sustained workloads and thermal-transfer variants. Keep industrial device class provisionally distinct from the general warehouse workflow; thermal transfer is a print-mode facet and must not be mistaken for an identical intent.
+- **UK-LP-025 — colour inkjet product labels:** UK specialist sellers and Epson material confirm a dedicated full-colour roll-label inkjet class for food/drink, cosmetics and packaging. Keep broad colour-roll class provisionally.
+- **UK-LP-026 — Epson ColorWorks:** brand-specific model selection overlaps the broad colour-roll class; merge provisionally as a brand/model modifier.
+- **UK-LP-027 — colour bottle labels:** bottle/wrap-around label use is a media/application modifier; merge provisionally with colour-roll class.
+- **UK-LP-028 — food packaging labels:** food/drink is an application of colour-roll printing; merge provisionally with colour-roll class. Do not make regulatory/compliance claims without separate official evidence.
+- **UK-PF-018 / UK-PF-019 — boat/marine portable fridge:** UK marine guides distinguish portable compressor and thermoelectric coolboxes from passive coolboxes and fixed galley refrigerators. Marine is mainly a use-context modifier; merge the two phrases provisionally into the portable-fridge taxonomy, retaining securing, tilt, power and installation constraints as comparison attributes.
+
+## Evidence limits
+- The nine rows were added from targeted web searches and specialist buying guides, retailer category pages and manufacturer specifications. They are not verified Google organic top-10 captures; no rank positions, search volume, CPC or difficulty were inferred.
+- Technical/category evidence supports product-class boundaries but does not independently prove a unique editorial page opportunity. Exact-query result-set overlap remains the gate.
+- No Amazon ASIN/product fit, product availability, current price, editorial page readiness or publication approval was established.
+
+## Reconciled inventory arithmetic — recalculated from complete live raw CSV fields
+The earlier 5-vs-7 conflict is now resolved by re-parsing both complete files and applying the same normalization to their raw phrase fields: Unicode NFKC, lowercase, curly-apostrophe normalization, expand ampersand to “and”, replace punctuation/non-alphanumeric separators with spaces, then collapse whitespace.
+- Source census: **7,890 rows / 7,883 exact-normalized unique**; UK **3,538**, US **4,345**.
+- Canonical inventory: **1,000 rows / 1,000 exact-normalized unique**.
+- Exact-normalized source/canonical intersection: **7**, all UK: five sewing-machine phrases and two microwave phrases.
+- Combined programme unique: **7,883 + 1,000 - 7 = 8,876 / 12,527 (70.87%)**; **3,651 remaining**.
+- Seven excess duplicate rows in the source census are a separate historical source-row metric; preserve them. Do not confuse them with the seven cross-layer overlaps or seven historical duplicate-decision rows.
+- Raw-file blob SHAs used for this recalculation: source census `bac780239d54ddb9ef025d54ec3d360ae44562d8`; canonical inventory `42cf1f32a507ceab24b8bb50c73e665ec03f56de`.
+
+## Files updated in this checkpoint
+- `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`: appended nine UK probes; now 25 data rows. New blob SHA `cfb4c36281a38ddf680fbc889cac3a204b9fa9fd`.
+- `AGENT_HANDOFF.md`: this continuation override and checkpoint; blob SHA will be verified after save.
+
+## Explicitly not done
+- No provisional decision register or canonical inventory rows/statuses changed.
+- No exact-dedupe rerun, no re-run of closed semantic-pair or SERP-proxy reviews, and no new candidate batch.
+- No page/content/product changes, production/main/Cloudflare/DNS/noindex/Amazon/CI/PR/merge/deployment actions.
+- Parallel page-building work was not touched.
+
+## Next precise work slice
+1. Continue paired UK/US portable-fridge comparisons: compressor vs thermoelectric, dual-zone vs broad portable fridge, battery/solar features vs core product intent. Treat features as modifiers unless result sets prove otherwise.
+2. Continue US label-printer industrial vs durable transfer comparison (US-LP-013/015/029) and validate colour-roll cluster boundaries with exact-query result sets.
+3. Use actual organic result lists and capture titles/domains/overlap for exact queries; do not label proxy evidence as top-10.
+4. After evidence is sufficient, adjudicate the 260 register rows in controlled clusters; leave unresolved rows PENDING.
+5. Do not start the next 200-candidate batch until both existing batches have recorded SERP dispositions and subsequent product-fit gate.
