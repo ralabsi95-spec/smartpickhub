@@ -28,6 +28,7 @@ main { min-height: 70vh; padding-block: 2.5rem; }
 
 /* Mobile header: keep the brand readable and prevent navigation links wrapping awkwardly. */
 @media (max-width: 640px) {
+  .site-header { overflow-x: clip; }
   .header-inner {
     min-height: 0;
     align-items: flex-start;
