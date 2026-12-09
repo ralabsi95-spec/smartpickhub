@@ -1,3 +1,11 @@
+# QA ADDENDUM — Portable Fridges preliminary SERP screen (9 December 2026)
+
+- Two medication-transport phrases were screened and excluded from the general portable food/drink fridge category because results surfaced insulin/medication-specific powered coolers. They were replaced with battery-status-display candidates; total remains 200 (100 UK / 100 US).
+- UK “reversible door” was corrected to “reversible lid” for chest-style portable fridges. The targeted search also surfaced portable 12V campervan refrigerators with reversible door/lid configurations.
+- Wheel-equipped and battery-powered portable fridge result pages support these as real product features, but do not validate each modifier as a distinct search opportunity.
+- The batch note records this limited screening. Full semantic clustering and per-phrase/cluster SERP QA remain open; do not mark the batch approved or page-ready.
+
+---
 # CURRENT CONTINUATION OVERRIDE — 9 December 2026, 08:12 UTC owner instruction
 
 > This block supersedes any earlier stale “latest” counts or next-action instructions further down this file. Historical checkpoints remain for audit; do not treat them as current state.
