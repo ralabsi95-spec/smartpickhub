@@ -310,3 +310,46 @@ Evidence:
 - Portable Fridges: candidate map complete; the highest-priority unresolved groups are marine portable vs fixed, fishing-trip intent, commercial/mobile catering, battery-status display and brand modifiers. Truck-cab intent is supported as a distinct audience in US results; verify UK independently.
 - Label Printers: semantic map complete; office/address roll printers and handheld tape label makers are now separate product classes. Bluetooth candidate UK/US-LP-021 must be assigned by media format and width. Product-label phrases need exact SERP split by durable thermal-transfer vs colour inkjet roll hardware.
 - Do not create new pages or promote canonical records from this research note. Complete exact SERP overlap checks and final per-ID Keep/Merge/Reject table first.
+
+
+## 11. Provisional per-phrase decision register — 9 December 2026
+
+Created:
+`research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_PROVISIONAL_DECISION_REGISTER_2026-12-09.csv`
+
+- 260 rows, exactly one for every source ID in the two candidate CSVs.
+- Market split: 130 UK / 130 US.
+- Provisional decisions: 17 KEEP (cluster representatives), 218 MERGE (variants assigned to a broader cluster), 25 HOLD (intent/product class unresolved).
+- Portable Fridges: 5 KEEP, 178 MERGE, 17 HOLD.
+- Label Printers: 12 KEEP, 40 MERGE, 8 HOLD.
+- The register preserves original phrase, market and source ID, plus cluster ID, provisional rationale, evidence status and an explicit pending final SERP field.
+- A mapping correction was made for US-LP-005: “wireless shipping label printer” belongs to the connectivity/workflow cluster, not the carrier-name cluster.
+- This is a **provisional decision ledger**, not a final phrase-level SERP pass. KEEP means a representative query for a proposed cluster, not an approved keyword or page. MERGE does not delete the source phrase. HOLD must not be promoted.
+
+## 12. Further targeted evidence review
+
+### Portable Fridges
+
+- The current UK portable camping guide explicitly separates compressor fridges from thermoelectric chillers and passive cool boxes, and gives distinct use cases and power options. This supports keeping the product-class boundary, not treating all “electric camping fridge” queries as equivalent. https://coastandfell.co.uk/gear/camping-gear/best-portable-camping-fridge-uk-2026/
+- The current Dometic UK catalogue lists portable CFX5 compressor coolboxes in several sizes, including single and dual-zone models. This confirms brand/model and capacity variants exist in one brand product family; it does not prove separate brand-query SERPs. https://www.dometic.com/en-gb/category/coolers/electric-coolboxes
+- UK campervan guidance explicitly distinguishes portable CFX5 compressor coolboxes from built-in NRX and drawer units. This supports the portable-only boundary for boat/camper cabin candidates. https://www.cooltechleisure.co.uk/blog/campervan-fridge
+- A current truck-driver guide specifically discusses cab-sized 12V compressor fridges, sleeper-cab fit and battery protection. This supports US truck-cab as a separate audience candidate; UK truck-cab demand is still unverified. https://portablefridgeguide.com/posts/portable-fridge-for-truck-drivers/
+- UK mobile-catering guidance describes commercial cold-chain equipment such as reach-in fridges, chest units, generators and food-safety temperature logging. This is materially different from a consumer portable 12V camping fridge; keep mobile-catering and market-stall terms on hold/out-of-scope unless the exact SERP is clearly portable chest units. https://www.cravencooling.co.uk/mobile-catering-equipment-buying-guide/
+- The exact fishing-trip query did not produce a sufficiently clear, consistent dedicated portable-fridge buying SERP in this targeted pass. Keep UK/US-PF-020 on HOLD; do not infer that bait coolers, fish boxes and food fridges are the same product intent.
+- No reliable evidence in this pass confirms a general consumer portable fridge with a dedicated visible battery state-of-charge display. Battery protection/low-voltage cut-off remains a different specification; keep PF-095 on HOLD.
+
+### Label Printers
+
+- Brother’s official supplies guide distinguishes thermal transfer from direct thermal and maps durable/waterproof labels to suitable thermal-transfer media and resin ribbons. Waterproof is therefore a media/print-technology requirement, not necessarily a unique printer category. https://www.brother.co.uk/-/media/pdf/buk/updated-supplies-guide.pdf
+- TecStore’s food-label systems guide distinguishes monochrome direct-thermal/thermal-transfer devices from colour inkjet label printers and notes ink formulation affects water/grease resilience. This supports separate durable monochrome and colour roll-printer clusters. https://www.tecstore.co.uk/index.php/food-labelling-systems-c-142
+- Mobile direct-thermal devices exist in 3-inch and 4-inch formats, with Bluetooth, rechargeable batteries and media widths that differ from consumer handheld tape label makers. This supports keeping LP-021 on HOLD until its SERP is assigned to a clear media-width/workflow class. https://www.jarltech.co.uk/sites/default/files/documents/product/datasheet/en/BR_SPP-L3000_EN.pdf and https://www.brother.co.uk/-/media/pdf/buk/transport-and-logistics/warehouse_label_printing_by_brother.pdf
+- UK label-printer buying guidance distinguishes direct thermal for short-life shipping labels from thermal transfer for durable asset/product/inventory labels. https://tekdirekt.uk/label-printer-buyers-guide
+- The current exact phrase “portable Bluetooth product label printer” remains ambiguous: it can resolve to a mobile 3-inch/4-inch roll printer, a handheld tape label maker, or a small product-label workflow. Do not assign it to the shipping-printer cluster without SERP evidence.
+
+## 13. Closure status and next work
+
+- **Completed:** full exact-deduplication check from prior pass; semantic map for all 260 source IDs; provisional row-level decision register; selected targeted evidence checks.
+- **Not completed:** exhaustive exact-SERP checks for all 260 phrases; final Keep/Merge/Reject; search-volume/CPC; Amazon ASIN/product fit; canonical promotion.
+- Next highest-value task: run exact query/result comparisons for each HOLD row and cluster representatives, capturing query, market, check date, top organic result titles/domains, dominant product type, overlap with sibling query, final disposition and evidence URL.
+- The next researcher must not treat 17 KEEP as 17 validated keyword opportunities. They are proposed cluster representatives only.
+- No source candidate row was deleted; no canonical inventory record was added or changed; no site/page/production change was made.
