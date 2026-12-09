@@ -918,3 +918,19 @@ Generate/research 60 Label Printers candidates (UK 30 / US 30), with separated p
 
 ## Next exact action
 Run candidate-specific SERP and semantic-intent QA for the 60 Label Printer candidates. Consolidate or reject carrier variants where SERPs show no distinct printer-purchase intent; reject phrases whose SERPs resolve to postage labels/services/templates rather than printer hardware. Only after this QA should accepted candidates be considered for canonical inventory promotion. Then find the next uncaptured category gap; do not repeat completed categories.
+
+
+---
+
+# RESEARCH TRACK UPDATE — 9 December 2026 (QA triage and verified inventory)
+
+This update supersedes earlier continuation instructions where they conflict with the verified figures or QA status below.
+
+- Verified branch: `research/buyer-intent-1000-batch-01`. Starting handoff commit `f1a0f1698d2cd3b5ff5f9c6d00e6fc8e01004cd8` was confirmed as the branch head before this QA pass; the branch now contains the additional QA-note commit `323dbc43b4699477a063363bffae93c48a916cce`.
+- Live source census: 7,890 rows / 7,883 exact-normalized unique (UK 3,538; US 4,345). Canonical inventory: 1,000 rows / 1,000 unique. Recomputed raw-phrase cross-layer intersection: 7 exact phrases (five sewing-machine; two microwave). Combined unique total: 8,876 / 12,527 (70.87%); remaining 3,651. Do not use the contradictory 5-overlap / 8,878 figures in older blocks.
+- Portable Fridges 01: 200 rows (100 UK / 100 US), exact unique 200/200. Label Printers 01: 60 rows (30 UK / 30 US), exact unique 60/60. Exact-dedup QA is already complete; do not repeat it without a demonstrated defect.
+- New provisional semantic/SERP triage note: `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md`. It records product-class boundaries, likely merge clusters, selective SERP evidence, unresolved cases and limits. It is NOT final phrase-level QA and does NOT approve either batch for canonical promotion or page publication.
+- Portable Fridges: preserve the distinction between compressor fridges, thermoelectric electric coolers and passive cool boxes. Treat capacity increments, trip/vehicle modifiers, price bands and feature modifiers as potential overlaps until exact SERPs prove separate result sets. Medication/insulin coolers remain excluded.
+- Label Printers: carrier-specific 4x6 shipping terms are provisionally one printer-hardware cluster unless SERPs show distinct intent. Keep durable thermal-transfer barcode/asset printing and dedicated colour roll-label printers as potentially distinct classes. Address/office/portable printer terms remain unresolved.
+- Next: exact phrase or tightly grouped SERP adjudication for Portable Fridges, then Label Printers; record each ID's observed intent, cluster, keep/merge/reject, rationale and evidence URL/date. Only then discover the next gap against BOTH complete layers and prepare 200 candidates (100 UK / 100 US).
+- This research chat does not build/edit pages or alter canonical inventory, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployment. The parallel page-building chat remains separate. GitHub-only checks cannot establish local workstation working-tree state.
