@@ -60,3 +60,81 @@ This correction supersedes the previous note claiming 60 collisions and the prio
 - WCR audit corrected immediately before this batch: post-append self-matches are expected; the 60 WCR phrases had zero pre-existing collisions and zero intra-batch duplicates. Do not remove or double-count them.
 - No main/production/site/Cloudflare/DNS/Amazon/CI/PR/merge/deployment. Closed 241/241 and 19/19 QA not rerun.
 - Next: continue full-index gap discovery; do not repeat WCR or indoor-air-quality monitors.
+
+
+---
+
+# Authoritative handoff checkpoint — 9 December 2026 (reconciled from live branch files)
+
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Pre-handoff HEAD verified:** `93d6a25df6df34f9eb483e64cc0fdc812e467649`  
+**Owner target:** 12,527 exact-normalized unique buyer-intent phrases.  
+**Scope:** research inventory only; no publishing or production changes.
+
+## Reconciled inventory — source files are authoritative
+
+The current working index `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` contains **7,510 data rows** (7,511 CSV lines including header). Parsing the actual CSV columns and normalizing the `normalized_phrase` field gives **7,503 distinct source phrases**:
+- UK source: 3,348 unique.
+- US source: 4,155 unique (4,162 rows; seven excess duplicate rows).
+- Total source unique: 7,503.
+
+The canonical inventory `research/BUYER_INTENT_1000_CANONICAL_INVENTORY.csv` contains 1,000 rows and 1,000 distinct `candidate_phrase` values. Of these, 989 explicitly end in UK and 11 comparison phrases have no explicit market suffix; do not silently force those 11 into a market total.
+
+**Critical arithmetic correction:** exact-normalized intersection between the live source index and canonical inventory is **7**, not 5. The seven are:
+1. best sewing machine for beginners uk
+2. best sewing machine under 150 uk
+3. best sewing machine under 300 uk
+4. best sewing machine for dressmaking uk
+5. best sewing machine with automatic thread cutter uk
+6. best combination microwave oven uk
+7. best microwave with sensor cooking uk
+
+All seven overlaps are UK phrases. Therefore:
+- Combined unique inventory = 7,503 + 1,000 - 7 = **8,496 / 12,527**.
+- Remaining = **4,031**.
+- Progress = **67.84%** (rounded to two decimals).
+- Market accounting without guessing: **4,330 UK-labelled unique** (3,348 + 989 - 7), **4,155 US unique**, and **11 canonical phrases with no explicit market suffix**. These components sum to 8,496.
+- Seven duplicate excess source rows are preserved. They are not the same thing as the seven cross-layer overlaps or the seven rows in the historical decision ledger. Do not delete or reclassify any of these without a separate evidence-backed audit.
+
+The prior handoff's five-overlap claim and 8,498 total are superseded by this direct reconciliation. The prior 7,443 + 1,000 - 5 calculation was based on an incomplete overlap list. No source or canonical data was changed during this recount.
+
+## Latest completed research batches
+
+- Food Dehydrators: 60 records, UK 30 / US 30 (earlier completed; do not repeat).
+- Robotic Window Cleaning Robots: 60 records, UK 30 / US 30, IDs `UK-WCR-001..030`, `US-WCR-001..030`.
+- Indoor Air Quality Monitors: 60 records, UK 30 / US 30, IDs `UK-IAQM-001..030`, `US-IAQM-001..030`.
+
+For the two most recent batches, all 120 rows are present in their batch CSVs and the working index; each batch has 60/60 unique normalized phrases, zero pre-existing source collisions, zero canonical collisions, and zero intra-batch duplicates. **Zero new rows were rejected** in these two batches. “Passed exact uniqueness/collision QA” means candidate inventory acceptance only; it does not mean semantic approval or publication readiness. The category notes document evidence and limitations. Do not rerun these batches.
+
+## QA and release status
+
+- Previously closed semantic-pair review: 241/241; leave closed.
+- Previously closed SERP proxy groups: 19/19; leave closed.
+- Controlled Google capture: 0/19 pairs and 0/38 queries in the prior authoritative release checkpoint; do not claim Google Top 10 evidence.
+- No tests, build, CI, deployment, production publication, indexing submission, PR or merge were run in this handoff recount.
+- New candidate phrases remain research-only: measured search volume/CPC/difficulty, full query-level SERP qualification, semantic promotion, product/model/SKU/ASIN verification, page QA and owner publication approval remain outstanding.
+- Existing 25 approved guides / 100 products remain the protected production baseline; seven drafts / 25 candidate products were previously recorded as drafts. Do not re-import or change publication status.
+- Preview access restriction remains an unresolved safety blocker; noindex/robots rules are not access control. Legal/trust page blockers (Contact, Privacy/data-use, Terms) remain open pending verified owner facts.
+- The 241/241 and 19/19 completed reviews were not repeated.
+
+## Last research areas and category coverage
+
+The last completed categories were food dehydrators, robotic window-cleaning robots, and indoor air-quality monitors. These are now covered by candidate batches and must not be repeated. Previous batches and protected draft categories are recorded in the batch notes and the source index. A zero-hit keyword probe is only a lead, not proof of a gap: every new category must be checked against the complete current source index and complete canonical inventory, including synonyms, product-type variants, abbreviations, and model-family terms, before adding candidates.
+
+## Files changed in this handoff commit
+
+- `AGENT_HANDOFF.md` — appended this authoritative correction and continuation checkpoint.
+- `MASTER_PROJECT.md` — appended this authoritative correction and continuation checkpoint.
+- `PROGRESS_100_STEPS.md` — appended this authoritative correction and continuation checkpoint.
+- `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md` — appended the verified arithmetic correction.
+- `NEW_CHAT_CONTINUATION_PROMPT.md` — created as the ready-to-use next-chat instruction.
+
+The live source index, canonical inventory, batch CSVs and historical decision ledger were not modified in this handoff commit.
+
+## Branch / working-tree limits
+
+The remote GitHub branch was inspected and the commit at its tip was verified. GitHub's remote view cannot establish whether a separate local workstation has uncommitted/untracked files; no local clone or working tree was available in this session. Do not claim a local working tree is clean. The branch ref update for this handoff uses an expected-HEAD lease so concurrent changes are not overwritten.
+
+## Next action
+
+On the next session, first fetch the current HEAD of `research/buyer-intent-1000-batch-01`, then read `NEW_CHAT_CONTINUATION_PROMPT.md`, `AGENT_HANDOFF.md`, `MASTER_PROJECT.md`, `PROGRESS_100_STEPS.md`, the source census note, the full working index, the 1,000-row canonical inventory, and the latest two batch notes. Recalculate the cross-layer overlap from the CSVs before proceeding. Then perform one new full-index category-gap discovery and qualify one genuinely uncovered category; do not repeat the three latest batches. Keep all work on this branch and continue toward 12,527 without touching production.
