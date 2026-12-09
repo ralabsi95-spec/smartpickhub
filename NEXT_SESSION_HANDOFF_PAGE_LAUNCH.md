@@ -230,3 +230,8 @@ The owner clarified that the upper and lower Amazon CTA groups were intentionall
 - Do not remove either group in future cleanup. Any CTA layout change requires conversion rationale and owner approval.
 - The previous static assertion expecting no `early-product-actions` block is obsolete. New expected source state: two CTA placements per product (upper and lower), each offering the available US/UK marketplace search links.
 - Latest template restoration commit: `91ac871a6869831016d2f04186c421a10167b67c`.
+
+## 13. CTA placement refinement — 9 December 2026
+A further placement review found that the first restoration put the upper CTA next to the lower CTA at the bottom of the product card. This was corrected: `early-product-actions` now renders immediately after `.product-detail-heading`, before the image and substantive product details. The lower CTA remains at the end of the product details after the search-link clarification. The owner’s objective is now reflected in source order, not just in the existence of two groups.
+- Latest template commit: `945e772492dd7116a12472a72415599e255719e1`.
+- Targeted source verification must confirm the early CTA follows the product heading and precedes the image/details; the lower CTA follows the affiliate-context note.
