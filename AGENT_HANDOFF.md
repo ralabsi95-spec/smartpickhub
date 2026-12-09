@@ -1,3 +1,21 @@
+# LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US food-dehydrators batch 01)
+
+**Active branch:** `research/buyer-intent-1000-batch-01`  
+**Verified starting head:** `00f64397af6a4c63ce41c55e5f4167c1231cfc3b`  
+**Owner target:** 12,527 exact-normalized unique candidate phrases across UK and US.
+
+- Before this batch: source index **7,330 rows**, **7,323 exact-normalized unique** (UK **3,258**, US **4,065**); canonical inventory **1,000 unique**; source/canonical exact overlaps **7**.
+- New addition: **60 food-dehydrator candidates**, UK 30 (`UK-FD-001..030`) and US 30 (`US-FD-001..030`), in `research/BUYER_INTENT_UK_US_FOOD_DEHYDRATORS_BATCH_01.csv`; evidence and QA in `research/BUYER_INTENT_UK_US_FOOD_DEHYDRATORS_BATCH_01.md`.
+- Gap gate: zero dedicated food-dehydrator phrase-family matches in the complete pre-batch source index and canonical inventory. Adjacent non-dedicated preservation/oven/freeze-dryer phrases were not treated as coverage.
+- Exact-normalized QA: 60/60 unique; zero collisions with the complete pre-batch source index or canonical inventory; zero within-batch duplicates. Candidate-only research; not semantic approval, search-volume/CPC evidence, full SERP qualification, product/ASIN verification, page QA or publication approval.
+- Evidence: UK Prepared Britain (9 Dec 2026), Testix (2026), Aosom UK (17 Aug 2026), Kitchen Gear UK (24 Nov 2026); US Food Network (3 Feb 2026), Good Housekeeping (27 Dec 2025), WIRED (2026), Consumer Reports (2025). URLs and evidence limits are in the batch note.
+- After append: source index **7,390 rows**, **7,383 exact-normalized unique** (UK **3,288**, US **4,095**); canonical inventory **1,000**, unchanged; source/canonical overlaps **7**, unchanged; combined unique programme inventory **8,376 / 12,527 (66.86%)**; **4,151 remaining**.
+- Historical seven source/canonical overlaps and seven duplicate source rows are preserved; this batch adds no duplicates.
+- No changes to canonical inventory, historical duplicate ledger, production/main, live site, Cloudflare, DNS, Amazon, CI, PR, merge or deployment. Closed 241/241 semantic-pair and 19/19 SERP-proxy reviews were not rerun.
+- Next: continue full-index and canonical gap discovery. Do not repeat food dehydrators, electric kettles, vacuum sealers, leaf vacuums, garden sprayers or garden hose timers. Validate each candidate gap against both complete layers before adding another batch.
+
+---
+
 # LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US electric-kettles batch 01)
 
 **Active branch:** `research/buyer-intent-1000-batch-01`  
