@@ -195,3 +195,12 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Found a third-party Halfords digital inflator manual with electrical/pressure/flow/hose figures, but no proof it belongs to Halfords SKU 514374. Excluded its figures from the catalogue.
 - RTC2000 manual result is a different model and cannot support RTC1600 duty-cycle claims.
 - Added the findings to the audit and handoff. No catalogue product fields changed; guide remains Draft.
+
+
+## Additional exact-model manual evidence pass — 9 December 2026
+- Verified branch heads before work: Page Launch 6046fcc424133c468e898455072be7b2a08f2de0; Research 605d07e8106dd53652e29acceea4a21a1a319c39 (SHA-only; no research content accessed); main df225f2baed8cb71a6929d983eb2b4a21d20d12d. All were identical to the previously recorded checkpoints.
+- Located an independent-hosted 12-page manual copy for exact Ring RTC1600. It corroborates exact-model specifications and gives safety guidance (do not use while charging or unattended; gauge is guidance; stop if overheating/unusual noise; allow cooling after temperature error). It does not state a timed duty cycle. Official Ring detailed PDF says 7.4V/74W, while official product-page summary still conflicts at 12V/120W; unresolved.
+- Rechecked Halfords exact SKU 514374. Halfords UK page exposes features and SKU but no full technical table. Halfords IE SKU 514342 is a different product with different feature set; its pressure/hose/cable values must not be copied. Marketplace reseller descriptions are weak evidence only.
+- Appended exact-source provenance and product decisions to PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md and this continuity record. No catalogue fields changed.
+- Tyre Inflators remains Draft, 4 products / 4 availability notes / 4 decision sections / 10 checklist items. No runtime QA, publication, merge, deployment, production or Research changes.
+- Next action: request/locate Ring's original RTC1600 manual and clarification of voltage inconsistency, plus Halfords' exact 514374 manual/spec sheet. If unavailable, defer/replace Halfords rather than infer specifications; then arrange safe isolated technical QA.
