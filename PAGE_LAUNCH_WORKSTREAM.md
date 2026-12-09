@@ -101,3 +101,10 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Programmatic read-back and targeted assertions passed: JSON parse; 32 guides / 125 products; 25 approved/published + 7 drafts; Sewing Machines remains draft with four products; all four new availability notes dated; only one affiliate action group remains per product (two market-specific URL expressions); no duplicate upper action block; ItemList schema is unordered.
 - This does not constitute Astro check/build or rendered QA. Those remain open.
 - Last branch HEAD observed immediately before this documentation update: `fe04fe4ca112090b73e7b6d45e57861a8d0cab17`.
+
+## Owner clarification and CTA restoration — 9 December 2026
+- Owner clarified that the upper Amazon CTA group was deliberately introduced to expose a purchase action before visitors need to scroll through a long guide; the lower CTA remains useful after comparison.
+- Reinstated the upper `early-product-actions` block in the page template and retained the lower affiliate block.
+- Both are intentional conversion touchpoints. Do not classify them as accidental duplication or remove them in cleanup. Future layout changes require conversion rationale and owner approval.
+- The prior source check that treated absence of `early-product-actions` as success is superseded. Expected state is one upper and one lower CTA group per product, with available Amazon UK/US search links in each group.
+- Template restoration commit: `91ac871a6869831016d2f04186c421a10167b67c`.
