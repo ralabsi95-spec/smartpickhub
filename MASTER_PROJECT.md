@@ -16,6 +16,18 @@ Active target: **12,527** exact-normalized unique buyer-intent candidates across
 - No canonical inventory row changed. No duplicate/rejected provenance deleted. No production/main, website pages/products, Cloudflare, DNS, indexing directives, Amazon links, CI, PR/merge or deployment changes.
 - Next: continue category-gap discovery against both complete inventories; only add independently supported buyer tasks after exact-normalized dedupe and cross-market evidence review.
 
+
+# CONTINUATION UPDATE — 9 December 2026 (garden vacuum gap review)
+
+- Verified repository: `ralabsi95-spec/smartpickhub`; active research branch: `research/buyer-intent-1000-batch-01`; branch head before this review: `fd65e2ae3b2fc12f77d02683a6dd6500e4ff9326`.
+- Re-read the live opening checkpoint in `AGENT_HANDOFF.md`, `MASTER_PROJECT.md`, `PROGRESS_100_STEPS.md`, and the source census note. Latest baseline remains **8,166 / 12,527 (65.22%)**, with **4,361 remaining**; source index 7,180 rows / 7,173 exact-normalized unique; canonical inventory 1,000 unique; seven source/canonical overlaps; seven historical duplicate decisions.
+- Located the canonical and duplicate-decision files: `research/BUYER_INTENT_1000_CANONICAL_INVENTORY.csv`, `research/BUYER_INTENT_HISTORICAL_DUPLICATE_CANONICAL_DECISIONS_2026-12-06.csv`, and corroborating exact-duplicate audit `research/BUYER_INTENT_EXACT_DUPLICATES_2026-12-03.csv`.
+- Audited `Garden Vacuum / Leaf Vacuum`: no relevant source-index hits, but two canonical UK phrases exist (leaf blower vacuum shredder; 3-in-1 garden blower vacuum). Therefore this is **not** a fully empty category and no batch was added. More UK phrase additions risk near-duplicate intent; US-only expansion remains a future candidate after semantic distinction review.
+- Reviewed 2026 cross-market buying evidence: UK Products Compared, DIY Garden and The Standard; US Good Housekeeping, Popular Mechanics and Bob Vila. Evidence supports category relevance and decision facets, not volume/CPC.
+- Created `research/BUYER_INTENT_GARDEN_VACUUM_GAP_REVIEW_2026-12-09.md` in this commit. It records inventories, evidence, scope boundaries, and the no-add decision.
+- No candidate CSVs, source index, canonical inventory, historical decision ledger, guides/products, production/main, site, Cloudflare, DNS, Amazon, CI, PRs, merges or deployments were changed.
+- Do not repeat this garden-vacuum review without new inventory data. Next action: inspect the 2026-12-09 gap review, then continue source+canonical cross-layer category discovery. Add phrases only for independently evidenced buyer tasks with exact and semantic screening; maintain target 12,527 and do not rerun closed 241/241 or 19/19 reviews.
+
 ---
 
 # Continuation audit — 8 December 2026 (post water-flosser review)
