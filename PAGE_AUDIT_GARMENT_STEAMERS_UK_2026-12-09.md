@@ -70,3 +70,23 @@ The draft frames handheld garment steamers as tools for quick vertical or horizo
 
 ## Decision
 Keep `garment-steamers-uk-buying-guide` as Draft. Do not publish, merge, or change production. Do not claim the guide is QA-passed or publication-ready. Next work should complete SERP review and exact-model/bundle verification, then run the isolated technical QA sequence documented in `NEXT_SESSION_HANDOFF_PAGE_LAUNCH.md`.
+
+## UK SERP snapshot — 9 December 2026
+A targeted search for UK garment/clothes steamer buying guides found a strongly test-led competitive set:
+- Which? updated its clothes-steamer comparison on 2 December 2026 and states it has tested 19 steamers, including crease removal across fabrics, durability and ease of use. Its shortlist includes Philips 5000 Series STH5030 and Tefal AeroSteam DT9810 (note: DT9810 is not the same model code as this draft's DT9814G0).
+  - https://www.which.co.uk/reviews/clothes-steamers/article/clothes-and-garment-steamers-compared-a3BMQ1n0HiNq
+- Good Housekeeping's 6 October 2026 guide presents 15 tried-and-tested models, including Philips STH5030/20, Morphy Richards Vibe and Tefal AeroSteam DT9810. It publishes test verdicts and scores, making hands-on evidence a major differentiator.
+  - https://www.goodhousekeeping.com/uk/product-reviews/house-garden/g36340397/best-clothes-steamers/
+- Mumsnet's 24 November 2026 guide combines editorial research/testing and community recommendations, with clear use-case segmentation (travel, budget, attachments, suction and larger-session options).
+  - https://www.mumsnet.com/swearsby/best-clothes-steamers
+- Additional fact-led pages exist, including a guide that explicitly says it does not hands-on test and a page claiming specification-led comparisons. They show that non-testing content exists, but this alone does not establish a ranking opportunity:
+  - https://www.ironsexpert.co.uk/best-handheld-clothes-steamer/
+  - https://gigareview.co.uk/laundry/garment-steamers/
+
+### SERP interpretation and editorial decision
+- The broad "best clothes steamers" intent is crowded by established testing publishers. SmartPickHub must not imitate their test scores, performance rankings, durability conclusions or "best overall" labels.
+- The defensible angle for this draft is an exact-model buying/decision guide: session length vs tank size, light travel use vs heavier suction-assisted use, operating weight, fabric/manual checks, and exact SKU/bundle distinctions.
+- Do not claim this page is likely to outrank Which? or Good Housekeeping based on this small search sample.
+- A complete SERP review remains open: capture the actual UK target query set, inspect the first-page results and snippets for each target, check search intent and exact model variants, and identify a specific underserved decision question before approval.
+- The Tefal references in major test guides use DT9810; this draft uses DT9814G0. Do not transfer test results or performance findings between these model codes without manufacturer evidence that the tested variant is identical.
+
