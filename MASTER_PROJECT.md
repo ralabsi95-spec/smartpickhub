@@ -1,3 +1,20 @@
+
+
+# LATEST OWNER CHECKPOINT — 9 December 2026 (US leaf-vacuum batch 01)
+
+**Active branch:** `research/buyer-intent-1000-batch-01`  
+**Owner target:** 12,527 exact-normalized unique candidate phrases across UK and US.
+
+- Source index: **7,210 rows**, **7,203 exact-normalized unique** (UK **3,198**, US **4,005**).
+- Separate canonical inventory: **1,000 / 1,000 unique**; unchanged.
+- Source/canonical exact overlaps: **7**, all existing UK overlaps; unchanged.
+- Combined programme inventory: **7,203 + 1,000 - 7 = 8,196 / 12,527 (65.43%)**; **4,331 remaining**.
+- Latest addition: **30 US leaf-vacuum candidates**, IDs `US-LV-001..030`, file `research/BUYER_INTENT_US_LEAF_VACUUMS_BATCH_01.csv`; evidence and QA in `research/BUYER_INTENT_US_LEAF_VACUUMS_BATCH_01.md`.
+- Gap gate: zero leaf/garden-vacuum matches in the pre-batch source index; two UK-only canonical umbrella phrases; no US coverage. Added US only, without extending UK near-duplicates.
+- Exact-normalized QA: 30/30 unique; zero collision with the pre-existing source index, canonical inventory, or within batch. Source index append is 30 rows. This is exact-text QA, not semantic approval, volume/CPC evidence, full SERP qualification, product/ASIN verification, page QA or publication approval.
+- Evidence: Good Housekeeping (25 Sep 2026), Bob Vila (24 Nov 2026), Popular Mechanics (18 Nov 2026); source URLs are recorded in the batch evidence note.
+- Do not rerun closed 241/241 semantic-pair or 19/19 SERP-proxy reviews. No canonical inventory, duplicate decisions, existing source records, production/main, website, Cloudflare, DNS, Amazon, CI, PR, merge or deployment changes.
+- Next: continue full source+canonical category gap discovery. Prioritize truly absent market-specific buyer tasks; append only after evidence and exact-normalized checks. Reconcile counts from source index and canonical inventory rather than adding raw rows.
 # LATEST OWNER TARGET CHECKPOINT — 9 December 2026 (after garden-sprayers and garden-hose-timers batches 01)
 
 Active target: **12,527** exact-normalized unique buyer-intent candidates across UK and US.
