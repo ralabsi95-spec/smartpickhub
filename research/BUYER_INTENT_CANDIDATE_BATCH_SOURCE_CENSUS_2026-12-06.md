@@ -1,3 +1,22 @@
+# LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US electric-kettles batch 01)
+
+**Active branch:** `research/buyer-intent-1000-batch-01`  
+**Previous verified commit:** `1bb12114aa805ed02200453df7de5f2d150829d9`  
+**Owner target:** 12,527 exact-normalized unique candidate phrases across UK and US.
+
+- Source index: **7,330 rows**, **7,323 exact-normalized unique** (UK **3,258**, US **4,065**).
+- Separate canonical inventory: **1,000 unique**; unchanged.
+- Source/canonical exact overlaps: **7**, all pre-existing UK overlaps; unchanged.
+- Combined programme inventory: **8,316 / 12,527 (66.38%)**; **4,211 remaining**.
+- Latest addition: **60 electric-kettle candidates**, UK 30 (`UK-EK-001..030`) and US 30 (`US-EK-001..030`), in `research/BUYER_INTENT_UK_US_ELECTRIC_KETTLES_BATCH_01.csv`; evidence and QA in `research/BUYER_INTENT_UK_US_ELECTRIC_KETTLES_BATCH_01.md`.
+- Gap gate: zero relevant electric-kettle phrase-family matches in the complete pre-batch source index and canonical inventory. The isolated hot-water-dispenser phrase is a different product class.
+- Exact-normalized QA: 60/60 unique; zero collision with prior source index, canonical inventory or within batch. Exact-text/category-gap screening only; not semantic approval, search-volume/CPC evidence, full SERP qualification, product/ASIN verification, page QA or publication approval.
+- Evidence includes Good Housekeeping UK, Which?, Hoppin Hopper, Bon Appétit, Tom's Guide and Food Network; URLs and limits are in the evidence note.
+- Do not rerun closed 241/241 semantic-pair or 19/19 SERP-proxy reviews. No canonical inventory, duplicate decisions, old source records, production/main, website, Cloudflare, DNS, Amazon, CI, PR, merge or deployment changes.
+- Next: continue category-gap discovery from the complete source index and canonical inventory; do not repeat completed category batches.
+
+---
+
 # LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US vacuum-sealers batch 01)
 
 **Active branch:** `research/buyer-intent-1000-batch-01`  
