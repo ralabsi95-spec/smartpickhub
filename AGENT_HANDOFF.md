@@ -4055,3 +4055,22 @@ Normalization for cross-layer comparison: recompute from raw phrase fields in BO
 
 ## Handoff first action
 The next agent should open the live branch at `research/buyer-intent-1000-batch-01`, read this override, inspect the unified register and both QA reports, then continue with exact SERP matrix completion. Do not create a new 200-phrase category batch before those gates are complete.
+
+
+---
+
+# SERP PROBE CHECKPOINT — 9 December 2026
+
+A first, deliberately limited live search-result probe has been captured in:
+`research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`.
+
+Five exact candidate queries were examined:
+- UK-LP-022 — retail price-tag printer: search results are materially mixed with manual price guns, POS receipt printers and generic label makers. Keep MERGE provisional; this phrase is not yet safe as a distinct consumer printer page.
+- UK-LP-023 — small-business product label printer: results span compact barcode/product printers, 4×6 shipping printers and colour roll devices. Keep MERGE as a broad parent phrase; it does not independently prove colour-roll-only intent.
+- UK-LP-024 — waterproof product label printer: results mix print services, specialist pigment-inkjet hardware, thermal-transfer and media guidance. Treat waterproof as a printer+ink/ribbon+substrate outcome, not a unique device class.
+- UK-PF-001 — portable camping fridge: comparison guides confirm consumer commercial-investigation intent and distinguish compressor fridges from thermoelectric coolboxes. Retain KEEP as the provisional representative.
+- US-PF-070 — portable refrigerator with tie-down points: overlanding/RV comparisons show tie-down holes as a real feature of portable fridges. Retain MERGE as a feature modifier.
+
+**Quality boundary:** this is a 5-query probe, not a complete Google top-10 capture. Only the number of relevant results actually visible in the returned search set is recorded; rank positions are not inferred. The CSV explicitly leaves `final_serp_qa` PENDING for every row. No register dispositions, canonical inventory rows, page content or production assets were changed.
+
+Next: extend the same evidence format across remaining cluster siblings, prioritising Label Printer 4×6/carrier variants and Portable Fridge compressor/electric-coolbox, marine, battery and dual-zone queries. Do not mark a phrase SERP-final until the query-level organic result set and representative overlap have been captured.
