@@ -263,3 +263,48 @@ Update this file with the exact page slug(s), product models checked, sources an
 
 ### Next action
 Review the uploaded responsive screenshots and perform manual contrast review. Then close the remaining content-evidence gates (especially Tyre Inflators exact-model evidence and regional search-phrase flags) before owner review. No further workflow reruns unless source changes warrant them.
+
+
+## Follow-up visual capture and audit-report corrections — 9 December 2026 (13:00 UTC)
+
+### Latest isolated workflow — successful
+- Run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48307203334
+- Workflow commit: `dff25829a0b0e6e4bbfa2702a7b922433d93d562`.
+- Artifact ID: `16287760705`, downloadable from the run above; expires 23 December 2026 13:00 UTC.
+- All workflow steps passed, including the new image-load, viewport-boundary, mobile screenshot and preview-evidence preservation checks.
+
+### Improved visual QA evidence
+- New artifact contains 30 screenshots: 6 desktop full-page images at 1440px width and 24 mobile viewport captures at exactly 390×844 (four scroll positions per route: 0%, 33%, 66%, 100%).
+- The browser test now waits for fonts and image decode, fails if any image is incomplete/broken, and fails when visible elements outside intentional scroll regions (.table-wrap and main navigation) extend beyond the viewport.
+- Responsive test passed on all 6 routes × 2 viewports; no image-load failures or off-viewport element failures.
+- The earlier fullPage mobile screenshot width ambiguity and missing/lazy cover capture are addressed by the new viewport-slice capture method. The screenshot review now shows the garment steamer cover and product/action sections in the captured page slices.
+
+### Audit-report accuracy fixes
+- Preserved preview smoke output at `test-reports/preview/smoke-test.json` before production build overwrites the root smoke report.
+- The final artifact now separately verifies preview: 38 HTML pages / 32 guides, `robots.txt` disallow-all true, noindex verified true, public publication disabled.
+- Production smoke remains separately recorded: 31 HTML pages / 25 approved guides, robots.txt disallow-all false as expected for production-mode output.
+- Fixed `scripts/build-audit-report.mjs`: accessibility expected route count is now guides + 4 static routes (36), and axe status reflects the actual generated axe summary instead of incorrectly labelling an executed axe test as deferred on push events.
+- Final audit report: axe 36/36 routes, 0 violations, 34 incomplete route-level result groups; Lighthouse 0/5 remains deferred. Overall remains `core-passed-comprehensive-audit-deferred`.
+
+### Contrast review remains an owner decision
+- Manual palette calculations remain as documented in `PAGE_LAUNCH_VISUAL_ACCESSIBILITY_REVIEW_2026-12-09.md`.
+- Primary button white text on #15998e is 3.51:1; brand/panel white mark on #27a99a/#2ba99a is 2.91:1/2.90:1. No CSS palette changes were made. Await owner approval before changing design colours.
+- The 866 axe incomplete nodes (828 gradient background undetermined, 37 decorative/non-text, 1 short-text) are not 866 confirmed violations; automated violations remain zero.
+
+### Other remaining gates
+- Lighthouse/performance not run.
+- 70 identical US/UK search phrases flagged for manual regional suitability review.
+- 0 approved product images / 125 products without product-image records; original guide covers are editorial illustrations, not product photos.
+- Tyre Inflators stays Draft pending Ring RTC1600 electrical-source clarification and exact Halfords 514374 technical documentation.
+- All five Page Launch guides remain Draft. No catalogue edits, owner approval, merge, PR, production deployment, Cloudflare/DNS/Search Console action, or Research-branch content access/change.
+
+### Verified branch refs
+- Page Launch at start of this documentation update: `dff25829a0b0e6e4bbfa2702a7b922433d93d562`.
+- Research: `fac47000c0113b6d35ce691022035bbf6dcc035a` (SHA only; no Research files opened or changed).
+- main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+
+### Next exact actions
+1. Obtain owner approval for the two contrast palette changes, then apply and rerun axe.
+2. Run Lighthouse for the five deliberate representative pages.
+3. Review the 70 identical US/UK search phrases for regional suitability.
+4. Close exact-model evidence gaps, especially Tyre Inflators, before any draft approval.
