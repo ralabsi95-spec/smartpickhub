@@ -14,20 +14,19 @@ Status: Draft / not approved / not publication-ready
 The draft frames handheld garment steamers as tools for quick vertical or horizontal touch-ups, not automatic replacements for a conventional iron. It compares tank capacity, steam rate, warm-up time, weight, use duration and accessories. Its introduction explicitly states that the comparison is manufacturer-documentation-led and not hands-on testing.
 - Introduction present: true
 - Summary present: true
-- Buyer checklist entries: 0
-- Decision sections: 0
+- Buyer checklist entries: 6
+- Decision sections added in this review: 4 (session length/tank size; steam-rate interpretation; suction/heated-plate trade-offs; fabric care and travel compatibility)
 - Product records: 3
 
 ## Product-level source and availability review
 
 ### 1. Philips 5000 Series Handheld Steamer STH5030/20
 - Manufacturer source already in catalogue: https://www.home-appliances.philips/gb/en/p/STH5030_20
-- Exact-model retailer evidence: Currys Business listed STH5030/20 as 10+ in stock with delivery options. Its consumer Currys listing was separately reported out of stock in another search result. NetworkDistri showed aggregated warehouse/partner stock for the exact SKU.
-- Interpretation: retailer/channel-specific evidence only. Do not imply consumer Currys stock is available based on the Business listing. Confirm eligibility, stock, delivery, and supplied tank/accessory bundle at checkout.
+- Exact-model retailer evidence: Currys Business search snapshots for STH5030/20 showed conflicting stock states (some 10+ in stock, others out of stock). NetworkDistri showed aggregated warehouse/partner stock for the exact SKU.
+- Interpretation: evidence is volatile and retailer-specific. Do not infer a stable consumer stock position from cached search snapshots. Confirm current availability, eligibility, delivery and supplied tank/accessory bundle at checkout.
 - Evidence URLs:
   - https://business.currys.co.uk/catalogue/domestic-appliances/ironing/steam-generation-irons/philips-5000-series-sth5030-20-handheld-clothes-steamer-marine-blue/N695397W
   - https://www.networkdistri.co.uk/product/sth503020-b674
-  - https://www.currys.co.uk/products/philips-5000-series-sth5030-20-handheld-clothes-steamer-marine-blue-1030.html (consumer listing result indicated out of stock; verify exact canonical URL before reuse)
 
 ### 2. Tefal AeroSteam Handheld Steamer DT9814G0
 - Manufacturer support/manual source already in catalogue: https://www.tefal.co.uk/instructions-for-use/csp/1830009473
@@ -45,10 +44,12 @@ The draft frames handheld garment steamers as tools for quick vertical or horizo
 - Evidence URL:
   - https://www.currys.co.uk/products/morphy-richards-361002-vibe-handheld-clothes-steamer-green-and-black-10304591.html
 
-## Data changes made
+## Editorial and data changes made
+- Added four decision sections to explain practical choice factors beyond a feature list.
 - Added a dated `availabilityNote` to each of the three product records.
 - Preserved all existing product identifiers, manufacturer source URLs, feature claims, pros/cons, and verdicts.
 - Updated the guide's `updatedAt` to `2026-12-09`.
+- Kept the six-item buyer checklist and existing product claims intact; the new sections explicitly distinguish manufacturer figures from independent performance testing.
 - Did not add retailer prices, ratings, or claims of hands-on testing.
 - Did not change `publicationStatus` or `editorialStatus`; the guide remains a draft.
 
