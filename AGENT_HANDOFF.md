@@ -4110,3 +4110,43 @@ The SERP probe CSV now contains **11 data rows** (5 initial + 3 in checkpoint 2 
 1. Complete paired SERP comparisons for label printers: UK-LP-013/015/029; UK-LP-025/026/027/028; and the matching US device-class phrases.
 2. Continue Portable Fridges with marine portable vs fixed marine appliances, then battery/dual-zone and thermoelectric vs compressor boundaries in both markets.
 3. Keep every current final status PENDING until query-level evidence is sufficiently complete. Do not begin a new 200-candidate category batch yet.
+
+# SERP PROBE CHECKPOINT 4 — 9 December 2026 (paired comparisons)
+
+**Research branch:** `research/buyer-intent-1000-batch-01`  
+**Starting evidence state:** 11 SERP probe rows.  
+**New evidence rows:** 5, appended to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`.  
+**Current probe ledger:** 16 data rows. All five new rows remain `PENDING`; no provisional decision register or canonical inventory statuses were changed.
+
+## Work completed
+
+### Label printers — US comparison slice
+- **US-LP-013 — thermal-transfer barcode:** evidence separates short-life direct-thermal shipping from ribbon-based durable asset/product/warehouse labels. This is a print-technology/application distinction, but it overlaps warehouse workflow and industrial hardware. Keep merged provisionally until compared with US-LP-015 and US-LP-029.
+- **US-LP-015 — warehouse inventory:** evidence describes desktop printers for small stockrooms, industrial printers for high-volume stations and mobile printers for point-of-work labels. Warehouse is a workflow umbrella; printer form factor and print method are selection facets. Merge provisionally with the durable barcode/industrial cluster unless exact SERPs show a distinct editorial task.
+- **US-LP-025 — colour inkjet product labels:** current US comparison evidence identifies a distinct full-colour roll-label inkjet class, unlike monochrome shipping/barcode thermal printers. Epson ColorWorks is one manufacturer family; brand, bottle and food use-case queries are not yet proven separate page intents. Keep broad colour-roll class provisionally; brand/use-case phrases remain candidates for merging.
+
+### Portable fridges — US marine comparison slice
+- **US-PF-018 — portable fridge for boat** and **US-PF-019 — marine portable fridge:** current marine buying guides distinguish movable portable compressor coolers from built-in galley refrigerators and icebox-conversion systems. Both candidate phrases appear to express the same portable-on-board buying task. Merge them provisionally into the portable compressor-fridge core; preserve marine mounting, tie-down, spray and power requirements as product-comparison attributes.
+- The older Practical Sailor and BoatUS references provide contextual technical distinctions only; they are not treated as current ranking evidence.
+
+## Evidence and limitations
+- Five rows were added with query-level phrase IDs, result-page/source notes, intent and overlap signals, provisional disposition, URLs and limitations.
+- These are targeted web-result probes, not verified Google organic top-10 captures. No rank positions, search volumes, CPC, demand estimates or product/Amazon fit were inferred.
+- Some evidence is vendor/dealer education or category inventory; this supports technical class boundaries but cannot by itself establish a distinct consumer editorial SERP.
+- New probe rows: `US-LP-013`, `US-LP-015`, `US-LP-025`, `US-PF-018`, `US-PF-019`.
+
+## Important documentation reconciliation flag
+The earlier blocks in this handoff and the companion QA notes contain inconsistent cross-layer overlap arithmetic (5 vs 7) and contradictory continuation snapshots. This checkpoint does **not** select either value as a newly verified current count. The complete source and canonical files must be re-read and normalized from their raw phrase columns using the same documented NFKC/lowercase/apostrophe/ampersand/punctuation/whitespace rule before any future inventory total is quoted. Preserve historical duplicate-decision rows and source duplicate-excess rows; do not rewrite history to make counts agree.
+
+## State and guardrails after this checkpoint
+- Label Printers batch: 60 candidates; Portable Fridges batch: 200 candidates.
+- The previous semantic triage remains provisional. The 260-row register still requires final phrase/cluster SERP QA; do not infer approval from these five probes.
+- No exact-dedupe rerun, no new candidate batch, no canonical inventory edit, no product/ASIN/Amazon fit audit, no page edit, no production/main/Cloudflare/DNS/CI/PR/merge/deployment change.
+- The parallel page-building track remains separate and untouched.
+
+## Next execution slice
+1. Continue paired UK colour-roll queries (UK-LP-025 vs UK-LP-026/027/028) and UK durable barcode/warehouse/industrial (UK-LP-013/015/029), using actual exact-query result sets where available.
+2. Capture US industrial (US-LP-029) and compare against US-LP-013/015; do not treat broad warehouse guides as exact SERP proof.
+3. Probe UK marine equivalents and the compressor-vs-thermoelectric distinction in both markets; compare battery/dual-zone as configuration modifiers rather than automatically separate pages.
+4. Reconcile the contradictory inventory arithmetic from complete live files before reporting any updated programme total.
+5. Keep all 260 final SERP statuses PENDING until the evidence gate is met; do not start another 200-candidate batch before current batch QA is closed.
