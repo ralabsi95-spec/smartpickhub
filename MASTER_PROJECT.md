@@ -1,3 +1,17 @@
+# INVENTORY ARITHMETIC CORRECTION — 9 December 2026
+
+The earlier temporary count of **5** cross-layer overlaps in the Portable Fridges handoff was a normalization-method error: it compared the source index's precomputed `normalized_phrase` column directly with a separately re-normalized canonical phrase. Recomputing the same normalization from the raw `phrase` field in the source census and `candidate_phrase` in the canonical inventory yields **7 exact overlaps**. They are all UK: five sewing-machine phrases (including the two “under £150/£300” phrases) and two microwave phrases. The seven historical duplicate-decision rows and seven source duplicate-excess rows are separate historical metrics; do not conflate them with the seven cross-layer overlaps.
+
+Correct live programme arithmetic after Portable Fridges 01:
+- Source index: 7,890 rows / 7,883 exact-normalized unique (UK 3,538; US 4,345).
+- Canonical inventory: 1,000 unique.
+- Cross-layer overlap: 7.
+- Combined: **8,876 / 12,527 (70.87%)**; remaining **3,651**.
+- Do not use the erroneous temporary figures 8,878 / 3,649 or 5 overlaps.
+
+Normalization rule for future cross-layer calculations: recompute from raw phrase fields on BOTH layers using Unicode NFKC, lowercase, normalize curly apostrophes, expand ampersand to “and”, replace remaining punctuation/non-alphanumeric separators with spaces, then collapse whitespace. Do not compare one layer's precomputed normalized key against another layer's raw text after a different normalization.
+
+---
 # QA ADDENDUM — Portable Fridges preliminary SERP screen (9 December 2026)
 
 - Two medication-transport phrases were screened and excluded from the general portable food/drink fridge category because results surfaced insulin/medication-specific powered coolers. They were replaced with battery-status-display candidates; total remains 200 (100 UK / 100 US).
@@ -23,7 +37,7 @@
 - Canonical inventory: **1,000 rows / 1,000 unique**, unchanged.
 - Current exact-normalized source/canonical intersection: **5**. Older handoff blocks reported 7; the live full-file comparison now returns 5. Treat 5 as the arithmetic for the live files and separately reconcile historical duplicate-decision records; never delete or silently rewrite history.
 - Combined programme inventory: **8,878 / 12,527 (70.89%)**.
-- Remaining to target: **3,649**.
+- Remaining to target: **3,651**.
 - Seven excess duplicate rows in the source index remain preserved. This is a different metric from cross-layer overlap.
 
 ## Latest completed batch — Portable Fridges 01
@@ -55,7 +69,7 @@
 1. Read this override and verify live HEAD plus source/canonical CSVs before any work.
 2. Run semantic clustering and selective SERP intent QA for Portable Fridges 200. Distinguish compressor refrigeration, thermoelectric electric coolers and passive insulated cool boxes; reject non-hardware or non-buying intent.
 3. Complete Label Printers 60 semantic/SERP QA without repeating exact dedupe.
-4. Reconcile the historical cross-layer overlap discrepancy (old notes: 7; current live full-file count: 5) against the historical duplicate ledger, preserving all source records.
+4. Use the confirmed 7 raw-phrase cross-layer overlaps (five sewing-machine and two microwave phrases); do not compare mismatched normalization columns.
 5. Discover the next genuinely uncovered category by checking BOTH full layers, then prepare the next **200-candidate** batch (100 UK / 100 US). Do not start another batch until QA dispositions for current batches are recorded.
 
 ---
@@ -3976,7 +3990,7 @@ Verified results:
 - Post-batch source index: 7,450 rows / 7,443 unique; UK 3,318; US 4,125; duplicate excess rows remain 7.
 - Canonical inventory: 1,000 rows / 1,000 unique.
 - Exact cross-layer overlap by current normalized keys: **5**, specifically three UK sewing-machine phrases and two UK combination-microwave/microwave-sensor phrases. This yields 7,443 + 1,000 - 5 = **8,438 / 12,527 (67.36%)**, with **4,089 remaining**.
-- The separate historical duplicate decision ledger contains 7 rows, but its 7 phrases do **not** match these 5 current cross-layer overlaps. Do not conflate ledger row count, source duplicate excess rows, and current cross-layer overlaps. Reconcile the ledger's scope/history in a separate audit; do not alter it based on assumptions.
+- The separate historical duplicate decision ledger contains 7 rows; its scope is not the same as the cross-layer overlap set. Do not conflate ledger row count, source duplicate excess rows, and the 7 current cross-layer overlaps.
 - Post-append presence of the 60 WCR phrases in the source index is expected and is not a collision. No batch rows should be deleted or counted twice.
 
 This correction supersedes the previous note claiming 60 collisions and the prior incorrect interpretation of the seven-row decision ledger. No source or canonical data was changed in this reconciliation. WCR remains research-only pending semantic/SERP and product validation. Production, main, deployment, Cloudflare, DNS and Amazon remain untouched.
