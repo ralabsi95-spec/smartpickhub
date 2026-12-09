@@ -4004,3 +4004,54 @@ Verified from live GitHub:
 ## Research cadence
 - Next *new category* batch only after these two stored batches pass the remaining exact SERP and Amazon-fit gates.
 - Future cycle target: 200 candidates (100 UK + 100 US); count is a candidate target, not approval quota.
+
+
+---
+
+# AUTHORITATIVE CONTINUATION OVERRIDE — 9 December 2026, 13:4x Asia/Amman
+
+This block supersedes all older count summaries and next-action lists in this file. Historical notes are retained for audit and must not be treated as current.
+
+## Verified repository and workstream
+- Repository: `ralabsi95-spec/smartpickhub`.
+- Active research branch: `research/buyer-intent-1000-batch-01`.
+- This workstream owns buyer-intent discovery, source/evidence research, candidate QA, inventory reconciliation and handoff documentation only.
+- A separate parallel chat is building pages. Do not edit page-builder files, create or modify pages, change canonical inventory, touch `main`/production, Amazon links/ASINs, Cloudflare, DNS, indexing, CI, PRs, merges or deployment.
+- Before each write: fetch the live branch ref/HEAD and the target file SHA; reconcile any concurrent updates before writing. Never overwrite a parallel chat's newer work.
+
+## Verified research assets and latest QA state
+- Source index: `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` — 7,890 data rows plus header; 7,883 unique phrases by the recorded raw-phrase normalization; UK 3,538 and US 4,345. The seven excess duplicate source rows are retained for audit.
+- Portable Fridges Batch 01: 200 source candidates (100 UK / 100 US), IDs `UK-PF-001..100`, `US-PF-001..100`.
+- Label Printers Batch 01: 60 source candidates (30 UK / 30 US), IDs `UK-LP-001..030`, `US-LP-001..030`.
+- Unified provisional register: `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_PROVISIONAL_DECISION_REGISTER_2026-12-09.csv`; verified 260 rows = **22 KEEP / 235 MERGE / 0 HOLD / 3 REJECT**. The three rejected commercial market-stall/mobile-catering refrigerator terms remain in the ledger with evidence; do not delete them.
+- **Critical distinction:** semantic triage is recorded, but `final_serp_qa` is still **PENDING for all 260 rows**. The exact query-level SERP result/overlap matrix is not complete. Nothing is fully SERP-approved, canonical-approved or page-ready.
+- Portable Fridges and Label Printers exact duplicate scans/source alignment have already been completed. Do not rerun exact dedupe or recreate the 260-row ledger absent changed source data or a demonstrated defect.
+- Supporting QA reports:
+  - `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md`
+  - `research/BUYER_INTENT_LABEL_PRINTERS_BATCH_01_SEMANTIC_QA_2026-12-09.md`
+- Current report and register file content must be read before modifying; do not rely on earlier totals in this long append-only file.
+
+## Inventory arithmetic — bounded claim
+The census and candidate batch records were verified live. The latest reliably reconciled combined count recorded in the authoritative research checkpoint is **8,876 / 12,527 (70.87%)**, with **3,651 remaining**, calculated as 7,883 source uniques + 1,000 canonical uniques - 7 cross-layer exact overlaps. However, in this session the canonical inventory CSV path was not yet resolved from the repository tree, so this combined total is retained as the last documented verified baseline, **not newly independently recalculated here**. Do not claim it has increased due to the QA decisions; KEEP/MERGE/REJECT do not alter inventory counts. Do not use the stale 8,878/5-overlap temporary arithmetic.
+
+Normalization for cross-layer comparison: recompute from raw phrase fields in BOTH layers using Unicode NFKC, lowercase, normalize curly apostrophes, expand ampersand to “and”, replace punctuation/non-alphanumeric separators with spaces, then collapse whitespace. Do not mix a precomputed normalized column from one layer with raw text normalized differently on the other.
+
+## Exact next route — no new category batch yet
+1. Finish exact-query SERP QA for the existing 260 rows, market by market. Build or complete a matrix recording: source_id, market, exact query, check date, top 5–10 organic result titles/domains, dominant product/device class, overlap against the cluster representative, non-buying/service/B2B intent, and final disposition.
+2. Prioritise the remaining cluster validation identified in the QA reports:
+   - Label Printers: 4×6 shipping and carrier modifiers; barcode vs durable thermal-transfer asset labels; office/address rolls; 2-inch Bluetooth vs 4-inch shipping; colour product-label roll printers; industrial devices; retail price-tag / manual gun / ESL separation; waterproof-media modifiers.
+   - Portable Fridges: compressor core vs thermoelectric electric coolbox; portable boat units vs fixed marine appliances; dual-zone/battery/power modifiers; remaining MERGE sibling comparisons.
+3. Only after exact SERP work is closed, check current Amazon UK and US category/product fit; record real product evidence and exact ASINs only when verified. Do not infer ASINs, search volume, CPC or demand.
+4. Prepare a proposed canonical-ready subset for owner review, but do not import or edit the canonical inventory without explicit approval.
+5. Only then resume gap discovery and prepare the next **200-candidate** cycle (**100 UK + 100 US**). Verify the category is absent from BOTH complete source and canonical layers before adding it. 200 is a candidate ceiling/target, not an approval quota.
+
+## Evidence and completion rules
+- Separate: stored candidate, exact-dedup passed, semantically triaged, exact SERP QA passed, product/affiliate fit verified, canonical approved, page approved, published. Never collapse these statuses.
+- Candidate volume is not confirmed demand. Guide-level evidence is not proof for every exact phrase.
+- Preserve rejected/merged rows and reasons for audit; no silent deletion.
+- Do not rerun already closed QA or exact dedupe unless source data changes or an explicit defect is demonstrated.
+- Local workstation state is not visible through this GitHub review; do not claim it is clean.
+- Nothing in this checkpoint changes production or authorizes publication.
+
+## Handoff first action
+The next agent should open the live branch at `research/buyer-intent-1000-batch-01`, read this override, inspect the unified register and both QA reports, then continue with exact SERP matrix completion. Do not create a new 200-phrase category batch before those gates are complete.
