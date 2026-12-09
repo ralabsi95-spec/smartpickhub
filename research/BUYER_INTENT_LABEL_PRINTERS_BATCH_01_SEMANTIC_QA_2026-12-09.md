@@ -211,3 +211,11 @@ This comparison uses the representative category SERPs and supporting market gui
   - Industrial: separate duty cycle / wider media / continuous use.
 - Seven rows remain HOLD in this batch: UK-LP-021, 022, 023, 024 and US-LP-021, 023, 024.
 - Do not set any `final_serp_qa` to final based on this review alone. Next step is to resolve remaining HOLD rows by exact localized query and finish representative-versus-sibling title/domain overlap for unresolved clusters. Search volume/CPC and Amazon fit remain separate gates.
+
+
+## Addendum — Bluetooth product-label intent and scope exclusion notes (9 December 2026)
+- UK-LP-021 and US-LP-021 changed to MERGE into `LP-BARCODE`, narrowly for compact 2-inch mobile product/barcode printers. Do not confuse with 4-inch 4×6 shipping printers or narrow cassette label makers.
+- Evidence: UK UniDoc guide includes Phomemo M110 2-inch Bluetooth for barcodes, stock and price/product labels; US Shopify small-business comparison lists Phomemo M110 for portable product/price labels and separates it from Rollo/Brother shipping printers and industrial devices.
+- Current batch totals: **13 KEEP / 42 MERGE / 5 HOLD**. Remaining HOLD: UK-LP-022, UK-LP-023, UK-LP-024, US-LP-023, US-LP-024.
+- Evidence: https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/ ; https://www.shopify.com/blog/best-label-printers ; https://www.brother.co.uk/labelling-and-receipts/2-to-4-inch-mobile-printers
+- Phrase-level final SERP QA remains pending; this is a product-class mapping only.
