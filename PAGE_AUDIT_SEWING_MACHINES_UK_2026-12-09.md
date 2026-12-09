@@ -128,8 +128,9 @@ A programmatic read-back from the page branch was parsed and checked after the t
 - 25 guides remain published + editorially approved; 7 remain drafts.
 - Sewing Machines remains draft, with the same four model records and non-approved editorial status.
 - All four availability notes carry the 9 December 2026 review marker.
-- The template contains exactly two `buildAffiliateUrl(...)` render expressions (one UK and one US within the single remaining affiliate action group), no longer contains `early-product-actions`, and declares `ItemListUnordered`.
-- Result: these targeted static assertions passed. This is not a substitute for Astro compilation, generated HTML, browser QA or the project-native validation report.
+- At the time of this first read-back, the upper CTA had been removed; the owner subsequently clarified that both upper and lower CTA placements are intentional. The upper block has since been restored.
+- Current expected template state after the restoration: one upper CTA group (`early-product-actions`), one lower CTA group, four marketplace URL render expressions per product (UK + US at each placement), and `ItemListUnordered`.
+- Targeted source assertions against the restored template passed. This is not a substitute for Astro compilation, generated HTML, browser QA or the project-native validation report.
 
 ## 13. Conversion-placement decision correction — 9 December 2026
 The earlier removal of the upper marketplace CTA block was reversed after reviewing the original conversion rationale with the project owner. The two CTA placements are intentional, not accidental duplication:
