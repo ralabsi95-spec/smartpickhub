@@ -137,3 +137,6 @@ The earlier removal of the upper marketplace CTA block was reversed after review
 - Early CTA: gives visitors a purchase/search route before they have to read the full guide, reducing the chance they leave without reaching a buying action.
 - Lower CTA: provides a second purchase/search route after the visitor has reviewed specifications and comparison context.
 Both placements are retained. Do not remove either placement as a cleanup or deduplication task. They are separate conversion touchpoints in the intended page journey. The product-card explanatory note must continue to clarify that Amazon links are marketplace search links, not verified direct product listings.
+
+## 14. Early CTA placement refinement — 9 December 2026
+After restoring the upper CTA, a source-position review found it was initially adjacent to the lower CTA near the end of each product card. That would not deliver the owner's stated early-access purpose. The upper CTA has therefore been moved directly below each product heading, before the product image, advantages/limitations and detailed availability/source notes. The lower CTA remains after the explanatory marketplace-search note at the end of the product details. This establishes two genuinely separate touchpoints in the reading journey.
