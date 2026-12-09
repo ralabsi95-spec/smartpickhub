@@ -427,7 +427,7 @@ Created:
 - US Anker EverFrost: current result describes EverFrost 2 as a battery-powered compressor electric cooler/fridge with removable battery. The query is strongly branded/model-led; evidence does not establish an independent generic product class. US-PF-086 remains HOLD pending comparison with battery-powered portable-fridge terms.
 - UK retail price tags: returned marketplace/comparison results mix manual price guns, small Bluetooth label makers, 2-inch thermal sticker printers and shipping printers. UK-PF-022 remains HOLD; do not equate retail price guns with electronic product-label printers.
 - UK waterproof product labels: prominent results include label-printing services and waterproof media suppliers, not a consistent printer hardware class. UK-PF-024 remains HOLD; likely service/media intent must be distinguished from printer purchase intent.
-- UK portable Bluetooth product labels: results include 2-inch Bluetooth label makers and 4-inch shipping printers. Media width and workflow remain decisive; UK-PF-021 remains HOLD.
+- UK portable Bluetooth product labels: results include 2-inch Bluetooth label makers and 4-inch shipping printers. Media width and workflow remain decisive; UK-LP-021 remains HOLD.
 - UK small-business product labels: MUNBYN UK lists both thermal retail/product-label kits and Bluetooth printers, while specialist colour/roll printing and commercial label services also appear. UK-PF-023 remains HOLD pending an exact device-class comparison.
 
 ### Evidence URLs reviewed in this pass
