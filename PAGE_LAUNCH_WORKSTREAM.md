@@ -188,3 +188,10 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Audit report expanded with intent clusters, source observations and Amazon mapping/limitations. Guide remains Draft; 4 products / 4 availability notes / 4 decision sections / 10 checklist items.
 - Remaining: exact Amazon ASIN/detail-page verification; RTC1600 and Halfords duty-cycle manuals; Halfords electrical/pressure/hose specs; isolated runtime QA.
 - No production, deployment, Research branch or affiliate tracking settings changed.
+
+
+## Tyre inflator exact-manual follow-up — 9 December 2026
+- Targeted RTC1600 official-manual searches found no RTC1600 operating manual/duty-cycle limit. Ring product page summary displays 12V while detailed spec sheet says 7.4V; treat as a source inconsistency and do not add an unsupported reconciled value.
+- Found a third-party Halfords digital inflator manual with electrical/pressure/flow/hose figures, but no proof it belongs to Halfords SKU 514374. Excluded its figures from the catalogue.
+- RTC2000 manual result is a different model and cannot support RTC1600 duty-cycle claims.
+- Added the findings to the audit and handoff. No catalogue product fields changed; guide remains Draft.
