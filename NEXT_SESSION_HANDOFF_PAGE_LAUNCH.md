@@ -36,7 +36,8 @@ The owner approved parallel execution:
 ## 2. Verified branch baseline at handoff creation
 Last live branch-head check on 9 Dec 2026:
 - This page branch: `f9910e3b61ed8bc2c314acf7e7eba3b254f60657`
-- Research branch: `5f52efc696646e398d1a77b826ef95bbb9805bde`
+- Research branch at initial workstream creation: `5f52efc696646e398d1a77b826ef95bbb9805bde`.
+- Research branch at final handoff verification: `67a8adc7aac6429a7aff45f3f739be7b3d7294e8` (advanced during this session by the separate research workstream; its contents were not pulled or modified here).
 - `main`: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`
 
 These are historical checkpoints only. Re-fetch before work.
