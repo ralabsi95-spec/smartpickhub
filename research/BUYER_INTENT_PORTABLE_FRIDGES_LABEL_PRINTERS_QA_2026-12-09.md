@@ -507,3 +507,27 @@ Created:
 - The 3 refrigeration HOLDs are commercial-use phrases (market stall/mobile catering), not accepted consumer portable-fridge intent. Require evidence of an actual consumer portable-device set and Amazon product fit or reject from consumer affiliate scope.
 - The 7 label-printer HOLDs remain unresolved by media width/workflow, retail price-gun vs electronic printer, small-business print technology, or waterproof-media/service ambiguity.
 - Exact representative-to-sibling top-result overlap remains to be completed after these 10 HOLD cases. `final_serp_qa` remains pending; no canonical promotions or page approvals are implied.
+
+
+## 19. Scope gate and final HOLD reductions — 9 December 2026
+
+### Portable Fridges commercial-use exclusions
+- UK-PF-079 `best portable fridge for market stall UK` -> REJECT / out of consumer scope. Current vendor result is a commercial refrigeration solution; it does not establish a consumer portable 12V/camping fridge shortlist.
+- UK-PF-080 `best portable fridge for mobile catering UK` -> REJECT / out of consumer scope. UK mobile-catering guides describe commercial undercounter/reach-in refrigeration, van fit-outs and food-safety cold-chain equipment.
+- US-PF-080 `best portable refrigerator for mobile catering US` -> REJECT / out of consumer scope. US result category is commercial food-service portable refrigeration rather than consumer car/camping use.
+- Source rows remain in the provisional register with explicit REJECT disposition and supporting URLs; nothing was deleted from the source census.
+- Evidence: https://www.cravencooling.co.uk/mobile-catering-equipment-buying-guide/ ; https://www.mobcater.co.uk/mobile-catering-equipment-guide.html ; https://www.bradford.gov.uk/environmental-health-and-pollution/food-safety/guidance-on-setting-up-a-mobile-food-business/ ; https://www.gofoodservice.com/c/portable-refrigerators
+
+### Portable Bluetooth product label printers
+- UK-LP-021 and US-LP-021 -> MERGE into `LP-BARCODE`, specifically the compact 2-inch product/barcode printer task, not 4-inch shipping.
+- UK UniDoc's buyer guide places Phomemo M110 2-inch Bluetooth hardware in the barcode/price/product-label shortlist; US Shopify list distinguishes portable product/price printers from Rollo/Brother 4×6 parcel printers and industrial Zebra devices.
+- This merge is conditional on the intended media width being 2-inch product labels; do not use this disposition to mix 4-inch mobile shipping printers or narrow cassette tape makers.
+- Evidence: https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/ ; https://www.shopify.com/blog/best-label-printers ; https://www.brother.co.uk/labelling-and-receipts/2-to-4-inch-mobile-printers
+
+### Updated ledger
+- Combined 260 rows: **22 KEEP / 230 MERGE / 5 HOLD / 3 REJECT**.
+- Portable Fridges: **9 KEEP / 188 MERGE / 0 HOLD / 3 REJECT**.
+- Label Printers: **13 KEEP / 42 MERGE / 5 HOLD / 0 REJECT**.
+- Remaining HOLD: UK-LP-022, UK-LP-023, UK-LP-024, US-LP-023, US-LP-024.
+- Current work remains a provisional semantic/SERP classification. The 3 REJECT rows remain in the source for auditability and are excluded from the consumer-affiliate candidate count; they are not deleted from GitHub.
+- Next: resolve these five exact label-printer intents; then complete phrase-level result overlap and query-to-representative checks across the remaining KEEP/MERGE clusters. No canonical promotion or page creation is implied.
