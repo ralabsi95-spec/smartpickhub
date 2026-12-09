@@ -1,0 +1,160 @@
+# NEXT SESSION HANDOFF — SmartPickHub Page Launch Workstream
+**Handoff date:** 9 December 2026  
+**Repository:** https://github.com/ralabsi95-spec/smartpickhub  
+**This workstream only:** page production, editorial readiness and release preparation.  
+**Canonical handoff:** this file. Read it before making changes.
+
+## 0. Non-negotiable separation from the research conversation
+There are TWO concurrent workstreams. They are deliberately isolated.
+
+| Responsibility | Research workstream | Page-launch workstream (this handoff) |
+|---|---|---|
+| Branch | `research/buyer-intent-1000-batch-01` | `launch/page-pipeline-parallel-20261209` |
+| Owns | buyer-intent phrase discovery, source evidence, deduplication, country inventory, phrase index, research counts and research continuity | guide/page drafting, page-level product evidence, editorial QA, page template changes, page-batch readiness and this handoff |
+| Must not do | page publishing or page-template work unless explicitly coordinated | keyword research, editing phrase inventory/index files, changing research counts or committing to research branch |
+| Integration | only after explicit coordination and fresh head checks | only after explicit coordination and fresh head checks |
+
+**Do not mix these roles.** Do not copy research-branch files into this branch by assumption. Do not edit the other conversation's files. Do not merge, rebase, cherry-pick, push to `main`, create a PR, deploy, publish, or alter production without explicit owner approval.
+
+At the start of every session:
+1. Read this file.
+2. Read `PAGE_LAUNCH_WORKSTREAM.md` and the page audit below.
+3. Fetch the current HEAD of all three branches; never assume the SHAs below are still current.
+4. Work only on `launch/page-pipeline-parallel-20261209`.
+5. If the research branch advanced, note its new SHA but do not merge it. Ask for coordination only if a page task genuinely needs its latest research data.
+
+## 1. Owner-approved strategy
+The owner approved parallel execution:
+- Continue the separate research inventory toward **12,527 exact-normalized unique buyer-intent phrases**.
+- In parallel, prepare useful, evidence-backed pages.
+- Do not enforce one phrase = one page. Cluster by shared intent; split genuinely distinct buyer tasks, product types, compatibility needs or markets.
+- Prepare and QA each batch independently. A completed batch can be submitted to the owner for approval without waiting for all phrase research or Google indexing of earlier batches.
+- Do not publish automatically. Owner approval remains mandatory.
+- Continue crawl/index monitoring and page improvements while future batches are prepared.
+- Defer the .com migration until the current site and a correct migration plan are ready. A new domain is not an indexing shortcut.
+
+## 2. Verified branch baseline at handoff creation
+Last live branch-head check on 9 Dec 2026:
+- This page branch: `f9910e3b61ed8bc2c314acf7e7eba3b254f60657`
+- Research branch: `5f52efc696646e398d1a77b826ef95bbb9805bde`
+- `main`: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`
+
+These are historical checkpoints only. Re-fetch before work.
+
+Research catalogue snapshot observed on this page branch:
+- 32 guide records / 125 product records.
+- 25 guides marked published and editorially approved; 7 drafts.
+- Production baseline separately known as 25 guides / 100 products.
+- Do not describe the 125 research-branch products or 32 guides as already live on production.
+- Product records are grouped inside guide pages; do not assume standalone product URLs exist.
+
+Research inventory snapshot from the base checkpoint (not guaranteed current):
+- source working index: 7,630 rows / 7,623 exact-normalized unique (UK 3,408; US 4,215);
+- separate canonical inventory: 1,000 unique;
+- overlap: 7;
+- combined candidate unique: 8,616 / 12,527 (68.78%), 3,911 remaining.
+These counts belong to the research workstream. Do not update or independently recalculate them here. The research conversation owns their current truth.
+
+## 3. Page work already performed — do not repeat
+First page selected: `sewing-machines-uk-buying-guide` (Sewing Machines UK).
+
+Files changed in this branch:
+- `src/data/products.json`
+  - SEO title/description reframed as a decision guide, not a generic test ranking.
+  - summary and introduction clarify the specification-led evidence basis and no hands-on testing.
+  - buyer checklist expanded.
+  - four original `decisionSections` added: mechanical vs computerised workflow; stitch-count caveats; compatibility/ownership costs; comparison methodology.
+  - dated availability caveats added for the four product records.
+  - `updatedAt: 2026-12-09` added.
+  - publication status remains `draft`; editorial status remains not approved.
+- `src/pages/guides/[slug].astro`
+  - optional decision sections render when present.
+  - explicit TypeScript type covers optional `decisionSections` and `updatedAt`.
+  - visible modified date and Article `dateModified` use the typed guide alias.
+- `PAGE_LAUNCH_WORKSTREAM.md`
+  - records workstream rules and current status.
+- `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md`
+  - captures rationale, search sample, manufacturer/retailer sources, edits, limitations and remaining gates.
+
+The current catalogue remains 32 guides / 125 products, 25 approved and 7 drafts. The Sewing Machines guide is still a draft and not owner-approved.
+
+## 4. Product evidence and unresolved issues
+Four models in the current draft:
+1. Singer M2105 — Singer UK official page indicates online purchase unavailable. A third-party listing showed stale delivery information. Current authorised stock, delivery, seller and exact box contents are **not confirmed**.
+2. Brother Innov-is A16 — manufacturer specifications reviewed. Current seller stock and exact retailer bundle need recheck.
+3. Janome Sewist 725S — manufacturer specifications reviewed. Retailer listing showed pre-order status and an elapsed estimated delivery window; current stock is **not confirmed**.
+4. Brother Innov-is A65 — manufacturer specifications reviewed. A showroom-stock indication surfaced; online dispatch and exact bundle need recheck.
+
+Read `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md` for URLs and detail. Do not silently turn availability into an in-stock claim. If current, credible UK buying routes cannot be confirmed, either qualify the model clearly or replace/defer it with evidence and document the reason. Recheck all dated claims before publication.
+
+Editorial positioning:
+- Current broad UK SERP sample includes hands-on/test-led publishers such as Which?, The Independent and Good Housekeeping.
+- SmartPickHub must not claim testing, test scores, measured stitch quality, reliability rankings or hands-on superiority without actual evidence.
+- The intended distinct angle is transparent manufacturer-specification-led decision support.
+- The SERP sample was not a complete location-personalised capture; this remains an open QA task.
+
+## 5. QA truth — do not overstate
+Done:
+- Catalogue JSON parsed successfully during edits.
+- Target guide and its four product records were located and checked.
+- Official manufacturer pages and selected retailer pages were manually compared.
+- Template source was updated to render optional sections and typed modified-date access.
+- Branch heads and guide counts/status were rechecked at handoff.
+
+Not done:
+- No Astro type check or build.
+- No smoke test.
+- No accessibility run.
+- No browser/mobile/desktop render inspection.
+- No image-rights audit.
+- No full SERP capture.
+- No sitemap/robots/noindex/canonical validation.
+- No deployment or production verification.
+
+Do not mark the page QA-passed or publication-ready until these are actually run and recorded.
+
+## 6. Exact next actions for the next page-work session
+1. Re-fetch branch heads and read current page branch files. Confirm no one changed this branch since this handoff.
+2. Inspect `package.json`, relevant scripts and the full diff from the last known page-branch head. Check whether any build command triggers image generation or other side effects before running it.
+3. Resolve Sewing Machines availability risks:
+   - recheck official manufacturer pages and current authorised UK sellers;
+   - verify exact model suffix, seller, live stock, delivery, returns and box contents;
+   - decide whether Singer M2105 remains in the shortlist;
+   - decide whether Janome 725S remains in the shortlist;
+   - record date and source for every claim.
+4. Inspect the complete page data and template for accuracy, duplicate content, metadata, internal links, product links, structured data and accessibility.
+5. Run project-native checks in a suitable runtime, one by one, documenting exact command and output. Do not consume limited CI minutes unnecessarily; inspect local scripts and Actions quota policy first.
+6. Fix any build/type/render issues on this branch only.
+7. Review the rendered page on desktop and mobile. Confirm the draft is excluded from production output and preview noindex behaviour is correct.
+8. Update the page audit and workstream with actual pass/fail results.
+9. Only after Sewing Machines is fully evidenced and QA'd, select the next highest-readiness existing draft. Do not repeat research already recorded in the catalogue or project docs.
+10. Prepare a 3–5-page candidate batch, but keep every unapproved page as draft. Present the owner with evidence, QA results, unresolved issues and exact file/commit references for approval.
+
+## 7. Publication / security / affiliate guardrails
+- No production publication, merge, deployment, Cloudflare, DNS, domain, Search Console or Amazon Associates changes without explicit owner approval.
+- Never invent ASINs, product URLs, live prices, ratings, review counts, stock, warranties or included accessories.
+- Clearly distinguish product direct links from marketplace search links.
+- Preserve UK/US differences in models, voltage, plugs, warranty, accessory bundles and marketplace destination.
+- Never claim hands-on testing without actual tests.
+- No thin/near-duplicate/doorway pages. A keyword inventory is not a page count.
+- Preserve existing approved pages; do not rewrite them absent a specific evidenced defect.
+- Do not change publication status to approved/published yourself.
+- Do not use a .com move as a substitute for solving crawl/indexing issues on the current domain.
+
+## 8. Closeout template for every future session
+Append a dated section to `PAGE_LAUNCH_WORKSTREAM.md` recording:
+- branch HEAD before and after;
+- page slugs touched;
+- exact files changed;
+- product models and sources checked, with access dates;
+- edits made and rationale;
+- commands actually run and pass/fail outputs;
+- unresolved issues and deferred candidates;
+- publication state (must remain draft until owner approval);
+- whether any external/production action occurred (normally no);
+- one specific next action.
+
+Update this handoff when the workflow or next action changes. Never overwrite the research conversation's handoff files from this branch.
+
+## 9. Current next-step pointer
+Start with **Sewing Machines UK availability resolution and QA**, not a new keyword research batch. The other conversation owns research. Once this page is genuinely ready, continue with the next existing draft, and maintain the 3–5-page first-batch target. Owner approval is required before publication.
