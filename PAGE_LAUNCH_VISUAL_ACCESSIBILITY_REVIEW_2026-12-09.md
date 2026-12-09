@@ -67,3 +67,18 @@ The isolated Page Launch workflow was strengthened in commit `f3653dd75237d81a8c
 3. Run Lighthouse/performance QA.
 4. Review the 70 US/UK identical search phrases for regional suitability and continue exact-model evidence closure, starting with Tyre Inflators.
 5. Keep all five current guides in Draft until evidence review and owner approval. No publication or merge without explicit approval.
+
+
+## Follow-up confirmation — 9 December 2026, 13:00 UTC
+
+The strengthened workflow completed successfully in run https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48307203334 (commit `dff25829a0b0e6e4bbfa2702a7b922433d93d562`). The new artifact is ID `16287760705`.
+
+- All 30 screenshots were inspected by dimensions: 6 desktop full-page captures at 1440px and 24 mobile viewport slices at exactly 390×844. Mobile captures are at 0%, 33%, 66% and 100% scroll positions for each of the six routes.
+- The new browser check waits for fonts and image decoding, asserts all images loaded, and asserts no visible non-table/non-navigation element extends outside the viewport. The workflow passed, so no image-load failures or off-viewport element failures were recorded.
+- Preview smoke evidence is now preserved separately: 38 HTML pages, 32 guides, `robots.txt` disallow-all true, noindex verified, publication disabled.
+- Production smoke is separately recorded: 31 HTML pages, 25 approved guides, `robots.txt` disallow-all false as expected in production-mode output.
+- Fixed audit-report route arithmetic: 36 expected axe routes (32 guides + 4 static routes), 36 audited, 0 violations, 34 incomplete route-level groups. Axe status now correctly reports passed when the test ran on a push. Lighthouse remains deferred (0/5).
+- Manual contrast findings remain unchanged: primary button white text 3.51:1 at the light gradient endpoint; brand/panel marks 2.91:1 and 2.90:1. Palette correction is not applied pending owner approval.
+- No site CSS, page content, product records, publication status or production settings were changed in this follow-up.
+
+The earlier artifact reference in the previous handoff should be read as artifact ID `16284137074` for run `48302858734`; the current authoritative artifact is `16287760705` for run `48307203334`.
