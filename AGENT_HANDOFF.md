@@ -3345,3 +3345,14 @@ No publication status, product data, production/main, Cloudflare, DNS, domain, p
 
 - After adding 60 new source records, raw appearances across the three tracked layers are **12,527** (5,850 current index rows + 1,000 canonical rows + 5,677 historical audit rows). Unique exact-normalized candidate count is **6,843**; the 5,677 audit rows are mirrors, not additive candidates.
 
+
+## Continuation checkpoint — 9 December 2026 (robotic window cleaners batch 01)
+- Verified active branch head before this batch: `ed110e3c87b2184a617ddcddd52b3520241e55e2`.
+- Confirmed current repo/branch and read current handoff files plus source census, full working index, canonical 1,000 inventory, duplicate decision ledger and prior food-dehydrator evidence.
+- Full source index before batch: 7390 rows; exact-normalized unique 7383 (UK 3288, US 4095). Canonical inventory: 1000 unique. Cross-layer overlaps: 5. Historical source duplicate excess rows: 7. Prior programme total: 8378 / 12,527.
+- Category probe confirmed dedicated robotic-window-cleaner phrase family absent from both complete layers. Manual window-vacuum candidates are a different product and are not conflated.
+- Added 60 research candidates, UK 30 / US 30, IDs `UK-WCR-001..030`, `US-WCR-001..030`. Exact-normalized collisions across pre-existing source and canonical inventory: 0; within batch: 0.
+- After append: source 7450 rows / 7443 unique (UK 3318, US 4125); canonical 1000; overlaps 5; historical duplicate rows 7; combined programme 8438 / 12,527, 4089 remaining.
+- Research only: semantic/SERP, measured demand, models/ASINs, pages and publication remain unapproved. The US source evidence is thinner; qualify it separately before promoting US clusters.
+- No main/production/site/Cloudflare/DNS/Amazon/CI/PR/merge/deployment changes. Closed 241/241 semantic and 19/19 SERP-proxy reviews not rerun.
+- Exact next action: continue inventory-based gap discovery, avoid completed WCR and previous batches, and add no family without source + canonical clearance. Do not republish older handoff snapshots or rerun closed QA.
