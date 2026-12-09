@@ -93,3 +93,11 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Commits: product notes `3ef1c6c736eb7c0fec93f06588c9ee0e59dbf800`; template `38f49daf649e3cf56063603391064d6257ee9086`; audit `f021c8b230cdbc3c1a5841379894eea615c805ca`; handoff `2d448a966d590f2eb072856f78e69cda3a83a5a2`.
 - Research branch remained untouched. It was observed at `fd5b639224bb7c1495a371b218dfcdd93fbd5166`; no research files were opened or changed.
 - **Next action:** inspect build side-effect scripts in an isolated checkout, run safe catalogue/Astro checks, then controlled build and rendered desktop/mobile QA. Do not mark the page ready or publish until every gate passes and the owner approves.
+
+
+## Additional validation-script review and static read-back — 9 December 2026
+- Inspected `validate-catalogue.mjs`, `audit-product-images.mjs`, `generate-pinterest-images.mjs`, `build-social-snippets.mjs`, `write-deployment-marker.mjs`, `validate-distribution.mjs`, `smoke-test.mjs` and `accessibility-test.mjs`.
+- Confirmed that validation and image-audit scripts write reports under `test-reports`; Pinterest image generation overwrites local PNG/WebP covers for every guide; postbuild writes social snippets and deployment marker under `dist`. These scripts were inspected but not executed.
+- Programmatic read-back and targeted assertions passed: JSON parse; 32 guides / 125 products; 25 approved/published + 7 drafts; Sewing Machines remains draft with four products; all four new availability notes dated; only one affiliate action group remains per product (two market-specific URL expressions); no duplicate upper action block; ItemList schema is unordered.
+- This does not constitute Astro check/build or rendered QA. Those remain open.
+- Last branch HEAD observed immediately before this documentation update: `fe04fe4ca112090b73e7b6d45e57861a8d0cab17`.
