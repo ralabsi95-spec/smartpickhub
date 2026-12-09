@@ -376,3 +376,10 @@ Continued from the existing draft; no new guide, product or keyword inventory re
 - Not completed: direct Amazon detail page/ASIN verification for all models; RTC1600/Halfords duty-cycle evidence; Halfords current draw/pressure range/hose length; isolated Astro/build/smoke/accessibility/browser/distribution QA.
 - No publication, merge, deployment, production, Cloudflare, DNS, Search Console or Amazon Associates tracking configuration change occurred. Research files were not accessed or modified.
 - Next: either verify missing exact model manuals and Amazon direct offers if accessible, or move to controlled isolated technical QA only after environment safety/side-effect review. Do not mark approved or publish.
+
+
+### Follow-up manual/specification check — 9 December 2026
+- Searched specifically for RTC1600 official manual/duty-cycle material; no matching official manual or runtime limit found. Ring product page summary lists voltage 12V while its detailed RTC1600 spec sheet lists 7.4V; do not silently reconcile this discrepancy or add electrical claims from the conflicting summary field.
+- A third-party hosted Halfords Digital Wheel Tyre Inflator manual surfaced (12V / 10A / 85W / 100 PSI / 18–20 L/min / 600mm hose), but it was not proven to be the exact Halfords Rapid Digital Tyre Inflator SKU 514374. Do not use those specifications in the guide until exact SKU/manual identity is verified.
+- A Ring RTC2000 manual also surfaced; it is a different model and cannot establish RTC1600 duty cycle.
+- Updated the Tyre audit report with these unresolved identity/source caveats. No catalogue product fields changed in this follow-up.
