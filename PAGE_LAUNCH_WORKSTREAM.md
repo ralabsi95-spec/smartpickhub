@@ -78,3 +78,18 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. Latest verified page-code commit before handoff documentation: `68eceb22bcada6b5feca7df0dcaf9478f61d5286`. No Astro build, type check, smoke, accessibility or browser render has been run.
 - No publication, deployment, PR, merge, production, Cloudflare, DNS, domain or Search Console changes.
 - Next: resolve Singer M2105 and Janome 725S availability risk, recheck exact seller/bundle details, then run project-native build and visual QA before owner review.
+
+
+## Follow-up execution log — 9 December 2026
+- Branch heads rechecked before this work: page branch `b739bd95819357670ac4ee8a484e7bf1d8ccfc55`; research branch `fd5b639224bb7c1495a371b218dfcdd93fbd5166`; `main` `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Page branch diff from its preceding checkpoint contained one handoff-only commit; no unrecorded page-code changes were found before the follow-up.
+- Rechecked UK retailer evidence for Singer M2105, Brother Innov-is A16, Janome Sewist 725S and Brother Innov-is A65. Retrieved retailer pages displayed stock/purchase-ready states for each. Evidence and direct URLs, including conflicting seller-specific statuses and bundle/warranty caveats, are in `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md`.
+- Updated the four model-specific availability notes in `src/data/products.json`. The guide remains `draft` and `Draft — pending final SERP, availability and owner approval`.
+- Fixed two source defects in `src/pages/guides/[slug].astro`: removed duplicate Amazon marketplace search controls in each product card; changed ItemList ordering from ascending to unordered because the comparison is not a ranked list.
+- JSON parse check passed for the catalogue content fetched from the branch before the four availability notes were written. No Astro compiler/build or rendered output check was run.
+- `package.json` inspection: `prebuild` invokes `validate`, `audit:images` and `images`; `postbuild` creates social snippets, writes a deployment marker and runs distribution validation. Build is therefore deferred until those scripts have been inspected in an isolated runtime.
+- Not run: Astro check/build, smoke, accessibility, desktop/mobile browser review, image-rights audit, complete SERP capture, canonical/robots/noindex/sitemap/distribution verification.
+- No CI run, PR, merge, production edit, publication, deployment, Cloudflare, DNS or Search Console action.
+- Commits: product notes `3ef1c6c736eb7c0fec93f06588c9ee0e59dbf800`; template `38f49daf649e3cf56063603391064d6257ee9086`; audit `f021c8b230cdbc3c1a5841379894eea615c805ca`; handoff `2d448a966d590f2eb072856f78e69cda3a83a5a2`.
+- Research branch remained untouched. It was observed at `fd5b639224bb7c1495a371b218dfcdd93fbd5166`; no research files were opened or changed.
+- **Next action:** inspect build side-effect scripts in an isolated checkout, run safe catalogue/Astro checks, then controlled build and rendered desktop/mobile QA. Do not mark the page ready or publish until every gate passes and the owner approves.
