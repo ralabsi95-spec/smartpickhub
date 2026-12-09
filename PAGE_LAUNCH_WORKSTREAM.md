@@ -204,3 +204,10 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Appended exact-source provenance and product decisions to PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md and this continuity record. No catalogue fields changed.
 - Tyre Inflators remains Draft, 4 products / 4 availability notes / 4 decision sections / 10 checklist items. No runtime QA, publication, merge, deployment, production or Research changes.
 - Next action: request/locate Ring's original RTC1600 manual and clarification of voltage inconsistency, plus Halfords' exact 514374 manual/spec sheet. If unavailable, defer/replace Halfords rather than infer specifications; then arrange safe isolated technical QA.
+
+
+## Source identity correction and coordination — 9 December 2026
+- Reopened the Manuals+ RTC1600 page: exact RTC1600 / TYREinflate GO 10 identity; figures corroborate Ring's official detailed PDF. Manuals+ is independent and not the original manufacturer-hosted manual; its linked original manual source was inaccessible. No fixed timed duty cycle appears. Official Ring detailed PDF says 7.4V/74W while product summary says 12V/120W; leave unresolved pending manufacturer clarification.
+- Corrected Halfords manual identity: the previously surfaced PDF is labelled model 239066, not SKU 514374. Excluded its 12V/10A/85W/100 PSI/flow/hose/cable/cooling figures from 514374. Halfords UK SKU 514374 page confirms features and SKU but no full technical table. Marketplace listings with MPN 514374 / GTIN 5057901514377 suggest 12V cigarette-lighter power only; treat as secondary unverified metadata. Halfords IE SKU 514342 is a different model.
+- Research was observed four commits ahead of the previous SHA checkpoint; no Research content was accessed or modified. Page Launch and main were unchanged before this update.
+- Updated audit, handoff and workstream to record the correction. No catalogue fields, runtime QA, production, deployment or publication changed.
