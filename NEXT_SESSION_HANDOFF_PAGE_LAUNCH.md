@@ -383,3 +383,23 @@ Continued from the existing draft; no new guide, product or keyword inventory re
 - A third-party hosted Halfords Digital Wheel Tyre Inflator manual surfaced (12V / 10A / 85W / 100 PSI / 18–20 L/min / 600mm hose), but it was not proven to be the exact Halfords Rapid Digital Tyre Inflator SKU 514374. Do not use those specifications in the guide until exact SKU/manual identity is verified.
 - A Ring RTC2000 manual also surfaced; it is a different model and cannot establish RTC1600 duty cycle.
 - Updated the Tyre audit report with these unresolved identity/source caveats. No catalogue product fields changed in this follow-up.
+
+
+## 21. Additional exact-model manual evidence pass — 9 December 2026
+Current branch heads were rechecked against the preceding checkpoint and were unchanged:
+- Page Launch: 6046fcc424133c468e898455072be7b2a08f2de0.
+- Research: 605d07e8106dd53652e29acceea4a21a1a319c39 (SHA only; no Research files opened or modified).
+- main: df225f2baed8cb71a6929d983eb2b4a21d20d12d.
+
+### New evidence located
+- A 12-page independent-hosted manual copy for exact Ring RTC1600 / TYREinflate GO 10 was located at https://manuals.plus/m/1db85c8e372ae61abfe304072fc57f5a2c6f39615334544fa70f1cb9f0673cf7 . Its model identity and main figures align with Ring's official detailed spec PDF. It confirms safe-use statements: do not operate while charging, do not leave unattended, gauge is guidance only, stop on unusual noise/overheating, and allow cooling after an abnormal-temperature error.
+- The located RTC1600 manual copy does **not** state a timed duty-cycle interval. Keep RTC1600's timed duty cycle unknown; do not infer the RTC2000/RTC4000/RTI130 15/15 cycle.
+- The official RTC1600 spec PDF lists 7.4V / 74W; Ring's current product-page summary still displays 12V / 120W. This remains an unresolved manufacturer-source inconsistency. Do not add a reconciled electrical claim.
+- Halfords' exact UK SKU 514374 page still does not expose a complete electrical or duty-cycle specification. A separate Halfords Ireland SKU 514342 page gives 100 PSI, 60cm hose, 3m cable and no auto cut-off, but that is a different model/SKU. Do not transfer those figures to 514374.
+- Reseller listings suggest 514374 is 12V cigarette-lighter powered, but this is not sufficient to establish current/fuse, maximum PSI, hose length or duty cycle. The third-party manuals.plus manual previously found is still not linked to exact SKU 514374.
+
+### Decision and state
+- No catalogue fields changed. The Tyre Inflators guide remains Draft: 4 products, 4 availability notes, 4 decision sections and 10 checklist items.
+- Updated the Tyre Inflators audit with the manual provenance, safe-use details, no-timed-duty-cycle finding, Ring voltage conflict and Halfords SKU 514342/514374 distinction.
+- No build, Astro check, smoke, accessibility, browser, image-rights or distribution QA was run. No publication, merge, deployment, production or Research-branch action occurred.
+- Next: seek the original RTC1600 manual / written clarification from Ring and an exact-SKU 514374 manual from Halfords. If the missing Halfords specs remain unavailable, decide whether to defer/replace that product rather than publish a thin or misleading comparison. Then move to isolated technical QA; do not start a new guide before the current draft's decision and QA path are documented.
