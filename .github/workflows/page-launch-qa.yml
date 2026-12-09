@@ -90,6 +90,12 @@ jobs:
               const page = await browser.newPage({ viewport });
               const response = await page.goto(`${process.env.BASE_URL}${route}`, { waitUntil: 'networkidle' });
               if (!response || response.status() !== 200) failures.push(`${route} ${viewport.name}: HTTP ${response?.status()}`);
+              await page.evaluate(async () => {
+                await document.fonts.ready;
+                const images = [...document.images];
+                for (const img of images) img.loading = 'eager';
+                await Promise.all(images.map((img) => img.decode().catch(() => null)));
+              });
               const result = await page.evaluate(() => {
                 const cards = [...document.querySelectorAll('.product-detail')].map((card) => {
                   const children = [...card.children];
@@ -123,8 +129,11 @@ jobs:
                     };
                     return { header: metrics(header), container: metrics(container), nav: metrics(nav) };
                   })(),
+                  imageFailures: [...document.images]
+                    .filter((img) => !img.complete || img.naturalWidth === 0)
+                    .map((img) => img.currentSrc || img.src),
                   offenders: [...document.body.querySelectorAll('*')]
-                    .filter((el) => !el.closest('.table-wrap'))
+                    .filter((el) => !el.closest('.table-wrap, nav[aria-label="Main navigation"]'))
                     .map((el) => {
                       const rect = el.getBoundingClientRect();
                       return { tag: el.tagName, id: el.id, className: typeof el.className === 'string' ? el.className : '', left: Math.round(rect.left), right: Math.round(rect.right), width: Math.round(rect.width), text: (el.innerText || '').slice(0, 90) };
@@ -137,9 +146,20 @@ jobs:
               if (!result.title || result.lang !== 'en') failures.push(`${route} ${viewport.name}: missing title/lang`);
               if (!result.robots.includes('noindex')) failures.push(`${route} ${viewport.name}: preview noindex missing`);
               if (result.width > result.viewport + 1) failures.push(`${route} ${viewport.name}: horizontal overflow ${result.width}>${result.viewport}; metrics=${JSON.stringify(result.layoutMetrics)}; offenders=${JSON.stringify(result.offenders)}`);
+              if (result.offenders.length) failures.push(`${route} ${viewport.name}: off-viewport elements detected: ${JSON.stringify(result.offenders)}`);
+              if (result.imageFailures.length) failures.push(`${route} ${viewport.name}: images failed to load/decode: ${JSON.stringify(result.imageFailures)}`);
               if (result.cards.some((card) => !card.headingImmediatelyBeforeEarly || !card.lowerAfterContext || !card.affiliateRelValid || !card.buttonsVisible)) failures.push(`${route} ${viewport.name}: product CTA structure/visibility check failed`);
               const file = route === '/' ? 'home' : route.split('/').filter(Boolean).at(-1);
-              await page.screenshot({ path: `test-reports/responsive/${file}-${viewport.name}.png`, fullPage: true });
+              if (viewport.name === 'desktop') {
+                await page.screenshot({ path: `test-reports/responsive/${file}-desktop-full.png`, fullPage: true });
+              } else {
+                const maxScroll = await page.evaluate(() => Math.max(0, document.documentElement.scrollHeight - window.innerHeight));
+                for (const [index, fraction] of [0, 0.33, 0.66, 1].entries()) {
+                  await page.evaluate((y) => window.scrollTo(0, y), Math.round(maxScroll * fraction));
+                  await page.waitForTimeout(120);
+                  await page.screenshot({ path: `test-reports/responsive/${file}-mobile-${String(index + 1).padStart(2, "0")}.png`, fullPage: false });
+                }
+              }
               await page.close();
             }
           }
