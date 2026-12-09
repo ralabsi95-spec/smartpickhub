@@ -4350,3 +4350,18 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Next: finish exact SERP comparisons for Portable Fridges fishing, commercial catering, battery-status display, regional truck/marine and any brand-specific candidates; finish Label Printers Bluetooth portable, office/address, retail price-tag, waterproof and colour product-label splits. Record query, market, date, dominant result class, sibling overlap and decision.
 - Exact deduplication remains closed. Inventory unchanged: 7,890 source rows / 7,883 unique; canonical 1,000 unique; overlap 7; combined 8,876 / 12,527 (70.87%); 3,651 remaining.
 - Research branch only. No canonical inventory, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state remains unverified.
+
+
+---
+
+# RESEARCH HANDOFF UPDATE — 9 December 2026 (260-row provisional decision register)
+
+- New file: `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_PROVISIONAL_DECISION_REGISTER_2026-12-09.csv`. It contains one row per candidate source ID: 260 rows total, 130 UK / 130 US, preserving original phrase and source ID plus provisional decision, cluster, rationale and final-SERP status.
+- Provisional ledger counts: 17 KEEP (proposed cluster representatives only), 218 MERGE (phrases grouped into broader intent clusters; not deleted), 25 HOLD (unresolved intent/product class). Breakdown: Portable Fridges 5 KEEP / 178 MERGE / 17 HOLD; Label Printers 12 KEEP / 40 MERGE / 8 HOLD. These are not 17 validated keywords or pages.
+- Corrected US-LP-005 “best wireless shipping label printer US” to the shipping-connectivity/workflow cluster, not the carrier-name cluster.
+- QA report extended at commit `a9c7b628f5c24800244d5c6b2e698c164d1fca66` with targeted evidence and remaining closure requirements.
+- Targeted evidence reinforces: compressor/thermoelectric/passive cooling are separate classes; Dometic brand models/capacity variants belong to comparison families unless brand SERPs split; truck-cab has a distinct US audience signal but UK remains unverified; mobile catering is commercial refrigeration, not automatically consumer portable fridge; fishing and battery-state-display remain unresolved. Label printer evidence supports separate direct-thermal shipping, durable thermal-transfer asset/warehouse and colour inkjet roll classes; Bluetooth portable query remains ambiguous by media width/workflow.
+- **Important status:** exact deduplication is closed, semantic map and provisional row-level register are complete, but exhaustive exact-SERP adjudication for all 260 phrases is NOT complete. All final SERP fields remain pending. Do not promote candidates to canonical or pages.
+- Next: exact SERP verification for all 25 HOLD rows, then representative cluster comparisons to resolve MERGE groups. Record market, exact query, check date, result titles/domains, dominant product class, sibling overlap, final decision and evidence URL. Only after this gate should any canonical-ready subset be proposed.
+- Inventory arithmetic remains 8,876 / 12,527 (70.87%), 3,651 remaining, based on source census 7,890 rows / 7,883 unique, canonical 1,000 unique, and 7 exact overlaps. Recalculate only if source or canonical files change.
+- Research branch only. No canonical inventory, pages, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state is unverified.
