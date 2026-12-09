@@ -531,3 +531,10 @@ Ask owner approval for the two contrast colour adjustments before touching site 
 - No ASINs, direct product links, prices, ratings, availability or SKU equivalence were invented. No catalogue or script changes made.
 - Full findings and group counts: `REGIONAL_SEARCH_PHRASE_REVIEW_2026-12-09.md`.
 - Next: verify the priority market-sensitive examples against manufacturer evidence and exact regional Amazon search results; close each with a reason. Keep all current drafts unpublished.
+
+
+## Final branch coordination checkpoint — 9 December 2026
+- Page Launch before this coordination note: `98855f641e17265659cbc4ed0e098bb374fdfa73`.
+- Research latest observed HEAD: `1f4dafed343110ce6709e1ee8789e1d4a6f19e56` (SHA only; no Research files opened, read, changed, copied or merged).
+- main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- All project documentation updates for this session are on Page Launch only. Production and main remain untouched.
