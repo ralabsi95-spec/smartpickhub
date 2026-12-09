@@ -441,3 +441,17 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Next work is to complete the per-ID SERP disposition table for both existing batches. Only after that may the next full-layer category gap be selected and a new 200-candidate batch prepared (100 UK / 100 US).
 - Live inventory remains 7,890 source rows / 7,883 unique + 1,000 canonical unique - 7 exact overlaps = 8,876 / 12,527 (70.87%); 3,651 remain. The canonical inventory is unchanged.
 - No page/site/production/main/Amazon/Cloudflare/DNS/CI/PR/merge/deployment changes were made. Local workstation state remains unverified.
+
+
+---
+
+# QA CHECKPOINT UPDATE — 9 December 2026 (phrase-ID adjudication)
+
+- Continued phrase-ID semantic triage and updated `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md` at commit `13de21f74daec0e5293e2bb934c767d962a7d900`.
+- Portable Fridges: candidate IDs UK-PF-001–030 and US-PF-001–030 now have provisional cluster dispositions. Core vehicle/travel synonyms are merged; dual-zone is retained as a meaningful configuration; truck-cab and marine/fishing use cases remain on hold; frozen/fresh food and performance modifiers are merged into comparison criteria. IDs 031–100 in each market remain to be adjudicated.
+- Label Printers: all 60 IDs (UK-LP-001–030 and US-LP-001–030) now have provisional cluster dispositions. Carrier names merge into one 4x6 shipping-printer intent; connectivity and ecommerce platform modifiers remain grouped pending exact SERP splits; barcode/inventory and durable thermal-transfer asset/warehouse clusters remain distinct candidates; dedicated colour roll-label printing remains distinct; office/address and handheld Bluetooth remain unresolved.
+- These are provisional semantic groupings informed by representative SERP and technical evidence, not full exact-SERP checks for every phrase and not final approval. Do not mark either batch canonical-ready or page-ready.
+- Exact deduplication remains closed (Portable Fridges 200/200; Label Printers 60/60); do not rerun it without a defect.
+- Next task: adjudicate Portable Fridges UK-PF/US-PF-031–100, prioritising capacity, batteries, connectivity, power, use cases, brand, price and warranty terms. Then perform exact phrase/cluster SERP verification for any ambiguous groups before closing both batches.
+- Inventory arithmetic unchanged: source 7,890 rows / 7,883 unique; canonical 1,000 unique; overlap 7; combined 8,876 / 12,527 (70.87%); remaining 3,651.
+- No canonical inventory, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state remains unverified.
