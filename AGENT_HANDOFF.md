@@ -4091,3 +4091,22 @@ Three additional query-level probes were appended to `research/BUYER_INTENT_PORT
 2. Prioritise remaining Portable Fridges boundary probes: UK/US electric coolbox vs compressor, marine portable vs fixed marine appliance, dual-zone/battery feature modifiers.
 3. Keep exact SERP status PENDING until actual query result sets and representative overlap are captured. Do not treat retailer inventory pages as proof of consumer editorial intent.
 4. No new category batch, Amazon fit audit, canonical edit, page edit or production change has been performed or authorised.
+
+
+# SERP PROBE CHECKPOINT 3 — 9 December 2026 (continued)
+
+Three further evidence probes were appended to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`:
+
+- **UK-LP-013 — best thermal transfer barcode printer UK:** UK comparison/technical evidence separates direct-thermal short-life courier labels from thermal-transfer long-life warehouse, asset and exposed-environment labels. This supports a technology/application boundary from shipping devices. It does not yet prove a separate page from industrial (UK-LP-029) or warehouse (UK-LP-015) queries.
+- **UK-PF-007 — best electric camping fridge UK:** results deliberately span thermoelectric electric coolboxes and compressor fridges. The phrase is an umbrella query and should not be treated as an unambiguous independent product class. Keep the distinction in taxonomy; compare exact SERPs with UK-PF-001 before URL decisions.
+- **US-PF-021 — best dual zone portable refrigerator US:** multiple comparison guides consistently describe two separately controlled compartments, commonly fridge plus freezer. This is a genuine configuration dimension within compressor portable fridges, but separate-page status still depends on overlap with the broad US portable-refrigerator representative.
+
+**Evidence boundary:** these are evidence probes, not complete organic top-10 captures. UK-LP-013 includes a technical white paper and buying guides; UK-PF-007 includes category-level guides; US-PF-021 includes several comparison pages, with mixed publisher authority. No rank positions were inferred. All remain `final_serp_qa=PENDING`; the provisional register and canonical inventory remain unchanged.
+
+## Current evidence ledger state
+The SERP probe CSV now contains **11 data rows** (5 initial + 3 in checkpoint 2 + 3 in checkpoint 3). This is a targeted sample, not completion of the 260-row phrase-level QA. Continue the paired comparisons and capture actual organic result sets; do not upgrade any row to PASS based on guide-level/category evidence alone.
+
+## Next execution slice
+1. Complete paired SERP comparisons for label printers: UK-LP-013/015/029; UK-LP-025/026/027/028; and the matching US device-class phrases.
+2. Continue Portable Fridges with marine portable vs fixed marine appliances, then battery/dual-zone and thermoelectric vs compressor boundaries in both markets.
+3. Keep every current final status PENDING until query-level evidence is sufficiently complete. Do not begin a new 200-candidate category batch yet.
