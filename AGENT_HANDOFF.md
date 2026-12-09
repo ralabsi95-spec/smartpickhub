@@ -3902,3 +3902,25 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Previous inventory baseline for this workstream: source census 7,890 rows / 7,883 unique; canonical inventory 1,000 unique; 7 cross-layer overlaps; combined 8,876 / 12,527 (70.87%), remaining 3,651. These numbers describe the previous verified baseline, not semantic approvals.
 - Local workstation state is unverified.
 - A new batch being recorded in GitHub does not mean it is semantically approved or page-ready.
+
+
+---
+
+# LATEST RESEARCH STATE — 9 December 2026 (supersedes earlier same-day checkpoints)
+
+- Continued after the 60-row Label Printers semantic triage; did not open a new batch.
+- Reconciled both existing batches: Label Printers 60 (30 UK + 30 US) and Portable Fridges 200 (100 UK + 100 US). All 60 LP IDs still align to the ledger; no phrase rows added or removed.
+- Updated six more provisional dispositions:
+  - UK-PF-018, UK-PF-019, UK-PF-020 -> MERGE into `PF-CORE`: UK marine and fishing modifiers did not show a separate multi-product portable-only comparison; the UK fishing evidence is one product field review.
+  - US-PF-086 -> MERGE into `PF-BATTERY-POWER`: Anker EverFrost is one brand/model within a multi-brand battery-powered fridge category.
+  - UK-LP-020 and US-LP-019 -> MERGE into `LP-OFFICE-ADDRESS`: two-colour print is a feature of Brother QL desktop roll printers.
+  - UK-PF-077 -> MERGE into `PF-CORE`; US-PF-077 -> MERGE into `PF-BOAT-PORTABLE`: explicit portable boat-cabin phrases are use-case modifiers; fixed galley/drawer appliances remain excluded.
+- Current provisional ledger, verified from the live CSV: 260 rows, **22 KEEP / 228 MERGE / 10 HOLD**.
+- Category split: Portable Fridges **9 KEEP / 188 MERGE / 3 HOLD**; Label Printers **13 KEEP / 40 MERGE / 7 HOLD**.
+- Remaining HOLD IDs: UK-PF-079, UK-PF-080, US-PF-080; UK-LP-021, UK-LP-022, UK-LP-023, UK-LP-024; US-LP-021, US-LP-023, US-LP-024.
+- The 3 refrigeration HOLDs are market-stall/mobile-catering commercial contexts. Do not treat them as consumer portable-fridge pages unless localized SERPs and actual retail product class support consumer Amazon purchases.
+- The 7 label-printer HOLDs still need device/media disambiguation: 2-inch mini printer vs 4-inch mobile printer, electronic retail printer vs manual price gun, product-label device class, and waterproof print media vs services.
+- Updated QA report section 18 with these latest decisions and counts. The Label Printer companion QA's two-colour entries were amended to MERGE and its totals to 13/40/7.
+- All final exact phrase/representative SERP fields remain pending. Search-volume/CPC, Amazon UK/US product/ASIN suitability, and canonical promotion are not complete.
+- **Next work:** finish these exact 10 HOLDs; then run representative-vs-sibling exact SERP overlap checks across all KEEP/MERGE clusters. Do not rerun dedup or recreate either batch. Only after QA is closed should the next research gap be selected and developed at the target cadence of 200 candidates (100 UK + 100 US).
+- Page-building work in the parallel chat stays separate. Do not touch page-builder files, canonical inventory, production, main, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployments.
