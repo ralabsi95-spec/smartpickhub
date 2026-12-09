@@ -1,3 +1,22 @@
+# LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US vacuum-sealers batch 01)
+
+**Active branch:** `research/buyer-intent-1000-batch-01`  
+**Verified base commit before this batch:** `67e910a7a10152846e84d00c7619d3eb2ad340c6`  
+**Owner target:** 12,527 exact-normalized unique candidate phrases across UK and US.
+
+- Source index: **7,270 rows**, **7,263 exact-normalized unique** (UK **3,228**, US **4,035**).
+- Separate canonical inventory: **1,000 / 1,000 unique**; unchanged.
+- Source/canonical exact overlaps: **7**, all pre-existing UK overlaps; unchanged.
+- Combined programme inventory: **7,263 + 1,000 - 7 = 8,256 / 12,527 (65.91%)**; **4,271 remaining**.
+- Latest addition: **60 vacuum-sealer candidates**, UK 30 (`UK-VS-001..030`) and US 30 (`US-VS-001..030`), in `research/BUYER_INTENT_UK_US_VACUUM_SEALERS_BATCH_01.csv`; evidence and QA in `research/BUYER_INTENT_UK_US_VACUUM_SEALERS_BATCH_01.md`.
+- Gap gate: zero relevant vacuum-sealer / food-vacuum-packing concept records in both the complete pre-batch source index and canonical inventory. The unrelated canonical travel-compression-bag phrase was not treated as coverage.
+- Exact-normalized QA: 60/60 unique; zero collision with prior source index, canonical inventory, or within batch. Source index append is 60 rows. This is exact-text/category-gap screening only, not semantic approval, search-volume/CPC evidence, full SERP qualification, product/ASIN verification, page QA or publication approval.
+- Evidence includes UK Product Inspector, PriceSpy UK, Plan and Organise and Testix; US NBC Select, Good Housekeeping, Vacuum Sealer Report and SupplyUSA. URLs and scope limits are recorded in the evidence note.
+- Do not rerun closed 241/241 semantic-pair or 19/19 SERP-proxy reviews. No canonical inventory, duplicate decisions, old source records, production/main, website, Cloudflare, DNS, Amazon, CI, PR, merge or deployment changes.
+- Next: continue source+canonical category gap discovery. Reconcile counts from the full index and canonical inventory; only add evidenced, independently useful buyer tasks after exact-normalized and concept-family checks.
+
+---
+
 
 
 # LATEST OWNER CHECKPOINT — 9 December 2026 (US leaf-vacuum batch 01)
