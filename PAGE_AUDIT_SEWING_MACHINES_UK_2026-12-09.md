@@ -75,3 +75,48 @@ Implication: SmartPickHub must not imitate or claim to outperform hands-on testi
 
 ## 7. Next action
 Continue with the next highest-readiness existing draft only after this page's material availability risks are resolved or explicitly documented. Keep all work on `launch/page-pipeline-parallel-20261209`; research phrase work remains isolated on `research/buyer-intent-1000-batch-01`.
+
+
+## 8. Follow-up retailer availability review — 9 December 2026
+
+A second pass was completed after the initial audit. This changes the evidence picture: each of the four models now has at least one UK retailer page displaying a purchase/in-stock state in the retrieved page snapshot. This is a retailer-page observation, **not a guarantee that stock remains available at checkout**, and no order was placed.
+
+### Singer M2105
+- Singer UK's regional product page still indicates that direct online purchase is unavailable.
+- Tysew's product page displayed **Availability: In Stock**, with SKU 301 and a model-specific accessory list: https://tysew.co.uk/singer-m2105-sewing-machine
+- Specialist Crafts displayed **In Stock** and an Add to Basket control: https://www.specialistcrafts.co.uk/singer-m2105
+- Neither retailer's status as an authorised Singer dealer was established in this review. Keep the direct Singer caveat, but no longer describe all UK retailer availability as unconfirmed. Before publication, verify seller identity, model/SKU match, warranty route, delivery/returns and bundle at checkout.
+
+### Brother Innov-is A16
+- A61 Woodseats Sewing Machines displayed **In stock**, a £365 listing, a stated three-year warranty and its own box-contents list: https://woodseatssewingmachinesshop.co.uk/products/brother-innov-is-a16-sewing-machine
+- Sewing Machines Direct displayed an **In Stock** Brother Innov-Is A16 listing labelled as a free carry-case bundle: https://www.sewingmachines.co.uk/browse-machines/sewing-machines/?built_in_stitches=2719&lock_stitch_facility=4284&variable_speed_control=4279
+- These listings establish retailer-specific offers only. Do not merge their accessories, warranty, or bundle claims into one universal A16 package.
+
+### Janome Sewist 725S
+- Direct Sewing Machines displayed **Only 6 left in stock**, its own included-accessory list, a two-year manufacturer guarantee and free mainland UK delivery: https://www.direct-sewingmachines.co.uk/product-page/sewist-725s-janome-sewing-machine
+- World of Sewing displayed **Availability: In stock** and an add-to-basket control: https://worldofsewing.com/machines/sewing-machines/janome/janome-sewist-725s/
+- Fabric Mouse still showed pre-order wording and a supplier allocation note; this is a conflicting seller-specific status, not proof that the model is unavailable market-wide.
+- Do not copy accessory contents across retailers. The Janome manufacturer's Category B accessory classification is not a guarantee that all Category B feet are included.
+
+### Brother Innov-is A65
+- Sewing Machine World's listing provides an add-to-basket control and states that the model is in stock in its King's Lynn showroom, with free UK mainland delivery on new machines, approved warranty-agent support and 14-day cancellation for online/phone orders: https://www.sewingmachineworld.co.uk/products/brother-innov-is-a65
+- Sewing Direct also displayed an in-stock A65 offer with a free quilt-kit promotion: https://sewingdirect.co.uk/product/brother-innov-is-a65-sewing-machine/
+- Treat promotions, stock, bundle contents and warranty as seller-specific.
+
+## 9. Template QA corrections found during source review
+Two source-level issues were corrected on the page branch:
+1. The product card rendered the same Amazon marketplace search links twice: once near the top and again in the affiliate section. The upper duplicate block was removed; the single lower affiliate block remains.
+2. The ItemList structured data declared `ItemListOrderAscending`, which could imply a ranked order even though this is an unordered decision comparison. It now declares `ItemListUnordered`.
+
+These are source edits only. No rendered-browser verification has yet been performed, so the UI and JSON-LD output still require build/render inspection.
+
+## 10. Current QA truth after this follow-up
+- Confirmed in retrieved retailer page snapshots: each model has at least one seller listing displaying an in-stock or purchase-ready state.
+- Not confirmed: stock at checkout, exact current delivery date, all seller authorisations, identical bundles, or a successful transaction.
+- JSON catalogue was parsed again before updating the four availability notes.
+- Template source was edited to remove duplicate marketplace links and remove implied ranking from ItemList schema.
+- Still not run: Astro check/build, smoke, accessibility, browser/mobile/desktop rendering, image rights audit, sitemap/robots/noindex/canonical/distribution checks, and complete location-specific SERP capture.
+- The guide remains draft and not owner-approved. No production or deployment action occurred.
+
+## 11. Updated next action
+Perform a controlled project-runtime validation of the edited template and guide, including a rendered-page check of the single affiliate-link block and unordered JSON-LD. Then complete the remaining seller/model/bundle and SERP gates. Keep the guide as draft until owner approval.
