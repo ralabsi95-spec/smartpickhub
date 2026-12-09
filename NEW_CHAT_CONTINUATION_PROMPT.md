@@ -109,3 +109,49 @@ The Home Weather Stations batch was followed by a second new category, **Documen
 - Combined inventory: **8,616 / 12,527**, **3,911 remaining**, **68.78%**.
 
 Next session: verify the current branch HEAD and read all handoff files and full CSVs. Continue full-index gap discovery with a category not already covered. Do not repeat Food Dehydrators, Robotic Window Cleaning Robots, Indoor Air Quality Monitors, Home Weather Stations or Document Scanners. Leads such as electric compost bins and label printers remain unconfirmed until full synonym and product-family scans are completed.
+
+
+
+---
+
+# Continuation checkpoint — 9 December 2026 (Label Printers gap audit)
+
+**Verified remote branch:** `research/buyer-intent-1000-batch-01`  
+**Verified remote HEAD:** `2dd80ce8e9824ac5d8faaf4aa0455f60b53ba07d` (document-scanner batch commit).  
+**Latest parent chain:** `2dd80ce` → `8de0be3` (Home Weather Stations) → `1b7715b` (prior census/handoff) → `93d6a25` (Indoor Air Quality Monitors).  
+**Owner target:** 12,527 exact-normalized unique candidates.
+
+## Verified inventory (recalculated from live GitHub CSVs)
+- Source index: **7,630 rows / 7,623 exact-normalized unique**.
+- Source unique by market: **UK 3,408; US 4,215**.
+- Canonical inventory: **1,000 rows / 1,000 unique**.
+- Cross-layer overlap: **7 exact phrases** (five sewing-machine, two microwave).
+- Combined accepted candidate inventory: **8,616 / 12,527 (68.78%)**; **3,911 remaining**.
+- Source index duplicate excess: **7 rows** retained. Do not conflate these with the 7 cross-layer overlaps or the 7 historical duplicate-decision records.
+
+## Full category gap check: Label Printers
+- Read the full source index and canonical CSVs from the research branch and recalculated the inventory arithmetic above.
+- Full source-index exact-text phrase scan for `label|thermal|barcode|shipping|dymo|brother ql|zebra zd|p-touch|labelwriter` returned **29 rows**, all contextual/non-dedicated: energy labels for appliances, thermal-expansion/thermal-relief terms, WaterSense label, solar thermal, and embroidery quilting labels. The canonical inventory returned **zero** matching label-printer records.
+- Therefore there is no dedicated buyer-intent category recorded in either combined layer; this confirms a content-coverage gap for dedicated label printers. It does NOT prove that every underlying original source file has been independently downloaded/re-read in this session; use the authoritative compiled index plus full canonical inventory as the gap gate, and note the scope precisely.
+- Market evidence (URLs and source facts in this handoff): UK AirPost guide (10 Oct 2026), UniDoc Solutions (updated 10 Nov 2026), LabelsLabels (29 Jun 2026); US Shopify guide (1 Dec 2026), The Printer Review barcode-printer guide (28 Nov 2026), and The Printer Review colour-label guide (28 Nov 2026). These establish multiple commercial subtypes, not measured search volume.
+- Candidate family should be segmented, not conflated: 4x6 shipping/direct-thermal; office/address/roll labels; barcode/inventory/asset thermal-transfer; portable Bluetooth product/price labels; laminated tape label makers (Brother P-touch/Epson LabelWorks); colour inkjet product-label printers (Epson ColorWorks/Primera); industrial/healthcare/chemical-resistant label printing where evidence and retail fit justify.
+- Suggested next batch: 60 candidates, 30 UK / 30 US, after generation, per-phrase market validation, normalization, cross-layer collision and in-batch QA. Do not append yet unless all phrase evidence and candidate-level rejection dispositions are recorded.
+
+## Evidence links
+- UK small-business label-printer workflow: https://airpost.network/en/blog/best-label-printer-small-business-uk
+- UK barcode label printers: https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/
+- UK thermal label selection: https://labelslabels.co.uk/blog/choosing-a-thermal-label-printer
+- US thermal label printers: https://www.shopify.com/blog/best-thermal-label-printers
+- US barcode label printers: https://theprinterreview.com/buying-guides/best-barcode-label-printers
+- US colour label printers: https://theprinterreview.com/buying-guides/best-color-label-printers
+
+## QA / release status
+- New Label Printer batch has **not** yet been generated, appended, or committed.
+- Closed 241/241 semantic-pair and 19/19 SERP-proxy reviews were not rerun.
+- This remains candidate inventory research only; no measured volume/CPC/difficulty, complete Google SERP validation, product/ASIN verification, editorial approval, page QA or publication approval claimed.
+- No canonical inventory, historical ledger or source rows were changed in this session.
+- No main/production/site/Cloudflare/DNS/noindex/Amazon/CI/deployment/PR/merge changes.
+- GitHub remote branch inspected only; local working tree on owner workstation not available and not claimed clean.
+
+## Exact next action
+Generate and research a carefully separated 60-phrase Label Printers candidate batch (UK 30 / US 30), include both positive and rejected candidate dispositions with reasons, verify each phrase's market evidence, normalize and compare against complete pre-batch source and canonical sets, then append index and update all five continuity files only if QA passes. Commit only to this branch and verify new HEAD and committed CSV arithmetic. Continue to 12,527; do not repeat previous category batches.
