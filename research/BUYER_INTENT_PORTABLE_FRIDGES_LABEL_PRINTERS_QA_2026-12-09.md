@@ -167,3 +167,63 @@ Additional evidence:
 1. Portable Fridges: resolve battery-status-display, mobile-catering/market-stall and warranty terms; then exact SERP checks for high-volume generic, dual-zone, brand and power-source clusters.
 2. Label Printers: exact SERPs for address/office/continuous-roll and portable Bluetooth terms; then barcode/asset versus product-label distinctions.
 3. Keep the provisional triage note separate from final phrase-level QA. No canonical promotion or page handoff until the per-ID disposition table is complete.
+
+
+## 8. Continued phrase-ID adjudication — checkpoint 09 Dec 2026
+
+This pass advances from general clustering to candidate-ID ranges. Decisions below are **provisional cluster dispositions**, not evidence of keyword volume. A range marked MERGE means those variants should be grouped for one SERP check and likely one page intent, not automatically deleted from the research ledger.
+
+### Portable Fridges — UK-PF / US-PF IDs 001–030
+
+| IDs (both markets) | Decision | Rationale / next treatment |
+|---|---|---|
+| 001–007 | KEEP class boundary; MERGE near-synonyms | Generic portable/camping/12V/compressor terms belong to the powered compressor-fridge comparison intent. 006 (“powered coolbox with compressor”) and 007 (“electric camping fridge”) need exact SERP check for UK terminology. |
+| 008–016 | MERGE core vehicle/travel variants | Campervan, caravan/RV, car, trunk/boot and road-trip modifiers overlap strongly in the same portable vehicle-fridge task. Retain distinct only where SERP result sets materially split. |
+| 017 | HOLD | Truck/semi-truck cab can imply a distinct commercial driver use case; exact SERP needed. |
+| 018–020 | HOLD marine/fishing subcluster | Boat/marine and fishing trip terms are related but may split between fixed marine refrigeration and portable chest fridges. Keep portable-only product boundary. |
+| 021 | KEEP as meaningful feature cluster | Dual-zone is a distinct configuration with separate fridge/freezer compartments. |
+| 022 | MERGE into general/single-zone comparison | Single-zone is normally the baseline alternative, not necessarily a standalone query page. |
+| 023–025 | MERGE with 021 dual-zone/freezer configuration | Three ways of describing separate freezer/fridge compartments and independent zones. |
+| 026–027 | MERGE feature/specification modifiers | Rapid cooling and minimum temperature belong in performance/specification comparison unless SERPs split. |
+| 028–030 | MERGE use-case modifiers | Frozen food, fresh food, and food/drinks are selection criteria, not separate product classes. |
+
+Evidence basis: US 12V buying guide explicitly differentiates compressor from thermoelectric, single from dual zone, and 30–95L size bands; UK campervan guide distinguishes compressor, thermoelectric and passive, plus portable vs built-in. Overlanding guides focus on compressor, capacity and power setup. Sources are in sections 2 and 6 above and include Plateau Reserve, Campervan Guidebook, VanPartPicker and Portable Fridge Guide.
+
+### Label Printers — UK-LP / US-LP IDs 001–030
+
+| IDs (both markets) | Decision | Rationale / next treatment |
+|---|---|---|
+| UK-LP-001–005; US-LP-001–004 | MERGE | 4x6 direct-thermal shipping hardware; carrier names (Royal Mail/Evri/DPD/DHL; USPS/UPS/FedEx) are compatibility modifiers, not separate printer types absent distinct SERPs. |
+| UK-LP-006–009; US-LP-005–008 | MERGE pending exact connectivity split | Wireless/Bluetooth/USB/Wi-Fi are connectivity filters within shipping/ecommerce printer comparison; exact SERPs may distinguish mobile Bluetooth vs desktop network models. |
+| UK-LP-010; US-LP-009–010 | MERGE into ecommerce shipping-printer task | Etsy/eBay/Shopify platform modifiers primarily describe seller workflow, not separate printing technology. |
+| UK-LP-011–012; US-LP-011–012 | KEEP separate cluster | Barcode and stock/inventory label printing; compare print method, media, scanning and operating volume. |
+| UK-LP-013–015; US-LP-013–015 | KEEP separate durable asset/warehouse cluster | Thermal-transfer and durable asset labels differ materially from short-life direct-thermal shipping labels. |
+| UK-LP-016–020; US-LP-016–020 | HOLD as office/address desktop label cluster | Address rolls, continuous rolls, wide format, Brother QL alternatives and two-colour office devices overlap but may split between desktop address printers and handheld tape label makers. |
+| UK-LP-021 | HOLD | Portable Bluetooth product printer may mean compact handheld label maker or mobile thermal product-label device; exact product class and SERP required. |
+| UK-LP-022–024; US-LP-022–024 | HOLD product/retail label cluster | Price tags, small-business product labels and waterproof labels overlap; distinguish thermal-transfer durable tags from full-colour product roll printing and label-stock queries. |
+| UK-LP-025–028; US-LP-025–028 | KEEP colour product-label class | Dedicated colour inkjet roll-label printers (Epson ColorWorks/Primera) are distinct from monochrome 4x6 shipping devices. Food/bottle/packaging are likely application modifiers within this class, subject to SERP split. |
+| UK-LP-029–030; US-LP-029–030 | KEEP industrial durable class | Industrial thermal-transfer and high-volume warehouse equipment is a separate industrial hardware task; check whether these two phrases share SERP. |
+
+Evidence basis:
+- Brother UK product guide describes QL desktop devices for address, shipping, barcodes, price tags and continuous rolls, including black/red two-colour printing.
+- Printerland UK lists office/desktop label printers and label makers separately from shipping-printer buying.
+- Epson/Primera specialist colour label guides compare dedicated colour roll devices by volume, media, ink and width.
+- Pos-Hardware UK and Brother technical guidance distinguish direct-thermal short-life labels from thermal-transfer durable asset/product labels.
+- US shipping-printer buying guide compares 4x6 devices across wireless/Bluetooth/USB and carrier-agnostic label compatibility.
+
+Sources:
+- https://www.brother.co.uk/-/media/product-downloads/uk/brother-supplies-guide.pdf
+- https://www.printerland.co.uk/best-printers/best-label-printers/37346
+- https://theprinterreview.com/buying-guides/best-label-makers
+- https://www.theprinterreview.com/buying-guides/best-color-label-printers
+- https://www.tecstore.co.uk/index.php/colour-label-printing-colour-label-printers-c-116_114
+- https://www.primera.com/equipment/label-printers.html
+- https://www.pos-hardware.co.uk/blogs/news/uk-barcode-label-printer-buying-guide
+- https://www.brother.co.uk/-/media/pdf/buk/white-papers-and-infographics/brother_accurate_barcode_labelling_report.pdf
+
+### Remaining IDs not adjudicated at this checkpoint
+
+- Portable Fridges: UK-PF-031–100 and US-PF-031–100.
+- Label Printers: none of the IDs 001–030 are final approved; all remaining LP IDs beyond 030 do not exist in this batch (30 per market). The 001–030 table above covers all 60 label-printer candidates.
+- The Portable Fridges 031–100 range still requires the same ID-level treatment. In particular capacity increments, battery variants, controls, power inputs, vehicle fit, named brands, price thresholds, warranties and feature candidates need explicit decisions.
+- No canonical promotion or page publication is authorized by this provisional pass.
