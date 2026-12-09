@@ -135,3 +135,10 @@ Search results and comparison listings were checked for the exact model names/co
 - Halfords exact 12V current draw, pressure range and hose length remain unverified.
 - Full isolated runtime QA remains outstanding.
 - Keep the guide Draft and do not approve or publish.
+
+
+## Follow-up check: remaining manual/specification gaps — 9 December 2026
+- **Ring RTC1600:** targeted searches of Ring's official site and indexed PDF files did not surface an RTC1600 operating manual or a model-specific duty-cycle instruction. The official product page is https://www.ringautomotive.com/en/product/RTC1600 and official spec sheet is https://www.ringautomotive.com/files/mydocs/SPECSHEET_RTC1600_04.pdf. The product page's summary specification displays Voltage 12V, while the detailed spec sheet lists 7.4V; this appears to be a source-field inconsistency and must not be silently reconciled. The detailed sheet identifies 7.4V, 74W and the internal 2 × 2000mAh lithium-ion battery; retain only the unambiguous, directly relevant details already stated with source attribution, and flag voltage discrepancy if adding an electrical-spec table. No duty-cycle value should be inferred.
+- **Halfords Rapid Digital Tyre Inflator SKU 514374:** a third-party hosted “Halfords Digital Wheel Tyre Inflator” manual was found at https://manuals.plus/asin/B07K5KWQSX, with claims including 12V, 10A, 85W, 100 PSI, 18–20L/min and 600mm hose. However, the manual was not tied to Halfords SKU 514374, and the page/product identity is not sufficiently established. Do not transfer those figures into this guide. Halfords' own SKU page remains https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html; its currently accessible content does not disclose a full technical table.
+- A separate Ring RTC2000 manual surfaced in search, but it is not an RTC1600 manual. Do not transfer its timer/duty-cycle information to RTC1600.
+- No catalogue specification fields were changed in this follow-up. These remain explicit evidence gaps rather than assumed specifications.
