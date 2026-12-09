@@ -686,3 +686,30 @@ On the next session, first fetch the current HEAD of `research/buyer-intent-1000
 
 ## Next action
 Re-fetch the branch HEAD, reread the updated handoff and full index, then find and verify one new uncovered category. Do not repeat Food Dehydrators, Robotic Window Cleaning Robots, Indoor Air Quality Monitors or Home Weather Stations. Candidate leads such as electric compost bins, label printers and document scanners remain unconfirmed until complete synonym/model-family scans of both layers.
+
+
+---
+
+# Latest verified checkpoint — 9 December 2026 (UK/US document scanners batch 01)
+
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Pre-batch HEAD:** `8de0be38e1932f05b6bb55aad93ff3fe6af08e41`  
+**Owner target:** 12,527 exact-normalized unique phrases.
+
+- Full source and canonical scans found zero dedicated document-scanner phrase-family matches, including sheet-fed, portable, receipt, ADF, duplex, OCR, TWAIN/WIA and searchable-PDF terminology. Multifunction-printer scan features and photo-only scanners were not treated as dedicated document-scanner coverage.
+- Added `research/BUYER_INTENT_UK_US_DOCUMENT_SCANNERS_BATCH_01.csv` and matching evidence note.
+- 60 candidates (UK 30, US 30); IDs `UK-DS-001..030` and `US-DS-001..030`. Exact-normalized unique 60/60; source/canonical/intra-batch collisions 0; rejected 0.
+- UK evidence: Testix (3 Dec 2026), UniDoc Solutions (9 Nov 2026), Epson UK. US evidence: The Printer Review (26 Nov 2026), PCMag via Yahoo (25 Aug 2026), iTechGuides (April 2026). Evidence limits in batch note.
+
+## Inventory after append
+- Source: **7,630 rows / 7,623 unique** (UK **3,408**; US **4,215**).
+- Canonical: **1,000 unique**, unchanged.
+- Cross-layer overlap: **7**, unchanged.
+- Combined: **8,616 / 12,527 (68.78%)**; remaining **3,911**.
+- Seven source duplicate-excess rows and seven cross-layer overlaps remain preserved and distinct from the historical ledger.
+
+Candidates remain research-only; volume/CPC/difficulty, full SERP qualification, semantic approval, product/ASIN verification and page QA remain outstanding. Closed 241/241 and 19/19 checks not rerun. No production/main/site/Cloudflare/DNS/Amazon/CI/PR/merge/deployment changes.
+
+Files changed: document-scanner CSV/MD, working source index, AGENT_HANDOFF.md, MASTER_PROJECT.md, PROGRESS_100_STEPS.md, census note, and continuation prompt.
+
+**Next action:** recheck HEAD and files, then inspect the next uncovered category using full source/canonical synonym and product-family scans. Do not repeat Food Dehydrators, Robotic Window Cleaning Robots, Indoor Air Quality Monitors, Home Weather Stations or Document Scanners.
