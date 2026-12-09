@@ -539,3 +539,7 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Research only: semantic/SERP, measured demand, models/ASINs, pages and publication remain unapproved. The US source evidence is thinner; qualify it separately before promoting US clusters.
 - No main/production/site/Cloudflare/DNS/Amazon/CI/PR/merge/deployment changes. Closed 241/241 semantic and 19/19 SERP-proxy reviews not rerun.
 - Exact next action: continue inventory-based gap discovery, avoid completed WCR and previous batches, and add no family without source + canonical clearance. Do not republish older handoff snapshots or rerun closed QA.
+
+
+## Arithmetic correction — 9 December 2026 (robotic window cleaners)
+The live pre-batch full-index reconciliation found **5** exact overlaps with the canonical inventory, not 7. Source rows 7,390; source exact unique 7,383 (UK 3,288 / US 4,095); canonical unique 1,000; therefore pre-batch programme count is **8,378**. After 60 new unique source phrases: source rows 7,450, source uniques 7,443 (UK 3,318 / US 4,125), overlaps 5, canonical 1,000; programme count **8,438 / 12,527 (67.37%)**, remaining **4,089**. The previous just-appended checkpoint incorrectly said 8,378? It correctly had pre-batch 8,378 but the source census note prior checkpoint count 8,376 from older handoff is superseded. Preserve the seven historical duplicate excess source rows; do not modify canonical records.
