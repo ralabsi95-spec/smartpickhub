@@ -108,3 +108,54 @@ This batch intentionally excludes generic stationery, sticker craft cutters, lab
 | US-LP-028 | US | best food packaging label printer US | Colour product labels |
 | US-LP-029 | US | best industrial thermal transfer label printer US | Industrial / volume |
 | US-LP-030 | US | best high volume warehouse label printer US | Industrial / volume |
+
+
+---
+
+# RESEARCH WORKSTREAM CHECKPOINT — 9 December 2026 (Label Printers QA + Portable Fridge triage)
+
+## Scope separation
+- The parallel chat is building pages. This workstream remains keyword/source research only on `research/buyer-intent-1000-batch-01`.
+- Do not edit page-builder files, canonical inventory, production, `main`, Amazon links/ASINs, Cloudflare, DNS, indexing, CI, PRs or deployments. No publishing or page creation is approved here.
+- Branch was verified unchanged against the prior research HEAD before starting this checkpoint. All updates below were committed to this research branch.
+
+## Reconciled candidate batches
+- Label Printers Batch 01: 60 rows, 30 UK / 30 US, IDs UK-LP-001..030 and US-LP-001..030. Confirmed present, matched 60/60 to the provisional decision register by exact ID and phrase. No new phrases and no repeated deduplication.
+- Portable Fridges Batch 01: 200 rows, 100 UK / 100 US, IDs UK-PF-001..100 and US-PF-001..100. Confirmed present.
+- Combined candidate ledger for both batches: 260 source-aligned rows.
+
+## New research outputs
+- Updated `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_PROVISIONAL_DECISION_REGISTER_2026-12-09.csv` with ID-level first-pass semantic triage for all 60 Label Printer rows, plus market-localized portable-fridge decisions for four HOLD phrases.
+- Created `research/BUYER_INTENT_LABEL_PRINTERS_BATCH_01_SEMANTIC_QA_2026-12-09.md`, with all 60 IDs, decisions, product-class boundaries, representative SERP evidence and exact successor actions.
+- Extended `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md` with section 16.
+
+## Current provisional status
+- Combined 260 rows: **22 KEEP / 220 MERGE / 18 HOLD**.
+- Portable Fridges: **9 KEEP / 182 MERGE / 9 HOLD**.
+- Label Printers: **13 KEEP / 38 MERGE / 9 HOLD**.
+- Label Printer HOLD IDs: UK-LP-020, UK-LP-021, UK-LP-022, UK-LP-023, UK-LP-024, US-LP-019, US-LP-021, US-LP-023, US-LP-024.
+- Portable Fridge targeted changes: UK-PF-007 -> KEEP provisional `PF-ELECTRIC-COOLBOX`; US-PF-007 -> MERGE `PF-CORE`; US-PF-018 -> KEEP provisional `PF-BOAT-PORTABLE`; US-PF-019 -> MERGE `PF-BOAT-PORTABLE`. UK/US marine cabin, UK fishing, commercial catering and other remaining ambiguity are still open.
+- Keep/Merge decisions are provisional only. `final_serp_qa` remains pending. No query volume/CPC, Amazon product/ASIN fit or canonical promotion has been completed.
+
+## Semantic boundaries that must be preserved
+- Shipping printer: usually 4×6 direct thermal. Courier names/platform names and connection types are generally modifiers, not unique printer categories.
+- Barcode and durable thermal-transfer asset printing are related but not identical.
+- Office address-roll printers differ from parcel printers and narrow tape label makers.
+- Bluetooth mobile printing must be separated by media width/workflow: narrow tape, 2-inch product labels and 4-inch courier labels are different hardware intents.
+- Retail shelf-price printer vs manual price gun vs narrow label maker must not be mixed.
+- Dedicated colour inkjet roll-label printers are a different hardware class from monochrome shipping printers; bottle/food use cases are modifiers unless their SERPs split.
+- Industrial continuous-duty thermal-transfer models are distinct from desktop small-business equipment.
+- Portable boat fridges must be separated from fixed marine galley/drawer appliances; UK SERPs must not inherit US decisions automatically.
+- Electric camping coolboxes span compressor and thermoelectric technology. Do not call every electric coolbox a compressor fridge.
+  
+## Next exact sequence
+1. Finish the remaining 18 HOLD rows with exact UK and US localized queries. For each, record date, exact query, top results/titles/domains, dominant device class, competing intent (hardware/media/service/manual price gun/fixed fridge), overlap and disposition.
+2. Compare each KEEP representative with its associated MERGE siblings. Record top-result overlap rather than assuming same cluster from wording alone.
+3. Confirm market-specific availability and whether the resulting device class is a plausible consumer affiliate purchase. Only after these checks may a canonical-ready subset be proposed for owner review.
+4. Do not open a new category/phrase batch until these two batches' semantic/SERP gates are sufficiently closed. The research cadence target remains **200 candidates per cycle (100 UK + 100 US)** once the current gate is complete; volume never overrides quality.
+
+## Baseline and safeguards
+- Do not rerun exact dedup or recompute source inventory arithmetic unless a source file changed or a concrete inconsistency is demonstrated.
+- Previous inventory baseline for this workstream: source census 7,890 rows / 7,883 unique; canonical inventory 1,000 unique; 7 cross-layer overlaps; combined 8,876 / 12,527 (70.87%), remaining 3,651. These numbers describe the previous verified baseline, not semantic approvals.
+- Local workstation state is unverified.
+- A new batch being recorded in GitHub does not mean it is semantically approved or page-ready.
