@@ -1,6 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
+const canonicalUrl = new URL('/about/', Astro.site).toString();
 ---
+<Layout
+  title="About SmartPickHub | Research-Led Buying Guides"
+  description="Learn about SmartPickHub, our research-led buying guides, product comparisons and affiliate disclosure."
+  canonical={canonicalUrl}
+>
 <article class="buying-guide">
   <header class="guide-header">
     <span class="pill">About SmartPickHub</span>
@@ -33,3 +39,4 @@ import Layout from '../layouts/Layout.astro';
     <p><a href="/guides/">Explore our buying guides</a>.</p>
   </section>
 </article>
+</Layout>
