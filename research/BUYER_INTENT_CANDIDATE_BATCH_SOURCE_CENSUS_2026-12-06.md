@@ -36,3 +36,17 @@
 
 ## Arithmetic correction — 9 December 2026 (robotic window cleaners)
 The live pre-batch full-index reconciliation found **5** exact overlaps with the canonical inventory, not 7. Source rows 7,390; source exact unique 7,383 (UK 3,288 / US 4,095); canonical unique 1,000; therefore pre-batch programme count is **8,378**. After 60 new unique source phrases: source rows 7,450, source uniques 7,443 (UK 3,318 / US 4,125), overlaps 5, canonical 1,000; programme count **8,438 / 12,527 (67.37%)**, remaining **4,089**. The previous just-appended checkpoint incorrectly said 8,378? It correctly had pre-batch 8,378 but the source census note prior checkpoint count 8,376 from older handoff is superseded. Preserve the seven historical duplicate excess source rows; do not modify canonical records.
+
+## Verified reconciliation — 9 December 2026, supersedes prior arithmetic warning
+A fresh audit used the actual CSV schemas: source index key = `normalized_phrase` (column 1); canonical key = normalized `candidate_phrase` (column 3); batch key = `normalized_phrase` (column 1). The earlier warning that the 60 WCR rows collided with the source index was a **false positive** caused by comparing the new batch against the post-append index, which naturally contains those same 60 rows. Correct pre-append comparison uses the first 7,390 index rows.
+
+Verified results:
+- Pre-batch source index: 7,390 rows / 7,383 unique; UK 3,288; US 4,095.
+- WCR batch: 60 rows / 60 unique; 30 UK + 30 US; collisions against pre-batch source 0; collisions against canonical 0; intra-batch duplicates 0.
+- Post-batch source index: 7,450 rows / 7,443 unique; UK 3,318; US 4,125; duplicate excess rows remain 7.
+- Canonical inventory: 1,000 rows / 1,000 unique.
+- Exact cross-layer overlap by current normalized keys: **5**, specifically three UK sewing-machine phrases and two UK combination-microwave/microwave-sensor phrases. This yields 7,443 + 1,000 - 5 = **8,438 / 12,527 (67.36%)**, with **4,089 remaining**.
+- The separate historical duplicate decision ledger contains 7 rows, but its 7 phrases do **not** match these 5 current cross-layer overlaps. Do not conflate ledger row count, source duplicate excess rows, and current cross-layer overlaps. Reconcile the ledger's scope/history in a separate audit; do not alter it based on assumptions.
+- Post-append presence of the 60 WCR phrases in the source index is expected and is not a collision. No batch rows should be deleted or counted twice.
+
+This correction supersedes the previous note claiming 60 collisions and the prior incorrect interpretation of the seven-row decision ledger. No source or canonical data was changed in this reconciliation. WCR remains research-only pending semantic/SERP and product validation. Production, main, deployment, Cloudflare, DNS and Amazon remain untouched.
