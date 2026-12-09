@@ -362,3 +362,17 @@ Recheck branch heads, read this handoff and the workstream log, then continue th
 - `main` remains `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
 - Final GitHub read-back confirmed catalogue JSON parse and counts: 32 guides / 125 products; Tyre Inflators draft has 4 products, 4 availability notes, 4 decision sections, 10 checklist items and remains `draft`. The Tyre audit report and both continuity documents are present.
 - No technical runtime QA or production action occurred.
+
+
+## 20. Tyre Inflators UK — query-specific SERP and Amazon relevance follow-through — 9 December 2026
+Continued from the existing draft; no new guide, product or keyword inventory record was created.
+- Rechecked the current Page Launch / Research / main heads before work. Page Launch began at `5c973757b51de9f300d837eb5324f62c301dcbe7`; Research SHA-only observation at start was `605d07e8106dd53652e29acceea4a21a1a319c39`; main remained `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Expanded the existing audit with query-level intent clusters: broad best/comparison, cordless/rechargeable, 12V socket, accuracy/auto-stop, duty cycle/repeated tyres, and exact-model/SKU. Added current Which? 2 Dec 2026 test context, What Car? RTC4000/GO 4 review, Auto Express 12V methodology, and examples of specification-led competition.
+- Amazon relevance pass: RTC4000 is strongly associated with Amazon listing title “TYREINFLATE GO 4” on PriceRunner's RTC4000 comparison page; RTI130 appears as an Amazon listing titled “ULTRAINFLATE 30 12V ... 100 PSI”; RTC1600/GO 10 did not have a directly verified Amazon detail page/ASIN in accessible evidence; no exact Amazon listing matching Halfords SKU 514374 was found. These are search relevance observations, not verified detail-page or checkout audits.
+- No ASIN or direct Amazon product URL was invented or added. Existing `uk_identifier` fields remain search phrases, not ASINs or direct links. Updated only the RTC4000 UK search phrase to include the confirmed alias: `Ring TYREINFLATE GO 4 RTC4000 cordless digital tyre inflator UK`. Other identifiers were left unchanged.
+- Halfords 514374 remains an exact retailer SKU route on Halfords; do not label an unrelated Amazon item as that Halfords product. Keep RTI130 separate from RTI130T and RTC4000/GO 4 separate from RTC6000.
+- Added the query/SERP/Amazon matching section to `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`; updated catalogue search phrase only for RTC4000.
+- No catalogue counts changed. The guide remains Draft, with 4 existing products, 4 availability notes, 4 decision sections and 10 checklist items.
+- Not completed: direct Amazon detail page/ASIN verification for all models; RTC1600/Halfords duty-cycle evidence; Halfords current draw/pressure range/hose length; isolated Astro/build/smoke/accessibility/browser/distribution QA.
+- No publication, merge, deployment, production, Cloudflare, DNS, Search Console or Amazon Associates tracking configuration change occurred. Research files were not accessed or modified.
+- Next: either verify missing exact model manuals and Amazon direct offers if accessible, or move to controlled isolated technical QA only after environment safety/side-effect review. Do not mark approved or publish.
