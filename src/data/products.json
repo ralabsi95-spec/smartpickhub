@@ -2713,7 +2713,8 @@
           ],
           "verdict": "A UK-market kit candidate for owners of compatible 12V lead-acid batteries who want the MXS 5.0 charger with its specified accessories. Confirm the kit contents, plug and exact battery-capacity limits from the UK item 40-698 documentation.",
           "source": "https://ctek.com/products/mxs-5-0-power-kit-uk",
-          "sourceNote": "CTEK's UK Power Kit page identifies item 40-698 as the MXS 5.0 POWER KIT UK and specifies the included charger/accessory kit. Keep the kit's own capacity wording separate from the bare EU MXS 5.0 page; confirm the included leads/accessories and battery-capacity limits from the exact UK kit manual before purchase."
+          "sourceNote": "CTEK's UK Power Kit page identifies item 40-698 as the MXS 5.0 POWER KIT UK and specifies the included charger/accessory kit. Keep the kit's own capacity wording separate from the bare EU MXS 5.0 page; confirm the included leads/accessories and battery-capacity limits from the exact UK kit manual before purchase.",
+          "availabilityNote": "Availability checked 9 December 2026: Batteries on the Web listed the exact UK kit item 40-698 as In Stock with a next-working-day mainland UK delivery statement at the time of checking. This is a retailer listing, not a guarantee of dispatch or postcode availability. The kit is not the same SKU as the bare MXS 5.0 UK charger or MXS 5.0 T UK; confirm the 40-698 box contents and UK plug before checkout. Source: https://batteriesontheweb.co.uk/product/40-698-ctek-mxs-5-0-power-kit-uk-charger/ and kit datasheet: https://saxon-brands.com/wp-content/uploads/2025/07/40-698_mxs_5.0_power_kit.pdf"
         },
         {
           "name": "CTEK CT5 START/STOP UK",
@@ -2732,7 +2733,8 @@
           ],
           "verdict": "A focused option when the vehicle uses a compatible 12V start-stop battery. Compare the supported capacity and 3.8A output with the battery maker's charging guidance.",
           "source": "https://ctek.com/products/ct5-start-stop-uk",
-          "sourceNote": "CTEK UK lists CT5 START/STOP UK item 40-106, 3.8A output, 14–130Ah, 12V WET/MF/Ca-Ca/AGM/EFB/GEL, IP65 and five-year warranty."
+          "sourceNote": "CTEK UK lists CT5 START/STOP UK item 40-106, 3.8A output, 14–130Ah, 12V WET/MF/Ca-Ca/AGM/EFB/GEL, IP65 and five-year warranty.",
+          "availabilityNote": "Availability checked 9 December 2026: Nomadic Leisure's exact 40-106 listing showed pickup available at its shop and UK delivery options; PriceSpy also showed seller offers, while CTEK's own UK product page displayed a 'Notify me' selector for this item. Treat manufacturer-direct stock as unavailable/uncertain and confirm seller stock, delivery postcode and exact 40-106 model at checkout. Official specifications currently list 3.8A, 12V lead-acid types including AGM/EFB, 14–130Ah, IP65 and five-year warranty. Sources: https://nomadicleisure.co.uk/products/ctek-ct5-start-stop-battery-charger ; https://ctek.com/en-uk/products/ct5-start-stop-uk ; https://www.pricespy.co.uk/product.php?p=4709702"
         },
         {
           "name": "Ring SMARTCHARGE 6 RSC906",
@@ -2751,9 +2753,49 @@
           ],
           "verdict": "A flexible candidate for buyers who need both 6V/12V support and LiFePO4 compatibility. Verify battery chemistry and exact product code; do not infer compatibility with other lithium types.",
           "source": "https://www.ringautomotive.com/en/product/RSC906",
-          "sourceNote": "Ring's official RSC906 product page confirms 6V/12V operation, LiFePO4 and lead-acid family compatibility, 6A output, nine-stage charging, IP65 and included clamp/O-ring connection options. The current Ring Shop product page explicitly separates maximum battery size for charging (110Ah) from maximum battery size for maintenance (160Ah). The official RSC90x manual (revision 14.04.25) separately specifies RSC906 operating-mode capacity limits of up to 110Ah for 12V and 50Ah for 6V; its table does not state the 160Ah maintenance figure. Preserve the distinction: 160Ah is a manufacturer-listed maintenance limit, not a charging-capacity claim. Manual: https://shop.ringautomotive.com/media/catalog/product/file/900_Series_User_Guide.pdf"
+          "sourceNote": "Ring's official RSC906 product page confirms 6V/12V operation, LiFePO4 and lead-acid family compatibility, 6A output, nine-stage charging, IP65 and included clamp/O-ring connection options. The current Ring Shop product page explicitly separates maximum battery size for charging (110Ah) from maximum battery size for maintenance (160Ah). The official RSC90x manual (revision 14.04.25) separately specifies RSC906 operating-mode capacity limits of up to 110Ah for 12V and 50Ah for 6V; its table does not state the 160Ah maintenance figure. Preserve the distinction: 160Ah is a manufacturer-listed maintenance limit, not a charging-capacity claim. Manual: https://shop.ringautomotive.com/media/catalog/product/file/900_Series_User_Guide.pdf",
+          "availabilityNote": "Availability checked 9 December 2026: Ring's own UK shop listed SMARTCHARGE 6 / RSC906 as In Stock. Its product page distinguishes maximum charging capacity (110Ah) from maintenance capacity (160Ah); the official manual gives the RSC906's mode-specific limits as 12V up to 110Ah and 6V up to 50Ah, with charging current up to 6A at 12V and 3A at 6V. It supports LiFePO4 specifically, not every lithium chemistry. Confirm the selected RSC906/T variant, plug and accessories at checkout. Sources: https://shop.ringautomotive.com/rsc906-6a-smart-battery-charger-maintainer.html ; https://shop.ringautomotive.com/media/catalog/product/file/900_Series_User_Guide.pdf"
         }
-      ]
+      ],
+      "decisionSections": [
+        {
+          "heading": "Start with the battery label: voltage and chemistry are non-negotiable",
+          "body": "Identify the battery's nominal voltage and chemistry from its label and the vehicle handbook before comparing chargers. The CTEK models in this guide are 12V lead-acid chargers; their AGM/EFB support does not make them suitable for lithium batteries. Ring RSC906 adds a specific LiFePO4 mode, but that does not imply compatibility with every lithium-ion chemistry. Never select a charger from vehicle size or brand alone.",
+          "points": [
+            "Confirm 6V or 12V (and use only a charger explicitly rated for that voltage).",
+            "Identify flooded/WET, MF, Ca/Ca, GEL, AGM, EFB or LiFePO4 exactly; do not treat the labels as interchangeable.",
+            "Check the battery and vehicle manuals for charging recommendations, especially on vehicles with battery-management systems."
+          ]
+        },
+        {
+          "heading": "Match charging current and Ah limits to the battery and intended use",
+          "body": "A higher amp rating is not automatically the right choice. Compare the charger's charging current and supported battery-capacity range with the battery maker's recommended charge rate. Keep charging limits separate from maintenance limits: Ring lists RSC906 up to 110Ah for charging and up to 160Ah for maintenance, while its manual gives mode-specific 12V and 6V charging capacity limits. Do not use a maintenance maximum as evidence that the charger can recharge a battery of that size from flat.",
+          "points": [
+            "Compare the battery's Ah rating with the charger's stated charging range, not only the maximum maintenance figure.",
+            "Use the exact mode and current specified for the battery chemistry and voltage.",
+            "A small maintainer for seasonal storage and a higher-current charger for regular recovery are different use cases."
+          ]
+        },
+        {
+          "heading": "Understand charger, maintainer and power-supply roles",
+          "body": "A smart charger replenishes a battery through a controlled charging cycle; a maintainer is intended to keep a compatible battery topped up during storage. Some chargers perform both functions automatically, but a battery support unit used to preserve vehicle electronics during servicing is a different class of equipment and should not be assumed to be interchangeable with a consumer charger. Confirm the operating mode and intended application in the product manual.",
+          "points": [
+            "For a vehicle used infrequently, look for a documented automatic maintenance mode.",
+            "For a discharged battery, check the maker's recovery procedure and the charger's minimum start voltage.",
+            "Do not assume a repair, recondition or desulphation mode can restore a failed or physically damaged battery."
+          ]
+        },
+        {
+          "heading": "Check connection, safety and vehicle-specific instructions before use",
+          "body": "Review the exact charger's manual for connection sequence, ventilation, permitted environment and whether the vehicle battery should remain connected. Check reverse-polarity and short-circuit protection, spark protection, IP rating, lead length, clamps and any eyelet connector included in the package. Some modern vehicles specify dedicated charging points rather than direct battery-terminal connections; follow the vehicle handbook. Never charge a damaged, leaking, swollen or frozen battery, and do not use equipment outside its rated environment.",
+          "points": [
+            "Confirm the correct UK mains plug and the supplied clamps/eyelet leads for the exact SKU.",
+            "Treat IP65 as a product enclosure rating, not permission to charge in rain, standing water or any condition prohibited by the manual.",
+            "If the battery is damaged or the vehicle charging system may be faulty, stop and obtain qualified assistance rather than relying on a recondition mode."
+          ]
+        }
+      ],
+      "updatedAt": "2026-12-09"
     },
     {
       "slug": "tyre-inflators-uk-buying-guide",
