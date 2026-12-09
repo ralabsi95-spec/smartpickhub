@@ -132,3 +132,8 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Read-back confirmed 3/3 products have availability notes; 6 checklist items; 4 decision sections; guide remains Draft.
 - Latest head: `4432b4ca7bb30cff97b62b45a14a979c24ffd5fe`.
 - Remaining: UK SERP and exact SKU/bundle verification; isolated technical QA and owner approval. No production or Research branch changes.
+
+## SERP positioning note — Garment Steamers UK
+- Targeted search confirms the broad UK "best clothes steamers" SERP is led by established test-led publishers (Which?, Good Housekeeping, Mumsnet). No unsupported "best" ranking or performance claims may be added.
+- Keep the page differentiated around exact-model buying decisions and source-transparent specification comparisons; full query-specific SERP analysis remains an open approval gate.
+- Tefal DT9810 test references are not interchangeable with this draft's DT9814G0.
