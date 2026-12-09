@@ -297,3 +297,41 @@ URLs:
 
 ## Next action
 Generate/research 60 Label Printers candidates (UK 30 / US 30), with separated printer types and use cases; validate every candidate against market-specific evidence and the complete pre-batch source/canonical inventory. Append only after exact-normalized and semantic-intent QA passes. Update this handoff, dashboard-equivalent continuity files and census record after commit. Continue to 12,527; do not repeat completed categories.
+
+
+---
+
+# Continuation checkpoint — 9 December 2026 (Label Printers batch 01)
+
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Batch commit:** `67a8adc7aac6429a7aff45f3f739be7b3d7294e8`  
+**Batch files:** `research/BUYER_INTENT_UK_US_LABEL_PRINTERS_BATCH_01.csv` and `research/BUYER_INTENT_UK_US_LABEL_PRINTERS_BATCH_01.md`.
+
+## Completed work
+- Added 60 candidate phrases: 30 UK and 30 US, covering 4x6 shipping, courier/ecommerce workflows, barcode/inventory/asset tags, office/address rolls, portable Bluetooth product/price labels, colour inkjet product labels, and industrial/high-volume printers.
+- Appended the 60 phrases to `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`.
+- Candidate CSV and research note are committed on the research branch only.
+- Exact-normalized comparison against the full pre-batch source index and canonical inventory: **60/60 pass**, zero existing-layer collisions; **60/60 unique** within the batch.
+- Re-read committed files and recalculated totals.
+
+## Verified inventory after batch
+- Source index: **7,690 rows / 7,683 unique**; 7 historical duplicate rows retained.
+- UK source unique: **3,438**; US source unique: **4,245**.
+- Canonical inventory: **1,000 unique**.
+- Cross-layer exact overlap remains **7**.
+- Combined unique inventory: **8,676 / 12,527 = 69.26%**.
+- Remaining to target: **3,851**.
+
+## Important QA status
+- This batch passed exact-normalized deduplication only. It has **not** passed phrase-by-phrase SERP intent review or semantic near-duplicate adjudication. Courier-specific variants may be near-duplicates and should be checked against actual carrier SERPs; do not treat 60 phrases as 60 distinct proven search-demand opportunities.
+- Category-level evidence and references are listed in the batch markdown. No search volume, CPC, keyword difficulty, ASIN/product fit, current Amazon availability, or conversion potential has been asserted.
+- The batch remains research candidates only, not editorially approved or publishable.
+- Do not reopen the closed 241/241 semantic-pair or 19/19 SERP-proxy reviews; these new candidates require their own targeted QA.
+
+## Safeguards / not done
+- No canonical inventory changes, no production/main changes, no website publication, no Cloudflare/DNS/noindex changes, no Amazon/affiliate links, no CI/deployment/PR/merge actions.
+- Existing weather-station and document-scanner batches were not recreated or modified.
+- Remote GitHub was used; local workstation working-tree state remains unknown.
+
+## Next exact action
+Run candidate-specific SERP and semantic-intent QA for the 60 Label Printer candidates. Consolidate or reject carrier variants where SERPs show no distinct printer-purchase intent; reject phrases whose SERPs resolve to postage labels/services/templates rather than printer hardware. Only after this QA should accepted candidates be considered for canonical inventory promotion. Then find the next uncaptured category gap; do not repeat completed categories.
