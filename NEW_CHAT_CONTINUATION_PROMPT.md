@@ -74,3 +74,21 @@ At the end of each substantive session, update `AGENT_HANDOFF.md`, `MASTER_PROJE
 - one concrete next action.
 
 Do not state that an action, test, approval, or save happened unless the GitHub result confirms it.
+
+
+---
+
+# Latest continuation update — 9 December 2026 (Home Weather Stations completed)
+
+The previous handoff's next candidate category, **Home Weather Stations**, has now been researched and appended. Do not repeat it.
+
+- Latest pre-update commit: `1b7715bc2c70f316084a00839240a8c697855e13`.
+- New batch: `research/BUYER_INTENT_UK_US_HOME_WEATHER_STATIONS_BATCH_01.csv` and matching `.md` note.
+- 60 candidates (UK 30 / US 30), 60/60 unique; zero source/canonical/intra-batch collisions; zero rejected.
+- Post-append source: 7,570 rows / 7,563 unique (UK 3,378; US 4,185).
+- Canonical: 1,000 unique; cross-layer overlap 7.
+- Total: **8,556 / 12,527**, **3,971 remaining**, **68.30%**.
+- Read the batch evidence note for the verified UK/US sources and limitations. These are research candidates, not semantically approved or publication-ready.
+
+## Next action for the next session
+Recheck the live branch HEAD and reread all continuity files and full CSV inventories. Then perform a complete synonym/product-family gap scan for one new category. Electric compost bins, label printers and document scanners are merely leads; do not treat them as confirmed gaps. Do not repeat Food Dehydrators, Robotic Window Cleaning Robots, Indoor Air Quality Monitors or Home Weather Stations. Maintain all safeguards in this prompt.

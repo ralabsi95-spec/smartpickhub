@@ -138,3 +138,44 @@ The remote GitHub branch was inspected and the commit at its tip was verified. G
 ## Next action
 
 On the next session, first fetch the current HEAD of `research/buyer-intent-1000-batch-01`, then read `NEW_CHAT_CONTINUATION_PROMPT.md`, `AGENT_HANDOFF.md`, `MASTER_PROJECT.md`, `PROGRESS_100_STEPS.md`, the source census note, the full working index, the 1,000-row canonical inventory, and the latest two batch notes. Recalculate the cross-layer overlap from the CSVs before proceeding. Then perform one new full-index category-gap discovery and qualify one genuinely uncovered category; do not repeat the three latest batches. Keep all work on this branch and continue toward 12,527 without touching production.
+
+
+---
+
+# Latest verified checkpoint — 9 December 2026 (UK/US home weather stations batch 01)
+
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Pre-batch HEAD:** `1b7715bc2c70f316084a00839240a8c697855e13`  
+**Owner target:** 12,527 exact-normalized unique phrases.
+
+## Completed in this update
+- Full source-index and canonical-inventory gap scan identified no dedicated home/personal weather-station phrase family. Adjacent weather-related phrases were reviewed and excluded where they referred to unrelated products.
+- Added `research/BUYER_INTENT_UK_US_HOME_WEATHER_STATIONS_BATCH_01.csv` and evidence note `research/BUYER_INTENT_UK_US_HOME_WEATHER_STATIONS_BATCH_01.md`.
+- 60 candidates: UK 30 (`UK-HWS-001..030`), US 30 (`US-HWS-001..030`). Exact normalized QA: 60/60 unique; zero collisions with pre-batch source, canonical inventory, or within batch; rejected 0.
+- UK evidence: Products Compared (Oct 2026) and SmartHomeBuys (28 Nov 2026). US evidence: iTechGuides (2 Oct 2026), Weather Station Advisor (updated 13 Mar 2026), and Weather Underground personal-station buying guide. Evidence limitations are recorded in the batch note.
+
+## Reconciled inventory after append
+- Source index: **7,570 rows / 7,563 unique**; UK **3,378**, US **4,185**.
+- Canonical inventory: **1,000 unique**, unchanged.
+- Cross-layer overlap: **7**, unchanged (five sewing-machine phrases and two microwave phrases).
+- Combined unique inventory: **8,556 / 12,527 (68.30%)**.
+- Remaining: **3,971**.
+- Seven source duplicate excess rows remain preserved; they are not the seven cross-layer overlaps or the seven historical ledger rows.
+
+## QA / release status
+- This update performed full CSV parse, exact-normalization collision checks against both pre-existing layers, intra-batch uniqueness checks, and post-append arithmetic.
+- Closed semantic-pair 241/241 and SERP-proxy 19/19 checks were not rerun.
+- Candidates remain research-only; measured demand/CPC/difficulty, full SERP qualification, semantic promotion, ASIN/product validation, page QA and publication approval remain outstanding.
+- No production/main/site/Cloudflare/DNS/Amazon/indexing/CI/PR/merge/deployment changes.
+- Remote GitHub state only; no claim about a separate local workstation's dirty state.
+
+## Files changed by this update
+- `research/BUYER_INTENT_UK_US_HOME_WEATHER_STATIONS_BATCH_01.csv` (new)
+- `research/BUYER_INTENT_UK_US_HOME_WEATHER_STATIONS_BATCH_01.md` (new)
+- `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv` (append 60 rows)
+- `AGENT_HANDOFF.md`, `MASTER_PROJECT.md`, `PROGRESS_100_STEPS.md` (checkpoint appended)
+- `research/BUYER_INTENT_CANDIDATE_BATCH_SOURCE_CENSUS_2026-12-06.md` (checkpoint appended)
+- `NEW_CHAT_CONTINUATION_PROMPT.md` (latest numbers and next action appended)
+
+## Next action
+Re-fetch the branch HEAD, reread the updated handoff and full index, then find and verify one new uncovered category. Do not repeat Food Dehydrators, Robotic Window Cleaning Robots, Indoor Air Quality Monitors or Home Weather Stations. Candidate leads such as electric compost bins, label printers and document scanners remain unconfirmed until complete synonym/model-family scans of both layers.
