@@ -4381,3 +4381,17 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Remaining work: resolve the 21 HOLDs market by market, then compare exact SERP overlap for each KEEP representative against MERGE siblings. Capture query, market, check date, top result titles/domains, dominant product class, overlap and final disposition. Do not rerun dedup or recreate the 260-row mapping.
 - Inventory baseline remains as previously verified: source census 7,890 rows / 7,883 unique; canonical inventory 1,000 unique; 7 overlaps; combined unique 8,876 / 12,527 (70.87%); 3,651 remaining. Do not rerun dedup absent a source-file change or demonstrated defect.
 - No canonical inventory or page-builder changes. No production, main, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Research branch only; local workstation state remains unverified.
+
+
+---
+
+# CONTINUATION CHECKPOINT — 9 December 2026 (targeted HOLD review)
+
+- Verified starting branch HEAD was exactly `073fe4fecb7c85645998dedff0d41cebba13113f`; no concurrent branch movement at start. Continued only on `research/buyer-intent-1000-batch-01`.
+- Re-read the active provisional register and QA report. Did not rerun dedup, rebuild the 260-row register, change canonical inventory, or touch page-build/production work.
+- New evidence-backed provisional decision: `UK-PF-017` (“best portable fridge for truck cab UK”) -> KEEP in `PF-TRUCK`. A UK-localised BougeRV truck-driver fridge guide explicitly targets cab/sleeper use and portable compressor units. Evidence: https://uk.bougerv.com/blogs/news/best-mini-fridge-for-truck-drivers. This is a manufacturer guide, so representative-vs-generic SERP overlap remains a required next gate; not page approval.
+- Other researched HOLDs were deliberately not forced into decisions: UK-PF-007 electric camping (thermoelectric/compressor mix); UK-PF-020 fishing (no dedicated UK fridge comparison found); US marine queries (portable electric and fitted marine equipment mixed); US-PF-086 Anker EverFrost (brand/model-led); UK-LP-021/022/023/024 (media width, price-gun, print-service and printer-class ambiguity).
+- New provisional ledger: 260 rows; 20 KEEP / 220 MERGE / 20 HOLD. Portable Fridges 7 / 180 / 13; Label Printers 13 / 40 / 7. Final exact phrase-level SERP QA remains pending for all rows.
+- Updated the provisional register and QA report with the UK-PF-017 evidence and this pass's non-dispositive observations. QA report section 15 contains the evidence inventory and next checks.
+- Do not repeat the closed exact deduplication or source alignment checks absent a demonstrated defect. Do not create a new category batch yet. Next work: resolve remaining 20 HOLDs market by market, then compare each KEEP representative against MERGE siblings using exact local SERPs and record result titles/domains, product class and overlap.
+- No canonical promotion, page edits, publication, Amazon/ASIN changes, Cloudflare, DNS, indexing, CI, PR, merge, deployment, or production changes. No approval requested or implied.
