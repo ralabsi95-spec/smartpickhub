@@ -91,3 +91,47 @@ Status: Draft / not approved / not publication-ready
 
 ## Decision
 Keep `tyre-inflators-uk-buying-guide` as Draft. It is an advanced editorial draft, not QA-passed or publication-ready. Do not publish, merge or mark approved. Next: complete query-specific SERP and Amazon relevance review, verify the remaining unknowns where possible, then run the isolated technical QA sequence.
+
+
+## Query-specific UK SERP and Amazon UK matching review — 9 December 2026
+
+### Intent clusters and observed result types
+1. **Broad commercial / comparison:** “best tyre inflators UK”, “best car tyre inflator”, “portable tyre inflator”. Which? is a current test-led page dated 2 Dec 2026, based on January 2026 tests, with controlled 12→32 PSI inflation-time and calibrated-gauge accuracy checks. The broad query is difficult to differentiate with a specification-only list; do not compete by imitating test rankings.
+2. **Cordless / rechargeable:** “best cordless tyre inflator UK”, “rechargeable tyre inflator”, “cordless tyre pump for car”. What Car? (updated 1 Dec 2025) gives RTC4000 a 5/5 editorial review and describes battery operation, hose reach and connector handling. Newer specification-led competitors also separate compact cordless units from hybrid models with 12V backup. The SmartPickHub differentiator is battery-vs-12V fallback, exact model weight/hose and cooling caveats—not an unsupported “best cordless” label.
+3. **12V car socket:** “best 12V tyre inflator”, “12V digital tyre inflator auto stop”, “car tyre pump cigarette lighter”. Auto Express' 8 Oct 2025 test is a 12V-specific benchmark: it compares a 15-inch tyre from 10 to 35 PSI, cable/hose length and calibrated-gauge readings. Keep RTI130's 15A draw and 15-minute ON / 15-minute OFF limit visible; do not imply every accessory socket can supply 15A.
+4. **Accuracy / auto-stop:** “accurate digital tyre inflator”, “tyre inflator gauge accuracy”, “automatic cut off tyre pump”. Which? directly tests gauge accuracy against a calibrated master gauge. RTC4000's own manual describes its gauge as guidance and advises checking with a known accurate gauge. This is a useful trust differentiator: auto-stop is not the same as calibrated accuracy.
+5. **Run time / repeated tyres:** “tyre inflator duty cycle”, “how long can a tyre inflator run”, “cordless inflator for four tyres”. The two Ring manuals explicitly identify 15/15 operating/cooling periods for RTC4000 and RTI130. Do not generalise to RTC1600 or Halfords SKU 514374, where the relevant limit was not located in reviewed sources.
+6. **Exact-model / SKU intent:** RTC1600, RTC4000 / GO 4, RTI130 / ULTRAINFLATE 30 and Halfords 514374. Product-specific retailer and manufacturer results are more useful than broad generic guides for checking exact package, seller and delivery.
+
+### New SERP observations
+- Which? current page: https://www.which.co.uk/reviews/new-and-used-cars/article/best-tyre-inflators-asDyR0v04naE — dated 2 Dec 2026; test date January 2026; tests inflation speed, calibrated-gauge accuracy, storage/portability and repeated valve attachment.
+- What Car?: https://www.whatcar.com/news/best-tyre-inflators/n22925 — updated 1 Dec 2025; RTC4000 is reviewed as “TYREinflate GO 4” and the article describes hands-on findings. Keep its measured weight (758g) attributed to its test sample; do not overwrite Ring's official listed product weight (0.95kg).
+- Auto Express: https://www.autoexpress.co.uk/product-group-tests/353933/best-12v-tyre-inflators — dated 8 Oct 2025; 12V-specific test conditions include a 15-inch tyre from 10 to 35 PSI and calibrated gauge checks.
+- A recently indexed specification-led comparison, https://thecitybits.com/best/tyre-inflators/ (updated 23 Oct 2026), covers six Ring/Bosch/Michelin models on manufacturer figures. It is a commercial comparison, not an independent test.
+- Another research-based page, https://householdedit.co.uk/tyre-inflators/ (updated 30 Nov 2026), explicitly says it does not physically test products and compares official specs and retailer/brand listings. It targets three Ring cordless products. This confirms there is already specification-led competition; SmartPickHub needs more useful exact-SKU caveats and buying decisions rather than repeating manufacturer bullet points.
+- A newer page from https://www.tyrepressure.org/blog/best-digital-tyre-inflator/ (updated 7 Dec 2026) says its five-product comparison uses manufacturer specs and verified buyer feedback, not in-house lab tests. Treat its assertions cautiously and do not copy its broad performance conclusions.
+- The defensible page structure is now: cordless vs 12V vs hybrid; exact car/bicycle pressure limits; 12V current/fuse compatibility; documented duty cycle; gauge accuracy vs auto-stop; hose/connector reach; adapters and non-tyre inflatables. Add a concise “which type fits this use?” section, not a fabricated ranked winner.
+
+### Amazon UK search relevance and exact-match decision
+Search results and comparison listings were checked for the exact model names/codes. These observations are a relevance check, not a verified ASIN/offer audit:
+- **Ring RTC1600 / TYREinflate GO 10:** Search results show the official GO 10 model and third-party Amazon/price-comparison references to “GO 10”, but the accessible result set did not establish an Amazon UK listing whose title/model number unambiguously states RTC1600. There is also title drift in some third-party result snippets using “ULTRAINFLATE GO 10”. Keep the current UK identifier as a model-specific search phrase. Do not create a direct product URL or ASIN.
+- **Ring RTC4000 / TYREinflate GO 4:** PriceRunner's RTC4000 product page lists an Amazon offer titled “RING TYREINFLATE GO 4 Cordless Digital Air Compressor” and ties the canonical comparison page to RTC4000. This is a strong likely model match, but the Amazon detail page/ASIN was not accessible for direct confirmation. Keep the search phrase, optionally make it more explicit as “Ring TYREINFLATE GO 4 RTC4000 UK”, and do not convert it to a direct link yet.
+- **Ring RTI130 / ULTRAINFLATE 30:** PriceRunner's exact RTI130 comparison page lists an Amazon offer titled “RING ULTRAINFLATE 30 12V Digital Car Tyre Inflator with Auto-Stop, 100 PSI”. The name and key features align, but the Amazon detail page/ASIN and package suffix were not directly verified. Keep a model-specific search phrase; do not generate a direct ASIN URL.
+- **Halfords Rapid Digital Tyre Inflator SKU 514374:** Exact Halfords retailer SKU is verified on Halfords' own page, but no Amazon UK offer matching that exact SKU was found in this search pass. Treat Amazon as a search route only; do not claim a matching Amazon product exists. Halfords direct retailer page remains the appropriate exact-SKU source.
+- No ASINs, direct Amazon product URLs, prices, review counts or ratings were inserted into the catalogue. No live Amazon offer was claimed as checkout-verified.
+- The catalogue's existing `uk_identifier` strings remain search phrases, not product identifiers or direct links. Keep that distinction in page CTA copy and analytics.
+
+### Amazon / affiliate implementation decision
+- Retain the existing search-link behaviour for all four records until exact Amazon detail-page identity is verified.
+- Do not substitute a related Ring model (RTC6000, RTC5000, RTC120/RTI120, RTC2000, RAC612) for one of the listed products simply because it appears in Amazon search results.
+- For RTC4000, if a later direct link is introduced, verify that the page title/variant corresponds to RTC4000 / TYREinflate GO 4 and not RTC6000 or a different bundle.
+- For RTI130, verify model code RTI130 and 12V ULTRAINFLATE 30 before direct linking; exclude RTI130T unless the exact suffix/package is explicitly intended.
+- For Halfords 514374, preserve the retailer product page as the direct exact-SKU route; Amazon search results must not be described as that product without evidence.
+- Use tracking ID `smartpickhubu-21` only through the established UK affiliate-link builder. No affiliate URL or tracking configuration was changed during this review.
+
+### Remaining gates after this pass
+- Amazon exact detail-page/ASIN verification is still incomplete for all four products; current results justify search phrases only.
+- RTC1600 and Halfords 514374 model-specific duty-cycle instructions remain unverified.
+- Halfords exact 12V current draw, pressure range and hose length remain unverified.
+- Full isolated runtime QA remains outstanding.
+- Keep the guide Draft and do not approve or publish.
