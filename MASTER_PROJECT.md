@@ -4337,3 +4337,16 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Exact deduplication remains closed; do not repeat without a demonstrated defect.
 - Inventory unchanged: 7,890 source rows / 7,883 unique; 1,000 canonical unique; 7 overlaps; combined 8,876 / 12,527 (70.87%); remaining 3,651.
 - Research branch only. No canonical, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state is not verified.
+
+
+---
+
+# QA CHECKPOINT UPDATE — 9 December 2026 (targeted HOLD-branch SERP review)
+
+- Added targeted HOLD-branch evidence to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md` at commit `98b1a9eb990e3957f55e3c4e1d0a4546ffaef9fc`.
+- Portable Fridges: US truck-cab/semi-truck queries surface dedicated 12V compressor-fridge buying guides; retain as a distinct audience candidate and verify UK separately. UK marine evidence includes portable compressor chest fridges but also built-in/drawer models; retain only portable marine units. Fishing-trip intent remains unresolved. Outdoor event/tailgating modifiers provisionally merge into general portable use; market-stall/mobile catering remains hold/likely out-of-scope pending exact SERP. Brand modifiers are merged into broad comparison by default; brand-specific pages require distinct current regional SERPs. Battery-status-display remains hold because low-voltage protection is not equivalent to visible state-of-charge display.
+- Label Printers: UK evidence distinguishes desktop address/office roll printers (Brother QL/DYMO) from handheld tape label makers (P-touch/LabelManager). Split these as separate product classes. Bluetooth portable candidate IDs must be assigned by media width/type: 4x6 shipping unit, handheld tape device, or dedicated product-roll printer. Colour product-label printer remains distinct; bottle/food packaging are application modifiers unless SERPs split. Durable thermal-transfer asset/warehouse hardware remains distinct from direct-thermal shipping.
+- All 260 candidate IDs have provisional semantic cluster mappings, but final exact-SERP Keep/Merge/Reject adjudication is not complete. Do not call the batches QA-approved, canonical-ready or page-ready.
+- Next: finish exact SERP comparisons for Portable Fridges fishing, commercial catering, battery-status display, regional truck/marine and any brand-specific candidates; finish Label Printers Bluetooth portable, office/address, retail price-tag, waterproof and colour product-label splits. Record query, market, date, dominant result class, sibling overlap and decision.
+- Exact deduplication remains closed. Inventory unchanged: 7,890 source rows / 7,883 unique; canonical 1,000 unique; overlap 7; combined 8,876 / 12,527 (70.87%); 3,651 remaining.
+- Research branch only. No canonical inventory, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state remains unverified.
