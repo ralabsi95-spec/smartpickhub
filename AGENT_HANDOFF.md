@@ -3821,3 +3821,19 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Next: exact SERP verification for all 25 HOLD rows, then representative cluster comparisons to resolve MERGE groups. Record market, exact query, check date, result titles/domains, dominant product class, sibling overlap, final decision and evidence URL. Only after this gate should any canonical-ready subset be proposed.
 - Inventory arithmetic remains 8,876 / 12,527 (70.87%), 3,651 remaining, based on source census 7,890 rows / 7,883 unique, canonical 1,000 unique, and 7 exact overlaps. Recalculate only if source or canonical files change.
 - Research branch only. No canonical inventory, pages, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state is unverified.
+
+
+---
+
+# OWNER REASSURANCE / VALIDATION UPDATE — 9 December 2026
+
+- Re-read the continuation prompt, handoff, QA report, both source candidate CSVs, provisional register, source census index and canonical inventory on the active research branch before continuing.
+- Branch verification: at the start of this pass, research/buyer-intent-1000-batch-01 exactly matched the previously documented HEAD 145075c2c9d14cc61d88f4961a067f70ce01803b (no ahead/behind). Repository-wide recent commits included unrelated production/docs history; do not confuse those with research-branch progress.
+- Verified all 260 provisional register rows match their source records exactly by source_id, phrase and market (260/260; zero missing/mismatched records).
+- Found and disclosed a quality limitation in the previous register: source alignment was correct, but cluster mapping and generic evidence labels were provisional range-based assignments, not exact SERP validation for every phrase. Do not call all 260 decisions final.
+- Targeted adjudications made with evidence: US-PF-020 -> KEEP provisional fishing-trip intent; UK-PF-020 remains HOLD; UK-PF-095 and US-PF-095 -> MERGE into PF-BATTERY-POWER because battery status display is a feature of battery-powered models, not yet a separate buying SERP; US-LP-022 -> KEEP provisional mobile retail price-tag printer intent; UK-LP-022 remains HOLD.
+- Current provisional ledger: 260 rows; 19 KEEP / 220 MERGE / 21 HOLD. Category split: Portable Fridges 6 / 180 / 14; Label Printers 13 / 40 / 7. KEEP are proposed cluster representatives only, not approved keywords/pages.
+- QA report appended with exact evidence notes and the remaining 21 HOLDs. Register extended with targeted_serp_note and targeted_evidence_urls; untouched rows explicitly state no new targeted adjudication in this pass.
+- Remaining work: resolve the 21 HOLDs market by market, then compare exact SERP overlap for each KEEP representative against MERGE siblings. Capture query, market, check date, top result titles/domains, dominant product class, overlap and final disposition. Do not rerun dedup or recreate the 260-row mapping.
+- Inventory baseline remains as previously verified: source census 7,890 rows / 7,883 unique; canonical inventory 1,000 unique; 7 overlaps; combined unique 8,876 / 12,527 (70.87%); 3,651 remaining. Do not rerun dedup absent a source-file change or demonstrated defect.
+- No canonical inventory or page-builder changes. No production, main, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Research branch only; local workstation state remains unverified.
