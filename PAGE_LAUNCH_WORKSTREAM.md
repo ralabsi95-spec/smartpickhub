@@ -63,9 +63,13 @@ If the page fails a material evidence or intent gate, do not force it through; s
 ## Required closeout for every page batch
 Update this file with the exact page slug(s), product models checked, sources and access dates, corrections, unresolved facts, QA commands actually run and results, publication state, files changed, commit SHA and next action. Do not update shared research continuity files from this isolated branch while the research conversation is active. Provide a handoff note for later integration only after both branch heads are rechecked.
 
-## Current status
-- Work branch created successfully from the live research HEAD above.
-- No page content changed yet.
-- No tests/builds run.
+## Current status — 9 December 2026
+- Work branch created successfully from research HEAD `5f52efc696646e398d1a77b826ef95bbb9805bde`.
+- First page worked on: `sewing-machines-uk-buying-guide`.
+- The draft now has four original decision sections, an expanded buyer checklist, clearer non-testing disclosure, dated product availability caveats, and `updatedAt: 2026-12-09`.
+- `src/pages/guides/[slug].astro` renders optional decision sections and exposes the modified date; the new type makes optional fields explicit.
+- Audit report: `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md`.
+- Catalogue remains **32 guides / 125 product records**; **25 published/approved + 7 drafts**. Sewing Machines remains draft and is not approved.
+- Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. No Astro build, type check, smoke, accessibility or browser render has been run.
 - No publication, deployment, PR, merge, production, Cloudflare, DNS, domain or Search Console changes.
-- Next action: audit the Sewing Machines UK draft against current official UK manufacturer sources and search intent, then implement only evidence-backed corrections while retaining draft status.
+- Next: resolve Singer M2105 and Janome 725S availability risk, recheck exact seller/bundle details, then run project-native build and visual QA before owner review.
