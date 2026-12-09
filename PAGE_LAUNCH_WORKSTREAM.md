@@ -155,3 +155,18 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Created `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md`.
 - SERP snapshot: Auto Express tested six chargers on three 12V batteries (guide dated 24 Nov 2025); BatteryScout updated 29 Oct 2026 covers AGM/EFB and maintenance intent. Avoid unsupported charge/recovery claims.
 - Still Draft. Remaining: exact 40-698 kit manual verification, query-level SERP, Amazon relevance, isolated Astro/build/smoke/accessibility/browser/distribution QA, owner approval.
+
+
+## Portable Tyre Inflators draft advancement — 9 December 2026
+- Advanced existing `tyre-inflators-uk-buying-guide` only; no new guide/product or keyword inventory record.
+- Preserved 4 product records and the 10-item checklist; added 4 availability notes and 4 decision sections.
+- Product evidence: Ring RTC1600 official spec separates 100 PSI car-tyre reading from 150 PSI bicycle reading; RTC4000 and RTI130 manuals specify 15 minutes ON / 15 minutes OFF cooling; no equivalent RTC1600 duty-cycle evidence was found. Halfords SKU 514374 lacks a complete electrical spec/duty-cycle statement in the sources reviewed.
+- Availability: Ring official shop showed RTC1600, RTC4000 and RTI130/ULTRAINFLATE 30 listings as in stock at check time; retailer stock can conflict and is not checkout confirmation. Halfords SKU 514374 listing was visible but postcode-specific availability was not confirmed.
+- UK SERP sample: Which? 2 Dec 2026 test page (January 2026 test date); What Car? updated 1 Dec 2025; Auto Express 8 Oct 2025. These are test-led results. Keep SmartPickHub claims specification-led and do not imply hands-on testing.
+- Added `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`.
+- Read-back: catalogue remains 32 guides / 125 products; target guide 4 products / 4 availability notes / 4 decision sections / 10 checklist items; remains Draft.
+- Branch at start: `e7daed2375d3269eb02b2f8d414c301c2d5c89ab`. Catalogue commit `8ef3dffac99ca3d617c82a4d908d46dbdea3a9d5`; audit commit `4dbf4d112feb87ae8a31afdc8bbfe3efae457772`; handoff commit follows in this session.
+- Research branch observed at `2333dbb930d43b730a9523ddb3f013d15afbfe44` (SHA only; no content touched). `main` remained `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Not run: Astro check/build, smoke, accessibility, browser/mobile/desktop rendering, image-rights, sitemap/robots/noindex/canonical/distribution QA. No publication, PR, merge, deployment or production action.
+- Remaining: query-specific SERP/intent gap, Amazon UK exact-model search relevance, Halfords missing electrical/manual details, RTC1600 official duty-cycle evidence if available, then isolated technical QA.
+- Next: complete the remaining Tyre Inflators evidence gates before choosing another existing draft; keep Draft and do not publish without owner approval.
