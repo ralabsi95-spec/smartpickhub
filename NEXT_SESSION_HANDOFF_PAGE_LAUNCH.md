@@ -193,3 +193,32 @@ Use an isolated project runtime/checkout on this branch. Inspect the side effect
 
 ### Research branch separation
 The separate research branch advanced to `fd5b639224bb7c1495a371b218dfcdd93fbd5166` and recorded a Label Printers candidate batch. This is only a branch-head observation for coordination; do not open, copy, recalculate or edit research files from this page workstream.
+
+
+## 11. Runtime-script inspection and static checks — 9 December 2026
+The following scripts were read from this branch to assess safe validation:
+- `scripts/validate-catalogue.mjs`: validates JSON/catalogue rules, affiliate destinations and tracking tags, and writes `test-reports/catalogue-validation.json`.
+- `scripts/audit-product-images.mjs`: audits image provenance and writes `test-reports/product-image-readiness.json`.
+- `scripts/generate-pinterest-images.mjs`: writes/replaces PNG and WebP guide covers under `public/images/pinterest` and `public/images/webp` for every guide record, including drafts.
+- `scripts/build-social-snippets.mjs`: writes `dist/social-snippets.json`, filtered to approved/published guides.
+- `scripts/write-deployment-marker.mjs`: writes `dist/deployment.json`.
+- `scripts/validate-distribution.mjs`: reads built files and validates route, image, RSS and social bundle consistency.
+- `scripts/smoke-test.mjs`: reads generated `dist`, validates robots/sitemap/routes/metadata/affiliate markup and writes a smoke report.
+- `scripts/accessibility-test.mjs`: launches Playwright/axe against a running local site and writes accessibility reports.
+
+Safe-work implications:
+- `npm run validate` and `npm run audit:images` write reports under `test-reports`; run them in an isolated checkout or confirm report output is disposable.
+- `npm run check` invokes Astro check without a precheck hook in the inspected package manifest, but still requires dependencies and a suitable runtime.
+- `npm run build` invokes `prebuild` and `postbuild`: it generates/replaces local guide images and writes build outputs, social snippets and a deployment marker. Run only in an isolated checkout with explicit preview environment variables; do not run against a production workspace.
+- Smoke and accessibility tests require a built site and local server respectively; not yet run.
+
+Targeted programmatic read-back assertions were run against the latest branch contents:
+- JSON parsed successfully.
+- 32 guides / 125 products; 25 approved/published and 7 drafts.
+- Sewing Machines still draft with four products.
+- All four availability notes carry the 9 December 2026 review marker.
+- Exactly two marketplace link render expressions remain (US + UK inside one action group); no duplicate early block remains.
+- JSON-LD declares `ItemListUnordered`.
+- Result: targeted static assertions **passed**. Astro check/build, project validator scripts, smoke, accessibility and browser rendering remain unrun.
+
+Latest known page-branch HEAD before appending this update: `fe04fe4ca112090b73e7b6d45e57861a8d0cab17`. Re-fetch HEAD before next action.
