@@ -178,3 +178,13 @@ Update this file with the exact page slug(s), product models checked, sources an
 - `main` remained `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
 - GitHub read-back confirmed the catalogue parses and still contains 32 guides / 125 products. Tyre Inflators remains Draft with 4 products, 4 availability notes, 4 decision sections and 10 checklist entries. Audit, handoff and workstream files are present.
 - No runtime QA, publication, merge, deployment or production action occurred.
+
+
+## Tyre Inflators query-specific SERP and Amazon relevance follow-through — 9 December 2026
+- Completed a focused SERP/intent review for broad comparison, cordless, 12V socket, gauge accuracy/auto-stop, duty cycle/repeated tyres and exact-model queries.
+- Which? current 2 Dec 2026 page is test-led (12→32 PSI, calibrated gauge, portability, valve attachment); What Car? covers RTC4000 under the GO 4 name; Auto Express provides a 12V-only benchmark (15-inch tyre, 10→35 PSI, cable/hose and gauge checks). Specification-led comparison pages also exist, so our differentiator must be exact-model safety and compatibility decisions rather than generic manufacturer-spec repetition.
+- Amazon UK search relevance: RTC4000 strongly maps to “TYREINFLATE GO 4” listing on PriceRunner's RTC4000 page; RTI130 maps to an Amazon “ULTRAINFLATE 30 12V ... 100 PSI” offer. RTC1600 Amazon detail-page/ASIN not verified unambiguously; no exact Amazon offer for Halfords 514374 found. These are relevance observations only, not checkout verification.
+- No ASINs/direct Amazon product URLs added. Updated only RTC4000 `uk_identifier` to include its GO 4 alias. All `uk_identifier` values remain Amazon search phrases.
+- Audit report expanded with intent clusters, source observations and Amazon mapping/limitations. Guide remains Draft; 4 products / 4 availability notes / 4 decision sections / 10 checklist items.
+- Remaining: exact Amazon ASIN/detail-page verification; RTC1600 and Halfords duty-cycle manuals; Halfords electrical/pressure/hose specs; isolated runtime QA.
+- No production, deployment, Research branch or affiliate tracking settings changed.
