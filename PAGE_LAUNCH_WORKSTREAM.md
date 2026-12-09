@@ -146,3 +146,12 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Created `PAGE_AUDIT_ELECTRIC_SHAVERS_UK_2026-12-09.md`.
 - SERP snapshot: Which? reports 38 tested shavers; Good Housekeeping describes panel of 152 men; Men's Health UK has tested recommendations. No unsubstantiated performance claims permitted.
 - Still Draft. Remaining: exact manual/bundle verification, query-level SERP, Amazon relevance, isolated Astro/build/smoke/accessibility/browser/distribution QA, owner approval.
+
+## Car Battery Chargers draft advancement — 9 December 2026
+- Advanced existing `car-battery-chargers-uk-buying-guide` only; no keyword inventory changes.
+- Added exact-SKU availability evidence for CTEK MXS 5.0 POWER KIT UK 40-698, CTEK CT5 START/STOP UK 40-106 and Ring RSC906.
+- Important evidence distinctions: CTEK CT5 is 12V lead-acid (including AGM/EFB), not lithium; Ring RSC906 supports LiFePO4 specifically. Ring lists 110Ah maximum for charging and 160Ah for maintenance; manual specifies RSC906 12V 110Ah and 6V 50Ah charging limits.
+- Added four decision sections on voltage/chemistry, current/Ah limits, charger vs maintainer vs support-unit roles, and safe connection/vehicle-specific instructions. Preserved 8-item checklist.
+- Created `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md`.
+- SERP snapshot: Auto Express tested six chargers on three 12V batteries (guide dated 24 Nov 2025); BatteryScout updated 29 Oct 2026 covers AGM/EFB and maintenance intent. Avoid unsupported charge/recovery claims.
+- Still Draft. Remaining: exact 40-698 kit manual verification, query-level SERP, Amazon relevance, isolated Astro/build/smoke/accessibility/browser/distribution QA, owner approval.
