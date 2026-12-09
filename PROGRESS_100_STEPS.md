@@ -1107,3 +1107,83 @@ This update supersedes earlier continuation instructions where they conflict wit
 - All final exact phrase/representative SERP fields remain pending. Search-volume/CPC, Amazon UK/US product/ASIN suitability, and canonical promotion are not complete.
 - **Next work:** finish these exact 10 HOLDs; then run representative-vs-sibling exact SERP overlap checks across all KEEP/MERGE clusters. Do not rerun dedup or recreate either batch. Only after QA is closed should the next research gap be selected and developed at the target cadence of 200 candidates (100 UK + 100 US).
 - Page-building work in the parallel chat stays separate. Do not touch page-builder files, canonical inventory, production, main, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployments.
+
+
+---
+
+# AUTHORITATIVE RESEARCH CHECKPOINT — 9 December 2026 (supersedes earlier 22/228/10 and 22/230/5 checkpoints)
+
+## Active workstream separation
+- Research work only. A parallel chat is building product pages; do not overlap with it.
+- Continue only on `research/buyer-intent-1000-batch-01`. No work on page-builder files, canonical inventory, `main`, production, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment.
+- No candidate is page-approved by this checkpoint.
+
+## Actual candidate batches on the branch
+- Portable Fridges Batch 01: 200 stored candidate rows, 100 UK + 100 US, IDs UK-PF-001..100 and US-PF-001..100.
+- Label Printers Batch 01: 60 stored candidate rows, 30 UK + 30 US, IDs UK-LP-001..030 and US-LP-001..030.
+- The 60 Label Printer source IDs have been checked against the unified ledger by exact ID and phrase: 60/60 aligned. No duplicate scan was repeated; no rows were imported again.
+
+## Current live unified provisional register
+File: `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_PROVISIONAL_DECISION_REGISTER_2026-12-09.csv`
+
+Verified from live GitHub:
+- **260 source rows = 22 KEEP / 235 MERGE / 0 HOLD / 3 REJECT**.
+- Portable Fridges: **200 = 9 KEEP / 188 MERGE / 0 HOLD / 3 REJECT**.
+- Label Printers: **60 = 13 KEEP / 47 MERGE / 0 HOLD / 0 REJECT**.
+- Three REJECT rows are UK-PF-079, UK-PF-080 and US-PF-080 (market-stall/mobile-catering commercial refrigeration). They remain in the file with reasons and evidence for auditability; they are excluded from consumer portable-fridge intent, not deleted.
+- There are no remaining provisional HOLD rows, but **all 260 `final_serp_qa` values are still PENDING**. This means semantic triage is closed for now, not exact query-level SERP approval.
+
+## Key newly completed work
+- Source-level semantic triage added for all 60 Label Printers rows, and new detailed report:
+  `research/BUYER_INTENT_LABEL_PRINTERS_BATCH_01_SEMANTIC_QA_2026-12-09.md`
+- Representative-vs-sibling overlap review for principal Label Printer groups documented in section 20 of both batch QA reports:
+  - Shipping: 4×6 direct thermal; carrier/marketplace/connection variants are mostly modifiers.
+  - General barcode/stockroom: broad small-business class, with distinct widths and tasks.
+  - Durable thermal-transfer asset/inventory: separate from short-lived direct thermal due ribbon/material and label lifespan.
+  - Office address rolls: separate desktop roll workflow; distinguish from 4×6 shipping and handheld tape.
+  - Colour roll product label: dedicated inkjet roll hardware; brand/bottle/food application modifiers.
+  - Industrial high-volume: wide-media continuous-duty class distinct from desktop devices.
+  - Mobile Bluetooth: separate by media width; 2-inch product/barcode unit is not a 4-inch shipping printer or cassette tape label maker.
+  - Retail price tags: UK result mixes printed shelf tags, ESL display infrastructure and mechanical price guns; UK-LP-022 was routed provisionally into retail print labels, but Amazon-compatible consumer hardware fit remains unproven.
+  - Waterproof output: media/ink/ribbon property, not one printer technology; printer and substrate must be validated together.
+
+## Final decisions made in this pass (all provisional semantic routing)
+- UK-PF-018, UK-PF-019, UK-PF-020 -> MERGE into portable-fridge core: UK marine/fishing modifiers lack an independent multi-model portable-only comparison at this stage.
+- US-PF-086 -> MERGE into battery-powered portable-fridge comparison; Anker EverFrost is brand/model modifier.
+- UK-PF-077 -> MERGE portable phrase into core; US-PF-077 -> MERGE into boat-portable; cabin wording is a modifier, fixed galley/drawer equipment excluded.
+- UK-PF-079, UK-PF-080, US-PF-080 -> REJECT from consumer portable-fridge scope; B2B market-stall/mobile catering refrigeration.
+- UK-PF-007 -> KEEP electric camping coolbox candidate; US-PF-007 -> MERGE into general portable fridge core.
+- US-PF-018 -> KEEP portable boat fridge candidate; US-PF-019 -> MERGE into boat-portable.
+- UK-LP-020 and US-LP-019 -> MERGE into office/address rolls (two-colour is a device feature).
+- UK-LP-021 and US-LP-021 -> MERGE into compact 2-inch barcode/product printer class, not 4-inch shipping.
+- UK-LP-022 -> MERGE into retail print / shelf-tag label class, with B2B/affiliate fit still unknown. Keep distinct from ESL and manual price gun.
+- UK-LP-023, US-LP-023 -> MERGE into colour/product-roll label printer class, broad query, not a new device family.
+- UK-LP-024, US-LP-024 -> MERGE into relevant product-label roll class as waterproof/media modifier; no claim that every model prints waterproof.
+
+## File updates and documentation
+- Unified register updated with row-level decisions, targeted evidence notes and URLs.
+- Main batch QA report updated with sections 15–20, including all targeted adjudications, count updates, and representative overlap review.
+- Label Printer detailed semantic QA report updated with all 60 IDs, class boundaries, market-level evidence and representative comparisons.
+- This checkpoint should supersede older append-only notes in these files when counts conflict. Do not quote the older totals 19/220/21, 20/220/20, 22/228/10, or 22/230/5.
+
+## Important remaining gates
+1. **Exact query-level SERP matrix is NOT complete.** Need top 5–10 organic titles/domains for every query or a fully specified defensible query-vs-representative table, market-localised. Category guides above are supporting evidence, not a substitute for all 260 exact phrases.
+2. The register's `final_serp_qa` is PENDING for all 260 rows. Do not change until the exact query-level matrix supports it.
+3. Search volume/CPC not completed.
+4. Current Amazon UK and US product catalog availability, model suitability and exact ASINs not completed. Do not invent.
+5. Canonical promotion and content/page approval not completed.
+6. No exact inventory arithmetic recalculation is needed; previous baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining, unless source/canonical files change.
+7. Once exact SERP and product-fit gates close, prepare a proposed canonical-ready subset for owner review. Do not auto-import it.
+
+## Immediate next steps for successor
+1. Use the live CSV; do not recreate the candidate set or dedup.
+2. Build exact query matrix by market. Prioritise:
+   - Label Printer: 4×6 shipping siblings; barcode vs asset-transfer; address/office; 2-inch Bluetooth; colour product labels; industrial/warehouse; retail price tag.
+   - Portable Fridges: core vs electric coolbox; boat-portable vs generic; dual-zone/battery/power variants; remaining merge siblings.
+3. Record exact query, date, market, organic top titles/domains, product family, overlap with representative, exclusions and final disposition.
+4. After SERP closure, validate current Amazon UK/US hardware classes and likely ASIN matches. Do not perform this via speculative ASIN generation.
+5. Only after approval and no conflict with the parallel page-builder, propose a canonical subset. Do not write canonical yet.
+
+## Research cadence
+- Next *new category* batch only after these two stored batches pass the remaining exact SERP and Amazon-fit gates.
+- Future cycle target: 200 candidates (100 UK + 100 US); count is a candidate target, not approval quota.
