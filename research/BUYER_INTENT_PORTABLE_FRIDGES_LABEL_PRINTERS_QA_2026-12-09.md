@@ -466,3 +466,30 @@ Created:
 - Examples of targeted evidence: UK electric coolbox category https://www.ranked10.co.uk/home/best-electric-cool-boxes and https://explorecampinggear.com/electric-cool-boxes-for-camping/ ; US powered camping refrigerator comparison https://rvoutdoorlife.com/best-12v-compressor-fridge/ ; US portable boat fridge guide https://portablefridgeguide.com/posts/portable-fridge-for-boats-guide/ ; UK bankside fridge field review https://www.freshfishing.co.uk/bougerv-22l-portable-fridge-review-24-hours-on-the-bank/
 - **Critical limitation:** targeted category/representative SERP sampling is not exhaustive exact-query review. Every `final_serp_qa` value remains pending, and no volume/CPC or Amazon product availability/ASIN fit has been validated. The KEEP/MERGE/HOLD labels remain a navigation aid, not canonical approval.
 - Next: finish the 18 HOLD rows with exact localized phrase queries, then compare all KEEP representatives against MERGE siblings using top-result titles/domains and product-class overlap. Do not rerun dedup, recreate the 60-row batch or touch page-building work.
+
+
+## 17. HOLD closure update — second localized adjudication pass (9 December 2026)
+
+### Decisions added in this pass
+- UK-PF-018 `best portable fridge for boat UK` -> MERGE into `PF-CORE`. UK marine references discuss built-in, drawer, top-loading and portable formats, but the localized evidence sampled did not establish an independent portable-only editorial comparison separate from the core portable-fridge set.
+- UK-PF-019 `best marine portable fridge UK` -> MERGE into `PF-CORE` for the same reason: marine is a use-case modifier within portable compressor-fridge selection on the current UK evidence.
+- UK-PF-020 `best portable fridge for fishing trips UK` -> MERGE into `PF-CORE`. Fresh Fishing has a field review of one bankside compressor fridge, but this is not a multi-product buyer comparison; preserve fishing as a section/use case rather than a separate candidate page. Evidence: https://www.freshfishing.co.uk/bougerv-22l-portable-fridge-review-24-hours-on-the-bank/
+- US-PF-086 `best Anker EverFrost electric cooler US` -> MERGE into `PF-BATTERY-POWER`. A dedicated battery-powered fridge guide compares Anker EverFrost with BougeRV, EcoFlow and ICECO; Anker is a brand/model inside that category, not a distinct product class. Evidence: https://portablefridgeguide.com/posts/best-battery-powered-portable-fridges/
+- UK-LP-020 and US-LP-019 two-colour office label printer phrases -> MERGE into `LP-OFFICE-ADDRESS`. Two-colour black/red output is a desktop QL-family feature; no independent hardware class is established. Evidence: https://www.brother.co.uk/labelling-and-receipts/desktop-label-and-receipt-printers
+- No phrases were removed. Their source records remain in the 260-row register with merge rationale and evidence URLs.
+
+### Cases deliberately kept HOLD
+- UK-PF-077 and US-PF-077 boat-cabin wording: could mean a fixed galley/drawer refrigerator or a portable unit placed in a cabin. Do not mix fixed refrigeration into the portable-fridge candidate class before exact SERP product-form classification.
+- UK-PF-079 market-stall and UK-PF-080 / US-PF-080 mobile-catering refrigeration: results and official/vendor guidance indicate commercial cold-chain / reach-in / chest refrigeration rather than a settled consumer portable-fridge affiliate task. Keep unresolved pending explicit scope decision and consumer-device Amazon fit; do not force a consumer classification.
+- UK-LP-021 / US-LP-021 portable Bluetooth product-label printer: media-width/workflow ambiguity remains (narrow handheld label maker, 2-inch mini product label printer, or 4-inch mobile shipping label printer).
+- UK-LP-022 retail price-tag printer: localized UK results mix manual price guns, Bluetooth label makers and thermal printers; do not mistake manual price guns for electronic printers.
+- UK-LP-023 / US-LP-023 small-business product-label printer: mixed thermal desktop, durable transfer, dedicated colour-roll and commercial print-service intent.
+- UK-LP-024 / US-LP-024 waterproof product-label printer: waterproofness is a media/output property, with different underlying technologies and print services; no unique printer hardware class proven.
+
+### Current authoritative ledger totals after this pass
+- Combined 260 rows: **22 KEEP / 226 MERGE / 12 HOLD**.
+- Portable Fridges: **9 KEEP / 186 MERGE / 5 HOLD**.
+- Label Printers: **13 KEEP / 40 MERGE / 7 HOLD**.
+- Remaining HOLD IDs: UK-PF-077, UK-PF-079, UK-PF-080, US-PF-077, US-PF-080, US-LP-021, US-LP-023, US-LP-024, UK-LP-021, UK-LP-022, UK-LP-023, UK-LP-024.
+- `final_serp_qa` remains pending; this is still targeted semantic adjudication, not exhaustive exact-query SERP overlap. Search volume/CPC and Amazon product/ASIN suitability also remain unverified.
+- Next: resolve the 12 remaining HOLDs (first fixed-vs-portable boat-cabin and commercial-scope questions), then compare each KEEP representative against its MERGE siblings. Do not rerun dedup, create another batch, or touch page-build/production files.
