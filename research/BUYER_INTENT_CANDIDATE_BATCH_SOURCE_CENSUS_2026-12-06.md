@@ -252,3 +252,48 @@ Files changed: document-scanner CSV/MD, working source index, AGENT_HANDOFF.md, 
 
 ## Exact next action
 Generate and research a carefully separated 60-phrase Label Printers candidate batch (UK 30 / US 30), include both positive and rejected candidate dispositions with reasons, verify each phrase's market evidence, normalize and compare against complete pre-batch source and canonical sets, then append index and update all five continuity files only if QA passes. Commit only to this branch and verify new HEAD and committed CSV arithmetic. Continue to 12,527; do not repeat previous category batches.
+
+
+---
+
+# Continuation checkpoint — 9 December 2026 (Label Printers gap audit)
+
+**Verified remote branch:** `research/buyer-intent-1000-batch-01`  
+**Last remote HEAD observed:** `2dd80ce8e9824ac5d8faaf4aa0455f60b53ba07d` (before the present documentation-only commits).  
+**Owner target:** 12,527 exact-normalized unique candidates.
+
+## Inventory independently recalculated from live GitHub CSVs
+- Source index: **7,630 rows / 7,623 exact-normalized unique**.
+- Source unique by market: **UK 3,408; US 4,215**.
+- Canonical inventory: **1,000 rows / 1,000 unique**.
+- Cross-layer exact overlap: **7 phrases** (five sewing-machine; two microwave).
+- Combined inventory: **8,616 / 12,527 (68.78%)**; **3,911 remaining**.
+- Seven excess duplicate rows remain in the source index. These are distinct from the seven cross-layer overlaps and historical duplicate decisions.
+
+## Label Printers — verified gap assessment
+- Full source working index and canonical inventory were read from this branch and searched across the phrases and terms: label, thermal, barcode, shipping, Dymo, Brother QL, Zebra ZD, P-touch, LabelWriter.
+- Source index yielded **29 lexical hits**, all in unrelated contexts: appliance energy labels, solar thermal, thermal expansion/relief, WaterSense, and embroidery quilting labels. The canonical inventory yielded **zero** dedicated label-printer terms.
+- Conclusion: no dedicated label-printer category is recorded in either compiled layer. This is a confirmed compiled-inventory gap, not a claim that every original source file was separately reopened in this session.
+- Segregate distinct buying intents: 4x6 shipping/direct thermal; office/address roll-label printers; barcode/inventory/asset printers and thermal transfer; portable Bluetooth product/price printers; laminated tape label makers; colour inkjet product-label printers; industrial durable/chemical-resistant labels only where evidence supports.
+
+## Current evidence (UK + US)
+UK: AirPost (10 Oct 2026), UniDoc Solutions (10 Nov 2026), LabelsLabels (29 Jun 2026).  
+US: Shopify (1 Dec 2026), The Printer Review barcode guide (28 Nov 2026), The Printer Review colour label guide (28 Nov 2026).
+URLs:
+- https://airpost.network/en/blog/best-label-printer-small-business-uk
+- https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/
+- https://labelslabels.co.uk/blog/choosing-a-thermal-label-printer
+- https://www.shopify.com/blog/best-thermal-label-printers
+- https://theprinterreview.com/buying-guides/best-barcode-label-printers
+- https://theprinterreview.com/buying-guides/best-color-label-printers
+
+## Work and safeguards
+- No Label Printer phrase batch has yet been generated or appended.
+- The batch should contain 60 candidates (UK 30 / US 30) only after individual phrase evidence, intent classification, full normalization and cross-layer/intra-batch collision checks. Record accepted and rejected candidates with reasons.
+- Closed 241/241 semantic-pair and 19/19 SERP-proxy reviews remain closed.
+- Candidates remain research-only: no measured demand/CPC/difficulty, full Google SERP qualification, ASIN/product validation, semantic promotion, editorial approval or publication approval claimed.
+- No source/canonical rows or duplicate ledgers changed for this gap review. No main/production/site/Cloudflare/DNS/Amazon/CI/deployment/PR/merge actions.
+- GitHub remote only; local workstation working-tree state is not observable.
+
+## Next action
+Generate/research 60 Label Printers candidates (UK 30 / US 30), with separated printer types and use cases; validate every candidate against market-specific evidence and the complete pre-batch source/canonical inventory. Append only after exact-normalized and semantic-intent QA passes. Update this handoff, dashboard-equivalent continuity files and census record after commit. Continue to 12,527; do not repeat completed categories.
