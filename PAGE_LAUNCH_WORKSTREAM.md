@@ -137,3 +137,12 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Targeted search confirms the broad UK "best clothes steamers" SERP is led by established test-led publishers (Which?, Good Housekeeping, Mumsnet). No unsupported "best" ranking or performance claims may be added.
 - Keep the page differentiated around exact-model buying decisions and source-transparent specification comparisons; full query-specific SERP analysis remains an open approval gate.
 - Tefal DT9810 test references are not interchangeable with this draft's DT9814G0.
+
+## Electric Shavers draft advancement — 9 December 2026
+- Advanced existing `electric-shavers-uk-buying-guide` only; no keyword inventory or new guide created.
+- Added 4 dated retailer availability notes with explicit caveats for conflicting/volatile stock.
+- Verified replacement-head mapping against manufacturer pages: Braun 52 → 54B; Series 7 generations 70/71/72 → 74S; Series 9 Pro+ → 96M; Philips X9000/30 → SH91.
+- Added 4 decision sections covering foil/rotary, bundle suffixes, replacement-part compatibility, and ownership/charging costs. Preserved 6 checklist entries.
+- Created `PAGE_AUDIT_ELECTRIC_SHAVERS_UK_2026-12-09.md`.
+- SERP snapshot: Which? reports 38 tested shavers; Good Housekeeping describes panel of 152 men; Men's Health UK has tested recommendations. No unsubstantiated performance claims permitted.
+- Still Draft. Remaining: exact manual/bundle verification, query-level SERP, Amazon relevance, isolated Astro/build/smoke/accessibility/browser/distribution QA, owner approval.
