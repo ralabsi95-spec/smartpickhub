@@ -222,3 +222,11 @@ Targeted programmatic read-back assertions were run against the latest branch co
 - Result: targeted static assertions **passed**. Astro check/build, project validator scripts, smoke, accessibility and browser rendering remain unrun.
 
 Latest known page-branch HEAD before appending this update: `fe04fe4ca112090b73e7b6d45e57861a8d0cab17`. Re-fetch HEAD before next action.
+
+## 12. Owner clarification: preserve both conversion CTA placements — 9 December 2026
+The owner clarified that the upper and lower Amazon CTA groups were intentionally added because visitors may not scroll through a long buying guide to reach the first purchase button. The upper group serves early-intent visitors; the lower group serves visitors after reading the comparison. They are separate conversion touchpoints, not an accidental duplicate.
+- Reinstated the upper `early-product-actions` block in `src/pages/guides/[slug].astro`.
+- Retained the lower affiliate CTA group.
+- Do not remove either group in future cleanup. Any CTA layout change requires conversion rationale and owner approval.
+- The previous static assertion expecting no `early-product-actions` block is obsolete. New expected source state: two CTA placements per product (upper and lower), each offering the available US/UK marketplace search links.
+- Latest template restoration commit: `91ac871a6869831016d2f04186c421a10167b67c`.
