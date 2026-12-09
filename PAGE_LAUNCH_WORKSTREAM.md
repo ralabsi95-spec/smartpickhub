@@ -70,6 +70,6 @@ Update this file with the exact page slug(s), product models checked, sources an
 - `src/pages/guides/[slug].astro` renders optional decision sections and exposes the modified date; the new type makes optional fields explicit.
 - Audit report: `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md`.
 - Catalogue remains **32 guides / 125 product records**; **25 published/approved + 7 drafts**. Sewing Machines remains draft and is not approved.
-- Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. No Astro build, type check, smoke, accessibility or browser render has been run.
+- Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. Latest verified workstream commit before this closeout: `68eceb22bcada6b5feca7df0dcaf9478f61d5286`. No Astro build, type check, smoke, accessibility or browser render has been run.
 - No publication, deployment, PR, merge, production, Cloudflare, DNS, domain or Search Console changes.
 - Next: resolve Singer M2105 and Janome 725S availability risk, recheck exact seller/bundle details, then run project-native build and visual QA before owner review.
