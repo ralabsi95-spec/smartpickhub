@@ -354,3 +354,11 @@ Existing guide advanced: `tyre-inflators-uk-buying-guide`. No new guide/product 
 
 ### Next-session pointer
 Recheck branch heads, read this handoff and the workstream log, then continue the outstanding Tyre Inflators UK query-specific SERP/Amazon relevance and unresolved exact-model evidence gates. Do not start another guide until these gates have been reviewed and the existing draft's next decision is documented. Technical QA must still use an isolated runtime because build hooks generate/replace local image and distribution files.
+
+
+### Final branch-head verification — 9 December 2026
+- Page-launch branch after the audit, handoff and workstream commits: `3f0806fa003ac025eff8f4240026c735f3d08bca` (before this final verification note).
+- Research branch advanced again during the session to `c990837aac56f70788f81e76a0543f0d77bc8922`. SHA only: no Research files opened, read, changed, copied or merged.
+- `main` remains `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Final GitHub read-back confirmed catalogue JSON parse and counts: 32 guides / 125 products; Tyre Inflators draft has 4 products, 4 availability notes, 4 decision sections, 10 checklist items and remains `draft`. The Tyre audit report and both continuity documents are present.
+- No technical runtime QA or production action occurred.
