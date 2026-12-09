@@ -305,3 +305,52 @@ Worked on the existing `car-battery-chargers-uk-buying-guide` only; no new guide
 - SERP: Auto Express 2026-labeled guide dated 24 Nov 2025 says it tested six chargers on three 12V batteries; BatteryScout updated 29 Oct 2026 targets AGM/EFB, trickle/maintenance and branded models. Broad "best car battery charger" is competitive; keep our differentiator around exact battery chemistry and separating charge vs maintenance capacity. Do not claim test or battery-recovery results.
 - Current guide state after read-back: 3 products, 3 availability notes, 8 checklist items, 4 decision sections; remains Draft.
 - Remaining: exact 40-698 kit manual/label verification, full query-level SERP, Amazon search relevance and isolated technical QA. No publication, merge, Research or production changes.
+
+
+## 19. Fifth draft advanced: Portable Tyre Inflators UK — 9 December 2026
+Session branch checkpoints:
+- Page-launch branch before work: `e7daed2375d3269eb02b2f8d414c301c2d5c89ab`.
+- Research branch observed at start: `2333dbb930d43b730a9523ddb3f013d15afbfe44` (SHA only; no Research files opened, edited, copied or merged).
+- `main` remained `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Page-launch commits created: catalogue draft update `8ef3dffac99ca3d617c82a4d908d46dbdea3a9d5`; audit report `4dbf4d112feb87ae8a31afdc8bbfe3efae457772`. Re-fetch branch head for the latest docs commit.
+
+Existing guide advanced: `tyre-inflators-uk-buying-guide`. No new guide/product record and no keyword inventory changes.
+- Preserved four existing products and the 10-item buyer checklist.
+- Added four decision sections: power-source choice; pressure range vs gauge accuracy/auto-stop; model-specific duty cycle; hose reach/valve connector/adapters.
+- Added dated availability notes for all four products and `updatedAt: 2026-12-09`.
+- Refined SEO title/description, summary and introduction to present a specification-led guide, not an unsupported “best” ranking.
+- Created `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md` with exact model evidence, retailer observations, UK SERP context, caveats and remaining gates.
+
+### Exact product evidence and material distinctions
+1. Ring TYREinflate GO 10 RTC1600:
+   - Official page/spec sheet confirms cordless USB-C, 2 × 2000mAh, auto-stop, 20cm hose, and pressure readings up to 100 PSI for car tyres / 150 PSI for bicycle tyres. Do not present 150 PSI as a car-tyre rating.
+   - Official UK shop listing showed in stock; Argos listing also surfaced. Confirm postcode, seller, delivery and package at checkout.
+   - No model-specific duty-cycle instruction was located in the official sources reviewed. Keep this as unknown; do not infer from another Ring model.
+2. Ring RTC4000:
+   - Official data confirms rechargeable battery, USB-C, 3m 12V fallback lead, 60cm hose, 0–120 PSI display, four presets and 0.95kg.
+   - Official manual states max 15 minutes ON followed by 15 minutes OFF/cooling. It also says the gauge is for guidance; verify pressure with a known accurate gauge.
+   - Ring official shop showed in stock, while another retailer listing showed sold out; availability is seller-specific.
+3. Ring ULTRAINFLATE 30 RTI130:
+   - Official data confirms 12V, 180W, 15A, 3.5m cable, 70cm hose, 0–100 PSI, auto-stop, deflation valve and adapters.
+   - Official manual specifies max 15 minutes running then 15 minutes cooling. Check vehicle socket/fuse rating.
+   - Ring shop showed RTI130/ULTRAINFLATE 30 in stock. A separate RTI130T listing is not proof of RTI130T/RTI130 package equivalence; keep suffixes distinct.
+4. Halfords Rapid Digital Tyre Inflator SKU 514374:
+   - Halfords page lists auto cut-off, backlit display, LED, cable/hose storage, deflation valve and storage bag.
+   - Which? page dated 2 Dec 2026 identifies the model as 12V corded, 23 × 20 × 9cm, 1.3kg, screw-on connector and PSI/BAR/kg/cm².
+   - Halfords listing is visible, but postcode-specific stock/dispatch was not established. Current draw, pressure range, hose length and model-specific duty cycle remain unknown in the sources reviewed; do not invent them.
+
+### UK SERP snapshot
+- Which? “Best car tyre inflators 2026”, dated 2 Dec 2026, reports tests dated January 2026 and covers inflation speed (12 to 32 PSI), calibrated gauge accuracy, portability and hose attachment. It is a current, test-led competitor.
+- What Car? tyre-inflator guide updated 1 Dec 2025 gives Ring RTC4000 a 5/5 review and reports hands-on measurements and battery endurance. Its reported sample weight differs from Ring's official listed weight; keep test measurements attributed to What Car? and manufacturer specifications attributed to Ring.
+- Auto Express 12V inflator test dated 8 Oct 2025 used a 15-inch tyre from 10 to 35 PSI and checked cable/hose lengths and gauge readings.
+- Broad “best tyre inflator” intent is competitive and test-led. SmartPickHub's defensible angle is exact-model power source, car/bicycle pressure limits, duty-cycle and fuse requirements, gauge caveats and connector reach. Do not claim SmartPickHub testing or independent comparative results.
+
+### QA truth and remaining work
+- Catalogue read-back after the update: 32 guides / 125 products; target guide has 4 products, 4 availability notes, 4 decision sections, 10 checklist items; publicationStatus remains `draft`.
+- Product JSON was parsed after the update and those counts/statuses were read back.
+- Not run: Astro check/build, smoke, accessibility, browser/mobile/desktop rendering, image-rights audit, sitemap/robots/noindex/canonical/distribution checks. Do not mark QA passed or publication-ready.
+- Remaining: query-specific SERP/intent-gap review, Amazon UK search-result relevance and exact model match review, Halfords electrical/manual detail, RTC1600 duty-cycle confirmation if a reliable official manual can be located, and isolated technical QA.
+- No publication, PR, merge, deployment, production, Cloudflare, DNS, Search Console or Amazon Associates changes occurred. Research branch was not touched.
+
+### Next-session pointer
+Recheck branch heads, read this handoff and the workstream log, then continue the outstanding Tyre Inflators UK query-specific SERP/Amazon relevance and unresolved exact-model evidence gates. Do not start another guide until these gates have been reviewed and the existing draft's next decision is documented. Technical QA must still use an isolated runtime because build hooks generate/replace local image and distribution files.
