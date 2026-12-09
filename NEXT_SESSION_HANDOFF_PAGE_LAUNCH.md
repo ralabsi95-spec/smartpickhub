@@ -235,3 +235,24 @@ The owner clarified that the upper and lower Amazon CTA groups were intentionall
 A further placement review found that the first restoration put the upper CTA next to the lower CTA at the bottom of the product card. This was corrected: `early-product-actions` now renders immediately after `.product-detail-heading`, before the image and substantive product details. The lower CTA remains at the end of the product details after the search-link clarification. The owner’s objective is now reflected in source order, not just in the existence of two groups.
 - Latest template commit: `945e772492dd7116a12472a72415599e255719e1`.
 - Targeted source verification must confirm the early CTA follows the product heading and precedes the image/details; the lower CTA follows the affiliate-context note.
+
+## 14. Follow-up source QA and execution boundary — 9 December 2026
+Latest verified refs at this checkpoint:
+- Page Launch: `bb923b72f4fcf1d6ba4bf07af804bd78b38284d5`
+- main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`
+- Research branch: `c72c36b655bb266c7309e939a5fb1c95c932eba7` (SHA only; no files read or modified).
+
+Targeted source-level checks after CTA relocation:
+- Catalogue: 32 guides / 125 products; 25 published+approved and 7 drafts.
+- Sewing Machines guide remains draft, editorial status pending final SERP, availability and owner approval; four products remain.
+- Upper CTA follows the product heading and precedes the product image/details; lower CTA follows the marketplace-search explanation.
+- Four affiliate URL expressions and four `rel="sponsored nofollow noopener"` attributes exist in the template source (two markets at each placement).
+- Preview Layout source emits `noindex, nofollow`; mobile CSS makes product action buttons full width.
+- Targeted assertions passed by inspecting current GitHub source and parsing the catalogue JSON.
+
+Not executed / not claimed:
+- No npm install, Astro check/build, generated HTML inspection, smoke test, accessibility/axe run, mobile/desktop browser rendering, or deployment/distribution test.
+- GitHub Actions returned no push workflow runs for the latest Page Launch head.
+- A controlled local checkout could not be created in this runtime because outbound DNS/network access to github.com is unavailable. Do not represent static source checks as build or browser QA.
+
+Next action: obtain an approved isolated checkout/runtime with dependencies, run the safe validation and Astro check first, inspect all build-script write targets before any build, then perform preview-only browser/mobile/desktop checks. Keep the guide draft; no production deployment or publication.
