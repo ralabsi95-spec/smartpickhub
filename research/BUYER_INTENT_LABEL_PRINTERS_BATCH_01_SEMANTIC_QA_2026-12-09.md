@@ -160,3 +160,54 @@ Continue with the **18 HOLD rows** in the combined 260-row ledger, resolve by ma
 - Basis: Brother's desktop roll-printer family includes black/red thermal output alongside address labels and continuous rolls; the feature does not establish a separate printer class: https://www.brother.co.uk/labelling-and-receipts/desktop-label-and-receipt-printers
 - Updated Label Printer totals: **13 KEEP / 40 MERGE / 7 HOLD**. Current HOLD IDs: UK-LP-021, 022, 023, 024 and US-LP-021, 023, 024.
 - This change is provisional and still requires exact query-to-sibling SERP comparison. The canonical inventory is untouched.
+
+
+## Representative-to-sibling SERP overlap review — 9 December 2026
+
+This comparison uses the representative category SERPs and supporting market guides. It is a cluster-level overlap assessment, not a claim that all 60 exact phrases have final-query SERP validation.
+
+### 1) Shipping 4×6 (UK-LP-001 / US-LP-001 representatives)
+- UK courier comparison identifies the common 100×150mm / 4×6 parcel-label format across Royal Mail, DPD and Evri. A 4-inch direct-thermal printer is the hardware class; courier/platform compatibility does not create a separate printer.
+- US shipping-printer buyer guide compares multiple 4×6 direct-thermal devices, with USB/Bluetooth/Wi-Fi as connectivity features. Marketplace/seller labels describe the workflow.
+- **Overlap result:** high conceptual and product-class overlap between courier/platform/connectivity modifiers and the 4×6 representative. Keep carrier/provider names as MERGE modifiers.
+- Evidence: https://labelslabels.co.uk/blog/uk-courier-label-requirements-compared ; https://theprinterreview.com/buying-guides/best-shipping-label-printers ; https://www.shopify.com/blog/best-thermal-label-printers
+
+### 2) Barcode vs stock/inventory (UK/US-LP-011 representatives)
+- UK UniDoc's 2026 buying guide compares small-business barcode printers for stockrooms, ecommerce and FBA; its shortlist includes both 2-inch mobile product/barcode printers and 4×6 parcel devices.
+- US comparison likewise includes Brother, Zebra, Rollo and other units for barcode, inventory and shelf tasks.
+- **Overlap result:** barcode and stock/inventory wording overlap strongly at small-business intent level, but product width and technology still need segmentation. Keep broad barcode representative; do not swallow durable asset/industrial thermal transfer into the same cluster.
+- Evidence: https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/ ; https://theprinterreview.com/buying-guides/best-barcode-label-printers
+
+### 3) Durable thermal-transfer / asset labels (UK/US-LP-013 representatives)
+- US comparison explicitly differentiates durable thermal-transfer labels for assets, equipment and inventory that remain in place months/years from direct-thermal stock labels with short turnover.
+- UK industrial and POS printer sources support long-life materials and thermal-transfer ribbon as a product-technology distinction.
+- **Overlap result:** distinct from the core short-life barcode/shipping task when durability, stock chemistry and ribbon are explicit. Keep separate provisional cluster.
+- Evidence: https://theprinterreview.com/buying-guides/best-barcode-label-printers ; https://www.pos-hardware.co.uk/pages/choose-your-label-printer
+
+### 4) Office address rolls (UK/US-LP-016 representatives)
+- UK Brother QL and DYMO LabelWriter are desktop roll printers for address, file, barcode and short-form shipping labels. UK guide differentiates handheld tape cassettes from desktop roll devices; the US address-printer comparison independently shortlists Brother QL and DYMO LabelWriter models.
+- **Overlap result:** wide address, continuous rolls and two-colour printing are modifiers/features of desktop office roll devices. Keep separate from 4×6 parcel printers because media size and workflow differ, and separate from handheld label makers because tape format and device form differ.
+- Evidence: https://www.brother.co.uk/labelling-and-receipts/desktop-label-and-receipt-printers ; https://www.dymo-express.co.uk/labelwriter.html ; https://www.theofficejournal.com/guide/best-address-label-printers ; https://www.dymo-express.co.uk/news/label-maker-vs-label-printer.html
+
+### 5) Colour inkjet product rolls (UK/US-LP-025 representatives)
+- UK TecStore's application comparison places Primera/Epson ColorWorks in a dedicated colour roll-printing class for artisan food/drink/retail packaging, short-run product ranges and chilled food/cosmetics.
+- US 2026 guide compares Epson ColorWorks and Primera roll printers; it explicitly says black-only shipping/barcode labels do not need this equipment and distinguishes print services for short runs.
+- **Overlap result:** colour product roll is a separate device class. Epson brand, bottle and food packaging are modifiers/application variants unless localized SERPs separate them.
+- **Important exclusion:** waterproof labels are not automatically this device class; waterproof output may be made by pigment inkjet, thermal transfer, laminated stock or print services.
+- Evidence: https://www.tecstore.co.uk/index.php/colour-label-printing-colour-label-printers-c-116_114 ; https://theprinterreview.com/buying-guides/best-color-label-printers
+
+### 6) Industrial high-volume printers (UK/US-LP-029 representatives)
+- UK Labelzone category describes 4–6-inch printers for continuous high-volume warehousing/manufacturing, mostly thermal transfer, with industrial duty-cycle and finishing options. Shopify's US roundup also separates heavy-duty industrial models from normal shipping and office devices.
+- **Overlap result:** industrial continuous-duty hardware is distinct from desktop shipping/address printers. Warehouse/high-volume wording itself remains a use-case modifier, not a second cluster.
+- Evidence: https://www.labelzone.co.uk/collections/industrial-label-printers ; https://www.shopify.com/blog/best-label-printers
+
+### Overall disposition effect
+- No KEEP/MERGE/HOLD counts changed in this pass. The representative/sibling review supports the current provisional cluster architecture:
+  - Shipping: carrier names + platforms + connectivity modifiers share 4×6 parcel-printer intent.
+  - Barcode: general inventory/stock tasks form broad small-business class.
+  - Durable thermal-transfer: separate by longevity/material and printer technology.
+  - Office address roll: separate by desktop roll media/workflow.
+  - Colour inkjet roll: separate product-packaging hardware class.
+  - Industrial: separate duty cycle / wider media / continuous use.
+- Seven rows remain HOLD in this batch: UK-LP-021, 022, 023, 024 and US-LP-021, 023, 024.
+- Do not set any `final_serp_qa` to final based on this review alone. Next step is to resolve remaining HOLD rows by exact localized query and finish representative-versus-sibling title/domain overlap for unresolved clusters. Search volume/CPC and Amazon fit remain separate gates.
