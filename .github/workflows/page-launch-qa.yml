@@ -65,10 +65,105 @@ jobs:
           exit 1
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
+      - name: Responsive browser smoke — mobile and desktop
+        run: |
+          mkdir -p test-reports/responsive
+          node --input-type=module <<'NODE'
+          import { chromium } from 'playwright';
+          import fs from 'node:fs';
+          const routes = [
+            '/',
+            '/guides/sewing-machines-uk-buying-guide/',
+            '/guides/garment-steamers-uk-buying-guide/',
+            '/guides/electric-shavers-uk-buying-guide/',
+            '/guides/car-battery-chargers-uk-buying-guide/',
+            '/guides/tyre-inflators-uk-buying-guide/'
+          ];
+          const viewports = [
+            { name: 'mobile', width: 390, height: 844 },
+            { name: 'desktop', width: 1440, height: 900 }
+          ];
+          const browser = await chromium.launch({ headless: true });
+          const failures = [];
+          for (const route of routes) {
+            for (const viewport of viewports) {
+              const page = await browser.newPage({ viewport });
+              const response = await page.goto(`${process.env.BASE_URL}${route}`, { waitUntil: 'networkidle' });
+              if (!response || response.status() !== 200) failures.push(`${route} ${viewport.name}: HTTP ${response?.status()}`);
+              const result = await page.evaluate(() => {
+                const cards = [...document.querySelectorAll('.product-detail')].map((card) => {
+                  const children = [...card.children];
+                  const heading = card.querySelector('.product-detail-heading');
+                  const early = card.querySelector('.early-product-actions');
+                  const context = card.querySelector('.affiliate-context');
+                  const lower = [...card.querySelectorAll('.product-actions')].at(-1);
+                  const links = [...card.querySelectorAll('.product-actions a')];
+                  return {
+                    headingImmediatelyBeforeEarly: !early || children.indexOf(early) === children.indexOf(heading) + 1,
+                    lowerAfterContext: !context || Boolean(lower && (context.compareDocumentPosition(lower) & Node.DOCUMENT_POSITION_FOLLOWING)),
+                    affiliateRelValid: links.every((a) => ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\\s+/).includes(token))),
+                    buttonsVisible: links.every((a) => a.getBoundingClientRect().width > 0)
+                  };
+                });
+                return {
+                  title: document.title,
+                  lang: document.documentElement.lang,
+                  robots: document.querySelector('meta[name="robots"]')?.content ?? '',
+                  width: document.documentElement.scrollWidth,
+                  viewport: document.documentElement.clientWidth,
+                  cards
+                };
+              });
+              if (!result.title || result.lang !== 'en') failures.push(`${route} ${viewport.name}: missing title/lang`);
+              if (!result.robots.includes('noindex')) failures.push(`${route} ${viewport.name}: preview noindex missing`);
+              if (result.width > result.viewport + 1) failures.push(`${route} ${viewport.name}: horizontal overflow ${result.width}>${result.viewport}`);
+              if (result.cards.some((card) => !card.headingImmediatelyBeforeEarly || !card.lowerAfterContext || !card.affiliateRelValid || !card.buttonsVisible)) failures.push(`${route} ${viewport.name}: product CTA structure/visibility check failed`);
+              const file = route === '/' ? 'home' : route.split('/').filter(Boolean).at(-1);
+              await page.screenshot({ path: `test-reports/responsive/${file}-${viewport.name}.png`, fullPage: true });
+              await page.close();
+            }
+          }
+          await browser.close();
+          if (failures.length) {
+            console.error(failures.join('\\n'));
+            process.exit(1);
+          }
+          console.log(`Responsive smoke passed: ${routes.length} routes × ${viewports.length} viewports; no page overflow, preview noindex and CTA-order checks passed. Screenshots saved.`);
+          NODE
+        env:
+          BASE_URL: http://127.0.0.1:4321
       - name: axe-core accessibility audit
         run: npm run accessibility
         env:
           BASE_URL: http://127.0.0.1:4321
+      - name: Build production-mode output for eligibility verification (no deployment)
+        run: npm run build
+        env:
+          DEPLOYMENT_ENV: production
+      - name: Verify production guide eligibility and indexing policy
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const catalogue = JSON.parse(fs.readFileSync('src/data/products.json', 'utf8'));
+          const approved = catalogue.guides.filter((g) => g.publicationStatus === 'published' && g.editorialStatus === 'Approved for publication');
+          const drafts = catalogue.guides.filter((g) => !(g.publicationStatus === 'published' && g.editorialStatus === 'Approved for publication'));
+          const guideRoot = 'dist/guides';
+          const generated = fs.readdirSync(guideRoot).filter((name) => fs.existsSync(`${guideRoot}/${name}/index.html`));
+          assert.equal(generated.length, approved.length, `expected ${approved.length} production guide routes, got ${generated.length}`);
+          for (const guide of approved) assert.ok(fs.existsSync(`${guideRoot}/${guide.slug}/index.html`), `approved guide missing: ${guide.slug}`);
+          for (const guide of drafts) assert.ok(!fs.existsSync(`${guideRoot}/${guide.slug}/index.html`), `draft leaked into production output: ${guide.slug}`);
+          const sample = fs.readFileSync(`${guideRoot}/${approved[0].slug}/index.html`, 'utf8');
+          assert.match(sample, /<meta name="robots" content="index, follow, max-image-preview:large"/);
+          assert.doesNotMatch(sample, /<meta name="robots" content="noindex/);
+          console.log(`Production eligibility passed: ${approved.length} approved guides emitted; ${drafts.length} drafts excluded; index/follow policy confirmed.`);
+          NODE
+        env:
+          DEPLOYMENT_ENV: production
+      - name: Production-mode smoke test
+        run: npm run smoke
+        env:
+          DEPLOYMENT_ENV: production
       - name: Build consolidated audit report
         if: always()
         run: node scripts/build-audit-report.mjs
