@@ -413,3 +413,25 @@ Current branch heads were rechecked against the preceding checkpoint and were un
 - Updated the Tyre Inflators audit with this correction. No catalogue fields changed; guide remains Draft with 4 products, 4 availability notes, 4 decision sections and 10 checklist items.
 - No build, Astro, smoke, accessibility, browser, image-rights or distribution QA; no publication, merge, deployment, production or Research action.
 - Next: obtain Ring clarification/original manual and exact Halfords 514374 technical documentation. If unavailable, decide whether to defer/replace Halfords. Then conduct technical QA only in an isolated checkout after reviewing build side effects. Do not start another guide before current draft disposition and QA path are documented.
+
+
+## 12. Follow-up verification and execution boundary — 9 December 2026 — follow-up verification (14:39–14:45 Jordan time)
+
+### Live refs
+- Page Launch: 73980d8b44420f967398b032890af2c04c427389 (before this documentation update).
+- Research: aef85eca30d70682a2a65dda00d325cdd3316835 (SHA only; no Research files opened or changed).
+- main: df225f2baed8cb71a6929d983eb2b4a21d20d12d.
+
+### Evidence review
+- Ring RTC1600 official product page still states 12V/120W/10A, while its official detailed PDF states 7.4V/74W. This remains an unresolved manufacturer-source conflict. Ring official technical support phone is 0113 213 7339. Official Ring contact pages list different email addresses: technicalsupport@ringautomotive.com on the shop support page and ring-technicalsupport@osram.com on the main contact page. No email/call was made; verify the correct mailbox before contacting.
+- Halfords exact UK page for SKU 514374 still does not expose a full electrical/pressure/airflow/hose/duty-cycle table or exact-SKU manual. Do not borrow details from Halfords model 239066 or Irish SKU 514342. Keep only exact-page-supported features; defer/replace if full technical comparison requires missing data.
+- Tyre Inflators stays Draft. No catalogue data changed in this session.
+
+### Technical QA boundary
+- Re-read package scripts and the build-related scripts. npm run build runs image generation that replaces all guide PNG/WebP covers, then postbuild creates dist/social-snippets.json, dist/deployment.json and runs distribution checks. Use only an isolated checkout with explicit preview environment variables.
+- Important workflow constraint: .github/workflows/build-check.yml includes npm run keywords; this runs scripts/build-keyword-universe.mjs and writes research/keyword-opportunities.json. That research-only task does not belong on the Page Launch workstream. Do not dispatch the existing workflow on this branch as-is. Use a page-only workflow or an isolated local checkout that omits the keyword-generation step.
+- No isolated runtime/checkout was available in this session. No npm install, Astro check/build, smoke, accessibility, browser rendering or distribution checks were run. No CI run was triggered.
+- No production, deployment, PR, merge, Cloudflare, DNS, Search Console or Research-branch changes occurred.
+
+### Next exact action
+Obtain an isolated Page Launch checkout or a page-only CI path without keyword generation. Run npm run validate and npm run check first; then a controlled preview build, smoke, accessibility and desktop/mobile browser QA. Verify draft exclusion from production and preview noindex,nofollow. Do not approve or publish any draft without owner approval.
