@@ -101,7 +101,7 @@ jobs:
                   return {
                     headingImmediatelyBeforeEarly: !early || children.indexOf(early) === children.indexOf(heading) + 1,
                     lowerAfterContext: !context || Boolean(lower && (context.compareDocumentPosition(lower) & Node.DOCUMENT_POSITION_FOLLOWING)),
-                    affiliateRelValid: links.every((a) => ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\\s+/).includes(token))),
+                    affiliateRelValid: links.every((a) => ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\s+/).includes(token))),
                     buttonsVisible: links.every((a) => a.getBoundingClientRect().width > 0)
                   };
                 });
@@ -125,7 +125,7 @@ jobs:
           }
           await browser.close();
           if (failures.length) {
-            console.error(failures.join('\\n'));
+            console.error(failures.join('\n'));
             process.exit(1);
           }
           console.log(`Responsive smoke passed: ${routes.length} routes × ${viewports.length} viewports; no page overflow, preview noindex and CTA-order checks passed. Screenshots saved.`);
