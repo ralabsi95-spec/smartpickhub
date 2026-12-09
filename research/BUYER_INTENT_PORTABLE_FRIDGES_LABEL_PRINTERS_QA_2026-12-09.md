@@ -493,3 +493,17 @@ Created:
 - Remaining HOLD IDs: UK-PF-077, UK-PF-079, UK-PF-080, US-PF-077, US-PF-080, US-LP-021, US-LP-023, US-LP-024, UK-LP-021, UK-LP-022, UK-LP-023, UK-LP-024.
 - `final_serp_qa` remains pending; this is still targeted semantic adjudication, not exhaustive exact-query SERP overlap. Search volume/CPC and Amazon product/ASIN suitability also remain unverified.
 - Next: resolve the 12 remaining HOLDs (first fixed-vs-portable boat-cabin and commercial-scope questions), then compare each KEEP representative against its MERGE siblings. Do not rerun dedup, create another batch, or touch page-build/production files.
+
+
+## 18. Boat-cabin phrase consolidation — final current counts for this pass
+
+- UK-PF-077 `best portable fridge for boat cabin UK` -> MERGE into `PF-CORE`. The UK phrase explicitly says portable; marine sources distinguish carry-aboard coolboxes from fixed galley/drawer fridges. Cabin placement is a use-case modifier, and fitted appliances must remain excluded.
+- US-PF-077 `best portable refrigerator for boat cabin US` -> MERGE into `PF-BOAT-PORTABLE`. US boat-fridge guidance distinguishes a portable box carried aboard from a fixed galley appliance; cabin placement is a modifier within the marine portable cluster.
+- This does not authorize including fixed, built-in or drawer marine refrigerators in the portable-fridge page or candidate group.
+- Current combined ledger: **260 rows — 22 KEEP / 228 MERGE / 10 HOLD**.
+- Portable Fridges: **9 KEEP / 188 MERGE / 3 HOLD**.
+- Label Printers: **13 KEEP / 40 MERGE / 7 HOLD**.
+- Remaining HOLD IDs: UK-PF-079, UK-PF-080, US-PF-080; UK-LP-021, UK-LP-022, UK-LP-023, UK-LP-024; US-LP-021, US-LP-023, US-LP-024.
+- The 3 refrigeration HOLDs are commercial-use phrases (market stall/mobile catering), not accepted consumer portable-fridge intent. Require evidence of an actual consumer portable-device set and Amazon product fit or reject from consumer affiliate scope.
+- The 7 label-printer HOLDs remain unresolved by media width/workflow, retail price-gun vs electronic printer, small-business print technology, or waterproof-media/service ambiguity.
+- Exact representative-to-sibling top-result overlap remains to be completed after these 10 HOLD cases. `final_serp_qa` remains pending; no canonical promotions or page approvals are implied.
