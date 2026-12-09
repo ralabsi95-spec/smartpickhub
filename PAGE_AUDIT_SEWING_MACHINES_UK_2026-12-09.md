@@ -140,3 +140,7 @@ Both placements are retained. Do not remove either placement as a cleanup or ded
 
 ## 14. Early CTA placement refinement — 9 December 2026
 After restoring the upper CTA, a source-position review found it was initially adjacent to the lower CTA near the end of each product card. That would not deliver the owner's stated early-access purpose. The upper CTA has therefore been moved directly below each product heading, before the product image, advantages/limitations and detailed availability/source notes. The lower CTA remains after the explanatory marketplace-search note at the end of the product details. This establishes two genuinely separate touchpoints in the reading journey.
+
+## 15. Source QA checkpoint and remaining gates — 9 December 2026
+The restored CTA placement has passed targeted source-order checks: early CTA directly after product heading and before product image/details; lower CTA after marketplace-search clarification. Both US/UK marketplace destinations are represented at each placement and retain sponsored/nofollow attributes. Preview layout source retains noindex/nofollow and mobile CSS expands buttons to full width.
+This is source inspection only. Astro compilation, generated markup, smoke, accessibility, responsive browser rendering and distribution checks remain unrun because a local isolated checkout could not be obtained in this runtime (GitHub DNS/network unavailable), and no GitHub Actions push run exists for the current head. Do not mark the page QA-passed or publication-ready. The guide remains draft.
