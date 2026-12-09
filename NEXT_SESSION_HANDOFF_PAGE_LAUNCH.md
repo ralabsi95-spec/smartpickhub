@@ -256,3 +256,17 @@ Not executed / not claimed:
 - A controlled local checkout could not be created in this runtime because outbound DNS/network access to github.com is unavailable. Do not represent static source checks as build or browser QA.
 
 Next action: obtain an approved isolated checkout/runtime with dependencies, run the safe validation and Astro check first, inspect all build-script write targets before any build, then perform preview-only browser/mobile/desktop checks. Keep the guide draft; no production deployment or publication.
+
+## 15. Second draft advanced: Garment Steamers UK — 9 December 2026
+Worked on the existing `garment-steamers-uk-buying-guide` draft only; no new guide or keyword inventory was created.
+- Added dated retailer availability notes to all 3 products, with exact-model source URLs and explicit caveats for volatile/conflicting retailer stock.
+- Philips STH5030/20: Currys Business search snapshots conflicted (10+ in stock vs out of stock); NetworkDistri showed aggregated stock. Do not infer a stable consumer stock position.
+- Tefal DT9814G0: AO exact-model page marked Available but AO category snapshots varied; Currys Business showed 10+ in stock while Costco was out of stock. Checkout/postcode verification required.
+- Morphy Richards 361002: Currys listing offered online third-party delivery estimate; store collection unavailable at check.
+- Added four decision sections: tank/session duration, steam-rate interpretation, suction/heated-plate trade-offs, and fabric-care/travel compatibility.
+- Preserved the six-item buyer checklist, product IDs, source URLs, pros/cons, verdicts and Draft status.
+- Created `PAGE_AUDIT_GARMENT_STEAMERS_UK_2026-12-09.md` with sources, evidence limits and remaining QA gates.
+- Current guide state read-back: 3 products, 3 availability notes, 6 checklist items, 4 decision sections, `updatedAt=2026-12-09`; still Draft and not publication-ready.
+- Latest Page Launch head at this checkpoint: `4432b4ca7bb30cff97b62b45a14a979c24ffd5fe`.
+
+Remaining gates: full UK SERP review, independent spec/manual and exact bundle verification, Amazon search relevance review, isolated Astro/build/smoke/accessibility/browser/distribution QA, then owner approval. No publication, merge or production changes.
