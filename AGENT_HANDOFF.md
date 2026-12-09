@@ -4202,3 +4202,43 @@ The earlier 5-vs-7 conflict is now resolved by re-parsing both complete files an
 3. Use actual organic result lists and capture titles/domains/overlap for exact queries; do not label proxy evidence as top-10.
 4. After evidence is sufficient, adjudicate the 260 register rows in controlled clusters; leave unresolved rows PENDING.
 5. Do not start the next 200-candidate batch until both existing batches have recorded SERP dispositions and subsequent product-fit gate.
+
+
+# LATEST CONTINUATION OVERRIDE — 9 December 2026, 13:02 UTC
+
+This checkpoint supersedes the 12:40 UTC next-action list only where the work below is newer. Preserve all earlier entries as historical audit records.
+
+## Verified branch and write
+- Research branch: `research/buyer-intent-1000-batch-01`.
+- Starting HEAD verified before work: `a43f454b72e2aa5b3d7e8538a85d0d43d93ede10`.
+- Added four new US Label Printer evidence probes to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`.
+- Probe ledger now contains **29 data rows** (25 prior + 4 new).
+- CSV commit: `15f9a7e6ed93a6875b4f82788fec28d0228e4914`.
+- New CSV blob SHA: `0d05c3e0254a3f242c7c5975bf82c0d09d489529`.
+
+## Four new US probes — provisional evidence only
+- **US-LP-029 — industrial thermal-transfer label printer:** industrial is distinguished by sustained duty cycle, media capacity and workload; thermal transfer is a print technology that can also occur in desktop devices. Keep the industrial hardware class provisionally distinct by form factor/workload, but do not create a page solely from the combined “industrial + thermal transfer” modifiers. Compare against US-LP-013 and US-LP-015.
+- **US-LP-026 — Epson ColorWorks:** brand-specific model selection overlaps the broad full-colour roll-label inkjet class represented by US-LP-025. MERGE provisionally as a brand/model refinement.
+- **US-LP-027 — colour bottle label printer:** bottle/wrap-around is an application and media-shape modifier within colour roll-label printing unless exact results instead show a dedicated automatic applicator or another hardware system. MERGE provisionally with US-LP-025.
+- **US-LP-028 — food packaging label printer:** food/beverage is an application of colour-roll label hardware, with outsourced print services also possible. MERGE provisionally with US-LP-025; no food-contact or regulatory compliance claim is made.
+
+## Evidence basis and limitations
+- Industrial/workload: Spartan POS 2026 buyer guide; ICCBBA on-demand printer selection guide; Labtag printer guide; Brother barcode-labelling white paper; POSGuys barcode-printer buyer guide.
+- Colour roll: The Printer Review 2026 colour-label comparison (dated 28 Nov 2026), Chicago Color Label buyer guide, and Epson ColorWorks portfolio.
+- Relevant source URLs are stored in the four CSV rows.
+- These are targeted web evidence probes, not complete exact-query Google organic top-10 captures. The sources support device taxonomy and provisional overlap reasoning, not ranking positions, search demand, CPC, keyword difficulty or page-level SERP approval. Some sources are vendor/dealer education. No current Amazon product/ASIN fit was checked.
+- All four new rows have `final_serp_qa=PENDING`. No final PASS/FAIL decision was made.
+
+## Reconciled evidence state
+- Label Printer probe IDs newly added: `US-LP-029`, `US-LP-026`, `US-LP-027`, `US-LP-028`.
+- Existing US marine probes `US-PF-018` and `US-PF-019` were already present in the 25-row ledger and were not duplicated.
+- The provisional decision register remains **260 rows** and unchanged; all `final_serp_qa` values remain PENDING.
+- No canonical inventory edit, exact dedupe rerun, semantic triage rerun, new candidate batch, page/build work, production/main, Cloudflare/DNS/noindex, Amazon, CI, PR, merge or deployment change.
+- Parallel page-building track remains separate and untouched.
+
+## Exact next route for successor
+1. Verify live branch HEAD and read this newest override before any further writes.
+2. Continue Portable Fridges only where evidence is missing: compressor vs thermoelectric/electric coolbox boundary, and battery/solar feature wording versus core fridge intent. US marine and dual-zone probes already exist; do not duplicate them.
+3. If more Label Printer work is useful, move from broad vendor guides to exact-query result-set comparison for the already-probed US/UK clusters. Capture actual organic result titles/domains and overlap; do not invent rank positions or treat vendor catalogues as organic SERPs.
+4. Then review all 29 probes against the 260-row register, but keep rows PENDING where exact-query evidence is insufficient. Do not alter register statuses or canonical inventory without a defensible evidence matrix and owner approval.
+5. Do not begin the next 200-candidate category batch until the two existing batches have completed SERP disposition and the separate Amazon/product-fit gate. Do not interfere with the parallel page-builder.
