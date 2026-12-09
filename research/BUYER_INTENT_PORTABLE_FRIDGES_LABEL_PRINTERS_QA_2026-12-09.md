@@ -353,3 +353,54 @@ Created:
 - Next highest-value task: run exact query/result comparisons for each HOLD row and cluster representatives, capturing query, market, check date, top organic result titles/domains, dominant product type, overlap with sibling query, final disposition and evidence URL.
 - The next researcher must not treat 17 KEEP as 17 validated keyword opportunities. They are proposed cluster representatives only.
 - No source candidate row was deleted; no canonical inventory record was added or changed; no site/page/production change was made.
+
+
+## 14. Verification pass after owner concern — 9 December 2026
+
+### Repository and continuity verification
+
+- Re-read the branch's NEW_CHAT_CONTINUATION_PROMPT.md, AGENT_HANDOFF.md, the QA report, both original candidate batch CSVs, the provisional decision register, the source census index and the 1,000-row canonical inventory.
+- Confirmed the 260-row register exactly matches the 260 source records by source_id, phrase and market; no missing IDs or phrase/market mismatches were found.
+- Confirmed the active research branch still equals the last documented head 145075c2c9d14cc61d88f4961a067f70ce01803b at the start of this pass. Recent repository-wide commit search surfaced unrelated production/docs commits, but a direct compare against the research branch showed no new commits on this branch. Do not mistake default-branch history for research-branch progress.
+- No exact deduplication was rerun; its prior closure remains the accepted baseline.
+- A genuine weakness was identified in the prior register: it used provisional cluster-range assignments and generic evidence labels for every row. Phrase/source alignment is correct, but those provisional cluster decisions must not be represented as exact SERP-validated outcomes. This pass has added query-specific evidence for selected HOLD cases and corrected four rows below; remaining rows remain provisional.
+
+### Selected row-level adjudications
+
+1. **US-PF-020 — KEEP, provisional fishing-trip cluster.** The exact US query surfaced a dedicated fishing-fridge guide covering bait, catch, drinks, dual-zone selection, shore and boat use. The page expressly states that it has not tested the fridges on a boat, so it is evidence of a distinct search-intent page, not evidence of hands-on product testing. URL: https://portablefridgeguide.com/posts/portable-fridge-for-fishing-trips/
+2. **UK-PF-020 — HOLD.** The US fishing-specific result does not establish UK SERP equivalence. Keep the UK phrase separate pending UK-specific comparison.
+3. **UK-PF-095 and US-PF-095 — MERGE to PF-BATTERY-POWER.** Product manuals confirm that certain removable-battery portable fridges display battery level/charge status, including percentage/level indicators and voltage. This proves the feature exists, but not a standalone buying SERP. Treat it as a battery-powered fridge comparison feature, not a separate product class. Evidence: https://device.report/m/954f0f52a80a7a73eb01316374a56f76df4987b5e31f7d7b84c0264c1d0d12b7_optim.pdf#page=8 and https://manuals.plus/m/954f0f52a80a7a73eb01316374a56f76df4987b5e31f7d7b84c0264c1d0d12b7_optim.pdf#page=7
+4. **US-LP-022 — KEEP, provisional retail price-tag cluster LP-RETAIL-PRICE-TAGS.** Exact US query surfaced an HPRT guide to a 3-inch mobile barcode/price-tag printer for shelf labels and retail price updates, clearly distinct from 4x6 shipping printers and small handheld tape makers. This is a category candidate, not page approval. URL: https://www.hprt.com/Product/Label-Printers/Best-Retail-Price-Tag-Printer.html
+5. **UK-LP-022 remains HOLD.** UK result mix includes price guns, small Bluetooth label makers and desktop shipping/address printers; do not assume US SERP structure carries over.
+
+### Remaining HOLDs — evidence and next decision
+
+| IDs | Observed evidence in this pass | Current status / next check |
+|---|---|---|
+| UK-PF-007, US-PF-007 | UK results mix thermoelectric electric coolboxes and compressor car/camping fridges. A broad “electric/powered” phrase does not define a single product class. | HOLD both; compare exact result composition by market and decide whether separate electric-coolbox vs compressor pages are justified. |
+| UK-PF-017 | US truck-cab query has a dedicated cab-size 12V compressor-fridge guide; no equivalent UK-specific result was established in this pass. | HOLD UK; US-PF-017 remains KEEP. UK exact-query comparison still required. |
+| UK-PF-018, UK-PF-019, US-PF-018, US-PF-019 | Marine sources distinguish portable compressor coolboxes, thermoelectric coolboxes, passive iceboxes, top-loading portable units and fitted front-opening/drawer fridges. | HOLD; compare portable-only SERPs and exclude fixed/drawer appliances before any separate marine cluster. Evidence: https://www.pbo.co.uk/gear/how-to-keep-food-fresh-onboard-your-guide-to-the-marine-fridge-107794 and https://www.cooltechleisure.co.uk/blog/boat-fridge |
+| UK-PF-077, US-PF-077 | Boat-cabin wording may resolve to fitted galley/drawer refrigeration; marine guides include both fitted and portable equipment. | HOLD both; confirm portable-only intent in exact market SERPs. |
+| UK-PF-079 | A commercial supplier has a page explicitly about portable refrigeration for market stalls, but this is a vendor/solution page, not yet a robust consumer buying comparison. | HOLD; assess whether a suitable consumer product set and Amazon UK availability exist before treating as affiliate intent. Evidence: https://billionairetrd.com/portable-refrigerator-for-market-stalls/ |
+| UK-PF-080, US-PF-080 | UK mobile-food-business guidance requires suitable refrigeration for high-risk food and distinguishes fridges from coolboxes; this is commercial food-safety equipment context, not evidence of consumer portable-fridge shopping intent. | HOLD / likely exclude from consumer affiliate scope unless exact market SERPs show portable consumer units. Evidence: https://www.bradford.gov.uk/environmental-health-and-pollution/food-safety/guidance-on-setting-up-a-mobile-food-business/ |
+| US-PF-086 | Anker EverFrost is a battery-powered compressor cooler/fridge with removable battery and portable outdoor use; exact result set is branded/product-led. | HOLD; determine if this belongs to a battery-powered cooler category or is merely a brand/model modifier within portable compressor fridge comparisons. Evidence: https://fooshya.com/2026/11/10/5-of-the-best-anker-solix-gadgets-worth-buying/ |
+| UK-LP-021, US-LP-021 | Results mix 2-inch handheld tape/mini label makers and mobile thermal roll printers; Bluetooth alone does not establish 4x6 shipping or a product-label printer. | HOLD both; exact media width, roll/tape type and intended workflow must determine class. US evidence: https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=printer+label+portable |
+| UK-LP-023, US-LP-023 | US small-business product-label guide describes colour inkjet print-and-cut equipment for jar/product labels, distinct from monochrome shipping printers. | HOLD both until UK/US results and Amazon-compatible device classes are compared. Evidence: https://www.xtool.com/blogs/buyer-guide/best-label-printer-for-small-business-product-labels |
+| UK-LP-024, US-LP-024 | Waterproof output can be achieved through different combinations of printer technology, ink/ribbon and media; a portable thermal tape printer and a colour inkjet product-label system both appear in results. | HOLD both; treat waterproof as a media/output requirement unless the SERP consistently selects one device class. Evidence: https://www.print-technology.com/best-portable-label-printers-for-businesses/ and https://www.xtool.com/blogs/buyer-guide/best-label-printer-for-small-business-product-labels |
+
+### Register status after this pass
+
+- Source alignment: 260/260 exact matches for ID, phrase and market.
+- Provisional decisions now: 19 KEEP, 220 MERGE, 21 HOLD.
+- Portable Fridges: 6 KEEP, 180 MERGE, 14 HOLD.
+- Label Printers: 13 KEEP, 40 MERGE, 7 HOLD.
+- The 19 KEEP rows are proposed cluster representatives, not 19 validated independent opportunities. The 220 MERGE rows remain preserved source phrases. The 21 HOLD rows are not eligible for canonical promotion.
+- The register now includes targeted_serp_note and targeted_evidence_urls; rows without a targeted check explicitly say no new adjudication was performed.
+- This pass is targeted research, not exhaustive final SERP QA. Search-volume/CPC, Amazon product availability/ASIN fit, and canonical promotion remain outstanding.
+
+### Next work — continue without repeating
+
+1. Finish the remaining 21 HOLDs market-by-market, prioritising UK portable truck/marine/fishing and label printer price-tag/waterproof/product-label queries.
+2. Then compare exact SERP overlap for each proposed cluster's KEEP representative against its MERGE siblings; use identical market and locale settings, record result titles/domains, and avoid treating a single vendor page as proof of an independent editorial SERP.
+3. Only after these comparisons, issue final Keep/Merge/Reject with explicit rationale and evidence. Do not rerun dedup or recreate the 260-row mapping.
+4. Keep all work on research/buyer-intent-1000-batch-01. Do not modify canonical inventory, page-build work, production, main, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployments.
