@@ -51,6 +51,10 @@ jobs:
           DEPLOYMENT_ENV: preview
       - name: Smoke-test generated pages, SEO, JSON-LD and affiliate links
         run: npm run smoke
+      - name: Preserve preview smoke evidence before production build
+        run: |
+          mkdir -p test-reports/preview
+          cp test-reports/smoke-test.json test-reports/preview/smoke-test.json
       - name: Start local preview server
         run: |
           (npx --yes http-server dist -p 4321 -a 127.0.0.1 -s > /tmp/smartpickhub-preview.log 2>&1 &)
