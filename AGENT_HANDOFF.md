@@ -4242,3 +4242,39 @@ This checkpoint supersedes the 12:40 UTC next-action list only where the work be
 3. If more Label Printer work is useful, move from broad vendor guides to exact-query result-set comparison for the already-probed US/UK clusters. Capture actual organic result titles/domains and overlap; do not invent rank positions or treat vendor catalogues as organic SERPs.
 4. Then review all 29 probes against the 260-row register, but keep rows PENDING where exact-query evidence is insufficient. Do not alter register statuses or canonical inventory without a defensible evidence matrix and owner approval.
 5. Do not begin the next 200-candidate category batch until the two existing batches have completed SERP disposition and the separate Amazon/product-fit gate. Do not interfere with the parallel page-builder.
+
+
+# LATEST CONTINUATION UPDATE — 9 December 2026, 13:14 UTC
+
+This update extends the 13:02 UTC checkpoint. Historical notes are retained; this is the current route.
+
+## Additional Portable Fridge evidence captured
+Two US phrase probes were added to the existing SERP ledger:
+- **US-PF-006 — best electric cooler with compressor US:** results identify compressor-based electric coolers as true portable refrigerators/freezers, distinct from thermoelectric-only coolers that merely cool relative to ambient temperature. Provisional MERGE into the US portable compressor-fridge core (US-PF-004); retain compressor as the technology qualifier.
+- **US-PF-055 — best portable refrigerator for solar power US:** results treat solar input, battery capacity and power draw as off-grid operating attributes. Provisional MERGE into the portable-fridge core; do not infer a separate fridge class from solar compatibility.
+
+Evidence URLs are in the CSV rows. The sources include a December 2026 electric-cooler comparison, GearRanking's 12V fridge taxonomy (updated 6 Dec 2026), Anker SOLIX's portable-fridge selection guide, Ohio Drone's portable-fridge comparison and BoatTEST's portable electric-cooler guide. Search result pages were not treated as a complete organic top-10 set, and no rank positions, search volume, CPC or difficulty were inferred.
+
+## Current ledger and repository state
+- SERP probe ledger: **31 data rows** (29 after US label-printer checkpoint + 2 US portable-fridge probes).
+- Latest CSV blob SHA: `8b8881167d3cc25c556a7cb45fa22e29f8412662`.
+- CSV commit: `e9207a87e52119d5b355bf18bb8e206bb6ff81a2`.
+- The four US label-printer probes from 13:02 UTC remain present: US-LP-029, US-LP-026, US-LP-027 and US-LP-028.
+- US-PF-018 / US-PF-019 marine probes and US-PF-021 dual-zone probe were already present; no duplicate rows were added.
+- All newly appended rows remain `PENDING`. The 260-row provisional decision register remains unchanged; canonical inventory remains unchanged.
+
+## What this adds to the taxonomy
+- **Cooling technology:** compressor refrigeration is a real product boundary from thermoelectric coolers; broad “electric cooler” language can be ambiguous, but the explicit “with compressor” modifier resolves it toward the compressor class.
+- **Power system:** battery and solar compatibility are attributes/operating setup, not separate refrigeration hardware classes by themselves.
+- **Marine:** portable-on-board versus built-in galley refrigerator remains a meaningful form/use distinction; boat power, tie-down, spray and tilt requirements should remain product comparison criteria.
+- **Dual-zone:** a configuration choice within compressor fridges; keep the existing US-PF-021 evidence, but do not assume it merits a separate page without exact result-set separation.
+
+## Explicitly not done
+No final SERP PASS/FAIL decisions, register updates, canonical promotion, exact-dedupe rerun, semantic-triage rerun, Amazon/ASIN/product-fit audit, new candidate batch, page changes, production/main changes, CI/PR/merge/deployment or Cloudflare/DNS changes. The parallel page-building work remains untouched.
+
+## Next precise work slice
+1. Verify the live branch HEAD and this checkpoint before writing.
+2. Continue only the remaining PF exact-query gaps, prioritising UK-PF-006 (powered compressor coolbox) versus UK-PF-007 (electric camping fridge umbrella), and UK/US battery/solar variants where exact query evidence is still absent. Do not repeat existing marine/dual-zone probes.
+3. Consolidate all 31 probe rows against the 260-row register into a phrase-to-cluster evidence matrix. Keep each row PENDING unless exact-query organic result evidence and representative overlap are sufficient.
+4. After SERP dispositions are recorded, perform the separate product/Amazon fit gate; only then prepare a canonical-ready proposal for owner review. Do not edit the canonical inventory without approval.
+5. Do not start a new 200-candidate batch until the existing 260 candidates have completed SERP disposition and product-fit gating. Do not touch the parallel page-builder's work.
