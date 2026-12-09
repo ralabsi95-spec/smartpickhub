@@ -478,3 +478,46 @@ Obtain an isolated Page Launch checkout or a page-only CI path without keyword g
 
 ### Exact next step
 Open the Actions artifact and inspect the responsive screenshots; then manually review contrast. Only after those checks should the remaining content evidence and owner approval gates be reconsidered. Do not rerun CI absent a source change.
+
+
+## 14. Visual review, accessibility findings and stronger QA handoff — 9 December 2026 (13:00 UTC)
+
+### Current branch refs before this handoff update
+- Page Launch: `dff25829a0b0e6e4bbfa2702a7b922433d93d562`.
+- Research: `fac47000c0113b6d35ce691022035bbf6dcc035a` (SHA only; do not access or edit Research content in this workstream).
+- main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+
+### Authoritative latest CI
+- Run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48307203334 — **success**.
+- Commit tested: `dff25829a0b0e6e4bbfa2702a7b922433d93d562`.
+- Artifact: ID `16287760705` (expires 23 Dec 2026 13:00 UTC). Contains reports plus 30 screenshots.
+- New screenshot set: 6 desktop full-page captures (1440px) and 24 mobile viewport captures (390×844, four scroll positions per route). All mobile captures have exact viewport dimensions.
+- Responsive smoke waits for fonts and image decoding; asserts no broken/incomplete images and no visible off-viewport elements outside intentional horizontal scroll containers. All checks passed on 6 routes × 2 viewports.
+
+### Audit-report fixes and confirmed results
+- Workflow now preserves preview smoke output under `test-reports/preview/smoke-test.json` before production-mode smoke overwrites the root file.
+- Preview smoke: 38 HTML pages / 32 guide routes; robots.txt disallow-all true; noindex verified; publication disabled.
+- Production smoke: 31 HTML pages / 25 approved guide routes; robots.txt disallow-all false (expected for production-mode output).
+- Fixed `scripts/build-audit-report.mjs`: expected axe route count is 32 guides + 4 static routes = 36 (not 35); axe status now reflects actual summary when axe ran on a push.
+- Latest axe result: 36/36 routes, 0 violations, 34 incomplete route-level groups. Detailed review found 866 incomplete nodes: 828 gradient background could not be calculated by axe, 37 decorative/non-text nodes, 1 short text node. These are incomplete/manual checks, not 866 confirmed violations.
+- Lighthouse/performance still not run (0/5).
+- Overall audit remains `core-passed-comprehensive-audit-deferred`.
+
+### Manual visual/contrast findings
+- Desktop and mobile top-fold layouts and product/action slices were reviewed. Garment Steamer cover image appears after image decode in the new screenshots; earlier blank mobile capture was timing-related.
+- Targeted WCAG palette calculations found two design corrections pending owner approval: white text on primary button gradient endpoint #15998e is 3.51:1 (normal text requires 4.5:1); white brand/panel marks on #27a99a/#2ba99a are 2.91:1/2.90:1 (below 3:1 graphical/large-text threshold). Suggested darker endpoint #117d75 yields 4.98:1 with white. No CSS palette changes made.
+- Full findings: `PAGE_LAUNCH_VISUAL_ACCESSIBILITY_REVIEW_2026-12-09.md`.
+
+### Remaining gates
+- Owner approval needed before changing primary button and brand/panel gradient colours.
+- Lighthouse/performance audit 5 pages not run.
+- 70 identical US/UK search phrases flagged for manual regional review.
+- 0 approved product images / 125 products without product-image records. Guide covers are editorial illustrations, not product images.
+- Tyre Inflators remains Draft pending Ring RTC1600 electrical conflict resolution and exact Halfords 514374 technical evidence.
+- All five Page Launch guides remain Draft. No product/catalogue/page-content changes, owner approval, PR, merge, deployment, production, Cloudflare/DNS/Search Console action.
+
+### Artifact reference correction
+An earlier handoff incorrectly referenced artifact ID 16285251005. The actual first successful artifact for run 48302858734 is ID 16284137074. The current authoritative artifact is ID 16287760705 for run 48307203334.
+
+### Exact next step
+Ask owner approval for the two contrast colour adjustments before touching site styling. After approval, apply only the approved palette changes and rerun the isolated Page Launch workflow; then run Lighthouse. Separately review the 70 regional phrase flags and close Tyre Inflators exact-model evidence. Keep all five guides Draft and do not publish/merge without explicit approval.
