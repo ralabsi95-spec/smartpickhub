@@ -277,3 +277,6 @@ A targeted UK SERP snapshot found Which? (updated 2 Dec 2026; states 19 models t
 - Both Which? and Good Housekeeping reference Philips STH5030/20 and Tefal AeroSteam DT9810; the draft Tefal SKU is DT9814G0. Never transfer test results across model codes without exact-variant evidence.
 - Other non-testing/fact-led competitor pages exist, but their presence does not establish a ranking opportunity. Full query-by-query first-page SERP review and intent-gap validation remain open.
 - Detailed sources and interpretation are in `PAGE_AUDIT_GARMENT_STEAMERS_UK_2026-12-09.md`.
+
+## Concurrent branch observation — 9 December 2026
+At the final read-back, the Research branch head had advanced to `7089af887942ef88e528f2463a8c52e0b6c99d57`. This is SHA-only coordination: no Research files were opened, changed, merged or copied. `main` remained at `df225f2baed8cb71a6929d983eb2b4a21d20d12d` during this read-back. Recheck branch heads before any future action because the separate research conversation is actively updating its branch.
