@@ -1,0 +1,128 @@
+# Buyer-Intent Batch QA — Portable Fridges 01 and Label Printers 01
+
+**Prepared:** 9 December 2026  
+**Branch:** `research/buyer-intent-1000-batch-01`  
+**Verified starting HEAD:** `f1a0f1698d2cd3b5ff5f9c6d00e6fc8e01004cd8`  
+**Scope:** research-only semantic triage and selective SERP evidence. This is not full phrase-by-phrase SERP approval, measured demand validation, product verification, editorial approval, or page approval.
+
+## 1. Inventory reconciliation
+
+Re-read the complete live source census and canonical inventory and recalculated using the raw phrase fields on both layers with the documented common normalization (Unicode NFKC, lowercase, curly apostrophe normalization, ampersand expansion, punctuation-to-space, whitespace collapse).
+
+- Source census: 7,890 rows / 7,883 exact-normalized unique (UK 3,538; US 4,345).
+- Canonical inventory: 1,000 rows / 1,000 unique.
+- Cross-layer exact overlap: 7, all UK:
+  - best sewing machine for beginners UK
+  - best sewing machine under £150 UK
+  - best sewing machine under £300 UK
+  - best sewing machine for dressmaking UK
+  - best sewing machine with automatic thread cutter UK
+  - best combination microwave oven UK
+  - best microwave with sensor cooking UK
+- Combined unique inventory: 8,876 / 12,527 (70.87%); remaining 3,651.
+- Source duplicate excess rows remain a separate historical measure and are not removed.
+
+Portable Fridges CSV: 200 rows, 100 UK / 100 US, 200 exact-normalized unique.  
+Label Printers CSV: 60 rows, 30 UK / 30 US, 60 exact-normalized unique.
+
+## 2. Portable Fridges 01 — semantic triage
+
+### Evidence-backed product-class boundary
+
+Current UK and US buying guides distinguish three materially different product classes:
+
+1. Compressor portable refrigerators: hold a set temperature and can freeze; suitable for multi-day food storage when powered.
+2. Thermoelectric electric coolers: cool relative to ambient temperature and generally do not provide equivalent refrigeration/freezing.
+3. Passive insulated cool boxes: no powered refrigeration; ice/insulation-based use case.
+
+Sources:
+- UK Prepared Britain, updated 8 Dec 2026: https://www.preparedbritain.co.uk/kit/cool-boxes
+- UK Coast & Fell, updated 8 Nov 2026: https://coastandfell.co.uk/gear/camping-gear/best-portable-camping-fridge-uk-2026/
+- US Plateau Reserve, updated Oct 2026: https://plateaureserve.com/12v-car-fridge-buying-guide
+- US RigWise Garage, updated 8 Nov 2026: https://rigwisegarage.com/cargo-travel/best-12v-portable-fridge-for-car-camping/
+- US Car and Driver, updated Nov 2026: https://www.caranddriver.com/car-accessories/g43865056/best-electric-car-coolers/
+
+### Provisional semantic clusters (UK/US parallel IDs)
+
+| Candidate IDs | Cluster | Provisional disposition |
+|---|---|---|
+| UK/US-PF-001..020 | General portable, car, camping, van/RV, marine and travel use | Consolidate close vehicle/trip synonyms where the same SERP/page intent appears; retain only genuinely distinct marine/truck use cases if phrase SERPs support them. |
+| UK/US-PF-021..030 | Single/dual zone, freezer capability, temperature and food/drink use | Merge redundant descriptions of dual-zone/separate compartments; retain single-zone vs dual-zone as a meaningful comparison dimension, not automatically separate pages. |
+| UK/US-PF-031..042 | Capacity bands and compact/lightweight | Treat adjacent capacity terms as one capacity-selection cluster until SERPs show distinct intent. Do not infer a separate opportunity for every litre/quart increment. |
+| UK/US-PF-043..050 | Wheels, battery, app/Bluetooth, display and internal light | Feature modifiers; group app/Bluetooth unless a SERP split is proven. Built-in/removable/replaceable battery are closely related but not identical product configurations. |
+| UK/US-PF-051..056 | AC/DC, voltage, solar and off-grid power | Keep compressor power-source compatibility distinct from thermoelectric/passive cooling. 12V/24V and mains adapter variants likely belong to one power compatibility cluster. |
+| UK/US-PF-057..080 | Camping, family, overlanding, vehicle fit, boat, events and catering | Several are use-case modifiers. Campervan weekend/camper conversion/van-life and road-trip/long-distance-driving terms are likely overlaps; mobile catering and market-stall use may have a distinct commercial use case. |
+| UK/US-PF-081..086 | Brand and model-family queries | Keep as brand comparison modifiers only where the maker has a relevant portable product line and current regional availability. Do not imply brand alternatives are separate pages by default. |
+| UK/US-PF-087..090 | Price tiers and premium segment | Price bands are comparison filters, not automatically independent page intents. Revalidate currency/market thresholds and result-page overlap. |
+| UK/US-PF-091..095 | Warranty, battery replacement, dual input, reversible lid, battery display | Mostly feature/specification modifiers; consolidate with the corresponding feature cluster unless exact SERPs establish a separate task. |
+| UK/US-PF-096..100 | Grocery transport, driving, campervan/caravan/RV trips and off-grid van | Strong overlap with general travel/use-case clusters; retain only if exact SERPs reveal a different result set. |
+
+### Selective SERP observations
+
+- UK results contain dedicated portable camping-fridge buying guides and distinguish proper compressor refrigeration from lower-cost electric coolers. The campervan SERP also includes built-in and drawer refrigerators, so portable-only phrases must be checked for product-form mismatch.
+- US results contain dedicated 12V car-fridge comparison guides with compressor, capacity, dual-zone, battery and power-system segmentation.
+- Manufacturer product pages confirm battery-equipped portable models and multi-input specifications exist; feature existence does not prove independent query demand.
+- App control and Bluetooth control are often overlapping language for the same control task; Wi-Fi/remote connectivity may be a distinct technical capability on some models.
+- Exact search results for every candidate have not been checked. No search-volume, CPC, keyword-difficulty or conversion figures were obtained.
+
+Selected evidence URLs:
+- https://vanpartpicker.co.uk/parts/fridges
+- https://portablefridgeguide.com/posts/portable-fridge-app-controls-explained/
+- https://uk.bougerv.com/products/12v-portable-battery-powered-fridge
+- https://portablefridgeguide.com/posts/how-to-choose-a-portable-fridge/
+
+### Initial QA disposition
+
+- **Keep category open:** product-class gap is supported in both UK and US evidence.
+- **Do not count 200 as 200 independent opportunities:** many are likely modifiers within a materially smaller set of intent clusters.
+- **No phrase-level pass/reject decisions are final yet.** The table is a triage map for the next exact-SERP adjudication pass.
+- **Explicit exclusions remain:** medication transport / insulin coolers are outside this general food-and-drink category; passive cool boxes are not compressor fridges and should not be merged with powered refrigerators.
+
+## 3. Label Printers 01 — semantic triage
+
+### Evidence-backed intent classes
+
+- 4x6 direct-thermal parcel/shipping printers: one broad hardware intent across carriers; carrier names primarily express label/workflow compatibility, not necessarily distinct printer types.
+- Barcode, inventory and asset labels: may split by direct thermal vs thermal transfer, durability, volume and industrial use.
+- Home-office/address/continuous-roll printers: a separate office-label task, but exact phrase overlap must be tested.
+- Product, price-tag and waterproof labels: use-case modifiers; some queries can resolve to label stock or printing services rather than printer hardware.
+- Dedicated colour roll-label printers: a distinct hardware class from monochrome 4x6 thermal shipping printers.
+
+### Selective SERP observations
+
+- UK POS-hardware guidance identifies a 4-inch direct-thermal device as the standard hardware class for Royal Mail, DPD and Evri 4x6 shipping labels; courier-specific phrases should not be counted as separate printer opportunities without distinct result sets.
+- UK ecommerce packing-station guidance groups Royal Mail, DPD, Evri and Parcelforce labels around a 4-inch direct-thermal printer.
+- UPS US documentation says most thermal printers that print 4x6 labels are compatible with UPS shipping labels; carrier name alone does not establish a unique hardware class.
+- US buying-guide results compare common 4x6 thermal printers across carrier labels and focus on connectivity, print width and warranty.
+- Colour product-label guides distinguish dedicated inkjet roll printers (e.g. Epson ColorWorks / Primera) from monochrome direct-thermal shipping devices.
+
+Selected evidence URLs:
+- https://www.pos-hardware.co.uk/pages/choose-your-label-printer
+- https://www.zenstores.com/blog/shipping-label-printers-scales-scanners-ecommerce
+- https://www.ups.com/us/en/support/shipping-support/print-shipping-labels/thermal-printing-of-labels
+- https://theprinterreview.com/buying-guides/best-shipping-label-printers
+- https://theprinterreview.com/buying-guides/best-color-label-printers
+
+### Initial QA disposition
+
+- **Shipping carrier variants:** hold as one 4x6 shipping-printer cluster unless exact SERPs demonstrate materially different product/result sets. Do not create individual Royal Mail/Evri/DPD/DHL or USPS/UPS/FedEx page targets on phrase wording alone.
+- **Barcode/inventory/asset:** keep as a separate cluster for deeper adjudication; distinguish short-life direct thermal shipping labels from durable thermal-transfer asset/product labels.
+- **Colour product labels:** retain as a distinct class for deeper review; dedicated colour roll-label printers are not interchangeable with ordinary thermal shipping printers.
+- **Office/address and portable Bluetooth:** unresolved pending exact phrase SERP review; may overlap with office label makers and handheld label makers.
+- No phrase-level final pass/reject decisions, volume/CPC, ASIN, Amazon fit, or editorial approval are claimed.
+
+## 4. Next exact actions
+
+1. Complete exact-phrase or tightly grouped SERP adjudication for Portable Fridges, recording for every ID: observed result intent, cluster, keep/merge/reject, reason, and evidence URL/date.
+2. Complete the same adjudication for Label Printers, prioritising carrier terms, address/office terms, and printer-vs-label-service ambiguity.
+3. Do not rerun exact deduplication for either batch unless a specific defect is found.
+4. Only after these dispositions are recorded, inspect both full inventory layers for the next genuine category gap and build the next 200-candidate batch (100 UK / 100 US).
+5. Do not modify canonical inventory, product pages, production, `main`, Amazon records, site settings, deployment, CI or publication from this research task.
+
+## 5. Change log and limits
+
+- Read-only review of the full source census and canonical inventory completed.
+- Read-only review of both candidate CSVs and Markdown evidence notes completed.
+- No CSV rows, canonical records, page files or production files changed in this QA pass.
+- This note records a provisional triage stage, not a completed final QA gate.
+- GitHub-only review cannot establish the state of any separate local workstation working tree.
