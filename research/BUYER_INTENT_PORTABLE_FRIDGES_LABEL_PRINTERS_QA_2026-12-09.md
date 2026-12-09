@@ -126,3 +126,44 @@ Selected evidence URLs:
 - No CSV rows, canonical records, page files or production files changed in this QA pass.
 - This note records a provisional triage stage, not a completed final QA gate.
 - GitHub-only review cannot establish the state of any separate local workstation working tree.
+
+
+## 6. Additional targeted SERP checks — 9 December 2026
+
+### Portable Fridges
+
+- Reversible lid: confirmed as a real configuration on UK retailer/manufacturer pages, including MyCoolman models; this validates the feature wording, not a separate query/page. See https://mymilenco.co.uk/collections/mycoolman and https://shop.granthamcaravans.co.uk/product/mycoolman-53l-dual-zone/.
+- Battery status display: evidence is mixed. Manuals show a battery-monitor/protection setting, but this is not equivalent to a clearly marketed battery-percentage display. Keep the candidate on hold and merge toward battery monitoring/protection unless product pages establish a distinct displayed state.
+- Warranty: portable fridge models exist with varying warranty periods (including 2- and 5-year examples), but generic “3 year warranty” wording is a filter/modifier, not yet a distinct buying SERP. Merge into reliability/warranty comparison pending exact results.
+- Mobile catering / market stall: targeted search did not surface a clear portable-car-fridge buying SERP. Likely commercial refrigeration or catering equipment intent; hold or reject from this portable consumer-fridge batch unless exact results show portable 12V chest fridges.
+- Price tiers: UK product/category results show compressor models around £179.99–£199 and others above £200; the under-£200/under-£300 phrases may overlap heavily. Treat thresholds as price filters until separate SERPs are demonstrated.
+- Capacity increments: 20L/25L/30L/35L/40L/45L/50L/60L/75L appear as model sizes in a shared comparison space; do not treat each increment as a separate content opportunity. Use size ranges as a comparison dimension.
+- Campervan intent: results include both built-in and portable units, including drawer refrigerators. Preserve a portable-only product boundary; “camper conversion” can be broader than portable-fridge intent.
+
+Additional evidence:
+- https://mymilenco.co.uk/collections/mycoolman
+- https://shop.granthamcaravans.co.uk/product/mycoolman-53l-dual-zone/
+- https://vanpartpicker.co.uk/best/fridges
+- https://uk.which.one/portable-fridge-freezer
+- https://www.securefixdirect.com/portable-fridge-freezers-715-c.asp
+
+### Label Printers
+
+- UK marketplace results for carrier-specific queries return the same 4x6 thermal hardware listings tagged with combinations of Royal Mail, Evri and DPD. This supports merging courier-name modifiers into one shipping-printer cluster rather than counting them as separate hardware intents. Marketplace pages are corroborative only, not authoritative demand metrics.
+- UK POS-Hardware and Zenstores explain that the common 4-inch direct-thermal format serves multiple courier labels; the US UPS support page similarly states broad 4x6 thermal-printer compatibility. These results support the same provisional merge decision.
+- Colour roll-label printing remains distinct from monochrome 4x6 shipping: current buying guides compare dedicated Epson ColorWorks and Primera inkjet roll printers separately.
+- Barcode/asset labels remain a separate potential class because durable thermal-transfer labels and short-life direct-thermal shipping labels have different media and permanence requirements.
+- No carrier-specific candidate is finally rejected solely from one result sample; final per-ID keep/merge/reject remains open.
+
+Additional evidence:
+- https://www.ebay.co.uk/shop/address-label-printer?_nkw=address+label+printer
+- https://www.pos-hardware.co.uk/pages/choose-your-label-printer
+- https://www.zenstores.com/blog/shipping-label-printers-scales-scanners-ecommerce
+- https://www.ups.com/us/en/support/shipping-support/print-shipping-labels/thermal-printing-of-labels
+- https://theprinterreview.com/buying-guides/best-color-label-printers
+
+## 7. Updated immediate QA priorities
+
+1. Portable Fridges: resolve battery-status-display, mobile-catering/market-stall and warranty terms; then exact SERP checks for high-volume generic, dual-zone, brand and power-source clusters.
+2. Label Printers: exact SERPs for address/office/continuous-roll and portable Bluetooth terms; then barcode/asset versus product-label distinctions.
+3. Keep the provisional triage note separate from final phrase-level QA. No canonical promotion or page handoff until the per-ID disposition table is complete.
