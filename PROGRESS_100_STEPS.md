@@ -1,3 +1,57 @@
+# CURRENT CONTINUATION OVERRIDE — 9 December 2026, 08:12 UTC owner instruction
+
+> This block supersedes any earlier stale “latest” counts or next-action instructions further down this file. Historical checkpoints remain for audit; do not treat them as current state.
+
+## Live branch and role split
+- Repository: `ralabsi95-spec/smartpickhub`.
+- Research branch only: `research/buyer-intent-1000-batch-01`.
+- This chat owns buyer-intent gap discovery, candidate phrase research, UK/US evidence, exact/semantic/SERP QA, and research handoff documentation.
+- A separate parallel chat is building pages. It owns page construction. Do not create, edit, overwrite, publish, or deploy pages from this research track. Do not feed unapproved candidate phrases to the page-building track as final content.
+- Before every write, fetch current branch HEAD and the target file's current blob SHA. If the parallel chat has advanced the same branch, reconcile first; never overwrite a concurrent update using stale content.
+
+## Current inventory — independently recalculated from complete live CSVs
+- Source census after Portable Fridges batch: **7,890 rows / 7,883 exact-normalized unique**.
+- Unique source phrases by market: **UK 3,538; US 4,345**.
+- Canonical inventory: **1,000 rows / 1,000 unique**, unchanged.
+- Current exact-normalized source/canonical intersection: **5**. Older handoff blocks reported 7; the live full-file comparison now returns 5. Treat 5 as the arithmetic for the live files and separately reconcile historical duplicate-decision records; never delete or silently rewrite history.
+- Combined programme inventory: **8,878 / 12,527 (70.89%)**.
+- Remaining to target: **3,649**.
+- Seven excess duplicate rows in the source index remain preserved. This is a different metric from cross-layer overlap.
+
+## Latest completed batch — Portable Fridges 01
+- Confirmed gap in both compiled layers: portable powered fridges / portable car refrigerators / camping compressor fridges. Domestic integrated/freestanding fridge-freezers already exist in the source index and are not duplicated.
+- Added **200 candidates: 100 UK + 100 US**, IDs `UK-PF-001..100`, `US-PF-001..100`.
+- CSV: `research/BUYER_INTENT_UK_US_PORTABLE_FRIDGES_BATCH_01.csv`.
+- Evidence, scope, segmentation and candidate list: `research/BUYER_INTENT_UK_US_PORTABLE_FRIDGES_BATCH_01.md`.
+- Exact-normalized QA: 200/200 unique; zero collisions against complete pre-batch source and canonical layers; zero within-batch duplicates.
+- Appended to `research/BUYER_INTENT_SOURCE_CENSUS_WORKING_INDEX_2026-12-06.csv`.
+- Batch remains research-only. Semantic near-duplicate review and phrase/cluster SERP validation are not done. No volume/CPC/difficulty, Amazon/ASIN, editorial or page approval claimed.
+
+## Rejected false-positive — Bread Makers
+- A proposed Bread Makers batch was stopped before any write.
+- Although the source index had no dedicated “bread maker” exact term, the canonical inventory already contains **33 bread-related rows**, including **30 dedicated BK records**. This is already-covered inventory, not a gap.
+- No Bread Makers CSV, note or index rows were created. Never declare a gap from the source index alone; inspect both complete layers.
+
+## Other pending work — Label Printers
+- Label Printers batch 01 already exists: 60 candidates (30 UK / 30 US), committed in `research/BUYER_INTENT_UK_US_LABEL_PRINTERS_BATCH_01.csv` and its Markdown note.
+- Exact-normalized QA passed 60/60 with zero pre-existing collisions. Semantic near-duplicate and candidate-specific SERP QA remain open, especially courier-specific terms and queries that may resolve to postage services/templates rather than printer hardware.
+- Do not rerun its exact dedupe. Do not reopen the closed 241/241 semantic-pair or 19/19 SERP-proxy reviews.
+
+## Guardrails
+- Candidate phrase counts are not equivalent to 200 distinct proven demand opportunities.
+- Do not promote to canonical inventory until the relevant semantic/SERP/editorial gates pass.
+- No production/main/site/page/deployment/Cloudflare/DNS/noindex/Amazon/CI/PR/merge changes in this research checkpoint.
+- Local workstation working-tree state is not visible from this GitHub-only workflow; do not claim it is clean.
+
+## Exact next route for the next chat
+1. Read this override and verify live HEAD plus source/canonical CSVs before any work.
+2. Run semantic clustering and selective SERP intent QA for Portable Fridges 200. Distinguish compressor refrigeration, thermoelectric electric coolers and passive insulated cool boxes; reject non-hardware or non-buying intent.
+3. Complete Label Printers 60 semantic/SERP QA without repeating exact dedupe.
+4. Reconcile the historical cross-layer overlap discrepancy (old notes: 7; current live full-file count: 5) against the historical duplicate ledger, preserving all source records.
+5. Discover the next genuinely uncovered category by checking BOTH full layers, then prepare the next **200-candidate** batch (100 UK / 100 US). Do not start another batch until QA dispositions for current batches are recorded.
+
+---
+
 # LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US food-dehydrators batch 01)
 
 **Active branch:** `research/buyer-intent-1000-batch-01`  
