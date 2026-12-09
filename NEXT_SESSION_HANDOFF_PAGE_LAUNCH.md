@@ -270,3 +270,10 @@ Worked on the existing `garment-steamers-uk-buying-guide` draft only; no new gui
 - Latest Page Launch head at this checkpoint: `4432b4ca7bb30cff97b62b45a14a979c24ffd5fe`.
 
 Remaining gates: full UK SERP review, independent spec/manual and exact bundle verification, Amazon search relevance review, isolated Astro/build/smoke/accessibility/browser/distribution QA, then owner approval. No publication, merge or production changes.
+
+## 16. Garment Steamers SERP review — 9 December 2026
+A targeted UK SERP snapshot found Which? (updated 2 Dec 2026; states 19 models tested), Good Housekeeping (15 tried-and-tested models; updated 6 Oct 2026) and Mumsnet (updated 24 Nov 2026; testing plus community recommendations) competing strongly on broad "best clothes steamers" intent. All use real-world testing or community evidence; SmartPickHub must not imitate their test scores, rankings, durability claims or "best overall" labels.
+- The draft's defensible angle remains exact-model decision guidance: tank/session duration, operating weight, suction/heated-plate trade-offs, fabric/manual checks, and SKU/bundle distinctions.
+- Both Which? and Good Housekeeping reference Philips STH5030/20 and Tefal AeroSteam DT9810; the draft Tefal SKU is DT9814G0. Never transfer test results across model codes without exact-variant evidence.
+- Other non-testing/fact-led competitor pages exist, but their presence does not establish a ranking opportunity. Full query-by-query first-page SERP review and intent-gap validation remain open.
+- Detailed sources and interpretation are in `PAGE_AUDIT_GARMENT_STEAMERS_UK_2026-12-09.md`.
