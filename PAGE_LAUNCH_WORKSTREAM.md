@@ -223,3 +223,43 @@ Update this file with the exact page slug(s), product models checked, sources an
 - No isolated checkout/runtime is available through the current execution path; therefore no dependency install, Astro check/build, smoke, accessibility, browser render or distribution run was claimed.
 - No catalogue changes, page-status changes, PR, merge, publication, deployment, Cloudflare, DNS, Search Console or production action. Research branch untouched.
 - Next action: create/use an isolated Page Launch checkout or a page-only CI workflow that excludes the keyword-generation step; run safe catalogue validation and Astro check, then controlled preview build + smoke/accessibility/browser/distribution QA. Keep all five current draft guides as drafts pending evidence and owner approval.
+
+
+## Isolated technical QA completed — 9 December 2026 — isolated Page Launch CI completion (12:33–12:35 UTC)
+
+### Branches at final verification
+- Page Launch: 492946abee0a670a49aedcdf1f7081f80785143b.
+- Research: 77b565bf29edb911f0eb22df1559355f4397d71c (SHA only; no Research files opened or changed).
+- main: df225f2baed8cb71a6929d983eb2b4a21d20d12d.
+
+### CI path and source fixes
+- Added `.github/workflows/page-launch-qa.yml`, an isolated workflow triggered only by Page Launch source/build changes. It deliberately excludes `npm run keywords` and does not deploy.
+- Fixed `src/pages/guides/[slug].astro`: optional `section.points` type narrowing now passes Astro check; preview/production environment detection is scoped inside `getStaticPaths`, avoiding the build-time `isPreviewBuild is not defined` error.
+- Fixed `src/pages/about.astro`: now uses the shared Layout with title, description and canonical, restoring language/SEO/preview noindex metadata.
+- Updated `src/styles/global.css`: inline article links are underlined to meet the non-colour link distinction check; mobile header/navigation clipping rules prevent horizontal page overflow while preserving the horizontally scrollable nav.
+
+### Latest successful run
+- Workflow run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48302858734
+- Commit: `492946abee0a670a49aedcdf1f7081f80785143b`.
+- `npm ci`: passed; 0 vulnerabilities reported by npm install.
+- `npm run check`: passed; 0 errors, 0 warnings, 1 hint (unused `REQUIRED` constant in `scripts/import-products.mjs`).
+- Product intake self-test and integration test: passed; integration test confirms unchanged catalogue hash.
+- Catalogue validation: passed — 32 guides, 125 products, 125 US and 125 UK affiliate destination checks. Image audit: 0 approved product images, 125 products without images, 70 identical US/UK search phrases flagged for regional review.
+- Preview build: passed; generated 38 HTML pages including 32 guide routes. Distribution validation: passed; 25 approved guides, RSS 2.0, original vertical covers and social snippets.
+- Preview smoke: passed across 38 HTML pages; robots/indexing policy, robots.txt, host-matched sitemap/canonicals, internal links, guide JSON-LD and Amazon US/UK destinations verified.
+- Responsive browser smoke: passed 6 routes × 2 viewports (390×844 mobile and 1440×900 desktop). Checks include no page-level horizontal overflow, preview noindex, language/title, early CTA position, lower CTA order and affiliate rel attributes. Full-page screenshots were uploaded as the `smartpickhub-page-launch-qa` artifact in the workflow run.
+- axe-core: passed 36 routes, 0 violations. There are 34 incomplete checks, mainly `color-contrast` where axe cannot calculate contrast over CSS gradients. These require human/manual contrast review; do not claim they were all resolved.
+- Production-mode build: passed in the isolated runner only (no deployment). Eligibility assertion confirmed 25 approved guides emitted and all 7 drafts excluded; sample page uses index/follow metadata. Production smoke passed across 31 HTML pages, including 25 guide routes.
+- Consolidated report: `core-passed-comprehensive-audit-deferred`; 32 guides / 125 products; 36 axe routes; Lighthouse pages 0; npmAudit report null. Lighthouse was not run.
+
+### Remaining QA and publication gates
+- Review the responsive screenshots visually (desktop and mobile) before claiming visual QA complete.
+- Manually inspect the 34 axe incomplete contrast checks, especially gradient-backed components; axe recorded zero actual violations.
+- Lighthouse/performance testing is not run in this workflow.
+- 70 identical US/UK search phrases are flagged by image audit for regional review; review before approving affected product records.
+- Product image audit remains 0 approved product images / 125 without image records. Do not treat generated editorial guide covers as product photos.
+- Tyre Inflators evidence gaps remain: Ring RTC1600 electrical conflict and Halfords 514374 incomplete exact-SKU technical data. Keep all five current drafts in Draft state.
+- No catalogue records changed in this QA sequence. No PR, merge, publication, production deploy, Cloudflare/DNS/Search Console action. Research untouched.
+
+### Next action
+Review the uploaded responsive screenshots and perform manual contrast review. Then close the remaining content-evidence gates (especially Tyre Inflators exact-model evidence and regional search-phrase flags) before owner review. No further workflow reruns unless source changes warrant them.
