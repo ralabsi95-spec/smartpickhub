@@ -111,6 +111,18 @@ jobs:
                   robots: document.querySelector('meta[name="robots"]')?.content ?? '',
                   width: document.documentElement.scrollWidth,
                   viewport: document.documentElement.clientWidth,
+                  layoutMetrics: (() => {
+                    const nav = document.querySelector('nav[aria-label="Main navigation"]');
+                    const header = document.querySelector('.site-header');
+                    const container = document.querySelector('.site-header .container');
+                    const metrics = (el) => {
+                      if (!el) return null;
+                      const r = el.getBoundingClientRect();
+                      const cs = getComputedStyle(el);
+                      return { left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), scrollWidth: el.scrollWidth, clientWidth: el.clientWidth, minWidth: cs.minWidth, maxWidth: cs.maxWidth, overflowX: cs.overflowX, overflowY: cs.overflowY, flex: cs.flex };
+                    };
+                    return { header: metrics(header), container: metrics(container), nav: metrics(nav) };
+                  })(),
                   offenders: [...document.body.querySelectorAll('*')]
                     .filter((el) => !el.closest('.table-wrap'))
                     .map((el) => {
@@ -124,7 +136,7 @@ jobs:
               });
               if (!result.title || result.lang !== 'en') failures.push(`${route} ${viewport.name}: missing title/lang`);
               if (!result.robots.includes('noindex')) failures.push(`${route} ${viewport.name}: preview noindex missing`);
-              if (result.width > result.viewport + 1) failures.push(`${route} ${viewport.name}: horizontal overflow ${result.width}>${result.viewport}; offenders=${JSON.stringify(result.offenders)}`);
+              if (result.width > result.viewport + 1) failures.push(`${route} ${viewport.name}: horizontal overflow ${result.width}>${result.viewport}; metrics=${JSON.stringify(result.layoutMetrics)}; offenders=${JSON.stringify(result.offenders)}`);
               if (result.cards.some((card) => !card.headingImmediatelyBeforeEarly || !card.lowerAfterContext || !card.affiliateRelValid || !card.buttonsVisible)) failures.push(`${route} ${viewport.name}: product CTA structure/visibility check failed`);
               const file = route === '/' ? 'home' : route.split('/').filter(Boolean).at(-1);
               await page.screenshot({ path: `test-reports/responsive/${file}-${viewport.name}.png`, fullPage: true });
