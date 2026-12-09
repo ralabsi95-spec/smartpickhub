@@ -16,12 +16,11 @@ type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number]
   };
 };
 
-const deploymentEnv = process.env.DEPLOYMENT_ENV;
-const isPreviewBuild = deploymentEnv
-  ? deploymentEnv !== 'production'
-  : process.env.CF_PAGES_BRANCH !== 'main';
-
 export function getStaticPaths() {
+  const deploymentEnv = process.env.DEPLOYMENT_ENV;
+  const isPreviewBuild = deploymentEnv
+    ? deploymentEnv !== 'production'
+    : process.env.CF_PAGES_BRANCH !== 'main';
   const guides = data.guides ?? [];
   // Preview keeps every draft directly reviewable; production emits only approved routes.
   const distributableGuides = isPreviewBuild
