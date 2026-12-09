@@ -130,3 +130,9 @@ A programmatic read-back from the page branch was parsed and checked after the t
 - All four availability notes carry the 9 December 2026 review marker.
 - The template contains exactly two `buildAffiliateUrl(...)` render expressions (one UK and one US within the single remaining affiliate action group), no longer contains `early-product-actions`, and declares `ItemListUnordered`.
 - Result: these targeted static assertions passed. This is not a substitute for Astro compilation, generated HTML, browser QA or the project-native validation report.
+
+## 13. Conversion-placement decision correction — 9 December 2026
+The earlier removal of the upper marketplace CTA block was reversed after reviewing the original conversion rationale with the project owner. The two CTA placements are intentional, not accidental duplication:
+- Early CTA: gives visitors a purchase/search route before they have to read the full guide, reducing the chance they leave without reaching a buying action.
+- Lower CTA: provides a second purchase/search route after the visitor has reviewed specifications and comparison context.
+Both placements are retained. Do not remove either placement as a cleanup or deduplication task. They are separate conversion touchpoints in the intended page journey. The product-card explanatory note must continue to clarify that Amazon links are marketplace search links, not verified direct product listings.
