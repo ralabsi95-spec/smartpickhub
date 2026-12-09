@@ -114,3 +114,12 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Moved the upper `early-product-actions` group directly below each product heading, ahead of the image and detailed content. The lower affiliate CTA remains at the end of the product details.
 - Future QA should verify placement/order, not merely count CTA groups.
 - Latest template commit: `945e772492dd7116a12472a72415599e255719e1`.
+
+## QA checkpoint — 9 December 2026
+- Current Page Launch head after documentation: `bb923b72f4fcf1d6ba4bf07af804bd78b38284d5`.
+- Research branch latest SHA observed only: `c72c36b655bb266c7309e939a5fb1c95c932eba7`; no research content accessed or changed.
+- Catalogue read-back: 32 guides / 125 products; 25 approved+published, 7 drafts. Sewing Machines remains draft with four products.
+- Source assertions pass: upper CTA is immediately after product heading and before image/details; lower CTA follows the marketplace-search explanation; four affiliate URL expressions and four sponsored/nofollow attributes; preview Layout sets noindex/nofollow; mobile CTA buttons are full-width.
+- Runtime QA remains NOT RUN: no dependency install, Astro check/build, smoke, accessibility, rendered browser inspection, or distribution check. GitHub reports no push workflow runs for this head. Local checkout attempt was blocked by unavailable DNS/network to github.com.
+- No production, deployment, Cloudflare, DNS, Search Console or Research-branch changes were made.
+- Next: execute the safe validation/check/build/browser sequence in an approved isolated runtime, inspect generator/postbuild side effects first, then retain draft status until final SERP, availability and owner approval.
