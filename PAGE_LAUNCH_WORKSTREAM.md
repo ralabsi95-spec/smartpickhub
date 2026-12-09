@@ -123,3 +123,12 @@ Update this file with the exact page slug(s), product models checked, sources an
 - Runtime QA remains NOT RUN: no dependency install, Astro check/build, smoke, accessibility, rendered browser inspection, or distribution check. GitHub reports no push workflow runs for this head. Local checkout attempt was blocked by unavailable DNS/network to github.com.
 - No production, deployment, Cloudflare, DNS, Search Console or Research-branch changes were made.
 - Next: execute the safe validation/check/build/browser sequence in an approved isolated runtime, inspect generator/postbuild side effects first, then retain draft status until final SERP, availability and owner approval.
+
+## Garment Steamers draft advancement — 9 December 2026
+- Advanced existing `garment-steamers-uk-buying-guide` only; no new keyword research or guide record.
+- Added availability evidence notes for 3 products, with dated exact-model retailer observations and clear caveats about conflicting/volatile stock and checkout confirmation.
+- Added 4 substantive decision sections and retained the existing 6-item buying checklist.
+- Created `PAGE_AUDIT_GARMENT_STEAMERS_UK_2026-12-09.md`.
+- Read-back confirmed 3/3 products have availability notes; 6 checklist items; 4 decision sections; guide remains Draft.
+- Latest head: `4432b4ca7bb30cff97b62b45a14a979c24ffd5fe`.
+- Remaining: UK SERP and exact SKU/bundle verification; isolated technical QA and owner approval. No production or Research branch changes.
