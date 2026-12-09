@@ -267,3 +267,46 @@ The following disposition map covers the remaining 140 IDs (UK-PF-031–100 and 
 ### Immediate next task
 
 Perform exact SERP checks on the HOLD IDs and the highest-value core clusters, recording market, query, date, result-page composition, dominant product type, overlap with sibling queries, decision and evidence URL. Then prepare a final deduplicated cluster register for Portable Fridges. Label Printers' all-60 provisional map is already in section 8; its unresolved office/address, portable Bluetooth and product-label branches should receive the next exact SERP pass.
+
+
+## 10. Targeted SERP follow-up — HOLD branch adjudication, 9 December 2026
+
+### Portable Fridges
+
+| Candidate branch | Targeted result | Disposition |
+|---|---|---|
+| UK-PF-017 / US-PF-017 truck cab / semi truck | US SERPs surface dedicated truck-driver 12V refrigerator guides and cab-fit recommendations. This is more specific than generic road-trip intent. | **KEEP as a distinct audience cluster for further review**, but verify UK demand separately; do not merge blindly into car/camping. |
+| UK-PF-018–019 / US-PF-018–019 boat / marine | UK marine guide includes portable compressor chest units alongside built-in galley, drawer and fixed 12/24V models. | **KEEP marine portable as a possible distinct cluster**, with strict exclusion of fixed built-in/drawer units. Exact queries must establish portable-only SERPs. |
+| UK-PF-020 / US-PF-020 fishing trips | Search evidence is not sufficiently clear whether this is a portable food/drink fridge, bait fridge, or general cooler intent. | **HOLD** pending exact query-level SERP. |
+| UK-PF-078 / US-PF-078 outdoor events; UK-PF-079 / US-PF-079 market stall/tailgating | Outdoor events/tailgating overlaps portable event/camping cooler use; market-stall SERP evidence is weak and may imply commercial catering refrigeration. | **MERGE outdoor events/tailgating provisionally** with general portable use; **HOLD market-stall/mobile catering** until consumer portable product intent is clear. |
+| UK-PF-080 / US-PF-080 mobile catering | No convincing consumer portable car-fridge SERP established in targeted review. | **HOLD / likely reject from consumer portable fridge batch** if exact SERPs remain commercial catering equipment. |
+| UK-PF-081–086 / US-PF-081–086 brands | UK Coast & Fell and US portablefridgeguide show brand/model families (Alpicool, Dometic, EcoFlow, ICECO, Anker etc.) compared inside general portable-fridge guides. | **MERGE brand modifiers into product comparison** unless a current, regionally available brand-specific SERP consistently differs. Do not create brand pages from brand strings alone. |
+| UK-PF-095 / US-PF-095 battery status display | Targeted sources support low-voltage protection and battery monitoring, but did not prove a distinct visible battery-percentage display as a common product attribute. | **HOLD; likely merge/reject wording** unless a model-specific display feature and exact SERP are verified. Do not confuse battery protection/cut-off with state-of-charge display. |
+
+Evidence:
+- UK boat fridge guide explicitly separates portable CFX5 units from built-in, top-loading and drawer marine fridges: https://www.cooltechleisure.co.uk/blog/boat-fridge
+- US truck-driver portable fridge guides focus on 12V compressor units and sleeper-cab fit: https://www.minormania.com/best-portable-refrigerators-for-trucks/ and https://bunkledger.com/guides/best-12v-fridges-for-truckers/
+- UK portable fridge guide compares Alpicool, Dometic and Igloo in a common buying task: https://coastandfell.co.uk/gear/camping-gear/best-portable-camping-fridge-uk-2026/
+- US portable fridge comparison spans Dometic, Anker, BougeRV, ICECO, EcoFlow and other models in one comparison: https://portablefridgeguide.com/fridges/
+
+### Label Printers
+
+| Candidate branch | Targeted result | Disposition |
+|---|---|---|
+| UK-LP-016–020 / US-LP-016–020 address/office/continuous rolls/two-colour | UK results distinguish Brother QL / DYMO desktop thermal roll printers (addresses, file and shipping labels) from handheld P-touch/DYMO tape label makers (shelves, cables, bins). QL-800 two-colour is a feature variant within the desktop family. | **SPLIT into two product classes:** (A) desktop address/office roll-label printers; (B) handheld tape label makers. Keep continuous roll, wide address, Brother QL alternatives and two-colour as comparison modifiers within A unless exact SERPs split. |
+| UK-LP-021 / US-LP-021 portable Bluetooth product printer | Search results include Bluetooth 4x6 shipping devices as well as small Bluetooth tape label makers. | **HOLD / disambiguate by media and width.** 4x6 Bluetooth shipping hardware merges with shipping printer; handheld tape device belongs to label-maker class; portable product-label roll printer may be separate only if its SERP and media type support it. |
+| UK-LP-022–024 / US-LP-022–024 retail price tags, small business product labels, waterproof | Results span desktop roll printers, thermal-transfer industrial labels, colour inkjet product printers and sometimes label stock/services. | **SPLIT by print technology/use:** price tags can belong to office/retail desktop rolls or industrial; waterproof durable labels lean thermal-transfer/media; branded colour packaging belongs to colour roll printer class. Exact phrase SERPs still needed. |
+| UK-LP-025–028 / US-LP-025–028 colour inkjet/Epson ColorWorks/colour bottle/food packaging | Dedicated Epson ColorWorks and Primera roll printers have distinct product pages and buying guides; colour bottle/food packaging are applications of this hardware class. | **KEEP colour product-label printer class**; merge bottle/food packaging as use-case modifiers unless SERP split. |
+| UK-LP-011–015 / US-LP-011–015 barcode/inventory/thermal transfer/asset/warehouse | Technical sources distinguish direct thermal short-life shipping labels from durable thermal-transfer asset, product and industrial labels. | **KEEP durable barcode/asset/warehouse class**, but split high-volume industrial equipment only if SERP/product range shows a genuinely different buyer task. |
+
+Evidence:
+- UK office label maker guide distinguishes handheld tape makers, Bluetooth tape makers, desktop thermal rolls and sheet labels: https://officesps.com/guides/label-maker-guide/
+- UK address printer guide compares Brother QL and DYMO desktop devices and explicitly distinguishes 4x6 shipping: https://everydayofficekit.co.uk/shipping-label-printers/best-address-label-printers-for-envelopes/
+- Brother UK confirms QL devices for address labels and continuous rolls, with black/red on QL-800 series: https://www.brother.co.uk/-/media/product-downloads/uk/brother-supplies-guide.pdf
+- Dedicated colour product-label printer comparison: https://theprinterreview.com/buying-guides/best-color-label-printers and https://www.primera.com/equipment/label-printers.html
+
+### Updated next decision gate
+
+- Portable Fridges: candidate map complete; the highest-priority unresolved groups are marine portable vs fixed, fishing-trip intent, commercial/mobile catering, battery-status display and brand modifiers. Truck-cab intent is supported as a distinct audience in US results; verify UK independently.
+- Label Printers: semantic map complete; office/address roll printers and handheld tape label makers are now separate product classes. Bluetooth candidate UK/US-LP-021 must be assigned by media format and width. Product-label phrases need exact SERP split by durable thermal-transfer vs colour inkjet roll hardware.
+- Do not create new pages or promote canonical records from this research note. Complete exact SERP overlap checks and final per-ID Keep/Merge/Reject table first.
