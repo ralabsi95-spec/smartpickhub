@@ -1,0 +1,71 @@
+# SmartPickHub — Parallel Page Launch Workstream
+**Prepared:** 9 December 2026  
+**Repository:** https://github.com/ralabsi95-spec/smartpickhub  
+**Work branch:** `launch/page-pipeline-parallel-20261209`  
+**Base research branch:** `research/buyer-intent-1000-batch-01`  
+**Base commit:** `5f52efc696646e398d1a77b826ef95bbb9805bde`
+
+## Owner-approved strategy
+The owner approved a parallel workflow: continue buyer-intent inventory research toward **12,527 exact-normalized unique phrases** while independently preparing high-quality guide/product pages. Publish only completed batches that pass quality gates; do not wait for all keyword research or for Google to index a prior batch before preparing the next. Continue refinement and Search Console monitoring while Google crawls. A future .com migration is deferred until the current site and migration plan are ready.
+
+## Parallel ownership and branch isolation
+- Research conversation continues exclusively on `research/buyer-intent-1000-batch-01` and owns phrase discovery, evidence, deduplication, source index and research continuity.
+- This workstream uses `launch/page-pipeline-parallel-20261209`, created from the live research HEAD observed at the time above. Do not commit page work to the research branch while the other conversation is active.
+- Re-fetch both branch heads before any future integration. Do not merge, rebase, cherry-pick, deploy, publish or alter `main` without explicit owner approval.
+- Do not modify the live website, Cloudflare, DNS, domain settings, Search Console, Amazon Associates configuration or production branch.
+
+## Verified starting baseline from the live research branch
+- `src/data/products.json`: **32 guide records / 125 product records** on this research branch.
+- Guide status: **25 published + editorially approved**, **7 drafts**.
+- Production baseline is separately recorded as **25 guides / 100 products**; do not treat the research branch's 125 records as already published.
+- Production route generation in `src/pages/guides/[slug].astro` filters production output to guides where `publicationStatus === 'published'` AND `editorialStatus === 'Approved for publication'`. Preview builds include drafts for review.
+- This is a guide-led catalogue: product records are presented inside guide pages. Do not assume there is currently a separate standalone URL for every individual product.
+- `package.json` scripts include `check`, `build`, `validate`, `smoke`, `accessibility`, `audit-report`, `import:dry-run`, and import self/integration tests. Respect the repository's existing validation and image-generation side effects before running builds.
+
+## Verified research inventory baseline at base commit
+From the latest census checkpoint recorded on the base branch:
+- Source working index: **7,630 rows / 7,623 exact-normalized unique** (UK 3,408; US 4,215).
+- Separate canonical inventory: **1,000 unique**.
+- Exact source/canonical overlap: **7**.
+- Combined unique candidate inventory: **8,616 / 12,527 (68.78%)**, **3,911 remaining**.
+- These are research-candidate inventory counts, not page-ready phrase counts. Reconcile against the live source branch before using them in later reporting.
+
+## Page work rules
+1. Treat phrase counts as opportunity inputs, not a one-phrase/one-page rule. Group phrases by genuinely shared search intent; split distinct product types, markets, compatibility requirements and buyer tasks where needed.
+2. Prioritise existing draft guides and page-ready clusters with documented product/manufacturer evidence. Avoid reworking the 25 already-approved guides unless a specific defect is demonstrated.
+3. Each guide must have a distinct purpose, useful comparison, original explanatory value, clear audience and decision criteria. Avoid thin, near-duplicate, templated doorway pages.
+4. Product facts must be verified against exact manufacturer model/SKU documentation and, where relevant, current retailer/Amazon listing. Never invent ASINs, live prices, ratings, reviews, availability, warranty or included accessories.
+5. Keep claims proportionate to evidence. No hands-on testing claims unless actual tests exist. Distinguish manufacturer specifications from editorial analysis.
+6. Maintain UK and US regional distinctions where material: voltage, plug, model suffix, warranty, accessories, retailer availability, product names and marketplace destination.
+7. Keep every not-yet-approved guide as `draft` and with an explicit non-approved editorial status. Never mark it published/approved automatically.
+8. Before a page is eligible for publication, require: intent/cluster fit; source-backed product facts; current availability/retailer checks; original useful content; unique title/description/canonical; internal links; image rights/alt text; structured-data correctness; mobile/accessibility review; noindex/robots/canonical/sitemap checks; build and distribution QA.
+9. A completed editorial draft is not publication approval. The owner retains final approval.
+10. Record rejected or deferred page candidates and the reason so the work is not repeated.
+
+## Release cadence
+- Prepare a small first batch of **3–5 genuinely distinct, fully evidenced guide pages** on this branch.
+- Complete page QA and report pass/fail by gate; do not publish or merge automatically.
+- Once owner approves a batch, publish it on the current canonical domain in a controlled release; monitor crawl/index status and server/rendering health while the next batch is prepared.
+- Expand cadence only when quality and indexing telemetry support it. A large sitemap or URL count is not itself evidence of indexing readiness.
+- Do not switch to .com as an indexing workaround. Plan a single technically correct domain migration later (301 redirects, canonicals, internal links, sitemap, Search Console property and migration monitoring).
+
+## First page-work candidate
+Start with the existing draft **Sewing Machines UK** (`sewing-machines-uk-buying-guide`) because the catalogue already contains a complete four-model comparison and the project has a documented sewing-machine research history. First task is an evidence and page-readiness audit, not publication:
+- verify each exact model and key specification against official manufacturer sources;
+- check current UK product/retailer availability and exact bundle details;
+- inspect relevant UK SERP intent and whether the current comparison angle is distinct/useful;
+- review page copy, internal links, metadata, images and schema;
+- record every correction and unresolved issue;
+- preserve `publicationStatus: draft` until the owner explicitly approves.
+
+If the page fails a material evidence or intent gate, do not force it through; select the next best pre-existing draft and record why.
+
+## Required closeout for every page batch
+Update this file with the exact page slug(s), product models checked, sources and access dates, corrections, unresolved facts, QA commands actually run and results, publication state, files changed, commit SHA and next action. Do not update shared research continuity files from this isolated branch while the research conversation is active. Provide a handoff note for later integration only after both branch heads are rechecked.
+
+## Current status
+- Work branch created successfully from the live research HEAD above.
+- No page content changed yet.
+- No tests/builds run.
+- No publication, deployment, PR, merge, production, Cloudflare, DNS, domain or Search Console changes.
+- Next action: audit the Sewing Machines UK draft against current official UK manufacturer sources and search intent, then implement only evidence-backed corrections while retaining draft status.
