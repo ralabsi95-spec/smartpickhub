@@ -4074,3 +4074,20 @@ Five exact candidate queries were examined:
 **Quality boundary:** this is a 5-query probe, not a complete Google top-10 capture. Only the number of relevant results actually visible in the returned search set is recorded; rank positions are not inferred. The CSV explicitly leaves `final_serp_qa` PENDING for every row. No register dispositions, canonical inventory rows, page content or production assets were changed.
 
 Next: extend the same evidence format across remaining cluster siblings, prioritising Label Printer 4×6/carrier variants and Portable Fridge compressor/electric-coolbox, marine, battery and dual-zone queries. Do not mark a phrase SERP-final until the query-level organic result set and representative overlap have been captured.
+
+
+# SERP PROBE CHECKPOINT 2 — 9 December 2026 (continued)
+
+Three additional query-level probes were appended to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`:
+
+- **US-LP-001 — best 4x6 thermal shipping label printer US:** five shipping-focused result pages compare 4x6 direct-thermal devices. Connectivity, carrier workflow and price are modifiers; 2-inch label makers appear as a separate adjacent form factor. This supports the shipping cluster representative, not individual carrier pages.
+- **UK-LP-029 — best industrial thermal transfer label printer UK:** specialist UK catalogue evidence shows Zebra ZT231 and Bixolon XT5-40N industrial thermal-transfer devices alongside desktop thermal-transfer and mobile units. This supports an industrial/B2B device-class boundary versus consumer 4x6 shipping printers. Still compare directly with UK-LP-013 (thermal-transfer barcode) and UK-LP-015 (warehouse inventory) before routing.
+- **UK-LP-025 — best colour inkjet label printer for products UK:** specialist UK listings show Epson ColorWorks compact and industrial colour inkjet devices, materially different from monochrome direct-thermal shipping. Compare against UK-LP-026 (Epson ColorWorks), UK-LP-027 (bottle labels) and UK-LP-028 (food packaging) to avoid creating brand/use-case duplicates.
+
+**Evidence boundary:** these are search-result probes, not full Google organic top-10 captures. The US shipping probe returned five relevant pages; the two UK probes rely primarily on specialist retailer catalogue/category pages rather than a clean editorial result set. No ranks were inferred. All three rows remain `final_serp_qa=PENDING`; the provisional decision register was not changed.
+
+## Next execution slice
+1. Continue the same evidence capture with the paired comparisons: UK-LP-013 vs UK-LP-029 vs UK-LP-015; UK-LP-025 vs UK-LP-026/027/028; and US counterparts for the same device classes.
+2. Prioritise remaining Portable Fridges boundary probes: UK/US electric coolbox vs compressor, marine portable vs fixed marine appliance, dual-zone/battery feature modifiers.
+3. Keep exact SERP status PENDING until actual query result sets and representative overlap are captured. Do not treat retailer inventory pages as proof of consumer editorial intent.
+4. No new category batch, Amazon fit audit, canonical edit, page edit or production change has been performed or authorised.
