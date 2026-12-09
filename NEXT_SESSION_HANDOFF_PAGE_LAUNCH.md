@@ -435,3 +435,46 @@ Current branch heads were rechecked against the preceding checkpoint and were un
 
 ### Next exact action
 Obtain an isolated Page Launch checkout or a page-only CI path without keyword generation. Run npm run validate and npm run check first; then a controlled preview build, smoke, accessibility and desktop/mobile browser QA. Verify draft exclusion from production and preview noindex,nofollow. Do not approve or publish any draft without owner approval.
+
+
+## 13. Isolated Page Launch QA results and next handoff — 9 December 2026 — isolated Page Launch CI completion (12:33–12:35 UTC)
+
+### Verified refs
+- Page Launch: `492946abee0a670a49aedcdf1f7081f80785143b`.
+- Research: `77b565bf29edb911f0eb22df1559355f4397d71c` (SHA only; untouched).
+- main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+
+### Successful workflow
+- Isolated workflow: `.github/workflows/page-launch-qa.yml`.
+- Run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48302858734
+- Status: **success**.
+- QA artifact: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48302858734/artifacts/16285251005 (contains QA reports and 12 responsive screenshots for homepage + five current draft guides at mobile and desktop sizes).
+
+### Confirmed tests
+1. `npm ci` passed; npm reported 0 vulnerabilities.
+2. Astro check passed: 0 errors, 0 warnings, 1 hint (unused `REQUIRED` constant in `scripts/import-products.mjs`).
+3. Product intake self-test and end-to-end integration test passed; catalogue hash unchanged.
+4. Catalogue validation passed: 32 guides / 125 products; 125 US and 125 UK affiliate destination checks.
+5. Preview build passed; 38 HTML pages, 32 guide routes.
+6. Distribution checks passed: RSS 2.0, 25 approved guides, original vertical covers, matching social snippets.
+7. Preview smoke passed: robots/noindex policy, robots.txt, host-matched sitemap/canonicals, internal links, JSON-LD and Amazon destinations.
+8. Responsive smoke passed: 6 routes × 2 viewports; no page-level horizontal overflow; preview noindex and CTA ordering/rel checks passed.
+9. axe-core passed: 36 routes, 0 violations. 34 incomplete checks remain for human contrast review where gradients prevent automatic contrast calculation.
+10. Production-mode build (runner only, no deployment) passed. Exactly 25 approved guides emitted; all 7 drafts excluded; index/follow confirmed. Production smoke passed on 31 HTML pages, including 25 guide routes.
+
+### Fixes made
+- `[slug].astro`: optional points narrowing and `getStaticPaths` preview/production environment scope.
+- `about.astro`: shared Layout restored title, language, canonical, SEO and preview noindex metadata.
+- `global.css`: underlined article links and constrained mobile nav/page overflow.
+- Added isolated Page Launch workflow; it omits the research keyword-generation step and never deploys.
+
+### Outstanding — do not call the pages publication-ready yet
+- Manually review the 12 responsive screenshots in the linked Actions artifact.
+- Review 34 axe incomplete color-contrast nodes manually; zero automated violations does not prove every gradient contrast is sufficient.
+- Lighthouse/performance audit not run (0 pages).
+- Image audit flags 70 identical US/UK search phrases for regional review; 0 approved product images and 125 products without product-image records. Editorial cover art is not a product image.
+- Tyre Inflators remains Draft: Ring RTC1600 12V/120W/10A vs official PDF 7.4V/74W conflict unresolved; Halfords 514374 exact-SKU electrical/pressure/airflow/hose/duty-cycle data still unavailable. Do not borrow from 239066 or 514342.
+- All five current page-workstream guides remain Draft; no owner approval or production action occurred.
+
+### Exact next step
+Open the Actions artifact and inspect the responsive screenshots; then manually review contrast. Only after those checks should the remaining content evidence and owner approval gates be reconsidered. Do not rerun CI absent a source change.
