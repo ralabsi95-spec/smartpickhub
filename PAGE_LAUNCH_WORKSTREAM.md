@@ -63,6 +63,11 @@ If the page fails a material evidence or intent gate, do not force it through; s
 ## Required closeout for every page batch
 Update this file with the exact page slug(s), product models checked, sources and access dates, corrections, unresolved facts, QA commands actually run and results, publication state, files changed, commit SHA and next action. Do not update shared research continuity files from this isolated branch while the research conversation is active. Provide a handoff note for later integration only after both branch heads are rechecked.
 
+## Next-session handoff
+- Read `NEXT_SESSION_HANDOFF_PAGE_LAUNCH.md` first at the start of every continuation. It defines the strict separation from the research conversation, exact branch ownership, verified checkpoints, completed work, QA truth and next actions.
+- This page-launch branch must never edit or commit to `research/buyer-intent-1000-batch-01`; the other conversation owns research and phrase inventory.
+- Handoff document created in commit `d9ba1de37b6fd174541400d46dbcab815213799a`.
+
 ## Current status — 9 December 2026
 - Work branch created successfully from research HEAD `5f52efc696646e398d1a77b826ef95bbb9805bde`.
 - First page worked on: `sewing-machines-uk-buying-guide`.
@@ -70,6 +75,6 @@ Update this file with the exact page slug(s), product models checked, sources an
 - `src/pages/guides/[slug].astro` renders optional decision sections and exposes the modified date; the new type makes optional fields explicit.
 - Audit report: `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md`.
 - Catalogue remains **32 guides / 125 product records**; **25 published/approved + 7 drafts**. Sewing Machines remains draft and is not approved.
-- Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. Latest verified workstream commit before this closeout: `68eceb22bcada6b5feca7df0dcaf9478f61d5286`. No Astro build, type check, smoke, accessibility or browser render has been run.
+- Catalogue JSON parsed successfully during the edit and target guide/four product records were verified. Latest verified page-code commit before handoff documentation: `68eceb22bcada6b5feca7df0dcaf9478f61d5286`. No Astro build, type check, smoke, accessibility or browser render has been run.
 - No publication, deployment, PR, merge, production, Cloudflare, DNS, domain or Search Console changes.
 - Next: resolve Singer M2105 and Janome 725S availability risk, recheck exact seller/bundle details, then run project-native build and visual QA before owner review.
