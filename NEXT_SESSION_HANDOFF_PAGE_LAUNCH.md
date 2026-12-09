@@ -521,3 +521,13 @@ An earlier handoff incorrectly referenced artifact ID 16285251005. The actual fi
 
 ### Exact next step
 Ask owner approval for the two contrast colour adjustments before touching site styling. After approval, apply only the approved palette changes and rerun the isolated Page Launch workflow; then run Lighthouse. Separately review the 70 regional phrase flags and close Tyre Inflators exact-model evidence. Keep all five guides Draft and do not publish/merge without explicit approval.
+
+
+## Regional search-phrase flag review — 9 December 2026
+- Reviewed all 70 exact-equality flags (`us_identifier === uk_identifier`) across 19 guide clusters in `src/data/products.json`, the image-audit implementation and the affiliate URL builder.
+- These are not 70 broken links: the same phrase is sent to Amazon.com with `smartpickh0bc-20` for US and Amazon.co.uk with `smartpickhubu-21` for UK. Catalogue validation already passes 125 US and 125 UK URL-construction checks. Those checks do not prove exact SKU availability or regional product equivalence.
+- For identical global models, a shared model search phrase can be appropriate; do not force different terms simply to clear the flag. Keep the flag informational/manual review rather than a blocker.
+- Priority exact-model review examples include generic Nest Cam naming, Anker Prime 27,650mAh/250W without an exact model code, eero Pro 7, Apple Watch model families, Garmin Forerunner 265, UGREEN charger SKUs 40749/35539, Oral-B bundle variants, Dell regional monitor suffixes and Epson/XGIMI regional projector naming.
+- No ASINs, direct product links, prices, ratings, availability or SKU equivalence were invented. No catalogue or script changes made.
+- Full findings and group counts: `REGIONAL_SEARCH_PHRASE_REVIEW_2026-12-09.md`.
+- Next: verify the priority market-sensitive examples against manufacturer evidence and exact regional Amazon search results; close each with a reason. Keep all current drafts unpublished.
