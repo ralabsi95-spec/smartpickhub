@@ -120,3 +120,13 @@ These are source edits only. No rendered-browser verification has yet been perfo
 
 ## 11. Updated next action
 Perform a controlled project-runtime validation of the edited template and guide, including a rendered-page check of the single affiliate-link block and unordered JSON-LD. Then complete the remaining seller/model/bundle and SERP gates. Keep the guide as draft until owner approval.
+
+
+## 12. Static verification after follow-up edits
+A programmatic read-back from the page branch was parsed and checked after the three content/template commits:
+- 32 guide records and 125 product records remain.
+- 25 guides remain published + editorially approved; 7 remain drafts.
+- Sewing Machines remains draft, with the same four model records and non-approved editorial status.
+- All four availability notes carry the 9 December 2026 review marker.
+- The template contains exactly two `buildAffiliateUrl(...)` render expressions (one UK and one US within the single remaining affiliate action group), no longer contains `early-product-actions`, and declares `ItemListUnordered`.
+- Result: these targeted static assertions passed. This is not a substitute for Astro compilation, generated HTML, browser QA or the project-native validation report.
