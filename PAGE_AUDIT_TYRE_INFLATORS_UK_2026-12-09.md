@@ -174,3 +174,21 @@ Search results and comparison listings were checked for the exact model names/co
 - Halfords' exact UK page confirms SKU 514374 and features (auto cut-off, backlit gauge, LED, cord/hose storage, deflation valve, handle, storage bag) but no full technical table: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html . Marketplace listings associate MPN 514374 / GTIN 5057901514377 with 12V cigarette-lighter power, but this is secondary seller metadata, not manufacturer evidence; do not present it as verified technical specification. Halfords Ireland SKU 514342 is a different product.
 - Research branch was observed four commits ahead of its last recorded SHA 605d07e8106dd53652e29acceea4a21a1a319c39; no Research content was opened or modified. Page Launch and main were unchanged before this documentation update.
 - No catalogue fields changed. Tyre Inflators remains Draft and not publication-ready. No runtime QA or publication gate was completed.
+
+
+## Follow-up source verification — 9 December 2026 — follow-up verification (14:39–14:45 Jordan time)
+
+### Ring RTC1600: discrepancy and official support route
+- Rechecked Ring's official product page: https://www.ringautomotive.com/en/product/RTC1600 . Its current product-page summary still reports Voltage 12V, Wattage 120W and AmpsOutput 10A.
+- Rechecked Ring's official detailed specification PDF: https://www.ringautomotive.com/files/mydocs/SPECSHEET_RTC1600_04.pdf . It reports 7.4V and 74W, while agreeing on the 100 PSI car / 150 PSI bicycle pressure distinction. The discrepancy is still unresolved; do not publish a reconciled electrical rating or select one field without Ring's written clarification.
+- Ring's official contact pages expose technical support at 0113 213 7339. The current Ring shop support page lists technicalsupport@ringautomotive.com (https://shop.ringautomotive.com/contact); Ring's main contact page lists ring-technicalsupport@osram.com (https://ringautomotive.com/en/contact). Because the official pages expose different email addresses, verify the preferred mailbox before sending. No contact was made in this session.
+- The independent Manuals+ copy for RTC1600 remains corroborating exact-model evidence only; it does not resolve the official product-page/PDF electrical discrepancy. No timed duty-cycle limit was established from the available manual text.
+
+### Halfords Rapid Digital Tyre Inflator — exact SKU 514374
+- Reopened the exact Halfords UK product page: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html . The page identifies SKU 514374 and describes auto cut-off, backlit digital gauge, LED, cord/hose storage, deflation valve, carry handle and storage bag. Its specification table still exposes SKU/type only; no exact-SKU electrical, maximum-pressure, airflow, hose-length or duty-cycle specification/manual was located.
+- The separate Halfords Ireland SKU 514342 and the third-party manual identified as model 239066 remain different identities; neither supplies evidence for 514374. Marketplace seller metadata associating 514374 with 12V is not manufacturer documentation and remains excluded from verified specs.
+- Decision unchanged: retain only the exact-SKU features supported by Halfords and attributed Which? model identification. If a fair technical comparison requires missing fields, defer/replace the Halfords entry rather than borrowing data from 239066 or 514342.
+
+### Session outcome
+- No catalogue product fields changed; no new ASIN, direct Amazon URL, price, rating, availability or unsupported specification added.
+- Tyre Inflators remains Draft / not publication-ready. No email or support request was sent; no external or production action occurred.
