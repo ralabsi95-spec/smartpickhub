@@ -280,3 +280,16 @@ A targeted UK SERP snapshot found Which? (updated 2 Dec 2026; states 19 models t
 
 ## Concurrent branch observation — 9 December 2026
 At the final read-back, the Research branch head had advanced to `7089af887942ef88e528f2463a8c52e0b6c99d57`. This is SHA-only coordination: no Research files were opened, changed, merged or copied. `main` remained at `df225f2baed8cb71a6929d983eb2b4a21d20d12d` during this read-back. Recheck branch heads before any future action because the separate research conversation is actively updating its branch.
+
+## 17. Third draft advanced: Electric Shavers UK — 9 December 2026
+Worked on the existing `electric-shavers-uk-buying-guide` draft only; no new guide or keyword inventory was created.
+- Added dated availability notes for all 4 exact models: Braun 52-N1200s, Braun 72-G7200cc, Braun 9610s, Philips X9000/30. Notes explicitly flag conflicting/stale retailer stock states and require checkout verification.
+- Verified manufacturer replacement-head mapping: Braun Series 5 generation 52 → 54B; Series 7 generations 70/71/72 → 74S; Series 9 Pro+ → 96M; Philips X9000/30 → SH91.
+- Added 4 decision sections: foil vs rotary; exact bundle contents (shaver-only/charging stand/cleaning centre); replacement-head compatibility; total ownership and charging.
+- Preserved six-item buyer checklist, four product records, existing identifiers and manufacturer source URLs.
+- Added `PAGE_AUDIT_ELECTRIC_SHAVERS_UK_2026-12-09.md` with exact-model retailer evidence, part compatibility, UK SERP findings and QA gates.
+- Current state after source read-back: 4 products, 4 availability notes, 6 checklist items, 4 decision sections; still Draft.
+- Broad UK SERP is test-led: Which? states 38 shavers tested (page dated 7 Oct 2026); Good Housekeeping describes a six-week panel of 152 men; Men's Health UK also publishes tested recommendations. Keep our content transparent and specification-led; do not claim shave-test outcomes.
+- Important SKU boundaries: Braun 9610s charging-stand bundle differs from cc/SmartCare packages; Philips X9000/30 is not the XP94 Prestige Ultra model referenced in some tests.
+- Latest commit at the end of this work should be rechecked from branch head; no publication, merge, Research or production changes.
+Remaining: verify every spec and bundle against exact manuals, complete query-level SERP and Amazon search relevance review, then isolated technical QA and owner approval.
