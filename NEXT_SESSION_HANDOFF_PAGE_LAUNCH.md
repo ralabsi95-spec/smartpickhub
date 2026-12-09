@@ -159,3 +159,37 @@ Update this handoff when the workflow or next action changes. Never overwrite th
 
 ## 9. Current next-step pointer
 Start with **Sewing Machines UK availability resolution and QA**, not a new keyword research batch. The other conversation owns research. Once this page is genuinely ready, continue with the next existing draft, and maintain the 3–5-page first-batch target. Owner approval is required before publication.
+
+
+## 10. Follow-up session update — 9 December 2026
+Latest branch-head check before this follow-up:
+- Page branch: `b739bd95819357670ac4ee8a484e7bf1d8ccfc55`.
+- Research branch: `fd5b639224bb7c1495a371b218dfcdd93fbd5166` (observed only; no research files opened or changed).
+- `main`: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Page-branch comparison showed exactly one commit after its preceding handoff checkpoint, modifying only this handoff file.
+
+### Follow-up work completed on the page branch
+- Rechecked UK retailer pages for all four Sewing Machines models. Each now has at least one retrieved seller listing displaying an in-stock or purchase-ready state. This is not a checkout guarantee; seller authorisation, current dispatch, bundle contents and warranty route remain seller-specific.
+- Updated the four `availabilityNote` fields in `src/data/products.json` to distinguish direct manufacturer availability from retailer-specific listings and avoid overgeneralising one seller's status.
+- Removed the duplicate upper set of Amazon search buttons in `src/pages/guides/[slug].astro`; one affiliate-search block remains per product.
+- Changed ItemList structured data from `ItemListOrderAscending` to `ItemListUnordered`, because the comparison is not a ranking.
+- Expanded `PAGE_AUDIT_SEWING_MACHINES_UK_2026-12-09.md` with seller URLs, seller-specific evidence, caveats and the two source corrections.
+
+Commits created in this follow-up:
+- Product availability notes: `3ef1c6c736eb7c0fec93f06588c9ee0e59dbf800`.
+- Template duplicate-link/schema correction: `38f49daf649e3cf56063603391064d6257ee9086`.
+- Audit evidence and QA notes: `f021c8b230cdbc3c1a5841379894eea615c805ca`.
+- These commits are on the page-launch branch only. Re-fetch the branch HEAD before continuing; do not assume the last commit above remains HEAD if another session has advanced it.
+
+### QA status — updated
+- Catalogue JSON was parsed programmatically before updating the four product availability notes.
+- Source review found and corrected duplicate marketplace link controls and an inaccurate ascending-order declaration in JSON-LD.
+- Package scripts were inspected. `npm run build` has a `prebuild` that runs catalogue validation, image audit and image generation; `postbuild` writes social snippets and a deployment marker before distribution checks. Do not run the build casually in a shared/production-like workspace. Use an isolated checkout and review the image/deployment scripts first.
+- No Astro check/build, smoke, accessibility, browser rendering, or sitemap/robots/noindex/canonical verification has been run. No CI workflow was triggered.
+- No publication, merge, PR, deployment, Cloudflare, DNS, Search Console or production action occurred.
+
+### Revised immediate next step
+Use an isolated project runtime/checkout on this branch. Inspect the side effects of `scripts/generate-pinterest-images.mjs`, `scripts/build-social-snippets.mjs`, `scripts/write-deployment-marker.mjs` and `scripts/validate-distribution.mjs`. Run the non-mutating validation/checks first, then controlled build and browser/mobile/desktop inspection. Confirm the duplicate affiliate block is gone in rendered output and the ItemList JSON-LD is unordered. Keep Sewing Machines draft pending the remaining SERP, seller/bundle and owner-approval gates.
+
+### Research branch separation
+The separate research branch advanced to `fd5b639224bb7c1495a371b218dfcdd93fbd5166` and recorded a Label Printers candidate batch. This is only a branch-head observation for coordination; do not open, copy, recalculate or edit research files from this page workstream.
