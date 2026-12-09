@@ -427,3 +427,17 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Label Printers: carrier-specific 4x6 shipping terms are provisionally one printer-hardware cluster unless SERPs show distinct intent. Keep durable thermal-transfer barcode/asset printing and dedicated colour roll-label printers as potentially distinct classes. Address/office/portable printer terms remain unresolved.
 - Next: exact phrase or tightly grouped SERP adjudication for Portable Fridges, then Label Printers; record each ID's observed intent, cluster, keep/merge/reject, rationale and evidence URL/date. Only then discover the next gap against BOTH complete layers and prepare 200 candidates (100 UK / 100 US).
 - This research chat does not build/edit pages or alter canonical inventory, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PRs, merges or deployment. The parallel page-building chat remains separate. GitHub-only checks cannot establish local workstation working-tree state.
+
+
+---
+
+# QA EVIDENCE ADDENDUM — 9 December 2026 (latest research checkpoint)
+
+- Extended the research-only QA note at `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md`; its evidence update is commit `c72c36b655bb266c7309e939a5fb1c95c932eba7`.
+- Portable Fridges targeted checks: reversible lids are confirmed product features; battery-status display is not yet established as a distinct feature/query (manuals support battery monitoring/protection); warranty-period and price-threshold phrases are filters/modifiers pending exact SERP evidence; market-stall/mobile-catering terms did not surface a clear consumer portable-fridge SERP and remain on hold. Capacity increments and vehicle/trip variants should be clustered, not counted as separate opportunities automatically.
+- Label Printers targeted checks reinforce that Royal Mail/Evri/DPD and USPS/UPS/FedEx names commonly refer to the same 4x6 direct-thermal printer hardware. Merge carrier modifiers provisionally. Dedicated colour roll-label printers remain a distinct product class; barcode/asset labels remain a separate potential class because of durable thermal-transfer media. Address/office and portable Bluetooth phrases remain unresolved.
+- These remain provisional semantic/cluster dispositions. Per-ID exact SERP adjudication is still required; neither batch is fully QA-approved, canonical-ready or page-ready.
+- Exact deduplication is complete for both batches (Portable Fridges 200/200; Label Printers 60/60). Do not repeat it without a demonstrated defect.
+- Next work is to complete the per-ID SERP disposition table for both existing batches. Only after that may the next full-layer category gap be selected and a new 200-candidate batch prepared (100 UK / 100 US).
+- Live inventory remains 7,890 source rows / 7,883 unique + 1,000 canonical unique - 7 exact overlaps = 8,876 / 12,527 (70.87%); 3,651 remain. The canonical inventory is unchanged.
+- No page/site/production/main/Amazon/Cloudflare/DNS/CI/PR/merge/deployment changes were made. Local workstation state remains unverified.
