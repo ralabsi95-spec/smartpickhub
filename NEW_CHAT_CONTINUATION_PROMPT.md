@@ -358,3 +358,17 @@ This update supersedes earlier continuation instructions where they conflict wit
 - Next task: adjudicate Portable Fridges UK-PF/US-PF-031–100, prioritising capacity, batteries, connectivity, power, use cases, brand, price and warranty terms. Then perform exact phrase/cluster SERP verification for any ambiguous groups before closing both batches.
 - Inventory arithmetic unchanged: source 7,890 rows / 7,883 unique; canonical 1,000 unique; overlap 7; combined 8,876 / 12,527 (70.87%); remaining 3,651.
 - No canonical inventory, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state remains unverified.
+
+
+---
+
+# QA CHECKPOINT UPDATE — 9 December 2026 (all candidate IDs provisionally mapped)
+
+- Extended `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_QA_2026-12-09.md` at commit `baa1dda7cfb76d6e676e25a0a809874f51adf4c8`.
+- All 200 Portable Fridges IDs (UK-PF-001–100 and US-PF-001–100) now have a provisional semantic cluster disposition. Capacity increments, price tiers, connectivity, batteries, power compatibility, energy/low-voltage features, noise, accessories and trip/vehicle variants are grouped as comparison modifiers rather than independent opportunities by default. Marine/truck, commercial catering, brand-family and battery-status-display terms remain HOLD pending exact SERP evidence.
+- All 60 Label Printers IDs (UK-LP-001–030 and US-LP-001–030) have provisional semantic dispositions. Carrier variants merge provisionally into 4x6 shipping; durable thermal-transfer/barcode and dedicated colour roll-label hardware remain distinct product classes; office/address and handheld Bluetooth branches remain unresolved.
+- This completes the initial semantic map of all 260 candidate rows, not final SERP QA. Exact phrase/cluster SERP checks, final Keep/Merge/Reject decisions and any canonical promotion remain outstanding. Do not count 260 as 260 independent opportunities.
+- Next: exact SERP adjudication for the HOLD branches and high-value clusters, beginning with Portable Fridges truck/marine/commercial/brand/battery-status queries and Label Printers office/address/continuous-roll/portable Bluetooth/product labels. Record market, query, date, dominant product class, SERP overlap, decision and evidence URL.
+- Exact deduplication remains closed; do not repeat without a demonstrated defect.
+- Inventory unchanged: 7,890 source rows / 7,883 unique; 1,000 canonical unique; 7 overlaps; combined 8,876 / 12,527 (70.87%); remaining 3,651.
+- Research branch only. No canonical, page, production, `main`, Amazon, Cloudflare, DNS, indexing, CI, PR, merge or deployment changes. Local workstation state is not verified.
