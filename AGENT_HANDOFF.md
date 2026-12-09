@@ -4278,3 +4278,48 @@ No final SERP PASS/FAIL decisions, register updates, canonical promotion, exact-
 3. Consolidate all 31 probe rows against the 260-row register into a phrase-to-cluster evidence matrix. Keep each row PENDING unless exact-query organic result evidence and representative overlap are sufficient.
 4. After SERP dispositions are recorded, perform the separate product/Amazon fit gate; only then prepare a canonical-ready proposal for owner review. Do not edit the canonical inventory without approval.
 5. Do not start a new 200-candidate batch until the existing 260 candidates have completed SERP disposition and product-fit gating. Do not touch the parallel page-builder's work.
+
+
+# LATEST CONTINUATION UPDATE — 9 December 2026, 13:28 UTC
+
+This update supersedes the 13:14 UTC next-action list where the work below is newer. Historical checkpoints remain intact.
+
+## Live branch and latest writes
+- Research branch: `research/buyer-intent-1000-batch-01`.
+- Starting HEAD verified at `fac47000c0113b6d35ce691022035bbf6dcc035a`.
+- Added three UK Portable Fridge evidence rows to `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_PROBES_2026-12-09.csv`.
+- New commit: `4480b55b0a6ca98bff0831367e41aa63b9b8a469`.
+- New CSV blob SHA: `73955f94bc3d881fc3aee895c01a504cba48aeda`.
+- Probe ledger now has **34 data rows** (31 previous + 3 appended). One row is a deliberately labelled supplemental probe for UK-PF-007; preserve it as chronology, not as a new candidate.
+
+## Three UK Portable Fridge probes
+- **UK-PF-006 — best powered coolbox with compressor UK:** targeted evidence from TrailPick's 2026 UK compressor-fridge guide, Camping Secrets, About Outdooring and UK retailer listings consistently treats compressor-powered coolboxes as portable compressor fridges. Provisional MERGE into PF-CORE; do not create a new page from “powered coolbox” wording.
+- **UK-PF-007 — best electric camping fridge UK (supplemental probe):** Tent & Tribe (Aug/Oct 2026), BLUETTI UK (31 Aug 2026), Camping Secrets, Adventure Pending and TrailPick show that the broad phrase can span compressor, thermoelectric, and hybrid powered coolers. This supports an umbrella powered-coolbox taxonomy and requires explicit technology segmentation. It does **not** establish a final decision to merge or overturn the current provisional KEEP.
+- **UK-PF-055 — best portable fridge for solar power UK:** TrailPick, EcoFlow UK official product specifications, DrinkFridges UK, World of Camping and Coast & Fell show solar input, battery inclusion and power-station compatibility as power-system/operating attributes of portable compressor fridges. Provisional MERGE into PF-POWER; distinguish fridge shopping from standalone solar-panel/power-station intent.
+
+## Important register conflict — preserve pending adjudication
+The current 260-row decision register was reread. It still records:
+- UK-PF-006 = MERGE / PF-CORE.
+- UK-PF-007 = KEEP / PF-ELECTRIC-COOLBOX, with its earlier targeted note describing a distinct powered electric-coolbox comparison candidate.
+- UK-PF-055 = MERGE / PF-POWER.
+All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe shows broad technology ambiguity but is not sufficient to alter its KEEP/PF-ELECTRIC-COOLBOX provisional mapping. A successor must compare its actual exact-query organic results against UK-PF-001, UK-PF-006 and the existing PF-CORE result sets before proposing a merge or retaining a separate page. Do not silently reconcile this difference.
+
+## Evidence boundaries
+- The 34-row probe ledger is still a sample of phrase-level evidence, not complete SERP QA across 260 candidates.
+- The new results are targeted search results, specialist guides, retailer pages and manufacturer documentation. They are not verified complete Google organic top-10 captures. No ranks, search volume, CPC or keyword difficulty were inferred.
+- No current Amazon ASIN/product fit was checked; manufacturer/model examples are taxonomy evidence only, not approved product picks or affiliate recommendations.
+
+## Current status after this checkpoint
+- Probe ledger: **34 data rows**; new blob SHA above.
+- Provisional decision register: **260 rows, unchanged**; every `final_serp_qa` remains PENDING.
+- Canonical inventory unchanged.
+- No exact-dedupe or semantic-triage rerun; no new candidate batch.
+- No page/build/product/production/main/Cloudflare/DNS/noindex/Amazon/CI/PR/merge/deployment changes. Parallel page-building work remains untouched.
+
+## Next precise route
+1. Verify the live branch HEAD and read this checkpoint before further edits.
+2. Build a phrase-to-evidence crosswalk for the 34 probe rows against the 260-row register. Preserve duplicate source IDs as chronological supplemental evidence, and do not mistake probe rows for unique candidates.
+3. For UK-PF-007 specifically, obtain and compare the actual organic result titles/domains for the exact query against UK-PF-001 and UK-PF-006. Decide only after overlap evidence; until then retain the register's current KEEP/PF-ELECTRIC-COOLBOX and PENDING status.
+4. Continue remaining PF gaps only after the crosswalk identifies them; avoid repeating marine, dual-zone, US compressor, solar and the current UK compressor/electric-coolbox evidence.
+5. Once phrase-level SERP dispositions are complete, perform the separate Amazon/product-fit gate. Only then prepare a canonical-ready proposal for owner review. Do not edit canonical inventory without approval.
+6. Do not start the next 200-candidate batch until the existing 260 candidates have completed SERP disposition and product-fit gating. Do not interfere with the parallel page-building track.
