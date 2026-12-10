@@ -169,3 +169,20 @@ Manually inspected the artifact contact sheets for all 24 mobile captures and al
 2. Add/execute a dependency audit capture if security status is to be included in the consolidated QA report.
 3. Resolve the Tyre Inflators evidence gaps and the 70 regional phrase flags through coordinated, non-overlapping work.
 4. Only after those gates, prepare the five-draft owner review pack. Keep all drafts unpublished pending explicit approval.
+
+
+## Targeted manual contrast calculations after axe review — 10 December 2026
+
+A targeted CSS review was performed for the major text-on-gradient combinations that axe could not fully calculate. Ratios below are WCAG relative-luminance calculations using the documented CSS endpoint colours; where radial overlays can intersect text, treat the base-gradient result as provisional until the rendered position is confirmed.
+
+- Homepage eyebrow #06665f on the pale hero gradient endpoints #f2fbf8 / #f5f8fb / #fff8f3: minimum 6.41:1 (passes normal text).
+- Homepage main heading #173342 on those endpoints: minimum 12.40:1 (passes).
+- Homepage intro #4d6470: minimum 5.84:1 (passes).
+- Homepage headline gradient endpoints #269a8e and #d66e50 on the base hero gradient: minimum 3.23:1 and 3.18:1 respectively. The headline is large text, so these base-gradient checks exceed 3:1; however, radial pastel overlays can lower the endpoint contrast to about 2.7:1 if they overlap the text. Keep this specific headline gradient as a **manual-review item**, not a confirmed pass.
+- Approach-section body #526176 on gradient endpoints #edf8f5 / #f2f6fb / #fff4ed: minimum 5.81:1 (passes normal text).
+- Affiliate disclosure body #64748b on #fff / #fff8f4: minimum 4.53:1 (passes narrowly; preserve this pairing).
+- Buyer-checklist body #172b3a on #eff9f6 / #f6fbff: minimum 13.55:1 (passes).
+- Pending-product-image text #334155 on #f4f8fc / #eef6f4: minimum 9.43:1 (passes).
+- Primary CTA, logo mark and panel mark white-on-#117d75: 4.98:1 (passes normal text).
+
+Potential correction if the headline's radial overlay is confirmed to intersect the text: use darker headline-gradient endpoints, e.g. teal #06665f and coral #a9442b; calculated contrast against the two radial pastel colours #ffdecf / #caefe6 is at least 4.68:1 for #a9442b and 5.40:1 for #06665f. **No change was made** because this is a new visual change beyond the previously approved CTA/brand contrast correction. Obtain owner approval before changing the homepage headline gradient.
