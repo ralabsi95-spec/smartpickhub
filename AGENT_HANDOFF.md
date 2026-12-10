@@ -4351,3 +4351,11 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 3. Keep all candidate statuses PENDING unless exact-query and representative-cluster overlap evidence is adequate.
 4. Complete SERP disposition for the 260 candidates, then run the separate Amazon UK/US product-fit gate. Do not begin another 200-candidate batch before both gates.
 5. Before any next repository write, re-read the live branch HEAD and target blob SHA; reconcile concurrent work first.
+
+
+## 10 December follow-up — UK-PF-007 query overlap check
+- Ran separate searches for the exact phrases `best portable camping fridge UK`, `best electric camping fridge UK`, and `best powered coolbox with compressor UK`.
+- The broad/core and electric-fridge searches surfaced a shared guide family: Coast & Fell, PassoMondo and TrailPick. This is a directional overlap signal, not a verified Google top-10 comparison.
+- The exact powered-coolbox-with-compressor query did not yield a sufficiently comparable complete result set in this pass.
+- `UK-PF-007` therefore remains **KEEP / PF-ELECTRIC-COOLBOX / PENDING**. Do not change its disposition until same-surface organic result titles/domains are captured for all three queries.
+- Crosswalk appended with this limitation and evidence. Latest crosswalk commit: `33485f273bf12ec13e125bde0e7ed2e591d79bde`; blob: `12c8c652ae79f7f234094279ea5bf211cff6270f`.
