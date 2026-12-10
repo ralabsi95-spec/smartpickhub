@@ -28,7 +28,7 @@
 
 ## Work added in this checkpoint
 Two supplemental evidence notes were committed and fetched back successfully:
-1. `research/BUYER_INTENT_EXACT_SERP_EVIDENCE_PASS_2026-12-10_05.md` — six localized exact-query searches:
+1. `research/BUYER_INTENT_EXACT_SERP_EVIDENCE_PASS_2026-12-10_05.md` — twelve localized exact-query searches:
    - UK electric camping fridge vs portable camping fridge vs compressor coolbox.
    - US electric camping fridge vs portable car refrigerator vs compressor electric cooler.
    - UK/US retail price-tag label printers, small-business product-label printers and waterproof product-label printers.
@@ -62,6 +62,6 @@ All new captures are provider-returned localized web-search result sets. They ar
 
 ## Session closure
 - Reviewed: current handoff, continuation note, 260-row decision register, 34-row probe ledger, evidence passes 02/03/04 and current branch listing.
-- Completed: 14 new exact-query searches documented across passes 05/06; pass 06 cross-reference correction committed and verified.
+- Completed: 20 new exact-query searches documented across passes 05/06; pass 06 cross-reference correction committed and verified.
 - Not completed: final SERP adjudication, Amazon product-fit/ASIN gate, canonical promotion, next 200 batch, page creation or publishing.
 - New decisions: none. All existing candidate decisions remain provisional/PENDING.
