@@ -451,3 +451,11 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Next exact action: in GitHub Actions, open Page Launch QA (isolated) on branch launch/page-pipeline-parallel-20261209, choose Run workflow, and execute it against the latest branch head. Review the new contrast assertion, axe report, Lighthouse results and responsive screenshots.
 - No guide/product catalogue records changed. All five guides remain Draft and unapproved.
 - No Research/main/production edits, merge, PR, deployment, publication, Cloudflare, DNS or Search Console action occurred.
+
+
+### Re-QA execution update — 10 December 2026
+- The isolated workflow has now started: run 48479620005, https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48479620005 .
+- It is testing the CSS and workflow changes committed through e603b156564580c330bfe52fed0d16d875d461e7; documentation-only commits followed.
+- Latest observed status: in progress at Install Chromium. The first 12 workflow steps through local preview-server startup completed successfully; responsive browser, axe, new hero contrast assertion, Lighthouse and production-mode verification are still pending.
+- Do not mark the homepage heading correction QA-passed until this run completes successfully and its reports are inspected.
+- Current Page Launch branch head after handoff documentation: 46debebcdc80c37f807b0082dce53e64ad88240a.
