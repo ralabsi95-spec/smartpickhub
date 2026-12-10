@@ -429,3 +429,25 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Halfords exact SKU 514374 page still lacks current, wattage, PSI, airflow, hose and duty-cycle data. Which? (2 Dec 2026) lists the same retail name as 12V DC corded, 23×20×9cm and 1.3kg, but does not disclose SKU/MPN, so this is not exact-SKU proof and has not been copied into product data.
 - No catalogue record changed. Tyre Inflators remains Draft.
 - Detailed URLs and source distinctions are in `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`.
+
+
+## Owner-approved homepage hero heading contrast correction — 10 December 2026
+
+### Approval and implementation
+- Owner explicitly approved darkening only the homepage hero heading gradient; no other design elements were authorized by this decision.
+- Updated only the .home-hero h1 span gradient in src/styles/global.css to linear-gradient(90deg,#06665f,#a9442b 60%,#a9442b).
+- Preserved the existing typography, gradient direction, hero layout, radial backgrounds, CTA colours and brand/panel colours.
+- CSS change commit: bffd829f2eeeba2414c5e2ee8e1eaa952e421ed0.
+- Contrast calculations against both radial overlay colours (#ffdecf and #caefe6): darkest endpoint #a9442b is at least 4.678:1; #06665f is at least 5.401:1. Intermediate colours along the gradient remain above 5.0:1 in sampled 10% steps. This is a calculated palette check, not a browser pixel-sampling claim.
+
+### QA guard added
+- Extended .github/workflows/page-launch-qa.yml to assert the exact homepage hero gradient and verify both endpoints against both radial pastel colours at >=4.5:1.
+- Preserved the existing #117d75 CTA/brand assertion.
+- Added workflow_dispatch so this isolated QA workflow can be run manually from GitHub Actions when a push-created run is unavailable.
+- Workflow changes were committed separately; latest workflow commit: e603b156564580c330bfe52fed0d16d875d461e7.
+
+### Execution status and boundary
+- Checked GitHub workflow runs associated with the CSS/workflow commits; no push-triggered run was returned by the connected GitHub integration. Therefore the new heading CSS and assertion are implemented but not yet QA-executed. Do not call the new colour change QA-passed until a run against the latest branch head succeeds.
+- Next exact action: in GitHub Actions, open Page Launch QA (isolated) on branch launch/page-pipeline-parallel-20261209, choose Run workflow, and execute it against the latest branch head. Review the new contrast assertion, axe report, Lighthouse results and responsive screenshots.
+- No guide/product catalogue records changed. All five guides remain Draft and unapproved.
+- No Research/main/production edits, merge, PR, deployment, publication, Cloudflare, DNS or Search Console action occurred.
