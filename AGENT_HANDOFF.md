@@ -4359,3 +4359,37 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 - The exact powered-coolbox-with-compressor query did not yield a sufficiently comparable complete result set in this pass.
 - `UK-PF-007` therefore remains **KEEP / PF-ELECTRIC-COOLBOX / PENDING**. Do not change its disposition until same-surface organic result titles/domains are captured for all three queries.
 - Crosswalk appended with this limitation and evidence. Latest crosswalk commit: `33485f273bf12ec13e125bde0e7ed2e591d79bde`; blob: `12c8c652ae79f7f234094279ea5bf211cff6270f`.
+
+
+## LATEST CONTINUATION CHECKPOINT — 10 December 2026 (follow-up evidence pass)
+
+### Verified branch and documentation
+- Live research branch HEAD before this pass: `953e363129dbcd8fc265aee607c90a0496788c64`.
+- Extended `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_CROSSWALK_2026-12-10.md` with the new PF and LP evidence.
+- Crosswalk update commit: `e6746eb394839b7e74a4630d8246038f6001b4a8`.
+- Crosswalk blob SHA: `1af0e47883489021e3509cdb614a63065314be95`.
+
+### New evidence — Portable Fridges
+- Exact-query search for `best electric camping fridge UK` surfaced Ranked10's 10-model electric coolbox comparison and Camping Secrets' electric coolbox guide; both include compressor and thermoelectric models.
+- The broad portable-fridge query surfaced PassoMondo and Coast & Fell guides; PassoMondo appears across broad electric-coolbox and core fridge query families.
+- This is a mixed-intent and overlap signal, not a verified same-surface Google top-10 comparison.
+- `UK-PF-007` remains KEEP / `PF-ELECTRIC-COOLBOX` / PENDING. Do not adjudicate without comparable exact-query organic result sets for UK-PF-001, UK-PF-006 and UK-PF-007.
+
+### New evidence — Label Printers LP-022/023/024
+- LP-022: UK marketplace results show substantial mixing of manual price guns, handheld label makers, small thermal devices and barcode/price printers. US HPRT material supports a dedicated mobile retail price-tag printer class; The Printer Review compares retail price-tag hardware. B2B/Amazon suitability and exact-query organic overlap remain unresolved.
+- LP-023: UK UniDoc and Shopify UK/US small-business printer roundups cover multiple device classes (shipping, barcode, portable product/price and industrial). This supports an umbrella task interpretation, but does not uniquely validate mapping the broad phrase to colour-roll hardware. Keep existing provisional MERGE / LP-COLOUR-ROLL unchanged and PENDING.
+- LP-024: US Primera and Afinia product documentation supports water-resistant/waterproof output via specific ink/media configurations. This reinforces that waterproof is not a unique printer architecture. Exact Google SERP fetches were blocked by verification pages in this pass; no organic result set was captured. Keep existing provisional MERGE / LP-COLOUR-ROLL unchanged and PENDING.
+- Supporting URLs and detailed caveats are in the crosswalk file.
+
+### Evidence integrity / gates
+- Search-engine snippets, editorial guides, marketplace listings, retailer pages and manufacturer pages are not verified complete Google organic top-10 captures. Do not infer ranking, search volume, CPC or difficulty.
+- No register status changed; all 260 `final_serp_qa` fields remain PENDING.
+- No Amazon/product-fit audit, canonical promotion, new 200-candidate batch, page/build work or production changes were performed.
+- No exact dedupe or semantic triage was rerun. Parallel page-building track remains untouched.
+
+### Next exact steps
+1. Obtain comparable same-location, same-device organic SERP captures for UK-PF-001/006/007; keep UK-PF-007 pending until then.
+2. Resolve LP-022/023/024 with independent UK and US result sets; LP-023 needs a clear decision whether broad small-business intent is a parent query or a distinct product-label cluster rather than assuming colour-roll mapping.
+3. Continue only unresolved phrases identified by the crosswalk; do not duplicate the 34 existing probe rows or the 30 unique source IDs.
+4. Complete SERP dispositions for all 260 candidates, then perform the separate Amazon UK/US product-fit gate. No new 200-candidate batch before both gates.
+5. Verify live branch HEAD and target blob SHA before each write; reconcile concurrent branch updates first.
