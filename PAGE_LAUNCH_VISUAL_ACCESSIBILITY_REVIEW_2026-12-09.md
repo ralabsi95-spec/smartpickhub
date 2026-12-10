@@ -122,3 +122,50 @@ The workflow now runs Lighthouse 12.8.2 against five representative preview rout
 1. Recheck run 48472980172. If successful, inspect its five Lighthouse reports and responsive screenshots; record actual category scores and any failures.
 2. If Lighthouse/Chrome setup fails, inspect logs and correct only the workflow/tool invocation; do not alter page content to hide performance issues.
 3. If all checks pass, update the handoff with final run/artifact IDs, actual scores, and remaining content/evidence gates. Keep drafts unpublished.
+
+
+## Completed comprehensive Page Launch QA and visual review — 10 December 2026
+
+### Workflow execution
+- Run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48472980172
+- Result: **success**; all 22 workflow steps completed successfully.
+- Tested source commit: `7870d754708548cb1400dd6fec60694fdb33f8ed`.
+- Artifact: `smartpickhub-page-launch-qa`, ID `16366942437`, 18.36 MB; expires 24 Dec 2026.
+- Artifact includes responsive screenshots, axe JSON, five Lighthouse JSON reports, smoke reports and catalogue/image audit reports.
+
+### Confirmed automated outcomes
+- `npm ci`: passed.
+- Astro check: passed.
+- Product intake self-test and integration test: passed.
+- Catalogue/affiliate validation: passed.
+- Preview build and distribution validation: passed.
+- Preview smoke: passed.
+- Responsive browser smoke: passed on six routes at 390×844 and 1440×900; no page-level horizontal overflow; preview noindex and product CTA placement/affiliate rel assertions passed.
+- axe: passed on 36 routes, **0 violations**, **34 incomplete color-contrast rule records**. These incomplete records are not violations; axe could not calculate some gradient-backed backgrounds and also reported decorative/non-text arrow nodes. Keep manual contrast review open; do not convert incomplete into a clean contrast claim.
+- Approved palette assertion: passed; white on #117d75 = 4.98:1, and the three retired endpoints are absent from the CSS assertions.
+- Lighthouse: all five pages completed. Performance 100, Accessibility 100 and Best Practices 100 on all five. SEO scores: homepage 66, guides index 66, About 66, Sewing Machines 69, Tyre Inflators 69. The Lighthouse `is-crawlable` audit is deliberately failing because this is a preview build with `noindex`; this is expected and must not be “fixed” by removing preview protection. Re-run SEO checks against the intended production configuration only after explicit publication approval.
+- Production-mode build and eligibility assertions: passed; exactly 25 approved guides emitted and all 7 drafts excluded.
+- Production-mode smoke: passed. This is a local build-mode verification only, not a production deployment.
+
+### Visual screenshot review
+Manually inspected the artifact contact sheets for all 24 mobile captures and all 6 desktop full-page captures (homepage plus five draft guides). No obvious clipping, overlap, broken card layout or CTA-order regression was visible. This complements the browser assertions; it is not a replacement for the remaining contrast checks or a real-device test.
+
+### Important audit caveats / remaining work
+- Consolidated report overall: `quality-passed-manual-accessibility-review-required`.
+- The 34 axe incomplete records still need manual contrast verification for gradient-backed text/components. The targeted #117d75 CTA/brand endpoint is numerically verified; other gradient combinations and text over gradients remain to be checked.
+- Lighthouse SEO 66/69 is explained by intentional preview noindex; not a production SEO score.
+- npm audit report was **missing/not run** in this workflow; do not describe dependency security as audited or clean based on this run. Add a distinct npm audit capture in a later QA change if dependency-security status is required.
+- Product image audit: 0 approved product images and 125 products without approved product-image records. Do not confuse original guide-cover artwork with product imagery.
+- Regional phrase audit previously flagged 70 identical US/UK search phrases; resolve in coordination with the research stream, without editing its branch from this workstream.
+- All five current Page Launch drafts remain Draft and unapproved. Tyre Inflators retains unresolved exact-model evidence: RTC1600 official electrical-spec conflict and Halfords 514374 missing exact-SKU technical documentation.
+
+### State protection
+- No guide/product records changed during this QA run.
+- No publication status changed; no PR, merge, deployment, DNS, Cloudflare, Search Console or Amazon configuration action.
+- Research branch was observed by SHA only and not opened or modified.
+
+### Next work sequence
+1. Perform manual contrast checks for the remaining gradient-backed text/components and document pass/fail by selector; avoid changing palette without evidence.
+2. Add/execute a dependency audit capture if security status is to be included in the consolidated QA report.
+3. Resolve the Tyre Inflators evidence gaps and the 70 regional phrase flags through coordinated, non-overlapping work.
+4. Only after those gates, prepare the five-draft owner review pack. Keep all drafts unpublished pending explicit approval.
