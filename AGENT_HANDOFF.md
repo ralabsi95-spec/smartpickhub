@@ -4393,3 +4393,27 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 3. Continue only unresolved phrases identified by the crosswalk; do not duplicate the 34 existing probe rows or the 30 unique source IDs.
 4. Complete SERP dispositions for all 260 candidates, then perform the separate Amazon UK/US product-fit gate. No new 200-candidate batch before both gates.
 5. Verify live branch HEAD and target blob SHA before each write; reconcile concurrent branch updates first.
+
+
+## LATEST CONTINUATION CHECKPOINT — 10 December 2026 (LP-022/023/024 supporting evidence)
+
+- Verified branch HEAD before this documentation pass: `f9374344f221f11487114b0a954757d735bfc005`.
+- Extended `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_CROSSWALK_2026-12-10.md` with additional retail-label, small-business product-label and waterproof-media evidence.
+- Crosswalk commit: `f9374344f221f11487114b0a954757d735bfc005`; crosswalk blob: `7f8bece188c6852831e28c80d6c3dbf88bed174d`.
+
+### Evidence added
+- LP-022: Label Printer Gear HQ distinguishes narrow retail price/shelf tags from shipping-first devices; The Printer Review discusses retail price-tag printer models; HPRT documents mobile shop-floor price-tag hardware; Currys Business UK lists relevant thermal printer hardware. Electronic retail-label hardware is a real class, but exact query intent still mixes price tags, shelf labels, barcode/inventory, manual price guns and potentially ESL. B2B/Amazon fit remains open.
+- LP-023: Shopify UK/US roundups span shipping, office, portable product/price and industrial printers. xTool's guide distinguishes small-batch colour product-label production and print/cut workflows from direct-thermal shipping/barcode devices. UniDoc represents a separate small-shop barcode/stockroom task. This reinforces umbrella intent; it does not validate mapping the broad phrase exclusively to colour-roll hardware.
+- LP-024: Brother UK technical guidance ties waterproof labels to resin ribbon and synthetic/film media in thermal-transfer setups; HPRT describes synthetic PP/BOPP thermal media and its limitations. Alongside the previously recorded Primera/Afinia pigment-inkjet examples, this confirms multiple technology/media paths rather than one unique printer architecture.
+- Detailed URLs and interpretation are recorded in the crosswalk.
+
+### Status and limits
+- This is supporting editorial/manufacturer/retailer evidence, not verified same-location/same-device Google organic top-10 capture for the exact phrases in both markets.
+- LP-022/023/024 dispositions remain unchanged and PENDING. The 260-row register is unchanged; all 260 `final_serp_qa` values remain PENDING.
+- No Amazon/Product fit, canonical approval, page-ready approval or new candidate batch was performed. No exact dedupe or semantic triage was rerun.
+- No production/main, page-builder, Cloudflare, DNS, noindex, CI, PR, merge or deployment work was performed.
+
+### Next action
+1. Continue obtaining defensible exact-query organic result sets for LP-022/023/024 in UK and US, with explicit separation of manual guns/ESL, barcode/stockroom, colour product-label and waterproof media/technology intents.
+2. Then continue remaining unresolved candidates from the crosswalk. Do not change dispositions based on these supporting sources alone; do not begin another 200-candidate batch before all 260 candidates complete SERP and product-fit gates.
+3. Recheck live branch HEAD and target blob SHA before every repository write; reconcile concurrent updates.
