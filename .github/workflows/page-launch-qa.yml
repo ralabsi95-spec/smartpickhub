@@ -193,7 +193,7 @@ jobs:
           };
           const whiteContrast = (hex) => 1.05 / (luminance(hex) + 0.05);
           for (const endpoint of ['#117d75']) assert.ok(whiteContrast(endpoint) >= 4.5, `white text contrast failed on ${endpoint}`);
-          const heroRule = css.match(/\.home-hero h1 span\\s*\\{([^}]*)\\}/)?.[1] ?? '';
+          const heroRule = css.match(/\.home-hero h1 span\s*\{([^}]*)\}/)?.[1] ?? '';
           assert.match(heroRule, /linear-gradient\(90deg,#06665f,#a9442b 60%,#a9442b\)/, 'homepage hero heading gradient must use the approved darker endpoints');
           const contrast = (foreground, background) => {
             const a = luminance(foreground), b = luminance(background);
