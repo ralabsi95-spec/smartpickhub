@@ -74,13 +74,11 @@ const exceptionReview = uniqueAdvisories.map(item => {
 const expectedAxeRoutes = guides.length + 4;
 // Five deliberate samples: homepage desktop/mobile, guide index, disclosure and one guide.
 const expectedLighthousePages = 5;
-const comprehensiveAudit = ['schedule', 'workflow_dispatch'].includes(process.env.GITHUB_EVENT_NAME);
+const comprehensiveAudit = true;
 const axeStatus = axeSummary?.status ?? (axeFiles.length ? 'partial' : (comprehensiveAudit ? 'missing' : 'deferred-to-weekly-comprehensive-audit'));
-const lighthouseStatus = !comprehensiveAudit
-  ? 'deferred-to-weekly-comprehensive-audit'
-  : (lighthousePages.length === expectedLighthousePages ? 'completed' : 'partial');
+const lighthouseStatus = lighthousePages.length === expectedLighthousePages ? 'completed' : 'partial';
 const coreChecksPassed = validation?.status === 'passed' && smoke?.status === 'passed';
-const comprehensiveChecksPassed = !comprehensiveAudit || (axeStatus === 'passed' && lighthouseStatus === 'completed');
+const comprehensiveChecksPassed = axeStatus === 'passed' && lighthouseStatus === 'completed';
 const checksPassed = coreChecksPassed && comprehensiveChecksPassed;
 
 const overallStatus = !checksPassed
