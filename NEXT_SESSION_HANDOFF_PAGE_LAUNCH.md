@@ -659,3 +659,15 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Halfords exact SKU 514374 page still lacks current, wattage, PSI, airflow, hose and duty-cycle data. Which? (2 Dec 2026) lists the same retail name as 12V DC corded, 23×20×9cm and 1.3kg, but does not disclose SKU/MPN, so this is not exact-SKU proof and has not been copied into product data.
 - No catalogue record changed. Tyre Inflators remains Draft.
 - Detailed URLs and source distinctions are in `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`.
+
+
+## Owner-approved homepage heading contrast update — 10 December 2026
+
+- Owner approved changing only the homepage hero heading gradient.
+- Implemented in src/styles/global.css: .home-hero h1 span now uses linear-gradient(90deg,#06665f,#a9442b 60%,#a9442b). CSS commit: bffd829f2eeeba2414c5e2ee8e1eaa952e421ed0.
+- Existing CTA/brand/panel palette #117d75 and all other page styling were preserved.
+- Calculated contrast against both radial background colours: #06665f minimum 5.401:1; #a9442b minimum 4.678:1. Sampled intermediate gradient colours also remain above 5.0:1. These are palette calculations, not a browser pixel-sampling audit.
+- QA workflow now asserts the exact hero gradient and checks both endpoints against both radial colours at >=4.5:1. Added workflow_dispatch; latest workflow commit e603b156564580c330bfe52fed0d16d875d461e7.
+- No push-triggered workflow run was returned for the CSS/workflow commits. The new CSS and guard are implemented, but the change is not yet QA-passed.
+- Next operator action: GitHub Actions > Page Launch QA (isolated) > select branch launch/page-pipeline-parallel-20261209 > Run workflow. Confirm the run uses the latest branch head and inspect contrast assertion, axe, Lighthouse and responsive screenshots.
+- Keep five guides Draft. No catalogue records changed; no Research/main/production, merge, PR, deployment or publication action occurred.
