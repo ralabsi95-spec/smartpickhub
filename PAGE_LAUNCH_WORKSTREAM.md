@@ -459,3 +459,12 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Latest observed status: in progress at Install Chromium. The first 12 workflow steps through local preview-server startup completed successfully; responsive browser, axe, new hero contrast assertion, Lighthouse and production-mode verification are still pending.
 - Do not mark the homepage heading correction QA-passed until this run completes successfully and its reports are inspected.
 - Current Page Launch branch head after handoff documentation: 46debebcdc80c37f807b0082dce53e64ad88240a.
+
+
+### QA diagnosis and corrected rerun — 10 December 2026
+- Run 48479620005 completed with failure at step 16, `Verify approved contrast palette endpoints`; all steps 1–15 passed, including preview build, generated-page smoke, responsive browser checks and axe-core audit. Steps 17–20 (Lighthouse and production-mode eligibility/smoke) were skipped because the contrast guard failed.
+- Exact cause: the CSS contains an earlier `.home-hero h1 span { color: #2457a7; }` rule and a later rule with the approved gradient. The QA regex used `match()` and selected the first rule, falsely reporting that the approved gradient was absent. The actual gradient declaration was present.
+- Corrected the workflow assertion to scan all matching rules and select the one containing the approved gradient. Workflow-only fix commit: 6f3fdb7be624bb4e03d4755cea73f1adcf1f03df.
+- New run 48486790876 was automatically triggered against that exact commit on the same Page Launch branch. Latest observed: in progress during setup-node; no conclusion yet. Inspect the completed job and artifact before changing status.
+- Artifact from failed run 48479620005: 16370540805. It confirms preview, responsive and axe outputs were generated; do not treat this failed run as full QA approval.
+- No source styling changed in this fix. No catalogue/product data changed; all five guides remain Draft. No Research/main/production changes, merge, PR, deploy or publication.
