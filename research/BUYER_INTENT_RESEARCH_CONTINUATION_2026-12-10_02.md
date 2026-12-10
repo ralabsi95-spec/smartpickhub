@@ -65,3 +65,19 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Completed: 20 new exact-query searches documented across passes 05/06; pass 06 cross-reference correction committed and verified.
 - Not completed: final SERP adjudication, Amazon product-fit/ASIN gate, canonical promotion, next 200 batch, page creation or publishing.
 - New decisions: none. All existing candidate decisions remain provisional/PENDING.
+
+
+## Additional work — evidence pass 07 (10 December 2026)
+- Added `research/BUYER_INTENT_EXACT_SERP_EVIDENCE_PASS_2026-12-10_07.md` and fetched it back successfully.
+- Eight localized exact-query searches compared UK/US office/address vs postage/shipping, and UK/US thermal-transfer barcode queries.
+- Directional outcome: cleaner address-printer queries show dedicated desktop hardware while home-office phrasing is broad; postage queries overlap 4x6 shipping but also include smaller address/postage devices; thermal-transfer barcode results are professional hardware across desktop/industrial duty, a meaningful technology filter but not automatically a separate page.
+- Existing provisional KEEP decisions for UK-LP-016 / US-LP-016 and UK-LP-013 / US-LP-013 were not changed. No `final_serp_qa` values changed.
+- Evidence remains provider-returned search results, not verified Google organic top-10 exports.
+- Pass 07 branch HEAD after file verification: `7b473b5df112c764b914f000f370ee94c53b1c2c`.
+
+## Next checkpoint route
+1. Re-fetch branch HEAD before further writes.
+2. Reconcile all 22 KEEP IDs against the full decision register, crosswalk and evidence passes 02–07; avoid repeating exact queries already captured.
+3. Continue targeted MERGE-boundary comparisons, prioritizing printer workload/technology splits (desktop vs industrial thermal transfer), retail price-tag vs barcode/shelf-label hardware, and portable-fridge vehicle/truck/fishing/boat vs core.
+4. Keep provisional and final QA separate. Do not edit the register until the evidence is sufficiently comparative and candidate-level mapping is unambiguous.
+5. Once all 260 phrase-level SERP gates are closed, begin Amazon UK/US product-fit and exact ASIN validation; then prepare a canonical-ready proposal for owner approval.
