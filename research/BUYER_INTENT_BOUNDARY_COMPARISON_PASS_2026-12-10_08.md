@@ -21,7 +21,7 @@ The UK set included a retail-store label-printer guide covering price tags, barc
 ### US comparison
 The US set included a retail price-tag printer guide, a retail barcode-label-printer guide, barcode printer buying guides, direct-thermal label printer material, and a separate manual price-tagging workflow. The common retail comparison guide appeared in both market result sets, while barcode guides and manual price guns also appeared.
 
-**Recommendation:** Do not merge all retail price-tag intent into barcode printers, but do not promote UK-LP-022 / US-LP-022 as a standalone page yet. Separate (a) powered paper/tag label printers, (b) manual price guns, (c) electronic shelf-label display systems, and (d) ordinary barcode/stock label printers. The current probes support the existence of different mechanisms but are too broad to adjudicate the exact candidate phrase. No register change; PENDING.
+**Recommendation:** Do not merge all retail price-tag intent into barcode printers, but do not promote US-LP-022 as a standalone page yet. UK-LP-022 is a provisional MERGE row in the register (not one of the 22 KEEP candidates); retain it as a comparison sibling only. US-LP-022 is a provisional KEEP candidate. Separate (a) powered paper/tag label printers, (b) manual price guns, (c) electronic shelf-label display systems, and (d) ordinary barcode/stock label printers. The current probes support the existence of different mechanisms but are too broad to adjudicate the exact candidate phrase. No register change; PENDING.
 
 ## Portable fridge audience boundaries
 
