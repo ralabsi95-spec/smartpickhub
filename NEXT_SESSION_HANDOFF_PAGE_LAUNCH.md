@@ -651,3 +651,11 @@ A targeted CSS review was performed for the major text-on-gradient combinations 
 - Primary CTA, logo mark and panel mark white-on-#117d75: 4.98:1 (passes normal text).
 
 Potential correction if the headline's radial overlay is confirmed to intersect the text: use darker headline-gradient endpoints, e.g. teal #06665f and coral #a9442b; calculated contrast against the two radial pastel colours #ffdecf / #caefe6 is at least 4.68:1 for #a9442b and 5.40:1 for #06665f. **No change was made** because this is a new visual change beyond the previously approved CTA/brand contrast correction. Obtain owner approval before changing the homepage headline gradient.
+
+
+## Tyre Inflators evidence recheck — 10 December 2026
+The Tyre Inflators audit was updated after checking current primary sources:
+- Ring RTC1600 conflict remains explicit: official Ring page says 12V/120W/10A while Ring's own CAT1882 specification PDF for RTC1600 says 7.4V/74W. No reconciliation is justified; exclude electrical figures until Ring clarifies in writing.
+- Halfords exact SKU 514374 page still lacks current, wattage, PSI, airflow, hose and duty-cycle data. Which? (2 Dec 2026) lists the same retail name as 12V DC corded, 23×20×9cm and 1.3kg, but does not disclose SKU/MPN, so this is not exact-SKU proof and has not been copied into product data.
+- No catalogue record changed. Tyre Inflators remains Draft.
+- Detailed URLs and source distinctions are in `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`.
