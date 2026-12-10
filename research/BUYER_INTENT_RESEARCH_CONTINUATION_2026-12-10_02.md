@@ -92,3 +92,6 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Inventory arithmetic remains the last verified baseline: 8,876 / 12,527 (70.87%), 3,651 remaining. No source census or canonical file was changed.
 - Pass 08 evidence file blob: `2929e3c404bea5def4f516d6e48c58bc443824ef`.
 - Branch HEAD immediately before continuation update: `c47970d4327c2612758932e13de5e993c4ee10de`.
+
+- Pass 08 mapping correction: `UK-LP-022` is provisional MERGE, not KEEP; `US-LP-022` is provisional KEEP. The evidence note was corrected and fetched back. No decision-register values changed.
+- Latest verified branch HEAD after pass 08 evidence and mapping correction: `09e63c183f475e6e8ee2538d9c7832cb040c4c68`.
