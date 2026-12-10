@@ -4323,3 +4323,31 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 4. Continue remaining PF gaps only after the crosswalk identifies them; avoid repeating marine, dual-zone, US compressor, solar and the current UK compressor/electric-coolbox evidence.
 5. Once phrase-level SERP dispositions are complete, perform the separate Amazon/product-fit gate. Only then prepare a canonical-ready proposal for owner review. Do not edit canonical inventory without approval.
 6. Do not start the next 200-candidate batch until the existing 260 candidates have completed SERP disposition and product-fit gating. Do not interfere with the parallel page-building track.
+
+
+# LATEST CONTINUATION CHECKPOINT — 10 December 2026
+
+## Verified research work
+- Verified branch HEAD before crosswalk creation: `1f4dafed343110ce6709e1ee8789e1d4a6f19e56`.
+- Created `research/BUYER_INTENT_PORTABLE_FRIDGES_LABEL_PRINTERS_SERP_CROSSWALK_2026-12-10.md`.
+- Crosswalk commit: `804ea895d0ce3877685b352e8cb664233a82d2f9`.
+- Crosswalk maps all **34 probe rows** to the **260-row** provisional register: **30 unique source IDs**, with four IDs repeated as supplemental chronological evidence (`UK-LP-013`, `UK-LP-025`, `UK-LP-029`, `UK-PF-007`). Repeated probe rows are not extra candidates.
+- The branch ref was re-read after the crosswalk commit and returned `804ea895d0ce3877685b352e8cb664233a82d2f9`.
+
+## Additional external evidence reviewed (10 December)
+- Waterproof label-printing results span thermal-transfer printer + resin ribbon + synthetic media, pigment-ink roll-label devices, and consumer tape label makers. This supports treating “waterproof” primarily as a media/output durability requirement, not proof of one standalone printer architecture. Sources are recorded in the crosswalk.
+- Small-business product-label results span shipping/direct-thermal desktop devices, mobile product/price printers, and dedicated full-colour roll-label hardware. The phrase is an umbrella task; exact query SERP overlap and market-specific class fit remain pending.
+- Retail price-tag results include dedicated mobile shelf/price-tag printer hardware, but also require separation from manual price guns, electronic shelf labels and broader barcode/retail printer workflows. B2B/Amazon fit remains unresolved.
+
+## Unchanged gates and guardrails
+- Provisional register remains **260 rows**; all `final_serp_qa` statuses remain **PENDING**.
+- No candidate was promoted to canonical/page-ready; no Amazon/Product fit was performed.
+- No exact dedupe or semantic triage rerun; no new 200-phrase batch.
+- No page-building, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment work. Parallel page-building track remains untouched.
+
+## Next exact steps
+1. Obtain actual exact-query organic result title/domain sets for `UK-PF-007`, compared with `UK-PF-001` and `UK-PF-006`; category buying guides alone are insufficient.
+2. Continue market-specific exact-query result-set comparisons for LP-022/023/024 in UK and US, and only other unresolved gaps identified by the crosswalk.
+3. Keep all candidate statuses PENDING unless exact-query and representative-cluster overlap evidence is adequate.
+4. Complete SERP disposition for the 260 candidates, then run the separate Amazon UK/US product-fit gate. Do not begin another 200-candidate batch before both gates.
+5. Before any next repository write, re-read the live branch HEAD and target blob SHA; reconcile concurrent work first.
