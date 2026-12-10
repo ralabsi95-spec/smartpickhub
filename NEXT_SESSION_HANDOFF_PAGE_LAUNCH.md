@@ -688,3 +688,18 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - New run `48486790876` was triggered automatically against that commit. Last observed state: in progress during setup-node. Check this run's conclusion and artifact; do not mark the heading correction QA-passed until full run success and report inspection.
 - Failed-run artifact `16370540805` contains the earlier preview/responsive/axe evidence, but it is not a successful full QA artifact.
 - Keep all five guides Draft; do not touch Research, main or production. No product/catalogue records changed. No merge, PR, deploy or publication.
+
+
+### Comprehensive QA passed — 10 December 2026
+- Run `48486790876` completed successfully (all 22 substantive workflow steps passed) on branch `launch/page-pipeline-parallel-20261209`, tested commit `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df`.
+- Artifact `smartpickhub-page-launch-qa`, ID `16372944876`, downloaded and inspected: consolidated audit, preview and production smoke reports, axe summary, five Lighthouse reports and responsive screenshots.
+- Approved homepage hero gradient assertion passed after fixing the selector to scan all matching CSS rules. Endpoint contrast against both radial background colours passed >=4.5:1; existing white-on-#117d75 check passed at 4.98:1.
+- Preview smoke passed across 38 HTML files / 32 guide routes; preview noindex and robots protection confirmed and public publication disabled.
+- Responsive checks passed: 6 routes × 2 viewports, no horizontal overflow; screenshots are in the artifact.
+- axe: 36/36 routes, 0 violations, 34 incomplete checks due to gradient backgrounds. Manual contrast review remains required; do not claim full accessibility certification.
+- Lighthouse (5 pages): Performance 100, Accessibility 100 and Best Practices 100 on every page. SEO 66 on home/guides/about and 69 on Sewing Machines/Tyre Inflators, expected to be affected by preview noindex protection.
+- Production-mode verification passed locally in CI, not deployed: 25 approved guide routes emitted, 7 drafts excluded; index/follow policy confirmed.
+- Inventory: 32 guides, 125 products; 0 approved images and 125 without product images. URL construction checks passed for 125 US and 125 UK destinations; they do not prove live listing availability. Audit-reported tracking tags: US `smartpickh0bc-20`, UK `smartpickhubu-21`.
+- Consolidated status: `quality-passed-manual-accessibility-review-required`. `npmAudit` is missing/not run and must remain an open QA item.
+- All five candidate guides remain Draft. No catalogue changes, no Research/main/production edits, no merge/PR/deployment/publication, and no Cloudflare/DNS/Search Console changes.
+- Next focused tasks: review the 34 axe incomplete contrast items manually, then decide whether to add dependency audit coverage. Keep editorial approval and any production release as separate owner decisions.
