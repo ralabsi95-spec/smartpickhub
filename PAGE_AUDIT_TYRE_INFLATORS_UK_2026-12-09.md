@@ -192,3 +192,21 @@ Search results and comparison listings were checked for the exact model names/co
 ### Session outcome
 - No catalogue product fields changed; no new ASIN, direct Amazon URL, price, rating, availability or unsupported specification added.
 - Tyre Inflators remains Draft / not publication-ready. No email or support request was sent; no external or production action occurred.
+
+
+## Follow-up source recheck — 10 December 2026
+
+### Ring RTC1600: official-source inconsistency remains confirmed
+- Ring's current official product page identifies RTC1600 / TYREinflate GO 10 and publishes 12V, 120W and 10A: https://www.ringautomotive.com/en/product/RTC1600
+- Ring's official specification PDF, document reference CAT1882, explicitly identifies product code RTC1600 and barcode 5055175263243, but publishes 7.4V and 74W: https://www.ringautomotive.com/files/mydocs/SPECSHEET_RTC1600_04.pdf
+- The same official PDF confirms 100 PSI car limit, 150 PSI bicycle limit, 20cm hose, 0.5m recharge cable, pack weight 0.525kg and the under-six-minute claim based on a 13-inch tyre to 35 PSI.
+- This is a direct same-model official-source conflict, not a third-party interpretation. Keep the electrical figures out of the comparison table until Ring provides written clarification. Do not combine the 7.4V/74W and 12V/120W/10A into a fabricated operating specification.
+
+### Halfords Rapid Digital Tyre Inflator: more independent identity-level context, SKU gap remains
+- Halfords' live UK product page still explicitly lists SKU 514374 and confirms the feature set (auto cut-off, backlit digital gauge, LED light, wind-up power-cord storage, hose storage, quick deflation valve, carry handle and bag), but the page does not disclose current, wattage, maximum PSI, airflow, hose length or duty cycle: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html
+- Which? page dated 2 December 2026 separately lists a product with the same retail name, "Halfords Rapid Digital Tyre Inflator", as 12V DC corded, 23 × 20 × 9cm and 1.3kg: https://www.which.co.uk/reviews/new-and-used-cars/article/best-tyre-inflators-asDyR0v04naE
+- Which? does not publish SKU/MPN on that product row. Therefore this is useful corroboration for the named model family but does not independently prove that its tested sample is the exact Halfords SKU 514374. Do not add the 12V/size/weight values to the exact-SKU product record without a matching identifier or manufacturer confirmation.
+- The Halfords Ireland 514342 listing remains a different SKU and must not be used as a substitute.
+
+### Decision
+No product data changed. Both evidence gaps remain explicit. Keep Tyre Inflators in Draft; do not infer missing electrical, pressure, airflow, hose or duty-cycle specifications.
