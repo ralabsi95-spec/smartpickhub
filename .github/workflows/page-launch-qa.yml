@@ -180,6 +180,24 @@ jobs:
         run: npm run accessibility
         env:
           BASE_URL: http://127.0.0.1:4321
+      - name: Verify approved contrast palette endpoints
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const css = fs.readFileSync('src/styles/global.css', 'utf8');
+          const luminance = (hex) => {
+            const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+            const linear = rgb.map((v) => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+          };
+          const whiteContrast = (hex) => 1.05 / (luminance(hex) + 0.05);
+          for (const endpoint of ['#117d75']) assert.ok(whiteContrast(endpoint) >= 4.5, `white text contrast failed on ${endpoint}`);
+          assert.match(css, /linear-gradient\(135deg,#087f78,#117d75\)/);
+          assert.match(css, /linear-gradient\(145deg,var\(--sh-teal\),#117d75\)/);
+          assert.doesNotMatch(css, /#15998e|#27a99a|#2ba99a/);
+          console.log(`Approved palette verified: white contrast on #117d75 is ${whiteContrast('#117d75').toFixed(2)}:1.`);
+          NODE
       - name: Lighthouse performance and quality audit — five representative pages
         run: |
           mkdir -p test-reports/lighthouse
