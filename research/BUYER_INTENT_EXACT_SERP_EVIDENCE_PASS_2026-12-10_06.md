@@ -61,4 +61,4 @@ Results included Machine Fanatic — address-label printers; Digital Camera Worl
 - No canonical inventory or source census changes.
 - No Amazon product-fit / ASIN verification.
 - These eight captures do not close the 260-candidate SERP gate.
-- Next priority: compare UK-LP-016 with the UK office/address and shipping representative result sets; compare UK/US barcode and 4x6 shipping sibling sets; then complete the remaining unprobed KEEP candidates (UK-PF-021 and US-LP-022 are still outstanding in the live register at the time of this pass).
+- Next priority: compare UK-LP-016 with the UK office/address and shipping representative result sets; compare UK/US barcode and 4x6 shipping sibling sets. UK-PF-021 (dual-zone fridge) was already captured in pass 02 and US-LP-022 (retail price-tag printer) in pass 05; do not repeat those exact-query searches. Reconcile their candidate IDs against the crosswalk before any further probe.
