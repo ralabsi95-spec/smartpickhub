@@ -483,3 +483,9 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Consolidated result: `quality-passed-manual-accessibility-review-required`. `npmAudit` remains missing/not run; do not describe dependency vulnerability scanning as passed.
 - All five Page Launch candidate guides remain Draft (7 drafts excluded in production output). No product/catalogue records changed. No Research/main/production branch edits, merge, PR, deployment, publication, DNS, Cloudflare or Search Console action occurred.
 - Next: close the manual contrast-review items where feasible and decide separately whether to add an npm audit step. Do not broaden scope or alter guide editorial status without owner approval.
+
+
+### Artifact detail review — 10 December 2026
+- Visually inspected the homepage desktop full-page screenshot from artifact `16372944876`; the approved darker teal-to-coral heading gradient renders as intended and the hero layout/CTA remain intact. This is visual inspection of the CI preview screenshot, not a live production check.
+- Expanded axe incomplete detail: 866 incomplete node checks across 34 routes, grouped as 828 nodes where axe could not determine a background due to CSS gradients, 37 icon-only/non-text nodes, and 1 short-content node. These are incomplete results, not confirmed WCAG failures; 0 violations remain confirmed. Keep manual review open, prioritizing the heading and visible text over decorative/icon-only content.
+- No extra code/style change was made during artifact review. `npmAudit` is still not run. Next work should be limited to a deliberate manual contrast review and a separately scoped decision on dependency-audit coverage.
