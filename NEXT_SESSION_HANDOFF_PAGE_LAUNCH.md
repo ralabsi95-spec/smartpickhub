@@ -671,3 +671,11 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - No push-triggered workflow run was returned for the CSS/workflow commits. The new CSS and guard are implemented, but the change is not yet QA-passed.
 - Next operator action: GitHub Actions > Page Launch QA (isolated) > select branch launch/page-pipeline-parallel-20261209 > Run workflow. Confirm the run uses the latest branch head and inspect contrast assertion, axe, Lighthouse and responsive screenshots.
 - Keep five guides Draft. No catalogue records changed; no Research/main/production, merge, PR, deployment or publication action occurred.
+
+
+### Re-QA run started — 10 December 2026
+- Run 48479620005: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48479620005 .
+- Tested source includes the homepage gradient change and the new contrast assertion (workflow/code commit e603b156564580c330bfe52fed0d16d875d461e7).
+- Last observed: in progress at Install Chromium; 12 initial steps through preview server startup passed. Browser smoke, axe, contrast assertion, Lighthouse and production-mode checks remain pending.
+- Latest branch head after continuity updates: ade0f14971e61399fb3ef5d1b54a6ac945ff0ebb.
+- Next: recheck run 48479620005 and inspect the artifact. Do not call the heading change QA-passed before success and report review.
