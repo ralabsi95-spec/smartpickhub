@@ -1,7 +1,7 @@
 # Supplemental exact-query SERP evidence — 10 December 2026 (pass 05)
 
 ## Scope and evidence boundary
-This pass adds no candidate phrases and makes no final QA decisions. Six localized exact-query searches were run against existing Portable Fridges and Label Printers candidates (three UK, three US). The returned sets contain up to 10 results each from the search provider. They are directional evidence only: not certified Google organic top-10 exports, not Search Console data, and not stable universal rankings. Returned position order is provider-specific. No volume, CPC, difficulty, conversion, or Amazon product-fit conclusion is inferred.
+This pass adds no candidate phrases and makes no final QA decisions. Twelve localized exact-query searches were run against existing Portable Fridges and Label Printers candidates (six Portable Fridges queries and six Label Printers queries across UK and US). The returned sets contain up to 10 results each from the search provider. They are directional evidence only: not certified Google organic top-10 exports, not Search Console data, and not stable universal rankings. Returned position order is provider-specific. No volume, CPC, difficulty, conversion, or Amazon product-fit conclusion is inferred.
 
 Branch at preparation: `research/buyer-intent-1000-batch-01`, HEAD `013c4881f1160b54e3c7bb0f65e4f61064d8214a`.
 
