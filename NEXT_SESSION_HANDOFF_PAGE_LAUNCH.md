@@ -719,3 +719,11 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Scope limitation: review is based on the exact CI preview screenshots from run `48486790876`, not a live production page or every possible browser/device rendering.
 - `npmAudit` remains missing/not run. No workflow or dependency files changed; adding dependency-audit execution remains a separate scope decision.
 - No page/product/catalogue data, editorial status or styling changed during this review. Five candidate guides remain Draft. No Research/main/production edits, merge, PR, deploy, publication, DNS, Cloudflare or Search Console action occurred.
+
+
+## 10 December 2026 — latest continuation checkpoint
+- Latest content artifact: `content-drafts/dehumidifiers-uk-buying-guide.md` (commit `017e4a7b3d2948e3f07dc16ba2ce1cf87b0a3e39`). It is a non-rendered draft outside `src/**`; verified present on this branch.
+- Candidate product set and manufacturer evidence are documented in the draft. This is not yet a catalogue guide or a page route. Do not count it among the 32 catalogue guides or 125 catalogue products.
+- No changes to `src/data/products.json`, page templates, affiliate helper, workflow, production, or editorial statuses. No deployment/publication and no QA run.
+- QA workflow remains unchanged: pushes affecting `src/**`, `scripts/**`, `public/**`, package/config files or the workflow itself still trigger the full Page Launch QA. The owner has not explicitly approved narrowing those triggers. Do not silently change this policy.
+- Immediate next action: obtain explicit approval for the limited workflow path-filter adjustment if the owner wants content-only catalogue commits to avoid the full QA run; then integrate the dehumidifier guide as Draft, preserving the existing publicationStatus and editorialStatus publication gates. If not approved, keep preparing non-rendered draft artifacts only; do not edit catalogue files under `src/**`.
