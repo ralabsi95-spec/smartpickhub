@@ -578,3 +578,12 @@ The workflow now runs Lighthouse 12.8.2 against five representative preview rout
 1. Recheck run 48472980172. If successful, inspect its five Lighthouse reports and responsive screenshots; record actual category scores and any failures.
 2. If Lighthouse/Chrome setup fails, inspect logs and correct only the workflow/tool invocation; do not alter page content to hide performance issues.
 3. If all checks pass, update the handoff with final run/artifact IDs, actual scores, and remaining content/evidence gates. Keep drafts unpublished.
+
+
+## QA execution checkpoint — 10 December 2026 (04:36 UTC)
+The latest run `48472980172` has advanced beyond Chromium installation:
+- Completed successfully: dependency install, Astro check, intake self-tests, catalogue/affiliate validation, preview build, distribution validation, preview smoke, preview smoke evidence copy, local server startup and Chromium installation.
+- Responsive browser smoke is currently in progress.
+- axe, automated contrast assertion, five-page Lighthouse, production eligibility/smoke and consolidated report are pending at this checkpoint.
+- Do not mark the approved colour correction QA-passed until the automated assertion and axe result complete. Do not report Lighthouse scores until its five JSON outputs are inspected.
+- The workflow's latest tested source commit remains `7870d754708548cb1400dd6fec60694fdb33f8ed`. Documentation-only updates after that commit do not alter the tested source; latest branch HEAD must be fetched before the next session.
