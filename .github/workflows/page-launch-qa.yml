@@ -1,6 +1,7 @@
 name: Page Launch QA (isolated)
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - launch/page-pipeline-parallel-20261209
