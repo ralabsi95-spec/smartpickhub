@@ -116,3 +116,13 @@ All new captures are provider-returned localized web-search result sets. They ar
 - No decision-register rows, `final_serp_qa`, canonical inventory or source census changed. No Amazon fit/ASIN validation or page/production work performed.
 - Pass 09 and KEEP coverage audit are committed and fetched back. Coverage file blob: `9213e84f25b6d0ecdb9616d44b44edb9cfbaab88`; pass 09 blob: `db5e0cb89387cbc0b6fac0286b065b2552796c98`.
 - Branch HEAD before continuation update: `fdc6819d2914a65e0bcd6827d9f376dac0f8c560`.
+
+
+## Additional work — Portable Fridges dual-zone boundary pass 10 (10 December 2026)
+- Added and fetched back `research/BUYER_INTENT_PORTABLE_FRIDGES_DUAL_ZONE_BOUNDARY_PASS_2026-12-10_10.md`.
+- Four new exact localized searches covered UK/US single-zone and freezer-compartment siblings (UK-PF-022/023 and US-PF-022/023). Existing dual-zone exact queries UK-PF-021 / US-PF-021 from pass 02 were not repeated.
+- Directional result: single-zone is a configuration filter within portable 12V fridges, not a distinct buying-guide class. “Freezer compartment” is ambiguous between switchable fridge/freezer mode and two independently controlled zones; the latter maps more precisely to the dual-zone candidates.
+- Existing MERGE dispositions for PF-022/023 in both markets retained. UK-PF-021 / US-PF-021 remain KEEP/PENDING pending exact result-set overlap and product breadth.
+- No decision-register rows or `final_serp_qa` values changed. No Amazon product-fit/ASIN work, canonical promotion, inventory edit, page creation or production work performed.
+- Pass 10 evidence blob: `ea58e9b5a0d9a7091ac5088c75c2dcbb5edcafde`.
+- Branch HEAD before continuation update: `7c56ef3edc2e4571e5a7423776e3ec585693551a`.
