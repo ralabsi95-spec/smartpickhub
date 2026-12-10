@@ -80,3 +80,22 @@
 - Waterproof label output depends on printer technology, ribbon/ink and label stock; results span thermal-transfer industrial hardware and small-format tape/consumer label makers. This reinforces a modifier/media interpretation rather than proving one unique device class. Sources: [McAuley Labels waterproof printer guide](https://mcauleylabels.com/blogs/articles/best-waterproof-label-printers-in), [The Office Journal comparison](https://www.theofficejournal.com/guide/best-waterproof-label-printers), [Label Printer Gear HQ colour guide](https://labelprintergearhq.com/blog/best-color-label-printer-for-small-business-2026).
 - Small-business label-printer results span shipping, general direct-thermal desktop, mobile product/price and dedicated full-colour roll hardware; the query is an umbrella/task rather than a single device class. Sources: [Shopify UK label-printer guide](https://www.shopify.com/uk/blog/best-label-printers), [Label Printer Gear HQ colour guide](https://labelprintergearhq.com/blog/best-color-label-printer-for-small-business-2026).
 - Retail price-tag results show dedicated mobile shelf/price-tag printer hardware, but the exact phrase still needs a result-set comparison against general barcode/retail printer siblings and B2B/Amazon suitability. Sources: [HPRT retail price-tag printer](https://www.hprt.com/Product/Label-Printers/Best-Retail-Price-Tag-Printer.html), [The Printer Review barcode printer guide](https://theprinterreview.com/buying-guides/best-barcode-label-printers).
+
+
+## Additional exact-query discovery — UK Portable Fridges (10 December)
+
+Queries were searched separately:
+- `"best portable camping fridge UK"`
+- `"best electric camping fridge UK"`
+- `"best powered coolbox with compressor UK"`
+
+The available search results for the broad/core fridge query surfaced:
+- Coast & Fell, **Best Portable Camping Fridge UK 2026** — https://coastandfell.co.uk/gear/camping-gear/best-portable-camping-fridge-uk-2026/
+- PassoMondo, **Best camping fridge: 12V cool boxes and compressor fridges** — https://passomondo.com/guides/best-camping-fridge
+- TrailPick, **Best Camping Fridge UK 2026: Powered 12V Compressor Cool Boxes Compared** — https://www.trailpick.co.uk/blog/best-camping-fridge-uk/
+
+The broad electric-fridge query surfaced the same core-category guide family, including Coast & Fell, PassoMondo and TrailPick, rather than a clearly independent set of electric-coolbox-only publishers. This is a **directional overlap signal** supporting further scrutiny of the provisional KEEP for `UK-PF-007`, not a final merge decision: the search tool's result page is not a captured Google organic top-10, result ordering/coverage may differ, and a comparable complete result set for the exact powered-coolbox-with-compressor query was not established.
+
+**Decision unchanged:** `UK-PF-007` remains KEEP / `PF-ELECTRIC-COOLBOX` / PENDING in the register. Do not merge or approve a separate page until actual same-surface organic result titles/domains and overlap are captured for all three queries.
+
+Sources for this observation: [Coast & Fell](https://coastandfell.co.uk/gear/camping-gear/best-portable-camping-fridge-uk-2026/), [PassoMondo](https://passomondo.com/guides/best-camping-fridge), [TrailPick](https://www.trailpick.co.uk/blog/best-camping-fridge-uk/).
