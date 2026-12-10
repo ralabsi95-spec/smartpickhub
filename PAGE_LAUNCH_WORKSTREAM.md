@@ -325,3 +325,43 @@ Review the uploaded responsive screenshots and perform manual contrast review. T
 - Research latest observed HEAD: `1f4dafed343110ce6709e1ee8789e1d4a6f19e56` (SHA only; no Research files opened, read, changed, copied or merged).
 - main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
 - All project documentation updates for this session are on Page Launch only. Production and main remain untouched.
+
+
+## Owner-approved contrast correction and Lighthouse rollout — 10 December 2026
+
+### Owner approval
+The owner explicitly approved the two contrast adjustments on 10 December 2026. Implemented only on the Page Launch branch:
+- Primary CTA gradient endpoint: `#15998e` → `#117d75`.
+- Brand mark gradient endpoint: `#27a99a` → `#117d75`.
+- Panel mark gradient endpoint: `#2ba99a` → `#117d75`.
+
+Relative-luminance calculation for white foreground:
+- Old primary endpoint #15998e: 3.51:1 (below 4.5:1 normal-text requirement).
+- New #117d75: 4.98:1 (passes 4.5:1).
+- Brand/panel new endpoint #117d75: 4.98:1 (passes 3:1 non-text graphical threshold and 4.5:1 normal-text threshold).
+- The darker starting teal #087f78 remains at 4.86:1.
+
+### Automated safeguards added
+- Workflow now checks the approved CSS gradient declarations and rejects reintroduction of #15998e, #27a99a or #2ba99a.
+- It calculates white-on-#117d75 contrast from WCAG relative luminance and asserts at least 4.5:1.
+- Consolidated audit report now requires axe to pass and five Lighthouse JSON reports to be present; Lighthouse is no longer marked deferred for push runs.
+
+### Lighthouse scope
+The workflow now runs Lighthouse 12.8.2 against five representative preview routes (mobile preset/default): homepage, /guides/, /about/, Sewing Machines guide and Tyre Inflators guide. It records Performance, Accessibility, Best Practices and SEO categories as JSON under `test-reports/lighthouse/`. This is preview-only; no deployment.
+
+### Latest workflow status at handoff
+- Run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/48472980172
+- Tested commit: `7870d754708548cb1400dd6fec60694fdb33f8ed`.
+- Confirmed passed so far: npm ci, Astro check, product intake self-test/integration test, catalogue/affiliate validation, preview build, distribution validation, preview smoke and preview evidence preservation.
+- At last status check, job was still running at **Install Chromium**. Responsive browser, axe, approved-palette assertion, Lighthouse, production-mode build/smoke and final report had not yet been observed to complete. Do not claim these steps passed until the run is rechecked.
+- Several earlier intermediate commits were cancelled by the workflow concurrency group as subsequent sequential file changes triggered newer runs. The current run is the latest authoritative one.
+
+### No other state changed
+- No guide or product records changed; all five page-workstream guides remain Draft.
+- No catalogue status, Amazon identifiers, affiliate settings, production branch, main branch, deployment, Cloudflare, DNS or Search Console changed.
+- Research branch was not accessed or edited.
+
+### Exact next actions
+1. Recheck run 48472980172. If successful, inspect its five Lighthouse reports and responsive screenshots; record actual category scores and any failures.
+2. If Lighthouse/Chrome setup fails, inspect logs and correct only the workflow/tool invocation; do not alter page content to hide performance issues.
+3. If all checks pass, update the handoff with final run/artifact IDs, actual scores, and remaining content/evidence gates. Keep drafts unpublished.
