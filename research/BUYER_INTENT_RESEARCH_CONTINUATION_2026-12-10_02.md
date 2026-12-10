@@ -95,3 +95,14 @@ All new captures are provider-returned localized web-search result sets. They ar
 
 - Pass 08 mapping correction: `UK-LP-022` is provisional MERGE, not KEEP; `US-LP-022` is provisional KEEP. The evidence note was corrected and fetched back. No decision-register values changed.
 - Latest verified branch HEAD after pass 08 evidence and mapping correction: `09e63c183f475e6e8ee2538d9c7832cb040c4c68`.
+
+
+## Additional work — Label Printers exact boundary pass 09 (10 December 2026)
+- Added and fetched back `research/BUYER_INTENT_LABEL_PRINTERS_EXACT_BOUNDARY_PASS_2026-12-10_09.md`.
+- Four new localized exact queries covered UK/US portable Bluetooth product-label printers (UK-LP-021 / US-LP-021) and UK/US high-volume warehouse label printers (UK-LP-030 / US-LP-030).
+- Directional outcome: Bluetooth spans narrow-media tape/portable label makers, compact product-label devices, and some 4x6 shipping devices; it is a connectivity/portability attribute, not a clean standalone hardware class. Existing MERGE decisions retained.
+- High-volume warehouse results overlap industrial printer hardware and workload categories; treat warehouse throughput/duty as a segment within industrial printer comparisons. Existing MERGE decisions retained.
+- Comparator exact queries for UK/US barcode small-business and industrial thermal-transfer had already been captured in passes 02/03. They were accidentally re-requested during this session but are excluded from pass 09 and not counted as new evidence. Do not repeat them.
+- No decision-register rows or `final_serp_qa` values changed. No Amazon fit/ASIN validation, canonical promotion, source census update, page creation or publishing was performed.
+- Pass 09 evidence blob: `db5e0cb89387cbc0b6fac0286b065b2552796c98`.
+- Branch HEAD before continuation update: `e4e01029e7bb065b36c03514ad97146144503e14`.
