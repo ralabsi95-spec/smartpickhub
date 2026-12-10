@@ -106,3 +106,13 @@ All new captures are provider-returned localized web-search result sets. They ar
 - No decision-register rows or `final_serp_qa` values changed. No Amazon fit/ASIN validation, canonical promotion, source census update, page creation or publishing was performed.
 - Pass 09 evidence blob: `db5e0cb89387cbc0b6fac0286b065b2552796c98`.
 - Branch HEAD before continuation update: `e4e01029e7bb065b36c03514ad97146144503e14`.
+
+
+## Additional work — KEEP evidence coverage reconciliation (10 December 2026)
+- Added and fetched back `research/BUYER_INTENT_KEEP_CANDIDATE_EVIDENCE_COVERAGE_RECONCILIATION_2026-12-10.md`.
+- Reconciled all 22 provisional KEEP IDs against the register, 9 Dec probe ledger and evidence passes 02–09. Each of the 22 has at least one candidate-specific exact-query capture in the existing evidence set.
+- Important qualification: capture coverage is not final SERP approval. All 260 register rows remain PENDING; result sets are directional provider captures, not certified Google organic top-10 or Search Console evidence.
+- The reconciliation identifies unresolved candidate-level boundaries: core/electric/dual-zone/truck/boat/fishing portable fridges; shipping/address-postage; barcode/Bluetooth portable; thermal-transfer/industrial; address-label hardware; colour-roll; and retail price-tag intent.
+- No decision-register rows, `final_serp_qa`, canonical inventory or source census changed. No Amazon fit/ASIN validation or page/production work performed.
+- Pass 09 and KEEP coverage audit are committed and fetched back. Coverage file blob: `9213e84f25b6d0ecdb9616d44b44edb9cfbaab88`; pass 09 blob: `db5e0cb89387cbc0b6fac0286b065b2552796c98`.
+- Branch HEAD before continuation update: `fdc6819d2914a65e0bcd6827d9f376dac0f8c560`.
