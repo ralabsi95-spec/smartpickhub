@@ -1,0 +1,67 @@
+# Buyer-intent research continuation — 10 December 2026 (checkpoint 02)
+
+## Ownership and guardrails
+- Repository: `ralabsi95-spec/smartpickhub`.
+- Work only on `research/buyer-intent-1000-batch-01`.
+- This track owns phrase gap research, UK/US evidence, semantic/SERP QA and research handoff notes.
+- The parallel chat owns page construction. Do not create/edit product pages, publish, deploy, or modify main/production, Cloudflare, DNS, noindex, CI/CD, PRs, merges or site settings.
+- Do not promote any candidate phrase to page-ready or canonical-ready before its required gates. Do not edit the canonical inventory without owner approval.
+- Before each write, verify current branch HEAD and fetch the target file's current blob SHA. After writing, fetch the file and branch again.
+
+## Verified inventory baseline (unchanged)
+- Source census: 7,890 rows / 7,883 exact-normalized unique.
+- UK source uniques: 3,538; US source uniques: 4,345.
+- Canonical inventory: 1,000 unique.
+- Exact-normalized source/canonical overlap: 7.
+- Combined: **8,876 / 12,527 (70.87%)**, remaining **3,651**.
+- Normalize raw phrase fields on both layers using Unicode NFKC, lowercase, curly apostrophe normalization, ampersand to “and”, punctuation/non-alphanumeric separators to spaces, and collapsed whitespace. Do not mix precomputed normalized keys with raw phrases.
+- Do not conflate seven cross-layer overlaps with duplicate rows or historical duplicate-decision records.
+
+## Existing 260-candidate QA state
+- Portable Fridges: 200 candidates (100 UK / 100 US).
+- Label Printers: 60 candidates (30 UK / 30 US).
+- Unified decision register: 260 rows = 22 provisional KEEP / 235 MERGE / 3 REJECT.
+- All 260 `final_serp_qa` values remain PENDING. The dispositions are preliminary semantic/cluster suggestions, not final approvals.
+- Probe ledger: 34 evidence rows / 30 unique source IDs; repeated IDs are supplemental chronology, not extra candidates.
+- No Amazon UK/US product-fit or ASIN validation has been completed.
+- No candidate has been promoted to canonical or page-ready.
+
+## Work added in this checkpoint
+Two supplemental evidence notes were committed and fetched back successfully:
+1. `research/BUYER_INTENT_EXACT_SERP_EVIDENCE_PASS_2026-12-10_05.md` — six localized exact-query searches:
+   - UK electric camping fridge vs portable camping fridge vs compressor coolbox.
+   - US electric camping fridge vs portable car refrigerator vs compressor electric cooler.
+   - UK/US retail price-tag label printers, small-business product-label printers and waterproof product-label printers.
+   - Directional observations: UK electric-camping fridge overlaps core camping-fridge guide family; explicit compressor query has a more hardware-specific family. US electric/camping/car/compressor sets overlap on the same portable cooling hardware, so avoid creating pages based only on wording.
+   - Retail price-tag intent is visible in both markets but device mix differs. Small-business product-label and waterproof queries are broad/mixed or B2B; waterproof is a durability/media attribute across printer technologies.
+2. `research/BUYER_INTENT_EXACT_SERP_EVIDENCE_PASS_2026-12-10_06.md` — eight localized exact-query searches:
+   - UK/US truck-cab/semi-truck portable refrigerators.
+   - US fishing-trip portable refrigerator.
+   - UK 4x6 thermal shipping printer.
+   - UK/US barcode label printers for small business.
+   - UK/US address-label printers for home office.
+   - Directional observations: truck-specific buying intent exists while the underlying device class remains portable 12V fridge; fishing intent has a dedicated editorial angle but overlaps camping/boat use; 4x6 shipping is a coherent hardware/task cluster; barcode is narrower than general small-business label printing; UK address-label query is contaminated by label stock/media rather than printer hardware, while US is more printer-oriented.
+   - The pass-06 next-probe note was corrected: UK-PF-021 was already searched in pass 02; US-LP-022 was already searched in pass 05. Do not repeat those searches.
+
+## Evidence limitations
+All new captures are provider-returned localized web-search result sets. They are not certified Google organic top-10 exports, not Search Console evidence, and not stable rankings. They are useful for directional intent/result-family comparisons only. Do not claim that 14 additional exact queries close the 260-candidate SERP audit.
+
+## Latest verified branch state
+- Branch HEAD after pass 06 correction: `a72d20b5473c869d623c6d102d780d7ca0a10a02`.
+- Pass 06 file blob after correction: `860c89d26ae50e00fc32a97a8cfd9717e09bf388`.
+- Prior pass 05 file was created and fetched back; pass 06 file was created, corrected and fetched back. Do not rely on the stale pre-write head `013c4881...` or intermediate commit SHAs.
+
+## Exact next route
+1. Re-fetch current branch HEAD before any write.
+2. Reconcile candidate IDs in the provisional register against the crosswalk and evidence passes. In particular, ensure the UK-PF-021 dual-zone capture from pass 02 is mapped to its register ID, and US-LP-022 retail price-tag capture from pass 05 is mapped correctly. Do not repeat either exact query.
+3. Continue the remaining high-risk sibling comparisons: UK-LP-016 address labels vs UK office-label/shipping siblings; UK/US barcode vs 4x6 shipping and broad small-business label queries; and UK/US truck/fishing fridge candidates vs their exact core representative sets.
+4. Where evidence is inconclusive, add a separate recommendation note; do not change register status or `final_serp_qa` based on weak evidence.
+5. Only after phrase-level SERP adjudication of the 260 rows, begin Amazon UK/US product-fit research. Verify exact product identity and ASIN only from reliable product pages; do not invent ASINs, prices or ratings.
+6. Prepare a canonical-ready proposal for owner review; do not edit canonical inventory without approval.
+7. Only after the current candidate gates are closed, inspect the full two-layer inventory for genuine gaps and prepare the next 200-candidate batch (100 UK + 100 US).
+
+## Session closure
+- Reviewed: current handoff, continuation note, 260-row decision register, 34-row probe ledger, evidence passes 02/03/04 and current branch listing.
+- Completed: 14 new exact-query searches documented across passes 05/06; pass 06 cross-reference correction committed and verified.
+- Not completed: final SERP adjudication, Amazon product-fit/ASIN gate, canonical promotion, next 200 batch, page creation or publishing.
+- New decisions: none. All existing candidate decisions remain provisional/PENDING.
