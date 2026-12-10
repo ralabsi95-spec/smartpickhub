@@ -421,3 +421,11 @@ Manually inspected the artifact contact sheets for all 24 mobile captures and al
 2. Add/execute a dependency audit capture if security status is to be included in the consolidated QA report.
 3. Resolve the Tyre Inflators evidence gaps and the 70 regional phrase flags through coordinated, non-overlapping work.
 4. Only after those gates, prepare the five-draft owner review pack. Keep all drafts unpublished pending explicit approval.
+
+
+## Tyre Inflators evidence recheck — 10 December 2026
+The Tyre Inflators audit was updated after checking current primary sources:
+- Ring RTC1600 conflict remains explicit: official Ring page says 12V/120W/10A while Ring's own CAT1882 specification PDF for RTC1600 says 7.4V/74W. No reconciliation is justified; exclude electrical figures until Ring clarifies in writing.
+- Halfords exact SKU 514374 page still lacks current, wattage, PSI, airflow, hose and duty-cycle data. Which? (2 Dec 2026) lists the same retail name as 12V DC corded, 23×20×9cm and 1.3kg, but does not disclose SKU/MPN, so this is not exact-SKU proof and has not been copied into product data.
+- No catalogue record changed. Tyre Inflators remains Draft.
+- Detailed URLs and source distinctions are in `PAGE_AUDIT_TYRE_INFLATORS_UK_2026-12-09.md`.
