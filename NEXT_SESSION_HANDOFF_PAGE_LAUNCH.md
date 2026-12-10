@@ -703,3 +703,9 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Consolidated status: `quality-passed-manual-accessibility-review-required`. `npmAudit` is missing/not run and must remain an open QA item.
 - All five candidate guides remain Draft. No catalogue changes, no Research/main/production edits, no merge/PR/deployment/publication, and no Cloudflare/DNS/Search Console changes.
 - Next focused tasks: review the 34 axe incomplete contrast items manually, then decide whether to add dependency audit coverage. Keep editorial approval and any production release as separate owner decisions.
+
+
+### Artifact visual and axe detail follow-up — 10 December 2026
+- Inspected the CI homepage desktop screenshot: approved heading gradient appears as intended; hero layout and CTA remain intact. This was a CI preview screenshot review, not a live production check.
+- axe detail contains 866 incomplete node checks across 34 routes: 828 gradient-background indeterminate nodes, 37 icon-only/non-text nodes and 1 short-content node. These are not confirmed failures; 0 confirmed violations. Keep manual contrast review open and prioritize meaningful text, especially the homepage hero.
+- Workstream log `PAGE_LAUNCH_WORKSTREAM.md` has the detailed breakdown. No additional source change was made. `npmAudit` remains missing/not run.
