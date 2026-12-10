@@ -147,3 +147,37 @@ Interpretation: a real electronic retail-print hardware class exists, but the ph
 ### Evidence limitations and action
 
 The sources above are a mix of search-engine result snippets, editorial guides, marketplaces, retailer listings and manufacturer/product pages. They are useful for identifying intent contamination and hardware boundaries, but they are not complete verified organic top-10 result sets for every exact phrase. Do not infer rank, volume, CPC, difficulty or final page separation from them.
+
+
+## Additional supporting evidence pass — Label Printers LP-022/023/024 (10 December 2026)
+
+This pass adds technical and editorial context for the three unresolved Label Printer phrases. It does **not** claim verified Google organic result-page captures; the source mix below is supporting evidence only.
+
+### LP-022 — retail price-tag printer
+
+- Label Printer Gear HQ's retail-store guide distinguishes narrow retail tags and shelf labels from 4×6 shipping-first devices, and compares fixed-counter, portable and durable thermal-transfer hardware: https://labelprintergearhq.com/blog/best-label-printer-for-retail-stores-2026
+- The Printer Review's barcode-printer guide identifies the Brother QL-820NWBc and Zebra ZD411 as retail price-tag options, while recommending checking POS compatibility: https://theprinterreview.com/buying-guides/best-barcode-label-printers
+- HPRT describes a 3-inch mobile thermal printer for price tags, shelf labels and shop-floor/warehouse use: https://www.hprt.com/Product/Label-Printers/Best-Retail-Price-Tag-Printer.html
+- UK Currys Business listings show retail-available thermal-transfer and direct-thermal devices across Brother and Zebra, including ZD421t: https://business.currys.co.uk/catalogue/printers/printers/thermal-label-printers
+
+Interpretation: there is a coherent electronic retail-label hardware use case, but the phrase still spans compact price tags, shelf labels, barcode/inventory workflows and potentially manual price guns/ESL. These sources support class existence, not independent exact-query SERP separation or consumer-Amazon fit. Keep the existing provisional disposition unchanged and PENDING.
+
+### LP-023 — small-business product-label printer
+
+- Shopify's US and UK guides compare multiple jobs and device classes, including shipping, shared office/product labels, portable price labels and industrial labeling: https://www.shopify.com/blog/best-label-printers and https://www.shopify.com/uk/blog/best-label-printers
+- xTool's dedicated small-business product-label guide separates direct-thermal, home inkjet sheets, roll-fed colour printers, print-and-cut machines and craft cutters; it specifically discusses short-run jars/candles/skincare labels: https://www.xtool.com/blogs/buyer-guide/best-label-printer-for-small-business-product-labels
+- UniDoc's UK barcode-printer guide instead targets small shops, online sellers and stockrooms, illustrating a distinct barcode/stock-label sub-intent: https://www.unidocsolutions.co.uk/guides/best-barcode-label-printer-uk/
+
+Interpretation: the broad small-business phrase is an umbrella/task query that may branch by product-label production, barcode/stockroom and shipping needs. The xTool source supports a genuine small-batch colour/product-label subtask, but does not justify mapping the entire broad phrase exclusively to the colour-roll cluster. Preserve the current provisional MERGE / LP-COLOUR-ROLL pending exact-query market SERPs and explicit product-class fit.
+
+### LP-024 — waterproof product-label printer
+
+- Brother UK's technical supplies guide maps waterproof labels to resin ribbon plus synthetic or film-coated label materials in thermal-transfer workflows: https://www.brother.co.uk/-/media/pdf/buk/updated-supplies-guide.pdf
+- HPRT explains water resistance for thermal printers as dependent on synthetic PP/BOPP media, while noting limitations under heat, UV and chemicals: https://www.hprt.com/Product/Label-Printers/thermal-label-printer-waterproof-labels-small-business.html
+- These complement the previously recorded Primera and Afinia pigment-inkjet examples. Taken together, evidence spans thermal transfer/ribbon, synthetic thermal media and pigment-inkjet/media combinations.
+
+Interpretation: waterproof is a performance requirement defined by the exposure environment, ink/ribbon and substrate—not a single printer architecture. A buying guide may need to compare technologies and label stocks rather than recommend one generic “waterproof printer.” Keep current provisional MERGE / LP-COLOUR-ROLL unchanged and PENDING; exact-query SERP and hardware-intent validation remain open.
+
+### Evidence boundary
+
+The sources include editorial comparisons, manufacturer guidance and UK retailer listings. They are not verified same-location/same-device organic top-10 sets for the exact LP-022/023/024 queries in both markets. No rankings, search volume, CPC, demand or final page-separation claim is made. The 260-row register remains unchanged.
