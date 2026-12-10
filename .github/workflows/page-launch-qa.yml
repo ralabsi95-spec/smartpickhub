@@ -180,6 +180,28 @@ jobs:
         run: npm run accessibility
         env:
           BASE_URL: http://127.0.0.1:4321
+      - name: Lighthouse performance and quality audit — five representative pages
+        run: |
+          mkdir -p test-reports/lighthouse
+          export CHROME_PATH="$(node --input-type=module -e "import('playwright').then(({ chromium }) => process.stdout.write(chromium.executablePath()))")"
+          for entry in \
+            "home|/" \
+            "guides-index|/guides/" \
+            "about|/about/" \
+            "sewing-machines|/guides/sewing-machines-uk-buying-guide/" \
+            "tyre-inflators|/guides/tyre-inflators-uk-buying-guide/"; do
+            name="${entry%%|*}"
+            route="${entry#*|}"
+            echo "Running Lighthouse: $name ($route)"
+            npx --yes lighthouse@12.8.2 "${BASE_URL}${route}" \
+              --chrome-flags="--headless --no-sandbox" \
+              --only-categories=performance,accessibility,best-practices,seo \
+              --output=json \
+              --output-path="test-reports/lighthouse/${name}.json" \
+              --quiet
+          done
+        env:
+          BASE_URL: http://127.0.0.1:4321
       - name: Build production-mode output for eligibility verification (no deployment)
         run: npm run build
         env:
