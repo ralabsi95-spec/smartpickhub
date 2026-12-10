@@ -468,3 +468,18 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - New run 48486790876 was automatically triggered against that exact commit on the same Page Launch branch. Latest observed: in progress during setup-node; no conclusion yet. Inspect the completed job and artifact before changing status.
 - Artifact from failed run 48479620005: 16370540805. It confirms preview, responsive and axe outputs were generated; do not treat this failed run as full QA approval.
 - No source styling changed in this fix. No catalogue/product data changed; all five guides remain Draft. No Research/main/production changes, merge, PR, deploy or publication.
+
+
+### Successful comprehensive QA — 10 December 2026
+- Run 48486790876 completed successfully (all 22 substantive workflow steps passed) against tested source/workflow commit `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df` on `launch/page-pipeline-parallel-20261209`.
+- Artifact: `smartpickhub-page-launch-qa`, ID `16372944876` (retained until 24 Dec 2026). Inspected the ZIP contents, `latest-audit.json`, preview/production smoke reports, axe summary, five Lighthouse JSON reports and responsive screenshots.
+- The corrected hero-gradient assertion passed. The CSS rule with the approved gradient is present and its endpoint contrast checks against both radial background colours passed at >=4.5:1. Existing white-on-#117d75 palette assertion also passed at 4.98:1.
+- Preview: build/distribution/smoke passed; 38 HTML files scanned, all 32 guide routes generated in preview. Preview robots/noindex protection confirmed; publication disabled.
+- Responsive browser: 6 routes × mobile/desktop passed, no horizontal overflow; preview noindex and CTA-order checks passed. Screenshots captured.
+- axe: 36/36 routes audited; zero violations; 34 incomplete contrast checks remain because axe cannot calculate some backgrounds with CSS gradients. Status is not a blanket accessibility certification; retain manual contrast review for those incomplete nodes.
+- Lighthouse: all five pages scored Performance 100, Accessibility 100, Best Practices 100. SEO scores: homepage/guides index/about 66; Sewing Machines/Tyre Inflators 69. SEO deductions are consistent with intentionally protected preview/noindex and must not be interpreted as production SEO readiness.
+- Production-mode build/eligibility/smoke passed without deployment: exactly 25 approved guide routes emitted and 7 drafts excluded; index/follow policy confirmed for eligible output. This was a local CI build only, not a live publication.
+- Catalogue validation: 32 guides, 125 products; 125 US and 125 UK marketplace URL constructions checked; 0 approved product images, 125 products without images. Tracking tags reported by audit: US `smartpickh0bc-20`, UK `smartpickhubu-21`. The identifier policy validates URL construction, not live Amazon listing availability.
+- Consolidated result: `quality-passed-manual-accessibility-review-required`. `npmAudit` remains missing/not run; do not describe dependency vulnerability scanning as passed.
+- All five Page Launch candidate guides remain Draft (7 drafts excluded in production output). No product/catalogue records changed. No Research/main/production branch edits, merge, PR, deployment, publication, DNS, Cloudflare or Search Console action occurred.
+- Next: close the manual contrast-review items where feasible and decide separately whether to add an npm audit step. Do not broaden scope or alter guide editorial status without owner approval.
