@@ -81,3 +81,14 @@ All new captures are provider-returned localized web-search result sets. They ar
 3. Continue targeted MERGE-boundary comparisons, prioritizing printer workload/technology splits (desktop vs industrial thermal transfer), retail price-tag vs barcode/shelf-label hardware, and portable-fridge vehicle/truck/fishing/boat vs core.
 4. Keep provisional and final QA separate. Do not edit the register until the evidence is sufficiently comparative and candidate-level mapping is unambiguous.
 5. Once all 260 phrase-level SERP gates are closed, begin Amazon UK/US product-fit and exact ASIN validation; then prepare a canonical-ready proposal for owner approval.
+
+
+## Additional work — boundary comparison pass 08 (10 December 2026)
+- Added and fetched back `research/BUYER_INTENT_BOUNDARY_COMPARISON_PASS_2026-12-10_08.md`.
+- Six localized comparative probes covered: UK/US desktop vs industrial thermal-transfer barcode printing; UK/US retail price-tag printing vs barcode/shelf-label workflows; UK truck-cab vs camping fridge use; and US fishing vs portable car-fridge use.
+- Directional result: desktop vs industrial thermal transfer is a real workload/hardware boundary (width, duty cycle, capacity and environment); retail price-tag language spans powered label printers and manual price guns, while electronic shelf-label systems need separate clarification; truck and fishing are recognizable use-case lenses but largely share portable 12V fridge hardware.
+- Candidate IDs requiring future phrase-level comparison are listed in pass 08. This was a comparative query pass, not six candidate-level final SERP adjudications.
+- No decision-register row or `final_serp_qa` value changed. All 260 candidates remain provisional/PENDING; no Amazon product-fit/ASIN validation, canonical promotion, page creation or publishing was performed.
+- Inventory arithmetic remains the last verified baseline: 8,876 / 12,527 (70.87%), 3,651 remaining. No source census or canonical file was changed.
+- Pass 08 evidence file blob: `2929e3c404bea5def4f516d6e48c58bc443824ef`.
+- Branch HEAD immediately before continuation update: `c47970d4327c2612758932e13de5e993c4ee10de`.
