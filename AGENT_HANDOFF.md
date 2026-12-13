@@ -4482,3 +4482,31 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 4. Keep register and `final_serp_qa` unchanged until candidate-level adjudication is defensible for all 260 rows.
 5. Only after all 260 SERP gates close, begin Amazon UK/US product-fit and exact ASIN verification, then prepare canonical proposal for owner review.
 6. Keep all work on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
+
+
+---
+
+# LATEST RESEARCH HANDOFF — 13 December 2026 (Portable Fridges + retail price-tag pass 12)
+
+**Verified branch HEAD before this handoff update:** `136de72ae0cdf6933d1c0fa05dd4e5e7308b7917`
+
+## Work completed
+- Added `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_MECHANISM_PASS_2026-12-13_12.md`.
+- Four new localized provider searches: UK campervan sibling UK-PF-008; US RV sibling US-PF-009; UK electronic shelf-label system; US manual retail price gun.
+- Directional outcome: campervan/RV guides exist but share portable 12V hardware across camping/truck/overlanding. Exclude installed RV units from portable-only comparisons. ESL systems are digital display infrastructure, and manual price guns are mechanical tools; neither belongs in powered paper-label printer product-fit.
+- No prior exact KEEP query was repeated. Do not repeat the four exact queries from pass 12.
+- Pass 12 evidence blob SHA: `523e23ffebb130418f82e2dc5d0863ab1c40f39e`; commit: `293f92c598d81a6293672aad64437805e77c38c8`.
+- Continuation note updated and fetched back: blob SHA `fb22cf1c9a4974187758ff1e40681d0832e789d1`; update commit `136de72ae0cdf6933d1c0fa05dd4e5e7308b7917`.
+
+## Current gate status
+- 260 candidate rows remain 22 KEEP / 235 MERGE / 3 REJECT; all `final_serp_qa` remain PENDING.
+- Evidence remains provider-returned directional localized results, not certified Google organic top-10 exports or Search Console data.
+- No decision register, canonical inventory, source census, page, production, Amazon/ASIN, Cloudflare, DNS, noindex, CI, PR, merge or deployment action occurred.
+- Last verified phrase inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; no recount was performed.
+
+## Next work
+1. Continue from the 13 December KEEP overlap matrix and passes 11–12.
+2. Prioritize colour-roll product-label boundaries and isolate US-LP-022 powered printer intent from manual price guns, ESL and ordinary barcode printers. Reuse existing evidence; do not repeat exact queries from passes 02–12.
+3. Keep the 260-row register and all `final_serp_qa` values unchanged until defensible candidate-level adjudication is complete.
+4. After all 260 SERP gates close, begin Amazon UK/US product-fit and exact ASIN verification; then prepare canonical proposal for owner review.
+5. Stay on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
