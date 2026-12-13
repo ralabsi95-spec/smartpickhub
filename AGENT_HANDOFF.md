@@ -4510,3 +4510,17 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 3. Keep the 260-row register and all `final_serp_qa` values unchanged until defensible candidate-level adjudication is complete.
 4. After all 260 SERP gates close, begin Amazon UK/US product-fit and exact ASIN verification; then prepare canonical proposal for owner review.
 5. Stay on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
+
+
+---
+
+# LATEST CHECKPOINT — 13 December 2026 (matrix integrated through pass 12)
+
+- Integrated passes 11 and 12 into `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`.
+- Updated matrix blob SHA: `89679bd03fb1dafe4af9db7cd86b62c568decd5c`; update commit: `af2f135b79ebe64de8472ce39c968341e2bfb305`.
+- Updated continuation note with the pass 11/12 and matrix integration checkpoint; blob SHA `8d06ad9cc1c2dd8b22e612595414dc8a56c2f140`; update commit `41d9bae6036492cda3f81e8ba9a26fc61599aa33`.
+- Evidence files: pass 11 blob `40110a4fb0b2159bec7147dace18836c70d2b8e5`; pass 12 blob `523e23ffebb130418f82e2dc5d0863ab1c40f39e`.
+- Eight new sibling/mechanism searches documented. Do not repeat exact queries from passes 11/12.
+- Findings: wide-format address results overlap 4×6 shipping; stock/inventory barcode overlaps small-business barcode and shared desktop/industrial devices; campervan/RV have dedicated editorial angles but share portable 12V hardware; ESL systems and manual price guns are not powered paper-label printers.
+- All 260 candidate SERP statuses remain PENDING; no register decisions changed; no Amazon fit/ASIN or canonical promotion. No inventory recount, page, production or deployment work.
+- Next: continue remaining colour-roll boundaries and the exact US-LP-022 powered-printer result-family isolation. Use existing evidence first and do not repeat exact queries in passes 02–12.
