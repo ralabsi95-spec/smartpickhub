@@ -171,3 +171,15 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Matrix blob SHA after update: `89679bd03fb1dafe4af9db7cd86b62c568decd5c`; matrix update commit: `af2f135b79ebe64de8472ce39c968341e2bfb305`.
 - Eight new localized sibling/mechanism searches have now been documented across passes 11 and 12. Do not repeat them.
 - No final adjudication was assigned. All 260 `final_serp_qa` remain PENDING; no register changes, Amazon fit/ASIN, canonical promotion, inventory recount or page/production work.
+
+
+## Additional work — Colour-roll and retail price-tag boundary pass 13 (13 December 2026)
+
+- Added and fetched back `research/BUYER_INTENT_COLOUR_ROLL_AND_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-13_13.md`.
+- Five new localized provider searches: roll-fed colour label printers UK/US; digital colour product-packaging label printers UK/US; electronic-paper price-tag printer US.
+- Colour-roll evidence in both markets returns coherent roll-fed digital colour hardware (Epson ColorWorks, Primera, Afinia, DTM, Formax, Colordyne, etc.), distinct from monochrome 4×6 shipping/barcode. Food, bottle and packaging appear as applications across the same family; LP-026/027/028 do not yet justify separate architecture/page clusters.
+- US price-tag mechanism comparator mixes physical Edikio/card-tag printers and compact thermal printers with e-paper ESL infrastructure and manual guns. Exclude ESL and manual guns from powered physical paper/card tag printers; US-LP-022 exact candidate mechanism dominance remains unresolved.
+- Matrix updated with pass 13: `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`, blob SHA `8cbd59bfa3c49c865d24e94d1e145a2233bdce80`; matrix update commit `49378419e1a97d645fddda27f506bd107c319102`.
+- Pass 13 evidence blob SHA `b0ff1bfdc7e27193f3af7a3ebfbecb52927d33c9`; evidence commit `5d2a8298ab8c01c8f94d2a8c885e5ab49e302bee`.
+- Do not repeat the five exact queries in pass 13.
+- No register dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, page or production work.
