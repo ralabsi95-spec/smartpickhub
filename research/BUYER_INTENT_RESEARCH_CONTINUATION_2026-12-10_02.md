@@ -126,3 +126,16 @@ All new captures are provider-returned localized web-search result sets. They ar
 - No decision-register rows or `final_serp_qa` values changed. No Amazon product-fit/ASIN work, canonical promotion, inventory edit, page creation or production work performed.
 - Pass 10 evidence blob: `ea58e9b5a0d9a7091ac5088c75c2dcbb5edcafde`.
 - Branch HEAD before continuation update: `7c56ef3edc2e4571e5a7423776e3ec585693551a`.
+
+
+## Additional work — KEEP 22 candidate-level overlap adjudication (13 December 2026)
+
+- Verified starting branch HEAD: `8cc9840df3b92f3f64a846eef413c4d9f15cd5bc`; it matched the live research branch before this session's write.
+- Re-read the 260-row provisional decision register, SERP crosswalk, 34-row probe ledger, KEEP evidence coverage reconciliation and evidence passes 02–10. No exact phrase search was repeated.
+- Added `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`, which maps all 22 KEEP candidates to nearest MERGE siblings and states current directional evidence plus the exact unresolved comparison gate for each candidate.
+- The matrix confirms that all 22 KEEP candidates have existing exact-query capture coverage, but none has complete final phrase-level SERP overlap adjudication. The provider-returned results are directional and are not certified Google organic top-10 exports or Search Console evidence.
+- Consolidated next evidence queue: portable fridge core/electric/dual-zone/truck/boat/fishing boundaries; shipping/address/postage vs barcode; barcode vs portable Bluetooth; thermal-transfer vs industrial/warehouse; address hardware; colour-roll; and US retail price-tag mechanism boundaries.
+- No decision-register row or `final_serp_qa` value changed. All 260 candidates remain PENDING. No Amazon UK/US product-fit or exact ASIN validation, canonical promotion, source census/inventory edit, page work, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment action occurred.
+- Matrix file blob SHA after fetch-back: `f24f6f99413cd3350679366636bff24b9201ca42`; matrix commit: `3eb6a7b526cd7a10696de47cab489981b7af9bd4`.
+- Programme inventory remains at the last verified baseline of 8,876 / 12,527 (70.87%), 3,651 remaining. No new recount was performed.
+- Next: close only the evidence gaps in the matrix using existing captures first; do not repeat prior exact queries. Keep SERP final decisions separate from directional evidence. After all 260 SERP gates are closed, begin Amazon product-fit/ASIN validation, then prepare canonical proposal for owner review.
