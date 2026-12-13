@@ -745,3 +745,14 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Focused JSON/catalogue validation passed: no duplicate guide slug, required product fields present, HTTPS source URLs, four product records, draft gate retained, catalogue productCount reconciles. UK marketplace destinations use the existing search-link builder pattern and correct tracking tag; no direct ASINs or listing claims.
 - No preview/browser render verification yet; no full QA, deployment, publication, merge/PR, main or research branch edits.
 - Next action: use a safe preview to inspect this route and click-test its four Amazon UK search links, without repeating the full accepted QA suite. Then continue page creation from the remaining distinct candidate queue. Never approve or publish without owner authorization.
+
+
+## 13 December 2026 — Water Flossers UK guide continuation
+- Added `water-flossers-uk-buying-guide` as Draft in the catalogue: 4 products; total 35 guides / 138 products; `_meta.productCount` = 138.
+- Products: Waterpik Ultra Professional WP-660UK, Waterpik Cordless Advanced, Philips Sonicare Cordless Power Flosser 3000 HX3826/31, Panasonic Series 800 EW-DJ86.
+- Content draft: `content-drafts/water-flossers-uk-buying-guide.md`.
+- Commits: catalogue `4fbc9951e78aacd3fa62d2a52033b1f55abbdaa6`; draft `2042b99b246e7cfd7629bb9fa4e9725e6f48639e`.
+- Focused validation after re-reading GitHub: unique slug, 4/4 required product records and HTTPS sources, draft gate retained, catalogue count reconciles. Four UK search URLs use `smartpickhubu-21`; no direct ASINs, live listing claims, prices or ratings.
+- Sources: official Waterpik, Philips UK and Panasonic UK pages; Currys UK configuration detail for WP-660UK. Panasonic currently labels EW-DJ86 unavailable on its UK page.
+- Not verified: rendered preview, browser click-through or current Amazon listing matches. No full QA, publication, deployment, PR/merge, production/main or research-branch change.
+- Next: continue with a distinct UK guide, not duplicate this category. Maintain Draft status and the approved narrow QA path policy.
