@@ -4417,3 +4417,38 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 1. Continue obtaining defensible exact-query organic result sets for LP-022/023/024 in UK and US, with explicit separation of manual guns/ESL, barcode/stockroom, colour product-label and waterproof media/technology intents.
 2. Then continue remaining unresolved candidates from the crosswalk. Do not change dispositions based on these supporting sources alone; do not begin another 200-candidate batch before all 260 candidates complete SERP and product-fit gates.
 3. Recheck live branch HEAD and target blob SHA before every repository write; reconcile concurrent updates.
+
+
+---
+
+# LATEST RESEARCH HANDOFF — 13 December 2026 (KEEP 22 overlap matrix)
+
+**Active branch:** `research/buyer-intent-1000-batch-01`  
+**Verified branch HEAD before handoff update:** `a3174f1afa6ba99f2e93bb189b03909f46aae236`
+
+## Work completed in this session
+- Re-read the 260-row provisional decision register, crosswalk, probe ledger, KEEP evidence coverage reconciliation and evidence passes 02–10.
+- Added `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`.
+- The matrix covers all 22 provisional KEEP candidates, lists their nearest MERGE siblings, summarizes existing evidence, and identifies the remaining phrase-level comparison gate for each.
+- Matrix commit: `3eb6a7b526cd7a10696de47cab489981b7af9bd4`; matrix blob after fetch-back: `f24f6f99413cd3350679366636bff24b9201ca42`.
+- Continuation note updated and fetched back: `research/BUYER_INTENT_RESEARCH_CONTINUATION_2026-12-10_02.md`; blob SHA `74aced3315f9b4162bec97ac592e11caf9c2d6d1`; update commit `a3174f1afa6ba99f2e93bb189b03909f46aae236`.
+
+## Current gate status
+- 260 candidate rows: 22 KEEP / 235 MERGE / 3 REJECT.
+- All 260 `final_serp_qa` remain PENDING. Existing exact-query capture coverage for 22/22 KEEP is not equivalent to final SERP adjudication.
+- All provider-returned result sets remain directional evidence, not certified Google organic top-10 exports or Search Console evidence.
+- No exact query from passes 02–10 was repeated.
+- Last verified inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; no recount was performed in this session.
+
+## Next operator route
+1. Read the 13 December KEEP overlap matrix first; use its consolidated gap queue.
+2. Use existing evidence before searching. Do not repeat exact phrases already captured in passes 02–10.
+3. Prioritize unresolved boundaries: portable-fridge core/electric/dual-zone/truck/boat/fishing; 4x6 shipping vs address/postage/barcode; small-business barcode vs stock/Bluetooth; thermal-transfer desktop vs industrial/warehouse; address hardware; colour-roll vs product-label use cases; US retail price-tag mechanism.
+4. Search only genuine gaps and label source/provider, locale and capture date. Do not call a provider result set a verified Google top-10.
+5. Do not modify the 260-row decision register or `final_serp_qa` until candidate-level evidence supports a defensible final decision.
+6. Only after all 260 SERP gates close, start Amazon UK/US product-fit and exact ASIN verification; then prepare a canonical-ready proposal for owner review.
+7. Do not start the next 200-candidate batch until the current 260-candidate SERP and product-fit gates are closed.
+8. Keep all work on this research branch. Do not touch production/main, page-builder workstream, pages, Cloudflare, DNS, noindex, CI, PR, merge or deployment.
+
+## Explicit session boundary
+No decision-register, source-census, canonical-inventory, probe-ledger, page, production or deployment changes were made. No Amazon/product-fit/ASIN work or new candidate batch was performed.
