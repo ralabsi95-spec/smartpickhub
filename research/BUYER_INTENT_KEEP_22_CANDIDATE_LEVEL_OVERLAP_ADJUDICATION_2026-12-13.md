@@ -107,3 +107,23 @@ The following new sibling/mechanism evidence is now available. These findings re
 - US-LP-022 must distinguish powered paper/tag printers from manual price guns, electronic shelf-label systems and ordinary barcode printers. The two mechanism probes clarify exclusions but do not yet prove which mechanism dominates the exact candidate query.
 - All 260 register rows remain PENDING; no decision register or final QA value changed. Amazon product-fit/ASIN gate remains unopened.
 - Do not repeat the eight exact queries captured in passes 11 and 12.
+
+
+## Evidence update — colour-roll and US retail price-tag pass 13 (13 December 2026)
+
+### Colour-roll family
+- New localized comparisons for roll-fed colour printers and digital colour packaging-label printers were captured in UK and US.
+- UK result sets included Epson ColorWorks, DTM CLP2200e, Primera LX500eC/LX610e, Afinia L901 and OKI Pro1050; US sets included Primera LX500/LX910, Afinia L801/L901, Formax ColorMaxLP and Colordyne.
+- Both markets resolve to a coherent roll-fed digital colour label-production hardware family, ranging from SMB/short-run to industrial roll-to-roll systems. Food, bottle and packaging are represented as applications across that family; current evidence does not support separate bottle/food guides as independent printer architectures.
+- Directional implication for UK-LP-025 / US-LP-025: KEEP hardware family appears technically coherent and distinct from monochrome direct-thermal shipping/barcode. LP-026 ColorWorks, LP-027 bottle and LP-028 food packaging remain application/brand/scale siblings unless a same-surface result-set split is demonstrated.
+
+### US retail price-tag mechanism
+- New “electronic paper price tag printer” comparator returned a mixed family: Edikio physical card/price-tag printers, tabletop tag printers, small thermal label printers, e-paper ESL systems and manual price guns.
+- Distinguish powered devices that physically print paper/card tags from e-paper shelf-label infrastructure (not a printer) and mechanical manual price guns (not electronic printers). Ordinary barcode devices only qualify when they support the intended retail tag media/workflow.
+- US-LP-022 remains unresolved: this mechanism comparator clarifies exclusions but does not establish which device type dominates its exact candidate query.
+
+### Gate state
+- Pass 13 evidence file: `research/BUYER_INTENT_COLOUR_ROLL_AND_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-13_13.md`, blob SHA `b0ff1bfdc7e27193f3af7a3ebfbecb52927d33c9`, commit `5d2a8298ab8c01c8f94d2a8c885e5ab49e302bee`.
+- No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING.
+- No Amazon product-fit/ASIN, canonical promotion, inventory recount, page or production work.
+- Do not repeat the five pass-13 queries.
