@@ -727,3 +727,12 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - No changes to `src/data/products.json`, page templates, affiliate helper, workflow, production, or editorial statuses. No deployment/publication and no QA run.
 - QA workflow remains unchanged: pushes affecting `src/**`, `scripts/**`, `public/**`, package/config files or the workflow itself still trigger the full Page Launch QA. The owner has not explicitly approved narrowing those triggers. Do not silently change this policy.
 - Immediate next action: obtain explicit approval for the limited workflow path-filter adjustment if the owner wants content-only catalogue commits to avoid the full QA run; then integrate the dehumidifier guide as Draft, preserving the existing publicationStatus and editorialStatus publication gates. If not approved, keep preparing non-rendered draft artifacts only; do not edit catalogue files under `src/**`.
+
+
+## 13 December 2026 — latest verified page-workstream state
+- Workflow trigger policy updated with owner approval. Content-only catalogue changes under `src/data/**` do not automatically run full Page Launch QA; manual `workflow_dispatch` remains available. Code/runtime changes under pages, components, layouts, styles, config, scripts, public, package and Astro/TS config still trigger full QA. Workflow-definition changes are not self-triggering and should be manually dispatched when a full validation is desired.
+- New guide `dehumidifiers-uk-buying-guide` is integrated into `src/data/products.json`, with five product candidates and UK search phrases. It remains Draft and is excluded from production output by the existing publication gate.
+- Latest catalogue counts after this commit: 33 guides / 130 products. Commit `345751ff4f5f657189d4151956d83d4b6a942d2f`.
+- Latest workflow commit: `09c71cdf486312b7899f939adf357d3b8314b100`.
+- No full QA run, deploy, publish, main/research edit, PR or merge. Research stream remains owned by the parallel conversation.
+- Next operator: perform narrow content-specific validation only, do not repeat the accepted full QA baseline. Then continue preparing the next Draft guide from the page queue. Never set publicationStatus to published or editorialStatus to Approved for publication without explicit owner approval.
