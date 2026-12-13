@@ -139,3 +139,15 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Matrix file blob SHA after fetch-back: `f24f6f99413cd3350679366636bff24b9201ca42`; matrix commit: `3eb6a7b526cd7a10696de47cab489981b7af9bd4`.
 - Programme inventory remains at the last verified baseline of 8,876 / 12,527 (70.87%), 3,651 remaining. No new recount was performed.
 - Next: close only the evidence gaps in the matrix using existing captures first; do not repeat prior exact queries. Keep SERP final decisions separate from directional evidence. After all 260 SERP gates are closed, begin Amazon product-fit/ASIN validation, then prepare canonical proposal for owner review.
+
+
+## Additional work — Label Printers address/barcode sibling evidence pass 11 (13 December 2026)
+
+- Added and fetched back `research/BUYER_INTENT_LABEL_PRINTERS_ADDRESS_BARCODE_SIBLING_EVIDENCE_PASS_2026-12-13_11.md`.
+- Four new localized provider searches compared UK/US wide-format address-label siblings (UK-LP-018 / US-LP-017) and stock/inventory barcode siblings (UK-LP-012 / US-LP-012) against the relevant KEEP candidates.
+- Directional findings: UK wide-format address results include actual Brother/DYMO desktop address devices but also 4×6 shipping/barcode printers; US wide-format results lean more strongly to shipping and large-label workflows. Stock/inventory barcode results in both markets overlap the small-business barcode family and shared desktop/industrial hardware; treat stock/inventory as a task segment unless stronger distinct result-family evidence appears.
+- These are provider-returned localized search results, not certified Google organic top-10 exports or Search Console data. Provider display positions are not Google rank. No search volume, traffic, CPC, conversion or Amazon availability is inferred.
+- No exact KEEP phrase was re-run. Do not repeat the four exact sibling queries captured in pass 11.
+- No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, source census, inventory, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment work occurred.
+- Pass 11 evidence file blob after fetch-back: `40110a4fb0b2159bec7147dace18836c70d2b8e5`; commit: `bf3267924468e2deb0119f5778a84426b8c6102d`.
+- Next: continue with genuinely missing portable-fridge and colour-roll/retail-price-tag comparisons from the 13 December KEEP matrix. Reuse all prior captures and do not repeat exact queries in passes 02–11.
