@@ -81,3 +81,29 @@ The next search work should be limited to the following genuinely unresolved com
 - Completed: candidate-level matrix for all 22 KEEP rows and their nearest MERGE siblings; consolidated unresolved evidence queue.
 - Not completed: final SERP PASS/FAIL for any candidate; Amazon UK/US product-fit or exact ASIN validation; canonical promotion; new 200-candidate batch.
 - No source/canonical inventory, decision register, probe ledger, pages, production, Cloudflare, DNS, noindex, CI, PR or deployment changes.
+
+
+## Evidence update — passes 11 and 12 (13 December 2026)
+
+The following new sibling/mechanism evidence is now available. These findings refine the unresolved gates above but do not close them.
+
+### Address and barcode siblings — pass 11
+- UK-LP-018 wide-format address: real Brother/DYMO desktop address devices appear alongside 4×6 shipping/barcode printers. Wide format is not an address-only product class.
+- US-LP-017 wide-format address: result family leans strongly toward shipping and large-label workflows; wide format is a cross-task capacity modifier.
+- UK-LP-012 stock barcode: overlaps small-business barcode guides and shared desktop/industrial devices; inventory/stock is currently a task segment.
+- US-LP-012 inventory barcode: mixed small-business barcode, shipping, desktop inventory and industrial solutions; no stable inventory-only class shown.
+- Evidence file: `research/BUYER_INTENT_LABEL_PRINTERS_ADDRESS_BARCODE_SIBLING_EVIDENCE_PASS_2026-12-13_11.md`.
+
+### Fridge audience and retail mechanism — pass 12
+- UK-PF-008 campervan: dedicated campervan guides exist, but broad camping guides recur and hardware remains portable 12V compressor units. Audience-specific editorial angle is not a new hardware architecture.
+- US-PF-009 RV: dedicated RV comparison guides exist, but results mix portable 12V units with installed RV refrigerators. Exclude installed appliances from portable-only comparisons.
+- US retail ESL: electronic shelf labels are digital display/infrastructure systems, not paper-label printers.
+- US manual price gun: mechanical/ink-stamp tools, not powered label printers. Exclude both ESL and manual guns from the powered printer product set while preserving them as query-contamination evidence for US-LP-022.
+- Evidence file: `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_MECHANISM_PASS_2026-12-13_12.md`.
+
+### Updated gate assessment
+- The new evidence strengthens the view that stock/inventory and wide-format are application/capacity segments rather than separate printer architectures by default.
+- Truck/campervan/RV are audience/use-case distinctions with dedicated editorial angles but shared portable fridge hardware. They may still merit separate pages only if a same-surface SERP overlap and product-breadth review supports that choice.
+- US-LP-022 must distinguish powered paper/tag printers from manual price guns, electronic shelf-label systems and ordinary barcode printers. The two mechanism probes clarify exclusions but do not yet prove which mechanism dominates the exact candidate query.
+- All 260 register rows remain PENDING; no decision register or final QA value changed. Amazon product-fit/ASIN gate remains unopened.
+- Do not repeat the eight exact queries captured in passes 11 and 12.
