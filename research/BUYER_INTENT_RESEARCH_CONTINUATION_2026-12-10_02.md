@@ -163,3 +163,11 @@ All new captures are provider-returned localized web-search result sets. They ar
 - No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING. No Amazon product-fit/ASIN, canonical promotion, source census, inventory, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment work occurred.
 - Pass 12 evidence blob after fetch-back: `523e23ffebb130418f82e2dc5d0863ab1c40f39e`; commit: `293f92c598d81a6293672aad64437805e77c38c8`.
 - Next: focus on unresolved colour-roll boundaries and isolate US-LP-022 powered printer intent from adjacent mechanisms; reuse all prior captures and do not repeat exact queries in passes 02–12.
+
+
+## Matrix maintenance — pass 11/12 evidence integrated (13 December 2026)
+
+- Updated `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md` with pass 11/12 evidence deltas and revised gate notes.
+- Matrix blob SHA after update: `89679bd03fb1dafe4af9db7cd86b62c568decd5c`; matrix update commit: `af2f135b79ebe64de8472ce39c968341e2bfb305`.
+- Eight new localized sibling/mechanism searches have now been documented across passes 11 and 12. Do not repeat them.
+- No final adjudication was assigned. All 260 `final_serp_qa` remain PENDING; no register changes, Amazon fit/ASIN, canonical promotion, inventory recount or page/production work.
