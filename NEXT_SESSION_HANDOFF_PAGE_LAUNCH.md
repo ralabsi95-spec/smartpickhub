@@ -736,3 +736,12 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Latest workflow commit: `09c71cdf486312b7899f939adf357d3b8314b100`.
 - No full QA run, deploy, publish, main/research edit, PR or merge. Research stream remains owned by the parallel conversation.
 - Next operator: perform narrow content-specific validation only, do not repeat the accepted full QA baseline. Then continue preparing the next Draft guide from the page queue. Never set publicationStatus to published or editorialStatus to Approved for publication without explicit owner approval.
+
+
+## 13 December 2026 — latest continuation checkpoint: Heated Clothes Airers
+- New guide `heated-clothes-airers-uk-buying-guide` is now in the catalogue with four products and remains `publicationStatus: draft`. Catalogue count is 34 guides / 134 products.
+- Product records: Lakeland Dry:Soon Deluxe 3-Tier; Lakeland Dry:Soon Mini 3-Tier; Minky sureDRI 4-Tier with cover; JML DriBUDDi Compact. Manufacturer source URLs and model-specific evidence are in `sourceNote`.
+- Content draft: `content-drafts/heated-clothes-airers-uk-buying-guide.md`. Catalogue commit `72f87e144b841367c56326457318b51f9d94ff78`; content draft commit `843953996d2f91acdceb3e3da8fccca40a05e4f8`.
+- Focused JSON/catalogue validation passed: no duplicate guide slug, required product fields present, HTTPS source URLs, four product records, draft gate retained, catalogue productCount reconciles. UK marketplace destinations use the existing search-link builder pattern and correct tracking tag; no direct ASINs or listing claims.
+- No preview/browser render verification yet; no full QA, deployment, publication, merge/PR, main or research branch edits.
+- Next action: use a safe preview to inspect this route and click-test its four Amazon UK search links, without repeating the full accepted QA suite. Then continue page creation from the remaining distinct candidate queue. Never approve or publish without owner authorization.
