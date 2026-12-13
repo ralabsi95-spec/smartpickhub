@@ -151,3 +151,15 @@ All new captures are provider-returned localized web-search result sets. They ar
 - No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, source census, inventory, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment work occurred.
 - Pass 11 evidence file blob after fetch-back: `40110a4fb0b2159bec7147dace18836c70d2b8e5`; commit: `bf3267924468e2deb0119f5778a84426b8c6102d`.
 - Next: continue with genuinely missing portable-fridge and colour-roll/retail-price-tag comparisons from the 13 December KEEP matrix. Reuse all prior captures and do not repeat exact queries in passes 02–11.
+
+
+## Additional work — Portable Fridges + retail price-tag mechanism pass 12 (13 December 2026)
+
+- Added and fetched back `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_MECHANISM_PASS_2026-12-13_12.md`.
+- Four new localized provider searches compared UK campervan sibling UK-PF-008 with truck/camping intent; US RV sibling US-PF-009 with semi-truck/portable intent; UK electronic shelf-label systems; and US manual retail price guns.
+- Directional findings: campervan/RV searches return dedicated audience-specific guides but share portable 12V compressor products with camping, truck and overlanding. Exclude installed RV refrigerators from portable-only product comparisons. Electronic shelf labels are digital display/infrastructure systems, not paper-label printers; manual price guns are mechanical/ink-stamp tools, not powered label printers. These mechanisms should be excluded from the powered printer product set while retained as query-contamination evidence for US-LP-022.
+- Results are provider-returned localized search sets, not certified Google organic top-10 exports or Search Console data. Provider positions are not Google rank; no demand, volume, CPC, traffic, conversion or Amazon availability is inferred.
+- No prior exact KEEP query was repeated. Do not repeat the four exact queries in pass 12.
+- No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING. No Amazon product-fit/ASIN, canonical promotion, source census, inventory, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment work occurred.
+- Pass 12 evidence blob after fetch-back: `523e23ffebb130418f82e2dc5d0863ab1c40f39e`; commit: `293f92c598d81a6293672aad64437805e77c38c8`.
+- Next: focus on unresolved colour-roll boundaries and isolate US-LP-022 powered printer intent from adjacent mechanisms; reuse all prior captures and do not repeat exact queries in passes 02–12.
