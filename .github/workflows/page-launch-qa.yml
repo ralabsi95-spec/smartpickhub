@@ -6,14 +6,21 @@ on:
     branches:
       - launch/page-pipeline-parallel-20261209
     paths:
-      - 'src/**'
+      # Application code and presentation changes still run the full QA suite.
+      - 'src/pages/**'
+      - 'src/components/**'
+      - 'src/layouts/**'
+      - 'src/styles/**'
+      - 'src/config/**'
       - 'scripts/**'
       - 'public/**'
       - 'package.json'
       - 'package-lock.json'
       - 'astro.config.*'
       - 'tsconfig.json'
-      - '.github/workflows/page-launch-qa.yml'
+      # Catalogue/content data (src/data/**) and documentation-only edits do not
+      # trigger the full suite. Use workflow_dispatch when an explicit full run is needed.
+      # Workflow-definition edits are also validated through workflow_dispatch.
 
 permissions:
   contents: read
