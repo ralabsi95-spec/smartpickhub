@@ -526,3 +526,12 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Focused catalogue verification completed against the current JSON: unique guide slug; 4 product records with required fields; HTTPS manufacturer sources; draft status preserved; `_meta.productCount` reconciles to 134. Amazon UK search destinations were generated according to the existing affiliate helper pattern and carry `smartpickhubu-21`; they are search links, not verified exact listing matches.
 - Rendered preview route and browser link click-through have not been executed. No full QA, deploy, merge, PR, main/research changes or publication. Automatic full QA remains excluded for `src/data/**` only; code changes still trigger it.
 - Next: a narrow preview render/link verification when an approved preview environment is available, then continue with the next distinct guide candidate. Keep this guide Draft pending owner approval.
+
+
+## 13 December 2026 — Water Flossers UK guide added as Draft
+- Added `water-flossers-uk-buying-guide` to `src/data/products.json` as Draft with four UK product candidates: Waterpik Ultra Professional WP-660UK, Waterpik Cordless Advanced, Philips Sonicare Cordless Power Flosser 3000 HX3826/31, and Panasonic Series 800 EW-DJ86.
+- Catalogue commit: `4fbc9951e78aacd3fa62d2a52033b1f55abbdaa6`; content draft commit: `2042b99b246e7cfd7629bb9fa4e9725e6f48639e`; content file: `content-drafts/water-flossers-uk-buying-guide.md`.
+- Catalogue now contains 35 guide records / 138 product records. Focused re-read validation passed: unique slug, four product records, required fields, HTTPS manufacturer sources, `_meta.productCount` reconciles, and both publication/editorial status remain Draft.
+- Four UK Amazon search destinations were constructed using the existing helper pattern and tag `smartpickhubu-21`; they are search URLs, not verified product listing or ASIN matches. Panasonic UK currently marks EW-DJ86 unavailable; this caveat is explicit in the guide. No prices or ratings are asserted.
+- No preview/browser render, live Amazon click-through, full QA, deploy, publication, PR/merge or production change. No research-branch change. The guide draft includes FAQs in Markdown, but the current renderer does not display an FAQ field; the catalogue page uses the supported introduction, checklist, products and decision sections.
+- Next: continue with a distinct UK guide candidate from the page workstream, keeping new work Draft and avoiding full QA for content-only changes.
