@@ -4452,3 +4452,33 @@ All three retain `final_serp_qa=PENDING`. The new UK-PF-007 supplemental probe s
 
 ## Explicit session boundary
 No decision-register, source-census, canonical-inventory, probe-ledger, page, production or deployment changes were made. No Amazon/product-fit/ASIN work or new candidate batch was performed.
+
+
+---
+
+# LATEST RESEARCH HANDOFF — 13 December 2026 (Label Printers pass 11)
+
+**Verified branch HEAD before this handoff update:** `f41dccdc9509fec3bacb6cb8acf8c8dde8bd2f29`
+
+## Work completed
+- Added `research/BUYER_INTENT_LABEL_PRINTERS_ADDRESS_BARCODE_SIBLING_EVIDENCE_PASS_2026-12-13_11.md`.
+- Captured four new localized provider searches for UK/US wide-format address-label siblings (UK-LP-018 / US-LP-017) and stock/inventory barcode siblings (UK-LP-012 / US-LP-012).
+- Directional result: UK wide-format address results include Brother/DYMO address hardware plus 4×6 shipping devices; US results lean to shipping/large-label workflows. Stock/inventory barcode result families overlap small-business barcode and shared desktop/industrial devices in both markets.
+- No KEEP exact phrase was repeated. Do not repeat the four exact sibling queries from pass 11.
+- Pass 11 evidence blob SHA: `40110a4fb0b2159bec7147dace18836c70d2b8e5`; evidence commit: `bf3267924468e2deb0119f5778a84426b8c6102d`.
+- Continuation file updated and fetched back: blob SHA `5baa3b52924d22a8ed5370505686dc50ef6b7d05`; update commit `f41dccdc9509fec3bacb6cb8acf8c8dde8bd2f29`.
+
+## Current status and constraints
+- 260 candidate rows remain 22 KEEP / 235 MERGE / 3 REJECT; all `final_serp_qa` remain PENDING.
+- Provider-returned localized results are directional evidence, not certified Google organic top-10 or Search Console evidence. Provider positions are not Google rank.
+- Do not change candidate dispositions based on pass 11 alone.
+- No Amazon fit/ASIN, canonical promotion, source/canonical inventory, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment action was performed.
+- Last verified inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; no recount in this session.
+
+## Next work
+1. Continue from the 13 December KEEP overlap matrix and use existing captures first.
+2. Prioritize missing portable-fridge comparisons and colour-roll / retail price-tag boundaries. Do not repeat exact queries from passes 02–11.
+3. Record any new searches as provider-returned evidence with locale and date; never claim certified Google organic rankings unless the actual export is available.
+4. Keep register and `final_serp_qa` unchanged until candidate-level adjudication is defensible for all 260 rows.
+5. Only after all 260 SERP gates close, begin Amazon UK/US product-fit and exact ASIN verification, then prepare canonical proposal for owner review.
+6. Keep all work on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
