@@ -4524,3 +4524,17 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - Findings: wide-format address results overlap 4×6 shipping; stock/inventory barcode overlaps small-business barcode and shared desktop/industrial devices; campervan/RV have dedicated editorial angles but share portable 12V hardware; ESL systems and manual price guns are not powered paper-label printers.
 - All 260 candidate SERP statuses remain PENDING; no register decisions changed; no Amazon fit/ASIN or canonical promotion. No inventory recount, page, production or deployment work.
 - Next: continue remaining colour-roll boundaries and the exact US-LP-022 powered-printer result-family isolation. Use existing evidence first and do not repeat exact queries in passes 02–12.
+
+
+---
+
+# LATEST CHECKPOINT — 13 December 2026 (Colour-roll / retail price-tag pass 13)
+
+- Added `research/BUYER_INTENT_COLOUR_ROLL_AND_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-13_13.md`; blob SHA `b0ff1bfdc7e27193f3af7a3ebfbecb52927d33c9`; evidence commit `5d2a8298ab8c01c8f94d2a8c885e5ab49e302bee`.
+- Five new localized sibling/mechanism searches captured: roll-fed colour printers UK/US, digital colour product-packaging printers UK/US, and US electronic-paper price-tag printer.
+- Colour-roll results in both markets support one coherent digital roll-fed colour hardware family (SMB/short-run through industrial roll-to-roll), distinct from monochrome direct-thermal shipping/barcode. Food, bottle and packaging appear as applications; no separate architecture established for LP-026/027/028.
+- US price-tag comparator mixed physical paper/card tag printers (e.g. Edikio) with e-paper ESL systems and manual price guns. Exclude ESL and manual guns from powered physical paper/card printers; exact US-LP-022 mechanism dominance remains open.
+- Matrix integrated pass 13: blob SHA `8cbd59bfa3c49c865d24e94d1e145a2233bdce80`; update commit `49378419e1a97d645fddda27f506bd107c319102`.
+- Continuation updated: blob SHA `89c8d37e0cbd23e79902bc5f97be5fcac9697574`; update commit `4e9001a05ec57ebe1d613188b87c9f0ec65b49d5`.
+- Do not repeat the five exact queries in pass 13. All 260 register rows and `final_serp_qa` remain PENDING; no Amazon fit/ASIN, canonical promotion, inventory recount, page or production work.
+- Next: focus on remaining portable-fridge candidate-level boundaries and US-LP-022 exact query adjudication using existing result captures. Reuse all evidence in passes 02–13.
