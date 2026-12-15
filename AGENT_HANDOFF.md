@@ -4538,3 +4538,20 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - Continuation updated: blob SHA `89c8d37e0cbd23e79902bc5f97be5fcac9697574`; update commit `4e9001a05ec57ebe1d613188b87c9f0ec65b49d5`.
 - Do not repeat the five exact queries in pass 13. All 260 register rows and `final_serp_qa` remain PENDING; no Amazon fit/ASIN, canonical promotion, inventory recount, page or production work.
 - Next: focus on remaining portable-fridge candidate-level boundaries and US-LP-022 exact query adjudication using existing result captures. Reuse all evidence in passes 02–13.
+
+
+---
+
+# LATEST CHECKPOINT — 15 December 2026 (Portable-fridge / retail price-tag pass 14)
+
+- Added `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-15_14.md`; blob SHA `2a0fa7679e8db131e7e3ba2f3a8aa89e6ffd75e9`; evidence commit `24125d7601748f0919a1aa58b534e39ff6eb00b7`.
+- Seven new localized comparisons: UK thermoelectric-vs-compressor cooling; UK/US dual-zone product breadth; US portable-vs-installed boat refrigeration; US powered physical price-tag printing; UK/US truck sleeper-cab results.
+- UK-PF-007: electric cooling includes distinct thermoelectric/Peltier and compressor mechanisms. Do not automatically merge into compressor-only content; exact candidate gate remains open.
+- UK-PF-021 / US-PF-021: independent dual-zone products exist across multiple brands/capacities, but product breadth alone does not prove separate exact SERP family.
+- US-PF-018: boat results mix removable portable units with installed marine galley/drawer appliances; exclude installed units from portable-only scope.
+- UK-PF-017 / US-PF-017: sleeper-cab results mix portable units with truck-specific fitted and under-bunk appliances; exclude fitted appliances from portable-only product sets.
+- US-LP-022: powered physical tag printing includes Edikio card/PVC, HPRT, Brother thermal and VERSAtag products; exclude e-paper ESL and manual price guns. Exact candidate phrase dominance remains unresolved.
+- Matrix integrated pass 14: blob SHA `07a7b8ae141473a0fcb55430646b4a32aa9c0b51`; commit `edb62037672c7843803f6397df6148b03f783d95`.
+- Continuation updated: blob SHA `78f77065ed03faabc138262e6dae54e1c9e2deb2`; commit `2148b21717c4c7a05884e50da9393c1e09ab9052`.
+- Do not repeat the seven exact pass-14 queries. All 260 register rows and `final_serp_qa` remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+- Next: continue remaining exact candidate-vs-core overlap comparisons, prioritizing dual-zone and portable marine; resolve US-LP-022 scope with existing pass05/pass08/pass12/pass13/pass14 evidence. Reuse passes 02–14.
