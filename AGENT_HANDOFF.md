@@ -4555,3 +4555,29 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - Continuation updated: blob SHA `78f77065ed03faabc138262e6dae54e1c9e2deb2`; commit `2148b21717c4c7a05884e50da9393c1e09ab9052`.
 - Do not repeat the seven exact pass-14 queries. All 260 register rows and `final_serp_qa` remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
 - Next: continue remaining exact candidate-vs-core overlap comparisons, prioritizing dual-zone and portable marine; resolve US-LP-022 scope with existing pass05/pass08/pass12/pass13/pass14 evidence. Reuse passes 02–14.
+
+ 
+## LATEST RESEARCH HANDOFF — 15 December 2026 (candidate-vs-core pass 15)
+ 
+**Active branch:** `research/buyer-intent-1000-batch-01`
+ 
+### Work completed
+- Added `research/BUYER_INTENT_DUAL_ZONE_AND_PORTABLE_MARINE_CANDIDATE_CORE_COMPARISON_PASS_2026-12-15_15.md` (blob SHA `f8e7ea5db98469e7905986806b298ba21a3a1a52`; commit `69549dd6b9e3bac0b47fd9ec8eadd9883bd35ee2`).
+- Integrated its findings into `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md` (update commit `5173b60b0eb3ea38e1bd3d3bce2c2daded65b2e7`).
+- UK/US dual-zone: dedicated guides exist, but broad camping/12V fridge guides also cover dual-zone as a configuration. Product breadth is not enough to establish standalone SERP intent. UK-PF-021 / US-PF-021 remain PENDING.
+- US portable boat: dedicated portable marine content exists, but generic 12V fridge and marine pages mixing portable/installed systems recur. US-PF-018 remains PENDING; exclude fixed galley/drawer appliances from portable-only product sets.
+- Three comparison queries were new and did not repeat exact candidate phrases. Provider ordering is not Google rank or certified organic top-10 evidence.
+ 
+### Current status and constraints
+- Decision register remains 260 rows: 22 KEEP / 235 MERGE / 3 REJECT; all `final_serp_qa` values remain PENDING.
+- Last verified inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; no recount.
+- No Amazon product-fit/ASIN, canonical promotion, source/canonical inventory, new 200-phrase batch, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment work.
+- Do not repeat pass-15 comparison queries or any exact query from passes 02–15.
+ 
+### Next operator route
+1. Continue remaining candidate-level comparisons for UK/US truck sleeper-cab and fishing use cases, reusing passes 06/08/14.
+2. Then address remaining label-printer KEEP gates: 4x6 shipping vs address/postage/barcode; small-business barcode vs stock/Bluetooth; thermal-transfer desktop vs industrial/warehouse; exact home-office address; colour-roll/application siblings; US retail price-tag mechanism.
+3. Keep every unresolved row PENDING until evidence supports a defensible phrase-level decision across all 260 candidates.
+4. Only after all 260 SERP gates close, perform Amazon UK/US product-fit and exact ASIN verification, then prepare canonical-ready proposal for owner review.
+5. Do not start the next 200-phrase batch before current 260 SERP and product-fit gates close.
+6. Work only on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
