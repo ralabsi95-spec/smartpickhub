@@ -799,3 +799,14 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Branch head re-read from GitHub API: 2bdd9272f8a1b8bddfc46b6214de8c5e701249ce (15 December 2026 11:52:56 UTC). The previously reported 2b69cd35f297fc503ac015045967ca62473e41f9 is its parent, not current HEAD.
 - No source/catalogue content, product identifiers, editorial approval fields, workflow, production, main, research branch, Cloudflare, DNS, Search Console, PR/merge, publication or deployment was changed.
 - Next: obtain/identify the real protected preview deployment URL without guessing; inspect the three routes and their actual generated Amazon URLs in desktop/mobile browser. Resolve the Waterpik cordless suffix and heated-airer Mini/Minky exact matches before presenting any of the three guides for owner approval.
+
+
+## 15 December 2026 — protected preview live inspection
+
+- Located the documented preview host from repository README: https://smartpickhub-preview.pages.dev/ (this is a known project URL, not a guessed branch alias).
+- Fetched the preview homepage and guide library. Both returned HTTP-success content and page metadata robots: noindex, nofollow; homepage canonical remained on the preview host. robots.txt returned User-agent: * Disallow: /. The preview crawl-protection controls are therefore confirmed on the inspected host.
+- The live preview is NOT current for this page-launch branch: its guide library reports 25 guides available, and its homepage promotes a 25-topic collection. All three target routes returned 404: /guides/dehumidifiers-uk-buying-guide, /guides/heated-clothes-airers-uk-buying-guide, /guides/water-flossers-uk-buying-guide. The preview host therefore does not contain the 37-guide / 146-product page-branch catalogue at the time checked.
+- https://smartpickhub-preview.pages.dev/sitemap.xml returned 404. This endpoint is not the repository's current sitemap route; do not infer sitemap failure from this URL alone. Check the configured sitemap index path during a later branch build/preview validation.
+- No browser visual desktop/mobile inspection of the three candidate pages was possible because their routes are absent on the preview host. No Amazon affiliate CTA click-through was possible from these pages. The previous Amazon UK public search-result spot check remains search-only.
+- This finding is a release blocker for preview-based owner review: the branch must be deployed to the protected preview environment through the approved process, or the correct branch-specific preview URL must be established. Do not deploy, change Cloudflare settings, or expose draft routes without explicit owner approval.
+- Preview protection is confirmed for the currently deployed preview host only; this does not prove the page-launch branch deployment itself is protected. No publication, deployment, Cloudflare, DNS, Search Console, production/main/research branch, PR/merge, or catalogue change was made.
