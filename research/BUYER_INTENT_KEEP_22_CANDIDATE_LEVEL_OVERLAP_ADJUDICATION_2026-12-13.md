@@ -195,3 +195,13 @@ The following new sibling/mechanism evidence is now available. These findings re
 - Three comparison searches were new and did not repeat exact candidate phrases or pass-15 queries. Provider positions are not Google rankings or certified organic top-10 evidence.
 - No dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
 - Do not repeat the three pass-16 comparison queries.
+
+
+## Evidence update — Label Printers pass 17 (15 December 2026)
+
+- UK full-width 4-inch parcel printers require at least 100 mm print width; narrower Brother QL-600 address/postage devices (up to 62 mm) are not substitutes for full 4x6 courier labels. Brother's wide QL-1100 family creates an overlap zone for wide postage/address workflows. This strengthens a media-width/task distinction but does not close same-surface exact SERP overlap for UK-LP-001 vs UK-LP-016.
+- UK small-business barcode comparisons span 4-inch shipping devices and flexible desktop barcode models. Barcode capability alone does not prove inventory/asset intent; stock/asset durability depends on print method, ribbon and media life. Pass 11 already covered stock/inventory siblings; no new separate stock page is justified here.
+- US manufacturer evidence shows thermal-transfer printers exist in mid-volume desktop equipment (Honeywell PC42E-T) as well as industrial systems. Duty cycle, print volume, enclosure/environment, media/ribbon capacity and serviceability are stronger workload boundaries than the technology label alone.
+- Pass 17 evidence file: `research/BUYER_INTENT_LABEL_PRINTERS_SHIPPING_BARCODE_INDUSTRIAL_COMPARISON_PASS_2026-12-15_17.md`, initial evidence commit `995dea2ad0d500d962ecfa418241301d10b360cb`.
+- Search discovery and manufacturer evidence are directional; not certified Google organic top-10 or Search Console exports. No candidate disposition changed; all 260 `final_serp_qa` values remain PENDING. No Amazon fit/ASIN or canonical promotion.
+- Do not repeat Pass 17 searches. Next queue: US-LP-022 exact powered physical retail-tag mechanism only if missing exact-query evidence exists; then colour-roll sibling overlap only where an exact comparison is genuinely missing.
