@@ -73,3 +73,17 @@ Second wave: portable air conditioners and food dehydrators, after resolving the
 ## Governance
 
 No `main`, production, research branch, Cloudflare, DNS, Search Console, PR/merge, deployment, or publication changes. All 12 drafts remain Draft. Do not change approval fields without explicit owner approval.
+
+
+## 15 December 2026 — focused Amazon UK search-result spot check
+
+- Re-read the live catalogue on this branch and confirmed the first three recommended guides remain Draft: Dehumidifiers (5 products), Heated Clothes Airers (4), Water Flossers (4). No catalogue or editorial-status changes were made.
+- Ran model-specific public web searches restricted to Amazon.co.uk for all 13 product phrases across these three guides. This is a search-result relevance check only: it is not a logged-in Amazon Associates link click-through, does not confirm current stock, price, seller, fulfilment, bundle contents or affiliate attribution, and does not justify changing search phrases into direct ASIN links.
+- Dehumidifiers: clear matching Amazon UK result titles surfaced for MeacoDry Arete Two 12L, 20L and 25L, Meaco DD8L Pro, and EcoAir DD1 Simple MK3. Search results include multiple older/generational variants for Meaco DD8L and EcoAir; retain the model-specific phrases and confirm exact listing/bundle before any direct-link decision.
+- Heated clothes airers: relevant Amazon UK results surfaced for Lakeland Dry:Soon Deluxe 3-Tier and JML DriBUDDi Compact. Search results also surfaced related but not necessarily identical Dry:Soon variants/accessory packs; exact Mini and Minky sureDRI 4-Tier matches need a careful final seller/model comparison before owner approval. Do not assume a near-match is the same product.
+- Water flossers: relevant model-specific results surfaced for Waterpik WP-660UK, Waterpik Cordless Advanced (search results include WP-560UK and newer WP-580UK/WP-583UK variants), Philips HX3826/31, and Panasonic EW-DJ86. The Waterpik cordless family/model suffix must be reconciled with the guide's named model and UK plug/accessories; Panasonic's earlier official UK unavailability caveat remains in place despite a marketplace result appearing.
+- Amazon search result pages were not opened as live product-detail pages in a browser session; no direct listing verification or purchase-state check was performed. Keep all catalogue identifiers as descriptive search phrases and preserve the UK tracking tag smartpickhubu-21 through the existing helper.
+- Preview deployment availability was not established from the available GitHub Actions result for the latest docs commit (no push workflow run was returned). No guessed preview URL was tested. Protected preview rendering and live link click-through remain open.
+- Branch head re-read from GitHub API: 2bdd9272f8a1b8bddfc46b6214de8c5e701249ce (15 December 2026 11:52:56 UTC). The previously reported 2b69cd35f297fc503ac015045967ca62473e41f9 is its parent, not current HEAD.
+- No source/catalogue content, product identifiers, editorial approval fields, workflow, production, main, research branch, Cloudflare, DNS, Search Console, PR/merge, publication or deployment was changed.
+- Next: obtain/identify the real protected preview deployment URL without guessing; inspect the three routes and their actual generated Amazon URLs in desktop/mobile browser. Resolve the Waterpik cordless suffix and heated-airer Mini/Minky exact matches before presenting any of the three guides for owner approval.
