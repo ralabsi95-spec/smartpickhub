@@ -4691,3 +4691,15 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No candidate dispositions, phrase/canonical inventory, Amazon/ASIN, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
 - Inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
 - Next: consolidate Passes 20–23 into a KEEP-only evidence matrix and owner-review decision proposal. Do not begin a new 200-candidate batch or Amazon ASIN gate before the full 260-candidate SERP and product-fit gates close.
+
+
+## Research handoff update — 15 December 2026 (KEEP 22 consolidated evidence matrix pass 24)
+
+- Added `research/BUYER_INTENT_KEEP_22_CONSOLIDATED_EVIDENCE_ROUTING_MATRIX_PASS_2026-12-15_24.md` (report commit `067655c2ccb0f9abc6f29286c9eae6d80281e47a`).
+- Consolidated Passes 20–23 for all 22 provisional KEEP candidates into one owner-review routing matrix. It records current evidence coverage, directional parent/section routes, and the remaining final SERP gate.
+- Queue A: 11/11 exact probes plus 11/11 directional representative comparisons completed. Queue B: existing 11 exact probes reused and 11/11 directional representative recoveries completed. No blind exact-query repeats.
+- **No certified Google same-surface organic top-10 comparison has been demonstrated for any of the 22 KEEP candidates.** The connected public-web provider results are directional only; all 260 `final_serp_qa` values remain PENDING (22 KEEP / 235 MERGE / 3 REJECT).
+- Owner-review recommendations only: fridge audience/use-case and dual-zone phrases likely sections unless Google SERPs separate; small-business barcode/inventory/warehouse and home-office address are likely parent/section relationships; 4x6 shipping remains a distinct width/workflow family; colour-roll inkjet remains a distinct hardware family with brand/application sections; industrial duty/form factor differs from thermal-transfer technology; US retail price-tag must exclude manual guns and ESL.
+- No candidate dispositions, source/canonical inventory, Amazon/ASIN, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
+- Verified phrase inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
+- Next gate: verifiable same-location, same-device Google organic result captures for the 22 KEEP candidates and their nearest representatives; then complete all 260 SERP dispositions, then Amazon UK/US product-fit and exact ASIN validation. No new 200-candidate batch before those gates close.
