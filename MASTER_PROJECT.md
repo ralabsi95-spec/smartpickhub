@@ -4667,3 +4667,15 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No candidate dispositions, phrase inventory, canonical inventory, ASIN/Amazon records, page files, production/main, Cloudflare, DNS, noindex, CI, PR, merge, or deployment changes.
 - Verified inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. Do not recalculate unless source or canonical files change.
 - Next: compare the 11 Queue A result sets with nearest same-market representative result sets and the existing probe ledger. Record shared URLs and recurring product models; retain PENDING where same-surface evidence is unavailable. Then continue Queue B only for genuinely missing evidence fields; do not repeat existing exact probes.
+
+
+## Research handoff update — 15 December 2026 (Queue A representative overlap review pass 22)
+
+- Added `research/BUYER_INTENT_QUEUE_A_REPRESENTATIVE_OVERLAP_REVIEW_PASS_2026-12-15_22.md` (report commit `1cf3503c404dbb9746568dab8afce534cc94c82f`).
+- Reviewed nearest same-market representative provider result sets for all 11 Queue A candidates, including URL/domain and recurring model-family overlap.
+- Strongest directional overlap / likely parent-child or section relationships: UK-LP-011 small-business barcode vs inventory barcode; UK-LP-016 home-office address vs address-label; US-LP-011 small-business barcode vs inventory barcode; US-LP-016 home-office address vs wide/continuous-roll/general label guides; broad-core US-PF-001 vs 12V car-fridge family.
+- More distinct use-case/format evidence remains for truck-cab, dual-zone, fishing, 4x6 shipping and retail price-tag candidates, but exact product boundaries and same-surface Google overlap still need confirmation.
+- Critical limitation: comparison used the connected public-web search provider, not certified Google organic top-10 or Search Console data. No candidate is SERP-approved on this basis. All 22 KEEP remain provisional; all 260 register rows remain `final_serp_qa = PENDING`.
+- No candidate dispositions, inventory, canonical, ASIN/Amazon, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
+- Phrase inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
+- Next: process Queue B using existing exact probes and source URLs; recover representative sets and fill only missing evidence fields without repeating exact queries. Keep PENDING until the project-required Google same-surface evidence is verifiable.
