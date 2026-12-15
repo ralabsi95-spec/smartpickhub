@@ -176,3 +176,22 @@ The following new sibling/mechanism evidence is now available. These findings re
 - Searches were comparison queries, not repeats of exact candidate phrases. Provider ordering is not Google rank or certified organic top-10 evidence.
 - No disposition or `final_serp_qa` changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
 - Do not repeat the three pass-15 comparison queries.
+
+
+## Evidence update — truck sleeper-cab and fishing comparison pass 16 (15 December 2026)
+
+### Truck sleeper-cab — UK and US
+- UK comparison results include truck-driver-specific portable fridge guidance, but general camping/vehicle-fridge guides and dual-voltage 12V/24V portable compressor devices recur. Fixed lorry appliances remain outside portable-only scope.
+- US results include dedicated semi-truck sleeper-cab guides and specialist truck-fridge sellers, but they overlap general overlanding/RV 12V fridge content and mix portable units with fitted/cabinet appliances.
+- UK-PF-017 / US-PF-017 remain PENDING. Truck-specific constraints (cab fit, parked power, voltage, tie-down and vibration) are meaningful content dimensions, but no distinct portable hardware class is established. Consider audience-led guide/section only if exact candidate SERP and later product fit support it.
+
+### Fishing-trip portable fridge — US
+- New comparison results include dedicated fishing-fridge roundups focused on bait, catch, drinks, capacity, dual-zone flexibility and trip duration.
+- The same portable 12V fridge products recur in boat and general portable-fridge guides; fishing is a credible use-case/editorial intent but not a distinct product architecture on current evidence.
+- US-PF-020 remains PENDING. A fishing-focused section is the conservative current routing unless exact candidate result family is consistently distinct.
+
+### Gate state
+- Pass 16 evidence file: `research/BUYER_INTENT_TRUCK_FISHING_USE_CASE_COMPARISON_PASS_2026-12-15_16.md`; commit `c4f9b7573837745eb517cb588faa847026399263`; fetched-back blob SHA `3d47a73bfe3bde1bd3492d9006134f3c6cdcb375`.
+- Three comparison searches were new and did not repeat exact candidate phrases or pass-15 queries. Provider positions are not Google rankings or certified organic top-10 evidence.
+- No dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+- Do not repeat the three pass-16 comparison queries.
