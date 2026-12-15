@@ -678,3 +678,15 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No disposition or `final_serp_qa` changed. Register remains 260 rows = 22 KEEP / 235 MERGE / 3 REJECT; all 260 PENDING.
 - No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, page-builder, production/main, Cloudflare, DNS, indexing, noindex, CI, PR, merge or deployment work. Last documented phrase baseline remains 8,876 / 12,527 (not recalculated).
 - Next: execute Queue A exact phrase + nearest same-market representative comparisons. Keep all rows PENDING until the full 260-candidate evidence gate is closed.
+
+## Verified unique phrase inventory recalculation — 15 December 2026
+
+- Added `research/BUYER_INTENT_UNIQUE_PHRASE_INVENTORY_RECALCULATION_PASS_2026-12-15.md`; report commit `f415525eec014521744c92b66a579fe1c22ee161`.
+- Recalculated from raw `phrase` and `candidate_phrase` fields in the live source census index and canonical inventory using identical Unicode NFKC / lowercase / apostrophe / ampersand / punctuation / whitespace normalization.
+- Source index: 7,890 rows / 7,883 unique (UK 3,538; US 4,345). All 7,890 stored normalized keys match recomputation; zero mismatches.
+- Canonical inventory: 1,000 rows / 1,000 unique.
+- Exact cross-layer overlap: 7 (all UK). Combined unique stock: **8,876 / 12,527 = 70.85%**, remaining **3,651**.
+- Corrected the prior displayed percentage 70.87% to 70.85%. The 8,876 count is independently confirmed. Earlier 5-overlap / 8,878 arithmetic is not supported by the current raw-field calculation.
+- Source index references 136 distinct source CSV paths; all 136 exist in the branch tree. Other CSVs are canonical or derived audit/review/routing/SERP/decision artifacts and are not extra source phrases.
+- No source/canonical row changed, no phrase added or deleted, no dedupe rerun or candidate QA status changed. This count is inventory stock only, not SERP/Amazon/page approval.
+- Next: continue only with genuinely new unique accepted phrases under the existing 200-candidate workflow; update the source index and recalculate only when a new batch is integrated. Do not repeat this calculation unless source or canonical data changes.
