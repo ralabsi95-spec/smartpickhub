@@ -216,3 +216,13 @@ The following new sibling/mechanism evidence is now available. These findings re
 - Evidence file: `research/BUYER_INTENT_US_RETAIL_PRICE_TAG_EXACT_MECHANISM_ADJUDICATION_PASS_2026-12-15_18.md`, commit `c79524458f41497ff3dfb94291f1b44bdd3dd84b`.
 - No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, page or production work. Do not repeat Pass 18 searches.
 - Next: reuse existing Pass 13–17 colour-roll evidence; search only a genuinely missing exact candidate/representative comparison. If none exists, stop redundant searches and compile remaining KEEP exact-query SERP gaps.
+
+
+## Evidence synthesis — colour-roll parent/child recommendation pass 19 (15 December 2026)
+
+- Reused Pass 13 localized roll-fed colour and product-packaging comparisons; no searches were repeated.
+- UK-LP-025 and US-LP-025 remain KEEP parents for a broad colour-roll product-label buying guide. UK/US-LP-026 ColorWorks, LP-027 bottle and LP-028 food packaging remain MERGE siblings within LP-COLOUR-ROLL.
+- Recommendation for owner review: one parent guide comparing colour digital roll-fed label hardware, with sections for Epson ColorWorks, bottle-label application, food-packaging application, and desktop/SMB versus industrial production. Pass 13 returned overlapping printer families across generic roll-fed and packaging-intent searches; no stable bottle-only or food-only architecture was established.
+- This is a content architecture recommendation only, not final SERP PASS, canonical promotion or publication permission. Exact candidate phrase-level SERP and product-fit remain PENDING.
+- Pass 19 memo: `research/BUYER_INTENT_LABEL_PRINTERS_COLOUR_ROLL_PARENT_CHILD_SYNTHESIS_PASS_2026-12-15_19.md`, commit `0759c69eba5085f20e9dadb2d62255176f3ebd94`.
+- No candidate dispositions, QA values, canonical inventory, phrase inventory, product records, pages or production changed. All 260 candidates remain PENDING.
