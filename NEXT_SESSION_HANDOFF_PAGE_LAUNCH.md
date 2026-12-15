@@ -756,3 +756,12 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Sources: official Waterpik, Philips UK and Panasonic UK pages; Currys UK configuration detail for WP-660UK. Panasonic currently labels EW-DJ86 unavailable on its UK page.
 - Not verified: rendered preview, browser click-through or current Amazon listing matches. No full QA, publication, deployment, PR/merge, production/main or research-branch change.
 - Next: continue with a distinct UK guide, not duplicate this category. Maintain Draft status and the approved narrow QA path policy.
+
+
+## 15 December 2026 — Portable Air Conditioners UK guide added as Draft
+- Added `portable-air-conditioners-uk-buying-guide` to `src/data/products.json` with four candidates: MeacoCool MC Series Pro 9000 CH, MeacoCool MC Series Pro 10000 CH, Meaco Cirro+ 14000 BTU Inverter, and De'Longhi Pinguino PACEX130ECOREALFEEL.
+- Catalogue commit: `3d3ad397b4e39d520416d118398e425e9c3bd08e`; content draft commit: `3ecf94b13a8de0a8a53dacc35f8674c5c929d181`; draft file: `content-drafts/portable-air-conditioners-uk-buying-guide.md`.
+- Focused re-read validation: unique slug; 4 product records with required fields and HTTPS sources; publication/editorial gates remain Draft; catalogue count reconciles. Current catalogue: 36 guides / 142 products.
+- Sources are manufacturer pages (Meaco UK and De'Longhi). De'Longhi regional UK electrical SKU/plug and retailer package still need confirmation; do not present it as a verified UK listing. No prices, current stock or direct ASIN claims. Amazon UK product identifiers remain search phrases and use the existing helper/tracking tag.
+- No preview render, browser click-through, full QA, publication, deploy, PR/merge, main/production or research-branch changes. FAQ content exists in the Markdown draft; current page renderer does not display a FAQ field.
+- Next: continue a distinct UK guide from the remaining page queue, and separately prepare a controlled publication-readiness review for the accumulated drafts. Do not publish or change editorial approval without explicit owner approval.
