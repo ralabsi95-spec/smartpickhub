@@ -589,3 +589,16 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - No browser visual desktop/mobile inspection of the three candidate pages was possible because their routes are absent on the preview host. No Amazon affiliate CTA click-through was possible from these pages. The previous Amazon UK public search-result spot check remains search-only.
 - This finding is a release blocker for preview-based owner review: the branch must be deployed to the protected preview environment through the approved process, or the correct branch-specific preview URL must be established. Do not deploy, change Cloudflare settings, or expose draft routes without explicit owner approval.
 - Preview protection is confirmed for the currently deployed preview host only; this does not prove the page-launch branch deployment itself is protected. No publication, deployment, Cloudflare, DNS, Search Console, production/main/research branch, PR/merge, or catalogue change was made.
+
+
+## 15 December 2026 — deployment-path configuration inspection
+
+- Inspected every workflow listed under `.github/workflows` on `launch/page-pipeline-parallel-20261209`: `build-check.yml`, `draft-research.yml`, `indexnow-after-production.yml`, `indexnow-notify.yml`, `indexnow.yml`, and `page-launch-qa.yml`.
+- The page-launch QA workflow runs `npm ci`, checks, builds a local preview, starts a local HTTP server, runs browser/accessibility/Lighthouse checks, then builds production-mode output to verify approved-only eligibility. It uploads QA artifacts; it contains no Cloudflare Pages deployment/upload step.
+- The general build-check workflow is triggered by `main` pushes/PRs and schedule/manual dispatch; it also builds and tests locally and uploads reports. It is not a branch-preview deployment workflow.
+- `astro.config.mjs` selects the preview canonical/site URL by default for non-main/preview builds and production URL for production builds. This controls generated URLs/metadata; it does not deploy files.
+- No `wrangler.toml` or `wrangler.jsonc` was found in the repository root listing. No Cloudflare deployment action/configuration was identified in the inspected workflow set.
+- Conclusion: GitHub Actions does not deploy this page-launch branch. Cloudflare Pages may still have an external Git integration configured, but its project/build/branch settings are outside repository evidence and have not been inspected. Do not infer a branch URL or trigger a deployment.
+- The documented preview host remains protected (noindex/nofollow + robots disallow) but stale at 25 guides; target new routes return 404. Page branch catalogue remains 37 guides / 146 products, with 12 drafts / 46 products. All drafts remain unapproved.
+- No workflow, source, catalogue, Cloudflare, production, main, research branch, DNS, Search Console, deployment, publication, PR or merge was changed.
+- Next safe step: obtain owner authorization to inspect Cloudflare Pages project settings in read-only mode, or have the owner provide the exact branch-specific preview URL from the Cloudflare deployment dashboard. Only after confirming the deployment's noindex and crawl-disallow protections should browser review proceed.
