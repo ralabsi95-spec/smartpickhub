@@ -647,3 +647,13 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - Last documented phrase inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; not recalculated in this pass.
 - No production/main/page-builder, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes. Local workstation state remains unverified.
 - Do not repeat Pass 17 searches. Next: resolve US-LP-022 powered physical retail-tag exact-query mechanism using existing passes 05/08/12–14; then only genuinely missing colour-roll sibling comparisons. Keep all rows PENDING until the complete 260-row exact-query SERP gate is closed, then begin Amazon UK/US product-fit and exact ASIN verification.
+
+
+## Research handoff update — 15 December 2026 (US retail price-tag pass 18)
+
+- Added `research/BUYER_INTENT_US_RETAIL_PRICE_TAG_EXACT_MECHANISM_ADJUDICATION_PASS_2026-12-15_18.md`; evidence commit `c79524458f41497ff3dfb94291f1b44bdd3dd84b`.
+- Pass 18 targeted US-LP-022 (“best price tag label printer for retail US”). New comparison evidence includes Brother QL-820NWBc / Zebra ZD411-ZD421 retail price-label and hang-tag examples, HPRT T3-PRO mobile retail barcode/price printing, and Edikio Access/Flex card/PVC tag printers.
+- Exact-intent results remain mixed across roll-fed thermal, mobile barcode/price, and dedicated card/PVC printers. Manual price guns are mechanical applicators; ESL are electronic display infrastructure, not printers.
+- US-LP-022 remains provisional KEEP / PENDING. No disposition or `final_serp_qa` changed. All 260 candidates remain PENDING (22 KEEP / 235 MERGE / 3 REJECT).
+- No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, production/main/page-builder, Cloudflare, DNS, noindex, CI, PR, merge or deployment work. Phrase inventory baseline remains 8,876 / 12,527; no recount.
+- Do not repeat Pass 18 searches. Next: reuse colour-roll evidence from passes 13–17 and search only genuinely missing exact candidate/representative comparisons; otherwise compile remaining KEEP SERP gaps.
