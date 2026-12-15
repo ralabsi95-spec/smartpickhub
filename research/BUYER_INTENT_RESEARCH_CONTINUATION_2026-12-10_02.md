@@ -209,3 +209,15 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Do not repeat the three pass-15 comparison queries. Provider positions are not Google rankings or certified organic top-10 captures.
 - All 260 candidate `final_serp_qa` values remain PENDING. No decision register, Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
 - Next: continue unresolved truck sleeper-cab/fishing use-case boundaries, then label-printer shipping/address/barcode and desktop/industrial overlap. Use existing evidence first and do not repeat exact queries.
+
+
+## Additional work — truck sleeper-cab and fishing comparison pass 16 (15 December 2026)
+
+- Added `research/BUYER_INTENT_TRUCK_FISHING_USE_CASE_COMPARISON_PASS_2026-12-15_16.md`; blob SHA `3d47a73bfe3bde1bd3492d9006134f3c6cdcb375`; evidence commit `c4f9b7573837745eb517cb588faa847026399263`.
+- Integrated the findings into the KEEP 22 overlap matrix; update commit `bd255d63cf3c313f977a7a3960cff53428c9936c`.
+- UK/US truck sleeper-cab comparisons show genuine audience needs but repeated general 12V/24V portable compressor products, general camping/overlanding guides and fitted truck appliances. UK-PF-017 / US-PF-017 remain PENDING; exclude fitted/cabinet/under-bunk units from portable-only shortlist.
+- US fishing comparison surfaces dedicated bait/catch/drinks editorial roundups, but the same portable fridge hardware recurs in boat and general portable-fridge guides. US-PF-020 remains PENDING; treat fishing as a use-case section unless exact candidate SERP evidence later demonstrates a distinct result family.
+- Three comparison searches were new and did not repeat exact candidate phrases or pass-15 queries. Provider ordering is not Google rank or certified organic top-10 evidence.
+- All 260 `final_serp_qa` remain PENDING. No register, Amazon fit/ASIN, canonical inventory, inventory recount, new 200-phrase batch, page or production changes.
+- Do not repeat the three pass-16 comparison queries.
+- Next: move to remaining label-printer comparisons: 4x6 shipping vs address/postage/barcode; small-business barcode vs stock/Bluetooth; thermal-transfer desktop vs industrial/warehouse; exact home-office address. Reuse existing captures first.
