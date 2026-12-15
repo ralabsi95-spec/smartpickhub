@@ -823,3 +823,18 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - The documented preview host remains protected (noindex/nofollow + robots disallow) but stale at 25 guides; target new routes return 404. Page branch catalogue remains 37 guides / 146 products, with 12 drafts / 46 products. All drafts remain unapproved.
 - No workflow, source, catalogue, Cloudflare, production, main, research branch, DNS, Search Console, deployment, publication, PR or merge was changed.
 - Next safe step: obtain owner authorization to inspect Cloudflare Pages project settings in read-only mode, or have the owner provide the exact branch-specific preview URL from the Cloudflare deployment dashboard. Only after confirming the deployment's noindex and crawl-disallow protections should browser review proceed.
+
+
+## 15 December 2026 — latest handoff: Cloudflare inspection billing blocker
+
+The owner approved read-only inspection of Cloudflare Pages settings. The saved TinyFish browser profile lists a Cloudflare sign-in recorded 17 November 2026, but the inspection run did not start because TinyFish returned a non-retryable insufficient-wallet error (balance **-$0.472 USD**). Consequently, **Cloudflare settings have not been inspected** and no Cloudflare action was taken.
+
+**Required next action:** wait for the owner to complete the TinyFish top-up using the checkout link already supplied in the preceding chat, then obtain explicit confirmation. Only then retry the same read-only Cloudflare dashboard inspection once. Do not store the checkout URL in GitHub. Do not retry before confirmation.
+
+Inspection scope: find the SmartPickHub Pages project; read connected Git repo, production branch, build command/output directory, preview branch settings, latest deployment branch/commit/status and exact preview URL. Do not click Save/Edit/Retry/Deploy/Redeploy/Delete or change settings/environment variables.
+
+Known release blocker remains unchanged: documented preview host `https://smartpickhub-preview.pages.dev/` is protected with `noindex,nofollow` and `robots.txt Disallow: /`, but it is stale at 25 guides and the three target routes (dehumidifiers, heated clothes airers, water flossers) return 404. GitHub Actions does not deploy this branch. The page-launch catalogue remains 37 guides / 146 products; 12 guides / 46 products are Draft. Do not publish or change editorial approval.
+
+After successful read-only inspection: establish the real branch preview URL; confirm its crawl protections; seek separate explicit approval before any deployment; then visually inspect candidate routes on desktop/mobile and test marketplace search-link relevance. Resolve Waterpik Cordless Advanced suffix and exact Dry:Soon Mini/Minky product variants before owner review. Keep research branch isolated and do not touch `main`, production, DNS or Search Console.
+
+No Cloudflare settings, source, catalogue, workflow, deployment, publication, PR or merge were changed in this session. Documentation was updated only.
