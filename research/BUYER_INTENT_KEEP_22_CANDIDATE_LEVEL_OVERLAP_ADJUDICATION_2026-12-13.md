@@ -127,3 +127,32 @@ The following new sibling/mechanism evidence is now available. These findings re
 - No decision-register row or `final_serp_qa` value changed; all 260 remain PENDING.
 - No Amazon product-fit/ASIN, canonical promotion, inventory recount, page or production work.
 - Do not repeat the five pass-13 queries.
+
+
+## Evidence update — portable-fridge and retail price-tag pass 14 (15 December 2026)
+
+### UK electric cooling technology boundary
+- New comparison results include dedicated thermoelectric/Peltier electric-coolbox guides and broader camping-fridge guides covering both thermoelectric and compressor units.
+- Thermoelectric coolboxes and compressor portable fridges are technically distinct powered-cooling mechanisms; “electric camping fridge” is an umbrella and does not necessarily mean compressor-only.
+- UK-PF-007 should not be merged automatically into a compressor-only guide. Exact candidate SERP/product mix remains unresolved; retain PENDING.
+
+### Dual-zone product breadth
+- UK product evidence includes myCOOLMAN 53L/78L, Waeco WCC 80DZ, Subcold Roam45DZ and other independent dual-zone compressor units.
+- US product evidence includes Whynter FM-62DZ, EcoFlow GLACIER/Classic, Alpicool, EKOJUCE, Feelfunn and other independent-zone products.
+- Product breadth is strengthened in both markets, but a dedicated product set alone does not prove SERP separation from generic portable-fridge guides. UK-PF-021 / US-PF-021 remain PENDING.
+
+### US boat and truck sleeper-cab boundaries
+- US marine results mix removable portable 12V coolers with installed galley/drawer marine refrigerators. For US-PF-018, exclude installed marine units from the portable-only comparison; core overlap remains unresolved.
+- UK and US truck sleeper-cab results mix portable chest units, truck-specific fitted appliances, under-bunk installations and thermoelectric/compressor options. UK-PF-017 / US-PF-017 remain PENDING; keep fitted truck appliances outside a portable-only shortlist.
+- Audience/use-case intent is real but does not establish a distinct portable hardware/result cluster by itself.
+
+### US retail price-tag mechanism
+- New results reinforce physical powered tag printing: Edikio card/PVC printers, HPRT retail tag devices, Brother powered thermal printers and VERSAtag tabletop tag printing.
+- These are multiple physical print mechanisms/substrates; e-paper ESL infrastructure and manual pricing guns remain excluded.
+- US-LP-022 remains PENDING because exact candidate phrase dominance and its product-family scope are not yet established.
+
+### Gate state
+- Pass 14 evidence file: `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-15_14.md`, blob SHA `2a0fa7679e8db131e7e3ba2f3a8aa89e6ffd75e9`, commit `24125d7601748f0919a1aa58b534e39ff6eb00b7`.
+- No disposition or `final_serp_qa` changed; all 260 remain PENDING.
+- No Amazon product-fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+- Do not repeat the seven pass-14 queries.
