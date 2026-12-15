@@ -183,3 +183,17 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Pass 13 evidence blob SHA `b0ff1bfdc7e27193f3af7a3ebfbecb52927d33c9`; evidence commit `5d2a8298ab8c01c8f94d2a8c885e5ab49e302bee`.
 - Do not repeat the five exact queries in pass 13.
 - No register dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, page or production work.
+
+
+## Additional work — portable-fridge and retail price-tag pass 14 (15 December 2026)
+
+- Added and fetched back `research/BUYER_INTENT_PORTABLE_FRIDGES_RETAIL_PRICE_TAG_BOUNDARY_PASS_2026-12-15_14.md`; blob SHA `2a0fa7679e8db131e7e3ba2f3a8aa89e6ffd75e9`; evidence commit `24125d7601748f0919a1aa58b534e39ff6eb00b7`.
+- Seven new localized comparisons captured: UK thermoelectric vs compressor electric cooling; UK/US independent dual-zone portable product breadth; US portable vs built-in boat refrigeration; US powered physical price-tag printers; UK/US truck sleeper-cab portable vs fitted fridge results.
+- UK electric cooling evidence shows thermoelectric coolboxes and compressor portable fridges are different mechanisms. UK-PF-007 must not be auto-merged into a compressor-only guide; exact candidate gate remains PENDING.
+- UK/US dual-zone product breadth is supported by multiple brands and capacities; this does not alone prove exact SERP separation from generic portable-fridge guides. UK-PF-021 / US-PF-021 remain PENDING.
+- US marine results mix removable portable units and installed galley/drawer refrigerators. US-PF-018 remains PENDING; portable-only scope excludes installed systems.
+- UK/US truck sleeper-cab results mix portable chests, truck-specific fitted/under-bunk appliances and different cooling mechanisms. UK-PF-017 / US-PF-017 remain PENDING; exclude fitted units from portable-only shortlist.
+- US powered retail price-tag evidence includes Edikio card/PVC printers, HPRT, Brother thermal and VERSAtag. Exclude e-paper ESL and manual guns. US-LP-022 exact phrase dominance remains unresolved.
+- Matrix integrated pass 14: `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`, blob SHA `07a7b8ae141473a0fcb55430646b4a32aa9c0b51`; matrix update commit `edb62037672c7843803f6397df6148b03f783d95`.
+- Do not repeat the seven exact pass-14 queries.
+- No register dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
