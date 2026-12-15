@@ -156,3 +156,23 @@ The following new sibling/mechanism evidence is now available. These findings re
 - No disposition or `final_serp_qa` changed; all 260 remain PENDING.
 - No Amazon product-fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
 - Do not repeat the seven pass-14 queries.
+
+
+## Evidence update — candidate-vs-core comparison pass 15 (15 December 2026)
+
+### UK/US dual-zone portable fridges
+- New UK comparison query returned general camping-fridge guides that explicitly discuss dual-zone as a configuration alongside standard portable fridge choices; one general portable-fridge guide also includes dual-zone picks.
+- New US comparison query returned dedicated dual-zone roundups, but general 12V/overlanding/portable-fridge guides also explain or include dual-zone models. The signal is mixed: recognizable sub-intent and product breadth, but page-level SERP separation is not established.
+- Require independently controlled temperature zones; a removable divider alone is not sufficient.
+- UK-PF-021 / US-PF-021 remain PENDING. Do not promote to standalone pages from product breadth alone.
+
+### US portable boat refrigerator
+- New comparison results include a dedicated portable boat-fridge roundup and portable marine compressor testing, but marine buying guides also combine portable, drawer and built-in systems and generic 12V fridge content recurs.
+- Boat use has relevant marine-specific constraints, but distinct result-family separation from generic portable-fridge intent is not proven.
+- US-PF-018 remains PENDING; portable-only shortlist excludes fixed galley/drawer systems.
+
+### Gate state
+- Pass 15 evidence file: `research/BUYER_INTENT_DUAL_ZONE_AND_PORTABLE_MARINE_CANDIDATE_CORE_COMPARISON_PASS_2026-12-15_15.md`; evidence commit `69549dd6b9e3bac0b47fd9ec8eadd9883bd35ee2`; fetched-back blob SHA `f8e7ea5db98469e7905986806b298ba21a3a1a52`.
+- Searches were comparison queries, not repeats of exact candidate phrases. Provider ordering is not Google rank or certified organic top-10 evidence.
+- No disposition or `final_serp_qa` changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+- Do not repeat the three pass-15 comparison queries.
