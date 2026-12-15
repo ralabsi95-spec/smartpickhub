@@ -4599,3 +4599,16 @@ Normalization for cross-layer comparison: recompute from raw phrase fields in BO
 
 ## Handoff first action
 The next agent should open the live branch at `research/buyer-intent-1000-batch-01`, read this override, inspect the unified register and both QA reports, then continue with exact SERP matrix completion. Do not create a new 200-phrase category batch before those gates are complete.
+
+
+## Research handoff update — 15 December 2026 (Label Printers pass 17)
+
+- Verified research branch: `research/buyer-intent-1000-batch-01`; pre-pass-17 HEAD was `0884bd82659fca1151466891f8bd274d68419110`, and compare confirmed it was identical to the branch before the first write.
+- Added `research/BUYER_INTENT_LABEL_PRINTERS_SHIPPING_BARCODE_INDUSTRIAL_COMPARISON_PASS_2026-12-15_17.md`; initial evidence commit `995dea2ad0d500d962ecfa418241301d10b360cb`.
+- Pass 17 reviewed three new comparative discovery paths: UK 4-inch parcel vs office/address media; UK small-business barcode vs shipping workflow; US desktop thermal-transfer vs industrial/warehouse workload.
+- Directional findings: 4-inch/100 mm full-parcel media differs from narrower office address units, though wide postage/address models overlap; barcode output and “small business” alone do not establish inventory/asset hardware; thermal-transfer occurs in both desktop and industrial tiers, with duty/environment/media capacity defining workload differences.
+- Evidence is web-search discovery plus official manufacturer/product documentation, NOT certified Google organic top-10 or Search Console exports. No ranking, volume, CPC, demand, traffic or conversion claim.
+- No candidate decisions or `final_serp_qa` values changed: 260 rows remain 22 KEEP / 235 MERGE / 3 REJECT, with all 260 PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch or page approval.
+- Last documented phrase inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; not recalculated in this pass.
+- No production/main/page-builder, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes. Local workstation state remains unverified.
+- Do not repeat Pass 17 searches. Next: resolve US-LP-022 powered physical retail-tag exact-query mechanism using existing passes 05/08/12–14; then only genuinely missing colour-roll sibling comparisons. Keep all rows PENDING until the complete 260-row exact-query SERP gate is closed, then begin Amazon UK/US product-fit and exact ASIN verification.
