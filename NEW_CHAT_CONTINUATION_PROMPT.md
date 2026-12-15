@@ -657,3 +657,12 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - US-LP-022 remains provisional KEEP / PENDING. No disposition or `final_serp_qa` changed. All 260 candidates remain PENDING (22 KEEP / 235 MERGE / 3 REJECT).
 - No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, production/main/page-builder, Cloudflare, DNS, noindex, CI, PR, merge or deployment work. Phrase inventory baseline remains 8,876 / 12,527; no recount.
 - Do not repeat Pass 18 searches. Next: reuse colour-roll evidence from passes 13–17 and search only genuinely missing exact candidate/representative comparisons; otherwise compile remaining KEEP SERP gaps.
+
+
+## Research handoff update — 15 December 2026 (passes 18–19)
+
+- Pass 18 added `research/BUYER_INTENT_US_RETAIL_PRICE_TAG_EXACT_MECHANISM_ADJUDICATION_PASS_2026-12-15_18.md`; initial commit `c79524458f41497ff3dfb94291f1b44bdd3dd84b`. US-LP-022 remains provisional KEEP / PENDING: mixed roll-fed thermal, mobile barcode/price and card/PVC tag printers; exclude manual price guns and ESL displays.
+- Pass 19 added `research/BUYER_INTENT_LABEL_PRINTERS_COLOUR_ROLL_PARENT_CHILD_SYNTHESIS_PASS_2026-12-15_19.md`; commit `0759c69eba5085f20e9dadb2d62255176f3ebd94`. Reused Pass 13 evidence only; no new searches. Parent recommendation for owner review: one colour-roll product-label guide, with ColorWorks, bottle, food packaging and desktop/industrial segments as sections. Exact SERP QA remains PENDING; this is not publication approval.
+- All 260 candidate rows remain PENDING (22 KEEP / 235 MERGE / 3 REJECT). No candidate dispositions or canonical inventory changed; no Amazon fit/ASIN, phrase recount, new 200-candidate batch, page or production changes.
+- Phrase inventory last documented at 8,876 / 12,527; not recounted.
+- Next: inspect the unified matrix and create an exact-query gap list for remaining KEEP candidates; search only genuinely missing exact candidate/same-market representative comparisons. Reuse all existing passes and do not repeat passes 13–19.
