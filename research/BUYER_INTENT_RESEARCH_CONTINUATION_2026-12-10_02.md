@@ -197,3 +197,15 @@ All new captures are provider-returned localized web-search result sets. They ar
 - Matrix integrated pass 14: `research/BUYER_INTENT_KEEP_22_CANDIDATE_LEVEL_OVERLAP_ADJUDICATION_2026-12-13.md`, blob SHA `07a7b8ae141473a0fcb55430646b4a32aa9c0b51`; matrix update commit `edb62037672c7843803f6397df6148b03f783d95`.
 - Do not repeat the seven exact pass-14 queries.
 - No register dispositions or `final_serp_qa` values changed; all 260 remain PENDING. No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+
+ 
+## Additional work — candidate-vs-core comparison pass 15 (15 December 2026)
+ 
+- Added and fetched back `research/BUYER_INTENT_DUAL_ZONE_AND_PORTABLE_MARINE_CANDIDATE_CORE_COMPARISON_PASS_2026-12-15_15.md`; blob SHA `f8e7ea5db98469e7905986806b298ba21a3a1a52`; evidence commit `69549dd6b9e3bac0b47fd9ec8eadd9883bd35ee2`.
+- Three new localized comparison searches (not exact candidate phrase repeats): UK dual-zone vs generic camping-fridge guides; US portable boat fridge vs portable 12V/car-fridge guides; US dual-zone vs general portable 12V guides.
+- UK/US dual-zone evidence is mixed: dedicated dual-zone guides coexist with broad camping/12V fridge guides that include dual-zone as a configuration. Product breadth is real, but separate-page SERP separation is not proven. UK-PF-021 / US-PF-021 remain PENDING. Require independently controlled zones; a removable divider alone is insufficient.
+- US portable boat evidence includes dedicated portable boat roundups and portable marine testing, but generic 12V content and marine guides mixing portable, drawer and built-in appliances also appear. US-PF-018 remains PENDING; exclude fixed galley/drawer systems from portable-only product fit.
+- Updated KEEP overlap matrix with pass 15; matrix update commit `5173b60b0eb3ea38e1bd3d3bce2c2daded65b2e7`.
+- Do not repeat the three pass-15 comparison queries. Provider positions are not Google rankings or certified organic top-10 captures.
+- All 260 candidate `final_serp_qa` values remain PENDING. No decision register, Amazon fit/ASIN, canonical promotion, inventory recount, new 200-phrase batch, page or production work.
+- Next: continue unresolved truck sleeper-cab/fishing use-case boundaries, then label-printer shipping/address/barcode and desktop/industrial overlap. Use existing evidence first and do not repeat exact queries.
