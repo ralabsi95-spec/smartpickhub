@@ -1318,3 +1318,15 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No candidate dispositions, inventory, canonical, ASIN/Amazon, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
 - Phrase inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
 - Next: process Queue B using existing exact probes and source URLs; recover representative sets and fill only missing evidence fields without repeating exact queries. Keep PENDING until the project-required Google same-surface evidence is verifiable.
+
+
+## Research handoff update — 15 December 2026 (Queue B representative-set recovery pass 23)
+
+- Added `research/BUYER_INTENT_QUEUE_B_REPRESENTATIVE_SET_RECOVERY_PASS_2026-12-15_23.md` (report commit `d97f7af251b7f2c76644fbbd0ae6d168c02c5c67`).
+- Reused the 9 December probe ledger and candidate-level overlap matrix for all 11 Queue B candidates; exact candidate phrases were not blindly repeated. Added only nearest same-market representative searches.
+- Directional findings: UK-PF-007 is a broad electric-cooling umbrella spanning thermoelectric and compressor devices; US-PF-018 overlaps portable marine-fridge results and must exclude built-in units; UK/US colour-roll phrases (LP-025) share ColorWorks and other roll-inkjet models across bottle/food use cases; UK/US thermal-transfer (LP-013) and industrial (LP-029) are technology vs duty/form-factor dimensions; US-LP-001 retains a 4x6 shipping width/workflow boundary vs narrow address printers.
+- Evidence limitation: connected public-web search results are not certified Google organic top-10 or Search Console exports. No SERP gate is closed from this evidence alone.
+- All 22 KEEP candidates remain provisional; all 260 register rows remain `final_serp_qa = PENDING` (22 KEEP / 235 MERGE / 3 REJECT).
+- No candidate dispositions, phrase/canonical inventory, Amazon/ASIN, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
+- Inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
+- Next: consolidate Passes 20–23 into a KEEP-only evidence matrix and owner-review decision proposal. Do not begin a new 200-candidate batch or Amazon ASIN gate before the full 260-candidate SERP and product-fit gates close.
