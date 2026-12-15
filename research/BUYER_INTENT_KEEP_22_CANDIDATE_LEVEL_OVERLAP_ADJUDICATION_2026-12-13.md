@@ -205,3 +205,14 @@ The following new sibling/mechanism evidence is now available. These findings re
 - Pass 17 evidence file: `research/BUYER_INTENT_LABEL_PRINTERS_SHIPPING_BARCODE_INDUSTRIAL_COMPARISON_PASS_2026-12-15_17.md`, initial evidence commit `995dea2ad0d500d962ecfa418241301d10b360cb`.
 - Search discovery and manufacturer evidence are directional; not certified Google organic top-10 or Search Console exports. No candidate disposition changed; all 260 `final_serp_qa` values remain PENDING. No Amazon fit/ASIN or canonical promotion.
 - Do not repeat Pass 17 searches. Next queue: US-LP-022 exact powered physical retail-tag mechanism only if missing exact-query evidence exists; then colour-roll sibling overlap only where an exact comparison is genuinely missing.
+
+
+## Evidence update — US retail price-tag exact-candidate pass 18 (15 December 2026)
+
+- Target: US-LP-022, “best price tag label printer for retail US”. New retail-price-printer buying-guide discovery points to Brother QL-820NWBc for small-shop price labels and Zebra ZD411/ZD421 for hang tags/wider shelf labels. HPRT's HM-T3 PRO/T3-PRO adds mobile 3-inch barcode/price-tag use; these overlap retail barcode and stockroom workflows.
+- Edikio Access/Flex are genuine dedicated physical card/PVC price-tag printers, but form a different media/workflow tier from roll-fed thermal shelf-label devices.
+- Manual price guns remain mechanical applicators, not powered digital printers. ESL systems remain electronic display infrastructure, not printers.
+- Result evidence therefore supports a mixed umbrella query spanning roll-fed thermal, mobile barcode/price and card/PVC price-tag devices. It does not establish one dominant product family or distinct stable SERP destination. US-LP-022 stays provisional KEEP / PENDING; no disposition or `final_serp_qa` change.
+- Evidence file: `research/BUYER_INTENT_US_RETAIL_PRICE_TAG_EXACT_MECHANISM_ADJUDICATION_PASS_2026-12-15_18.md`, commit `c79524458f41497ff3dfb94291f1b44bdd3dd84b`.
+- No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, page or production work. Do not repeat Pass 18 searches.
+- Next: reuse existing Pass 13–17 colour-roll evidence; search only a genuinely missing exact candidate/representative comparison. If none exists, stop redundant searches and compile remaining KEEP exact-query SERP gaps.
