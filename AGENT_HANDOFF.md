@@ -4655,3 +4655,15 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - Source index references 136 distinct source CSV paths; all 136 exist in the branch tree. Other CSVs are canonical or derived audit/review/routing/SERP/decision artifacts and are not extra source phrases.
 - No source/canonical row changed, no phrase added or deleted, no dedupe rerun or candidate QA status changed. This count is inventory stock only, not SERP/Amazon/page approval.
 - Next: continue only with genuinely new unique accepted phrases under the existing 200-candidate workflow; update the source index and recalculate only when a new batch is integrated. Do not repeat this calculation unless source or canonical data changes.
+
+
+## Research handoff update — 15 December 2026 (Queue A exact-query discovery pass 21)
+
+- Verified research branch: `research/buyer-intent-1000-batch-01`; pass 21 report commit: `32fa2ab473ddbae1f8f98d23eee84db327fc367f`.
+- Added `research/BUYER_INTENT_QUEUE_A_EXACT_QUERY_DISCOVERY_PASS_2026-12-15_21.md`.
+- Executed market-targeted public-web exact candidate phrase probes for all 11 Queue A candidates: UK-PF-017, UK-PF-021, US-PF-001, US-PF-017, US-PF-020, UK-LP-001, UK-LP-011, UK-LP-016, US-LP-011, US-LP-016, US-LP-022. The report records result titles/URLs, directional intent observations, and the remaining nearest-representative comparison for each.
+- Evidence limitation: positions are from the connected public-web search provider, **not** a verified Google organic top-10 or Search Console export. They do not establish Google rankings, search volume, demand, traffic, or completed same-surface overlap. No candidate-specific SERP gate is marked passed.
+- Queue A missing exact-query probe field is now filled 11/11; same-market representative overlap remains open for all 11. All 22 KEEP candidates remain provisional; all 260 register rows remain `final_serp_qa = PENDING` (22 KEEP / 235 MERGE / 3 REJECT).
+- No candidate dispositions, phrase inventory, canonical inventory, ASIN/Amazon records, page files, production/main, Cloudflare, DNS, noindex, CI, PR, merge, or deployment changes.
+- Verified inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. Do not recalculate unless source or canonical files change.
+- Next: compare the 11 Queue A result sets with nearest same-market representative result sets and the existing probe ledger. Record shared URLs and recurring product models; retain PENDING where same-surface evidence is unavailable. Then continue Queue B only for genuinely missing evidence fields; do not repeat existing exact probes.
