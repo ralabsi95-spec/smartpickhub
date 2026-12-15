@@ -838,3 +838,14 @@ Known release blocker remains unchanged: documented preview host `https://smartp
 After successful read-only inspection: establish the real branch preview URL; confirm its crawl protections; seek separate explicit approval before any deployment; then visually inspect candidate routes on desktop/mobile and test marketplace search-link relevance. Resolve Waterpik Cordless Advanced suffix and exact Dry:Soon Mini/Minky product variants before owner review. Keep research branch isolated and do not touch `main`, production, DNS or Search Console.
 
 No Cloudflare settings, source, catalogue, workflow, deployment, publication, PR or merge were changed in this session. Documentation was updated only.
+
+
+## 15 December 2026 — owner declines TinyFish top-up; continue GitHub-only
+
+- The owner explicitly confirmed that the TinyFish wallet will **not** be topped up. Treat the Cloudflare dashboard browser inspection as deferred/blocked indefinitely unless the owner independently changes this decision in a future conversation.
+- Do not ask again for payment, resend the checkout link, or retry TinyFish. The previous failed attempt was not a Cloudflare inspection; no Cloudflare settings were read or changed.
+- Continue the page-launch workstream using GitHub repository evidence and other already-authorized, non-billing methods only. If an exact branch preview URL or deployment detail cannot be established from repository evidence, record it as **unknown / owner-provided evidence required** rather than guessing.
+- Do not replace the Cloudflare inspection with any deployment, configuration change, production check requiring credentials, or other paid browser action.
+- Preserve the existing release blockers: preview host was stale at 25 guides and the three target guide routes returned 404; GitHub Actions has no Cloudflare deploy step; 12 guides / 46 products remain Draft; all editorial approval and publication gates remain unchanged.
+- No product/content/source/workflow changes, deployment, publication, PR, merge, Cloudflare, DNS, Search Console, main-branch or research-branch changes were made as part of this decision.
+- Next safe action: continue a targeted GitHub-only review of the page-launch branch and its remaining draft readiness items; keep Cloudflare deployment/preview status explicitly unresolved.
