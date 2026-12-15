@@ -4581,3 +4581,21 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 4. Only after all 260 SERP gates close, perform Amazon UK/US product-fit and exact ASIN verification, then prepare canonical-ready proposal for owner review.
 5. Do not start the next 200-phrase batch before current 260 SERP and product-fit gates close.
 6. Work only on `research/buyer-intent-1000-batch-01`; do not touch main/production or the parallel page-building workstream.
+
+
+## LATEST RESEARCH HANDOFF — 15 December 2026 (truck/fishing pass 16)
+
+### Work completed
+- Added `research/BUYER_INTENT_TRUCK_FISHING_USE_CASE_COMPARISON_PASS_2026-12-15_16.md` (blob SHA `3d47a73bfe3bde1bd3492d9006134f3c6cdcb375`; commit `c4f9b7573837745eb517cb588faa847026399263`).
+- Integrated into KEEP 22 overlap matrix (commit `bd255d63cf3c313f977a7a3960cff53428c9936c`).
+- UK/US truck sleeper-cab: dedicated use-case content exists, but portable 12V/24V devices and general camping/overlanding products recur; fitted appliances are mixed in and must be excluded from portable-only scope. UK-PF-017 / US-PF-017 remain PENDING.
+- US fishing: dedicated bait/catch/drinks roundups exist, but same portable 12V fridge hardware appears in boat and general portable-fridge content. US-PF-020 remains PENDING.
+- All findings are directional provider comparisons, not certified Google organic top-10 or Search Console evidence.
+
+### Status and next route
+- 260 candidate rows remain 22 KEEP / 235 MERGE / 3 REJECT; all `final_serp_qa` remain PENDING.
+- Last verified inventory baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining; no recount.
+- No Amazon fit/ASIN, canonical promotion, source/canonical inventory change, new 200-phrase batch, page, production, Cloudflare, DNS, noindex, CI, PR, merge or deployment.
+- Do not repeat exact comparison queries from passes 15–16.
+- Next: focus on label-printer unresolved boundaries, reusing existing evidence first: 4x6 shipping vs address/postage/barcode; small-business barcode vs stock/Bluetooth; thermal-transfer desktop vs industrial/warehouse; home-office address. Then address colour-roll siblings and US retail price-tag exact-query mechanism only if a genuinely missing evidence path exists.
+- Continue only on `research/buyer-intent-1000-batch-01`; do not touch production/main or the parallel page-building track.
