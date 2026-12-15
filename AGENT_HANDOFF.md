@@ -4631,3 +4631,15 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - All 260 candidate rows remain PENDING (22 KEEP / 235 MERGE / 3 REJECT). No candidate dispositions or canonical inventory changed; no Amazon fit/ASIN, phrase recount, new 200-candidate batch, page or production changes.
 - Phrase inventory last documented at 8,876 / 12,527; not recounted.
 - Next: inspect the unified matrix and create an exact-query gap list for remaining KEEP candidates; search only genuinely missing exact candidate/same-market representative comparisons. Reuse all existing passes and do not repeat passes 13–19.
+
+## Exact-query SERP gap audit — pass 20 — 15 December 2026
+
+- Added `research/BUYER_INTENT_KEEP_22_EXACT_SERP_GAP_AUDIT_PASS_2026-12-15_20.md` (commit `295f13ba514fdaaf206a66d9e8efde2adb9f624d`).
+- Audited all 22 KEEP candidates against the live unified register, 9 December probe ledger, candidate overlap matrix and passes 11–19.
+- 11/22 have a logged exact candidate-phrase probe, but only partial captures (3–5 visible results or incomplete exact overlap); 11/22 have no exact candidate probe logged. No candidate has a demonstrated complete same-surface organic top-10 plus closest same-market representative-overlap record.
+- Queue A (no exact phrase probe): UK-PF-017, UK-PF-021, US-PF-001, US-PF-017, US-PF-020; UK-LP-001, UK-LP-011, UK-LP-016, US-LP-011, US-LP-016, US-LP-022.
+- Queue B (partial exact probe): UK-PF-001, UK-PF-007, US-PF-018, US-PF-021; UK-LP-013, UK-LP-025, UK-LP-029, US-LP-001, US-LP-013, US-LP-025, US-LP-029.
+- Reused passes 14–19 for hardware boundaries: electric thermoelectric/compressor, dual-zone, boat/truck/fishing, shipping/barcode/industrial, retail price-tag mechanisms, and colour-roll parent/child. No new web search was run and no previous query was repeated.
+- No disposition or `final_serp_qa` changed. Register remains 260 rows = 22 KEEP / 235 MERGE / 3 REJECT; all 260 PENDING.
+- No Amazon fit/ASIN, canonical promotion, inventory recount, new 200-candidate batch, page-builder, production/main, Cloudflare, DNS, indexing, noindex, CI, PR, merge or deployment work. Last documented phrase baseline remains 8,876 / 12,527 (not recalculated).
+- Next: execute Queue A exact phrase + nearest same-market representative comparisons. Keep all rows PENDING until the full 260-candidate evidence gate is closed.
