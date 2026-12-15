@@ -680,3 +680,8 @@ Verified from live GitHub:
 ## Research cadence
 - Next *new category* batch only after these two stored batches pass the remaining exact SERP and Amazon-fit gates.
 - Future cycle target: 200 candidates (100 UK + 100 US); count is a candidate target, not approval quota.
+
+
+## QA evidence checkpoint — 15 December 2026 (Label Printers pass 17)
+
+Pass 17 added supporting comparisons for 4-inch parcel vs office/address media, small-business barcode vs shipping workflow, and desktop vs industrial thermal-transfer workload. This is supporting web-search/manufacturer evidence only, not certified Google organic top-10 or Search Console data. No candidate or source-census rows were added, removed, or deduplicated; no phrase-inventory recount was performed. The last documented programme baseline remains 8,876 / 12,527 (70.87%), 3,651 remaining. All 260 candidate `final_serp_qa` statuses remain PENDING; no Amazon fit/ASIN, canonical promotion or new 200-candidate batch. See `research/BUYER_INTENT_LABEL_PRINTERS_SHIPPING_BARCODE_INDUSTRIAL_COMPARISON_PASS_2026-12-15_17.md`.
