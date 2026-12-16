@@ -1458,3 +1458,14 @@ Complete exact UK retailer/Amazon destination checks for the Heated Clothes Aire
 
 ### Next action
 Complete exact UK model/bundle, nozzle and replacement-reservoir checks for Water Flossers, verify retailer/Amazon destinations, then targeted QA. Keep US phrases separate until US product research is completed.
+
+
+## 16 December 2026 — Latest page-work checkpoint
+
+- Latest verified page-branch head before this handoff update: `3c11d47d8a7aea4e19fd5acc8892e4bdce3c44cd`.
+- Research branch observed at `e486e19ac04f4f64c9102c1ee8803f113a1d6d37`; `main` observed at `df225f2baed8cb71a6929d983eb2b4a21d20d12d`. Do not integrate branches without coordination.
+- Catalogue now contains **37 guides / 146 products**: **25 published+approved / 12 drafts**. The older 32/125 baseline is superseded for this page branch.
+- Latest completed page task: Water Flossers UK product-model, bundle and retailer evidence audit. Files changed: `src/data/products.json`, `content-drafts/water-flossers-uk-buying-guide.md`, new `PAGE_AUDIT_WATER_FLOSSERS_UK_2026-12-16.md`, and workstream log.
+- The Water Flossers guide retains four products and remains Draft. Retailer availability is volatile/conflicting for all four product records; no price, rating, ASIN or direct Amazon listing claim was added.
+- No Astro/build/smoke/accessibility/browser/distribution QA was run. No publication, PR, merge, deployment or production change occurred.
+- Next: check generated UK affiliate/search destinations and exact marketplace relevance for Water Flossers; inspect build side effects and execute the isolated technical QA sequence only after the relevant scripts are understood. Keep Draft until all gates and owner approval.
