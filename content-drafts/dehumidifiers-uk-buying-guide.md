@@ -2,7 +2,7 @@
 
 > **Editorial state: DRAFT — NOT APPROVED FOR PUBLICATION**  
 > Market: UK primary. Content type: research-led buying guide.  
-> Prepared from manufacturer specifications reviewed on 10 December 2026. No hands-on testing is claimed. Prices, stock, ratings and Amazon listing matches are intentionally omitted because they can change.
+> Prepared from manufacturer specifications reviewed on 16 December 2026. No hands-on testing is claimed. Prices, stock, ratings and Amazon listing matches are intentionally omitted because they can change.
 
 ## SEO brief
 
@@ -25,7 +25,7 @@ This guide compares selected UK models using published manufacturer specificatio
 | Smaller heated home or flat | MeacoDry Arete Two 12L | Compact compressor option; 2.5L tank, HEPA filter included and 5.4L/day extraction at 20°C / 60% RH. |
 | General household use and laundry | MeacoDry Arete Two 20L | 8.5L/day at 20°C / 60% RH, 4.8L tank, app control and three fan speeds. |
 | Higher extraction requirement | MeacoDry Arete Two 25L | 10.85L/day at 20°C / 60% RH and a 4.8L tank; check room size and running power. |
-| Colder rooms and flexible drying modes | Meaco DD8L Pro | Desiccant design with published extraction figures at 20°C / 60% RH; manual states normal operation down to 3°C. |
+| Colder rooms and flexible drying modes | Meaco DD8L Pro | Desiccant design with published extraction at both 20°C / 60% RH and 10°C / 60% RH; compare speed-specific extraction and wattage. |
 | Simple controls for colder spaces | EcoAir DD1 Simple MK3 | Desiccant model with rotary control, 7.5L/day stated at 20°C / 60% RH and 1–35°C operating range. |
 
 These are use-case matches based on documented specifications, not a lab-tested ranking or a claim that one model is best for every home.
@@ -36,7 +36,7 @@ These are use-case matches based on documented specifications, not a lab-tested 
 
 **Desiccant models** such as the Meaco DD8L Pro and EcoAir DD1 Simple MK3 are designed to operate across a broad temperature range, including colder spaces. Do not assume that they are cheaper to run: compare their wattage at the operating mode you expect to use. The DD8L Pro manual lists 231W, 437W and 623W across its three fan speeds. It states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after switching the unit off, the fan runs for a 15-minute cooling period. EcoAir DD1 Simple MK3 lists 300W in low mode and 580W in high mode.
 
-For an unheated garage, cellar or cold spare room, check the manufacturer's operating-temperature range. Do not assume a low-temperature extraction figure unless the manufacturer publishes one; the DD8L Pro manual states normal operation down to 3°C but does not provide a 10°C extraction table.
+For an unheated garage, cellar or cold spare room, check the manufacturer's operating-temperature range and extraction data at a relevant temperature. Meaco's current DD8L Pro product page publishes 10°C / 60% RH extraction of 2.30 / 5.23 / 6.89L/day at 232 / 443 / 630W across fan speeds 1–3. The product page lists a 1–35°C operating range; the manual separately says normal operation in colder applications is down to 3°C and describes altered behaviour below 0°C. Keep those statements attributed rather than treating them as identical.
 
 ## Product comparisons
 
@@ -72,13 +72,20 @@ Manufacturer source: https://www.meaco.com/products/meacodry-arete-two-25l-dual-
 
 ### 4. Meaco DD8L Pro — desiccant option for colder rooms
 
-The DD8L Pro is a desiccant dehumidifier with a 2L tank, three fan speeds, laundry mode, app compatibility and continuous drainage (hose not included). Its instruction manual states that it runs normally down to 3°C. At 20°C / 60% RH, the manufacturer lists extraction of 2.12L/day, 5.40L/day and 7.97L/day across fan speeds 1–3, with power consumption of 231W, 437W and 623W. The manual does not provide a 10°C extraction table. It also states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after manual switch-off, the fan runs for 15 minutes to cool the unit before unplugging.
+The DD8L Pro is a desiccant dehumidifier with a 2L tank, three fan speeds, laundry mode, Smart Energy Mode, app compatibility, automatic louvre and continuous drainage (hose not included). Meaco's current UK product page lists an operating range of 1–35°C and publishes extraction at two matching conditions:
 
-**Consider it if:** the room is often colder and you want a desiccant model with documented low-temperature performance and dedicated laundry modes.
+| Test condition | Fan speed 1 | Fan speed 2 | Fan speed 3 |
+|---|---:|---:|---:|
+| 20°C / 60% RH | 2.12L/day · 231W | 5.40L/day · 437W | 7.97L/day · 623W |
+| 10°C / 60% RH | 2.30L/day · 232W | 5.23L/day · 443W | 6.89L/day · 630W |
 
-**Check before buying:** the high fan speed draws substantially more power. Noise is listed as 40 / 47 / 50 dB, so it may not be the quietest choice for a bedroom at higher settings.
+The instruction manual separately says the unit runs normally down to 3°C in colder applications and describes altered behaviour below 0°C. It also states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after manual switch-off, the fan runs for 15 minutes to cool the unit before unplugging. For continuous drainage, the manual specifies a standard garden hose with 12.5mm internal diameter; the hose is not included and must run downhill without kinks.
 
-Manufacturer sources: https://meaco.co.uk/product/dd8l-pro/ and https://meaco.co.uk/wp-content/uploads/2026/05/DD8L-Pro.pdf
+**Consider it if:** the room is often cold and you want a desiccant model with published extraction figures at 10°C as well as 20°C.
+
+**Check before buying:** the high fan speed draws substantially more power. Noise is listed as 40 / 47 / 50 dB, so it may not be the quietest choice for a bedroom at higher settings. The manual describes the unit as domestic-use only.
+
+Manufacturer sources: https://www.meaco.com/collections/dehumidifiers/products/meaco-dd8l-pro and https://www.meaco.com/cdn/shop/files/DD8L_Pro_8L_Manual_ENEU02.pdf
 
 ### 5. EcoAir DD1 Simple MK3 — straightforward desiccant controls
 
@@ -119,6 +126,26 @@ For example, at a tariff of £0.30/kWh, a 207W appliance running continuously at
 - **Noise:** compare dB(A) at the fan speed you will actually use, not only the lowest advertised figure.
 - **Laundry mode and louvre:** can help direct airflow toward clothes, but follow the appliance manual's clearance and safety instructions.
 
+## Match the dehumidifier to the room and moisture source
+
+Start with where the appliance will run and what creates the moisture. A heated bedroom or living room, a cold garage or conservatory, a basement, loft, caravan or boat cabin, and an indoor laundry room can present different conditions. Room count and floor area alone cannot establish the right capacity: consider temperature, ventilation, moisture source, airflow and whether the unit will run unattended. For colder spaces, compare the manufacturer's stated operating-temperature range and extraction figures at relevant temperature and relative-humidity conditions. Do not assume that every desiccant model is suitable for every caravan, boat or outbuilding; check the manufacturer's permitted-use, electrical and warranty instructions.
+
+- For a small flat or bedroom, check footprint, noise at the selected speed, tank-emptying frequency and airflow clearance.
+- For a larger house or open-plan room, consider moisture load, airflow between rooms and drainage arrangements rather than relying on bedroom count alone.
+- For garages, basements, conservatories, lofts, caravans, boats or other unheated spaces, verify operating-temperature limits and permitted use for the exact model.
+- For indoor laundry, compare the dedicated laundry mode, airflow direction or louvre, noise and the extraction/power figures for the mode you expect to use.
+
+## Check controls, filters and replacement parts by exact model
+
+Features such as a humidistat, digital humidity display, automatic mode, timer, app or Wi-Fi control, automatic restart, child lock, auto-defrost, adjustable louvres, tank-full alarm and automatic shut-off are model-specific. Confirm each feature in the manufacturer's product page or manual rather than assuming it is present across a product family.
+
+For replacement filters, tanks, hoses, pumps, float switches, fan motors, compressors, control boards, panels, grilles, wheels and maintenance kits, use the exact model/type number and manufacturer part code. Similar model names do not prove compatibility. Only describe a part as user-replaceable when the manufacturer says so; sealed refrigeration and electrical repairs should be left to qualified service personnel.
+
+- Distinguish an included washable dust filter or HEPA/carbon filter from optional or replacement consumables, and check the exact replacement code.
+- Confirm hose diameter, included accessories and whether drainage is gravity-fed, built-in pump or an optional pump; gravity drainage cannot run uphill.
+- For spare parts, match the appliance model/type number and manufacturer part code; do not infer fit from a similar model name.
+- Follow the manufacturer's cleaning and maintenance instructions. Do not open sealed refrigeration circuits or attempt electrical repairs unless qualified.
+
 ## Frequently asked questions
 
 ### What is the best dehumidifier for condensation in a UK home?
@@ -153,5 +180,5 @@ It can be useful if the appliance will run for long periods. Confirm that the ho
 - Meaco Arete Two 12L: https://www.meaco.com/products/meacodry-arete-two-12l-dual-dehumidifier-hepa-air-purifier
 - Meaco Arete Two 20L: https://www.meaco.com/products/meacodry-arete-two-20l-dual-dehumidifier-hepa-air-purifier
 - Meaco Arete Two 25L: https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier
-- Meaco DD8L Pro: https://www.meaco.co.uk/product/dd8l-pro/
+- Meaco DD8L Pro: https://www.meaco.com/collections/dehumidifiers/products/meaco-dd8l-pro
 - EcoAir DD1 Simple MK3: https://ecoair.org/products/dd1-simple
