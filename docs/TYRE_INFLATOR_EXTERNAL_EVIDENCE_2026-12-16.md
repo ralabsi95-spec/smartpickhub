@@ -45,3 +45,26 @@ Searches did not establish direct Amazon UK product pages for all four exact mod
 - Query-specific SERP review and final editorial approval remain open.
 - Halfords 514374 technical gaps (current draw, hose length and duty cycle) remain unknown; this is not a reason to invent values. Keep the caveat visible or replace the candidate only if a better-evidenced alternative is identified.
 - The page remains Draft. This evidence recheck does not approve publication or close the full-site QA gate.
+
+
+## UK SERP freshness check — 16 December 2026
+
+### Newly observed competitors and overlap
+- Which? remains a strong test-led result for the broad “best tyre inflators” intent. Its current review tests inflation speed and gauge accuracy, so SmartPickHub must not imply comparable hands-on results: https://www.which.co.uk/reviews/new-and-used-cars/article/best-tyre-inflators-asDyR0v04naE
+- What Car? directly reviews Ring RTC4000 / TYREinflate GO 4 and awards it 5/5, with practical observations about hose reach, connector handling, size and noise: https://www.whatcar.com/news/best-tyre-inflators/n22925
+- Trusted Products (updated 19 October 2026) already has a specification-led decision guide covering cordless vs 12V, RTC4000, pressure range, auto-stop, and a product recall distinction: https://trustedproducts.uk/tyre-pumps/
+- Vauscher UK (updated October 2026) compares Ring RTC2000/RTC4000, Bosch EasyPump and Worx WX092.9 using manufacturer specifications and prices: https://vauscher-shop.com/blogs/vauschers-blogs/how-to-choose-a-cordless-tyre-inflator-uk
+- A newly indexed page from Prepared Britain (indexed 15 December 2026) covers exact duty-cycle distinctions, RTC4000 12V fallback, and high-duty use cases: https://www.preparedbritain.co.uk/kit/tyre-inflators
+- A recent cordless-specific guide also discusses gauge accuracy, battery capacity, duty cycle, hose/connector and noise: https://vwownersclub.co.uk/cordless-tyre-inflator/
+- Halfords' live product page confirms SKU 514374 and feature claims, but still does not disclose a complete electrical/duty-cycle specification in the retrieved content: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html
+
+### Editorial decision
+**HOLD the broad standalone guide for the current release candidate.** The broad query is dominated by current test-led coverage, while the proposed specification-led differentiation (cordless vs 12V/hybrid, auto-stop vs gauge accuracy, duty cycle, cable/hose reach and model-specific caveats) is now substantially overlapped by other current specification-led pages, including Prepared Britain and Trusted Products. The page is factually advanced, but the available evidence does not establish a sufficiently distinct underserved query to justify publishing a fourth/fifth generic comparison.
+
+Do not delete the guide or rewrite its product records. Preserve its four exact products, ten checklist items, four decision sections and all existing model-specific cautions. Revisit only if a narrower user task is evidenced, such as a verified query cluster about 12V socket current/fuse compatibility for specific vehicles or multi-tyre duty-cycle planning where current SERPs show a meaningful gap.
+
+### Marketplace gate
+The 9 December exact-model review remains the current project record: no verified Amazon UK detail page/ASIN for all four exact candidates; search phrases only. This 16 December SERP freshness check did not verify or alter Amazon listings, ASINs, direct product URLs, prices, ratings or stock.
+
+### Scope and non-actions
+No catalogue/product content, publication state, affiliate destination, production/main branch, research inventory, build, test, deployment, Cloudflare, DNS, Search Console or Amazon Associates setting changed in this review.
