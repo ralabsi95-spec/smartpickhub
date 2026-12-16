@@ -1324,3 +1324,18 @@ Begin exact phrase-to-section checks on the **1,051** existing-guide candidates,
 
 ### Next action
 Inspect the actual rendered/source content for the 1,017 remaining approved-guide candidates, validate each against the exact product task and current guide fields, and record only defensible phrase-to-section matches. Resolve the 267 route-review rows and 653 new-family candidates before treating the historical route suggestions as usable.
+
+
+## 16 December 2026 — Dehumidifiers UK: 140 phrase intents integrated into existing draft
+
+- Updated the existing `dehumidifiers-uk-buying-guide` draft in `src/data/products.json`; added two decision sections for room/moisture-source suitability and exact-model controls/filters/replacement-part checks.
+- The guide now has six decision sections, five existing product records, and `updatedAt=2026-12-16`. It remains `publicationStatus=draft` with its existing editorial Draft status.
+- Routed **140 unique UK phrases** from the 100-phrase unmapped Dehumidifiers family and 40-phrase new-category cluster into the guide's six sections. Section distribution: controls/parts 48; room/moisture source 37; tank/hose/filters/noise 24; compressor/desiccant 13; capacity/test conditions 12; running cost 6.
+- Updated `docs/BUYER_INTENT_FULL_COVERAGE_RECONCILIATION_OVERLAY_2026-12-16.csv`; all 140 now carry `DRAFT_CONTENT_INTEGRATED_PENDING_QA`. No phrase is QA-passed or published.
+- Created `docs/DEHUMIDIFIERS_UK_PHRASE_INTEGRATION_2026-12-16.md`.
+- Read-back verification passed: JSON parses; six decision sections; five products; Draft state preserved; 140 matching overlay rows; all 140 use the pending-QA status.
+- Relevant commits: guide data `7dfe0c3ccacba86327e09c6b33a3d7e574dcd312`; overlay `2c653c6cfdd0a4becfd035ae2fdfef2c83af3218`; integration note `487ea22ef030e882a6e219af9e19c0d9397af12a`.
+- No build, tests, publication, deployment, production, Cloudflare, DNS, Search Console, Amazon account or domain actions occurred.
+
+### Next action
+Finish the remaining Dehumidifiers guide gates already recorded: exact Amazon UK destination and query-specific SERP checks, then targeted technical QA. Do not repeat manufacturer research already documented. After that, continue to the next draft and map its phrase family to actual page sections before writing.
