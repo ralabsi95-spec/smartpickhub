@@ -1201,3 +1201,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Decision detail: `docs/OWNER_DECISION_FULL_BUYER_INTENT_COVERAGE_2026-12-16.md`.
 - No guide, product, publication state, production branch, Cloudflare, DNS, deployment or domain setting was changed by recording this decision. Full build/QA and safe deployment checks remain required before release.
 - Next: reconcile all currently available 8,876 phrases into the page coverage register, then continue integrating the remaining 3,651 as the research workstream completes them.
+
+
+## 16 December 2026 — full 8,876-phrase routing baseline created
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_REGISTER_BASELINE_2026-12-16.csv`, one row for each of the current **8,876** exact-normalized unique phrases (7,883 source-index unique + 1,000 canonical inventory - 7 cross-layer overlaps).
+- Correctly joined historical routing rows using both stable source ID and normalized phrase. Conservative status counts: **1,937** existing-guide suggestions (content not yet verified), **3,092** new-category candidates for clustering, **634** adjacent-intent reviews, and **3,213** phrases with no prior route. UK: 907 / 1,516 / 180 / 1,928. US: 1,030 / 1,576 / 454 / 1,285.
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_ROUTING_AUDIT_2026-12-16.md` with method, counts, existing route slugs, caveats and next actions.
+- These are routing states, not page-completion states. No phrase is marked content-covered or QA-passed by this baseline. The earlier routing exports cover only 5,677 rows and are not complete for the 8,876 current inventory.
+- Remaining to owner's target: **3,651** unique phrases. Do not report 12,527 as already collected.
+- No page content/catalogue/template/routes, publication state, production/main, Cloudflare, DNS, build, QA or deployment changed.
+- Next: cluster the 3,092 new-category candidates into coherent market-specific page families; resolve adjacent-intent phrases; then route the 3,213 unmapped phrases and audit the 1,937 existing-guide suggestions against actual page content.
