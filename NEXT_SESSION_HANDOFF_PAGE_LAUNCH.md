@@ -1254,3 +1254,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Created `docs/EXISTING_GUIDE_ROUTE_INTEGRITY_AUDIT_2026-12-16.md` in commit `ed27ddeb9810f9146cd41ce8cf828bb6f616a67f`, documenting all 15 route totals, priority corrections and limitations.
 - No master register status was changed. None of these 1,937 phrases should be considered content-covered or QA-passed yet. No guide copy, product records, source code, publication status, main, research branch, build, CI, deployment, Cloudflare or DNS changed.
 - Next: reconcile route errors by source family, then audit exact guide sections for the high-alignment groups; do not preserve a bad prior slug just to force a complete mapping.
+
+
+## 16 December 2026 — row-level adjacent-intent recommendation overlay
+- Created `docs/ADJACENT_INTENT_ROUTE_RECOMMENDATIONS_2026-12-16.csv` in commit `a94063496b31ea925546c25d167ea9e343e03f9b`.
+- The overlay has **634 data rows** (one per adjacent-intent phrase) plus header; no phrase was dropped. It preserves phrase ID, original phrase, market, source file, current route, proposed family/action, provisional status and rationale.
+- It separates the rows into 13 practical families: garage-door equipment 169; water-leak detection 124 (including one RO automatic-shutoff compatibility phrase); smart lighting 55; smart plugs/home-energy monitoring 58; USB microphones 96; smart thermostats 50; travel adapters 29; 2.5GbE switches 27; portable monitors 19; HVAC filters 3; EV charger energy/compatibility 2; RO plumbing fitment 1. No unclassified rows remain.
+- Every row is explicitly marked `PROVISIONAL_NOT_APPROVED`; proposed families are not canonical URL approvals and must be reconciled with existing guides/drafts and SERP/product evidence. The original master register and its coverage statuses were not changed.
+- Verified the committed CSV is readable and contains 636 lines including the header. No source code, catalogue, page content, publication state, main, research branch, build, QA, CI, Cloudflare, DNS or deployment changed.
+- Next: reconcile the 13 proposed families against existing approved guides and drafts, then decide which should be sections, new page families or reasoned non-publication dispositions before modifying canonical routes.
