@@ -1,7 +1,7 @@
 # Food Dehydrators UK: Stackable Trays vs Shelf-Style Machines
 
 > **Editorial status: DRAFT — NOT APPROVED FOR PUBLICATION**  
-> UK market research, manufacturer and supplier specifications reviewed 15 December 2026. No hands-on testing or food-safety certification is claimed.
+> UK market research, manufacturer and supplier specifications reviewed 16 December 2026. No hands-on testing or food-safety certification is claimed.
 
 ## SEO brief
 - **Slug:** `food-dehydrators-uk-buying-guide`
@@ -27,6 +27,17 @@ Specifications are from maker/distributor documentation and are not independent 
 
 ## Stackable or shelf-style?
 Stackable dehydrators can be easier to store and suit occasional small batches. Shelf-style cabinets are often easier to load with flat trays and may use rear-fan horizontal airflow, but they need more permanent counter space. Compare usable tray dimensions and total drying area; tray count alone is not a reliable capacity comparison.
+
+## Match tray layout and accessories to the foods you prepare
+
+Fruit, vegetables, herbs, mushrooms and fruit leather can place different demands on tray shape, mesh inserts and non-stick sheets. Stackable units may need tray rotation unless the exact manual says otherwise; a rear-fan cabinet may distribute air differently, but do not assume it dries every tray evenly without rotation. Check whether fruit-leather sheets, mesh inserts and additional trays are included or sold separately, and confirm model-specific compatibility.
+
+For beef jerky and other meat or fish, follow a validated food-safety process for preparation and drying; the dehydrator's maximum temperature alone does not establish a safe result. For pet treats, do not automatically apply human-food guidance: check ingredient suitability and appropriate veterinary or pet-food safety advice as well as the appliance manual.
+
+- Check the manufacturer's permitted food types and exact accessory list for fruit leather, fine mesh and additional trays.
+- Compare tray dimensions and surface material for small items such as herbs or mushrooms and sticky foods such as fruit leather.
+- Follow validated food-safety guidance for meat and fish; do not infer safety from a temperature dial alone.
+- Treat pet treats as a separate use case and verify ingredient suitability and pet-specific safety guidance.
 
 ## Product comparisons
 
@@ -77,6 +88,15 @@ UK distributor brochure: https://www.kinncollective.co.uk/assets/files/BOH-Catal
 - **Electrical rating:** confirm UK voltage, frequency and plug on the exact seller SKU.
 - **Food safety:** a dehydrator setting or maximum temperature does not by itself guarantee safe meat, fish or poultry preservation. Use tested recipes and authoritative food-safety instructions; do not rely on drying alone to make unsafe food safe.
 
+## Noise, energy and overnight use
+
+A rated wattage figure helps estimate energy use, but it does not prove that one dehydrator is more efficient than another: batch size, cycle length, thermostat behaviour and loading all affect energy consumed per batch. Noise levels are not published for every model in this shortlist, so there is no evidence-based "quietest" ranking. A long timer can support overnight operation only where the exact manual permits the intended use and the appliance is placed with the required clearance on a stable, heat-resistant surface.
+
+- Estimate energy from rated watts and actual operating hours; do not label a model energy-efficient without comparable energy-per-batch evidence.
+- Only compare noise where the manufacturer publishes a dB(A) figure under stated conditions.
+- Check timer maximum, automatic shut-off and the manual's instructions before leaving a unit running overnight.
+- Do not assume a cabinet or stackable design is quieter based on its appearance.
+
 ## Frequently asked questions
 
 ### Is a stackable or shelf-style food dehydrator better?
@@ -100,3 +120,5 @@ Use the appliance's rated wattage and actual running time for a rough energy est
 3. Product identifiers in the catalogue are Amazon search phrases, not ASINs. Generated Amazon UK links are search destinations, not verified exact listings.
 4. Do not publish prices, ratings or stock claims without fresh dated evidence.
 5. Do not give unverified food-preservation instructions or claim that a dehydrator setting guarantees food safety.
+6. Do not make a 'quietest' or 'energy-efficient' product ranking without comparable manufacturer noise or energy-per-batch evidence.
+7. Treat pet treats as a separate use case; do not apply human-food safety guidance automatically.
