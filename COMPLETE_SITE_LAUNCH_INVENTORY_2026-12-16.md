@@ -129,3 +129,14 @@ A read-back of the existing dated readiness reports found an important editorial
 - No catalogue/product/content/publication, production/main, research branch or site settings changed.
 
 **Active content-completion candidates after these editorial holds:** 9 of the original 12 drafts (the 2 travel guides and sewing machines are held); the remaining candidates are garment steamers, electric shavers, car battery chargers, tyre inflators, dehumidifiers, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a work queue count, not a publication approval.
+
+
+## 11. Garment Steamers editorial and marketplace gate (16 December 2026)
+- Added `research/GARMENT_STEAMERS_UK_SERP_READINESS_2026-12-16.md` at commit `b70a3701949c40010adb8bdcf394305d4ce2fb87`.
+- Broad handheld clothes-steamer intent is strongly served by current UK reviews from Which?, Good Housekeeping, Mumsnet and The Independent. The draft's exact Philips STH5030/20 and Morphy Richards VIBE 361002 are already included in recent Good Housekeeping tests; Tefal AeroSteam is also reviewed. A generic specification list is not sufficiently differentiated.
+- **HOLD** the broad garment-steamer guide. Preserve Draft state; do not rewrite until a narrower underserved intent is evidenced.
+- Exact Amazon UK searches did not surface verified detail pages for the three exact candidate models. No ASIN/direct URL added; keep marketplace destinations as search phrases.
+- Existing manufacturer evidence and 9 December retailer checks were not repeated; stock notes remain historical.
+- No catalogue/product/content/publication, production/main, research branch or site settings changed.
+
+**Active draft queue after documented editorial holds:** 8 guides; 4 drafts held (travel backpacks, cabin luggage, sewing machines, garment steamers). Remaining active candidates: electric shavers, car battery chargers, tyre inflators, dehumidifiers, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a work queue count, not publication approval.
