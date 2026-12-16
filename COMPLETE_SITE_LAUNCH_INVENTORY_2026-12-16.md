@@ -1,0 +1,109 @@
+# SmartPickHub — Complete-Site Launch Inventory
+**Updated:** 16 December 2026  
+**Working branch:** `launch/page-pipeline-parallel-20261209`  
+**Reviewed HEAD:** `355ab102ef14748627c3a802d77f4e40aaaa49c8`  
+**Scope:** inventory only; no page/product/publication or production changes.
+
+## 1. Verified catalogue snapshot
+- Guides: **37**
+- Product records: **146**
+- Published + editorially approved: **25 guides / 100 products**
+- Draft / not approved: **12 guides / 46 products**
+
+Preserve the approved 25/100; do not rewrite or re-import them. Keep all 12 drafts out of production until their evidence and editorial gates are closed.
+
+## 2. Full guide register
+| Slug | Guide | Products | Publication state | Editorial state |
+|---|---|---:|---|---|
+| `home-office-ergonomics-us-uk` | Home Office Ergonomics: Practical Keyboard and Mouse Options for US & UK Buyers | 4 | published | Approved for publication |
+| `portable-power-travel-tech-us-uk` | Portable Power & Travel Tech: Power Banks and Compact Power Stations | 4 | published | Approved for publication |
+| `smart-home-security-cameras-us-uk` | Smart Home Security Cameras: Battery, Solar and Wi-Fi Options | 4 | published | Approved for publication |
+| `wifi-7-home-mesh-routers-us-uk` | Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes | 4 | published | Approved for publication |
+| `usb-c-gan-chargers-us-uk` | USB-C GaN Chargers: Multi-Port Laptop and Phone Charging for US & UK | 4 | published | Approved for publication |
+| `webcams-video-calls-streaming-us-uk` | Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK | 4 | published | Approved for publication |
+| `4k-usb-c-monitors-home-office-us-uk` | 4K USB-C Monitors for Home Offices and Creators: US & UK Buying Guide | 4 | published | Approved for publication |
+| `thunderbolt-usb-c-docking-stations-us-uk` | Best Thunderbolt and USB-C Docking Stations for Laptop Setups: US & UK Guide | 4 | published | Approved for publication |
+| `portable-ssd-external-storage-us-uk` | Best Portable SSDs for Fast External Storage: US & UK Buying Guide | 4 | published | Approved for publication |
+| `air-fryers-us-uk` | Air Fryers for US & UK Kitchens: Single-Basket, Dual-Zone and Steam Models | 4 | published | Approved for publication |
+| `cordless-vacuum-cleaners-us-uk` | Cordless Vacuum Cleaners: Comparing Stick Vacuums for US & UK Homes | 4 | published | Approved for publication |
+| `cordless-drills-us-uk` | Cordless Drills for DIY and Home Projects: US & UK Buying Guide | 4 | published | Approved for publication |
+| `robot-vacuum-mops-us-uk` | Robot Vacuum and Mop Combos: Navigation, Docking and Floor-Care Choices | 4 | published | Approved for publication |
+| `noise-cancelling-headphones-us-uk` | Noise-Cancelling Over-Ear Headphones: Comfort, Calls and Battery Choices | 4 | published | Approved for publication |
+| `wireless-earbuds-us-uk` | Wireless Earbuds: ANC, Fit, Battery and Phone Compatibility | 4 | published | Approved for publication |
+| `home-air-purifiers-us-uk` | Home Air Purifiers: Room Size, Filters and Smart Features | 4 | published | Approved for publication |
+| `espresso-coffee-machines-us-uk` | Home Espresso Machines: UK Sage Models Compared (US Breville Equivalents) | 4 | published | Approved for publication |
+| `tablets-for-work-study-us-uk` | Tablets for Work, Study and Everyday Use: iPad Models Compared | 4 | published | Approved for publication |
+| `dash-cams-us-uk` | Dash Cameras: Resolution, Field of View and Parking Features | 4 | published | Approved for publication |
+| `portable-projectors-us-uk` | Portable Projectors: Brightness, Battery and Streaming Features | 4 | published | Approved for publication |
+| `home-nas-storage-us-uk` | Home and Small-Business NAS: Drive Bays, Network Ports and Expansion | 4 | published | Approved for publication |
+| `electric-toothbrushes-us-uk` | Electric Toothbrushes: Pressure Sensors, Modes and App Guidance | 4 | published | Approved for publication |
+| `gaming-mice-us-uk` | Wireless Gaming Mice: Shape, Weight, Sensor and Connection | 4 | published | Approved for publication |
+| `smartwatches-us-uk` | Smartwatches for Everyday Use and Sport: Apple and Garmin Compared | 4 | published | Approved for publication |
+| `home-printers-us-uk` | Home and Small-Office Printers: UK Buying Guide to Colour and Mono Laser Models | 4 | published | Approved for publication |
+| `sewing-machines-uk-buying-guide` | Sewing Machines UK: Mechanical and Computerised Models Compared | 4 | draft | Draft — pending final SERP, availability and owner approval |
+| `garment-steamers-uk-buying-guide` | Handheld Garment Steamers UK: Tank Size, Steam Output and Model Comparison | 3 | draft | Draft — pending final SERP, availability and owner approval |
+| `electric-shavers-uk-buying-guide` | Electric Shavers UK: Foil vs Rotary, Replacement Heads and Cleaning Systems | 4 | draft | Draft — pending final SERP, availability and owner approval |
+| `car-battery-chargers-uk-buying-guide` | Car Battery Chargers UK: Smart Chargers, AGM Support and Battery Maintenance | 3 | draft | Draft — pending full validation, retailer checks and owner approval |
+| `tyre-inflators-uk-buying-guide` | Portable Tyre Inflators UK: Cordless vs 12V, Auto-Stop and Duty Cycle | 4 | draft | Draft — exact-model sources and dated availability reviewed 9 December 2026; pending query-specific SERP/Amazon checks, technical QA and owner approval |
+| `travel-backpacks-uk-buying-guide` | Travel Backpacks UK: 30L vs 40L, Carry-On Dimensions and Harness Design | 4 | draft | Draft — pending full SERP review, airline policy checks, retailer/Amazon verification and owner approval |
+| `cabin-luggage-uk-airline-size-buying-guide` | Cabin Luggage UK: Airline Size Rules, Underseat Bags and 55cm Suitcases | 3 | draft | Draft — airline-policy matrix dated 1 December 2026; pending repeat policy check, retailer/Amazon verification and owner approval |
+| `dehumidifiers-uk-buying-guide` | Best Dehumidifiers UK: Practical Buying Guide for Damp, Condensation and Laundry | 5 | draft | Draft — manufacturer specifications reviewed 13 December 2026; pending final SERP/Amazon destination checks, technical QA and owner approval |
+| `heated-clothes-airers-uk-buying-guide` | Best Heated Clothes Airers UK: Compare Tower, Mini and Drying Pod Designs | 4 | draft | Draft — manufacturer specifications reviewed 13 December 2026; pending exact marketplace destination checks, technical QA and owner approval |
+| `water-flossers-uk-buying-guide` | Water Flossers UK: Cordless and Countertop Models Compared | 4 | draft | Draft — manufacturer specifications reviewed 13 December 2026; pending exact retailer/model bundle checks, marketplace destination review, technical QA and owner approval |
+| `portable-air-conditioners-uk-buying-guide` | Portable Air Conditioners UK: BTU, Room Size and Inverter Models Compared | 4 | draft | Draft — manufacturer specifications reviewed 15 December 2026; pending exact UK SKU/bundle checks, marketplace destination review, technical QA and owner approval |
+| `food-dehydrators-uk-buying-guide` | Food Dehydrators UK: Stackable Trays vs Shelf-Style Machines | 4 | draft | Draft — manufacturer and UK supplier specifications reviewed 15 December 2026; pending exact SKU/plug and retailer destination checks, technical QA and owner approval |
+
+## 3. Site routes and support pages
+Present in `src/pages`:
+- Home: `/`
+- About: `/about/`
+- Buying Guides index and dynamic guide routes: `/guides/`, `/guides/[slug]/`
+- Affiliate Disclosure: `/affiliate-disclosure/`
+- How We Research: `/how-we-research/`
+- 404, RSS, category RSS, sitemap and robots.txt.
+
+Not present as dedicated pages:
+- Contact
+- Privacy / data-use disclosure
+- Terms of Use
+
+These require owner-confirmed contact, operator, hosting/logging, analytics, cookie/consent and jurisdiction facts. Do not invent them.
+
+## 4. Release dependencies and status
+| Area | Status | Evidence / next action |
+|---|---|---|
+| Catalogue integrity | Verified structurally | 37 guides / 146 products; preserve approved 25/100 |
+| Draft editorial evidence | Incomplete | Close model, safety, bundle, marketplace and SERP gates; preserve Draft where material uncertainty remains |
+| Internal guide completeness audit | Closed for original seven | Do not repeat the same structural scan unless source data changes |
+| Trust/legal support pages | Blocked on owner facts | Obtain public contact email and accurate operator/data-handling facts |
+| Images | Requires provenance check | No unlicensed product imagery; distinguish editorial cover art from product photos |
+| Preview access | Unknown / unsafe to assume | Prior records say preview URL is not access-restricted; noindex/robots are not access control |
+| Cloudflare deployment mapping | Unknown | Confirm connected repo/branch, build command, output directory, production branch and rollback/backup |
+| Live-site state | Not verified in this review | Verify current domain after release |
+| .com migration | Later phase | Only after current-domain launch and owner verification |
+
+## 5. QA evidence — important SHA distinction
+The isolated Page Launch QA workflow passed on 10 December 2026 for commit `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df`. All listed steps passed: Astro checks, import tests, catalogue/affiliate validation, preview and production builds, distribution eligibility, smoke tests, responsive browser checks, axe accessibility, palette checks, Lighthouse, report artifact upload.
+
+**However, the current reviewed HEAD is `355ab102ef14748627c3a802d77f4e40aaaa49c8`, 63 commits ahead of that successful QA SHA.** The compare shows subsequent changes to the QA workflow, launch handoff/workstream, five new draft-content files and `src/data/products.json` (668 additions / 2 deletions). Therefore the 10 December QA result is a historical baseline only, not a pass for the current 37-guide / 146-product release candidate. Re-run consolidated QA after content/source work is frozen. No npm audit result is claimed.
+
+## 6. Deployment and authorization boundary
+- Owner has authorized publishing the completed site to `https://smartpickhub.pages.dev/` after all full-site quality and safety gates pass.
+- Do not merge/rebase/cherry-pick to `main`, trigger deployment, or alter Cloudflare/DNS until deployment mechanism, branch mapping, preview protection and backup/rollback path are confirmed.
+- No TinyFish top-up or retry.
+- Keep research branch isolated.
+- Do not change draft publication status merely to expose pages.
+- If a page retains material factual, legal, safety, regional-compatibility or product-identity uncertainty, exclude it from the release candidate and document the blocker.
+
+## 7. Next execution sequence
+1. Close remaining evidence gaps for all 12 drafts using official manufacturer manuals/pages and exact regional SKU evidence; no invented ASINs, prices, ratings, stock or direct Amazon links.
+2. Complete owner-dependent Contact, Privacy and Terms pages once facts are supplied.
+3. Inspect intended site features and generated assets for incomplete or placeholder content.
+4. Freeze a release SHA and compare it with prior QA evidence.
+5. Run consolidated full-site QA after source/content changes are complete; save reports.
+6. Confirm Cloudflare branch/build/rollback configuration with the owner.
+7. Deploy completed release to current domain and verify the live site together.
+8. Plan .com migration only after successful current-domain verification.
+
+## 8. Non-actions in this inventory update
+No guide/product record changed; no publication state changed; no production/main changes; no PR, merge, build, CI, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain purchase action occurred.
