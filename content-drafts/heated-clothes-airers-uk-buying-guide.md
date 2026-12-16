@@ -1,7 +1,7 @@
 # Best Heated Clothes Airers UK: Buying Guide for Indoor Laundry
 
 > **Editorial status: DRAFT — NOT APPROVED FOR PUBLICATION**  
-> Market: United Kingdom. Evidence reviewed: 13 December 2026.  
+> Market: United Kingdom. Evidence reviewed: 16 December 2026.  
 > This guide compares published manufacturer specifications. No hands-on testing is claimed. Prices, ratings and stock are omitted because they change.
 
 ## SEO brief
@@ -99,6 +99,24 @@ These are simple full-power estimates, not measured consumption or a promise of 
 - **Power and plug:** check the rated wattage, cable length and UK mains requirements. Avoid extension leads unless the manufacturer explicitly permits them.
 - **Ventilation:** drying wet laundry indoors releases moisture into the room. Ventilate appropriately and consider a dehumidifier if indoor humidity becomes a problem.
 - **Safety:** use on a stable, level surface, keep the airer's ventilation openings clear, do not overload, and follow the manual's clearance, supervision and cool-down instructions. Do not cover heating elements or leave the appliance operating beyond the manufacturer's permitted period.
+
+## Match the rack layout to garments and load limits
+
+The right layout depends on what you dry. Long garments need vertical clearance; towels and bedding need enough space between layers for airflow; sportswear and school uniforms should follow their garment-care labels; delicate fabrics may not be suitable for direct contact with heated rails. Compare the usable rail arrangement, spacing, adjustable shelves and independently folding arms only where the exact model supports them. Spread laundry evenly and follow both the overall maximum load and any per-arm or per-tier limits.
+
+- Check whether the model has winged arms, adjustable shelves or independently folding tiers; do not assume these features across a product family.
+- Leave space around towels, bedding and bulky items so they do not block airflow or overload one tier.
+- Follow garment-care labels and the airer's instructions for delicate fabrics and heat-sensitive items.
+- Compare the model's stated maximum load and any lower per-arm/per-tier limits.
+
+## Check covers, wheels and replacement parts by exact model
+
+Covers, castors or wheels, power cables, control units, timers and other accessories may be included, optional or unavailable depending on the exact model and bundle. A cover for one Dry:Soon or Minky model is not automatically compatible with another tier count or frame. Before buying a replacement cover, wheel, cable or control unit, use the appliance model number and manufacturer part reference. Do not fit a generic electrical control or replacement cable unless the manufacturer confirms compatibility; electrical repairs should be handled by an authorised or qualified service provider.
+
+- Confirm whether the cover is included in the current seller bundle or sold separately.
+- Match replacement covers to the exact model, tier count and frame dimensions.
+- Check whether wheels/castors are included and whether they are manufacturer-approved for the exact model.
+- Use the exact model/part code for power cables and control units; do not infer electrical compatibility from appearance.
 
 ## Frequently asked questions
 
