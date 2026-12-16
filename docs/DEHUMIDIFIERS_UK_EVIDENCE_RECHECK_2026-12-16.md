@@ -65,3 +65,33 @@ The current SmartPickHub draft's strongest useful elements are matching-conditio
 3. Recheck model identity, accessories and warranty immediately before publication.
 4. Image provenance/rights and alt text.
 5. Full release QA after content/source changes are frozen.
+
+
+## 16 December 2026 — query-specific SERP and Amazon destination review
+
+### Search-intent findings
+
+A fresh query sample returned dedicated competing pages for:
+- **2-bedroom homes/flats:** a dedicated room-size guide with manufacturer bedroom guidance, 10°C extraction and placement advice.
+- **Flats:** a flat-specific guide covering size, noise, laundry mode and placement.
+- **Cold garages:** a cold-garage comparison explicitly using 10°C manufacturer figures.
+- **Continuous drainage:** a dedicated drainage guide with hose-in-box and pump considerations.
+- **General sizing and laundry:** additional focused guides and broad roundups.
+
+This confirms that the 140 phrase set spans several intents, not one undifferentiated "best dehumidifier" query. The current draft's six sections now address those subtopics, but the SERP is crowded and several subtopics have direct competitors. A five-product comparison alone is not a sufficient differentiation argument. Keep the guide Draft until the editorial proposition is narrowed and its source-led value is clear. Do not split into thin pages simply to target each phrase group.
+
+Representative sources:
+- https://dehumidifierguide.co.uk/best-dehumidifiers/2-bedroom-house/
+- https://humidityhelper.co.uk/dehumidifiers/best-dehumidifier-for-flat/
+- https://localacinstallers.co.uk/guides/garage-dehumidifier-uk/
+- https://10deals.co.uk/posts/best-dehumidifier-with-continuous-drainage-uk-2026
+- https://localacinstallers.co.uk/guides/what-size-dehumidifier-do-i-need-uk/
+
+### Amazon UK destination logic
+
+- `src/config/affiliate.ts` uses the correct UK tracking tag: `smartpickhubu-21`.
+- Its helper treats only a 10-character uppercase alphanumeric value as an ASIN/direct `/dp/` destination. Any other value becomes an Amazon UK `/s?k=` search destination with the UK tag.
+- All five current Dehumidifiers `uk_identifier` values are model-name search phrases, not ASINs. They therefore generate Amazon UK search links, not verified direct product links.
+- This is consistent with the current content disclosure. No exact ASIN, direct product listing, current price, seller, bundle or stock state has been verified. Keep the links explicitly labelled as Amazon search links.
+
+**Decision:** maintain Draft. Query-level competition and search-intent fragmentation require a distinct, supportable editorial angle before publication. Amazon search-link generation and tracking-tag logic are code-verified; live Amazon result matching is still unverified.
