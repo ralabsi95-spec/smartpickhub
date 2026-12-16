@@ -816,3 +816,15 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Commits: `a4a702a8923671ccee541bdbb22e150267cf0cdc` (data), `f2b8fbb52b7908daef5c02aaec2149967e64a991` (Markdown), `8f9ddc8e00636b00178fb83ec7b488399a91d8bb` (overlay), `43fe3062234f0dd718751b1fa16c14ca459f8931` (note).
 - Updated overlay totals: **170** UK draft integrations pending QA; **30** US market decisions; **1,017** existing-guide audits; **653** new-family candidates; **267** route reviews; **3,052** new-category reviews; **3,053** unmapped-family reviews; **634** provisional adjacent recommendations. Total 8,876.
 - **Next:** verify exact UK SKU/plug and retailer/Amazon destinations for Food Dehydrators, then targeted QA. Keep the US market work separate.
+
+
+## 16 December 2026 — Portable Air Conditioners UK phrase integration
+
+- Expanded the UK Portable AC draft with four decision sections: window-kit fit; condensate/drainage and model-specific parts; controls/sleep/electrical requirements; single-hose vs dual-hose vs portable split.
+- Updated `updatedAt` to 16 December; preserved four products and Draft status. Mirrored content in the Markdown draft.
+- Routed **185 UK phrases** into draft sections pending QA (window fit 57; capacity 51; drainage/parts 43; noise/inverter/cost 21; controls/electrical 13).
+- Kept **15 UK phrases** for dual-hose, portable-split and hose-free architectures separate; the current product shortlist does not represent those types.
+- Kept **50 US phrases** for a separate US research pass (115V/60Hz, SACC/ASHRAE, window kits, certification, retailer and SERP).
+- Created `docs/PORTABLE_AIR_CONDITIONERS_UK_PHRASE_INTEGRATION_2026-12-16.md`; read-back verified seven decision sections, four products and Draft status.
+- Updated overlay totals: 355 draft integrations pending QA; 80 US market decisions; 15 separate UK product-type reviews; 1,017 existing-guide audits; 653 new-family candidates; 256 route reviews; 2,813 new-category reviews; 3,053 unmapped-family reviews; 634 provisional adjacent recommendations. Total 8,876.
+- **Next:** verify exact UK SKU/variant, voltage/plug, window-kit and retailer/Amazon destinations for the four products, then targeted QA. Keep the 15 UK architecture phrases and 50 US phrases separate.
