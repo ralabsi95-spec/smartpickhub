@@ -1057,3 +1057,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Evidence report: `docs/HEATED_CLOTHES_AIRERS_UK_SERP_GATE_2026-12-16.md`, commit `1e5a49e1fc13fa182b716bf9e77d10f2215765d1`.
 - Nine drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators and heated clothes airers. Three active candidates remain: water flossers, portable air conditioners and food dehydrators. All catalogue drafts remain Draft; this is a workflow classification only.
 - No build, CI, publication, merge, deployment, production, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
+
+
+## 16 December 2026 — Water Flossers UK SERP and marketplace gate
+- Re-read the existing four-product catalogue record and draft; preserved manufacturer specification research and did not repeat it.
+- Current UK SERPs are directly competitive: Which? tested 15 water flossers (10 Aug 2026); Electric Teeth has a dentist-reviewed, hands-on UK comparison including WP-660 and Cordless Advanced; Good Housekeeping covers Panasonic EW-DJ86-K511 and Waterpik; The Independent and The Guardian also cover the countertop/cordless split and overlapping models.
+- Exact Amazon UK detail-page searches for WP-660UK, Waterpik Cordless Advanced, Philips HX3826/31 and Panasonic EW-DJ86 did not surface verified product detail pages. No ASIN/direct URL added.
+- **HOLD** the broad generic guide; keep Draft state. Reconsider only if a query-specific gap supports a narrow nozzle compatibility or exact UK bundle/variant task. Do not add dental efficacy/treatment claims.
+- Retained open model gates: Panasonic EW-DJ86-K511 UK page marks unavailable; Philips tips fit F1/F2/F3 only; Waterpik Cordless Advanced generation/package and WP-660UK tip count/shaver-socket configuration require exact bundle confirmation.
+- Evidence report: `docs/WATER_FLOSSERS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md`, commit `831875c9d7f77f2e54b23c112bb9a67e1be12605`.
+- Ten drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators, heated clothes airers and water flossers. Two active candidates remain: portable air conditioners and food dehydrators. All catalogue draft statuses remain unchanged.
+- No catalogue/product records, publication state, build, CI, production/main, research branch, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
