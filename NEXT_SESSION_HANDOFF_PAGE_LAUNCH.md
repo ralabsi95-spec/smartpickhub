@@ -960,3 +960,13 @@ Create a complete-site launch inventory from the current page branch: enumerate 
 
 ### What is NOT done by this decision
 No deployment, merge, production edit, publication-status change, Cloudflare/DNS/Search Console action, .com purchase or migration occurred as part of recording this decision. The authorization changes the target and sequencing; execution remains gated by complete readiness, confirmed deployment path and safe rollback.
+
+
+## 16 December 2026 — complete-site inventory update
+
+- Added `COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md` at commit `e85594f935e296d248b287d4b8d1380c88dcfc8c`.
+- Reconfirmed launch branch catalogue: 37 guides / 146 products; 25 approved guides / 100 products; 12 drafts / 46 products.
+- Inventory records the 37-guide register, present/missing site routes, owner-dependent legal/contact inputs, deployment dependencies and release sequence.
+- Critical QA correction: Page Launch QA passed on 10 December for `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df`, but current HEAD before this documentation update was `355ab102ef14748627c3a802d77f4e40aaaa49c8`, 63 commits ahead. The compare shows later changes to `src/data/products.json` (668 additions / 2 deletions), five draft content files, QA workflow and handoff/workstream documentation. The old pass is only a historical baseline and cannot be represented as a pass for the current release candidate.
+- No product/guide data, publication state, production/main, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain settings changed. No build/CI was run.
+- Next: close evidence gates for the 12 draft guides, gather owner facts for Contact/Privacy/Terms, inspect assets/features, then freeze and run the consolidated release QA. Confirm Cloudflare branch/build/rollback configuration before any production deployment. Research branch remains isolated.
