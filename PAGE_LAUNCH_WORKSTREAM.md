@@ -805,3 +805,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Verified `src/config/affiliate.ts`: UK tag is `smartpickhubu-21`; all five UK identifiers are search phrases and generate Amazon UK `/s?k=` destinations, not direct ASIN links. Code/tag logic is verified; live Amazon result matching is not.
 - Updated `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md` (commit `67e4f6f6ea7d0262c2be577518d8c4fc79f2317d`).
 - **Next:** settle the guide's distinct editorial proposition, then verify live Amazon search results and targeted QA only if retained. Do not promote to Approved/PUBLISHED without evidence and QA.
+
+
+## 16 December 2026 — Food Dehydrators UK phrase integration
+
+- Expanded the existing UK Food Dehydrators draft with food/tray/accessory guidance (including separate meat/jerky and pet-treat safety caveats) and evidence-led noise/wattage/overnight-use guidance.
+- Updated `updatedAt` to 16 December; preserved four product records and Draft status. Mirrored content in the Markdown draft.
+- Integrated **30 UK phrases** into actual draft sections with `DRAFT_CONTENT_INTEGRATED_PENDING_QA`; 30 corresponding US phrases are held as `US_MARKET_GUIDE_REVIEW_REQUIRED` pending separate 120V/60Hz, certification, retailer and SERP research.
+- Created `docs/FOOD_DEHYDRATORS_UK_PHRASE_INTEGRATION_2026-12-16.md`. Read-back verification confirms five decision sections, four products, Draft state and correct 30/30 UK/US routing.
+- Commits: `a4a702a8923671ccee541bdbb22e150267cf0cdc` (data), `f2b8fbb52b7908daef5c02aaec2149967e64a991` (Markdown), `8f9ddc8e00636b00178fb83ec7b488399a91d8bb` (overlay), `43fe3062234f0dd718751b1fa16c14ca459f8931` (note).
+- Updated overlay totals: **170** UK draft integrations pending QA; **30** US market decisions; **1,017** existing-guide audits; **653** new-family candidates; **267** route reviews; **3,052** new-category reviews; **3,053** unmapped-family reviews; **634** provisional adjacent recommendations. Total 8,876.
+- **Next:** verify exact UK SKU/plug and retailer/Amazon destinations for Food Dehydrators, then targeted QA. Keep the US market work separate.
