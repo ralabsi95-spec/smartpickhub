@@ -23,12 +23,15 @@ Rechecked the existing five-model shortlist against current official UK manufact
 - Official Meaco page confirms 10.85L/day at 20°C / 60% RH and 250W under those conditions, 4.8L tank, 5–35°C operating range, and 40 / 42 / 50dB(A) noise levels.
 - Source: https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier
 
-### Meaco DD8L Pro — material source correction
-- Current official Meaco product page confirms SKU DD8LPro, 2L tank, three fan speeds, 40 / 47 / 50dB, up to 7.97L/day at 20°C / 60% RH, continuous drainage with hose not included, and a three-year warranty. Its current page indicates back-order status; do not turn this into a general stock claim.
-- The official instruction manual confirms extraction at 20°C / 60% RH: 2.12 / 5.40 / 7.97L/day and power: 231 / 437 / 623W across speeds 1–3.
-- The manual states the unit runs normally down to 3°C. It does **not** publish a 10°C extraction table. The previous draft's 10°C extraction figures (2.30 / 5.23 / 6.89L/day) were not supported by the current official sources reviewed and have been removed from the catalogue and draft content.
-- The manual also says the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after manual switch-off, the fan runs for 15 minutes to cool the unit. Do not describe this as a simple 15-minute off duty cycle.
-- Sources: https://meaco.co.uk/product/dd8l-pro/ and https://meaco.co.uk/wp-content/uploads/2026/05/DD8L-Pro.pdf
+### Meaco DD8L Pro — updated official low-temperature evidence
+- Rechecked the current UK product page at https://www.meaco.com/collections/dehumidifiers/products/meaco-dd8l-pro. It lists the DD8L Pro, 2L tank, three fan speeds, 40 / 47 / 50dB, continuous drainage with hose not included, a three-year warranty, and an operating temperature of 1–35°C.
+- The current official product page publishes extraction at both 20°C / 60% RH and 10°C / 60% RH:
+  - 20°C / 60% RH: 2.12 / 5.40 / 7.97L/day at 231 / 437 / 623W across fan speeds 1–3.
+  - 10°C / 60% RH: 2.30 / 5.23 / 6.89L/day at 232 / 443 / 630W across fan speeds 1–3.
+- This **supersedes the earlier statement** that no official 10°C extraction table was available. The earlier review relied on the manual's specification table, which does not show the 10°C figures; the current product page does.
+- The official manual separately says the unit runs normally down to 3°C in colder applications and describes altered behaviour below 0°C. To avoid overstating the temperature claim, retain both facts with clear attribution: product-page operating range 1–35°C; manual's normal-operation guidance down to 3°C.
+- The manual says the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after manual switch-off, the fan runs for 15 minutes to cool the unit. It also specifies a standard garden hose with 12.5mm internal diameter for gravity drainage; the hose is not included and must run downhill without kinks.
+- Sources: https://www.meaco.com/collections/dehumidifiers/products/meaco-dd8l-pro and the current official manual https://www.meaco.com/cdn/shop/files/DD8L_Pro_8L_Manual_ENEU02.pdf
 
 ### EcoAir DD1 Simple MK3
 - Official EcoAir page confirms model DD1 Simple MK3, 220–240V / 50Hz, operating range 1–35°C, 300W low mode / 580W high mode, 7.5L/day at 20°C / 60% RH, 34 / 47dB(A), 2L tank, laundry mode and continuous-drain option.
@@ -36,6 +39,10 @@ Rechecked the existing five-model shortlist against current official UK manufact
 - Source: https://ecoair.org/products/dd1-simple
 
 ## Editorial / SERP assessment
+
+A fresh 16 December search sample shows the broad UK dehumidifier SERP is crowded. Which? says it has tested 85 models; Expert Reviews publishes hands-on testing and updated its guide on 27 November 2026. Other current pages separately target cold-room/desiccant selection, laundry drying and broad buying advice. Examples include https://www.which.co.uk/reviews/dehumidifiers/article/how-to-buy-the-best-dehumidifier-ay5gu4q77WQN, https://www.expertreviews.co.uk/beauty-wellness/air-treatment/best-dehumidifiers, https://dehumidifierguide.co.uk/best-dehumidifiers/desiccant/, https://lovehg.co.uk/damp-and-air/dehumidifiers/dehumidifiers-for-drying-clothes/ and https://airconadviser.co.uk/guides/buying-guides/best-dehumidifiers-uk. SmartPickHub should not imitate hands-on rankings; it needs to differentiate through traceable manufacturer data, matched test conditions, regional/model accuracy and carefully bounded spare-part guidance.
+
+
 A limited current UK search sample shows strong direct coverage:
 - Dehumidifier Advice has a specification-led comparison that explicitly attaches temperature/RH conditions to extraction rates and compares wattage at matching conditions: https://dehumidifieradvice.co.uk/compare/
 - Aircon Adviser has a current UK buying guide covering compressor vs desiccant, room temperature, extraction, noise and running costs, with hands-on testing claims: https://airconadviser.co.uk/guides/buying-guides/best-dehumidifiers-uk
@@ -46,9 +53,9 @@ The current SmartPickHub draft's strongest useful elements are matching-conditio
 **Decision:** keep this guide Draft. Do not approve it on the basis of this source recheck. Before release consideration, complete a query-specific UK SERP review and either establish a clearly differentiated buyer task or narrow/hold the page. No fabricated test claims, rankings, stock, prices, ratings or exact Amazon ASINs.
 
 ## Changes made in this session
-- Corrected the DD8L Pro evidence in `src/data/products.json` and `content-drafts/dehumidifiers-uk-buying-guide.md`.
-- Removed unsupported 10°C extraction values for DD8L Pro.
-- Added the manual-backed 3°C normal operating note and the heater/cooldown behaviour.
+- Corrected the DD8L Pro evidence in `src/data/products.json` and the guide draft after locating the current official product-page 10°C extraction table.
+- Restored the official 10°C extraction values with speed-specific wattage; retained the manual's separate cold-operation, heater-cycle, cooldown and drainage-hose instructions.
+- Added two buyer-intent decision sections and integrated 140 UK phrase intents into the draft.
 - No product identifiers, Amazon destinations, prices, ratings, stock claims, images or publication statuses were added or changed.
 - No build, CI, browser QA, publication, merge, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
 
