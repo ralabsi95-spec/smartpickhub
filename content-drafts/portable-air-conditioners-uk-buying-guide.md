@@ -1,7 +1,7 @@
 # Portable Air Conditioners UK: BTU, Room Size and Inverter Models Compared
 
 > **Editorial status: DRAFT — NOT APPROVED FOR PUBLICATION**  
-> Market: United Kingdom. Manufacturer specifications reviewed: 15 December 2026.  
+> Market: United Kingdom. Manufacturer specifications reviewed: 16 December 2026.  
 > Specification-led comparison only; no hands-on testing, guaranteed running-cost claims or live stock claims.
 
 ## SEO brief
@@ -73,6 +73,44 @@ Manufacturer source: https://www.delonghi.com/en/p/portable-air-conditioners-pac
 - **Heating:** check whether the exact model has a heat mode and its capacity/input. Do not assume every portable air conditioner heats.
 - **Drainage:** check tank-emptying instructions and continuous-drain options.
 - **Electrical safety:** confirm UK 220–240V / 50Hz configuration and follow the manufacturer's installation and clearance instructions.
+
+## Fit the window kit to the actual UK opening
+
+Window kits are not universal. Before ordering, measure the clear opening and check the window style: uPVC casement, inward-opening, tilt-and-turn, sash, sliding window or patio door. Compare the kit's minimum and maximum panel dimensions, track depth, hose diameter and whether the seal can close around the hose. For a rented flat, favour a manufacturer-supported removable kit and do not drill, cut frames or make permanent changes without permission. Do not vent exhaust into another room, loft void or enclosed space.
+
+- Measure the opening and track depth rather than relying on a window-type label.
+- Confirm the kit is listed for the exact air-conditioner model and hose diameter; a 150mm hose or adapter must match the manufacturer's specification.
+- Check whether an extension panel or flexible seal is included or separately sold, and verify the exact kit SKU.
+- Keep the exhaust route short and follow the manual's limits for hose length, bends and clearance.
+
+## Plan condensate drainage and check maintenance parts by model
+
+Portable air conditioners handle condensate differently. Some models evaporate much of the water during cooling; others may require tank emptying or a drain hose, especially in dehumidifier or heating modes and humid conditions. Confirm the exact mode-specific instructions, drain-plug location, hose diameter and gravity route. Replacement exhaust ducts, connectors, filters, remote controls, castors, drain hoses and storage covers are model-specific accessories: use the model number and manufacturer-supported part code rather than assuming a generic part will fit.
+
+- Check whether self-evaporation is claimed by the manufacturer and what happens in cooling, dehumidifying and heating modes.
+- Confirm continuous-drain support, hose diameter, drain outlet location and whether the hose must run downhill.
+- Match replacement filters, remotes, castors, hose connectors, extensions and storage covers to the exact model suffix.
+- Do not extend, modify or adapt an exhaust hose beyond manufacturer instructions; poor routing can reduce performance or create a safety issue.
+
+## Check controls, sleep modes and electrical requirements
+
+Features such as inverter operation, Wi-Fi/app control, remote temperature sensing, sleep mode, child lock, programmable timers and automatic restart after a power interruption vary by exact model. Verify each feature in the manufacturer's UK manual or product page. Compare noise figures only when the maker gives the mode and measurement conditions; a minimum fan figure is not the sound level at maximum cooling. Confirm the 220–240V / 50Hz UK electrical rating, fitted plug and circuit requirements, and follow the manual's restrictions on extension leads and clearance.
+
+- Check whether the remote has a temperature sensor and whether the unit uses that sensor in a named follow-me mode.
+- Confirm timer duration, sleep mode, child lock and auto-restart for the exact suffix.
+- Compare rated input watts and your tariff for an estimate; actual consumption depends on duty cycle and room conditions.
+- Do not assume an inverter label guarantees low noise or a particular energy bill.
+
+## Understand single-hose, dual-hose and portable split designs
+
+The four products in this shortlist are monoblock portable units that use a window exhaust route. Single-hose designs expel warm air through one duct; dual-hose designs use separate intake and exhaust paths and need a compatible two-port window kit. Portable split systems use separate indoor and outdoor units and are a different installation category.
+
+A conventional compressor portable air conditioner cannot cool a room effectively without rejecting heat through a manufacturer-approved outdoor exhaust route; a hose-free product may instead be an evaporative air cooler, which is not the same technology. The current shortlist does not establish a recommendation for dual-hose or portable split models.
+
+- Check whether the exact model is single-hose, dual-hose, portable split or an evaporative cooler; do not infer from marketing wording.
+- For dual-hose models, confirm both duct diameters, intake/exhaust routing and the matching window kit.
+- For portable split systems, verify outdoor-unit placement, installation requirements, landlord/property permissions and regional availability.
+- Do not treat a hose-free evaporative cooler as equivalent to a compressor air conditioner.
 
 ## Frequently asked questions
 
