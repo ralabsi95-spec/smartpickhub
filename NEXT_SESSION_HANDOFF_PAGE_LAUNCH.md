@@ -987,3 +987,11 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Keep both catalogue records Draft and out of the release candidate unless query-level evidence validates a narrower underserved task. This does not authorize deletion or catalogue-status changes.
 - Updated `COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md` in commit `90f34d995cd134cf546d65f097adff4cbc3d4cf1`: 12 drafts remain in the catalogue, but 10 are active page-completion candidates; 2 are editorially held.
 - No guide/product data, publication state, research branch, production/main, deployment or site settings changed in this clarification.
+
+
+## 16 December 2026 — Sewing Machines UK editorial gate
+- Read the current `sewing-machines-uk-buying-guide` catalogue record before researching; its four manufacturer product evidence notes, four decision sections and eight-item checklist were already present. Did not repeat manufacturer checks or the 9 December retailer checks.
+- Reviewed current UK search results. Good Housekeeping UK (17 Mar 2026), Which? (current 2027 guide), The Independent (current 2027 guide) and Sewing Machine Finder (updated 13 Dec 2026) already cover broad sewing-machine selection and overlap with the listed Brother A65 and Janome 725S. **HOLD** the broad standalone page unless a narrower underserved query is evidenced.
+- Amazon UK exact searches did not yield verified product detail pages for the four exact candidate models; no ASIN or direct URL added. Search phrases remain search phrases.
+- Evidence and decision recorded in `research/SEWING_MACHINES_UK_SERP_READINESS_2026-12-16.md`, commit `db396b6816adad2c44746d523a11f3a7e68fb96c`.
+- Current active draft queue is now 9 guides; three are held (travel backpacks, cabin luggage, sewing machines). Keep all three catalogue records Draft. No catalogue or production changes, build, tests or deployment occurred.
