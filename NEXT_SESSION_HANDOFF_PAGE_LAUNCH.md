@@ -1130,3 +1130,11 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Audit report: `docs/RELEASE_ASSET_AFFILIATE_AUDIT_2026-12-16.md`, commit `624e678abd16015bc18803801b6bf7f4ae632c4a`.
 - No product catalogue, affiliate helper, guide template, image metadata, Amazon account, production, build, CI or deployment changed.
 - Next release gates: verify UK search-result relevance for the 25 approved guides; review 70 identical US/UK phrases; run the image audit/build after source freeze and visually inspect all generated covers. Preserve search-link wording unless an exact Amazon UK detail page/ASIN is verified.
+
+
+## 16 December 2026 — sitemap lastmod correction
+- Read `src/pages/sitemap.xml.js` and compared it with guide structured-data date handling in `src/pages/guides/[slug].astro`.
+- Corrected sitemap `lastmod` to prefer `guide.updatedAt`, falling back to `guide.publishedAt`, then null. This prevents substantively updated guides from retaining an older sitemap modification date.
+- Commit: `5af66c613f95c744e37f398c23036e8fe6d8935a`.
+- No other sitemap routes, guide data, publication statuses, canonical URLs or robots behaviour changed. Static support-page sitemap entries remain pending creation of the real pages.
+- No build, CI, sitemap runtime validation or deployment was run after this change. Include it in the final consolidated QA; do not claim it passed.
