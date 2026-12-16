@@ -1415,3 +1415,23 @@ Complete exact UK SKU/plug and retailer/Amazon destination checks for the Food D
 
 ### Next action
 Complete exact UK SKU/variant, electrical, window-kit and retailer/Amazon destination checks for the Portable AC products, then targeted QA. Keep the 15 architecture-specific UK phrases and 50 US phrases separate until evidence supports them.
+
+
+## 16 December 2026 — Heated Clothes Airers UK: 40 phrases integrated
+
+- Expanded the existing `heated-clothes-airers-uk-buying-guide` draft with two sections: garment/rack-layout and load-limit guidance; exact-model covers, wheels, cables and replacement control parts.
+- Updated `updatedAt=2026-12-16`; preserved four products and Draft status; mirrored both sections in `content-drafts/heated-clothes-airers-uk-buying-guide.md`.
+- Routed all **40 UK phrases** into the draft with `DRAFT_CONTENT_INTEGRATED_PENDING_QA`: heated rails vs drying pod 14; garment/layout/load limits 9; accessories/parts 7; running cost 5; safety/ventilation 3; footprint 2.
+- Created `docs/HEATED_CLOTHES_AIRERS_UK_PHRASE_INTEGRATION_2026-12-16.md`. Read-back confirms six decision sections, four products, Draft status and 40 pending-QA phrase rows.
+- Commits: data `d3ae0fa51daf5721aa1e7d6c9010e6f04aabe12e`; Markdown `70b1998877095237c5d5a6c050dfe564a2f5975e`; overlay `1a1139f775c4448cbd008d71a198c430f017678c`; note `068e4632883288f206f1cfce54c7f7ed357e0b07`.
+
+### Updated full overlay status (8,876 rows)
+
+- **395** UK draft integrations pending QA (140 Dehumidifiers + 30 Food Dehydrators + 185 Portable AC + 40 Heated Clothes Airers).
+- **80** US market decisions; **15** UK separate product-type reviews.
+- **1,017** existing-guide section audits; **653** new-family candidates; **256** route reviews.
+- **2,773** new-category family reviews; **3,053** unmapped-family reviews; **634** provisional adjacent recommendations.
+- No phrase is marked QA-passed or published.
+
+### Next action
+Complete exact UK retailer/Amazon destination checks for the Heated Clothes Airers products and verify accessory bundles/compatibility; then targeted QA. Continue with the next draft family using its existing research, without repeating source checks already closed.
