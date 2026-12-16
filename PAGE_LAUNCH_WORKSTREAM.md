@@ -785,3 +785,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Commits: `7dfe0c3ccacba86327e09c6b33a3d7e574dcd312` (guide), `2c653c6cfdd0a4becfd035ae2fdfef2c83af3218` (overlay), `487ea22ef030e882a6e219af9e19c0d9397af12a` (note).
 - No build/tests, publication, production, Cloudflare, DNS, Search Console, Amazon account or domain actions occurred.
 - **Next:** complete exact Amazon UK destination and query-specific SERP checks for Dehumidifiers, then targeted technical QA; proceed to the next draft without repeating manufacturer research already recorded.
+
+
+## 16 December 2026 — Dehumidifiers: current DD8L Pro source correction
+
+- Current official Meaco UK product page publishes DD8L Pro extraction at 10°C / 60% RH, contrary to the earlier conclusion based only on the manual's specification table. Corrected the evidence note and both the JSON guide record and Markdown draft.
+- Official page: 20°C figures 2.12 / 5.40 / 7.97L/day at 231 / 437 / 623W; 10°C figures 2.30 / 5.23 / 6.89L/day at 232 / 443 / 630W. Product-page operating range is 1–35°C; manual separately says normal operation in cold applications down to 3°C and describes altered behaviour below 0°C.
+- Manual confirms 12.5mm-ID garden hose for gravity drainage (hose not included), heater cycle and 15-minute cooldown.
+- Fresh SERP sample confirms strong competition from Which? (tested 85 models), Expert Reviews (hands-on tests) and several specialized cold-room/laundry guides. The guide stays Draft pending query-specific differentiation; do not imitate test-based rankings.
+- Updated files: `src/data/products.json`, `content-drafts/dehumidifiers-uk-buying-guide.md`, `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md`.
+- Commits: `7a1f70b2c794560ad5cdafa06f11e1c34f7add86`, `9f6f070b254ecda31120e9e0519c26e56f25deb7`, `65b98cb5cca5836ae954e89c20fcf41b18686b65`, `4c1878631a8c32d8de6f1dc0422a85452787b8ed`.
+- **Next:** query-specific SERP/intent decision and review the Amazon UK search-link helper/tag; keep the guide Draft until it has a distinct buyer task and passes QA.
