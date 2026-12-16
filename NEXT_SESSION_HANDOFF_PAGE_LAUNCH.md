@@ -1228,3 +1228,10 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Updated `docs/EXISTING_DRAFT_CLUSTER_ALIGNMENT_2026-12-16.csv` with four market-specific rows and created `docs/EXISTING_DRAFT_PHRASE_ALIGNMENT_2026-12-16.md`.
 - These are mapping findings, not content completion or approval. Existing draft models, sources, Amazon destinations and QA still need validation; US versions require separate market/product decisions.
 - Next: reconcile the matched phrases into the existing 10 drafts and route the UK water-flosser/dehydrator phrases; assess US families independently. Then compare all remaining clusters with the 25 approved guides before authoring additional pages.
+
+
+## 16 December 2026 — unmapped 3,213 phrases grouped into 79 source families
+- Created `docs/UNMAPPED_PHRASE_SOURCE_FAMILY_REGISTER_2026-12-16.csv` and `docs/UNMAPPED_PHRASE_FAMILY_ANALYSIS_2026-12-16.md`.
+- All **3,213** phrases currently marked ROUTING_REQUIRED are grouped into **79 market/source families**, with examples and next action. Largest groups include UK air-source heat pumps (130), UK home battery storage (130), UK dehumidifiers (100), UK MVHR/domestic ventilation (100), UK and US solar PV (100 each), UK and US portable fridges (100 each), and UK water filtration (96).
+- This source-family grouping is not a final page map. It must be reconciled with existing approved guides and drafts before new pages are created. Dehumidifiers, air fryers, electric toothbrushes, robot vacuums, water flossers and food dehydrators have existing relevant catalogue content/drafts that must be reused where appropriate.
+- Next: resolve the 79 families against the 25 approved guides and 12 drafts, then define canonical guide/section routes and evidence requirements. Preserve all phrase rows.
