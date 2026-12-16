@@ -84,3 +84,10 @@ Sources:
 6. Obtain explicit owner approval before changing publication status.
 
 **Result:** Evidence corrections recorded. The guide is still Draft and is not release-ready.
+
+## Affiliate destination code check — 16 December 2026
+
+- Read `src/config/affiliate.ts` and verified that UK marketplace destinations use `https://www.amazon.co.uk` and tracking tag `smartpickhubu-21`.
+- The helper treats only a 10-character uppercase alphanumeric value as an ASIN and builds `/dp/{ASIN}`; all four Water Flossers identifiers are descriptive search phrases, so they correctly produce Amazon UK `/s?k={phrase}&tag=smartpickhubu-21` search destinations.
+- This confirms the generated destination format and tracking tag in source code only. It does **not** verify Amazon's live search results, exact seller, model suffix, bundle, stock or a direct ASIN listing.
+- No affiliate code, tag, product identifier or Amazon Associates setting was changed.
