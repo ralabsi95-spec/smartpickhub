@@ -667,3 +667,40 @@ The Tyre Inflators audit was updated after checking current primary sources:
 - Sources checked 16 Dec 2026: Ryanair https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy ; easyJet https://www.easyjet.com/en/help/baggage/cabin-bags ; Wizz Air https://ssr-weu2.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance ; British Airways https://www.britishairways.com/content/information/baggage-essentials ; CabinZero https://www.cabinzero.com/products/classic-cabin-backpack-36l . Which? 9 Dec 2026 comparison was used as secondary context only, not as a substitute for airline rules: https://www.which.co.uk/reviews/airlines/article/most-generous-airline-hand-luggage-aF9jK9M1uoMk .
 - No guide copy, product records, publication status, code, workflows, deployment, preview, Cloudflare, production, main, research branch, PR or merge was changed. No Amazon ASIN/listing, stock, price, rating or affiliate click-through was verified. Existing QA baseline was not rerun.
 - Next: inspect the actual Travel Backpacks and Cabin Luggage draft markdown/data against exact manufacturer variants; resolve the remaining three backpack and two suitcase model dimensions before changing any copy. Keep both guides Draft.
+
+
+## 16 December 2026 — owner strategy change: finish the site and release on current domain
+
+The owner has explicitly changed the delivery priority. This instruction supersedes earlier workstream wording that treated continued phrase-inventory research, a separate future approval for deployment, or completion of all research gates as prerequisites to preparing/releasing the site.
+
+### New delivery objective
+- Complete the existing site catalogue and page experience, then release the finished site to the current production domain: https://smartpickhub.pages.dev/
+- Current page-launch branch catalogue baseline: **37 guide records / 146 product records**; **25 guides are already marked published + editorially approved**, and **12 guides / 46 products remain Draft**.
+- Target is to finish and technically/editorially validate the existing 12 draft guides, preserve the 25 already approved guides, and prepare the integrated 37-guide / 146-product site for release on the current domain.
+- Do not wait for the 12,527-phrase research inventory to complete, all 260 research candidates to close, or Google to index previous batches. Research may continue independently, but it is no longer the release critical path.
+- After release, verify the actual live site on the current domain (routes, mobile/desktop, navigation, images, sitemap, robots, canonicals, structured data, affiliate destinations and deployment marker). Only after owner confirms the current-domain site works correctly should the .com migration be planned and executed as a separate controlled phase.
+
+### Release safeguards still apply
+- No fabricated ASINs, direct product URLs, prices, ratings, review counts, stock, warranties, bundle contents, hands-on testing or unsupported compatibility claims.
+- Existing Amazon marketplace search links remain clearly identified as search destinations unless an exact ASIN is independently verified.
+- Complete technical QA and content/source checks before deployment. Do not treat source-level review as a passing build or browser test.
+- Preserve the current domain until the new site has been deployed and verified. Do not change DNS or initiate the .com move in this release phase.
+- The owner has explicitly authorised preparing and publishing the completed pages to the current domain. This supersedes earlier blanket wording requiring a new publication approval for the same scope, but does not authorise unrelated account, DNS, Amazon Associates or billing changes.
+- TinyFish must not be retried or topped up. Use GitHub evidence and other already available no-billing methods; where Cloudflare deployment credentials/settings or an owner-only action are needed, request the owner's help and give exact steps.
+- Keep the research and page-launch branches separate until deliberate integration. Do not overwrite research records or alter the research branch from this workstream.
+
+### Immediate next sequence
+1. Continue on `launch/page-pipeline-parallel-20261209`; recheck branch HEAD before every write.
+2. Finish source/model/bundle/marketplace checks for the 12 Draft guides, prioritising unresolved material risks already recorded in this handoff.
+3. Run the repository's full QA pipeline in an available runtime: Astro check, catalogue validation, build, smoke, distribution, accessibility, responsive/browser inspection, image audit and route/sitemap/robots/canonical/JSON-LD checks. Record actual command outputs; no assumed passes.
+4. Reconcile any QA defects, then prepare the production release commit/PR or exact deployment package. Do not deploy an untested branch.
+5. Use owner assistance for Cloudflare-only actions if required; no TinyFish billing.
+6. Deploy the completed site to the current domain, verify the live deployment and only then begin .com migration planning.
+
+### Baseline and limitations at strategy-change review
+- Page branch checked: `launch/page-pipeline-parallel-20261209`, HEAD at review start: `53b1155c0348d64b813afd14ae30e98909e1cec2`.
+- Main branch HEAD at review: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Research branch remains separate: `research/buyer-intent-1000-batch-01`; do not merge it as part of this page release.
+- GitHub repository contains quality workflows, including `page-launch-qa.yml`; no Cloudflare deploy workflow or Cloudflare configuration file was found in the page branch tree. The exact current Pages deployment settings/preview URL remain unverified.
+- Direct live-site checks through the available browser retrieval were inaccessible during this review. This does not prove the site is down; live state must be verified through an owner-assisted browser check or another working method.
+- No source code, guide data, publication status, production/main, Cloudflare, DNS, deployment, PR or merge was changed in this strategy-review session.
