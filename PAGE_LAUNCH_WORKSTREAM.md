@@ -740,3 +740,15 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Guide remains Draft. Limited SERP sample indicates strong direct competition; query-level differentiation and exact Amazon UK destination checks remain open.
 - No build, tests, publication, deployment or production/account changes occurred.
 - Latest session commit: `3275c9c133fe901abfcadce96d5dcbe77c7bee97`.
+
+
+## 16 December 2026 — complete-site inventory and phrase-family reconciliation
+
+- Verified `src/data/products.json`: **37 guides / 146 products**, comprising **25 approved/published guides / 100 products** and **12 Draft guides / 46 products**.
+- Created `docs/PHRASE_FAMILY_TO_CATALOGUE_RECONCILIATION_2026-12-16.md`. Ten existing UK drafts match 464 phrase candidates; UK water flossers (29) and food dehydrators (30) add 59 further UK draft-reuse candidates. US water flossers/dehydrators (59) require separate market decisions. Air Fryers, Electric Toothbrushes and Robot Vacuum/Mop approved guides have 200 strong category-level reuse candidates. None is counted content-covered until exact page-section checks pass.
+- Created `docs/COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md`. Missing support routes: Contact, Privacy and Terms. Required operator/contact/data/legal facts remain outstanding in `docs/SITE_SUPPORT_PAGES_OWNER_FACTS_2026-12-16.md`.
+- Phrase inventory is **8,876 / 12,527**; **3,651** remain uncollected. The available phrases still require row-level route-to-section mapping and actual content integration.
+- Release dependencies remain open: 12 draft guides/46 products; phrase coverage; missing legal/support pages; preview access restriction; Cloudflare deployment mapping; backup/rollback; full release QA and live verification.
+- Corrected a stale note: `src/pages/sitemap.xml.js` currently uses `updatedAt ?? publishedAt` for guide lastmod.
+- No page content, product records, publication status, main/research branch, production, Cloudflare, DNS, Search Console, Amazon Associates, build, CI or deployment changed in this audit.
+- **Next:** build the row-level coverage overlay for all 8,876 phrases; verify the 523 UK draft-reuse and 200 approved-guide reuse candidates against actual page sections; correct the 1,937 existing-guide and 634 adjacent-intent suggestions; then finish the 12 drafts and release gates.
