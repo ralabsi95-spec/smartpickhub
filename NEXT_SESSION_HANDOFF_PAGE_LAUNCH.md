@@ -1356,3 +1356,16 @@ Finish the remaining Dehumidifiers guide gates already recorded: exact Amazon UK
 
 ### Next action
 Complete a query-specific SERP/intent decision for the Dehumidifiers guide and inspect the existing Amazon UK search-link helper/tag. If the broad query has no defensible distinct value, narrow the guide to a clearly supportable use-case or hold it; do not publish a generic page merely to absorb phrases.
+
+
+## 16 December 2026 — Dehumidifiers query-specific SERP and Amazon helper check
+
+- Queried the UK SERP for 2-bedroom flats/homes, cold garages, replacement parts, and continuous drainage. Found dedicated competitors for room-size, flat, cold-garage, drainage and broad/laundry intents. The 140 phrases span several distinct intents; the current broad five-product guide has no proven differentiation from these pages yet.
+- Decision: keep `dehumidifiers-uk-buying-guide` Draft. Do not split into thin pages or publish solely to absorb phrases. Narrow the editorial proposition to a genuinely useful source-led comparison or hold the guide.
+- Inspected `src/config/affiliate.ts`: UK tracking tag is `smartpickhubu-21`. All five Dehumidifiers UK identifiers are search phrases, not 10-character ASINs, so the helper builds Amazon UK `/s?k=` search destinations. They are not direct product URLs. Code logic/tag verified; live Amazon result matching remains unverified.
+- Updated `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md` with query-specific SERP and Amazon helper findings (commit `67e4f6f6ea7d0262c2be577518d8c4fc79f2317d`).
+- Current Meaco DD8L Pro 10°C data correction and the 140 phrase integration remain recorded above. Guide stays Draft; no publication or QA pass.
+- No build, tests, publish, deploy, production, Cloudflare, DNS, Search Console, Amazon account or domain actions occurred.
+
+### Next action
+Do not keep expanding the broad Dehumidifiers page blindly. First decide whether to retain a single source-led guide with distinct technical comparison value or hold it. If retained, verify live Amazon search-result model identity for the five existing records and complete targeted QA; do not claim direct ASIN matches.
