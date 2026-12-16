@@ -151,3 +151,12 @@ A read-back of the existing dated readiness reports found an important editorial
 - No catalogue/product/content/publication, production/main, research branch or site settings changed.
 
 **Active completion queue correction:** 6 candidates remain (car battery chargers, tyre inflators, heated clothes airers, water flossers, portable air conditioners, food dehydrators). Six drafts are currently held from release consideration: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers and electric shavers. Reconcile each dated evidence note before resuming. This is a work queue, not approval to publish.
+
+
+## 13. Car Battery Chargers editorial gate (16 December 2026)
+- Added `docs/CAR_BATTERY_CHARGERS_UK_READINESS_2026-12-16.md` (commit `bc195fe6b9039d57689d2e6813652179e75a45d4`).
+- Rechecked the exact CTEK MXS 5.0 POWER KIT UK (40-698), CTEK CT5 START/STOP UK (40-106) and Ring RSC906 against official pages/manuals. Preserve lead-acid vs LiFePO4 distinctions and Ring's separate charging vs maintenance Ah limits.
+- Broad UK car-battery-charger intent has strong current direct competition (Parkers and multiple recent UK buying guides). **HOLD** the broad standalone page pending query-level evidence for a narrower underserved task; preserve Draft state.
+- No exact Amazon ASIN/direct product destination was newly verified; no marketplace identifiers or claims changed.
+- Current draft inventory: 12 catalogue drafts remain. Seven held from the release candidate (travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers); five active completion candidates remain (tyre inflators, heated clothes airers, water flossers, portable air conditioners, food dehydrators). These counts do not change publication status.
+- No product/catalogue records, publication state, production/main, research branch, build, CI or deployment changed in this review.
