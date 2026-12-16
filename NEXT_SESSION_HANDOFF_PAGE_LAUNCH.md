@@ -1068,3 +1068,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Evidence report: `docs/WATER_FLOSSERS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md`, commit `831875c9d7f77f2e54b23c112bb9a67e1be12605`.
 - Ten drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators, heated clothes airers and water flossers. Two active candidates remain: portable air conditioners and food dehydrators. All catalogue draft statuses remain unchanged.
 - No catalogue/product records, publication state, build, CI, production/main, research branch, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
+
+
+## 16 December 2026 — Portable Air Conditioners UK SERP and exact-variant gate
+- Re-read the existing four-product guide and catalogue record; retained previous Meaco/De'Longhi model research rather than rebuilding it.
+- Verified current Meaco UK model pages for MC Series Pro 9000 CH, 10000 CH and Cirro+ 14000. Preserve cooling-only vs heater variants separately; official Meaco pages show out-of-stock/pre-order states at review time.
+- De'Longhi PACEX130ECOREALFEEL regional identity remains unresolved: international product page exists, but retrieved technical docs refer to different PAC EX130 CST WIFI / AU-NZ variants, not an exact UK sales SKU/plug/warranty. Do not assume UK compatibility.
+- UK SERPs are strongly competitive: Which? tested 45 air conditioners (26 Oct 2026); Guardian tested portable units including Meaco MC10000; Good Housekeeping has a tested 2026 guide; AirconCompared directly compares Meaco Cirro+ 14000 and MC Pro 10000 CH.
+- Exact Amazon UK product detail pages not verified for the four models. No ASIN/direct URL added. **HOLD** the broad guide; keep Draft status.
+- Evidence report: `docs/PORTABLE_AIR_CONDITIONERS_UK_SERP_VARIANT_GATE_2026-12-16.md`, commit `10a6339523183466100e511418c03acbeb07b100`.
+- Eleven drafts now held from release consideration: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators, heated clothes airers, water flossers and portable air conditioners. One active candidate remains: food dehydrators. All catalogue drafts remain Draft.
+- No product/catalogue content, publication state, build, CI, production/main, research branch, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
