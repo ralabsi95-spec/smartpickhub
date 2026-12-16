@@ -1190,3 +1190,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Owner facts for Contact/Privacy/Terms remain the only user-dependent content blocker; no fake contact details or privacy/legal claims have been introduced.
 - No site source, catalogue, guide status, workflow, production/main, Cloudflare, DNS, Search Console, Amazon Associates, build, CI, deployment or domain action occurred in this inspection.
 - Next: owner supplies the facts in `docs/SITE_SUPPORT_PAGES_OWNER_FACTS_2026-12-16.md`; then create accurate support routes and navigation/footer/sitemap entries on this branch. After scope freeze, run full QA using the repository workflow and inspect actual output. Production publication/deployment remains a separate owner-approved step.
+
+
+## 16 December 2026 — owner decision: full 12,527 buyer-intent phrase coverage
+- The owner has now explicitly directed that the complete **12,527** phrase target be used in the site content before the first launch on `https://smartpickhub.pages.dev/`; live verification follows deployment, and .com migration follows only after current-domain verification.
+- This supersedes the previous 25-guide / 100-product limited content scope and the earlier wording that the full phrase target was not on the release critical path. Preserve the existing 25 approved guides / 100 products; complete the 12 existing drafts where evidence permits and create the additional guide/section coverage required by the phrase map.
+- Latest research inventory is **8,876 / 12,527**, with **3,651** still to be added. The target is not yet fully collected. Do not claim all phrases are already available or page-ready.
+- Do not create one page or product per phrase. Build a one-row-per-phrase coverage register mapping every phrase to a canonical guide and section/FAQ/comparison, or a distinct new guide where buyer intent genuinely differs. Keep UK/US variants and product facts separate. Preserve a reasoned disposition for any phrase that cannot responsibly be used.
+- Existing routing exports cover only an earlier 5,677-row snapshot; reuse them and extend coverage rather than repeating closed work. The 260-row candidate register remains provisional (22 KEEP / 235 MERGE / 3 REJECT; all final SERP statuses PENDING at the latest research checkpoint).
+- Decision detail: `docs/OWNER_DECISION_FULL_BUYER_INTENT_COVERAGE_2026-12-16.md`.
+- No guide, product, publication state, production branch, Cloudflare, DNS, deployment or domain setting was changed by recording this decision. Full build/QA and safe deployment checks remain required before release.
+- Next: reconcile all currently available 8,876 phrases into the page coverage register, then continue integrating the remaining 3,651 as the research workstream completes them.
