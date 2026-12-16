@@ -1047,3 +1047,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Eight drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers and tyre inflators. Four active candidates remain: heated clothes airers, water flossers, portable air conditioners and food dehydrators. These are workflow classifications only; all 12 catalogue drafts remain Draft.
 - No catalogue/product records, publication status, production/main, research branch, build, CI, browser QA, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
 - Next: review the four remaining active candidates' existing evidence before selecting one; keep held guides out of release unless a distinct query-level opportunity is established.
+
+
+## 16 December 2026 — Heated Clothes Airers UK SERP gate
+- Re-read the existing four-product catalogue record and full content draft; did not repeat the 13 December manufacturer-spec work.
+- Current UK SERPs are strongly saturated: Ideal Home's 2026 tested guide includes the exact Lakeland Dry:Soon Mini 3-Tier; Good Housekeeping tests heated airers/pods and lab-measures energy use; The Independent (8 Dec) includes Lakeland Deluxe and Minky sureDRI; Which? tested 25+ models; HotWhatHow (24 Nov) and Household Edit (4 Dec) have specification-led comparisons overlapping the exact product types/models.
+- The generic four-model comparison does not demonstrate distinct intent. **HOLD** the broad guide; keep Draft state. Reconsider only if a narrower underserved task is evidenced.
+- Existing exact model distinctions remain useful: Minky SKU IH89294101 per-tier/per-arm limits; JML DriBUDDi Compact A002318 (do not mix older model specs); Lakeland Mini/Deluxe accessory compatibility not assumed. No product or content data changed.
+- Evidence report: `docs/HEATED_CLOTHES_AIRERS_UK_SERP_GATE_2026-12-16.md`, commit `1e5a49e1fc13fa182b716bf9e77d10f2215765d1`.
+- Nine drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators and heated clothes airers. Three active candidates remain: water flossers, portable air conditioners and food dehydrators. All catalogue drafts remain Draft; this is a workflow classification only.
+- No build, CI, publication, merge, deployment, production, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
