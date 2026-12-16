@@ -1,7 +1,7 @@
 # Water Flossers UK: Cordless and Countertop Models Compared
 
 > **Editorial status: DRAFT — NOT APPROVED FOR PUBLICATION**  
-> Market: United Kingdom. Manufacturer specifications reviewed: 13 December 2026.  
+> Market: United Kingdom. Manufacturer specifications reviewed: 16 December 2026.  
 > This is a specification-led comparison, not a hands-on test or dental treatment recommendation.
 
 ## SEO brief
@@ -84,6 +84,24 @@ Official source:
 - **Bathroom power:** countertop models may use a UK shaver-socket plug. Follow the manufacturer's electrical and placement instructions.
 - **Hygiene:** do not share personal nozzles; follow the manufacturer's cleaning and replacement guidance.
 - **Dental needs:** if you have gum disease, recent dental work, implants, braces or persistent bleeding, ask a dental professional which device and tip are appropriate.
+
+## Choose tips and pressure for the intended use
+
+Water-flosser tips differ by model and intended use. Standard, orthodontic, periodontal or pocket tips and tongue-cleaning attachments are not supplied with every device, and specialist tips are not interchangeable across brands. A higher pressure setting is not automatically better. Start at a comfortable low setting and follow the exact manual. If you have implants, braces, sensitive or bleeding gums, periodontal concerns or recent dental work, ask your dentist or dental hygienist which device and tip are appropriate; this guide does not make a clinical recommendation.
+
+- Check the exact package for orthodontic, periodontal, plaque-seeker or tongue-cleaner attachments; do not assume they are included.
+- Confirm the manufacturer's replacement-tip family and part number for the exact model suffix.
+- Do not share personal nozzles; follow the maker's cleaning and replacement interval.
+- Ask a dental professional about suitability for implants, braces, gum sensitivity or periodontal conditions.
+
+## Check replacement tanks, travel and charging compatibility
+
+Replacement reservoirs, lids, seals, charging stands, USB cables and travel accessories are model-specific. Match the exact model number and official part reference; similar names do not establish compatibility. For travel, confirm the charger input-voltage range, connector type and whether a wall adapter or travel plug is included. A USB charging cable does not by itself prove that the device supports every travel voltage. Check the water-resistance rating and manual before using the flosser in a shower or wet environment.
+
+- Verify the exact replacement tank/reservoir part code and whether the tank is sold separately.
+- Compare USB-C, USB-A, magnetic puck, induction stand or proprietary charging; check whether the power adapter is included.
+- For travel abroad, check charger input voltage and plug requirements rather than assuming a travel pouch means worldwide charging support.
+- For family use, check the number of included tips and keep each person's nozzle separate.
 
 ## Frequently asked questions
 
