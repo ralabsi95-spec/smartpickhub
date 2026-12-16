@@ -247,3 +247,11 @@ A read-back of the existing dated readiness reports found an important editorial
 - Cluster counts are inventory breadth, not search volume or demand. The 67 clusters are not 67 approved pages; compare them against existing guides/drafts and validate distinct buyer tasks, regional facts, product fit and SERPs before deciding guide vs section.
 - No page content, product data, publication state, routes, production/main, Cloudflare, DNS, build, QA or deployment changed.
 - Next: review the largest UK-first families against existing catalogue and drafts, identify page/section merge decisions, then work through adjacent and unmapped phrase groups.
+
+
+## 16 December 2026 — existing draft phrase-family alignment
+- Compared the 67 provisional new-category clusters against the 12 existing draft guide families. Ten UK draft families have direct candidate-cluster matches covering **464 phrases** (portable AC 190; dehumidifiers 40; heated clothes airers 40; car battery chargers 30; cabin luggage 30; travel backpacks 30; tyre inflators 29; garment steamers 27; electric shavers 26; sewing machines 22).
+- The other two drafts (Water Flossers and Food Dehydrators) are not represented as NEW_CATEGORY_CANDIDATE clusters in the older route export, but the full phrase register contains 58 water-flosser phrases (29 UK + 29 US) and 60 food-dehydrator phrases (30 UK + 30 US), currently ROUTING_REQUIRED.
+- Updated `docs/EXISTING_DRAFT_CLUSTER_ALIGNMENT_2026-12-16.csv` with four market-specific rows and created `docs/EXISTING_DRAFT_PHRASE_ALIGNMENT_2026-12-16.md`.
+- These are mapping findings, not content completion or approval. Existing draft models, sources, Amazon destinations and QA still need validation; US versions require separate market/product decisions.
+- Next: reconcile the matched phrases into the existing 10 drafts and route the UK water-flosser/dehydrator phrases; assess US families independently. Then compare all remaining clusters with the 25 approved guides before authoring additional pages.
