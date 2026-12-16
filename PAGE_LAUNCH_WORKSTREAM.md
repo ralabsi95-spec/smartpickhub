@@ -730,3 +730,13 @@ Create a complete-site launch inventory from the current page branch: enumerate 
 
 ### What is NOT done by this decision
 No deployment, merge, production edit, publication-status change, Cloudflare/DNS/Search Console action, .com purchase or migration occurred as part of recording this decision. The authorization changes the target and sequencing; execution remains gated by complete readiness, confirmed deployment path and safe rollback.
+
+
+## 16 December 2026 — Dehumidifiers UK source correction
+
+- Rechecked five existing model records and official UK manufacturer pages; corrected the DD8L Pro evidence where the draft had quoted an unsupported 10°C extraction table.
+- DD8L Pro's official manual supports 20°C/60% RH extraction of 2.12 / 5.40 / 7.97L/day, power of 231 / 437 / 623W, normal operation down to 3°C, heater rest cycle of 4 hours on / 30 minutes rest with fan continuing, and 15-minute cooldown fan after manual switch-off. No 10°C extraction data is published in the manual.
+- Updated `src/data/products.json` and the non-rendered content draft; created `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md`.
+- Guide remains Draft. Limited SERP sample indicates strong direct competition; query-level differentiation and exact Amazon UK destination checks remain open.
+- No build, tests, publication, deployment or production/account changes occurred.
+- Latest session commit: `3275c9c133fe901abfcadce96d5dcbe77c7bee97`.
