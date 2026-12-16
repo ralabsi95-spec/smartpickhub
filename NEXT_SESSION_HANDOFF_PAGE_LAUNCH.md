@@ -1293,3 +1293,21 @@ No guide content or product record changed in this continuation. No publication 
 
 ### Exact next action
 Create the row-level coverage overlay for the full 8,876-phrase baseline. Reconcile the 523 UK draft-reuse candidates and 200 approved-guide reuse candidates against actual guide sections first, then correct the 1,937 historical existing-guide suggestions and 634 adjacent-intent recommendations. Keep all routes provisional until phrase-level content is verified. Continue with the remaining family decisions and 12 draft guide completion; do not claim phrase coverage from routing alone.
+
+
+## 16 December 2026 — row-level routing overlay for all 8,876 phrases
+
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_RECONCILIATION_OVERLAY_2026-12-16.csv` with **8,876 data rows**, preserving phrase ID, exact phrase, market, source type/file, previous route and rationale, plus proposed family/route status.
+- Joined all **634** adjacent-intent rows to the existing recommendation overlay (zero missing phrase IDs).
+- Joined all **3,213** unmapped phrases to the 79-family register (zero missing source-family matches).
+- Carried all **3,092** new-category candidates into their 67 provisional family labels.
+- Reclassified the 1,937 historical existing-guide suggestions conservatively:
+  - **1,051** remain candidates for exact section verification in the existing approved guide.
+  - **564** are proposed as distinct product families because the historical route is a false/adjacent category match.
+  - **322** remain manual route review.
+- The overlay has six statuses: 1,051 existing-guide section audits; 564 new-family candidates; 322 route reviews; 3,092 new-category family reviews; 3,213 unmapped-family reviews; 634 provisional adjacent recommendations.
+- **Every row remains `NOT_CONTENT_VERIFIED`.** This is a route-reconciliation aid, not proof of content inclusion, editorial approval, QA or publication readiness.
+- Commit: `303b4b5b62b0b5c66bffdec92fd59339df85dcbf`.
+
+### Next action
+Begin exact phrase-to-section checks on the **1,051** existing-guide candidates, starting with high-confidence aligned families and the known mixed-route corrections. For every phrase, record the actual guide section/FAQ/comparison or a corrected family route. Do not promote any row to content-covered without inspecting the actual guide content and confirming it answers the phrase's buyer task.
