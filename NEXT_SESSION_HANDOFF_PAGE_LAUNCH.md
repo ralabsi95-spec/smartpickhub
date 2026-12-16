@@ -1392,3 +1392,26 @@ The 8,876-row overlay now records:
 
 ### Next action
 Complete exact UK SKU/plug and retailer/Amazon destination checks for the Food Dehydrators guide, then targeted QA. Keep the US phrase family separate until a US research pass exists.
+
+
+## 16 December 2026 — Portable Air Conditioners UK: 185 phrases integrated; architecture and US work separated
+
+- Expanded `portable-air-conditioners-uk-buying-guide` with four decision sections: UK window-kit fit; condensate/drainage and model-specific accessories; controls/sleep/electrical requirements; single-hose vs dual-hose vs portable split systems.
+- Updated `updatedAt=2026-12-16`, preserved all four product records and Draft status; mirrored the sections in `content-drafts/portable-air-conditioners-uk-buying-guide.md`.
+- Routed **185 UK phrases** into actual draft sections with `DRAFT_CONTENT_INTEGRATED_PENDING_QA`: window kit/fit 57; room capacity 51; drainage and parts 43; noise/inverter/running cost 21; controls/electrical 13.
+- Kept **15 UK phrases** for dual-hose, portable-split and hose-free product types as `SEPARATE_PRODUCT_TYPE_REVIEW_REQUIRED`; current four models are monoblock exhaust-hose units. Single-hose intent is covered by the existing section.
+- Kept **50 US phrases** as `US_MARKET_GUIDE_REVIEW_REQUIRED`; requires separate 115V/60Hz, SACC/ASHRAE, window architecture, certification and US retailer/SERP research.
+- Created `docs/PORTABLE_AIR_CONDITIONERS_UK_PHRASE_INTEGRATION_2026-12-16.md`. Read-back confirms seven decision sections, four products, Draft state, 185 UK integrated, 15 UK architecture reviews and 50 US market reviews.
+- Commits: data `f4ca1a5ec6982cb07a49778b08920feb3fd95e23` and `7399e9989885ce96de9b085f033b447f94006e0b`; Markdown `065ed41b5d3b6cff20ca3c7406944ae8985837ac`; overlay `e3f03d71e46bbd93aacddec694002fcbc2f85ec1`; note `b7ecf73e44857db599ccaf52289b0253d1870a04`.
+
+### Updated full overlay status (8,876 rows)
+
+- 355 UK draft integrations pending QA (140 Dehumidifiers + 30 Food Dehydrators + 185 Portable AC).
+- 80 US market decisions (30 Food Dehydrators + 50 Portable AC).
+- 15 UK separate product-type reviews (dual-hose / portable split / hose-free AC).
+- 1,017 existing-guide section audits; 653 new-family candidates; 256 route reviews.
+- 2,813 new-category family reviews; 3,053 unmapped-family reviews; 634 provisional adjacent recommendations.
+- No phrase is marked QA-passed or published.
+
+### Next action
+Complete exact UK SKU/variant, electrical, window-kit and retailer/Amazon destination checks for the Portable AC products, then targeted QA. Keep the 15 architecture-specific UK phrases and 50 US phrases separate until evidence supports them.
