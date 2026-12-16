@@ -995,3 +995,16 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Amazon UK exact searches did not yield verified product detail pages for the four exact candidate models; no ASIN or direct URL added. Search phrases remain search phrases.
 - Evidence and decision recorded in `research/SEWING_MACHINES_UK_SERP_READINESS_2026-12-16.md`, commit `db396b6816adad2c44746d523a11f3a7e68fb96c`.
 - Current active draft queue is now 9 guides; three are held (travel backpacks, cabin luggage, sewing machines). Keep all three catalogue records Draft. No catalogue or production changes, build, tests or deployment occurred.
+
+
+## 16 December 2026 — Dehumidifiers UK source correction and editorial gate
+
+- Rechecked the existing `dehumidifiers-uk-buying-guide` catalogue record and `content-drafts/dehumidifiers-uk-buying-guide.md`; no model shortlist rebuild or repeated checks of unrelated categories.
+- Verified the five models against current official UK manufacturer pages. The Meaco Arete Two 12L, 20L and 25L extraction/power values in the guide match the official Meaco tables at their stated conditions. EcoAir DD1 Simple MK3 model identity and 1–35°C, 300W/580W, 7.5L/day at 20°C/60% RH, 2L tank and noise data were checked against EcoAir's official page.
+- **Material correction:** the DD8L Pro's official manual provides extraction figures at 20°C/60% RH only (2.12 / 5.40 / 7.97L/day; 231 / 437 / 623W), and states normal operation down to 3°C. It does not provide the 10°C extraction table previously quoted in the draft. Removed the unsupported 10°C extraction figures from `src/data/products.json` and the content draft. Added the manual's heater cycle (4 hours on, 30-minute rest, fan continues) and 15-minute fan cooldown after manual switch-off. Do not describe this as a generic duty-cycle or 15-minute operating limit.
+- Catalogue correction commit: `0d87782cbef3ac777d7fd6036eebab9d03b2a415`. Draft correction commits: `40e584f7ed7d82e3f32cc8e0eaf7a6e5ad37435e` and `3275c9c133fe901abfcadce96d5dcbe77c7bee97`. Evidence report: `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md`, commit `fa20794991d3cd1f7b9553a9e5b36eb580cb7025`.
+- Limited UK SERP sample found strong direct competition, including a specification-led comparison that also compares extraction at matched temperature/RH conditions and a current buying guide with hands-on testing. Keep the broad guide Draft pending a query-specific SERP review and a defensible differentiated task. This is not publication approval.
+- Re-read the updated catalogue JSON successfully. The guide remains `draft` and its editorial status remains unapproved. No product IDs, Amazon destinations, prices, ratings, stock claims, images or publication states were changed.
+- No build, CI, browser QA, publication, merge, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
+- Latest commit created in this session: `3275c9c133fe901abfcadce96d5dcbe77c7bee97`. Re-fetch branch HEAD before the next write. Main and research branches remain untouched.
+- Next: continue the next active draft only after reviewing the latest handoff queue; keep held drafts out of the release candidate, and gather owner facts for Contact/Privacy/Terms in parallel with evidence work.
