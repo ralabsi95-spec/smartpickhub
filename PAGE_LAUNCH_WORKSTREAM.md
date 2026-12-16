@@ -852,3 +852,20 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Commits: `080aa08a65c39fd6211e3513e4eacd46a0c31a3e` (data), `3074f857a1c4c0e8351879e011346da438f82bef` (Markdown), `2f708d09a9a0445206a5c0ecf022e1ce0a8f15ed` (corrected overlay), `6314bc319405ee9107cbe0bc6d7ec6cc96cc40f1` (note).
 - Overlay totals: **425** draft integrations pending QA; **110** US market decisions; **15** separate UK product-type reviews; **1,017** existing-guide audits; **653** new-family candidates; **256** route reviews; **2,773** new-category reviews; **2,993** unmapped-family reviews; **634** provisional adjacent recommendations. Total 8,876.
 - **Next:** verify UK model/bundle, tip/reservoir compatibility and retailer/Amazon destinations for Water Flossers, then targeted QA. Keep US phrases separate.
+
+
+## 16 December 2026 — Water Flossers UK model and retailer QA
+
+- Rechecked the live branch heads before work. Page branch starting head was `3ed6bd56559b11858a356e125f869eeb4f556009`; research branch observed at `e486e19ac04f4f64c9102c1ee8803f113a1d6d37`; `main` remained `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Reconciled the live page-branch catalogue: **37 guides / 146 products**; **25 published + editorially approved**, **12 drafts**. This supersedes the older 32/125 page-branch baseline. Production remains separately represented by `main`; these research/page-branch records are not claimed live.
+- Completed targeted model, package and UK retailer evidence review for `water-flossers-uk-buying-guide`:
+  - WP-660UK: exact Currys part PIKWP660 / EAN 073950188654; seven tips, 2-pin UK shaver-socket plug, 90+ second reservoir, 10 settings/two modes; Currys listing out of stock at check. Waterpik's current white product page is a different SKU and has conflicting tip-count text.
+  - WP-560UK: Waterpik UK SKU 508671, four tips, three pressure settings, 45-second reservoir, magnetic USB-A charger, adapter not included; official UK page out of stock at check. Manual confirms WP-560UK family and 100–240V input / 4-hour charging guidance.
+  - Philips HX3826/31: 250ml, two modes, three settings, IPX7, F1/F3 package tips, USB-A cable and wall adapter; Philips availability messages conflicted.
+  - Panasonic EW-DJ86-K511: 200ml, five levels, IPX7, USB-C, 100–240V and two nozzle types; Panasonic main product page marked unavailable while official store catalogue listed the exact suffix with Add to Cart.
+- Updated `src/data/products.json` and mirrored `content-drafts/water-flossers-uk-buying-guide.md`; created `PAGE_AUDIT_WATER_FLOSSERS_UK_2026-12-16.md`.
+- Read-back verified the four product records, updated model/source notes and that the guide remains `publicationStatus: draft` with four products. Catalogue meta count remains 146.
+- No ASINs, direct Amazon product links, prices, ratings or unverified stock claims were added. Amazon destinations remain search phrases until exact listings are verified.
+- Not run: Astro check/build, smoke, accessibility, image audit, rendered desktop/mobile QA, distribution validation or live preview. No guide publication state changed.
+- No research-branch, `main`, production, Cloudflare, DNS, Amazon Associates settings, PR, merge or deployment changes.
+- **Next:** complete Water Flossers marketplace destination/affiliate URL checks and then run the safe isolated technical QA sequence after inspecting build side effects. Keep the guide Draft pending owner approval.
