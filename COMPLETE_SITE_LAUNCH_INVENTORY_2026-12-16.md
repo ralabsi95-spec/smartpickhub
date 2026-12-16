@@ -228,3 +228,13 @@ A read-back of the existing dated readiness reports found an important editorial
 - No catalogue/ASIN/link/product data, affiliate helper, guide text, prices, ratings, stock claims, publication status, production branch or external setting changed. Search destinations remain labelled as search links.
 - This is still a discovery pass, not a completed manual audit of all 100 products, and no build/QA/deployment was run.
 - Next: continue SKU-specific verification for the regional/bundle-risk items, then produce a per-product 100-row disposition before changing any destination links.
+
+
+## 16 December 2026 — full 8,876-phrase routing baseline created
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_REGISTER_BASELINE_2026-12-16.csv`, one row for each of the current **8,876** exact-normalized unique phrases (7,883 source-index unique + 1,000 canonical inventory - 7 cross-layer overlaps).
+- Correctly joined historical routing rows using both stable source ID and normalized phrase. Conservative status counts: **1,937** existing-guide suggestions (content not yet verified), **3,092** new-category candidates for clustering, **634** adjacent-intent reviews, and **3,213** phrases with no prior route. UK: 907 / 1,516 / 180 / 1,928. US: 1,030 / 1,576 / 454 / 1,285.
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_ROUTING_AUDIT_2026-12-16.md` with method, counts, existing route slugs, caveats and next actions.
+- These are routing states, not page-completion states. No phrase is marked content-covered or QA-passed by this baseline. The earlier routing exports cover only 5,677 rows and are not complete for the 8,876 current inventory.
+- Remaining to owner's target: **3,651** unique phrases. Do not report 12,527 as already collected.
+- No page content/catalogue/template/routes, publication state, production/main, Cloudflare, DNS, build, QA or deployment changed.
+- Next: cluster the 3,092 new-category candidates into coherent market-specific page families; resolve adjacent-intent phrases; then route the 3,213 unmapped phrases and audit the 1,937 existing-guide suggestions against actual page content.
