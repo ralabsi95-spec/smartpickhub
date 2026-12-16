@@ -34,7 +34,7 @@ These are use-case matches based on documented specifications, not a lab-tested 
 
 **Compressor models** such as the Arete Two range use a refrigerant circuit. They are worth comparing for normally heated living spaces, bedrooms, flats and utility rooms. Their extraction performance varies with room temperature and humidity. For example, the Arete Two 12L is rated at 5.40L/day at 20°C / 60% RH, while the same manufacturer's page lists 1.97L/day at 10°C / 60% RH.
 
-**Desiccant models** such as the Meaco DD8L Pro and EcoAir DD1 Simple MK3 are designed to operate across a broad temperature range, including colder spaces. Do not assume that they are cheaper to run: compare their wattage at the operating mode you expect to use. The DD8L Pro lists 231W, 437W and 623W at its three fan speeds under 20°C / 60% RH conditions; the EcoAir DD1 Simple MK3 lists 300W in low mode and 580W in high mode.
+**Desiccant models** such as the Meaco DD8L Pro and EcoAir DD1 Simple MK3 are designed to operate across a broad temperature range, including colder spaces. Do not assume that they are cheaper to run: compare their wattage at the operating mode you expect to use. The DD8L Pro manual lists 231W, 437W and 623W across its three fan speeds. It states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after switching the unit off, the fan runs for a 15-minute cooling period. EcoAir DD1 Simple MK3 lists 300W in low mode and 580W in high mode.
 
 For an unheated garage, cellar or cold spare room, check the manufacturer's operating-temperature range and the extraction figures at a temperature close to the room's real conditions.
 
@@ -78,7 +78,7 @@ The DD8L Pro is a desiccant dehumidifier with a 2L tank, three fan speeds, laund
 
 **Check before buying:** the high fan speed draws substantially more power. Noise is listed as 40 / 47 / 50 dB, so it may not be the quietest choice for a bedroom at higher settings.
 
-Manufacturer source: https://www.meaco.co.uk/product/dd8l-pro/
+Manufacturer sources: https://meaco.co.uk/product/dd8l-pro/ and https://meaco.co.uk/wp-content/uploads/2026/05/DD8L-Pro.pdf
 
 ### 5. EcoAir DD1 Simple MK3 — straightforward desiccant controls
 
