@@ -140,3 +140,14 @@ A read-back of the existing dated readiness reports found an important editorial
 - No catalogue/product/content/publication, production/main, research branch or site settings changed.
 
 **Active draft queue after documented editorial holds:** 8 guides; 4 drafts held (travel backpacks, cabin luggage, sewing machines, garment steamers). Remaining active candidates: electric shavers, car battery chargers, tyre inflators, dehumidifiers, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a work queue count, not publication approval.
+
+
+## 12. Electric Shavers editorial and marketplace gate (16 December 2026)
+- Added `research/ELECTRIC_SHAVERS_UK_SERP_READINESS_2026-12-16.md` at commit `97f0ca9dd1750aabd21b24d205620ef2c1391d56`.
+- Current UK competition is direct: Which? (7 Oct 2026) reports tests of 38 shavers and explicitly lists Braun Series 5 52 generation, Series 7 72 generation and Series 9 Pro+ 9610s; The Independent features Braun 72-G7200cc and Series 9 Pro+ variants; a current UK comparison also lists the exact Series 5, Series 9 9610S and Philips i9000 X9000/30 families.
+- **HOLD** the broad electric-shaver guide; preserve Draft state until a distinct underserved query is validated.
+- Exact Amazon UK searches did not surface verified detail pages for all four exact candidate variants; no ASIN/direct URL added. Existing search phrases remain search phrases.
+- Previously completed replacement-head compatibility research was preserved, not repeated.
+- No catalogue/product/content/publication, production/main, research branch or site settings changed.
+
+**Active completion queue correction:** 6 candidates remain (car battery chargers, tyre inflators, heated clothes airers, water flossers, portable air conditioners, food dehydrators). Six drafts are currently held from release consideration: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers and electric shavers. Reconcile each dated evidence note before resuming. This is a work queue, not approval to publish.
