@@ -773,3 +773,15 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - All **8,876** phrases remain `NOT_CONTENT_VERIFIED`. No phrase has been counted as included in page copy, QA-passed or publishable.
 - Overlay refinement commit: `6774868f5d9dd2f2b0339a6d43391ab8a3b7bfae`; reconciliation report correction: `6646b880fecbd1dd3dec61f5c5f98a2cc191a582`.
 - **Next:** verify the 1,017 candidate phrases against actual guide text and product details, then resolve the 267 route-review and 653 new-family rows. Keep the 12 drafts and all release blockers open.
+
+
+## 16 December 2026 — Dehumidifiers UK draft expanded for 140 buyer-intent phrases
+
+- Expanded the existing UK Dehumidifiers draft with two decision sections: room/moisture-source suitability and exact-model controls, filters and replacement parts.
+- Updated guide date to 16 December 2026; preserved all five product records and kept the guide in Draft status.
+- Routed **140 unique UK phrases** into six existing/new decision sections: controls/parts 48; room/moisture source 37; tank/hose/filters/noise 24; compressor/desiccant 13; capacity/test conditions 12; running costs 6.
+- Updated the 8,876-row overlay with `DRAFT_CONTENT_INTEGRATED_PENDING_QA` for those 140 phrases. No phrase is marked QA-passed or published.
+- Created `docs/DEHUMIDIFIERS_UK_PHRASE_INTEGRATION_2026-12-16.md`. Read-back checks confirmed valid JSON, six sections, five products, Draft status and 140 correctly routed rows.
+- Commits: `7dfe0c3ccacba86327e09c6b33a3d7e574dcd312` (guide), `2c653c6cfdd0a4becfd035ae2fdfef2c83af3218` (overlay), `487ea22ef030e882a6e219af9e19c0d9397af12a` (note).
+- No build/tests, publication, production, Cloudflare, DNS, Search Console, Amazon account or domain actions occurred.
+- **Next:** complete exact Amazon UK destination and query-specific SERP checks for Dehumidifiers, then targeted technical QA; proceed to the next draft without repeating manufacturer research already recorded.
