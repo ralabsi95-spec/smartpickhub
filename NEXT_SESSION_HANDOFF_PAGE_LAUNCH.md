@@ -1037,3 +1037,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Seven drafts now held from the release candidate: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers and car battery chargers. Five active candidates remain: tyre inflators, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a completion queue, not publication approval.
 - No catalogue/product content, publication status, main/production, research branch, build, tests, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain settings changed.
 - Re-read catalogue JSON successfully; car battery charger remains Draft. Continue with the next active candidate after checking the latest source notes. Re-fetch branch state before every write.
+
+
+## 16 December 2026 — Portable Tyre Inflators SERP and marketplace gate
+- Re-read the current catalogue record and `docs/TYRE_INFLATOR_EXTERNAL_EVIDENCE_2026-12-16.md`; preserved the completed official model/manual research and did not repeat it.
+- Current UK results show strong direct overlap: Which? (2 Dec 2026) has a hands-on tyre-inflator test including Halfords Rapid Digital; Prepared Britain (updated 15 Dec 2026) compares 17 inflators; The City Bits (23 Oct 2026) directly compares Ring RTI130 and RTC4000 with manufacturer specifications. The broad guide is not differentiated enough. **HOLD** it from the release candidate; preserve Draft status.
+- Exact Amazon UK product-detail searches for RTC1600, RTC4000, RTI130 and Halfords SKU 514374 did not surface verified Amazon pages. A third-party catalogue result associates B0FNX191Y1 with RTC1600 but is not sufficient to establish an exact Amazon product destination; do not use it as an ASIN/direct URL.
+- Evidence report: `docs/TYRE_INFLATORS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md`, commit `75d758546fddbb33a3818b20d8052d74e3e12bd2`.
+- Eight drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers and tyre inflators. Four active candidates remain: heated clothes airers, water flossers, portable air conditioners and food dehydrators. These are workflow classifications only; all 12 catalogue drafts remain Draft.
+- No catalogue/product records, publication status, production/main, research branch, build, CI, browser QA, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
+- Next: review the four remaining active candidates' existing evidence before selecting one; keep held guides out of release unless a distinct query-level opportunity is established.
