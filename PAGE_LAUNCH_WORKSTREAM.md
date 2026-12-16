@@ -869,3 +869,7 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Not run: Astro check/build, smoke, accessibility, image audit, rendered desktop/mobile QA, distribution validation or live preview. No guide publication state changed.
 - No research-branch, `main`, production, Cloudflare, DNS, Amazon Associates settings, PR, merge or deployment changes.
 - **Next:** complete Water Flossers marketplace destination/affiliate URL checks and then run the safe isolated technical QA sequence after inspecting build side effects. Keep the guide Draft pending owner approval.
+
+- Follow-up affiliate-source check: `src/config/affiliate.ts` uses the correct UK tag `smartpickhubu-21`; all four Water Flossers IDs are search phrases, so the helper builds Amazon UK `/s?k=` search URLs, not direct ASIN links. This was verified from source code only; Amazon result pages could not be opened for live relevance verification.
+- Build safety: `npm run build` runs `prebuild` validation, image audit and image generation; the generator overwrites Pinterest PNG/WebP cover assets for all guides. `postbuild` writes social snippets and a deployment marker in `dist` and runs distribution validation. Do not run a full build until the image-generation side effects and isolated runtime are explicitly prepared. No runtime QA was run here.
+- Latest page branch head before this note: `0f920b119660d0937c3128ae587390b64f6abe61`. Research branch: `e486e19ac04f4f64c9102c1ee8803f113a1d6d37`. Main: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
