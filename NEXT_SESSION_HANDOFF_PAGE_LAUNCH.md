@@ -979,3 +979,11 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Confirmed the official Ring manuals/pages and Halfords SKU 514374 page; no unsupported current draw, hose length, price, rating, stock or direct Amazon destination was added.
 - The tyre-inflator guide remains Draft. Exact Amazon UK listing checks, query-specific SERP review, final editorial approval and full release QA remain open.
 - No production/main, publication status, Cloudflare, DNS, deployment, PR/merge or .com action occurred.
+
+
+## 16 December 2026 — editorial scope clarification for travel drafts
+- Re-read `research/TRAVEL_BACKPACKS_UK_DRAFT_READINESS_2026-12-01.md` and `research/CABIN_LUGGAGE_UK_DRAFT_READINESS_2026-12-01.md` on the page branch (read-only). Both explicitly recommend **HOLD** for the broad standalone page due to strong existing UK SERP coverage; the current manufacturer-spec comparisons alone do not differentiate sufficiently.
+- The existing product evidence already records official dimensions/weights for CabinZero, Osprey Farpoint 40, Thule Landmark 40L and Patagonia Black Hole Mini MLC 30L. Do not repeat those manufacturer checks.
+- Keep both catalogue records Draft and out of the release candidate unless query-level evidence validates a narrower underserved task. This does not authorize deletion or catalogue-status changes.
+- Updated `COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md` in commit `90f34d995cd134cf546d65f097adff4cbc3d4cf1`: 12 drafts remain in the catalogue, but 10 are active page-completion candidates; 2 are editorially held.
+- No guide/product data, publication state, research branch, production/main, deployment or site settings changed in this clarification.
