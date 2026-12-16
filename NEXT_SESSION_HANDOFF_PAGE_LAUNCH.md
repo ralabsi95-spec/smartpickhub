@@ -1166,3 +1166,15 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - No ASINs, prices, ratings, stock claims, product records, affiliate code, guide copy, publication status or production settings were changed. No direct Amazon links were added.
 - Current code/tree observations: no generated cover files are committed under `public/images/`; the existing prebuild generator creates them locally. The latest Page Launch HEAD has no attached push workflow run or combined status reported by GitHub. This is not a pass/fail QA result. Full build and browser QA remain unrun on the current release candidate.
 - Immediate next action: continue the UK marketplace relevance audit across the remaining products in the 25 approved guides, prioritising region-sensitive products/bundles and any exact SKU ambiguity; preserve search-link labels until each exact destination is proven.
+
+
+## 16 December 2026 — remaining approved-catalogue Amazon UK search pass
+- Re-read the current branch handoff and catalogue before continuing. Baseline remains 25 approved guides / 100 products and 12 Draft guides excluded.
+- Ran additional exact-model Amazon UK discovery searches across the remaining product families. Strong candidate pages surfaced for Ring Battery Video Doorbell 2K Plus (ASIN B0F6436L5P), eero Pro 7 (B0CS4HXNDW; result is a 3-pack page with selectable 1-unit/2-pack variants), UGREEN Nexode 100W SKU 40749 (B091N7FVDL; metadata is partially inconsistent), Crucial X10 Pro 2TB (B0CCYKY4T4), Shark IZ400UK/IZ400UKT (B0B42KZTH2), and Roborock Qrevo Curv 2 Pro (B0FFGQ7L2T).
+- Preserve variant caveats: Ring doorbell-only vs bundles; eero pack size; UGREEN 40749 metadata discrepancy; Shark UK IZ400UKT vs US IZ862H; Roborock Curv 2 Pro vs US catalogue CurvX. Do not automatically treat these as direct-link approvals.
+- Other searches surfaced accessories instead of products or no sufficiently reliable Amazon UK product-detail page in the available result set. That is not proof of unavailability.
+- Reconfirmed regional identity risks in air fryers, vacuums, drills, espresso machines, Brother printers, Levoit purifiers, routers, chargers, iPads, dash cams and projectors. UK and US SKUs must remain distinct.
+- Created `docs/AMAZON_UK_DESTINATION_AUDIT_2026-12-16.md` with findings, exact result URLs, caveats and next actions. Commit: 4ba2c4176d018d7778ddd47984d9844725f7e6c9.
+- No catalogue/ASIN/link/product data, affiliate helper, guide text, prices, ratings, stock claims, publication status, production branch or external setting changed. Search destinations remain labelled as search links.
+- This is still a discovery pass, not a completed manual audit of all 100 products, and no build/QA/deployment was run.
+- Next: continue SKU-specific verification for the regional/bundle-risk items, then produce a per-product 100-row disposition before changing any destination links.
