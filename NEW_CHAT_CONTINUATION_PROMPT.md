@@ -738,3 +738,15 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No candidate dispositions, source/canonical inventory, Amazon/ASIN, page, production/main, Cloudflare, DNS, noindex, CI, PR, merge or deployment changes.
 - Verified phrase inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. No recount.
 - Next gate: verifiable same-location, same-device Google organic result captures for the 22 KEEP candidates and their nearest representatives; then complete all 260 SERP dispositions, then Amazon UK/US product-fit and exact ASIN validation. No new 200-candidate batch before those gates close.
+
+
+## Research handoff update — 16 December 2026 (UK-PF-017 product-fit evidence pass 25)
+
+- User declined TinyFish wallet top-up and directed continuation using the prior public-research workflow. TinyFish was not retried.
+- Added `research/UK-PF-017_TRUCK_CAB_PORTABLE_FRIDGE_PRODUCT_FIT_PASS_2026-12-16_25.md` (report commit `382cda4cd1f9253bad5e59d9f1c6462dad77e37a`).
+- Directional evidence confirms a distinct truck-cab refrigeration use case, but separates portable in-cab compressor fridges from built-in/sleeper-cab/OEM units. UK-facing BougeRV material and ICECO catalogue evidence were reviewed; SnoMaster catalogue has an explicit between/behind-seat truck-driver design but its hosting source does not establish UK availability. US specialist TruckFridge evidence shows a more developed dedicated truck-fridge market.
+- Model naming on the BougeRV UK page is inconsistent (CRPRO20/CRPRO21); no product record should be created from this evidence without verification.
+- Evidence is public manufacturer/dealer/product-category research only. It is **not** Google organic SERP evidence, not UK Amazon ASIN validation, and not sufficient to close the candidate gate. UK-PF-017 remains provisional; no `final_serp_qa` status changed.
+- No phrase/canonical inventory, candidate disposition, Amazon/ASIN, page, production/`main`, Cloudflare, DNS, `noindex`, CI/CD, PR, merge or deployment changes.
+- Inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**; no recount.
+- Next: continue directional product-fit research on the nearest UK representative product classes and dimensions, without adding product records or pages; preserve PENDING until the required Google same-surface and full product-fit gates are met.
