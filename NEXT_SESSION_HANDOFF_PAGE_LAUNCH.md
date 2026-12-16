@@ -1111,3 +1111,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - No site source, navigation, sitemap, robots, metadata, Cloudflare, DNS, deployment, publication status, build or CI changed.
 - All 12 catalogue drafts are held pending a distinct query-level opportunity; retain Draft state. Existing approved baseline remains 25 guides / 100 products.
 - Next: obtain only the owner facts listed in the new document; meanwhile complete read-only audit of internal links, generated cover images and product-image provenance. Do not expose draft preview URLs publicly.
+
+## 16 December 2026 — Site shell, support routes and image pipeline inspection
+- Read package.json, shared Layout.astro, home/about/how-we-research/affiliate-disclosure pages, robots and sitemap route handlers, image audit and Pinterest image generator.
+- Shared nav currently has Home, About, Buying Guides, How We Research, RSS and Affiliate Disclosure. Footer has affiliate copy only. Contact, Privacy and Terms routes and links are absent; do not invent them.
+- Image provenance audit requires source URL/page, alt, licence, attribution, rights basis, review status and verification date before an image is approved. The Pinterest generator creates original typographic/shape editorial covers (PNG 1000×1500 and WebP 720×1080); no product photography or third-party stock is used by that generator. It overwrites generated covers on build, so run build only in an isolated checkout after reviewing side effects.
+- Layout and robots handlers are environment-dependent: preview should render noindex/nofollow and Disallow all; production enables indexing. Sitemap filters production routes to published + editorially approved guides. These are source-level rules only; full built-output/live verification remains outstanding.
+- No source files, navigation, image records, catalogue, publication status, build, tests, CI, deployment or production settings changed.
+- Owner facts needed for Contact/Privacy/Terms: public contact email; exact operator/legal entity and jurisdiction; analytics/cookie/consent services actually used; hosting/logging and data-handling facts; any contact form or third-party service use. Ask for facts, do not fabricate them.
+- Next: collect owner-confirmed support-page facts, then prepare those pages and navigation/footer links on this branch. After content scope and legal facts are frozen, run the complete isolated release QA; do not publish drafts or deploy before all gates pass.
