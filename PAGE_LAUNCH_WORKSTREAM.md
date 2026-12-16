@@ -828,3 +828,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Created `docs/PORTABLE_AIR_CONDITIONERS_UK_PHRASE_INTEGRATION_2026-12-16.md`; read-back verified seven decision sections, four products and Draft status.
 - Updated overlay totals: 355 draft integrations pending QA; 80 US market decisions; 15 separate UK product-type reviews; 1,017 existing-guide audits; 653 new-family candidates; 256 route reviews; 2,813 new-category reviews; 3,053 unmapped-family reviews; 634 provisional adjacent recommendations. Total 8,876.
 - **Next:** verify exact UK SKU/variant, voltage/plug, window-kit and retailer/Amazon destinations for the four products, then targeted QA. Keep the 15 UK architecture phrases and 50 US phrases separate.
+
+
+## 16 December 2026 — Heated Clothes Airers UK phrase integration
+
+- Expanded the existing UK draft with garment/rack-layout/load-limit guidance and exact-model covers, wheels, cables and replacement control parts.
+- Updated `updatedAt` to 16 December; preserved four products and Draft status; mirrored content in the Markdown draft.
+- Integrated **40 UK phrases** into draft sections pending QA: rails vs pod 14; garment/layout/load 9; parts/accessories 7; running costs 5; safety/ventilation 3; footprint 2.
+- Created `docs/HEATED_CLOTHES_AIRERS_UK_PHRASE_INTEGRATION_2026-12-16.md`; read-back confirms six decision sections, four products and all 40 rows in pending-QA status.
+- Commits: `d3ae0fa51daf5721aa1e7d6c9010e6f04aabe12e` (data), `70b1998877095237c5d5a6c050dfe564a2f5975e` (Markdown), `1a1139f775c4448cbd008d71a198c430f017678c` (overlay), `068e4632883288f206f1cfce54c7f7ed357e0b07` (note).
+- Overlay totals: **395** draft integrations pending QA; **80** US market decisions; **15** UK product-type reviews; **1,017** existing-guide audits; **653** new-family candidates; **256** route reviews; **2,773** new-category reviews; **3,053** unmapped-family reviews; **634** adjacent recommendations. Total 8,876.
+- **Next:** verify exact UK retailer/Amazon destinations and accessory compatibility for the four products, then targeted QA; proceed to the next draft without repeating completed research.
