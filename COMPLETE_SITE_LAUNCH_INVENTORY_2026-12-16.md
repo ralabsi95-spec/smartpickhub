@@ -201,3 +201,13 @@ A read-back of the existing dated readiness reports found an important editorial
 - Current UK SERPs are strong: Which? 45 tested air conditioners, Guardian/Good Housekeeping tested guides and direct Meaco model overlap from AirconCompared. **HOLD** broad page; preserve Draft.
 - Eleven of 12 catalogue drafts are now held from release consideration; food dehydrators is the sole active candidate. No publication status changed.
 - No product/catalogue content, production/main, research branch, build, CI or deployment changed.
+
+## 18. Food Dehydrators editorial and marketplace gate (16 December 2026)
+- Re-read the existing catalogue record and full content draft before research; preserved all four existing products and 15 December manufacturer/distributor specification work. No catalogue or product content changed.
+- Current UK SERPs show strong direct overlap: Biersal (7 Dec) compares Klarstein Fruit Jerky Plus 6 and Excalibur 4926T using rear-fan vs stackable framing; Danbury & Lovejoy covers Cooks Professional 9-Tray, Andrew James 6-Tray and Excalibur; Prepared Britain (16 Dec) features Andrew James 6-tray; Testix covers Cooks Professional 9-Tier. The generic comparison is not sufficiently differentiated. HOLD the broad guide.
+- Exact Amazon UK product-detail identity/ASINs were not verified for Klarstein 10031935, Cooks Professional K208, Andrew James 6-tray or Excalibur 4926T 230V UK. Keep marketplace search phrases; do not invent direct links or ASINs.
+- Preserve safety caveat: dehydrator maximum temperature alone does not validate safe meat/fish/poultry preservation. Do not invent recipes or food-safety time/temperature instructions.
+- Evidence report: docs/FOOD_DEHYDRATORS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md, commit eba21d4cf8a755641db684d8ead9f399ad7de4e3.
+- All 12 existing catalogue drafts have now received an editorial readiness decision; all 12 remain Draft and excluded from the release candidate pending distinct intent/evidence gates. This does not mean the 12 drafts are deleted or the 25 already approved guides should be altered.
+- Next work is no longer another broad draft category by default. Shift to the complete-site readiness blockers: owner facts for Contact/Privacy/Terms, image provenance/licensing/alt text, internal navigation/support-page completeness, and a consolidated release QA plan. Keep all held drafts preserved for possible future narrower query opportunities.
+- No catalogue/product record, publication status, production/main, research branch, build, CI, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain setting changed.
