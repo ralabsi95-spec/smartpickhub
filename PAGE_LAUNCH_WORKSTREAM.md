@@ -796,3 +796,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Updated files: `src/data/products.json`, `content-drafts/dehumidifiers-uk-buying-guide.md`, `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md`.
 - Commits: `7a1f70b2c794560ad5cdafa06f11e1c34f7add86`, `9f6f070b254ecda31120e9e0519c26e56f25deb7`, `65b98cb5cca5836ae954e89c20fcf41b18686b65`, `4c1878631a8c32d8de6f1dc0422a85452787b8ed`.
 - **Next:** query-specific SERP/intent decision and review the Amazon UK search-link helper/tag; keep the guide Draft until it has a distinct buyer task and passes QA.
+
+
+## 16 December 2026 — Dehumidifiers query SERP and affiliate-link check
+
+- Query-specific UK SERP sample shows separate competitors for 2-bedroom sizing, flat-specific selection, cold garages, continuous drainage and broad/laundry dehumidifier advice. The 140 phrases span multiple sub-intents; the broad five-product guide has not yet established a unique editorial angle.
+- Decision: keep the guide Draft; do not publish or split into thin pages solely to absorb the phrases. Retain only if the source-led technical comparison can offer distinct value; otherwise hold/narrow.
+- Verified `src/config/affiliate.ts`: UK tag is `smartpickhubu-21`; all five UK identifiers are search phrases and generate Amazon UK `/s?k=` destinations, not direct ASIN links. Code/tag logic is verified; live Amazon result matching is not.
+- Updated `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md` (commit `67e4f6f6ea7d0262c2be577518d8c4fc79f2317d`).
+- **Next:** settle the guide's distinct editorial proposition, then verify live Amazon search results and targeted QA only if retained. Do not promote to Approved/PUBLISHED without evidence and QA.
