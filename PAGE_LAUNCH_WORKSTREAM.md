@@ -839,3 +839,16 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Commits: `d3ae0fa51daf5721aa1e7d6c9010e6f04aabe12e` (data), `70b1998877095237c5d5a6c050dfe564a2f5975e` (Markdown), `1a1139f775c4448cbd008d71a198c430f017678c` (overlay), `068e4632883288f206f1cfce54c7f7ed357e0b07` (note).
 - Overlay totals: **395** draft integrations pending QA; **80** US market decisions; **15** UK product-type reviews; **1,017** existing-guide audits; **653** new-family candidates; **256** route reviews; **2,773** new-category reviews; **3,053** unmapped-family reviews; **634** adjacent recommendations. Total 8,876.
 - **Next:** verify exact UK retailer/Amazon destinations and accessory compatibility for the four products, then targeted QA; proceed to the next draft without repeating completed research.
+
+
+## 16 December 2026 — Water Flossers UK phrase integration and ID collision correction
+
+- Expanded the UK Water Flossers draft with tip/pressure guidance and replacement tank/nozzle, travel, charging and water-resistance guidance.
+- Updated `updatedAt` to 16 December; preserved four products and Draft status; mirrored content in the Markdown draft.
+- Correct phrase source count is **30 UK + 30 US**. Routed 30 UK into the guide pending QA; 30 US remain separate market reviews.
+- Detected and corrected an identifier collision: Domestic Water Filtration source rows reuse `UK-WF-001..096`, overlapping Water Flosser IDs. Rebuilt the overlay from the pre-water-flosser checkpoint and re-applied only by exact source-file path; verification confirms all 96 water-filtration rows remain unmapped and none points to the water-flosser guide.
+- Created `docs/WATER_FLOSSERS_UK_PHRASE_INTEGRATION_2026-12-16.md`. Verified five decision sections, four products, Draft status and 30/30 UK/US split.
+- **Permanent routing rule:** use `source_file + market + phrase_id` and exact phrase checks; never join on `phrase_id` alone.
+- Commits: `080aa08a65c39fd6211e3513e4eacd46a0c31a3e` (data), `3074f857a1c4c0e8351879e011346da438f82bef` (Markdown), `2f708d09a9a0445206a5c0ecf022e1ce0a8f15ed` (corrected overlay), `6314bc319405ee9107cbe0bc6d7ec6cc96cc40f1` (note).
+- Overlay totals: **425** draft integrations pending QA; **110** US market decisions; **15** separate UK product-type reviews; **1,017** existing-guide audits; **653** new-family candidates; **256** route reviews; **2,773** new-category reviews; **2,993** unmapped-family reviews; **634** provisional adjacent recommendations. Total 8,876.
+- **Next:** verify UK model/bundle, tip/reservoir compatibility and retailer/Amazon destinations for Water Flossers, then targeted QA. Keep US phrases separate.
