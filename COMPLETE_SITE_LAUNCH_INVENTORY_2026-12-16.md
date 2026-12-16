@@ -185,3 +185,11 @@ A read-back of the existing dated readiness reports found an important editorial
 - Existing manufacturer/model research retained. Current UK SERPs include exact overlapping models and formats across Ideal Home, Good Housekeeping, The Independent, Which?, HotWhatHow and Household Edit. **HOLD** the broad generic guide; keep Draft state.
 - Nine of the 12 catalogue drafts are now held from release consideration; three active candidates remain: water flossers, portable air conditioners and food dehydrators. No publication statuses changed.
 - No catalogue/product content, production/main, research branch, build, CI or deployment changed.
+
+
+## 16. Water Flossers editorial and marketplace gate (16 December 2026)
+- Added `docs/WATER_FLOSSERS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md` (commit `831875c9d7f77f2e54b23c112bb9a67e1be12605`).
+- Existing manufacturer research retained. Current UK SERPs include Which? testing 15 models, dentist-reviewed Electric Teeth comparison and Good Housekeeping/Independent/Guardian coverage with overlapping brands/models. **HOLD** broad guide; preserve Draft state.
+- Exact Amazon UK detail pages not verified for four model variants; no ASIN/direct URL added. Dental claims remain outside scope.
+- Ten of 12 catalogue drafts are held from release consideration; two active candidates remain: portable air conditioners and food dehydrators. No publication statuses changed.
+- No product/catalogue content, production/main, research branch, build, CI or deployment changed.
