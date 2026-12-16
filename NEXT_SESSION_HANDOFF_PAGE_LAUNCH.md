@@ -1211,3 +1211,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Remaining to owner's target: **3,651** unique phrases. Do not report 12,527 as already collected.
 - No page content/catalogue/template/routes, publication state, production/main, Cloudflare, DNS, build, QA or deployment changed.
 - Next: cluster the 3,092 new-category candidates into coherent market-specific page families; resolve adjacent-intent phrases; then route the 3,213 unmapped phrases and audit the 1,937 existing-guide suggestions against actual page content.
+
+
+## 16 December 2026 — 3,092 new-category candidates grouped into 67 provisional clusters
+- Created `docs/NEW_CATEGORY_CANDIDATE_CLUSTER_REGISTER_2026-12-16.csv`: 67 market-specific provisional clusters covering all 3,092 unique phrases labelled NEW_CATEGORY_CANDIDATE in the full coverage baseline.
+- Created `docs/NEW_CATEGORY_CLUSTER_ANALYSIS_2026-12-16.md` with the largest families, interpretation and next decisions.
+- Largest families by phrase count include US residential water heaters (347), US sump pumps and backup systems (267), UK washing machines/washer-dryers (250), UK refrigeration appliances (245), UK portable air conditioners (190), and US standby generators (161).
+- Cluster counts are inventory breadth, not search volume or demand. The 67 clusters are not 67 approved pages; compare them against existing guides/drafts and validate distinct buyer tasks, regional facts, product fit and SERPs before deciding guide vs section.
+- No page content, product data, publication state, routes, production/main, Cloudflare, DNS, build, QA or deployment changed.
+- Next: review the largest UK-first families against existing catalogue and drafts, identify page/section merge decisions, then work through adjacent and unmapped phrase groups.
