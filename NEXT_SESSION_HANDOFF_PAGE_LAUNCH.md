@@ -1263,3 +1263,33 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Every row is explicitly marked `PROVISIONAL_NOT_APPROVED`; proposed families are not canonical URL approvals and must be reconciled with existing guides/drafts and SERP/product evidence. The original master register and its coverage statuses were not changed.
 - Verified the committed CSV is readable and contains 636 lines including the header. No source code, catalogue, page content, publication state, main, research branch, build, QA, CI, Cloudflare, DNS or deployment changed.
 - Next: reconcile the 13 proposed families against existing approved guides and drafts, then decide which should be sections, new page families or reasoned non-publication dispositions before modifying canonical routes.
+
+
+## 16 December 2026 — phrase-family reconciliation and complete-site inventory
+
+**Verified starting checkpoint:** `6e27ce3204424d9a237d034eef289c11b37b7f47`.  
+**Documentation commits created in this continuation:**  
+- `5100847ed0b9d496f723a26709d45e7fc2030cac` — phrase-family to catalogue reconciliation.  
+- `0972f66843cdffca57100b646e1fefaaecc75ea6` — complete-site launch inventory.
+
+### Work completed
+- Re-read the current page-launch handoff, workstream status, 37-guide catalogue and 16 December routing registers.
+- Verified catalogue: **37 guides / 146 products**; **25 approved/published guides / 100 products**; **12 drafts / 46 products**.
+- Confirmed 10 existing UK draft-family matches covering 464 phrases. Added the UK Water Flossers (29) and UK Food Dehydrators (30) family routes to the reuse queue. This gives 523 UK phrases with a family-level draft destination; exact section mapping and content validation remain open. The 29 US water-flosser and 30 US food-dehydrator phrases need separate US market decisions.
+- Identified 200 strong approved-guide reuse candidates across Air Fryers (80), Electric Toothbrushes (60) and Robot Vacuum/Mop (60). These are not yet marked content-covered.
+- Recorded category boundaries to prevent false reuse (e.g. indoor air-quality monitors vs air purifiers, UPS vs portable power stations, label printers vs office printers, steam irons vs garment steamers, USB microphones vs webcams).
+- Created `docs/PHRASE_FAMILY_TO_CATALOGUE_RECONCILIATION_2026-12-16.md`.
+- Created `docs/COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md`, covering all 37 guides, 146 products, existing static/utility routes, missing legal/support routes and release dependencies.
+
+### Important verified blockers
+- Current phrase inventory is **8,876 / 12,527**; **3,651** phrases remain uncollected. The 8,876 are not yet fully integrated into actual page sections.
+- `/contact/`, `/privacy/` and `/terms/` routes are absent. Required owner facts are listed in `docs/SITE_SUPPORT_PAGES_OWNER_FACTS_2026-12-16.md`.
+- Preview access restriction, Cloudflare Pages deployment mapping, backup and rollback are not confirmed.
+- Full release QA has not been run on the completed candidate. `npm run build` has prebuild/postbuild side effects and must be run in an isolated checkout.
+- Source review confirms sitemap guide lastmod currently prefers `updatedAt` then `publishedAt`; an older support-page note saying otherwise is stale.
+
+### Non-actions
+No guide content or product record changed in this continuation. No publication status, main/research branch, production site, Cloudflare, DNS, Search Console, Amazon Associates, build, CI, deployment or domain action occurred.
+
+### Exact next action
+Create the row-level coverage overlay for the full 8,876-phrase baseline. Reconcile the 523 UK draft-reuse candidates and 200 approved-guide reuse candidates against actual guide sections first, then correct the 1,937 historical existing-guide suggestions and 634 adjacent-intent recommendations. Keep all routes provisional until phrase-level content is verified. Continue with the remaining family decisions and 12 draft guide completion; do not claim phrase coverage from routing alone.
