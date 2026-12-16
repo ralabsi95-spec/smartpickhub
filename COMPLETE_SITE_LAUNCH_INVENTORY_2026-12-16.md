@@ -179,3 +179,9 @@ A read-back of the existing dated readiness reports found an important editorial
 - Evidence freshness note appended to docs/TYRE_INFLATOR_EXTERNAL_EVIDENCE_2026-12-16.md, commit 4d898fb4ee9d70ad1c28e434f22dd72b951c7bc3.
 - Queue correction superseding section 13's five-active count: eight drafts are now held from release consideration (travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers, tyre inflators). Four active content-completion candidates remain: heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is an editorial work queue, not publication approval.
 - No catalogue/product record, publication status, production/main, research branch, build, CI, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain setting changed.
+
+## 15. Heated Clothes Airers editorial gate (16 December 2026)
+- Added `docs/HEATED_CLOTHES_AIRERS_UK_SERP_GATE_2026-12-16.md` (commit `1e5a49e1fc13fa182b716bf9e77d10f2215765d1`).
+- Existing manufacturer/model research retained. Current UK SERPs include exact overlapping models and formats across Ideal Home, Good Housekeeping, The Independent, Which?, HotWhatHow and Household Edit. **HOLD** the broad generic guide; keep Draft state.
+- Nine of the 12 catalogue drafts are now held from release consideration; three active candidates remain: water flossers, portable air conditioners and food dehydrators. No publication statuses changed.
+- No catalogue/product content, production/main, research branch, build, CI or deployment changed.
