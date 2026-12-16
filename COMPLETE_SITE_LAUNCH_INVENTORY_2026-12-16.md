@@ -160,3 +160,12 @@ A read-back of the existing dated readiness reports found an important editorial
 - No exact Amazon ASIN/direct product destination was newly verified; no marketplace identifiers or claims changed.
 - Current draft inventory: 12 catalogue drafts remain. Seven held from the release candidate (travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers); five active completion candidates remain (tyre inflators, heated clothes airers, water flossers, portable air conditioners, food dehydrators). These counts do not change publication status.
 - No product/catalogue records, publication state, production/main, research branch, build, CI or deployment changed in this review.
+
+
+## 14. Portable Tyre Inflators editorial and marketplace gate (16 December 2026)
+- Added `docs/TYRE_INFLATORS_UK_SERP_MARKETPLACE_GATE_2026-12-16.md` (commit `75d758546fddbb33a3818b20d8052d74e3e12bd2`).
+- Prior exact-model manufacturer/manual work remains valid and was not repeated. Current UK SERPs directly overlap: Which? tested Halfords Rapid Digital; Prepared Britain compares 17 inflators; The City Bits includes Ring RTI130 and RTC4000.
+- **HOLD** broad standalone tyre-inflator guide pending query-level evidence for a genuinely distinct task. Keep Draft state.
+- Exact Amazon UK detail pages were not verified for RTC1600, RTC4000, RTI130 or Halfords 514374. A third-party ASIN association is not enough to create a direct product URL; no ASIN was added.
+- Draft inventory remains 12. Eight are held from release consideration: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers, car battery chargers and tyre inflators. Four active completion candidates remain: heated clothes airers, water flossers, portable air conditioners and food dehydrators. No publication statuses changed.
+- No catalogue/product records, production/main, research branch, build, CI or deployment changed in this review.
