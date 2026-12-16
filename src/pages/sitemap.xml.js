@@ -28,7 +28,7 @@ export function GET({ site }) {
     if (!isPreviewBuild && (guide.publicationStatus !== 'published' || guide.editorialStatus !== 'Approved for publication')) continue;
     catalogue.push({
       path: `/guides/${guide.slug}/`,
-      lastmod: guide.publishedAt || null,
+      lastmod: guide.updatedAt ?? guide.publishedAt ?? null,
     });
   }
 
