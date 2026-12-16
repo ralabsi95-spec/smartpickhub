@@ -1026,3 +1026,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Evidence: `research/ELECTRIC_SHAVERS_UK_SERP_READINESS_2026-12-16.md`, commit `97f0ca9dd1750aabd21b24d205620ef2c1391d56`.
 - Six drafts now held: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers (per prior evidence note), and electric shavers. Six active completion candidates remain: car battery chargers, tyre inflators, heated clothes airers, water flossers, portable air conditioners and food dehydrators. Re-read each current evidence report before next work.
 - No catalogue/publication, production/main, research branch, build, test, deployment or site-setting changes occurred.
+
+
+## 16 December 2026 — Car Battery Chargers UK editorial and source gate
+- Re-read the existing `car-battery-chargers-uk-buying-guide` catalogue record before external checks; retained its three exact product variants and detailed battery-chemistry/safety decision sections.
+- Rechecked CTEK MXS 5.0 POWER KIT UK item 40-698, CTEK CT5 START/STOP UK item 40-106, and Ring RSC906 against current official manufacturer pages/manuals. Preserved the important distinctions: CTEK models are 12V lead-acid (including AGM/EFB), Ring RSC906 has a specific LFP/LiFePO4 mode, and Ring's 110Ah charging maximum is separate from the 160Ah maintenance maximum; its manual lists 12V/110Ah and 6V/50Ah operating limits.
+- Current UK SERPs show strong direct overlap from Parkers' 2026 buying/review guides and several recent comparison pages (including December 2026 pages). The broad three-product comparison is not sufficiently differentiated as currently framed. **HOLD** the broad page pending query-level evidence for a narrower underserved task; keep the catalogue record Draft.
+- Exact Amazon UK detail pages/ASINs were not newly verified. No direct URLs, ASINs, prices, ratings, or live stock claims added. Dated retailer notes remain historical.
+- Evidence report: `docs/CAR_BATTERY_CHARGERS_UK_READINESS_2026-12-16.md`, commit `bc195fe6b9039d57689d2e6813652179e75a45d4`.
+- Seven drafts now held from the release candidate: travel backpacks, cabin luggage, sewing machines, garment steamers, dehumidifiers, electric shavers and car battery chargers. Five active candidates remain: tyre inflators, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a completion queue, not publication approval.
+- No catalogue/product content, publication status, main/production, research branch, build, tests, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain settings changed.
+- Re-read catalogue JSON successfully; car battery charger remains Draft. Continue with the next active candidate after checking the latest source notes. Re-fetch branch state before every write.
