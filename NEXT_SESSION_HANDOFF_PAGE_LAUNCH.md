@@ -1120,3 +1120,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - No source files, navigation, image records, catalogue, publication status, build, tests, CI, deployment or production settings changed.
 - Owner facts needed for Contact/Privacy/Terms: public contact email; exact operator/legal entity and jurisdiction; analytics/cookie/consent services actually used; hosting/logging and data-handling facts; any contact form or third-party service use. Ask for facts, do not fabricate them.
 - Next: collect owner-confirmed support-page facts, then prepare those pages and navigation/footer links on this branch. After content scope and legal facts are frozen, run the complete isolated release QA; do not publish drafts or deploy before all gates pass.
+
+## 16 December 2026 — affiliate destination and image implementation audit
+- Reviewed `src/config/affiliate.ts`, guide template, `scripts/audit-product-images.mjs`, `scripts/generate-pinterest-images.mjs` and parsed current catalogue data.
+- UK Amazon helper tag is `smartpickhubu-21` and domain is `amazon.co.uk`; direct `/dp/{ASIN}` URLs are created only for a valid 10-character ASIN. Other identifiers become Amazon search URLs. Guide UI labels these as "Search Amazon UK/US", marks paid links and applies `rel="sponsored nofollow noopener"`.
+- Catalogue census: 146 products; 146 UK search phrases, zero verified ASINs. US: 134 search phrases, zero ASINs, 12 missing US identifiers. 70 products have identical US/UK search phrases; flag for regional-intent review, not automatic rejection.
+- No product image metadata exists on any of the 146 products; 0 product photos are approved/rendered. Product image template only displays an image explicitly marked approved. The local cover generator creates original 1000×1500 PNG and 720×1080 WebP editorial covers for all guide records during prebuild, but this session did not run the build or verify generated outputs.
+- Image audit requires exact image URL/source/alt/licence/attribution/rights basis/review status/verification date; metadata alone is not legal clearance. Do not add product photos without rights and human approval.
+- Audit report: `docs/RELEASE_ASSET_AFFILIATE_AUDIT_2026-12-16.md`, commit `624e678abd16015bc18803801b6bf7f4ae632c4a`.
+- No product catalogue, affiliate helper, guide template, image metadata, Amazon account, production, build, CI or deployment changed.
+- Next release gates: verify UK search-result relevance for the 25 approved guides; review 70 identical US/UK phrases; run the image audit/build after source freeze and visually inspect all generated covers. Preserve search-link wording unless an exact Amazon UK detail page/ASIN is verified.
