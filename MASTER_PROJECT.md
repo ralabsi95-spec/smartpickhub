@@ -4715,3 +4715,13 @@ The next agent should open the live branch at `research/buyer-intent-1000-batch-
 - No phrase/canonical inventory, candidate disposition, Amazon/ASIN, page, production/`main`, Cloudflare, DNS, `noindex`, CI/CD, PR, merge or deployment changes.
 - Inventory baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**; no recount.
 - Next: continue directional product-fit research on the nearest UK representative product classes and dimensions, without adding product records or pages; preserve PENDING until the required Google same-surface and full product-fit gates are met.
+
+
+## 16 December 2026 — owner changes release priority to current-domain site completion
+
+- The owner explicitly directed that the site pages be completed and released on the existing domain `https://smartpickhub.pages.dev/`, then verified there; only after the current-domain site is confirmed working should a separate .com migration be undertaken.
+- This supersedes any wording in this research handoff that makes completion of the 12,527-phrase inventory, all 260 candidate SERP dispositions, or Google indexing a prerequisite to site release.
+- Research remains useful and may continue in parallel, but is **not the release critical path**. Do not delay page completion or publication waiting for the full research target.
+- Page preparation/publication is owned by the separate page-launch branch `launch/page-pipeline-parallel-20261209`. This research branch must not edit page catalogue/code, merge branches, deploy, or change production. The owner has explicitly authorised the current-domain release; page workstream must complete its own technical/editorial QA and deployment checks first.
+- Current research baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. Do not recount without source changes.
+- No research phrase/canonical inventory, candidate disposition, page, `main`, production, Cloudflare, DNS, or deployment change was made by this note.
