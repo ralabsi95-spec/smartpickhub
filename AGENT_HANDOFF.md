@@ -4725,3 +4725,13 @@ No decision-register, source-census, canonical-inventory, probe-ledger, page, pr
 - Page preparation/publication is owned by the separate page-launch branch `launch/page-pipeline-parallel-20261209`. This research branch must not edit page catalogue/code, merge branches, deploy, or change production. The owner has explicitly authorised the current-domain release; page workstream must complete its own technical/editorial QA and deployment checks first.
 - Current research baseline remains **8,876 / 12,527 (70.85%)**, **3,651 remaining**. Do not recount without source changes.
 - No research phrase/canonical inventory, candidate disposition, page, `main`, production, Cloudflare, DNS, or deployment change was made by this note.
+
+
+## 16 December 2026 — owner decision: full phrase coverage is now a release requirement
+- The owner explicitly changed the site content objective: use the complete **12,527** buyer-intent phrase target, complete the corresponding site content, then launch on the existing `https://smartpickhub.pages.dev/` domain and verify live with the owner. The .com migration follows only after current-domain verification.
+- This supersedes the 16 December note stating that the 12,527 target was not on the release critical path. Latest verified inventory remains **8,876 / 12,527 (70.85%)**, leaving **3,651** candidates; do not report the full target as already collected.
+- Research workstream remains responsible for candidate discovery, evidence, exact normalization, deduplication and provenance only. Page workstream owns the phrase-to-content coverage register and guide/page implementation on `launch/page-pipeline-parallel-20261209`.
+- Existing routing exports are an earlier 5,677-row snapshot and must be reused, extended and reconciled; do not repeat completed mapping/evidence work. One phrase does not equal one page or one product. Every phrase must be accounted for in a relevant page/section or a documented reasoned disposition. Keep UK and US facts/models/marketplaces distinct.
+- Do not edit page code/catalogue or publish from this research branch; do not merge/deploy or touch `main`, Cloudflare, DNS or production. TinyFish remains prohibited.
+- Full decision detail: `research/OWNER_DECISION_FULL_BUYER_INTENT_COVERAGE_2026-12-16.md`.
+- Next: continue toward the remaining 3,651 unique candidates, preserving all closed batches and QA decisions; hand off each completed inventory snapshot for page coverage integration.
