@@ -19,10 +19,10 @@ This guide compares manufacturer-published details. It does not claim hands-on t
 ## Quick comparison
 | Model | Format | Published differentiator |
 |---|---|---|
-| Waterpik Ultra Professional WP-660UK | Countertop | 10 pressure settings, two modes and 90+ seconds reservoir use listed for the UK configuration |
-| Waterpik Cordless Advanced | Cordless | Rechargeable handheld design, three pressure settings and travel accessories on the listed package |
-| Philips Sonicare Cordless Power Flosser 3000 HX3826/31 | Cordless | 250ml tank, two modes, three pressure settings and 15-second pacing |
-| Panasonic Series 800 EW-DJ86 | Cordless | 200ml tank, five pressure levels, IPX7 and USB-C charging; UK page currently marks it unavailable |
+| Waterpik Ultra Professional WP-660UK | Countertop | Exact Currys listing: 10 speeds, two modes, 90+ seconds, two-pin UK plug and seven tips; listing out of stock at check |
+| Waterpik Cordless Advanced WP-560UK | Cordless | Three pressure settings, four tips, 45-second reservoir and magnetic USB-A charging; official UK page out of stock at check |
+| Philips Sonicare Cordless Power Flosser 3000 HX3826/31 | Cordless | 250ml tank, two modes, three pressure settings, IPX7 and F1/F3 tips |
+| Panasonic Series 800 EW-DJ86-K511 | Cordless | 200ml tank, five pressure levels, IPX7 and USB-C; official product page and store catalogue show conflicting availability |
 
 This is a comparison by design and published specifications, not a ranked test.
 
@@ -34,28 +34,30 @@ Choose cordless for portability and compact storage. Choose countertop when a la
 ## Product comparisons
 
 ### Waterpik Ultra Professional WP-660UK Countertop Water Flosser
-A home bathroom option where a larger reservoir and adjustable settings are priorities. Waterpik's official Ultra Professional page lists 10 pressure settings, two modes, a one-minute timer/pacer and more than 90 seconds of reservoir use. A UK retailer's WP-660UK listing identifies a two-pin UK shaver-socket plug and a two-year guarantee.
+A home bathroom option where a larger reservoir and adjustable settings are priorities. Waterpik's official Ultra Professional page lists 10 pressure settings, two modes, a one-minute timer/pacer and more than 90 seconds of reservoir use. Currys Business identifies the exact WP-660UK as part PIKWP660 / EAN 073950188654, with seven included tips, a two-pin UK shaver-socket plug, 90+ seconds of reservoir use and a two-year guarantee. Its listing was marked out of stock on 16 December 2026. Waterpik's current UK Ultra Professional White page is SKU 509752 and is not explicitly identified as WP-660UK; it shows a conflicting tip count (five in the headline, four in the box list), so do not use it to infer the WP-660UK bundle.
 
 **Consider it if:** you want a countertop format and prefer a larger tank over a compact travel design.
 
-**Check before buying:** countertop footprint, suitable socket location and the exact retailer bundle. Retailer listings differ on tip count; confirm which specialist tips are included with the WP-660UK package.
+**Check before buying:** countertop footprint, suitable socket location and the exact retailer bundle. Confirm the exact seller bundle. The Currys WP-660UK listing states seven tips, whereas Waterpik's current 509752 page is a separate SKU and internally conflicts on tip count. The exact Currys listing was out of stock at the dated check.
 
 Official sources:
 - https://www.waterpik.co.uk/products/ultra-professional-white-copy
 - https://business.currys.co.uk/catalogue/domestic-appliances/health-wellbeing/electric-toothbrush/waterpik-ultra-professional-wp-660uk-water-flosser-white/N562834W
 
-### Waterpik Cordless Advanced Water Flosser
-The Cordless Advanced is a rechargeable handheld format. Waterpik lists three pressure settings, a 45-second reservoir capacity, a rotating tip and a rechargeable lithium-ion battery. The official page describes a magnetic USB charging puck; the USB power adapter is not included.
+### Waterpik Cordless Advanced WP-560UK Water Flosser
+The UK Cordless Advanced page (SKU 508671) lists three pressure settings, four tips, a 45-second reservoir, rechargeable battery and magnetic USB-A charging puck. The USB power adapter is not included. Waterpik's UK page was marked out of stock on 16 December 2026. The WP-560UK-series quick-start guide specifies a four-hour initial charge and 100–240V, 50/60Hz input; confirm the exact colour suffix and package before ordering.
 
 **Consider it if:** bathroom storage and portability matter more than a large reservoir.
 
-**Check before buying:** the exact generation, included tips, charging accessories and regional bundle. Do not assume accessories from an older Cordless Advanced model fit a newer version.
+**Check before buying:** the exact generation, included tips, charging accessories and regional bundle. Do not assume accessories from another Cordless Advanced model fit this variant.
 
-Official source:
+Official sources:
 - https://www.waterpik.co.uk/products/white-cordless-advanced
+- https://www.waterpik.co.uk/blogs/instructions-and-manuals
+- https://m.media-amazon.com/images/I/A1GAiZfD7sL.pdf
 
 ### Philips Sonicare Cordless Power Flosser 3000 HX3826/31
-Philips UK lists a 250ml tank, Clean and Deep Clean modes, three pressure settings, IPX7 water resistance and a 15-second QuadPacer. The listed package includes F1 standard and F3 Quad Stream nozzles, a travel pouch and USB charging cable.
+Philips UK lists a 250ml tank, Clean and Deep Clean modes, three pressure settings, IPX7 water resistance and a 15-second QuadPacer. The UK shop package lists F1 standard and F3 Quad Stream nozzles, a travel pouch, USB-A charging cable and USB wall adapter. Philips identifies F1/F2/F3 as the compatible tip family and lists F1 replacement two-pack HX3042/00. Availability messages on the Philips shop page conflicted during the 16 December 2026 check, so no stock claim is made.
 
 **Consider it if:** you want a cordless model with a larger handheld tank and guided pacing.
 
@@ -65,14 +67,15 @@ Official source:
 - https://www.philips.co.uk/p-p/HX3826_31/cordless-power-flosser-3000-oral-irrigator
 
 ### Panasonic Series 800 Ultrasonic Water Flosser EW-DJ86
-Panasonic UK lists a 200ml tank, five pressure levels, IPX7 water resistance and USB-C charging. The manufacturer says the tank provides approximately 60 seconds of use at pressure level five and lists an ultrasonic nozzle plus an orthodontic nozzle.
+Panasonic UK lists a 200ml tank, five pressure levels, IPX7 water resistance, USB-C charging in about one hour and 100–240V input. The manufacturer says the tank provides approximately 60 seconds of use at pressure level five and lists an ultrasonic nozzle plus an orthodontic nozzle. The exact UK suffix is EW-DJ86-K511.
 
 **Consider it if:** you are comparing a compact cordless model with multiple pressure levels and USB-C charging.
 
-**Check before buying:** Panasonic's UK product page currently marks EW-DJ86 unavailable. Treat the specifications as model information, not evidence of current UK stock; confirm the exact regional version and retailer availability.
+**Check before buying:** Panasonic's main UK product page displayed EW-DJ86 as unavailable on 16 December 2026, while the official Panasonic UK Store catalogue listed the exact EW-DJ86-K511 with an Add to Cart option. Availability is therefore conflicting/volatile; confirm the exact suffix and checkout status.
 
 Official source:
 - https://www.panasonic.com/uk/consumer/personal-health-care/oral-care/ew-dj86.html
+- https://store.eu.panasonic.com/uk/ew-dj86-k511
 
 ## What to check before buying
 - **Reservoir capacity:** compare the tank size and the manufacturer's stated runtime at a specified pressure level. Capacity alone does not prove cleaning performance.
