@@ -1311,3 +1311,16 @@ Create the row-level coverage overlay for the full 8,876-phrase baseline. Reconc
 
 ### Next action
 Begin exact phrase-to-section checks on the **1,051** existing-guide candidates, starting with high-confidence aligned families and the known mixed-route corrections. For every phrase, record the actual guide section/FAQ/comparison or a corrected family route. Do not promote any row to content-covered without inspecting the actual guide content and confirming it answers the phrase's buyer task.
+
+
+## 16 December 2026 — refined route checks against actual guide scope
+
+- Inspected the guide template `src/pages/guides/[slug].astro`: actual page sections are Quick comparison, What to check before you buy, optional decision sections, and Product details. This gives the row-level overlay concrete section targets without falsely assuming a separate custom section exists.
+- Refined the 1,937 existing-guide suggestions with phrase-level product-category checks and populated proposed section labels for all **1,017** rows still considered section-audit candidates.
+- Current triage: **1,017** existing-guide section audits; **653** new-family candidates; **267** route reviews; plus 3,092 new-category family reviews, 3,213 unmapped-family reviews and 634 provisional adjacent recommendations.
+- Corrected keyword edge cases, including Microsoft Teams webcam phrases (not microphone queries), monitor light bars, UPS for camera/NAS systems, Ethernet switches, coffee grinders, and accessories mentioned alongside docking stations.
+- All **8,876** rows remain `NOT_CONTENT_VERIFIED`; no phrase is considered used or complete until actual page copy/product details are checked against its buyer task.
+- Latest overlay refinement commit: `6774868f5d9dd2f2b0339a6d43391ab8a3b7bfae`. Reconciliation report count correction commit: `6646b880fecbd1dd3dec61f5c5f98a2cc191a582`.
+
+### Next action
+Inspect the actual rendered/source content for the 1,017 remaining approved-guide candidates, validate each against the exact product task and current guide fields, and record only defensible phrase-to-section matches. Resolve the 267 route-review rows and 653 new-family candidates before treating the historical route suggestions as usable.
