@@ -1435,3 +1435,26 @@ Complete exact UK SKU/variant, electrical, window-kit and retailer/Amazon destin
 
 ### Next action
 Complete exact UK retailer/Amazon destination checks for the Heated Clothes Airers products and verify accessory bundles/compatibility; then targeted QA. Continue with the next draft family using its existing research, without repeating source checks already closed.
+
+
+## 16 December 2026 — Water Flossers UK: 30 UK phrases integrated; US separated
+
+- Expanded `water-flossers-uk-buying-guide` with two decision sections: tip/pressure choice with non-clinical cautions; exact replacement tank/nozzle, travel, charging and water-resistance checks.
+- Updated `updatedAt=2026-12-16`; preserved four product records and Draft status; mirrored content in `content-drafts/water-flossers-uk-buying-guide.md`.
+- Correct source inventory is **30 UK + 30 US** water-flosser phrases (not 29 each). Routed all 30 UK phrases into the draft with `DRAFT_CONTENT_INTEGRATED_PENDING_QA`; all 30 US phrases remain `US_MARKET_GUIDE_REVIEW_REQUIRED`.
+- **Critical identifier collision:** the separate Domestic Water Filtration research source also uses phrase IDs `UK-WF-001` through `UK-WF-096`. The first attempted update matched IDs only and temporarily misrouted 96 water-filtration phrases. This was corrected by restoring the prior full overlay and reapplying only rows joined by exact `source_file` path. Read-back verification confirms all **96** `UK_DOMESTIC_WATER_FILTRATION` rows remain `UNMAPPED_FAMILY_REVIEW_REQUIRED`, with no route to Water Flossers.
+- Created `docs/WATER_FLOSSERS_UK_PHRASE_INTEGRATION_2026-12-16.md`; read-back verifies five decision sections, four products, Draft status, 30 UK integrated, 30 US separate, 96 water-filtration rows preserved.
+- Commits: data `080aa08a65c39fd6211e3513e4eacd46a0c31a3e`; Markdown `3074f857a1c4c0e8351879e011346da438f82bef`; corrected overlay `2f708d09a9a0445206a5c0ecf022e1ce0a8f15ed`; note `6314bc319405ee9107cbe0bc6d7ec6cc96cc40f1`.
+- **Rule for all future overlays:** never join phrase rows on `phrase_id` alone. Use `source_file + market + phrase_id` (and verify the exact phrase) because different research files reuse ID sequences.
+
+### Updated full overlay status (8,876 rows)
+
+- **425** UK draft integrations pending QA.
+- **110** US market decisions.
+- **15** UK separate product-type reviews.
+- **1,017** existing-guide section audits; **653** new-family candidates; **256** route reviews.
+- **2,773** new-category family reviews; **2,993** unmapped-family reviews; **634** provisional adjacent recommendations.
+- No phrase is marked QA-passed or published.
+
+### Next action
+Complete exact UK model/bundle, nozzle and replacement-reservoir checks for Water Flossers, verify retailer/Amazon destinations, then targeted QA. Keep US phrases separate until US product research is completed.
