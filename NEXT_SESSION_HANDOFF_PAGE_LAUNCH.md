@@ -1101,3 +1101,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - All 12 existing draft guides have now received an editorial readiness decision. All 12 remain Draft; none has been deleted or published. Preserve all 25 previously approved guides.
 - Next phase: stop defaulting to new broad draft-category work. Address full-site launch dependencies: collect owner-confirmed facts for Contact/Privacy/Terms; audit image provenance/licensing/alt text; review navigation and support-page completeness; establish safe isolated full-site QA and Cloudflare deployment/rollback evidence. No deployment until full candidate passes.
 - No catalogue/product/publication, production/main, research branch, build, CI, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain changes.
+
+## 16 December 2026 — support-page and site-shell audit
+- Read current `Layout.astro`, home, About, Affiliate Disclosure, How We Research, guides index/detail, `robots.txt.js`, `sitemap.xml.js`, `rss.xml.js` and `astro.config.mjs`.
+- Confirmed existing shared layout has canonical/description/social metadata, preview noindex, and preview notice; nav/footer lack Contact, Privacy and Terms routes. Sitemap explicitly lists only Home, About, Guides, Affiliate Disclosure and How We Research plus eligible guide pages.
+- `robots.txt.js` disallows all crawlers on preview and allows all in production with sitemap declaration. Preview is not access-restricted per prior handoff; robots/noindex is not access control. Keep previews private through a proper access-control solution before using them for owner-only review.
+- Found a final-QA cleanup item in `sitemap.xml.js`: guide `lastmod` uses `publishedAt` only and does not prefer `updatedAt`. Not changed; assess/fix in the consolidated technical cleanup before final QA.
+- Created `docs/SITE_SUPPORT_PAGES_OWNER_FACTS_2026-12-16.md`, commit `d5bd63c7000eb66d5579e5e8e3adf9bd12504b92`, detailing exact facts needed for Contact/Privacy/Terms (public contact email, operator identity, analytics/cookies/logging/data collection, jurisdiction and service scope). No invented copy or pages created.
+- No site source, navigation, sitemap, robots, metadata, Cloudflare, DNS, deployment, publication status, build or CI changed.
+- All 12 catalogue drafts are held pending a distinct query-level opportunity; retain Draft state. Existing approved baseline remains 25 guides / 100 products.
+- Next: obtain only the owner facts listed in the new document; meanwhile complete read-only audit of internal links, generated cover images and product-image provenance. Do not expose draft preview URLs publicly.
