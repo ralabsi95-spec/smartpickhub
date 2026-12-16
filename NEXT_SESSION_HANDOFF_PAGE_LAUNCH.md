@@ -1339,3 +1339,20 @@ Inspect the actual rendered/source content for the 1,017 remaining approved-guid
 
 ### Next action
 Finish the remaining Dehumidifiers guide gates already recorded: exact Amazon UK destination and query-specific SERP checks, then targeted technical QA. Do not repeat manufacturer research already documented. After that, continue to the next draft and map its phrase family to actual page sections before writing.
+
+
+## 16 December 2026 — DD8L Pro official-source correction and SERP sample
+
+- A fresh check of Meaco's current UK DD8L Pro product page found an official 10°C / 60% RH extraction table that was absent from the manual specification table previously reviewed. The earlier evidence note incorrectly concluded that no official 10°C table existed; this has been corrected.
+- Current Meaco product-page figures:
+  - 20°C / 60% RH: 2.12 / 5.40 / 7.97L/day at 231 / 437 / 623W (fan speeds 1–3).
+  - 10°C / 60% RH: 2.30 / 5.23 / 6.89L/day at 232 / 443 / 630W (fan speeds 1–3).
+  - Product page operating range: 1–35°C. Manual separately says normal operation in colder applications down to 3°C and describes altered behaviour below 0°C; retain both with clear attribution.
+  - Manual confirms 12.5mm-ID garden hose for gravity drainage, hose not included, plus heater cycle/cooldown instructions.
+- Updated the DD8L Pro product record and first decision section in `src/data/products.json`; updated `content-drafts/dehumidifiers-uk-buying-guide.md`; corrected `docs/DEHUMIDIFIERS_UK_EVIDENCE_RECHECK_2026-12-16.md`.
+- Current UK SERP sample shows strong competition: Which? reports testing 85 models; Expert Reviews publishes hands-on tests; several current guides target cold-room/desiccant and laundry-specific intents. Broad guide remains Draft pending query-specific differentiation. Do not copy competitors' test claims, prices, stock or rankings.
+- Latest relevant commits: DD8L product record `7a1f70b2c794560ad5cdafa06f11e1c34f7add86`; evidence correction `9f6f070b254ecda31120e9e0519c26e56f25deb7`; guide data update `65b98cb5cca5836ae954e89c20fcf41b18686b65`; Markdown draft sync `4c1878631a8c32d8de6f1dc0422a85452787b8ed`.
+- Guide remains Draft. Exact Amazon UK destination review, query-specific SERP/intent differentiation, and technical QA remain open. No build, test, publish, deploy, production or account/domain action occurred.
+
+### Next action
+Complete a query-specific SERP/intent decision for the Dehumidifiers guide and inspect the existing Amazon UK search-link helper/tag. If the broad query has no defensible distinct value, narrow the guide to a clearly supportable use-case or hold it; do not publish a generic page merely to absorb phrases.
