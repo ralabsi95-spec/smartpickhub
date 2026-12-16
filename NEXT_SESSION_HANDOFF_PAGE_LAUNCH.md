@@ -1008,3 +1008,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - No build, CI, browser QA, publication, merge, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain action occurred.
 - Latest commit created in this session: `3275c9c133fe901abfcadce96d5dcbe77c7bee97`. Re-fetch branch HEAD before the next write. Main and research branches remain untouched.
 - Next: continue the next active draft only after reviewing the latest handoff queue; keep held drafts out of the release candidate, and gather owner facts for Contact/Privacy/Terms in parallel with evidence work.
+
+
+## 16 December 2026 — Garment Steamers UK editorial gate
+- Re-read the current `garment-steamers-uk-buying-guide` record before searching; its three model records, four decision sections, six checklist items and manufacturer evidence were already present. Did not repeat manufacturer checks or the 9 December retailer checks.
+- Current UK SERPs show strong overlap: Which? tests 19 clothes steamers; Good Housekeeping's October 2026 roundup includes exact Philips STH5030/20 and Morphy Richards VIBE models in this draft; Mumsnet and The Independent also review Tefal AeroSteam. The generic spec comparison is not differentiated enough. **HOLD** the broad guide.
+- Amazon UK exact searches did not surface verified product detail pages for Philips STH5030/20, Tefal DT9814G0 or Morphy Richards VIBE 361002. No ASIN/direct product URL added; keep existing search phrases only.
+- Evidence recorded in `research/GARMENT_STEAMERS_UK_SERP_READINESS_2026-12-16.md`, commit `b70a3701949c40010adb8bdcf394305d4ce2fb87`. Inventory updated in commit `a7f9c241cbec83760225af73deb30cf1ab72ef96`.
+- Four drafts now have editorial HOLD (travel backpacks, cabin luggage, sewing machines, garment steamers). Active content-completion queue is 8 after excluding those and dehumidifiers, which are also held pending query-specific SERP differentiation per the latest evidence note. Remaining active candidates: electric shavers, car battery chargers, tyre inflators, heated clothes airers, water flossers, portable air conditioners and food dehydrators (7). Reconcile the exact queue from the latest evidence notes before the next write.
+- No catalogue/publication, production/main, research branch, site settings, build, test or deployment changes in this work block.
