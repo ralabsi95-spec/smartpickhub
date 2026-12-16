@@ -762,3 +762,14 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - All rows remain `NOT_CONTENT_VERIFIED`; no phrase was counted as used or complete merely because a route was proposed.
 - Commit: `303b4b5b62b0b5c66bffdec92fd59339df85dcbf`.
 - **Next:** inspect the actual contents of the existing approved guide pages for the 1,051 candidate phrases, starting with the strongest exact category matches; record exact section/FAQ/comparison destinations and correct false routes. Keep the 12 drafts, missing legal/support pages and release QA as open launch dependencies.
+
+
+## 16 December 2026 — refined phrase-to-section routing audit
+
+- Inspected the guide template and confirmed the real rendered content areas: Quick comparison, What to check before you buy, optional decision sections, and Product details.
+- Refined the 1,937 historical existing-guide route suggestions against phrase-level product intent. Current triage: **1,017** potential existing-guide section matches, **653** likely distinct product-family routes, and **267** unresolved route reviews.
+- Corrected edge cases: Microsoft Teams webcam phrases are not microphone intent; monitor light bars are desk lighting; UPS for camera/NAS systems are power-protection intent; Ethernet switches are distinct from routers/NAS; coffee grinders are distinct from espresso machines; accessories mentioned alongside docking stations need primary-product routing.
+- Added proposed section labels for all 1,017 remaining existing-guide candidates. They remain provisional.
+- All **8,876** phrases remain `NOT_CONTENT_VERIFIED`. No phrase has been counted as included in page copy, QA-passed or publishable.
+- Overlay refinement commit: `6774868f5d9dd2f2b0339a6d43391ab8a3b7bfae`; reconciliation report correction: `6646b880fecbd1dd3dec61f5c5f98a2cc191a582`.
+- **Next:** verify the 1,017 candidate phrases against actual guide text and product details, then resolve the 267 route-review and 653 new-family rows. Keep the 12 drafts and all release blockers open.
