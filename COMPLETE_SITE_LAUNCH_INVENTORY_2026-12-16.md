@@ -118,3 +118,14 @@ A read-back of the existing dated readiness reports found an important editorial
 - Airline policy is volatile. The policy matrix dated 1 December and the 7 December checklist snapshots must be refreshed before any future publication decision. A later policy recheck on 16 December is recorded in the session context; do not treat old date labels as current evidence.
 
 **Release accounting:** 12 catalogue drafts remain, but only 10 are active page-completion candidates pending their specific gates; the two travel-category drafts are held from the release candidate unless a distinct intent is validated. This is an editorial scope hold, not permission to delete either record or change its publication state.
+
+
+## 10. Sewing Machines editorial and marketplace gate (16 December 2026)
+- Added `research/SEWING_MACHINES_UK_SERP_READINESS_2026-12-16.md` at commit `db396b6816adad2c44746d523a11f3a7e68fb96c`.
+- Broad “best sewing machines UK / mechanical vs computerised” intent is already strongly covered by Good Housekeeping UK, Which? and The Independent, including hands-on reviews of Brother Innov-is A65 and Janome Sewist 725S. Sewing Machine Finder also has a current researched seven-model comparison. The present four-model specification comparison does not offer enough distinct value without a narrower underserved task.
+- **HOLD** the current broad sewing-machine draft. Keep it Draft; do not delete or rewrite until a narrower query intent is validated.
+- Amazon UK exact-model searches did not surface verified product detail pages for Singer M2105, Brother Innov-is A16, Janome Sewist 725S or Brother Innov-is A65. No ASIN or direct product URL was added; retain search phrases only.
+- Existing manufacturer source notes and 9 December retailer checks were preserved, not repeated. Retailer stock notes remain dated/historical.
+- No catalogue/product/content/publication, production/main, research branch or site settings changed.
+
+**Active content-completion candidates after these editorial holds:** 9 of the original 12 drafts (the 2 travel guides and sewing machines are held); the remaining candidates are garment steamers, electric shavers, car battery chargers, tyre inflators, dehumidifiers, heated clothes airers, water flossers, portable air conditioners and food dehydrators. This is a work queue count, not a publication approval.
