@@ -704,3 +704,29 @@ The owner has explicitly changed the delivery priority. This instruction superse
 - GitHub repository contains quality workflows, including `page-launch-qa.yml`; no Cloudflare deploy workflow or Cloudflare configuration file was found in the page branch tree. The exact current Pages deployment settings/preview URL remain unverified.
 - Direct live-site checks through the available browser retrieval were inaccessible during this review. This does not prove the site is down; live state must be verified through an owner-assisted browser check or another working method.
 - No source code, guide data, publication status, production/main, Cloudflare, DNS, deployment, PR or merge was changed in this strategy-review session.
+
+
+## 16 December 2026 — owner decision: complete-site readiness before first launch
+
+The owner has explicitly changed the release strategy. The previous small-batch / owner-review-first cadence is superseded. The goal is now to prepare the complete intended site to a launch-ready standard BEFORE the first public release, then publish it to the existing canonical domain https://smartpickhub.pages.dev/, verify the live site together, and only after successful validation plan and execute a controlled migration to a new .com domain.
+
+### Updated release objective
+- Do not treat the first three guides as a release batch or start a cycle of publishing partial batches followed by major post-launch completion work.
+- Complete all intended guide pages, product comparisons, editorial content, source verification, marketplace search destinations, internal links, images/rights/alt text, metadata, structured data and required site/support pages before first launch.
+- Complete technical QA across the full site: clean production build, all routes, mobile/desktop, accessibility, performance, broken links, canonical/robots/sitemap, affiliate link/tag correctness, approved content only, and no incomplete/placeholder content.
+- The current domain https://smartpickhub.pages.dev/ is the explicitly selected first-launch destination. After deployment, conduct live verification with the owner before considering the site stable.
+- The .com domain purchase and migration are a later phase, contingent on the current-domain release working correctly. Migration must preserve URL equity and user experience through route mapping, permanent redirects, canonicals, internal links, sitemap and Search Console migration checks.
+
+### Authorization boundaries and execution constraints
+- The owner has explicitly authorized the objective of publishing the completed site to the current domain. This supersedes the earlier assumption that the first guide batch would only be prepared for owner review. It does NOT authorize premature release of incomplete/unverified pages or unrelated changes to DNS, domain registration, Search Console, Amazon Associates or production settings.
+- Preserve the page work on launch/page-pipeline-parallel-20261209 until a complete release candidate and its QA evidence exist. Do not merge/rebase/cherry-pick to main or trigger deployment until the exact release mechanism, branch mapping, protection/noindex behaviour and backup/rollback path are established.
+- Existing repository evidence says GitHub Actions contains no Cloudflare Pages deployment step. Cloudflare may use an external Git integration, but its configuration remains unknown. TinyFish inspection is unavailable by owner decision; do not ask for top-up or retry. When external dashboard action is necessary, provide the owner with exact, minimal instructions or request the relevant read-only evidence.
+- Keep the research workstream isolated on research/buyer-intent-1000-batch-01; do not edit its phrase inventory or handoff files.
+- Preserve the already completed CI/axe/Lighthouse baseline; do not repeat it without a specific code/runtime change or a justified release-wide verification need. Do not claim npm audit passed; it was not run in the prior baseline.
+- All drafts remain Draft and unapproved until their content and evidence are genuinely complete. The owner’s authorization is to prepare and launch a complete site, not to fabricate facts or bypass quality gates.
+
+### New next action
+Create a complete-site launch inventory from the current page branch: enumerate every guide, product, essential static/support page and release dependency; classify each as complete, incomplete, blocked or unknown; then prioritize finishing content/evidence before starting the full release QA sequence. First resolve the outstanding model/variant/source gaps in the existing 12 draft guides, then inspect whether any intended pages or site features are missing from the catalogue. Keep this inventory and its handoff synchronized.
+
+### What is NOT done by this decision
+No deployment, merge, production edit, publication-status change, Cloudflare/DNS/Search Console action, .com purchase or migration occurred as part of recording this decision. The authorization changes the target and sequencing; execution remains gated by complete readiness, confirmed deployment path and safe rollback.
