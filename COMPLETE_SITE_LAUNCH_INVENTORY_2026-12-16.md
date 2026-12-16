@@ -107,3 +107,14 @@ The isolated Page Launch QA workflow passed on 10 December 2026 for commit `6f3f
 
 ## 8. Non-actions in this inventory update
 No guide/product record changed; no publication state changed; no production/main changes; no PR, merge, build, CI, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain purchase action occurred.
+
+
+## 9. Editorial scope correction — travel categories (16 December 2026)
+A read-back of the existing dated readiness reports found an important editorial decision that must override a simplistic “finish all 12 drafts for release” interpretation:
+- `travel-backpacks-uk-buying-guide`: **HOLD** as a broad standalone guide. The 1 December 2026 SERP review records strong direct overlap with current UK hands-on publishers (Which?, Good Housekeeping and The Independent). A generic model-spec comparison and airline-fit table are not a defensible differentiator by themselves. Do not publish this draft unless a narrower underserved query cluster is validated with query-level SERP evidence.
+- `cabin-luggage-uk-airline-size-buying-guide`: **HOLD** as a broad standalone guide. The 1 December 2026 review records direct coverage from Which?, The Independent and Good Housekeeping. A dated airline table plus three-model spec comparison is insufficient differentiation. Do not publish unless a narrower task (for example, expandable case dimensions against a named airline/fare) is validated.
+- Keep the two topics separate if either is later revived: backpacks concern capacity, harness, carry modes and organisation; cabin suitcases concern shell, wheels, expansion and case dimensions.
+- The existing product-review file already records manufacturer dimensions and weights for CabinZero Classic 36L, Osprey Farpoint 40, Thule Landmark 40L and Patagonia Black Hole Mini MLC 30L. Do not repeat those same manufacturer checks. The product evidence does not remove the SERP HOLD.
+- Airline policy is volatile. The policy matrix dated 1 December and the 7 December checklist snapshots must be refreshed before any future publication decision. A later policy recheck on 16 December is recorded in the session context; do not treat old date labels as current evidence.
+
+**Release accounting:** 12 catalogue drafts remain, but only 10 are active page-completion candidates pending their specific gates; the two travel-category drafts are held from the release candidate unless a distinct intent is validated. This is an editorial scope hold, not permission to delete either record or change its publication state.
