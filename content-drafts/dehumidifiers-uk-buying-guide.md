@@ -25,7 +25,7 @@ This guide compares selected UK models using published manufacturer specificatio
 | Smaller heated home or flat | MeacoDry Arete Two 12L | Compact compressor option; 2.5L tank, HEPA filter included and 5.4L/day extraction at 20°C / 60% RH. |
 | General household use and laundry | MeacoDry Arete Two 20L | 8.5L/day at 20°C / 60% RH, 4.8L tank, app control and three fan speeds. |
 | Higher extraction requirement | MeacoDry Arete Two 25L | 10.85L/day at 20°C / 60% RH and a 4.8L tank; check room size and running power. |
-| Colder rooms and flexible drying modes | Meaco DD8L Pro | Desiccant design with published extraction figures at both 20°C and 10°C; three fan speeds. |
+| Colder rooms and flexible drying modes | Meaco DD8L Pro | Desiccant design with published extraction figures at 20°C / 60% RH; manual states normal operation down to 3°C. |
 | Simple controls for colder spaces | EcoAir DD1 Simple MK3 | Desiccant model with rotary control, 7.5L/day stated at 20°C / 60% RH and 1–35°C operating range. |
 
 These are use-case matches based on documented specifications, not a lab-tested ranking or a claim that one model is best for every home.
@@ -36,7 +36,7 @@ These are use-case matches based on documented specifications, not a lab-tested 
 
 **Desiccant models** such as the Meaco DD8L Pro and EcoAir DD1 Simple MK3 are designed to operate across a broad temperature range, including colder spaces. Do not assume that they are cheaper to run: compare their wattage at the operating mode you expect to use. The DD8L Pro manual lists 231W, 437W and 623W across its three fan speeds. It states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after switching the unit off, the fan runs for a 15-minute cooling period. EcoAir DD1 Simple MK3 lists 300W in low mode and 580W in high mode.
 
-For an unheated garage, cellar or cold spare room, check the manufacturer's operating-temperature range and the extraction figures at a temperature close to the room's real conditions.
+For an unheated garage, cellar or cold spare room, check the manufacturer's operating-temperature range. Do not assume a low-temperature extraction figure unless the manufacturer publishes one; the DD8L Pro manual states normal operation down to 3°C but does not provide a 10°C extraction table.
 
 ## Product comparisons
 
@@ -72,7 +72,7 @@ Manufacturer source: https://www.meaco.com/products/meacodry-arete-two-25l-dual-
 
 ### 4. Meaco DD8L Pro — desiccant option for colder rooms
 
-The DD8L Pro is a desiccant dehumidifier with a 2L tank, three fan speeds, laundry mode, app compatibility and continuous drainage (hose not included). At 20°C / 60% RH, the manufacturer lists extraction of 2.12L/day, 5.40L/day and 7.97L/day across fan speeds 1–3, with power consumption of 231W, 437W and 623W. At 10°C / 60% RH, the corresponding extraction figures are 2.30L/day, 5.23L/day and 6.89L/day.
+The DD8L Pro is a desiccant dehumidifier with a 2L tank, three fan speeds, laundry mode, app compatibility and continuous drainage (hose not included). Its instruction manual states that it runs normally down to 3°C. At 20°C / 60% RH, the manufacturer lists extraction of 2.12L/day, 5.40L/day and 7.97L/day across fan speeds 1–3, with power consumption of 231W, 437W and 623W. The manual does not provide a 10°C extraction table. It also states that the heater runs for four hours, rests for 30 minutes and restarts while the fan continues; after manual switch-off, the fan runs for 15 minutes to cool the unit before unplugging.
 
 **Consider it if:** the room is often colder and you want a desiccant model with documented low-temperature performance and dedicated laundry modes.
 
