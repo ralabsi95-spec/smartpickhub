@@ -970,3 +970,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Critical QA correction: Page Launch QA passed on 10 December for `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df`, but current HEAD before this documentation update was `355ab102ef14748627c3a802d77f4e40aaaa49c8`, 63 commits ahead. The compare shows later changes to `src/data/products.json` (668 additions / 2 deletions), five draft content files, QA workflow and handoff/workstream documentation. The old pass is only a historical baseline and cannot be represented as a pass for the current release candidate.
 - No product/guide data, publication state, production/main, deployment, Cloudflare, DNS, Search Console, Amazon Associates or domain settings changed. No build/CI was run.
 - Next: close evidence gates for the 12 draft guides, gather owner facts for Contact/Privacy/Terms, inspect assets/features, then freeze and run the consolidated release QA. Confirm Cloudflare branch/build/rollback configuration before any production deployment. Research branch remains isolated.
+
+
+## 16 December 2026 — Portable Tyre Inflators evidence recheck
+
+- Added `docs/TYRE_INFLATOR_EXTERNAL_EVIDENCE_2026-12-16.md` documenting current official Ring and Halfords evidence and remaining Amazon/SERP gates.
+- Updated only the Tyre Inflators guide introduction in `src/data/products.json` (commit `de9a5989e5811fe082f7dbf50660eff32d0ba5cd`) to distinguish RTC4000's alternating 15-minute ON/OFF cycle from RTI130's maximum 15-minute operating period and cooling interval if overheating. RTC1600 and Halfords 514374 remain without a verified model-specific duty-cycle figure.
+- Confirmed the official Ring manuals/pages and Halfords SKU 514374 page; no unsupported current draw, hose length, price, rating, stock or direct Amazon destination was added.
+- The tyre-inflator guide remains Draft. Exact Amazon UK listing checks, query-specific SERP review, final editorial approval and full release QA remain open.
+- No production/main, publication status, Cloudflare, DNS, deployment, PR/merge or .com action occurred.
