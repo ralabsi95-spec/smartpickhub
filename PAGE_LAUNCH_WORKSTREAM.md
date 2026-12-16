@@ -752,3 +752,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Corrected a stale note: `src/pages/sitemap.xml.js` currently uses `updatedAt ?? publishedAt` for guide lastmod.
 - No page content, product records, publication status, main/research branch, production, Cloudflare, DNS, Search Console, Amazon Associates, build, CI or deployment changed in this audit.
 - **Next:** build the row-level coverage overlay for all 8,876 phrases; verify the 523 UK draft-reuse and 200 approved-guide reuse candidates against actual page sections; correct the 1,937 existing-guide and 634 adjacent-intent suggestions; then finish the 12 drafts and release gates.
+
+
+## 16 December 2026 — 8,876-row phrase reconciliation overlay
+
+- Created `docs/BUYER_INTENT_FULL_COVERAGE_RECONCILIATION_OVERLAY_2026-12-16.csv`: one row for every one of the **8,876** currently available phrases.
+- Complete joins: 634/634 adjacent-intent rows matched; 3,213/3,213 unmapped phrases joined to the 79-family register; 3,092 new-category phrases retained under their 67 provisional clusters.
+- The 1,937 historical existing-guide suggestions were triaged: **1,051** candidates for section verification, **564** likely false/adjacent routes needing a distinct family, and **322** manual reviews.
+- All rows remain `NOT_CONTENT_VERIFIED`; no phrase was counted as used or complete merely because a route was proposed.
+- Commit: `303b4b5b62b0b5c66bffdec92fd59339df85dcbf`.
+- **Next:** inspect the actual contents of the existing approved guide pages for the 1,051 candidate phrases, starting with the strongest exact category matches; record exact section/FAQ/comparison destinations and correct false routes. Keep the 12 drafts, missing legal/support pages and release QA as open launch dependencies.
