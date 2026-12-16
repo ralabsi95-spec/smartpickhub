@@ -1369,3 +1369,26 @@ Complete a query-specific SERP/intent decision for the Dehumidifiers guide and i
 
 ### Next action
 Do not keep expanding the broad Dehumidifiers page blindly. First decide whether to retain a single source-led guide with distinct technical comparison value or hold it. If retained, verify live Amazon search-result model identity for the five existing records and complete targeted QA; do not claim direct ASIN matches.
+
+
+## 16 December 2026 — Food Dehydrators UK: 30 UK phrases integrated; US separated
+
+- Expanded the existing `food-dehydrators-uk-buying-guide` draft with two decision sections: food/tray/accessory fit (including separate jerky and pet-treat safety cautions), and evidence-led noise/wattage/overnight-use guidance.
+- Updated guide date to 16 December 2026; preserved four product records and Draft state.
+- Mirrored the sections in `content-drafts/food-dehydrators-uk-buying-guide.md`.
+- Routed **30 unique UK phrases** into the UK draft; all 30 are `DRAFT_CONTENT_INTEGRATED_PENDING_QA`. Section distribution: food types/accessories 11; stackable-vs-shelf 10; temperature/timer 4; noise/energy/overnight 3; cleaning/capacity/storage 1; general checklist 1.
+- Separated **30 US phrases** as `US_MARKET_GUIDE_REVIEW_REQUIRED`; do not reuse UK models or electrical assumptions. US requires separate 120V/60Hz, certification, retailer and SERP research.
+- Created `docs/FOOD_DEHYDRATORS_UK_PHRASE_INTEGRATION_2026-12-16.md`; read-back verification confirms five decision sections, four products, Draft state, 30 UK integrated rows and 30 US review rows.
+- Relevant commits: guide data `a4a702a8923671ccee541bdbb22e150267cf0cdc`; Markdown draft `f2b8fbb52b7908daef5c02aaec2149967e64a991`; overlay `8f9ddc8e00636b00178fb83ec7b488399a91d8bb`; note `43fe3062234f0dd718751b1fa16c14ca459f8931`.
+
+### Updated phrase overlay totals
+
+The 8,876-row overlay now records:
+- **170** UK draft integrations pending QA (140 Dehumidifiers + 30 Food Dehydrators).
+- **30** US Food Dehydrators phrases held for a separate US market decision.
+- **1,017** existing-guide section audits; **653** new-family candidates; **267** route reviews.
+- **3,052** new-category family reviews; **3,053** unmapped-family reviews; **634** provisional adjacent recommendations.
+- No row is marked QA-passed or published.
+
+### Next action
+Complete exact UK SKU/plug and retailer/Amazon destination checks for the Food Dehydrators guide, then targeted QA. Keep the US phrase family separate until a US research pass exists.
