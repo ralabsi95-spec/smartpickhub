@@ -193,3 +193,11 @@ A read-back of the existing dated readiness reports found an important editorial
 - Exact Amazon UK detail pages not verified for four model variants; no ASIN/direct URL added. Dental claims remain outside scope.
 - Ten of 12 catalogue drafts are held from release consideration; two active candidates remain: portable air conditioners and food dehydrators. No publication statuses changed.
 - No product/catalogue content, production/main, research branch, build, CI or deployment changed.
+
+
+## 17. Portable Air Conditioners editorial and variant gate (16 December 2026)
+- Added `docs/PORTABLE_AIR_CONDITIONERS_UK_SERP_VARIANT_GATE_2026-12-16.md` (commit `10a6339523183466100e511418c03acbeb07b100`).
+- Meaco exact UK model variants reviewed; cooling-only and heater variants must not be merged. De'Longhi PACEX130ECOREALFEEL UK SKU/plug/warranty remains unverified; do not assume regional compatibility.
+- Current UK SERPs are strong: Which? 45 tested air conditioners, Guardian/Good Housekeeping tested guides and direct Meaco model overlap from AirconCompared. **HOLD** broad page; preserve Draft.
+- Eleven of 12 catalogue drafts are now held from release consideration; food dehydrators is the sole active candidate. No publication status changed.
+- No product/catalogue content, production/main, research branch, build, CI or deployment changed.
