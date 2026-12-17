@@ -1520,3 +1520,13 @@ Complete exact UK model/bundle, nozzle and replacement-reservoir checks for Wate
 
 ### Next action
 Continue phrase routing for the 79 unmapped source families in descending size. For each family, inspect existing guide purpose and section structure; route only phrases that truly fit. Keep distinct product tasks, replacement parts and compatibility searches separate where appropriate. Do not modify guide content, publication state, research inventory, main, Cloudflare or deployment without the applicable approval. Update the workstream and this handoff after each meaningful batch.
+
+
+## 17 December 2026 — UK heat-pump phrase-family continuation
+
+- Added `docs/UK_AIR_SOURCE_HEAT_PUMPS_130_PHRASE_ROUTING_2026-12-17.md` after inspecting all 130 rows in `research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv` and the current catalogue. No dedicated heat-pump/heating-system guide exists in the 37-guide page-branch catalogue.
+- Allocation: IDs UK-HP-001–080 (80) proposed for a new main informational guide; 081–100 (20) proposed for a distinct installation/siting/quotes guide; 101–110 (10) proposed for a separately maintained regional grant resource; 111–130 (20) remain unresolved as service/parts intent. All 130 source IDs accounted for once.
+- This is only a routing proposal. No page content, catalogue entry, phrase status or publication status changed. Do not count these as content-covered. No Amazon ASINs/products/prices/affiliate links have been added. Full heat-pump installations are not ordinary Amazon product purchases; check commercial fit and qualified technical review before committing to page creation.
+- UK grant rules are region-specific and change: BUS is for England/Wales; Scotland has Home Energy Scotland funding; Northern Ireland needs current separate programme research. Do not publish a single UK-wide grant figure or England-only planning rules as UK-wide facts. See the routing document for official sources.
+- Page branch head after the routing and workstream commits: `a66e489fabf3eab391ced2bbdf680bd5b5377918` (the handoff commit itself will advance it again). Research and main remain unchanged at the previously observed SHAs.
+- Next task: inspect the 130-phrase UK Home Battery Storage family. Evaluate whether it merits its own guide, what belongs in solar-PV integration, and which phrases are installer/grid-connection/grant/service tasks. Do not merge it with the heat-pump guide by default.
