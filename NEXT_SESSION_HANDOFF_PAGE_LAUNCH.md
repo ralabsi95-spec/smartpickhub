@@ -1583,3 +1583,14 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Routing only: no coverage/overlay status, catalogue, page, product, slug, affiliate link, publication state, research branch, `main`, Cloudflare, DNS, Search Console, build, QA, preview, deployment, PR or merge changed. The 90 phrases are not content-covered or QA-passed.
 - Latest page-branch routing document commit: `2971cdf8d08d973ff2bb46cc7750a659517e6aef`; workstream/handoff log commits follow.
 - Next: recheck the family register and select the next untouched UK-first family by size. Keep UK and US market families distinct and avoid repeating completed Solar PV, Water Filtration, Water Softeners, Home Battery, Heat Pump, Dehumidifier and Domestic Ventilation work.
+
+
+## 17 December 2026 — UK home EV charger phrase-family routing
+- Rechecked the page-branch family register after UK Water Softener routing. The next available UK-first family by size was Home EV Chargers (89 phrases); the exact-source baseline has 89 rows, all `ROUTING_REQUIRED`. The current catalogue has no home-EV-charger guide; the USB-C GaN device-charger guide is not a suitable destination.
+- Inspected all 89 rows in `research/BUYER_INTENT_UK_HOME_EV_CHARGERS_BATCH_01.csv`; all 89 normalized phrases are unique.
+- Added `docs/UK_HOME_EV_CHARGERS_89_PHRASE_ROUTING_2026-12-17.md` (commit `52cd98c512d9eb50d22b8b69db8d94b7d96fe07e`). All IDs UK-HC-001–089 are accounted for exactly once: 81 proposed for one main UK guide, 8 replacement/accessory phrases held for exact-model compatibility review.
+- Proposed one guide covering charger type/power, property/parking, cables/connectivity, dynamic load balancing, solar/battery/tariff integration, phase/supply limits, safety features, installation quotes and running-cost context. No separate installation page is proposed before query-level SERP review.
+- Safety/commercial boundary: no DIY electrical installation or wiring advice. 22kW and three-phase claims require supply and vehicle checks; exact Type 2, PEN/RCD, CT-clamp, tariff and platform compatibility must be evidenced. Hardware may have Amazon UK fit, but installation packages are service-led; no speculative products, ASINs, prices, ratings, stock, installers or affiliate destinations were added.
+- Routing only: no phrase coverage/overlay status, catalogue, page, product, slug, affiliate link, publication state, research branch, `main`, Cloudflare, DNS, Search Console, build, QA, preview, deployment, PR or merge changed. All 89 phrases remain unverified for content coverage.
+- Latest page-branch routing document commit: `52cd98c512d9eb50d22b8b69db8d94b7d96fe07e`; workstream/handoff log commits follow.
+- Next: recheck the source-family register and select the next untouched UK-first family by size. Keep US-market families separate and do not repeat completed routing analyses.
