@@ -883,3 +883,11 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - The 10 December QA pass is historical for SHA `6f3fdb7be624bb4e03d4755cea73f1adcf1f03df`; it does not certify the later current branch. No current-HEAD build/test/browser/Lighthouse was run in this review.
 - No catalogue/page source/publication state, production/main, research branch, PR/merge, Cloudflare, DNS, Search Console, Amazon Associates or deployment changed. This entry is documentation only.
 - Owner dependency: public contact email, exact operator/legal name and jurisdiction, actual analytics/cookie/consent tools, and hosting/logging/data-handling facts; plus read-only confirmation of Cloudflare Pages branch/build/output/rollback settings or the exact protected branch preview URL.
+
+
+## QA workflow clarification — 17 December 2026
+- Inspected the isolated page-launch QA workflow and package scripts. npm run check invokes astro check directly and has no precheck lifecycle hook; it is safe to run as a separate check in a clean checkout. It was not executed during this GitHub-only review.
+- npm run build remains unsafe to run casually because prebuild regenerates/overwrites Pinterest covers; postbuild writes distribution files. Use a clean isolated checkout and preserve existing generated assets before full QA.
+- The page-launch QA workflow is QA-only, not deployment. Its push trigger excludes src/data/** and Markdown/docs; documentation/catalogue-only changes require workflow_dispatch for full QA. Review its hard-coded responsive route sample against the actual release candidate before dispatch.
+- No Cloudflare deployment integration was found in repository workflows; branch preview remains an owner/Cloudflare settings dependency. Existing source policy sets preview noindex/nofollow + robots disallow, and production route/sitemap eligibility requires both publication and editorial approval; live output still unverified.
+- No build, tests, page/catalogue changes, publication, deployment, Cloudflare, production/main or research changes were made. Handoff updated with these details.
