@@ -1495,3 +1495,28 @@ Complete exact UK model/bundle, nozzle and replacement-reservoir checks for Wate
 - Source-level route policy confirms non-main builds are intended to include draft routes with noindex,nofollow and robots.txt Disallow: /; production filters to both published and Approved for publication, and sitemap uses the same gate. This is source inspection only, not a built-output/live verification.
 - No tests, build, browser session, Cloudflare settings, deployment, page content, catalogue, publication state, PR, merge, main or research branch changed during this review.
 - Branch head before this documentation checkpoint: 2da72235d7d967c430ce3f345dc3f3db845ac1d9; research observed e486e19ac04f4f64c9102c1ee8803f113a1d6d37; main observed df225f2baed8cb71a6929d983eb2b4a21d20d12d.
+
+
+## 17 December 2026 — next-session continuation update
+
+### Latest refs
+- Page-launch branch before the 17 December routing proposal: `07c325512c6b915f901b2c2415610feab373102d`.
+- Dehumidifier phrase-routing proposal: `913a88016570cbd80153890a90cfce8102089dda`.
+- Workstream log update: `d15a0142a5cf1c5136670905f16d7977c2a73a39` (latest page branch head at time of handoff update).
+- Research branch observed: `e486e19ac04f4f64c9102c1ee8803f113a1d6d37` (do not edit/read it from this workstream).
+- Main observed: `df225f2baed8cb71a6929d983eb2b4a21d20d12d` (do not touch).
+
+### Completed documentation task
+- Added `docs/DEHUMIDIFIERS_UK_PHRASE_SECTION_ROUTING_2026-12-17.md`.
+- Classified all 100 phrases from `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` using ordinal positions in that source family and the existing baseline coverage register.
+- Proposed section destinations for 81; held 2 air-purifier/air-quality phrases for adjacent-product review; separated 17 replacement-parts/service phrases from the buyer guide. The 100 phrases are accounted for once.
+- This is not page-content insertion or verified coverage. No register statuses changed. Dehumidifiers remains Draft and HOLD. Do not repeat this routing proposal; continue with the next largest unmapped family.
+
+### QA workflow note from the 17 December repository update
+- `npm run check` runs Astro check directly and has no precheck lifecycle hook, so it is the preferred first executable check in a clean isolated checkout. It has not been run on the current branch in this session.
+- Do not run `npm run build` in a shared checkout without isolating and preserving generated Pinterest cover assets; prebuild regenerates them and postbuild writes distribution files.
+- The page-launch workflow is QA-only, not a Cloudflare deployment workflow. Its push trigger excludes `src/data/**` and Markdown/docs, so a manual `workflow_dispatch` is needed for a documentation/catalogue-only release candidate. Reconcile its hard-coded responsive route sample before dispatch.
+- No Cloudflare deployment integration was found in repository workflows. Preview access, branch mapping and rollback remain owner/Cloudflare dependencies; noindex and robots disallow are not access control.
+
+### Next action
+Continue phrase routing for the 79 unmapped source families in descending size. For each family, inspect existing guide purpose and section structure; route only phrases that truly fit. Keep distinct product tasks, replacement parts and compatibility searches separate where appropriate. Do not modify guide content, publication state, research inventory, main, Cloudflare or deployment without the applicable approval. Update the workstream and this handoff after each meaningful batch.
