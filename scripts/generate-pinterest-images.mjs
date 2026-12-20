@@ -53,6 +53,7 @@ function makeSvg(guide, palette) {
   const titleStart = 485, titleHeight = 82;
   const summaryLines = wrap(guide.summary, 42, 3);
   const summaryStart = Math.min(1080, titleStart + titleLines.length * titleHeight + 52);
+  const regionLabel = guide.slug.endsWith('-uk-buying-guide') ? 'UK BUYING GUIDE' : 'US + UK BUYING GUIDE';
   const title = textLines(titleLines, 82, titleStart, titleSize, titleHeight, '#ffffff', 800);
   const summary = textLines(summaryLines, 86, summaryStart, 34, 52, '#d9e4f4', 450);
   return [
@@ -64,7 +65,7 @@ function makeSvg(guide, palette) {
     '<g fill="none" stroke="#ffffff" stroke-opacity=".09"><path d="M-40 340 C240 80 520 80 1040 300" stroke-width="2"/><path d="M-70 390 C250 130 600 140 1080 360" stroke-width="2"/><path d="M-90 440 C260 190 640 200 1100 420" stroke-width="2"/><circle cx="850" cy="1180" r="245" stroke-width="2"/><circle cx="850" cy="1180" r="190" stroke-width="2"/><circle cx="850" cy="1180" r="135" stroke-width="2"/></g>',
     '<rect x="76" y="88" width="848" height="4" rx="2" fill="url(#accent)"/>',
     '<text x="82" y="160" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="5">SMARTPICKHUB</text>',
-    '<text x="84" y="216" fill="' + palette.accent + '" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">US + UK BUYING GUIDE</text>',
+    '<text x="84" y="216" fill="' + palette.accent + '" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">' + regionLabel + '</text>',
     '<rect x="82" y="285" width="840" height="58" rx="29" fill="#ffffff" fill-opacity=".10" stroke="#ffffff" stroke-opacity=".20"/>',
     '<text x="110" y="323" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="1.2">' + escapeXml(String(guide.category ?? 'Buying guide').toUpperCase()) + '</text>',
     '<rect x="82" y="390" width="115" height="8" rx="4" fill="url(#accent)"/>',
