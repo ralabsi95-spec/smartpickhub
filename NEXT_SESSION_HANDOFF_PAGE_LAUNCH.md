@@ -1744,3 +1744,10 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Keep the documented broad-SERP HOLD and Draft state. Do not create a second dehumidifier guide or re-import its five products.
 - No catalogue/page/product/publication, build, QA, deployment, production/main, research-branch or site-setting changes occurred.
 - **Preserve the current next task:** complete official-manual and exact-UK-variant verification for NOCO GENIUS5UK and Halfords Advanced 6A in the Car Battery Chargers workstream, then decide whether supported content changes and isolated QA are justified.
+
+
+## 20 December 2026 — Car Battery Chargers evidence follow-up and next gate
+- Official NOCO GENIUS5 manufacturer manual/support now confirms: 6V mode is lead-acid only; 12V lithium/LiFePO4 requires a built-in BMS; model-family specs are 5A at 6V/12V, up to 120Ah charging, universal 100–240V input, IP65 and 3-year limited warranty. However, NOCO's official docs identify GENIUS5, not the exact GENIUS5UK retail suffix. A UK retailer confirms EAN 046221190229, but exact UK package/plug confirmation remains open.
+- Halfords official page confirms exact SKU 190971 and its 6/12V mode/rate table, including 6V 3A and 12V LFP 6A. Its prose still says “suitable for 12V vehicles”; no public Halfords-hosted manual found. Do not infer 6V LiFePO4 compatibility.
+- Evidence recorded in `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md`. No product records or guide content changed. Keep the guide Draft/HOLD.
+- **Next exact action:** obtain confirmation of the UK NOCO pack/plug and exact model suffix from NOCO or the UK importer, and seek the Halfords SKU 190971 manual if available. Then make a deliberate inclusion/exclusion decision based on exact compatibility and a valid Amazon destination; if neither candidate qualifies, retain the existing three models and HOLD rather than padding the shortlist.
