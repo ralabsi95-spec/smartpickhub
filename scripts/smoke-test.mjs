@@ -234,8 +234,10 @@ for (const file of htmlFiles) {
     const ukLinks = amazonLinks.filter(link => link.market === 'uk');
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
-    if (usLinks.length !== guide.products.length * 2) routeErrors.push('expected early and lower Amazon US links (' + (guide.products.length * 2) + '); found ' + usLinks.length);
-    if (ukLinks.length !== guide.products.length * 2) routeErrors.push('expected early and lower Amazon UK links (' + (guide.products.length * 2) + '); found ' + ukLinks.length);
+    const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * 2;
+    if (usLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US links for products with verified US identifiers (' + expectedUsLinks + '); found ' + usLinks.length);
+    const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * 2;
+    if (ukLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK links for products with UK identifiers (' + expectedUkLinks + '); found ' + ukLinks.length);
     for (const link of usLinks) {
       if (link.url.searchParams.get('tag') !== 'smartpickh0bc-20') routeErrors.push('Amazon US tracking ID mismatch; expected smartpickh0bc-20, received ' + String(link.url.searchParams.get('tag')));
       if (!hasToken(link.rel, 'sponsored') || !hasToken(link.rel, 'nofollow')) routeErrors.push('Amazon US affiliate link missing sponsored/nofollow rel attributes');
@@ -247,8 +249,8 @@ for (const file of htmlFiles) {
       if (!(link.url.pathname.startsWith('/s') && link.url.searchParams.has('k')) && !/^\/dp\/[A-Z0-9]{10}$/.test(link.url.pathname)) routeErrors.push('Amazon UK link is neither a search URL nor a verified ASIN URL');
     }
     for (const product of guide.products) {
-      if (!usLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
-      if (!ukLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
+      if (product.us_identifier && !usLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
+      if (product.uk_identifier && !ukLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
       const productSectionId = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
       const productSectionStart = html.indexOf(productSectionId);
       const productSectionEnd = productSectionStart >= 0 ? html.indexOf('</section>', productSectionStart) : -1;
@@ -261,14 +263,12 @@ for (const file of htmlFiles) {
         const earlyActions = earlyActionsStart >= 0
           ? productSection.slice(earlyActionsStart, earlyActionsEnd >= 0 ? earlyActionsEnd : undefined)
           : '';
-        if (!earlyActions.includes('Search Amazon US') || !earlyActions.includes('Search Amazon UK')) {
-          routeErrors.push('early Amazon US/UK buttons are missing before the product verdict for ' + product.name);
-        }
+        if (product.us_identifier && !earlyActions.includes('Search Amazon US')) routeErrors.push('early Amazon US button is missing before the product verdict for ' + product.name);
+        if (product.uk_identifier && !earlyActions.includes('Search Amazon UK')) routeErrors.push('early Amazon UK button is missing before the product verdict for ' + product.name);
         const lowerActionsStart = productSection.indexOf('class="affiliate-context"');
         const lowerActions = lowerActionsStart >= 0 ? productSection.slice(lowerActionsStart) : '';
-        if (!lowerActions.includes('Search Amazon US') || !lowerActions.includes('Search Amazon UK')) {
-          routeErrors.push('original lower Amazon US/UK buttons are missing for ' + product.name);
-        }
+        if (product.us_identifier && !lowerActions.includes('Search Amazon US')) routeErrors.push('lower Amazon US button is missing for ' + product.name);
+        if (product.uk_identifier && !lowerActions.includes('Search Amazon UK')) routeErrors.push('lower Amazon UK button is missing for ' + product.name);
       }
       if (productSection && product.image?.reviewStatus === 'approved' && product.image?.url) {
         if (!productSection.includes(product.image.url)) routeErrors.push('verified product image is not rendered for ' + product.name);
