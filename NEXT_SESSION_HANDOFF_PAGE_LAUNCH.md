@@ -1840,3 +1840,16 @@ Continue the same accelerated content pass on the next ready UK draft guides wit
 - Launch branch before this catalogue update: `271cbe98526762cabf573c4935614de7df23b18b`.
 - Catalogue update commit: `1addf393a6a3dcade9e70aaee39253e5c70c6293`.
 - Refresh branch HEAD before the next write.
+
+
+## 20 December 2026 — Water Flossers UK accelerated content extension
+
+- Expanded the existing `water-flossers-uk-buying-guide` draft from five to seven decision sections. Added model-specific reservoir/refill context using existing catalogue notes, plus safe cleaning, drying, storage and replacement-part checks.
+- Reused the four existing product records and prior manufacturer/retailer evidence. No new products, ASINs, prices, ratings, direct affiliate links, availability claims or clinical recommendations were added.
+- Kept the guide in Draft; editorial status now records accelerated content expansion with lean QA and owner approval pending. The reservoir figures are explicitly model-specific and not treated as a cross-brand performance ranking.
+- No product research was repeated. No local npm build, Astro check, route/SEO smoke test or browser render has yet been run. No production/main, Cloudflare, DNS, Search Console or Amazon Associates setting was changed.
+- Next: continue with the next real content gap in a ready draft, then perform one consolidated lean technical gate across the accumulated page batch.
+
+### Branch checkpoint
+- Catalogue content commit: `b53dc51772cda4dc82ea5e9d2cb5c63d7c96cd48`.
+- Refresh branch HEAD before the next write.
