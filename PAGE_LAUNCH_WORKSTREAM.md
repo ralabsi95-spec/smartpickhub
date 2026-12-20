@@ -1206,3 +1206,21 @@ Continue the same accelerated content pass on the next ready UK draft guides wit
 - Launch branch after this batch: `ee50338f6132c574d054f1f7d84bc85fa83bb55b`.
 - Previous branch head immediately before the catalogue content commit: `b6b5c0747a2a8ff3bac692837507e9be9db0d771`.
 - Refresh branch head before the next write.
+
+
+## 20 December 2026 — Accelerated content batch extension
+
+### Actual work completed
+- Added two decision sections to `sewing-machines-uk-buying-guide`: project/fabric/workspace fit and exact UK bundle checks.
+- Added two decision sections to `garment-steamers-uk-buying-guide`: weight/handling comparison and choosing the format for touch-ups, laundry or travel.
+- Reused existing product records and manufacturer notes. No product records, identifiers, prices, ratings or direct product links were added or changed.
+- Both guides remain Draft with lean QA and owner approval pending.
+
+### Status and next step
+- Catalogue JSON was parsed before writing. No local production build or browser render was run yet; do not describe the batch as QA-passed.
+- Continue expanding the remaining ready drafts with their existing product evidence, then run one consolidated lean build/smoke check instead of repeating per-page exhaustive audits.
+- Do not publish, merge to main, or touch Cloudflare from this workstream.
+
+### Branch checkpoint
+- Launch branch after this catalogue update: `147b4ec5d859831d19ff082929741e83ac515be6`.
+- Refresh branch head before the next write.
