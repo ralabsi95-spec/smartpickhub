@@ -1669,3 +1669,11 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - A prior fetch returned NOT_FOUND and was incorrectly interpreted as evidence that the Treadmills source/routing did not exist. Subsequent current-branch workstream read-back confirms the Treadmills routing had already been completed from source SHA `f80f93fc1d2a3e24433dc0f1ed31405422d64939`, 30 unique phrases UK-TM-001–030, document `docs/UK_TREADMILLS_30_PHRASE_ROUTING_2026-12-20.md`. Treat that routing as existing and do not repeat it.
 - Steam Irons routing is also already recorded in `docs/UK_STEAM_IRONS_30_PHRASE_ROUTING_2026-12-20.md`. The earlier “source unavailable/no routing” note is superseded by this correction.
 - Next: inspect the current branch source-family register and select only an untouched UK-first family whose exact source and baseline are present. Continue page readiness work in parallel; do not cross into the research branch.
+
+
+## 20 December 2026 — UK Smart Thermostats routing and next action
+- Completed documentation-only routing of the exact UK source `research/BUYER_INTENT_UK_SMART_THERMOSTAT_COMPATIBILITY_BATCH_35.csv`: 25 UK phrases / 25 unique IDs, all 25 baseline rows were `ROUTING_REQUIRED`.
+- Routing document: `docs/UK_SMART_THERMOSTATS_25_PHRASE_ROUTING_2026-12-20.md`. Five non-overlapping sections allocate all IDs exactly once: boiler/hot-water 7; modulation/proprietary interfaces 5; S/Y-plan/zoning 6; UFH/specialist systems 4; existing controls/platform comparison 3.
+- Source blob SHA: `c2d4a10faddda4ffc2a2734a279fda2140c355e3`. This is raw candidate research, not volume-verified or page-approved. Keep UK and US thermostat families separate; keep compatibility advice separate from heat-pump, ventilation and security-camera guides.
+- No catalogue/page/product/coverage/publication changes or build/QA/deployment were made. No draft HOLD status was changed.
+- **Next exact action:** refresh branch HEAD, this handoff, workstream, source-family register and catalogue. Select the next untouched UK-first family only if its exact source CSV is present on this page branch. Do not repeat Microwave, Conventional Lawn Mowers, Treadmills, Steam Irons or Smart Thermostats routing. Continue substantive approved-page preparation and release readiness in parallel; do not cross to the research branch.
