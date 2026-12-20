@@ -139,3 +139,23 @@ Keep `car-battery-chargers-uk-buying-guide` as Draft. Do not publish, merge or m
   - https://www.tayna.co.uk/battery-chargers/noco/genius5uk/
   - https://manuals.plus/m/de8361db5644ad6ccb96141e186eca46f7167d59bf113e2bc643af5210a17ec1_optim.pdf
 - These are comparator candidates, not approved additions. Do not add product records, direct links, prices, ratings or stock claims until the exact model documentation and Amazon/retailer destination relevance are checked. Keep Ring RSC906's LiFePO4 scope distinct; do not infer that any 6V mode also supports lithium.
+
+
+## Official model documentation follow-up — 20 December 2026
+### NOCO GENIUS5 / UK suffix distinction
+- Retrieved the current official NOCO GENIUS5 user guide from NOCO's own domain: https://no.co/media/wysiwyg/downloads/User_Guides/Genius/genius5na_user_guide_4.18.2024a.pdf
+- Official model-family manual states 6V mode is for 6V lead-acid only (wet, gel, enhanced flooded, maintenance-free and calcium); 12V lithium mode includes LiFePO4 and is only for batteries with a built-in BMS. It lists 5A at both 6V and 12V, up to 120Ah charging, maintenance for all battery sizes, 100–240V AC input, IP65 and a three-year limited warranty.
+- NOCO's official support page independently confirms the 6V lead-acid-only mode, 12V lithium/BMS requirement, 5A charging current, 120Ah sizing guidance and three-year warranty: https://no.co/genius5/how-to
+- The official manual/product pages identify the model as **GENIUS5**, not the UK suffix. A UK retailer listing identifies **GENIUS5UK**, EAN 046221190229, but this is not an official NOCO confirmation that the exact UK retail pack has identical accessories/plug/label. Do not present the model-family manual as an exact UK-SKU manual. Keep the UK variant unapproved until the package label or NOCO UK confirms it.
+- The official manual's 6V mode is explicitly lead-acid only. The 12V lithium mode requires a built-in BMS. Do not repeat retailer shorthand that could imply lithium support at 6V.
+
+### Halfords Advanced 6A Smart Charger — SKU 190971
+- Halfords' current official UK product page confirms exact SKU 190971 and lists voltage suitability 6/12V; 12V slow/winter 3A, 12V fast/winter 6A, 12V LFP 6A and 6V 3A; lead-acid and LiFePO4 suitability; 4–110Ah; start-stop compatibility; 1.5m input and 1m output cables; reverse-polarity, short-circuit and overcharge protection.
+- The same page's prose says “suitable for 12V vehicles” while the specification table lists 6/12V and a 6V 3A mode. Preserve this discrepancy as an explicit verification caveat. The page identifies 12V LFP mode but does not explicitly identify the chemistry supported in 6V mode; do not infer 6V LiFePO4 support.
+- No public Halfords-hosted user manual for SKU 190971 was located in this check. The exact product page is usable for its displayed specifications, but the manual-level mode/chemistry detail remains unverified.
+- Official product page: https://www.halfords.com/motoring/battery-maintenance/battery-chargers/halfords-advanced-6a-smart-charger-190971.html
+
+### Comparator decision
+- Both items remain **candidates only**, not approved catalogue additions. Halfords is an own-brand retailer product, so Amazon destination relevance is not established. NOCO UK suffix/pack contents and exact UK destination are not fully established.
+- Do not change the three existing product records or the shortlist solely to increase product count. The broad guide remains Draft/HOLD because its generic intent is already saturated and the exact Amazon destination gate remains open.
+- No page/catalogue/product content, ASIN, Amazon URL, price, rating, availability claim, image or publication state was changed. No build, QA, preview, deployment, production or site-setting action occurred.
