@@ -1,3 +1,22 @@
+# CURRENT LAUNCH HANDOFF — 20 December 2026 (supersedes the older research-only checkpoints below)
+
+**Active branch:** `launch/page-pipeline-parallel-20261209`  
+**Verified current code commit:** `f8f3fc49dc632ae62b2c90e61fe2eb12bd1e91a7`  
+**Owner authorization:** complete the site and publish to `https://smartpickhub.pages.dev/` once release gates pass; then proceed to post-launch verification/improvements.  
+**Source of truth:** `COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md` — read its Sections 21–25 before work.
+
+- Current catalogue: 37 guides / 146 products; 25 approved published guides / 100 products; 12 drafts / 46 products. Two travel-category drafts are held from the release candidate unless a distinct intent is validated. Preserve all publication states.
+- Region-label defect fixed in `scripts/generate-pinterest-images.mjs`: UK-only slug suffix `-uk-buying-guide` now renders “UK BUYING GUIDE”; other guides retain “US + UK BUYING GUIDE”. Commit `f8f3fc49dc632ae62b2c90e61fe2eb12bd1e91a7`.
+- QA run `50638396771` was triggered automatically on that exact commit and was in progress at handoff. Verify final status and artifact; do not claim success until completed.
+- Prior QA run `50628341030` passed on `f8a89b346b2ec293bf0478d1714ed6f70de10e2b`; it predates the generator fix.
+- Missing routes: Contact, Privacy Policy, Terms. About, How We Research and Affiliate Disclosure exist. Do not invent public email, legal operator, jurisdiction, cookie/analytics, data retention or hosting data-handling facts.
+- No repository-defined Cloudflare deploy workflow was found. Cloudflare Pages branch mapping, production branch/build settings, preview protection and backup/rollback remain unverified. No merge, production deployment, DNS, Cloudflare settings, Search Console or IndexNow action has occurred.
+- Preview is explicitly not access-restricted; noindex is not privacy/security. Never share draft preview as private.
+- Continue in order: verify QA; inspect sitemap/robots/canonical/route eligibility and support/legal gaps; inspect Cloudflare configuration/rollback; collect public contact email; create accurate support/legal pages; run final QA on frozen release SHA; deploy only through verified Cloudflare production path; verify live domain; then move directly to post-launch improvements.
+- Never switch to the old research branch instructions below as the active branch. The historical buyer-intent records remain preserved for reference only.
+
+---
+
 # LATEST OWNER CHECKPOINT — 9 December 2026 (UK/US food-dehydrators batch 01)
 
 **Active branch:** `research/buyer-intent-1000-batch-01`  
