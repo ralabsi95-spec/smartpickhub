@@ -14,22 +14,14 @@
 | Guide section | Phrase IDs | Count |
 |---|---|---:|
 | Machine types, power and format | UK-GT-001–007 | 7 |
-| Compact cultivators and garden/soil use cases | UK-GT-008–013, 026–027 | 8 |
+| Compact cultivators and garden/soil use cases | UK-GT-008–013, 027 | 7 |
 | Heavy-duty designs and tine configuration | UK-GT-014–016 | 3 |
 | Electric, petrol and cordless comparisons | UK-GT-017–019, 025 | 4 |
 | Working width, tilling depth and handling | UK-GT-020–024 | 5 |
 | Allotment and breaking new ground | UK-GT-026, 028 | 2 |
 | Maintenance, servicing and safety | UK-GT-029–030 | 2 |
 
-**Canonical allocation correction:** UK-GT-026 and UK-GT-027 belong only to the compact cultivator/use-case section; UK-GT-028 belongs only to the allotment/ground-breaking section. The unique allocation is:
-- Machine types/power: 001–007 (7)
-- Compact and soil use cases: 008–013, 027 (7)
-- Heavy-duty/tines: 014–016 (3)
-- Power-source comparisons: 017–019, 025 (4)
-- Width/depth/handling: 020–024 (5)
-- Allotment/new ground: 026, 028 (2)
-- Maintenance/safety: 029–030 (2)
-Total 30/30, each ID once.
+**Total: 30/30 unique IDs allocated exactly once; no overlap or unallocated IDs.**
 
 ## Evidence and editorial controls
 - Do not treat tiller, cultivator and rotavator labels as universally interchangeable; explain machine design and intended soil task.
