@@ -1698,3 +1698,12 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Routing document: `docs/UK_GARDEN_HOSE_TIMERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide, six sections, 30 IDs allocated exactly once. Candidates are not page-approved or volume-validated.
 - No catalogue/content/product/coverage/publication changes or build/QA/deployment were made.
 - **Next exact action:** refresh branch HEAD, workstream, handoff, source-family register and catalogue. Select next untouched UK-first family only when exact CSV is available on this page branch. Do not repeat completed routes for microwaves, conventional lawn mowers, treadmills, steam irons, smart thermostats, garden tillers, garden sprayers or garden hose timers. Continue approved page-content/release readiness in parallel; do not cross to research branch.
+
+
+## 20 December 2026 — UK Air Source Heat Pumps routing and next handoff
+- Latest verified page-launch HEAD before this routing task: `3e05e0a1b6fbad10f0b717d6fe3290cc2ec0ef9a`.
+- Exact source `research/BUYER_INTENT_UK_AIR_SOURCE_HEAT_PUMPS_BATCH_01.csv` was present on the page branch (blob SHA `a0e90250dd18df5270570113e884654bc3635e4e`); 130 rows and 130 unique IDs were confirmed. Source-family register baseline listed 130 phrases as `ROUTING_REQUIRED`.
+- Catalogue was read-only checked: 37 guides / 146 products; no dedicated heat-pump guide or matching product family.
+- Completed routing documentation in `docs/UK_AIR_SOURCE_HEAT_PUMPS_130_PHRASE_ROUTING_2026-12-20.md`, commit `a287f7fb8d3976d752bafe498d657f56180eff4c`: one proposed guide, eight sections, all 130 IDs allocated exactly once. This does not mark any phrase content-covered, validate SERPs or approve a new page.
+- No catalogue, product, page content, phrase coverage overlay, publication status, production/main, research branch, build, QA, deployment or site setting changed.
+- **Next exact action:** inspect the untouched UK Home Battery Storage 130-phrase family against the catalogue and exact source CSV; do not assume a page or product route before the category and commercial-fit review.
