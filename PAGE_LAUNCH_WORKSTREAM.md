@@ -1183,3 +1183,26 @@ The owner explicitly approved the following operating direction. This supersedes
 
 ### Immediate next action
 Inspect the current launch-branch diff and project scripts, then begin producing the next practical page batch directly (not another broad research/routing cycle). Run the lean technical gate in an isolated checkout after page production. Keep all pages unapproved/draft until the owner reviews the batch and explicitly authorizes publication.
+
+
+## 20 December 2026 — First accelerated content batch
+
+### Actual work completed
+- Expanded `travel-backpacks-uk-buying-guide` in `src/data/products.json` with four decision-led sections: capacity choice (30L/36L/40L), airline dimension rules, harness/access/laptop protection, and a factual comparison of the four existing shortlisted models.
+- Expanded `cabin-luggage-uk-airline-size-buying-guide` in the same catalogue with four decision-led sections: under-seat vs overhead allowances, full-case/expanded measurements, weight/capacity, and a factual comparison of the three existing shortlisted cases.
+- Reused the existing four travel-backpack and three cabin-luggage product records. No products, identifiers, prices, ratings, ASINs, or direct affiliate URLs were invented or added.
+- Both guides remain `draft`; editorial status was changed to indicate content expansion and pending lean QA/owner approval. This is not publication approval.
+- The page template already renders `decisionSections` automatically, so no template or component change was required.
+
+### Lean gate / what is not yet claimed
+- The JSON was parsed successfully in the editing step before the update. No local npm build, Astro check, route smoke test, visual browser check or production deployment was performed in this session.
+- Airline policy facts in these drafts are explicitly dated 7 December 2026 and remain subject to the existing final policy/owner review. The prose avoids guaranteeing airline acceptance.
+- No production branch, Cloudflare deployment, DNS, Search Console or Amazon Associates setting was changed.
+
+### Next execution action
+Continue the same accelerated content pass on the next ready UK draft guides with existing product records and source notes (prioritise Dehumidifiers and Heated Clothes Airers, then Water Flossers / Portable Air Conditioners), then run one lean build/smoke gate across the batch. Do not wait for exhaustive SERP work; retain draft status until the owner approves the release batch.
+
+### Branch checkpoint
+- Launch branch after this batch: `ee50338f6132c574d054f1f7d84bc85fa83bb55b`.
+- Previous branch head immediately before the catalogue content commit: `b6b5c0747a2a8ff3bac692837507e9be9db0d771`.
+- Refresh branch head before the next write.
