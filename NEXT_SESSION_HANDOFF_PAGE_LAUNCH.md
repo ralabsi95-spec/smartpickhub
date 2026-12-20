@@ -1751,3 +1751,37 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Halfords official page confirms exact SKU 190971 and its 6/12V mode/rate table, including 6V 3A and 12V LFP 6A. Its prose still says “suitable for 12V vehicles”; no public Halfords-hosted manual found. Do not infer 6V LiFePO4 compatibility.
 - Evidence recorded in `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md`. No product records or guide content changed. Keep the guide Draft/HOLD.
 - **Next exact action:** obtain confirmation of the UK NOCO pack/plug and exact model suffix from NOCO or the UK importer, and seek the Halfords SKU 190971 manual if available. Then make a deliberate inclusion/exclusion decision based on exact compatibility and a valid Amazon destination; if neither candidate qualifies, retain the existing three models and HOLD rather than padding the shortlist.
+
+
+## 20 December 2026 — Owner-approved acceleration and execution reset
+
+The owner explicitly approved the following operating direction. This supersedes any earlier workflow language that required prolonged evidence research or exhaustive pre-publication checks before page production can advance. It does NOT authorize unreviewed production deployment, merging to main, or changing Cloudflare/DNS settings.
+
+### Binding execution direction
+1. **Primary objective: produce the actual page batch and prepare the current site for launch.** Stop treating phrase routing, documentation, or repeated audits as the main deliverable.
+2. Continue page production in parallel with the separate phrase-inventory workstream. Do not wait for all phrase research to finish.
+3. Use the full owner target of **12,527 accepted unique buyer-intent phrases** across a sensible set of useful guides, category/section destinations and product decisions. Never create one thin page per phrase. Maintain a reconciliation so each accepted phrase has a destination or a documented duplicate/no-fit reason.
+4. Reuse existing approved guides and product records. Do not repeat completed research or QA unless the source or affected content changed.
+5. Move quickly: apply a **lean release gate**, not exhaustive pre-launch research. Required before a batch is considered technically releasable: JSON/data integrity; successful production build; route/metadata/canonical/robots/sitemap and affiliate-link smoke checks; no broken critical navigation or purchase CTA; basic desktop/mobile render sanity. Defer non-blocking refinements, expanded SERP research, deeper accessibility/performance tuning and cosmetic improvements to the post-publication backlog.
+6. Content evidence must remain honest. Do not invent product models, ASINs, direct product URLs, prices, ratings, stock, warranties, compatibility or hands-on testing. When exact details are unavailable, use a clearly identified Amazon UK search link or omit/qualify the claim. These are accuracy controls, not a reason to stall all page production.
+7. Prepare pages in batches and show the owner a concise release summary. Owner approval is still required before production publication/deployment. The owner's stated plan is to publish on https://smartpickhub.pages.dev/ first, verify operation, then plan the .com migration.
+8. Treat the expected pre-crawl interval as an opportunity for iterative fixes, not as a guarantee that Google will wait. Keep essential crawlability and technical checks in the lean gate; perform further improvements after release.
+9. Do not modify `main`, production, Cloudflare, DNS, Search Console, domain settings or Amazon Associates settings without explicit approval for that action. Confirm an appropriate backup/rollback point before any production change.
+
+### Session start and handoff rules
+- Refresh the current launch and research branch heads before work; record the SHAs actually observed.
+- Work only on `launch/page-pipeline-parallel-20261209` for page production. Research inventory remains on `research/buyer-intent-1000-batch-01` and must not be altered from this workstream.
+- Read this handoff and `PAGE_LAUNCH_WORKSTREAM.md`; inspect the current code/catalogue before editing.
+- Do not restart the old Sewing Machines-only evidence loop as a blocker to all page production. Continue from current branch state and choose the highest-value, fastest-completable page batch; keep unresolved model claims qualified and page status draft until owner release approval.
+- Every session closeout must record actual files changed, actual commands/results, branch HEAD before/after, what is completed/partial/blocked, and one next execution action. Never claim build, QA, publish or deployment unless actually performed.
+
+### Baseline observed for this reset
+- Launch branch HEAD checked 20 December 2026: `7b033f05045803ed51eceb7c74c29e7b8688ff3d`.
+- Research branch HEAD checked 20 December 2026: `e486e19ac04f4f64c9102c1ee8803f113a1d6d37`.
+- These are observed checkpoints, not assumptions for future sessions; refresh before each new write.
+- Existing branch work includes 37 guide records / 146 product records in the launch catalogue, distinct from the user's live-site baseline of 25 guides / 100 products. Do not represent launch-branch records as already live.
+- Existing routing work for Air Source Heat Pumps (130), Home Battery Storage (130) and Dehumidifiers (100) is recorded in dedicated docs. Routing is not page content or publication. Do not redo these routing tasks.
+- The previously cited 8,876 phrase count is a dated verified baseline, not a current final count. Reconcile against current branch sources before stating the current total or remaining gap to 12,527.
+
+### Immediate next action
+Inspect the current launch-branch diff and project scripts, then begin producing the next practical page batch directly (not another broad research/routing cycle). Run the lean technical gate in an isolated checkout after page production. Keep all pages unapproved/draft until the owner reviews the batch and explicitly authorizes publication.
