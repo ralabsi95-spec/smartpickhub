@@ -129,3 +129,13 @@ Keep `car-battery-chargers-uk-buying-guide` as Draft. Do not publish, merge or m
 - The defensible next step is to decide whether to expand the comparison with exact UK variants such as NOCO GENIUS5UK and/or Halfords Advanced 6A, then verify their official manuals, SKU/plug, supported chemistry, Ah limits, accessories and retailer availability. Do not add them merely to increase product count.
 - Update the 40-698 availability note before any future publication; its 9 December observation is historical. Correct the 160Ah maintenance wording to follow current CTEK documentation.
 - No catalogue/product/page content was edited in this recheck. No build, Astro check, smoke, accessibility, browser, sitemap, robots, canonical, deployment or production action was performed. Owner approval remains required.
+
+
+## Comparator shortlist evidence — 20 December 2026
+- **Halfords Advanced 6A Smart Charger, SKU 190971:** Halfords' current UK product page lists 6V/12V suitability, up to 6A at 12V, 3A at 6V, 6A in 12V LFP mode, lead-acid and LiFePO4 support, 4–110Ah capacity, start-stop compatibility, and 1.5m input / 1m output cables. Its page description says “suitable for 12V vehicles” while the specification table says 6/12V; preserve the detailed mode table and verify the exact manual before adding it. This is a retailer-brand product, so do not assume an Amazon destination exists.
+  - https://www.halfords.com/motoring/battery-maintenance/battery-chargers/halfords-advanced-6a-smart-charger-190971.html
+- **NOCO GENIUS5UK, UK model/EAN 046221190229:** UK retailer evidence identifies a 5A 6V/12V charger, up to 120Ah, 3-year warranty and maintenance charging for all sizes. A retrieved GENIUS5UK user-guide copy specifies that 6V mode is for 6V lead-acid only, while 12V lithium mode is for 12V lithium batteries with a built-in BMS. The manual copy located is hosted by a third-party manual site, not NOCO's own domain; obtain the current official UK manual/datasheet before treating it as final product evidence. Retailer stock evidence is inconsistent across category listings, so current availability is unconfirmed.
+  - https://incartec.co.uk/product/noco-genius5uk-smart-battery-charger-maintainer
+  - https://www.tayna.co.uk/battery-chargers/noco/genius5uk/
+  - https://manuals.plus/m/de8361db5644ad6ccb96141e186eca46f7167d59bf113e2bc643af5210a17ec1_optim.pdf
+- These are comparator candidates, not approved additions. Do not add product records, direct links, prices, ratings or stock claims until the exact model documentation and Amazon/retailer destination relevance are checked. Keep Ring RSC906's LiFePO4 scope distinct; do not infer that any 6V mode also supports lithium.
