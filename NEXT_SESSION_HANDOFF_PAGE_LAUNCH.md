@@ -1677,3 +1677,10 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Source blob SHA: `c2d4a10faddda4ffc2a2734a279fda2140c355e3`. This is raw candidate research, not volume-verified or page-approved. Keep UK and US thermostat families separate; keep compatibility advice separate from heat-pump, ventilation and security-camera guides.
 - No catalogue/page/product/coverage/publication changes or build/QA/deployment were made. No draft HOLD status was changed.
 - **Next exact action:** refresh branch HEAD, this handoff, workstream, source-family register and catalogue. Select the next untouched UK-first family only if its exact source CSV is present on this page branch. Do not repeat Microwave, Conventional Lawn Mowers, Treadmills, Steam Irons or Smart Thermostats routing. Continue substantive approved-page preparation and release readiness in parallel; do not cross to the research branch.
+
+
+## 20 December 2026 — UK Garden Tillers routing and next action
+- Completed documentation-only routing of `research/BUYER_INTENT_UK_GARDEN_TILLERS_BATCH_01.csv`: 30 UK phrases, IDs UK-GT-001–030, all 30 baseline records `ROUTING_REQUIRED`. Source blob SHA `c8ffc87437efc4c8815997fca90e5baf3fc2a1ee`.
+- Routing document: `docs/UK_GARDEN_TILLERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide; 7 sections; 30 IDs allocated once each. Candidate research is not page approval or volume validation.
+- No page/catalogue/product/coverage/publication changes or build/QA/deployment were made.
+- **Next exact action:** refresh branch HEAD, workstream, handoff, source-family register and catalogue. Select the next untouched UK-first source family only when its exact CSV exists on this page branch. Do not repeat already routed Microwaves, Conventional Lawn Mowers, Treadmills, Steam Irons, Smart Thermostats or Garden Tillers. Continue approved page-content and release-readiness work in parallel, without crossing to the research branch.
