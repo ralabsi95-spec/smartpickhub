@@ -1071,3 +1071,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Added `docs/UK_GARDEN_TILLERS_30_PHRASE_ROUTING_2026-12-20.md` (initial commit `84d6a8cd0dde51c9b669caa340491032072567e3`; verified allocation correction `36fb0fe1cfdd82e31af5475754338c3ac8468dc3`). One proposed UK guide; seven non-overlapping sections; all 30 IDs allocated exactly once.
 - No phrase coverage status/overlay, catalogue, page, slug, product, image, ASIN, price, rating, stock, affiliate destination or publication state changed. No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action performed. Research candidates remain not page-approved.
 - Next: refresh register and source files; continue next untouched UK-first family if source exists, while keeping approved page preparation/release readiness in parallel.
+
+
+## 20 December 2026 — UK Garden Sprayers 30-phrase routing
+- Rechecked page-branch HEAD, handoff/workstream, source-family register, exact-source baseline and catalogue. Selected Garden Sprayers as an untouched UK-first family with an exact CSV on this branch.
+- Source `research/BUYER_INTENT_UK_GARDEN_SPRAYERS_BATCH_01.csv`, blob SHA `9103fe25c70369ef2a0ebbef93a42f4135e71eb4`: 30 rows, UK only, IDs UK-GSP-001–030 and 30 unique normalized phrases. Exact-source baseline: 30 records, all `ROUTING_REQUIRED`.
+- No existing sprayer guide or matching product records in catalogue/workstream. Kept separate from pressure washers, garden tillers and other garden equipment.
+- Added `docs/UK_GARDEN_SPRAYERS_30_PHRASE_ROUTING_2026-12-20.md` (commit `98986bd3cc73b2133c131ccb4442d87e65f09136`). One proposed UK guide, six sections; all 30 IDs allocated exactly once.
+- Recorded safety/evidence boundaries for chemical compatibility, label directions, PPE, drift, battery platforms, tank capacity, nozzle/lance specs and exact replacement seal compatibility.
+- No phrase coverage status/overlay, catalogue, page, slug, product, image, ASIN, price, rating, stock, affiliate destination or publication state changed. No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action performed. This is routing, not page approval or keyword volume validation.
+- Next: refresh register and exact sources; choose next untouched UK-first family. Continue approved page preparation/release readiness in parallel without repeating closed QA.
