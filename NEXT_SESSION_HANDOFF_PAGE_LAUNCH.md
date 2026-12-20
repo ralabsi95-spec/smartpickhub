@@ -1636,3 +1636,13 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - No catalogue, page content, slug, product, image, affiliate destination, coverage status, publication state, build, QA, preview, deployment, PR, merge, Cloudflare, DNS, Search Console, production, `main` or research branch changed.
 - Workstream log update commit: `cffc4b8e109e77d5f549c1c9b616091a58ad475c`. This handoff update is being committed next; re-fetch the branch head before continuing.
 - **Next exact action:** inspect `research/BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv` (30 phrases) against catalogue and exact-source coverage baseline. Check whether any treadmill guide/product family already exists before deciding routing. Preserve the Sewing Machines draft and keep both lawn-mower families distinct.
+
+
+## 20 December 2026 — UK Treadmills 30-phrase routing
+- Rechecked branch and handoff. Current branch HEAD at start of this task: `b6ee44dab7cf22c8f6eec98b68fd91efc93fee29`. Latest handoff's exact next action was to inspect the UK Treadmills 30-phrase source.
+- Inspected `research/BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv` (source blob SHA `f80f93fc1d2a3e24433dc0f1ed31405422d64939`): 30 rows, UK only, 30 unique IDs UK-TM-001–030 and 30 unique normalized phrases. Exact-source baseline has 30 records, all `ROUTING_REQUIRED`.
+- Re-read `src/data/products.json`: 37 guides / 146 product records; no treadmill guide and no matching treadmill product records. Existing guide and draft-cluster alignment search returned no treadmill family. Smartwatches/fitness wearables are not a substitute for treadmill hardware selection.
+- Added `docs/UK_TREADMILLS_30_PHRASE_ROUTING_2026-12-20.md` (commit `479487537ba9e4c35f28906d8afee13e7ebd2690`). All 30 IDs allocated exactly once across five sections of one proposed substantive UK guide.
+- Documented evidence boundaries for motor/speed/incline, running deck and user limits, upstairs placement/noise, app and chest-strap compatibility, safety key/folding mechanism, bulky delivery and exact UK model verification. No products, ASINs, prices, ratings, stock, affiliate links, catalogue records or page content added.
+- Routing only: no phrase coverage status/overlay, catalogue, page, slug, product, image, affiliate destination, publication state, build, QA, preview, deployment, Cloudflare, DNS, Search Console, production, `main` or research branch changed. All 30 phrases remain unverified for content coverage and QA.
+- Next: recheck source-family register and latest branch tree; select the next largest untouched UK-first family whose exact source CSV exists on this page branch. Continue substantive page preparation and release readiness in parallel; do not repeat completed routing.
