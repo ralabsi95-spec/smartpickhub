@@ -1133,3 +1133,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Updated PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md with candidate evidence and source limitations. Audit commit: d9ec56def34e49c332a6f052c6e4dfb62717fc75.
 - These remain comparator candidates only. No product record, catalogue, guide content, direct product link, ASIN, price, rating or availability claim was added or changed.
 - Next: obtain official product documentation for both candidates; decide if one or both genuinely improve the UK comparison; then update the draft's shortlist and stale availability/specification notes only where evidence supports it. Preserve Draft/HOLD and proceed to isolated technical/rendered QA only after editorial scope is settled.
+
+
+## 20 December 2026 — UK Dehumidifiers 100-phrase routing to existing draft
+- Exact source `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` (blob SHA `9a4dbf9f6170b284997802496b735dff8faee8bc`) contains 100 UK rows and 100 unique IDs UK-DH-001–UK-DH-100.
+- Reused the existing draft-cluster alignment that already maps a separate 40-phrase UK dehumidifier family to `dehumidifiers-uk-buying-guide`; no repeat of that prior work. The current 100-phrase batch is mapped to the same existing guide, not a new page.
+- Added `docs/UK_DEHUMIDIFIERS_100_PHRASE_ROUTING_TO_EXISTING_DRAFT_2026-12-20.md` (commit `c0aef892b57dae4913fc106450cade5b26e83e16`), allocating all 100 IDs once across eight existing-content destinations.
+- Preserve the 16 December broad-SERP HOLD. The guide remains Draft; routing does not reverse the SERP decision, prove every phrase is already covered, or grant publication approval.
+- Family register now records `ROUTED_TO_EXISTING_DRAFT_HOLD`. No catalogue, page content, product records, phrase coverage overlay, ASIN, price, rating, stock, affiliate link or publication state changed. No build, QA, preview, deployment or production/site-setting action occurred.
+- This was a parallel documentation task only. The active page-content handoff remains Car Battery Chargers UK: verify the official manuals and exact UK variants for NOCO GENIUS5UK and Halfords Advanced 6A before deciding whether to revise the shortlist; do not divert or repeat that evidence work.
