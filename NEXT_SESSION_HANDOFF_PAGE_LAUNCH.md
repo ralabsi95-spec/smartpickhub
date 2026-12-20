@@ -1691,3 +1691,10 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Routing document: `docs/UK_GARDEN_SPRAYERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide, six sections, all 30 IDs allocated exactly once. Candidate phrases remain not page-approved and not volume-verified.
 - No content/catalogue/product/coverage/publication changes or build/QA/deployment were made.
 - **Next exact action:** refresh branch HEAD, workstream, handoff, family register and catalogue. Select next untouched UK-first family only if exact source CSV is present on this page branch. Do not repeat completed routing for microwaves, conventional lawn mowers, treadmills, steam irons, smart thermostats, garden tillers or garden sprayers. Continue approved page-content/release-readiness work in parallel; do not cross to the research branch.
+
+
+## 20 December 2026 — UK Garden Hose Timers routing and next action
+- Completed documentation-only routing of `research/BUYER_INTENT_UK_GARDEN_HOSE_TIMERS_BATCH_01.csv`: 30 UK phrases, IDs UK-GHT-001–030, all 30 baseline rows `ROUTING_REQUIRED`. Source blob SHA `766835173df3ab19d7416eb64a231fe93469d707`.
+- Routing document: `docs/UK_GARDEN_HOSE_TIMERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide, six sections, 30 IDs allocated exactly once. Candidates are not page-approved or volume-validated.
+- No catalogue/content/product/coverage/publication changes or build/QA/deployment were made.
+- **Next exact action:** refresh branch HEAD, workstream, handoff, source-family register and catalogue. Select next untouched UK-first family only when exact CSV is available on this page branch. Do not repeat completed routes for microwaves, conventional lawn mowers, treadmills, steam irons, smart thermostats, garden tillers, garden sprayers or garden hose timers. Continue approved page-content/release readiness in parallel; do not cross to research branch.
