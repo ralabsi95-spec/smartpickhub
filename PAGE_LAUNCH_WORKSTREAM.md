@@ -1081,3 +1081,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Recorded safety/evidence boundaries for chemical compatibility, label directions, PPE, drift, battery platforms, tank capacity, nozzle/lance specs and exact replacement seal compatibility.
 - No phrase coverage status/overlay, catalogue, page, slug, product, image, ASIN, price, rating, stock, affiliate destination or publication state changed. No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action performed. This is routing, not page approval or keyword volume validation.
 - Next: refresh register and exact sources; choose next untouched UK-first family. Continue approved page preparation/release readiness in parallel without repeating closed QA.
+
+
+## 20 December 2026 — UK Garden Hose Timers 30-phrase routing
+- Rechecked current page-branch register, workstream, exact-source baseline and catalogue. Selected the untouched UK Garden Hose Timers family; exact source is present on this branch.
+- Source `research/BUYER_INTENT_UK_GARDEN_HOSE_TIMERS_BATCH_01.csv`, blob SHA `766835173df3ab19d7416eb64a231fe93469d707`: 30 rows, UK only, IDs UK-GHT-001–030 and 30 unique normalized phrases. Baseline: 30 exact-source records, all `ROUTING_REQUIRED`.
+- No existing hose-timer guide, matching product records or prior routing entry found. Kept the family distinct from full irrigation controllers and other garden hardware.
+- Added `docs/UK_GARDEN_HOSE_TIMERS_30_PHRASE_ROUTING_2026-12-20.md` (commit `cc3f8ac1669770416697e183a324f4d250ddffe2`). One proposed UK guide, six sections; all 30 IDs allocated exactly once.
+- Recorded evidence boundaries for connector/thread/pressure/flow compatibility, independent multi-zone operation, app/network requirements, battery/solar conditions, schedules, rain delay and holiday use.
+- No phrase coverage status/overlay, catalogue, page, slug, product, image, ASIN, price, rating, stock, affiliate destination or publication state changed. No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch operation performed. Routing is not page approval or volume validation.
+- Next: refresh source register and continue next untouched UK-first family. Keep approved page preparation/release readiness in parallel; do not repeat closed QA.
