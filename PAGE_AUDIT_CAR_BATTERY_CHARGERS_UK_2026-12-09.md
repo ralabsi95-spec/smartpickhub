@@ -85,3 +85,47 @@ Status: Draft / not approved / not publication-ready
 
 ## Decision
 Keep `car-battery-chargers-uk-buying-guide` as Draft. Do not publish, merge or mark QA passed. Continue with exact kit manual and retailer bundle verification, query-specific SERP review, Amazon relevance review and isolated technical QA as documented in the Page Launch handoff.
+
+
+## Recheck — 20 December 2026
+
+### Exact CTEK 40-698 verification
+- Re-opened the live CTEK product page for **MXS 5.0 POWER KIT UK, item 40-698**. The page identifies the exact UK item and confirms the kit description: MXS 5.0 charger, INDICATOR EYELET M8, CONNECT CLAMP and 5000mAh powerbank. The official technical data currently states 12V lead-acid, WET/MF/Ca/Ca/AGM/EFB/GEL, 5.0A, 1.2–110Ah, IP65, 5-year charger warranty and 2-year accessory warranty.
+- The CTEK page currently displays the UK Power Kit variant as unavailable/out of stock. Third-party pages crawled in the prior months showed stock, but these are not a current 20 December stock confirmation. The 9 December availability note is therefore stale and must not be presented as current.
+- The 2025 Saxon distributor PDF for 40-698 repeats 1.2–110Ah charging and says maintenance up to 160Ah. The current CTEK product page does not repeat the 160Ah maintenance claim and lists 1.2–110Ah. Use the current official CTEK page as the live specification baseline; omit 160Ah from page copy unless CTEK confirms it in current item-specific documentation.
+- Bundle contents are verified from CTEK and its UK distributor. The current CTEK page gives the charger a five-year warranty and accessories two years; do not generalise the five-year warranty to every component.
+- Sources:
+  - https://ctek.com/products/mxs-5-0-power-kit-uk
+  - https://saxon-brands.com/wp-content/uploads/2025/07/40-698_mxs_5.0_power_kit.pdf
+  - https://saxon-brands.com/product/40-698/
+  - https://batteriesontheweb.co.uk/product/40-698-ctek-mxs-5-0-power-kit-uk-charger/
+
+### Query-level UK SERP recheck
+- **“best car battery chargers UK / best smart battery chargers”**: Parkers' 2026 guide includes named product recommendations and first-hand testing; Auto Express has a test-led comparison. This broad intent is not a defensible SmartPickHub ranking opportunity without genuine comparative testing.
+  - https://www.parkers.co.uk/car-advice/tech/best-smart-battery-chargers/
+  - https://www.autoexpress.co.uk/product-group-tests/36236/best-battery-chargers
+- **“car battery charger buying guide / how to choose a battery charger”**: Halfords has a buyer guide and a large charger catalogue; BatteryStore has a current voltage/chemistry/capacity-led guide. A generic checklist would duplicate existing coverage.
+  - https://www.halfords.com/motoring/buying-guides/car-battery-chargers-buyers-guide.html
+  - https://batterystore.co.uk/battery-buying-guide/battery-chargers/
+- **“AGM / EFB / start-stop battery charger”**: CTEK's product/category guidance and Halfords' CT5 and own-brand charger listings already explain AGM/EFB compatibility. This is suitable only as a precise model-compatibility comparison, not a generic explainer.
+  - https://ctek.com/en-uk/collections/car-battery-chargers
+  - https://www.halfords.com/motoring/battery-maintenance/battery-chargers/ctek-ct5-start-stop-battery-charger-203734.html
+  - https://www.halfords.com/motoring/battery-chargers-buyers-guide.html
+- **“6V/12V LiFePO4 car battery charger”**: Halfords Advanced 4A/6A, NOCO GENIUS2/GENIUS5UK and Ring RSC906 appear in current UK retail results. The existing three-product shortlist is not yet a representative comparison for this intent and needs a deliberate inclusion/exclusion decision before publication.
+  - https://www.halfords.com/motoring/battery-maintenance/battery-chargers/halfords-advanced-4a--smart-charger-190963.html
+  - https://www.halfords.com/motoring/battery-maintenance/battery-chargers/halfords-advanced-6a-smart-charger-190971.html
+  - https://incartec.co.uk/product/noco-genius5uk-smart-battery-charger-maintainer
+  - https://www.screwfix.com/c/auto-cleaning/car-battery-care/cat12010001
+- **“battery maintainer / trickle charger for long-term storage”**: specialist storage guidance and manufacturer maintenance explanations already address this use case. A useful distinction remains between a basic trickle charger and a controlled smart maintainer, but the page must avoid claiming unattended suitability beyond the exact charger and vehicle manuals.
+  - https://www.windrushcarstorage.co.uk/blog/trickle-charging-a-car-battery/
+  - https://ctek.com/en-uk/collections/car-battery-chargers
+
+### Amazon relevance gate
+- Tried to verify exact Amazon UK results for CTEK 40-698, CTEK 40-106 and Ring RSC906. Amazon UK blocked automated access in this review, so no exact listing, ASIN, current stock or product-page relevance is confirmed.
+- Existing identifiers remain marketplace search phrases, not verified direct product links. Do not add ASINs or describe the search links as direct product destinations. Recheck manually or through an approved source before publication.
+
+### Revised decision and next work
+- **Keep Draft / HOLD.** Broad SERPs are saturated and the current three-model shortlist omits visible UK alternatives relevant to 6V/12V and LiFePO4 searches.
+- The defensible next step is to decide whether to expand the comparison with exact UK variants such as NOCO GENIUS5UK and/or Halfords Advanced 6A, then verify their official manuals, SKU/plug, supported chemistry, Ah limits, accessories and retailer availability. Do not add them merely to increase product count.
+- Update the 40-698 availability note before any future publication; its 9 December observation is historical. Correct the 160Ah maintenance wording to follow current CTEK documentation.
+- No catalogue/product/page content was edited in this recheck. No build, Astro check, smoke, accessibility, browser, sitemap, robots, canonical, deployment or production action was performed. Owner approval remains required.
