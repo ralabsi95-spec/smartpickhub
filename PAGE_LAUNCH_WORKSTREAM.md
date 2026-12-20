@@ -1062,3 +1062,12 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Source candidates remain raw, not volume-verified and not page-approved. Routing does not approve a new guide or change draft HOLD decisions. Compatibility claims require exact boiler/thermostat/receiver/protocol/wiring verification; mains wiring and specialist systems require qualified installer checks.
 - No phrase coverage status/overlay, catalogue, page, slug, product, image, affiliate destination, publication state, build, QA, preview, deployment, Cloudflare, DNS, Search Console, production, `main` or research branch changed. No ASINs, prices, ratings, stock or product links added.
 - Next: select next untouched UK-first family from current register/source CSVs; in parallel, continue approved page-content and release-readiness work without repeating closed QA.
+
+
+## 20 December 2026 — UK Garden Tillers and Rotavators 30-phrase routing
+- Refreshed page branch and selected the next untouched UK-first source family from the register. Source `research/BUYER_INTENT_UK_GARDEN_TILLERS_BATCH_01.csv`, blob SHA `c8ffc87437efc4c8815997fca90e5baf3fc2a1ee`: 30 rows, 30 UK IDs UK-GT-001–030, 30 distinct phrases. Baseline: 30 exact-source records, all `ROUTING_REQUIRED`.
+- Source notes report exact-normalized dedupe against the complete 7,000-row census and 1,000-phrase canonical inventory with zero within-batch duplicates; semantic/SERP qualification, product verification and page suitability remain pending.
+- Catalogue/workstream review found no garden-tiller/rotavator guide or matching product records. Kept this family separate from lawn mowers, leaf vacuums, garden shredders, sprayers and pressure washers.
+- Added `docs/UK_GARDEN_TILLERS_30_PHRASE_ROUTING_2026-12-20.md` (initial commit `84d6a8cd0dde51c9b669caa340491032072567e3`; verified allocation correction `36fb0fe1cfdd82e31af5475754338c3ac8468dc3`). One proposed UK guide; seven non-overlapping sections; all 30 IDs allocated exactly once.
+- No phrase coverage status/overlay, catalogue, page, slug, product, image, ASIN, price, rating, stock, affiliate destination or publication state changed. No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action performed. Research candidates remain not page-approved.
+- Next: refresh register and source files; continue next untouched UK-first family if source exists, while keeping approved page preparation/release readiness in parallel.
