@@ -305,3 +305,11 @@ A read-back of the existing dated readiness reports found an important editorial
 - Not executed: deployment, merge, PR, Cloudflare/DNS change, production verification, legal-page drafting, image changes or publication-state changes.
 - Current release posture: **technical QA passed for SHA `f8a89b3`; editorial release remains blocked**.
 - Immediate next action: complete a read-only inventory of the existing image assets and their provenance metadata, then document the gaps. Do not modify images or rights fields during that audit.
+
+### 22. Read-only product-image provenance inventory — 20 December 2026
+- Inspected `scripts/audit-product-images.mjs` and the live branch's `src/data/products.json`; applied the same metadata rules to all product records nested under the 37 guides.
+- Result: **146 product records; 146 have no `image` object; 0 approved product images; 0 pending product-image candidates; 0 incomplete image-provenance records.** This means there are currently no catalogue product images to license or approve, not that image licensing has passed.
+- The `public/` root currently contains `_headers`, `favicon.svg`, and the site-verification text file; no product-photo directory or image manifest was present at that root. This was a root listing only, not a full binary-asset or generated-output inspection.
+- No product photos were added, removed, or modified. No generator was run. This avoids its documented overwrite side effects.
+- Next audit should inspect generated editorial/Pinterest assets and any nested asset directories, trace their source/generation method and alt-text usage, and distinguish original graphic cover art from product photography. Do not create product images or mark image rights approved as part of that audit.
+- This image inventory does not change the editorial HOLD on all 12 draft guides or the release/deployment boundary.
