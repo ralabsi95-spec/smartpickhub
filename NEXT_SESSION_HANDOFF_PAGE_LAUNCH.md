@@ -1663,3 +1663,9 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Evidence boundaries documented for soleplate and steam output claims, exact tank/cord/weight/heat-up specs, cordless/steam-generator differences, fabric care, dual-voltage travel checks, maintenance and replacement-part compatibility. No products, ASINs, prices, ratings, stock, affiliate links, product records or page content added.
 - Routing only: no phrase coverage status/overlay, catalogue, page, slug, product, image, affiliate destination, publication state, build, QA, preview, deployment, Cloudflare, DNS, Search Console, production, `main` or research branch changed. All 30 phrases remain unverified for content coverage and QA.
 - Next: recheck current branch tree, handoff and source-family register; choose the next untouched UK-first family with an available source CSV. Continue substantive page preparation and release readiness in parallel.
+
+
+## 20 December 2026 — correction: Treadmills routing already exists
+- A prior fetch returned NOT_FOUND and was incorrectly interpreted as evidence that the Treadmills source/routing did not exist. Subsequent current-branch workstream read-back confirms the Treadmills routing had already been completed from source SHA `f80f93fc1d2a3e24433dc0f1ed31405422d64939`, 30 unique phrases UK-TM-001–030, document `docs/UK_TREADMILLS_30_PHRASE_ROUTING_2026-12-20.md`. Treat that routing as existing and do not repeat it.
+- Steam Irons routing is also already recorded in `docs/UK_STEAM_IRONS_30_PHRASE_ROUTING_2026-12-20.md`. The earlier “source unavailable/no routing” note is superseded by this correction.
+- Next: inspect the current branch source-family register and select only an untouched UK-first family whose exact source and baseline are present. Continue page readiness work in parallel; do not cross into the research branch.
