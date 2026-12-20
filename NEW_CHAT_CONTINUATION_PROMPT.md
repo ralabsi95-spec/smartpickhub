@@ -1,3 +1,31 @@
+# CURRENT CONTINUATION OVERRIDE — 20 December 2026
+
+This section supersedes the stale 9 December research-only branch instructions below. Do not follow the old instruction that the only permitted branch is `research/buyer-intent-1000-batch-01`.
+
+**Current task:** finish the actual site pages and prepare the authorized release to `https://smartpickhub.pages.dev/`.  
+**Repository:** https://github.com/ralabsi95-spec/smartpickhub  
+**Active branch:** `launch/page-pipeline-parallel-20261209`  
+**Current code commit:** `f8f3fc49dc632ae62b2c90e61fe2eb12bd1e91a7`  
+**Primary source of truth:** `COMPLETE_SITE_LAUNCH_INVENTORY_2026-12-16.md`, especially Sections 21–25.  
+**Handoff:** `AGENT_HANDOFF.md`, current launch checkpoint at its top.
+
+## Mandatory next actions
+1. Verify GitHub branch HEAD; do not assume the SHA above remains current.
+2. Check Page Launch QA run `50638396771` for final status and artifact. It was triggered on the exact current code commit; wait for completion before treating the fix as validated.
+3. Preserve the catalogue: 37 guides / 146 products; 25 approved / 100 products; 12 drafts / 46 products. Two travel drafts are editorial HOLD. Do not re-import, rewrite or change publication states.
+4. Continue the release audit: sitemap, robots, canonical URLs, production route filtering, generated assets, support/legal pages, and Cloudflare Pages production mapping / backup / rollback.
+5. Missing pages are Contact, Privacy Policy and Terms. Do not invent contact details, operator/legal identity, jurisdiction, analytics/cookie behavior, retention or hosting/data-processing claims. Obtain actual facts and create accurate pages.
+6. The owner has authorized publication once the release gates pass. This is not permission to bypass QA, factual/legal accuracy, preview protection or backup/rollback checks. Do not merge/deploy until Cloudflare production path is verified.
+7. After verified deployment, check the live domain and proceed directly to post-launch technical/SEO/conversion improvements. Do not start the .com migration until current-domain verification is complete.
+
+## Completed code change
+Commit `f8f3fc49dc632ae62b2c90e61fe2eb12bd1e91a7` changes the cover generator so UK-only guides ending in `-uk-buying-guide` receive the “UK BUYING GUIDE” label; other guides retain “US + UK BUYING GUIDE”. QA run `50638396771` was in progress at the last checkpoint. Prior passing run `50628341030` predates this change.
+
+## Safety boundary
+No production/main update, PR, merge, Cloudflare/DNS change, deployment, Search Console or IndexNow submission has occurred. Preview URLs are not access-restricted; noindex does not make draft content private.
+
+---
+
 # SmartPickHub — New Chat Continuation Prompt
 **Prepared:** 9 December 2026  
 **Repository:** https://github.com/ralabsi95-spec/smartpickhub  
