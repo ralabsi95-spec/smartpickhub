@@ -1684,3 +1684,10 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Routing document: `docs/UK_GARDEN_TILLERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide; 7 sections; 30 IDs allocated once each. Candidate research is not page approval or volume validation.
 - No page/catalogue/product/coverage/publication changes or build/QA/deployment were made.
 - **Next exact action:** refresh branch HEAD, workstream, handoff, source-family register and catalogue. Select the next untouched UK-first source family only when its exact CSV exists on this page branch. Do not repeat already routed Microwaves, Conventional Lawn Mowers, Treadmills, Steam Irons, Smart Thermostats or Garden Tillers. Continue approved page-content and release-readiness work in parallel, without crossing to the research branch.
+
+
+## 20 December 2026 — UK Garden Sprayers routing and next action
+- Completed documentation-only routing of `research/BUYER_INTENT_UK_GARDEN_SPRAYERS_BATCH_01.csv`: 30 UK phrases, IDs UK-GSP-001–030; all 30 baseline records were `ROUTING_REQUIRED`. Source blob SHA `9103fe25c70369ef2a0ebbef93a42f4135e71eb4`.
+- Routing document: `docs/UK_GARDEN_SPRAYERS_30_PHRASE_ROUTING_2026-12-20.md`. One proposed guide, six sections, all 30 IDs allocated exactly once. Candidate phrases remain not page-approved and not volume-verified.
+- No content/catalogue/product/coverage/publication changes or build/QA/deployment were made.
+- **Next exact action:** refresh branch HEAD, workstream, handoff, family register and catalogue. Select next untouched UK-first family only if exact source CSV is present on this page branch. Do not repeat completed routing for microwaves, conventional lawn mowers, treadmills, steam irons, smart thermostats, garden tillers or garden sprayers. Continue approved page-content/release-readiness work in parallel; do not cross to the research branch.
