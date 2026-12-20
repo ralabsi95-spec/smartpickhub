@@ -1826,3 +1826,17 @@ Continue the same accelerated content pass on the next ready UK draft guides wit
 ### Branch checkpoint
 - Launch branch after this catalogue update: `147b4ec5d859831d19ff082929741e83ac515be6`.
 - Refresh branch head before the next write.
+
+
+## 20 December 2026 — Electric Shavers UK accelerated content extension
+
+- Expanded the existing `electric-shavers-uk-buying-guide` draft in `src/data/products.json` from four to six decision sections. Added practical guidance on wet/dry cleaning and cleaning-station distinctions, plus battery runtime/quick-charge and charging-accessory checks.
+- Reused the four existing Braun/Philips product records and their existing manufacturer notes. No product record, identifier, ASIN, price, rating, stock claim, affiliate destination or image was added or changed.
+- The guide remains Draft; editorial status is now `Draft — content expanded for accelerated launch; lean QA and owner approval pending`. The new prose distinguishes manufacturer specifications from independent testing and directs readers to the exact manual/bundle.
+- Catalogue JSON was parsed before update. No local npm build, Astro check, route/SEO smoke test or browser render was run. No production/main, Cloudflare, DNS, Search Console or Amazon Associates setting was changed.
+- Next action: continue the accelerated content pass on the next ready draft with a real content gap, then run one consolidated lean technical gate across the accumulated batch. Avoid reopening the car-battery-chargers HOLD or repeating existing product research.
+
+### Branch checkpoint
+- Launch branch before this catalogue update: `271cbe98526762cabf573c4935614de7df23b18b`.
+- Catalogue update commit: `1addf393a6a3dcade9e70aaee39253e5c70c6293`.
+- Refresh branch HEAD before the next write.
