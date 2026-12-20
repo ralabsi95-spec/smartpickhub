@@ -1646,3 +1646,10 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Documented evidence boundaries for motor/speed/incline, running deck and user limits, upstairs placement/noise, app and chest-strap compatibility, safety key/folding mechanism, bulky delivery and exact UK model verification. No products, ASINs, prices, ratings, stock, affiliate links, catalogue records or page content added.
 - Routing only: no phrase coverage status/overlay, catalogue, page, slug, product, image, affiliate destination, publication state, build, QA, preview, deployment, Cloudflare, DNS, Search Console, production, `main` or research branch changed. All 30 phrases remain unverified for content coverage and QA.
 - Next: recheck source-family register and latest branch tree; select the next largest untouched UK-first family whose exact source CSV exists on this page branch. Continue substantive page preparation and release readiness in parallel; do not repeat completed routing.
+
+
+## 20 December 2026 — Treadmills source check and next handoff
+- Attempted the exact next action from the prior handoff: inspect `research/BUYER_INTENT_UK_TREADMILLS_BATCH_01.csv`. The file returned NOT_FOUND on the page-launch branch.
+- Catalogue read-back: `src/data/products.json`, blob SHA `82ec292e6a05b8b84ad9b41354adc3db48b0d8db`, contains 37 guides / 146 products and no treadmill/running-machine content or guide slug.
+- No source rows or baseline entries could be verified. No treadmill routing was created, and the research branch was not accessed. Do not invent or reconstruct the missing 30 phrases.
+- **Next exact action:** inspect the current page-branch source-family register and choose the next untouched UK-first family only if its exact source CSV is present on this branch. If none is available, document the missing-input dependency and request a coordinated source handoff; do not fetch from or modify the research branch.
