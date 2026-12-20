@@ -1102,3 +1102,13 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - This is routing only, not page approval. The guide candidate requires query-level SERP validation and a commercial-fit decision because installation/installer/grant intents are not automatically Amazon retail opportunities. No product records, ASINs, prices, ratings, stock, affiliate links, catalogue/content/page files, coverage overlay, publication state or product imagery changed.
 - No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action occurred.
 - Next exact action: inspect the UK Home Battery Storage 130-phrase source against the current catalogue and family register, then route only if the exact CSV remains present and the family is still untouched. Continue full-site launch readiness in parallel without reopening closed QA.
+
+
+## 20 December 2026 — UK Home Battery Storage 130-phrase routing
+- Rechecked current page-branch state after the Air Source Heat Pumps handoff. Exact source `research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv` was present (blob SHA `1eedc63adf98a06bb3b2a84960e1bbc85777d5b0`): 130 UK rows and a programmatic CSV integrity check confirmed 130 unique IDs UK-HB-001–UK-HB-130.
+- The source-family register baseline listed 130 unique phrases as `ROUTING_REQUIRED`. Catalogue remains 37 guides / 146 products; no dedicated home-battery-storage guide or matching product family exists.
+- Added `docs/UK_HOME_BATTERY_STORAGE_130_PHRASE_ROUTING_2026-12-20.md` (commit `3294666a1fe546ec0f4aba4db52e8822ac852085`). All 130 IDs allocated exactly once across eight sections in one proposed substantial guide.
+- Recorded controls for nominal vs usable kWh, kW power, cycle/throughput warranties, LFP and safety evidence, solar/EV/tariff fit, backup/islanding, inverter compatibility, phase limits, DNO G98/G99, current MCS/PAS/IET/BS standards, SEG eligibility and VAT volatility.
+- Commercial fit remains unproven: fixed home battery systems and installer work are not automatically Amazon retail opportunities. No product cards, ASINs, prices, ratings, stock, affiliate links, product records, catalogue content, coverage overlay or publication state changed.
+- No build, QA, preview, deployment, Cloudflare, DNS, Search Console, production/main or research-branch action occurred.
+- Next exact action: refresh the family register and branch tree; inspect the next untouched UK-first family by priority and verify its exact source CSV and catalogue fit before routing. Keep release-readiness work moving without reopening closed QA.
