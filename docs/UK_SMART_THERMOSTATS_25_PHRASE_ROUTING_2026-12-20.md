@@ -13,13 +13,12 @@ One substantial UK guide, provisionally titled **Smart Thermostats UK: Boiler, H
 
 | Proposed guide section | Phrase IDs | Count | Coverage intent |
 |---|---:|---:|---|
-| Boiler types, heating layouts and hot-water control | UK-ST-001–006, UK-ST-012, UK-ST-016–018 | 10 | Combi/system/heat-only/gravity-fed arrangements, existing room controls, wireless receiver and stored hot water |
-| S-plan, Y-plan, zoning and valve/wiring-centre integration | UK-ST-003–004, UK-ST-008–009, UK-ST-023, UK-ST-025 | 6 | Multi-zone and valve/receiver wiring compatibility; installer verification required |
-| Underfloor heating and specialist heat sources | UK-ST-007, UK-ST-010–011, UK-ST-024 | 4 | Hydronic vs electric UFH, floor probes/load limits, district heating and heat-pump UFH |
-| Modulation and proprietary boiler interfaces | UK-ST-002, UK-ST-013–015, UK-ST-022 | 5 | OpenTherm vs proprietary eBUS/EMS; model- and gateway-specific support, including DHW control |
+| Boiler types, heating layouts and hot-water control | UK-ST-001, 005, 006, 012, 016–018 | 7 | Combi/system/heat-only/gravity-fed arrangements, existing room controls, wireless receiver and stored hot water |
+| Modulation and proprietary boiler interfaces | UK-ST-002, 013–015, 022 | 5 | OpenTherm vs proprietary eBUS/EMS; model- and gateway-specific support, including DHW control |
+| S-plan, Y-plan, zoning and valve/wiring-centre integration | UK-ST-003, 004, 008, 009, 023, 025 | 6 | Multi-zone and valve/receiver wiring compatibility; installer verification required |
+| Underfloor heating and specialist heat sources | UK-ST-007, 010, 011, 024 | 4 | Hydronic vs electric UFH, floor probes/load limits, district heating and heat-pump UFH |
 | Existing controls and platform-generation comparison | UK-ST-019–021 | 3 | Honeywell/Drayton replacement compatibility and tado X vs V3+ generation/ecosystem differences |
 
-**Correction to table totals:** the IDs above are allocated once by the detailed mapping below; the first two sections share IDs UK-ST-003/004 in the broad grouping only as cross-reference. Canonical ownership is the detailed mapping below, which is authoritative.
 
 ## Canonical one-to-one allocation
 - Boiler types and hot-water: UK-ST-001, 005, 006, 012, 016, 017, 018.
