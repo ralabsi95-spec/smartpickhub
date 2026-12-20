@@ -262,3 +262,46 @@ A read-back of the existing dated readiness reports found an important editorial
 - All **3,213** phrases currently marked ROUTING_REQUIRED are grouped into **79 market/source families**, with examples and next action. Largest groups include UK air-source heat pumps (130), UK home battery storage (130), UK dehumidifiers (100), UK MVHR/domestic ventilation (100), UK and US solar PV (100 each), UK and US portable fridges (100 each), and UK water filtration (96).
 - This source-family grouping is not a final page map. It must be reconciled with existing approved guides and drafts before new pages are created. Dehumidifiers, air fryers, electric toothbrushes, robot vacuums, water flossers and food dehydrators have existing relevant catalogue content/drafts that must be reused where appropriate.
 - Next: resolve the 79 families against the 25 approved guides and 12 drafts, then define canonical guide/section routes and evidence requirements. Preserve all phrase rows.
+
+---
+
+## 21. Launch QA recovery and next-agent handoff — 20 December 2026
+
+### Verified current remote state
+- Working branch: `launch/page-pipeline-parallel-20261209`.
+- Verified branch HEAD before this documentation update: `f8a89b346b2ec293bf0478d1714ed6f70de10e2b`.
+- The branch remains separate from `main`; no merge, PR, deployment, Cloudflare, DNS, production-site or Amazon Associates setting was changed in this session.
+- Catalogue read from `src/data/products.json`: 37 guides and 146 product entries nested under guides; 25 guides / 100 products are published and editorially approved; 12 guides / 46 products remain Draft and unapproved.
+- Preserve the approved 25/100 baseline. Do not import or recreate those products. Keep all 12 draft records unchanged unless a new owner-approved evidence decision justifies a change.
+- Editorial scope decisions in sections 9–18 remain in force: all 12 drafts have HOLD / not release-approved status. Do not reopen broad generic pages or treat a green technical QA result as editorial approval.
+
+### Fixes included in the verified QA SHA
+- `584b7a1`: added optional `us_identifier` and `uk_identifier` fields to the guide product type so TypeScript reflects the existing optional marketplace data.
+- `6ea26eb`: aligned `scripts/validate-catalogue.mjs` with UK-first policy: UK identifier/destination is required; US identifier/destination is optional and must not be fabricated.
+- `f8a89b3`: aligned `scripts/smoke-test.mjs` with the same policy. Amazon UK link checks apply where a UK identifier exists; US link/button checks apply only where a US identifier exists. No catalogue product identifiers or Amazon destinations were invented or rewritten.
+
+### QA evidence — verified pass
+- Workflow: **Page Launch QA (isolated)**, workflow ID `446874134`.
+- Run ID: `50628341030`; result: **completed / success**.
+- Exact tested SHA: `f8a89b346b2ec293bf0478d1714ed6f70de10e2b`.
+- Branch: `launch/page-pipeline-parallel-20261209`.
+- The single job `page-launch-checks` completed successfully. All 22 substantive workflow steps passed, including Astro/type checks, import dry-run/self/integration tests, catalogue and affiliate destination validation, preview build/distribution checks, generated-page/SEO/JSON-LD/affiliate smoke tests, responsive mobile+desktop browser smoke, axe accessibility, contrast, five-page Lighthouse, production-mode build and eligibility checks, production-mode smoke, consolidated report and artifact upload.
+- QA artifact: `smartpickhub-page-launch-qa`, artifact ID `17366109859`, approximately 19.6 MB, created 20 Dec 2026 and expires 3 Jan 2027. Preserve/download it before expiry if detailed reports are needed.
+- This is a technical QA pass for the tested commit. It is not editorial approval, legal compliance sign-off, product-experience verification, live-site verification, access-control verification, owner approval or deployment approval.
+
+### Next agent — mandatory first actions
+1. Re-read this inventory and verify the live remote HEAD of `launch/page-pipeline-parallel-20261209`; do not assume the SHA above remains HEAD after this handoff commit.
+2. Confirm the latest QA run is still attached to the exact tested SHA above. If any source, content, catalogue, workflow or build-affecting file changes after that SHA, rerun the isolated QA before treating the new candidate as passed.
+3. Do not repeat the 12 broad draft SERP/editorial reviews in sections 9–18. Their current outcome is HOLD for all 12 drafts.
+4. Move to complete-site readiness blockers rather than authoring another broad draft: owner-confirmed Contact/Privacy/Terms facts; image rights/provenance audit; navigation and support-page completeness; and deployment/rollback configuration evidence.
+5. Do not invent legal facts. Obtain from the owner the public contact email, exact operator/legal entity and jurisdiction, analytics/cookie/consent tools, hosting/logging and data-handling facts, and any form/third-party service use before drafting legal/support pages.
+6. Audit image provenance only against existing source records/assets. Do not add unlicensed product imagery or regenerate assets without reviewing generator side effects.
+7. Confirm preview access restrictions, Cloudflare project/repository/production branch/build command/output directory, and a viable backup/rollback method. Noindex and robots Disallow are not access controls.
+8. Only after the owner confirms these blockers and approves the release candidate, prepare deployment steps. Do not merge to `main`, deploy to `https://smartpickhub.pages.dev/`, alter Cloudflare/DNS, or migrate to .com without explicit approval at the relevant step.
+
+### Session closeout
+- Reviewed: branch HEAD, latest workflow run and job steps, QA artifact metadata, guide/product counts, current full-site launch inventory and editorial holds.
+- Executed: no source/catalogue/product/publication changes; this section records verified QA and the handoff.
+- Not executed: deployment, merge, PR, Cloudflare/DNS change, production verification, legal-page drafting, image changes or publication-state changes.
+- Current release posture: **technical QA passed for SHA `f8a89b3`; editorial release remains blocked**.
+- Immediate next action: complete a read-only inventory of the existing image assets and their provenance metadata, then document the gaps. Do not modify images or rights fields during that audit.
