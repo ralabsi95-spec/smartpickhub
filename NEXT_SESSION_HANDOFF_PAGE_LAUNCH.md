@@ -1707,3 +1707,12 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Completed routing documentation in `docs/UK_AIR_SOURCE_HEAT_PUMPS_130_PHRASE_ROUTING_2026-12-20.md`, commit `a287f7fb8d3976d752bafe498d657f56180eff4c`: one proposed guide, eight sections, all 130 IDs allocated exactly once. This does not mark any phrase content-covered, validate SERPs or approve a new page.
 - No catalogue, product, page content, phrase coverage overlay, publication status, production/main, research branch, build, QA, deployment or site setting changed.
 - **Next exact action:** inspect the untouched UK Home Battery Storage 130-phrase family against the catalogue and exact source CSV; do not assume a page or product route before the category and commercial-fit review.
+
+
+## 20 December 2026 — UK Home Battery Storage routing and next handoff
+- Latest page-launch HEAD before this task: `632f84df7dacb388350778e2315b6e5b1b50397f`.
+- Exact source `research/BUYER_INTENT_UK_HOME_BATTERY_STORAGE_BATCH_01.csv` (blob SHA `1eedc63adf98a06bb3b2a84960e1bbc85777d5b0`) was present; 130 rows and 130 unique IDs UK-HB-001–UK-HB-130 were verified. The source-family register baseline showed 130 phrases as `ROUTING_REQUIRED`.
+- Catalogue read-back: 37 guides / 146 products; no dedicated home-battery guide or matching product family.
+- Completed routing in `docs/UK_HOME_BATTERY_STORAGE_130_PHRASE_ROUTING_2026-12-20.md`, commit `3294666a1fe546ec0f4aba4db52e8822ac852085`: one proposed guide, eight sections, all 130 IDs allocated exactly once. Routing does not mark content coverage, validate SERPs or approve a new page.
+- No catalogue, product, page content, phrase coverage overlay, publication status, production/main, research branch, build, QA, deployment or site setting changed.
+- **Next exact action:** refresh the current source-family register and page-branch tree, then inspect the next largest untouched UK-first family whose exact CSV is present. Do not assume a new page before the category and Amazon/commercial-fit review.
