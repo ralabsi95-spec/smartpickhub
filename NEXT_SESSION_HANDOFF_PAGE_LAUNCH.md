@@ -1736,3 +1736,11 @@ Continue phrase routing for the 79 unmapped source families in descending size. 
 - Both models are candidates only; neither has been added to the catalogue. The current guide remains Draft/HOLD. The broad SERP is saturated; any expanded shortlist must deliver an exact, useful compatibility comparison rather than a generic “best” ranking.
 - Preserve the CTEK 40-698 correction: official CTEK page currently lists 1.2–110Ah and UK variant unavailable; omit 160Ah maintenance unless confirmed by current item-specific CTEK documentation. The 9 December availability note is historical and must be refreshed before publication.
 - Next exact action: obtain official exact-model documentation for NOCO GENIUS5UK and Halfords 190971; compare their battery modes, Ah limits, warranty, accessories, UK plug and buyer fit with CTEK 40-698, CTEK 40-106 and Ring RSC906. Then decide whether to include either model and whether the page angle is sufficiently differentiated. Update catalogue/page only after this gate; then run isolated build and rendered QA. Keep publicationStatus=draft until all gates and explicit owner approval.
+
+
+## 20 December 2026 — UK Dehumidifiers routing note (parallel documentation)
+- Exact source `research/BUYER_INTENT_UK_DEHUMIDIFIERS_BATCH_01.csv` (blob SHA `9a4dbf9f6170b284997802496b735dff8faee8bc`) was verified as 100 UK rows with 100 unique IDs.
+- Reused the earlier existing-draft alignment for a separate 40-phrase dehumidifier family. Added `docs/UK_DEHUMIDIFIERS_100_PHRASE_ROUTING_TO_EXISTING_DRAFT_2026-12-20.md`, commit `c0aef892b57dae4913fc106450cade5b26e83e16`, mapping all 100 new IDs to the existing `dehumidifiers-uk-buying-guide` across eight sections.
+- Keep the documented broad-SERP HOLD and Draft state. Do not create a second dehumidifier guide or re-import its five products.
+- No catalogue/page/product/publication, build, QA, deployment, production/main, research-branch or site-setting changes occurred.
+- **Preserve the current next task:** complete official-manual and exact-UK-variant verification for NOCO GENIUS5UK and Halfords Advanced 6A in the Car Battery Chargers workstream, then decide whether supported content changes and isolated QA are justified.
