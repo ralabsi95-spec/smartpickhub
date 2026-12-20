@@ -1142,3 +1142,10 @@ No deployment, merge, production edit, publication-status change, Cloudflare/DNS
 - Preserve the 16 December broad-SERP HOLD. The guide remains Draft; routing does not reverse the SERP decision, prove every phrase is already covered, or grant publication approval.
 - Family register now records `ROUTED_TO_EXISTING_DRAFT_HOLD`. No catalogue, page content, product records, phrase coverage overlay, ASIN, price, rating, stock, affiliate link or publication state changed. No build, QA, preview, deployment or production/site-setting action occurred.
 - This was a parallel documentation task only. The active page-content handoff remains Car Battery Chargers UK: verify the official manuals and exact UK variants for NOCO GENIUS5UK and Halfords Advanced 6A before deciding whether to revise the shortlist; do not divert or repeat that evidence work.
+
+
+## 20 December 2026 — Car Battery Chargers official model evidence follow-up
+- Retrieved the official NOCO GENIUS5 user guide and support page. The manufacturer confirms 6V mode is lead-acid only; 12V lithium/LiFePO4 mode requires a built-in BMS. Model-family specifications include 5A at 6V/12V, up to 120Ah charging, 100–240V AC input, IP65 and a three-year limited warranty. The official docs identify GENIUS5, not the exact UK suffix.
+- Confirmed the current Halfords official listing for exact SKU 190971: 6/12V; 12V 3A slow/winter, 6A fast/winter, 6A 12V LFP, 6V 3A; 4–110Ah; lead-acid/LiFePO4. Its prose says 12V vehicles while the spec table says 6/12V; no Halfords-hosted manual was located. Do not infer 6V LFP support.
+- Updated `PAGE_AUDIT_CAR_BATTERY_CHARGERS_UK_2026-12-09.md` with source links and unresolved variant/manual limitations. No catalogue/product/page content or shortlist was changed. Preserve Draft/HOLD; no ASIN, price, rating, stock or Amazon destination was added.
+- Remaining gate: exact UK GENIUS5UK package/plug/manual confirmation and any Halfords manual/chemistry detail; then decide whether either candidate adds a defensible comparison and has a legitimate Amazon destination. Do not run page QA or publish while the editorial scope remains HOLD.
