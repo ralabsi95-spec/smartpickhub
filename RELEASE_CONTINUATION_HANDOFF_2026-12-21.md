@@ -5,11 +5,11 @@
 ## 1. Start here — current verified state
 - Repository: https://github.com/ralabsi95-spec/smartpickhub
 - Active release branch: `release-candidate/site-launch-20261221`
-- Branch HEAD at this checkpoint: `dec0a7024d0ee97959688f6b6421762606a7e8f7`
+- Branch HEAD at this checkpoint: `f94a14b022c4730bf6d2cd6d78900871ee7db5b3` (this handoff-only commit)
 - Production base branch: `main`; base SHA and merge-base: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`
 - PR #44: https://github.com/ralabsi95-spec/smartpickhub/pull/44
-  - OPEN, DRAFT, NOT MERGED; latest query says mergeable=true.
-  - 27 commits ahead, 0 behind; do not merge merely because it is mergeable.
+  - OPEN, DRAFT, NOT MERGED; latest query after this documentation commit says mergeable=false. This is a GitHub mergeability state only; do not infer a conflict without checking PR checks and changed-file/base state.
+  - 28 commits in PR; previous compare at the immediately preceding HEAD was 27 ahead / 0 behind. Re-run compare only if needed for merge readiness.
 - Current-head workflow run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/50799381468
   - Run ID `50799381468`, commit HEAD `dec0a702...`, event pull_request, completed SUCCESS.
   - Job `build-and-audit`; all 20 substantive steps succeeded, including locked dependency install, Astro checks, importer dry runs, catalogue/affiliate validation, keyword universe generation, static preview build, smoke tests, axe audit, Lighthouse audits and report upload.
@@ -87,5 +87,7 @@ Artifact from run `50792600438`: `smartpickhub-quality-reports`, artifact ID `17
 - Compared branch with main: 27 commits ahead, 0 behind; merge base remains the current main SHA.
 - Queried workflow runs for current HEAD and confirmed run `50799381468` completed successfully; all 20 substantive steps succeeded.
 - No code, catalogue, Cloudflare or production changes were made in this continuation.
-- Added this handoff file to preserve stable configuration, verified evidence, non-repeat rules and exact next steps.
+- Added this handoff file to preserve stable configuration, verified evidence, non-repeat rules and exact next steps (commit `f94a14b...`).
+- Workflow lookup for the new documentation-only HEAD returned no PR-event run yet; the preceding code HEAD `dec0a702...` has successful full QA run `50799381468`. Since this commit changes documentation only, do not rerun full code QA solely for it; verify latest checks before any merge.
+- Latest PR query after the documentation commit reports `mergeable=false` (previously true at prior HEAD). This is volatile; investigate the current PR/checks before release, without assuming a code conflict.
 - Next action: execute release gate 1 (human contrast review), then gate 2 (non-deployed production-mode audit).
