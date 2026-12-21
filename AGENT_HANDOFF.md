@@ -3640,3 +3640,49 @@ URLs:
 
 ## Next action
 Generate/research 60 Label Printers candidates (UK 30 / US 30), with separated printer types and use cases; validate every candidate against market-specific evidence and the complete pre-batch source/canonical inventory. Append only after exact-normalized and semantic-intent QA passes. Update this handoff, dashboard-equivalent continuity files and census record after commit. Continue to 12,527; do not repeat completed categories.
+
+
+
+---
+
+# Site release continuation checkpoint — 21 December 2026 (Contact / Privacy / Terms + QA)
+
+**Verified branch:** `launch/page-pipeline-parallel-20261209`  
+**Verified HEAD:** `d603a4e28c5328fbc8c9405e4986109fc2179bf2`  
+**Production branch:** `main` (unchanged; previously observed HEAD `df225f2baed8cb71a6929d983eb2b4a21d20d12d`; re-check before release).
+
+## Owner decision
+- Owner approved using **ralabsi95@gmail.com** as the public contact email for the current release. It can be replaced later by a site-domain mailbox after the .com migration.
+- Owner previously authorized completing the site and deploying to the existing `https://smartpickhub.pages.dev/` after release gates pass. This does not waive factual/legal review, backup/rollback confirmation or QA.
+
+## Changes committed on launch branch
+- `src/pages/contact.astro`: contact page using `ralabsi95@gmail.com`, correction/feedback guidance.
+- `src/pages/privacy.astro`: privacy information covering voluntary email contact, hosting/network technical data, external/affiliate links and uncertainty around cookies/analytics/retention. It intentionally avoids asserting unverified analytics/cookie settings or a specific retention period.
+- `src/pages/terms.astro`: terms covering research-led informational content, changing product/retailer details, no hands-on testing claim unless documented, affiliate/external links, content use and availability.
+- `src/layouts/Layout.astro`: footer links to Contact, Privacy Policy and Terms of Use.
+- `src/pages/sitemap.xml.js`: added the three static support/legal routes; production guide filtering remains limited to published + editorially approved guides.
+- `scripts/smoke-test.mjs`: expected sitemap static-route count updated from 5 to 8 after the three routes were added.
+
+## QA evidence
+- Initial run `50734085872` failed only because the smoke test still expected 5 static sitemap routes; the application pages built successfully. Do not treat this as a product failure.
+- Fixed test in commit `d603a4e28c5328fbc8c9405e4986109fc2179bf2`.
+- Run `50734312095` completed **successfully** on the updated branch commit. All 22 named workflow steps passed, including Astro checks, intake tests, catalogue/affiliate validation, preview build/distribution/smoke, responsive browser smoke, axe, contrast, Lighthouse, production-mode build, eligibility/indexing policy and production-mode smoke.
+- Run URL: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/50734312095
+- The workflow is QA-only; successful QA is not a deployment.
+
+## Cloudflare evidence and release boundary
+- Owner screenshot showed Cloudflare Pages project `smartpickhub`, automatic deployments enabled, production source `main`, and preview deployments for the launch branch. The screenshot showed a preview for earlier commit `3eba84e` at `https://93e3a29a.smartpickhub.pages.dev`; this is **not** the preview for current HEAD `d603a4e`.
+- The latest Preview URL for `d603a4e` has not yet been obtained or live-tested. Do not test/claim the older preview as current.
+- Cloudflare build command/output directory, environment variables and deployment rollback/backup procedure have not been confirmed. No authenticated Cloudflare integration was available in the tools used.
+- No PR, merge, push to `main`, Cloudflare setting change, production deployment, DNS, Search Console or IndexNow action occurred.
+
+## Remaining release gates / factual caveats
+1. Obtain current Cloudflare Preview URL matching `d603a4e28c5328fbc8c9405e4986109fc2179bf2`; test Contact, Privacy, Terms, footer, sitemap, robots/noindex and ensure the 12 held draft guides do not enter production sitemap or production routes.
+2. Owner to review the wording of Privacy and Terms. Legal operator name, jurisdiction and any actual analytics/cookie/retention/data-sharing configuration have not been supplied or independently confirmed. Do not invent them. The current privacy page is cautious but still needs owner factual review before production.
+3. Confirm Cloudflare production branch, build command `npm run build`, output directory `dist`, relevant environment variables, and a usable rollback path/previous deployment record.
+4. Verify `main` current HEAD and branch protection before proposing a PR/merge. Branch-protection status was previously inaccessible (403); do not assume enabled or disabled.
+5. Run QA on the exact final release SHA after any further code changes. QA success on `d603a4e` is not validation of later changes.
+6. Only after gates pass, deploy to current `smartpickhub.pages.dev`, verify live pages and production indexing directives, then continue post-launch improvements. No .com migration until current-domain release is verified.
+
+## Next action for the next agent
+Check Cloudflare Deployments for the Preview generated by commit `d603a4e` and provide its exact URL. Do not ask the owner to repeat the contact email or release authorization. Then complete preview route/SEO checks and collect only the still-missing Cloudflare configuration/rollback and legal factual confirmations. Do not start old keyword-research tasks or repeat closed QA.
