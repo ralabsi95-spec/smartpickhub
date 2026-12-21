@@ -228,3 +228,22 @@ URLs:
 
 ## Next action
 Generate/research 60 Label Printers candidates (UK 30 / US 30), with separated printer types and use cases; validate every candidate against market-specific evidence and the complete pre-batch source/canonical inventory. Append only after exact-normalized and semantic-intent QA passes. Update this handoff, dashboard-equivalent continuity files and census record after commit. Continue to 12,527; do not repeat completed categories.
+
+
+
+---
+
+# OVERRIDE — Site release checkpoint 21 December 2026
+
+Continue SmartPickHub site launch work; do not revert to old phrase-research instructions unless the owner explicitly redirects the task.
+
+- Active branch: `launch/page-pipeline-parallel-20261209`
+- Verified HEAD: `d603a4e28c5328fbc8c9405e4986109fc2179bf2`
+- Production remains on `main`; no merge or deployment has happened.
+- Owner approved current public contact email: **ralabsi95@gmail.com**. Do not ask again.
+- Added Contact, Privacy and Terms pages; added footer links and sitemap routes; updated sitemap smoke-test expected static route count.
+- Latest QA: run `50734312095`, **success**, all 22 workflow steps passed on HEAD `d603a4e...`. URL: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/50734312095
+- Cloudflare screenshot established automatic preview deployments and production branch `main`. Preview URL previously inspected (`https://93e3a29a.smartpickhub.pages.dev`) belongs to older commit `3eba84e`, not current HEAD. Obtain the exact preview URL for `d603a4e` before testing.
+- Still unknown: Cloudflare build/output settings and environment variables; backup/rollback method; actual legal operator/jurisdiction; actual analytics/cookie/retention/data-sharing setup. Owner review of Privacy and Terms is required; don't invent missing facts.
+- Next: test exact current Preview (Contact, Privacy, Terms, footer, sitemap, robots/noindex, draft exclusion); confirm Cloudflare settings/rollback; re-check main HEAD/protection; rerun QA on exact final SHA if code changes; only then release to current domain and verify live. Do not migrate to .com until current domain is verified.
+- Preserve noindex in preview. Do not publish the 12 held draft guides. Do not repeat closed QA or research batches.
