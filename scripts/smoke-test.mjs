@@ -74,7 +74,7 @@ if (!fs.existsSync(sitemapPath)) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
   const sitemapLocs = [...sitemap.matchAll(new RegExp('<loc>([^<]+)</loc>', 'gi'))].map(match => match[1].trim());
-  const expectedCount = sitemapGuides.length + 5;
+  const expectedCount = sitemapGuides.length + 8;
   if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' deployment-eligible/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
   if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/about/'; } catch { return false; } })) errors.push('sitemap.xml is missing the About page.');
