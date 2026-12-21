@@ -7,7 +7,17 @@ const errors = [];
 const warnings = [];
 const routeResults = [];
 const catalogue = JSON.parse(fs.readFileSync('src/data/products.json', 'utf8'));
-const guides = catalogue.guides ?? [];
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
+const productionSite = process.env.PUBLIC_SITE_URL ?? 'https://smartpickhub.pages.dev';
+const previewSite = process.env.PREVIEW_SITE_URL ?? 'https://smartpickhub-preview.pages.dev';
+const siteUrl = new URL(isPreviewBuild ? previewSite : productionSite);
+const allGuides = catalogue.guides ?? [];
+const approvedGuides = allGuides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
+const guides = isPreviewBuild ? allGuides : approvedGuides;
+const sitemapGuides = guides;
 const expectedGuideMap = new Map(guides.map(guide => [guide.slug, guide]));
 const htmlFiles = [];
 let robotsTxtDisallowAll = false;
@@ -53,7 +63,8 @@ const robotsPath = path.join(root, 'robots.txt');
 const robotsText = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : '';
 robotsTxtDisallowAll = /User-agent:\s*\*/i.test(robotsText) && /Disallow:\s*\//i.test(robotsText);
 
-if (!robotsTxtDisallowAll) errors.push('Preview robots.txt must disallow crawling (User-agent: * / Disallow: /).');
+if (isPreviewBuild && !robotsTxtDisallowAll) errors.push('Preview robots.txt must disallow crawling (User-agent: * / Disallow: /).');
+if (!isPreviewBuild && robotsTxtDisallowAll) errors.push('Production robots.txt must allow crawling after owner-approved release.');
 
 // The site must publish one standards-compliant sitemap, not an index/child pair.
 const sitemapPath = path.join(root, 'sitemap.xml');
@@ -63,15 +74,18 @@ if (!fs.existsSync(sitemapPath)) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
   if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) errors.push('sitemap.xml must use the standard sitemap urlset namespace.');
   const sitemapLocs = [...sitemap.matchAll(new RegExp('<loc>([^<]+)</loc>', 'gi'))].map(match => match[1].trim());
-  const approvedGuides = guides.filter(guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication');
-  const expectedCount = approvedGuides.length + 4;
-  if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' approved/static URLs; found ' + sitemapLocs.length + '.');
+  const expectedCount = sitemapGuides.length + 8;
+  if (sitemapLocs.length !== expectedCount) errors.push('sitemap.xml must contain exactly ' + expectedCount + ' deployment-eligible/static URLs; found ' + sitemapLocs.length + '.');
   if (new Set(sitemapLocs).size !== sitemapLocs.length) errors.push('sitemap.xml contains duplicate URLs.');
+  if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/about/'; } catch { return false; } })) errors.push('sitemap.xml is missing the About page.');
   for (const url of sitemapLocs) {
-    try { if (new URL(url).protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url); }
-    catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
+    try {
+      const parsed = new URL(url);
+      if (parsed.protocol !== 'https:') errors.push('sitemap.xml contains a non-HTTPS URL: ' + url);
+      if (parsed.origin !== siteUrl.origin) errors.push('sitemap.xml contains a URL on the wrong site origin: ' + url);
+    } catch { errors.push('sitemap.xml contains an invalid URL: ' + url); }
   }
-  for (const guide of approvedGuides) {
+  for (const guide of sitemapGuides) {
     if (!sitemapLocs.some(url => { try { return new URL(url).pathname === '/guides/' + guide.slug + '/'; } catch { return false; } })) {
       errors.push('sitemap.xml is missing approved guide ' + guide.slug + '.');
     }
@@ -80,8 +94,8 @@ if (!fs.existsSync(sitemapPath)) {
 for (const obsolete of ['sitemap-index.xml', 'sitemap-0.xml']) {
   if (fs.existsSync(path.join(root, obsolete))) errors.push('Obsolete generated sitemap file remains: ' + obsolete + '.');
 }
-if (!robotsTxtDisallowAll && !robotsText.includes('Sitemap: https://smartpickhub.pages.dev/sitemap.xml')) {
-  errors.push('Production robots.txt must declare the single /sitemap.xml URL.');
+if (!isPreviewBuild && !robotsText.includes('Sitemap: ' + new URL('/sitemap.xml', siteUrl).href)) {
+  errors.push('Production robots.txt must declare the selected production host sitemap URL.');
 }
 
 // Pinterest must receive a parseable RSS 2.0 feed, never Atom-only or unapproved drafts.
@@ -114,8 +128,10 @@ for (const file of htmlFiles) {
   const linkTags = [...html.matchAll(/<link\b[^>]*>/gi)].map(match => match[0]);
   const parts = label.split('/');
   const is404 = label === '404.html';
-  const guide = parts.length === 3 && parts[0] === 'guides' && parts[2] === 'index.html' ? expectedGuideMap.get(parts[1]) : null;
+  const isGuideRoute = parts.length === 3 && parts[0] === 'guides' && parts[2] === 'index.html';
+  const guide = isGuideRoute ? expectedGuideMap.get(parts[1]) : null;
   const routeErrors = [];
+  if (isGuideRoute && !guide) routeErrors.push('unexpected guide route is not eligible for this deployment');
   const webpImageTags = [...html.matchAll(/<img\b[^>]*src=["'][^"']*\/images\/webp\/[^"']+["'][^>]*>/gi)].map(match => match[0]);
   for (const imageTag of webpImageTags) {
     if (attr(imageTag, 'width') !== '720' || attr(imageTag, 'height') !== '1080') {
@@ -142,9 +158,19 @@ for (const file of htmlFiles) {
 
   if (!is404) {
     const robots = metaTags.find(tag => attr(tag, 'name').toLowerCase() === 'robots');
-    if (!robots || !attr(robots, 'content').toLowerCase().includes('noindex')) routeErrors.push('preview page missing noindex');
+    const hasNoindex = Boolean(robots && attr(robots, 'content').toLowerCase().includes('noindex'));
+    if (isPreviewBuild && !hasNoindex) routeErrors.push('preview page missing noindex');
+    if (!isPreviewBuild && hasNoindex) routeErrors.push('production page must not retain noindex after owner-approved release');
     const canonical = linkTags.find(tag => hasToken(attr(tag, 'rel'), 'canonical'));
-    if (!canonical || !attr(canonical, 'href').startsWith('https://')) routeErrors.push('missing HTTPS canonical URL');
+    const canonicalHref = canonical ? attr(canonical, 'href') : '';
+    if (!canonicalHref.startsWith('https://')) routeErrors.push('missing HTTPS canonical URL');
+    else {
+      try {
+        if (new URL(canonicalHref).origin !== siteUrl.origin) routeErrors.push('canonical URL uses the wrong deployment host');
+      } catch { routeErrors.push('canonical URL is invalid'); }
+    }
+    const ogUrl = metaTags.find(tag => attr(tag, 'property').toLowerCase() === 'og:url');
+    if (!ogUrl || attr(ogUrl, 'content') !== canonicalHref) routeErrors.push('Open Graph URL must match the canonical URL');
   }
 
   const scriptTags = [...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/gi)].map(match => match[0]);
@@ -208,8 +234,10 @@ for (const file of htmlFiles) {
     const ukLinks = amazonLinks.filter(link => link.market === 'uk');
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
-    if (usLinks.length !== guide.products.length * 2) routeErrors.push('expected early and lower Amazon US links (' + (guide.products.length * 2) + '); found ' + usLinks.length);
-    if (ukLinks.length !== guide.products.length * 2) routeErrors.push('expected early and lower Amazon UK links (' + (guide.products.length * 2) + '); found ' + ukLinks.length);
+    const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * 2;
+    if (usLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US links for products with verified US identifiers (' + expectedUsLinks + '); found ' + usLinks.length);
+    const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * 2;
+    if (ukLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK links for products with UK identifiers (' + expectedUkLinks + '); found ' + ukLinks.length);
     for (const link of usLinks) {
       if (link.url.searchParams.get('tag') !== 'smartpickh0bc-20') routeErrors.push('Amazon US tracking ID mismatch; expected smartpickh0bc-20, received ' + String(link.url.searchParams.get('tag')));
       if (!hasToken(link.rel, 'sponsored') || !hasToken(link.rel, 'nofollow')) routeErrors.push('Amazon US affiliate link missing sponsored/nofollow rel attributes');
@@ -221,8 +249,8 @@ for (const file of htmlFiles) {
       if (!(link.url.pathname.startsWith('/s') && link.url.searchParams.has('k')) && !/^\/dp\/[A-Z0-9]{10}$/.test(link.url.pathname)) routeErrors.push('Amazon UK link is neither a search URL nor a verified ASIN URL');
     }
     for (const product of guide.products) {
-      if (!usLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
-      if (!ukLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
+      if (product.us_identifier && !usLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
+      if (product.uk_identifier && !ukLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
       const productSectionId = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
       const productSectionStart = html.indexOf(productSectionId);
       const productSectionEnd = productSectionStart >= 0 ? html.indexOf('</section>', productSectionStart) : -1;
@@ -235,14 +263,12 @@ for (const file of htmlFiles) {
         const earlyActions = earlyActionsStart >= 0
           ? productSection.slice(earlyActionsStart, earlyActionsEnd >= 0 ? earlyActionsEnd : undefined)
           : '';
-        if (!earlyActions.includes('Search Amazon US') || !earlyActions.includes('Search Amazon UK')) {
-          routeErrors.push('early Amazon US/UK buttons are missing before the product verdict for ' + product.name);
-        }
+        if (product.us_identifier && !earlyActions.includes('Search Amazon US')) routeErrors.push('early Amazon US button is missing before the product verdict for ' + product.name);
+        if (product.uk_identifier && !earlyActions.includes('Search Amazon UK')) routeErrors.push('early Amazon UK button is missing before the product verdict for ' + product.name);
         const lowerActionsStart = productSection.indexOf('class="affiliate-context"');
         const lowerActions = lowerActionsStart >= 0 ? productSection.slice(lowerActionsStart) : '';
-        if (!lowerActions.includes('Search Amazon US') || !lowerActions.includes('Search Amazon UK')) {
-          routeErrors.push('original lower Amazon US/UK buttons are missing for ' + product.name);
-        }
+        if (product.us_identifier && !lowerActions.includes('Search Amazon US')) routeErrors.push('lower Amazon US button is missing for ' + product.name);
+        if (product.uk_identifier && !lowerActions.includes('Search Amazon UK')) routeErrors.push('lower Amazon UK button is missing for ' + product.name);
       }
       if (productSection && product.image?.reviewStatus === 'approved' && product.image?.url) {
         if (!productSection.includes(product.image.url)) routeErrors.push('verified product image is not rendered for ' + product.name);
@@ -272,11 +298,11 @@ for (const file of htmlFiles) {
 }
 
 writeReport(errors.length ? 'failed' : 'passed');
-console.log('Smoke test scanned ' + htmlFiles.length + ' HTML pages, including ' + guides.length + ' catalogue guide routes.');
+console.log('Smoke test scanned ' + htmlFiles.length + ' HTML pages, including ' + guides.length + ' deployment-eligible guide routes.');
 for (const warning of warnings) console.warn('WARNING: ' + warning);
 if (errors.length) {
   console.error('Smoke test failed:');
   for (const error of errors) console.error('- ' + error);
   process.exit(1);
 }
-console.log('Smoke test passed: noindex, robots.txt, canonicals, internal links, required guide JSON-LD, and Amazon US/UK destinations.');
+console.log('Smoke test passed: deployment indexing policy, robots.txt, host-matched sitemap/canonicals, internal links, guide JSON-LD, and Amazon US/UK destinations.');
