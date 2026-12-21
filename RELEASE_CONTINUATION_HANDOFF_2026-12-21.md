@@ -175,3 +175,10 @@ No production changes were made during this verification.
 4. Review the four moderate npm findings for compatible patched transitive dependency options; no Astro downgrade.
 5. Establish Cloudflare recovery/redeploy procedure before any merge or production release.
 6. Recheck PR head and CI after any documentation/code commit. Do not rerun completed checks unless their inputs changed.
+
+
+## 10. Correction and execution simplification — 21 December 2026
+- Important correction to section 9: Artifact #935 belongs to the general `Astro Build and Quality Checks` workflow, not `Page Launch QA (isolated)`. Its lack of `preview/smoke-test.json` does **not** establish a defect in the isolated workflow's copy step. The isolated workflow source explicitly copies `test-reports/smoke-test.json` to `test-reports/preview/smoke-test.json` before its production-mode rebuild. Do not spend another cycle investigating this as a confirmed defect.
+- Therefore, the `previewSafety=null/false` values in Artifact #935 are simply not usable as isolated-workflow evidence. They do not warrant another general CI run.
+- Avoid further broad or repetitive QA. The only remaining pre-release work is a concise owner-facing release decision: (a) confirm the 12 existing draft guides remain excluded, (b) review the current release Preview once, and (c) establish Cloudflare recovery before production deployment. Existing successful catalogue, build, smoke and axe evidence remains accepted unless relevant inputs change.
+- No code or production changes were made by this correction. This is a documentation clarification only.
