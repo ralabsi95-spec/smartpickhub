@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+const contactEmail = 'ralabsi95@gmail.com';
+---
+<Layout
+  title="Contact SmartPickHub"
+  description="Contact SmartPickHub with questions, corrections or feedback about our buying guides."
+>
+  <article class="buying-guide">
+    <header class="guide-header">
+      <span class="pill">Contact</span>
+      <h1>Contact SmartPickHub</h1>
+      <p class="guide-summary">Have a question about a buying guide, spotted an error, or want to share feedback? We welcome relevant messages.</p>
+    </header>
+    <section>
+      <h2>Email</h2>
+      <p>The best way to contact SmartPickHub is by email:</p>
+      <p><a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>
+      <p>Please include the guide URL and product model, where relevant, so we can understand your message. Do not send payment details, passwords or other sensitive information.</p>
+    </section>
+    <section>
+      <h2>Corrections and updates</h2>
+      <p>If you believe a specification, model identifier, compatibility note or retailer link needs attention, tell us what should be checked and include a reliable source where possible.</p>
+    </section>
+  </article>
+</Layout>
