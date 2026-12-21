@@ -99,3 +99,34 @@ Artifact from run `50792600438`: `smartpickhub-quality-reports`, artifact ID `17
 - Confirmed the workflow builds production mode without deployment, expects exactly the approved/published guide routes and excludes drafts, checks index/follow robots, then runs production smoke. This workflow must be executed and its reports inspected; the previous 20-step success run is not sufficient evidence for this expanded workflow.
 - Static contrast calculations on key solid pairs: white on `#117d75` = 4.98:1; white on `#087f78` = 4.86:1; white on `#334f62` = 8.62:1; `#64748b` on white = 4.76:1; `#526675` on the approach gradient endpoint colours = approximately 5.5:1. These calculations do not establish contrast at every gradient pixel or cover all page states.
 - No CSS, application code, workflow or Cloudflare settings changed in this inspection. Only this handoff document is updated.
+
+
+## Public deployment verification — 2026-12-21 (follow-up)
+
+### Current production (read-only public checks)
+- `https://smartpickhub.pages.dev/robots.txt` currently returns `User-agent: * / Allow: /` and points to `https://smartpickhub.pages.dev/sitemap.xml`.
+- Production sitemap currently contains 29 URLs: homepage, guides index, affiliate disclosure, how-we-research, and 25 guide routes.
+- Production homepage and guides index are live and expose 25 guides.
+- Production `/about/`, `/contact/`, `/privacy/`, and `/terms/` each returned HTTP 404 at verification time. This confirms production remains the older deployment.
+
+### Release preview (read-only public checks)
+- Preview `robots.txt` returns `User-agent: * / Disallow: /`, as expected for a non-production preview.
+- Preview sitemap currently lists 45 URLs, including all 37 guide routes and 12 editorial draft routes. This sitemap is preview-only and must not be used as production evidence.
+- Preview sitemap URL host is `smartpickhub-preview.pages.dev`, not the exact release preview hostname. Production-mode canonical/sitemap host must be checked by the production-mode build in page-launch QA before release.
+- Preview `/about/` and a sample draft guide route return content. The draft page visibly identifies itself as draft and states that editorial approval is pending.
+
+### CI status on current HEAD
+- PR #44 remains open, Draft, unmerged; mergeable=true at latest check.
+- Branch comparison: 30 commits ahead of main, 0 behind.
+- Current HEAD: `1eeae9bd0042853c0ac42a11427764cbc7b6103c`.
+- Workflow run `50800761137` (Astro Build and Quality Checks) completed successfully; job `build-and-audit` passed all 20 substantive steps. Artifact `17437242796` (`smartpickhub-quality-reports`) downloaded and inspected.
+- This is not the separate `Page Launch QA (isolated)` workflow. No dispatch of that workflow has been confirmed; connector has no workflow_dispatch action. Do not claim the extended QA passed.
+
+### Release blockers remain
+1. Run `.github/workflows/page-launch-qa.yml` manually on `release-candidate/site-launch-20261221` and inspect its artifact, especially production-mode canonical, sitemap and draft exclusion checks.
+2. Review responsive screenshots and visual contrast / axe incomplete findings.
+3. Confirm Cloudflare rollback/recovery procedure before any production deployment.
+4. Review moderate npm advisories without downgrading Astro.
+5. Keep PR #44 Draft and do not merge/deploy until gates and owner review are complete.
+
+No production changes were made during this verification.
