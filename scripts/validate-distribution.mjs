@@ -5,16 +5,50 @@ import data from '../src/data/products.json' with { type: 'json' };
 
 const productionSite = 'https://smartpickhub.pages.dev';
 const previewSite = 'https://smartpickhub-preview.pages.dev';
-const isPreviewBuild =
-  process.env.DEPLOYMENT_ENV === 'preview' ||
-  (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main');
-const site = new URL(process.env.PUBLIC_SITE_URL ?? (isPreviewBuild ? previewSite : productionSite));
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
+const configuredSite = isPreviewBuild
+  ? (process.env.PREVIEW_SITE_URL ?? previewSite)
+  : (process.env.PUBLIC_SITE_URL ?? productionSite);
+const site = new URL(configuredSite);
 const eligible = (data.guides ?? []).filter((guide) =>
   guide.publicationStatus === 'published' &&
   guide.editorialStatus === 'Approved for publication'
 );
 const errors = [];
 const fail = (message) => errors.push(message);
+
+// Enforce the same route-generation policy as src/pages/guides/[slug].astro.
+// Preview may contain draft routes for review; production must contain approved routes only.
+const expectedGuideSlugs = new Set((isPreviewBuild ? (data.guides ?? []) : eligible).map((guide) => guide.slug));
+let generatedGuideSlugs = [];
+try {
+  const guideEntries = await fs.readdir('dist/guides', { withFileTypes: true });
+  for (const entry of guideEntries) {
+    if (!entry.isDirectory()) continue;
+    const indexPath = path.join('dist', 'guides', entry.name, 'index.html');
+    try {
+      await fs.access(indexPath);
+      generatedGuideSlugs.push(entry.name);
+    } catch {
+      // Ignore non-route directories under /guides.
+    }
+  }
+} catch (error) {
+  fail(`Generated guides directory is missing or unreadable: ${error.message}`);
+}
+for (const slug of expectedGuideSlugs) {
+  try {
+    await fs.access(path.join('dist', 'guides', slug, 'index.html'));
+  } catch {
+    fail(`Expected guide route was not generated: /guides/${slug}/`);
+  }
+}
+for (const slug of generatedGuideSlugs) {
+  if (!expectedGuideSlugs.has(slug)) fail(`Unexpected guide route was generated: /guides/${slug}/`);
+}
 
 // Verify the full original cover set, including draft guides not yet eligible for distribution.
 for (const guide of data.guides ?? []) {
