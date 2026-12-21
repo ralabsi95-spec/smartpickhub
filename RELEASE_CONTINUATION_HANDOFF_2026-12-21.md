@@ -130,3 +130,48 @@ Artifact from run `50792600438`: `smartpickhub-quality-reports`, artifact ID `17
 5. Keep PR #44 Draft and do not merge/deploy until gates and owner review are complete.
 
 No production changes were made during this verification.
+
+
+## 9. Follow-up audit — 21 December 2026 (Artifact #935 and launch source review)
+
+### Branch / PR snapshot
+- Re-queried PR #44: OPEN, DRAFT, NOT MERGED, mergeable=true.
+- Base: `main` at `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- Head at time of inspection: `aff5afed7381c933fbe6687d8815450afef8fc17`.
+- 31 commits, 25 changed files. The PR remains a release candidate only; no merge or production deployment was performed.
+- The prior sections in this handoff contain older checkpoint values. For any conflict, refresh PR/branch/workflow state rather than treating older SHAs as current.
+
+### Files inspected at the release branch HEAD
+- `astro.config.mjs`: production site defaults to `https://smartpickhub.pages.dev`; preview defaults to `https://smartpickhub-preview.pages.dev`. `DEPLOYMENT_ENV=production` explicitly selects production mode; otherwise the fallback treats any `CF_PAGES_BRANCH` other than `main` (including an unset value) as preview.
+- `src/pages/sitemap.xml.js`: builds one `urlset`; eight static URLs plus deployment-eligible guide routes. Production filters to guides with both `publicationStatus === 'published'` and `editorialStatus === 'Approved for publication'`; preview includes all guide records.
+- `src/pages/robots.txt.js`: preview emits `Disallow: /`; production emits `Allow: /` and a sitemap URL based on Astro's selected site.
+- `src/layouts/Layout.astro`: preview pages receive `noindex, nofollow`; production pages receive `index, follow, max-image-preview:large`; canonical defaults to `Astro.url.href`.
+- `.github/workflows/page-launch-qa.yml`: builds and tests preview first, copies the preview smoke report, runs responsive screenshots/axe/Lighthouse, then rebuilds with `DEPLOYMENT_ENV=production`, verifies approved-only guide output and production robots, and runs production smoke. This is a local artifact QA workflow, not a deployment.
+- `package.json`: Astro dependency range is `^7.4.12`; do not apply npm audit's suggested Astro 5.15.9 downgrade.
+
+### Artifact #935 — exact findings
+- Workflow run: `50804685920`; artifact ID: `17437624838`; downloaded archive: `smartpickhub-quality-reports-935.zip` (52 files).
+- Catalogue validation passed: 37 guides / 146 product entries. Catalogue errors: none.
+- Smoke test passed: 46 HTML pages scanned, 37 guide routes, zero errors and zero warnings. Its captured `robotsTxtDisallowAll=true` confirms the smoke report is from preview mode, not the later production-mode build.
+- axe summary passed on 41 routes, with 0 violations and 39 incomplete findings. All 39 are `color-contrast` incomplete cases where axe could not determine contrast due to gradient backgrounds. This is not a zero-risk accessibility sign-off; visual review remains open.
+- Lighthouse covered five local pages. Performance 100, Accessibility 100, Best Practices 100; SEO 66 on four samples and 69 on one guide. The URLs are `http://127.0.0.1:4321`; these scores are local preview evidence, not live production SEO results.
+- npm audit: 4 moderate, 0 high, 0 critical; affected packages reported: astro, css-select, css-what and svgo. npm's suggested fix points to Astro 5.15.9 and is a major downgrade relative to this project. No dependency change was made.
+- Product image readiness: 146 products have no approved product image; 0 approved and 0 pending. No images were added.
+- Audit report's commit field is `837993a24a05a3e7c960ffd264386aed74c9f2e4`, matching PR #44's reported merge-base/merge commit field in this connector snapshot, while PR head is `aff5afed...`. Treat this as workflow-provided `GITHUB_SHA` metadata; do not silently relabel it as the PR head.
+- `latest-audit.json.previewSafety` reports `robotsTxtDisallowAll=null` and `noindexVerified=false`, while the root `smoke-test.json` reports preview disallow=true. The ZIP contains no `preview/smoke-test.json`. The report script expects that exact nested file, so the aggregate safety fields are unpopulated. This is an evidence-packaging/report wiring gap; it is not proof that Preview was indexable. Investigate why the copied file is absent from the artifact before relying on those aggregate fields.
+- `publicPublicationEnabled=false` remains a safety flag; it is not a deployment confirmation.
+
+### New conclusions / release decision
+- No production or Cloudflare changes were made.
+- The source-level production sitemap/canonical/robots logic is internally consistent when the workflow explicitly sets `DEPLOYMENT_ENV=production`. This is source inspection only; the Artifact #935 being analysed is not sufficient by itself to certify the production-mode output.
+- The isolated workflow #37 was successful in an earlier run, but its success must not be conflated with Artifact #935 or treated as evidence that all current production-mode checks were executed on the exact current PR head.
+- Keep PR #44 Draft and do not merge/deploy until production-mode artifact evidence, visual contrast review, dependency disposition, and a practical Cloudflare recovery path are complete.
+- No code, dependency, catalogue, Cloudflare, or production changes were made during this follow-up. Only this handoff record is being updated.
+
+### Next actions — no repeated work
+1. Resolve the missing `test-reports/preview/smoke-test.json` artifact issue (inspect workflow artifact upload contents / report-generation order); retain both preview and production smoke reports under distinct paths.
+2. Obtain and inspect the production-mode QA artifact from the isolated workflow on the current release branch; confirm production canonical host, sitemap URLs, robots and exclusion of all 12 drafts. Do not deploy it.
+3. Visually inspect the already-generated responsive screenshots and decide whether the 39 axe incomplete gradient contrast cases need remediation.
+4. Review the four moderate npm findings for compatible patched transitive dependency options; no Astro downgrade.
+5. Establish Cloudflare recovery/redeploy procedure before any merge or production release.
+6. Recheck PR head and CI after any documentation/code commit. Do not rerun completed checks unless their inputs changed.
