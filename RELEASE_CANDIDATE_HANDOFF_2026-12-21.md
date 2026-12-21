@@ -53,3 +53,30 @@ Operational continuation note for the site-launch release candidate. This note i
 - Never change draft guide approval states without explicit editorial approval.
 - Never change Cloudflare production settings or publish outside the release branch without owner authorization.
 - Keep research branch work separate from this release candidate.
+
+
+## QA artifact inspection — 21 December 2026 (follow-up)
+The artifact `smartpickhub-quality-reports.zip` (ID `17435010040`) was downloaded and inspected locally.
+
+### Confirmed results
+- `smoke-test.json`: passed; 46 generated HTML pages scanned, including all 37 guide routes. No smoke errors were reported.
+- `axe/summary.json`: passed across 41 routes; **0 violations** and 39 incomplete/manual-review items. Most incomplete findings are contrast checks where axe cannot calculate foreground/background contrast over CSS gradients. These are not confirmed WCAG failures, but should receive a human visual contrast review on the homepage and shared templates.
+- Lighthouse: Performance 100, Accessibility 100 and Best Practices 100 on all five samples. SEO scores were 66 (homepage desktop/mobile, guides index, affiliate disclosure) and 69 (sample guide).
+- Lighthouse's failed `is-crawlable` audit is expected for this preview build: `DEPLOYMENT_ENV=preview` intentionally emits `noindex, nofollow`. Therefore the preview SEO score is not a valid production SEO score. Before release, run a separate non-deployed production-mode build audit and confirm it emits index/follow with the production canonical host; keep the deployed Preview noindex.
+- `latest-audit.json` reports `previewSafety.robotsTxtDisallowAll=null` and `noindexVerified=false` because the audit-report script looks for `test-reports/preview/smoke-test.json`, which this run did not create. This is a reporting gap, not evidence that Preview was indexable. Verify actual Preview robots and meta robots directly before release and consider correcting the report's evidence wiring.
+- npm audit: 4 moderate findings, 0 high, 0 critical. Affected dependency chain includes Astro/SVGO/css-select/css-what. npm's suggested automatic fix proposes Astro 5.15.9, which is a downgrade from the project's Astro 7.4.12 range. **Do not apply that downgrade.** Inspect compatible patched transitive versions or wait for a safe upstream fix; record risk and package lock evidence before any dependency change.
+- Product image readiness: 0 approved images; 146 entries currently have no product image. This is not a build failure. Do not add images without documented commercial reuse rights.
+
+### Mergeability refresh
+- A fresh PR #44 query after the previous stale response reports `mergeable=true`.
+- Compare `main...release-candidate/site-launch-20261221`: 26 commits ahead, 0 behind; merge base equals current main SHA `df225f2baed8cb71a6929d983eb2b4a21d20d12d`.
+- PR #44 remains OPEN and DRAFT, and has not been merged. This is the latest observed state at this follow-up checkpoint.
+- The QA run tested SHA `c146dbf...`; a documentation-only commit `d49a6cf...` followed. The code tested by QA is unchanged by that handoff-only commit, but obtain a fresh PR status/check view on the current head before release.
+
+### Updated next gate
+1. Human visual contrast review for gradient-backed text/buttons in homepage and shared components.
+2. Build and audit the same release candidate in production mode without deploying it; verify production canonical and index/follow, then re-run Lighthouse SEO on that production-mode artifact.
+3. Directly verify Preview remains noindex/nofollow and disallowed by robots.
+4. Resolve or formally document the four moderate dependency findings without downgrading Astro.
+5. Confirm production sitemap contains only approved/published guide pages plus intended static routes; the 12 draft guides must not appear in production sitemap or published guide listings.
+6. Confirm recovery/rollback path, then owner review and explicit release go/no-go. PR #44 remains draft until these gates are closed.
