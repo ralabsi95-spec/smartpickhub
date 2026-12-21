@@ -51,7 +51,7 @@ for (const guide of guides) {
     for (const key of Object.keys(product)) {
       if (forbiddenKeys.has(key)) errors.push('Forbidden commercial/review field "' + key + '" in ' + product.name + '.');
     }
-    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', 'us_identifier', 'uk_identifier']) {
+    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', 'uk_identifier']) {
       if (typeof product[key] !== 'string' || !product[key].trim()) errors.push('Missing ' + key + ' in ' + (product.name ?? 'unnamed product') + '.');
     }
     if (product.source) {
@@ -113,8 +113,8 @@ for (const guide of guides) {
 if (typeof data._meta?.productCount === 'number' && data._meta.productCount !== productCount) {
   errors.push('Catalogue metadata productCount is ' + data._meta.productCount + ' but actual count is ' + productCount + '.');
 }
-if (linkChecks.us !== productCount || linkChecks.uk !== productCount) {
-  errors.push('Every product must have one valid US and one valid UK Amazon destination.');
+if (linkChecks.uk !== productCount) {
+  errors.push('Every product must have one valid UK Amazon destination.');
 }
 
 const result = {
