@@ -16,6 +16,9 @@ export function GET({ site }) {
     { path: '/guides/', lastmod: null },
     { path: '/affiliate-disclosure/', lastmod: null },
     { path: '/how-we-research/', lastmod: null },
+    { path: '/contact/', lastmod: null },
+    { path: '/privacy/', lastmod: null },
+    { path: '/terms/', lastmod: null },
   ];
 
   // Preview contains draft routes for owner review; production contains approved routes only.
