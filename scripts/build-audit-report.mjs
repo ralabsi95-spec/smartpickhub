@@ -16,6 +16,7 @@ function listJson(dir) {
 
 const validation = readJson(path.join(root, 'catalogue-validation.json'));
 const smoke = readJson(path.join(root, 'smoke-test.json'));
+const previewSmoke = readJson(path.join(root, 'preview', 'smoke-test.json'));
 const axeSummary = readJson(path.join(root, 'axe', 'summary.json'));
 const axeFiles = listJson(path.join(root, 'axe')).filter(file => !file.endsWith('summary.json'));
 const lighthouseFiles = listJson(path.join(root, 'lighthouse'));
@@ -70,18 +71,14 @@ const exceptionReview = uniqueAdvisories.map(item => {
   };
 });
 
-const expectedAxeRoutes = guides.length + 3;
+const expectedAxeRoutes = guides.length + 4;
 // Five deliberate samples: homepage desktop/mobile, guide index, disclosure and one guide.
 const expectedLighthousePages = 5;
-const comprehensiveAudit = ['schedule', 'workflow_dispatch'].includes(process.env.GITHUB_EVENT_NAME);
-const axeStatus = !comprehensiveAudit
-  ? 'deferred-to-weekly-comprehensive-audit'
-  : (axeSummary?.status ?? (axeFiles.length ? 'partial' : 'missing'));
-const lighthouseStatus = !comprehensiveAudit
-  ? 'deferred-to-weekly-comprehensive-audit'
-  : (lighthousePages.length === expectedLighthousePages ? 'completed' : 'partial');
+const comprehensiveAudit = true;
+const axeStatus = axeSummary?.status ?? (axeFiles.length ? 'partial' : (comprehensiveAudit ? 'missing' : 'deferred-to-weekly-comprehensive-audit'));
+const lighthouseStatus = lighthousePages.length === expectedLighthousePages ? 'completed' : 'partial';
 const coreChecksPassed = validation?.status === 'passed' && smoke?.status === 'passed';
-const comprehensiveChecksPassed = !comprehensiveAudit || (axeStatus === 'passed' && lighthouseStatus === 'completed');
+const comprehensiveChecksPassed = axeStatus === 'passed' && lighthouseStatus === 'completed';
 const checksPassed = coreChecksPassed && comprehensiveChecksPassed;
 
 const overallStatus = !checksPassed
@@ -106,8 +103,8 @@ const report = {
     comprehensiveChecks: comprehensiveAudit ? 'executed' : 'deferred-to-weekly-or-manual-run'
   },
   previewSafety: {
-    robotsTxtDisallowAll: smoke?.robotsTxtDisallowAll ?? null,
-    noindexVerified: smoke?.status === 'passed',
+    robotsTxtDisallowAll: previewSmoke?.robotsTxtDisallowAll ?? null,
+    noindexVerified: previewSmoke?.status === 'passed',
     publicPublicationEnabled: false
   },
   catalogue: {
