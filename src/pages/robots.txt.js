@@ -1,13 +1,13 @@
 export function GET(context) {
   const site = context.site ?? new URL(context.url);
-  const isPreviewBuild =
-    process.env.DEPLOYMENT_ENV === 'preview' ||
-    (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main') ||
-    site.hostname !== 'smartpickhub.pages.dev';
+  const deploymentEnv = process.env.DEPLOYMENT_ENV;
+  const isPreviewBuild = deploymentEnv
+    ? deploymentEnv !== 'production'
+    : process.env.CF_PAGES_BRANCH !== 'main';
 
   const body = isPreviewBuild
-    ? 'User-agent: *\nDisallow: /\n'
-    : `User-agent: *\nAllow: /\n\nSitemap: ${new URL('/sitemap.xml', site).href}\n`;
+    ? ['User-agent: *', 'Disallow: /', ''].join('\n')
+    : ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + new URL('/sitemap.xml', site).href, ''].join('\n');
 
   return new Response(body, {
     headers: {
