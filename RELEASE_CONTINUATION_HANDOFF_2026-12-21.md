@@ -1,0 +1,91 @@
+# SmartPickHub — Continuation Handoff & Recheck Policy
+**Checkpoint:** 21 December 2026  
+**Purpose:** Give the next assistant/operator a reliable starting point. Separate stable configuration and completed evidence from volatile state and unresolved work. Do not repeat completed checks unless their inputs changed.
+
+## 1. Start here — current verified state
+- Repository: https://github.com/ralabsi95-spec/smartpickhub
+- Active release branch: `release-candidate/site-launch-20261221`
+- Branch HEAD at this checkpoint: `dec0a7024d0ee97959688f6b6421762606a7e8f7`
+- Production base branch: `main`; base SHA and merge-base: `df225f2baed8cb71a6929d983eb2b4a21d20d12d`
+- PR #44: https://github.com/ralabsi95-spec/smartpickhub/pull/44
+  - OPEN, DRAFT, NOT MERGED; latest query says mergeable=true.
+  - 27 commits ahead, 0 behind; do not merge merely because it is mergeable.
+- Current-head workflow run: https://github.com/ralabsi95-spec/smartpickhub/actions/runs/50799381468
+  - Run ID `50799381468`, commit HEAD `dec0a702...`, event pull_request, completed SUCCESS.
+  - Job `build-and-audit`; all 20 substantive steps succeeded, including locked dependency install, Astro checks, importer dry runs, catalogue/affiliate validation, keyword universe generation, static preview build, smoke tests, axe audit, Lighthouse audits and report upload.
+  - This is newer than run `50792600438`; use the current-head run as the latest CI evidence.
+- Production `main` and live Cloudflare production were not changed by this continuation. No merge or deployment was performed.
+
+## 2. Stable configuration — do not re-discover unless an actual change is reported
+These values were previously inspected and are treated as stable configuration, not proof of current runtime health:
+- Cloudflare Pages project: `smartpickhub`
+- Production branch: `main`
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Root directory: blank
+- Automatic deployments: enabled; Preview deployments for non-production branches.
+- Compatibility date: `2026-11-17`
+- No Cloudflare environment variables, secrets or bindings were known at the last settings review.
+- Production domain currently used: https://smartpickhub.pages.dev
+- Previously recorded production deployment: commit `df225f2baed8cb71a6929d983eb2b4a21d20d12d`, deployment ID `7b6be856-eb64-4958-b3bf-0b6863419d2f`, URL https://7b6be856.smartpickhub.pages.dev, published 29 November 2026.
+- Cloudflare deployment menu previously showed Retry deployment and Delete deployment; a Rollback control was not confirmed. Therefore recovery procedure remains an OPEN release gate. Do not assume the old deployment alone provides a one-click rollback.
+- Preview URL previously verified: https://release-candidate-site-launc.smartpickhub-preview.pages.dev/
+- Amazon UK tracking ID: `smartpickhubu-21`. Never replace it without owner instruction.
+- Current contact email in the site: `ralabsi95@gmail.com`; owner may replace it when branded email/domain is ready.
+
+**Recheck only if:** Cloudflare settings were edited, project/domain/branch/build configuration changed, a new deployment is made, or runtime behaviour contradicts these recorded values. Before production release, recovery/rollback must be explicitly established even if settings are unchanged.
+
+## 3. Catalogue and editorial facts — do not re-import or re-approve
+At the latest catalogue validation checkpoint:
+- 37 guide records and 146 product entries.
+- 25 guides / 100 products are approved and published in catalogue status.
+- 12 guides / 46 products remain Draft / unapproved.
+- QA success does not grant editorial approval. Keep all 12 drafts unchanged.
+- Do not re-import existing products.
+- Product-image readiness at the inspected report: 0 approved, 0 pending, 146 without product images. Do not add images without documented commercial reuse rights.
+- Marketplace URL validation counts previously recorded: US 134 / UK 146; URL construction validation is not proof of live stock/listing availability.
+- UK tracking ID must remain `smartpickhubu-21`; distinguish Amazon search links from direct product links. Do not invent ASINs, prices, ratings, availability or hands-on product testing.
+
+## 4. Completed QA — avoid repeating while inputs remain unchanged
+Artifact from run `50792600438`: `smartpickhub-quality-reports`, artifact ID `17435010040`, expiry recorded as 4 January 2027 11:43 UTC. This artifact was downloaded and inspected in the prior checkpoint.
+- Smoke test passed: 46 generated HTML pages scanned, including all 37 guide routes; no smoke errors.
+- axe passed on 41 routes: 0 violations; 39 incomplete/manual-review items. Most are gradient contrast cases axe cannot calculate. Human visual contrast review remains open.
+- Lighthouse: Performance 100, Accessibility 100, Best Practices 100 across five samples. SEO 66–69 is not production evidence because this was a preview build intentionally marked noindex/nofollow.
+- Preview noindex/disallow was previously verified on the deployed Preview. Keep Preview non-indexable.
+- Audit-report evidence wiring gap: `previewSafety.robotsTxtDisallowAll=null` and `noindexVerified=false` because the report script looked for `test-reports/preview/smoke-test.json`, which the run did not create. This is a report-evidence gap, not proof Preview was indexable.
+- npm audit at that checkpoint: 4 moderate, 0 high, 0 critical. Dependency chain included Astro/SVGO/css-select/css-what. The suggested automatic fix proposed Astro 5.15.9, a downgrade from the project Astro 7.4.12 range. Never apply that downgrade. Check current advisories only when dependencies/lockfile change or before final release sign-off; seek compatible patched transitive versions or document the exception.
+- Do not rerun the full QA just to reproduce these same results. Rerun affected checks after code, dependency, catalogue or configuration changes; full workflow after meaningful code changes.
+
+## 5. Open release gates — exact order
+1. **Visual contrast review:** inspect gradient-backed text/buttons on homepage and shared templates at desktop and mobile. Record pass/fail and affected selectors. If code is changed, rerun the full workflow.
+2. **Production-mode build audit (not deployed):** build the release branch with production deployment mode, while leaving the deployed Preview noindex. Verify:
+   - production meta robots is index/follow;
+   - canonical host is https://smartpickhub.pages.dev and each guide canonical uses its correct path;
+   - production sitemap includes the 25 approved guides and intended static pages only;
+   - none of the 12 draft guides appear in production sitemap or public guide listing;
+   - Lighthouse SEO is measured on this production-mode artifact, not the noindex Preview.
+3. **Preview safety:** directly confirm Preview still has noindex/nofollow and robots disallow. Do not remove Preview protection.
+4. **Dependency risk:** review the four moderate findings and document compatible remediation or accepted exception. No Astro downgrade.
+5. **Recovery:** establish and document a practical Cloudflare production recovery path before any release. Capture current production deployment ID/URL and know how to restore/redeploy the known-good `main` state. Do not delete the previous deployment.
+6. **Owner release review:** review the actual PR diff and Preview. Keep PR #44 Draft until gates pass and owner says go.
+7. **Release:** only then merge this isolated release candidate (not the research branch), verify Cloudflare production deployment and all important routes, robots, sitemap, canonical, affiliate links, legal pages and mobile layout.
+8. **After release:** monitor GSC and analytics on a sensible cadence; avoid repeated indexing requests. Only after the current domain is verified should the .com migration be planned.
+
+## 6. Rules for next assistant/operator
+- First read this file and `RELEASE_CANDIDATE_HANDOFF_2026-12-21.md`; then inspect `AGENT_HANDOFF.md` only for historical context or if this checkpoint conflicts with it. Correct root filename is `AGENT_HANDOFF.md`, not AGENT_HANDOVER.md.
+- Do not search for `PROJECT_STATUS_DASHBOARD.md` or `TASK_TRACKER.md` on this branch: they were not found at the root during this checkpoint. Do not treat a 404 as proof they never existed elsewhere.
+- Do not touch `main`, production settings or live deployment during preparation.
+- Keep all launch changes on `release-candidate/site-launch-20261221` unless a new owner-approved branch strategy is documented.
+- Do not merge the research branch or its 1,543 unrelated research commits.
+- Do not repeat completed catalogue import, editorial approval, or QA checks unless inputs changed.
+- Treat GitHub workflow status, PR mergeability, artifact expiry, Cloudflare deployments, GSC state, package advisories and live site behaviour as volatile: refresh those before acting.
+- Treat Cloudflare build settings, tracking ID, catalogue counts and tested results as checkpoint facts, not immutable truths. Recheck only on relevant change or before the release gate that depends on them.
+- Never claim an action was performed unless a tool confirms it.
+
+## 7. Session log — 21 December 2026 continuation
+- Reviewed current PR #44 and confirmed it is open, draft, unmerged and currently mergeable.
+- Compared branch with main: 27 commits ahead, 0 behind; merge base remains the current main SHA.
+- Queried workflow runs for current HEAD and confirmed run `50799381468` completed successfully; all 20 substantive steps succeeded.
+- No code, catalogue, Cloudflare or production changes were made in this continuation.
+- Added this handoff file to preserve stable configuration, verified evidence, non-repeat rules and exact next steps.
+- Next action: execute release gate 1 (human contrast review), then gate 2 (non-deployed production-mode audit).
