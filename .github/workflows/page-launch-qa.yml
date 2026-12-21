@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - launch/page-pipeline-parallel-20261209
+      - release-candidate/site-launch-20261221
     paths:
       # Application code and presentation changes still run the full QA suite.
       - 'src/pages/**'
