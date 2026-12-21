@@ -11,6 +11,7 @@ if (guides.length === 0) throw new Error('No guide routes found in src/data/prod
 const pages = [
   '/',
   '/guides/',
+  '/about/',
   '/affiliate-disclosure/',
   ...guides.map(({ slug }) => '/guides/' + slug + '/')
 ];
