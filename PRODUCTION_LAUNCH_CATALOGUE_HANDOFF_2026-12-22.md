@@ -166,3 +166,14 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no direct ASIN field or invented product URL was added; no product/model substitution; no publication or approval status change; no changes to the live 25 guides, affiliate tracking IDs, templates, filters, Cloudflare settings or production deployment.
 - The guide remains draft and still requires a lean technical page review and owner approval. Catalogue totals remain 37 guides / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Next guide: travel-backpacks-uk-buying-guide (4 products). Reuse its existing research and check only outstanding model/retailer/Amazon UK destination details; keep draft pending owner approval.
+
+
+## 15. Session log — 22 December 2026 (targeted travel-backpacks update)
+- Re-read the canonical handoff and current products.json before starting the sixth backlog guide: travel-backpacks-uk-buying-guide (4 existing products).
+- Reused existing manufacturer research and the dated airline-policy snapshot (7 December 2026) for CabinZero Classic 36L, Osprey Farpoint 40, Thule Landmark 40L and Patagonia Black Hole Mini MLC 30L. No broad re-research or product re-import.
+- Targeted Amazon UK checks: CabinZero returned two 36L product pages with matching 45 × 31 × 20 cm snippets; Osprey returned Farpoint 40 listings but some snippets show older/different dimensions and weights from the current Osprey UK S26 data, so no exact current S26 equivalence was assumed; Thule Landmark 40L TLPM240 / 3205311 exact destination was not found; Patagonia returned a Black Hole Mini MLC 30L family page but did not confirm exact style 49266. No model or variant substitutions were made.
+- Executed: updated only four dated marketplace availability notes, guide updatedAt and editorialStatus in src/data/products.json. Catalogue commit: e0bd986e371655bcfaa3204bfc0a1a2933789b04.
+- Not executed: no direct ASINs or direct product URLs were added to identifier fields; no airline-policy claims were refreshed or changed; no publication/approval changes; no changes to live guides, affiliate IDs, templates, filters, hosting or production deployment.
+- Guide remains draft pending lean technical review and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Previous guide, tyre-inflators-uk-buying-guide, targeted update saved in catalogue commit e862dffea366e80aedb637bdbb3e73062e61783e and handoff commit 5565411d3cd0da7e99e663b03b594369b32f201f.
+- Next guide: cabin-luggage-uk-airline-size-buying-guide (3 products). Reuse existing research; check only exact dimensions/variants and UK Amazon destination relevance. Keep draft pending owner approval.
