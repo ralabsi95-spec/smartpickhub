@@ -4,6 +4,8 @@ import data from '../../data/products.json';
 import { buildAffiliateUrl } from '../../config/affiliate';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
+  us_identifier?: string;
+  uk_identifier?: string;
   availabilityNote?: string;
   image?: {
     url?: string;
@@ -17,10 +19,32 @@ type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number]
 };
 
 export function getStaticPaths() {
-  return (data.guides ?? []).map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+  const deploymentEnv = process.env.DEPLOYMENT_ENV;
+  const isPreviewBuild = deploymentEnv
+    ? deploymentEnv !== 'production'
+    : process.env.CF_PAGES_BRANCH !== 'main';
+  const guides = data.guides ?? [];
+  // Preview keeps every draft directly reviewable; production emits only approved routes.
+  const distributableGuides = isPreviewBuild
+    ? guides
+    : guides.filter((guide) =>
+        guide.publicationStatus === 'published' &&
+        guide.editorialStatus === 'Approved for publication'
+      );
+
+  return distributableGuides.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
 }
 
+type GuideWithDecisionSections = typeof data.guides[number] & {
+  updatedAt?: string;
+  decisionSections?: Array<{ heading: string; body: string; points?: string[] }>;
+};
+
 const { guide } = Astro.props;
+const contentGuide = guide as GuideWithDecisionSections;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
@@ -35,7 +59,7 @@ const itemList = {
   '@type': 'ItemList',
   name: `${guide.title} — product comparison`,
   numberOfItems: products.length,
-  itemListOrder: 'https://schema.org/ItemListOrderAscending',
+  itemListOrder: 'https://schema.org/ItemListUnordered',
   '@id': `${canonicalUrl}#product-comparison`,
   itemListElement: products.map((product, index) => ({
     '@type': 'ListItem',
@@ -55,7 +79,7 @@ const structuredData = {
       headline: guide.title,
       description: guide.summary,
       datePublished: guide.publishedAt,
-      dateModified: guide.publishedAt,
+      dateModified: contentGuide.updatedAt ?? guide.publishedAt,
       author: { '@type': 'Organization', name: 'SmartPickHub' },
       publisher: { '@type': 'Organization', name: 'SmartPickHub' },
       mainEntityOfPage: canonicalUrl,
@@ -83,7 +107,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <span class="pill">{guide.category}</span>
       <h1>{guide.title}</h1>
       <p class="guide-summary">{guide.summary}</p>
-      <p class="guide-meta">Research-led guide · Updated {guide.publishedAt} · US and UK marketplace links</p>
+      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt} · US and UK marketplace links</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
@@ -122,6 +146,14 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <h2 id="buyer-checklist-title">What to check before you buy</h2>
       <ul>{checklist.map((item) => <li>{item}</li>)}</ul>
     </section>
+
+    {contentGuide.decisionSections?.map((section) => (
+      <section class="buyer-checklist decision-section">
+        <h2>{section.heading}</h2>
+        <p>{section.body}</p>
+        {section.points && section.points.length > 0 && <ul>{section.points.map((point) => <li>{point}</li>)}</ul>}
+      </section>
+    ))}
 
     <section id="product-reviews" aria-labelledby="product-reviews-title">
       <h2 id="product-reviews-title">Product details</h2>

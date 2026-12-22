@@ -1753,3 +1753,13 @@ Decision: retain DS224+ as a UK-market model, but do not state universal current
 - Homepage metadata confirms canonical production URL and `index, follow`. Response headers/content-type not independently captured.
 - Google Search Console sitemap submission is still pending. Next: submit the new `https://smartpickhub.pages.dev/sitemap.xml` once, then monitor processing. Do not delete/re-submit the old sitemap repeatedly.
 - No guides/products were imported or modified in this release.
+
+
+## 2026-12-21 — Release QA condition correction
+- Confirmed the Cloudflare Preview for the release candidate was available; the production branch remains `main`.
+- Reviewed failed Astro Build and Quality Checks run #927 (run ID `50789307400`, SHA `582bf770e1c0ff0db1dd64c3202df701f22810d9`). Core build/catalogue checks passed, but consolidated report failed because the accessibility and Lighthouse steps were skipped for the `pull_request` event.
+- Root cause verified in `.github/workflows/build-check.yml`: four audit steps were gated to `schedule` or `workflow_dispatch` only.
+- Updated those four conditions to include `pull_request`. Commit: `2caed133dbf98ed5d80e04aa6992cf6b5623a24f`.
+- New PR run #? (run ID `50792539798`) was queued for this SHA at the time of recording; do not mark full QA passed until its accessibility, Lighthouse and consolidated report steps complete successfully.
+- PR #44 remains open and draft. Base `main` is unchanged. No merge or production deployment occurred.
+- Next: inspect run `50792539798`, address any genuine audit failures and review npm audit findings separately; keep production untouched until all release gates pass.

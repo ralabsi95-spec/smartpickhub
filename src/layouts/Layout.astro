@@ -5,7 +5,10 @@ const { title, description = 'Practical buying guides and product comparisons fo
 const canonicalUrl = canonical ?? Astro.url.href;
 const socialImageUrl = socialImage ? new URL(socialImage, Astro.site).toString() : undefined;
 const pinterestVerifyCode = import.meta.env.PINTEREST_VERIFY_CODE?.trim() || 'd630453baec97d1224b9a2d33d955c49';
-const isPreviewBuild = process.env.DEPLOYMENT_ENV === 'preview' || (Boolean(process.env.CF_PAGES_BRANCH) && process.env.CF_PAGES_BRANCH !== 'main') || Astro.site?.hostname !== 'smartpickhub.pages.dev';
+const deploymentEnv = process.env.DEPLOYMENT_ENV;
+const isPreviewBuild = deploymentEnv
+  ? deploymentEnv !== 'production'
+  : process.env.CF_PAGES_BRANCH !== 'main';
 ---
 <!doctype html>
 <html lang="en">
@@ -15,13 +18,17 @@ const isPreviewBuild = process.env.DEPLOYMENT_ENV === 'preview' || (Boolean(proc
     <meta name="robots" content={isPreviewBuild ? "noindex, nofollow" : "index, follow, max-image-preview:large"} />
     <meta name="google-site-verification" content="zH0EHPDRo5BI_WTJ_OnnD-aDAMc8U0ZORttx4Xs4TCs" />
     {pinterestVerifyCode && <meta name="p:domain_verify" content={pinterestVerifyCode} />}
-    <title>{title}</title>
+    <title>{isPreviewBuild ? `${title} | Preview` : title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:card" content={socialImageUrl ? "summary_large_image" : "summary"} />
     {socialImageUrl && <meta property="og:image" content={socialImageUrl} />}
     {socialImageUrl && <meta name="twitter:card" content="summary_large_image" />}
     {socialImageUrl && <meta name="twitter:image" content={socialImageUrl} />}
@@ -32,6 +39,7 @@ const isPreviewBuild = process.env.DEPLOYMENT_ENV === 'preview' || (Boolean(proc
         <a class="brand" href="/">SmartPickHub</a>
         <nav aria-label="Main navigation">
           <a href="/">Home</a>
+          <a href="/about/">About</a>
           <a href="/guides/">Buying Guides</a>
           <a href="/how-we-research/">How We Research</a>
           <a href="/rss.xml">RSS</a>
@@ -39,11 +47,18 @@ const isPreviewBuild = process.env.DEPLOYMENT_ENV === 'preview' || (Boolean(proc
         </nav>
       </div>
     </header>
+    {isPreviewBuild && <div class="container"><p class="disclosure" role="status"><strong>Review preview — not a production release.</strong> This URL is not access-restricted; draft guides are for review and are not approved for publication.</p></div>}
     <main class="container"><slot /></main>
     <footer class="site-footer">
       <div class="container">
         <p>As an Amazon Associate I earn from qualifying purchases.</p>
         <p>SmartPickHub may earn commissions from qualifying purchases. Affiliate links are identified near the relevant links. Product details and availability can change; always confirm current details with the retailer.</p>
+        <nav aria-label="Footer navigation">
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/terms/">Terms of Use</a>
+          <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
+        </nav>
       </div>
     </footer>
   </body>

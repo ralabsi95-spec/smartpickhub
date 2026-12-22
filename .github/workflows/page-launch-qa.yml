@@ -1,0 +1,283 @@
+name: Page Launch QA (isolated)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - launch/page-pipeline-parallel-20261209
+      - release-candidate/site-launch-20261221
+    paths:
+      # Application code and presentation changes still run the full QA suite.
+      - 'src/pages/**'
+      - 'src/components/**'
+      - 'src/layouts/**'
+      - 'src/styles/**'
+      - 'src/config/**'
+      - 'scripts/**'
+      - 'public/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'astro.config.*'
+      - 'tsconfig.json'
+      - '.github/workflows/page-launch-qa.yml'
+      # Catalogue/content data (src/data/**) and documentation-only edits do not
+      # trigger the full suite. Use workflow_dispatch when an explicit full run is needed.
+      # Workflow-definition edits are also validated through workflow_dispatch.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smartpickhub-page-launch-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  page-launch-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Astro type and content checks
+        run: npm run check
+      - name: Product intake dry-run tests
+        run: |
+          npm run import:self-test
+          npm run import:integration-test
+      - name: Validate catalogue and affiliate destinations
+        run: npm run validate
+      - name: Build static preview
+        run: npm run build
+        env:
+          DEPLOYMENT_ENV: preview
+      - name: Validate preview distribution artifacts
+        run: npm run distribution:check
+        env:
+          DEPLOYMENT_ENV: preview
+      - name: Smoke-test generated pages, SEO, JSON-LD and affiliate links
+        run: npm run smoke
+      - name: Preserve preview smoke evidence before production build
+        run: |
+          mkdir -p test-reports/preview
+          cp test-reports/smoke-test.json test-reports/preview/smoke-test.json
+      - name: Start local preview server
+        run: |
+          (npx --yes http-server dist -p 4321 -a 127.0.0.1 -s > /tmp/smartpickhub-preview.log 2>&1 &)
+          for attempt in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:4321/ > /dev/null; then
+              echo "Preview server is ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/smartpickhub-preview.log
+          exit 1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Responsive browser smoke — mobile and desktop
+        run: |
+          mkdir -p test-reports/responsive
+          node --input-type=module <<'NODE'
+          import { chromium } from 'playwright';
+          import fs from 'node:fs';
+          const routes = [
+            '/',
+            '/guides/sewing-machines-uk-buying-guide/',
+            '/guides/garment-steamers-uk-buying-guide/',
+            '/guides/electric-shavers-uk-buying-guide/',
+            '/guides/car-battery-chargers-uk-buying-guide/',
+            '/guides/tyre-inflators-uk-buying-guide/'
+          ];
+          const viewports = [
+            { name: 'mobile', width: 390, height: 844 },
+            { name: 'desktop', width: 1440, height: 900 }
+          ];
+          const browser = await chromium.launch({ headless: true });
+          const failures = [];
+          for (const route of routes) {
+            for (const viewport of viewports) {
+              const page = await browser.newPage({ viewport });
+              const response = await page.goto(`${process.env.BASE_URL}${route}`, { waitUntil: 'networkidle' });
+              if (!response || response.status() !== 200) failures.push(`${route} ${viewport.name}: HTTP ${response?.status()}`);
+              await page.evaluate(async () => {
+                await document.fonts.ready;
+                const images = [...document.images];
+                for (const img of images) img.loading = 'eager';
+                await Promise.all(images.map((img) => img.decode().catch(() => null)));
+              });
+              const result = await page.evaluate(() => {
+                const cards = [...document.querySelectorAll('.product-detail')].map((card) => {
+                  const children = [...card.children];
+                  const heading = card.querySelector('.product-detail-heading');
+                  const early = card.querySelector('.early-product-actions');
+                  const context = card.querySelector('.affiliate-context');
+                  const lower = [...card.querySelectorAll('.product-actions')].at(-1);
+                  const links = [...card.querySelectorAll('.product-actions a')];
+                  return {
+                    headingImmediatelyBeforeEarly: !early || children.indexOf(early) === children.indexOf(heading) + 1,
+                    lowerAfterContext: !context || Boolean(lower && (context.compareDocumentPosition(lower) & Node.DOCUMENT_POSITION_FOLLOWING)),
+                    affiliateRelValid: links.every((a) => ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\s+/).includes(token))),
+                    buttonsVisible: links.every((a) => a.getBoundingClientRect().width > 0)
+                  };
+                });
+                return {
+                  title: document.title,
+                  lang: document.documentElement.lang,
+                  robots: document.querySelector('meta[name="robots"]')?.content ?? '',
+                  width: document.documentElement.scrollWidth,
+                  viewport: document.documentElement.clientWidth,
+                  layoutMetrics: (() => {
+                    const nav = document.querySelector('nav[aria-label="Main navigation"]');
+                    const header = document.querySelector('.site-header');
+                    const container = document.querySelector('.site-header .container');
+                    const metrics = (el) => {
+                      if (!el) return null;
+                      const r = el.getBoundingClientRect();
+                      const cs = getComputedStyle(el);
+                      return { left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), scrollWidth: el.scrollWidth, clientWidth: el.clientWidth, minWidth: cs.minWidth, maxWidth: cs.maxWidth, overflowX: cs.overflowX, overflowY: cs.overflowY, flex: cs.flex };
+                    };
+                    return { header: metrics(header), container: metrics(container), nav: metrics(nav) };
+                  })(),
+                  imageFailures: [...document.images]
+                    .filter((img) => !img.complete || img.naturalWidth === 0)
+                    .map((img) => img.currentSrc || img.src),
+                  offenders: [...document.body.querySelectorAll('*')]
+                    .filter((el) => !el.closest('.table-wrap, nav[aria-label="Main navigation"]'))
+                    .map((el) => {
+                      const rect = el.getBoundingClientRect();
+                      return { tag: el.tagName, id: el.id, className: typeof el.className === 'string' ? el.className : '', left: Math.round(rect.left), right: Math.round(rect.right), width: Math.round(rect.width), text: (el.innerText || '').slice(0, 90) };
+                    })
+                    .filter((el) => el.left < -1 || el.right > document.documentElement.clientWidth + 1)
+                    .slice(0, 12),
+                  cards
+                };
+              });
+              if (!result.title || result.lang !== 'en') failures.push(`${route} ${viewport.name}: missing title/lang`);
+              if (!result.robots.includes('noindex')) failures.push(`${route} ${viewport.name}: preview noindex missing`);
+              if (result.width > result.viewport + 1) failures.push(`${route} ${viewport.name}: horizontal overflow ${result.width}>${result.viewport}; metrics=${JSON.stringify(result.layoutMetrics)}; offenders=${JSON.stringify(result.offenders)}`);
+              if (result.offenders.length) failures.push(`${route} ${viewport.name}: off-viewport elements detected: ${JSON.stringify(result.offenders)}`);
+              if (result.imageFailures.length) failures.push(`${route} ${viewport.name}: images failed to load/decode: ${JSON.stringify(result.imageFailures)}`);
+              if (result.cards.some((card) => !card.headingImmediatelyBeforeEarly || !card.lowerAfterContext || !card.affiliateRelValid || !card.buttonsVisible)) failures.push(`${route} ${viewport.name}: product CTA structure/visibility check failed`);
+              const file = route === '/' ? 'home' : route.split('/').filter(Boolean).at(-1);
+              if (viewport.name === 'desktop') {
+                await page.screenshot({ path: `test-reports/responsive/${file}-desktop-full.png`, fullPage: true });
+              } else {
+                const maxScroll = await page.evaluate(() => Math.max(0, document.documentElement.scrollHeight - window.innerHeight));
+                for (const [index, fraction] of [0, 0.33, 0.66, 1].entries()) {
+                  await page.evaluate((y) => window.scrollTo(0, y), Math.round(maxScroll * fraction));
+                  await page.waitForTimeout(120);
+                  await page.screenshot({ path: `test-reports/responsive/${file}-mobile-${String(index + 1).padStart(2, "0")}.png`, fullPage: false });
+                }
+              }
+              await page.close();
+            }
+          }
+          await browser.close();
+          if (failures.length) {
+            console.error(failures.join('\n'));
+            process.exit(1);
+          }
+          console.log(`Responsive smoke passed: ${routes.length} routes × ${viewports.length} viewports; no page overflow, preview noindex and CTA-order checks passed. Screenshots saved.`);
+          NODE
+        env:
+          BASE_URL: http://127.0.0.1:4321
+      - name: axe-core accessibility audit
+        run: npm run accessibility
+        env:
+          BASE_URL: http://127.0.0.1:4321
+      - name: Verify approved contrast palette endpoints
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const css = fs.readFileSync('src/styles/global.css', 'utf8');
+          const luminance = (hex) => {
+            const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+            const linear = rgb.map((v) => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+            return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+          };
+          const whiteContrast = (hex) => 1.05 / (luminance(hex) + 0.05);
+          for (const endpoint of ['#117d75']) assert.ok(whiteContrast(endpoint) >= 4.5, `white text contrast failed on ${endpoint}`);
+          const heroRules = [...css.matchAll(/\.home-hero h1 span\s*\{([^}]*)\}/g)].map((match) => match[1]);
+          const heroRule = heroRules.find((rule) => rule.includes('linear-gradient(90deg,#06665f,#a9442b 60%,#a9442b)')) ?? '';
+          assert.ok(heroRule, 'homepage hero heading gradient must use the approved darker endpoints');
+          const contrast = (foreground, background) => {
+            const a = luminance(foreground), b = luminance(background);
+            return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+          };
+          for (const foreground of ['#06665f', '#a9442b']) {
+            for (const background of ['#ffdecf', '#caefe6']) {
+              assert.ok(contrast(foreground, background) >= 4.5, `hero heading contrast failed: ${foreground} on ${background}`);
+            }
+          }
+          assert.match(css, /linear-gradient\(135deg,#087f78,#117d75\)/);
+          assert.match(css, /linear-gradient\(145deg,var\(--sh-teal\),#117d75\)/);
+          assert.doesNotMatch(css, /#15998e|#27a99a|#2ba99a/);
+          console.log(`Approved palette verified: white contrast on #117d75 is ${whiteContrast('#117d75').toFixed(2)}:1.`);
+          NODE
+      - name: Lighthouse performance and quality audit — five representative pages
+        run: |
+          mkdir -p test-reports/lighthouse
+          export CHROME_PATH="$(node --input-type=module -e "import('playwright').then(({ chromium }) => process.stdout.write(chromium.executablePath()))")"
+          for entry in \
+            "home|/" \
+            "guides-index|/guides/" \
+            "about|/about/" \
+            "sewing-machines|/guides/sewing-machines-uk-buying-guide/" \
+            "tyre-inflators|/guides/tyre-inflators-uk-buying-guide/"; do
+            name="${entry%%|*}"
+            route="${entry#*|}"
+            echo "Running Lighthouse: $name ($route)"
+            npx --yes lighthouse@12.8.2 "${BASE_URL}${route}" \
+              --chrome-flags="--headless --no-sandbox" \
+              --only-categories=performance,accessibility,best-practices,seo \
+              --output=json \
+              --output-path="test-reports/lighthouse/${name}.json" \
+              --quiet
+          done
+        env:
+          BASE_URL: http://127.0.0.1:4321
+      - name: Build production-mode output for eligibility verification (no deployment)
+        run: npm run build
+        env:
+          DEPLOYMENT_ENV: production
+      - name: Verify production guide eligibility and indexing policy
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const catalogue = JSON.parse(fs.readFileSync('src/data/products.json', 'utf8'));
+          const approved = catalogue.guides.filter((g) => g.publicationStatus === 'published' && g.editorialStatus === 'Approved for publication');
+          const drafts = catalogue.guides.filter((g) => !(g.publicationStatus === 'published' && g.editorialStatus === 'Approved for publication'));
+          const guideRoot = 'dist/guides';
+          const generated = fs.readdirSync(guideRoot).filter((name) => fs.existsSync(`${guideRoot}/${name}/index.html`));
+          assert.equal(generated.length, approved.length, `expected ${approved.length} production guide routes, got ${generated.length}`);
+          for (const guide of approved) assert.ok(fs.existsSync(`${guideRoot}/${guide.slug}/index.html`), `approved guide missing: ${guide.slug}`);
+          for (const guide of drafts) assert.ok(!fs.existsSync(`${guideRoot}/${guide.slug}/index.html`), `draft leaked into production output: ${guide.slug}`);
+          const sample = fs.readFileSync(`${guideRoot}/${approved[0].slug}/index.html`, 'utf8');
+          assert.match(sample, /<meta name="robots" content="index, follow, max-image-preview:large"/);
+          assert.doesNotMatch(sample, /<meta name="robots" content="noindex/);
+          console.log(`Production eligibility passed: ${approved.length} approved guides emitted; ${drafts.length} drafts excluded; index/follow policy confirmed.`);
+          NODE
+        env:
+          DEPLOYMENT_ENV: production
+      - name: Production-mode smoke test
+        run: npm run smoke
+        env:
+          DEPLOYMENT_ENV: production
+      - name: Build consolidated audit report
+        if: always()
+        run: node scripts/build-audit-report.mjs
+      - name: Upload QA reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smartpickhub-page-launch-qa
+          path: test-reports/
+          if-no-files-found: warn
+          retention-days: 14
