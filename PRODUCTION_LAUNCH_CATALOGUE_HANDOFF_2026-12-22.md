@@ -177,3 +177,13 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Guide remains draft pending lean technical review and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Previous guide, tyre-inflators-uk-buying-guide, targeted update saved in catalogue commit e862dffea366e80aedb637bdbb3e73062e61783e and handoff commit 5565411d3cd0da7e99e663b03b594369b32f201f.
 - Next guide: cabin-luggage-uk-airline-size-buying-guide (3 products). Reuse existing research; check only exact dimensions/variants and UK Amazon destination relevance. Keep draft pending owner approval.
+
+
+## 16. Session log — 22 December 2026 (targeted cabin-luggage update)
+- Re-read the canonical handoff and current products.json on main before starting cabin-luggage-uk-airline-size-buying-guide (3 existing products).
+- Reused existing manufacturer specifications and dated airline policy research (7 December 2026) for Samsonite C-Lite 55cm SKU 159481-1041, Samsonite Proxis 55cm Slim SKU 159484-1041 and American Tourister SoundBox 55cm SKU 88472-1027. No broad repeat research and no product re-import.
+- Targeted Amazon UK checks: neither exact Samsonite SKU produced a matching exact-model page; other Samsonite families/sizes were not substituted. American Tourister SoundBox 55cm pages were found with snippets matching 55 × 40 × 20/23 cm, 35.5/41L and 2.6kg, but exact SKU 88472-1027 and colour/edition were not confirmed. Treat as model-family destination pending live-listing check, not an exact-variant guarantee.
+- Executed: updated only three dated marketplace availability notes, guide updatedAt and editorialStatus in src/data/products.json. Catalogue commit: 84b0d7cc9c8dbc620066070bfbae0d5c1029ee12.
+- Not executed: no exact ASINs were added to identifier fields; no product variant substitution; no airline-policy refresh; no publication/approval changes; no changes to live guides, affiliate settings, templates, filters, hosting or production deployment.
+- Guide remains draft pending lean technical review and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Next guide: carry-on-suitcases-uk-buying-guide (4 products). Reuse existing research; targeted checks should focus on exact model/size/expandable variants and Amazon UK destination relevance. Keep draft pending owner approval.
