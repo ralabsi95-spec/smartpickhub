@@ -276,3 +276,12 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Rechecked the existing run; it has advanced from pending/queued to `in_progress`.
 - Setup, checkout and Node setup steps succeeded. Locked dependency installation is currently in progress; downstream catalogue validation, build, smoke, accessibility and Lighthouse checks have not yet completed.
 - Do not mark the launch QA passed until the full workflow concludes successfully.
+
+
+### CI status refresh — run 51041288473 (22 December 2026, 14:44 +03:00)
+- Rechecked the existing GitHub Actions run for catalogue commit `dd4469bb8a68e5df9730827313a3f93268adaddf`.
+- Workflow `Astro Build and Quality Checks`, run #953, completed with conclusion `success`.
+- Confirmed successful steps: locked dependency installation, dependency audit report capture, Astro type/content checks, product intake dry-run and isolated integration tests, catalogue/affiliate validation, keyword research universe generation, static preview build, Pinterest RSS/approved-only social artifacts, smoke checks for generated pages/SEO/JSON-LD/affiliate links, consolidated audit report and artifact upload.
+- The Chromium installation, axe accessibility audit and Lighthouse desktop/mobile/template audits were skipped by the workflow's conditions for this push event. Therefore this run is a successful core build/catalogue/smoke CI result, not evidence that axe or Lighthouse audits ran.
+- No duplicate workflow was triggered. No source/catalogue files, publication states, Cloudflare settings or production deployment were changed in this status refresh.
+- Next: use the successful core CI result as the gate to perform one consolidated review of the 12 draft guides / 46 products. Keep all drafts unpublished and request owner approval before changing publication states or deploying.
