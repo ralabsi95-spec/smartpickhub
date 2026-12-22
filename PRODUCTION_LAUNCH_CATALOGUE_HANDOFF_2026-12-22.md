@@ -129,3 +129,15 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication status or approval change; no direct ASIN URLs added; no change to product count, affiliate tracking, templates, filters, hosting settings or live content. The guide remains draft and requires lean technical review and owner approval.
 - Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
 - Next guide: `electric-shavers-uk-buying-guide` (4 products). Reuse existing research and target only pending Amazon UK destination / model-variant checks; keep draft pending approval.
+
+
+## 12. Session log — 22 December 2026 (targeted electric-shavers update)
+- Re-read the handoff and current catalogue before work. Third backlog guide: `electric-shavers-uk-buying-guide` (4 existing products).
+- Reused manufacturer specifications, replacement-head compatibility notes and UK retailer checks already recorded for Braun Series 5 52-N1200s, Braun Series 7 72-G7200cc, Braun Series 9 PRO+ 9610s and Philips i9000 X9000/30. No products re-imported and no broad repeat research.
+- Targeted Amazon UK checks: exact 52-N1200S result found; 72-G7200cc exact match not found (nearby Series 7 suffixes/bundles differ); 9610SI appeared but is not an exact 9610s suffix match; Philips results included X9000/10 and X9002/30 but not exact X9000/30. These variants must not be substituted.
+- Targeted Amazon US checks: no confirmed exact match for any of the four UK model codes; results showed other Series 5/7/9 model codes or Philips regional variants. Search phrases retained; no direct ASIN links or cross-region equivalence added.
+- Executed: updated only the four products' dated marketplace/availability notes, guide `updatedAt` and `editorialStatus` in `src/data/products.json`. Commit: `b7d2b4100227c015a4e28a9c12327e08f61c4362`.
+- Not executed: no approval/publication changes; no product/model substitutions; no changes to replacement-part claims, affiliate tracking, templates, filters, hosting or published content. The guide remains draft pending lean technical review and owner approval.
+- Previous session's garment-steamer update: catalogue commit `97b63adb6e3514507cc0e5301921d3dd5291e070`; handoff update `d14365ebbdfbd592f6fb8b0ee47c7836e5acfaf4`.
+- Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
+- Next guide: `car-battery-chargers-uk-buying-guide` (3 products). Reuse saved research; targeted checks must include UK plug/voltage and battery chemistry/vehicle compatibility where material. Keep draft pending owner approval.
