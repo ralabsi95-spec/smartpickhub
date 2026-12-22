@@ -232,3 +232,17 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication/approval status change; no substitutions; no changes to the published 25 guides / 100 products, affiliate IDs, templates, publication filters, Cloudflare settings or production deployment.
 - The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Next guide by the canonical backlog: `portable-air-conditioners-uk-buying-guide` (4 products). Reuse manufacturer research already recorded and check only exact UK SKU/bundle and marketplace destination details; keep draft pending owner approval.
+
+
+## 20. Session log — 22 December 2026 (targeted portable-air-conditioners update)
+- Continued directly from the documented next task, `portable-air-conditioners-uk-buying-guide` (4 existing products), after confirming the current handoff and catalogue on `main`. Reused all recorded manufacturer specifications; no broad re-research or product re-import.
+- Targeted Amazon UK checks:
+  - MeacoCool MC Series Pro 9000 CH: listing title explicitly identifies 9000 CH (ASIN B0D3HYD5DK); exact kit/suffix/package still needs live listing confirmation.
+  - MeacoCool MC Series Pro 10000 CH: a 10,000 Pro listing appeared (ASIN B0D3HW2GD2), but CH heating variant was not established. Kept as unconfirmed; no claim of exact CH match.
+  - Meaco Cirro+ 14000: matching Meaco Cirro+ 14000 inverter listing appeared (ASIN B0H3PJ8VRC); exact cooling-only/heater variant and bundle still need confirmation.
+  - De'Longhi PACEX130ECOREALFEEL: no exact Amazon UK result; no other Pinguino model substituted.
+- Executed: wrote dated `availabilityNote` fields for the four existing products and updated guide `updatedAt` / `editorialStatus` in `src/data/products.json`. Catalogue commit: `7f98fdabd50c8415fbcbf36f2408e5b99560eeb5`.
+- No ASIN inserted into product identifier fields; no direct affiliate URL created. Existing UK search phrases, manufacturer source notes and affiliate implementation retained.
+- Not executed: no publication or approval status change; no product substitutions; no edits to the published 25 guides / 100 products, tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
+- Guide remains draft pending lean technical QA and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 held back.
+- Next task: re-read the current draft inventory and continue with the next not-yet-reviewed guide only. Avoid repeating the completed targeted checks above.
