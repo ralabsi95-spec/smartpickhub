@@ -260,3 +260,13 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication/approval status change; no product substitutions; no changes to the published 25 guides / 100 products, tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
 - Guide remains draft pending lean technical QA and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 held back.
 - The current 12-draft inventory now has dated targeted destination notes across all 12 guides. Next phase is not another round of broad product searches: perform the lean launch-readiness/technical QA and resolve any exact-link or editorial blockers, then present the draft batch for owner approval before publication. Do not alter publication status or deploy without explicit owner approval.
+
+
+## 22. Session log — 22 December 2026 (draft inventory completion and CI handoff)
+- Completed the last unreviewed draft guide, `food-dehydrators-uk-buying-guide`; targeted marketplace checks for all four existing products are documented in section 21.
+- Reconciled the full `src/data/products.json` draft inventory: 37 total guide records, 25 published/approved, 12 drafts; 46 products held in the 12 drafts. All 46 draft products have both a source and sourceNote, and all 46 now have an `availabilityNote`. No missing source/availability-note records were found by this structural inventory check.
+- Package scripts inspected: `validate`, `check`, `build` (with prebuild catalogue/image validation and postbuild distribution check), `smoke`, and `accessibility` are available. No local build or script execution was performed in this session.
+- GitHub Actions run triggered by the food-dehydrators catalogue commit `dd4469bb8a68e5df9730827313a3f93268adaddf`: workflow `Astro Build and Quality Checks`, run `51041288473`, run number 953. At the time checked, run status was `pending` and job `build-and-audit` was `queued`. Therefore CI is NOT yet recorded as passed.
+- Latest handoff/catalogue update commits: handoff `9e86aae0361fac1479239acb967446cc997ed26b`; catalogue `dd4469bb8a68e5df9730827313a3f93268adaddf`.
+- No publication status, production deployment, affiliate IDs, publication filters, templates or live 25-guide/100-product records were changed. All 12 drafts remain draft pending CI completion, final editorial/technical QA and explicit owner approval.
+- Immediate next action: check the existing run `51041288473` once for completion and inspect only failed job logs if it fails; do not launch duplicate QA runs. If it passes, perform one consolidated launch review and request owner approval before any publication action.
