@@ -118,3 +118,14 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Important: the commit to `main` updates the content-data file, but no separate production deployment has been initiated or independently confirmed in this session. The guide remains draft, so production should continue to expose only the existing 25 approved guides.
 - Remaining guide checks: targeted technical page review and owner approval. The existing product search phrases and affiliate links were retained. No ASINs or direct Amazon product links were created.
 - Next: work on the second remaining guide, `garment-steamers-uk-buying-guide`, reusing the saved research and checking only the outstanding retailer/destination details; keep it draft pending owner approval.
+
+
+## 11. Session log — 22 December 2026 (targeted garment-steamers update)
+- Re-read the canonical handoff and current `src/data/products.json` on `main` before continuing. Second backlog guide: `garment-steamers-uk-buying-guide` (3 existing products).
+- Reused the previously recorded manufacturer and UK retailer research for Philips STH5030/20, Tefal AeroSteam DT9814G0 and Morphy Richards VIBE 361002; no broad re-research and no product re-import.
+- Targeted Amazon UK destination checks: exact Philips STH5030/20 result found; a different Philips STH5030/80 variant also appeared and must not be substituted. Morphy Richards VIBE search result snippet identifies 361002 but is a search page, not a verified direct product URL. Tefal search returned AeroSteam family/category and DT9610G0 results but no confirmed exact DT9814G0 listing.
+- Targeted Amazon US checks: Philips STH5030 family result appeared without a confirmed /20 suffix; no exact Tefal DT9814G0 or Morphy Richards 361002 match. US phrases retained as search terms only; no regional voltage/variant equivalence assumed.
+- Executed: updated only the three products' dated marketplace/availability notes, the guide's buying-checklist date note, `updatedAt`, and `editorialStatus` in `src/data/products.json`. Commit: `97b63adb6e3514507cc0e5301921d3dd5291e070`.
+- Not executed: no publication status or approval change; no direct ASIN URLs added; no change to product count, affiliate tracking, templates, filters, hosting settings or live content. The guide remains draft and requires lean technical review and owner approval.
+- Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
+- Next guide: `electric-shavers-uk-buying-guide` (4 products). Reuse existing research and target only pending Amazon UK destination / model-variant checks; keep draft pending approval.
