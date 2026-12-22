@@ -187,3 +187,19 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no exact ASINs were added to identifier fields; no product variant substitution; no airline-policy refresh; no publication/approval changes; no changes to live guides, affiliate settings, templates, filters, hosting or production deployment.
 - Guide remains draft pending lean technical review and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Next guide: carry-on-suitcases-uk-buying-guide (4 products). Reuse existing research; targeted checks should focus on exact model/size/expandable variants and Amazon UK destination relevance. Keep draft pending owner approval.
+
+
+## 17. Session log — 22 December 2026 (targeted dehumidifiers update)
+- Re-read the canonical handoff and current `src/data/products.json` on `main` before work. The current draft inventory confirms 12 draft guides / 46 products. The ordered backlog table identifies `dehumidifiers-uk-buying-guide` as the eighth draft guide (5 products); a previous session-log line had named `carry-on-suitcases-uk-buying-guide`, which is not present in the current 12-guide draft inventory. Followed the canonical draft inventory/table rather than creating or modifying an unlisted guide.
+- Reused the existing manufacturer research and specifications for MeacoDry Arete Two 12L, MeacoDry Arete Two 20L, MeacoDry Arete Two 25L, Meaco DD8L Pro and EcoAir DD1 Simple MK3. No broad re-research and no product re-import.
+- Targeted Amazon UK checks on 22 December 2026:
+  - MeacoDry Arete Two 12L: matching product page returned; ASIN B0CTKPZ5FJ.
+  - MeacoDry Arete Two 20L: matching product page returned; ASIN B0CTKK5WHR. Older Arete One and other capacity results were not substituted.
+  - MeacoDry Arete Two 25L: matching product page returned; ASIN B0CTKS4TGW. Older Meaco 25L models and other capacities were not substituted.
+  - Meaco DD8L Pro: matching product page returned; ASIN B0FB9LMWST. Older DD8L / Zambezi / Junior models were excluded as different models.
+  - EcoAir DD1 Simple MK3: matching Blue MK3 model-family page returned; ASIN B00474K8SY. Search results also referenced Pink MK3, but exact colour/edition and seller package were not fully confirmed. DD1 Classic and DD1 Mini were excluded.
+- Executed: added dated `availabilityNote` fields for the five existing products, updated the guide's `updatedAt` and `editorialStatus` in `src/data/products.json`. Catalogue commit: `d90e52a66e23b2696df94e929db62b50b73a0db4`.
+- No ASIN was inserted into the product identifier fields and no direct affiliate URL was created. Existing UK/US search phrases and affiliate-link implementation were retained. Search-result presence is not a guarantee of current stock, price, seller quality or exact package contents.
+- Not executed: no publication or approval status change; no product substitution; no changes to the published 25 guides / 100 products, affiliate tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
+- The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Next guide by the current canonical draft inventory: `heated-clothes-airers-uk-buying-guide` (4 products). Reuse existing manufacturer research and check only outstanding exact model/variant and UK Amazon destination details; keep draft pending owner approval.
