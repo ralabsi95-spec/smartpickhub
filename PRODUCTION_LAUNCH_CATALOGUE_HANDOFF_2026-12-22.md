@@ -203,3 +203,18 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication or approval status change; no product substitution; no changes to the published 25 guides / 100 products, affiliate tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
 - The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Next guide by the current canonical draft inventory: `heated-clothes-airers-uk-buying-guide` (4 products). Reuse existing manufacturer research and check only outstanding exact model/variant and UK Amazon destination details; keep draft pending owner approval.
+
+
+## 18. Session log — 22 December 2026 (targeted heated-clothes-airers update)
+- Re-read current catalogue data on `main` and continued with the next draft in the canonical inventory: `heated-clothes-airers-uk-buying-guide` (4 existing products).
+- Reused the existing manufacturer specifications and product shortlist for Lakeland Dry:Soon Deluxe 3-Tier (model 24909), Lakeland Dry:Soon Mini 3-Tier, Minky sureDRI 4-Tier with Cover (SKU IH89294101), and JML DriBUDDi Compact (A002318). No broad repeat research and no product re-import.
+- Targeted Amazon UK checks on 22 December 2026:
+  - Lakeland Dry:Soon Deluxe 3-Tier: matching listing returned; snippet identifies model 24909 and 300W / 21m / 15kg (ASIN B016Q6NOCC). A separate accessories bundle appeared; bundle contents must be checked at checkout.
+  - Lakeland Dry:Soon Mini 3-Tier: matching Mini listing returned with 13m / 15kg model-family details (ASIN B07B3RPVPL). A cover-only listing and search page also appeared; do not confuse accessories with the airer.
+  - Minky sureDRI 4-Tier with Cover: no confirmed exact SKU IH89294101 listing found. Unrelated/older Minky airers and a heated hanger result were not substituted.
+  - JML DriBUDDi Compact: matching listing returned with product code A002318 (ASIN B0DFR3L3MG).
+- Executed: added dated `availabilityNote` fields for the four existing products, updated guide `updatedAt` and `editorialStatus` in `src/data/products.json`. Catalogue commit: `fdde9ee30ad9966d2711274a317d9e402a465702`.
+- No ASIN was inserted into product identifier fields and no direct affiliate URL was created. Existing UK/US search phrases and affiliate implementation were retained. Search-result presence does not guarantee current stock, seller quality, exact package contents or price.
+- Not executed: no publication/approval status change; no substitutions; no changes to the published 25 guides / 100 products, affiliate tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
+- The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Next guide by the canonical backlog: `water-flossers-uk-buying-guide` (4 products). Reuse the existing content and UK identifiers; check targeted Amazon UK destination relevance only. Keep draft pending owner approval.
