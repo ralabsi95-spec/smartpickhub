@@ -285,3 +285,20 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - The Chromium installation, axe accessibility audit and Lighthouse desktop/mobile/template audits were skipped by the workflow's conditions for this push event. Therefore this run is a successful core build/catalogue/smoke CI result, not evidence that axe or Lighthouse audits ran.
 - No duplicate workflow was triggered. No source/catalogue files, publication states, Cloudflare settings or production deployment were changed in this status refresh.
 - Next: use the successful core CI result as the gate to perform one consolidated review of the 12 draft guides / 46 products. Keep all drafts unpublished and request owner approval before changing publication states or deploying.
+
+
+## 23. Reconciliation of older open PRs that are not visible on production (22 December 2026)
+A read-only check of the repository's latest 20 pull requests found five older PRs still OPEN + DRAFT and NOT merged into `main`. These are separate from the merged launch PRs #44–#46 and explain why their proposed changes do not appear on the live site:
+
+| PR | Proposal | Files / scope | Current disposition |
+|---:|---|---|---|
+| #38 | GA4 behind optional analytics consent | `Layout.astro`, `global.css`, handoff docs | Draft/unmerged. Requires privacy and tracker-inventory review, CI/browser consent tests, and owner approval. Do not enable tracking on production yet. |
+| #39 | Five UK-first opportunity clusters | Research JSON + docs | Draft/unmerged, research-only. Not public guides/products and must not be imported or published without separate validation. |
+| #40 | Homepage social image metadata | One-line homepage Layout prop + docs | Draft/unmerged. Requires preview HTML/image response and social-crop verification. The proposal reuses a vertical Pinterest image; do not merge based on source inspection alone. |
+| #41 | 1,164-keyword research cluster dataset | Research JSON + docs | Draft/unmerged, research-only. Candidate phrases, not measured demand or publication-ready pages. |
+| #42 | Verified execution roadmap | Roadmap + docs | Draft/unmerged, documentation-only. Does not change the website. |
+
+- The five PRs were last updated on 24–25 November 2026 and remain open/draft as of this check. Their content is not part of `main` and therefore is not expected to appear on production.
+- These are not evidence of lost data. Their proposed scope is preserved in their branches/PRs; the current production source remains the merged #44/#45 launch changes plus subsequent main-branch catalogue notes.
+- No PR was merged, closed, rebased, or modified during this reconciliation. No application code, research data, analytics configuration, or production site was changed.
+- Next: handle each PR according to its category, not as one bulk merge. #40 is the only small public metadata proposal; #38 requires privacy/consent gates; #39/#41 remain research-only; #42 is a roadmap document. Obtain explicit owner approval before any PR merge that changes production behavior or content.
