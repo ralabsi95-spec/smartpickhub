@@ -153,3 +153,16 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Previous electric-shaver catalogue update: `b7d2b4100227c015a4e28a9c12327e08f61c4362`; handoff update: `dee4394e0580642a2a3bd068c9a6aa2e146cb785`.
 - Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
 - Next guide: `tyre-inflators-uk-buying-guide` (4 products). Reuse existing exact-model research; targeted checks should focus on UK plug/voltage, PSI/bar ranges, inflator power source and vehicle compatibility. Keep draft pending owner approval.
+
+
+## 14. Session log — 22 December 2026 (targeted tyre-inflators update)
+- Re-read the canonical handoff and current src/data/products.json on main before work. Fifth backlog guide: tyre-inflators-uk-buying-guide (4 existing products).
+- Reused the existing manufacturer/model research for Ring RTC1600, Ring RTC4000, Ring RTI130 and Halfords SKU 514374. No broad re-research and no product re-import.
+- Existing technical guidance was retained: RTC1600's 150 PSI figure is for bicycle use, not a car-tyre rating; RTC4000 and RTI130 have model-specific 15-minute operation / 15-minute cooling instructions; do not transfer those limits to RTC1600 or Halfords 514374. Vehicle cold-pressure recommendations must come from the vehicle placard/handbook, and 12V socket current/fuse compatibility matters for corded models.
+- Targeted Amazon UK checks: RTC1600 returned a TYREINFLATE GO 10 page whose snippet identifies RTC1600; RTC4000 returned a TYREINFLATE GO 4 page whose snippet explicitly references RTC4000; RTI130 returned the ULTRAINFLATE 30 page and a separate snippet associating RTI130 with that model. These are relevant marketplace destinations, but exact package contents and current seller/stock status still require checking on the live listing.
+- Amazon UK did not return a matching Halfords 514374 listing. Unrelated/other-brand results were not substituted; the existing retailer source and search phrase were retained.
+- Query-specific SERP review surfaced current UK comparison pages and a Which? review page, confirming an active search landscape. No competitor claims or rankings were copied into the guide.
+- Executed: updated only the four products' dated marketplace availability notes, the guide's updatedAt and editorialStatus in src/data/products.json. Catalogue commit: e862dffea366e80aedb637bdbb3e73062e61783e.
+- Not executed: no direct ASIN field or invented product URL was added; no product/model substitution; no publication or approval status change; no changes to the live 25 guides, affiliate tracking IDs, templates, filters, Cloudflare settings or production deployment.
+- The guide remains draft and still requires a lean technical page review and owner approval. Catalogue totals remain 37 guides / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Next guide: travel-backpacks-uk-buying-guide (4 products). Reuse its existing research and check only outstanding model/retailer/Amazon UK destination details; keep draft pending owner approval.
