@@ -141,3 +141,15 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Previous session's garment-steamer update: catalogue commit `97b63adb6e3514507cc0e5301921d3dd5291e070`; handoff update `d14365ebbdfbd592f6fb8b0ee47c7836e5acfaf4`.
 - Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
 - Next guide: `car-battery-chargers-uk-buying-guide` (3 products). Reuse saved research; targeted checks must include UK plug/voltage and battery chemistry/vehicle compatibility where material. Keep draft pending owner approval.
+
+
+## 13. Session log — 22 December 2026 (targeted car-battery-chargers update)
+- Re-read the canonical handoff and catalogue before continuing. Fourth backlog guide: `car-battery-chargers-uk-buying-guide` (3 existing products).
+- Reused prior manufacturer and retailer research for CTEK MXS 5.0 POWER KIT UK item 40-698, CTEK CT5 START/STOP UK item 40-106 and Ring SMARTCHARGE 6 RSC906. No product re-import and no broad repeat research.
+- Targeted Amazon UK checks: CTEK MXS 5.0 standard charger result found, but not the exact UK Power Kit 40-698 bundle; CTEK 40-106 CT5 Start/Stop exact model result found; Ring SMARTCHARGE 6A result snippet identifies RSC906, though the displayed title does not verify all regional suffix/accessory details.
+- Targeted Amazon US checks: no exact match for any UK item code. MXS results were North American 40-206 / 100–120V variants; CT5 results were other models/accessories; Ring RSC906 exact product result not found. Do not substitute these regional variants or assume plug/voltage equivalence.
+- Executed: updated only the three products' dated marketplace/availability notes, guide `updatedAt` and `editorialStatus` in `src/data/products.json`. Commit: `2bbcca44262181fa041653c7c58f5ac421f2320f`.
+- Not executed: no approval/publication changes; no battery compatibility claims changed; no direct ASIN links added; no changes to affiliate settings, templates, filters, hosting or live content. The guide remains draft pending lean technical review and owner approval.
+- Previous electric-shaver catalogue update: `b7d2b4100227c015a4e28a9c12327e08f61c4362`; handoff update: `dee4394e0580642a2a3bd068c9a6aa2e146cb785`.
+- Current catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 products.
+- Next guide: `tyre-inflators-uk-buying-guide` (4 products). Reuse existing exact-model research; targeted checks should focus on UK plug/voltage, PSI/bar ranges, inflator power source and vehicle compatibility. Keep draft pending owner approval.
