@@ -218,3 +218,17 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication/approval status change; no substitutions; no changes to the published 25 guides / 100 products, affiliate tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
 - The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
 - Next guide by the canonical backlog: `water-flossers-uk-buying-guide` (4 products). Reuse the existing content and UK identifiers; check targeted Amazon UK destination relevance only. Keep draft pending owner approval.
+
+
+## 19. Session log — 22 December 2026 (targeted water-flossers update)
+- Re-read the current draft record on `main` and continued with `water-flossers-uk-buying-guide` (4 existing products), reusing its manufacturer and UK retailer research. No broad re-research or product re-import.
+- Targeted Amazon UK checks on 22 December 2026:
+  - Waterpik Ultra Professional WP-660UK: a listing URL titled for WP-660UK returned (ASIN B01N34KSKC), but the search snippet was sparse. Model match is provisional; verify exact bundle, UK plug and tip count on the live listing.
+  - Waterpik Cordless Advanced WP-560UK: matching title explicitly identifies WP-560UK (ASIN B071HZV1H7). Other models and a travel case were not substituted.
+  - Philips Sonicare Cordless Power Flosser 3000 HX3826/31: no exact Amazon UK result. HX3806/33 appeared but is a different model/version and was not substituted.
+  - Panasonic Series 800 EW-DJ86-K511: matching title and 200ml / USB-C / two-nozzle details returned (ASIN B0D2D9P6N8).
+- Executed: added dated `availabilityNote` fields for the four existing products and updated guide `updatedAt` / `editorialStatus` in `src/data/products.json`. Catalogue commit: `2fa26c7ad1f65f039f5e08f9ae23bb92a359492c`.
+- No ASIN was inserted into product identifier fields and no direct affiliate URL was created. Existing UK search phrases and the existing absence of US identifiers (0/4) were retained; this remains consistent with the UK-first strategy.
+- Not executed: no publication/approval status change; no substitutions; no changes to the published 25 guides / 100 products, affiliate IDs, templates, publication filters, Cloudflare settings or production deployment.
+- The guide remains draft pending lean technical QA and owner approval. Catalogue totals remain 37 guide records / 146 products; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Next guide by the canonical backlog: `portable-air-conditioners-uk-buying-guide` (4 products). Reuse manufacturer research already recorded and check only exact UK SKU/bundle and marketplace destination details; keep draft pending owner approval.
