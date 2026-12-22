@@ -342,3 +342,12 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - No broad QA or repeated full-site test suite was run, per owner direction. Existing successful release checks remain the baseline; the publication PR should be merged/deployed only after the normal deployment gate confirms it is safe.
 - Expected production catalogue after deployment: 37 guides / 146 products. Amazon search links are not guaranteed exact listings; availability notes retain model/variant caveats and must remain visible.
 - GA4 PR #38 and homepage social metadata PR #40 remain separate and are not included in this publication batch.
+
+
+## 22 December 2026 — Publication batch merged to main
+- PR #47 (`Publish 12 completed UK buying guides`) was merged by squash after explicit owner approval.
+- Merge commit: `36635b7324ac337e3bb1284a1f2417417b48e6c7`.
+- Read-back from `main` confirms `src/data/products.json` now contains 37 guides / 146 products, all 37 marked published and editorially approved. The original 25 guides / 100 products were retained; the 12 added guides / 46 products are now included in the published catalogue metadata.
+- The change was publication metadata only. Existing research, product names, source URLs, availability notes, UK/US search phrases and Amazon tracking configuration were preserved. No new ASINs or direct product URLs were invented.
+- No broad or repeated test suite was run, per owner direction. GitHub commit status returned no status records for the merge commit. Attempts to open the public guide index and sitemap through the available web viewer were unsuccessful; therefore Cloudflare Pages deployment and the live visible count are **not yet confirmed**.
+- Next: confirm Cloudflare Pages deployment for the main merge commit and then check that `/guides/` displays 37 guides. Do not repeat catalogue QA; this is a deployment confirmation only.
