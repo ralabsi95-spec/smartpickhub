@@ -104,3 +104,17 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Executed: documentation handoff only on an isolated branch; no production or catalogue changes.
 - Not executed: no draft guide approved or published; no Amazon listing live-click verification; no new QA workflow; no Cloudflare settings change.
 - Next: targeted completion and owner approval of the 12 draft guides / 46 products, then publish in one controlled release.
+
+
+## 10. Session log — 22 December 2026 (targeted sewing-machines update)
+- Verified PR #46 is merged into `main`; merge commit: `522605dcfd0f758250d4b71a6c12b3a87e166b2a`. The PR changed only this handoff document and did not publish content.
+- Inspected `src/data/products.json`, `src/config/affiliate.ts`, `src/pages/guides/[slug].astro`, and `src/components/ProductCard.astro` on `main`.
+- Reconfirmed catalogue counts: 37 guides / 146 products total; 25 approved+published / 100 products live; 12 drafts / 46 products held back.
+- Targeted the first backlog guide: `sewing-machines-uk-buying-guide` (4 products). Reused its existing manufacturer research and model shortlist; no product records were re-imported.
+- Rechecked manufacturer specifications for Singer M2105, Brother Innov-is A16, Janome Sewist 725S and Brother Innov-is A65. Rechecked UK retailer evidence and Amazon UK search-result relevance for all four model phrases. Amazon search-result evidence showed matching model-family search results for the four terms; this is not a guarantee of listing availability, seller quality or direct product linking.
+- Identified and documented the Singer direct-stock distinction (Singer UK page unavailable while some retailers list the model) and the Janome retailer specification discrepancy (official Janome UK says 25 stitches; some retailer copy says 23). Manufacturer figure retained.
+- Executed: updated only the availability-check notes, the guide's `updatedAt` and its `editorialStatus` in `src/data/products.json` on `main`. Commit: `29b5d97e20e66eaa1a687142c102554e27a68e65`.
+- Not executed: no `publicationStatus` change; no change to `editorialStatus` to Approved; no draft publication; no change to the 25 approved live guides; no website styling, affiliate settings, tracking ID, build configuration, Cloudflare settings or production publication filter change.
+- Important: the commit to `main` updates the content-data file, but no separate production deployment has been initiated or independently confirmed in this session. The guide remains draft, so production should continue to expose only the existing 25 approved guides.
+- Remaining guide checks: targeted technical page review and owner approval. The existing product search phrases and affiliate links were retained. No ASINs or direct Amazon product links were created.
+- Next: work on the second remaining guide, `garment-steamers-uk-buying-guide`, reusing the saved research and checking only the outstanding retailer/destination details; keep it draft pending owner approval.
