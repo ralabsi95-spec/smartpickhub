@@ -1,0 +1,106 @@
+# SmartPickHub — Production Launch & Catalogue Handoff
+**Checkpoint:** 22 December 2026  
+**Purpose:** Preserve the verified production state and the exact next work after the first production release. This is a documentation-only handoff. It does not approve or publish draft guides.
+
+## 1. Current production state — verified
+- Repository: https://github.com/ralabsi95-spec/smartpickhub
+- Production branch: `main`
+- Production URL: https://smartpickhub.pages.dev/
+- Release merge commit: `ca918b552e621241439ccb89114d0c21073b86dc` (short SHA `ca918b5`).
+- PR #44 was merged; it delivered the site launch catalogue/template changes.
+- PR #45 was merged; it corrected audit-report handling so axe/Lighthouse checks deferred on ordinary push events are not falsely treated as failed. Core build/catalogue/smoke checks remain required.
+- GitHub/Cloudflare checks on the production merge commit were confirmed successful in the latest deployment check.
+- Owner supplied a screenshot of the live production homepage at `smartpickhub.pages.dev` and a screenshot of `/guides/`. The homepage renders; the guide library visibly reports **25 guides available**.
+- Do not repeat the already-passed release build/audit workflows unless source inputs change or an actual live defect is found.
+
+## 2. Catalogue counts — important distinction
+Current `src/data/products.json` on `main` contains:
+- **37 guide records** in total.
+- **146 product records** in total.
+- **25 guides / 100 products** meet both production publication conditions:
+  - `publicationStatus === "published"`
+  - `editorialStatus === "Approved for publication"`
+- **12 guides / 46 products** remain drafts and are deliberately excluded from production guide listings, generated guide routes and production sitemap.
+
+The 25-guide count shown on the live website is therefore consistent with the current publication filter. It is not evidence that the 12 draft records were lost.
+
+## 3. Draft backlog — do not publish automatically
+The following 12 guides remain draft. Preserve their current status until their listed pending checks and owner approval are completed.
+
+| # | Guide slug | Products | Current editorial note / remaining gate |
+|---:|---|---:|---|
+| 1 | `sewing-machines-uk-buying-guide` | 4 | Content expanded; lean QA and owner approval pending |
+| 2 | `garment-steamers-uk-buying-guide` | 3 | Content expanded; lean QA and owner approval pending |
+| 3 | `electric-shavers-uk-buying-guide` | 4 | Content expanded; lean QA and owner approval pending |
+| 4 | `car-battery-chargers-uk-buying-guide` | 3 | Full validation, retailer checks and owner approval pending |
+| 5 | `tyre-inflators-uk-buying-guide` | 4 | Query-specific SERP/Amazon checks, technical QA and owner approval pending; exact-model sources and dated availability reviewed 9 Dec 2026 |
+| 6 | `travel-backpacks-uk-buying-guide` | 4 | Content expanded; lean QA and owner approval pending |
+| 7 | `cabin-luggage-uk-airline-size-buying-guide` | 3 | Content expanded; lean QA and owner approval pending |
+| 8 | `dehumidifiers-uk-buying-guide` | 5 | Final SERP/Amazon destination checks, technical QA and owner approval pending; manufacturer specs reviewed 13 Dec 2026 |
+| 9 | `heated-clothes-airers-uk-buying-guide` | 4 | Exact marketplace destination checks, technical QA and owner approval pending; manufacturer specs reviewed 13 Dec 2026 |
+| 10 | `water-flossers-uk-buying-guide` | 4 | Content expanded; lean QA and owner approval pending; UK identifiers present for 4/4, US identifiers 0/4 |
+| 11 | `portable-air-conditioners-uk-buying-guide` | 4 | Exact UK SKU/bundle checks, marketplace destination review, technical QA and owner approval pending; manufacturer specs reviewed 15 Dec 2026; UK identifiers 4/4, US 0/4 |
+| 12 | `food-dehydrators-uk-buying-guide` | 4 | Exact SKU/plug and retailer destination checks, technical QA and owner approval pending; manufacturer/UK supplier specs reviewed 15 Dec 2026; UK identifiers 4/4, US 0/4 |
+
+Totals across drafts: 46 products. All 46 have UK identifier/search-phrase fields in the current data. 34/46 have US identifier/search-phrase fields; the remaining 12 are UK-only. This is consistent with the approved UK-first strategy; US parity is not a publication requirement.
+
+## 4. Amazon affiliate implementation — verified in source, not live-click audited
+- Affiliate URL builder: `src/config/affiliate.ts`.
+- Amazon UK tracking ID: `smartpickhubu-21`.
+- Amazon US tracking ID: `smartpickh0bc-20`.
+- Product page template: `src/pages/guides/[slug].astro`.
+- Product card component: `src/components/ProductCard.astro`.
+- For the 100 products in the 25 currently published guides, source data contains UK and US identifier fields for **100/100** products.
+- The identifiers are model/product search phrases, not ASINs. The helper creates Amazon marketplace search URLs for phrases and direct `/dp/{ASIN}` URLs only when a verified 10-character ASIN is supplied.
+- The page renders separate labelled Amazon US and Amazon UK links where identifiers exist, marks them `rel="sponsored nofollow noopener"`, and labels affiliate links as paid links.
+- Therefore, the current evidence confirms affiliate links are implemented in source/data for all 100 published products. It does **not** confirm that every Amazon search result is currently available, the exact listing matches, or that a user click/conversion has been tested. Do not describe search links as direct product links.
+- No prices, ratings, stock, reviews or hands-on testing claims should be invented. Keep tracking IDs unchanged.
+
+## 5. Page template capabilities — source inspection
+The guide template includes:
+- Breadcrumbs and guide introduction/summary.
+- Quick comparison table.
+- Buying checklist and optional decision sections.
+- Product detail sections with best-for, verdict, pros/cons, manufacturer source and availability note where provided.
+- Separate Amazon marketplace search links where identifiers exist.
+- Optional product image only when image review status is approved.
+- Article, BreadcrumbList and ItemList structured data.
+- Canonical metadata via the shared layout.
+
+This is a source-level template inspection, not a claim that every individual guide has every optional field or image. Product images are not a launch prerequisite; do not add unlicensed images.
+
+## 6. Why the site shows 25, not 37
+Both `src/pages/guides/index.astro` and `src/pages/guides/[slug].astro` filter production output to records with the two approved publication fields. Preview builds can show drafts for review, but production must not show drafts.
+The live screenshot showing 25 guides is expected. Do not remove this safety filter merely to make the count display 37.
+
+## 7. Decisions and guardrails
+- Owner's current direction: proceed toward full public launch and then improve the site, without returning to repeated broad QA cycles.
+- Preserve the current visual design and existing approved 25 guides / 100 products.
+- Do not modify production content, publish drafts, or change settings without the required owner approval.
+- Do not re-import existing products.
+- Do not invent ASINs or turn search phrases into direct product URLs.
+- Do not change Amazon tracking IDs.
+- Keep Cloudflare Pages as the hosting target; do not reintroduce legacy InfinityFree/WordPress.
+- Research branch is separate; do not merge unrelated research work into production.
+- Do not change the guide publication filter to expose drafts.
+- Keep preview noindex and crawl-disallowed.
+- No code, catalogue, styling, affiliate, Cloudflare or production change was made in this documentation checkpoint.
+
+## 8. Next work — execute in this order
+1. Work through the 12 draft guides in the table above. Reuse existing research; do not repeat research that is already documented.
+2. Complete only the missing targeted checks per guide: model/variant and UK plug/voltage/battery compatibility where material; manufacturer source; UK Amazon search destination relevance; US destination only where supplied; query-specific SERP checks where explicitly pending.
+3. Run a lean, targeted editorial/technical review for each changed guide, not a full site-wide audit. Check that all products have a useful UK marketplace destination and the page content is coherent and evidence-proportionate.
+4. Present the completed draft set for owner approval. Do not mark `published` or `Approved for publication` before the approval gate is met.
+5. After approved status changes, deploy through the established branch/PR workflow; verify the resulting public guide count and sitemap once. Expected final target after all 12 are approved: **37 guides / 146 products**.
+6. Then move to post-launch improvements: GSC indexing/coverage, analytics, internal links, conversion measurement and Pinterest distribution. Avoid repetitive indexing requests and do not conflate site clicks with Amazon reports.
+7. Consider a .com domain only after the current production domain is stable and measurable.
+
+## 9. Session log — 22 December 2026
+- Reviewed: production source data, guide listing and dynamic guide route filters, product template, ProductCard component and affiliate URL helper.
+- Confirmed: 37 guide records / 146 products in data; 25 published / 100 products; 12 draft / 46 products.
+- Confirmed: all 100 published product records have both UK and US identifier fields; all 46 draft products have UK identifiers, and 34 have US identifiers.
+- Confirmed: affiliate links are search destinations for non-ASIN phrases, using the configured marketplace tracking IDs.
+- Owner screenshot confirms the live guide library shows 25 guides available.
+- Executed: documentation handoff only on an isolated branch; no production or catalogue changes.
+- Not executed: no draft guide approved or published; no Amazon listing live-click verification; no new QA workflow; no Cloudflare settings change.
+- Next: targeted completion and owner approval of the 12 draft guides / 46 products, then publish in one controlled release.
