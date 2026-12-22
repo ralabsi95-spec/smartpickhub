@@ -270,3 +270,9 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Latest handoff/catalogue update commits: handoff `9e86aae0361fac1479239acb967446cc997ed26b`; catalogue `dd4469bb8a68e5df9730827313a3f93268adaddf`.
 - No publication status, production deployment, affiliate IDs, publication filters, templates or live 25-guide/100-product records were changed. All 12 drafts remain draft pending CI completion, final editorial/technical QA and explicit owner approval.
 - Immediate next action: check the existing run `51041288473` once for completion and inspect only failed job logs if it fails; do not launch duplicate QA runs. If it passes, perform one consolidated launch review and request owner approval before any publication action.
+
+
+### CI status refresh — run 51041288473
+- Rechecked the existing run; it has advanced from pending/queued to `in_progress`.
+- Setup, checkout and Node setup steps succeeded. Locked dependency installation is currently in progress; downstream catalogue validation, build, smoke, accessibility and Lighthouse checks have not yet completed.
+- Do not mark the launch QA passed until the full workflow concludes successfully.
