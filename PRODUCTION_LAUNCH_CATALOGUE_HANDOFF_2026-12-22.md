@@ -246,3 +246,17 @@ The live screenshot showing 25 guides is expected. Do not remove this safety fil
 - Not executed: no publication or approval status change; no product substitutions; no edits to the published 25 guides / 100 products, tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
 - Guide remains draft pending lean technical QA and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 held back.
 - Next task: re-read the current draft inventory and continue with the next not-yet-reviewed guide only. Avoid repeating the completed targeted checks above.
+
+
+## 21. Session log — 22 December 2026 (targeted food-dehydrators update)
+- Continued with the only remaining draft guide not yet updated in the current inventory: `food-dehydrators-uk-buying-guide` (4 existing products). Reused the existing manufacturer/manual and UK distributor research; no broad re-research or product re-import.
+- Targeted Amazon UK checks:
+  - Klarstein Fruit Jerky Plus 6: a six-shelf 420–500W family listing appeared (ASIN B075WW9MS8), but exact product code 10031935 and UK package/plug were not confirmed.
+  - Cooks Professional K208: no confirmed exact listing.
+  - Andrew James 6 stackable trays: matching family listing appeared (ASIN B08QCX115N); an older 6-tray listing also appeared (ASIN B00FF97SJ2). Revision, wattage and package equivalence not assumed.
+  - Excalibur 4926T 230V: no confirmed exact listing; no other brand/model substituted.
+- Executed: added dated `availabilityNote` fields to the four existing products and updated guide `updatedAt` / `editorialStatus` in `src/data/products.json`. Catalogue commit: `dd4469bb8a68e5df9730827313a3f93268adaddf`.
+- No ASIN inserted into product identifier fields and no direct affiliate URL created. Existing UK search phrases and source records retained.
+- Not executed: no publication/approval status change; no product substitutions; no changes to the published 25 guides / 100 products, tracking IDs, templates, publication filters, Cloudflare settings or production deployment.
+- Guide remains draft pending lean technical QA and owner approval. Totals remain 37 guide records / 146 products; 25 approved+published / 100 live; 12 drafts / 46 held back.
+- The current 12-draft inventory now has dated targeted destination notes across all 12 guides. Next phase is not another round of broad product searches: perform the lean launch-readiness/technical QA and resolve any exact-link or editorial blockers, then present the draft batch for owner approval before publication. Do not alter publication status or deploy without explicit owner approval.
