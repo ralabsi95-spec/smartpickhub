@@ -234,9 +234,9 @@ for (const file of htmlFiles) {
     const ukLinks = amazonLinks.filter(link => link.market === 'uk');
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
-    const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * (html.includes('class=\"quick-buy\"') ? 3 : 2);
+    const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * 2;
     if (usLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US links for products with verified US identifiers (' + expectedUsLinks + '); found ' + usLinks.length);
-    const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * (html.includes('class=\"quick-buy\"') ? 3 : 2);
+    const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * 2;
     if (ukLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK links for products with UK identifiers (' + expectedUkLinks + '); found ' + ukLinks.length);
     for (const link of usLinks) {
       if (link.url.searchParams.get('tag') !== 'smartpickh0bc-20') routeErrors.push('Amazon US tracking ID mismatch; expected smartpickh0bc-20, received ' + String(link.url.searchParams.get('tag')));
