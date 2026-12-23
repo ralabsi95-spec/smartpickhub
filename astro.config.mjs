@@ -5,7 +5,7 @@ const isPreviewBuild = deploymentEnv
   ? deploymentEnv !== 'production'
   : process.env.CF_PAGES_BRANCH !== 'main';
 
-const productionSite = process.env.PUBLIC_SITE_URL ?? 'https://smartpickhub.pages.dev';
+const productionSite = process.env.PUBLIC_SITE_URL ?? 'https://smartpickhub.net';
 const previewSite = process.env.PREVIEW_SITE_URL ?? 'https://smartpickhub-preview.pages.dev';
 
 export default defineConfig({
