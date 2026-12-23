@@ -3,7 +3,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import data from '../src/data/products.json' with { type: 'json' };
 
-const productionSite = 'https://smartpickhub.pages.dev';
+const productionSite = 'https://smartpickhub.net';
 const previewSite = 'https://smartpickhub-preview.pages.dev';
 const deploymentEnv = process.env.DEPLOYMENT_ENV;
 const isPreviewBuild = deploymentEnv
