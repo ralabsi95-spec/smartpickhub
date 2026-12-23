@@ -148,29 +148,12 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     </section>
 
     {contentGuide.decisionSections?.map((section) => (
-      <section class="editorial-decision-section">
+      <section class="buyer-checklist decision-section">
         <h2>{section.heading}</h2>
         <p>{section.body}</p>
         {section.points && section.points.length > 0 && <ul>{section.points.map((point) => <li>{point}</li>)}</ul>}
       </section>
     ))}
-
-    {contentGuide.decisionSections?.length > 0 && (
-          <section class="quick-buy" aria-labelledby="quick-buy-title">
-            <h2 id="quick-buy-title">Quick product links</h2>
-            <p class="muted">Go directly to the marketplace search for any product in this guide.</p>
-            <div class="quick-buy-list">
-              {products.map((product, index) => (
-                <div class="quick-buy-item">
-                  <span class="quick-buy-name">{String(index + 1).padStart(2, '0')} · {product.name}</span>
-                  <div class="product-actions">
-                    {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
-                    {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>      )}
 
     <section id="product-reviews" aria-labelledby="product-reviews-title">
       <h2 id="product-reviews-title">Product details</h2>
