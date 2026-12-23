@@ -391,3 +391,13 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - Created PR #49 on isolated branch `design/restore-original-guide-structure` to remove only the extra `decisionSections` rendering. The original Quick comparison section, original checklist, product details, and existing Amazon buttons remain unchanged.
 - PR #49 head commit: `31abde994e21a57911af3d3f430642114f199046`.
 - No data, product records, ASIN/search identifiers, affiliate URLs/tags, publication metadata, or production files were changed. PR #49 is open and unmerged; production is unchanged pending owner review of preview.
+
+
+## 23 December 2026 — PR #49 merged and live design verified
+- Owner reviewed the Cloudflare Preview for PR #49 and explicitly approved the design.
+- PR #49 was squash-merged into `main`; merge commit: `3b8c8ce1974ef9b8ee55a1532c987d3f4b3e4bca` (short SHA `3b8c8ce`).
+- Owner supplied a Cloudflare Pages screenshot showing successful Production deployment from `main` at commit `3b8c8ce`, deployment URL `https://3ee79dd2.smartpickhub.pages.dev`, with `smartpickhub.pages.dev` configured as the production domain. Preview for the same commit also succeeded.
+- Owner supplied a live production screenshot of `/guides/food-dehydrators-uk-buying-guide/`. The screenshot confirms the original layout: cover image, on-page navigation, Quick comparison table, original “What to check before you buy” checklist, then Product details and existing Amazon marketplace button(s). The extra green decision-section panels are absent.
+- The visual change was limited to removing the optional `decisionSections` rendering from `src/pages/guides/[slug].astro`. Product data, identifiers, affiliate tracking, publication states, and existing button placements were not changed by PR #49.
+- Status: PR #49 is merged and its production deployment is owner-confirmed. The design-restoration task is closed; do not repeat its preview/build checks.
+- Next project work should move to post-launch measurement and discoverability: inspect current Google Search Console/indexing evidence and analytics configuration before proposing changes. Keep PR #38 (GA4 consent/privacy) separate and unmerged until its documented consent-withdrawal and privacy gates are resolved. Do not enable tracking or alter production settings without explicit approval.
