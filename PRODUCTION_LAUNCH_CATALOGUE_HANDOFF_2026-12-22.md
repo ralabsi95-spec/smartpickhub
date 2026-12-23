@@ -369,3 +369,16 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - Owner explicitly chose the original established guide design exactly. PR #48 remains closed unmerged. No separate Quick product links block, no button relocation, and no additional green panels. Existing Amazon buttons inside product cards remain as they were.
 - No further visual or product changes were made in this session. No broad tests were run. Deployment confirmation is based on the owner's Cloudflare and live-site screenshots plus GitHub commit/file read-back.
 - Current confirmed state: 37 guides / 146 products are on main and the owner-provided Cloudflare screenshot shows a successful production deployment; the visible guide index screenshot shows 37 guides.
+
+
+## 23 December 2026 — Marketplace button and affiliate destination review
+- Re-read the canonical handoff and current `src/data/products.json` on `main` before review.
+- Confirmed the existing guide template renders two marketplace-button placements inside each product card: an early `Quick marketplace links (paid links)` placement before the product verdict, and the original lower `Affiliate links (paid links)` placement. This is existing approved layout; do not add a guide-level block or move/remove either placement without owner instruction.
+- Confirmed affiliate URL builder in `src/config/affiliate.ts`:
+  - Amazon US domain: `amazon.com`, tracking ID `smartpickh0bc-20`.
+  - Amazon UK domain: `amazon.co.uk`, tracking ID `smartpickhubu-21`.
+  - 10-character uppercase alphanumeric identifiers are rendered as direct `/dp/{ASIN}` URLs; all other identifiers are rendered as Amazon marketplace search URLs (`/s?k=...`). No ASINs should be inferred from product names.
+- Catalogue review: 146 products total; all 146 have UK marketplace identifiers; 134 have both UK and US identifiers; 12 have UK-only identifiers (the 12 products in the Water Flossers, Portable Air Conditioners and Food Dehydrators guides). No products are missing a UK identifier. The 12 US omissions are intentional for UK-focused new guides and no US IDs were invented.
+- All 146 UK identifiers and all 146 US identifiers where present are search phrases, not verified 10-character ASINs. Therefore current marketplace buttons open search-result pages, not guaranteed direct product pages. This is accurately disclosed in the guide template.
+- This was a source/data review only. No product identifiers, links, template code, affiliate tags, button placements, or production settings were changed. No broad test suite or browser click-through was run.
+- Next useful action: keep current link behavior as-is unless the owner requests a specific product-level ASIN verification batch; do not bulk-convert search phrases to direct links.
