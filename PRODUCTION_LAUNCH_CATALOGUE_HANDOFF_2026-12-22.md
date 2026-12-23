@@ -362,3 +362,13 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - No product records, identifiers, affiliate tracking IDs, buying-checklist content, guide titles, or publication states were changed.
 - Branch commits: guide template `5fd01b0f3083267bee6cf9246e58f4ea6a68d48b`; CSS `31a086bf83d53b3b84fd98085ae024c00c531326`.
 - This is a proposal only. It has not been merged or deployed; production remains unchanged. Owner visual review is required before merge.
+
+
+## 23 December 2026 — Visual alignment follow-up
+- The first PR workflow built the site successfully, but its smoke check flagged the intentionally added guide-level marketplace links as additional link placements (12 found versus the previous 8 expectation on representative 4-product guides). No build/type/content/catalogue failure was reported; the smoke check and consolidated audit failed due to this count mismatch.
+- Refined the implementation on the same isolated branch:
+  - Guide-level `Quick product links` is now conditional on `contentGuide.decisionSections`, which is present on the 12 newly added guides; established older guides retain their prior link layout.
+  - Smoke-test expectations now account for the extra guide-level placement only when the `.quick-buy` section exists.
+- Latest branch head: `25229478dc5f94a9d0d1c606c8473f3c773b5648`.
+- Cloudflare Pages preview currently confirmed successful only for earlier head `b3f5c11`: `https://41aeebeb.smartpickhub-preview.pages.dev`. The updated head has not yet received a confirmed Pages preview URL; do not treat the earlier preview as the final corrected version.
+- PR #48 remains open and unmerged; production is unchanged. Do not merge until the latest head's preview is deployed and reviewed by the owner.
