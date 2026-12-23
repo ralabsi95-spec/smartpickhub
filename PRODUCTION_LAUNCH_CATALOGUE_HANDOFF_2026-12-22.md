@@ -382,3 +382,12 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - All 146 UK identifiers and all 146 US identifiers where present are search phrases, not verified 10-character ASINs. Therefore current marketplace buttons open search-result pages, not guaranteed direct product pages. This is accurately disclosed in the guide template.
 - This was a source/data review only. No product identifiers, links, template code, affiliate tags, button placements, or production settings were changed. No broad test suite or browser click-through was run.
 - Next useful action: keep current link behavior as-is unless the owner requests a specific product-level ASIN verification batch; do not bulk-convert search phrases to direct links.
+
+
+## 23 December 2026 — Restore original Quick comparison layout
+- Owner confirmed the original design should be retained exactly, specifically the original Quick comparison panel after the guide cover image and on-page navigation, with its original comparison-table content. No separate Quick product links panel.
+- Read current `src/pages/guides/[slug].astro` on `main`: the original structure already places the cover image first, then on-page navigation, then the `Quick comparison` table, then the original buying checklist, then product details and existing Amazon buttons.
+- Identified the visual difference on the 12 newer guides: their data includes extra `decisionSections`, rendered as additional green `buyer-checklist decision-section` panels. These extra panels are not part of the original design.
+- Created PR #49 on isolated branch `design/restore-original-guide-structure` to remove only the extra `decisionSections` rendering. The original Quick comparison section, original checklist, product details, and existing Amazon buttons remain unchanged.
+- PR #49 head commit: `31abde994e21a57911af3d3f430642114f199046`.
+- No data, product records, ASIN/search identifiers, affiliate URLs/tags, publication metadata, or production files were changed. PR #49 is open and unmerged; production is unchanged pending owner review of preview.
