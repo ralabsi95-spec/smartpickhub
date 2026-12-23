@@ -359,3 +359,13 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - PR #48 was closed unmerged at the owner's direction. Its code changes were reverted on its isolated branch; main and production were not changed.
 - The 12 newer guides remain drafts as before. No product data, marketplace identifiers, affiliate tracking, content, or publication state was changed.
 - Future visual alignment must reuse the original guide structure and styling without adding new UI elements. If the original template already renders the existing Amazon buttons, retain those placements unchanged.
+
+
+## 23 December 2026 — Production deployment and guide-design decision confirmed
+- Owner supplied Cloudflare Pages deployment screenshot showing the Production environment on `main`, commit `6e9e180`, successful deployment to `https://52ccd36d.smartpickhub.pages.dev`, with `smartpickhub.pages.dev` listed as the production domain.
+- Owner supplied live-site screenshots showing the homepage and `/guides/` listing 37 guides, plus a newly added Sewing Machines guide with product detail cards and Amazon marketplace search buttons.
+- Read-back of `src/data/products.json` on `main` confirms 37 guides / 146 products; publication metadata is `published` for all 37 and editorial status is `Approved for publication` for all 37. No remaining draft guides in this file.
+- This supersedes the earlier sentence in section 25 stating that the 12 newer guides remain drafts. That sentence was stale and must not be used as current status.
+- Owner explicitly chose the original established guide design exactly. PR #48 remains closed unmerged. No separate Quick product links block, no button relocation, and no additional green panels. Existing Amazon buttons inside product cards remain as they were.
+- No further visual or product changes were made in this session. No broad tests were run. Deployment confirmation is based on the owner's Cloudflare and live-site screenshots plus GitHub commit/file read-back.
+- Current confirmed state: 37 guides / 146 products are on main and the owner-provided Cloudflare screenshot shows a successful production deployment; the visible guide index screenshot shows 37 guides.
