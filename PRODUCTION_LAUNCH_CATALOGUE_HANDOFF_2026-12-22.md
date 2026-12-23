@@ -351,3 +351,11 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - The change was publication metadata only. Existing research, product names, source URLs, availability notes, UK/US search phrases and Amazon tracking configuration were preserved. No new ASINs or direct product URLs were invented.
 - No broad or repeated test suite was run, per owner direction. GitHub commit status returned no status records for the merge commit. Attempts to open the public guide index and sitemap through the available web viewer were unsuccessful; therefore Cloudflare Pages deployment and the live visible count are **not yet confirmed**.
 - Next: confirm Cloudflare Pages deployment for the main merge commit and then check that `/guides/` displays 37 guides. Do not repeat catalogue QA; this is a deployment confirmation only.
+
+
+## 23 December 2026 — Owner decision: retain original guide design
+- Owner explicitly approved keeping the original established buying-guide design exactly, including the existing Amazon US/UK marketplace buttons already present in each product detail card.
+- Do not add a separate "Quick product links" block, do not move buttons, and do not introduce new visual styles or section treatments.
+- PR #48 was closed unmerged at the owner's direction. Its code changes were reverted on its isolated branch; main and production were not changed.
+- The 12 newer guides remain drafts as before. No product data, marketplace identifiers, affiliate tracking, content, or publication state was changed.
+- Future visual alignment must reuse the original guide structure and styling without adding new UI elements. If the original template already renders the existing Amazon buttons, retain those placements unchanged.
