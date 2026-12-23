@@ -351,3 +351,14 @@ A read-only check of the repository's latest 20 pull requests found five older P
 - The change was publication metadata only. Existing research, product names, source URLs, availability notes, UK/US search phrases and Amazon tracking configuration were preserved. No new ASINs or direct product URLs were invented.
 - No broad or repeated test suite was run, per owner direction. GitHub commit status returned no status records for the merge commit. Attempts to open the public guide index and sitemap through the available web viewer were unsuccessful; therefore Cloudflare Pages deployment and the live visible count are **not yet confirmed**.
 - Next: confirm Cloudflare Pages deployment for the main merge commit and then check that `/guides/` displays 37 guides. Do not repeat catalogue QA; this is a deployment confirmation only.
+
+
+## 23 December 2026 — New-guide visual alignment proposal
+- Owner requested that newly added guides follow the established older guide design exactly, rather than introducing a new visual pattern.
+- Prepared isolated branch `design/match-new-guides-to-established-layout` with two scoped changes:
+  - `src/pages/guides/[slug].astro`: add an early "Quick product links" section immediately after the guide introduction, listing each guide product with its existing Amazon US and Amazon UK marketplace search links. Existing in-card marketplace links remain in place.
+  - `src/pages/guides/[slug].astro`: render extended `decisionSections` as plain editorial sections instead of reusing the tinted `buyer-checklist` panel class, so only the concise buying checklist and genuine warnings retain panel emphasis.
+  - `src/styles/global.css`: style the early links as a restrained white panel and the editorial sections as plain article content with subtle separators, responsive on mobile.
+- No product records, identifiers, affiliate tracking IDs, buying-checklist content, guide titles, or publication states were changed.
+- Branch commits: guide template `5fd01b0f3083267bee6cf9246e58f4ea6a68d48b`; CSS `31a086bf83d53b3b84fd98085ae024c00c531326`.
+- This is a proposal only. It has not been merged or deployed; production remains unchanged. Owner visual review is required before merge.
