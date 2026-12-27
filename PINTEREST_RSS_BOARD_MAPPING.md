@@ -90,3 +90,37 @@ The combined `/rss.xml` remains available for general syndication; use only the 
 - This means "Pinterest has zero engagement" was too broad: the account had 7 interactions, 6 clicks and 1 save in the account-level period; the new selected Pin records had no recorded interactions at the time of retrieval.
 - No Pin, board, feed setting or website code was changed. Next diagnostic: compare the RSS image tags and Pin pairs with Pinterest's own board-level Pin history, then test one newly approved item in one feed only. Consider emitting exactly one image source tag per item only after a controlled test and owner approval; this would avoid changing all five live feeds speculatively.
 - Official reference: https://help.pinterest.com/en/business/article/auto-publish-pins-from-your-rss-feed
+
+
+## 27 December 2026 — Production feed coverage audit
+### Read-only findings
+- Re-fetched all five production board feeds and the combined `/rss.xml` feed, and compared them with the live production sitemap.
+- Production sitemap contains 37 guide URLs. The five board feeds contain 25 unique guide entries in total: Home Office 5, Smart Home 5, Kitchen & Home Tech 6, Travel & Tech Gear 6, Computing & Gaming 3.
+- The five board feeds have no duplicate slugs, but they cover only the original 25 guides. The combined `https://smartpickhub.net/rss.xml` includes the additional 12 guides as well.
+- The 12 currently missing from the board-specific feeds are:
+  1. `sewing-machines-uk-buying-guide`
+  2. `garment-steamers-uk-buying-guide`
+  3. `electric-shavers-uk-buying-guide`
+  4. `car-battery-chargers-uk-buying-guide`
+  5. `tyre-inflators-uk-buying-guide`
+  6. `travel-backpacks-uk-buying-guide`
+  7. `cabin-luggage-uk-airline-size-buying-guide`
+  8. `dehumidifiers-uk-buying-guide`
+  9. `heated-clothes-airers-uk-buying-guide`
+  10. `water-flossers-uk-buying-guide`
+  11. `portable-air-conditioners-uk-buying-guide`
+  12. `food-dehydrators-uk-buying-guide`
+- All 25 items in the five board feeds currently carry the same old `pubDate` of 16 November 2026. The 12 additional entries in the combined feed carry 22 December 2026 dates.
+- Source implementation was inspected at `src/pages/rss/[board].xml.js` (blob SHA `e9aa392a5158d59cd16aa6fbd73607742e877615`). Its `BOARDS` object uses manually maintained fixed slug arrays. Feed generation filters those slugs against published + editorial-approved catalogue records; it does not automatically assign newly published guides to a board.
+- The five live feed URLs all returned successfully. The combined feed `/rss.xml` also returned successfully and includes the newer guides.
+### Suggested editorial routing — proposal only, not implemented
+- Kitchen & Home Tech is the most natural destination for sewing machines, garment steamers, electric shavers, dehumidifiers, heated clothes airers, water flossers, portable air conditioners and food dehydrators.
+- Travel & Tech Gear is the most natural destination for car battery chargers, tyre inflators, travel backpacks and cabin luggage.
+- No new entries are proposed for Home Office & Ergonomics, Smart Home & Security, or Computing & Gaming based on the current five-board descriptions.
+- This is a suggested one-board-per-guide allocation to preserve the existing no-duplicate policy. The owner should approve the routing before the hard-coded board arrays are changed.
+### Not changed
+- No RSS generator code or feed content was changed.
+- No Pinterest settings, board mappings, Pins, posts or schedules were changed.
+- The owner-confirmed one-Pin-per-day rotating publishing preference remains the operating cadence; RSS feed availability does not itself prove the native Pinterest ingestion cadence or current account-side saved state.
+### Next step
+Obtain owner approval for the proposed 8 + 4 routing, then implement the 12 additions on a dedicated branch, preserving the existing published/approved gate and ensuring every guide appears in exactly one board feed. Validate the five resulting feeds and the combined feed in Preview before asking for approval to merge. Do not manually create or schedule Pins as part of this feed update.
