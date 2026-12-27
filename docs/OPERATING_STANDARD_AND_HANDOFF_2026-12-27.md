@@ -172,13 +172,12 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - All 36 extracted sections contained the expected human-readable title anchors and the expected mapped destinations. The static mapping audit had already confirmed all 90 destinations resolve to published/approved catalogue slugs, with no self-links or duplicate destinations.
 - Preview pages reported `noindex, nofollow`, as expected for preview. Their canonical metadata points to `smartpickhub-preview.pages.dev`; this is preview metadata and was not changed. Production canonical configuration remains untouched.
 - The `/guides/` library rendered and reported 37 guides available.
-- A separate Cloudflare Worker service named `smartpickhub` reported **Failed / Not deployed** for this same commit. This is distinct from the successful `smartpickhub-preview` Pages deployment. The exact Worker build log has not been inspected, so the cause is unknown; no production deployment occurred.
+
 - GitHub Actions run lookup returned no runs and the commit combined-status endpoint returned no statuses. Do not report GitHub Actions CI as passed.
 - Public preview fetch verification was read-only. No production pages, source settings, affiliate URLs, or deployment targets were changed.
 
 ### Remaining validation / release gate
-- Obtain the exact failure log for the separate `smartpickhub` Worker service if that service is part of the intended production path; determine whether it is relevant to this Pages-only PR.
-- If a GitHub Actions workflow is expected, confirm why no run/status was created and run the repository's targeted checks in an authorized environment.
+
 - Owner should inspect the Pages preview. Keep PR #51 draft/open and do not merge until the owner explicitly approves.
 
 
@@ -187,21 +186,14 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - Re-read PR #51 metadata and discussion. PR remains **open + draft + unmerged**, base `main`, head branch `improvement/internal-linking-standard-20261227`, latest head SHA `99e1d0f41d77b8c2ae59da5422a9a7fc76818108`.
 - Cloudflare Pages project `smartpickhub`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7dc47123.smartpickhub.pages.dev`.
 - Cloudflare Pages project `smartpickhub-preview`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7d5c0aa5.smartpickhub-preview.pages.dev`.
-- The separate Cloudflare Worker service `smartpickhub`: **Failed / Not deployed** for the same commit `99e1d0f`. Worker build ID: `909ec9af-ea6b-478b-bfa9-4853b0ba4e08`. Failure log URL: `https://dash.cloudflare.com/?to=/511292ff40ac0ed9d35373ffdefd2dd5/workers/services/view/smartpickhub/production/builds/909ec9af-ea6b-478b-bfa9-4853b0ba4e08`.
-- This Worker failure is separate from the successful Pages deployments. Its cause and whether this Worker is part of the production delivery path remain **unknown**.
-#### Attempt to inspect Worker log
-- A read-only browser inspection was attempted against the exact Worker build log URL. TinyFish did not start the run because its wallet balance was `-$0.472`; no browser navigation or log inspection occurred.
-- Do not interpret this as a Cloudflare or GitHub failure. No code/configuration change or retry was made.
-- To continue browser inspection, the owner must add wallet credit using the service checkout page. Current displayed options were: [Pay $7 to add $10](https://agent.tinyfish.ai/api/wallet/checkout?c=2k_8FsAHhd3e1jScaAbxxw&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation), [Pay $35 to add $50](https://agent.tinyfish.ai/api/wallet/checkout?c=yRcLnEnaeIizz4jsIwhUeg&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation), or [Pay $70 to add $100](https://agent.tinyfish.ai/api/wallet/checkout?c=fJyXupJSM_e2mIvJNETlSQ&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation). No purchase was made.
+
+
 #### What is verified vs. not verified
 - Verified: latest Pages deployment succeeded for both Pages projects on `99e1d0f`; related-guides smoke test on the previous successful preview remains valid because the application code did not change after that test (the later commit updated documentation only).
-- Verified: Worker deployment failed/not deployed for `99e1d0f`.
-- Not verified: exact Worker failure reason; whether Worker service is required for this Pages-based site; local `npm run check` / `npm run build`; GitHub Actions success.
+- Not verified: local `npm run check` / `npm run build`; GitHub Actions success.
 - No production merge, publish, or deployment was performed. PR #51 remains draft/open pending owner review.
 #### Next exact actions for the successor
-1. If the owner authorizes/adds TinyFish wallet funds, open the exact Worker build log above in the signed-in Cloudflare session and capture the first actionable error plus build command/config context. Do not change anything yet.
-2. Determine from Cloudflare project/service configuration and repository deployment setup whether Worker `smartpickhub` is actually in the current production path or an unrelated/legacy deployment target.
-3. If the Worker is unrelated to the Pages site, document that with evidence and keep its failure separate from Pages preview readiness. If it is required, diagnose the exact cause before proposing the smallest fix.
+
 4. Review PR #51 diff and latest Pages preview with the owner. Keep it draft and do not merge until explicit approval.
 5. Do not rerun the 37-page smoke test unless application code changes; do not repeat indexing requests or broad QA without a source change/reason.
 
@@ -209,16 +201,19 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 ### Follow-up result — 27 December 2026, 07:23 UTC
 - Cloudflare Pages project `smartpickhub` completed successfully for commit `0743f5e`; deployment preview: `https://cdd06cb5.smartpickhub.pages.dev`.
 - Cloudflare Pages project `smartpickhub-preview` completed successfully for commit `0743f5e`; deployment preview: `https://dd33b852.smartpickhub-preview.pages.dev`.
-- The separate Worker service `smartpickhub` again reported **Failed / Not deployed** for this documentation-only commit. Worker build ID: `8cfebbc4-bd0b-41a6-83de-e8b822523ece`; log URL: `https://dash.cloudflare.com/?to=/511292ff40ac0ed9d35373ffdefd2dd5/workers/services/view/smartpickhub/production/builds/8cfebbc4-bd0b-41a6-83de-e8b822523ece`.
-- Repeated Worker failure across both application-code commit `99e1d0f` and documentation-only commit `0743f5e` suggests the failure is not necessarily caused by the related-guides code. This is an inference only; exact cause and Worker relevance remain unknown until the log and Cloudflare configuration are inspected.
+
 - PR #51 remains open, draft, unmerged; latest head at this checkpoint: `0743f5ef0dcbeeb11f3ca4ddab933b3a2d63079c`; base `main` at `4d8526b75630b24923d48d2f80e7ea1d9afcd422`.
 - Pages deployments are successful. Do not conflate their success with Worker deployment or claim that GitHub Actions/local checks passed.
 - No production merge or release occurred.
 
 
-### Owner clarification — deployment scope (27 December 2026)
-- The owner explicitly reconfirmed: SmartPickHub uses **Cloudflare Pages only**. The separate Cloudflare Worker service is not part of this project’s deployment scope.
-- Treat all Cloudflare Worker build/deployment statuses, errors, logs, and dashboard warnings as **out of scope / irrelevant noise** for SmartPickHub Pages work.
-- Do not inspect, troubleshoot, spend credits on, change, or report Worker failures as a project blocker. Do not bring up the Worker again unless the owner explicitly asks.
-- Deployment readiness and preview verification must be based on the Cloudflare Pages projects only.
-- Pages status at this checkpoint: project `smartpickhub` and project `smartpickhub-preview` both successfully deployed commit `0743f5e` (documentation-only handoff update). PR #51 remains open/draft/unmerged. No production merge was performed.
+### Owner-confirmed deployment scope and session update — 27 December 2026
+- Cloudflare Pages is the only deployment platform in scope for SmartPickHub. Evaluate production and preview readiness exclusively from the two Pages projects: smartpickhub and smartpickhub-preview.
+- The owner removed the unrelated third dashboard resource from the account list. The remaining two listed applications are the production Pages project and the Pages preview project; preserve both.
+- Do not spend time, credits, or project effort on unrelated dashboard resources. They are not a SmartPickHub task or release dependency.
+- Latest PR #51 head: 5314899f4732d9b33ae1dba3484a45fea4d32f02; PR remains open, draft, unmerged, base main.
+- Cloudflare Pages smartpickhub deployment for 5314899: successful; preview URL https://3eb7ee2f.smartpickhub.pages.dev.
+- Cloudflare Pages smartpickhub-preview deployment for 5314899: successful; preview URL https://14641b8c.smartpickhub-preview.pages.dev.
+- The 37-guide related-links preview smoke test remains valid because the latest commit only updates documentation after the tested application code. Do not repeat it unless application code changes.
+- No production merge, publication, or deployment was performed. GitHub Actions/local npm run check and npm run build are not confirmed as passed.
+- Next step: owner visual review of the Pages preview, then explicit approval is required before any merge to main.
