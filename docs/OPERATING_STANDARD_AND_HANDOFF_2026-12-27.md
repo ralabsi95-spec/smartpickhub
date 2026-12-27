@@ -214,3 +214,11 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - PR #51 remains open, draft, unmerged; latest head at this checkpoint: `0743f5ef0dcbeeb11f3ca4ddab933b3a2d63079c`; base `main` at `4d8526b75630b24923d48d2f80e7ea1d9afcd422`.
 - Pages deployments are successful. Do not conflate their success with Worker deployment or claim that GitHub Actions/local checks passed.
 - No production merge or release occurred.
+
+
+### Owner clarification — deployment scope (27 December 2026)
+- The owner explicitly reconfirmed: SmartPickHub uses **Cloudflare Pages only**. The separate Cloudflare Worker service is not part of this project’s deployment scope.
+- Treat all Cloudflare Worker build/deployment statuses, errors, logs, and dashboard warnings as **out of scope / irrelevant noise** for SmartPickHub Pages work.
+- Do not inspect, troubleshoot, spend credits on, change, or report Worker failures as a project blocker. Do not bring up the Worker again unless the owner explicitly asks.
+- Deployment readiness and preview verification must be based on the Cloudflare Pages projects only.
+- Pages status at this checkpoint: project `smartpickhub` and project `smartpickhub-preview` both successfully deployed commit `0743f5e` (documentation-only handoff update). PR #51 remains open/draft/unmerged. No production merge was performed.
