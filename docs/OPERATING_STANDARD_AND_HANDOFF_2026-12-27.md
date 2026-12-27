@@ -1,0 +1,127 @@
+# SmartPickHub — Operating Standard & Successor Handoff
+**Checkpoint:** 27 December 2026  
+**Status:** Working handoff on an isolated improvement branch; not merged and not deployed.  
+**Repository:** https://github.com/ralabsi95-spec/smartpickhub  
+**Production branch:** `main`  
+**Working branch:** `improvement/internal-linking-standard-20261227`
+
+## 1. Source-of-truth hierarchy
+When records disagree, use this order:
+1. Current `main` source code and catalogue for implemented behaviour and data.
+2. Latest dated production handoff for operational history, provided it does not conflict with current source or later owner-confirmed decisions.
+3. Owner-confirmed decisions in the project conversation.
+4. Older master notes and branch documents as historical context only.
+
+Never copy old counts, domains, statuses, or pending-task lists forward without checking them against current source and owner-confirmed decisions.
+
+## 2. Verified repository snapshot — 27 December 2026
+Read-only inspection of `main`:
+- `src/data/products.json` blob SHA: `123a59512be2385c5efba5ea5523f4b14383182b`.
+- Catalogue: **37 guides / 146 products**.
+- All 37 current records have `publicationStatus = published` and `editorialStatus = Approved for publication`.
+- Each guide has 3–5 product records.
+- The catalogue metadata says UK-first, US secondary, and explicitly defines identifiers as product/model search phrases unless a verified ASIN is supplied.
+- `src/pages/guides/[slug].astro` blob SHA: `7cb20b84028904e5f54c50704b3e1e3ee679eb6f`.
+- `src/pages/guides/index.astro` blob SHA: `75723a5c1aeeb48fefb6f6f707c187ed00c57fa1`.
+- The current guide template has breadcrumbs, page contents, quick comparison, buyer checklist, product details, marketplace search links and structured data.
+- The current guide template does **not** render a related-guides section.
+- `src/data/products.json` has no `relatedGuides`, `relatedSlugs` or `related` field on guide records.
+- No changes to production source or deployment were made during this checkpoint.
+
+## 3. Domain and deployment — reconcile before any release
+The older `MASTER_PROJECT.md` and 22 December handoff refer to `smartpickhub.pages.dev`; this is stale relative to the later owner-confirmed project conversation, which identifies `https://smartpickhub.net` and `https://www.smartpickhub.net` as the working production domain. The current `main` source and Cloudflare project settings must be checked before changing canonical origins, sitemap, redirects, or deployment configuration. Do not revert to pages.dev or change the domain based on older documents.
+
+Owner-confirmed GSC checkpoint in the project conversation:
+- Domain property `smartpickhub.net` verified through DNS.
+- Sitemap `https://smartpickhub.net/sitemap.xml` reported Success, with 45 discovered pages at the last reported read.
+- Homepage indexing request was submitted successfully.
+- Only the Dehumidifiers guide request was confirmed successful in the last quota-limited indexing batch. Do not resubmit the other URLs or repeat indexing requests without a new reason.
+
+## 4. Amazon and editorial rules
+- UK tracking ID: `smartpickhubu-21`.
+- US tracking ID: `smartpickh0bc-20`.
+- Do not change either tracking ID without explicit owner approval.
+- Search phrases produce Amazon marketplace search pages; they are not direct product URLs or verified ASINs.
+- Never invent ASINs, product URLs, prices, ratings, stock, seller claims, reviews, or hands-on testing.
+- Maintain clear paid-link disclosures and the existing `sponsored nofollow noopener` attributes.
+- Preserve the current guide design and the Amazon marketplace actions at both their existing positions in product cards.
+- No product re-imports. No unlicensed images.
+- UK is primary; US marketplace parity is optional where identifiers are not supplied.
+
+## 5. Standard for internal links across all guides
+**Purpose:** help readers discover genuinely adjacent guides and create useful crawl paths without creating artificial link volume.
+
+### Editorial rules
+1. Add a consistent “Related buying guides” section near the end of every guide, after product details and before the closing article/layout boundary.
+2. Show up to three related guides. Prefer exactly three only where three genuinely relevant destinations exist; never force unrelated links to fill a quota.
+3. Link only to real guide slugs present in the catalogue and approved for production.
+4. Use editorial relevance: same task, complementary product, shared use case, or a meaningful next decision. Category similarity alone is insufficient.
+5. Avoid self-links, duplicate links, circular link patterns with no reader value, and repeated identical recommendations across unrelated guides.
+6. Use descriptive, human-readable guide titles as anchor text. Do not use keyword-stuffed anchors.
+7. Keep the section visually consistent with the established design; do not introduce new bright cards, gradients, badges, or layout changes.
+8. Do not change guide copy, product data, Amazon links, canonical URLs, robots directives, sitemap rules, or publication filters as part of internal-link work.
+9. Keep the related-link mapping explicit and centrally maintained. Do not generate links from fuzzy runtime matching or title similarity.
+10. If a guide has fewer than three suitable related destinations, show only the suitable links. If none are suitable, omit the section.
+
+### Implementation and release rules
+- Keep implementation on a dedicated branch based on the latest `main`.
+- Before coding, verify each mapped slug exists in `src/data/products.json` and is production-approved.
+- Use one centrally maintained mapping (or a clearly typed catalogue field); never maintain conflicting maps in the page template and separate docs.
+- Build must fail or safely omit a mapping that points to a missing/unapproved slug; it must never emit a broken production link.
+- Check a representative sample across different categories, plus all 37 mapping records for valid destinations and no self-links.
+- Run only relevant build/targeted checks; do not repeat broad audits already passed unless source changes require them.
+- Open a PR to `main), review its diff and preview, and wait for explicit owner approval before merge/deployment.
+- After merge, verify a small representative set of live pages and sitemap once.
+
+## 6. Previously proposed topic relationships — draft only
+A prior session proposed relationships such as:
+- Home Office Ergonomics ↔ Webcams, Monitors, Docking Stations.
+- Wi-Fi 7 Routers ↔ Security Cameras, NAS Storage, Docking Stations.
+- USB-C GaN Chargers ↔ Portable Power, Docking Stations, Tablets.
+- Portable SSD ↔ NAS Storage, Docking Stations, Home Office.
+- Air Fryers ↔ Espresso Machines, Food Dehydrators.
+- Cordless Vacuums ↔ Robot Vacuum Mops, Air Purifiers.
+- Noise-Cancelling Headphones ↔ Wireless Earbuds, Webcams, Gaming Mice.
+- Electric Shavers ↔ Electric Toothbrushes, Water Flossers.
+- Travel Backpacks ↔ Cabin Luggage, Portable Power.
+- Dehumidifiers ↔ Heated Clothes Airers, Portable Air Conditioners.
+- Car Battery Chargers ↔ Tyre Inflators, Dash Cams.
+- Food Dehydrators ↔ Air Fryers, Espresso Machines.
+
+These are **editorial suggestions, not implemented or fully validated mappings**. Validate exact catalogue slugs, current titles, and relevance before adopting them. Extend coverage to all 37 guides only where meaningful relationships exist.
+
+## 7. Other ongoing work — do not silently mark complete
+- Pinterest: five RSS feeds were previously inspected; their coverage appeared older than the current 37-guide catalogue. Owner's latest cadence is one post per day, rotating categories. Do not schedule, republish, or publish Pins without checking current feed contents and Pinterest saved state and obtaining approval.
+- Analytics/privacy: PR #38 was previously recorded as open/draft/not merged, with a consent-withdrawal issue in GA4 and an incomplete privacy disclosure. Recheck the current PR and source before acting. Do not merge or enable tracking until withdrawal behaviour, test coverage, injected third-party trackers, and accurate privacy wording are verified.
+- Search Console: avoid repeated indexing requests and quota consumption. Focus on site improvements and measured coverage.
+- Do not assume any previous task is complete merely because it was proposed or a branch exists.
+
+## 8. Protected production guardrails
+- Never push directly to `main` for site changes.
+- Never merge or deploy without explicit owner approval.
+- Never publish, unpublish, or alter guide approval status without explicit owner approval.
+- Never change Cloudflare settings, domain/DNS, analytics, affiliate IDs, Pinterest schedules, or privacy settings without explicit owner approval.
+- Before risky changes, establish a suitable backup/rollback point.
+- Preserve existing approved design, copy, URLs, and product records.
+- No paid tools or subscriptions without owner approval.
+
+## 9. Session log
+### Reviewed
+- Current catalogue and its publication/editorial status.
+- Current guide template and guide-library page.
+- Existing design branches and older launch/master handoff documents.
+- Existing data structure for any related-guide mapping.
+
+### Actually completed
+- Created isolated branch `improvement/internal-linking-standard-20261227` from `main`.
+- Prepared this operating standard/handoff document on that branch.
+- No production file, catalogue entry, page, setting, or deployment was changed.
+
+### Not completed
+- Related-guide mapping for all 37 guides.
+- Related-guides UI implementation.
+- Build or CI run for the proposed change.
+- PR creation, merge, or deployment.
+
+### Next exact action
+Validate a complete editorial relationship map against all 37 current guide slugs, then implement the shared related-guides section on this branch. Do not merge or deploy until the owner reviews the preview and explicitly approves.
