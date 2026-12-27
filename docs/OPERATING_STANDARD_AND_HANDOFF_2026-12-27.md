@@ -163,3 +163,20 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - PR contains 3 changed files and 5 branch commits relative to main at creation.
 - PR remains open, draft, unmerged. No production deployment was initiated.
 - GitHub Actions lookup for the PR head commit returned no workflow runs at the time checked. CI/Preview is therefore pending or not triggered; do not report it as passed.
+
+
+### Preview smoke-test results — 27 December 2026
+- Cloudflare Pages preview project `smartpickhub-preview` reported **Deploy successful** for head commit `505701d50e60c738631a5b6c538c2680f13ba6b8`.
+- Inspected the rendered `#related-guides` section on all 37 guide URLs in the preview.
+- 36 guides rendered their mapped Related buying guides section; the one guide with an intentionally empty mapping (`cordless-drills-us-uk`) correctly omitted the section.
+- All 36 extracted sections contained the expected human-readable title anchors and the expected mapped destinations. The static mapping audit had already confirmed all 90 destinations resolve to published/approved catalogue slugs, with no self-links or duplicate destinations.
+- Preview pages reported `noindex, nofollow`, as expected for preview. Their canonical metadata points to `smartpickhub-preview.pages.dev`; this is preview metadata and was not changed. Production canonical configuration remains untouched.
+- The `/guides/` library rendered and reported 37 guides available.
+- A separate Cloudflare Worker service named `smartpickhub` reported **Failed / Not deployed** for this same commit. This is distinct from the successful `smartpickhub-preview` Pages deployment. The exact Worker build log has not been inspected, so the cause is unknown; no production deployment occurred.
+- GitHub Actions run lookup returned no runs and the commit combined-status endpoint returned no statuses. Do not report GitHub Actions CI as passed.
+- Public preview fetch verification was read-only. No production pages, source settings, affiliate URLs, or deployment targets were changed.
+
+### Remaining validation / release gate
+- Obtain the exact failure log for the separate `smartpickhub` Worker service if that service is part of the intended production path; determine whether it is relevant to this Pages-only PR.
+- If a GitHub Actions workflow is expected, confirm why no run/status was created and run the repository's targeted checks in an authorized environment.
+- Owner should inspect the Pages preview. Keep PR #51 draft/open and do not merge until the owner explicitly approves.
