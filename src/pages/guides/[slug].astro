@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import data from '../../data/products.json';
 import { buildAffiliateUrl } from '../../config/affiliate';
+import { relatedGuideSlugs } from '../../data/related-guides';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
   us_identifier?: string;
@@ -49,6 +50,10 @@ const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
+const relatedSlugs = relatedGuideSlugs[guide.slug as keyof typeof relatedGuideSlugs] ?? [];
+const relatedGuides = relatedSlugs
+  .map((slug) => data.guides.find((candidate) => candidate.slug === slug))
+  .filter((candidate) => candidate && candidate.publicationStatus === 'published' && candidate.editorialStatus === 'Approved for publication');
 const checklist = guide.buyingChecklist ?? [
   'Confirm the exact model and specification against the manufacturer documentation.',
   'Check compatibility with your devices, region and intended use.',
@@ -121,6 +126,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>
+      {relatedGuides.length > 0 && <a href="#related-guides">Related buying guides</a>}
     </nav>
 
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
@@ -193,6 +199,16 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       ))}
     </section>
 
+    {relatedGuides.length > 0 && (
+      <section class="related-guides" id="related-guides" aria-labelledby="related-guides-title">
+        <h2 id="related-guides-title">Related buying guides</h2>
+        <ul>
+          {relatedGuides.map((relatedGuide) => (
+            <li><a href={`/guides/${relatedGuide.slug}/`}>{relatedGuide.title}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
   </article>
   <script type="application/ld+json" set:html={jsonLd} />
 </Layout>
