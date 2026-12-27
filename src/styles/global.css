@@ -490,3 +490,10 @@ main { padding-block: clamp(1.5rem,4vw,3.2rem); }
   color: #64748b;
   font-size: .82rem;
 }
+
+
+/* Related buying guides: quiet, readable links that follow the established guide layout. */
+.related-guides { margin-block: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--sh-line, #e5e7eb); }
+.related-guides h2 { margin: 0 0 .85rem; font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.025em; }
+.related-guides ul { display: grid; gap: .65rem; margin: 0; padding-left: 1.2rem; }
+.related-guides a { text-decoration: underline; text-underline-offset: .15em; }
