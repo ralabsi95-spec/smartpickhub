@@ -204,3 +204,13 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 3. If the Worker is unrelated to the Pages site, document that with evidence and keep its failure separate from Pages preview readiness. If it is required, diagnose the exact cause before proposing the smallest fix.
 4. Review PR #51 diff and latest Pages preview with the owner. Keep it draft and do not merge until explicit approval.
 5. Do not rerun the 37-page smoke test unless application code changes; do not repeat indexing requests or broad QA without a source change/reason.
+
+
+### Follow-up result — 27 December 2026, 07:23 UTC
+- Cloudflare Pages project `smartpickhub` completed successfully for commit `0743f5e`; deployment preview: `https://cdd06cb5.smartpickhub.pages.dev`.
+- Cloudflare Pages project `smartpickhub-preview` completed successfully for commit `0743f5e`; deployment preview: `https://dd33b852.smartpickhub-preview.pages.dev`.
+- The separate Worker service `smartpickhub` again reported **Failed / Not deployed** for this documentation-only commit. Worker build ID: `8cfebbc4-bd0b-41a6-83de-e8b822523ece`; log URL: `https://dash.cloudflare.com/?to=/511292ff40ac0ed9d35373ffdefd2dd5/workers/services/view/smartpickhub/production/builds/8cfebbc4-bd0b-41a6-83de-e8b822523ece`.
+- Repeated Worker failure across both application-code commit `99e1d0f` and documentation-only commit `0743f5e` suggests the failure is not necessarily caused by the related-guides code. This is an inference only; exact cause and Worker relevance remain unknown until the log and Cloudflare configuration are inspected.
+- PR #51 remains open, draft, unmerged; latest head at this checkpoint: `0743f5ef0dcbeeb11f3ca4ddab933b3a2d63079c`; base `main` at `4d8526b75630b24923d48d2f80e7ea1d9afcd422`.
+- Pages deployments are successful. Do not conflate their success with Worker deployment or claim that GitHub Actions/local checks passed.
+- No production merge or release occurred.
