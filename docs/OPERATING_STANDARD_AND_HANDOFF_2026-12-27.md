@@ -180,3 +180,27 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - Obtain the exact failure log for the separate `smartpickhub` Worker service if that service is part of the intended production path; determine whether it is relevant to this Pages-only PR.
 - If a GitHub Actions workflow is expected, confirm why no run/status was created and run the repository's targeted checks in an authorized environment.
 - Owner should inspect the Pages preview. Keep PR #51 draft/open and do not merge until the owner explicitly approves.
+
+
+### Successor checkpoint — 27 December 2026, 07:20 UTC
+#### Latest GitHub / Cloudflare state
+- Re-read PR #51 metadata and discussion. PR remains **open + draft + unmerged**, base `main`, head branch `improvement/internal-linking-standard-20261227`, latest head SHA `99e1d0f41d77b8c2ae59da5422a9a7fc76818108`.
+- Cloudflare Pages project `smartpickhub`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7dc47123.smartpickhub.pages.dev`.
+- Cloudflare Pages project `smartpickhub-preview`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7d5c0aa5.smartpickhub-preview.pages.dev`.
+- The separate Cloudflare Worker service `smartpickhub`: **Failed / Not deployed** for the same commit `99e1d0f`. Worker build ID: `909ec9af-ea6b-478b-bfa9-4853b0ba4e08`. Failure log URL: `https://dash.cloudflare.com/?to=/511292ff40ac0ed9d35373ffdefd2dd5/workers/services/view/smartpickhub/production/builds/909ec9af-ea6b-478b-bfa9-4853b0ba4e08`.
+- This Worker failure is separate from the successful Pages deployments. Its cause and whether this Worker is part of the production delivery path remain **unknown**.
+#### Attempt to inspect Worker log
+- A read-only browser inspection was attempted against the exact Worker build log URL. TinyFish did not start the run because its wallet balance was `-$0.472`; no browser navigation or log inspection occurred.
+- Do not interpret this as a Cloudflare or GitHub failure. No code/configuration change or retry was made.
+- To continue browser inspection, the owner must add wallet credit using the service checkout page. Current displayed options were: [Pay $7 to add $10](https://agent.tinyfish.ai/api/wallet/checkout?c=2k_8FsAHhd3e1jScaAbxxw&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation), [Pay $35 to add $50](https://agent.tinyfish.ai/api/wallet/checkout?c=yRcLnEnaeIizz4jsIwhUeg&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation), or [Pay $70 to add $100](https://agent.tinyfish.ai/api/wallet/checkout?c=fJyXupJSM_e2mIvJNETlSQ&utm_source=chatgpt.com&utm_medium=insufficient_funds&utm_campaign=automation). No purchase was made.
+#### What is verified vs. not verified
+- Verified: latest Pages deployment succeeded for both Pages projects on `99e1d0f`; related-guides smoke test on the previous successful preview remains valid because the application code did not change after that test (the later commit updated documentation only).
+- Verified: Worker deployment failed/not deployed for `99e1d0f`.
+- Not verified: exact Worker failure reason; whether Worker service is required for this Pages-based site; local `npm run check` / `npm run build`; GitHub Actions success.
+- No production merge, publish, or deployment was performed. PR #51 remains draft/open pending owner review.
+#### Next exact actions for the successor
+1. If the owner authorizes/adds TinyFish wallet funds, open the exact Worker build log above in the signed-in Cloudflare session and capture the first actionable error plus build command/config context. Do not change anything yet.
+2. Determine from Cloudflare project/service configuration and repository deployment setup whether Worker `smartpickhub` is actually in the current production path or an unrelated/legacy deployment target.
+3. If the Worker is unrelated to the Pages site, document that with evidence and keep its failure separate from Pages preview readiness. If it is required, diagnose the exact cause before proposing the smallest fix.
+4. Review PR #51 diff and latest Pages preview with the owner. Keep it draft and do not merge until explicit approval.
+5. Do not rerun the 37-page smoke test unless application code changes; do not repeat indexing requests or broad QA without a source change/reason.
