@@ -126,7 +126,6 @@ These are **editorial suggestions, not implemented or fully validated mappings**
 ### Next exact action
 Validate a complete editorial relationship map against all 37 current guide slugs, then implement the shared related-guides section on this branch. Do not merge or deploy until the owner reviews the preview and explicitly approves.
 
-
 ## 10. Internal-link implementation checkpoint — 27 December 2026
 ### Implemented on the isolated branch (not merged or deployed)
 - Added `src/data/related-guides.ts` as the single explicit editorial mapping for all 37 current guide slugs.
@@ -156,14 +155,12 @@ Validate a complete editorial relationship map against all 37 current guide slug
 ### Next step
 Open a draft PR to `main` for CI and Preview review. Do not merge or deploy until the owner inspects the preview and explicitly approves.
 
-
 ### PR status update — 27 December 2026
 - Draft PR #51 opened: https://github.com/ralabsi95-spec/smartpickhub/pull/51
 - Base: `main`; head: `improvement/internal-linking-standard-20261227`.
 - PR contains 3 changed files and 5 branch commits relative to main at creation.
 - PR remains open, draft, unmerged. No production deployment was initiated.
 - GitHub Actions lookup for the PR head commit returned no workflow runs at the time checked. CI/Preview is therefore pending or not triggered; do not report it as passed.
-
 
 ### Preview smoke-test results — 27 December 2026
 - Cloudflare Pages preview project `smartpickhub-preview` reported **Deploy successful** for head commit `505701d50e60c738631a5b6c538c2680f13ba6b8`.
@@ -180,13 +177,11 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 
 - Owner should inspect the Pages preview. Keep PR #51 draft/open and do not merge until the owner explicitly approves.
 
-
 ### Successor checkpoint — 27 December 2026, 07:20 UTC
 #### Latest GitHub / Cloudflare state
 - Re-read PR #51 metadata and discussion. PR remains **open + draft + unmerged**, base `main`, head branch `improvement/internal-linking-standard-20261227`, latest head SHA `99e1d0f41d77b8c2ae59da5422a9a7fc76818108`.
 - Cloudflare Pages project `smartpickhub`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7dc47123.smartpickhub.pages.dev`.
 - Cloudflare Pages project `smartpickhub-preview`: **Deploy successful** for commit `99e1d0f`; preview URL `https://7d5c0aa5.smartpickhub-preview.pages.dev`.
-
 
 #### What is verified vs. not verified
 - Verified: latest Pages deployment succeeded for both Pages projects on `99e1d0f`; related-guides smoke test on the previous successful preview remains valid because the application code did not change after that test (the later commit updated documentation only).
@@ -197,15 +192,12 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 4. Review PR #51 diff and latest Pages preview with the owner. Keep it draft and do not merge until explicit approval.
 5. Do not rerun the 37-page smoke test unless application code changes; do not repeat indexing requests or broad QA without a source change/reason.
 
-
 ### Follow-up result — 27 December 2026, 07:23 UTC
 - Cloudflare Pages project `smartpickhub` completed successfully for commit `0743f5e`; deployment preview: `https://cdd06cb5.smartpickhub.pages.dev`.
 - Cloudflare Pages project `smartpickhub-preview` completed successfully for commit `0743f5e`; deployment preview: `https://dd33b852.smartpickhub-preview.pages.dev`.
 
 - PR #51 remains open, draft, unmerged; latest head at this checkpoint: `0743f5ef0dcbeeb11f3ca4ddab933b3a2d63079c`; base `main` at `4d8526b75630b24923d48d2f80e7ea1d9afcd422`.
-- Pages deployments are successful. Do not conflate their success with Worker deployment or claim that GitHub Actions/local checks passed.
 - No production merge or release occurred.
-
 
 ### Owner-confirmed deployment scope and session update — 27 December 2026
 - Cloudflare Pages is the only deployment platform in scope for SmartPickHub. Evaluate production and preview readiness exclusively from the two Pages projects: smartpickhub and smartpickhub-preview.
