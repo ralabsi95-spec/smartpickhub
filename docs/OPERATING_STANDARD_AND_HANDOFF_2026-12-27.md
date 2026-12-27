@@ -218,3 +218,19 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - PR #51 was re-read after the documentation cleanup: open, draft, unmerged, and mergeable=true at that point. Recheck mergeability and Pages deployment status after the latest commit.
 - No 37-page smoke test was repeated. The prior test remains applicable to the unchanged mapping/template; only a focused visual/CSS check is needed after this CSS addition.
 - Next: verify the Pages build for the final head, inspect the related section's rendered markup/style on the branch preview, then await explicit owner approval before merge.
+
+### Final release result — PR #52 merged and production verified — 27 December 2026
+- Owner explicitly approved merging PR #52.
+- PR #52: https://github.com/ralabsi95-spec/smartpickhub/pull/52 — **closed + merged** by Squash Merge.
+- Fix commit on the PR head: `851b424d85c253acd248392beec8c5d260f18752`.
+- Merge commit on `main`: `148161ceac5d50ef09d5330e43bf23196842c0b3`.
+- Scope was one TypeScript type-predicate change in `src/pages/guides/[slug].astro`; it narrows related-guide lookup results to approved, published guide records. No catalogue, Amazon identifiers, affiliate tags, canonical URLs, publication filters, or product data were changed.
+- GitHub Actions for the PR head completed successfully: workflow `Astro Build and Quality Checks`, run ID `52101511274`, conclusion `success`.
+- Cloudflare Pages Preview deployment for head `851b424`: successful. Focused Dehumidifiers preview inspection confirmed the Related buying guides section, three relevant guide links, and the matching on-page navigation entry. Preview robots directive was `noindex, nofollow`.
+- Cloudflare Pages production deployment for head `851b424` was reported successful in the PR deployment comment (deployment URL `https://e2139dc3.smartpickhub.pages.dev`).
+- Read-only post-merge production fetch of `https://smartpickhub.net/guides/dehumidifiers-uk-buying-guide/` confirmed the Related buying guides section is live, contains three links, and appears in the on-page navigation.
+- Production metadata verified: canonical is the live `smartpickhub.net` URL and robots directive is `index, follow, max-image-preview:large`.
+- Existing Amazon marketplace search buttons remain at their existing top and bottom positions; the UK and US tracking IDs remain present in the inspected guide.
+- No full 37-page re-test was repeated. No product records, affiliate links, Pinterest schedules, analytics/privacy settings, DNS, or indexing requests were changed.
+- Important correction to this document's earlier sections: the related-guides implementation is now **merged and live in production**. The previous statements that the guide template does not render related guides and that PR #51/its follow-up were unmerged are historical checkpoints, not current status.
+- Next step: continue with the next agreed site improvement from the current source of truth; avoid repeating the related-guides QA or spending Google indexing quota without a new reason.
