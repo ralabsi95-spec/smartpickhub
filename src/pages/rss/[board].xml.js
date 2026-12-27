@@ -14,12 +14,12 @@ const BOARDS = {
   'kitchen-home-tech': {
     title: 'SmartPickHub — Kitchen & Home Tech',
     description: 'Approved buying guides for kitchen appliances, cleaning, coffee and practical home technology.',
-    slugs: ['air-fryers-us-uk', 'cordless-vacuum-cleaners-us-uk', 'cordless-drills-us-uk', 'espresso-coffee-machines-us-uk', 'electric-toothbrushes-us-uk', 'portable-projectors-us-uk'],
+    slugs: ['air-fryers-us-uk', 'cordless-vacuum-cleaners-us-uk', 'cordless-drills-us-uk', 'espresso-coffee-machines-us-uk', 'electric-toothbrushes-us-uk', 'portable-projectors-us-uk', 'sewing-machines-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'electric-shavers-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'water-flossers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'food-dehydrators-uk-buying-guide'],
   },
   'travel-tech': {
     title: 'SmartPickHub — Travel & Tech Gear',
     description: 'Approved buying guides for portable power, charging, audio, car technology and travel gear.',
-    slugs: ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'noise-cancelling-headphones-us-uk', 'wireless-earbuds-us-uk', 'dash-cams-us-uk', 'smartwatches-us-uk'],
+    slugs: ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'noise-cancelling-headphones-us-uk', 'wireless-earbuds-us-uk', 'dash-cams-us-uk', 'smartwatches-us-uk', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide', 'travel-backpacks-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide'],
   },
   'computing-gaming': {
     title: 'SmartPickHub — Computing & Gaming',
