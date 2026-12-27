@@ -209,3 +209,12 @@ Open a draft PR to `main` for CI and Preview review. Do not merge or deploy unti
 - The 37-guide related-links preview smoke test remains valid because the latest commit only updates documentation after the tested application code. Do not repeat it unless application code changes.
 - No production merge, publication, or deployment was performed. GitHub Actions/local npm run check and npm run build are not confirmed as passed.
 - Next step: owner visual review of the Pages preview, then explicit approval is required before any merge to main.
+
+### Follow-up review — Related Guides presentation
+- Read-only inspection of the Pages preview confirmed the related section renders after product details, the expected three contextual destinations appear on the Dehumidifiers guide, and the section is included in the on-page navigation.
+- The first preview render had no dedicated CSS for the new section. Added a restrained style block to src/styles/global.css on this isolated branch only: spacing, subtle top divider, heading hierarchy, list spacing and underlined links. No cards, gradients, badges or new visual system were introduced.
+- No catalogue, product data, Amazon URLs, affiliate tags, guide copy, canonical/robots metadata or production files were changed.
+- The latest CSS commit is 365b44fd37623b5379a3466464ee42a1e2b70d52. Pages builds for that commit are pending; do not treat the previous successful Pages build as validation of this CSS change.
+- PR #51 was re-read after the documentation cleanup: open, draft, unmerged, and mergeable=true at that point. Recheck mergeability and Pages deployment status after the latest commit.
+- No 37-page smoke test was repeated. The prior test remains applicable to the unchanged mapping/template; only a focused visual/CSS check is needed after this CSS addition.
+- Next: verify the Pages build for the final head, inspect the related section's rendered markup/style on the branch preview, then await explicit owner approval before merge.
