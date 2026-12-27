@@ -125,3 +125,33 @@ These are **editorial suggestions, not implemented or fully validated mappings**
 
 ### Next exact action
 Validate a complete editorial relationship map against all 37 current guide slugs, then implement the shared related-guides section on this branch. Do not merge or deploy until the owner reviews the preview and explicitly approves.
+
+
+## 10. Internal-link implementation checkpoint — 27 December 2026
+### Implemented on the isolated branch (not merged or deployed)
+- Added `src/data/related-guides.ts` as the single explicit editorial mapping for all 37 current guide slugs.
+- Added a conditional “Related buying guides” section to `src/pages/guides/[slug].astro`, using the central map and resolving destination titles from the catalogue.
+- The section is omitted for guides with no suitable destinations; it does not force links to fill a quota.
+- Existing guide structure, product cards, marketplace buttons, affiliate URL construction, canonical tags, robots rules and publication filters were not intentionally changed.
+
+### Targeted static validation performed
+- Catalogue source: `src/data/products.json` on `main`, blob SHA `123a59512be2385c5efba5ea5523f4b14383182b`.
+- Approved published guide slugs: 37.
+- Mapping entries: 37; destination links: 90.
+- Missing mapping records: 0.
+- Invalid/unapproved source or destination slugs, self-links, duplicate destinations: 0.
+- Validation result: PASS.
+- Template includes central mapping import and conditional related section: YES.
+
+### Not yet verified
+- Local `npm run check` / `npm run build` have not been run in this session.
+- GitHub Actions and Cloudflare Pages Preview status have not yet been confirmed.
+- No live production pages have been changed; no merge or deployment occurred.
+
+### Files changed on this branch
+- `docs/OPERATING_STANDARD_AND_HANDOFF_2026-12-27.md`
+- `src/data/related-guides.ts`
+- `src/pages/guides/[slug].astro`
+
+### Next step
+Open a draft PR to `main` for CI and Preview review. Do not merge or deploy until the owner inspects the preview and explicitly approves.
