@@ -53,7 +53,7 @@ const products = (guide.products ?? []) as ProductWithOptionalImage[];
 const relatedSlugs = relatedGuideSlugs[guide.slug as keyof typeof relatedGuideSlugs] ?? [];
 const relatedGuides = relatedSlugs
   .map((slug) => data.guides.find((candidate) => candidate.slug === slug))
-  .filter((candidate) => candidate && candidate.publicationStatus === 'published' && candidate.editorialStatus === 'Approved for publication');
+  .filter((candidate): candidate is (typeof data.guides)[number] => Boolean(candidate && candidate.publicationStatus === 'published' && candidate.editorialStatus === 'Approved for publication'));
 const checklist = guide.buyingChecklist ?? [
   'Confirm the exact model and specification against the manufacturer documentation.',
   'Check compatibility with your devices, region and intended use.',
