@@ -124,3 +124,25 @@ The combined `/rss.xml` remains available for general syndication; use only the 
 - The owner-confirmed one-Pin-per-day rotating publishing preference remains the operating cadence; RSS feed availability does not itself prove the native Pinterest ingestion cadence or current account-side saved state.
 ### Next step
 Obtain owner approval for the proposed 8 + 4 routing, then implement the 12 additions on a dedicated branch, preserving the existing published/approved gate and ensuring every guide appears in exactly one board feed. Validate the five resulting feeds and the combined feed in Preview before asking for approval to merge. Do not manually create or schedule Pins as part of this feed update.
+
+
+## 28 December 2026 — Owner-approved board coverage update (PR #53)
+### Approved routing
+- Owner approved adding the eight previously missing guides to Kitchen & Home Tech and the four to Travel & Tech Gear.
+- Kitchen & Home Tech now has 14 configured guide slugs (6 existing + 8 additions).
+- Travel & Tech Gear now has 10 configured guide slugs (6 existing + 4 additions).
+- Home Office & Ergonomics remains 5; Smart Home & Security remains 5; Computing & Gaming remains 3.
+- The intended one-board-per-guide rule is preserved.
+### Implementation and validation
+- Dedicated branch: `improvement/pinterest-rss-coverage-20261227`.
+- PR: https://github.com/ralabsi95-spec/smartpickhub/pull/53
+- Code commit: `69d8a599d8118709a05f74b10859c6bdf884264f`.
+- GitHub Actions run #979 completed successfully. All steps passed, including Astro checks, static build, Pinterest RSS/approved-only distribution validation, generated-page/SEO/affiliate smoke tests, accessibility audit and Lighthouse audits.
+- Cloudflare Pages branch Preview deployed successfully at https://improvement-pinterest-rss-co.smartpickhub-preview.pages.dev.
+- Read-only fetch of all five Preview feeds confirmed item counts 5 + 5 + 14 + 10 + 3 = 37. All 12 additions appeared in their approved boards. Static comparison against the 37 published/approved catalogue guides found zero missing, zero extra and zero duplicate slugs.
+- The existing two-field gate (`publicationStatus === 'published'` and `editorialStatus === 'Approved for publication'`) is unchanged.
+### Publishing cadence and scope
+- Owner reconfirmed the initial Pinterest cadence: one Pin per day, rotating among the five categories. Any increase to 2–4 daily Pins is deferred until later review.
+- RSS changes only add the eligible guide entries to the relevant feed. They do not set a daily schedule or change Pinterest account-side Auto-publish settings.
+- No Pinterest settings, Pins, boards, posts or schedules were changed. No manual Pins were created.
+- PR #53 is awaiting owner review/approval before merge; production RSS remains unchanged until then.
