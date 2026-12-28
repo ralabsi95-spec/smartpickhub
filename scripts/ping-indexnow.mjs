@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.pages.dev';
+const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.net';
 const apiKey = process.env.INDEXNOW_KEY ?? 'smartpickhub-20261119-7f3c9a2d4b6e8a1c';
 const distDir = path.resolve(process.env.DIST_DIR ?? 'dist');
 
@@ -14,11 +14,11 @@ if (!siteValue || !apiKey) skip('PUBLIC_SITE_URL/SITE_URL or INDEXNOW_KEY is not
 if (!/^[A-Za-z0-9-]{8,128}$/.test(apiKey)) throw new Error('INDEXNOW_KEY must be 8–128 letters, numbers or hyphens.');
 
 const site = new URL(siteValue);
-const approvedProductionOrigin = 'https://smartpickhub.pages.dev';
+const approvedProductionOrigin = 'https://smartpickhub.net';
 if (site.origin !== approvedProductionOrigin || site.pathname !== '/' || site.search || site.hash) {
-  skip('IndexNow is permitted only for the exact approved MVP origin https://smartpickhub.pages.dev.');
+  skip('IndexNow is permitted only for the exact approved production origin https://smartpickhub.net.');
 }
-if (site.protocol !== 'https:' || site.hostname !== 'smartpickhub.pages.dev') {
+if (site.protocol !== 'https:' || site.hostname !== 'smartpickhub.net') {
   skip('the configured host is not the approved HTTPS production host.');
 }
 
@@ -34,7 +34,7 @@ try {
 } catch {
   skip('dist/robots.txt or dist/index.html is missing; build the site first.');
 }
-if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(robots)) skip('robots.txt blocks crawling.');
+if (/Disallow:\\s*\\/\\s*(?:\\r?\\n|$)/i.test(robots)) skip('robots.txt blocks crawling.');
 if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(homepage)) {
   skip('the built homepage contains a noindex directive.');
 }
@@ -51,14 +51,14 @@ for (const name of sitemapCandidates) {
 }
 if (!sitemapText) skip('no sitemap XML was found in dist/.');
 
-const parseLocs = (xml) => [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)].map((match) => match[1].trim().replaceAll('&amp;', '&'));
+const parseLocs = (xml) => [...xml.matchAll(/<loc>\\s*([^<]+?)\\s*<\\/loc>/gi)].map((match) => match[1].trim().replaceAll('&amp;', '&'));
 const sitemapUrls = parseLocs(sitemapText);
-const nestedSitemaps = sitemapUrls.filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
+const nestedSitemaps = sitemapUrls.filter((url) => /sitemap[^/]*\\.xml(?:$|\\?)/i.test(url));
 let pageUrls = nestedSitemaps.length ? [] : sitemapUrls;
 for (const nestedUrl of nestedSitemaps) {
   const nested = new URL(nestedUrl);
   if (nested.origin !== site.origin) continue;
-  const relative = nested.pathname.replace(/^\//, '');
+  const relative = nested.pathname.replace(/^\\//, '');
   const nestedXml = await fs.readFile(path.join(distDir, relative), 'utf8');
   pageUrls.push(...parseLocs(nestedXml));
 }
@@ -79,7 +79,6 @@ if (process.env.INDEXNOW_PREPARE_ONLY === 'true') {
   process.exit(0);
 }
 
-
 const expectedDeploymentSha = process.env.EXPECTED_DEPLOYMENT_SHA;
 const deploymentResponse = await fetch(new URL('/deployment.json', site));
 if (!deploymentResponse.ok) skip('the live deployment marker is not reachable yet.');
@@ -95,7 +94,7 @@ if (expectedDeploymentSha && deploymentMarker.commit !== expectedDeploymentSha) 
     execFileSync('git', ['merge-base', '--is-ancestor', expectedDeploymentSha, deployedSha], { stdio: 'ignore' });
     execFileSync('git', ['merge-base', '--is-ancestor', deployedSha, 'origin/main'], { stdio: 'ignore' });
     const changedFiles = execFileSync('git', ['diff', '--name-only', expectedDeploymentSha, deployedSha], { encoding: 'utf8' })
-      .split(/\r?\n/).map((file) => file.trim()).filter(Boolean);
+      .split(/\\r?\\n/).map((file) => file.trim()).filter(Boolean);
     if (changedFiles.some((file) => !file.endsWith('.md'))) {
       skip('the newer live deployment contains non-documentation changes; require CI for that exact commit before notifying.');
     }
@@ -108,19 +107,21 @@ if (expectedDeploymentSha && deploymentMarker.commit !== expectedDeploymentSha) 
 const [liveRobotsResponse, liveHomeResponse, liveSitemapResponse] = await Promise.all([
   fetch(new URL('/robots.txt', site)),
   fetch(new URL('/', site)),
-  fetch(new URL('/sitemap-index.xml', site)),
+  fetch(new URL('/sitemap.xml', site)),
 ]);
 if (!liveRobotsResponse.ok || !liveHomeResponse.ok || !liveSitemapResponse.ok) {
-  skip('live robots.txt, homepage or sitemap index is not reachable.');
+  skip('live robots.txt, homepage or sitemap is not reachable.');
 }
 const [liveRobots, liveHome, liveSitemapIndex] = await Promise.all([
-  liveRobotsResponse.text(), liveHomeResponse.text(), liveSitemapResponse.text(),
+  liveRobotsResponse.text(),
+  liveHomeResponse.text(),
+  liveSitemapResponse.text(),
 ]);
-if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
+if (/Disallow:\\s*\\/\\s*(?:\\r?\\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
 if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(liveHome)) {
   skip('the live production homepage still contains a noindex directive.');
 }
-const liveNestedSitemaps = parseLocs(liveSitemapIndex).filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
+const liveNestedSitemaps = parseLocs(liveSitemapIndex).filter((url) => /sitemap[^/]*\\.xml(?:$|\\?)/i.test(url));
 const liveSitemapPages = new Set(liveNestedSitemaps.length ? [] : parseLocs(liveSitemapIndex));
 for (const nestedUrl of liveNestedSitemaps) {
   const nestedResponse = await fetch(nestedUrl);
