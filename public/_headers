@@ -1,3 +1,11 @@
+# Prevent Cloudflare Pages deployment URLs (production and branch previews) from appearing in search results.
+# The custom production domain smartpickhub.net is unaffected.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 # Cloudflare Pages static asset caching.
 # Hashed Astro bundles are content-addressed and safe to cache for a year.
 /_astro/*

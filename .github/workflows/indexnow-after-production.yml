@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   notify:
-    if: github.event.workflow_run.conclusion == 'success' && (contains(github.event.workflow_run.head_commit.message, 'Approve 25 buying guides and enable guarded indexing') || contains(github.event.workflow_run.head_commit.message, 'Fix IndexNow guard and refresh SmartPickHub project handoff'))
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -33,46 +33,32 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
 
-      - name: Build the production sitemap and verify indexability
+      - name: Build the production sitemap and prepare the IndexNow key file
         run: npm run build
         env:
-          PUBLIC_SITE_URL: https://smartpickhub.pages.dev
+          PUBLIC_SITE_URL: https://smartpickhub.net
+          DEPLOYMENT_ENV: production
+          INDEXNOW_PREPARE_ONLY: 'true'
 
-      - name: Wait for Cloudflare to serve the tested commit or a documentation-only descendant
+      - name: Wait for Cloudflare Pages to serve the tested production commit
         env:
           EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
-          git fetch --no-tags origin main
           for attempt in $(seq 1 60); do
-            marker=$(curl --fail --silent https://smartpickhub.pages.dev/deployment.json || true)
+            marker=$(curl --fail --silent https://smartpickhub.net/deployment.json || true)
             deployed_sha=$(printf '%s' "$marker" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{process.stdout.write(JSON.parse(s).commit ?? "")}catch{}})')
-            if [ -n "$deployed_sha" ] \
-              && printf '%s' "$marker" | grep -Fq '"branch": "main"' \
-              && printf '%s' "$marker" | grep -Fq '"environment": "production"'; then
-              if [ "$deployed_sha" = "$EXPECTED_DEPLOYMENT_SHA" ]; then
-                echo "Confirmed exact production deployment $deployed_sha"
-                exit 0
-              fi
-              if git cat-file -e "$deployed_sha^{commit}" 2>/dev/null \
-                && git merge-base --is-ancestor "$EXPECTED_DEPLOYMENT_SHA" "$deployed_sha" \
-                && git merge-base --is-ancestor "$deployed_sha" origin/main; then
-                changed_files=$(git diff --name-only "$EXPECTED_DEPLOYMENT_SHA" "$deployed_sha")
-                if [ -z "$changed_files" ] || ! printf '%s\n' "$changed_files" | grep -qvE '\.md$'; then
-                  echo "Confirmed documentation-only descendant $deployed_sha of tested release $EXPECTED_DEPLOYMENT_SHA"
-                  exit 0
-                fi
-                echo "Production descendant contains non-documentation changes; waiting for its own successful CI."
-              fi
+            if [ "$deployed_sha" = "$EXPECTED_DEPLOYMENT_SHA" ]; then
+              echo "Confirmed production deployment $deployed_sha"
+              exit 0
             fi
-            echo "Waiting for exact tested commit or documentation-only descendant ($attempt/60)..."
+            echo "Waiting for Cloudflare Pages production deployment ($attempt/60)..."
             sleep 10
           done
-          echo "Cloudflare did not serve the tested commit or a safe documentation-only descendant within 10 minutes."
+          echo "Cloudflare did not serve the tested commit within 10 minutes."
           exit 1
 
       - name: Notify IndexNow after live robots, sitemap and key checks
         run: npm run indexnow
         env:
-          PUBLIC_SITE_URL: https://smartpickhub.pages.dev
+          PUBLIC_SITE_URL: https://smartpickhub.net
           EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
-          ALLOW_DESCENDANT_DEPLOYMENT: 'true'

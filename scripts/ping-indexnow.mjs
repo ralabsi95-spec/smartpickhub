@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.pages.dev';
+const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.net';
 const apiKey = process.env.INDEXNOW_KEY ?? 'smartpickhub-20261119-7f3c9a2d4b6e8a1c';
 const distDir = path.resolve(process.env.DIST_DIR ?? 'dist');
 
@@ -14,11 +14,11 @@ if (!siteValue || !apiKey) skip('PUBLIC_SITE_URL/SITE_URL or INDEXNOW_KEY is not
 if (!/^[A-Za-z0-9-]{8,128}$/.test(apiKey)) throw new Error('INDEXNOW_KEY must be 8–128 letters, numbers or hyphens.');
 
 const site = new URL(siteValue);
-const approvedProductionOrigin = 'https://smartpickhub.pages.dev';
+const approvedProductionOrigin = 'https://smartpickhub.net';
 if (site.origin !== approvedProductionOrigin || site.pathname !== '/' || site.search || site.hash) {
-  skip('IndexNow is permitted only for the exact approved MVP origin https://smartpickhub.pages.dev.');
+  skip('IndexNow is permitted only for the exact approved production origin https://smartpickhub.net.');
 }
-if (site.protocol !== 'https:' || site.hostname !== 'smartpickhub.pages.dev') {
+if (site.protocol !== 'https:' || site.hostname !== 'smartpickhub.net') {
   skip('the configured host is not the approved HTTPS production host.');
 }
 
@@ -79,7 +79,6 @@ if (process.env.INDEXNOW_PREPARE_ONLY === 'true') {
   process.exit(0);
 }
 
-
 const expectedDeploymentSha = process.env.EXPECTED_DEPLOYMENT_SHA;
 const deploymentResponse = await fetch(new URL('/deployment.json', site));
 if (!deploymentResponse.ok) skip('the live deployment marker is not reachable yet.');
@@ -108,13 +107,15 @@ if (expectedDeploymentSha && deploymentMarker.commit !== expectedDeploymentSha) 
 const [liveRobotsResponse, liveHomeResponse, liveSitemapResponse] = await Promise.all([
   fetch(new URL('/robots.txt', site)),
   fetch(new URL('/', site)),
-  fetch(new URL('/sitemap-index.xml', site)),
+  fetch(new URL('/sitemap.xml', site)),
 ]);
 if (!liveRobotsResponse.ok || !liveHomeResponse.ok || !liveSitemapResponse.ok) {
-  skip('live robots.txt, homepage or sitemap index is not reachable.');
+  skip('live robots.txt, homepage or sitemap is not reachable.');
 }
 const [liveRobots, liveHome, liveSitemapIndex] = await Promise.all([
-  liveRobotsResponse.text(), liveHomeResponse.text(), liveSitemapResponse.text(),
+  liveRobotsResponse.text(),
+  liveHomeResponse.text(),
+  liveSitemapResponse.text(),
 ]);
 if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
 if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(liveHome)) {
