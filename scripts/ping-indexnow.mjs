@@ -34,7 +34,7 @@ try {
 } catch {
   skip('dist/robots.txt or dist/index.html is missing; build the site first.');
 }
-if (/Disallow:\\s*\\/\\s*(?:\\r?\\n|$)/i.test(robots)) skip('robots.txt blocks crawling.');
+if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(robots)) skip('robots.txt blocks crawling.');
 if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(homepage)) {
   skip('the built homepage contains a noindex directive.');
 }
@@ -51,14 +51,14 @@ for (const name of sitemapCandidates) {
 }
 if (!sitemapText) skip('no sitemap XML was found in dist/.');
 
-const parseLocs = (xml) => [...xml.matchAll(/<loc>\\s*([^<]+?)\\s*<\\/loc>/gi)].map((match) => match[1].trim().replaceAll('&amp;', '&'));
+const parseLocs = (xml) => [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)].map((match) => match[1].trim().replaceAll('&amp;', '&'));
 const sitemapUrls = parseLocs(sitemapText);
-const nestedSitemaps = sitemapUrls.filter((url) => /sitemap[^/]*\\.xml(?:$|\\?)/i.test(url));
+const nestedSitemaps = sitemapUrls.filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
 let pageUrls = nestedSitemaps.length ? [] : sitemapUrls;
 for (const nestedUrl of nestedSitemaps) {
   const nested = new URL(nestedUrl);
   if (nested.origin !== site.origin) continue;
-  const relative = nested.pathname.replace(/^\\//, '');
+  const relative = nested.pathname.replace(/^\//, '');
   const nestedXml = await fs.readFile(path.join(distDir, relative), 'utf8');
   pageUrls.push(...parseLocs(nestedXml));
 }
@@ -94,7 +94,7 @@ if (expectedDeploymentSha && deploymentMarker.commit !== expectedDeploymentSha) 
     execFileSync('git', ['merge-base', '--is-ancestor', expectedDeploymentSha, deployedSha], { stdio: 'ignore' });
     execFileSync('git', ['merge-base', '--is-ancestor', deployedSha, 'origin/main'], { stdio: 'ignore' });
     const changedFiles = execFileSync('git', ['diff', '--name-only', expectedDeploymentSha, deployedSha], { encoding: 'utf8' })
-      .split(/\\r?\\n/).map((file) => file.trim()).filter(Boolean);
+      .split(/\r?\n/).map((file) => file.trim()).filter(Boolean);
     if (changedFiles.some((file) => !file.endsWith('.md'))) {
       skip('the newer live deployment contains non-documentation changes; require CI for that exact commit before notifying.');
     }
@@ -117,11 +117,11 @@ const [liveRobots, liveHome, liveSitemapIndex] = await Promise.all([
   liveHomeResponse.text(),
   liveSitemapResponse.text(),
 ]);
-if (/Disallow:\\s*\\/\\s*(?:\\r?\\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
+if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
 if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(liveHome)) {
   skip('the live production homepage still contains a noindex directive.');
 }
-const liveNestedSitemaps = parseLocs(liveSitemapIndex).filter((url) => /sitemap[^/]*\\.xml(?:$|\\?)/i.test(url));
+const liveNestedSitemaps = parseLocs(liveSitemapIndex).filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
 const liveSitemapPages = new Set(liveNestedSitemaps.length ? [] : parseLocs(liveSitemapIndex));
 for (const nestedUrl of liveNestedSitemaps) {
   const nestedResponse = await fetch(nestedUrl);
