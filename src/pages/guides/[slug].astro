@@ -127,6 +127,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>
+      {(guide.faqs?.length ?? 0) > 0 && <a href="#frequently-asked-questions">FAQs</a>}
       {relatedGuides.length > 0 && <a href="#related-guides">Related buying guides</a>}
     </nav>
 
@@ -227,7 +228,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
 
     {(guide.faqs?.length ?? 0) > 0 && (
       <section class="buyer-faq" id="frequently-asked-questions" aria-labelledby="buyer-faq-title">
-        <h2 id="buyer-faq-title">Cabin Luggage FAQs</h2>
+        <h2 id="buyer-faq-title">{guide.category} FAQs</h2>
         {(guide.faqs ?? []).map((faq) => (
           <section class="faq-item">
             <h3>{faq.question}</h3>
