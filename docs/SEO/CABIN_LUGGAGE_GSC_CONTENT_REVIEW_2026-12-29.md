@@ -112,3 +112,50 @@ Read-only web verification against airline-owned policy pages. This is a source 
 - Jet2 explicitly includes both the 10kg overhead bag and small under-seat bag in its standard allowance.
 - BA says the cabin bag may be put in the hold; do not imply guaranteed overhead carriage.
 - No product records, affiliate links, guide copy or metadata were edited. This review remains a proposal pending the page-filtered GSC query evidence and user approval.
+
+
+## Page-filtered Search Console API export — 29 December 2026
+Source: first-party Google Search Console data retrieved through the connected OpenSEO integration, with property `sc-domain:smartpickhub.net`. No Windsor.ai credits or paid subscription were used. Date range returned by Google: **26 September–26 December 2026** (Pacific Time; last days can be incomplete).
+
+Filter: Page equals the canonical Cabin Luggage URL; search type Web.
+
+### Page-query results
+- 34 query rows returned.
+- Total across returned query rows: 43 impressions, 0 clicks, 0% CTR.
+- Queries with more than one impression:
+  - `small suitcase size`: 4 impressions, avg position 78.5.
+  - `cabin size luggage`: 3, position 82.3.
+  - `suitcase sizes explained`: 3, position 97.
+  - `luggage case sizes`: 2, position 81.
+- Remaining 30 query rows each have one impression, including `size chart for carry on luggage` at position 53 and `what size is a cabin suitcase` at position 66.
+- One product-specific query, `american tourister spinner plus 55 cm cabin trolley with wheel -black`, has one impression at position 7. This is a single observation, not a stable ranking signal.
+- All 34 query rows have zero clicks.
+- This exact page filter confirms the earlier suitcase-size query family is associated with the Cabin Luggage page.
+
+### Country split
+- United Kingdom: 41 impressions, 0 clicks, avg position 84.
+- United States: 2 impressions, 0 clicks, avg position 81.
+- The guide is UK-focused; the UK is responsible for almost all reported impressions.
+
+### Device split
+- Desktop: 38 impressions, 0 clicks, avg position 85.1.
+- Mobile: 5 impressions, 0 clicks, avg position 74.
+- No tablet row returned.
+
+### Daily rows returned
+- 23 Dec 2026: 1 impression, avg position 7.
+- 24 Dec 2026: 3 impressions, avg position 50.3.
+- 25 Dec 2026: 26 impressions, avg position 81.6.
+- 26 Dec 2026: 18 impressions, avg position 87.7.
+- 22 Dec 2026: 0 impressions.
+These daily rows are volatile, low-volume data; do not infer a trend or stable rank from the isolated position 7.
+
+### Reconciliation note
+- The previously supplied GSC Pages screenshot showed 58 impressions for Cabin Luggage. The API page-filtered export returned 43 impressions for 26 Sep–26 Dec 2026. Preserve both snapshots and do not silently overwrite one: Search Console report aggregation, date selection, freshness and API row availability can differ. Use the API-filtered 43 as the current query-level dataset for this review, and retain 58 as the earlier UI screenshot snapshot pending a same-date/same-filter comparison.
+
+### Updated interpretation
+1. The exact page filter confirms the main intent cluster is suitcase/cabin-bag dimensions and sizing, not a speculative association.
+2. There is no meaningful click-through signal yet; zero clicks from 43 impressions is too small a sample for a confident title/meta CTR diagnosis.
+3. Most impressions currently rank far down the results (positions roughly 78–99); the immediate task is to improve relevance and usefulness for cabin-size/airline allowance questions, not just rewrite the snippet.
+4. Keep the one product-specific position-7 observation out of prioritisation until repeated impressions confirm it.
+5. Priority is to verify official airline rules and ensure the first screen answers under-seat vs overhead allowances with a clear, sourced comparison. Do not edit or publish until user approval.
