@@ -123,12 +123,37 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
 
     <nav class="guide-contents" aria-label="On this page">
       <strong>On this page</strong>
+      <a href="#airline-size-guide">Airline size guide</a>
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>
       {relatedGuides.length > 0 && <a href="#related-guides">Related buying guides</a>}
     </nav>
 
+    {guide.airlineComparison?.length > 0 && (
+      <section class="comparison-overview" id="airline-size-guide" aria-labelledby="airline-size-guide-title">
+        <h2 id="airline-size-guide-title">UK Cabin Bag Sizes by Airline</h2>
+        <p class="muted">Compare the published under-seat and overhead allowances. Larger bags may depend on your fare, add-on or membership. Always confirm the rules for your booking before travel.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Airline</th><th scope="col">Free under-seat bag</th><th scope="col">Larger overhead bag</th><th scope="col">When included</th></tr>
+            </thead>
+            <tbody>
+              {guide.airlineComparison.map((item) => (
+                <tr>
+                  <th scope="row">{item.airline}</th>
+                  <td>{item.underseat}<br /><span class="muted">{item.underseatWeight}</span></td>
+                  <td>{item.overhead}<br /><span class="muted">{item.overheadWeight}</span></td>
+                  <td>{item.condition}<br /><span class="muted">{item.measurement}</span></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Dimensions are height × width × depth. Airline policies and ticket entitlements can change; the booking confirmation and current airline policy take precedence.</p>
+      </section>
+    )}
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
       <h2 id="comparison-overview-title">Quick comparison</h2>
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>
@@ -199,6 +224,17 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       ))}
     </section>
 
+    {guide.faqs?.length > 0 && (
+      <section class="buyer-faq" id="frequently-asked-questions" aria-labelledby="buyer-faq-title">
+        <h2 id="buyer-faq-title">Cabin Luggage FAQs</h2>
+        {guide.faqs.map((faq) => (
+          <section class="faq-item">
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </section>
+        ))}
+      </section>
+    )}
     {relatedGuides.length > 0 && (
       <section class="related-guides" id="related-guides" aria-labelledby="related-guides-title">
         <h2 id="related-guides-title">Related buying guides</h2>
