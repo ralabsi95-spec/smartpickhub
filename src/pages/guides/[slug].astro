@@ -130,7 +130,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {relatedGuides.length > 0 && <a href="#related-guides">Related buying guides</a>}
     </nav>
 
-    {guide.airlineComparison?.length > 0 && (
+    {(guide.airlineComparison?.length ?? 0) > 0 && (
       <section class="comparison-overview" id="airline-size-guide" aria-labelledby="airline-size-guide-title">
         <h2 id="airline-size-guide-title">UK Cabin Bag Sizes by Airline</h2>
         <p class="muted">Compare the published under-seat and overhead allowances. Larger bags may depend on your fare, add-on or membership. Always confirm the rules for your booking before travel.</p>
@@ -140,7 +140,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
               <tr><th scope="col">Airline</th><th scope="col">Free under-seat bag</th><th scope="col">Larger overhead bag</th><th scope="col">When included</th></tr>
             </thead>
             <tbody>
-              {guide.airlineComparison.map((item) => (
+              {(guide.airlineComparison ?? []).map((item) => (
                 <tr>
                   <th scope="row"><a href={item.officialUrl} target="_blank" rel="noopener noreferrer">{item.airline}</a></th>
                   <td>{item.underseat}<br /><span class="muted">{item.underseatWeight}</span></td>
@@ -164,7 +164,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
             {products.map((product) => (
               <tr>
                 <th scope="row"><a href={`#product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{product.name}</a></th>
-                {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{product.dimensions}{product.expandedDimensions && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ""}</td><td>{product.emptyWeight}</td><td>{product.capacity}</td></> }
+                {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
                 <td>{product.bestFor}</td>
                 <td>{product.pros?.[0] ?? product.verdict}</td>
               </tr>
@@ -225,10 +225,10 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       ))}
     </section>
 
-    {guide.faqs?.length > 0 && (
+    {(guide.faqs?.length ?? 0) > 0 && (
       <section class="buyer-faq" id="frequently-asked-questions" aria-labelledby="buyer-faq-title">
         <h2 id="buyer-faq-title">Cabin Luggage FAQs</h2>
-        {guide.faqs.map((faq) => (
+        {(guide.faqs ?? []).map((faq) => (
           <section class="faq-item">
             <h3>{faq.question}</h3>
             <p>{faq.answer}</p>
