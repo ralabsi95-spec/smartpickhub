@@ -142,7 +142,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
             <tbody>
               {guide.airlineComparison.map((item) => (
                 <tr>
-                  <th scope="row">{item.airline}</th>
+                  <th scope="row"><a href={item.officialUrl} target="_blank" rel="noopener noreferrer">{item.airline}</a></th>
                   <td>{item.underseat}<br /><span class="muted">{item.underseatWeight}</span></td>
                   <td>{item.overhead}<br /><span class="muted">{item.overheadWeight}</span></td>
                   <td>{item.condition}<br /><span class="muted">{item.measurement}</span></td>
@@ -159,11 +159,12 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th scope="col">Product</th><th scope="col">Best for</th><th scope="col">Key decision point</th></tr></thead>
+          <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">Key decision point</th></tr></thead>
           <tbody>
             {products.map((product) => (
               <tr>
                 <th scope="row"><a href={`#product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{product.name}</a></th>
+                {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{product.dimensions}{product.expandedDimensions && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ""}</td><td>{product.emptyWeight}</td><td>{product.capacity}</td></> }
                 <td>{product.bestFor}</td>
                 <td>{product.pros?.[0] ?? product.verdict}</td>
               </tr>
