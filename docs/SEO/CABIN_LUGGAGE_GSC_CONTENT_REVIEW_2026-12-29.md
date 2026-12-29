@@ -85,3 +85,30 @@ Source: `src/data/products.json`, main at the time of review; blob SHA `123a5951
 
 ## Decision
 The guide is already substantively relevant and has the strongest visible guide-level impression signal. The immediate next move is evidence refinement (page-specific queries and current airline-source validation), not a speculative rewrite.
+
+
+## Official airline source spot-check — 29 December 2026
+Read-only web verification against airline-owned policy pages. This is a source check, not permission to publish edits. The existing guide snapshot says rules were checked 7 December 2026; any changed presentation should update the checked date and retain a booking-specific caveat.
+
+| Airline | Official policy currently surfaced | Editorial check |
+|---|---|---|
+| Ryanair | Free small personal bag 40 × 30 × 20 cm; Priority & 2 Cabin Bags includes 10kg overhead bag 55 × 40 × 20 cm. | Matches the existing core allowance. Cite the official help page and make the Priority condition explicit. |
+| easyJet | Free small bag 45 × 36 × 20 cm including handles/wheels, up to 15kg; large bag 56 × 45 × 25 cm including handles/wheels, up to 15kg, only when included/added under the fare or membership terms. | Existing guide should explicitly include the 15kg limits for both sizes; verify the eligibility wording carefully. |
+| British Airways | Hand bag 40 × 30 × 15 cm; cabin bag 56 × 45 × 25 cm including handles/wheels. Must be liftable into overhead locker; may be placed in hold. | Core dimensions match. Preserve the distinction between guaranteed hand bag in cabin and cabin bag potentially moved to hold. |
+| Jet2 | 10kg overhead cabin bag 56 × 45 × 25 cm including wheels/handles, plus small under-seat bag 40 × 30 × 20 cm. | Existing dimensions and 10kg limit match; clarify both are included in standard allowance per current policy. |
+| Wizz Air | Free carry-on 40 × 30 × 20 cm, max 10kg; WIZZ Priority trolley 55 × 40 × 23 cm, max 10kg. Wheels permitted; size note excludes handles/wheels, with wheel protrusion limited to 5cm. | Existing dimensions/priority condition match. The wheel/handle measurement exception needs clear wording so it is not incorrectly generalised to other airlines. |
+
+### Official source links
+- Ryanair: https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy
+- easyJet: https://www.easyjet.com/en/help/baggage/cabin-bags
+- British Airways: https://www.britishairways.com/content/en/information/baggage-essentials
+- Jet2: https://www.jet2.com/en/baggage/
+- Wizz Air: https://ssr-weu2.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance
+
+### Source-check outcome
+- The five airlines' core dimensions are consistent with the current official policy pages retrieved.
+- easyJet weight limits (15kg) should be explicitly shown for both small and large cabin bags.
+- Wizz Air's special wheel/handle measurement note should be displayed separately from the other carriers.
+- Jet2 explicitly includes both the 10kg overhead bag and small under-seat bag in its standard allowance.
+- BA says the cabin bag may be put in the hold; do not imply guaranteed overhead carriage.
+- No product records, affiliate links, guide copy or metadata were edited. This review remains a proposal pending the page-filtered GSC query evidence and user approval.
