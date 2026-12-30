@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 161,
+    "productCount": 163,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -2261,7 +2261,7 @@
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-11-16",
       "summary": "Compare UK-focused Brother laser and LED printers for home offices and small businesses, including colour or mono output, duplex printing, scanning, networking and toner costs.",
-      "introduction": "Printer purchase price is only one part of total cost. Compare toner/ink yield, drum and waste components, duplex printing and scanning, ADF capacity, wired/wireless networking, paper sizes and regional consumables. Check the exact voltage and suffix for US versus UK variants.",
+      "introduction": "For black-and-white invoices sent from a laptop, start with the Brother HL-L2445DW. Choose the DCP-L2660DW if you also copy paperwork. If signed contracts arrive with text on both sides, shortlist the MFC-L8390CDW and HP 3302fdw for automatic two-sided scanning.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -2343,17 +2343,76 @@
           "source": "https://store.brother.co.uk/devices/laser/dcp/dcpl2660dw",
           "sourceNote": "Brother UK's DCP-L2660DW page lists up to 34ppm mono print, automatic duplex printing, print/copy/scan, a 50-sheet ADF, 6.8cm colour touchscreen, Ethernet and 5GHz Wi-Fi. UK electrical rating: 220–240V AC, 50/60Hz. Check toner yield and the separate drum replacement cost.",
           "availabilityNote": "The cited DCP-L2640DW page is the US electrical variant (110–120V AC). Brother UK lists the distinct DCP-L2660DW with 220–240V AC input. Treat these as regional models, not identical SKUs; compare print/scan speed, connectivity, toner family and warranty. UK source: https://store.brother.co.uk/devices/laser/dcp/dcpl2660dw."
+        },
+        {
+          "name": "Brother HL-L2445DW Mono Laser Printer",
+          "uk_identifier": "Brother HL-L2445DW",
+          "bestFor": "Printing text and invoices from several desks when you already have a scanner.",
+          "pros": [
+            "Automatic double-sided printing for longer A4 reports",
+            "Single-sheet manual feed for occasional letterhead"
+          ],
+          "cons": [
+            "No scanning or copying",
+            "Charts print in greyscale"
+          ],
+          "verdict": "Choose this if your documents arrive digitally and you only need printed copies. If colleagues regularly need to copy forms, the DCP-L2660DW adds a document feeder without switching to colour.",
+          "source": "https://store.brother.co.uk/devices/laser/hl/hll2445dw",
+          "sourceNote": "Brother UK lists mono laser printing, automatic two-sided output, a 250-sheet tray, one-sheet manual feed, Ethernet, 5 GHz Wi-Fi and USB."
+        },
+        {
+          "name": "HP Color LaserJet Pro MFP 3302fdw",
+          "uk_identifier": "HP Color LaserJet Pro MFP 3302fdw 499Q8F",
+          "bestFor": "Copying double-sided contracts and printing colour proposals on a shared laser printer.",
+          "pros": [
+            "Single-pass scanning reads both sides of each original",
+            "Automatic two-sided A4 printing and a separate single-sheet feed"
+          ],
+          "cons": [
+            "The priority feed takes one sheet at a time",
+            "Colour printing requires cyan, magenta and yellow toner as well as black"
+          ],
+          "verdict": "A good fit for batches of signed forms. If you switch between plain A4 and stacks of headed paper, compare the larger multipurpose tray on the Brother MFC-L8390CDW.",
+          "source": "https://support.hp.com/gb-en/product/product-specs/hp-color-laserjet-pro-mfp-3301-3304-3388-printer-series/model/2101440361",
+          "sourceNote": "HP UK specifies colour laser model 3302fdw (499Q8F), print, copy, scan and fax, a 50-sheet duplex feeder, 250-sheet Tray 2, one-sheet Tray 1, Ethernet and dual-band Wi-Fi."
         }
       ],
       "buyingChecklist": [
-        "Estimate monthly print volume and compare toner/ink yield and replacement consumable costs.",
-        "Choose laser or inkjet based on colour needs, print frequency and document/photo use.",
-        "Check automatic duplex, ADF duplex scanning, paper sizes, tray capacity and network protocols.",
-        "Verify the regional model suffix, mains voltage, toner cartridge family, warranty and driver support."
+        "All six support automatic two-sided A4 printing, a 250-sheet main tray, Ethernet and Wi-Fi. Feeder capacities refer to originals for scanning or copying.",
+        "For 100 pages of text, duplex printing uses 50 sheets. To digitise those sheets later without turning them over, choose a feeder explicitly marked two-sided.",
+        "Check the UK model suffix, mains voltage and driver support before ordering. Compare replacement toner yields and any separate drum or waste-toner parts against your monthly page count."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Home Printers: UK Buying Guide",
-      "seoDescription": "Compare Brother colour and mono laser printers for UK home offices and small businesses, including duplex, scanning, networking and toner costs."
+      "seoTitle": "UK A4 Laser and LED Printers for Home and Small Offices",
+      "seoDescription": "Compare six Brother and HP A4 printers for UK offices. Choose mono or colour, print-only or multifunction, and check duplex scanning and tray capacity.",
+      "updatedAt": "2026-12-30",
+      "a4Comparison": {
+        "Brother MFC-L8390CDW": "Copy and scan · 50-sheet two-sided feeder · 30-sheet multipurpose tray",
+        "Brother MFC-L3740CDW": "Copy and scan · 50-sheet feeder",
+        "Brother HL-L3240CDW": "Print only",
+        "Brother DCP-L2660DW": "Copy and scan · 50-sheet feeder",
+        "Brother HL-L2445DW": "Print only · single-sheet feed",
+        "HP Color LaserJet Pro MFP 3302fdw 499Q8F": "Copy and scan · 50-sheet two-sided feeder · single-sheet feed"
+      },
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "When does colour justify the extra supplies?",
+          "body": "Print a typical chart in greyscale. If two lines become indistinguishable, try changing their labels or line styles. If customers need the original colours, the HL-L3240CDW adds colour without a scanner.",
+          "points": [
+            "The three colour Brothers use LEDs to expose the drum. The HP uses a laser. Both technologies use toner, so compare the paper paths and scanning features before choosing by technology alone.",
+            "For a mixed batch of plain A4 and letterhead, leave plain paper in the main tray. The MFC-L8390CDW takes up to 30 sheets in its multipurpose tray. The HP takes one at a time in Tray 1. Check paper weight and duplex eligibility for special media."
+          ]
+        },
+        {
+          "heading": "How will people share the printer?",
+          "body": "A multifunction printer (MFP) can copy at the machine without a computer or network. Use the glass for a bound page and the automatic document feeder (ADF) for loose sheets. A 50-sheet capacity alone tells you nothing about handling the reverse side.",
+          "points": [
+            "For one computer, USB avoids network setup. For several desks, connect the printer by Ethernet near the router or use Wi-Fi where a cable cannot reach.",
+            "A laptop on Wi-Fi can still print to a wired printer on the same local network. Check that guest isolation allows access and that anyone scanning to a shared folder has permission to save files there."
+          ]
+        }
+      ]
     },
     {
       "slug": "sewing-machines-uk-buying-guide",
