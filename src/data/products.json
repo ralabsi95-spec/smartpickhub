@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 294,
+    "productCount": 299,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -9317,6 +9317,192 @@
         {
           "question": "Do I need a gaming portable monitor for a console?",
           "answer": "Not necessarily. Choose supported HDMI input, resolution, refresh rate and independent power before paying for higher refresh. The console and game determine the supported output mode."
+        }
+      ]
+    },
+    {
+      "slug": "desktop-kvm-switches-us-uk",
+      "title": "Desktop KVM Switches UK & US: Share Monitors, Keyboard and Mouse Between Computers",
+      "category": "Computer Accessories",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five desktop KVM switches for two, three or four computers; HDMI, DisplayPort and USB-C, one or two monitors, USB sharing, hotkeys and high-refresh compatibility.",
+      "seoTitle": "KVM Switches UK & US: Dual Monitors, HDMI, USB-C and 4K",
+      "seoDescription": "Compare five exact KVM models for two to four computers. Match host video outputs, display count, USB devices, 4K/144Hz specifications and switching controls.",
+      "introduction": "A keyboard-video-mouse switch lets several computers take turns using the same desk peripherals. It differs from a dock, which adds connections to one computer, and from an HDMI-only switch, which normally leaves keyboard and mouse connections separate. Count the hosts, screens and usable video outputs before comparing spec sheets; a higher video rating does not automatically make a KVM compatible with the rest of your desk. This is a manufacturer-specification comparison rather than an independently tested ranking.",
+      "buyingChecklist": [
+        "Count independent computers and monitors. A dual-monitor switch normally needs two compatible video connections from each host; check its required input configuration.",
+        "List the actual connector types on the host and displays, including HDMI, DisplayPort and USB-C DisplayPort Alt Mode. Check the host output and adapter specification, not merely the connector shape.",
+        "Verify the required resolution, refresh, HDR and compression capability across the entire chain. Check both computers, all relevant cables, KVM and monitors.",
+        "List USB devices and their data/power requirements. Do not presume webcam, audio interface, storage or gaming keyboard support from the presence of a USB socket.",
+        "Check switching controls, cable count and whether EDID handling helps with window repositioning; behaviour varies by machine and application.",
+        "For an employer-managed computer, follow policy for shared peripherals, storage and switching between work and personal devices. These are general desktop products, not secure isolation systems."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "One or two displays, two or four computers",
+          "body": "ATEN CS1822 shares a single HDMI screen between two HDMI computers. CS1844 is designed for four HDMI computers and two displays. StarTech P2CDD143-KVM-SWITCH is a two-host, dual-DisplayPort alternative with higher rated video modes.",
+          "points": [
+            "A four-host model may save hardware when you have several PCs, but it needs more ports and cabling. If you only switch one laptop and desktop, a two-host design may be easier to fit.",
+            "For independent dual screens, verify the graphics outputs and host operating system first; a KVM does not add video streams that the host cannot provide.",
+            "Map each machine’s video and USB connection on paper; compare package contents and cable lengths with the physical desk."
+          ],
+          "reference": {
+            "label": "ATEN CS1844 UK specifications",
+            "url": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1844/"
+          }
+        },
+        {
+          "heading": "USB-C laptops and mixed workstation connections",
+          "body": "StarTech SV221HUC4K accepts a compatible USB-C host and an HDMI plus USB-A host and sends one HDMI display signal. The USB-C input must support DisplayPort Alt Mode. If you already have two DisplayPort workstations and want to add a USB-C device, ATEN CS1953 has a different three-host arrangement.",
+          "points": [
+            "USB-C can support data and charging without video. Check the exact host port, an appropriate full-featured cable and the manufacturer requirements.",
+            "Do not assume a bus-powered KVM is also a laptop charger. If you need charging, verify the exact pass-through rating and external power conditions or use the laptop adapter.",
+            "A DisplayPort MST chain requires compatible hosts, monitors and operating-system support for extended screens. Do not assume it creates two independent displays on macOS or any other host."
+          ],
+          "reference": {
+            "label": "StarTech hybrid SV221HUC4K UK requirements",
+            "url": "https://www.startech.com/en-gb/products/sv221huc4k"
+          }
+        },
+        {
+          "heading": "4K 60 Hz versus 4K 144 Hz or 8K",
+          "body": "The StarTech P2CDD143-KVM-SWITCH is specified for two DP 1.4 monitors at up to 8K 60 Hz or 4K 144 Hz in compatible configurations, with display stream compression required for maximum capability. The ATEN CS1844 supports 4K 60 Hz on two HDMI screens. A 60 Hz screen still runs at its supported refresh rate regardless of the switch.",
+          "points": [
+            "For office documents and conventional 4K displays, 60 Hz may be enough. High-refresh gaming or graphics may justify a different switch if your actual inputs and outputs support it.",
+            "Check the manufacturer timing tables, especially when using HDR, multiple displays or adapters. Do not equate HDMI and DisplayPort bandwidth based on their connector shape.",
+            "If one computer has weaker outputs, you may need to use a lower common setting or route that computer separately; confirm before purchase."
+          ],
+          "reference": {
+            "label": "StarTech P2CDD143-KVM-SWITCH UK performance requirements",
+            "url": "https://www.startech.com/en-gb/products/p2cdd143-kvm-switch"
+          }
+        },
+        {
+          "heading": "USB, keyboard hotkeys and window placement",
+          "body": "The ATEN CS1822 lists a two-port 5 Gbps USB hub and front-panel switching, plus hotkey and supported mouse switching modes. A dedicated keyboard/mouse port can behave differently from a general-purpose USB data port. A fast USB port on the switch still shares the capabilities of the host connection.",
+          "points": [
+            "For keyboards with extra USB devices or high current draw, refer to the KVM technical notes. Some mouse-switching functions only work with particular modes or basic mouse designs.",
+            "Some KVMs present display-identification data to reduce screen reconnection effects; no general guarantee that every window remains in place. Check the exact model and OS.",
+            "Eject removable drives safely before switching hosts. Do not share confidential storage or work peripherals with unauthorized devices."
+          ],
+          "reference": {
+            "label": "ATEN CS1822 UK product specifications",
+            "url": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1822/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ATEN CS1822 2-Port HDMI KVMP",
+          "bestFor": "Two desktops and one HDMI screen",
+          "uk_identifier": "ATEN CS1822 2 port HDMI KVM switch",
+          "us_identifier": "ATEN CS1822 2 port HDMI KVM switch",
+          "pros": [
+            "Up to 4K UHD/DCI at 60 Hz",
+            "Two 5 Gbps USB hub ports and audio mixing option"
+          ],
+          "cons": [
+            "One monitor only",
+            "Some mouse-switching functions require supported emulation and a compatible mouse"
+          ],
+          "verdict": "Choose for a conventional single-screen, two-HDMI-computer setup when USB peripheral sharing matters.",
+          "source": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1822/",
+          "sourceNote": "ATEN UK/US CS1822 product specifications describe the two hosts, one screen, 5 Gbps hub and conditional mouse switching.",
+          "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        },
+        {
+          "name": "StarTech SV221HUC4K Hybrid KVM",
+          "bestFor": "One compatible USB-C laptop and one HDMI desktop",
+          "uk_identifier": "StarTech SV221HUC4K USB C HDMI KVM switch",
+          "us_identifier": "StarTech SV221HUC4K USB C HDMI KVM switch",
+          "pros": [
+            "One HDMI 2.0 monitor up to 4K 60 Hz",
+            "Bus-powered design and two different host connection formats"
+          ],
+          "cons": [
+            "Single screen and asymmetric host ports",
+            "USB-C host requires video Alt Mode; no laptop charging claim"
+          ],
+          "verdict": "Consider this for a work laptop and desktop when the exact input formats match both machines.",
+          "source": "https://www.startech.com/en-gb/products/sv221huc4k",
+          "sourceNote": "StarTech UK/US identify SV221HUC4K as USB-C DP Alt Mode plus HDMI and USB input, bus powered and single-screen.",
+          "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        },
+        {
+          "name": "ATEN CS1953 Hybrid KVMP",
+          "bestFor": "Two DisplayPort computers plus a USB-C device",
+          "uk_identifier": "ATEN CS1953 USB C DisplayPort KVM switch",
+          "us_identifier": "ATEN CS1953 USB C DisplayPort KVM switch",
+          "pros": [
+            "Three host connections: two DP computers and one USB-C device",
+            "DisplayPort 4K 60 Hz, USB sharing and supported switching controls"
+          ],
+          "cons": [
+            "One physical DP monitor output; MST extension conditional",
+            "USB-C display and charging need compatible host and power conditions"
+          ],
+          "verdict": "Choose this layout for three hosts where two use DisplayPort and the third uses compatible USB-C; verify exact source and display requirements.",
+          "source": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1953/",
+          "sourceNote": "ATEN UK/US CS1953 product pages and manual specify hybrid input layout, 4K 60 Hz and DP Alt Mode requirements.",
+          "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        },
+        {
+          "name": "StarTech P2CDD143-KVM-SWITCH",
+          "bestFor": "Dual-display high-refresh desktop systems",
+          "uk_identifier": "StarTech P2CDD143-KVM-SWITCH dual DisplayPort KVM",
+          "us_identifier": "StarTech P2CDD143-KVM-SWITCH dual DisplayPort KVM",
+          "pros": [
+            "DP 1.4, rated dual 8K 60 Hz or 4K 144 Hz in supported configurations",
+            "Two 10 Gbps USB hub ports and hotkey/push-button controls"
+          ],
+          "cons": [
+            "Maximum video capability requires DP 1.4 and DSC support",
+            "Two DP outputs per host required for independent dual screens"
+          ],
+          "verdict": "Select when both computers and displays support the required DP timing and you will actually use two high-resolution screens.",
+          "source": "https://www.startech.com/en-gb/products/p2cdd143-kvm-switch",
+          "sourceNote": "StarTech UK/US P2CDD143-KVM-SWITCH pages state supported dual modes and host requirements.",
+          "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        },
+        {
+          "name": "ATEN CS1844 4-Port Dual HDMI KVMP",
+          "bestFor": "Up to four HDMI computers and two shared displays",
+          "uk_identifier": "ATEN CS1844 4 port dual HDMI KVM switch",
+          "us_identifier": "ATEN CS1844 4 port dual HDMI KVM switch",
+          "pros": [
+            "Dual-screen HDMI 2.0 with up to 4K 60 Hz",
+            "Two 5 Gbps USB hub ports, push-button and hotkey selection"
+          ],
+          "cons": [
+            "Not specified for 4K 144 Hz",
+            "Consumes more desk and cable space; requires two supported video outputs from each dual-screen host"
+          ],
+          "verdict": "Consider if you regularly switch between up to four computers and need two HDMI displays at supported 60 Hz modes.",
+          "source": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1844/",
+          "sourceNote": "ATEN UK/US exact CS1844 documentation gives four hosts, two HDMI screens, 4K 60 Hz and hub specifications.",
+          "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a KVM switch turn one video output into two separate monitors?",
+          "answer": "Not on its own. Most dual-monitor KVM switches require independent video streams from each computer. Some use supported MST or another documented host display method, which must be supported by the host and displays."
+        },
+        {
+          "question": "Will a USB-C KVM also charge my laptop?",
+          "answer": "Only if the specific model provides charging or power pass-through under compatible power conditions. Bus-powered describes how the KVM receives power, not whether it charges the laptop."
+        },
+        {
+          "question": "Will a 4K KVM run at 144 Hz?",
+          "answer": "Only if the exact product lists that combination and the complete host, cable and display chain supports it. 4K 60 Hz and 4K 144 Hz are different requirements; some higher-rated DisplayPort products need DSC for maximum capability."
+        },
+        {
+          "question": "Is an ordinary desktop KVM suitable for sharing a work and personal PC?",
+          "answer": "Check the employer’s policy first, including shared USB peripherals and storage. A normal consumer desktop KVM is not a certified secure separation device."
         }
       ]
     }
