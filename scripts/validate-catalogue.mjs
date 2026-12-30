@@ -26,6 +26,7 @@ function buildExpectedUrl(market, identifier) {
 if (!Array.isArray(guides) || guides.length === 0) errors.push('Catalogue must contain at least one guide.');
 const slugs = new Set();
 let productCount = 0;
+let requiredUkLinks = 0;
 for (const guide of guides) {
   if (typeof guide.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guide.slug)) {
     errors.push('Invalid guide slug: ' + String(guide.slug));
@@ -46,12 +47,18 @@ for (const guide of guides) {
   const names = new Set();
   for (const product of guide.products) {
     productCount++;
+    // A US-only card on a mixed guide must explicitly opt in and have no UK destination.
+    if ('marketOnly' in product && (product.marketOnly !== 'us' || !guide.slug.endsWith('-us-uk'))) {
+      errors.push('Invalid marketOnly on ' + product.name);
+    }
+    const usOnly = guide.slug.endsWith('-us') || product.marketOnly === 'us';
+    if (!usOnly) requiredUkLinks++;
     if (names.has(product.name)) errors.push('Duplicate product name within guide ' + guide.slug + ': ' + product.name);
     names.add(product.name);
     for (const key of Object.keys(product)) {
       if (forbiddenKeys.has(key)) errors.push('Forbidden commercial/review field "' + key + '" in ' + product.name + '.');
     }
-    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', guide.slug.endsWith('-us') ? 'us_identifier' : 'uk_identifier']) {
+    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', usOnly ? 'us_identifier' : 'uk_identifier']) {
       if (typeof product[key] !== 'string' || !product[key].trim()) errors.push('Missing ' + key + ' in ' + (product.name ?? 'unnamed product') + '.');
     }
     if (product.source) {
@@ -95,7 +102,7 @@ for (const guide of guides) {
     }
     for (const spec of markets) {
       const identifier = product[spec.key];
-      if (guide.slug.endsWith('-us') && spec.market === 'uk' && identifier) errors.push('UK destination on US-only guide: ' + guide.slug);
+      if (usOnly && spec.market === 'uk' && identifier) errors.push('UK destination on US-only product: ' + guide.slug);
       if (typeof identifier !== 'string' || !identifier.trim()) continue;
       if (/^[A-Z0-9]{10}$/.test(identifier)) {
         errors.push('ASIN-shaped identifier needs an explicit manual verification record before direct-link use: ' + product.name + ' (' + spec.market + ').');
@@ -114,9 +121,8 @@ for (const guide of guides) {
 if (typeof data._meta?.productCount === 'number' && data._meta.productCount !== productCount) {
   errors.push('Catalogue metadata productCount is ' + data._meta.productCount + ' but actual count is ' + productCount + '.');
 }
-const requiredUkLinks = guides.filter(g => !g.slug.endsWith('-us')).reduce((n, g) => n + g.products.length, 0);
 if (linkChecks.uk !== requiredUkLinks) {
-  errors.push('Every product outside US-only guides must have one valid UK Amazon destination.');
+  errors.push('Every UK-market product must have one valid UK Amazon destination.');
 }
 
 const result = {

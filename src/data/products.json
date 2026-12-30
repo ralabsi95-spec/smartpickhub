@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 210,
+    "productCount": 216,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1018,7 +1018,30 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Air Fryers: Single Basket, Dual-Zone & Steam",
-      "seoDescription": "Compare single-basket, dual-zone and steam air fryers for UK and US kitchens. Check usable capacity, cooking flexibility, cleaning, footprint and regional power versions."
+      "seoDescription": "Compare single-basket, dual-zone and steam air fryers for UK and US kitchens. Check usable capacity, cooking flexibility, cleaning, footprint and regional power versions.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "How much washing up do two baskets create?",
+          "body": "If you normally cook a main and a side separately, count two drawers and two crisper plates. Check that both drawers fit your sink and that the plates can sit apart in the dishwasher. A single basket can be simpler for one portion.",
+          "points": [
+            "UK Ninja AF400UK instructions identify the drawers and crisper plates as the dishwasher-safe parts. Ninja recommends washing the drawers by hand to extend their life.",
+            "For the US DZ550, Ninja explicitly lists dishwasher-safe crisper plates. Check the US instructions separately for the baskets and Smart Thermometer. The UK drawer instructions do not establish how to wash those parts.",
+            "After the appliance has cooled, lift out the plates to check the underside, corners and grease channels. If you use sticky marinades, compare access to these areas before deciding which basket shape suits you."
+          ],
+          "reference": {
+            "label": "Ninja AF400UK cleaning instructions",
+            "url": "https://ninjakitchen.co.uk/INTERSHOP/web/WFS/SharkNinja-GB-Site/en_GB/ninja-responsive/GBP/ViewProductAttachment-OpenFile?DirectoryPath=&FileName=AF400UK_IB_MP_210429_Mv3_LR.pdf&LocaleId=&UnitName=SharkNinja-GB#page=4"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What should I check before choosing a US dual-basket fryer for easy cleanup?",
+          "answer": "Check the model number on the manual, then list each removable part that can go through your dishwasher. With the DZ550, allow a separate cleaning step for the temperature probe. If you routinely use just one zone, compare the space that one drawer takes up on the drying rack with a single-basket alternative."
+        }
+      ]
     },
     {
       "slug": "cordless-vacuum-cleaners-us-uk",
@@ -1109,6 +1132,24 @@
           "verdict": "A flexible alternative for buyers who want different body configurations and a lifetime HEPA filter. Check the exact HX2 package and whether the powered floorhead is included in the selected regional listing.",
           "source": "https://media.miele.com/downloads/n-/gb/FS_11819170_GBE_GB-en-GB.pdf",
           "sourceNote": "Miele's UK technical sheet identifies material number 11819170 / EAN 4002516449959 and lists 3-in-1 design, 3.6 kg weight, up to 60 minutes PowerUnit-only runtime, 30 minutes with electrical accessories at low power, 14 minutes at high power with electrical accessories and four-hour charging. Miele's US product page identifies a different material number 11827000 / EAN 4002516453017. Treat these as distinct regional package records; verify included floorhead, charger, colour and warranty against the exact retailer listing. UK technical sheet: https://media.miele.com/downloads/n-/gb/FS_11819170_GBE_GB-en-GB.pdf. US product page: https://www.mieleusa.com/product/11827000/cordless-stick-vacuum-cleaner-triflex-hx2-lotus-white."
+        },
+        {
+          "name": "Shark PowerDetect IP1251 (US only)",
+          "bestFor": "US apartments with mixed floors and limited upright storage.",
+          "pros": [
+            "Dual-roller head detects changes in floor type",
+            "Folding MultiFLEX wand and included Pet Multi-Tool"
+          ],
+          "cons": [
+            "The 70-minute maximum is a handheld Eco test.",
+            "The standard package differs from the Clean & Empty system."
+          ],
+          "verdict": "Choose this if you would rather fold the wand into a low cupboard than swap between two full-size heads. Check the folded footprint before committing shelf space.",
+          "source": "https://www.sharkninja.com/shark-powerdetect-cordless-stick-vacuum/IP1251.html",
+          "sourceNote": "Shark US lists IP1251 at 8.11 lb with a 0.7 qt cup, post-motor HEPA filter and a separate charging cord.",
+          "marketOnly": "us",
+          "us_identifier": "Shark PowerDetect cordless stick vacuum IP1251",
+          "availabilityNote": "US model search only. No UK equivalent assumed."
         }
       ],
       "buyingChecklist": [
@@ -1119,7 +1160,47 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Cordless Vacuum Cleaners: US & UK Guide",
-      "seoDescription": "Compare cordless stick vacuums by battery runtime, weight, dust capacity, filtration and floor tools. Check exact model specifications and included accessories."
+      "seoDescription": "Compare cordless stick vacuums by battery runtime, weight, dust capacity, filtration and floor tools. Check exact model specifications and included accessories.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Which floorhead belongs in each room?",
+          "body": "For US hardwood and area rugs, compare switching heads with keeping a single head fitted. Dyson includes Fluffy Optic and Digital Motorbar on the US V15 Detect Yellow/Iron. Shark IP1251 uses one dual-roller head for mixed floors.",
+          "points": [
+            "Use the soft roller on compatible bare floors. For carpet, consider a powered brush that lifts embedded hair. Check the rug label first, especially on loop pile, delicate fibres and fringes.",
+            "For pet hair on sofas, stairs and car seats, remove the long wand. The Dyson Hair screw tool uses a powered rotating brush. The Shark Pet Multi-Tool and crevice tool give you separate options for upholstery and seat seams. Check the exact box contents in each country.",
+            "For UK stairs, check the V15 Absolute bundle for the Hair screw tool before ordering. Try carrying the handheld body and attachment together. A full stick weight tells you little about wrist strain when working across a stair tread."
+          ],
+          "reference": {
+            "label": "Dyson US V15 Detect tools and specifications",
+            "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/detect-yellow"
+          }
+        },
+        {
+          "heading": "Storage, carrying weight and spare batteries",
+          "body": "Measure the cupboard with the charger connected and leave room to lift the vacuum off its mount. For a small UK flat, check whether the folded Shark Stratos IZ400UKT fits below the shelf. A folding wand still needs a parking space for the floorhead.",
+          "points": [
+            "In the US, Dyson lists 6.83 lb for the V15 Detect Yellow/Iron and Shark lists 8.11 lb for IP1251. These are published machine weights. Compare the balance in your hand as well as the weight you carry upstairs.",
+            "Renting a US apartment? The V15 wall dock stores tools and charges the machine, but the charger also works without the dock. Shark’s folding wand avoids the need for full upright clearance.",
+            "The US V15 battery clicks out without screws. Confirm the replacement part against the serial number and price a compatible spare separately. Allow for the listed 4.5-hour charge if one pack must cover two cleaning sessions."
+          ]
+        },
+        {
+          "heading": "How to compare runtime, pickup and dust containment",
+          "body": "Shark measures the IP1251 maximum runtime in Eco at the handheld unit and its suction claim in Boost. Those numbers describe different jobs. For a carpeted home, look for runtime with the powered head fitted at the setting you expect to use.",
+          "points": [
+            "Suction describes a pressure difference. Airflow describes how much air moves. Air watts combine the two. Compare measurements at the same point with equivalent tools, then look for pickup evidence on your floor type.",
+            "Shark lists a 0.7 US quart cup, about 0.66 litres, against 0.77 litres for the US V15 Detect. Fluffy pet hair can bridge the opening before the bin looks full. Check the emptying mechanism and how easily you can reach trapped hair.",
+            "A HEPA exhaust filter alone does not establish that air cannot leak around the bin. Dyson lists whole-machine HEPA on the US Absolute Gold. The standard US V15 search on this page may return a different filtration package.",
+            "For UK homes concerned about escaping dust, check the complete machine specification and replacement seals. Empty the bin carefully and refit washable filters only when fully dry according to the manual."
+          ],
+          "reference": {
+            "label": "Dyson US V15 Absolute Gold filtration details",
+            "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/detect/absolute-gold"
+          }
+        }
+      ]
     },
     {
       "slug": "cordless-drills-us-uk",
@@ -1299,7 +1380,24 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Robot Vacuum & Mop Combos: Buying Guide",
-      "seoDescription": "Compare robot vacuum and mop systems by navigation, dock features, obstacle handling, carpet performance and ongoing maintenance requirements."
+      "seoDescription": "Compare robot vacuum and mop systems by navigation, dock features, obstacle handling, carpet performance and ongoing maintenance requirements.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will the dock wash the pads and dry them too?",
+          "body": "Follow the water after a kitchen spill. A washing cycle loosens soil from the pads and leaves dirty water to dispose of. Drying moves air over the damp parts afterwards. An auto-empty dust bag handles neither job.",
+          "points": [
+            "Roborock describes dirt-sensitive mop washing and warm-air drying of both the mops and dock base on the Saros 10R. If the robot runs twice a day, check whether the drying cycle fits between runs.",
+            "Before choosing a tank dock, lift the clean and dirty tanks out in the space you have measured. Leave room to remove the wash tray and carry wastewater to a sink.",
+            "For a dock near a bedroom, check when the fan runs after cleaning. A quiet vacuum setting does not describe the separate drying or dust-emptying cycles."
+          ],
+          "reference": {
+            "label": "Roborock Saros 10R dock functions",
+            "url": "https://global.roborock.com/pages/roborock-saros-10r"
+          }
+        }
+      ]
     },
     {
       "slug": "noise-cancelling-headphones-us-uk",
@@ -1688,7 +1786,7 @@
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-11-16",
       "summary": "A UK-first comparison of Sage espresso machines, using UK SES model identifiers and electrical specifications while identifying the corresponding US Breville BES families.",
-      "introduction": "This guide compares four home espresso machines using the UK Sage versions as the primary reference: Bambino Plus SES500, Barista Express SES870, Barista Pro SES878 and Oracle Jet SES985. The corresponding US listings use Breville BES identifiers. Names, suffixes, plugs, voltage, accessories and warranty can vary by region, so UK buyers should verify the exact SES model and UK package before ordering. These are research-led summaries based on manufacturer documentation, not hands-on test results.",
+      "introduction": "These five portafilter machines range from the compact Bambino Plus to the more automated Oracle Jet. Choose how much grinding, dosing and tamping you want to do yourself. UK Sage models use SES identifiers and US Breville models use BES identifiers. Match the local voltage, accessories and service terms before ordering.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -1770,6 +1868,24 @@
           "source": "https://www.sageappliances.com/en-gb/product/BES985",
           "sourceNote": "Primary reference: Sage UK Oracle Jet product page and SES985 UK instruction booklet. UK family identifier: Sage SES985; corresponding US family: Breville BES985. Sage documentation describes automatic grind/dose/tamp, 58mm portafilter, 22g dose reference, 45 grind settings, Auto MilQ and touchscreen guidance. UK manual rating: 220–240V, 50–60Hz, 1400–1600W.",
           "availabilityNote": "Choose the Sage SES985 UK electrical package for UK mains and confirm the exact suffix, accessories and warranty. Breville BES985 is the US regional identifier; do not assume electrical or package equivalence. Verify that a retailer listing is for a new UK-market unit rather than an Amazon Renewed or other used/refurbished offer."
+        },
+        {
+          "name": "Sage Barista Express Impress SES876 / Breville BES876",
+          "bestFor": "Beginners who want help dosing and tamping but still want to texture milk manually.",
+          "pros": [
+            "Integrated burr grinder with 25 settings on the US BES876",
+            "Lever-assisted tamp and dose feedback"
+          ],
+          "cons": [
+            "The operator still adjusts grind size and moves the portafilter.",
+            "The integrated grinder shares the machine footprint and service path."
+          ],
+          "verdict": "Choose the Impress over the standard Express if repeating the dose and tamp is the difficult part of your routine. Keep the Bambino Plus on your shortlist if you already have a suitable grinder.",
+          "source": "https://www.breville.com/en-us/product/bes876",
+          "sourceNote": "Breville US lists BES876 with a 54 mm portafilter, assisted tamp and 120 V supply. See the linked UK Sage specification above for SES876.",
+          "uk_identifier": "Sage Barista Express Impress SES876BSS4GUK1",
+          "us_identifier": "Breville Barista Express Impress BES876BSS1BNA1",
+          "availabilityNote": "Check for Impress in the name. The standard Express has a different model number."
         }
       ],
       "buyingChecklist": [
@@ -1781,7 +1897,37 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Sage Espresso Machines: UK Guide & US Equivalents",
-      "seoDescription": "Compare UK Sage espresso machines with US Breville equivalents, including SES/BES model identifiers, electrical details and key buying considerations."
+      "seoDescription": "Compare UK Sage espresso machines with US Breville equivalents, including SES/BES model identifiers, electrical details and key buying considerations.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Which preparation steps do you want to learn?",
+          "body": "If you own an espresso grinder, the Bambino Plus leaves grind adjustment and puck preparation in your hands. For a first machine with a built-in grinder, compare the Barista Express and Pro with the Express Impress. The Impress adds dosing guidance and a tamp lever.",
+          "points": [
+            "In a UK kitchen, choose the SES870 or SES878 if you want to distribute and tamp the grounds yourself. The SES876 helps repeat the tamp while you learn how grind size changes the pour. The Oracle Jet takes on more of the preparation.",
+            "For a US starter setup, compare the BES500 plus a separate espresso grinder with the 120 V BES876. The separate setup lets you replace the grinder independently. The Impress keeps the grinder and assisted tamp together but still requires you to transfer the portafilter and steam milk.",
+            "If you want coffee without handling a basket between drinks, compare a bean-to-cup machine before investing in a portafilter setup."
+          ],
+          "reference": {
+            "label": "Sage UK Barista Express Impress preparation system",
+            "url": "https://www.sageappliances.com/en-gb/product/bes876"
+          }
+        },
+        {
+          "heading": "Will the machine fit when you use and clean it?",
+          "body": "Sage lists the UK Bambino Plus at 19.4 cm wide. Mark that width on the worktop, then add the grinder, space to swing the portafilter and room to set down the milk jug. A narrow machine and separate grinder can occupy more usable space than expected.",
+          "points": [
+            "Check overhead access for filling the bean hopper or removing the tank. Pull the drip tray forward on your paper plan to see whether it clears the sink edge.",
+            "After milk drinks, wipe the steam wand as directed even if it purges automatically. Empty and rinse the basket and portafilter. An assisted tamp saves preparation work but leaves a used puck to remove.",
+            "The Bambino Plus cleaning cycle uses a disc and tablet. Descaling addresses mineral build-up separately. Allow space beneath the outlets for the cleaning container specified in the manual."
+          ],
+          "reference": {
+            "label": "Sage Bambino Plus care and cleaning manual",
+            "url": "https://assets.sageappliances.com/BES500/SES500_EU_UG8_L25_LR.pdf#page=15"
+          }
+        }
+      ]
     },
     {
       "slug": "tablets-for-work-study-us-uk",
@@ -6344,6 +6490,125 @@
         {
           "question": "Does a model search guarantee an authorized seller?",
           "answer": "No. ThermoWorks sells directly. An Amazon search can return unrelated devices or third-party offers. Match the brand, model and stem length against the manufacturer page and check seller authorization separately."
+        }
+      ]
+    },
+    {
+      "slug": "coffee-grinders-us",
+      "title": "US Coffee Grinders for Drip and Espresso: Four Baratza Models",
+      "category": "Coffee & Kitchen Appliances",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four US Baratza grinders by dose control, brew method and basket fit. Choose a grinder for a drip pot, a Breville Bambino or a shared kitchen.",
+      "seoTitle": "US Coffee Grinders for Drip, Pour-Over and Espresso",
+      "seoDescription": "Compare Baratza Encore, Encore ESP, Virtuoso+ and Sette 270Wi for US 120 V kitchens. Choose manual, timed or weight-based dosing and check basket fit.",
+      "introduction": "For a morning drip pot, start with the Encore if you already weigh your beans. Choose the Virtuoso+ if you prefer to repeat a timed batch. For a Breville Bambino and weekend pour-over, start with the Encore ESP. For repeated espresso shots straight into a portafilter, compare the Sette 270Wi.",
+      "buyingChecklist": [
+        "Check the US rating plate before buying. Baratza lists 100–120 VAC, 50/60 Hz for these US versions. A similar name on a UK model does not establish electrical compatibility.",
+        "Decide where the grounds should land. A bin works for a paper filter, a dosing cup helps transfer grounds into a narrow basket, and a supported portafilter can skip the transfer.",
+        "Measure under the cabinet with room to lift the hopper lid. Check the space in front for removing the bin or fitting the portafilter handle.",
+        "Match the full model code. Encore and Encore ESP use different adjustment systems, and the Wi suffix identifies the weighing version of the Sette here."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "What changes when you switch from a drip pot to a Bambino?",
+          "body": "A drip brewer can tolerate larger changes between grind settings. With espresso, one step can move the shot from running quickly to barely flowing. The Encore ESP gives more closely spaced adjustments at the fine end.",
+          "points": [
+            "For a 54 mm Bambino basket, use the ESP dosing cup to transfer grounds. Its 58 mm adapter is for a different basket size. Check the lip fit before turning the cup over.",
+            "Record your espresso setting and dose before moving to filter. The ESP assigns settings 1–20 to espresso and 21–40 to filter, French press and cold brew. Use those as starting ranges and adjust for your beans.",
+            "If two people alternate methods every morning, consider keeping a dedicated filter grinder. That preserves the espresso setting while the next person fills a drip basket."
+          ]
+        },
+        {
+          "heading": "Do you want the same number of seconds or the same weight?",
+          "body": "A timer repeats motor time. A scale measures output. If a timed grind delivers 20 grams in 10 seconds today, a new bag of beans can change that result even when you leave the timer alone.",
+          "points": [
+            "For the Virtuoso+, weigh a sample after changing beans or grind size and adjust the timer. Its tenth-of-a-second control does not imply tenth-of-a-gram accuracy.",
+            "For the Sette 270Wi, check whether the support arms fit your portafilter and whether it sits level. A built-in scale controls dose weight, but you still choose grind size and prepare the puck."
+          ]
+        }
+      ],
+      "products": [
+        {
+          "name": "Baratza Encore ZCG485",
+          "bestFor": "Drip and pour-over drinkers who measure their beans separately.",
+          "pros": [
+            "40 grind settings for moving between filter preparations",
+            "Grounds bin for transferring a batch to a brewer"
+          ],
+          "cons": [
+            "You manage dose weight yourself.",
+            "Less fine adjustment for espresso than the ESP."
+          ],
+          "verdict": "Choose the standard Encore for a filter-first routine. If you expect to add an espresso machine soon, the ESP offers a more useful fine range.",
+          "source": "https://www.baratza.com/en-us/product/encoretm-zcg485",
+          "sourceNote": "Baratza US describes this conical burr grinder for filter brewing and pour-over.",
+          "availabilityNote": "US model search. Verify the product code and 120 V compatibility on the listing and rating label.",
+          "us_identifier": "Baratza Encore ZCG485"
+        },
+        {
+          "name": "Baratza Encore ESP ZCG495",
+          "bestFor": "One grinder shared between a 54 mm espresso machine and coarser brews.",
+          "pros": [
+            "Dedicated fine adjustment range for espresso",
+            "54 mm dosing cup with a 58 mm adapter"
+          ],
+          "cons": [
+            "Switching methods means returning to the previous setting.",
+            "The dosing cup adds a transfer step."
+          ],
+          "verdict": "A practical pairing for the Bambino when you also make French press. Leave a note with the settings for each brewer beside the grinder.",
+          "source": "https://www.baratza.com/en-us/product/zcg495",
+          "sourceNote": "Baratza US specifies the two grind ranges and dosing cup sizes.",
+          "availabilityNote": "US model search. Verify the product code and 120 V compatibility on the listing and rating label.",
+          "us_identifier": "Baratza Encore ESP ZCG495"
+        },
+        {
+          "name": "Baratza Virtuoso+ ZCG587",
+          "bestFor": "Repeating a familiar drip batch without weighing each portion of whole beans.",
+          "pros": [
+            "Digital timer adjustable in tenths of a second",
+            "M2 burr and a grounds bin for batch brewing"
+          ],
+          "cons": [
+            "A timed dose can drift as beans change.",
+            "There is no built-in weighing step in this workflow."
+          ],
+          "verdict": "Choose this if you make the same pot each morning. If you already weigh every portion before grinding, the timer may save you little work.",
+          "source": "https://www.baratza.com/en-us/product/virtuosotm-plus-zcg587",
+          "sourceNote": "Baratza US documents the M2 burr and digital dosing timer.",
+          "availabilityNote": "US model search. Verify the product code and 120 V compatibility on the listing and rating label.",
+          "us_identifier": "Baratza Virtuoso+ ZCG587"
+        },
+        {
+          "name": "Baratza Sette 270Wi ZCG1279",
+          "bestFor": "Espresso households making several weighed doses in succession.",
+          "pros": [
+            "Integrated scale with 0.1 g display resolution",
+            "Adjustable arms support a grounds bin or compatible portafilter"
+          ],
+          "cons": [
+            "Confirm the portafilter sits securely before relying on hands-free dosing.",
+            "The scale adds little for someone who only weighs whole beans for drip."
+          ],
+          "verdict": "Choose the Wi when weighing each basket separately slows down back-to-back shots. A regular Sette 270 search can return a different dosing system.",
+          "source": "https://www.baratza.com/en-us/product/settetm-270wi-zcg1279",
+          "sourceNote": "Baratza US specifies direct-to-portafilter dosing and integrated scale resolution. Resolution is not a guarantee of dose accuracy.",
+          "availabilityNote": "US model search. Verify the product code and 120 V compatibility on the listing and rating label.",
+          "us_identifier": "Baratza Sette 270Wi ZCG1279"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use the same grinder for cold brew and espresso?",
+          "answer": "The Encore ESP has adjustment ranges for both. For an occasional cold brew batch, note the espresso setting before switching. On returning to espresso, verify the dose and shot flow before preparing several drinks."
+        },
+        {
+          "question": "Do I need a scale with a timed grinder?",
+          "answer": "A timer can repeat a routine without a scale. To know how many grams reached the basket, weigh the empty container, zero the scale and check the grounds after grinding. This is especially useful after changing beans."
         }
       ]
     }
