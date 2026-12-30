@@ -72,8 +72,8 @@ export const relatedGuideSlugs = {
   'car-battery-chargers-uk-buying-guide': ['tyre-inflators-uk-buying-guide', 'dash-cams-us-uk'],
   'tyre-pressure-gauges-uk-buying-guide': ['tire-pressure-gauges-us', 'tyre-inflators-uk-buying-guide'],
   'tyre-inflators-uk-buying-guide': ['tyre-pressure-gauges-uk-buying-guide', 'car-battery-chargers-uk-buying-guide', 'dash-cams-us-uk'],
-  'travel-backpacks-uk-buying-guide': ['cabin-luggage-uk-airline-size-buying-guide', 'portable-power-travel-tech-us-uk'],
-  'cabin-luggage-uk-airline-size-buying-guide': ['luggage-scales-uk-buying-guide', 'luggage-scales-us', 'travel-backpacks-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'portable-power-travel-tech-us-uk'],
+  'travel-backpacks-uk-buying-guide': ['packing-cubes-us-uk', 'cabin-luggage-uk-airline-size-buying-guide', 'portable-power-travel-tech-us-uk'],
+  'cabin-luggage-uk-airline-size-buying-guide': ['carry-on-luggage-us', 'packing-cubes-us-uk', 'luggage-scales-uk-buying-guide', 'luggage-scales-us', 'travel-backpacks-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'portable-power-travel-tech-us-uk'],
   'water-leak-sensors-uk-buying-guide': ['water-leak-sensors-us', 'dehumidifiers-uk-buying-guide'],
   'dehumidifiers-uk-buying-guide': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide'],
@@ -89,4 +89,6 @@ export const relatedGuideSlugs = {
   'smart-door-locks-uk-buying-guide': ['smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
   'wifi-range-extenders-us-uk': ['powerline-network-adapters-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-office-ergonomics-us-uk'],
   'powerline-network-adapters-us-uk': ['wifi-range-extenders-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
+  'carry-on-luggage-us': ['packing-cubes-us-uk', 'cabin-luggage-uk-airline-size-buying-guide', 'luggage-scales-us'],
+  'packing-cubes-us-uk': ['carry-on-luggage-us', 'cabin-luggage-uk-airline-size-buying-guide', 'travel-backpacks-uk-buying-guide'],
 } as const;
