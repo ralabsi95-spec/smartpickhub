@@ -109,4 +109,6 @@ export const relatedGuideSlugs = {
   'usb-data-hubs-us-uk': ['laptop-stands-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'desktop-kvm-switches-us-uk'],
   'electric-kettles-us': ['electric-kettles-uk-buying-guide', 'coffee-grinders-us', 'espresso-coffee-machines-us-uk'],
   'electric-kettles-uk-buying-guide': ['electric-kettles-us', 'coffee-grinders-uk-buying-guide', 'espresso-coffee-machines-us-uk'],
+  'slow-cookers-us': ['slow-cookers-uk-buying-guide', 'food-thermometers-us'],
+  'slow-cookers-uk-buying-guide': ['slow-cookers-us', 'food-thermometers-uk-buying-guide'],
 } as const;
