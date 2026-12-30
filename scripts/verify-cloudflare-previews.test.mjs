@@ -35,3 +35,15 @@ test('transport errors or non-JSON not evidence, bounded attempts',async()=>{
   let calls=0;const result=await verifyPreviews({branch,sha,delay:noop,attempts:2,fetcher:async()=>{if(++calls%2)throw new Error('unavailable');return new Response('not json');}});
   assert.equal(result.verified,false);assert.equal(calls,4);
 });
+
+test('observed long-branch alias uses fixed approved hosts and still requires full original branch and SHA', async()=>{
+  const full='editorial/portable-monitors-ready';
+  const urls=previewUrls(full,sha).map(x=>x.url.href);
+  assert.deepEqual(urls,['https://editorial-portable-monitors.smartpickhub.pages.dev/deployment.json','https://editorial-portable-monitors.smartpickhub-preview.pages.dev/deployment.json']);
+  const good=await verifyPreviews({branch:full,sha,delay:noop,fetcher:async()=>marker(sha,full)});
+  assert.equal(good.verified,true);
+  const wrong=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async()=>marker(sha,'editorial/portable-monitors')});
+  assert.equal(wrong.verified,false);
+  const staleMarker=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async()=>marker(stale,full)});
+  assert.equal(staleMarker.verified,false);
+});
