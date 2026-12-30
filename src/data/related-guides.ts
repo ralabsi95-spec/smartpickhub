@@ -4,6 +4,8 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'portable-bluetooth-speakers-us-uk': ['noise-cancelling-headphones-us-uk', 'tv-soundbars-us-uk'],
+  'tv-soundbars-us-uk': ['portable-projectors-us-uk', 'portable-bluetooth-speakers-us-uk'],
   'best-wet-dry-floor-cleaners-us': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk'],
   'microwaves-uk-buying-guide': ['air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'steam-irons-uk-buying-guide': ['garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
@@ -20,7 +22,7 @@ export const relatedGuideSlugs = {
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
   'cordless-drills-us-uk': [],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk'],
-  'noise-cancelling-headphones-us-uk': ['wireless-earbuds-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
+  'noise-cancelling-headphones-us-uk': ['wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
   'home-air-purifiers-us-uk': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'dehumidifiers-uk-buying-guide'],
   'coffee-grinders-uk-buying-guide': ['espresso-coffee-machines-us-uk', 'bean-to-cup-coffee-machines-uk-buying-guide'],
@@ -28,7 +30,7 @@ export const relatedGuideSlugs = {
   'espresso-coffee-machines-us-uk': ['bean-to-cup-coffee-machines-uk-buying-guide', 'coffee-grinders-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'tablets-for-work-study-us-uk': ['usb-c-gan-chargers-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
   'dash-cams-us-uk': ['car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide'],
-  'portable-projectors-us-uk': ['portable-power-travel-tech-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
+  'portable-projectors-us-uk': ['tv-soundbars-us-uk', 'portable-power-travel-tech-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'home-nas-storage-us-uk': ['portable-ssd-external-storage-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-home-security-cameras-us-uk'],
   'electric-toothbrushes-us-uk': ['water-flossers-uk-buying-guide', 'electric-shavers-uk-buying-guide'],
   'gaming-mice-us-uk': ['home-office-ergonomics-us-uk', 'noise-cancelling-headphones-us-uk', 'webcams-video-calls-streaming-us-uk'],
