@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 517,
+    "productCount": 529,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17775,6 +17775,410 @@
         {
           "question": "Do I need a pen display for handwritten notes?",
           "answer": "A screenless pad can work with a compatible annotation app if you are comfortable looking at the monitor. For writing directly over small labels, try a pen display. Check that the app saves ink in a format your recipient can open."
+        }
+      ]
+    },
+    {
+      "slug": "smart-plugs-energy-monitoring-us-uk",
+      "title": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six regional smart plug choices for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
+      "seoTitle": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
+      "seoDescription": "Choose a US or UK smart plug with the right socket, supported load, connectivity and energy monitoring. Compare Matter, Thread, Hue and outdoor lighting options.",
+      "introduction": "A smart plug switches power to a compatible device; it does not make the appliance itself smarter. Choose the intended socket and electrical rating first, then decide whether energy history, remote control or a particular automation platform matters. This specification-based guide focuses on compatible lights and ordinary permitted low-risk loads. It is not a recommendation to remotely energize heaters, cooking appliances, medical equipment or EV chargers, and it does not claim measured energy savings or meter accuracy.",
+      "buyingChecklist": [
+        "Check the actual regional plug and voltage and the exact device load category, including inrush and motor limits. Never rely only on a general maximum wattage.",
+        "Never use a smart plug for unattended heaters, irons, cooking equipment, medical or safety-critical devices, or EV charging. Follow both appliance and plug instructions.",
+        "Choose energy logging only if the model and chosen app expose it. Cost estimates need your own tariff and exclude some fees.",
+        "Distinguish a Matter controller from a Thread border router; check Wi-Fi band, hub and app requirements.",
+        "For outdoor lighting use only a suitable outdoor-rated regional unit, correct weather-protected socket and manufacturer placement; no immersion.",
+        "Check adjacent socket clearance, physical button access, wireless coverage, and behavior after power/network interruption."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose Wi-Fi or Thread before buying",
+          "body": "Tapo P110M uses 2.4 GHz Wi-Fi and supports Matter. Its US and UK editions differ electrically. Eve Energy uses Matter over Thread and requires a compatible hub with controller and border-router functions. A Matter label is not a guarantee that every advanced meter or automation feature appears in every app.",
+          "points": [
+            "Check supported controller and router equipment you already have.",
+            "For Matter setup, check the chosen ecosystem requirements before purchase.",
+            "If energy history matters, verify what the manufacturer app or platform exposes."
+          ],
+          "reference": {
+            "label": "Eve Energy Matter and Thread requirements",
+            "url": "https://www.evehome.com/en-us/eve-energy"
+          }
+        },
+        {
+          "heading": "Check the load, not only the amp number",
+          "body": "Tapo publishes regional specifications and a separate load-type FAQ. The US P110M v1 lists 15 A/1800 W for general resistive use and a different motor limit; UK P110M v1 lists 13 A maximum. Neither number establishes permission for every load. The manufacturer’s USB adapters, motors and other load categories have separate limitations.",
+          "points": [
+            "Check the exact version and both manuals; do not chain adaptors or power strips.",
+            "Use suitable compatible lights only if the lamp manufacturer permits switching at the outlet.",
+            "Never automate high-risk portable heaters, cooking devices or equipment that must not restart unattended."
+          ],
+          "reference": {
+            "label": "Tapo load-type and regional restrictions",
+            "url": "https://www.tapo.com/uk/faqs/load-types-supported-by-tapo-plug"
+          }
+        },
+        {
+          "heading": "Energy monitoring versus scheduling",
+          "body": "P110M and Eve Energy document power tracking. The Tapo P125M is a simpler switching option; this guide does not attribute energy monitoring to it. A recorded kWh figure describes consumption of the connected device, not an automatic saving.",
+          "points": [
+            "Use the same safe permitted load when comparing periods.",
+            "Set the tariff for a rough estimate; standing charges and variable tariffs can change the bill.",
+            "If precise billing-grade measurements are needed, use appropriate verified equipment."
+          ],
+          "reference": {
+            "label": "Tapo P110M US energy monitoring",
+            "url": "https://www.tapo.com/us/product/tapo-p110m-smart-plug/"
+          }
+        },
+        {
+          "heading": "Outdoor lights and existing Hue setups",
+          "body": "An indoor Hue plug adds on/off control to a compatible lamp through Bluetooth or a Hue Bridge. Outdoor lighting instead needs a regionally appropriate weather-rated unit: the US Tapo P400M lists IP65 with two individually controlled outlets; the Meross MSS620 UK family specifies IP44 and a UK variant. IP ratings depend on conditions and correct installation.",
+          "points": [
+            "Use a suitable weather-protected outlet and follow cover/orientation requirements; keep plugs away from standing water.",
+            "Check aggregate and individual outlet load specifications for the exact edition.",
+            "Keep indoor plugs indoors. Ask an electrician if the circuit, protection or outdoor outlet is uncertain."
+          ],
+          "reference": {
+            "label": "Tapo P400M US outdoor plug",
+            "url": "https://www.tapo.com/us/product/tapo-p400m-smart-plug/v1/1-pack"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Tapo P110M regional smart plug",
+          "bestFor": "Matter Wi-Fi with energy history",
+          "us_identifier": "TP Link Tapo P110M US 15A Matter energy monitoring",
+          "uk_identifier": "TP Link Tapo P110M UK 13A Matter energy monitoring",
+          "pros": [
+            "2.4 GHz Wi-Fi and Matter support",
+            "Manufacturer app energy monitoring"
+          ],
+          "cons": [
+            "US and UK ratings and plug differ",
+            "Advanced app features may not appear in a third-party controller"
+          ],
+          "verdict": "Consider when energy history and a Matter ecosystem are useful; choose the regional revision.",
+          "source": "https://www.tapo.com/us/product/tapo-p110m-smart-plug/",
+          "sourceNote": "US model page and https://tapo.com/us/product/tapo-p110m-smart-plug/specs ; UK exact source https://www.tapo.com/uk/product/tapo-p110m-smart-plug/v1/1-pack. Check load-type table for the selected hardware version.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Eve Energy Matter smart plug",
+          "bestFor": "Thread-based control and energy tracking",
+          "us_identifier": "Eve Energy Matter Thread US smart plug",
+          "uk_identifier": "Eve Energy Matter Thread UK smart plug",
+          "pros": [
+            "Matter over Thread",
+            "Power monitoring through supported app/platform"
+          ],
+          "cons": [
+            "Requires a compatible Matter controller and Thread border router",
+            "Regional socket and energy reporting features differ"
+          ],
+          "verdict": "Consider if you already have the required Thread/Matter infrastructure.",
+          "source": "https://www.evehome.com/en-us/eve-energy",
+          "sourceNote": "US and UK product documentation https://www.evehome.com/en/eve-energy; choose UK or US plug not EU/Australian version.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue Smart Plug",
+          "bestFor": "On/off control for non-smart Hue-system lamps",
+          "us_identifier": "Philips Hue Smart Plug 046677552343 US",
+          "uk_identifier": "Philips Hue Smart Plug 8719514342323 UK",
+          "pros": [
+            "Bluetooth or Zigbee with Hue Bridge",
+            "Integrates compatible conventional lighting with Hue"
+          ],
+          "cons": [
+            "Lighting-oriented switching, not a universal appliance power meter",
+            "Bridge needed for extended Hue functions"
+          ],
+          "verdict": "Consider if your existing Hue system needs on/off control of a compatible lamp.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-smart-plug/046677552343/support",
+          "sourceNote": "Official regional US and UK https://www.philips-hue.com/en-gb/p/hue-smart-plug/8719514342323 exact product identifiers. No dimming or energy-meter claim.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Tapo P125M US",
+          "bestFor": "Simple Matter Wi-Fi switching",
+          "us_identifier": "TP Link Tapo P125M US Matter smart plug",
+          "marketOnly": "us",
+          "pros": [
+            "Matter-certified 2.4 GHz Wi-Fi switching",
+            "Scheduling and remote control documented"
+          ],
+          "cons": [
+            "No power-monitoring feature attributed here",
+            "US mains variant only"
+          ],
+          "verdict": "Consider for ordinary compatible lamp on/off scheduling, without energy-meter requirements.",
+          "source": "https://www.tapo.com/us/product/tapo-p125m-smart-plug",
+          "sourceNote": "Manufacturer P125M US page, check hardware revision and approved load type.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Tapo P400M US outdoor smart plug",
+          "bestFor": "Two independently switched outdoor light outlets",
+          "us_identifier": "TP Link Tapo P400M US outdoor smart plug 2 outlets",
+          "marketOnly": "us",
+          "pros": [
+            "IP65 rating under manufacturer conditions",
+            "Two individually controlled outlets and Matter support"
+          ],
+          "cons": [
+            "Not for immersion or unprotected electrical installation",
+            "Total load limits and Wi-Fi coverage need checking"
+          ],
+          "verdict": "Consider for compatible US outdoor lighting when the socket and setting meet instructions.",
+          "source": "https://www.tapo.com/us/product/tapo-p400m-smart-plug/v1/1-pack",
+          "sourceNote": "Manufacturer exact US v1, no UK variant assumed.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Meross MSS620 UK outdoor smart plug",
+          "bestFor": "Two UK outdoor lighting outlets",
+          "uk_identifier": "Meross MSS620 UK outdoor smart plug IP44 two sockets",
+          "pros": [
+            "Manufacturer lists UK edition and IP44 enclosure",
+            "Individual outlet switching through Meross app"
+          ],
+          "cons": [
+            "Check HomeKit variant separately and actual load limits",
+            "Splash rating does not mean submersible"
+          ],
+          "verdict": "Consider for UK-compatible outdoor lighting if weather exposure and protection are suitable.",
+          "source": "https://www.meross.com/en-gc/smart_plug_and_switch/wifi-outlet/45",
+          "sourceNote": "Manufacturer regional family lists UK variant, verify exact three-pin model, controller support and ratings; EU edition differs.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does Matter mean I do not need a hub?",
+          "answer": "No. A Matter controller is needed for that ecosystem, and Thread devices need a compatible border router. Some Wi-Fi models can be controlled using their own app without a proprietary hub."
+        },
+        {
+          "question": "Will energy monitoring automatically reduce my bill?",
+          "answer": "No. It may reveal patterns, but savings depend on safe changes, tariff and standby use; none is measured here."
+        },
+        {
+          "question": "Can I switch a space heater remotely with these plugs?",
+          "answer": "Do not use these comparisons to automate heaters or other equipment that must not restart unattended. Follow the appliance manufacturer and use an appropriate fixed control or qualified advice."
+        },
+        {
+          "question": "Can an indoor plug be used outdoors under a cover?",
+          "answer": "No. Choose an outdoor-rated regional model and correctly protected electrical installation according to its instructions."
+        }
+      ]
+    },
+    {
+      "slug": "smart-bulbs-lighting-us-uk",
+      "title": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six regional smart bulb choices for E26, E27, B22 and GU10 fittings, with Wi-Fi, Matter and Hue options.",
+      "seoTitle": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
+      "seoDescription": "Compare smart LED bulbs for US E26 and UK E27/B22/GU10 fittings. Choose lumens, tunable white or colour, connectivity and hub support.",
+      "introduction": "Start with the old bulb and fixture: a US E26 screw, UK E27 screw, B22 bayonet and GU10 spotlight are not interchangeable. Then decide whether you want simple adjustable white light, full colour, or an existing connected lighting system. Compare documented lumens at the stated conditions rather than the equivalent incandescent watt figure. These are manufacturer specifications, not independent color accuracy, dimming, lifetime or energy tests.",
+      "buyingChecklist": [
+        "Read the fixture fitting, rated voltage and maximum supported lamp type; do not force or adapt incompatible bases.",
+        "Measure bulb length and diameter including shade clearance; check enclosure and ventilation restrictions.",
+        "Choose lumens and light distribution for the room; coloured light may not have the same output as white.",
+        "Decide if tunable white alone is sufficient or full colour matters. Compare documented temperature ranges.",
+        "Check whether Matter, Wi-Fi, Bluetooth or a Hue Bridge is needed for the exact bulb and features.",
+        "Use compatible electrical controls only; smart bulbs generally need continuous power while operating. Do not use with an ordinary wall dimmer unless specifically approved."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Match the fixture and market first",
+          "body": "Tapo L535E is sold in regional variants: US A19/E26 and UK A60/E27. UK L535B uses B22 bayonet. Philips Hue GU10 is a different spotlight fitting. Similar names and dimensions do not establish cross-voltage compatibility.",
+          "points": [
+            "Read the existing bulb and fixture label before purchase.",
+            "Check clearance inside the shade, lamp holder weight limits and enclosed-fixture rating.",
+            "Choose the exact regional variant and avoid simple fitting/voltage adapters."
+          ],
+          "reference": {
+            "label": "Tapo L535E UK fitting and specifications",
+            "url": "https://tapo.com/uk/product/tapo-l535e-smart-light-bulb/specs"
+          }
+        },
+        {
+          "heading": "Compare lumens at useful white settings",
+          "body": "The US Tapo L535E v3 states 1100 lumens; another revision is listed at 1055 lumens, so compare the exact box. The Hue E26 SKU 046677591168 is listed at up to 1100 lumens. LIFX Color 800 is an 800-lumen E26 bulb. GU10 spotlight beam and light distribution differ from a room bulb.",
+          "points": [
+            "Use lumens, fitting and fixture position; a watt-equivalent label is not input power.",
+            "Check the stated colour temperature and output conditions.",
+            "For comfortable low light choose dimming options rather than assuming measured flicker or color quality."
+          ],
+          "reference": {
+            "label": "Tapo US L535E v3 specification",
+            "url": "https://tapo.com/us/product/tapo-l535e-smart-light-bulb/v3/specs/"
+          }
+        },
+        {
+          "heading": "Wi-Fi, Matter and a dedicated bridge",
+          "body": "Tapo L535E supports Matter and direct Wi-Fi through its app. Hue Bluetooth bulbs can operate in proximity and Hue Bridge extends ecosystem features; exact app and bridge support matter. Some functions may vary by controller even when Matter compatibility is documented.",
+          "points": [
+            "Check the Wi-Fi band, controller and lighting system already installed.",
+            "For Hue Bridge purchases check which features need the hub and which work via Bluetooth.",
+            "Avoid promising remote/cloud-free operation or voice functions without checking platform setup."
+          ],
+          "reference": {
+            "label": "Philips Hue Bridge specifications",
+            "url": "https://www.philips-hue.com/en-us/p/hue-bridge/046677458478/specifications"
+          }
+        },
+        {
+          "heading": "Tunable white versus full colour",
+          "body": "A tunable-white GU10 can be a practical spotlight when adjustment between warm and cool white is enough. Hue B22 white-and-colour and LIFX Color offer broader colour choices for compatible room lamps. Lumen and colour controls are distinct from a measurement of colour rendering or brightness in every hue.",
+          "points": [
+            "Choose fitting and beam before effects; one bulb cannot replace a different fixture type.",
+            "Check app dimming and whether an existing wall dimmer is explicitly supported.",
+            "Keep connected bulb powered for app control and explain controls to other household members."
+          ],
+          "reference": {
+            "label": "Philips Hue White Ambiance GU10 UK",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-gu10-smart-spotlight/8720169229976"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Tapo L535E regional smart Wi-Fi bulb",
+          "bestFor": "Matter Wi-Fi screw fitting",
+          "us_identifier": "TP Link Tapo L535E v3 A19 E26 US Matter bulb",
+          "uk_identifier": "TP Link Tapo L535E A60 E27 UK Matter bulb",
+          "pros": [
+            "Matter and 2.4 GHz Wi-Fi",
+            "Multicolour and adjustable white light"
+          ],
+          "cons": [
+            "US and UK fittings and revisions differ",
+            "1055/1100 lumen specifications vary by version; check box"
+          ],
+          "verdict": "Consider for a compatible regional screw fixture and direct Wi-Fi control.",
+          "source": "https://tapo.com/us/product/tapo-l535e-smart-light-bulb/v3/specs/",
+          "sourceNote": "US v3 1100 lm, other v3.20 1055 lm, UK source https://tapo.com/uk/product/tapo-l535e-smart-light-bulb/specs. No universal brightness claim.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Tapo L535B B22 UK smart bulb",
+          "bestFor": "Direct Wi-Fi bayonet fitting",
+          "uk_identifier": "TP Link Tapo L535B A60 B22 UK Matter bulb",
+          "pros": [
+            "A60 B22 fitting and Matter compatibility",
+            "App-adjustable white/colour and dimming"
+          ],
+          "cons": [
+            "Not for E27 or GU10 holders",
+            "Check physical dimensions, voltage and exact revision"
+          ],
+          "verdict": "Consider for compatible UK B22 lamps when a Wi-Fi bulb is preferred.",
+          "source": "https://tapo.com/uk/product/tapo-l535b-smart-light-bulb/specs",
+          "sourceNote": "Official UK exact B22 L535B specification.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue White and Color Ambiance A19 E26",
+          "bestFor": "US Hue colour lighting",
+          "us_identifier": "Philips Hue White Color Ambiance A19 E26 1100 046677591168 US",
+          "marketOnly": "us",
+          "pros": [
+            "Up to 1100 lumens in specified conditions",
+            "Bluetooth and Zigbee supported"
+          ],
+          "cons": [
+            "Bridge may be needed for full ecosystem functions",
+            "Check US E26 fixture and model SKU"
+          ],
+          "verdict": "Consider if a Hue-compatible US screw bulb suits your lighting system.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-a19-e26-smart-bulb-1100/046677591168",
+          "sourceNote": "Exact US manufacturer SKU 046677591168; do not confuse Essential or lower-output editions.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue White and Colour Ambiance B22",
+          "bestFor": "UK Hue bayonet colour lighting",
+          "uk_identifier": "Philips Hue White Colour Ambiance B22 8719514291218 UK",
+          "pros": [
+            "B22 bayonet fitting",
+            "White and colour adjustment with documented Hue integration"
+          ],
+          "cons": [
+            "No E27 compatibility",
+            "Check hub and specific brightness conditions"
+          ],
+          "verdict": "Consider for a compatible UK bayonet fixture where Hue integration matters.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-1-pack-b22/8719514291218",
+          "sourceNote": "Official UK SKU 8719514291218, advertised up to 1055 lumens in stated condition.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue White Ambiance GU10",
+          "bestFor": "UK tunable-white spotlight",
+          "uk_identifier": "Philips Hue White Ambiance GU10 8720169229976 UK",
+          "pros": [
+            "GU10 spotlight fitting and tunable white",
+            "400 lumen specification, Bluetooth/Bridge support"
+          ],
+          "cons": [
+            "White tones rather than full colour",
+            "Check physical space and fixture compatibility"
+          ],
+          "verdict": "Consider where adjustable white spotlight illumination is sufficient.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-gu10-smart-spotlight/8720169229976",
+          "sourceNote": "Official UK exact White Ambiance SKU, not the distinct colour-capable GU10.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "LIFX Color 800 lm A19 two-pack",
+          "bestFor": "US direct-control colour bulbs",
+          "us_identifier": "LIFX Color 800 lumen A19 E26 smart bulb 2 pack US",
+          "marketOnly": "us",
+          "pros": [
+            "800 lumen stated brightness, E26 fitting",
+            "Multicolour two-pack, manufacturer describes no hub requirement"
+          ],
+          "cons": [
+            "Lower stated maximum than 1100 lm models",
+            "Check supported app/platform and lighting fixture rating"
+          ],
+          "verdict": "Consider for two compatible US E26 lamps when separate hub equipment is not desired.",
+          "source": "https://www.lifx.com/products/lifx-color-800-2pk",
+          "sourceNote": "Official LIFX Color 800 two-pack page; check actual regional SKU and current connectivity.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are E26 and E27 interchangeable?",
+          "answer": "Do not assume so. Check the exact fitting, local voltage and fixture approval for the specific bulb and country."
+        },
+        {
+          "question": "Can I use a smart bulb with my existing wall dimmer?",
+          "answer": "Only if the specific bulb and dimmer combination is explicitly approved. Many smart bulbs require ordinary switched mains power and app or supported smart controls."
+        },
+        {
+          "question": "Is 1100 lumens always brighter than 800 lumens?",
+          "answer": "At comparable stated conditions a higher lumen rating describes more emitted visible light. Light direction, shade and color setting affect the illumination you see."
+        },
+        {
+          "question": "Does a bulb with Matter work with every app feature?",
+          "answer": "No. The chosen Matter controller and model determine available features; manufacturer-specific effects may require the original app or bridge."
         }
       ]
     }
