@@ -39,3 +39,9 @@ The manager clarified the evidence standard under the merged production policy. 
 Release flags set on the PR branch only. Manager to reconcile shared catalogue and tracker, confirm CI, merge sequentially, then verify live route, marker and IndexNow before counting any production increment. No owner action or paid service needed.
 
 Release QA passed. All original 37 records equal main d893519. Astro check 0 errors / 0 warnings / 1 hint. Catalogue 38 guides / 152 products with 140 US and 146 UK destination checks. Preview noindex and production index builds each passed distribution and smoke (47 HTML pages, 38 guide routes). Updated cover inspected. Local production HTML via Chromium homepage → guide library search → guide at 390 and 1440 px showed six cards, 12 US searches, no UK buttons, matching viewport widths, 720px cover, working navigation fragments and zero axe violations.
+
+## Combined release · PR #76 after #74
+
+Integrated main 2d4e7aeddd2842aaee1a16e40ae6a0afdb0b47f7 including #75 and #78. PR #79 at 904e23b2c10991d0f6cda6d49c8db9eeae2bc605 is incorporated directly. Template blob 2093ea7eacc7aaf8a113741af17943f9fa196f41 matches exactly. No separate #79 merge needed.
+
+All 38 main guide records including 149 products deep-equal to main. Six washer products bring totals to 39 guides and 155 records. Validation passed for 140 US and 149 UK identifiers. Combined Astro check 0 errors, 0 warnings, 1 hint. Production build, original covers, distribution, smoke (48 pages) passed. Verified every rendered market label, tracker mapping, conditional airline link and opt-in section count. Chromium homepage → library search → Enter at 320 and 1280 px passed for both guides, including all five mixer sections and points, cover loading, related links, button counts and viewport fit. Added missing mixer tracker row without asserting live deployment. Manager retains merge and deployment checks.

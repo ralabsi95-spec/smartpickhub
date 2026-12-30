@@ -41,5 +41,6 @@ export const relatedGuideSlugs = {
   'heated-clothes-airers-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide'],
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
   'portable-air-conditioners-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
+  'stand-mixers-uk-buying-guide': ['air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk']
 } as const;
