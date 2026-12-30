@@ -1,0 +1,2 @@
+# Existing regional water leak sensors source mapping 56
+31 December 2026. Existing UK and US published guides are distinct point detector/cable/warning comparisons with exact regional products. 125 historical source terms reviewed/60 mapped/65 held; hold whole-house shutoff and flow monitor, specific integrations, unsupported parts/installation needs. No thin new page/duplicate or raw credit, no alteration of live content. Candidate150/687; raw14688/1247 independently accepted unchanged.
