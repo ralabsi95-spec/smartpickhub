@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 332,
+    "productCount": 337,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -10778,6 +10778,222 @@
         {
           "question": "How can I compare running costs?",
           "answer": "Use documented input watts at a useful speed and your electricity tariff. Divide watts by 1,000 and multiply by operating hours and the tariff per kWh."
+        }
+      ]
+    },
+    {
+      "slug": "thunderbolt-5-docking-stations-us-uk",
+      "title": "Thunderbolt 5 Docking Stations US & UK: 140W, Multi-Display and Fast Storage",
+      "category": "Laptop Docks & Connectivity",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five dedicated Thunderbolt 5 docks for demanding workstations, from extra downstream TB5 ports to HDMI outputs, 10GbE and media card readers.",
+      "seoTitle": "Thunderbolt 5 Docks US & UK: 140W, 10GbE and Multi-Display",
+      "seoDescription": "Compare CalDigit TS5 and TS5 Plus, Kensington SD5000T5 and SD5010T5 and OWC 11-port docks by host, display modes, charging, Ethernet and storage.",
+      "introduction": "A Thunderbolt 5 dock is worthwhile when your laptop and peripherals can actually use the added bandwidth, charging or display modes. Unlike a general USB-C or Thunderbolt 4 dock, this guide focuses on dedicated Thunderbolt 5 workstations, with five additional models not listed in our general dock comparison. This is a documentation-based comparison, not an independent speed or stability test. Verify the exact laptop, OS, monitors and regional dock kit before buying.",
+      "buyingChecklist": [
+        "Confirm that the precise laptop port supports Thunderbolt 5, USB4 v2 or a manufacturer-supported fallback. A USB-C connector alone does not guarantee the feature set.",
+        "Write down each display resolution, refresh rate and input; compare the dock and actual host display tables together.",
+        "Check the laptop’s USB Power Delivery profile, host cable rating and dock power supply; 140W maximum does not mean every laptop draws it.",
+        "Count downstream Thunderbolt and USB ports separately, especially for external drives; a host port is not a spare downstream port.",
+        "Choose 10GbE only when the NAS, switch, host and cabling support it; otherwise 2.5GbE or 1GbE may be adequate.",
+        "Verify SD/microSD reader standards, firmware, exact regional cable and local support."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "80 Gbps bidirectional is not 120 Gbps in both directions",
+          "body": "Intel describes Thunderbolt 5 as an 80 Gbps two-way link with an asymmetric boost for heavy video traffic. The up-to-120 Gbps figure describes one direction in boost mode; it is not guaranteed file-transfer speed or a separate connection for each device.",
+          "points": [
+            "A Thunderbolt 4 host will not become a Thunderbolt 5 host just because a TB5 dock is attached.",
+            "Check USB4 v2 and fallback compatibility for the exact dock; basic USB-C hosts can lose networking, display or high-speed peripheral functions.",
+            "Display traffic, storage controller limits and shared link bandwidth can reduce simultaneous real-world drive throughput."
+          ],
+          "reference": {
+            "label": "Intel Thunderbolt technology overview",
+            "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html"
+          }
+        },
+        {
+          "heading": "Match the display count to the actual laptop",
+          "body": "Do not choose a dock solely by the triple-display claim on its packaging. Apple publishes distinct display limits for MacBook Pro processors and supported resolutions. The M5 Pro can support up to three external displays, the M5 Max up to four, but the dock itself can impose a lower limit. Kensington provides model-specific Windows and macOS display tables.",
+          "points": [
+            "For dual 6K or two high-refresh 4K screens, match the exact dock table to the host GPU, port, operating system, cable and monitor input.",
+            "For Windows triple-display use, consult the dock’s specific supported mode and OS requirements rather than assuming standard USB-C is enough.",
+            "Native extended desktops are different from mirrored screens or a separate driver-based USB graphics solution; do not assume they are interchangeable."
+          ],
+          "reference": {
+            "label": "Apple MacBook Pro external-display support",
+            "url": "https://support.apple.com/en-us/101571"
+          }
+        },
+        {
+          "heading": "Downstream ports versus direct monitor connectors",
+          "body": "CalDigit TS5 lists four total Thunderbolt 5 ports: one host and three downstream. TS5 Plus uses one host and two downstream, but adds a dedicated DisplayPort, more USB connectivity and 10GbE. Kensington SD5010T5 offers two direct HDMI outputs with one downstream TB5 port; SD5000T5 offers three downstream TB5 ports instead.",
+          "points": [
+            "Use the port layout that fits existing hardware, not simply the largest port count.",
+            "HDMI monitors can require adapters on docks with only downstream Thunderbolt video; verify supported resolution and refresh rate before purchase.",
+            "A spare downstream port is useful for external storage, a hub or compatible display, but the shared upstream link still sets limits."
+          ],
+          "reference": {
+            "label": "CalDigit TS5 specifications",
+            "url": "https://www.caldigit.com/thunderbolt-5-dock-ts5/"
+          }
+        },
+        {
+          "heading": "140W host charging and dock power budget",
+          "body": "All five shortlisted models advertise host charging up to 140W, subject to the laptop accepting the relevant USB PD profile. For example the CalDigit TS5 lists a 240W external supply and TS5 Plus a 330W supply; these are total adapter ratings, not what the computer receives.",
+          "points": [
+            "Look for compatible PD 3.1 Extended Power Range support and the exact supplied or certified cable when high host charging matters.",
+            "Check charging for the intended host under load, including supported laptop-specific requirements; a workstation designed for more than 140W may need its own approved adapter.",
+            "Check downstream port power for bus-powered SSDs or accessories; do not infer it from the host rating."
+          ],
+          "reference": {
+            "label": "Kensington SD5000T5 support",
+            "url": "https://www.kensington.com/internal-support-pages/sd5000t5/"
+          }
+        },
+        {
+          "heading": "10GbE, storage ingest and card-reader trade-offs",
+          "body": "TS5 Plus includes a 10 Gigabit Ethernet port while TS5, OWC 11-port and both Kensington models list 2.5Gb Ethernet. A faster Ethernet port only helps when the rest of the path is capable of using it; it does not increase internet subscription speed by itself. SD and microSD readers suit media ingest when the exact card standard matches.",
+          "points": [
+            "For direct NAS editing compare the NAS disk throughput, switch, cabling and host connectivity before paying for 10GbE.",
+            "For several external SSDs count downstream Thunderbolt ports and look at shared bandwidth; connect critical devices according to manufacturer guidance.",
+            "Compare reader support for UHS-II or the listed compatible card generation; card and drive actual speeds depend on media, host and workload. Keep separate backups."
+          ],
+          "reference": {
+            "label": "CalDigit TS5 Plus specifications",
+            "url": "https://www.caldigit.com/thunderbolt-5-dock-ts5-plus/"
+          }
+        },
+        {
+          "heading": "When a simpler dock is enough",
+          "body": "If your laptop only supports Thunderbolt 4 or basic USB-C and you need one 4K monitor, wired network and keyboard, a less specialised dock may be a better fit. The general docking-station guide covers these alternatives.",
+          "points": [
+            "Review the dock-specific fallback table, as features such as Ethernet may depend on PCIe tunnelling.",
+            "Avoid assumptions about external GPU compatibility: verify host OS, GPU enclosure and vendor support directly before selecting a dock.",
+            "Compare repair, warranty, firmware and regional supply support instead of assuming a high specification guarantees stability."
+          ],
+          "reference": {
+            "label": "OWC 11-port Thunderbolt 5 dock specifications",
+            "url": "https://www.owc.com/solutions/thunderbolt-5-dock"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "CalDigit TS5 Plus",
+          "bestFor": "10GbE NAS and many wired peripherals",
+          "us_identifier": "CalDigit TS5 Plus Thunderbolt 5 Dock 20 port 140W 10GbE",
+          "uk_identifier": "CalDigit TS5 Plus Thunderbolt 5 Dock 20 port 140W 10GbE",
+          "pros": [
+            "20 total ports, 10GbE and dedicated DisplayPort",
+            "Up to 140W host power and two downstream TB5 ports"
+          ],
+          "cons": [
+            "Fewer downstream TB5 ports than TS5",
+            "10GbE requires matching network and compatible host; large external power supply"
+          ],
+          "verdict": "Choose if wired network and additional peripheral connectors justify it, after checking host compatibility.",
+          "source": "https://www.caldigit.com/thunderbolt-5-dock-ts5-plus/",
+          "sourceNote": "Official maker page and UK and US shop pages specify TS5 Plus, 10GbE, 20 ports, 330W supply and 140W host. UK https://uk.caldigit.com/products/ts5-plus ; US https://us.caldigit.com/products/ts5-plus.",
+          "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "CalDigit TS5",
+          "bestFor": "Three spare downstream Thunderbolt ports",
+          "us_identifier": "CalDigit TS5 Thunderbolt 5 Dock 15 port 140W",
+          "uk_identifier": "CalDigit TS5 Thunderbolt 5 Dock 15 port 140W",
+          "pros": [
+            "15 total ports including three downstream TB5",
+            "2.5GbE and up to 140W host charging"
+          ],
+          "cons": [
+            "No dedicated 10GbE port",
+            "Direct HDMI or DisplayPort monitor may require a compatible adapter"
+          ],
+          "verdict": "Choose when downstream high-speed connectivity matters more than built-in 10GbE.",
+          "source": "https://www.caldigit.com/thunderbolt-5-dock-ts5/",
+          "sourceNote": "Official model page and UK https://uk.caldigit.com/products/ts5 confirm 15 ports, three downstream TB5 and 240W supply.",
+          "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "Kensington SD5000T5 EQ",
+          "bestFor": "Flexible USB-C/Thunderbolt display and storage connections",
+          "us_identifier": "Kensington SD5000T5 EQ Thunderbolt 5 dock 140W",
+          "uk_identifier": "Kensington SD5000T5 EQ Thunderbolt 5 dock 140W",
+          "pros": [
+            "Three downstream TB5 ports, 2.5GbE, dual card readers",
+            "Up to 140W host PD and documented high-resolution modes on compatible hosts"
+          ],
+          "cons": [
+            "Verify Windows and macOS host requirements",
+            "HDMI monitors can require suitable adapters"
+          ],
+          "verdict": "Consider for Thunderbolt displays or external drives when direct HDMI outputs are not essential.",
+          "source": "https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5000t5-eq-thunderbolt-5-triple-4k-docking-station-with-140w-pd-windowsmacos/",
+          "sourceNote": "Official US page and UK https://www.kensington.com/en-gb/p/products/connectivity/laptop-docks-usb-accessories/sd5000t5-eq-thunderbolt-5-triple-4k-docking-station-with-140w-pd-windowsmacos-1/. Exact support table https://www.kensington.com/internal-support-pages/sd5000t5/.",
+          "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "Kensington SD5010T5 EQ",
+          "bestFor": "Dual HDMI monitors without extra converter cables",
+          "us_identifier": "Kensington SD5010T5 EQ Thunderbolt 5 2 HDMI dock",
+          "uk_identifier": "Kensington SD5010T5 EQ Thunderbolt 5 2 HDMI dock",
+          "pros": [
+            "Two HDMI outputs, one downstream TB5 port",
+            "2.5GbE and up to 140W dynamic host PD"
+          ],
+          "cons": [
+            "Fewer spare TB5 ports than SD5000T5",
+            "Display count and host charging depend on actual configuration"
+          ],
+          "verdict": "Best fit in this comparison when direct HDMI routing is more important than several downstream Thunderbolt ports.",
+          "source": "https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5010t5-eq-thunderbolt-5-triple-4k-docking-station-2-x-hdmi-windowsmacos/",
+          "sourceNote": "US manufacturer exact SD5010T5 dual-HDMI page; UK https://www.kensington.com/en-gb/p/products/connectivity/laptop-docks-usb-accessories/sd5010t5-eq-thunderbolt-5-triple-4k-docking-station-1/.",
+          "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "OWC 11-port Thunderbolt 5 Dock",
+          "bestFor": "Media-card ingest and flexible TB5 connection",
+          "us_identifier": "OWC Thunderbolt 5 Dock 11 port 140W 2.5GbE",
+          "uk_identifier": "OWC Thunderbolt 5 Dock 11 port 140W 2.5GbE",
+          "pros": [
+            "Three downstream TB5 ports, SD and microSD, 2.5GbE",
+            "Up to 140W host charging and maker-documented host fallback"
+          ],
+          "cons": [
+            "No dedicated HDMI connector on this 11-port model",
+            "Check exact host, media card and separate display adapters"
+          ],
+          "verdict": "Consider for camera-card and fast-storage workflows; distinguish this model from the Dual HDMI version.",
+          "source": "https://www.owc.com/solutions/thunderbolt-5-dock",
+          "sourceNote": "Official OWC 11-port page; UK regional evidence https://www.megamac.co.uk/collections/owc-trending/products/owc-11-port-thunderbolt-5-dock-owctb5dock11p and https://flexxmemory.co.uk/products/owc-thunderbolt-5-dock-11-port-hub-with-140w-charging-8k-display-sd-4-0-2-5gb-ethernet. Regional suffix and kit must be checked.",
+          "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does Thunderbolt 5 deliver 120 Gbps file transfers?",
+          "answer": "No. Intel specifies 80 Gbps bidirectional and up to 120 Gbps in one direction during display-oriented boost. Real storage throughput depends on the shared link, host and drive."
+        },
+        {
+          "question": "Can a Thunderbolt 5 dock add monitors beyond the laptop limit?",
+          "answer": "A native display dock cannot override the host’s supported external display count. Check both the host and dock tables, including resolutions and refresh rates."
+        },
+        {
+          "question": "Is 140W power delivery enough?",
+          "answer": "It depends on your laptop’s accepted USB PD profile and workload. Confirm maximum host delivery and cable rating; the external power supply wattage is not the host wattage."
+        },
+        {
+          "question": "Should I choose 10GbE or 2.5GbE?",
+          "answer": "10GbE is useful only when the NAS or other endpoint, switch, cabling and host support the faster path. A 2.5GbE model can be adequate for many workstations."
+        },
+        {
+          "question": "Will a Thunderbolt 5 dock work with USB4 or Thunderbolt 4?",
+          "answer": "Many support fallback modes, but the exact host and dock matter. The older host will retain its own bandwidth and display limits; some functions may be unavailable."
         }
       ]
     }
