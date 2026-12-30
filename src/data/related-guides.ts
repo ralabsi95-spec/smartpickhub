@@ -4,6 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'video-doorbells-us-uk': ['smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
   'shipping-label-printers-uk-buying-guide': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-us', 'home-printers-us-uk'],
@@ -32,7 +33,7 @@ export const relatedGuideSlugs = {
   'home-office-ergonomics-us-uk': ['desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-power-travel-tech-us-uk': ['portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
-  'smart-home-security-cameras-us-uk': ['wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
+  'smart-home-security-cameras-us-uk': ['video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
