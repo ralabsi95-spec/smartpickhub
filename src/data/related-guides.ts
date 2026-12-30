@@ -4,6 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'best-wet-dry-floor-cleaners-us': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk'],
   'home-office-ergonomics-us-uk': ['webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-power-travel-tech-us-uk': ['usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
   'smart-home-security-cameras-us-uk': ['wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
