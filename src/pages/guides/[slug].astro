@@ -41,12 +41,14 @@ export function getStaticPaths() {
 
 type GuideWithDecisionSections = typeof data.guides[number] & {
   updatedAt?: string;
+  a4Comparison?: Record<string, string>;
   showDecisionSections?: boolean;
   decisionSections?: Array<{ heading: string; body: string; points?: string[] }>;
 };
 
 const { guide } = Astro.props;
 const contentGuide = guide as GuideWithDecisionSections;
+const a4Comparison = contentGuide.a4Comparison;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
@@ -165,14 +167,14 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">Key decision point</th></tr></thead>
+          <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">{a4Comparison ? 'A4 copying, feeder and extra paper input' : 'Key decision point'}</th></tr></thead>
           <tbody>
             {products.map((product) => (
               <tr>
                 <th scope="row"><a href={`#product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{product.name}</a></th>
                 {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
                 <td>{product.bestFor}</td>
-                <td>{product.pros?.[0] ?? product.verdict}</td>
+                <td>{a4Comparison?.[product.uk_identifier ?? ''] ?? product.pros?.[0] ?? product.verdict}</td>
               </tr>
             ))}
           </tbody>
