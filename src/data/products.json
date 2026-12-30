@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 225,
+    "productCount": 233,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -6861,6 +6861,284 @@
         {
           "question": "Should I buy a scale with hold or a pull-out display?",
           "answer": "For a finished package or bowl, hold lets you retain the result while moving the load. For a continuous pour, a pull-out screen keeps the live total visible. Release hold before weighing another ingredient."
+        }
+      ]
+    },
+    {
+      "slug": "indoor-air-quality-monitors-us-uk",
+      "title": "Indoor Air Quality Monitors: CO2, Particles or Radon?",
+      "category": "Home Monitoring",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four UK and US room monitors for ventilation, PM2.5, VOCs and radon. Check which readings and alerts work without a hub.",
+      "seoTitle": "Indoor Air Quality Monitors: CO2, Particles or Radon?",
+      "seoDescription": "Compare four UK and US room monitors for ventilation, PM2.5, VOCs and radon. Check which readings and alerts work without a hub.",
+      "introduction": "For a home office that gets stuffy during calls, start with Aranet4 HOME. Choose SwitchBot if you want CO2 alerts in an existing SwitchBot setup. For cooking particles, add a PM2.5 sensor with IKEA ALPSTUGA or Airthings View Plus. Of these four, only View Plus lists radon.",
+      "buyingChecklist": [
+        "Write down the question you want to answer. A humidity gauge can track moisture. A purifier filters air. A monitor reports only the conditions its sensors can detect.",
+        "For ventilation, look for direct carbon dioxide measurement such as non-dispersive infrared (NDIR). A reading labelled eCO2 or CO2 equivalent can be calculated from other gas signals. A ppm display alone does not tell you which method is used.",
+        "Decide who needs the reading. A screen works for someone in the room. An audible alert may interrupt sleep. A phone notification away from home can require a hub, internet access and an account.",
+        "Keep dedicated smoke and carbon monoxide (CO) alarms in place. A carbon dioxide (CO2) monitor cannot replace them or certify that a room is safe."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Where should a CO2 monitor go?",
+          "body": "For a desk or occupied meeting space, the UK Health and Safety Executive suggests head height, away from doors, windows and air inlets. Keep it more than 50 cm from people so that a single breath does not dominate the reading.",
+          "points": [
+            "In a home office, compare the start and end of a typical call. Record occupancy and when you opened a window. Repeat on another day before drawing conclusions.",
+            "For a bedroom, compare the overnight pattern with the room in its usual state. Keep the sensor away from the pillow. Check whether you can mute the buzzer or dim the display.",
+            "Move a portable monitor between rooms for a first survey. To compare two occupied rooms at the same time, use a sensor in each. A hub can relay readings but cannot measure another room by itself.",
+            "Follow the specific calibration procedure. Aranet calls for stable fresh air for manual CO2 calibration. Moving the unit beside an open window for a moment is a poor substitute."
+          ],
+          "reference": {
+            "label": "HSE guidance on CO2 monitor placement and limitations",
+            "url": "https://www.hse.gov.uk/ventilation/using-co2-monitors.htm"
+          }
+        },
+        {
+          "heading": "What will a particle or VOC reading tell you?",
+          "body": "PM2.5 describes fine airborne particles. To investigate cooking, compare a normal kitchen baseline with readings during and after cooking from the same position, away from direct steam. A particle reading alone cannot identify the source.",
+          "points": [
+            "During wildfire smoke events, an indoor PM2.5 trend can supplement official local advice. An indoor monitor cannot tell you the outdoor conditions or issue an evacuation warning.",
+            "A volatile organic compound (VOC) signal may respond to cleaning products and other everyday sources. A combined reading cannot identify a particular chemical or its toxicity.",
+            "For radon, compare longer records and follow the radon testing guidance for your country. A brief reading taken while moving a monitor between rooms cannot answer a long-term exposure question."
+          ],
+          "reference": {
+            "label": "US EPA guidance on what indoor monitors can and cannot detect",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality"
+          }
+        },
+        {
+          "heading": "Which data stays available locally?",
+          "body": "For a live number without a cloud subscription, the battery-powered Aranet4 HOME can work on its own. SwitchBot adds stored history and app export. Check the difference between a local screen, an export to your phone and a continuous feed to a home server.",
+          "points": [
+            "For Home Assistant, the AirGradient ONE manufacturer documents local integration with current firmware. Compare it with View Plus if local data matters more than radon. ONE lists CO2, fine particles, TVOCs and NOx, while View Plus adds a radon sensor.",
+            "If you are comparing ONE with Qingping Air Monitor 2, Qingping lists noise level and PM10 as well as PM2.5. Confirm the regional app and integration path before relying on either for automation.",
+            "Check the exact hardware revision, power supply and regional hub compatibility. A Matter logo alone does not supply a Thread border router."
+          ],
+          "reference": {
+            "label": "AirGradient ONE sensor list and local integration",
+            "url": "https://www.airgradient.com/indoor/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Aranet4 HOME",
+          "uk_identifier": "Aranet4 HOME CO2 monitor TDSPC0H3",
+          "us_identifier": "Aranet4 HOME CO2 monitor TDSPC0H3",
+          "bestFor": "Portable ventilation checks without a permanent network connection.",
+          "pros": [
+            "Direct NDIR CO2 sensing and a battery-powered e-ink screen",
+            "Optional Bluetooth app and configurable buzzer"
+          ],
+          "cons": [
+            "No PM2.5 or radon measurement.",
+            "Bluetooth access alone does not give you an off-site alert."
+          ],
+          "verdict": "Choose this over View Plus for a room-to-room survey with a readable CO2 display. Leave it in each occupied space long enough to see a pattern.",
+          "source": "https://help.aranet.com/aranet4/aranet4-home/faq",
+          "sourceNote": "Aranet documents the sensor, manual calibration, buzzer and optional app for HOME.",
+          "availabilityNote": "Match the HOME version and model code. PRO base-station features are outside this comparison."
+        },
+        {
+          "name": "SwitchBot Meter Pro CO2 Monitor",
+          "uk_identifier": "SwitchBot Meter Pro CO2 Monitor",
+          "us_identifier": "SwitchBot Meter Pro CO2 Monitor",
+          "bestFor": "A bedroom or office where local alerts and exportable history matter.",
+          "pros": [
+            "NDIR CO2, humidity and temperature with screen and audible alerts",
+            "Battery or USB-C operation and local recording"
+          ],
+          "cons": [
+            "Remote app alerts require a compatible SwitchBot Hub.",
+            "Check the sampling options on the installed firmware before relying on a specific interval."
+          ],
+          "verdict": "Use the display for an immediate check and export the history for comparisons across days. Choose the CO2 version explicitly, as the Meter Pro name also appears on other devices.",
+          "source": "https://uk.switch-bot.com/products/switchbot-meter-pro-co2-monitor",
+          "sourceNote": "SwitchBot UK and US describe 38 days of local storage. Power mode and settings affect update frequency.",
+          "availabilityNote": "Verify the CO2 suffix and whether the hub is included in the regional bundle."
+        },
+        {
+          "name": "IKEA ALPSTUGA",
+          "uk_identifier": "IKEA ALPSTUGA 506.041.87 air quality sensor",
+          "us_identifier": "IKEA ALPSTUGA 706.093.96 air quality sensor",
+          "bestFor": "A powered room display for CO2 and cooking particles.",
+          "pros": [
+            "Displays CO2, PM2.5, temperature and humidity",
+            "Matter over Thread for compatible smart homes"
+          ],
+          "cons": [
+            "Phone control needs a Thread border router.",
+            "Allow for a USB-C cable and local power adapter."
+          ],
+          "verdict": "Choose this over Aranet4 if the monitor will stay near an outlet and you want particle readings too. For a portable CO2 check, the Aranet avoids the power cable.",
+          "source": "https://www.ikea.com/gb/en/p/alpstuga-air-quality-sensor-smart-50604187/",
+          "sourceNote": "IKEA lists article 506.041.87 in the UK and 706.093.96 in the US.",
+          "availabilityNote": "Check the regional article number and power accessories. Marketplace results may include unrelated sensors."
+        },
+        {
+          "name": "Airthings View Plus",
+          "uk_identifier": "Airthings View Plus radon air quality monitor UK",
+          "us_identifier": "Airthings View Plus radon air quality monitor US",
+          "bestFor": "Tracking radon alongside CO2, particles and VOC trends in a fixed room.",
+          "pros": [
+            "Includes radon, PM2.5, NDIR CO2 and VOC sensors",
+            "Six AA batteries or USB-C with 2.4 GHz Wi-Fi"
+          ],
+          "cons": [
+            "The hub function requires USB power and Wi-Fi.",
+            "Additional rooms need their own compatible sensors."
+          ],
+          "verdict": "Choose View Plus over ALPSTUGA when radon or VOC history is the reason to buy. Plan a stable location and check which companion sensors your regional model supports.",
+          "source": "https://www.airthings.com/view-plus",
+          "sourceNote": "Airthings lists seven sensors and separate power requirements for hub use on its UK and US pages.",
+          "availabilityNote": "Match View Plus rather than View Radon or View Pollution. Check the local SmartLink version before adding devices."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I compare readings from two different monitors?",
+          "answer": "Start side by side away from direct breath or steam. Compare the same pollutant, units and averaging period. A live display and an hourly average can differ during a short event. Follow each maker’s calibration guidance before adjusting either device."
+        },
+        {
+          "question": "Will a CO2 monitor show whether my air purifier is working?",
+          "answer": "A particle filter can reduce airborne particles while CO2 rises in an occupied room. Use PM2.5 trends for particle changes and a direct CO2 reading for ventilation patterns. Neither measurement covers every pollutant."
+        }
+      ]
+    },
+    {
+      "slug": "home-weather-stations-us-uk",
+      "title": "Home Weather Stations: Four Ecowitt Kits for UK and US Homes",
+      "category": "Home Monitoring",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Choose a garden weather station by wind and rain sensor placement, console or gateway access, and the right 868 or 915 MHz radio version.",
+      "seoTitle": "Home Weather Stations: Four Ecowitt Kits for UK and US Homes",
+      "seoDescription": "Choose a garden weather station by wind and rain sensor placement, console or gateway access, and the right 868 or 915 MHz radio version.",
+      "introduction": "Choose the WS2910 for a colour screen and a single outdoor array. Pick the GW1201 if you prefer an app to a console. The Wittboy GW2001 swaps spinning cups for ultrasonic wind sensing. For a garden where the best wind site would make the rain gauge hard to reach, choose the split HP2553H.",
+      "buyingChecklist": [
+        "Select the correct sensor radio before comparing accessories. Look for the UK 868 MHz or US 915 MHz version. A Wi-Fi connection to the router cannot translate between incompatible outdoor sensor frequencies.",
+        "Sketch the distance and walls between the outdoor sensor and receiver. Check for a reliable signal at the intended locations before permanent installation.",
+        "Decide where you want to read the weather. A console gives the household a glanceable display. A gateway sends data onward and needs a phone, browser or connected system for viewing.",
+        "Check power separately for each component. A solar panel on the outdoor array does not power the indoor display or gateway. Confirm backup cells and the correct regional adapter."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Can one mounting point measure both wind and rain?",
+          "body": "Look outside before choosing an array. A sheltered fence corner may tell you how calm the patio feels, but it will miss wind reaching the rest of the garden. A gauge below roof runoff can record more water than fell on the vegetable beds.",
+          "points": [
+            "For rain, choose a level, accessible location away from overhanging branches, splashing surfaces and runoff. Allow room to inspect the collector for debris.",
+            "For wind, look for open exposure away from walls and trees. If that position makes the collector difficult to maintain, split the sensors. The HP2553H lets the WS80 wind unit and WH40H rain gauge occupy different sites.",
+            "For a garden log, record the location and any changes to nearby shelter. Differences from an airport station can reflect local exposure. They do not establish which sensor is more accurate."
+          ],
+          "reference": {
+            "label": "US National Weather Service guidance on observing sites",
+            "url": "https://www.weather.gov/abq/coop_siting"
+          }
+        },
+        {
+          "heading": "Console, weather website or local automation?",
+          "body": "The outdoor transmitter talks to its receiver by radio. The receiver can then send data to a weather service or compatible local software. Choose these two connections separately.",
+          "points": [
+            "For a family display, start with the WS2910. For Weather Underground, confirm the upload service on your receiver and set up the station credentials. Review what location information will be shared before enabling a public feed.",
+            "For Home Assistant, its Ecowitt integration lists the GW1200 and GW2000 gateways. Check whether a custom upload destination is already in use. A local feed still needs a recorder if you want an archive.",
+            "For watering decisions, compare rainfall with a compatible soil moisture sensor at the beds. A station can record a shower without telling you how much water reached the roots. The GW1201 supports optional WH51 sensors."
+          ],
+          "reference": {
+            "label": "Home Assistant Ecowitt gateway compatibility",
+            "url": "https://www.home-assistant.io/integrations/ecowitt/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Ecowitt WS2910",
+          "uk_identifier": "Ecowitt WS2910 WS69 868 MHz UK",
+          "us_identifier": "Ecowitt WS2910 WS69 915 MHz US",
+          "bestFor": "A colour console for the kitchen and one outdoor mounting point.",
+          "pros": [
+            "6.8-inch screen with indoor and outdoor readings",
+            "Solar-assisted WS69 array with wind cups, vane and rain gauge"
+          ],
+          "cons": [
+            "Rain and wind share a site.",
+            "The console needs its own power supply."
+          ],
+          "verdict": "A straightforward choice for watching wind and rain without reaching for a phone. Check for WS69 in the package before ordering.",
+          "source": "https://shop.ecowitt.com/products/ws2910",
+          "sourceNote": "Ecowitt lists the WS69, colour display, Wi-Fi and Weather Underground support.",
+          "availabilityNote": "Match the receiver, outdoor sensor codes and regional radio frequency. A console or gateway sold alone is an incomplete kit."
+        },
+        {
+          "name": "Ecowitt GW1201",
+          "uk_identifier": "Ecowitt GW1201 GW1200 WS69 868 MHz UK",
+          "us_identifier": "Ecowitt GW1201 GW1200 WS69 915 MHz US",
+          "bestFor": "Gardeners building a sensor network without a dedicated screen.",
+          "pros": [
+            "GW1200 Wi-Fi gateway with the WS69 array",
+            "Ecowitt app and optional soil sensor support"
+          ],
+          "cons": [
+            "No dedicated indoor display in this bundle.",
+            "The similar GW1101 uses a different gateway."
+          ],
+          "verdict": "Choose this over the WS2910 when the data belongs on a phone or home dashboard. Confirm gateway model and available sensor channels before adding beds.",
+          "source": "https://shop.ecowitt.com/products/gw1101-gw1201",
+          "sourceNote": "Ecowitt groups GW1101 and GW1201 on one page. Select GW1201 for the GW1200 receiver.",
+          "availabilityNote": "Match the receiver, outdoor sensor codes and regional radio frequency. A console or gateway sold alone is an incomplete kit."
+        },
+        {
+          "name": "Ecowitt Wittboy GW2001",
+          "uk_identifier": "Ecowitt Wittboy GW2001 GW2000 WS90 868 MHz UK",
+          "us_identifier": "Ecowitt Wittboy GW2001 GW2000 WS90 915 MHz US",
+          "bestFor": "An outdoor array without spinning wind cups or a tipping rain bucket.",
+          "pros": [
+            "WS90 ultrasonic wind and piezoelectric rain measurement",
+            "GW2000 gateway with wired or wireless networking"
+          ],
+          "cons": [
+            "The combined array still requires one shared site.",
+            "Rain is inferred from impacts rather than collected in a cup."
+          ],
+          "verdict": "Choose this for the wind sensor and network options. If rainfall totals drive your buying decision, compare the separate collector in the HP2553H before committing.",
+          "source": "https://shop.ecowitt.com/products/wittboy-gw2001",
+          "sourceNote": "Ecowitt documents the WS90 and GW2000 pairing and suggests a separate gauge for more demanding rain measurements.",
+          "availabilityNote": "Match the receiver, outdoor sensor codes and regional radio frequency. A console or gateway sold alone is an incomplete kit."
+        },
+        {
+          "name": "Ecowitt HP2553H",
+          "uk_identifier": "Ecowitt HP2553H WS80 WH40H 868 MHz UK",
+          "us_identifier": "Ecowitt HP2553H WS80 WH40H 915 MHz US",
+          "bestFor": "A garden where wind exposure and accessible rain collection need different sites.",
+          "pros": [
+            "Separate ultrasonic WS80 and self-emptying WH40H rain collector",
+            "Colour TFT console with Wi-Fi uploads"
+          ],
+          "cons": [
+            "Two outdoor locations need mounting and maintenance.",
+            "Check the H suffix and included gauge against the seller’s parts list."
+          ],
+          "verdict": "Choose this when the wind unit can sit in an open location and the rain gauge needs to stay within easy reach. For a single suitable post, the WS2910 is simpler.",
+          "source": "https://shop.ecowitt.com/products/hp2553h",
+          "sourceNote": "Ecowitt specifies the split sensors, console and Weather Underground upload support.",
+          "availabilityNote": "Match the receiver, outdoor sensor codes and regional radio frequency. A console or gateway sold alone is an incomplete kit."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I reuse an existing outdoor sensor with a new console?",
+          "answer": "Check the code on the transmitter, the receiver’s supported sensor list and both frequency labels. Then check the priority rules for sensors reporting the same measurement. A receiver may accept two sources yet show only one of them for wind."
+        },
+        {
+          "question": "Does an ultrasonic station need maintenance?",
+          "answer": "Yes. Even without spinning cups, keep the sensing area clear and follow the model’s inspection instructions. Check backup power before winter. An outdoor solar panel does not guarantee enough power for optional heating."
         }
       ]
     }
