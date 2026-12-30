@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 233,
+    "productCount": 241,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -7139,6 +7139,280 @@
         {
           "question": "Does an ultrasonic station need maintenance?",
           "answer": "Yes. Even without spinning cups, keep the sensing area clear and follow the model’s inspection instructions. Check backup power before winter. An outdoor solar panel does not guarantee enough power for optional heating."
+        }
+      ]
+    },
+    {
+      "slug": "water-leak-sensors-uk-buying-guide",
+      "title": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
+      "category": "Water Leak Sensors",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
+      "seoTitle": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
+      "seoDescription": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
+      "introduction": "Open the cupboard beneath the sink and look for the first place water would collect. A small alarm there can be more useful than a long cable laid outside a raised cabinet lip. For a leak behind fitted appliances, decide whether you need to reach one hidden spot or sense water along a whole run.",
+      "buyingChecklist": [
+        "Mark each separate low point. A plinth or raised door sill can keep water away from the next room.",
+        "Check whether someone could hear a sounder with the cupboard and kitchen doors shut.",
+        "For phone alerts, test reception at floor level with doors closed and check the exact UK hub version.",
+        "Leave enough space to retrieve the detector for testing and battery changes."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "One puddle or a line of possible leaks?",
+          "body": "Under a kitchen sink, put the contacts on the dry cabinet base below the joints, clear of stored bottles. Along a washing machine and dishwasher, two separate trays may need two detectors even when the appliances touch.",
+          "points": [
+            "For a single tight gap, check the SwitchBot Sensor Cable Edition. A remote tip and a cable sensitive along its length cover different shapes.",
+            "For a longer run, the UK Resideo L1 includes 1.5 m of sensing cable. Its accessory is WLD3CABLE-E, also 1.5 m. Measure the bends and the distance back to an accessible alarm.",
+            "Resideo describes up to 152 m with extensions. Separate room sensors make it easier to tell which appliance to inspect."
+          ],
+          "reference": {
+            "label": "Resideo UK L Series options",
+            "url": "https://www.resideo.com/gb/en/-/media/EMEA%20Site%20Cluster/Mastersite/Images/Leak-Detection/Resideo_L%20Series%20Brochure_UK1.pdf/?rv=de12715848134214ae3c9e2f8767723c#page=3"
+          }
+        },
+        {
+          "heading": "Will a warning reach someone outside the kitchen?",
+          "body": "For a flat where someone is usually in, start with a local alarm. For a holiday home, decide who can get inside after an alert. A phone message alone cannot limit the water released.",
+          "points": [
+            "SwitchBot connects directly to Wi-Fi. Tapo sends its smart alerts through a compatible hub. Check the UK pack and matching hub before ordering, as T300 specifications list both 868 and 922 MHz versions.",
+            "Give each detector a room name. Follow the test instructions and check the intended phone with Wi-Fi switched off on the phone, leaving the home network running.",
+            "If the sounder works but the phone stays silent, check app permissions, notification settings and whether the hub or detector shows online."
+          ]
+        },
+        {
+          "heading": "Cold cupboards and nuisance alarms",
+          "body": "Near a hot water cylinder or boiler cupboard, use an accessible dry floor outside hot surfaces and normal discharge paths. A freeze alert describes conditions at the detector and cannot tell you the temperature inside a distant pipe.",
+          "points": [
+            "Check operating limits before buying for a cold basement or unheated utility room. Keep alarms away from routine splashes.",
+            "Condensation can bridge exposed contacts. Investigate moisture before drying and repositioning the unit according to its manual.",
+            "IP67 on a detector does not extend to its hub. Keep powered equipment dry and accessible."
+          ]
+        }
+      ],
+      "products": [
+        {
+          "name": "Zircon Leak Alert",
+          "bestFor": "An audible warning beneath one sink",
+          "pros": [
+            "Two contact strips trigger the sounder",
+            "Low battery warning"
+          ],
+          "cons": [
+            "No phone alerts on the original version",
+            "Both strips need to get wet"
+          ],
+          "verdict": "Pick the original if you can hear it from the next room. Check for the separate WiFi version if the seller mixes editions.",
+          "source": "https://gb.zircon.com/tools/leak-alert/",
+          "sourceNote": "Zircon GB explains how the strips complete the circuit and why condensation can trigger an alarm.",
+          "uk_identifier": "Zircon Leak Alert",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "SwitchBot Water Leak Detector Sensor Cable Edition",
+          "bestFor": "Reaching a narrow gap without buying a hub",
+          "pros": [
+            "Direct Wi-Fi and app alerts",
+            "Two replaceable AAA batteries and IP67 housing"
+          ],
+          "cons": [
+            "Cable edition required for the remote sensor",
+            "Remote alerts depend on connectivity"
+          ],
+          "verdict": "Choose this edition when the body needs to stay within easy reach. Confirm the sensing end sits where water will collect.",
+          "source": "https://uk.switch-bot.com/products/switchbot-water-leak-detector",
+          "sourceNote": "SwitchBot UK distinguishes the Standard and Sensor Cable editions and describes the local sounder and app.",
+          "uk_identifier": "SwitchBot Water Leak Detector Sensor Cable Edition",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "TP-Link Tapo T300",
+          "bestFor": "Adding a detector to a UK Tapo system",
+          "pros": [
+            "Top and bottom probes for drips and pooling",
+            "IP67 housing and two AAA batteries"
+          ],
+          "cons": [
+            "Tapo hub required for smart features",
+            "Imported radio variants may not match your hub"
+          ],
+          "verdict": "Choose this for a second audible warning at the hub, especially when the detector sits behind a closed door.",
+          "source": "https://www.tp-link.com/uk/smart-home/smart-sensor/tapo-t300/",
+          "sourceNote": "TP-Link UK specifies probe positions, app alerts and a separately sold hub.",
+          "uk_identifier": "TP-Link Tapo T300",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Resideo L1 RWLD3006-01",
+          "bestFor": "A utility room with several possible leak points",
+          "pros": [
+            "Extendable sensing cable",
+            "Wi-Fi leak and freeze warnings with two AA batteries"
+          ],
+          "cons": [
+            "Extensions are separate",
+            "One alarm can leave a long run to inspect"
+          ],
+          "verdict": "Use the L1 for a continuous path along a row of appliances. Choose separate units if identifying the room matters more.",
+          "source": "https://www.resideo.com/gb/en/-/media/EMEA%20Site%20Cluster/Mastersite/Images/Leak-Detection/Resideo_L%20Series%20Brochure_UK1.pdf/?rv=de12715848134214ae3c9e2f8767723c#page=3",
+          "sourceNote": "The UK L Series brochure identifies the single pack and regional cable code.",
+          "uk_identifier": "Resideo L1 RWLD3006-01",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a leak alarm close my stopcock?",
+          "answer": "These detectors cannot turn a stopcock themselves. Resideo offers a separate L5 shutoff valve. Ask a qualified installer to confirm pairing, pipework and manual access before choosing a system."
+        },
+        {
+          "question": "Is a room sensor enough for the whole house?",
+          "answer": "It only responds where water reaches its sensing surface. A main-supply flow monitor looks for changes in water use and may miss water from outside the supply, such as rain entering a basement."
+        },
+        {
+          "question": "How should I plan battery changes?",
+          "answer": "Check the battery type on the exact pack and record the fitting date. Include the sounder and any phone alerts in routine tests. Replace batteries on the manufacturer’s schedule or at a low-battery warning."
+        }
+      ]
+    },
+    {
+      "slug": "water-leak-sensors-us",
+      "title": "US Water Leak Detectors for Basements and Laundry Rooms",
+      "category": "Water Leak Sensors",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
+      "seoTitle": "US Water Leak Detectors for Basements and Laundry Rooms",
+      "seoDescription": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
+      "introduction": "For a water heater in a basement, first trace where a small leak would go. A floor drain might divert it before it reaches a wall sensor. A single low spot favors a contact alarm, a wide perimeter favors a sensing rope, and divided rooms favor individually named detectors.",
+      "buyingChecklist": [
+        "Count isolated pans, floor slopes and rooms before buying a multipack.",
+        "Measure the path along the floor, including the distance to a dry mounting point.",
+        "Check what comes in the US box, including the hub, batteries and sensing cables.",
+        "Decide who can respond when the internet or household power is out."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Water heater, sump or refrigerator line?",
+          "body": "Near a water heater, cover the likely path out of the pan without obstructing the drain. Near a sump, a dry floor detector can warn of escaped water but cannot report the pump’s condition or the level inside the pit.",
+          "points": [
+            "For a refrigerator or ice maker supply line, cover the accessible low point where water would emerge. Avoid pinching cable under wheels.",
+            "For a washer and utility sink on opposite sides of a sill, label two sensors separately. A dishwasher or bathroom vanity can also trap water inside its own base.",
+            "Keep the sounder accessible. Avoid moving heavy appliances or reaching into wet areas around electrical equipment."
+          ]
+        },
+        {
+          "heading": "One extended rope or four separate alerts?",
+          "body": "The US Resideo L1 senses along its included 5 ft cable. A run around a water softener and a nearby heater may need extra WLD3CABLE sections. With one long run, expect to inspect the full path after an alert.",
+          "points": [
+            "Resideo describes expansion up to 500 ft. For a 100 ft route, include turns and vertical drops and confirm the allowed cable combination before ordering.",
+            "For separate rooms, the YoLink starter kit has four cable sensors and one hub. Keep each sensor body dry and give each cable a location you can describe to a neighbor.",
+            "For one unstaffed space, check a phone alert from outside the home. Verify notification permissions, hub connectivity and battery status if the message never arrives."
+          ],
+          "reference": {
+            "label": "Resideo US detector and accessory guide",
+            "url": "https://www.resideo.com/us/en/pro/-/media/Resideo/Pro%20Images/water%20landing%20page/Documents/63-9381_Potable_Water_BRO-US_02-23-21_HiRes.pdf/#page=14"
+          }
+        },
+        {
+          "heading": "What happens after a basement alarm?",
+          "body": "A local sounder helps only within earshot. For a vacation home, arrange access with a trusted person and agree on who will contact a plumber. A battery in the detector does not keep the router, hub or cloud connection available.",
+          "points": [
+            "Test from upstairs with the basement door closed. Use the manufacturer’s test procedure and check the phone separately.",
+            "For freeze warnings, check the operating range at the detector, especially near a garage water heater. A cold-air alert cannot confirm that a pipe has frozen.",
+            "Resideo documents pairing L1 with a separate L5 valve for automatic shutoff. Have a qualified plumber assess the main line and confirm the exact combination."
+          ]
+        }
+      ],
+      "products": [
+        {
+          "name": "Zircon Leak Alert",
+          "bestFor": "Local coverage without internet",
+          "pros": [
+            "Self-contained sounder",
+            "Low battery beep"
+          ],
+          "cons": [
+            "Requires a 9V alkaline battery",
+            "Original model has no remote notification"
+          ],
+          "verdict": "Choose the original for a rental or laundry room where someone will hear it. Keep contacts clear of routine mop water.",
+          "source": "https://www.zircon.com/products/leak-alert",
+          "sourceNote": "Zircon US lists a battery-operated alarm. The WiFi edition is a different product.",
+          "us_identifier": "Zircon Leak Alert",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "YoLink Water Leak Sensor 2 Starter Kit YS1603 YS7904G",
+          "bestFor": "Four separate basement or laundry zones",
+          "pros": [
+            "Four cable detectors and a hub in this kit",
+            "Each sensing line can cover a separate area"
+          ],
+          "cons": [
+            "App status depends on the hub",
+            "Detector bodies must stay dry"
+          ],
+          "verdict": "Choose this kit when a single cable would leave you guessing which room needs attention. Confirm the US bundle includes YS1603.",
+          "source": "https://shop.yosmart.com/products/yolink-water-leak-sensor-2-starter-kit",
+          "sourceNote": "YoLink identifies four YS7904G units and the YS1603 hub. Individual sensor packs differ.",
+          "us_identifier": "YoLink Water Leak Sensor 2 Starter Kit YS1603 YS7904G",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "TP-Link Tapo T300",
+          "bestFor": "A point alarm for a US Tapo household",
+          "pros": [
+            "Local sounder and hub alarm",
+            "Two 1.5 V AAA cells and IP67 sensor housing"
+          ],
+          "cons": [
+            "Requires a compatible Tapo hub for app alerts",
+            "No perimeter sensing rope"
+          ],
+          "verdict": "Choose the US 922 MHz version for a matching US hub. A European 868 MHz unit can look identical.",
+          "source": "https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t300/",
+          "sourceNote": "TP-Link lists the sensor and hub alarm functions. Check the regional radio specification on the pack.",
+          "us_identifier": "TP-Link Tapo T300",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Resideo L1 CHW3610W8001/U",
+          "bestFor": "A long sensing path with freeze warnings",
+          "pros": [
+            "Direct home Wi-Fi without an extra hub",
+            "Battery-powered detector with a 5 ft sensing cable"
+          ],
+          "cons": [
+            "Longer paths require accessories",
+            "Automatic shutoff needs separate equipment"
+          ],
+          "verdict": "Choose the single pack for one continuous path. For three distinct locations compare the YCHW3000W3003/U triple pack.",
+          "source": "https://www.resideo.com/us/en/pro/-/media/Resideo/Pro%20Images/water%20landing%20page/Documents/63-9381_Potable_Water_BRO-US_02-23-21_HiRes.pdf/#page=14",
+          "sourceNote": "Resideo US lists both pack codes, the cable accessory and L5 pairing.",
+          "us_identifier": "Resideo L1 CHW3610W8001/U",
+          "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Should I buy a flow monitor instead of a floor sensor?",
+          "answer": "A main-line monitor looks at supply flow. A floor alarm can detect water from a backed-up sump even when no tap is running. Conversely, a hidden supply leak may never reach the floor contacts."
+        },
+        {
+          "question": "Will a leak detector work during an internet outage?",
+          "answer": "The original Zircon needs only its battery and water contact to sound. For connected models, verify local operation separately. Do not rely on a phone alert during an outage."
+        },
+        {
+          "question": "Can humidity set off a water alarm?",
+          "answer": "Water condensing on exposed contacts can complete the circuit even without a plumbing leak. Check for a real leak first, then follow the drying instructions and review the placement."
         }
       ]
     }
