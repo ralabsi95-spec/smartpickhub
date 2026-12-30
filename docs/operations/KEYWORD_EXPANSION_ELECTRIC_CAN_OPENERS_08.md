@@ -1,0 +1,12 @@
+# New-source expansion 08 — electric can / tin openers · 30 December 2026
+Native authoring on the staged luggage-ready branch. Full exact normalized union across two primary inventories, cross-branch reserve and eight existing source ledgers = 13,797 previously distinct keys. The added ledger contains 19 disjoint candidates, 15 accepted buying decisions and four held; proposed raw 13,816 and 306 independently reviewed accepted after all predecessors release. No measured search demand, stock, price or ASIN is asserted. UK and US guides each add four distinct regional product records. Candidate 71 guides/289 records; prior 69 guide objects unchanged. Existing cover generator, templates, CTA, regional links and tracking remain intact.
+## Model evidence
+- K: Kenwood GB CAP80.000WH countertop/magnet/accessory functions: https://www.kenwoodworld.com/en-gb/p/kenwood-can-openers-small-products-can-opener-cap80.000wh/CAP80.000WH.html . Retailer slug CAP70 differed from its current title, so no inferred compatibility or capacity claims from that page.
+- S: Salter EK6806, 50 W, dimensions and cord storage: https://salter.com/products/3-in-1-can-opener-50w.html
+- C: Culinare C240105, two AA cells, dimensions and side cutter: https://www.robertdyas.co.uk/culinare-advanced-one-touch-can-opener-grey
+- P: Cooks Professional K184, four AA, dimensions, magnet, item code: https://cooksprofessional.co.uk/products/cooks-professional-automatic-can-opener-in-red-and-black
+- H: Hamilton Beach 76609 tall side cutter: https://hamiltonbeach.com/smooth-touch-electric-can-opener-76609
+- U: Cuisinart CCO-50BKN detachable lever, steel/aluminium lid caveat: https://www.cuisinart.com/deluxe-can-opener/CCO-50BKN.html
+- R: Proctor Silex 76502 cordless rechargeable, charge indicator and lid lifter: https://www.proctorsilex.com/smooth-edge-cordless-can-opener-black-76502
+- W: Proctor Silex 75224PS washable twist-off lever, cord storage and automatic stop: https://www.proctorsilex.com/power-opener-can-opener-75224ps
+Excluded Zyliss Easican because the UK retailer showed discontinued. No unsafe guarantee of harmless edges, medical effects, universal rim fit or voltage interchange. The Amazon destinations remain expressly labelled model searches rather than listing verification; local regional tags and cover generation are tested by the existing pipeline. Native catalogue validator and image audit passed. Full CI and exact preview/production deployment and IndexNow required before counting as published.
