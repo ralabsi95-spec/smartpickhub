@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 402,
+    "productCount": 414,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13394,6 +13394,440 @@
         {
           "question": "Should I choose 75% or TKL?",
           "answer": "75% can save space but compresses navigation keys. TKL preserves more dedicated conventional navigation positions without a numpad."
+        }
+      ]
+    },
+    {
+      "slug": "gaming-monitors-us-uk",
+      "title": "Gaming Monitors US & UK: 1080p, 1440p, 4K, OLED and Console",
+      "category": "Monitors & Home Office Displays",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six documented gaming displays by native resolution, panel, port-specific refresh rate and console support, rather than marketing response times.",
+      "seoTitle": "Gaming Monitors US & UK: 1440p, 4K, OLED and 120Hz Console",
+      "seoDescription": "Compare six gaming monitors, 1080p through 4K, IPS and OLED, HDMI and DisplayPort refresh limits, VRR and console compatibility.",
+      "introduction": "A gaming monitor is a different purchase from an office USB-C display or a portable screen. Start with the resolution and frame rate your PC or console can actually deliver. Match that to the exact input timing table, not the highest refresh figure on the box. This guide compares manufacturer specifications for six models; no independent input-lag, overshoot, HDR brightness or panel longevity tests have been performed.",
+      "buyingChecklist": [
+        "Choose the native resolution: 1080p for a smaller display or lower GPU load, 1440p for more detail, 4K when GPU and games can drive it.",
+        "Check exact HDMI and DisplayPort supported resolution, refresh, colour format, DSC and VRR combinations.",
+        "For consoles, verify the specific HDMI timing and game support for 120 Hz; PC DisplayPort maximum does not establish console support.",
+        "Decide between LCD/IPS and OLED based on use, text rendering, contrast, static image exposure and care requirements.",
+        "Measure the desk and stand depth; check VESA pattern, screen dimensions and viewing distance.",
+        "Compare local warranty, model suffix and seller. Avoid deciding based only on a quoted GtG or MPRT response time."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Refresh rate depends on the port and signal",
+          "body": "The Dell AW2725DM specifies 180 Hz at 2560×1440 over DisplayPort and 144 Hz over HDMI at the documented timing. ASUS VG259QM lists up to 280 Hz via DisplayPort in overclock mode versus up to 240 Hz on HDMI. A 240 Hz display cannot force a game to render 240 frames per second.",
+          "points": [
+            "Check your actual GPU output and the monitor’s timing table.",
+            "Review the resolution, bit depth, chroma and compression combinations rather than only connector version.",
+            "A GtG claim concerns pixel transitions; it is not measured whole-system input latency."
+          ],
+          "reference": {
+            "label": "Dell AW2725DM technical specifications",
+            "url": "https://www.dell.com/en-us/shop/alienware-27-gaming-monitor-aw2725dm/apd/210-bpky/"
+          }
+        },
+        {
+          "heading": "Console 120Hz and HDMI limits",
+          "body": "Sony documents PS5 support for 4K 120 Hz output on suitable HDMI equipment; Xbox Series X/S support up to 120 Hz for supported games and displays. GIGABYTE M32U specifies 4K 120 Hz console input at 4:2:0, whereas MSI MPG 321URX lists HDMI bandwidth of 48 Gbps and 4K 240 Hz PC capability.",
+          "points": [
+            "Verify 120 Hz at the desired resolution on the exact HDMI port and console.",
+            "VRR, HDR and 120 Hz may have different supported combinations.",
+            "A 240 Hz desktop monitor does not make a console output 240 Hz."
+          ],
+          "reference": {
+            "label": "PlayStation console resolution guidance",
+            "url": "https://www.playstation.com/en-us/support/hardware/ps5-4k-resolution-guide/"
+          }
+        },
+        {
+          "heading": "IPS LCD, OLED and HDR",
+          "body": "IPS LCDs use a backlight; OLED panels use self-emitting pixels and can offer different contrast characteristics. OLED requires care concerning static images and panel maintenance. VESA DisplayHDR True Black 400 on the LG and MSI is a declared certification, not evidence of independently measured sustained scene brightness.",
+          "points": [
+            "Check the exact panel and manufacturer’s warranty terms in your market.",
+            "If using long static desktop layouts as well as gaming, consider OLED care and text rendering trade-offs.",
+            "Response times and HDR ratings are not directly comparable without controlled test conditions."
+          ],
+          "reference": {
+            "label": "MSI exact QD-OLED specifications",
+            "url": "https://us.msi.com/Monitor/MPG-321URX-QD-OLED/Specification"
+          }
+        },
+        {
+          "heading": "Ultrawide or 16:9?",
+          "body": "The LG 34GN850-B uses 3440×1440, 21:9. Its documented DisplayPort timings are 144 Hz at 10-bit RGB or 160 Hz overclock at 8-bit RGB or 10-bit YUV422. Ultrawide support depends on game and platform; a console may show bars or scale content.",
+          "points": [
+            "Verify the games and GPU support the aspect ratio.",
+            "Choose a 16:9 screen when conventional console formats matter most.",
+            "Measure screen width, stand depth and desired placement."
+          ],
+          "reference": {
+            "label": "LG 34GN850-B technical details",
+            "url": "https://www.lg.com/us/monitors/lg-34gn850-b-gaming-monitor"
+          }
+        },
+        {
+          "heading": "USB-C and mixed-use setups",
+          "body": "MSI specifies USB-C DisplayPort Alt Mode up to 4K 240 Hz and up to 90 W PD. The M32U offers USB-C input but the supported mode and power delivery must be checked for its exact variant. A USB-C port on a laptop does not always support video.",
+          "points": [
+            "Confirm the source supports DisplayPort Alt Mode and the required bandwidth.",
+            "Use a suitable rated cable and check the laptop power requirements.",
+            "If office text work or docking is the main goal, compare the separate 4K office monitor guide."
+          ],
+          "reference": {
+            "label": "MSI USB-C specifications",
+            "url": "https://us.msi.com/Monitor/MPG-321URX-QD-OLED/Specification"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ASUS TUF Gaming VG259QM 24.5 inch 1080p",
+          "bestFor": "US compact high-refresh IPS candidate",
+          "us_identifier": "ASUS TUF Gaming VG259QM 24.5 inch 1080p US",
+          "marketOnly": "us",
+          "pros": [
+            "1920×1080 Fast IPS; up to 280Hz overclocked DP",
+            "HDMI timing up to 240Hz"
+          ],
+          "cons": [
+            "Overclocking support depends on source and settings",
+            "Lower native resolution than QHD or UHD"
+          ],
+          "verdict": "Consider for a smaller screen and a compatible PC that prioritizes high refresh.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm/techspec/",
+          "sourceNote": "ASUS US/global specifications; exact 280 Hz is overclocked DP. UK-specific local model not established.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "Dell Alienware AW2725DM 27 inch QHD",
+          "bestFor": "1440p IPS with port-specific refresh",
+          "us_identifier": "Dell Alienware AW2725DM 27 inch QHD US",
+          "uk_identifier": "Dell Alienware AW2725DM 27 inch QHD UK",
+          "pros": [
+            "2560×1440 Fast IPS",
+            "180Hz DP, documented HDMI up to 144Hz"
+          ],
+          "cons": [
+            "HDMI is lower than DP maximum",
+            "Not a 4K native display; regional availability may change"
+          ],
+          "verdict": "Consider for a balanced QHD PC setup; verify HDMI if using a console.",
+          "source": "https://www.dell.com/en-us/shop/alienware-27-gaming-monitor-aw2725dm/apd/210-bpky/",
+          "sourceNote": "US/UK exact model sources list distinct ports and timing. Official direct availability was not established. UK source: https://www.dell.com/en-gb/shop/alienware-27-gaming-monitor-aw2725dm/apd/210-bqwq/",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "LG UltraGear 27GS95QE-B QHD OLED",
+          "bestFor": "27-inch OLED QHD high refresh",
+          "us_identifier": "LG UltraGear 27GS95QE-B QHD OLED US",
+          "uk_identifier": "LG UltraGear 27GS95QE-B QHD OLED UK",
+          "pros": [
+            "2560×1440 OLED, 240Hz stated maximum",
+            "DisplayHDR True Black 400; HDMI 2.1 and DP 1.4"
+          ],
+          "cons": [
+            "OLED static-image care and local warranty matter",
+            "QHD native resolution, not a 4K panel"
+          ],
+          "verdict": "Consider for OLED gaming with a compatible source and appropriate care routine.",
+          "source": "https://www.lg.com/us/monitors/lg-27gs95qe-b-gaming-monitor",
+          "sourceNote": "LG exact model specifications and conditions for 240Hz. UK source: https://www.lg.com/uk/monitors/gaming/27gs95qe-b/",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "GIGABYTE M32U 31.5 inch UHD IPS",
+          "bestFor": "4K IPS PC and compatible console input",
+          "us_identifier": "GIGABYTE M32U 31.5 inch UHD IPS US",
+          "uk_identifier": "GIGABYTE M32U 31.5 inch UHD IPS UK",
+          "pros": [
+            "3840×2160 IPS 144Hz stated max",
+            "Specified 4K120 console timing at 4:2:0"
+          ],
+          "cons": [
+            "At 4K144 HDMI full RGB requires DSC in documented mode",
+            "Large screen and stand need desk space"
+          ],
+          "verdict": "Consider if the PC/console signals and documented format combinations meet your needs.",
+          "source": "https://www.gigabyte.com/us/Monitor/M32U/sp",
+          "sourceNote": "Exact non-Arm Edition M32U HDMI timing specifies DSC/4:2:0 and console support. UK source: https://www.gigabyte.com/uk/Monitor/M32U/sp",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "MSI MPG 321URX QD-OLED 31.5 inch UHD",
+          "bestFor": "High-refresh 4K OLED and flexible input",
+          "us_identifier": "MSI MPG 321URX QD-OLED 31.5 inch UHD US",
+          "uk_identifier": "MSI MPG 321URX QD-OLED 31.5 inch UHD UK",
+          "pros": [
+            "3840×2160 QD-OLED up to 240Hz; HDMI 2.1",
+            "USB-C DP Alt Mode and up to 90W PD documented"
+          ],
+          "cons": [
+            "High resolution and refresh need capable GPU/cables",
+            "OLED care and market-specific warranty; not guaranteed burn-in-free"
+          ],
+          "verdict": "A feature-rich 4K gaming candidate for compatible high-bandwidth sources.",
+          "source": "https://us.msi.com/Monitor/MPG-321URX-QD-OLED/Specification",
+          "sourceNote": "Exact SKU specifications; output, power delivery and OLED care are model-specific. UK source: https://uk.msi.com/Monitor/MPG-321URX-QD-OLED/Specification",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "LG UltraGear 34GN850-B 34 inch ultrawide",
+          "bestFor": "21:9 PC gaming and wider desktop",
+          "us_identifier": "LG UltraGear 34GN850-B 34 inch ultrawide US",
+          "uk_identifier": "LG UltraGear 34GN850-B 34 inch ultrawide UK",
+          "pros": [
+            "3440×1440 curved Nano IPS",
+            "144Hz at documented 10-bit RGB; 160Hz overclock with trade-offs"
+          ],
+          "cons": [
+            "Ultrawide support varies by game and console",
+            "Overclock mode can require lower bit depth or chroma change"
+          ],
+          "verdict": "Consider if your games and GPU support 21:9 and the full physical width fits.",
+          "source": "https://www.lg.com/us/monitors/lg-34gn850-b-gaming-monitor",
+          "sourceNote": "US and UK exact DP timing table specifies 144Hz 10-bit RGB or 160Hz overclock. UK source: https://www.lg.com/uk/monitors/gaming/34gn850-b/",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is HDMI 2.1 enough to guarantee 4K 120Hz?",
+          "answer": "No. Consult the specific monitor port timing table, console settings, supported game and cable. Some HDMI inputs have lower maximums."
+        },
+        {
+          "question": "Should I buy 240Hz for console gaming?",
+          "answer": "Current console output support in the cited guidance is up to 120Hz for compatible games and screens; use a higher-refresh display for a compatible PC if desired."
+        },
+        {
+          "question": "Is OLED always better?",
+          "answer": "No. OLED contrast and pixel behaviour may suit gaming, but compare static content, text rendering, panel care and local warranty."
+        },
+        {
+          "question": "What does 1ms GtG mean?",
+          "answer": "It is a manufacturer pixel-transition measurement under specific settings, not the delay from controller input to displayed action."
+        }
+      ]
+    },
+    {
+      "slug": "game-controllers-us-uk",
+      "title": "Game Controllers US & UK: PC, Xbox, PS5 and Switch 2",
+      "category": "Gaming Peripherals",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six controller models by actual platform support, connection, power, stick sensor and buttons. Distinguish Switch 2 and Windows variants.",
+      "seoTitle": "Game Controllers US & UK: PC, Xbox, PS5, Switch 2 and Hall Effect",
+      "seoDescription": "Compare six controllers for PC and console gaming. Check Bluetooth vs dongle, wired connection, Hall effect or TMR sensors, charging and platform features.",
+      "introduction": "Console software compatibility is the first purchase decision for a game controller. A familiar button layout or a Bluetooth radio does not make a controller compatible with every console. This guide compares manufacturer-documented exact variants, including separate 8BitDo Wireless and Bluetooth models with different platform support. No stick-wear, latency, grip comfort or reliability tests are claimed.",
+      "buyingChecklist": [
+        "Choose your exact console generation or PC/mobile platform, then check supported connection modes and games.",
+        "For Windows, verify game input and software support; controller recognition does not guarantee all advanced features.",
+        "Distinguish removable AA cells, built-in rechargeable batteries and wired-only devices.",
+        "Compare documented sensor design and dead-zone options without assuming drift-free operation.",
+        "Check button layout, trigger travel, audio jack and remapping for the platform you use.",
+        "Check firmware requirements, current game/competition rules and exact included receiver or cable."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "First-party console support",
+          "body": "Microsoft documents Xbox Wireless and Bluetooth plus supported PC/mobile devices for the Xbox Wireless Controller. DualSense connects to PS5 and supported PC/Mac/mobile devices, but adaptive triggers and haptics depend on software. Nintendo Switch 2 Pro Controller is designed for Switch 2, not a generic controller for every Nintendo console.",
+          "points": [
+            "Do not infer Xbox/PS5 support from a USB plug or Bluetooth alone.",
+            "Check the exact console model, controller generation and firmware.",
+            "Confirm features such as audio, motion controls, wake and haptics in the game."
+          ],
+          "reference": {
+            "label": "Microsoft Xbox Wireless Controller",
+            "url": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller"
+          }
+        },
+        {
+          "heading": "Wired, Bluetooth and dedicated dongles",
+          "body": "GameSir G7 HE is a licensed wired Xbox/PC controller. 8BitDo Ultimate 2 Wireless lists Windows-focused 2.4GHz and wired modes, with Bluetooth on supported mobile devices. Ultimate 2 Bluetooth is a different Switch/Windows variant; Switch 2 support requires the documented firmware update.",
+          "points": [
+            "Match the included receiver and supported connection to each host.",
+            "Do not substitute Ultimate 2 Bluetooth for Ultimate 2 Wireless without checking exact support.",
+            "A wired-only controller needs sufficient cable length and suitable host port."
+          ],
+          "reference": {
+            "label": "8BitDo Ultimate 2 Bluetooth model",
+            "url": "https://www.8bitdo.com/ultimate-2-bluetooth-controller/"
+          }
+        },
+        {
+          "heading": "Hall effect, TMR and stick wear",
+          "body": "GameSir G7 HE documents Hall effect sticks and triggers. 8BitDo Ultimate 2 models document TMR sticks. Both describe magnetic sensing rather than a conventional resistive contact measurement, but springs, calibration, firmware and mechanical parts can still change performance.",
+          "points": [
+            "No controller here is claimed immune to stick drift or wear.",
+            "Check supported calibration/dead-zone settings and local repair or warranty options.",
+            "Polling rate is not measured whole-system latency."
+          ],
+          "reference": {
+            "label": "GameSir exact G7 HE manual",
+            "url": "https://gamesir.com/support/manuals/gamesir-g7-he-xbox-controller"
+          }
+        },
+        {
+          "heading": "AA cells, rechargeable pack or no battery",
+          "body": "The Xbox Wireless Controller uses AA cells, with Microsoft stating up to 40 hours under its conditions. DualSense and Switch 2 Pro Controller are rechargeable; 8BitDo Ultimate 2 models include docks. GameSir G7 HE is wired.",
+          "points": [
+            "Budget for the appropriate cells, charger or rechargeable accessory if needed.",
+            "Use manufacturer-specified charging equipment and verify replacement options.",
+            "Battery estimates vary by wireless mode, vibration, use and environmental conditions."
+          ],
+          "reference": {
+            "label": "Nintendo Switch 2 Pro Controller FAQ",
+            "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Nintendo-Switch-2-Pro-Controller-FAQ-2892701.html"
+          }
+        },
+        {
+          "heading": "Features, remapping and game rules",
+          "body": "Rear buttons, adjustable triggers and software profiles can be useful but vary by exact controller and platform. Nintendo lists assignable GL/GR buttons and a C button on Switch 2 Pro. 8BitDo software offers profiles, and Sony notes adaptive triggers depend on game support.",
+          "points": [
+            "Verify local game or competition rules before using macros, turbo or remapping.",
+            "Check whether extra buttons duplicate existing inputs or are recognized separately.",
+            "Select the model for supported features, not a generic promise of competitive advantage."
+          ],
+          "reference": {
+            "label": "Sony supported DualSense devices",
+            "url": "https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Xbox Wireless Controller Series X|S",
+          "bestFor": "Xbox consoles and compatible PC/mobile games",
+          "us_identifier": "Xbox Wireless Controller Series X|S US",
+          "uk_identifier": "Xbox Wireless Controller Series X|S UK",
+          "pros": [
+            "Xbox Wireless and Bluetooth; supported USB-C connection",
+            "Replaceable AA cells, up to 40h manufacturer claim"
+          ],
+          "cons": [
+            "Rechargeable pack/cable may be separate",
+            "No universal PS5, Switch, or all-game feature support"
+          ],
+          "verdict": "Straightforward choice for documented Xbox pairing and supported Windows/mobile play.",
+          "source": "https://www.xbox.com/en-US/accessories/controllers/xbox-wireless-controller",
+          "sourceNote": "Official current Xbox Series controller regional model; check battery and cable kit. UK source: https://www.xbox.com/en-GB/accessories/controllers/xbox-wireless-controller",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "Sony DualSense Wireless Controller PS5",
+          "bestFor": "PS5 and supported PC/Mac/mobile games",
+          "us_identifier": "Sony DualSense Wireless Controller PS5 US",
+          "uk_identifier": "Sony DualSense Wireless Controller PS5 UK",
+          "pros": [
+            "Haptic feedback, adaptive triggers and integrated microphone",
+            "USB-C or supported Bluetooth modes"
+          ],
+          "cons": [
+            "Advanced features depend on game and connection",
+            "Not a documented Xbox/Switch controller"
+          ],
+          "verdict": "Choose for PS5 and compatible PC titles where feature support is confirmed.",
+          "source": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+          "sourceNote": "Sony support for exact DualSense controller and compatible devices. UK source: https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "Nintendo Switch 2 Pro Controller",
+          "bestFor": "Native Switch 2 console controls",
+          "us_identifier": "Nintendo Switch 2 Pro Controller US",
+          "uk_identifier": "Nintendo Switch 2 Pro Controller UK",
+          "pros": [
+            "C button, GL/GR remapping and headset jack",
+            "Rechargeable battery and designed for Switch 2"
+          ],
+          "cons": [
+            "Original Switch compatibility not established",
+            "GameChat and feature support depend on current requirements"
+          ],
+          "verdict": "Choose for Switch 2 when native controls and supported features are important.",
+          "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68224",
+          "sourceNote": "Nintendo exact Switch 2 Pro FAQ, not original Switch Pro Controller. UK source: https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Nintendo-Switch-2-Pro-Controller-FAQ-2892701.html",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "8BitDo Ultimate 2 Wireless Controller",
+          "bestFor": "Windows PC and supported mobile modes",
+          "us_identifier": "8BitDo Ultimate 2 Wireless Controller US",
+          "uk_identifier": "8BitDo Ultimate 2 Wireless Controller UK",
+          "pros": [
+            "TMR sticks, included dock and Windows 2.4GHz/wired modes",
+            "Remappable controls and documented mode-specific polling"
+          ],
+          "cons": [
+            "Not the Switch-oriented Bluetooth model",
+            "Supported feature and radio modes depend on host and firmware"
+          ],
+          "verdict": "Consider for a compatible Windows setup requiring dock and configurable controls.",
+          "source": "https://www.8bitdo.com/ultimate-2-wireless-controller/",
+          "sourceNote": "Official model and manual https://manual.8bitdo.com/Manuals/ultimate-2-wireless-controller/file/Ultimate-2-Wireless-Controller-EN.pdf; Windows 2.4GHz/USB and supported mobile Bluetooth. Global product docs; confirm regional retailer.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "8BitDo Ultimate 2 Bluetooth Controller",
+          "bestFor": "Switch and Windows with correct firmware",
+          "us_identifier": "8BitDo Ultimate 2 Bluetooth Controller US",
+          "uk_identifier": "8BitDo Ultimate 2 Bluetooth Controller UK",
+          "pros": [
+            "TMR sticks and included dock",
+            "Switch 2 compatibility documented after firmware update"
+          ],
+          "cons": [
+            "Different supported modes from Ultimate 2 Wireless",
+            "Not native Xbox/PS5 support; check firmware and game features"
+          ],
+          "verdict": "Consider if Nintendo compatibility and configurable controls are required.",
+          "source": "https://www.8bitdo.com/ultimate-2-bluetooth-controller/",
+          "sourceNote": "Official exact Bluetooth model; Switch 2 firmware requirement; global documentation, validate local retailer.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "GameSir G7 HE Wired Xbox Controller",
+          "bestFor": "Licensed wired Xbox and supported PC",
+          "us_identifier": "GameSir G7 HE Wired Xbox Controller US",
+          "uk_identifier": "GameSir G7 HE Wired Xbox Controller UK",
+          "pros": [
+            "Hall effect sticks and triggers",
+            "3m detachable USB-C cable; no battery charging"
+          ],
+          "cons": [
+            "Wired only; cable length and movement limits",
+            "No measured durability or drift-free guarantee"
+          ],
+          "verdict": "Consider if cable reach is sufficient and you prefer magnetic sensing with documented Xbox support.",
+          "source": "https://gamesir.com/products/gamesir-g7-he-xbox-controller/buy",
+          "sourceNote": "Official product and manual https://gamesir.com/support/manuals/gamesir-g7-he-xbox-controller list Xbox One/Series and Windows; regional availability not independently verified.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a PC Bluetooth gamepad work on every console?",
+          "answer": "No. Consoles have platform-specific support. Match the exact controller model and connection, not merely its Bluetooth capability."
+        },
+        {
+          "question": "Are Hall effect or TMR sticks drift-proof?",
+          "answer": "No. Magnetic sensing avoids some contact wear mechanisms, but mechanical wear, calibration or firmware can still affect centering."
+        },
+        {
+          "question": "Which 8BitDo Ultimate 2 model works with Switch 2?",
+          "answer": "The Ultimate 2 Bluetooth model documents Switch 2 support with the specified firmware update. Do not confuse it with Ultimate 2 Wireless."
+        },
+        {
+          "question": "Can a DualSense use all haptic features on PC?",
+          "answer": "Only when the game and supported connection provide those features. Check the title and Sony’s current support guidance."
         }
       ]
     }
