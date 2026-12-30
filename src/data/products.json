@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 682,
+    "productCount": 687,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -23517,6 +23517,179 @@
         {
           "question": "Can I plug a laser printer into the surge-only outlet?",
           "answer": "APC advises against connecting laser printers to battery or surge-only UPS outlets. Follow the printer and electrical manufacturer instructions."
+        }
+      ]
+    },
+    {
+      "slug": "ups-battery-backup-us",
+      "title": "Best UPS Battery Backups US: Home Office, Gaming PC and Internet",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five exact US 120 V UPS models by standby or line-interactive design, separate VA and W, NEMA sockets, waveform, and load-dependent runtime.",
+      "seoTitle": "Best UPS Battery Backup US | VA, Watts & Runtime",
+      "seoDescription": "Compare APC and CyberPower USA 120V UPS models for desktop, networking and gaming. Learn VA/watts, standby vs line-interactive, sockets and runtime.",
+      "introduction": "For a US workstation, internet equipment or home office, battery backup is mainly time for a compatible device to finish work or shut down when utility power fails. Size based on actual equipment requirements and decide which devices need power backup rather than just surge protection. This guide compares exact US 120 V models rather than transplanting UK specifications; published runtime figures are not our measurements.",
+      "buyingChecklist": [
+        "Confirm US 120 V equipment and the exact NEMA receptacle/plug; never adapt a UK 230 V UPS to US use.",
+        "Add compatible equipment loads and check both real watts and apparent VA, with margin for peaks.",
+        "Compare runtime at your actual expected load and battery condition.",
+        "Verify equipment manufacturer waveform/transfer requirements and supported USB shutdown.",
+        "Distinguish battery and surge-only sockets; avoid high-draw appliances, medical or life-safety functions.",
+        "Follow the manufacturer’s placement, maintenance, approved battery, disposal and recall guidance."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Compare real watts, not VA alone",
+          "body": "BE600M1 is rated 600 VA/330 W; EC850LCD is 850 VA/510 W; CP1000PFCLCD is 1000 VA/600 W; the two nominal 1500 VA models differ at 1000 W for CyberPower versus 900 W for APC. Use exact model ratings, not the power supply branding or the VA number alone.",
+          "points": [
+            "Confirm actual combined requirements and leave operating headroom for peak demand.",
+            "A router/modem or fibre terminal and a desktop plus monitor have different typical load patterns.",
+            "Use the exact runtime chart for the target watt load. Manufacturer full- and half-load figures do not predict your system exactly."
+          ],
+          "reference": {
+            "label": "APC US UPS sizing guide",
+            "url": "https://www.se.com/us/en/work/support/product-support/ups-buying-guide-for-selecting-a-battery-backup-system/"
+          }
+        },
+        {
+          "heading": "Standby versus line-interactive, waveform and outlet groups",
+          "body": "EC850LCD is standby with simulated sine wave; CyberPower CP1000PFCLCD and CP1500PFCLCD are line-interactive sine wave models with AVR. Consult the connected equipment manufacturer for waveform/transfer requirements rather than assuming a brand or higher wattage ensures compatibility.",
+          "points": [
+            "EC850LCD lists six battery/surge and six surge-only outlets; APC BR1500MS2 lists six and four, respectively. Read labels carefully.",
+            "CyberPower CP1500PFCLCD declares ten minutes at half-load and 2.5 at full load; this is not a head-to-head field test.",
+            "A UPS for a cable modem, router or ONT cannot guarantee internet if the provider’s equipment loses power."
+          ],
+          "reference": {
+            "label": "CyberPower exact standby model specification",
+            "url": "https://www.cyberpowersystems.com/product/ups/ecologic/ec850lcd/"
+          }
+        },
+        {
+          "heading": "Consider safe shutdown, battery support and faults",
+          "body": "A compatible UPS can signal a PC or NAS to shut down, but exact hardware and software support matter. A UPS is not a medical, heater or other high-draw appliance supply. It stores electrical energy even after disconnection; follow manufacturer-approved service and never open or modify circuitry.",
+          "points": [
+            "For NAS, check the exact supported UPS list and software, not only a USB port.",
+            "APC says a laser printer should not connect to battery or surge-only UPS outlets.",
+            "Check current exact serial/model notices at https://www.cpsc.gov/Recalls; for damage, battery faults or overheating, stop unsafe use and contact authorized support."
+          ],
+          "reference": {
+            "label": "APC US laser printer connection guidance",
+            "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "APC Back-UPS BE600M1",
+          "bestFor": "600 VA / 330 W compact lower-load US option",
+          "us_identifier": "APC BE600M1 600VA 330W UPS US",
+          "pros": [
+            "120 V, 600 VA / 330 W rated",
+            "Seven NEMA outlets; five battery-supported and two surge-only",
+            "USB charging and replaceable battery described"
+          ],
+          "cons": [
+            "Smaller capacity and no promise of specific runtime",
+            "USB charging not proof of device shutdown interface"
+          ],
+          "verdict": "Compare for a compatible modest networking or desk load that remains below both ratings.",
+          "source": "https://www.se.com/us/en/product/BE600M1/apc-backups-600va-120v-1-usb-charging-port-7-nema-outlets-2-surge/",
+          "sourceNote": "Official Schneider US model and datasheet: 330 W, 120 V, seven outlets.",
+          "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "CyberPower EC850LCD",
+          "bestFor": "850 VA / 510 W standby and compact footprint",
+          "us_identifier": "CyberPower EC850LCD 850VA 510W UPS US",
+          "pros": [
+            "120 V, 850 VA / 510 W, simulated sine output",
+            "Twelve NEMA 5-15R; six battery-supported and six surge-only",
+            "Manufacturer rates 7.9 minutes at half load"
+          ],
+          "cons": [
+            "Battery not user-replaceable per exact specification",
+            "Simulated sine output may not meet all equipment manufacturer requirements"
+          ],
+          "verdict": "Compare if standby simulated waveform meets device requirements and a compact design matters.",
+          "source": "https://www.cyberpowersystems.com/product/ups/ecologic/ec850lcd/",
+          "sourceNote": "Exact US manufacturer specification, runtime under test conditions not a guarantee.",
+          "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "CyberPower CP1000PFCLCD",
+          "bestFor": "1000 VA / 600 W pure-sine line-interactive",
+          "us_identifier": "CyberPower CP1000PFCLCD 1000VA 600W UPS US",
+          "pros": [
+            "120 V, 1000 VA / 600 W, sine wave and AVR",
+            "Ten NEMA 5-15R, USB/relay communication described",
+            "Manufacturer lists two minutes at full load, illustrating load dependence"
+          ],
+          "cons": [
+            "Not every outlet is battery-supported; check manual",
+            "No assurance of NAS support or long runtime close to maximum load"
+          ],
+          "verdict": "Compare when a compatible PC needs sine-wave output and expected draw is below both ratings.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1000pfclcd/",
+          "sourceNote": "Official exact US model, 1000VA/600W; USB requires supported software/OS.",
+          "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "CyberPower CP1500PFCLCD",
+          "bestFor": "1500 VA / 1000 W sine-wave tower",
+          "us_identifier": "CyberPower CP1500PFCLCD 1500VA 1000W UPS US",
+          "pros": [
+            "120 V, 1500 VA / 1000 W, line-interactive sine wave",
+            "Twelve NEMA 5-15R outlets",
+            "Manufacturer lists ten minutes half load and 2.5 minutes full load"
+          ],
+          "cons": [
+            "Half-load means a different watt load from smaller models",
+            "Heavier form factor and limited runtime at high draw; check airflow and fitting"
+          ],
+          "verdict": "Compare for higher compatible workstation load where sine-wave output is specified.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1500pfclcd/",
+          "sourceNote": "Exact US model, not UK CP1500EPFCLCD-UK 900W; manufacturer product-specific runtime values.",
+          "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "APC Back-UPS Pro BR1500MS2",
+          "bestFor": "1500 VA / 900 W line-interactive with 6+4 outlet split",
+          "us_identifier": "APC BR1500MS2 1500VA 900W UPS US",
+          "pros": [
+            "120 V, 1500 VA / 900 W, line interactive and AVR",
+            "Ten NEMA 5-15R, six battery-backed and four surge-only",
+            "User-replaceable battery; exact guide specifies APCRBC163"
+          ],
+          "cons": [
+            "900 W rather than 1000 W at same nominal VA",
+            "USB A/C charging is distinct from management; verify actual output requirements"
+          ],
+          "verdict": "Compare where labeled outlet split and known replacement part matter.",
+          "source": "https://www.se.com/us/en/product/BR1500MS2/apc-backups-pro-1500va-900w-tower-120v-10x-nema-515r-outlets-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Official Schneider US exact BR1500MS2 model and product data sheet https://iportal.se.com/Contents/docs/BR1500MS2_DATASHEET.PDF; no availability claim.",
+          "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many watts can a 1500 VA UPS support?",
+          "answer": "It depends on the exact model: the two in this guide list 900 W and 1000 W. Keep headroom below both W and VA limits."
+        },
+        {
+          "question": "Is a standby UPS enough for my PC?",
+          "answer": "Check its actual waveform and transfer requirements with the PC manufacturer. A simulated-sine standby UPS may not suit every power supply."
+        },
+        {
+          "question": "Will internet service stay on?",
+          "answer": "Only if compatible local gear and the provider network remain powered and operational. Actual local UPS time depends on load and battery condition."
+        },
+        {
+          "question": "Can a UPS safely run a laser printer?",
+          "answer": "APC advises against both battery and surge-only UPS connections for laser printers. Follow manufacturer instructions."
         }
       ]
     }
