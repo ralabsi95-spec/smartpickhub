@@ -31,3 +31,20 @@ Manufacturer pages are the specification sources. UK retail pages corroborate mo
 - Chromium against locally served preview output at 390 and 1280 px verified both routes, all 15 FAQ answers, covers, related routes, no page overflow and exactly two correctly labelled UK search links per product with matching query and tag. No US buttons. Axe WCAG A/AA tags through 2.2 reported zero violations on these samples. This is not full conformance certification.
 - Shared template metadata still says “US and UK marketplace links” on UK-only pages. Coordinate a common label fix before publication. The template declares decisionSections without displaying them, so these drafts use visible FAQs. Check this issue for adjacent batches.
 - All six untagged Amazon UK searches returned HTTP 503 from Cloud. Before approval open the six search links above in a public browser, verify relevant UK results and regional identity, and record any substitutions. Confirm hosted preview and PR checks, then reconcile catalogue counts and appended guides against current main before sequential merge. Keep unverified guides as drafts. No affiliate setting edits or paid services.
+
+## Release candidate 8fcdce92032aa2bb8d6c3d3a72fdb7d884c5f943 · 30 December 2026
+
+This supersedes the draft hold above. Both guides have publication flags and a planned date of 30 December. The performance tracker records pending verification. Align dates if release slips. No deployment or indexing outcome is claimed.
+
+All six exact UK codes were reconfirmed against the manufacturer and retailer pages linked above. The established catalogue policy permits exact model searches. The 503 responses only limit observation of search results. No retry, ASIN, stock, price, seller or direct listing claim. UK identifiers are brand and model search phrases with appliance type.
+
+| Route | Source rows | Mapped to rendered FAQs | Model comparison | Selection advice only | Held |
+|---|---:|---:|---:|---:|---:|
+| Microwaves | 40 | 40 | 12 | 28 | 0 |
+| Steam irons | 30 | 29 | 13 | 16 | 1 |
+
+The 25 model comparison rows identify a concrete shortlist choice or comparison in the introduction or cards alongside the FAQ. The other 44 receive criteria only, without a matching recommendation. For example, a 45 cm niche has fitting advice, no built-in pick. All 69 FAQ mappings were checked against rendered HTML. UK-SI-030 remains outside the copy. These are source rows, not semantic uniqueness credits. Zero published coverage or new 20,000-target credits claimed.
+
+Merge shared template PR #79 first. Tested separately with its 904e23b template and this catalogue, without editing shared files here. Preview build, distribution and smoke passed for 39 approved guides and 48 HTML pages. Chromium at 390 and 1280 px confirmed UK-only labels, search URLs and both button placements per product, covers, related links, FAQ answers and page reflow. Axe returned zero violations in these samples through WCAG 2.2 AA tags.
+
+Production-mode npm run build and npm run smoke passed on this branch with PUBLIC_SITE_URL=https://smartpickhub.net. Original covers regenerated locally. Catalogue 39 guides, 152 products, 134 US and 152 UK destinations. Distribution 39 approved items. Smoke 48 HTML pages including both new routes. Manager to reconcile concurrent catalogue additions and count, verify latest CI and hosted preview, merge sequentially, then check live pages, deployment marker and guarded IndexNow workflow.
