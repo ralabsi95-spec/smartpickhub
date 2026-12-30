@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 350,
+    "productCount": 359,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -11483,6 +11483,367 @@
         {
           "question": "Should I ask my insurer or landlord before installing?",
           "answer": "Check your actual policy, lease and building requirements. Preserve safe emergency exit and use an appropriately qualified locksmith where needed."
+        }
+      ]
+    },
+    {
+      "slug": "wifi-range-extenders-us-uk",
+      "title": "Wi-Fi Range Extenders US & UK: Wi-Fi 6, Wi-Fi 7 and Ethernet Backhaul",
+      "category": "Home Networking",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Four documented indoor range extenders, comparing coverage extension, radio generation, wired access point mode and router compatibility.",
+      "seoTitle": "Wi-Fi Range Extenders US & UK: Wi-Fi 6, Wi-Fi 7 and AP Mode",
+      "seoDescription": "Compare AX1500, AX1800, AX3000 and tri-band Wi-Fi 7 extenders by router fit, placement, wired ports and roaming.",
+      "introduction": "A Wi-Fi extender can help one hard-to-reach room without replacing the main router. It must have a usable upstream connection to relay network traffic. The device is not a faster internet subscription; a wireless repeater, wired access point, coordinated mesh and powerline kit solve different problems. This comparison uses published model specifications, not our own performance or coverage measurements.",
+      "buyingChecklist": [
+        "Identify one problem area and whether a stable router signal is available in a suitable intermediate indoor location.",
+        "Compare the existing router and device capabilities, including bands, channel widths, wireless security and mesh compatibility.",
+        "If Ethernet already reaches the room, choose a model with documented wired access point mode.",
+        "Compare the exact Ethernet port rate and your wired device needs; a fast radio label does not raise the Ethernet or internet link limit.",
+        "Match the regional model, plug, indoor rating and firmware; do not use indoor extenders outdoors.",
+        "Consider a whole-home mesh or wired access point when several rooms have weak coverage."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Extender, access point or whole-home mesh?",
+          "body": "A repeater relays a wireless signal; AP mode instead uses an Ethernet link back to the router. If a cable already reaches a problem room, a compatible AP can avoid the wireless relay hop. If several rooms have weak signal, a coordinated mesh setup or several properly planned APs may suit better.",
+          "points": [
+            "Check that the device’s AP mode is specifically supported, not inferred from the presence of an Ethernet jack.",
+            "If using an extender wirelessly, choose an indoor location with a usable upstream signal, following the model’s signal guidance.",
+            "Do not expect a repeater to fix a slow internet line or create reliable connectivity where there is no usable backhaul."
+          ],
+          "reference": {
+            "label": "TP-Link RE715X product and placement guidance",
+            "url": "https://www.tp-link.com/us/document/109362/"
+          }
+        },
+        {
+          "heading": "Wi-Fi 6 versus Wi-Fi 7",
+          "body": "AX1500, AX1800 and AX3000 labels describe combined radio capabilities, not actual download speed. RE655BE adds 6 GHz and Wi-Fi 7 functions on compatible equipment; regional rules and hardware version can change accessible spectrum and rates.",
+          "points": [
+            "Check router support, regional channel availability and client capabilities before paying for newer radios.",
+            "A 160 MHz capable extender needs matching equipment and permitted channels to benefit; walls and interference remain important.",
+            "A Wi-Fi 7 extender will not turn an older router or device into a Wi-Fi 7 one."
+          ],
+          "reference": {
+            "label": "TP-Link RE655BE US and UK regional specifications",
+            "url": "https://www.tp-link.com/us/home-networking/range-extender/re655be/"
+          }
+        },
+        {
+          "heading": "Gigabit Ethernet and 2.5GbE",
+          "body": "RE505X and RE715X document Gigabit Ethernet, while the RE655BE advertises a 2.5GbE port. In wireless extender use, a wired device still relies on the extender’s upstream wireless link. In documented AP mode the backhaul instead uses Ethernet.",
+          "points": [
+            "A 2.5GbE port matters only when the upstream hardware and cable can take advantage of it.",
+            "Measure the end-to-end result at the intended location rather than assuming the advertised radio aggregate rate.",
+            "Compare local port placement and whether you need more wired devices than the extender provides."
+          ],
+          "reference": {
+            "label": "TP-Link RE505X model specifications",
+            "url": "https://www.tp-link.com/us/home-networking/range-extender/re505x/"
+          }
+        },
+        {
+          "heading": "Same network name is not automatic seamless roaming",
+          "body": "Some extenders advertise EasyMesh or OneMesh, while Netgear EAX15 advertises one-network roaming features. Exact model firmware, router support and client roaming behaviour determine what works together.",
+          "points": [
+            "Check the manufacturer compatibility list for the exact router and extender firmware.",
+            "A shared network name alone does not guarantee seamless transitions or central management across brands.",
+            "Keep supported firmware current, use a strong password and current supported Wi-Fi security settings, and avoid unsupported cross-region firmware."
+          ],
+          "reference": {
+            "label": "Netgear EAX15 product specifications",
+            "url": "https://www.netgear.com/home/wifi/range-extenders/eax15/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "TP-Link RE505X AX1500",
+          "bestFor": "Single room and modest Wi-Fi 6 requirement",
+          "us_identifier": "TP-Link RE505X AX1500 WiFi 6 range extender",
+          "uk_identifier": "TP-Link RE505X AX1500 WiFi 6 range extender",
+          "pros": [
+            "Dual-band Wi-Fi 6 and Gigabit Ethernet",
+            "Documented wired access point mode"
+          ],
+          "cons": [
+            "No 6 GHz radio",
+            "Mesh features depend on router and hardware/firmware version"
+          ],
+          "verdict": "Compare for one problem room or a wired AP without requiring higher-tier radios.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re505x/",
+          "sourceNote": "US model and UK https://www.tp-link.com/uk/home-networking/range-extender/re505x/ both document AX1500, Gigabit port and AP mode.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link RE715X AX3000",
+          "bestFor": "Higher dual-band Wi-Fi 6 radio capacity",
+          "us_identifier": "TP-Link RE715X AX3000 WiFi 6 range extender",
+          "uk_identifier": "TP-Link RE715X AX3000 WiFi 6 range extender",
+          "pros": [
+            "Dual-band AX3000 advertised aggregate radio rating",
+            "Gigabit Ethernet and AP mode"
+          ],
+          "cons": [
+            "No guarantee of throughput at the target room",
+            "160 MHz modes depend on local conditions and compatible equipment"
+          ],
+          "verdict": "Consider for a higher-tier Wi-Fi 6 extender when the router and placement can support it.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re715x/",
+          "sourceNote": "US and UK https://www.tp-link.com/uk/home-networking/range-extender/re715x/ documented AX3000 and AP mode.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link RE655BE Wi-Fi 7",
+          "bestFor": "Tri-band Wi-Fi 7 and multi-gigabit wired backhaul",
+          "us_identifier": "TP-Link RE655BE tri band WiFi 7 range extender",
+          "uk_identifier": "TP-Link RE655BE tri band WiFi 7 range extender",
+          "pros": [
+            "Wi-Fi 7 with 6 GHz capability and 2.5GbE port",
+            "Supports AP mode and documented EasyMesh features"
+          ],
+          "cons": [
+            "Regional version changes advertised rates and spectrum",
+            "Actual gain depends on router, client, placement and compatible wired path"
+          ],
+          "verdict": "Choose only if local hardware and upstream link justify the newer radio and port.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re655be/",
+          "sourceNote": "US RE655BE and UK https://www.tp-link.com/uk/home-networking/range-extender/re655be/ ; UK/EU version https://www.tp-link.com/uk/home-networking/range-extender/re655be/%28eu%29%20v1/ advertises a different combined class. No uniform BE speed asserted.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "NETGEAR EAX15 AX1800 (US)",
+          "bestFor": "US wall-plug dual-band extender with wired device port",
+          "us_identifier": "NETGEAR EAX15 AX1800 WiFi 6 mesh range extender US",
+          "pros": [
+            "Dual-band Wi-Fi 6 and Gigabit Ethernet",
+            "Manufacturer documents supported one-network roaming features"
+          ],
+          "cons": [
+            "UK exact model not verified; US offer only",
+            "Check chosen hardware revision and router/client compatibility"
+          ],
+          "verdict": "Consider for a US household with a compatible router seeking a compact extender and wired device port.",
+          "source": "https://www.netgear.com/home/wifi/range-extenders/eax15/",
+          "sourceNote": "US manufacturer EAX15 product page specifies AX1800 and 10/100/1000 Ethernet. No UK destination claimed.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Where should I place a Wi-Fi extender?",
+          "answer": "Use a suitable indoor location with a reliable upstream signal, following the exact model guidance. Placing a repeater in a dead zone may not improve the connection."
+        },
+        {
+          "question": "Does an extender increase my internet speed?",
+          "answer": "No. It can improve reach but actual throughput depends on upstream connection, radio conditions and hardware."
+        },
+        {
+          "question": "What if Ethernet reaches the room?",
+          "answer": "A supported wired AP mode avoids a wireless relay hop and can be preferable where cabling is already available."
+        },
+        {
+          "question": "Can I use Wi-Fi 7 with an older router?",
+          "answer": "Many devices support fallback, but the router and client retain their own capabilities. Check regional and model compatibility."
+        },
+        {
+          "question": "Can I put an indoor extender outdoors?",
+          "answer": "No. Select an appropriately rated outdoor product and manufacturer-supported placement; the models in this guide are indoor."
+        }
+      ]
+    },
+    {
+      "slug": "powerline-network-adapters-us-uk",
+      "title": "Powerline Network Adapters US & UK: Ethernet, Wi-Fi and HomePlug vs G.hn",
+      "category": "Home Networking",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Five regionally documented powerline kits for wired or wireless connectivity in another room, considering wiring, sockets, protocol and port count.",
+      "seoTitle": "Powerline Network Adapters US & UK: Ethernet, Wi-Fi and G.hn",
+      "seoDescription": "Compare five HomePlug AV2 and G.hn kits, wired versus Wi-Fi, passthrough sockets, local variants and actual electrical-network constraints.",
+      "introduction": "Powerline networking can use existing household electrical wiring as a data path between compatible adapters. It can be an alternative when Ethernet is not already installed and a wireless extender cannot get a reliable upstream signal. Performance varies substantially with the home’s electrical layout and interference. This is a specification comparison, not a guarantee that any kit works in every home. Never alter electrical wiring to make these products work.",
+      "buyingChecklist": [
+        "Confirm local plug and rated input, intended indoor placement and manufacturer guidance. Use only appropriate undamaged sockets.",
+        "Choose a starter kit of compatible adapters; a single additional unit is not a complete first powerline network.",
+        "Check same electrical circuit/service panel compatibility guidance without opening or modifying electrical equipment; ask a licensed electrician where uncertain.",
+        "Choose Ethernet-only or a remote Wi-Fi kit according to the connected devices.",
+        "Match existing HomePlug or G.hn protocol before adding units; do not assume different standards interoperate.",
+        "Consider real return policy and compare real performance under ordinary use; do not depend on headline link rates."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will powerline work in a particular house?",
+          "body": "TP-Link notes that a pair needs compatible electrical wiring and that separate circuits and interference can prevent reliable communication. Building age alone does not establish performance. Appliances and electrical filters can affect the signal.",
+          "points": [
+            "Verify the exact manual and choose appropriate direct wall sockets, not unsupported extension arrangements or converters.",
+            "Do not open a service panel, bypass protective devices or modify wiring. Consult a qualified electrician if electrical suitability is uncertain.",
+            "For critical low-latency use a directly wired Ethernet connection may be better where feasible."
+          ],
+          "reference": {
+            "label": "TP-Link powerline FAQ",
+            "url": "https://www.tp-link.com/us/support/faq/406/"
+          }
+        },
+        {
+          "heading": "Ethernet-only versus remote Wi-Fi",
+          "body": "The TL-PA7017 and TL-PA7017P starter kits create Ethernet connections at the endpoints. TL-WPA7517 and TL-WPA7817 add Wi-Fi at the remote adapter, with Wi-Fi 5 and Wi-Fi 6 respectively as documented by regional specifications.",
+          "points": [
+            "If the far-end device has Ethernet, a wired kit can be sufficient. A Wi-Fi kit is useful when phones or tablets also need wireless coverage.",
+            "Compare actual supported radio generation, security modes and Ethernet ports on the remote adapter.",
+            "The powerline link remains a shared backhaul even when the remote Wi-Fi label is fast."
+          ],
+          "reference": {
+            "label": "TP-Link TL-WPA7817 Wi-Fi 6 kit",
+            "url": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7817-kit/"
+          }
+        },
+        {
+          "heading": "HomePlug AV2 and G.hn are different protocols",
+          "body": "TP-Link’s UK PG2400P kit uses G.hn; its own documentation explicitly states it is not compatible with HomePlug AV/AV2 adapters. Existing HomePlug devices should be matched to a manufacturer-supported protocol and hardware version.",
+          "points": [
+            "If you already own adapters, check the precise standard and whether the new model is supported.",
+            "Use a coherent compatible kit when starting from scratch; never assume one brand’s different standards are interchangeable.",
+            "Compare the actual network rather than adding advertised link rates across adapters."
+          ],
+          "reference": {
+            "label": "TP-Link PG2400P UK G.hn specification",
+            "url": "https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/"
+          }
+        },
+        {
+          "heading": "Passthrough outlets, Ethernet ports and bandwidth",
+          "body": "The TL-PA7017P provides a passthrough outlet and one Gigabit Ethernet connection; the UK PG2400P lists two Gigabit ports per adapter. Passthrough is a convenience when an approved wall outlet is limited, not permission to overload a circuit.",
+          "points": [
+            "Verify exact regional plug and manufacturer passthrough electrical rating before use.",
+            "Avoid damaged sockets, unsuitable loads or improvised adapters; follow the exact installation manual.",
+            "Powerline link classes and Ethernet port speed are theoretical limits. Performance and latency vary; a kit cannot increase the internet plan speed."
+          ],
+          "reference": {
+            "label": "TP-Link TL-PA7017P kit specifications",
+            "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017p-kit/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "TP-Link TL-PA7017 KIT",
+          "bestFor": "First wired HomePlug AV2 pair",
+          "us_identifier": "TP-Link TL-PA7017 KIT AV1000 Gigabit Powerline Starter Kit",
+          "uk_identifier": "TP-Link TL-PA7017 KIT AV1000 Gigabit Powerline Starter Kit",
+          "pros": [
+            "Two-adapter starter kit and one Gigabit Ethernet port per adapter",
+            "Documented HomePlug AV2 compatibility"
+          ],
+          "cons": [
+            "No remote Wi-Fi radio",
+            "No passthrough outlet; wiring and noise affect results"
+          ],
+          "verdict": "Choose when a simple wired endpoint is sufficient and compatible sockets are available.",
+          "source": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
+          "sourceNote": "US maker page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017-kit/ plus official UK datasheet confirm model and local kit.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link TL-PA7017P KIT",
+          "bestFor": "Wired link with integrated passthrough socket",
+          "us_identifier": "TP-Link TL-PA7017P KIT AV1000 Gigabit Passthrough Powerline",
+          "uk_identifier": "TP-Link TL-PA7017P KIT AV1000 Gigabit Passthrough Powerline",
+          "pros": [
+            "HomePlug AV2, Gigabit Ethernet and passthrough outlet",
+            "Manufacturer documents compatible matching kit"
+          ],
+          "cons": [
+            "No Wi-Fi endpoint",
+            "Check exact passthrough rating and local socket fit"
+          ],
+          "verdict": "Consider when a wired-only link is useful and a supported passthrough outlet matters.",
+          "source": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017p-kit/",
+          "sourceNote": "US model page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017p-kit/ verify UK/US local versions.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link TL-WPA7517 KIT",
+          "bestFor": "HomePlug with remote dual-band Wi-Fi 5",
+          "us_identifier": "TP-Link TL-WPA7517 KIT AV1000 Powerline AC WiFi Kit",
+          "uk_identifier": "TP-Link TL-WPA7517 KIT AV1000 Powerline AC WiFi Kit",
+          "pros": [
+            "HomePlug AV2 pair with dual-band AC wireless endpoint",
+            "Gigabit Ethernet connection at remote adapter"
+          ],
+          "cons": [
+            "Regional revisions list different wireless speeds; verify exact model",
+            "No guarantee of roaming or high-speed link from wiring"
+          ],
+          "verdict": "Choose when a documented Wi-Fi 5 endpoint and Ethernet are useful in a remote room.",
+          "source": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7517-kit/",
+          "sourceNote": "US and UK https://www.tp-link.com/uk/home-networking/powerline/tl-wpa7517-kit/ official pages. Regional speed conflict avoided; confirm exact kit and revision.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link TL-WPA7817 KIT",
+          "bestFor": "HomePlug with Wi-Fi 6 at remote adapter",
+          "us_identifier": "TP-Link TL-WPA7817 KIT AV1000 AX1500 WiFi 6 Powerline",
+          "uk_identifier": "TP-Link TL-WPA7817 KIT AV1000 AX1500 WiFi 6 Powerline",
+          "pros": [
+            "HomePlug AV2 paired kit and AX1500 Wi-Fi 6 endpoint",
+            "Gigabit Ethernet and compatible EasyMesh feature"
+          ],
+          "cons": [
+            "Remote radio does not raise powerline backhaul speed",
+            "Confirm exact hardware and local mesh compatibility"
+          ],
+          "verdict": "Consider when phones and laptops benefit from a newer documented remote radio while preserving HomePlug AV2.",
+          "source": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7817-kit/",
+          "sourceNote": "US and UK https://www.tp-link.com/uk/home-networking/powerline/tl-wpa7817-kit/ document HomePlug AV2 + Wi-Fi 6.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link PG2400P KIT (UK)",
+          "bestFor": "UK G.hn starter pair with more Ethernet ports",
+          "uk_identifier": "TP-Link PG2400P KIT G hn 2400 UK Passthrough Powerline",
+          "pros": [
+            "G.hn protocol and two Gigabit Ethernet ports per adapter",
+            "UK passthrough form factor"
+          ],
+          "cons": [
+            "Not compatible with HomePlug AV/AV2",
+            "No remote Wi-Fi; US variant not verified"
+          ],
+          "verdict": "Choose for a new compatible UK G.hn network when two wired connections and passthrough matter, after checking socket and wiring suitability.",
+          "source": "https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/",
+          "sourceNote": "UK manufacturer and UK datasheet https://static.tp-link.com/upload/product-overview/2023/202301/20230105/PG2400P%20KIT%28UK%291.0_Datasheet.pdf#page=5 confirm UK plug, G.hn and incompatibility with HomePlug.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do powerline adapters work in every electrical socket?",
+          "answer": "No. The electrical layout and interference matter. Consult the exact manufacturer guide and use only appropriate sockets without modifying electrical wiring."
+        },
+        {
+          "question": "Can I mix HomePlug and G.hn adapters?",
+          "answer": "Do not assume compatibility. The UK PG2400P expressly excludes HomePlug AV/AV2; use compatible matching standards and models."
+        },
+        {
+          "question": "Does AV1000 mean 1 Gbps real-speed internet?",
+          "answer": "No. Rated link speeds are theoretical; actual throughput and latency depend on wiring, interference, hardware and internet connection."
+        },
+        {
+          "question": "Do I need Wi-Fi on the powerline kit?",
+          "answer": "Only if the remote room requires wireless access. Ethernet-only kits can suffice for wired devices."
+        },
+        {
+          "question": "Is powerline better than a Wi-Fi extender?",
+          "answer": "It depends on the available backhaul. An extender needs usable wireless signal; powerline needs compatible electrical wiring. Direct Ethernet is often the more predictable option when feasible."
         }
       ]
     }
