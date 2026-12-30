@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 181,
+    "productCount": 191,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1552,7 +1552,18 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Home Air Purifiers: Buying Guide",
-      "seoDescription": "Compare home air purifiers by room-size guidance, filtration, replacement-filter costs, noise levels and smart features before choosing a model."
+      "seoDescription": "Compare home air purifiers by room-size guidance, filtration, replacement-filter costs, noise levels and smart features before choosing a model.",
+      "updatedAt": "2026-12-30",
+      "faqs": [
+        {
+          "question": "Does a particle filter remove litter odors and gases as well as pet dander?",
+          "answer": "No single particle-filter label establishes gas removal. Hair, dander and litter dust are particles; odor-producing gases need appropriate sorbent media such as activated carbon. Start with regular source cleanup and clean-air ventilation. The EPA Guide to Air Cleaners in the Home notes that particles and gases require different filtration, and portable gas-filter performance has no widely used equivalent of particulate CADR. Compare the exact carbon filter and replacement instructions; do not assume a HEPA-labelled filter removes gases or treats allergies."
+        },
+        {
+          "question": "What CADR would a 1,000-square-foot room need at 4.8 air changes per hour?",
+          "answer": "For an 8-foot ceiling, room volume is 8,000 cubic feet. At 4.8 air changes per hour the theoretical clean-air requirement is 38,400 cubic feet per hour, or 640 cfm. Taller ceilings require more. Compare reported particulate CADR at the relevant fan speed and matching particle type; this calculation is a sizing example, not a universal target or a promise of real-room circulation. The US Levoit Core 400S-P lists 358 ft² at 4.8 ACH versus 1,718 ft² at 1 ACH, so the larger headline cannot be treated as a 4.8 ACH rating. The current four-model shortlist does not establish a single-unit 1,000 ft² solution at 4.8 ACH. Consider correctly sized units distributed in the actual space or seek appropriate ventilation/filtration guidance."
+        }
+      ]
     },
     {
       "slug": "espresso-coffee-machines-us-uk",
@@ -5411,6 +5422,243 @@
         {
           "question": "Can I wall mount a soundbar below any television?",
           "answer": "Measure the available width, cable clearance and TV sensors, and confirm the bracket or optional mount designed for the exact bar. A wall below the TV may work for Ray, Beam or Q600F if installed according to its instructions. Do not block up-firing channels or assume a generic TV mounting bracket supports the bar."
+        }
+      ]
+    },
+    {
+      "slug": "humidifiers-uk-buying-guide",
+      "title": "Room Humidifiers for UK Homes: Dry Rooms, Cool Mist and Evaporation",
+      "category": "Home Comfort",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five UK humidifiers by evaporative or ultrasonic design, tank access, smart controls and whether adding moisture is appropriate for the room.",
+      "seoTitle": "UK Room Humidifiers: Cool Mist, Evaporative and Warm Mist",
+      "seoDescription": "Compare Philips HU2510/10 and Levoit Classic 160, Dual 200S, OasisMist and NeoClassic 650S. Choose for dry rooms without aggravating condensation.",
+      "introduction": "For a winter bedroom, first measure relative humidity rather than assume heating makes every room too dry. If the windows are already wet or there is damp or mould, adding moisture may worsen the problem. For a genuinely dry room, the Philips HU2510/10 offers evaporation rather than a fine projected mist. The Levoit Classic 160 is a simple manual cool-mist choice; the Dual 200S and NeoClassic 650S add smart control, and the OasisMist offers warm and cool settings. The models below use UK manufacturer sources; verify the local plug, rating plate and exact package before purchase.",
+      "buyingChecklist": [
+        "Check a separate room hygrometer before buying. Aim for a comfortable humidity level without persistent condensation, and do not exceed 50% RH, following US EPA guidance for home humidifiers. Reduce use if windows, walls or fabrics become damp.",
+        "Choose evaporative or ultrasonic according to water and cleaning needs. Evaporative models use a wet wick; ultrasonic designs can disperse tap-water minerals. EPA recommends low-mineral or distilled water for ultrasonic units. Check the model instructions and keep charging or power connections dry.",
+        "Compare access to every water-contact surface, rather than tank size alone. Empty, wipe and refill portable tanks daily; clean thoroughly according to the manual and EPA guidance. Longer advertised runtimes are not permission to leave old water in a tank.",
+        "Cool-only units avoid the hot-water/steam feature of warm-mist machines, but still require placement and cleaning precautions. Keep steam-producing appliances and cords away from children; don't use a warm-mist model in a child's reach.",
+        "Measure the room and the place you intend to set the humidifier. A manufacturer room-area figure is a conditional estimate, not proof that a machine suits the room's ceiling height or ventilation. Use the lowest output that achieves your measured target."
+      ],
+      "products": [
+        {
+          "name": "Levoit Classic 160",
+          "uk_identifier": "Levoit Classic 160 2.5L Ultrasonic Cool Mist Humidifier UK",
+          "bestFor": "A small dry room where simple manual output and easy refilling matter.",
+          "pros": [
+            "2.5 L tank fills from above with a broad opening for cleaning",
+            "Manual mist control, adjustable nozzle direction and automatic shut-off when water runs out"
+          ],
+          "cons": [
+            "Manual mist setting is not a verified room-wide humidity control loop; use a separate hygrometer",
+            "Ultrasonic design requires careful water choice and daily cleaning to limit mineral dispersal and contamination"
+          ],
+          "verdict": "Choose this if you can monitor the room yourself. Start low and stop if the room becomes damp. If feedback and scheduling are important, compare Dual 200S.",
+          "source": "https://levoit.co.uk/products/levoit-classic-160-humidifier",
+          "sourceNote": "Levoit UK identifies Classic 160, 2.5 L capacity, top-fill design, variable manual controls, auto shut-off and manufacturer-stated up to 25 hours on the low setting. No local plug or rating inferred from US 120 V model."
+        },
+        {
+          "name": "Philips Air Humidifier 2000 Series HU2510/10",
+          "uk_identifier": "Philips HU2510/10 NanoCloud 2000 Series evaporative humidifier UK",
+          "bestFor": "A dry room where an evaporative wick is preferred to ultrasonic mist.",
+          "pros": [
+            "Evaporative NanoCloud design with a 2 L tank and two fan settings",
+            "Replaceable humidification filter FY1190; automatic empty-tank shut-off is in the exact-model specification"
+          ],
+          "cons": [
+            "Check availability and compatibility of the replacement wick before choosing",
+            "The tank, wick and internal surfaces still need model-specific care; no guarantee against contamination or condensation"
+          ],
+          "verdict": "Consider this if you prefer evaporation instead of a visible mist. Match the exact HU2510/10 model and buy the compatible wick only after checking availability. Measure room humidity rather than rely on the technology alone.",
+          "source": "https://www.home-appliances.philips/gb/en/air-purifier-and-air-humidifier/c/AIR_PURIFIER_CA",
+          "sourceNote": "Current Philips UK product category lists HU2510/10 and 2 L tank. Exact model Philips archived UK technical page https://stg.philips.co.uk/c-p/HU2510_10/air-humidifier-2000-series and product support https://www.home.id/HU2510 document natural evaporation, fan settings and filter FY1190. Confirm UK electrical package and retailer listing; direct UK original page redirects."
+        },
+        {
+          "name": "Levoit Dual 200S Smart Humidifier",
+          "uk_identifier": "Levoit Dual 200S Smart Humidifier UK",
+          "bestFor": "A measured dry bedroom where automatic humidity control and timers are useful.",
+          "pros": [
+            "Built-in humidity sensor and Auto Mode",
+            "Top-fill tank, scheduled control in VeSync app and automatic shut-off"
+          ],
+          "cons": [
+            "Sensor readings near mist output can differ from room-wide humidity; check a separate hygrometer",
+            "App features do not replace refilling, washing, or monitoring for damp surfaces"
+          ],
+          "verdict": "Choose this over the basic Classic 160 if you want a humidity feedback loop and timers. Verify that the chosen target keeps the room below 50% RH and never causes condensation.",
+          "source": "https://levoit.co.uk/products/levoit-dual-200s-smart-humidifier-for-bedroom",
+          "sourceNote": "Levoit UK exact Dual 200S page documents humidity sensor, Auto Mode, top fill, app scheduling and auto shut-off. No comparative noise claim or unsupported regional power specification."
+        },
+        {
+          "name": "Levoit OasisMist Smart Warm and Cool Mist (4.5 L)",
+          "uk_identifier": "Levoit OasisMist 4.5L Smart Warm Cool Mist Humidifier UK",
+          "bestFor": "An adult-only operating area where you want a choice of mist modes.",
+          "pros": [
+            "4.5 L tank, top-fill opening and warm or cool mist settings",
+            "Humidity control and VeSync monitoring; manufacturer claims up to 45 hours on low cool mist"
+          ],
+          "cons": [
+            "Warm operation uses a heating element; keep out of the reach of children and do not confuse low-water shut-off with burn protection",
+            "Mineral management, descaling and routine cleaning remain necessary"
+          ],
+          "verdict": "Select only if warm mode is actually useful in your room. Use cool mode if heat is unnecessary, and monitor the moisture level separately. The runtime claim describes a low setting, not permission to keep tank water unchanged.",
+          "source": "https://levoit.co.uk/products/levoit-oasismist-smart-humidifier",
+          "sourceNote": "Levoit UK lists OasisMist warm/cool 4.5 L with humidistat and top-fill opening, manufacturer room figure up to 40 m² and 45 hours at low cool mist. Check UK rating and manual; don't import US model."
+        },
+        {
+          "name": "Levoit NeoClassic 650S Smart Humidifier",
+          "uk_identifier": "Levoit NeoClassic 650S 6.2L Smart Cool Mist Humidifier UK",
+          "bestFor": "A larger measured dry room where greater capacity and detachable cleaning surfaces are useful.",
+          "pros": [
+            "6.2 L tank, manufacturer-stated up to 50 m² and up to 62 hours under specified operating conditions",
+            "Top-fill tank, detachable basin and automatic humidity controls"
+          ],
+          "cons": [
+            "A full tank is heavier to carry and clean; a long runtime does not replace daily fresh water",
+            "No claim that the coverage figure is valid in every floor plan or at every setting"
+          ],
+          "verdict": "Choose the larger 650S only if measured conditions and actual room size justify it. Use its controls conservatively, and make the daily water and cleaning routine practical before deciding.",
+          "source": "https://levoit.co.uk/products/levoit-neoclassic-650s-smart-humidifier-for-bedroom",
+          "sourceNote": "Levoit UK exact 650S page lists 6.2 L, 50 m² manufacturer coverage, up to 62h, Auto Mode and detachable basin. UK rating and package must be checked; US 650S is separately sourced and not an assumed electrical equivalent."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Should I buy a humidifier if I see condensation on bedroom windows?",
+          "answer": "Not without checking why the room is damp. Measure relative humidity with a separate gauge and address ventilation or moisture sources first. A humidifier adds water to the air; it is not a remedy for damp or mould. EPA's home humidifier guidance says not to exceed 50% indoor relative humidity and to reduce use if condensation occurs."
+        },
+        {
+          "question": "Which type is preferable if my tap water leaves white deposits?",
+          "answer": "An evaporative wick and an ultrasonic mist machine work differently. Ultrasonic units can disperse dissolved minerals; EPA advises low-mineral or distilled water to reduce this. An evaporative system generally releases less of those minerals into surrounding air, but its wick and water reservoir still need cleaning and replacement as directed. No unit guarantees zero deposits."
+        },
+        {
+          "question": "Can I leave a large tank running for the advertised number of hours?",
+          "answer": "Use the manufacturer's maximum runtime only to compare refill capacity under its stated settings. EPA recommends emptying, wiping and refilling portable humidifiers daily, and following the manufacturer's cleaning instructions. Stop or lower output when the room reaches the target or surfaces become damp."
+        }
+      ]
+    },
+    {
+      "slug": "humidifiers-us",
+      "title": "US Room Humidifiers: Hard Water, Wick Filters and Large Dry Rooms",
+      "category": "Home Comfort",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare US evaporative and ultrasonic humidifiers by water-mineral management, wick or tank cleaning, automatic humidity control and room size.",
+      "seoTitle": "US Room Humidifiers: Evaporative, Ultrasonic, Hard Water",
+      "seoDescription": "Compare Honeywell HCM350 and Levoit Classic 160, OasisMist 450S, NeoClassic 650S and Superior 6000S for dry rooms, hard water, wick cleaning and tank capacity.",
+      "introduction": "If hard water leaves mineral dust, start by comparing evaporation and ultrasonic mist, not just tank size. The Honeywell HCM350 uses a wick and fan; the Levoit Superior 6000S is a much larger evaporative design for spaces with genuinely measured need. The Classic 160 is a compact 120-volt ultrasonic option, the NeoClassic 650S adds a larger tank and humidity sensor, and the OasisMist 450S provides cool or heated mist. These are exact US models sourced from manufacturers, not medical or performance-test recommendations.",
+      "buyingChecklist": [
+        "Measure room humidity before adding water. EPA advises not raising relative humidity above 50%. If condensation or musty damp is already present, investigate moisture and ventilation rather than adding humidity.",
+        "Choose the technology based on water. An ultrasonic system can aerosolize dissolved minerals; EPA recommends low-mineral or distilled water for such appliances. Evaporative wicks need maintenance and replacement, even though they generally release fewer minerals.",
+        "A tank advertised for 24, 45 or 72 hours is a capacity comparison, not a hygiene schedule. Empty, wipe and refill portable tanks daily and clean them as directed. Distinguish dishwasher-safe parts from the whole tank or base.",
+        "Compare room size at the actual target, ceiling height and ventilation. Manufacturer coverage estimates are not a guarantee across divided rooms. Do not take a 3,000-square-foot advertisement as proof that one portable unit humidifies an entire house.",
+        "Check whether the model has a humidistat or merely a mist level/timer. Verify with an independent hygrometer, keep the target at or below 50%, and stop if surrounding surfaces become wet.",
+        "Warm-mist appliances can have hot water or steam and should be kept away from children. Automatic tank-empty shutdown does not remove burn risk. Check the exact US electrical package and power adapter."
+      ],
+      "products": [
+        {
+          "name": "Levoit Classic 160",
+          "us_identifier": "Levoit Classic 160 2.5L 120V Ultrasonic Cool Mist Humidifier US",
+          "bestFor": "A small room that needs adjustable cool mist and simple refilling.",
+          "pros": [
+            "2.5 L top-fill tank and manual output adjustment from the knob",
+            "US manufacturer lists AC 120 V, automatic shut-off and up to 25 hours under its stated setting"
+          ],
+          "cons": [
+            "No verified automatic room-wide humidity regulation; monitor measured RH separately",
+            "Ultrasonic design requires mineral-aware water choice, routine cleaning, and a dry surrounding area"
+          ],
+          "verdict": "Choose when a basic small humidifier with straightforward controls is sufficient. Use an independent hygrometer and a conservative setting; if you want feedback control, compare NeoClassic 650S.",
+          "source": "https://levoit.com/products/classic-160-humidifier",
+          "sourceNote": "Levoit US exact model identifies Classic 160, 2.5 L tank, 120 V, top-fill opening, auto shutoff when empty and manufacturer-stated minimum/maximum mist output and runtime. US package only."
+        },
+        {
+          "name": "Honeywell HCM350 Cool Moisture Humidifier",
+          "us_identifier": "Honeywell HCM350 Filtered Cool Moisture Evaporative Humidifier US",
+          "bestFor": "A dry room where a replaceable wick is preferable to visible ultrasonic mist.",
+          "pros": [
+            "Fan-and-wick evaporation with a 1-gallon tank; wick captures water minerals",
+            "Manufacturer confirms dishwasher-safe water tank and separately removable wick"
+          ],
+          "cons": [
+            "Replacement wick is a recurring consumable; verify exact filter compatibility and instructions",
+            "Dishwasher-safe tank does not mean the motor base or wick is dishwasher-safe"
+          ],
+          "verdict": "Choose this if avoiding mineral aerosol from ultrasonic mist matters more than a large smart tank. Plan the wick replacement and clean the water tank and base as directed; do not rely on UV or wick marketing as a guarantee of sterile water.",
+          "source": "https://www.honeywellpluggedin.com/products/humidifiers/cool-moisture-humidifier/",
+          "sourceNote": "Honeywell US product page lists HCM350 filtered cool moisture technology, one-gallon tank and compatible wick guidance. Manufacturer HCM350 manual https://www.honeywellpluggedin.com/wp-content/uploads/hcm350.pdf specifies tank dishwasher instructions and removing filter before cleaning. No stock/pricing claim."
+        },
+        {
+          "name": "Levoit OasisMist 450S Smart Humidifier",
+          "us_identifier": "Levoit OasisMist 450S Warm Cool 4.5L 120V Humidifier US",
+          "bestFor": "An adult-use dry room where both cool and heated mist options are useful.",
+          "pros": [
+            "4.5 L tank, two adjustable nozzles, warm and cool settings, app controls and tank-empty shutoff",
+            "US AC 120 V/60 Hz model; manufacturer lists up to 45 hours at low mist and 215–430 ft² estimated coverage"
+          ],
+          "cons": [
+            "Warm mist involves heat and hot water; keep away from children, and do not treat auto-off as burn protection",
+            "Warm/cool mode energy and noise conditions differ; cleaning, low-mineral water and maintenance are needed"
+          ],
+          "verdict": "Consider it if the additional heated mode has a clear purpose. Cool mode and lower output are enough for many rooms; check humidity independently and stop if there is condensation.",
+          "source": "https://levoit.com/products/oasismist-smart-humidifier",
+          "sourceNote": "US manufacturer specifies OasisMist 450S ultrasonic, 4.5 L, AC 120 V 60 Hz, 280 W rated power, 45 h low setting and 215–430 ft² estimate. Model page and manuals establish settings and limitations. No medical, comparative energy or noise claim."
+        },
+        {
+          "name": "Levoit NeoClassic 650S Smart Humidifier",
+          "us_identifier": "Levoit NeoClassic 650S 6.2L Top Fill Smart Cool Mist Humidifier US",
+          "bestFor": "A larger dry room needing top-fill access, automatic control and detachable tray.",
+          "pros": [
+            "6.2 L top-fill tank, maker lists 320 ml/h output, up to 536 ft² and up to 62 hours under stated conditions",
+            "Auto Mode and detachable tray; manufacturer states only tray is dishwasher-safe under specified top-rack conditions"
+          ],
+          "cons": [
+            "The water tank and silencer cover are hand-wash only; do not place the whole unit in a dishwasher",
+            "A full tank is heavy and higher coverage does not guarantee moisture reaches neighboring rooms"
+          ],
+          "verdict": "Consider it for a room near the upper end of medium-to-large room size, after measuring actual RH. The removable tray is useful for cleaning, but water still needs replacing daily. Check rating and local plug before use.",
+          "source": "https://levoit.com/products/neoclassic-650s-smart-humidifier",
+          "sourceNote": "US 650S model specifications give 6.2 L and maker area estimate up to 536 ft²; US listing https://levoit.com/collections/holiday-deals/products/neoclassic-650s-smart-humidifier distinguishes tray dishwasher-safe vs water tank and silencer hand-wash. Confirm US electrical variant."
+        },
+        {
+          "name": "Levoit Superior 6000S Smart Evaporative Humidifier (2026)",
+          "us_identifier": "Levoit Superior 6000S 6 Gallon Smart Evaporative Humidifier 2026 US",
+          "bestFor": "A genuinely large dry open area where a refill hose, wheels and evaporative wicks are practical.",
+          "pros": [
+            "6 gallon (22.7 L) tank, wheeled base and manufacturer-supplied water filling hose",
+            "Evaporative wick system, dry mode and smart controls; manufacturer claims coverage up to 3,000 ft² and up to 72 hours at low fan speed"
+          ],
+          "cons": [
+            "Six gallons of water weighs about 50 lb before the appliance itself; fill and move only as directed",
+            "Four pre-installed wick filters and water filter components require ongoing care; even a large coverage claim does not guarantee all separated rooms reach the target"
+          ],
+          "verdict": "Consider only when measured conditions and room layout justify a large-capacity portable evaporative appliance. A smaller room may not need this footprint or refill load. Monitor room humidity separately and do not leave stale water in the tank.",
+          "source": "https://levoit.com/products/superior-6000s-smart-evaporative-humidifier-2026",
+          "sourceNote": "Levoit US 2026 exact product page specifies 6 gal/22.7 L tank, 24 V DC 1.25 A adapter output, 30 W rated power, 4 preinstalled wicks, wheels, hose, 72 h low fan claim and manufacturer effective-range estimate of 3,000 ft². Verify supplied US power adapter and regional package; no guaranteed whole-house performance."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between a humidifier for hard water and a filter-free design?",
+          "answer": "A filter-free ultrasonic unit may still disperse minerals from tap water. EPA recommends low-mineral or distilled water for ultrasonic appliances. A wick evaporator can capture some minerals before moisture evaporates, but its wick needs care and eventual replacement. Neither technique replaces daily water renewal or cleaning."
+        },
+        {
+          "question": "Which humidifier actually has a dishwasher-safe water tank?",
+          "answer": "Honeywell's HCM350 manual describes cleaning its water tank in a dishwasher under the specified instructions. The Levoit NeoClassic 650S US page instead allows its detachable tray in the dishwasher under stated top-rack conditions and specifies hand washing for the tank and silencer cover. Keep electrical parts and filters out unless the exact manual says otherwise."
+        },
+        {
+          "question": "Can a 6-gallon humidifier reliably cover 3,000 square feet?",
+          "answer": "The Superior 6000S manufacturer lists that as its effective range, not a guarantee for divided rooms, high ceilings, leakage or an HVAC system. Use independent readings in the area you actually need and reduce output if condensation occurs. A single portable humidifier is not the same as installed whole-house humidity control."
+        },
+        {
+          "question": "Should I buy warm mist for a baby's room?",
+          "answer": "This comparison does not recommend a humidifier as an infant treatment or make a nursery safety guarantee. EPA advises keeping steam vaporizer humidifiers out of children's reach to avoid burns. Cool-mist appliances still need careful placement, fresh water and cleaning. Seek appropriate professional advice about a child's symptoms instead of buying a device as a treatment."
         }
       ]
     }
