@@ -28,3 +28,21 @@ UK stand mixers: 30 unique prior candidates with historical route UK stand mixer
 - Review 469 existing-guide candidates in meaningful batches; 3,206 without historical routing require review; preserve original records.
 - Verify other open PRs and latest project activity before changes. Use existing tools with zero incremental cost only.
 - Next checkpoint must report real product/page/phrase changes, exact SHA and QA, no double counting and no invented progress.
+
+## Follow-up: cross-branch census (supersedes single-branch pool total)
+
+All 87 listed refs were enumerated; no remaining page. All 11 research/* branch trees plus launch, main, release and relevant historical refs inspected at exact SHAs; trees not truncated. Four additional structured phrase inventories were located and completely parsed, applying the same exact-text normalization. Sequential additions are order-dependent for provenance but union is not.
+
+| Branch / source | Rows | Additional distinct keys |
+|---|---:|---:|
+| research/keyword-clusters-1164-2026-11-24 / research/keyword-clusters-1164-2026-11-24.json | 1,164 | 1,139 |
+| research/uk-opportunity-clusters-2026-11-24 / research/uk-opportunity-clusters-2026-11-24.json | 63 | 60 |
+| research/scale-1000-batch-001 / research/keyword-intelligence/uk-buyer-keywords-2026-11-22.json | 2,028 | 1,987 |
+| research/scale-1000-batch-001 / research/keyword-intelligence/us-buyer-keywords-2026-11-22.json | 1,850 | 1,599 |
+| **Reserve** | 5,105 | **4,785** |
+
+The revised raw exact-text pool is **13,661 distinct candidate phrases** (8,876 + 4,785), absolute minimum gap toward 20,000 is 6,339 if all qualify. Not a verified accepted count. The reserve contains 791 buy, 348 research, 60 unclassified, 2,866 commercial, 720 transactional original labels. Some are pattern-generated; 85 reserve keys overlap the prior pool when stripping trailing market suffix, requiring market-aware review; other semantic overlaps may exist. Do not collapse legitimate UK/US intent differences. The new `cross-branch-keyword-reserve-2026-12-30.csv` records all 4,785 distinct additional keys and origin fields as RESEARCH_RESERVE_UNREVIEWED. Original files remain intact. Launch index 7,630 rows / 7,623 distinct contributes no new key.
+
+Read the newer launch-branch `docs/BUYER_INTENT_FULL_COVERAGE_RECONCILIATION_OVERLAY_2026-12-16.csv` (blob b252ad8f8c63c1cf6ee605ea1c23e0fade60ae07): 8,876 rows and exact unique keys match all 8,876 prior pool keys. Coverage states: 8,436 NOT_CONTENT_VERIFIED, 425 DRAFT_CONTENT_INTEGRATED_PENDING_QA, 15 SEPARATE_PRODUCT_TYPE_REVIEW_REQUIRED. No new acceptance claimed. This overlay supersedes historical 5,677-row routing for operational use. The 3,206 count above is absence from the older routing, not from this overlay. All 469 UK candidate suggestions already appear in the overlay; 255 match its proposed slug, 214 differ or are unresolved. Reuse overlay and reconcile only genuine differences against live guide content, do not redo routing or count the 469 as newly integrated.
+
+Codex Cloud task started for UK Stand Mixers, working separately on draft, evidence, original cover, build and PR. Do not duplicate the task. Next: check its actual result and PR, preserve the 37-guide catalogue, publish only after quality and evidence gates. Qualification batches from reserve and guide coverage should proceed alongside safely, preserving prior checkpoints. No extra charges allowed.
