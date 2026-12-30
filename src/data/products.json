@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 257,
+    "productCount": 261,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -204,7 +204,24 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Power Banks & Stations: US & UK Guide",
-      "seoDescription": "Compare USB-C power banks and compact power stations for travel and mobile work. Check capacity, output, ports, device compatibility and airline limits."
+      "seoDescription": "Compare USB-C power banks and compact power stations for travel and mobile work. Check capacity, output, ports, device compatibility and airline limits.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "One laptop output versus two charging inputs",
+          "body": "Anker rates the Prime A1340 at 99.54 Wh of stored energy and up to 250 W across its outputs. Its single-device figure is up to 140 W. A laptop that requests 100 W needs a compatible USB-C Power Delivery profile and cable, even when the combined rating looks generous.",
+          "points": [
+            "For a laptop and phone together, check the active port combination. The laptop, cable and bank must all support the requested power. Check the exact MacBook generation and charging connection.",
+            "Recharging the bank is a different calculation. Anker’s 170 W peak input uses both USB-C ports and suitable charging equipment. It cannot sustain that peak through a full charge.",
+            "For a trip, compare the device energy you need with the bank’s Wh after losses. For plug-in equipment or several nights between charges, compare larger stations."
+          ],
+          "reference": {
+            "label": "Anker UK Prime A1340 charging limits",
+            "url": "https://www.anker.com/uk/products/a1340-250w-power-bank"
+          }
+        }
+      ]
     },
     {
       "slug": "smart-home-security-cameras-us-uk",
@@ -507,7 +524,24 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "USB-C GaN Chargers: US & UK Buying Guide",
-      "seoDescription": "Compare multi-port USB-C GaN chargers for laptops, phones and tablets. Check total wattage, power sharing, charging standards and regional plug versions."
+      "seoDescription": "Compare multi-port USB-C GaN chargers for laptops, phones and tablets. Check total wattage, power sharing, charging standards and regional plug versions.",
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Where to connect two laptops on a four-port desk charger",
+          "body": "Belkin lists up to 140 W each on USB-C 1 and 2 of the WCH015, and up to 60 W each on USB-C 3 and 4. The whole charger has a 200 W ceiling. Two high-power sockets give you a choice of connection, not 280 W to share.",
+          "points": [
+            "For a laptop requesting 100 W, start with port 1 or 2. A 60 W port cannot meet that request even when the other sockets are empty.",
+            "Two 100 W laptops would consume the entire theoretical budget. Confirm the actual allocation for that port pair before expecting full power on both.",
+            "For four devices, list each required wattage and compare the four-port allocation. Allow for slower laptop charging when adding a phone or tablet."
+          ],
+          "reference": {
+            "label": "Belkin WCH015 port specifications",
+            "url": "https://www.belkin.com/support-article?articleNum=336311"
+          }
+        }
+      ]
     },
     {
       "slug": "webcams-video-calls-streaming-us-uk",
@@ -7961,6 +7995,168 @@
         {
           "question": "Do I need a high-range gauge for dual tires?",
           "answer": "Use the actual vehicle requirements. A dual head solves an access problem. If a required pressure falls outside the working range, choose another instrument even if the head fits."
+        }
+      ]
+    },
+    {
+      "slug": "portable-power-stations-us-uk",
+      "title": "1–2 kWh Portable Power Stations for US and UK Buyers",
+      "category": "Portable Power Stations",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four large battery stations for camping and plug-in backup. Estimate runtime, check solar limits and match US or UK outlets to your appliances.",
+      "seoTitle": "1–2 kWh Portable Power Stations for US and UK Buyers",
+      "seoDescription": "Compare four large battery stations for camping and plug-in backup. Estimate runtime, check solar limits and match US or UK outlets to your appliances.",
+      "introduction": "Start with two lists. One shows which appliances must run together. The other shows how long each needs power. The first tells you how much inverter output to buy. The second tells you whether a roughly 1 kWh box will do or a heavier 2 kWh station earns its place.",
+      "buyingChecklist": [
+        "Read the appliance input labels, including startup requirements. Check both the combined continuous limit and individual socket limits.",
+        "Allow for the weight of the station, charging leads and any panels on the route from the car to the campsite.",
+        "Confirm the actual AC output label and socket layout on the regional unit. A shared product name can hide different electrical versions.",
+        "Keep the station dry, ventilated and within its specified operating temperatures. Use only supported cables and charging equipment."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "How much battery will a router or fridge use?",
+          "body": "For a steady load, estimated hours = nominal watt-hours × assumed usable fraction ÷ average watts. For illustration, a 1,024 Wh pack at an assumed 80% usable through AC gives about 819 Wh. A constant 100 W load would get about 8.2 hours. The 80% is a planning assumption, not a test result.",
+          "points": [
+            "For a broadband router and modem, include both power supplies and any fibre terminal. At a measured 25 W combined for eight hours, the devices need 200 Wh before conversion losses. Check low-load shutoff and inverter overhead. Network service may fail independently.",
+            "For a fridge, use energy consumed across complete cooling cycles. A hypothetical 1.2 kWh day averages 50 W. A 2,048 Wh pack at the same assumed fraction gives about 33 hours on paper. Room temperature, door openings and compressor starts can change that substantially.",
+            "Check starting demand separately. A fridge can average very little yet trip an inverter at startup. Keep a reserve and an independent food safety plan."
+          ],
+          "reference": {
+            "label": "Jackery US 2000 v2 specifications",
+            "url": "https://www.jackery.com/products/jackery-explorer-2000-v2-portable-power-station"
+          }
+        },
+        {
+          "heading": "Match the outlets before comparing watts",
+          "body": "The UK Explorer 2000 v2 lists two 230 V, 50 Hz AC outlets. The US version lists three 120 V, 60 Hz outlets. Both list 2,200 W rated and 4,400 W surge. The rated limit is shared across the AC outlets and surge is only temporary.",
+          "points": [
+            "For UK appliances, confirm UK three-pin sockets on the actual unit. For US appliances, check the US receptacle and frequency. A plug adaptor cannot convert voltage or frequency.",
+            "Two hypothetical loads of 1,400 W and 900 W total 2,300 W. That exceeds a 2,200 W continuous rating even if both plugs fit. On a 2,400 W unit, also check individual limits and startup headroom.",
+            "For equipment that specifies pure sine wave AC, check the exact inverter specification. Jackery identifies the JE-1000D as pure sine wave. Waveform alone cannot establish motor compatibility."
+          ],
+          "reference": {
+            "label": "Jackery US JE-1000D technical FAQ",
+            "url": "https://www.jackery.com/blogs/jackery-faqs/explorer-1000-v2-basic-information"
+          }
+        },
+        {
+          "heading": "Solar input on a short camping day",
+          "body": "The DELTA 3 Plus lists two solar inputs at up to 500 W each. The standard DELTA 3 has a different input arrangement. For the DELTA 2 Max, EcoFlow specifies independent maximum power point tracking (MPPT) so separate inputs can follow panels in different light.",
+          "points": [
+            "Check each input separately. On the US DELTA 2 Max the limits are 11–60 V, 15 A and 500 W per port. Confirm panel open-circuit voltage in the cold, current, connector and polarity against the manual before buying.",
+            "For example, a measured 200 W average over three useful hours delivers 600 Wh at the input, before storage losses. A 1,000 W input ceiling cannot guarantee a full recharge on a winter day.",
+            "For a weekend away, total the evening lights, cooler and device charging in Wh. Plan for a day with no solar contribution. Check whether the listing includes panels or just the station."
+          ],
+          "reference": {
+            "label": "EcoFlow UK DELTA 2 Max solar tracking",
+            "url": "https://uk.ecoflow.com/products/delta-2-max-portable-power-station"
+          }
+        },
+        {
+          "heading": "Carry weight, cycle life and charging stops",
+          "body": "The UK Explorer 1000 v2 is about 10.8 kg. The UK 2000 v2 is about 18.5 kg before panels. For a pitch away from the car, weigh that extra carry against the chance of finding a suitable recharge point.",
+          "points": [
+            "Compare lithium iron phosphate (LiFePO4) cycle claims at the same retained capacity. Jackery lists 4,000 cycles to at least 70% for the 1000 v2, while EcoFlow lists 4,000 to at least 80% for the US DELTA 3 Plus. The endpoints differ and neither is a warranty term.",
+            "For a short charging stop, check the available input and the site rules. The US DELTA 3 Plus lists 1,500 W AC charging input. A 1,500 W input rating does not promise a constant rate as the battery fills.",
+            "For a caravan or RV, limit this comparison to individual compatible plug-in loads. A regular AC socket does not establish a dedicated RV connection."
+          ],
+          "reference": {
+            "label": "Jackery UK 1000 v2 comparison",
+            "url": "https://uk.jackery.com/blogs/buying-guide/jackery-explorer-1000-v2-or-1000-plus"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Jackery Explorer 1000 v2",
+          "bestFor": "A shorter carry list for camping",
+          "pros": [
+            "1,070 Wh in the UK comparison and US JE-1000D FAQ",
+            "UK version rated at 1,500 W with 3,000 W surge"
+          ],
+          "cons": [
+            "About 10.8 kg before accessories",
+            "US FAQ lists 400 W maximum dual solar input"
+          ],
+          "verdict": "Start here for lights, chargers and modest plug-in loads when weight matters. Check the v2 suffix carefully.",
+          "source": "https://uk.jackery.com/blogs/buying-guide/jackery-explorer-1000-v2-or-1000-plus",
+          "sourceNote": "Jackery distinguishes the v2 from the 1000 Plus. Confirm the regional rating plate before ordering.",
+          "uk_identifier": "Jackery Explorer 1000 v2 UK 230V",
+          "us_identifier": "Jackery Explorer 1000 v2 US 120V",
+          "availabilityNote": "Regional model search. Verify the output label, outlets and bundle contents."
+        },
+        {
+          "name": "EcoFlow DELTA 3 Plus",
+          "bestFor": "Two solar inputs in the 1 kWh class",
+          "pros": [
+            "1,024 Wh with 1,800 W total AC output",
+            "Two 500 W maximum solar inputs"
+          ],
+          "cons": [
+            "Smaller energy reserve than the 2 kWh models",
+            "Standard DELTA 3 input specifications differ"
+          ],
+          "verdict": "Choose the Plus for compatible panels at separate inputs or more continuous output than the smaller Jackery.",
+          "source": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station/",
+          "sourceNote": "EcoFlow US specifies six AC outlets and a 3,600 W surge ceiling. UK socket count differs.",
+          "uk_identifier": "EcoFlow DELTA 3 Plus UK 230V",
+          "us_identifier": "EcoFlow DELTA 3 Plus US 120V",
+          "availabilityNote": "Regional model search. Verify the output label, outlets and bundle contents."
+        },
+        {
+          "name": "Jackery Explorer 2000 v2",
+          "bestFor": "Longer intervals between plug-in charges",
+          "pros": [
+            "2,200 W rated AC output",
+            "UK 2,048 Wh and US 2,042 Wh specifications"
+          ],
+          "cons": [
+            "400 W maximum solar input",
+            "UK and US outlet layouts differ"
+          ],
+          "verdict": "Consider this for a longer outage when you can start fully charged and do not need a large solar array.",
+          "source": "https://uk.jackery.com/products/explorer-2000-v2-portable-power-station",
+          "sourceNote": "Jackery UK lists 18.5 kg and two AC sockets. Check the US specification linked above for the American unit.",
+          "uk_identifier": "Jackery Explorer 2000 v2 UK 230V",
+          "us_identifier": "Jackery Explorer 2000 v2 US 120V",
+          "availabilityNote": "Regional model search. Verify the output label, outlets and bundle contents."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Max",
+          "bestFor": "Higher continuous output and solar input",
+          "pros": [
+            "2,048 Wh and 2,400 W total AC output",
+            "Up to 1,000 W across two solar inputs"
+          ],
+          "cons": [
+            "Roughly 23 kg before panels",
+            "High solar input requires compatible equipment"
+          ],
+          "verdict": "Choose this when a checked load list requires the extra continuous output and you can manage the weight.",
+          "source": "https://us.ecoflow.com/products/delta-2-max-portable-power-station",
+          "sourceNote": "EcoFlow US lists six AC outlets sharing the rated output. UK buyers should check the regional page above.",
+          "uk_identifier": "EcoFlow DELTA 2 Max UK 230V",
+          "us_identifier": "EcoFlow DELTA 2 Max US 120V",
+          "availabilityNote": "Regional model search. Verify the output label, outlets and bundle contents."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a station supply a house through a wall socket?",
+          "answer": "Never feed a wall socket or building wiring from a station. This guide covers individual plug-in appliances only. Consult a qualified electrician for any fixed backup system."
+        },
+        {
+          "question": "Is a portable station a substitute for a dedicated UPS?",
+          "answer": "Do not assume uninterrupted power. Transfer behaviour and device tolerance vary. This comparison excludes medical equipment, safety-critical loads and systems that cannot tolerate interruption."
+        },
+        {
+          "question": "When is a smaller power bank enough?",
+          "answer": "If your list is entirely USB-powered and fits the output and energy limits of a bank, you can avoid carrying an AC inverter. For a low-power device, check the minimum load needed to keep the output awake."
         }
       ]
     }
