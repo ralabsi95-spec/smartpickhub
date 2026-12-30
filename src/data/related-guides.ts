@@ -4,6 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'best-wet-dry-floor-cleaners-us': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk'],
   'microwaves-uk-buying-guide': ['air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'steam-irons-uk-buying-guide': ['garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],

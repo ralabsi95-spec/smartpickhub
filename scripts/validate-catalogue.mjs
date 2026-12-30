@@ -51,7 +51,7 @@ for (const guide of guides) {
     for (const key of Object.keys(product)) {
       if (forbiddenKeys.has(key)) errors.push('Forbidden commercial/review field "' + key + '" in ' + product.name + '.');
     }
-    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', 'uk_identifier']) {
+    for (const key of ['name', 'bestFor', 'verdict', 'source', 'sourceNote', guide.slug.endsWith('-us') ? 'us_identifier' : 'uk_identifier']) {
       if (typeof product[key] !== 'string' || !product[key].trim()) errors.push('Missing ' + key + ' in ' + (product.name ?? 'unnamed product') + '.');
     }
     if (product.source) {
@@ -95,6 +95,7 @@ for (const guide of guides) {
     }
     for (const spec of markets) {
       const identifier = product[spec.key];
+      if (guide.slug.endsWith('-us') && spec.market === 'uk' && identifier) errors.push('UK destination on US-only guide: ' + guide.slug);
       if (typeof identifier !== 'string' || !identifier.trim()) continue;
       if (/^[A-Z0-9]{10}$/.test(identifier)) {
         errors.push('ASIN-shaped identifier needs an explicit manual verification record before direct-link use: ' + product.name + ' (' + spec.market + ').');
@@ -113,8 +114,9 @@ for (const guide of guides) {
 if (typeof data._meta?.productCount === 'number' && data._meta.productCount !== productCount) {
   errors.push('Catalogue metadata productCount is ' + data._meta.productCount + ' but actual count is ' + productCount + '.');
 }
-if (linkChecks.uk !== productCount) {
-  errors.push('Every product must have one valid UK Amazon destination.');
+const requiredUkLinks = guides.filter(g => !g.slug.endsWith('-us')).reduce((n, g) => n + g.products.length, 0);
+if (linkChecks.uk !== requiredUkLinks) {
+  errors.push('Every product outside US-only guides must have one valid UK Amazon destination.');
 }
 
 const result = {

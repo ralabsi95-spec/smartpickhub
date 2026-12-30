@@ -51,6 +51,10 @@ const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
+const markets = [
+  products.some((product) => product.us_identifier) && 'US',
+  products.some((product) => product.uk_identifier) && 'UK'
+].filter(Boolean).join(' and ');
 const relatedSlugs = relatedGuideSlugs[guide.slug as keyof typeof relatedGuideSlugs] ?? [];
 const relatedGuides = relatedSlugs
   .map((slug) => data.guides.find((candidate) => candidate.slug === slug))
@@ -113,7 +117,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <span class="pill">{guide.category}</span>
       <h1>{guide.title}</h1>
       <p class="guide-summary">{guide.summary}</p>
-      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt} · {products.some((product) => product.us_identifier) ? 'US and UK' : 'UK'} marketplace links</p>
+      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt}{markets && ` · ${markets} marketplace links`}</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
@@ -124,7 +128,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
 
     <nav class="guide-contents" aria-label="On this page">
       <strong>On this page</strong>
-      <a href="#airline-size-guide">Airline size guide</a>
+      {(guide.airlineComparison?.length ?? 0) > 0 && <a href="#airline-size-guide">Airline size guide</a>}
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>

@@ -53,7 +53,7 @@ function makeSvg(guide, palette) {
   const titleStart = 485, titleHeight = 82;
   const summaryLines = wrap(guide.summary, 42, 3);
   const summaryStart = Math.min(1080, titleStart + titleLines.length * titleHeight + 52);
-  const regionLabel = guide.slug.endsWith('-uk-buying-guide') ? 'UK BUYING GUIDE' : 'US + UK BUYING GUIDE';
+  const regionLabel = guide.slug.endsWith('-us') ? 'US BUYING GUIDE' : guide.slug.endsWith('-uk-buying-guide') ? 'UK BUYING GUIDE' : 'US + UK BUYING GUIDE';
   const title = textLines(titleLines, 82, titleStart, titleSize, titleHeight, '#ffffff', 800);
   const summary = textLines(summaryLines, 86, summaryStart, 34, 52, '#d9e4f4', 450);
   return [
