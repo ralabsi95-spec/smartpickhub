@@ -52,8 +52,8 @@ export const relatedGuideSlugs = {
   'home-air-purifiers-us-uk': ['indoor-air-quality-monitors-us-uk', 'cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'dehumidifiers-uk-buying-guide', 'humidifiers-uk-buying-guide', 'humidifiers-us'],
   'immersion-blenders-us': ['electric-can-openers-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-us'],
   'kitchen-scales-us': ['immersion-blenders-us', 'kitchen-scales-uk-buying-guide', 'coffee-grinders-us'],
-  'coffee-grinders-us': ['kitchen-scales-us', 'espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide'],
-  'coffee-grinders-uk-buying-guide': ['coffee-grinders-us', 'espresso-coffee-machines-us-uk', 'bean-to-cup-coffee-machines-uk-buying-guide'],
+  'coffee-grinders-us': ['kitchen-scales-us', 'espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide', 'electric-kettles-us'],
+  'coffee-grinders-uk-buying-guide': ['coffee-grinders-us', 'espresso-coffee-machines-us-uk', 'bean-to-cup-coffee-machines-uk-buying-guide', 'electric-kettles-uk-buying-guide'],
   'bean-to-cup-coffee-machines-uk-buying-guide': ['espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide'],
   'espresso-coffee-machines-us-uk': ['coffee-grinders-us', 'bean-to-cup-coffee-machines-uk-buying-guide', 'coffee-grinders-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'tablets-for-work-study-us-uk': ['usb-c-gan-chargers-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
@@ -107,4 +107,6 @@ export const relatedGuideSlugs = {
   'smart-thermostats-us': ['smart-thermostats-uk-buying-guide', 'portable-air-conditioners-us', 'wifi-7-home-mesh-routers-us-uk'],
   'laptop-stands-us-uk': ['usb-data-hubs-us-uk', 'home-office-ergonomics-us-uk', 'monitor-arms-us-uk'],
   'usb-data-hubs-us-uk': ['laptop-stands-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'desktop-kvm-switches-us-uk'],
+  'electric-kettles-us': ['electric-kettles-uk-buying-guide', 'coffee-grinders-us', 'espresso-coffee-machines-us-uk'],
+  'electric-kettles-uk-buying-guide': ['electric-kettles-us', 'coffee-grinders-uk-buying-guide', 'espresso-coffee-machines-us-uk'],
 } as const;
