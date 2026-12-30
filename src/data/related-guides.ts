@@ -65,7 +65,7 @@ export const relatedGuideSlugs = {
   'home-nas-storage-us-uk': ['portable-ssd-external-storage-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-home-security-cameras-us-uk'],
   'electric-toothbrushes-us-uk': ['water-flossers-uk-buying-guide', 'electric-shavers-uk-buying-guide', 'electric-shavers-us'],
   'gaming-mice-us-uk': ['gaming-monitors-us-uk', 'mechanical-keyboards-us-uk', 'gaming-headsets-us-uk', 'home-office-ergonomics-us-uk', 'noise-cancelling-headphones-us-uk', 'webcams-video-calls-streaming-us-uk'],
-  'smartwatches-us-uk': ['wireless-earbuds-us-uk', 'tablets-for-work-study-us-uk', 'portable-power-travel-tech-us-uk'],
+  'smartwatches-us-uk': ['wireless-earbuds-us-uk', 'tablets-for-work-study-us-uk', 'portable-power-travel-tech-us-uk', 'folding-treadmills-us', 'folding-treadmills-uk-buying-guide'],
   'small-office-laser-printers-us': ['shipping-label-printers-us', 'home-printers-us-uk', 'home-office-ergonomics-us-uk'],
   'home-printers-us-uk': ['shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us', 'small-office-laser-printers-us', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'sewing-machines-uk-buying-guide': ['garment-steamers-uk-buying-guide'],
@@ -132,4 +132,6 @@ export const relatedGuideSlugs = {
   'wireless-charging-pads-stands-us-uk': ['usb-c-gan-chargers-us-uk', 'travel-plug-adapters-us-uk', 'bluetooth-item-finders-us-uk'],
   'bluetooth-item-finders-us-uk': ['packing-cubes-us-uk', 'carry-on-luggage-us', 'cabin-luggage-uk-airline-size-buying-guide', 'wireless-charging-pads-stands-us-uk'],
   'electric-shavers-us': ['electric-shavers-uk-buying-guide', 'electric-toothbrushes-us-uk'],
+  'folding-treadmills-us': ['folding-treadmills-uk-buying-guide', 'smartwatches-us-uk'],
+  'folding-treadmills-uk-buying-guide': ['folding-treadmills-us', 'smartwatches-us-uk'],
 } as const;
