@@ -4,6 +4,8 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'shipping-label-printers-uk-buying-guide': ['shipping-label-printers-us', 'home-printers-us-uk'],
+  'shipping-label-printers-us': ['shipping-label-printers-uk-buying-guide', 'small-office-laser-printers-us', 'home-printers-us-uk'],
   'desktop-kvm-switches-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-monitors-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   "electric-tin-openers-uk-buying-guide": ['electric-can-openers-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide'],
@@ -58,8 +60,8 @@ export const relatedGuideSlugs = {
   'electric-toothbrushes-us-uk': ['water-flossers-uk-buying-guide', 'electric-shavers-uk-buying-guide'],
   'gaming-mice-us-uk': ['home-office-ergonomics-us-uk', 'noise-cancelling-headphones-us-uk', 'webcams-video-calls-streaming-us-uk'],
   'smartwatches-us-uk': ['wireless-earbuds-us-uk', 'tablets-for-work-study-us-uk', 'portable-power-travel-tech-us-uk'],
-  'small-office-laser-printers-us': ['home-printers-us-uk', 'home-office-ergonomics-us-uk'],
-  'home-printers-us-uk': ['small-office-laser-printers-us', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
+  'small-office-laser-printers-us': ['shipping-label-printers-us', 'home-printers-us-uk', 'home-office-ergonomics-us-uk'],
+  'home-printers-us-uk': ['shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us', 'small-office-laser-printers-us', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'sewing-machines-uk-buying-guide': ['garment-steamers-uk-buying-guide'],
   'garment-steamers-uk-buying-guide': ['sewing-machines-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide'],
   'electric-shavers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'water-flossers-uk-buying-guide'],
