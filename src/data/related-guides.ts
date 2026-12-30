@@ -35,7 +35,7 @@ export const relatedGuideSlugs = {
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-power-travel-tech-us-uk': ['portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
   'smart-home-security-cameras-us-uk': ['video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
-  'wifi-7-home-mesh-routers-us-uk': ['smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
+  'wifi-7-home-mesh-routers-us-uk': ['wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
   '4k-usb-c-monitors-home-office-us-uk': ['portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
@@ -87,4 +87,6 @@ export const relatedGuideSlugs = {
   'thunderbolt-5-docking-stations-us-uk': ['thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'home-nas-storage-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'smart-door-locks-us': ['smart-door-locks-uk-buying-guide', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
   'smart-door-locks-uk-buying-guide': ['smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
+  'wifi-range-extenders-us-uk': ['powerline-network-adapters-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-office-ergonomics-us-uk'],
+  'powerline-network-adapters-us-uk': ['wifi-range-extenders-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
 } as const;
