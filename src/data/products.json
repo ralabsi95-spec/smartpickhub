@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 436,
+    "productCount": 446,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -14636,6 +14636,394 @@
         {
           "question": "How much electricity does a 100W heated blanket use?",
           "answer": "At full rated draw for one hour, 100W corresponds to 0.1 kWh. Actual energy depends on settings and cycling; use your electricity rate and do not exceed allowable operation."
+        }
+      ]
+    },
+    {
+      "slug": "smart-thermostats-uk-buying-guide",
+      "title": "Smart Thermostats UK: Combi Boilers, Hot Water and Room Zoning",
+      "category": "Smart Home",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five UK smart heating-control kits by boiler type, cylinder control, supported receiver, room sensors, subscription options and professional compatibility.",
+      "seoTitle": "Smart Thermostats UK: Combi Boilers, Hot Water and OpenTherm",
+      "seoDescription": "Compare five UK smart thermostat kits for combi and system boilers. Check OpenTherm, relay, hot water cylinder, room zoning, app features and professional installation.",
+      "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these five manufacturer-documented UK kits; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
+      "buyingChecklist": [
+        "Identify boiler/heat pump manufacturer, exact model and whether hot water is on demand or stored in a cylinder. Use existing manuals or ask your installer.",
+        "Confirm whether the appliance supports a documented on/off relay, OpenTherm or proprietary control system; do not infer support from a connector or brand.",
+        "Confirm the number of actual heating circuits, separate cylinder control and appropriate kit generation/receiver.",
+        "Check room radiator valve compatibility and whether a hub or bridge is included.",
+        "Compare core app features, optional subscriptions, supported platforms and local operation if internet is unavailable.",
+        "Arrange qualified installation and have the engineer preserve required safety devices, cylinder controls and manufacturer configuration. Do not undertake wiring work based on this guide."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Combi, system boiler or heat pump",
+          "body": "A conventional or system boiler with a separate hot water cylinder requires supported hot-water control in addition to heating. A single heating circuit combi setup may need a one-channel kit, while multiple existing circuits or stored hot water require the appropriate separate control configuration. Wiser documents kit-specific channels.",
+          "points": [
+            "Have the installer identify existing heating and hot-water circuits and any required cylinder thermostat.",
+            "Do not assume a two-channel kit means two heating circuits: the Wiser 2-channel kit is intended for one heating channel plus separate hot water.",
+            "For a heat pump, ask the equipment manufacturer or specialist whether third-party control preserves its intended operation."
+          ],
+          "reference": {
+            "label": "Wiser boiler system selection",
+            "url": "https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained"
+          }
+        },
+        {
+          "heading": "Relay, OpenTherm and manufacturer protocols",
+          "body": "Relay switching and OpenTherm modulation are different control methods. tado Wireless Smart Thermostat X starter kit includes a compatible receiver/programmer and documents relay or OpenTherm options. Hive lists distinct supported receiver modes for compatible boilers. Many appliances use manufacturer-specific communications, so support must be verified for the precise model.",
+          "points": [
+            "Do not substitute a relay or OpenTherm controller for a proprietary system without manufacturer approval.",
+            "A wireless room sensor still needs compatible installed receiver equipment.",
+            "Do not open the boiler casing or alter safety connections. Use qualified installation."
+          ],
+          "reference": {
+            "label": "tado X 2nd-generation starter kit",
+            "url": "https://shop.tado.com/en-gb/products/wireless-smart-thermostat-x-2nd-gen-starter-kit-hot-water-control"
+          }
+        },
+        {
+          "heading": "Room-by-room and hot water control",
+          "body": "A smart radiator thermostat can request or restrict heat in a compatible system; this is different from separately piped heating circuits. Wiser’s 2-channel Gen2 room and radiator kit includes two smart radiator thermostats and supports separate hot water for compatible systems. Resideo T6R-HW product is explicitly intended for central heating and stored hot water.",
+          "points": [
+            "Identify which rooms share a heating circuit and which radiator valves can accept supported heads.",
+            "Do not alter minimum flow, bypass or hot-water hygiene settings yourself. Have the engineer assess the whole system.",
+            "Verify every essential control works locally after professional installation."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust heating controls",
+            "url": "https://energysavingtrust.org.uk/advice/thermostats-and-heating-controls"
+          }
+        },
+        {
+          "heading": "App costs, generation and offline operation",
+          "body": "Basic scheduling and advanced automation are not always the same service. tado documents core app scheduling without a paid plan and optional AI Assist; X and V3+ accessories are not compatible. Cloud and voice integrations may depend on connectivity, region, account and current product terms.",
+          "points": [
+            "Check recurring fees and whether the desired feature needs a plan; do not assume every feature is free.",
+            "Match existing hub generation and network requirements; use supported platform integrations.",
+            "Ask the installer how heating and hot-water schedules behave if internet, hub or battery power fails."
+          ],
+          "reference": {
+            "label": "tado UK product FAQ",
+            "url": "https://shop.tado.com/en-gb/pages/faq"
+          }
+        },
+        {
+          "heading": "Installation and realistic costs",
+          "body": "Heating equipment compatibility and a safe installation matter more than a headline savings figure. Energy Saving Trust explains that savings depend on existing control habits and the heating system. HSE guidance requires a competent Gas Safe registered person for relevant gas appliance work.",
+          "points": [
+            "Get a written installed-cost quote that includes the actual receiver, required sensors and any setup.",
+            "Keep existing safety controls and use the appliance maker’s approved configuration.",
+            "Do not assume a thermostat replacement will resolve an unsafe or faulty boiler. Contact a qualified professional."
+          ],
+          "reference": {
+            "label": "HSE domestic gas safety",
+            "url": "https://www.hse.gov.uk/gas/domestic/faqownerocc.htm"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "tado Wireless Smart Thermostat X 2nd gen UK Starter Kit",
+          "bestFor": "Compatible boiler and stored hot water with specified receiver",
+          "uk_identifier": "tado Wireless Smart Thermostat X 2nd gen starter kit programmer hot water OpenTherm UK",
+          "pros": [
+            "Relay/OpenTherm options and hot-water scheduling on compatible systems",
+            "Matter/Thread X ecosystem; core app schedules and optional advanced plan"
+          ],
+          "cons": [
+            "X not compatible with V3+ devices",
+            "Appliance and receiver compatibility require professional confirmation"
+          ],
+          "verdict": "Consider for a supported system where the exact X generation receiver and optional service terms suit.",
+          "source": "https://shop.tado.com/en-gb/products/wireless-smart-thermostat-x-2nd-gen-starter-kit-hot-water-control",
+          "sourceNote": "Official UK 2nd-gen exact wireless starter kit and https://shop.tado.com/en-gb/pages/faq generation/service guidance; no install or savings guarantee.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Hive Thermostat Mini UK",
+          "bestFor": "Compatible UK gas/LPG heating with Hive ecosystem",
+          "uk_identifier": "Hive Thermostat Mini UK thermostat receiver hub starter kit",
+          "pros": [
+            "Compact thermostat and remote app scheduling",
+            "Manufacturer documents compatible relay or OpenTherm receiver option"
+          ],
+          "cons": [
+            "Hub/receiver kit and hot water variants must be matched",
+            "Advanced energy services may have separate terms"
+          ],
+          "verdict": "Consider if the installer confirms the exact Hive receiver mode and your existing controls.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-thermostat-mini",
+          "sourceNote": "Hive UK Mini page distinguishes compatible systems and engineer-selected receiver modes.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Drayton Wiser Gen2 1 Channel Smart Room Thermostat Kit",
+          "bestFor": "One compatible heating circuit with combi hot water on demand",
+          "uk_identifier": "Drayton Wiser 2nd Generation 1 Channel smart room thermostat Heat HubR kit UK",
+          "pros": [
+            "1 channel HubR and room thermostat for compatible combi installations",
+            "Expandable with compatible Wiser room accessories"
+          ],
+          "cons": [
+            "Not for separate cylinder control or multiple heating circuits without appropriate kit",
+            "Hub generation and system fit matter"
+          ],
+          "verdict": "Consider for one documented heating circuit when hot water is on demand.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/wiser-2nd-generation-1-channel-hubr-and-room-thermostat-bundle",
+          "sourceNote": "Official exact 2nd-generation 1-channel kit page; not a standalone room sensor.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Drayton Wiser Gen2 2 Channel Smart Room & Radiator Thermostat Kit",
+          "bestFor": "Compatible boiler with separate stored hot water and room valve control",
+          "uk_identifier": "Drayton Wiser 2nd Generation 2 Channel smart room radiator thermostat kit UK",
+          "pros": [
+            "Separate heating/hot-water control and two smart radiator thermostats",
+            "Documented Gen2 ecosystem expansion"
+          ],
+          "cons": [
+            "Not two independent physical heating circuits; valve and cylinder configuration require approval",
+            "Extra devices may be needed for wider room coverage"
+          ],
+          "verdict": "Consider when the engineer confirms one heating circuit and separate cylinder control.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/2nd-generation-2-channel-smart-room-thermostat-and-smart-two-radiator-thermostats-kit",
+          "sourceNote": "Official product page and https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained distinguish 2-channel hot-water configuration from combi multi-circuit systems.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Honeywell Home Resideo T6R-HW Y6H920RW4026",
+          "bestFor": "Supported heating and stored hot water system with table-stand thermostat",
+          "uk_identifier": "Honeywell Home T6R-HW Y6H920RW4026 smart thermostat hot water UK",
+          "pros": [
+            "Exact table-stand kit for heating and stored hot water",
+            "Manufacturer lists compatible on/off and OpenTherm applications"
+          ],
+          "cons": [
+            "Must verify professional compatibility and receiver; not spare-only thermostat",
+            "System-specific hot water and control behavior matter"
+          ],
+          "verdict": "Consider for a supported UK system with stored hot water and compatible receiver.",
+          "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/y6h920rw4026-t6r-hw-smart-programmable-thermostat-hot-water-table-stand-y6h920rw4026/",
+          "sourceNote": "Exact Y6H920RW4026 product, not wall-mounted 5031 or spare-only T6R; reference manufacturer compatibility.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do all combi boilers support OpenTherm?",
+          "answer": "No. Confirm the exact boiler model and protocol through the appliance maker and qualified installer."
+        },
+        {
+          "question": "Is a two-channel Wiser kit for two heating zones?",
+          "answer": "For this model, the two channels are one heating circuit and separate stored hot water. Check the correct kit for multiple heating circuits."
+        },
+        {
+          "question": "Does tado X work with V3+ accessories?",
+          "answer": "No. tado documents separate X and V3+ platforms. Check exact generation before buying."
+        },
+        {
+          "question": "Can I install a smart thermostat myself on any boiler?",
+          "answer": "This guide does not provide wiring instructions. Arrange qualified installation and follow applicable gas and electrical safety requirements."
+        }
+      ]
+    },
+    {
+      "slug": "smart-thermostats-us",
+      "title": "Smart Thermostats US: 24V HVAC, Heat Pumps and Electric Baseboards",
+      "category": "Smart Home",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five US thermostat candidates by HVAC control type, C-wire requirements, sensors, heat pump stages and separate line-voltage compatibility.",
+      "seoTitle": "Smart Thermostats US: HVAC, C-Wire, Heat Pumps and Baseboard",
+      "seoDescription": "Compare US smart thermostats for compatible 24V furnaces, heat pumps and separate electric baseboard systems. Check C-wire, sensors and qualified installation.",
+      "introduction": "Smart thermostats must match the actual equipment and electrical control system, not only the wall unit appearance. Most central HVAC controls use 24VAC, whereas electric baseboard systems may use 120/208/240V line voltage and require a specifically rated device. Never connect low-voltage controls to line voltage. This comparison covers five documented US models and is not wiring advice. Use the equipment and thermostat compatibility checkers, and have a qualified HVAC technician or electrician verify the system and install correctly.",
+      "buyingChecklist": [
+        "Identify equipment model, existing control system and whether it is conventional, heat pump, communicating/proprietary or line voltage. Ask a technician if unsure.",
+        "Check exact voltage, supported stages, auxiliary heat, zoning and accessory interactions using manufacturer compatibility tools.",
+        "Ask the technician whether a C-wire or documented power accessory is required. No universal two-wire conversion exists.",
+        "Distinguish room sensors from independently controlled HVAC zones. Confirm which sensor is included with the model.",
+        "For line-voltage heat, have a licensed electrician check circuit, load and exact thermostat ratings; do not use low-voltage devices.",
+        "Check Wi-Fi, app terms, local controls, subscription needs and installed-cost quote."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "24VAC central control versus line voltage",
+          "body": "The ecobee Premium, Nest 4th gen, Sensi ST55 and T9 are low-voltage HVAC candidates. Mysa V2 for electric baseboards is a different high-voltage thermostat family and must not be used with 24V equipment. Electric baseboards that use line voltage also differ from hydronic hot-water systems using a separate low-voltage control.",
+          "points": [
+            "Have a technician verify the control voltage from documentation or appropriate professional assessment; do not infer from wire colours.",
+            "Do not connect a low-voltage model to mains voltage.",
+            "For electric baseboard heating, select only the exact line-voltage appliance and circuit configuration the electrician approves."
+          ],
+          "reference": {
+            "label": "Mysa product-generation comparison",
+            "url": "https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite"
+          }
+        },
+        {
+          "heading": "Common wire and power accessories",
+          "body": "The C-wire is a power-related compatibility requirement, not a universal feature of every system. Sensi ST55 documentation says certain conventional combined heating/cooling systems can work without C-wire; heat-only, cool-only, heat pump and zoned configurations require it. ecobee PEK is not compatible with dual-transformer or heat-only installs. Google says some systems require C-wire or Nest Power Connector.",
+          "points": [
+            "Ask the installer to verify the exact electrical configuration and supported power method.",
+            "Do not improvise an adapter or repurpose wiring based on generic diagrams.",
+            "Power accessory compatibility differs by model and system, even within the same family."
+          ],
+          "reference": {
+            "label": "ecobee PEK compatibility",
+            "url": "https://support.ecobee.com/s/articles/pek-compatibility?language=en_US"
+          }
+        },
+        {
+          "heading": "Heat pumps, auxiliary heat and stages",
+          "body": "Nest Learning Thermostat 4th gen documents support for multiple stage combinations including specified auxiliary/emergency heat. ecobee Premium lists supported stage combinations and certain HVAC accessories. Variable-speed, communicating or proprietary controls may need manufacturer-specific equipment. ENERGY STAR recommends professional installation for complex equipment.",
+          "points": [
+            "Check the exact model and supported equipment combinations, not just the word “heat pump”.",
+            "Have the specialist preserve manufacturer control logic and safety functions, including auxiliary heat and accessories.",
+            "A thermostat cannot make incompatible equipment support new heating or cooling stages."
+          ],
+          "reference": {
+            "label": "ENERGY STAR smart thermostat guidance",
+            "url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats"
+          }
+        },
+        {
+          "heading": "Room sensors are not new HVAC zones",
+          "body": "Remote temperature sensors may help a thermostat choose a target from different locations, but one existing HVAC zone still has one controlled system. A T9 RCHT9510WFW2001 supports optional room sensors; the model manual notes sensor not included. Nest 4th gen bundle includes a second-generation temperature sensor.",
+          "points": [
+            "Match exact box contents and compatible sensor model.",
+            "Do not expect independent room-level equipment control unless an actual compatible zoned system exists.",
+            "Ask about remote control and local schedules when Wi-Fi or cloud service is interrupted."
+          ],
+          "reference": {
+            "label": "Resideo T9 model documentation",
+            "url": "https://customer.resideo.com/products/s-rcht9510wfw2001-u"
+          }
+        },
+        {
+          "heading": "Total installed costs and savings",
+          "body": "Smart controls can support scheduling, but ENERGY STAR notes savings vary depending on climate, equipment, household and prior behavior. Confirm current local utility programs rather than assuming a rebate. Account for installation and compatible power/accessory requirements, not only sticker price.",
+          "points": [
+            "Review local utility eligibility and terms directly; no rebate promise.",
+            "Check current app and optional service terms.",
+            "Prioritize correct equipment operation over a speculative savings percentage."
+          ],
+          "reference": {
+            "label": "ENERGY STAR product selection guidance",
+            "url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ecobee Smart Thermostat Premium US",
+          "bestFor": "Compatible 24V HVAC with supported accessory and sensor needs",
+          "us_identifier": "ecobee Smart Thermostat Premium US 24VAC thermostat",
+          "pros": [
+            "Manufacturer lists support for specified conventional and heat pump stages",
+            "Compatible accessories and included PEK for qualified configurations"
+          ],
+          "cons": [
+            "PEK cannot be used on heat-only or dual-transformer setups",
+            "Complex equipment or accessory combinations need technician verification"
+          ],
+          "verdict": "Consider for supported HVAC and actual accessory requirements after professional compatibility check.",
+          "source": "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-premium/",
+          "sourceNote": "Official Premium specs; PEK exclusions https://support.ecobee.com/s/articles/pek-compatibility?language=en_US; not all systems supported.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Google Nest Learning Thermostat 4th Generation US",
+          "bestFor": "Supported multistage 24V equipment and room sensor bundle",
+          "us_identifier": "Google Nest Learning Thermostat 4th generation US temperature sensor 2nd gen",
+          "pros": [
+            "Documented multiple heating/cooling and auxiliary-heat configurations",
+            "Bundled second-generation temperature sensor; documented smart home integration"
+          ],
+          "cons": [
+            "Some setups require C-wire or Nest Power Connector",
+            "Not for line-voltage or all proprietary systems"
+          ],
+          "verdict": "Consider for a verified compatible control system and desired sensor functionality.",
+          "source": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen_specs?hl=en-US",
+          "sourceNote": "Official US 4th-gen compatibility specs and product bundle; not a UK boiler thermostat.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Sensi Smart Wi-Fi Thermostat ST55",
+          "bestFor": "Compatible conventional combined heat/cool with straightforward scheduling",
+          "us_identifier": "Sensi Smart thermostat ST55 US Wi-Fi 24VAC",
+          "pros": [
+            "2.4GHz app connectivity and scheduling",
+            "No C-wire in some documented conventional combined systems"
+          ],
+          "cons": [
+            "C-wire required in heat-only, cool-only, heat pump and specified zoned configurations",
+            "Do not generalize power-sharing to complex or proprietary controls"
+          ],
+          "verdict": "Consider after confirming the exact combined system, power supply and model.",
+          "source": "https://sensi.copeland.com/en-us/products/wifi-thermostat",
+          "sourceNote": "Official ST55 family and compatibility https://sensi.copeland.com/en-us/support/how-can-i-be-sure-a-sensi-thermostat-will-work-with-my-hvac; exceptions explicit.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Honeywell Home T9 RCHT9510WFW2001",
+          "bestFor": "Supported low-voltage HVAC with optional room sensor expansion",
+          "us_identifier": "Honeywell Home T9 RCHT9510WFW2001 US smart thermostat",
+          "pros": [
+            "Wi-Fi thermostat and optional room sensors",
+            "Exact model includes C-wire adapter per product documentation"
+          ],
+          "cons": [
+            "Exact SKU sensor not included; check adapter/equipment compatibility",
+            "Not inherently multi-zone control; verify supported equipment stages"
+          ],
+          "verdict": "Consider for supported HVAC if sensor-based comfort priorities and exact box contents suit.",
+          "source": "https://customer.resideo.com/products/s-rcht9510wfw2001-u",
+          "sourceNote": "Official US-only SKU and manual https://customer.resideo.com/resources/techlit/TechLitDocuments/33-00000s/33-00478.pdf specify sensor not included.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "Mysa for Electric Baseboard Heaters V2 MYSA BB V2-0",
+          "bestFor": "US compatible line-voltage electric heat only, professional installation",
+          "us_identifier": "Mysa Electric Baseboard Heaters V2 MYSA BB V2-0 US line voltage smart thermostat",
+          "pros": [
+            "Designed for specified 120/208/240VAC electric heating configurations",
+            "Manufacturer documents scheduling and specific model rating"
+          ],
+          "cons": [
+            "NOT for 24VAC central HVAC or incompatible heater equipment",
+            "Requires licensed electrician to confirm circuit, load, power and heater compatibility; not Gen3 ratings"
+          ],
+          "verdict": "Consider only after a licensed electrician confirms a suitable exact line-voltage system.",
+          "source": "https://getmysa.com/en-us/products/mysa-baseboard",
+          "sourceNote": "US Mysa page and exact V2 vs Gen3 https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite note V2/Lite are current US models and ratings differ. No wiring instruction.",
+          "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I replace a 240V baseboard thermostat with a Nest or ecobee?",
+          "answer": "No. Standard low-voltage models must never be connected to line voltage. Ask a licensed electrician which specifically rated model will work."
+        },
+        {
+          "question": "Is a C-wire always required?",
+          "answer": "No, it depends on the exact thermostat and HVAC system. Certain combined conventional systems support Sensi without a C-wire, whereas other systems require a supported power method."
+        },
+        {
+          "question": "Does a room sensor create a separate heating zone?",
+          "answer": "No. A sensor measures temperature; independent control requires compatible physical zoning hardware and installation."
+        },
+        {
+          "question": "Can any smart thermostat control a heat pump?",
+          "answer": "No. Check the specific heat pump, auxiliary heat, stages and manufacturer protocol with a qualified HVAC specialist."
         }
       ]
     }
