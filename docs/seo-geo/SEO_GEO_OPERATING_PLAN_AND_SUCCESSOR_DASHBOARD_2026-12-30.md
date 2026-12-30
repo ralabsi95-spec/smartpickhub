@@ -334,3 +334,42 @@ Earlier Ahrefs screenshots/exports also showed:
 - Review the 6 long and 3 short meta descriptions individually against page intent and current snippets before edits. Keep natural UK/US wording; avoid keyword stuffing.
 - Review the 8 Open Graph affected URLs and determine exactly which properties are missing. Preserve existing social image assets and use a suitable absolute production URL if an image property is genuinely absent.
 - No changes to meta descriptions, redirects, or Open Graph have yet been made from this Ahrefs snapshot.
+
+
+## 16. Full Ahrefs Site Audit issue-count export — user supplied 30 Dec 2026
+
+The user supplied the full issue-count export (not URL-level detail rows). It adds the following verified counts to the baseline:
+
+### Items requiring attention or interpretation
+- Internal pages: 404 page = 1; 4XX page = 1; 500/5XX/timeouts = 0.
+- Organization schema missing or incomplete = 1.
+- Indexable links: Page has links to broken page = 3 (already traced to Cloudflare email-protection URLs from privacy, terms and contact; treat as crawler interaction pending browser verification).
+- Page has only one dofollow incoming internal link = 3.
+- 3XX redirect = 3; HTTP to HTTPS redirect = 2; redirect chain = 1. Broken redirect, redirect loop and redirect chain too long = 0.
+- Meta description too long = 6; too short = 3; missing/empty = 0.
+- Open Graph tags incomplete = 8; OG missing = 0; OG URL mismatch canonical = 0.
+- Images: missing alt text = 0 in this Ahrefs crawl; broken images = 0; oversized images = 0.
+
+### Important clean results
+- Canonical/indexability checks: zero canonical-to-4XX/5XX/redirect, zero noindex pages, zero pages blocked by robots in the listed checks, zero indexability regressions.
+- AI discoverability: zero pages over 2MB, zero indexable pages blocked from all/some AI search bots, zero JS-only main content, zero slow AI crawler responses, zero inconsistent AI training bot policy.
+- Structured data: no missing Product schema, no missing Article schema, no missing category ItemList or FAQPage schema. Organization schema is the single reported gap.
+- Freshness: zero stale content/date signals.
+- IndexNow: zero changed pages not submitted.
+- Links: zero orphan pages, zero pages without outgoing links, zero internal HTTPS-to-HTTP links, zero links to redirects.
+- Redirects: zero broken redirects, loops, or long chains.
+- Content: zero missing/empty title tags, descriptions or H1s; zero duplicate title/description tags; zero low-word-count pages.
+- Social: zero missing OG tags entirely and zero incomplete X/Twitter cards.
+- Performance/usability: zero reported poor CWV, slow pages, large HTML, uncompressed pages, small tap targets or viewport issues.
+- Images: zero broken/redirected images and zero HTTP image links.
+
+### Prioritised next steps (do not implement blindly)
+1. Inspect the one 404 and one 4XX URL-level details; confirm whether they are the Cloudflare email-protection endpoint already documented. Do not alter Cloudflare email protection without evidence.
+2. Inspect the three pages with only one dofollow internal incoming link; determine whether they are important guide pages and add contextual internal links only where editorially useful. Avoid sitewide boilerplate link inflation.
+3. Review six long and three short meta descriptions against each page's title, intent and actual content; draft revised descriptions for review before committing.
+4. Inspect the eight incomplete Open Graph pages and exact missing properties. Keep existing image assets and add only genuinely missing metadata.
+5. Inspect the one Organization schema issue against the current shared layout/schema implementation; avoid duplicate or conflicting Organization entities.
+6. Review the three redirects only to ensure the final URL is canonical and there are no unnecessary chains. Preserve normal HTTP-to-HTTPS canonicalization.
+
+### Caution
+This export provides counts but no affected URLs or exact issue descriptions. It is a baseline, not sufficient evidence to modify specific pages. The Ahrefs count of Missing alt text = 0 is a separate crawl snapshot from the earlier Bing warning; PR #69 has already deployed descriptive alt text to homepage and /guides/, but Bing rescan remains the confirmation step.
