@@ -20,7 +20,7 @@ export const relatedGuideSlugs = {
   'digital-calipers-us': ['digital-calipers-uk-buying-guide', 'cordless-drills-us-uk'],
   'home-weather-stations-us-uk': ['indoor-hygrometers-us-uk'],
   'indoor-air-quality-monitors-us-uk': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk'],
-  'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'dishwashers-us', 'whole-house-water-softeners-us'],
+  'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'dishwashers-us', 'whole-house-water-softeners-us', 'primary-sump-pumps-us'],
   'dehumidifiers-us': ['heated-blankets-us', 'water-leak-sensors-us', 'indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide'],
   'indoor-hygrometers-us-uk': ['home-weather-stations-us-uk', 'indoor-air-quality-monitors-us-uk', 'dehumidifiers-us', 'humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
   'humidifiers-uk-buying-guide': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-us'],
@@ -143,7 +143,7 @@ export const relatedGuideSlugs = {
   'stand-mixers-us': ["stand-mixers-uk-buying-guide", "immersion-blenders-us", "kitchen-scales-us"],
   'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us'],
   'dishwashers-uk-buying-guide': ['dishwashers-us', 'water-leak-sensors-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide'],
-  'whole-house-water-softeners-us': ['whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us'],
+  'whole-house-water-softeners-us': ['whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us'],
   'whole-house-water-softeners-uk-buying-guide': ['whole-house-water-softeners-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'washing-machines-uk-buying-guide'],
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk"],
   'washing-machines-uk-buying-guide': ["heated-clothes-airers-uk-buying-guide", "dishwashers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", "whole-house-water-softeners-uk-buying-guide", 'washer-dryers-uk-buying-guide'],
@@ -154,4 +154,5 @@ export const relatedGuideSlugs = {
   'standalone-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "american-style-fridge-freezers-uk-buying-guide"],
   'ups-battery-backup-uk-buying-guide': ["home-nas-storage-us-uk", "home-office-ergonomics-us-uk", "desktop-computer-speakers-us-uk", 'ups-battery-backup-us'],
   'ups-battery-backup-us': ["ups-battery-backup-uk-buying-guide", "home-nas-storage-us-uk", "home-office-ergonomics-us-uk"],
+  'primary-sump-pumps-us': ["water-leak-sensors-us", "whole-house-water-softeners-us"],
 } as const;
