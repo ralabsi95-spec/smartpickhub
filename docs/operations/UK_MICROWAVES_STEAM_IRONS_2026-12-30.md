@@ -48,3 +48,7 @@ The 25 model comparison rows identify a concrete shortlist choice or comparison 
 Merge shared template PR #79 first. Tested separately with its 904e23b template and this catalogue, without editing shared files here. Preview build, distribution and smoke passed for 39 approved guides and 48 HTML pages. Chromium at 390 and 1280 px confirmed UK-only labels, search URLs and both button placements per product, covers, related links, FAQ answers and page reflow. Axe returned zero violations in these samples through WCAG 2.2 AA tags.
 
 Production-mode npm run build and npm run smoke passed on this branch with PUBLIC_SITE_URL=https://smartpickhub.net. Original covers regenerated locally. Catalogue 39 guides, 152 products, 134 US and 152 UK destinations. Distribution 39 approved items. Smoke 48 HTML pages including both new routes. Manager to reconcile concurrent catalogue additions and count, verify latest CI and hosted preview, merge sequentially, then check live pages, deployment marker and guarded IndexNow workflow.
+
+### Sequential catalogue reconciliation
+
+Main 2d4e7ae merged #74 during review and already renders the correct UK-only label for these guides. This supersedes the #79 ordering dependency for this pair. The guides rely on visible FAQs, with no opt-in decision section dependency. Kept all 38 main records and appended these two. The combined catalogue passed validation with 40 guides, 155 products, 134 US and 155 UK destination checks. See PR #77 for final build results.

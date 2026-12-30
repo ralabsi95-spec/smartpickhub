@@ -41,6 +41,7 @@ export function getStaticPaths() {
 
 type GuideWithDecisionSections = typeof data.guides[number] & {
   updatedAt?: string;
+  showDecisionSections?: boolean;
   decisionSections?: Array<{ heading: string; body: string; points?: string[] }>;
 };
 
@@ -112,7 +113,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <span class="pill">{guide.category}</span>
       <h1>{guide.title}</h1>
       <p class="guide-summary">{guide.summary}</p>
-      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt} · US and UK marketplace links</p>
+      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt} · {products.some((product) => product.us_identifier) ? 'US and UK' : 'UK'} marketplace links</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
@@ -179,6 +180,14 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <h2 id="buyer-checklist-title">What to check before you buy</h2>
       <ul>{checklist.map((item) => <li>{item}</li>)}</ul>
     </section>
+
+    {contentGuide.showDecisionSections && contentGuide.decisionSections?.map((section, index) => (
+      <section class="buyer-checklist" aria-labelledby={`decision-${index}`}>
+        <h2 id={`decision-${index}`}>{section.heading}</h2>
+        <p>{section.body}</p>
+        {section.points?.length ? <ul>{section.points.map((point) => <li>{point}</li>)}</ul> : null}
+      </section>
+    ))}
 
     <section id="product-reviews" aria-labelledby="product-reviews-title">
       <h2 id="product-reviews-title">Product details</h2>
