@@ -148,7 +148,8 @@ export const relatedGuideSlugs = {
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk"],
   'washing-machines-uk-buying-guide': ["heated-clothes-airers-uk-buying-guide", "dishwashers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", "whole-house-water-softeners-uk-buying-guide", 'washer-dryers-uk-buying-guide'],
   'washer-dryers-uk-buying-guide': ["washing-machines-uk-buying-guide", "heated-clothes-airers-uk-buying-guide", "water-leak-sensors-uk-buying-guide"],
-  'fridge-freezers-uk-buying-guide': ["integrated-fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide'],
-  'integrated-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide'],
-  'american-style-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "water-leak-sensors-uk-buying-guide"],
+  'fridge-freezers-uk-buying-guide': ["integrated-fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide', 'standalone-freezers-uk-buying-guide'],
+  'integrated-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide', 'standalone-freezers-uk-buying-guide'],
+  'american-style-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", 'standalone-freezers-uk-buying-guide'],
+  'standalone-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "american-style-fridge-freezers-uk-buying-guide"],
 } as const;
