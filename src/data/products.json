@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 340,
+    "productCount": 350,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -11085,6 +11085,404 @@
         {
           "question": "Will a Thunderbolt 5 dock work with USB4 or Thunderbolt 4?",
           "answer": "Many support fallback modes, but the exact host and dock matter. The older host will retain its own bandwidth and display limits; some functions may be unavailable."
+        }
+      ]
+    },
+    {
+      "slug": "smart-door-locks-us",
+      "title": "Smart Door Locks US: Deadbolt Replacement, Retrofit and Keypad Entry",
+      "category": "Smart Home Security",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five US residential smart locks by deadbolt compatibility, physical key options, guest access and smart-home connectivity.",
+      "seoTitle": "Smart Door Locks US: Deadbolt, Retrofit and Keypad Guide",
+      "seoDescription": "Compare five documented US smart deadbolt models. Check door fit, keypad, Apple Home Key, Wi-Fi, Matter, battery and safe authorised access.",
+      "introduction": "A US smart lock should match the existing residential door and the way the household uses authorised entry. Many products in this guide replace a compatible single-cylinder deadbolt, while an interior retrofit can retain existing exterior hardware. A connected lock cannot make an unsuitable door, damaged frame or insecure account safe. This is a manufacturer-specification comparison, not independent testing or instructions to defeat a lock.",
+      "buyingChecklist": [
+        "Identify your existing hardware type and compare model-specific door preparation and thickness requirements with the manufacturer or a qualified locksmith.",
+        "Choose a replacement deadbolt or supported interior retrofit according to your door and permission to alter it.",
+        "Check the exact keyed or key-free model, keypad or fingerprint support, native smart-home features and required bridge.",
+        "Compare listed battery type, low-power alerts and manufacturer-approved contingency arrangements.",
+        "Use a lock only on a door you own or are authorised to manage. Obtain landlord or building approval and consult a qualified locksmith for uncertain or fire-rated doors.",
+        "Plan a reliable authorised means of entry if batteries, phone or internet fail, and ensure occupants retain safe exit in an emergency.",
+        "Compare update support, account protection and access management. Give trusted people only the access they need, and promptly remove expired access."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Replacement deadbolt or interior retrofit",
+          "body": "Schlage Encode Plus, Aqara U100, Yale Assure Lock 2 Touch and Kwikset Halo Select are replacement deadbolt families. August Wi-Fi Smart Lock is intended for compatible existing single-cylinder deadbolts and retains exterior hardware and authorised keys.",
+          "points": [
+            "Check the manufacturer’s fit guide for your actual door and hardware before purchase. Do not assume a deadbolt product fits a lever-only or multipoint door.",
+            "A retrofit may suit somebody who wishes to preserve the existing exterior, but tenants still need permission.",
+            "Use a qualified locksmith for uncertain hardware, required fire/egress compliance or incompatible door preparation."
+          ],
+          "reference": {
+            "label": "August manufacturer compatibility description",
+            "url": "https://august.com/products/august-wifi-smart-lock/"
+          }
+        },
+        {
+          "heading": "Keypad, fingerprint or phone access",
+          "body": "A keypad can be useful for trusted visitors who do not want to install an app. Aqara U100 supports fingerprint and code entry plus Apple Home Key; Yale Assure Lock 2 Touch adds fingerprint entry with model-dependent keyed or key-free choices. Schlage Encode Plus supports codes and Apple Home Key.",
+          "points": [
+            "Choose entry methods each household member can reliably use. Do not equate biometrics with a security guarantee.",
+            "Check whether the selected model includes a physical key or is key-free. Choose an authorised backup strategy appropriate to the household.",
+            "Use individually assigned or time-limited access where supported and revoke it when no longer needed."
+          ],
+          "reference": {
+            "label": "Aqara U100 manufacturer specifications",
+            "url": "https://www.aqara.com/us/product/smart-lock-u100/"
+          }
+        },
+        {
+          "heading": "Built-in Wi-Fi versus Matter or a bridge",
+          "body": "Schlage Encode Plus and August Wi-Fi support direct home Wi-Fi for app remote access. Kwikset Halo Select offers Wi-Fi or Matter over Thread modes; Matter requires the supported controller and Thread border router. Aqara U100 remote ecosystem functions may require a compatible hub.",
+          "points": [
+            "Check the specific features of the platform, firmware and accessories you intend to use. Matter support is not synonymous with Apple Home Key.",
+            "Consider local entry during an internet outage; cloud-dependent notifications and remote functions may be unavailable.",
+            "Use only supported apps and devices, with strong unique passwords and MFA if available. Verify support and any service fees for chosen features."
+          ],
+          "reference": {
+            "label": "Kwikset Halo Select manufacturer information",
+            "url": "https://www.kwikset.com/products/detail/halo-select-touchscreen-wi-fi-and-matter-enabled-smart-lock"
+          }
+        },
+        {
+          "heading": "Physical hardware ratings and fit",
+          "body": "BHMA publishes residential hardware certification and a model-specific certified product directory. Security, durability and finish ratings relate to the tested hardware and standard, not every device, installation or cloud service.",
+          "points": [
+            "Check the exact model in the applicable directory, not a marketing badge copied from a related lock.",
+            "Ask a qualified locksmith to assess door alignment, frame, relevant building requirements and safe operation.",
+            "Do not trade reliable emergency exit or required mechanical hardware for convenience."
+          ],
+          "reference": {
+            "label": "BHMA Certified Products Directory",
+            "url": "https://buildershardware.com/Certification-Program/Certified-Products-Directory"
+          }
+        },
+        {
+          "heading": "Batteries, household access and long-term support",
+          "body": "Battery life depends on the model, connectivity, use, door condition and environment. Compare the specified battery and low-power alerts rather than extrapolating a test claim across products. FTC consumer guidance points to the importance of software-update support for connected devices.",
+          "points": [
+            "Keep manufacturer-supported backup entry and replacement batteries available, following the manual.",
+            "Review guest access and activity logs, restrict administrator rights, and protect personal data.",
+            "Check recurring service terms and software support rather than assuming every smart feature remains free indefinitely."
+          ],
+          "reference": {
+            "label": "FTC software update guidance",
+            "url": "https://consumer.ftc.gov/consumer-alerts/2024/11/how-long-will-your-smart-device-get-software-updates-its-hard-know"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Schlage Encode Plus BE499WB",
+          "bestFor": "US replacement deadbolt with Apple Home Key",
+          "us_identifier": "Schlage Encode Plus BE499WB Smart WiFi Deadbolt",
+          "pros": [
+            "Built-in Wi-Fi, touchscreen code access and Apple Home Key",
+            "Documented app-based access management"
+          ],
+          "cons": [
+            "Requires compatible deadbolt door preparation",
+            "Home Key and remote features depend on supported platform and connection"
+          ],
+          "verdict": "Consider for a compatible door where Apple Home Key and direct Wi-Fi are useful.",
+          "source": "https://www.schlage.com/en/home/smart-locks/encode-plus.html",
+          "sourceNote": "Schlage US model family and BE499WB datasheet https://assets.schlage.com/content/dam/us-res-mktg/PDF-thumbnails/PDF-low/MR-6440.pdf#page=2. No blanket security rating.",
+          "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Aqara Smart Lock U100",
+          "bestFor": "Fingerprint and keypad replacement deadbolt",
+          "us_identifier": "Aqara Smart Lock U100 fingerprint keypad deadbolt US",
+          "pros": [
+            "Fingerprint, passcodes and Apple Home Key support",
+            "Manufacturer describes battery-powered compatible single-cylinder replacement"
+          ],
+          "cons": [
+            "Check hub requirements for remote ecosystem functions",
+            "Verify exact door fit and supplied accessories"
+          ],
+          "verdict": "Choose if fingerprint and keypad entry matter and your existing door and platform fit.",
+          "source": "https://www.aqara.com/us/product/smart-lock-u100/",
+          "sourceNote": "Aqara US product page and https://www.aqara.com/us/product/smart-lock-u100/specs/ identify U100 and supported entry methods.",
+          "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Yale Assure Lock 2 Touch with Wi-Fi",
+          "bestFor": "Biometric keypad and app access management",
+          "us_identifier": "Yale Assure Lock 2 Touch WiFi YRD450 US fingerprint deadbolt",
+          "pros": [
+            "Fingerprint and code entry, Yale Access app",
+            "Wi-Fi-equipped model supports remote management"
+          ],
+          "cons": [
+            "Keyed and key-free versions differ; check exact variant",
+            "Not all Assure Lock 2 variants include Wi-Fi or Home Key"
+          ],
+          "verdict": "Choose the Wi-Fi Touch configuration if fingerprint entry is the priority, confirming keyed versus key-free.",
+          "source": "https://shopyalehome.com/collections/smart-locks/products/yale-assure-lock-2-touch-with-wi-fi",
+          "sourceNote": "Yale US product page and family https://shopyalehome.com/pages/yale-assure-lock-2 verify Touch Wi-Fi variants; not Plus Home Key model.",
+          "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "August Wi-Fi Smart Lock (4th generation)",
+          "bestFor": "Retain supported existing deadbolt exterior",
+          "us_identifier": "August WiFi Smart Lock 4th generation retrofit deadbolt",
+          "pros": [
+            "Interior retrofit on supported single-cylinder deadbolt",
+            "Built-in Wi-Fi and retained existing authorised keys"
+          ],
+          "cons": [
+            "Separate keypad accessory if desired",
+            "Check existing deadbolt and clearance; landlord approval may be needed"
+          ],
+          "verdict": "Choose when preserving exterior hardware and supported existing keys matters.",
+          "source": "https://august.com/products/august-wifi-smart-lock/",
+          "sourceNote": "August US exact Wi-Fi Smart Lock page documents direct Wi-Fi and retrofit.",
+          "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Kwikset Halo Select touchscreen deadbolt",
+          "bestFor": "Choose Wi-Fi or Matter over Thread connection",
+          "us_identifier": "Kwikset Halo Select touchscreen WiFi Matter smart deadbolt",
+          "pros": [
+            "Wi-Fi remote access or Matter over Thread supported",
+            "Touchscreen and app guest access functions"
+          ],
+          "cons": [
+            "Matter requires supported controller and Thread border router",
+            "Features may differ between Wi-Fi and Matter modes"
+          ],
+          "verdict": "Consider when choosing between Wi-Fi and a supported Matter ecosystem; check mode-specific functions.",
+          "source": "https://www.kwikset.com/products/detail/halo-select-touchscreen-wi-fi-and-matter-enabled-smart-lock",
+          "sourceNote": "Kwikset official Halo Select page and https://www.kwikset.com/support/answers/how-can-i-troubleshoot-matter-connectivity-on-my-halo-select-smart-lock. Distinct from Halo Select Plus.",
+          "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which smart lock fits my US door?",
+          "answer": "Match the exact door and existing hardware to the manufacturer’s fit guide and ask a locksmith where uncertain. Many standard deadbolt models do not fit an unrelated lock type."
+        },
+        {
+          "question": "Do all smart locks need Wi-Fi?",
+          "answer": "No. Some features operate locally while away-from-home functions need a supported Wi-Fi connection, bridge or Matter controller. Confirm the specific model and mode."
+        },
+        {
+          "question": "Does Matter guarantee Apple Home Key?",
+          "answer": "No. Confirm the model’s direct Apple Home Key support separately from Matter compatibility."
+        },
+        {
+          "question": "Can a renter install a smart lock?",
+          "answer": "Only with required permission. A compatible retrofit may preserve exterior hardware, but must not compromise building requirements or emergency exit."
+        },
+        {
+          "question": "How should I compare security claims?",
+          "answer": "Check the exact standard and model certification, door condition, update support and access practices; no consumer lock eliminates all risk."
+        }
+      ]
+    },
+    {
+      "slug": "smart-door-locks-uk-buying-guide",
+      "title": "Smart Door Locks UK: Euro Cylinder, Multipoint and Nightlatch Compatibility",
+      "category": "Smart Home Security",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five UK smart lock models for compatible cylinders, multipoint handles and nightlatches, including retrofit and replacement options.",
+      "seoTitle": "Smart Door Locks UK: Euro Cylinder, Multipoint and Retrofit",
+      "seoDescription": "Compare five UK smart locks by door type, lift-to-lock requirements, key/keypad access, hub needs, battery and safe authorised entry.",
+      "introduction": "UK doors often use different hardware from a US deadbolt. A Euro-profile cylinder, lift-to-lock multipoint system and timber-door nightlatch are different purchase decisions. Choose only a documented suitable product for your particular door; preserving appropriate hardware, insurer requirements and emergency exit comes before app convenience. This is a source-led consumer comparison for authorised households, not independent tests or lock-defeat advice.",
+      "buyingChecklist": [
+        "Identify whether the existing door uses a cylinder, handle-operated multipoint mechanism or a nightlatch. Ask a locksmith if uncertain.",
+        "Confirm exact cylinder type, existing mechanism, door/handle clearance and opening direction via the model-specific compatibility guide.",
+        "Check whether the existing mechanical lock can remain and whether the selected model supports your desired key or keypad access.",
+        "Assess the cost of required cylinder, keypad, module or bridge; do not assume every kit includes them.",
+        "Use a lock only on a door you own or are authorised to manage. Obtain landlord or building approval and consult a qualified locksmith for uncertain or fire-rated doors.",
+        "Plan a reliable authorised means of entry if batteries, phone or internet fail, and ensure occupants retain safe exit in an emergency.",
+        "Compare update support, account protection and access management. Give trusted people only the access they need, and promptly remove expired access."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Euro cylinders and inside-only retrofit",
+          "body": "Yale Linus L2 and Nuki Smart Lock Pro 5th Gen are intended for selected compatible existing cylinder systems; the Yale documentation notes a different cylinder may be required. The original SwitchBot Lock Pro also documents supported cylinder/knob types.",
+          "points": [
+            "Check exact cylinder and door hardware compatibility with the maker or an approved locksmith. A retrofit is not universal.",
+            "Keep any required cylinder/door security certification and appropriate authorised means of entry.",
+            "Tenants should confirm permission before altering the lock or cylinder and preserve safe emergency exit."
+          ],
+          "reference": {
+            "label": "Yale Linus L2 support",
+            "url": "https://yalehome.co.uk/support-for-linus-l2-getting-started/"
+          }
+        },
+        {
+          "heading": "Lift-to-lock multipoint doors need specific compatibility",
+          "body": "Yale Conexis L2 is aimed at selected UK lift-to-lock multipoint doors. A smart motor does not necessarily engage the entire mechanical multipoint system by itself; a handle-operated door may still require normal operation as specified by its maker.",
+          "points": [
+            "Verify exact door and handle system using the vendor’s compatibility information.",
+            "Do not assume a retrofit promises automatic full locking on every multipoint door. Confirm normal door operation and appropriate professional fitting.",
+            "If your door is fire-rated, communal or officially managed, obtain relevant approval and qualified advice before changing hardware."
+          ],
+          "reference": {
+            "label": "Yale Conexis L2 compatibility",
+            "url": "https://yalehome.co.uk/smart-locks/conexis-l2/"
+          }
+        },
+        {
+          "heading": "Nightlatch and timber-door alternatives",
+          "body": "Yale Keyless Connected is documented for selected timber-door nightlatches. This is a different product family from Euro cylinder retrofit or multipoint handles. Its published connection requirements vary with the module and bridge kit.",
+          "points": [
+            "Confirm the actual lock type with a qualified locksmith and manufacturer before ordering.",
+            "Check that the desired normal local and remote functions are supported by the exact module/bridge package.",
+            "A key-free keypad model requires an appropriate authorised contingency and safe exit arrangement."
+          ],
+          "reference": {
+            "label": "Yale Keyless Connected manufacturer information",
+            "url": "https://yalehome.co.uk/keyless-connected-smart-lock/"
+          }
+        },
+        {
+          "heading": "Remote access, keypad and smart home integration",
+          "body": "Nuki Pro 5th Gen lists built-in Wi-Fi and Matter over Thread. Yale Linus L2 documents app control and Matter compatibility; optional keypad and cylinder may change total cost. The original SwitchBot Lock Pro uses a compatible hub for Matter and remote functions and a separate keypad for code or fingerprint access.",
+          "points": [
+            "Confirm exact generation and kit, rather than assuming a newer similarly named model has identical connectivity.",
+            "Check whether your chosen platform supports each desired function; Apple Home integration does not automatically mean Apple Home Key.",
+            "Use strong account controls, limited guest permissions, manufacturer updates and review current service terms."
+          ],
+          "reference": {
+            "label": "Nuki Smart Lock Pro UK product page",
+            "url": "https://nuki.io/en-gb/products/smart-lock-pro-5th-gen"
+          }
+        },
+        {
+          "heading": "Door security, insurer terms and backup access",
+          "body": "West Yorkshire Police recommends appropriate certified cylinders such as TS007 three-star or Sold Secure Diamond for relevant doors. This advice concerns the cylinder; a smart accessory does not automatically certify or improve the entire door.",
+          "points": [
+            "Check the exact hardware standard and certification with your locksmith; avoid transferring ratings between products.",
+            "Ask your insurer or housing provider about any required hardware before modifying a door. Do not assume universal acceptance.",
+            "Use the model’s recommended battery type and backup strategy, preserve safe exit, and check software update support."
+          ],
+          "reference": {
+            "label": "West Yorkshire Police cylinder security guidance",
+            "url": "https://www.westyorkshire.police.uk/advice/home-security/home-security/euro-cylinder-advice"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Yale Linus Smart Lock L2",
+          "bestFor": "Euro-cylinder retrofit with built-in connectivity",
+          "uk_identifier": "Yale Linus Smart Lock L2 UK",
+          "pros": [
+            "Documented remote app control and optional keypad",
+            "Retrofit design for compatible cylinders"
+          ],
+          "cons": [
+            "Some doors need a different compatible cylinder",
+            "Verify required keypad/cylinder and platform support"
+          ],
+          "verdict": "Choose for supported cylinder hardware and app access, after checking exact fit.",
+          "source": "https://yalehome.co.uk/linus-smart-lock-l2-uk/",
+          "sourceNote": "Yale UK product page and https://yalehome.co.uk/support-for-linus-l2-getting-started/; no universal cylinder compatibility.",
+          "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Yale Conexis L2",
+          "bestFor": "Supported lift-to-lock multipoint doors",
+          "uk_identifier": "Yale Conexis L2 Smart Door Lock UK",
+          "pros": [
+            "Designed for selected UK lift-to-lock multipoint locks",
+            "Documented authorised app and tag access"
+          ],
+          "cons": [
+            "Does not eliminate normal mechanical handle requirements",
+            "Check direction, door system and exact included connectivity kit"
+          ],
+          "verdict": "Choose only when Yale or a qualified locksmith confirms the actual door is compatible.",
+          "source": "https://yalehome.co.uk/smart-locks/conexis-l2/",
+          "sourceNote": "Yale UK product and https://yalehome.co.uk/support/support-for-conexis-l2/ verify intended door family and normal compatibility requirements.",
+          "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Nuki Smart Lock Pro (5th Gen)",
+          "bestFor": "Supported cylinder retrofit with native connectivity",
+          "uk_identifier": "Nuki Smart Lock Pro 5th Generation UK",
+          "pros": [
+            "Built-in Wi-Fi and Matter over Thread",
+            "Rechargeable unit and several optional access accessories"
+          ],
+          "cons": [
+            "Keypad and sensor may be separate",
+            "Check cylinder compatibility, platform controller and emergency access before purchase"
+          ],
+          "verdict": "Consider for compatible cylinder systems when native connectivity is useful.",
+          "source": "https://nuki.io/en-gb/products/smart-lock-pro-5th-gen",
+          "sourceNote": "Nuki UK product page distinguishes Pro fifth generation from Go and Ultra. No insurer coverage claim.",
+          "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "SwitchBot Lock Pro (original)",
+          "bestFor": "Selected cylinder hardware and optional keypad/hub",
+          "uk_identifier": "SwitchBot Lock Pro UK original retrofit smart lock",
+          "pros": [
+            "Supports selected cylinder and knob systems",
+            "Compatible optional keypad and Matter-enabled bridge"
+          ],
+          "cons": [
+            "Original model requires compatible hub for Matter/remote features",
+            "Verify exact version and any multipoint handle requirements"
+          ],
+          "verdict": "Choose if compatible with the existing hardware and planned accessory package; not a promise of universal remote full locking.",
+          "source": "https://uk.switch-bot.com/products/switchbot-lock-pro",
+          "sourceNote": "Original UK model page and https://uk.switch-bot.com/pages/switchbot-lock-pro distinguish hub-dependent model from similarly named newer versions.",
+          "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Yale Keyless Connected YD-01-CON-BL",
+          "bestFor": "Compatible timber-door nightlatch",
+          "uk_identifier": "Yale Keyless Connected smart lock YD-01-CON-BL UK",
+          "pros": [
+            "PIN and key tag entry",
+            "Designed for selected existing nightlatch systems"
+          ],
+          "cons": [
+            "Requires exact compatibility; not a general Euro/multipoint replacement",
+            "Connectivity may require the specific Yale module and bridge kit"
+          ],
+          "verdict": "Consider only when manufacturer or locksmith confirms the existing timber-door nightlatch fits.",
+          "source": "https://yalehome.co.uk/keyless-connected-smart-lock/",
+          "sourceNote": "Yale UK Keyless Connected, exact black model https://yalehome.co.uk/keyless-connected-smart-lock-black/ and accessory requirements https://yalehome.co.uk/compatible-with-keyless/.",
+          "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do US deadbolt smart locks fit UK doors?",
+          "answer": "Do not assume so. UK cylinder, multipoint and nightlatch hardware have different compatibility requirements. Use the exact regional manufacturer guide."
+        },
+        {
+          "question": "Will a smart lock automatically engage every multipoint mechanism?",
+          "answer": "Not necessarily. Some mechanisms require normal manual handle operation. Select a model explicitly compatible with your door and verify with a qualified locksmith."
+        },
+        {
+          "question": "Do I need a new Euro cylinder?",
+          "answer": "It depends on the current cylinder and smart lock model. Check exact compatibility and appropriate hardware security certification with the manufacturer or locksmith."
+        },
+        {
+          "question": "Do all smart locks include a keypad and bridge?",
+          "answer": "No. The selected kit and model generation determine included accessories and remote functions. Confirm them before ordering."
+        },
+        {
+          "question": "Should I ask my insurer or landlord before installing?",
+          "answer": "Check your actual policy, lease and building requirements. Preserve safe emergency exit and use an appropriately qualified locksmith where needed."
         }
       ]
     }

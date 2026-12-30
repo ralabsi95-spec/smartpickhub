@@ -5,7 +5,7 @@
  */
 export const relatedGuideSlugs = {
   'portable-air-conditioners-us': ['tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
-  'video-doorbells-us-uk': ['smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
+  'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
   'shipping-label-printers-uk-buying-guide': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-us', 'home-printers-us-uk'],
@@ -85,4 +85,6 @@ export const relatedGuideSlugs = {
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk'],
   'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk'],
   'thunderbolt-5-docking-stations-us-uk': ['thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'home-nas-storage-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
+  'smart-door-locks-us': ['smart-door-locks-uk-buying-guide', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
+  'smart-door-locks-uk-buying-guide': ['smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
 } as const;
