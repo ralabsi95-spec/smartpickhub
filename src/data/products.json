@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 677,
+    "productCount": 682,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -23344,6 +23344,179 @@
         {
           "question": "Is frost-free always cheaper to run?",
           "answer": "No. Compare each exact energy label, capacity and actual use. Frost-free and manual-defrost models have different maintenance requirements."
+        }
+      ]
+    },
+    {
+      "slug": "ups-battery-backup-uk-buying-guide",
+      "title": "Best UPS Battery Backups UK: Home Office, PC and Networking",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five exact UK 230 V uninterruptible power supplies by VA/watts, waveform, sockets, load-dependent runtime and shutdown options.",
+      "seoTitle": "Best UPS UK | Battery Backup, Watts & Runtime",
+      "seoDescription": "Compare APC and CyberPower UK UPS models for desktop PCs, home office and networking. Check VA vs watts, UK/IEC outlets, pure sine and runtime.",
+      "introduction": "A UPS provides time to keep compatible equipment running briefly or shut it down safely during a power interruption. The first decision is the actual electrical load, the second is the required runtime and socket compatibility. These are manufacturer-specification comparisons, not independent runtime or safety tests; a consumer UPS is not intended as a life-safety supply.",
+      "buyingChecklist": [
+        "Confirm a UK 230 V model and approved plugs and connectors; never substitute a US 120 V unit or improvise adapters.",
+        "Check combined real and apparent power requirements and peak demand; maintain margin below both W and VA ratings.",
+        "Use the exact manufacturer runtime chart for your expected supported load and battery condition.",
+        "Check whether the equipment manufacturer specifies pure sine or transfer characteristics, and verify actual compatibility.",
+        "Distinguish battery-supported and surge-only outlets and USB charging from compatible shutdown communication.",
+        "Keep ventilation clear and follow installation, battery, disposal and recall guidance; no electrical modifications or unauthorized battery replacements."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "VA and watts are separate limits",
+          "body": "The two APC Back-UPS examples are 650 VA/400 W and 850 VA/520 W; CyberPower 900 VA/540 W and 1500 VA/900 W; Smart-UPS SMT1500IC is 1500 VA/1000 W. Do not infer that a 1500 VA model supports 1500 W. Compare both ratings against the actual connected equipment, with headroom for peaks.",
+          "points": [
+            "Use the actual equipment manufacturer ratings and appropriate UPS sizing tool; a PC power supply nameplate alone is not actual draw.",
+            "Include compatible monitor, router or ONT where needed and count each load.",
+            "Manufacturer sizing guidance recommends headroom and notes that near-maximum loads can shorten runtime."
+          ],
+          "reference": {
+            "label": "Schneider Electric UPS sizing guidance",
+            "url": "https://www.se.com/uk/en/faqs/FAQ000268376/"
+          }
+        },
+        {
+          "heading": "Runtime, sockets and waveform",
+          "body": "Runtime depends on connected watt load, battery condition, temperature and model. CyberPower declares 7 minutes half-load for CP900EPFCLCD-UK and 10 minutes half-load for CP1500EPFCLCD-UK; these represent different watt loads and are not directly comparable measurements. UK British outlets and IEC C13 are distinct.",
+          "points": [
+            "Read outlet labels; surge-only does not provide battery backup.",
+            "Check compatible supplied cords and device-specific waveform requirements; pure sine alone does not establish every device’s support.",
+            "For router or fibre ONT, the provider network may also lose power; a local UPS cannot guarantee broadband uptime."
+          ],
+          "reference": {
+            "label": "CyberPower exact UK 1500 specification",
+            "url": "https://www.cyberpower.com/eu/en/product/sku/CP1500EPFCLCD-UK"
+          }
+        },
+        {
+          "heading": "Plan safe shutdown and maintenance",
+          "body": "For NAS/PC graceful shutdown, confirm the exact UPS, software/OS and NAS compatibility lists before purchase. USB charging and USB monitoring are distinct. A UPS stores electrical energy even when disconnected; follow manufacturer procedures, never open or modify circuitry and use only authorized replacement parts or service.",
+          "points": [
+            "Do not attach laser printers to consumer UPS battery or surge-only outlets; APC explicitly advises against both. These are not life-support, heaters or other high-draw appliance supplies.",
+            "If overheating, damage, unusual sounds or battery faults appear, stop unsafe use and contact the manufacturer or qualified service; do not troubleshoot internal wiring.",
+            "Check exact model/serial for current recall and safety notices: https://www.gov.uk/guidance/product-recalls-and-alerts."
+          ],
+          "reference": {
+            "label": "APC laser-printer connection guidance",
+            "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "APC Back-UPS BE650G2-UK",
+          "bestFor": "650 VA / 400 W compact British-socket option",
+          "uk_identifier": "APC BE650G2-UK 650VA 400W UPS UK",
+          "pros": [
+            "650 VA and 400 W stated maximum rating",
+            "230 V UK version with eight British BS1363A outlets",
+            "User-replaceable battery; manufacturer specifies APCRBC110"
+          ],
+          "cons": [
+            "Not all outlets provide battery backup; read labels and manual",
+            "Small watt limit and load-specific runtime; no pure-sine claim"
+          ],
+          "verdict": "Compare for a compatible lower-load home-office or networking setup requiring UK sockets.",
+          "source": "https://www.se.com/uk/en/product/BE650G2-UK/apc-backups-650va-400w-floor-wall-mount-230v-8x-british-bs1363a-outlets-usb-type-a-port-user-replaceable-battery/",
+          "sourceNote": "Official Schneider Electric UK exact model; distinguish USB charging from data/control.",
+          "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "APC Back-UPS BE850G2-UK",
+          "bestFor": "850 VA / 520 W UK sockets with backup/surge split",
+          "uk_identifier": "APC BE850G2-UK 850VA 520W UPS UK",
+          "pros": [
+            "850 VA / 520 W, 230 V, eight BS1363A outlets",
+            "Manufacturer data sheet lists six battery-supported and two surge-only outlets",
+            "User-replaceable RBC17 battery listed"
+          ],
+          "cons": [
+            "Surge-only outlets do not provide power during an outage",
+            "Verify waveform and actual load compatibility; no guaranteed runtime"
+          ],
+          "verdict": "Compare for modest compatible home-office load that remains within both ratings.",
+          "source": "https://www.se.com/uk/en/product/BE850G2-UK/apc-backups-850va-520w-floor-wall-mount-230v-8x-british-bs1363a-outlets-usb-type-a%2Bc-ports-user-replaceable-battery/",
+          "sourceNote": "Exact UK model, official datasheet specifies 6+2 outlet split; not US BE-series.",
+          "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "CyberPower CP900EPFCLCD-UK",
+          "bestFor": "900 VA / 540 W pure-sine line-interactive",
+          "uk_identifier": "CyberPower CP900EPFCLCD-UK UPS UK",
+          "pros": [
+            "900 VA / 540 W, 230 V, pure sine wave and AVR",
+            "Four IEC C13 and two UK outlets listed",
+            "Manufacturer half-load runtime 7 minutes; replaceable RBP0007 specified"
+          ],
+          "cons": [
+            "Seven minutes is a declared half-load result, not your equipment runtime",
+            "Check actual mains/cord connections and hardware support"
+          ],
+          "verdict": "Compare where the equipment maker calls for sine-wave output at a modest power demand.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/CP900EPFCLCD-UK",
+          "sourceNote": "Official exact UK suffix, manufacturer 7-min half-load figure, USB management support with compatible systems.",
+          "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "CyberPower CP1500EPFCLCD-UK",
+          "bestFor": "1500 VA / 900 W pure-sine mixed outlets",
+          "uk_identifier": "CyberPower CP1500EPFCLCD-UK 1500VA 900W UPS UK",
+          "pros": [
+            "1500 VA / 900 W, 230 V, pure sine wave and AVR",
+            "Four IEC C13 and two UK outlets",
+            "Manufacturer half-load runtime ten minutes; LCD and replaceable battery"
+          ],
+          "cons": [
+            "Heavier higher-power unit; runtime falls as load rises",
+            "USB shutdown needs supported software and equipment, not just a physical port"
+          ],
+          "verdict": "Compare for higher-load compatible PCs or network equipment with manufacturer-confirmed waveform requirements.",
+          "source": "https://www.cyberpower.com/eu/en/product/sku/CP1500EPFCLCD-UK",
+          "sourceNote": "Exact UK suffix official product: half-load 10 minutes in stated conditions, not a field test.",
+          "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "APC Smart-UPS SMT1500IC",
+          "bestFor": "1500 VA / 1000 W IEC tower with management",
+          "uk_identifier": "APC SMT1500IC Smart UPS 1500VA 1000W UK",
+          "pros": [
+            "1500 VA / 1000 W, 230 V line-interactive pure sine",
+            "Eight IEC C13 outlets, AVR and LCD",
+            "Replaceable battery, SmartConnect and SmartSlot described"
+          ],
+          "cons": [
+            "Requires appropriate IEC equipment connection; no direct British socket on output",
+            "Remote management features may have plan requirements; check account/compatibility and actual runtime"
+          ],
+          "verdict": "Compare if a supported tower UPS with management and IEC connections fits your home-server or office needs.",
+          "source": "https://www.se.com/uk/en/product/SMT1500IC/apc-smartups-line-interactive-1500va-tower-230v-8x-iec-c13-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
+          "sourceNote": "Official Schneider UK exact SMT1500IC; no claim of free cloud service or support for specific NAS models.",
+          "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is 1500 VA the same as 1500 watts?",
+          "answer": "No. Check both the VA and W rating, which differ by model. The listed 1500 VA examples are rated 900 W and 1000 W."
+        },
+        {
+          "question": "Will a UPS keep my internet running during a power cut?",
+          "answer": "It may support compatible local router and ONT loads for a limited time. Provider infrastructure can also lose power, so local power does not guarantee internet service."
+        },
+        {
+          "question": "Can I use a UPS with my NAS?",
+          "answer": "Check the NAS maker’s exact supported UPS list and shutdown/communication method, as well as power and runtime. A USB port is not proof of compatibility."
+        },
+        {
+          "question": "Can I plug a laser printer into the surge-only outlet?",
+          "answer": "APC advises against connecting laser printers to battery or surge-only UPS outlets. Follow the printer and electrical manufacturer instructions."
         }
       ]
     }
