@@ -50,7 +50,7 @@ If blocked, continue unrelated safe tasks and record the blocker; do not wait id
 ## 3. Source of truth and mandatory startup sequence
 
 Before every work session:
-1. Read this charter.
+1. Read this charter and the owner-approved [Permanent Production, Quality & Growth Policy](PRODUCTION_QUALITY_GROWTH_POLICY.md). Production, actual publication and commercial outcomes are the primary success measures; do not let unrelated audits or incomplete inventory delay an independently complete batch.
 2. Read `docs/seo-geo/SEO_GEO_OPERATING_PLAN_AND_SUCCESSOR_DASHBOARD_2026-12-30.md` and `docs/seo-geo/page-performance-tracker.csv`.
 3. Read the latest project handoff and operating standard.
 4. Check current `main` SHA, open PRs, recent merges and CI status.
@@ -232,3 +232,7 @@ A page counts as complete only when content, evidence, affiliate links, images/r
 A phrase counts toward 20,000 only once, after normalization and acceptance.
 
 The project is not complete merely because a large number of pages or phrases were generated. Success is useful pages, qualified organic clicks, trustworthy AI citations and measurable affiliate outcomes.
+
+## 14. Owner-approved operating priority — 30 December 2026
+
+The [Permanent Production, Quality & Growth Policy](PRODUCTION_QUALITY_GROWTH_POLICY.md) is required for every current/future task, Codex Cloud worker and automation. Use existing inventory and expand the qualified stock in parallel with meaningful guide production. Publish each completed batch after the charter gates, not only when the full inventory is qualified. Work in parallel where safe and merge shared changes sequentially. Move straight to the next useful task after each completion without waiting for a new owner instruction. Measure verified production pages/products, qualified phrases covered, organic discovery, CTR, qualified traffic, affiliate clicks/orders and evidenced AI citations, not the count of audits or reports. Preserve all charter limits, no added spending, no deletion and no sensitive account changes.
