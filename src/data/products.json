@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 474,
+    "productCount": 482,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -16068,6 +16068,309 @@
         {
           "question": "Is a slow cooker a substitute for a pressure cooker?",
           "answer": "Choose a slow cooker when a long cooking window suits your day. If you need a short pressure cycle or a dedicated rice programme, check those appliances separately. A digital timer does not add either function."
+        }
+      ]
+    },
+    {
+      "slug": "car-battery-chargers-us",
+      "title": "12V car battery chargers and maintainers for US garages",
+      "category": "Car Battery Chargers",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "seoTitle": "12V car battery chargers and maintainers for US garages",
+      "seoDescription": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "introduction": "For an occasional driver, the first question is whether the battery needs charging or just maintaining during storage. A 2 A unit may cover a small battery, while a 70 Ah car battery sits outside the GENIUS2 charging range. For that example, compare the 5 A GENIUS5 with the 4.3 A CTEK MXS 5.0 NA if the battery maker permits those rates.",
+      "buyingChecklist": [
+        "Read the battery label for voltage, chemistry and amp-hours (Ah). Look up missing details by part number.",
+        "Check the vehicle manual for charging restrictions and the battery maker’s permitted current.",
+        "Order the US model with a matching 120 V outlet plug. Check the lead and connector in the exact package.",
+        "For immediate starting assistance, see the separate jump starter guide. These are plug-in chargers."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "What changes between charging and maintaining?",
+          "body": "Charging replenishes a battery within a specified capacity range. Maintenance is for keeping an already charged, healthy battery ready during storage. Look for two separate limits when you compare listings.",
+          "points": [
+            "CTEK lists 1.2–110 Ah for charging and up to 160 Ah for maintenance. A 130 Ah battery falls inside only the second range. The 5.0 in this model name does not mean a 5 A output on the North American version.",
+            "For a stored classic car, verify the voltage first. A 6 V system rules out this 12 V CTEK. Follow the equipment manuals for any long-term connection."
+          ],
+          "reference": {
+            "label": "CTEK MXS 5.0 NA specifications and capacity limits",
+            "url": "https://ctek.com/en-us/products/mxs-5-0-na"
+          }
+        },
+        {
+          "heading": "How many amps does your battery allow?",
+          "body": "A is charging current. Ah describes battery capacity. Cold cranking amps (CCA) describe starting performance, so a 650 CCA label alone cannot tell you which charger to buy.",
+          "points": [
+            "For a 35 Ah battery, compare the GENIUS2 ceiling of 40 Ah with the battery maker’s allowed charge rate. A larger charger may exceed that rate.",
+            "For a 130 Ah battery needing a charge, the GENIUS10 lists up to 230 Ah. Confirm that 10 A is permitted before shortlisting it. Charging current can vary during a cycle, so dividing Ah by A will not give a reliable finish time."
+          ],
+          "reference": {
+            "label": "NOCO GENIUS5 current and capacity specifications",
+            "url": "https://no.co/genius5/specs"
+          }
+        },
+        {
+          "heading": "Match the chemistry before picking a mode",
+          "body": "AGM means absorbent glass mat. EFB means enhanced flooded battery. Both are lead-acid designs, but a start-stop badge does not identify which one is installed. The CTEK and all three NOCO specifications list AGM and EFB. Check the exact profile in the manual.",
+          "points": [
+            "For a 12 V LiFePO4 battery, the GENIUS5 manual requires a built-in battery management system (BMS). Confirm the battery maker permits that charger, profile and current. The CTEK here is lead-acid only.",
+            "If the chemistry or permitted charging location is unclear, stop and ask the vehicle or battery manufacturer. These comparisons exclude high-voltage traction batteries."
+          ],
+          "reference": {
+            "label": "NOCO GENIUS5 North American user guide and battery restrictions",
+            "url": "https://no.co/media/wysiwyg/downloads/User_Guides/Genius/genius5na_user_guide_4.18.2024a.pdf"
+          }
+        },
+        {
+          "heading": "Will it suit your garage?",
+          "body": "The CTEK North American version lists 110–120 V AC. The three NOCO units list 120–240 V AC, but the input range alone cannot tell you which plug is in the box. Match the US cord and check that the leads reach the approved vehicle points.",
+          "points": [
+            "Lead-acid batteries can release explosive gas. Follow manufacturer ventilation requirements and keep ignition sources away. Do not charge a frozen, leaking or damaged battery. Arrange professional inspection instead."
+          ],
+          "reference": {
+            "label": "CCOHS guidance on automotive lead-acid battery hazards",
+            "url": "https://www.ccohs.ca/oshanswers/safety_haz/garages/batteries.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "NOCO GENIUS2",
+          "bestFor": "Small batteries within a 40 Ah charging range",
+          "us_identifier": "NOCO GENIUS2 12V battery charger US",
+          "pros": [
+            "2 A rated current with 6 V and 12 V support",
+            "AGM and EFB are among the listed types"
+          ],
+          "cons": [
+            "The 40 Ah charging ceiling rules out many car batteries",
+            "A broad maintenance claim does not raise the charging limit"
+          ],
+          "verdict": "Consider for a smaller second vehicle if its battery permits 2 A.",
+          "source": "https://no.co/genius2/specs",
+          "sourceNote": "NOCO separates charging capacity and maintenance in the GENIUS2 specifications.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller."
+        },
+        {
+          "name": "CTEK MXS 5.0 NA 40-206",
+          "bestFor": "12 V lead-acid storage with explicit maintenance limits",
+          "us_identifier": "CTEK MXS 5.0 NA 40-206 12V battery charger US",
+          "pros": [
+            "4.3 A output and 1.2–110 Ah charging range",
+            "Maintenance up to 160 Ah, including a choice of AGM and EFB battery types"
+          ],
+          "cons": [
+            "No lithium or 6 V support",
+            "North American input specification differs from overseas versions"
+          ],
+          "verdict": "Choose this when knowing the separate storage limit matters.",
+          "source": "https://ctek.com/en-us/products/mxs-5-0-na",
+          "sourceNote": "CTEK US item 40-206 lists 110–120 V AC input and 4.3 A output.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller."
+        },
+        {
+          "name": "NOCO GENIUS5",
+          "bestFor": "A 5 A option for batteries up to 120 Ah",
+          "us_identifier": "NOCO GENIUS5 12V battery charger US",
+          "pros": [
+            "Covers 12 V AGM and EFB applications",
+            "A separate lithium profile is documented for approved batteries"
+          ],
+          "cons": [
+            "Lithium use requires a compatible built-in BMS",
+            "5 A may exceed the limit on small batteries"
+          ],
+          "verdict": "Compare this with CTEK if you own more than one battery chemistry.",
+          "source": "https://no.co/genius5/specs",
+          "sourceNote": "NOCO lists the charging range. The linked North American guide details chemistry restrictions.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller."
+        },
+        {
+          "name": "NOCO GENIUS10",
+          "bestFor": "Larger compatible batteries above 120 Ah",
+          "us_identifier": "NOCO GENIUS10 12V battery charger US",
+          "pros": [
+            "10 A rated output and up to 230 Ah charging capacity",
+            "Supports 6 V and 12 V lead-acid applications"
+          ],
+          "cons": [
+            "Too much current for batteries with lower limits",
+            "A higher maximum gives no fixed charging time"
+          ],
+          "verdict": "Shortlist only if the permitted current and capacity justify the larger unit.",
+          "source": "https://no.co/genius10/specs",
+          "sourceNote": "NOCO lists 10 A DC and 230 Ah as the charging ceiling.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will a maintainer fix a battery that keeps going flat?",
+          "answer": "Repeated discharge can be a battery or vehicle fault. Have the system checked before buying a larger charger."
+        },
+        {
+          "question": "Can I use a charger as a roadside booster?",
+          "answer": "These chargers need mains power and supply charging current. For starting assistance away from a garage, check whether the vehicle permits a compatible jump pack."
+        }
+      ]
+    },
+    {
+      "slug": "portable-jump-starters-us-uk",
+      "title": "Portable 12V jump starters for US and UK cars",
+      "category": "Jump Starters",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four NOCO packs by petrol or diesel engine size, storage space and USB charging. Check the vehicle battery type before comparing peak amps.",
+      "seoTitle": "Portable 12V jump starters for US and UK cars",
+      "seoDescription": "Compare four NOCO packs by petrol or diesel engine size, storage space and USB charging. Check the vehicle battery type before comparing peak amps.",
+      "introduction": "For a 2.0 L diesel, the GB40 is the smallest peak-current option here with a suitable published diesel rating. The GB20 covers petrol (gasoline) engines only. For a 3.5 L diesel, compare the GBX45 and GB70 instead. All four are for vehicles with a compatible 12 V lead-acid starting battery.",
+      "buyingChecklist": [
+        "Confirm that your vehicle handbook permits a portable booster. Check the starter battery separately from any hybrid or EV traction system.",
+        "Read the fuel type and engine displacement in litres. A model badge or SUV body style is insufficient.",
+        "Check storage dimensions with the leads and case included. Follow the pack’s temperature limits.",
+        "Match the supplied USB cable and approved power source to the exact revision sold in your country."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Read the two engine limits separately",
+          "body": "NOCO publishes separate petrol and diesel ceilings. A small diesel can rule out a pack that would cover a larger petrol engine. These examples assume the vehicle and pack manuals both allow use.",
+          "points": [
+            "For a 1.2 L petrol car, compare the GB20 and GB40. The GB20 is rated up to 4.0 L petrol and is not recommended for diesel.",
+            "For a 2.0 L diesel, the GB40 covers up to 3.0 L diesel or 6.0 L petrol. A 3.5 L diesel exceeds that limit.",
+            "The GBX45 covers up to 4.0 L diesel or 6.5 L petrol. A 5.0 L diesel falls within only the GB70 rating here, up to 6.0 L diesel or 8.0 L petrol."
+          ],
+          "reference": {
+            "label": "NOCO GB40 engine ratings and battery requirements",
+            "url": "https://no.co/gb40/specs"
+          }
+        },
+        {
+          "heading": "What do peak amps and watt-hours tell you?",
+          "body": "Peak amps describe a short burst of current. Watt-hours (Wh) describe stored energy. Neither figure guarantees how many starts you will get. All four packs use lithium-ion cells internally, while the vehicle battery specification is 12 V lead-acid.",
+          "points": [
+            "The GB20 and GB40 both list 24 Wh and a 196 × 80.3 × 43.5 mm body. Their peak ratings differ at 500 A and 1,000 A. Buying the GB20 saves weight but no listed body space.",
+            "The GB70 weighs 1.9 kg (4.18 lb) and measures 222 × 152 × 70 mm. Check space for the entire kit before choosing it for a smaller vehicle."
+          ],
+          "reference": {
+            "label": "NOCO GB20 size, energy and peak current",
+            "url": "https://no.co/gb20/specs"
+          }
+        },
+        {
+          "heading": "How will you recharge the pack?",
+          "body": "Check the actual ports rather than relying on a photograph of a similar pack. The GBX45 lists USB-C input and output up to 20 V at 3 A with compatible equipment. A USB-C socket alone does not establish that power level.",
+          "points": [
+            "For a wall adapter, verify the local plug, input rating and USB output in the bundle. US outlets normally supply 120 V and UK sockets 230 V. Do not assume a mains adapter comes with the pack.",
+            "For storage, follow the exact manual’s inspection and recharge schedule. A jump pack cannot maintain the parked car’s battery. A tyre inflator or general power station cannot be assumed to provide starting assistance."
+          ],
+          "reference": {
+            "label": "NOCO GBX45 user guide and safety requirements",
+            "url": "https://no.co/media/wysiwyg/downloads/User_Guides/Boost_X/GBX45_User_Guide_02.07.2024.pdf"
+          }
+        },
+        {
+          "heading": "When should you call for help?",
+          "body": "Do not attempt to boost a frozen, leaking or damaged battery. If the voltage, chemistry or vehicle restrictions are unclear, contact roadside assistance. Never defeat the pack’s protection systems.",
+          "points": [
+            "Exclude 24 V systems and lithium vehicle batteries from this shortlist. For hybrids and EVs, follow the manufacturer’s specific guidance and leave high-voltage systems to qualified personnel."
+          ],
+          "reference": {
+            "label": "CCOHS safety guidance for vehicle batteries",
+            "url": "https://www.ccohs.ca/oshanswers/safety_haz/garages/batteries.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "NOCO GB20",
+          "bestFor": "Small petrol cars with a compatible 12 V battery",
+          "us_identifier": "NOCO GB20 12V jump starter US",
+          "pros": [
+            "500 A peak and 24 Wh internal pack",
+            "0.95 kg body weight"
+          ],
+          "cons": [
+            "NOCO does not recommend diesel use",
+            "Same listed dimensions as the GB40"
+          ],
+          "verdict": "Choose for petrol-only use if lower weight matters.",
+          "source": "https://no.co/gb20/specs",
+          "sourceNote": "NOCO specifies up to 4.0 L petrol and 12 V lead-acid vehicle batteries.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller.",
+          "uk_identifier": "NOCO GB20 12V jump starter UK"
+        },
+        {
+          "name": "NOCO GB40",
+          "bestFor": "A household with a petrol car and a smaller diesel",
+          "us_identifier": "NOCO GB40 12V jump starter US",
+          "pros": [
+            "1,000 A peak with up to 6.0 L petrol or 3.0 L diesel",
+            "24 Wh pack with a 43.5 mm body depth"
+          ],
+          "cons": [
+            "Excludes diesels above 3.0 L",
+            "Heavier than the same-size GB20 at 1.11 kg"
+          ],
+          "verdict": "Check this first for a compatible 2.0 L diesel.",
+          "source": "https://no.co/gb40/specs",
+          "sourceNote": "NOCO publishes separate petrol and diesel ceilings for the GB40.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller.",
+          "uk_identifier": "NOCO GB40 12V jump starter UK"
+        },
+        {
+          "name": "NOCO GBX45",
+          "bestFor": "A 3.5 L diesel or a USB-C charging kit",
+          "us_identifier": "NOCO GBX45 12V jump starter US",
+          "pros": [
+            "1,250 A peak with up to 6.5 L petrol or 4.0 L diesel",
+            "31 Wh pack with USB-C input and output"
+          ],
+          "cons": [
+            "52.9 mm depth exceeds the GB40 figure",
+            "Maximum USB power requires compatible equipment"
+          ],
+          "verdict": "Consider if you want a wider diesel range without carrying the GB70.",
+          "source": "https://no.co/gbx45/specs",
+          "sourceNote": "NOCO lists engine limits and supported USB power profiles.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller.",
+          "uk_identifier": "NOCO GBX45 12V jump starter UK"
+        },
+        {
+          "name": "NOCO GB70",
+          "bestFor": "Larger compatible engines beyond the GBX45 range",
+          "us_identifier": "NOCO GB70 12V jump starter US",
+          "pros": [
+            "2,000 A peak with up to 8.0 L petrol or 6.0 L diesel",
+            "56 Wh internal pack"
+          ],
+          "cons": [
+            "1.9 kg body weight",
+            "More storage depth than the other three"
+          ],
+          "verdict": "Reserve the extra space for a vehicle that needs the larger rating.",
+          "source": "https://no.co/gb70/specs",
+          "sourceNote": "NOCO lists the GB70 as a 12 V lead-acid vehicle booster.",
+          "availabilityNote": "Model search only. Check the code, supplied leads and local charging accessories with the seller.",
+          "uk_identifier": "NOCO GB70 12V jump starter UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a larger peak rating guarantee a start in winter?",
+          "answer": "No. Temperature, pack condition and the vehicle fault all matter. Follow both manuals and seek professional help if the battery may be frozen."
+        },
+        {
+          "question": "Why compare just one brand?",
+          "answer": "NOCO publishes the same fuel-specific limits, weight and energy fields for these four packs. That makes the size trade-offs easy to see. This is a specification comparison without hands-on cranking tests."
         }
       ]
     }
