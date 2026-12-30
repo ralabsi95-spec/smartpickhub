@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 198,
+    "productCount": 202,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1439,7 +1439,8 @@
           "answer": "Look for multipoint and compatible Bluetooth call support, and verify whether your work device permits the companion app or USB connection. Switching between two sources does not guarantee the sound quality of a headset with a dedicated boom microphone."
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true
     },
     {
       "slug": "wireless-earbuds-us-uk",
@@ -1583,7 +1584,8 @@
           "answer": "Bluetooth listening is widely available, but codecs, companion app features and device switching vary by model, OS and phone. Check the exact combination before buying."
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true
     },
     {
       "slug": "home-air-purifiers-us-uk",
@@ -2087,7 +2089,8 @@
           "answer": "The MoGo 4's UK and US manufacturer pages specify licensed Netflix on Google TV. Confirm the exact model, region and current service requirements. Other devices may need an HDMI streamer."
         }
       ],
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2026-12-30",
+      "showDecisionSections": true
     },
     {
       "slug": "home-nas-storage-us-uk",
@@ -5948,6 +5951,152 @@
         {
           "question": "Can one smart hub pair UK and US Tapo temperature sensors?",
           "answer": "Not necessarily. TP-Link lists regional Sub-1G bands, including EU/UK 868 MHz and US 922 MHz versions. Match the exact regional sensor and compatible hub. Bluetooth and cloud services also have range and connectivity limits; do not buy a meter as an emergency or guaranteed backup alarm."
+        }
+      ]
+    },
+    {
+      "slug": "dehumidifiers-us",
+      "title": "US Dehumidifiers for Basements and Rooms: 22, 35 or 50 Pints?",
+      "category": "Home Comfort",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Size a portable dehumidifier by room area and moisture load. Compare four US models for bucket use, floor drains and pumping water up to a sink.",
+      "seoTitle": "US Dehumidifiers: Basement Sizing, Pumps and Drainage",
+      "seoDescription": "Compare four US dehumidifiers from 22 to 50 pints. Size a 1,000 sq ft basement, check older ratings and choose a bucket, gravity hose or built-in pump.",
+      "introduction": "For a 1,000-square-foot basement that smells musty occasionally, start with the 22-pint Danby. If damp spots persist, consider the 35-pint Midea. If the only drain is a raised utility sink, both 50-pint models below can pump uphill. Check the required lift before buying.",
+      "buyingChecklist": [
+        "Measure the connected area in square feet and record relative humidity (RH) with a separate gauge before running a unit. A closed bedroom and a basement across the house are separate spaces.",
+        "Trace the hose route. A gravity hose needs a continuous downhill run to a suitable drain. For a sink above the outlet, measure the vertical rise and total hose length against the pump limits in the exact manual.",
+        "Check what comes in the box. A gravity drain fitting and a pump outlet may take different hoses. Confirm hose type, length and adapters before ordering.",
+        "If you will empty a bucket, check the path to the sink and the weight you can carry. Pints per day describe moisture removal under test conditions. Bucket capacity tells you how much water you move in one trip."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "How many pints does a basement need?",
+          "body": "ENERGY STAR groups rooms by area and dampness before dehumidification. For a 25 × 40 ft basement, use the under-2,000-square-foot column. The same floor plan can need a different machine after a change in moisture load.",
+          "points": [
+            "Occasional mustiness or slight to moderate dampness calls for 20–30 pints per day. The 22-pint Danby fits this range.",
+            "Persistent dampness with visible damp spots moves the range to 25–40 pints. The 35-pint EasyDry fits here.",
+            "Wet conditions, including heavy moisture from drying laundry, can call for 30–50 pints. Both 35 and 50 fall inside that range. Fix leaks or seepage first.",
+            "For an open area over 2,000 square feet, the starting points rise to 30, 40 and 50 pints respectively. A 35-pint unit falls below the very damp recommendation even if its advertised area looks large enough."
+          ],
+          "reference": {
+            "label": "ENERGY STAR room sizing and drainage guidance",
+            "url": "https://www.energystar.gov/products/dehumidifiers"
+          }
+        },
+        {
+          "heading": "Replacing an older unit and comparing efficiency",
+          "body": "US portable test conditions changed from 80°F to 65°F in 2019. Cooler air yields less water at the same relative humidity. ENERGY STAR puts an older 70-pint portable at roughly 40–45 pints on the newer scale. Check the test basis before replacing it with another 70.",
+          "points": [
+            "Compare portable models rated under the same procedure. Integrated Energy Factor (IEF) measures liters removed per kilowatt-hour and includes energy drawn while cycled off. A higher figure means more water removed per unit of energy.",
+            "For example, at 2.0 L/kWh, removing 10 liters under equivalent conditions takes about 5 kWh. At 1.6 L/kWh it takes about 6.25 kWh. These illustrative values cannot predict annual use without knowing the moisture load."
+          ],
+          "reference": {
+            "label": "ENERGY STAR test changes and capacity conversion",
+            "url": "https://www.energystar.gov/products/dehumidifier_testing_and_capacity"
+          }
+        },
+        {
+          "heading": "What to check before buying a used dehumidifier",
+          "body": "Ask for a clear photo of the rating label. Copy the full model, including suffixes, the date code and serial number. Search the Consumer Product Safety Commission (CPSC) notices by brand and model, then read the affected date ranges. Some notices cover every unit of a model.",
+          "points": [
+            "Skip a used unit if the seller cannot show a readable label. Matching the brand and pint rating alone cannot establish recall status.",
+            "If a unit matches a recall, stop using it and follow the notice for the remedy. Recheck before purchase because notices can be expanded."
+          ],
+          "reference": {
+            "label": "Check CPSC dehumidifier recall notices",
+            "url": "https://www.cpsc.gov/Recall-Products/Dehumidifiers"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Danby DDR022BSWDB",
+          "bestFor": "A moderately damp apartment or smaller basement where the bucket sits out of sight.",
+          "us_identifier": "Danby DDR022BSWDB",
+          "pros": [
+            "22 pints per day with a bucket-full alert in the app",
+            "Direct drainage, automatic de-icing and a washable filter"
+          ],
+          "cons": [
+            "An app alert still requires someone to empty the bucket.",
+            "Below the 25-pint starting point for a very damp smaller room."
+          ],
+          "verdict": "Choose this if you can check the bucket or route water downhill. The washable filter and de-icer help with upkeep, but check the operating temperature before placing it in an unheated space.",
+          "source": "https://www.danby.com/en-us/shop/ddr022bswdb/",
+          "sourceNote": "Danby US lists Wi-Fi bucket notifications, direct drain, auto de-icer and reusable filter.",
+          "availabilityNote": "Match the complete US model code on the rating label before purchase."
+        },
+        {
+          "name": "Midea EasyDry MAD35C1AWS",
+          "bestFor": "A very damp room under 2,000 square feet with an accessible sink for emptying.",
+          "us_identifier": "Midea EasyDry MAD35C1AWS",
+          "pros": [
+            "35 pints per day and a built-in timer",
+            "Four wheels for moving between rooms on the same level"
+          ],
+          "cons": [
+            "A timer cannot tell you whether the room has reached your humidity target.",
+            "For an uphill drain, choose a confirmed pump model below."
+          ],
+          "verdict": "For a basement that stays damp between laundry days, start here if you can manage the tank. Empty it before rolling the unit to another room. Check the humidity again after moving it.",
+          "source": "https://www.midea.com/us/store/cooling-and-heating/dehumidifiers/midea-smart-dehumidifier-maximum-power.mad35c1aws",
+          "sourceNote": "Midea US identifies this EasyDry model by its 35-pint rating, four wheels and timer.",
+          "availabilityNote": "Match the complete US model code on the rating label before purchase."
+        },
+        {
+          "name": "Midea Cube MAD50PS1QWT-A",
+          "bestFor": "Seasonal use where the unit needs to fit into storage and pump to a sink.",
+          "us_identifier": "Midea Cube MAD50PS1QWT-A",
+          "pros": [
+            "50 pints per day with a built-in pump",
+            "Lift-and-twist body with nested and extended positions",
+            "SmartHome app controls"
+          ],
+          "cons": [
+            "Allow space above the unit to lift and twist the body.",
+            "The stored height alone cannot tell you if the working setup will fit."
+          ],
+          "verdict": "Choose the Cube if you put the unit away each winter. Measure the shelf and the operating space separately, including room for the hose to turn without kinking.",
+          "source": "https://www.midea.com/us/store/cooling-and-heating/dehumidifiers/50-pt-cube-dehumidifier-built-in-pump-white.mad50ps1qwt-a",
+          "sourceNote": "Midea US specifies the -A variant, pump discharge to a sink, nesting design and app control.",
+          "availabilityNote": "Match the complete US model code on the rating label before purchase."
+        },
+        {
+          "name": "Frigidaire FHDP5033Y1",
+          "bestFor": "A cooler basement with an elevated drain and space for a dedicated machine.",
+          "us_identifier": "Frigidaire FHDP5033Y1",
+          "pros": [
+            "50 pints per day with upward pump discharge and a separate continuous drain option",
+            "Manufacturer specifies operation down to 41°F",
+            "Washable filter and automatic full-bucket shutoff"
+          ],
+          "cons": [
+            "The minimum operating temperature does not establish 50-pint removal at 41°F.",
+            "A full bucket stops collection until emptied in bucket mode."
+          ],
+          "verdict": "Prefer this over the Cube if a documented low operating limit matters more than nesting. Record the overnight minimum where the machine will sit before making that choice.",
+          "source": "https://www.frigidaire.com/en/p/home-comfort/dehumidifiers/FHDP5033Y1",
+          "sourceNote": "Frigidaire US documents the pump, continuous drain option, low-temperature limit and filter.",
+          "availabilityNote": "Match the complete US model code on the rating label before purchase."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What humidity should I aim for?",
+          "answer": "ENERGY STAR gives a general indoor range of 30–50% RH. Try 50% initially and check a separate gauge away from the dry exhaust. If windows still collect condensation in cold weather, check the colder surfaces and consider a lower setting within that range."
+        },
+        {
+          "question": "Will a dehumidifier remove existing mold?",
+          "answer": "No. It can help control airborne moisture. EPA guidance calls for fixing the water problem and cleaning up existing mold. Investigate wet walls and recurring leaks before spending more on a larger machine."
+        },
+        {
+          "question": "Should I choose a bigger unit for a laundry room?",
+          "answer": "Compare the humidity before drying clothes and after the last load. If it spikes only on laundry days, check dryer venting and where wet clothes hang. A heavier load can justify more capacity, but an overflowing or full bucket can interrupt even a large unit. Plan drainage first."
         }
       ]
     }

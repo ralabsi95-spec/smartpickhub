@@ -4,7 +4,8 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
-  'indoor-hygrometers-us-uk': ['humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
+  'dehumidifiers-us': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide'],
+  'indoor-hygrometers-us-uk': ['dehumidifiers-us', 'humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
   'humidifiers-uk-buying-guide': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-us'],
   'humidifiers-us': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'portable-bluetooth-speakers-us-uk': ['noise-cancelling-headphones-us-uk', 'tv-soundbars-us-uk'],
@@ -47,7 +48,7 @@ export const relatedGuideSlugs = {
   'tyre-inflators-uk-buying-guide': ['car-battery-chargers-uk-buying-guide', 'dash-cams-us-uk'],
   'travel-backpacks-uk-buying-guide': ['cabin-luggage-uk-airline-size-buying-guide', 'portable-power-travel-tech-us-uk'],
   'cabin-luggage-uk-airline-size-buying-guide': ['travel-backpacks-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'portable-power-travel-tech-us-uk'],
-  'dehumidifiers-uk-buying-guide': ['indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
+  'dehumidifiers-uk-buying-guide': ['dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide'],
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
   'portable-air-conditioners-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],

@@ -43,7 +43,7 @@ type GuideWithDecisionSections = typeof data.guides[number] & {
   updatedAt?: string;
   a4Comparison?: Record<string, string>;
   showDecisionSections?: boolean;
-  decisionSections?: Array<{ heading: string; body: string; points?: string[] }>;
+  decisionSections?: Array<{ heading: string; body: string; points?: string[]; reference?: { label: string; url: string } }>;
 };
 
 const { guide } = Astro.props;
@@ -192,6 +192,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <h2 id={`decision-${index}`}>{section.heading}</h2>
         <p>{section.body}</p>
         {section.points?.length ? <ul>{section.points.map((point) => <li>{point}</li>)}</ul> : null}
+        {section.reference && <p><a href={section.reference.url}>{section.reference.label}</a></p>}
       </section>
     ))}
 
