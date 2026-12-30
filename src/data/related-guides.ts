@@ -4,7 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
-  'portable-air-conditioners-us': ['tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
+  'portable-air-conditioners-us': ['smart-thermostats-us', 'tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
   'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
@@ -34,8 +34,8 @@ export const relatedGuideSlugs = {
   'home-office-ergonomics-us-uk': ['desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-power-travel-tech-us-uk': ['car-phone-mounts-us-uk', 'portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
-  'smart-home-security-cameras-us-uk': ['video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
-  'wifi-7-home-mesh-routers-us-uk': ['wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
+  'smart-home-security-cameras-us-uk': ['smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
+  'wifi-7-home-mesh-routers-us-uk': ['smart-thermostats-us', 'wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['travel-plug-adapters-us-uk', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
   '4k-usb-c-monitors-home-office-us-uk': ['desk-lamps-monitor-light-bars-us-uk', 'monitor-arms-us-uk', 'gaming-monitors-us-uk', 'portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
@@ -78,7 +78,7 @@ export const relatedGuideSlugs = {
   'dehumidifiers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide'],
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
-  'portable-air-conditioners-uk-buying-guide': ['tower-fans-us-uk', 'portable-air-conditioners-us', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
+  'portable-air-conditioners-uk-buying-guide': ['smart-thermostats-uk-buying-guide', 'tower-fans-us-uk', 'portable-air-conditioners-us', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
   'kitchen-scales-uk-buying-guide': ['kitchen-scales-us', 'stand-mixers-uk-buying-guide'],
   'hand-blenders-uk-buying-guide': ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'stand-mixers-uk-buying-guide'],
   'stand-mixers-uk-buying-guide': ['hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
@@ -103,4 +103,6 @@ export const relatedGuideSlugs = {
   'desk-lamps-monitor-light-bars-us-uk': ['monitor-arms-us-uk', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'electric-blankets-uk-buying-guide': ['heated-blankets-us', 'heated-clothes-airers-uk-buying-guide', 'dehumidifiers-uk-buying-guide'],
   'heated-blankets-us': ['electric-blankets-uk-buying-guide', 'dehumidifiers-us'],
+  'smart-thermostats-uk-buying-guide': ['smart-thermostats-us', 'portable-air-conditioners-uk-buying-guide', 'smart-home-security-cameras-us-uk'],
+  'smart-thermostats-us': ['smart-thermostats-uk-buying-guide', 'portable-air-conditioners-us', 'wifi-7-home-mesh-routers-us-uk'],
 } as const;
