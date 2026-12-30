@@ -289,3 +289,16 @@ Before new keyword/competitor research:
 
 ### Next exact action
 Review the dashboard and CSV for completeness, open a PR to `main`, then use this file as the mandatory handoff index for all future SEO/GEO sessions.
+
+
+## 13. Bing Webmaster Tools Site Scan — 30 December 2026
+
+Owner-provided screenshot of Bing Site Scan issue details:
+- Issue: **WARNING — Alt attribute for images is missing**.
+- Affected URLs in the scan: `https://smartpickhub.net/guides/` (page depth 1) and `https://smartpickhub.net/` (page depth 0).
+- The scan lists exactly **2 affected page URLs** for this issue.
+- This is an accessibility and image-context warning. Missing descriptive alt text can reduce image understanding for search engines and makes meaningful images less accessible to screen-reader users. It is a warning, not evidence of a crawl/indexing failure.
+- The screenshot does not identify the exact image element(s), their source URLs, or whether the affected images are decorative. Do not add generic or keyword-stuffed alt text blindly.
+- Next technical action: inspect the rendered HTML of the homepage and `/guides/` page and identify each `img` element without an `alt` attribute. For meaningful images, add concise accurate alt text; for purely decorative images, use `alt=""`. Preserve existing image URLs, dimensions, layout and loading behaviour.
+- Then run a targeted local/build check and re-run only the relevant Bing Site Scan issue to confirm the warning is cleared. Do not run a full broad audit unless the fix reveals wider impact.
+- No code change has yet been made for this issue. The Bing screenshot is the evidence source; exact offending image elements remain unknown.
