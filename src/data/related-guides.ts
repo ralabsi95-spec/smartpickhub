@@ -46,7 +46,7 @@ export const relatedGuideSlugs = {
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
   'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk'],
-  'cordless-drills-us-uk': ['digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk'],
+  'cordless-drills-us-uk': ['random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk'],
   'noise-cancelling-headphones-us-uk': ['gaming-headsets-us-uk', 'wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
@@ -125,4 +125,6 @@ export const relatedGuideSlugs = {
   'smart-bulbs-lighting-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk'],
   'standing-desks-us-uk': ['ergonomic-office-chairs-us-uk', 'home-office-ergonomics-us-uk', 'monitor-arms-us-uk', 'laptop-stands-us-uk'],
   'ergonomic-office-chairs-us-uk': ['standing-desks-us-uk', 'home-office-ergonomics-us-uk'],
+  'cordless-impact-drivers-us-uk': ['cordless-drills-us-uk', 'random-orbit-sanders-us-uk'],
+  'random-orbit-sanders-us-uk': ['cordless-drills-us-uk', 'cordless-impact-drivers-us-uk'],
 } as const;
