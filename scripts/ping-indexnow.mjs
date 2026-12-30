@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 
 const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.net';
 const apiKey = process.env.INDEXNOW_KEY ?? 'smartpickhub-20261119-7f3c9a2d4b6e8a1c';
@@ -15,7 +16,7 @@ if (!/^[A-Za-z0-9-]{8,128}$/.test(apiKey)) throw new Error('INDEXNOW_KEY must be
 
 const site = new URL(siteValue);
 const approvedProductionOrigin = 'https://smartpickhub.net';
-if (site.origin !== approvedProductionOrigin || site.pathname !== '/' || site.search || site.hash) {
+if (site.origin !== approvedProductionOrigin || site.username || site.password || site.pathname !== '/' || site.search || site.hash) {
   skip('IndexNow is permitted only for the exact approved production origin https://smartpickhub.net.');
 }
 if (site.protocol !== 'https:' || site.hostname !== 'smartpickhub.net') {
@@ -34,10 +35,11 @@ try {
 } catch {
   skip('dist/robots.txt or dist/index.html is missing; build the site first.');
 }
-if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(robots)) skip('robots.txt blocks crawling.');
-if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(homepage)) {
-  skip('the built homepage contains a noindex directive.');
-}
+const blocksCrawling = (text) => /Disallow:\s*\/(?:[ \t]*#.*)?\s*(?:\r?\n|$)/i.test(text);
+const blocksIndexing = (html) => (html.match(/<meta\b[^>]*>/gi) ?? []).some(tag =>
+  /\bname\s*=\s*["']?robots\b/i.test(tag) && /\b(?:noindex|none)\b/i.test(tag));
+if (blocksCrawling(robots)) skip('robots.txt blocks crawling.');
+if (blocksIndexing(homepage)) skip('the built homepage contains a noindex directive.');
 
 const sitemapCandidates = ['sitemap-index.xml', 'sitemap.xml'];
 let sitemapText = '';
@@ -53,19 +55,22 @@ if (!sitemapText) skip('no sitemap XML was found in dist/.');
 
 const parseLocs = (xml) => [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)].map((match) => match[1].trim().replaceAll('&amp;', '&'));
 const sitemapUrls = parseLocs(sitemapText);
+const approvedUrl = (url) => url.origin === site.origin && !url.username && !url.password;
+const sitemapFiles = new Map([['/sitemap.xml', sitemapText]]);
 const nestedSitemaps = sitemapUrls.filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
 let pageUrls = nestedSitemaps.length ? [] : sitemapUrls;
 for (const nestedUrl of nestedSitemaps) {
   const nested = new URL(nestedUrl);
-  if (nested.origin !== site.origin) continue;
+  if (!approvedUrl(nested)) skip('unapproved child sitemap origin.');
   const relative = nested.pathname.replace(/^\//, '');
   const nestedXml = await fs.readFile(path.join(distDir, relative), 'utf8');
+  sitemapFiles.set(nested.href, nestedXml);
   pageUrls.push(...parseLocs(nestedXml));
 }
 pageUrls = [...new Set(pageUrls)].filter((value) => {
   try {
     const url = new URL(value);
-    return url.origin === site.origin && !url.pathname.endsWith('.xml') && !url.pathname.endsWith('.png');
+    return approvedUrl(url) && !url.pathname.endsWith('.xml') && !url.pathname.endsWith('.png');
   } catch { return false; }
 });
 
@@ -80,64 +85,75 @@ if (process.env.INDEXNOW_PREPARE_ONLY === 'true') {
 }
 
 const expectedDeploymentSha = process.env.EXPECTED_DEPLOYMENT_SHA;
-const deploymentResponse = await fetch(new URL('/deployment.json', site));
-if (!deploymentResponse.ok) skip('the live deployment marker is not reachable yet.');
-let deploymentMarker;
-try { deploymentMarker = await deploymentResponse.json(); } catch { skip('the live deployment marker is not valid JSON.'); }
-if (expectedDeploymentSha && deploymentMarker.commit !== expectedDeploymentSha) {
-  if (process.env.ALLOW_DESCENDANT_DEPLOYMENT !== 'true') {
-    skip(`Cloudflare is serving commit ${deploymentMarker.commit ?? 'unknown'}, not the expected commit ${expectedDeploymentSha}.`);
-  }
-  try {
-    const { execFileSync } = await import('node:child_process');
-    const deployedSha = deploymentMarker.commit;
-    execFileSync('git', ['merge-base', '--is-ancestor', expectedDeploymentSha, deployedSha], { stdio: 'ignore' });
-    execFileSync('git', ['merge-base', '--is-ancestor', deployedSha, 'origin/main'], { stdio: 'ignore' });
-    const changedFiles = execFileSync('git', ['diff', '--name-only', expectedDeploymentSha, deployedSha], { encoding: 'utf8' })
-      .split(/\r?\n/).map((file) => file.trim()).filter(Boolean);
-    if (changedFiles.some((file) => !file.endsWith('.md'))) {
-      skip('the newer live deployment contains non-documentation changes; require CI for that exact commit before notifying.');
-    }
-    console.log(`Cloudflare serves documentation-only descendant ${deployedSha} of tested commit ${expectedDeploymentSha}.`);
-  } catch {
-    skip(`Cloudflare serves ${deploymentMarker.commit ?? 'unknown'}, which is not a verified documentation-only descendant of tested commit ${expectedDeploymentSha} on main.`);
-  }
-}
-
-const [liveRobotsResponse, liveHomeResponse, liveSitemapResponse] = await Promise.all([
-  fetch(new URL('/robots.txt', site)),
-  fetch(new URL('/', site)),
-  fetch(new URL('/sitemap.xml', site)),
-]);
-if (!liveRobotsResponse.ok || !liveHomeResponse.ok || !liveSitemapResponse.ok) {
-  skip('live robots.txt, homepage or sitemap is not reachable.');
-}
-const [liveRobots, liveHome, liveSitemapIndex] = await Promise.all([
-  liveRobotsResponse.text(),
-  liveHomeResponse.text(),
-  liveSitemapResponse.text(),
-]);
-if (/Disallow:\s*\/\s*(?:\r?\n|$)/i.test(liveRobots)) skip('the live production robots.txt blocks crawling.');
-if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(liveHome)) {
-  skip('the live production homepage still contains a noindex directive.');
-}
-const liveNestedSitemaps = parseLocs(liveSitemapIndex).filter((url) => /sitemap[^/]*\.xml(?:$|\?)/i.test(url));
-const liveSitemapPages = new Set(liveNestedSitemaps.length ? [] : parseLocs(liveSitemapIndex));
-for (const nestedUrl of liveNestedSitemaps) {
-  const nestedResponse = await fetch(nestedUrl);
-  if (!nestedResponse.ok) skip(`live child sitemap could not be fetched: ${nestedUrl}`);
-  for (const url of parseLocs(await nestedResponse.text())) liveSitemapPages.add(url);
-}
-const missingLiveUrls = pageUrls.filter((url) => !liveSitemapPages.has(url));
-if (missingLiveUrls.length) skip(`live sitemap is not yet aligned with this build (${missingLiveUrls.length} expected URLs missing).`);
-
+if (!/^[a-f0-9]{40}$/.test(expectedDeploymentSha ?? '')) skip('a full EXPECTED_DEPLOYMENT_SHA is required.');
 const keyLocation = new URL(`/${apiKey}.txt`, site);
-const keyResponse = await fetch(keyLocation);
-if (!keyResponse.ok || (await keyResponse.text()).trim() !== apiKey) {
-  skip('the deployed production key file is not publicly reachable yet; deploy the prepared dist/ before notifying IndexNow.');
+
+// Only GETs are retried. A fresh query helps with default edge cache keys,
+// but the contents must still pass verification even if queries are ignored.
+async function readLive(resource, signal) {
+  const url = new URL(resource, site);
+  if (!approvedUrl(url)) skip('unapproved verification origin.');
+  url.searchParams.set('_verify', randomUUID());
+  const response = await fetch(url, {
+    signal, redirect: 'error', cache: 'no-store',
+    headers: { 'Cache-Control': 'no-cache' },
+  });
+  if (response.status !== 200) throw new Error(`${resource === keyLocation ? 'key file' : url.pathname} returned HTTP ${response.status}`);
+  if (url.pathname === '/' && /\b(noindex|none)\b/i.test(response.headers.get('x-robots-tag') ?? '')) {
+    skip('the live homepage has a noindex header.');
+  }
+  return response.text();
 }
+
+async function checkMarker(signal) {
+  const text = await readLive('/deployment.json', signal);
+  let marker;
+  try { marker = JSON.parse(text); } catch { throw new Error('invalid deployment marker'); }
+  if (marker?.commit !== expectedDeploymentSha) {
+    const observed = /^[a-f0-9]{40}$/.test(marker?.commit) ? marker.commit : 'unknown';
+    throw new Error(`live commit ${observed} differs from ${expectedDeploymentSha}`);
+  }
+}
+
+// These files are deterministic build outputs. Compare the full sitemap,
+// including lastmod changes on releases that keep the same set of URLs.
+const normalized = (text) => text.trim().replaceAll('\r\n', '\n');
+async function verifyRelease(signal) {
+  await checkMarker(signal);
+  const liveRobots = await readLive('/robots.txt', signal);
+  if (blocksCrawling(liveRobots)) skip('live robots.txt blocks crawling.');
+  if (!liveRobots.trim() || normalized(liveRobots) !== normalized(robots)) {
+    throw new Error('live robots.txt differs from this build');
+  }
+  const liveHome = await readLive('/', signal);
+  if (blocksIndexing(liveHome)) skip('the live production homepage contains noindex.');
+  if (!/<html\b/i.test(liveHome)) throw new Error('live homepage is missing');
+  for (const [resource, xml] of sitemapFiles) {
+    if (normalized(await readLive(resource, signal)) !== normalized(xml)) {
+      throw new Error('live sitemap differs from this build');
+    }
+  }
+  if ((await readLive(keyLocation, signal)).trim() !== apiKey) throw new Error('live key mismatch');
+  await checkMarker(signal);
+}
+
+const attempts = 6;
+for (let attempt = 1; attempt <= attempts; attempt++) {
+  try {
+    await verifyRelease(AbortSignal.timeout(15_000));
+    break;
+  } catch (error) {
+    const reason = `verification ${attempt}/${attempts}: ${error.message}`;
+    if (attempt === attempts) skip(reason);
+    console.log(`IndexNow waiting for production ${reason}`);
+    await new Promise(resolve => setTimeout(resolve, 10_000));
+  }
+}
+
+// Never replay a POST, including redirects or an ambiguous transport failure.
 const response = await fetch('https://api.indexnow.org/indexnow', {
   method: 'POST',
+  redirect: 'error',
   headers: { 'Content-Type': 'application/json; charset=utf-8' },
   body: JSON.stringify({
     host: site.hostname,

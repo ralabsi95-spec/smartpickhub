@@ -44,6 +44,8 @@ jobs:
         run: npm run import:self-test
       - name: Test product intake dry-run end-to-end in isolated workspace
         run: npm run import:integration-test
+      - name: Test production and preview verification without external submissions
+        run: node --test scripts/ping-indexnow.test.mjs scripts/verify-cloudflare-previews.test.mjs
       - name: Validate catalogue and affiliate destinations
         run: npm run validate
       - name: Generate keyword research universe
@@ -110,3 +112,19 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
+
+  preview-evidence:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    needs: build-and-audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+      - name: Verify both Cloudflare Pages exact PR head markers
+        env:
+          PREVIEW_BRANCH: ${{ github.event.pull_request.head.ref }}
+          EXPECTED_PREVIEW_SHA: ${{ github.event.pull_request.head.sha }}
+        run: node scripts/verify-cloudflare-previews.mjs
