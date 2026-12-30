@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 687,
+    "productCount": 689,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -2277,7 +2277,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare network-attached storage systems by drive-bay count, network connectivity, expansion, backup workflows and software support.",
+      "summary": "Compare six network-attached storage systems from Synology, QNAP and ASUSTOR by bay count, network ports, M.2 slots, expansion, backup and software support.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2341,6 +2341,44 @@
           "source": "https://www.synology.com/en-us/products/DS224%2B?tab=specs",
           "sourceNote": "Synology's official DS224+ specifications identify a 2-bay NAS with Intel Celeron J4125, 2GB DDR4 (expandable to 6GB), two 1GbE LAN ports, Btrfs support and a 100–240V AC, 50/60Hz power input. This is an older platform; verify lifecycle, DSM support and drive compatibility before purchase.",
           "availabilityNote": "The DS224+ power supply is specified for 100–240V AC and 50/60Hz, but regional package, warranty and supported-drive policy may differ. Check the exact UK listing and current compatibility list before purchase."
+        },
+        {
+          "name": "QNAP TS-464-8G",
+          "bestFor": "Four-bay alternative with 2.5GbE and optional network upgrade",
+          "us_identifier": "QNAP TS-464-8G four bay NAS US",
+          "uk_identifier": "QNAP TS-464-8G four bay NAS UK",
+          "pros": [
+            "Four SATA bays; 8 GB DDR4 model and two M.2 PCIe Gen3 x1 slots",
+            "Dual integrated 2.5GbE, optional supported 10GbE PCIe card",
+            "Two USB 3.2 Gen 2 ports and HDMI 2.1 output"
+          ],
+          "cons": [
+            "10GbE requires compatible extra hardware plus network and clients; no measured throughput claim",
+            "Ships without HDDs; distinguish 8G from older 4G and check exact hardware compatibility"
+          ],
+          "verdict": "Compare where four bays and optional networking expansion are more important than initial footprint.",
+          "source": "https://www.qnap.com/en-us/product/ts-464/specs/hardware",
+          "sourceNote": "US official exact TS-464-8G hardware; UK exact sheet https://www.qnap.com/en-uk/product/ts-464/specs/hardware/TS-464-8G.pdf; 100–240 V adapter specified but verify regional cord/package.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified listing. Confirm diskless vs bundled, regional power cord, warranty, exact model memory, drive/SSD compatibility, supported software and current price/availability. No independent speed test or stock claim."
+        },
+        {
+          "name": "ASUSTOR Nimbustor 2 Gen2 AS5402T",
+          "bestFor": "Two-bay option with four M.2 slots and HDMI",
+          "us_identifier": "ASUSTOR AS5402T two bay NAS US",
+          "uk_identifier": "ASUSTOR AS5402T two bay NAS UK",
+          "pros": [
+            "Two SATA bays and four M.2 NVMe slots; 4 GB DDR4 expandable per manufacturer to 16 GB",
+            "Dual 2.5GbE and three USB 3.2 Gen 2 ports",
+            "HDMI 2.0b and Intel Celeron N5105 listed"
+          ],
+          "cons": [
+            "Two SATA bays constrain storage layout compared with four/five-bay systems",
+            "Confirm SSD/RAM compatibility and exact app/license support; HDMI is not proof of every playback or transcoding workload"
+          ],
+          "verdict": "Compare if the smaller enclosure, dual networking and SSD options align with actual storage needs.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=81",
+          "sourceNote": "Official US/global hardware https://www.asustor.com/en/product/spec?p_id=81 and UK datasheet https://www.asustor.com/en-gb/datasheet?p_id=81; 100–240V AC; regional cord and warranty vary.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified listing. Confirm diskless vs bundled, regional power cord, warranty, exact model memory, drive/SSD compatibility, supported software and current price/availability. No independent speed test or stock claim."
         }
       ],
       "buyingChecklist": [
@@ -2350,8 +2388,69 @@
         "Budget for NAS-rated disks, off-site backup, power protection and software/security update support."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Home NAS Storage: Buying Guide",
-      "seoDescription": "Compare home and small-business NAS systems by drive bays, network ports, expansion, backup options and software support."
+      "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
+      "seoDescription": "Compare Synology, QNAP and ASUSTOR NAS options in US and UK: drive bays, 2.5GbE, optional 10GbE, NVMe, backup and compatibility.",
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Start with bays, usable capacity and future backup",
+          "body": "DS224+, DS725+ and AS5402T have two SATA bays; DS925+ and TS-464-8G have four, DS1525+ five. More bays can allow different redundancy and expansion layouts, but do not define the usable capacity without the chosen drive size, file system and array layout. The QNAP is shipped diskless; check each exact seller package.",
+          "points": [
+            "Compare usable capacity after redundancy and reserve capacity, not only raw disk totals.",
+            "Check manufacturer drive, memory and expansion compatibility by exact model and firmware; do not assume every 18–20 TB drive or third-party SSD qualifies.",
+            "Allow budget for compatible disks and a separately recoverable backup."
+          ],
+          "reference": {
+            "label": "QNAP exact hardware specifications",
+            "url": "https://www.qnap.com/en-us/product/ts-464/specs/hardware"
+          }
+        },
+        {
+          "heading": "Networking and cache are separate buying decisions",
+          "body": "DS224+ lists dual 1GbE, while DS1525+/DS925+/DS725+, QNAP TS-464 and ASUSTOR AS5402T offer at least one 2.5GbE port; some have dual ports. TS-464-8G supports a compatible optional 10GbE PCIe card. The ASUSTOR lists four M.2 slots; QNAP and the newer Synology models list two.",
+          "points": [
+            "Port ratings are link rates, not promised file-transfer speeds. Check network switch, clients, disks, protocol and workload.",
+            "Multiple network ports do not automatically double every single transfer.",
+            "SSD cache and SSD storage pools differ; check exact OS, drive compatibility and supported slot mode."
+          ],
+          "reference": {
+            "label": "ASUSTOR exact hardware specifications",
+            "url": "https://www.asustor.com/en/product/spec?p_id=81"
+          }
+        },
+        {
+          "heading": "Plan recovery, updates and application compatibility before buying",
+          "body": "A NAS array can improve disk-failure resilience, but is not a separate backup. Snapshots on the same device do not replace an independently recoverable copy. Keep a separate protected copy, isolate an offline copy of critical data and test restoration regularly. CISA recommends protected offline backups and restoration testing.",
+          "points": [
+            "Check current OS/security update status and each required application, license, codec, device and UPS compatibility list.",
+            "Use supported secure remote access, updates and access controls; do not assume internet exposure is safe by default.",
+            "Plan capacity and backup before moving irreplaceable data; verify restored copies before any deletion."
+          ],
+          "reference": {
+            "label": "CISA ransomware prevention and recovery guide",
+            "url": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does NAS RAID replace backup?",
+          "answer": "No. Redundancy helps with some disk failures but not all data loss, deletion, theft or ransomware. Keep separately recoverable copies including offline protection and test restoration."
+        },
+        {
+          "question": "Will dual 2.5GbE automatically deliver 5Gbps?",
+          "answer": "No. Actual single-client and aggregate file performance depends on links, switches, client support, disk workload and protocol. Check exact requirements."
+        },
+        {
+          "question": "Can I use any NVMe SSD or NAS drive?",
+          "answer": "Check the exact model’s compatibility list, supported slot mode and current OS/firmware requirements. Physical fit alone does not prove support."
+        },
+        {
+          "question": "Do all NAS devices support my media server or UPS?",
+          "answer": "No. Verify exact app, codec/license, hardware-acceleration and UPS shutdown compatibility for the model and current software rather than assuming support from bay count or CPU type."
+        }
+      ]
     },
     {
       "slug": "electric-toothbrushes-us-uk",
