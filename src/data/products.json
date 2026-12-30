@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 482,
+    "productCount": 490,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -16408,6 +16408,335 @@
         {
           "question": "Will a new player make buffering disappear?",
           "answer": "Compare another device on the same connection and try a different service. A new player can replace an outdated app interface. If every device struggles at the same time, investigate the network or the service first."
+        }
+      ]
+    },
+    {
+      "slug": "usb-microphones-streaming-podcasting-us-uk",
+      "title": "USB Microphones for Streaming and Podcasts in the US and UK",
+      "category": "USB Microphones",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Choose a USB mic for solo speech or a shared desk. Compare pickup patterns, live monitoring, vibration control and the option to add XLR later.",
+      "seoTitle": "USB Microphones for Streaming and Podcasts in the US and UK",
+      "seoDescription": "Choose a USB mic for solo speech or a shared desk. Compare pickup patterns, live monitoring, vibration control and the option to add XLR later.",
+      "introduction": "If a keyboard dominates your recordings, first decide where a microphone could sit close to your mouth without blocking the screen. For one person in a busy room, start with the Shure MV7+. For two people sharing a mic, start with seating and pickup pattern. For quiet narration, the RØDE offers a simple way to hear yourself as you record.",
+      "buyingChecklist": [
+        "Sketch speaker positions and mark the loudest noise source. Check which side or end of the mic faces you.",
+        "Check the computer’s available USB data ports and the cable in the local box.",
+        "Decide whether you need to hear your voice directly, adjust recording gain or mute without returning to an app.",
+        "Measure clearance for a stand or arm, including the cable bend and the camera’s view."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "One voice in a room with a keyboard",
+          "body": "Cardioid microphones favour sound from the front and pick up less from the rear. Place the intended pickup face close to your voice and aim the less sensitive side towards the keyboard where possible. A distant microphone can capture plenty of room sound regardless of capsule type.",
+          "points": [
+            "For a solo podcast, the MV7+ dynamic capsule and directional pattern suit close speech. Try a short recording with and without its real-time denoiser. Listen for missing quiet syllables as well as keyboard noise.",
+            "For voiceover in a quiet room, try the NT-USB Mini condenser with its built-in pop filter. Speak slightly across the pickup face if bursts of air on P sounds are distracting.",
+            "For calls, compare the microphone selected in the meeting app with the one selected in the operating system. Check the recording before layering app noise suppression over microphone processing."
+          ],
+          "reference": {
+            "label": "Shure UK MV7+ voice controls",
+            "url": "https://www.shure.com/en-GB/products/microphones/mv7"
+          }
+        },
+        {
+          "heading": "Two guests, one microphone or separate tracks?",
+          "body": "For two people facing each other, put a bidirectional microphone between them with one speaker facing each active side. If one person sounds much quieter, adjust seating before raising the shared gain.",
+          "points": [
+            "For a round table, an omnidirectional pattern covers more directions and also picks up more of the room. Check chair noise, reflections and the person furthest away.",
+            "Stereo captures a left and right image. It does not automatically put each guest on an isolated editing track. For separate level adjustments after recording, plan a supported multichannel setup.",
+            "For a remote guest, record your own voice on cardioid and route the call audio separately in your software. Confirm the recording permissions and ask guests before recording."
+          ],
+          "reference": {
+            "label": "HyperX UK QuadCast 2 patterns and controls",
+            "url": "https://uk.hyperx.com/products/hyperx-quadcast-2-usb-microphone"
+          }
+        },
+        {
+          "heading": "Separate headphone volume from recording gain",
+          "body": "If you sound quiet in your headphones but the recording meter already peaks, turn up monitoring rather than the input. Raising gain can overload a recording while leaving the monitoring problem unsolved.",
+          "points": [
+            "The NT-USB Mini sends your voice directly to wired headphones when monitoring is enabled. If you hear a delayed second voice, check whether your recording app is returning the same signal too.",
+            "The Yeti has a physical gain control and a mute button. The QuadCast 2 offers a tap sensor and a visible status indicator. Check the input meter before going live, especially after changing apps.",
+            "For desk vibration, compare the QuadCast 2 shock mount with moving a mic onto an arm. The NT-USB Mini has a removable magnetic stand, a 5/8-inch mount and a 3/8-inch adaptor. Verify the arm’s supported weight and thread."
+          ],
+          "reference": {
+            "label": "RØDE UK mounting and monitoring guide",
+            "url": "https://rode.com/en-gb/user-guides/nt-usb-mini"
+          }
+        },
+        {
+          "heading": "USB now or an XLR path later?",
+          "body": "A USB mic handles conversion inside the microphone. Select it directly as a recording device. An analogue XLR connection needs a suitable microphone input on an interface or mixer. A passive cable alone cannot provide that conversion.",
+          "points": [
+            "If an interface is on your shopping list, the MV7+ has USB-C and XLR outputs. Treat the app effects as USB features and check the analogue recording independently.",
+            "For a USB-A desktop or USB-C laptop, check the cable ends and data support. HyperX lists a USB-C cable and USB-A adaptor for the QuadCast 2. Compare the UK and US package contents before buying accessories.",
+            "Verify your Windows or macOS version against the current companion software. Basic recording support does not establish access to every mixer, lighting or processing control. Console and mobile support need separate checks."
+          ],
+          "reference": {
+            "label": "Logitech US Yeti controls",
+            "url": "https://www.logitechg.com/en-us/shop/p/yeti-premium-usb-microphone.988-000101"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Shure MV7+",
+          "bestFor": "Solo speech and a future interface",
+          "uk_identifier": "Shure MV7+ USB-C XLR microphone UK",
+          "us_identifier": "Shure MV7+ USB-C XLR microphone US",
+          "pros": [
+            "Dynamic cardioid pickup",
+            "USB-C and XLR with digital voice tools over USB"
+          ],
+          "cons": [
+            "XLR needs a microphone input",
+            "Check the stand supplied with the selected bundle"
+          ],
+          "verdict": "Choose the plus model if you want automatic level control today and an analogue output for a later mixer. Verify the plus sign against the MV7 and MV7X.",
+          "source": "https://www.shure.com/en-US/docs/guide/mv7plus",
+          "sourceNote": "Shure documents the MV7+ hybrid outputs, automatic gain and denoiser.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "RØDE NT-USB Mini",
+          "bestFor": "Quiet narration with wired headphones",
+          "uk_identifier": "Rode NT-USB Mini UK",
+          "us_identifier": "Rode NT-USB Mini US",
+          "pros": [
+            "Cardioid condenser with pop filter",
+            "Direct monitoring and detachable desk stand"
+          ],
+          "cons": [
+            "Fixed pattern for one main direction",
+            "Low stand may put the mic too far from your mouth"
+          ],
+          "verdict": "Choose the Mini for a simple input and headphone return. Allow room for an arm if you sit well above the desk.",
+          "source": "https://rode.com/en-us/products/nt-usb-mini",
+          "sourceNote": "RØDE US specifies the USB connection, headphone amplifier and monitoring mode.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "Logitech G Yeti",
+          "bestFor": "Adjusting input level during a session",
+          "uk_identifier": "Logitech G Blue Yeti USB microphone UK",
+          "us_identifier": "Logitech G Blue Yeti USB microphone US",
+          "pros": [
+            "Physical input gain and mute controls",
+            "Headphone output for direct listening"
+          ],
+          "cons": [
+            "Gain changes affect the recording",
+            "Check the exact Yeti edition before choosing accessories"
+          ],
+          "verdict": "Pick the original Yeti if a dial within reach is more useful than opening a software panel mid-session.",
+          "source": "https://www.logitechg.com/en-gb/shop/p/yeti-premium-usb-microphone",
+          "sourceNote": "Logitech UK lists the Yeti controls. Nano and X models have separate specifications.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "HyperX QuadCast 2",
+          "bestFor": "Switching between solo and shared recording",
+          "uk_identifier": "HyperX QuadCast 2 USB microphone UK",
+          "us_identifier": "HyperX QuadCast 2 USB microphone US",
+          "pros": [
+            "Four pickup patterns and a shock mount",
+            "Tap mute with status lighting"
+          ],
+          "cons": [
+            "A shared pickup cannot isolate each voice",
+            "Custom lighting depends on compatible software"
+          ],
+          "verdict": "Choose the QuadCast 2 if the seating changes between recordings. Check the model suffix against the separate 2 S.",
+          "source": "https://hyperx.com/products/hyperx-quadcast-2-usb-microphone",
+          "sourceNote": "HyperX US lists the pickup patterns and cable accessories. The UK page covers the mount and controls.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a USB mic worth buying if my webcam already has one?",
+          "answer": "Record a short sample with your normal keyboard and fan running. A separate mic is useful when it lets you move the pickup closer, monitor your own voice or mute by hand. If the webcam is clear enough and desk space is limited, keep it."
+        },
+        {
+          "question": "Can a shock mount remove keyboard noise?",
+          "answer": "It can reduce vibration transmitted through a stand. Airborne key clicks still reach the capsule. Try moving the keyboard away from the pickup face and test the result at speaking volume."
+        }
+      ]
+    },
+    {
+      "slug": "drawing-tablets-pen-displays-us-uk",
+      "title": "Drawing Tablets and Pen Displays for UK and US Artists",
+      "category": "Drawing Tablets",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare two screenless tablets and two pen displays. Check working area, USB-C video, pen support, driver settings and cursor alignment before buying.",
+      "seoTitle": "Drawing Tablets and Pen Displays for UK and US Artists",
+      "seoDescription": "Compare two screenless tablets and two pen displays. Check working area, USB-C video, pen support, driver settings and cursor alignment before buying.",
+      "introduction": "For a first drawing setup, decide where you want to look. A screenless tablet lets you watch an existing monitor while your hand moves on the desk. A pen display puts the picture under your pen but adds a video connection. All four choices here work with a compatible host device.",
+      "buyingChecklist": [
+        "Measure the desk area you can actually reach with the keyboard still in place.",
+        "Identify the host operating system, drawing app and available video and data ports.",
+        "Check the exact pen, replacement nibs, cable set and stand in the regional package.",
+        "Confirm the app supports the pressure, tilt or touch controls you intend to use."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "How much working area will your hand use?",
+          "body": "Tape out the active area on the desk and sketch a long curve inside it. The XPPen Deco mini7 V2 offers 177.8 × 111.1 mm. The Intuos Medium offers about 216 × 135 mm. The housing extends beyond those rectangles.",
+          "points": [
+            "On a small desk, the Deco leaves room for keyboard shortcuts. A shorter hand movement crosses the screen, which can make very fine positioning feel sensitive.",
+            "If you draw mainly from your elbow, try the larger rectangle. It gives you more distance to move the cursor across the same image.",
+            "For a laptop bag, check the outer dimensions, pen holder and cable clearance. Bluetooth on the Intuos Medium removes the data lead during wireless use but the tablet still needs charging."
+          ],
+          "reference": {
+            "label": "Wacom US Intuos Medium Bluetooth",
+            "url": "https://estore.wacom.com/en-us/wacom-intuos-m-bluetooth-black-us-ctl6100wlk0.html"
+          }
+        },
+        {
+          "heading": "Will the laptop send both video and pen input?",
+          "body": "A screenless pad sends input data. A pen display also needs a picture and sufficient power. Look up the specification of the particular USB-C port on the laptop. A charging symbol alone does not confirm video output.",
+          "points": [
+            "For the Wacom One 13 touch DTH134, Wacom shows a video-capable USB-C route and an alternative HDMI plus USB-A setup with the appropriate cable set. Confirm power requirements and which leads are included.",
+            "For Movink 13, check DisplayPort Alt Mode or a supported Thunderbolt connection and use a video-capable cable. If you work through a dock, verify the dock’s downstream port as well.",
+            "If the desktop appears but the pen does nothing, check the USB data path and driver. If the pen moves a cursor but the display stays blank, check video output, power and display settings."
+          ],
+          "reference": {
+            "label": "Wacom One 13 touch connection diagrams",
+            "url": "https://101.wacom.com/UserHelp/en/Setup1_DTH134-DTC121.htm"
+          }
+        },
+        {
+          "heading": "Why a circle can turn into an oval",
+          "body": "A screenless tablet can map its full working area across a wide desktop. If the screen and pad have different proportions, equal pen movements can cover unequal distances on screen.",
+          "points": [
+            "Start by mapping to the monitor that contains the canvas. With two monitors, this can make more of your hand movement available to the drawing window.",
+            "On supported Wacom tablets, Force Proportions preserves the shape of a stroke by using only the matching part of the pad. Some active area may be left unused.",
+            "If the cursor moves correctly but a line looks uneven, check brush stabilisation, zoom and pressure settings before changing the screen mapping."
+          ],
+          "reference": {
+            "label": "Wacom mapping and proportions",
+            "url": "https://101.wacom.com/userhelp/en/ForceProportions_Full.htm"
+          }
+        },
+        {
+          "heading": "Calibrate the cursor before judging a pen",
+          "body": "On a pen display, sit at your normal angle and check the cursor near the centre and edges. First select the correct display in the driver. If a consistent offset remains, use the supported pen-tip alignment controls for that model.",
+          "points": [
+            "Adjust in small steps and reset if the change makes alignment worse. Cursor alignment and colour calibration solve different problems. Neither establishes colour accuracy.",
+            "Draw a light-to-heavy line with a pressure-sensitive brush. XPPen lists 16,384 pressure levels on the Deco mini7 V2, but a fixed-width brush will not show that range. Try the driver pressure test and app settings separately.",
+            "XPPen lists Windows, macOS and selected Linux versions for the Deco mini7 V2. Check the exact tablet code and operating system on the driver download page. A classroom computer may need administrator approval. Verify pen compatibility before buying a replacement, even from the same brand."
+          ],
+          "reference": {
+            "label": "Wacom pen-tip alignment settings",
+            "url": "https://101.wacom.com/userhelp/en/Calibrate_Full.htm"
+          }
+        },
+        {
+          "heading": "Is drawing directly on the screen worth the extra equipment?",
+          "body": "A pen display lets you trace a contour while looking at your hand. For long editing sessions, a screenless tablet and a raised monitor may be easier to position. Check the viewing angle and space for cables before choosing a display.",
+          "points": [
+            "For frequent travel, count the laptop, stand and required power supply alongside the screen. The Movink 13 is a connected display. Check the name carefully against standalone devices.",
+            "For touch gestures, check the app supports the intended pan or zoom action. A touchscreen and a pressure-sensitive pen use different inputs.",
+            "Compare the US and UK package descriptions by model code. Cable, pen and stand options can change the complete setup even where the display name matches."
+          ],
+          "reference": {
+            "label": "Wacom UK Movink 13 specifications",
+            "url": "https://estore.wacom.com/en-gb/wacom-movink-13-dth135k0b.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "XPPen Deco mini7 V2",
+          "bestFor": "Compact desk with shortcut keys",
+          "uk_identifier": "XPPen Deco mini7 V2 UK",
+          "us_identifier": "XPPen Deco mini7 V2 US",
+          "pros": [
+            "Eight shortcut keys",
+            "Battery-free pen with pressure and tilt support"
+          ],
+          "cons": [
+            "Requires a separate screen",
+            "Confirm software support for tilt and key assignments"
+          ],
+          "verdict": "Choose the wired V2 if you want shortcuts next to your drawing hand. Check the active area before comparing it with larger pads.",
+          "source": "https://www.xp-pen.com/product/deco-mini7-v2.html",
+          "sourceNote": "XPPen lists the active dimensions, stylus, operating systems and USB cable.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "Wacom Intuos Medium Bluetooth CTL-6100WL",
+          "bestFor": "Longer strokes on a separate monitor",
+          "uk_identifier": "Wacom Intuos Medium CTL-6100WL Bluetooth UK",
+          "us_identifier": "Wacom Intuos Medium CTL-6100WL Bluetooth US",
+          "pros": [
+            "216 × 135 mm working area",
+            "Bluetooth option and battery-free pen"
+          ],
+          "cons": [
+            "Wireless tablet requires charging",
+            "Needs more desk width than the compact pad"
+          ],
+          "verdict": "Choose the medium Bluetooth model for more hand travel without a display cable. Verify the WL suffix.",
+          "source": "https://www.wacom.com/en-gb/products/pen-tablets/wacom-intuos",
+          "sourceNote": "Wacom UK separates active dimensions from housing size. The US listing identifies the Bluetooth version.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "Wacom One 13 touch DTH134",
+          "bestFor": "Drawing on screen with an HDMI-capable laptop",
+          "uk_identifier": "Wacom One 13 touch DTH134 UK",
+          "us_identifier": "Wacom One 13 touch DTH134 US",
+          "pros": [
+            "Touch input and pen display",
+            "Documented USB-C and HDMI connection options"
+          ],
+          "cons": [
+            "HDMI alone cannot send pen data",
+            "Check cable and power accessories in the bundle"
+          ],
+          "verdict": "Choose the DTH134 when its connection options match your host. Compare the full kit against the cost of adding a suitable cable.",
+          "source": "https://estore.wacom.com/en-gb/wacom-one-13-touch-dth134-estore.html",
+          "sourceNote": "Wacom UK identifies the touch version. The setup diagrams above show the supported connection paths.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "Wacom Movink 13 DTH135",
+          "bestFor": "An OLED display for a compatible laptop",
+          "uk_identifier": "Wacom Movink 13 DTH135 OLED UK",
+          "us_identifier": "Wacom Movink 13 DTH135 OLED US",
+          "pros": [
+            "13.3-inch OLED panel",
+            "USB-C display connection"
+          ],
+          "cons": [
+            "Requires a compatible video output",
+            "Allow space for any separate stand"
+          ],
+          "verdict": "Choose this for a portable pen display when the host can provide the required video connection. Confirm the DTH135 family code.",
+          "source": "https://estore.wacom.com/en-us/wacom-movink-dth135k0a.html",
+          "sourceNote": "Wacom US lists the OLED display and cable. UK specifications above describe the host port requirement.",
+          "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use one of these without a computer?",
+          "answer": "None of these four runs drawing apps on its own. Some support selected mobile devices. Check the manufacturer’s exact host list, app support and connection requirements before relying on a phone or tablet."
+        },
+        {
+          "question": "Do I need a pen display for handwritten notes?",
+          "answer": "A screenless pad can work with a compatible annotation app if you are comfortable looking at the monitor. For writing directly over small labels, try a pen display. Check that the app saves ink in a format your recipient can open."
         }
       ]
     }
