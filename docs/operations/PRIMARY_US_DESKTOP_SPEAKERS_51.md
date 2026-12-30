@@ -1,0 +1,2 @@
+# US desktop speaker source coverage 51
+31 December 2026. Existing published regional guide desktop-computer-speakers-us-uk (Creative Pebble V3/X Plus, Logitech Z207/Z407, Edifier R1280DBs) covers the US decisions shown in the companion ledger. 50 historical US-CS reviewed / 36 mapped / 14 held. No new raw credit, no extra thin pages, no exact hardware or measured sound/ranking claims. No catalogue modifications. Candidate unchanged 146/665, 489 US/481 UK, 14653 unique raw, 1212 independently accepted, reserve unchanged.
