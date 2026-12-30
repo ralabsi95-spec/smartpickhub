@@ -34,7 +34,8 @@ export const relatedGuideSlugs = {
   'noise-cancelling-headphones-us-uk': ['wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
   'home-air-purifiers-us-uk': ['indoor-air-quality-monitors-us-uk', 'cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'dehumidifiers-uk-buying-guide', 'humidifiers-uk-buying-guide', 'humidifiers-us'],
-  'kitchen-scales-us': ['kitchen-scales-uk-buying-guide', 'coffee-grinders-us'],
+  'immersion-blenders-us': ['hand-blenders-uk-buying-guide', 'kitchen-scales-us'],
+  'kitchen-scales-us': ['immersion-blenders-us', 'kitchen-scales-uk-buying-guide', 'coffee-grinders-us'],
   'coffee-grinders-us': ['kitchen-scales-us', 'espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide'],
   'coffee-grinders-uk-buying-guide': ['coffee-grinders-us', 'espresso-coffee-machines-us-uk', 'bean-to-cup-coffee-machines-uk-buying-guide'],
   'bean-to-cup-coffee-machines-uk-buying-guide': ['espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide'],
@@ -61,6 +62,7 @@ export const relatedGuideSlugs = {
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
   'portable-air-conditioners-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
   'kitchen-scales-uk-buying-guide': ['kitchen-scales-us', 'stand-mixers-uk-buying-guide'],
-  'stand-mixers-uk-buying-guide': ['kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
+  'hand-blenders-uk-buying-guide': ['immersion-blenders-us', 'stand-mixers-uk-buying-guide'],
+  'stand-mixers-uk-buying-guide': ['hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk']
 } as const;
