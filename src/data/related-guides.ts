@@ -4,8 +4,10 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
-  'shipping-label-printers-uk-buying-guide': ['shipping-label-printers-us', 'home-printers-us-uk'],
-  'shipping-label-printers-us': ['shipping-label-printers-uk-buying-guide', 'small-office-laser-printers-us', 'home-printers-us-uk'],
+  'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
+  'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
+  'shipping-label-printers-uk-buying-guide': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-us', 'home-printers-us-uk'],
+  'shipping-label-printers-us': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'small-office-laser-printers-us', 'home-printers-us-uk'],
   'desktop-kvm-switches-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-monitors-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   "electric-tin-openers-uk-buying-guide": ['electric-can-openers-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide'],
