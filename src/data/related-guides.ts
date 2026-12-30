@@ -4,6 +4,8 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'digital-calipers-uk-buying-guide': ['digital-calipers-us', 'cordless-drills-us-uk'],
+  'digital-calipers-us': ['digital-calipers-uk-buying-guide', 'cordless-drills-us-uk'],
   'home-weather-stations-us-uk': ['indoor-hygrometers-us-uk'],
   'indoor-air-quality-monitors-us-uk': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk'],
   'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us'],
@@ -31,7 +33,7 @@ export const relatedGuideSlugs = {
   'air-fryers-us-uk': ['food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
   'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk'],
-  'cordless-drills-us-uk': ['cordless-leaf-blowers-us-uk'],
+  'cordless-drills-us-uk': ['digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk'],
   'noise-cancelling-headphones-us-uk': ['wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
