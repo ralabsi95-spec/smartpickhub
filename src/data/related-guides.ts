@@ -4,7 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
-  'portable-air-conditioners-us': ['portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
+  'portable-air-conditioners-us': ['tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
   'video-doorbells-us-uk': ['smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
@@ -78,9 +78,10 @@ export const relatedGuideSlugs = {
   'dehumidifiers-uk-buying-guide': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide'],
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
-  'portable-air-conditioners-uk-buying-guide': ['portable-air-conditioners-us', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
+  'portable-air-conditioners-uk-buying-guide': ['tower-fans-us-uk', 'portable-air-conditioners-us', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
   'kitchen-scales-uk-buying-guide': ['kitchen-scales-us', 'stand-mixers-uk-buying-guide'],
   'hand-blenders-uk-buying-guide': ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'stand-mixers-uk-buying-guide'],
   'stand-mixers-uk-buying-guide': ['hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
-  'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk']
+  'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk'],
+  'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk'],
 } as const;
