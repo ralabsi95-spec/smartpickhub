@@ -4,6 +4,7 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'portable-monitors-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   "electric-tin-openers-uk-buying-guide": ['electric-can-openers-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide'],
   "electric-can-openers-us": ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'kitchen-scales-us'],
   'luggage-scales-uk-buying-guide': ['luggage-scales-us', 'cabin-luggage-uk-airline-size-buying-guide', 'travel-backpacks-uk-buying-guide'],
@@ -25,12 +26,12 @@ export const relatedGuideSlugs = {
   'steam-irons-uk-buying-guide': ['garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk'],
-  'portable-power-travel-tech-us-uk': ['portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
+  'portable-power-travel-tech-us-uk': ['portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide'],
   'smart-home-security-cameras-us-uk': ['wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
-  '4k-usb-c-monitors-home-office-us-uk': ['home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
+  '4k-usb-c-monitors-home-office-us-uk': ['portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
   'thunderbolt-usb-c-docking-stations-us-uk': ['4k-usb-c-monitors-home-office-us-uk', 'portable-ssd-external-storage-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-ssd-external-storage-us-uk': ['home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'food-thermometers-us': ['food-thermometers-uk-buying-guide', 'air-fryers-us-uk'],
