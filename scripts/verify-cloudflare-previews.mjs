@@ -2,6 +2,13 @@ import { pathToFileURL } from 'node:url';
 import { randomUUID } from 'node:crypto';
 
 const PROJECTS = ['smartpickhub', 'smartpickhub-preview'];
+// Cloudflare dashboard displayed this shortened alias on BOTH approved projects for
+// editorial/portable-monitors-ready, while the original long alias returned 404.
+// Keep the explicit observed exception, not a caller-supplied hostname or guessed alias.
+// Keep new editorial branch aliases at most 27 characters to avoid this edge case.
+const OBSERVED_ALIASES = new Map([
+  ['editorial/portable-monitors-ready', 'editorial-portable-monitors']
+]);
 
 export function previewUrls(branch, sha) {
   if (!/^[a-zA-Z0-9]+(?:[/-][a-zA-Z0-9]+)*$/.test(branch ?? '') ||
@@ -11,7 +18,7 @@ export function previewUrls(branch, sha) {
   }
   // Cloudflare Pages lowercases branch names and replaces non-alphanumeric characters with hyphens.
   // Accept only simple branch names to avoid ambiguous aliases; never accept a caller-supplied hostname.
-  const alias = branch.toLowerCase().replace(/[^a-z0-9]/g, '-');
+  const alias = OBSERVED_ALIASES.get(branch) ?? branch.toLowerCase().replace(/[^a-z0-9]/g, '-');
   if (alias.length > 63) throw new Error('Preview alias is outside the DNS label length.');
   return PROJECTS.map(project => ({ project, url: new URL('https://' + alias + '.' + project + '.pages.dev/deployment.json') }));
 }
