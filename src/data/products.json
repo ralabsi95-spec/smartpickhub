@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 191,
+    "productCount": 196,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -5659,6 +5659,136 @@
         {
           "question": "Should I buy warm mist for a baby's room?",
           "answer": "This comparison does not recommend a humidifier as an infant treatment or make a nursery safety guarantee. EPA advises keeping steam vaporizer humidifiers out of children's reach to avoid burns. Cool-mist appliances still need careful placement, fresh water and cleaning. Seek appropriate professional advice about a child's symptoms instead of buying a device as a treatment."
+        }
+      ]
+    },
+    {
+      "slug": "indoor-hygrometers-us-uk",
+      "title": "Indoor Hygrometers: UK and US Humidity Monitor Buying Guide",
+      "category": "Home Comfort",
+      "publishedAt": "2026-12-30",
+      "updatedAt": "2026-12-30",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare simple room gauges, Bluetooth data loggers, and hub-connected temperature and humidity sensors by display, history, alerts, power and regional compatibility.",
+      "seoTitle": "Indoor Hygrometers UK & US: Displays, History and Alerts",
+      "seoDescription": "Choose a digital humidity meter for damp or dry rooms. Compare five indoor monitors for display, min/max, Bluetooth logging, CSV export and hub alerts.",
+      "introduction": "A humidity meter measures relative humidity and temperature; it does not add or remove water or diagnose mould. For a single room, a simple display with daily high/low readings can be enough. Choose a Bluetooth logger to review trends nearby, or a compatible hub-connected sensor if you need app alerts while away. This guide compares local UK and US purchase paths and model limitations from manufacturer documentation; no independent calibration tests were performed.",
+      "buyingChecklist": [
+        "Choose the measurement workflow before the connectivity. Local display and min/max memory can work without a phone; Bluetooth logging generally means your phone must be within range to sync; remote notifications generally need a connected and compatible hub.",
+        "Check both humidity tolerance and measurement range. Manufacturer-stated ±2% RH or ±3% RH is not proof of a traceable calibration certificate and may depend on conditions. Leave margin when a reading is near a decision threshold. Use a reliable reference and the manufacturer's procedure if adjustable calibration is needed.",
+        "For trends, distinguish a stored high/low value from a time series. If you want to compare humidity before and after using a dehumidifier, look for time-stamped history and CSV export, then confirm whether data is stored on the unit, phone or cloud.",
+        "Position meters away from direct mist, radiators, cold windows and splash. A wall, magnetic surface or tabletop can give different readings because of location; use similar positions for multi-room comparisons.",
+        "If a separate hub is required, verify the exact regional wireless band and compatible hub before buying. TP-Link lists region-dependent Sub-1G bands; do not assume a US Tapo sensor works with a UK hub. Check replaceable battery type and keep batteries away from children.",
+        "A hygrometer is not a CO, CO2, PM2.5 or mould detector. Use it as a simple measured input to your humidity decisions and investigate persistent damp at the source."
+      ],
+      "products": [
+        {
+          "name": "TempPro / ThermoPro TP55 Digital Indoor Thermometer Hygrometer",
+          "uk_identifier": "ThermoPro TP55 Digital Indoor Hygrometer Thermometer 4 inch UK",
+          "us_identifier": "TempPro TempAir CORE TP55 Digital Indoor Thermometer Hygrometer US",
+          "bestFor": "A readable standalone room meter with high/low readings and no required smart setup.",
+          "pros": [
+            "4-inch backlit LCD display and 24-hour/all-time high and low records",
+            "Tabletop, wall or magnetic placement options; useful for a simple before/after humidity check"
+          ],
+          "cons": [
+            "High and low records are not time-stamped CSV data or offsite alerts",
+            "Manufacturer tolerance differs with measurement conditions; no independent calibration certificate"
+          ],
+          "verdict": "Choose TP55 if you want to check humidity at a glance, including in a dim room, and only need daily extremes. For a chart of changes or remote notifications select a connected logger instead.",
+          "source": "https://temppro.com/products/tp55-digital-indoor-thermometer-hygrometer",
+          "sourceNote": "TempPro exact TP55 manufacturer page documents 4-inch backlit display, min/max memory and mounting. UK market identifies ThermoPro TP55 with corresponding display and min/max specification at https://last-outpost.co.uk/items/thermopro-tp55-digital-indoor-hygrometer-thermometer ; model branding/package may differ. Check exact markings and battery type, no Amazon listing or stock claim."
+        },
+        {
+          "name": "SwitchBot Meter Plus",
+          "uk_identifier": "SwitchBot Meter Plus Indoor Thermometer Hygrometer UK",
+          "us_identifier": "SwitchBot Meter Plus Indoor Thermometer Hygrometer US",
+          "bestFor": "Visible local readings with optional Bluetooth history and calibration adjustment.",
+          "pros": [
+            "3-inch local display and manufacturer stated normal-condition humidity tolerance ±2% RH",
+            "Up to 68 days on-device history; calibration controls with a trusted reference",
+            "Separate compatible SwitchBot Hub supports remote alerts"
+          ],
+          "cons": [
+            "Remote notifications are not available from the Bluetooth meter alone; hub and working network required",
+            "Local storage and app/cloud retention are different; verify exact app and hub behavior"
+          ],
+          "verdict": "Useful if you want a readable meter now and may add a hub later. Use nearby sync for trends and, if you need an offset correction, follow the manufacturer's calibration procedure using a reliable reference.",
+          "source": "https://uk.switch-bot.com/products/switchbot-meter-plus",
+          "sourceNote": "SwitchBot UK and US exact Meter Plus pages identify 3-inch screen, local storage and optional hub. US source https://us.switch-bot.com/products/switchbot-meter-plus . Calibration support https://support.switch-bot.com/hc/en-us/articles/46132100267543-Can-I-calibrate-my-SwitchBot-Meter-How ; accuracy support https://support.switch-bot.com/hc/en-us/articles/46065062595735-About-the-Accuracy-of-SwitchBot-Meter-Products . No independent calibration guarantee."
+        },
+        {
+          "name": "Govee H5075 Bluetooth Hygrometer Thermometer",
+          "uk_identifier": "Govee H5075 Bluetooth Hygrometer Thermometer UK",
+          "us_identifier": "Govee H5075 Bluetooth Hygrometer Thermometer US",
+          "bestFor": "Reviewing humidity history in one or several rooms when your phone is nearby.",
+          "pros": [
+            "Bluetooth and local LCD reading with manufacturer-stated ±3% RH tolerance",
+            "20 days of temperature/humidity records and CSV export documented",
+            "Available in manufacturer-described multi-unit packages"
+          ],
+          "cons": [
+            "Bluetooth-only model; not an internet-connected remote sensor",
+            "Actual Bluetooth range varies with walls and obstructions; manufacturer listings cite open-area figures, not a home-wide guarantee"
+          ],
+          "verdict": "Choose this for logging from nearby and exporting readings. For an alert when you are away, prefer an explicitly compatible hub-connected sensor rather than assuming this Bluetooth model can do it.",
+          "source": "https://uk.govee.com/products/govee-bluetooth-hygrometer-thermometer-h5075",
+          "sourceNote": "Govee UK and US exact H5075 product pages document LCD, Bluetooth only and CSV data export. US https://us.govee.com/products/govee-bluetooth-hygrometer-thermometer-h5075 . No independent accuracy or network-range test."
+        },
+        {
+          "name": "TP-Link Tapo T315 Smart Temperature & Humidity Monitor",
+          "uk_identifier": "TP-Link Tapo T315 Smart Temperature Humidity Monitor UK 868 MHz",
+          "us_identifier": "TP-Link Tapo T315 Smart Temperature Humidity Monitor US 922 MHz",
+          "bestFor": "A local E Ink display plus remote alerts using a compatible Tapo hub.",
+          "pros": [
+            "2.7-inch reflective E Ink display shows current temperature and humidity",
+            "Two replaceable AAA batteries; manufacturer documents up to two years in laboratory conditions",
+            "Hub-backed app alerts, history and export on compatible regional setup"
+          ],
+          "cons": [
+            "Hub required for smart features and connection-dependent history; not a direct Wi-Fi sensor",
+            "Display temperature range differs from the full sensor measurement range; verify app and model version"
+          ],
+          "verdict": "Choose if you want a readable screen in the room and alerts when away. Check that the sensor and hub are intended for the same country and compatible Sub-1G frequency, and budget for the hub if not already owned.",
+          "source": "https://www.tapo.com/uk/product/tapo-t315-smart-sensor/v1/1-pack/",
+          "sourceNote": "TP-Link Tapo UK and US product documentation lists 2.7-inch E Ink, typical ±3% RH, AAA cells, hub requirement and history/export. US: https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t315/v1/ . Hardware version and regional band need matching; no promise cloud service works offline."
+        },
+        {
+          "name": "TP-Link Tapo T310 Smart Temperature & Humidity Sensor",
+          "uk_identifier": "TP-Link Tapo T310 Smart Temperature Humidity Sensor UK 868 MHz",
+          "us_identifier": "TP-Link Tapo T310 Smart Temperature Humidity Sensor US 922 MHz",
+          "bestFor": "A small display-free sensor used with an existing compatible hub.",
+          "pros": [
+            "Compact sensor sends temperature and humidity readings to a Tapo hub and app",
+            "Threshold alerts and cloud history export available with compatible connection",
+            "Replaceable CR2450 coin cell and typical manufacturer-stated ±3% RH accuracy"
+          ],
+          "cons": [
+            "No local numerical display, so app/hub access matters",
+            "Coin cell is a hazard if swallowed; keep batteries and unit secure from children and follow manual"
+          ],
+          "verdict": "Select T310 for an extra room if you already have a compatible hub and do not need to read the device itself. Use T315 or a local gauge where a visible number is more useful or hub availability is uncertain.",
+          "source": "https://www.tp-link.com/uk/smart-home/smart-sensor/tapo-t310/v1.20/",
+          "sourceNote": "TP-Link exact UK T310 source specifies ±3% RH, CR2450 and 868 MHz EU versus 922 MHz US variants; US: https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t310/ . Official export support https://www.tp-link.com/us/support/faq/4048/ and connectivity caveats https://www.tp-link.com/us/support/faq/3450/ . No verified backup alert if Internet unavailable."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need Wi-Fi or a hub for a humidity meter?",
+          "answer": "Not for local readings. A standalone TP55 displays the current reading and high/low values. SwitchBot Meter Plus and Govee H5075 add nearby Bluetooth app capabilities; only a local or compatible connected hub path enables supported remote alerts. Tapo T310 and T315 require a matching hub for smart features. Choose the level of connectivity you actually need rather than paying for features you will not use."
+        },
+        {
+          "question": "Do ±2% and ±3% RH mean the meter is independently calibrated?",
+          "answer": "No. These are manufacturer specifications under particular conditions, not a certificate from an independent laboratory. A 50% reading on a meter with ±3 percentage-point tolerance could be around 47–53% under those conditions. Compare multiple meters placed together and consult their instructions; adjust a calibration setting only against a reliable reference. Do not treat a reading right at a threshold as exact."
+        },
+        {
+          "question": "What is more useful for a dehumidifier, a maximum reading or a CSV log?",
+          "answer": "A daily high/low reading is enough to see the extremes. A time-stamped log can help you compare changes before and after switching equipment or opening windows. Keep placement consistent; export the data if you want to compare several days or rooms. Local histories, phone sync and cloud history have different retention and outage behavior."
+        },
+        {
+          "question": "Can one smart hub pair UK and US Tapo temperature sensors?",
+          "answer": "Not necessarily. TP-Link lists regional Sub-1G bands, including EU/UK 868 MHz and US 922 MHz versions. Match the exact regional sensor and compatible hub. Bluetooth and cloud services also have range and connectivity limits; do not buy a meter as an emergency or guaranteed backup alarm."
         }
       ]
     }
