@@ -1,6 +1,6 @@
 # US portable dehumidifiers · December 30, 2026
 
-Branch editorial/us-dehumidifiers from main 34e0ba875f802c45fdcc0abc1a3c952c80c766f2. Candidate route `dehumidifiers-us` brings the catalogue to 50 guides and 202 products. All previous 49 guide objects including 198 products compare equal. The US route links both ways with indoor hygrometers and the UK guide. Decision sections now optionally link to public guidance, populated only here. Original editorial cover via the established generator. Model searches only, no retailer listing or stock verification.
+Branch editorial/us-dehumidifiers from main 34e0ba875f802c45fdcc0abc1a3c952c80c766f2. Candidate route `dehumidifiers-us` brings the catalogue to 50 guides and 202 products. All previous 198 products compare equal. Three existing audiovisual guide objects differ only by setting showDecisionSections=true, enabling rendering of the eight already-approved sections from #89; FAQs and product records already rendered. Other 46 guide objects remain equal. The US route links both ways with indoor hygrometers and the UK guide. Decision sections now optionally link to public guidance, populated only here. Original editorial cover via the established generator. Model searches only, no retailer listing or stock verification.
 
 ## Decisions
 
@@ -22,3 +22,6 @@ Manager to check preview and CI, coordinate merge, verify production SHA and rou
 ## Local validation
 
 Production-mode build, distribution and 59-page smoke passed. Astro check returned zero errors and warnings and one hint. Chromium at 320 and 1280 CSS pixels followed homepage → Explore buying guides → US guide. Verified four comparison rows, three guidance and four manufacturer links, related hygrometer destination, both US search URLs per card with smartpickh0bc-20 and model code, no page overflow and zero selected axe WCAG A/AA violations. No affiliate click-through or full conformance claim.
+
+
+Manager follow-up: #89's decision sections were approved but the template requires its explicit opt-in field; this candidate enables that flag for headphones, earbuds and portable projectors without changing the text or products. Do not count all 17 mapped extensions as visibly addressed until this corrected deployment. Revalidate exact head CI and previews; browser/HTML check for headings on all three routes in same build. Older intentionally opt-in guide objects are not changed indiscriminately.
