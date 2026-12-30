@@ -302,3 +302,35 @@ Owner-provided screenshot of Bing Site Scan issue details:
 - Next technical action: inspect the rendered HTML of the homepage and `/guides/` page and identify each `img` element without an `alt` attribute. For meaningful images, add concise accurate alt text; for purely decorative images, use `alt=""`. Preserve existing image URLs, dimensions, layout and loading behaviour.
 - Then run a targeted local/build check and re-run only the relevant Bing Site Scan issue to confirm the warning is cleared. Do not run a full broad audit unless the fix reveals wider impact.
 - No code change has yet been made for this issue. The Bing screenshot is the evidence source; exact offending image elements remain unknown.
+
+
+## 14. Bing image ALT fix — merged and production verified (30 Dec 2026)
+
+- PR #69 merged successfully into `main` using squash merge.
+- Merge commit: `6db494e97649cb127f6e7b310b9fbbebb1fb225b`.
+- Files changed: `src/pages/index.astro` and `src/pages/guides/index.astro`.
+- Meaningful guide-cover images now use concise dynamic alt text: `{guide.title} buying guide cover`.
+- GitHub Actions run #1006 (ID `52732530966`) completed successfully.
+- Production `https://smartpickhub.net/deployment.json` confirms commit `6db494e97649cb127f6e7b310b9fbbebb1fb225b`, branch `main`, environment `production`, generatedAt `2026-12-30T10:39:23.489Z`.
+- The change is merged, CI-successful, and deployed to production.
+- Remaining verification: rerun the relevant Bing Site Scan issue to confirm whether the missing-ALT warning has cleared. Do not claim Bing warning resolution until Bing reports it.
+
+## 15. Ahrefs Site Audit snapshot — 30 Dec 2026
+
+Owner-provided Ahrefs "All issues" PDF, page 1, dated 30 Dec 2026:
+- Actual issues: 4; New: 0; All tracked: 69; Turned off: 0; importance filter: Warning.
+- 3XX redirect: 3 crawled.
+- Meta description too long: 6 crawled.
+- Meta description too short: 3 crawled.
+- Open Graph tags incomplete: 8 crawled.
+Earlier Ahrefs screenshots/exports also showed:
+- "Page has links to broken page": 3 links, all from `/privacy/`, `/terms/`, and `/contact/` to Cloudflare's `/cdn-cgi/l/email-protection`, target status 404, anchor `[email protected]`. Treat as a Cloudflare email-obfuscation crawler interaction, not three independent missing content pages; do not disable email protection merely to silence Ahrefs.
+- Related 404 report: one target URL `/cdn-cgi/l/email-protection` with 3 internal references.
+- Bing Site Scan missing image ALT warning affected `/` and `/guides/`; PR #69 addressed guide-cover image alt text. Await Bing rescan.
+
+### Ahrefs issue handling policy
+- Inspect actual source and target URLs before changing redirects.
+- Do not remove canonical HTTP/HTTPS/www redirects solely to reduce 3XX counts; redirects to the preferred canonical host are expected.
+- Review the 6 long and 3 short meta descriptions individually against page intent and current snippets before edits. Keep natural UK/US wording; avoid keyword stuffing.
+- Review the 8 Open Graph affected URLs and determine exactly which properties are missing. Preserve existing social image assets and use a suitable absolute production URL if an image property is genuinely absent.
+- No changes to meta descriptions, redirects, or Open Graph have yet been made from this Ahrefs snapshot.
