@@ -4,8 +4,10 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
+  'home-weather-stations-us-uk': ['indoor-hygrometers-us-uk'],
+  'indoor-air-quality-monitors-us-uk': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk'],
   'dehumidifiers-us': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide'],
-  'indoor-hygrometers-us-uk': ['dehumidifiers-us', 'humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
+  'indoor-hygrometers-us-uk': ['home-weather-stations-us-uk', 'indoor-air-quality-monitors-us-uk', 'dehumidifiers-us', 'humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
   'humidifiers-uk-buying-guide': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-us'],
   'humidifiers-us': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'portable-bluetooth-speakers-us-uk': ['noise-cancelling-headphones-us-uk', 'tv-soundbars-us-uk'],
@@ -30,7 +32,7 @@ export const relatedGuideSlugs = {
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk'],
   'noise-cancelling-headphones-us-uk': ['wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
-  'home-air-purifiers-us-uk': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'dehumidifiers-uk-buying-guide', 'humidifiers-uk-buying-guide', 'humidifiers-us'],
+  'home-air-purifiers-us-uk': ['indoor-air-quality-monitors-us-uk', 'cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'dehumidifiers-uk-buying-guide', 'humidifiers-uk-buying-guide', 'humidifiers-us'],
   'kitchen-scales-us': ['kitchen-scales-uk-buying-guide', 'coffee-grinders-us'],
   'coffee-grinders-us': ['kitchen-scales-us', 'espresso-coffee-machines-us-uk', 'coffee-grinders-uk-buying-guide'],
   'coffee-grinders-uk-buying-guide': ['coffee-grinders-us', 'espresso-coffee-machines-us-uk', 'bean-to-cup-coffee-machines-uk-buying-guide'],
