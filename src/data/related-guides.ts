@@ -76,7 +76,7 @@ export const relatedGuideSlugs = {
   'tyre-inflators-uk-buying-guide': ['portable-jump-starters-us-uk', 'tire-inflators-us', 'tyre-pressure-gauges-uk-buying-guide', 'car-battery-chargers-uk-buying-guide', 'dash-cams-us-uk'],
   'travel-backpacks-uk-buying-guide': ['travel-backpacks-us', 'packing-cubes-us-uk', 'cabin-luggage-uk-airline-size-buying-guide', 'portable-power-travel-tech-us-uk'],
   'cabin-luggage-uk-airline-size-buying-guide': ['bluetooth-item-finders-us-uk', 'carry-on-luggage-us', 'packing-cubes-us-uk', 'luggage-scales-uk-buying-guide', 'luggage-scales-us', 'travel-backpacks-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'portable-power-travel-tech-us-uk'],
-  'water-leak-sensors-uk-buying-guide': ['water-leak-sensors-us', 'dehumidifiers-uk-buying-guide', 'dishwashers-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'washer-dryers-uk-buying-guide'],
+  'water-leak-sensors-uk-buying-guide': ['water-leak-sensors-us', 'dehumidifiers-uk-buying-guide', 'dishwashers-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'washer-dryers-uk-buying-guide', 'american-style-fridge-freezers-uk-buying-guide'],
   'dehumidifiers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'washing-machines-uk-buying-guide', 'washer-dryers-uk-buying-guide'],
   'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
@@ -148,6 +148,7 @@ export const relatedGuideSlugs = {
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk"],
   'washing-machines-uk-buying-guide': ["heated-clothes-airers-uk-buying-guide", "dishwashers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", "whole-house-water-softeners-uk-buying-guide", 'washer-dryers-uk-buying-guide'],
   'washer-dryers-uk-buying-guide': ["washing-machines-uk-buying-guide", "heated-clothes-airers-uk-buying-guide", "water-leak-sensors-uk-buying-guide"],
-  'fridge-freezers-uk-buying-guide': ["integrated-fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide"],
-  'integrated-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide"],
+  'fridge-freezers-uk-buying-guide': ["integrated-fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide'],
+  'integrated-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "dishwashers-uk-buying-guide", "food-thermometers-uk-buying-guide", 'american-style-fridge-freezers-uk-buying-guide'],
+  'american-style-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "water-leak-sensors-uk-buying-guide"],
 } as const;
