@@ -39,8 +39,8 @@ export const relatedGuideSlugs = {
   'usb-c-gan-chargers-us-uk': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
   '4k-usb-c-monitors-home-office-us-uk': ['portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk'],
-  'thunderbolt-usb-c-docking-stations-us-uk': ['desktop-kvm-switches-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'portable-ssd-external-storage-us-uk', 'usb-c-gan-chargers-us-uk'],
-  'portable-ssd-external-storage-us-uk': ['home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
+  'thunderbolt-usb-c-docking-stations-us-uk': ['thunderbolt-5-docking-stations-us-uk', 'desktop-kvm-switches-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'portable-ssd-external-storage-us-uk', 'usb-c-gan-chargers-us-uk'],
+  'portable-ssd-external-storage-us-uk': ['thunderbolt-5-docking-stations-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'food-thermometers-us': ['food-thermometers-uk-buying-guide', 'air-fryers-us-uk'],
   'air-fryers-us-uk': ['food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
@@ -84,4 +84,5 @@ export const relatedGuideSlugs = {
   'stand-mixers-uk-buying-guide': ['hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk'],
   'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk'],
+  'thunderbolt-5-docking-stations-us-uk': ['thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'home-nas-storage-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
 } as const;
