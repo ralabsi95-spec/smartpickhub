@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 196,
+    "productCount": 198,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1378,6 +1378,26 @@
           "verdict": "Consider if the ULT sound profile appeals and the fit is comfortable for longer sessions.",
           "source": "https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-ult900n/specifications",
           "sourceNote": "Sony's WH-ULT900N model-specific specifications list the ULT button, 40mm driver, Bluetooth 5.2, SBC/AAC/LDAC and up to 30 hours with noise cancelling on (50 hours off)."
+        },
+        {
+          "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+          "bestFor": "Commuters and frequent travellers who want cancellation, an alternative fit to Sony and USB-C audio.",
+          "us_identifier": "Bose QuietComfort Ultra Headphones 2nd Gen",
+          "uk_identifier": "Bose QuietComfort Ultra Headphones 2nd Gen",
+          "pros": [
+            "Manufacturer specifies up to 30 hours of playback",
+            "USB-C digital audio and Bluetooth multipoint support",
+            "Adjustable cancellation and awareness modes"
+          ],
+          "cons": [
+            "Immersive audio reduces battery runtime",
+            "USB digital audio depends on the source supporting it",
+            "No independent comparison of isolation, comfort or call quality"
+          ],
+          "verdict": "Compare the second-generation Bose with the Sony choices for fit, connection options and travel packing rather than relying on brand or a claimed ANC rank.",
+          "source": "https://support.bose.co.uk/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen",
+          "sourceNote": "UK specifications and dual-device guide: https://support.bose.co.uk/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen and https://support.bose.co.uk/article/quietcomfort-ultra-headphones-2nd-gen-using-multiple-bluetooth-connections . US specifications: https://support.bose.com/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen?language=en_US ; US product page https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html .",
+          "availabilityNote": "Manufacturer specifications reviewed 30 December 2026. Search link for the exact model; live listing, seller, stock and price not independently confirmed."
         }
       ],
       "buyingChecklist": [
@@ -1388,7 +1408,38 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Noise-Cancelling Headphones: Buying Guide",
-      "seoDescription": "Compare wireless over-ear noise-cancelling headphones by comfort, call quality, battery claims, device compatibility and everyday controls."
+      "seoDescription": "Compare wireless over-ear noise-cancelling headphones by comfort, call quality, battery claims, device compatibility and everyday controls.",
+      "decisionSections": [
+        {
+          "heading": "Noise cancelling for the commute or a long flight",
+          "body": "For continuous transport noise, begin with seal and comfort, then compare ANC runtime with the same settings. Sony specifies up to 30 hours with cancellation enabled for the WH-1000XM6; the Bose QuietComfort Ultra 2nd Gen offers another foldable over-ear choice with wired digital audio on supported sources.",
+          "points": [
+            "Check the packed size, case and cable before flying; aircraft entertainment may need an adapter.",
+            "Stay aware of traffic and announcements; neither ANC nor ambient mode is a substitute for situational awareness.",
+            "Battery figures are manufacturer maxima; microphone use and spatial processing can shorten them."
+          ]
+        },
+        {
+          "heading": "Office calls and Android compatibility",
+          "body": "For calls, compare two-device connection, microphone placement and the ability to return to the laptop after a phone call. An Android device may offer additional codecs, but the phone and headphones must support the same format.",
+          "points": [
+            "Check compatibility with the exact laptop, phone and conferencing software.",
+            "Sony WH-1000XM6 supports LDAC; confirm codec availability in your phone settings.",
+            "Check the Bose product manual for multipoint and USB audio operation; the actual call quality depends on the environment and device."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which features matter for a long flight?",
+          "answer": "Prioritize a comfortable seal, ANC-on battery life, foldability and a cable compatible with the aircraft's entertainment system. Sony WH-1000XM6 is rated up to 30 hours with ANC enabled, under manufacturer conditions."
+        },
+        {
+          "question": "Can I use noise-cancelling headphones for work calls on Android and a laptop?",
+          "answer": "Look for multipoint and compatible Bluetooth call support, and verify whether your work device permits the companion app or USB connection. Switching between two sources does not guarantee the sound quality of a headset with a dedicated boom microphone."
+        }
+      ],
+      "updatedAt": "2026-12-30"
     },
     {
       "slug": "wireless-earbuds-us-uk",
@@ -1458,6 +1509,26 @@
           "verdict": "Compare against AirPods Pro if the buyer prefers an open-fit style over sealed ear tips.",
           "source": "https://support.apple.com/en-gb/121204",
           "sourceNote": "Apple Support's UK technical specifications identify the AirPods 4 ANC model, H2 chip, IP54 resistance and charging-case details."
+        },
+        {
+          "name": "soundcore Liberty 5 (A3957)",
+          "bestFor": "Cross-platform ANC earbuds for commuters seeking two-device connections and several ear-tip sizes.",
+          "us_identifier": "soundcore Liberty 5 A3957 earbuds",
+          "uk_identifier": "soundcore Liberty 5 A3957 earbuds",
+          "pros": [
+            "Advertised 8-hour single-charge and 32-hour combined ANC-on listening",
+            "Multipoint Bluetooth with LDAC compatibility",
+            "IP55 resistance and six included ear-tip sizes"
+          ],
+          "cons": [
+            "Call use and Dolby processing can shorten battery life",
+            "IP55 is not a swimming rating; keep the case dry unless separately rated",
+            "Fit, noise cancellation and microphone performance have not been independently compared"
+          ],
+          "verdict": "A cross-platform alternative to Sony and Apple with documented battery and connectivity options. Choose by fit, supported features and price at purchase, not headline ANC claims.",
+          "source": "https://www.soundcore.com/uk/products/a3957-liberty-5-tws-earbuds?position=Liberty+5",
+          "sourceNote": "Regional manufacturer sources: https://www.soundcore.com/uk/products/a3957-liberty-5-tws-earbuds?position=Liberty+5 and https://www.soundcore.com/products/a3957-liberty-5-tws-earbuds?position=Liberty+5 . Battery conditions and call modes: https://service.soundcore.com/article-description/soundcore-Liberty-5-Earbuds-FAQ . Do not substitute Liberty 4 NC or Liberty 5 Pro.",
+          "availabilityNote": "Manufacturer specifications reviewed 30 December 2026. Search link for the exact model; live listing, seller, stock and price not independently confirmed."
         }
       ],
       "buyingChecklist": [
@@ -1468,7 +1539,51 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Wireless Earbuds: ANC, Fit & Battery Guide",
-      "seoDescription": "Compare wireless earbuds by fit, active noise cancellation, battery life, water resistance and phone compatibility. Check features by exact model."
+      "seoDescription": "Compare wireless earbuds by fit, active noise cancellation, battery life, water resistance and phone compatibility. Check features by exact model.",
+      "decisionSections": [
+        {
+          "heading": "Secure fit for workouts and rain",
+          "body": "Fit and the exact IP rating matter more than a general sports label. Sony WF-1000XM6 is rated IPX4; Apple's AirPods Pro 3 earbuds and case are rated IP57, while soundcore Liberty 5 lists IP55. These are resistance ratings under defined conditions, not swimming endorsements.",
+          "points": [
+            "Try included tip sizes and verify the return policy, because ear shape differs.",
+            "Confirm the case rating separately; do not charge wet earbuds.",
+            "Use awareness controls where appropriate and follow the manufacturer's cleaning guidance."
+          ]
+        },
+        {
+          "heading": "Commute, battery reserve and calls",
+          "body": "Compare the earbud-only runtime in the mode used on your journey, not the combined case figure. Sony lists up to 8 hours ANC on and 12 off for WF-1000XM6; soundcore lists 8/32 hours with ANC on (earbuds and combined case capacity) for Liberty 5. Apple lists up to 8 hours ANC on for AirPods Pro 3.",
+          "points": [
+            "A charging case only adds runtime between listening sessions.",
+            "Call runtime differs from music playback; soundcore's Liberty 5 support FAQ lists up to 5.5 hours for both earbuds on calls with ANC.",
+            "Wind, fit and microphone processing affect call clarity; these are not comparative microphone tests."
+          ]
+        },
+        {
+          "heading": "Multipoint, Android and iPhone",
+          "body": "Sony's WF-1000XM6 supports multipoint, and soundcore documents dual-device Bluetooth connections even with LDAC on Liberty 5. AirPods pair by Bluetooth outside Apple's ecosystem, but some Apple-specific features are unavailable.",
+          "points": [
+            "Use Android Fast Pair if supported, and check whether the selected codec works with your handset.",
+            "If you use both laptop and phone, confirm the device switching behavior rather than assuming all earbuds have multipoint.",
+            "iPhone buyers should check OS-dependent features, case compatibility and accessibility options."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What should I compare for gym or running earbuds?",
+          "answer": "Fit, IP resistance and awareness settings should all be considered. IP ratings do not guarantee comfort or protection when submerged; check the model's instructions."
+        },
+        {
+          "question": "How much battery should I buy for commuting?",
+          "answer": "Use the single-charge ANC-on figure, leaving room for calls and aging. A case recharges the earbuds during breaks but cannot supply power while they are in your ears."
+        },
+        {
+          "question": "Do iPhone and Android earbuds work the same?",
+          "answer": "Bluetooth listening is widely available, but codecs, companion app features and device switching vary by model, OS and phone. Check the exact combination before buying."
+        }
+      ],
+      "updatedAt": "2026-12-30"
     },
     {
       "slug": "home-air-purifiers-us-uk",
@@ -1928,7 +2043,51 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Projectors: Buying Guide",
-      "seoDescription": "Compare portable projectors by native resolution, brightness, battery, streaming platform and connectivity. Check actual input and power requirements."
+      "seoDescription": "Compare portable projectors by native resolution, brightness, battery, streaming platform and connectivity. Check actual input and power requirements.",
+      "decisionSections": [
+        {
+          "heading": "Bedroom placement and image size",
+          "body": "A portable projector can suit a small bedroom when the wall, ventilation and mounting position work together. XGIMI publishes a 1.2:1 throw ratio for the MoGo 4: an 80-inch 16:9 screen is about 70 inches wide, requiring approximately 84 inches (2.13 m) of throw before adjustment.",
+          "points": [
+            "Measure lens-to-screen distance and keep the lens aligned; keystone correction can reduce the effective image area.",
+            "Choose a stable support that allows the manufacturer's required airflow.",
+            "Projection quality depends on the wall or screen, ambient light and image size."
+          ]
+        },
+        {
+          "heading": "Camping and outdoor film nights",
+          "body": "Wait until after dark for a modest-output projector; a larger picture spreads the light over a larger surface. XGIMI specifies 450 ISO lumens under test conditions, not a daylight visibility guarantee. The MoGo 4 battery is rated up to 2.5 hours of video in Eco mode.",
+          "points": [
+            "Allow time for setup and trailers, or use a compatible power source with the specified output protocol and wattage.",
+            "Do not assume weather resistance; keep the equipment dry and in the permitted temperature range.",
+            "For regular bright-room use, compare higher measured light output under the same standard."
+          ]
+        },
+        {
+          "heading": "Licensed streaming and regional connections",
+          "body": "Google TV and licensed Netflix are documented for the MoGo 4 in the UK and US. Other projectors can use an HDMI streaming device if the built-in app is not supported; check the specific plan, app, HDMI compatibility and power supply.",
+          "points": [
+            "Download options and internet access vary by service and region.",
+            "Confirm the projector's plug and charging compatibility in the intended market.",
+            "Check the app on the exact device generation, not just another projector in the same brand."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a portable projector work in daytime?",
+          "answer": "A compact projector can be much harder to see in daylight. Darken the room, use an appropriate screen or choose a brighter model rated under a comparable standard. No model here is guaranteed to work in direct sunlight."
+        },
+        {
+          "question": "Will a battery projector play a full movie while camping?",
+          "answer": "Check runtime in the picture mode you expect to use. XGIMI rates the MoGo 4 for up to 2.5 hours of video in Eco mode; allow additional margin or confirm compatible external power."
+        },
+        {
+          "question": "Which portable projectors support Netflix without a streaming stick?",
+          "answer": "The MoGo 4's UK and US manufacturer pages specify licensed Netflix on Google TV. Confirm the exact model, region and current service requirements. Other devices may need an HDMI streamer."
+        }
+      ],
+      "updatedAt": "2026-12-30"
     },
     {
       "slug": "home-nas-storage-us-uk",
