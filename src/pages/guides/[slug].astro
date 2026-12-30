@@ -128,7 +128,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
 
     <nav class="guide-contents" aria-label="On this page">
       <strong>On this page</strong>
-      <a href="#airline-size-guide">Airline size guide</a>
+      {(guide.airlineComparison?.length ?? 0) > 0 && <a href="#airline-size-guide">Airline size guide</a>}
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>
