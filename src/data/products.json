@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1032,
+    "productCount": 1036,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -2493,11 +2493,11 @@
     },
     {
       "slug": "tablets-for-work-study-us-uk",
-      "title": "Tablets for Work, Study and Everyday Use: iPad Models Compared",
+      "title": "Tablets for Work, Study and Everyday Use: iPad and Galaxy Tab Compared",
       "category": "Tablets & Mobile Computing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare current iPad families by screen size, processor tier, accessories, portability and intended workload.",
-      "introduction": "A tablet's value depends on the tasks and accessories it must support. Compare display size, storage, keyboard and stylus compatibility, cellular options and the cost of the complete setup. Current chip generations and available configurations vary by country.",
+      "summary": "Compare iPad and Galaxy Tab models by size, stylus, keyboard, storage, external display support and intended workload.",
+      "introduction": "A tablet's value depends on the tasks and accessories it must support. Compare display size, storage, keyboard and stylus compatibility, cellular options and the cost of the complete setup. Current chip generations and available configurations vary by country. This guide now compares both iPadOS and selected Samsung Android devices. Choose the operating system required for your applications and organization first, not a processor ranking; the specifications are sourced from manufacturers, not hands-on tests.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -2560,6 +2560,78 @@
           "source": "https://support.apple.com/en-us/149482",
           "sourceNote": "Apple's 2026 technical specifications identify the A20 Pro chip, 8.5-inch OLED display, 128GB/256GB/512GB capacities, IP67 rating and 255g Wi-Fi model weight. Storage configuration changes the GPU/Neural Engine core count; check regional cellular bands and included power adapter.",
           "availabilityNote": "Apple's UK store lists the 2026 iPad mini with A20 Pro in Wi-Fi and Wi-Fi + Cellular configurations, including 128GB, 256GB and 512GB options. The cited technical-specification page is Apple's US regional support page; use it for hardware feature details, but verify the exact UK cellular model/band support and UK in-box power-adapter contents against the selected UK configuration before purchase. UK product listing: https://www.apple.com/uk/shop/buy-ipad/ipad-mini/"
+        },
+        {
+          "name": "Samsung Galaxy Tab S10 FE 10.9-inch Wi-Fi 128GB",
+          "bestFor": "Class notes and reading on an Android tablet",
+          "us_identifier": "Samsung Galaxy Tab S10 FE 10.9-inch Wi-Fi 128GB SM-X520NZAAXAR",
+          "uk_identifier": "Samsung Galaxy Tab S10 FE 10.9-inch Wi-Fi 128GB SM-X520NZSREUB",
+          "pros": [
+            "10.9-inch display; S Pen included",
+            "128GB storage and microSD support"
+          ],
+          "cons": [
+            "USB 2.0, no HDMI output or wireless DeX per Samsung support",
+            "Keyboard and charger package require verification"
+          ],
+          "verdict": "Consider if you need a pen-first tablet but not a connected desktop display.",
+          "source": "https://www.samsung.com/us/tablets/galaxy-tab-s/galaxy-tab-s10-fe-gray-128gb-sm-x520nzaaxar/",
+          "sourceNote": "US and UK manufacturer documentation for equivalent regional configurations; UK source: https://www.samsung.com/uk/tablets/galaxy-tab-s/galaxy-tab-s10-fe-silver-128gb-wi-fi-sm-x520nzsreub/. No independent performance, runtime or price comparison.",
+          "availabilityNote": "Amazon US/UK exact regional model search, not a verified list or live availability. Verify actual storage, color, Wi-Fi/cellular variant, accessories, regional warranty and seller."
+        },
+        {
+          "name": "Samsung Galaxy Tab S11 11-inch Wi-Fi 128GB",
+          "bestFor": "A manageable Android screen with OLED and pen",
+          "us_identifier": "Samsung Galaxy Tab S11 11-inch Wi-Fi 128GB SM-X730NZAAXAR",
+          "uk_identifier": "Samsung Galaxy Tab S11 11-inch Wi-Fi 128GB SM-X730NZAREUB",
+          "pros": [
+            "11-inch 120Hz-class AMOLED display; S Pen included",
+            "469g stated Wi-Fi model weight; 128GB storage"
+          ],
+          "cons": [
+            "Less screen area than S12+ or Ultra",
+            "Keyboard and separate charger may increase setup cost"
+          ],
+          "verdict": "Consider if frequent carrying matters more than the larger screen area.",
+          "source": "https://www.samsung.com/us/tablets/galaxy-tab-s/galaxy-tab-s11-gray-128gb-sm-x730nzaaxar/",
+          "sourceNote": "US and UK manufacturer documentation for equivalent regional configurations; UK source: https://www.samsung.com/uk/tablets/galaxy-tab-s/galaxy-tab-s11-grey-128gb-wi-fi-sm-x730nzareub/. No independent performance, runtime or price comparison.",
+          "availabilityNote": "Amazon US/UK exact regional model search, not a verified list or live availability. Verify actual storage, color, Wi-Fi/cellular variant, accessories, regional warranty and seller."
+        },
+        {
+          "name": "Samsung Galaxy Tab S12+ 12.6-inch Wi-Fi 256GB",
+          "bestFor": "Larger documents and supported multitasking apps",
+          "us_identifier": "Samsung Galaxy Tab S12+ 12.6-inch Wi-Fi 256GB SM-X840NZAAXAR",
+          "uk_identifier": "Samsung Galaxy Tab S12+ 12.6-inch Wi-Fi 256GB SM-X840NZAREUB",
+          "pros": [
+            "12.6-inch 2800 × 1752 OLED panel, 120Hz",
+            "256GB storage and included S Pen; 553g Wi-Fi model"
+          ],
+          "cons": [
+            "Large footprint versus an 11-inch tablet",
+            "Keyboard/trackpad not assumed included; app capabilities vary"
+          ],
+          "verdict": "Consider for a larger desk workspace without the Ultra footprint.",
+          "source": "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/galaxy-tab-s12-plus-256gb-gray-wi-fi-sku-sm-x840nzaaxar/",
+          "sourceNote": "US and UK manufacturer documentation for equivalent regional configurations; UK source: https://www.samsung.com/uk/business/tablets/galaxy-tab-s/galaxy-tab-s12-plus-grey-256gb-sm-x840nzareub/. No independent performance, runtime or price comparison.",
+          "availabilityNote": "Amazon US/UK exact regional model search, not a verified list or live availability. Verify actual storage, color, Wi-Fi/cellular variant, accessories, regional warranty and seller."
+        },
+        {
+          "name": "Samsung Galaxy Tab S12 Ultra 14.6-inch Wi-Fi 256GB",
+          "bestFor": "Large digital canvas and desk-first tablet use",
+          "us_identifier": "Samsung Galaxy Tab S12 Ultra 14.6-inch Wi-Fi 256GB SM-X940NZAAXAR",
+          "uk_identifier": "Samsung Galaxy Tab S12 Ultra 14.6-inch Wi-Fi 256GB SM-X940NZAREUB",
+          "pros": [
+            "14.6-inch 2960 × 1848 OLED display, 120Hz",
+            "256GB storage and included S Pen; 692g Wi-Fi model"
+          ],
+          "cons": [
+            "Large and heavier to carry with a case/keyboard",
+            "Specific desktop apps, accessories and paid software are not guaranteed"
+          ],
+          "verdict": "Consider only when the large screen provides enough practical benefit for your work.",
+          "source": "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/galaxy-tab-s12-ultra-256gb-gray-wi-fi-sku-sm-x940nzaaxar/",
+          "sourceNote": "US and UK manufacturer documentation for equivalent regional configurations; UK source: https://www.samsung.com/uk/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/. No independent performance, runtime or price comparison.",
+          "availabilityNote": "Amazon US/UK exact regional model search, not a verified list or live availability. Verify actual storage, color, Wi-Fi/cellular variant, accessories, regional warranty and seller."
         }
       ],
       "buyingChecklist": [
@@ -2569,7 +2641,7 @@
         "Confirm regional warranty, cellular band support and charger/accessory package."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Best iPad for Work & Study? Compare Models and Setups",
+      "seoTitle": "Best Tablet for Work & Study? iPad and Galaxy Tab Compared",
       "faqs": [
         {
           "question": "Is an iPad a good choice for work?",
@@ -2578,9 +2650,103 @@
         {
           "question": "Which iPad should I choose for work and study?",
           "answer": "Choose by workload and portability rather than model name alone. Compare screen size, storage, supported Apple Pencil and keyboard accessories, multitasking needs and the cost of the complete setup. Confirm compatibility against the exact iPad generation before buying accessories."
+        },
+        {
+          "question": "Can Galaxy Tab S10 FE drive an HDMI monitor with a USB-C dock?",
+          "answer": "No. Samsung excludes Tab S10 FE and FE+ from HDMI output and wireless DeX. Their standalone DeX does not make external display output possible. Check exact compatibility before buying a dock."
+        },
+        {
+          "question": "Does an iPad or Android tablet replace my laptop?",
+          "answer": "Only if your required applications, files, organization and peripherals work on that device. Check those requirements and total costs before choosing."
+        },
+        {
+          "question": "Is the pen included with every tablet?",
+          "answer": "No. Manufacturer packages differ. The selected Galaxy Tab Wi-Fi models list an S Pen in their respective package; Apple Pencil is a separate model-specific accessory. Verify the exact local listing."
         }
       ],
-      "seoDescription": "Choosing an iPad for work? Compare screen sizes, performance, storage, keyboard and Apple Pencil compatibility, plus the total cost of a practical work setup."
+      "seoDescription": "Compare iPad and Galaxy Tab for school, notes and work: pen and keyboard support, screen size, external displays and complete setup cost.",
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Start with school, office or creative software",
+          "body": "Before choosing a tablet for classes, office work or video editing, check whether the exact required application, file format, keyboard shortcuts, offline workflows and organization management are supported on iPadOS or Android. A desktop-style interface is not a desktop operating system. Some advanced creative tools require subscription software or a conventional laptop.",
+          "points": [
+            "For students, check exam tools and institution requirements before purchasing.",
+            "For office work, check required browser, VPN, and document features with your organization.",
+            "For video editing, check the selected app, export codecs, storage and paid feature restrictions rather than assuming chip speed."
+          ],
+          "reference": {
+            "label": "Apple iPad Air technical specifications",
+            "url": "https://support.apple.com/en-gb/126471"
+          }
+        },
+        {
+          "heading": "Note-taking and drawing: compare the actual pen",
+          "body": "The iPad Air M4, iPad Pro M5 and iPad mini A20 Pro can use Apple Pencil Pro as listed by Apple; the iPad A16 has different compatible Pencil options. Buy the exact generation-compatible pen. The Galaxy Tab models listed include an S Pen in the manufacturer package; confirm the individual listing. An ordinary stylus is not necessarily equivalent to an active pressure-sensitive pen.",
+          "points": [
+            "Check pressure sensitivity, palm rejection and application support if drawing matters.",
+            "The pen for note-taking may differ from the one you need for illustration.",
+            "Verify charging and storage arrangements before ordering."
+          ],
+          "reference": {
+            "label": "Apple Pencil model compatibility",
+            "url": "https://support.apple.com/en-gb/guide/ipad/ipad47ee2e98/27/ipados/27"
+          }
+        },
+        {
+          "heading": "Choose an 8.5, 11, 12.6 or 14.6-inch screen",
+          "body": "The compact iPad mini has an 8.5-inch screen; the iPad Air and Galaxy Tab S11 occupy the approximately 11-inch size class. Galaxy Tab S12+ has a 12.6-inch display and Ultra has 14.6 inches. Large screens are useful for supporting two documents or a larger drawing canvas, but their weight, case and keyboard make transport harder.",
+          "points": [
+            "Compare actual dimensions and weight with your bag and grip.",
+            "Account for the case and keyboard, not just bare-tablet weight.",
+            "Test comfortable handling and legibility if possible; no universal ergonomic fit."
+          ],
+          "reference": {
+            "label": "Samsung S12 regional comparison",
+            "url": "https://news.samsung.com/uk/samsung-introduces-galaxy-tab-s12-series-the-ultimate-productivity-powerhouse-built-for-growth"
+          }
+        },
+        {
+          "heading": "External monitor and USB-C support",
+          "body": "USB-C shape alone does not establish video output. Samsung specifically excludes Galaxy Tab S10 FE and FE+ from HDMI output and wireless DeX, even though the tablet has its standalone desktop-style mode. A dock or cable cannot add an unsupported native video feature. For other models verify the exact port, display resolution and software mode; Apple also specifies display capability by model.",
+          "points": [
+            "For an external monitor, check model-specific output before buying a dock.",
+            "Samsung DeX on the tablet screen and external-monitor DeX are different.",
+            "Do not assume all USB-C tablets support identical displays or charging."
+          ],
+          "reference": {
+            "label": "Samsung US DeX model limitations",
+            "url": "https://www.samsung.com/us/support/answer/ANS10001972/"
+          }
+        },
+        {
+          "heading": "Storage, accessories and total setup cost",
+          "body": "The tablets differ in internal capacity and may require model-specific keyboards, pens, storage, case and charger. Samsung lists storage expansion for selected Galaxy Tab variants; iPad has different internal storage and external drive options. Compare the total purchase cost in the correct market and do not treat promotional subscriptions as permanently included.",
+          "points": [
+            "Choose Wi-Fi or cellular only after checking regional bands and carrier terms.",
+            "Confirm whether the actual seller package includes the pen, charger and keyboard.",
+            "Set a budget for the complete setup, not the tablet alone."
+          ],
+          "reference": {
+            "label": "Samsung US S12 comparison and accessories",
+            "url": "https://www.samsung.com/us/tablets/galaxy-tab-s12/"
+          }
+        },
+        {
+          "heading": "Battery and display specifications are conditional",
+          "body": "Manufacturer playback figures are measured under specified lab conditions. Actual time depends on display brightness, networking, app workload, battery age and accessories. Compare screen size and documented capabilities; do not use mAh alone as a cross-model runtime ranking. Use reputable retailers, appropriate chargers and check manufacturer support and updates.",
+          "points": [
+            "Use the exact model and storage configuration when comparing specifications.",
+            "Do not assume a bright OLED display is better for every viewer or location.",
+            "Check software/security support and warranty for the local device."
+          ],
+          "reference": {
+            "label": "Apple iPad mini battery test conditions",
+            "url": "https://support.apple.com/en-us/149482"
+          }
+        }
+      ]
     },
     {
       "slug": "dash-cams-us-uk",
