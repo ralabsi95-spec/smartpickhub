@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1186,
+    "productCount": 1201,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1065,8 +1065,8 @@
       "title": "Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK",
       "category": "Webcams & Video Conferencing",
       "publishedAt": "2026-11-16",
-      "summary": "A specification-led comparison of webcams for remote work, online meetings and streaming, covering resolution, framing, focus, mounting and software requirements.",
-      "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests.",
+      "summary": "Compare seven regional webcams for ordinary video calls and creator recording, covering resolution, frame rate, privacy shutter, focus, mounting, software and USB requirements.",
+      "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests. Use only for your own video calls or recordings with the knowledge and permission of participants, not monitoring other people or private areas.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -1144,6 +1144,60 @@
           "verdict": "A simpler option for Full HD video calls and streaming where ease of setup matters more than 4K resolution. Check the host operating-system requirements and port arrangement.",
           "source": "https://www.elgato.com/ww/en/p/facecam-neo",
           "sourceNote": "Elgato's official technical specifications list supported resolutions, autofocus optics, field of view, fixed USB-C connection, UVC support and operating-system requirements."
+        },
+        {
+          "name": "Logitech MX Brio 4K Webcam",
+          "us_identifier": "Logitech MX Brio 4K webcam 960-001545 US",
+          "uk_identifier": "Logitech MX Brio 4K webcam 960-001554 UK",
+          "bestFor": "4K30 own-presenter capture and desktop Show Mode",
+          "pros": [
+            "Documented 4K30 or 1080p60 output in supported modes",
+            "Integrated rotating physical shutter and Show Mode for user-directed desk presentation"
+          ],
+          "cons": [
+            "Meeting app may limit resolution/frame rate; not 4K60",
+            "Confirm host software and USB bandwidth; do not assume Windows Hello support just because the original Brio 4K supports it"
+          ],
+          "verdict": "Compare when 4K30 capture and intentionally showing your own desk materials are important.",
+          "source": "https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001545",
+          "sourceNote": "Exact regional Logitech model pages US 960-001545 and UK 960-001554 https://www.logitech.com/en-gb/shop/p/mx-brio-4k-webcam.960-001554; no independent image, noise or privacy test.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
+        },
+        {
+          "name": "Logitech Brio 500 Webcam",
+          "us_identifier": "Logitech Brio 500 webcam 960-001420 US",
+          "uk_identifier": "Logitech Brio 500 webcam 960-001422 UK",
+          "bestFor": "Ordinary HD calls with built-in physical shutter",
+          "pros": [
+            "1080p30 or 720p60 manufacturer listed; attached USB-C cable and integrated shutter",
+            "Show Mode and optional user-directed framing through supported Logi Tune software"
+          ],
+          "cons": [
+            "Does not support 1080p60 or 4K; check host USB and supported software",
+            "Physical lens shutter does not mute the microphone or prevent every other privacy issue"
+          ],
+          "verdict": "Compare if simple HD meetings and an integrated shutter meet your needs.",
+          "source": "https://www.logitech.com/en-us/shop/p/brio-500-webcam.960-001420",
+          "sourceNote": "Exact regional sources https://secure.logitech.com/en-gb/shop/p/brio-500-webcam.960-001422 and maker setup guide https://www.logitech.com/assets/66219/4/brio-500.pdf; 1080p30/720p60 documented in https://www.logitech.com/en-us/discover/a/best-webcams-for-home-office. No comparative camera/audio test.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
+        },
+        {
+          "name": "Elgato Facecam 4K Black",
+          "us_identifier": "Elgato Facecam 4K 60 fps black webcam US",
+          "uk_identifier": "Elgato Facecam 4K 60 fps black webcam UK",
+          "bestFor": "4K60 local creator video with separate microphone",
+          "pros": [
+            "Manufacturer lists 2160p60 MJPEG over USB 3.0 and 2160p30 NV12/MJPEG, 1080p60",
+            "Fixed-focus lens, 90° field, detachable 2 m USB-C 3.0 cable, 1/4-inch mount"
+          ],
+          "cons": [
+            "No built-in microphone; 4K60 is compressed only, and HDR has different mode limits",
+            "Fixed lens focus range is 30–120 cm at 4K per maker; check supported host OS and bandwidth, USB-A adapter separate"
+          ],
+          "verdict": "Compare for consensual creator recording at a supported resolution and distance with separate audio.",
+          "source": "https://www.elgato.com/us/en/p/facecam-4k",
+          "sourceNote": "Exact UK product https://www.elgato.com/uk/en/p/facecam-4k and maker technical specifications https://www.elgato.com/uk/en/explorer/products/camera/facecam-4k-tech-specs/. No claim of 4K60 uncompressed, 4K60 video call or low-light performance.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
         }
       ],
       "buyingChecklist": [
@@ -1154,7 +1208,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Best Webcams for Video Calls & Streaming",
-      "seoDescription": "Compare 4K and 1080p webcams for video calls and streaming, including resolution, framing, focus, mounting and software compatibility.",
+      "seoDescription": "Compare seven US and UK 1080p and 4K webcams: privacy covers, 4K60 formats, field of view, USB connections and desk presentation controls.",
       "faqs": [
         {
           "question": "How do I choose a webcam in the UK?",
@@ -1163,6 +1217,58 @@
         {
           "question": "Is a dedicated webcam better than a laptop camera or phone?",
           "answer": "A dedicated webcam can offer more flexible positioning, a wider field of view or better controls, but a recent phone or laptop camera may already be sufficient. Compare your lighting, mounting needs, software workflow and audio setup before buying another device."
+        }
+      ],
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "4K resolution is not 4K60 everywhere",
+          "body": "MX Brio and the original Brio 4K support 4K30 and 1080p60 capture modes; Brio 500 lists 1080p30 and 720p60. Facecam 4K specifies 2160p60 MJPEG over USB 3.0, not uncompressed 4K60; 2160p30 NV12 is supported, and HDR limits differ. The calling application, network and host may deliver a lower resolution or frame rate.",
+          "points": [
+            "Check device, cable, USB data rate, application and exact video format rather than USB-C connector alone.",
+            "Do not assume documented capture means the remote participant sees identical image quality."
+          ],
+          "reference": {
+            "label": "Elgato exact 4K video format specifications",
+            "url": "https://www.elgato.com/uk/en/explorer/products/camera/facecam-4k-tech-specs/"
+          }
+        },
+        {
+          "heading": "Privacy shutter and your own framing",
+          "body": "The Brio 500 and MX Brio feature built-in physical lens covers; the original Brio 4K describes an attachable shutter. A cover blocks the intended camera view but does not mute a microphone or guarantee account security. The original Brio lists 65°, 78° and 90° diagonal presets. Choose the minimum necessary field of view for your own authorized call; use a wider image only when participants know and agree.",
+          "points": [
+            "Avoid background private documents and unintended people; disable unwanted auto-framing and audio when not needed.",
+            "Do not record or stream people without appropriate knowledge and permission. No privacy assurance."
+          ],
+          "reference": {
+            "label": "Brio 500 maker setup guide",
+            "url": "https://www.logitech.com/assets/66219/4/brio-500.pdf"
+          }
+        },
+        {
+          "heading": "Choose mounting, focus and audio for the intended use",
+          "body": "MX Brio and Brio 500 feature Show Mode for intentionally showing your own desk material; Insta360 Link 2 lists DeskView. Check exact camera position and unobstructed stable mount rather than assuming an ordinary clip fits every curved monitor. Facecam 4K is fixed focus (30–120 cm at 4K), has a tripod thread and no microphone. It lists 2 m detachable USB-C cable, while Brio 500 has an attached USB-C cable. Original Brio documentation includes a USB-A connection.",
+          "points": [
+            "Use a stable compatible mount and a separate microphone when a camera has none.",
+            "For remote meetings, check the documented specific app and regional model; do not assume a confidential meeting is appropriate for recording."
+          ],
+          "reference": {
+            "label": "MX Brio manufacturer documentation",
+            "url": "https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001545"
+          }
+        },
+        {
+          "heading": "Software features and legitimate owner authentication",
+          "body": "Original Logitech Brio 4K lists Windows Hello support for compatible Windows owner sign-in, distinct from ordinary video capture. Do not infer the same support for MX Brio or other devices. Manual focus in Brio support and exposure controls in Facecam 4K documentation are useful comparison criteria. A larger sensor or HDR capability does not establish superior low-light results or comparable performance in every environment.",
+          "points": [
+            "Verify OS, driver support and organization policies. Avoid unnecessary optional app access and use authorized owner sign-in only.",
+            "Use normal visible video calls, not identification or tracking of other people; no biometric-surveillance recommendation."
+          ],
+          "reference": {
+            "label": "Original Brio 4K manufacturer datasheet",
+            "url": "https://www.logitech.com/content/dam/logitech/en_gb/video-collaboration/pdf/brio-datasheet.pdf"
+          }
         }
       ]
     },
@@ -8078,13 +8184,13 @@
       "title": "Coffee Grinders for UK Kitchens: Filter, Espresso and Dosing",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK burr grinders by brewing method, grind adjustment, dosing, cleaning and counter space.",
+      "summary": "Compare seven UK burr grinders by brewing method, grind adjustment, manual or electric dosing, cleaning and counter space.",
       "seoTitle": "UK Coffee Grinders: Filter, Espresso and Dosing Compared",
-      "seoDescription": "Compare Baratza Encore and ESP, Sage Smart Grinder Pro, and Wilfa Zense and Uniform Evo for filter coffee, espresso, timed doses and separate weighing.",
-      "introduction": "If most mornings start with a cafetière or pour-over, begin with the Baratza Encore or Wilfa Zense. If you also use a portafilter espresso machine, the Encore ESP offers a more concentrated espresso adjustment range. The Sage Smart Grinder Pro adds timed dosing for repeated drinks, while the Wilfa Uniform Evo combines fine adjustment with a scale in its lid. These are manufacturer-documented comparisons, not hands-on taste or noise tests. Choose the exact UK model and check the plug, rating and available accessories before ordering.",
+      "seoDescription": "Compare UK Baratza, Sage, Wilfa, Fellow Opus 2 and 1Zpresso J-Ultra grinders for filter, espresso, timed and weighed doses.",
+      "introduction": "If most mornings start with a cafetière or pour-over, begin with the Baratza Encore or Wilfa Zense. If you also use a portafilter espresso machine, the Encore ESP offers a more concentrated espresso adjustment range. The Sage Smart Grinder Pro adds timed dosing for repeated drinks, while the Wilfa Uniform Evo combines fine adjustment with a scale in its lid. These are manufacturer-documented comparisons, not hands-on taste or noise tests. Choose the exact UK model and check the plug, rating and available accessories before ordering. If counter space or fine espresso adjustment matters, compare the hand-powered J-Ultra with the electric stepless Opus 2; neither removes the need to weigh your dose.",
       "buyingChecklist": [
         "Start with your brewer: filter machines and cafetières need medium-to-coarse grinding; a traditional non-pressurised espresso basket needs small adjustments near the fine end. A grinder that merely reaches a fine setting may not offer the incremental control your espresso needs.",
         "Compare dosing workflows. A pulse switch leaves you in control of stopping; a timer repeats a duration, not necessarily an identical mass; a separate or lid-mounted scale lets you weigh beans or grounds. For repeatable espresso, weigh the dose rather than relying on the number of seconds alone.",
@@ -8177,6 +8283,41 @@
           "source": "https://wilfa.co.uk/collections/coffee/products/wilfa-uniform-evo-coffee-grinder",
           "sourceNote": "Wilfa UK lists CG4B-S150, 64 mm flat burrs, 41 settings plus micro-adjustment, lid scale, timer, auto stop, included adapters and 15 × 15 × 29 cm dimensions. The Solo is a distinct model, so confirm the full code.",
           "availabilityNote": "UK model search. Confirm power rating and plug; scale version must not be confused with Uniform Evo Solo."
+        },
+        {
+          "name": "1Zpresso J-Ultra",
+          "bestFor": "An espresso-focused hand grinder for a compact setup without another electrical appliance.",
+          "uk_identifier": "1Zpresso J-Ultra manual espresso coffee grinder UK",
+          "pros": [
+            "48 mm espresso-oriented burrs and external stepped adjustment of 8 microns per click",
+            "Folding crank and magnetic catch cup; manufacturer specifies 35–40 g nominal capacity"
+          ],
+          "cons": [
+            "Hand grinding requires effort for every dose, especially repeated drinks.",
+            "The 8-micron figure describes burr movement, not ground-particle size."
+          ],
+          "verdict": "Choose if an espresso-focused manual grinder suits your daily dose count. Compare with a multi-brew electric grinder when you frequently switch from fine to coarse settings.",
+          "source": "https://1zpresso.coffee/j-ultra/",
+          "sourceNote": "1Zpresso documents burrs, adjustment and capacity; the UK model is independently identified by Sigma Coffee UK at https://sigmacoffee.co.uk/collections/hand-coffee-grinders/products/1zpresso-j-ultra. Follow the manufacturer cleaning manual, which prohibits washing the grinder with water.",
+          "availabilityNote": "UK exact-model search; verify seller, model and service terms. No direct Amazon listing, stock or price verified."
+        },
+        {
+          "name": "Fellow Opus 2",
+          "bestFor": "A UK electric single-dose grinder for alternating espresso and filter brewing with a continuous adjustment dial.",
+          "uk_identifier": "Fellow Opus 2 conical burr grinder UK 220-240V",
+          "pros": [
+            "48 mm conical burrs and stepless adjustment",
+            "Separate brew and espresso catch cups; espresso cup designed for 54 and 58 mm transfer",
+            "Tool-free upper-burr access"
+          ],
+          "cons": [
+            "Auto stop does not measure dose weight.",
+            "Moving from coarse filter settings back to espresso means finding the previous setting."
+          ],
+          "verdict": "Choose if you prefer a continuous dial and cup transfer over a timed hopper routine. Check cabinet space and weigh each dose independently.",
+          "source": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+          "sourceNote": "Fellow documents 48 mm burrs, dial and cups. Ozone Coffee UK identifies the 220–240 V UK plug version, at https://ozonecoffee.co.uk/products/fellow-opus-2-conical-burr-grinder. The original Opus is a distinct product.",
+          "availabilityNote": "UK exact-model search, not an inspected Amazon offer. Confirm the regional rating, seller and warranty; no stock or pricing promise."
         }
       ],
       "faqs": [
@@ -8195,6 +8336,35 @@
         {
           "question": "How do I choose a grinder for pour-over and espresso on the same counter?",
           "answer": "Choose a model whose fine range is suited to espresso but which also has an easily repeatable coarser setting for pour-over. Record your two starting settings, purge only as needed according to the instructions when switching, and weigh the dose. Keep the machine unplugged before cleaning as directed by the manufacturer. A grinder that mainly serves filter may still be the simpler choice if you rarely make espresso."
+        }
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Manual espresso or electric single-dose?",
+          "body": "The J-Ultra has a folding crank and fine stepped adjustment. It needs no socket, but you turn the crank for every dose. The Opus 2 has a continuous dial and separate cups for brewed coffee and espresso.",
+          "points": [
+            "For a small kitchen or occasional travel, check case space and how many doses you need to grind by hand. The J-Ultra is espresso-oriented, not a dedicated coarse-brew grinder.",
+            "For several brews in succession, consider electric grinding. Opus 2 has a UK-plug 220–240 V version; confirm the regional rating on the machine.",
+            "Neither burr movement nor a stepless dial establishes measured particle distribution, flavour, noise or retention."
+          ],
+          "reference": {
+            "label": "J-Ultra manufacturer specifications",
+            "url": "https://1zpresso.coffee/j-ultra/"
+          }
+        },
+        {
+          "heading": "Choose a filter-to-espresso workflow, not a burr-size ranking",
+          "body": "The Encore ESP concentrates its first 20 settings on espresso. The Opus 2 uses continuous adjustment; Wilfa Uniform Evo adds a lid scale and flat burrs. Each is a different way to limit the work needed when changing dose or brewer.",
+          "points": [
+            "For a cafetière or filter machine, the standard Encore or Zense remains an option. For pour-over or a fine espresso basket, compare each product’s documented adjustment range.",
+            "For a Sage Bambino, match the basket diameter and cup or cradle clearance. A 54 mm dosing cup may transfer grounds but does not guarantee compatibility with every holder.",
+            "A timer, a lid scale and automatic grind-by-weight are not interchangeable. Use a separate scale when the grinder does not weigh the dose."
+          ],
+          "reference": {
+            "label": "Fellow Opus 2 product documentation",
+            "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder"
+          }
         }
       ]
     },
@@ -42049,6 +42219,366 @@
         {
           "question": "Do the devices include all attachments and a charging brick?",
           "answer": "Not necessarily. The exact regional product pages document included heads and cables. Check the actual package and manufacturer-approved charging requirements."
+        }
+      ]
+    },
+    {
+      "slug": "portable-usb-c-multiport-hubs-us-uk",
+      "title": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
+      "category": "Computing & Accessories",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four compact USB-C multiport adapters with display output, Ethernet, data and pass-through charging. Distinguish USB-data hubs from video adapters and externally powered docks.",
+      "seoTitle": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
+      "seoDescription": "Compare portable USB-C multiport hubs by HDMI mode, USB data, 2.5Gb Ethernet, SD reader, host support and pass-through power. Check exact laptop capabilities.",
+      "introduction": "A portable USB-C multiport hub with video output is distinct from a data-only hub or a larger externally powered Thunderbolt desk dock. The connector shape alone does not establish display capability, charging, data speed or external monitor count. Choose the device by the exact host port, operating system, required ports and power budget. These four market-documented adapters are compared by manufacturer specifications, not independent benchmarking.",
+      "buyingChecklist": [
+        "Check that the exact host port supports the required data, display and charging functions before ordering.",
+        "Verify monitor resolution and refresh mode, operating system, cable and monitor support; do not assume dual ports provide two independent desktops.",
+        "Compare USB-C PD input rating with actual maximum host output and required charger/cable, which may be separate.",
+        "Check exact SD or microSD type and Ethernet rate; shared USB bandwidth and device capabilities affect actual transfers.",
+        "Confirm exact model, firmware and OS compatibility, regional seller and cable/charger requirements."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Video output is not built into every USB-C port",
+          "body": "A data-only USB-C port is different from a host port with DisplayPort Alternate Mode or a suitable USB4/Thunderbolt display path. The adapters compared here have HDMI outputs; check the host-specific display support before buying. The Anker 555 HDMI supports a documented up to 4K60 with a compatible host, while Anker 553 uses two HDMI connectors with conditional limits.",
+          "points": [
+            "Check exact host and monitor specifications and supported cable.",
+            "Do not buy a data-only hub expecting display output, or infer video on an adapter’s USB-C data or PD port."
+          ],
+          "reference": {
+            "label": "USB-IF/VESA DisplayPort Alt Mode overview",
+            "url": "https://www.usb.org/sites/default/files/D2T1-4%20-%20VESA%20DP%20Alt%20Mode%20over%20USB%20Type-C.pdf#page=21"
+          }
+        },
+        {
+          "heading": "Two HDMI ports and Mac versus Windows",
+          "body": "Anker 553 A8380 supports two HDMI outputs and documents Windows MST on a compatible host. It explicitly notes Mac HDMI screens mirror rather than produce two independent external desktops. US and UK copy describe differing high-resolution dual-display figures; compare the precise host/table instead of assuming dual 4K60. For compatible host systems requiring distinct external displays or more bandwidth, compare the full docking station guide.",
+          "points": [
+            "Verify maximum external displays in the exact laptop specifications.",
+            "No universal Windows or macOS compatibility or DisplayLink equivalent is claimed. Check host/OS and any required supported driver."
+          ],
+          "reference": {
+            "label": "Anker 553 UK compatibility and display notes",
+            "url": "https://app.anker.com/uk/products/a8380"
+          }
+        },
+        {
+          "heading": "High refresh, Ethernet and media import",
+          "body": "The Satechi ST-P8KEM V3 manual documents up to 4K120 or 8K30 with a supported Windows host and 4K60 on compatible macOS hosts. The ST-U4MGEM separate model includes 2.5Gb Ethernet; its maker notes region/host display limitations including Mac up to 4K60. V3 instead has gigabit Ethernet and a full-size UHS-II SD reader, not a claimed UHS-II microSD slot. 555/553 list UHS-I SD/microSD slots.",
+          "points": [
+            "Check host, monitor and cable bandwidth; refresh rates are conditional and not performance measurements.",
+            "A 2.5GbE adapter needs a compatible switch/router and connection for corresponding link rates; it does not make internet service faster.",
+            "Use the card slot and format actually listed. No benchmark or simultaneous maximum-speed promise."
+          ],
+          "reference": {
+            "label": "Satechi V3 exact model manual",
+            "url": "https://support.satechi.com/hc/en-us/articles/52676885535259-User-Manual-USB-C-Multiport-Adapter-8K-With-Ethernet-V3-ST-P8KEM-ST-P8KES-ST-P8KED"
+          }
+        },
+        {
+          "heading": "Pass-through input versus host output",
+          "body": "Anker 555 and 553 list up to 100 W PD input and 85 W maximum host output. Satechi V3 manual likewise lists up to 85 W host charging. ST-U4MGEM manual documents a 100 W charging port with about 15 W used by the adapter; confirm actual maximum host output and negotiated requirements. Higher-power laptops may need their own suitable charger.",
+          "points": [
+            "Confirm the exact supported PD charger, cable and host; avoid unapproved adapters or improvised power connections.",
+            "Do not assume data ports charge devices or carry video unless specified. Do not treat a small travel adapter as an externally powered desk dock."
+          ],
+          "reference": {
+            "label": "Anker A8383 port specifications",
+            "url": "https://www.anker.com/products/a8383"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Anker 555 USB-C Hub A8383 8-in-1",
+          "us_identifier": "Anker 555 USB C hub A8383 8 in 1 US",
+          "uk_identifier": "Anker 555 USB C hub A8383 8 in 1 UK",
+          "bestFor": "Portable one-display adapter with SD and microSD",
+          "pros": [
+            "HDMI up to 4K60 on compatible host, 1GbE and UHS-I SD/microSD",
+            "USB 10Gbps data ports and 100W PD input/85W maximum host charging"
+          ],
+          "cons": [
+            "USB-C data ports not display outputs; verify host and charger separately",
+            "No simultaneous maximum bandwidth or universal monitor support"
+          ],
+          "verdict": "Compare for a compatible laptop needing a single HDMI monitor and conventional card-reader/network ports.",
+          "source": "https://www.anker.com/products/a8383",
+          "sourceNote": "Exact US and UK https://www.anker.com/uk/products/a8383; regional specs/FAQ, not tested for every host.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Anker 553 USB-C Hub A8380 8-in-1 Dual HDMI",
+          "us_identifier": "Anker 553 USB C hub A8380 dual HDMI US",
+          "uk_identifier": "Anker 553 USB C hub A8380 dual HDMI UK",
+          "bestFor": "Two HDMI connectors for documented compatible Windows hosts",
+          "pros": [
+            "Two HDMI outputs, 1GbE, UHS-I SD/microSD, 100W PD input/85W host",
+            "Manufacturer documents Windows MST, macOS mirrors displays from these HDMI outputs"
+          ],
+          "cons": [
+            "Differing regional copy on maximum dual-display resolution; verify exact host/table, no dual 4K60 claim",
+            "Mac mirror behavior, not two independent extended external screens via hub HDMI"
+          ],
+          "verdict": "Consider only where the documented host/OS display mode matches your use; do not assume two independent Mac displays.",
+          "source": "https://www.anker.com/products/a8380",
+          "sourceNote": "Exact UK maker https://www.anker.com/uk/products/a8380 and detailed compatibility https://app.anker.com/uk/products/a8380. US and UK high-res dual-mode copy differs; exact confirmation required.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Satechi USB-C Multiport Adapter 8K Ethernet V3 ST-P8KEM",
+          "us_identifier": "Satechi ST-P8KEM USB C Multiport Adapter 8K Ethernet V3 US",
+          "uk_identifier": "Satechi ST-P8KEM USB C Multiport Adapter 8K Ethernet V3 UK",
+          "bestFor": "Windows high-refresh display option and full-size SD UHS-II",
+          "pros": [
+            "Exact maker manual specifies 4K120 or 8K30 on compatible Windows; Mac 4K60",
+            "1GbE, UHS-II full-size SD, 100W input with up to 85W host charging"
+          ],
+          "cons": [
+            "No microSD UHS-II claim; USB-C data ports are not video output",
+            "8K/high refresh needs compatible host, monitor and cable; no claim 8K on Mac"
+          ],
+          "verdict": "Compare for a supported Windows high-refresh or UHS-II card-reader need, subject to exact compatibility.",
+          "source": "https://satechi.com/products/usb-c-multiport-adapter-8k-with-ethernet-v3",
+          "sourceNote": "Exact space-gray ST-P8KEM manufacturer manual https://support.satechi.com/hc/en-us/articles/52676885535259-User-Manual-USB-C-Multiport-Adapter-8K-With-Ethernet-V3-ST-P8KEM-ST-P8KES-ST-P8KED and UK supplier https://qxlstore.com/satechi-usbc-multiport-adapter-8k-laptop-dock-port-replicator-wired-usb-gen-type-st-p8kem. Maker marketing includes 144Hz; manual 120Hz used here, no measured throughput.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Satechi USB4 Multiport with 2.5G Ethernet ST-U4MGEM",
+          "us_identifier": "Satechi ST-U4MGEM USB4 multiport adapter 2.5G Ethernet US",
+          "uk_identifier": "Satechi ST-U4MGEM USB4 multiport adapter 2.5G Ethernet UK",
+          "bestFor": "Portable adapter with faster-capable wired network port",
+          "pros": [
+            "Manufacturer documents 2.5GbE, HDMI, USB data, 3.5mm audio, PD input",
+            "Maker documents up to 8K conditional HDMI and up to 4K60 on macOS"
+          ],
+          "cons": [
+            "No SD/microSD slot claim; different from V3",
+            "Compatible network required for higher link rate, about 15W consumed by adapter; no universal host charging or display guarantee"
+          ],
+          "verdict": "Compare if a documented 2.5Gb port matters more than internal card readers.",
+          "source": "https://support.satechi.com/hc/en-us/articles/39078821977115-Quick-Start-Guide-USB4-Multiport-w2-5G-Ethernet-ST-U4MGEM",
+          "sourceNote": "Official exact model quick-start; Micro Center US https://www.microcenter.com/product/666010/satechi-usb-4-multiport-with-25g-ethernet and MegaMac UK https://www.megamac.co.uk/collections/last-chance-sale/products/satechi-usb-4-multiport-adapter-with-2-5g-ethernet-st-u4mgem exact part code. No speed, stock or availability guarantee.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does every USB-C laptop port support HDMI displays?",
+          "answer": "No. The host must support a documented display path such as DisplayPort Alt Mode or compatible USB4/Thunderbolt. Check exact laptop and adapter specifications."
+        },
+        {
+          "question": "Can the Anker 553 provide two different extended Mac screens?",
+          "answer": "The manufacturer states its two HDMI outputs mirror on macOS. Check exact host display limits and a separately compatible docking solution if independent screens are needed."
+        },
+        {
+          "question": "Does a 100 W PD input deliver 100 W to the laptop?",
+          "answer": "No. Some adapters reserve power for their own operation; A8383 and A8380 state up to 85 W host delivery. Check the charger, negotiated host power and exact model."
+        },
+        {
+          "question": "Does 2.5Gb Ethernet mean faster internet?",
+          "answer": "Not necessarily. Link speed needs compatible equipment and network conditions, and internet speed depends on the service provision. No actual speed measurement was conducted."
+        }
+      ]
+    },
+    {
+      "slug": "countertop-ice-makers-us-uk",
+      "title": "Countertop Ice Makers US & UK: Bullet, Nugget and Clear Ice Compared",
+      "category": "Coffee & Kitchen Appliances",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six exact US and UK countertop ice makers by ice shape, usable bin and reservoir, size, cleaning and power compatibility.",
+      "seoTitle": "Countertop Ice Makers US & UK: Bullet, Nugget and Clear Ice",
+      "seoDescription": "Compare regional countertop ice makers for bullet, nugget and clear ice. Check production versus bin capacity, reservoir size, cleaning, dimensions and safety.",
+      "introduction": "A countertop ice maker makes batches of ice but generally does not replace a freezer for long-term storage. In the US, compare the compact Newair bullet machine, GE Opal Ultra nugget model and Luma clear-cube design. In Britain, Daewoo and VonShef offer compact manual-fill units, while electriQ adds a crusher and dispenser. Compare the ice style, the capacity you can actually collect, and the maintenance you will undertake. No hands-on production, clarity, energy or noise tests were conducted.",
+      "buyingChecklist": [
+        "Choose the ice format you prefer: hollow bullet, compact nugget or maker-described clear cubes. Do not compare performance from format alone.",
+        "Distinguish continuous daily production from how much fits in the bin; measure counter space and required ventilation.",
+        "Use potable water and manufacturer-approved cleaning products and schedule. Automatic cleaning is not a sanitation guarantee.",
+        "Check the regional voltage, plug, water supply, upright transport and service requirements. Do not alter the electrical or refrigerant system.",
+        "Check current model-specific safety notices and available seller service before purchase."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Bullet, nugget or clear cubes?",
+          "body": "Bullet ice machines form hollow pieces; nugget machines make compacted small pieces; clear-style machines use a different ice-making design. Choose based on how you serve beverages, not an unmeasured melting or flavour ranking. Newair states bullet ice; GE specifies nugget ice; Luma IM200SS is a clear-style model.",
+          "points": [
+            "In the UK, VonShef lists bullet-shaped pieces and electriQ also dispenses crushed ice. UK nugget and clear models are not included without exact regional evidence.",
+            "Do not treat ice appearance or a filter as a guarantee of water safety. Use potable water and maintain the appliance."
+          ],
+          "reference": {
+            "label": "Luma exact clear-cube model",
+            "url": "https://www.newair.com/products/luma-countertop-ice-maker-clear-ice-28-lbs-stainless-steel"
+          }
+        },
+        {
+          "heading": "Daily capacity is not storage capacity",
+          "body": "Newair specifies 26 lb/day and a 1.5 lb bin; GE lists a 3 lb bin and 38 lb/day rated at 70°F room and 60°F water. The UK Daewoo and VonShef list 12 kg/day and 0.6 kg bins. All figures are manufacturer ratings under their own conditions, not independent comparative tests.",
+          "points": [
+            "Plan extra freezer storage for gatherings; move ice to appropriate clean storage instead of expecting a countertop bin to keep it frozen.",
+            "Room and water temperature, refill frequency and cleaning interruptions affect output. A larger tank may reduce refills but does not establish faster ice production."
+          ],
+          "reference": {
+            "label": "GE Opal Ultra model-specific specifications",
+            "url": "https://www.geappliances.com/appliance/GE-Profile-Opal-2-0-Ultra-Nugget-Ice-Maker-with-Side-Tank-and-Scale-Inhibiting-Filter-XPIO13SWSS"
+          }
+        },
+        {
+          "heading": "Water supply and cleaning",
+          "body": "A removable water reservoir is useful for a counter without plumbing. The electriQ has manual fill and an optional connection; use only an approved arrangement and qualified service where necessary. Daewoo and VonShef list maintenance cycles; Newair NIM026MS00 expressly lists no self-cleaning function.",
+          "points": [
+            "Choose a removable basket that can be cleaned separately, follow the exact manual for cleaning and descaling, and store clean and dry when not in use.",
+            "Never assume a water filter purifies unsafe water. Follow the manufacturer replacement guidance and do not mix cleaning chemicals."
+          ],
+          "reference": {
+            "label": "VonShef exact model manual",
+            "url": "https://www.vonhaus.com/media/manuals/2000369-instruction-manual-v2.pdf"
+          }
+        },
+        {
+          "heading": "Local voltage, clearance and recalls",
+          "body": "Newair NIM026MS00 is stated as 115 V 60 Hz; VonShef specifies 220–240 V 50 Hz. Confirm the rating plate and local grounded connection; do not improvise adapters, obstruct ventilation or service the sealed refrigerant system. CPSC recalled certain Gevi GIMN-1102 units with date codes before June 1, 2022. UK OPSS rejected Vevor KJ-AT25F for electric shock risk and unsuitable voltage. Neither is included.",
+          "points": [
+            "Check the exact unit and serial/model against current notices; follow official stop-use directions.",
+            "For caravans, boats, garages or outdoor locations, only choose an appliance expressly rated for the actual location and supply; no recommendation of named units for such use."
+          ],
+          "reference": {
+            "label": "US CPSC Gevi GIMN-1102 recall",
+            "url": "https://www.cpsc.gov/Recalls/2024/Countertop-Nugget-Ice-Makers-Recalled-Due-to-Laceration-Hazard-Sold-Exclusively-through-Amazon-Distributed-by-Far-Success-Trading"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Newair NIM026MS00 26 lb bullet ice maker",
+          "bestFor": "Compact US bullet-ice machine with a small removable bin",
+          "us_identifier": "Newair NIM026MS00 26 lb countertop bullet ice maker US",
+          "pros": [
+            "Maker lists 26 lb per day nominal production, 1.5 lb ice bin, 0.6 gallon reservoir",
+            "Two bullet sizes; 115 V 60 Hz, 8.74 in wide"
+          ],
+          "cons": [
+            "Manual cleaning; maker specifies no self-clean or automatic overflow protection",
+            "Nominal daily output does not mean the bin stores that quantity"
+          ],
+          "verdict": "Compare when counter width and simple controls matter. Empty and clean according to the manual.",
+          "source": "https://www.newair.com/products/newair-countertop-bullet-ice-maker-26-lbs",
+          "sourceNote": "Exact metallic silver NIM026MS00 technical table; not the 28 lb variant. R600a refrigerant; do not service the sealed system.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "GE Profile Opal 2.0 Ultra XPIO13SWSS",
+          "bestFor": "Nugget ice and a removable side reservoir",
+          "us_identifier": "GE Profile Opal 2.0 Ultra XPIO13SWSS nugget ice maker side tank US",
+          "pros": [
+            "Manufacturer specifies 3 lb storage bin and up to 38 lb/day under 70°F room and 60°F water conditions",
+            "Side tank, scale-inhibiting filter and cleaning cycle documented"
+          ],
+          "cons": [
+            "Larger footprint, 13.43 in wide by 17.5 in deep, before required clearance",
+            "Requires routine cleaning and filter attention; no always-available ice or noise guarantee"
+          ],
+          "verdict": "Choose if nugget texture and fewer tank refills justify the size and maintenance. Compare actual water and room conditions.",
+          "source": "https://www.geappliances.com/appliance/GE-Profile-Opal-2-0-Ultra-Nugget-Ice-Maker-with-Side-Tank-and-Scale-Inhibiting-Filter-XPIO13SWSS",
+          "sourceNote": "Exact Ultra XPIO13SWSS, separate from discontinued XPIO13SCSS. Manufacturer lists 1.6 lb/hour under named conditions; no independent testing.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Luma Comfort IM200SS clear ice maker",
+          "bestFor": "Clear-style cubes for home beverages",
+          "us_identifier": "Luma Comfort IM200SS 28 lb countertop clear ice maker US",
+          "pros": [
+            "Maker lists 28 lb nominal daily production and 74 oz water capacity",
+            "Stainless steel model with low-water indicator"
+          ],
+          "cons": [
+            "Clear appearance and melting depend on conditions; no independent clarity or melt-rate test",
+            "Confirm space: 11.13 × 14.25 × 13.88 in before required clearance"
+          ],
+          "verdict": "Choose for the documented clear-cube design, not a promise of slower melting.",
+          "source": "https://www.newair.com/products/luma-countertop-ice-maker-clear-ice-28-lbs-stainless-steel",
+          "sourceNote": "Newair/Luma exact IM200SS model and specifications; not 40 lb or other variants.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Daewoo SDA2693GE 12 kg ice maker",
+          "bestFor": "Small UK worktop with removable basket",
+          "uk_identifier": "Daewoo SDA2693GE 12kg countertop ice maker UK",
+          "pros": [
+            "Maker lists up to 12 kg/day, 1.2 L water tank and 0.6 kg basket",
+            "Two sizes, cleaning cycle, water and full-basket indicators"
+          ],
+          "cons": [
+            "Tank and basket require regular attention during a large batch",
+            "Cleaning cycle does not replace routine cleaning and drying"
+          ],
+          "verdict": "Compare if 22.2 cm width and easy access to the basket suit the kitchen.",
+          "source": "https://daewooelectricals.com/products/daewoo-12kg-ice-maker",
+          "sourceNote": "UK manufacturer exact SKU SDA2693GE; 29 H × 22.2 W × 29.4 D cm nominal case; no actual output/noise test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim."
+        },
+        {
+          "name": "VonShef 2000369 12 kg countertop ice maker",
+          "bestFor": "Compact bullet ice maker with documented 220–240 V rating",
+          "uk_identifier": "VonShef 2000369 12kg countertop bullet ice maker UK",
+          "pros": [
+            "1.1 L reservoir, 600 g basket and two bullet sizes",
+            "100 W stated power; built-in cleaning cycle, 22.2 cm case width"
+          ],
+          "cons": [
+            "Small water and ice capacity; daily rating is not stored quantity",
+            "R600a refrigerant requires manufacturer safety and upright transport instructions"
+          ],
+          "verdict": "Compare with Daewoo when the small footprint and manual requirements fit.",
+          "source": "https://www.vonhaus.com/vh_en/12kg-countertop-ice-maker-for-home",
+          "sourceNote": "Exact UK SKU 2000369 and manual https://www.vonhaus.com/media/manuals/2000369-instruction-manual-v2.pdf specify earthed 220–240 V 50 Hz. No energy or noise ranking.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim."
+        },
+        {
+          "name": "electriQ eiqicecm countertop ice maker and crusher",
+          "bestFor": "More ice formats and a water dispenser in one unit",
+          "uk_identifier": "electriQ eiqicecm countertop ice maker crusher water dispenser UK",
+          "pros": [
+            "Documented selectable crushed or two bullet-style sizes",
+            "1.8 L water tray and manual fill option"
+          ],
+          "cons": [
+            "Larger case: 45.3 H × 34 W × 45 D cm before clearance",
+            "Not a freezer or continuous chilled-water appliance; direct connection is optional and hose not included"
+          ],
+          "verdict": "Compare if crushed ice and dispensing are worth the larger footprint. Use only the documented water supply and arrange qualified plumbing if required.",
+          "source": "https://www.electriq.co.uk/p/eiqicecm/",
+          "sourceNote": "UK manufacturer SKU eiqicecm, quickfind 1492340; seller Q&A confirms it does not store ice frozen. No output, energy or plumbing guarantee.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Confirm model, local voltage and plug, seller, manual, current safety notices and warranty; no stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a countertop ice maker keep the ice frozen overnight?",
+          "answer": "Do not assume that. Most countertop designs collect ice while making it rather than maintaining freezer temperatures. Check the manual and electriQ’s explicit statement for its model; transfer ice to a suitable clean freezer container if needed."
+        },
+        {
+          "question": "Can I connect a US ice maker to UK mains?",
+          "answer": "Do not assume a model is compatible with local voltage or frequency. Buy a correctly rated regional model and consult the manufacturer or a qualified electrician about any compatibility question."
+        },
+        {
+          "question": "Does self-clean mean I never need to clean the basket?",
+          "answer": "No. Follow the exact cleaning and maintenance instructions, including removable parts and water changes. Use potable water and never mix cleaning chemicals."
+        },
+        {
+          "question": "Can I use a household ice maker for a cafe?",
+          "answer": "A household product is not automatically suitable for commercial food-service use. Check duty cycle, sanitation requirements, servicing and commercial approval with the supplier and relevant authorities."
         }
       ]
     }
