@@ -30,7 +30,7 @@ export const relatedGuideSlugs = {
   'tv-soundbars-us-uk': ['streaming-media-devices-us-uk', 'portable-projectors-us-uk', 'portable-bluetooth-speakers-us-uk', 'desktop-computer-speakers-us-uk'],
   'best-wet-dry-floor-cleaners-us': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'robot-window-cleaners-us-uk', 'steam-mops-us', 'steam-mops-uk-buying-guide'],
   'food-thermometers-uk-buying-guide': ['slow-cookers-uk-buying-guide', 'food-thermometers-us', 'air-fryers-us-uk', 'microwaves-uk-buying-guide', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide'],
-  'microwaves-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
+  'microwaves-uk-buying-guide': ['countertop-microwaves-us', 'rice-cookers-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
   'steam-irons-uk-buying-guide': ['steam-irons-us', 'garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['standing-desks-us-uk', 'ergonomic-office-chairs-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk'],
@@ -42,7 +42,7 @@ export const relatedGuideSlugs = {
   '4k-usb-c-monitors-home-office-us-uk': ['desk-lamps-monitor-light-bars-us-uk', 'monitor-arms-us-uk', 'gaming-monitors-us-uk', 'portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'desktop-computer-speakers-us-uk'],
   'thunderbolt-usb-c-docking-stations-us-uk': ['usb-data-hubs-us-uk', 'thunderbolt-5-docking-stations-us-uk', 'desktop-kvm-switches-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'portable-ssd-external-storage-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-ssd-external-storage-us-uk': ['thunderbolt-5-docking-stations-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
-  'food-thermometers-us': ['slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us'],
+  'food-thermometers-us': ['countertop-microwaves-us', 'slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us'],
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk', 'portable-carpet-spot-cleaners-us', 'portable-carpet-spot-cleaners-uk-buying-guide'],
   'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide'],
@@ -226,4 +226,5 @@ export const relatedGuideSlugs = {
   'portable-electric-heaters-uk-buying-guide': ['portable-electric-space-heaters-us', 'electric-blankets-uk-buying-guide', 'smart-thermostats-uk-buying-guide'],
   'steam-irons-us': ['sewing-machines-us', 'steam-irons-uk-buying-guide', 'garment-steamers-us'],
   'sewing-machines-us': ['sewing-machines-uk-buying-guide', 'steam-irons-us', 'garment-steamers-us'],
+  'countertop-microwaves-us': ['microwaves-uk-buying-guide', 'food-thermometers-us', 'toaster-ovens-us'],
 } as const;
