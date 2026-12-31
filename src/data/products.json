@@ -854,7 +854,59 @@
           "question": "Does every USB-C 4K monitor charge a laptop?",
           "answer": "No. USB-C video support and USB Power Delivery are separate capabilities. Check the monitor's specified power output and compare it with your laptop's requirement; some monitors provide limited charging or no laptop charging at all."
         }
-      ]
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will 65W, 90W or 96W cover your laptop?",
+          "body": "BenQ lists 65W for the PD2705U, Dell lists 90W for the U2723QE and ASUS lists 96W for the PA279CRV. Compare these figures with the laptop’s rated charger and supported USB-C Power Delivery. A 96W port cannot guarantee full charging under a heavier workload.",
+          "points": [
+            "Confirm the port supports video and charging together; the downstream USB-C port is not necessarily the laptop input.",
+            "Use the correct cable supplied or specified for the monitor."
+          ],
+          "reference": {
+            "label": "Dell US U2723QE upstream port specifications",
+            "url": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-usb-c-hub-monitor-u2723qe/apd/210-bdpf/monitors"
+          }
+        },
+        {
+          "heading": "Which 27-inch 4K screen fits photo and video work?",
+          "body": "ASUS specifies the PA279CRV for 99% Adobe RGB and 99% DCI-P3 coverage. BenQ specifies 99% sRGB and 99% Rec.709 for the PD2705U. Choose the colour space relevant to your delivery workflow; these are manufacturer figures rather than measured accuracy or a display calibration service.",
+          "points": [
+            "For web output, compare sRGB support; for video, check the required delivery gamut and transfer function.",
+            "A panel advertised with HDR support does not establish mastering-grade HDR capability."
+          ],
+          "reference": {
+            "label": "ASUS PA279CRV specifications",
+            "url": "https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-pa279crv/"
+          }
+        },
+        {
+          "heading": "Will a separate dock still be useful?",
+          "body": "Dell’s U2723QE has an integrated USB hub and Ethernet, so a single compatible laptop cable may carry video, data and power. A separate dock can still be useful for additional displays or ports. Check the monitor’s input versus output connections.",
+          "points": [
+            "Make a list of the devices you would leave connected to the screen.",
+            "Compare the actual USB bandwidth with the needs of storage and other accessories."
+          ],
+          "reference": {
+            "label": "Dell UK U2723QE connections",
+            "url": "https://www.dell.com/en-gb/shop/dell-ultrasharp-27-4k-usb-c-hub-monitor-u2723qe/apd/210-bcxk/dell.co.uk"
+          }
+        },
+        {
+          "heading": "Can you add a second USB-C display to a MacBook?",
+          "body": "Screen size and the USB-C connector do not decide how many independent displays the computer supports. Apple’s MacBook Air table varies by model and display settings. Check both the computer and monitor/dock documentation before ordering a pair.",
+          "points": [
+            "Distinguish independent desktop extension from mirroring.",
+            "Measure the stand footprint and check viewing distance first; the models in this guide are 27-inch, not a 32-inch comparison."
+          ],
+          "reference": {
+            "label": "Apple: supported external displays",
+            "url": "https://support.apple.com/en-us/122212"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-31"
     },
     {
       "slug": "thunderbolt-usb-c-docking-stations-us-uk",
@@ -950,7 +1002,81 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Thunderbolt & USB-C Docks: Buying Guide",
-      "seoDescription": "Compare Thunderbolt and USB-C laptop docks by display support, charging power, ports and operating-system compatibility. Check your laptop's exact connection limits."
+      "seoDescription": "Compare Thunderbolt and USB-C laptop docks by display support, charging power, ports and operating-system compatibility. Check your laptop's exact connection limits.",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will your laptop actually drive two or three displays?",
+          "body": "The Plugable TBT4-UDZ has four physical display sockets, but the host determines the available extended displays. The company documents up to four 4K/60Hz screens on supported Windows machines, while some older Macs can drive only one. Check your exact processor, host connection and graphics configuration rather than counting dock sockets.",
+          "points": [
+            "Write down the resolution and refresh rate of each screen.",
+            "Check the exact supported host and display combinations before buying; do not assume a USB-C-only host is equivalent to Thunderbolt."
+          ],
+          "reference": {
+            "label": "Plugable display output compatibility",
+            "url": "https://kb.plugable.com/en_US/docking-stations/what-are-the-display-output-capabilities-for-the-tbt4-udz"
+          }
+        },
+        {
+          "heading": "Is MacBook Air compatibility enough?",
+          "body": "Apple lists display limits separately for generations of MacBook Air. A dock does not add native display capability that the laptop lacks. Confirm your model in About This Mac, then compare Apple’s table against the dock maker’s support matrix.",
+          "points": [
+            "The built-in screen and lid state may matter, depending on the model.",
+            "Distinguish mirrored screens from independent extended desktops."
+          ],
+          "reference": {
+            "label": "Apple: MacBook Air external display limits",
+            "url": "https://support.apple.com/en-us/122212"
+          }
+        },
+        {
+          "heading": "Will a 100W-class dock replace the laptop charger?",
+          "body": "The TS4 offers up to 98W host supply; the SD5780T specifies 96W. The TBT4-UDZ is marketed at 100W and certified at 98W. A compatible computer that demands more may still need its own original adapter.",
+          "points": [
+            "Compare the original laptop charging rating with the dock HOST output, not the total power-brick rating.",
+            "Use the manufacturer-specified supply and cable for your exact regional version."
+          ],
+          "reference": {
+            "label": "Plugable TBT4-UDZ specifications",
+            "url": "https://plugable.com/products/tbt4-udz"
+          }
+        },
+        {
+          "heading": "When does 2.5Gb Ethernet matter?",
+          "body": "The TS4 includes a 2.5GbE port, but CalDigit states that its Ethernet feature is limited to Thunderbolt-based computers. USB-C alone does not establish compatibility. A faster Ethernet port also does not increase the speed of a slower switch, NAS or internet service.",
+          "points": [
+            "Check the computer’s supported connection and the other end of your link.",
+            "List the number of peripherals you need attached at once, including SD readers, storage and input devices."
+          ],
+          "reference": {
+            "label": "CalDigit TS4 host and Ethernet compatibility",
+            "url": "https://www.caldigit.com/thunderbolt-station-4/"
+          }
+        },
+        {
+          "heading": "What should be on the one-cable desk checklist?",
+          "body": "Kensington lists 96W host charging and multiple data ports on the SD5780T. A dock can simplify a desk only if the laptop supports the intended display and charging modes. Compare the cable exit direction and where the power brick will sit.",
+          "points": [
+            "Count downstream ports after reserving the host port.",
+            "For very lightweight travel, compare smaller self-powered adapters; this desktop comparison is not a portable-dock ranking."
+          ],
+          "reference": {
+            "label": "Kensington SD5780T compatibility and specifications",
+            "url": "https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5780t-thunderbolt-4-dual-4k-docking-station-with-96w-pd-winmac/"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-31",
+      "faqs": [
+        {
+          "question": "Does USB-C alone guarantee dual 4K displays?",
+          "answer": "No. Check host video, GPU, operating system and exact dock support. Plugable documents different limits for compatible Windows machines and Mac generations."
+        },
+        {
+          "question": "Will a 2.5GbE dock speed up a 1GbE network?",
+          "answer": "No. The end-to-end link is limited by the slower equipment and host support. CalDigit also limits TS4 Ethernet to Thunderbolt-based hosts."
+        }
+      ]
     },
     {
       "slug": "portable-ssd-external-storage-us-uk",
