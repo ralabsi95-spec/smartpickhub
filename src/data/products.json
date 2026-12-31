@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1158,
+    "productCount": 1160,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20280,9 +20280,9 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six regional smart plug choices for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
+      "summary": "Compare eight regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
       "seoTitle": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
-      "seoDescription": "Choose a US or UK smart plug with the right socket, supported load, connectivity and energy monitoring. Compare Matter, Thread, Hue and outdoor lighting options.",
+      "seoDescription": "Choose regional smart plugs or power strips by socket, permitted load, energy history, Matter, Thread, Hue and outdoor lighting options.",
       "introduction": "A smart plug switches power to a compatible device; it does not make the appliance itself smarter. Choose the intended socket and electrical rating first, then decide whether energy history, remote control or a particular automation platform matters. This specification-based guide focuses on compatible lights and ordinary permitted low-risk loads. It is not a recommendation to remotely energize heaters, cooking appliances, medical equipment or EV chargers, and it does not claim measured energy savings or meter accuracy.",
       "buyingChecklist": [
         "Check the actual regional plug and voltage and the exact device load category, including inrush and motor limits. Never rely only on a general maximum wattage.",
@@ -20344,6 +20344,31 @@
           "reference": {
             "label": "Tapo P400M US outdoor plug",
             "url": "https://www.tapo.com/us/product/tapo-p400m-smart-plug/v1/1-pack"
+          }
+        },
+        {
+          "heading": "One smart plug or a separately switched power strip?",
+          "body": "The US Tapo P316M has six individually switched AC outlets, three USB ports and documented per-socket energy reporting. The UK P304M has four individually switched sockets and a 1.5 m cord; its manufacturer documents energy tracking without establishing equivalent reporting in every third-party app. Compare the actual control and meter needs for ordinary compatible low-risk electronics, not the number of outlets alone.",
+          "points": [
+            "Match the regional plug and voltage; choose a strip instead of chaining adaptors.",
+            "Check physical adaptor spacing, button accessibility, Wi-Fi and Matter controller requirements. Do not automate equipment that must not restart unexpectedly."
+          ],
+          "reference": {
+            "label": "US P316M technical specifications",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p316m/"
+          }
+        },
+        {
+          "heading": "A strip shares one electrical supply",
+          "body": "The US P316M has a manufacturer-rated aggregate 15 A ceiling; the UK P304M has an aggregate 13 A ceiling. Neither is a per-outlet allowance. Actual usable loads depend on the exact appliance and strip manuals, regional voltage, circuit and permitted load types. A smart shutoff and surge feature do not establish electrical safety or replace protection in the installation.",
+          "points": [
+            "Use only a suitable grounded wall outlet; no daisy-chaining, improvised adapters or overload. Keep indoor strips dry, ventilated and accessible.",
+            "Never connect space heaters, cooking appliances, medical or safety-critical equipment or EV chargers to these comparisons. If outlet capacity is uncertain, use a qualified electrician.",
+            "Check current recalls: US ANNQUAN EX-D112-05 and EX-D106-25 and UK Wish 2207-0242 are excluded."
+          ],
+          "reference": {
+            "label": "Electrical Safety First extension lead guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
           }
         }
       ],
@@ -20454,6 +20479,41 @@
           "source": "https://www.meross.com/en-gc/smart_plug_and_switch/wifi-outlet/45",
           "sourceNote": "Manufacturer regional family lists UK variant, verify exact three-pin model, controller support and ratings; EU edition differs.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "TP-Link Tapo P316M US Smart Power Strip",
+          "bestFor": "US desk with separately controlled compatible devices",
+          "us_identifier": "TP Link Tapo P316M US six outlet energy monitoring smart power strip",
+          "pros": [
+            "Six independently switched AC sockets and three USB ports",
+            "Manufacturer documents per-socket energy reporting and Matter over Wi-Fi"
+          ],
+          "cons": [
+            "Indoor US mains edition; shared total limit, not a separate 15 A allowance for every socket",
+            "USB output and permitted loads have separate limits; supported app features vary"
+          ],
+          "verdict": "Compare when multiple ordinary compatible low-risk devices need individual switching and meter history. Never use for space heaters, cooking or safety-critical loads.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p316m/",
+          "sourceNote": "US manufacturer technical table specifies 100–125 V, 60 Hz, 15 A total, 1875 W maximum at 125 V, not at every voltage and not permission for every load; ETL and FCC listed by manufacturer. Follow exact version manual and lower individual load limits. No independent safety, surge or meter test.",
+          "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link Tapo P304M UK Smart Power Strip",
+          "bestFor": "UK desk with four separately controlled compatible outlets",
+          "uk_identifier": "TP Link Tapo P304M UK four socket energy monitoring smart power strip",
+          "pros": [
+            "Four independently switched sockets, physical buttons and a 1.5 m cord",
+            "Manufacturer documents energy tracking and Matter support"
+          ],
+          "cons": [
+            "UK plug and socket edition; shared total load ceiling",
+            "2.4 GHz Wi-Fi; third-party app energy history may differ"
+          ],
+          "verdict": "Compare for individual UK desk outlet control rather than chaining adaptors. Keep high-risk loads directly on suitable supplies.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p304m/",
+          "sourceNote": "UK manufacturer lists 250 V rating, 13 A maximum load in total and UKCA/CE; confirm exact instructions and appliance limits. Do not treat the marketing watt rating at 250 V as an allowable load at every voltage. No independent safety, surge or meter test.",
+          "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim."
         }
       ],
       "faqs": [
@@ -20472,6 +20532,10 @@
         {
           "question": "Can an indoor plug be used outdoors under a cover?",
           "answer": "No. Choose an outdoor-rated regional model and correctly protected electrical installation according to its instructions."
+        },
+        {
+          "question": "Does each smart strip outlet have the full total amp rating?",
+          "answer": "No. The strip, wall outlet and wiring share an aggregate limit. Check both device manuals and the exact load category, never chain strips or use a strip for a space heater. A meter or automated switch does not prevent overload by itself."
         }
       ]
     },
