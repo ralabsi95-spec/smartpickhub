@@ -1,0 +1,3 @@
+# Regional toothbrush timing and charging (cohort 232)
+
+2027-01-01. UK Philips 3100 HX4031/24 and US ProtectiveClean 5300 HX6423/34, distinct regional exact products, UK card has no US identifier, US card explicitly marketOnly, no assumed cross-region equivalent, no clinical or whitening performance claims, mode vs intensity, storage vs charging case, ADA/NHS guidance. 60 previously untouched primary rows {'held': 24, 'alias': 19, 'qualified': 17}; existing regional reserve aliases not accepted twice. Two exact deduped model expansions. Candidate 272 guides/1300 records,886US/776UK, 15759 raw/3072 qualified;5486 primary reviewed. Pending exact deployment.

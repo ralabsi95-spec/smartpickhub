@@ -1,0 +1,3 @@
+# US/UK multi-gigabit network switches (cohort 233)
+
+2027-01-01. New mixed guide four models TL-SG105-M2, TL-SG108-M2, SG3210XHP-M2 V3, QSW-M2116P-2T2S exact US/UK manufacturer documents. Distinct unmanaged/managed, 5/8/16 ports, 10GbE copper vs SFP+, shared PoE budget vs per-port. No claimed throughput, guaranteed app/security outcome, unsupported power or costs; no TL-SG105PP-M2 older EOL revision or unverified 4-ports PoE. 30 untouched UK primary {'qualified': 17, 'alias': 4, 'held': 9}; 8 exact regional new model keys. Candidate 273 guides/1304 products,890US/780UK, 15767 raw/3097 independently qualified;5516 primary reviewed. Pending exact deployment.
