@@ -16,8 +16,8 @@ export const relatedGuideSlugs = {
   "electric-can-openers-us": ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'kitchen-scales-us'],
   'luggage-scales-uk-buying-guide': ['luggage-scales-us', 'cabin-luggage-uk-airline-size-buying-guide', 'travel-backpacks-uk-buying-guide'],
   'luggage-scales-us': ['luggage-scales-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide', 'portable-power-travel-tech-us-uk'],
-  'digital-calipers-uk-buying-guide': ['socket-sets-uk-buying-guide', 'digital-calipers-us', 'cordless-drills-us-uk'],
-  'digital-calipers-us': ['socket-sets-us', 'digital-calipers-uk-buying-guide', 'cordless-drills-us-uk'],
+  'digital-calipers-uk-buying-guide': ['beginner-3d-printers-uk-buying-guide', 'socket-sets-uk-buying-guide', 'digital-calipers-us', 'cordless-drills-us-uk'],
+  'digital-calipers-us': ['beginner-3d-printers-us', 'socket-sets-us', 'digital-calipers-uk-buying-guide', 'cordless-drills-us-uk'],
   'home-weather-stations-us-uk': ['indoor-hygrometers-us-uk'],
   'indoor-air-quality-monitors-us-uk': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk'],
   'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'dishwashers-us', 'whole-house-water-softeners-us', 'primary-sump-pumps-us', 'battery-backup-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us', 'mini-tank-water-heaters-us', 'sump-pit-high-water-alarms-us'],
@@ -200,4 +200,6 @@ export const relatedGuideSlugs = {
   'household-tool-kits-uk-buying-guide': ['household-tool-kits-us', 'socket-sets-uk-buying-guide', 'cordless-drills-us-uk'],
   'socket-sets-us': ['socket-sets-uk-buying-guide', 'household-tool-kits-us', 'digital-calipers-us'],
   'socket-sets-uk-buying-guide': ['socket-sets-us', 'household-tool-kits-uk-buying-guide', 'digital-calipers-uk-buying-guide'],
+  'beginner-3d-printers-us': ['beginner-3d-printers-uk-buying-guide', 'digital-calipers-us'],
+  'beginner-3d-printers-uk-buying-guide': ['beginner-3d-printers-us', 'digital-calipers-uk-buying-guide'],
 } as const;
