@@ -132,8 +132,8 @@ export const relatedGuideSlugs = {
   'wireless-charging-pads-stands-us-uk': ['usb-c-gan-chargers-us-uk', 'travel-plug-adapters-us-uk', 'bluetooth-item-finders-us-uk'],
   'bluetooth-item-finders-us-uk': ['packing-cubes-us-uk', 'carry-on-luggage-us', 'cabin-luggage-uk-airline-size-buying-guide', 'wireless-charging-pads-stands-us-uk'],
   'electric-shavers-us': ['electric-shavers-uk-buying-guide', 'electric-toothbrushes-us-uk', 'hair-dryers-us', 'beard-trimmers-us'],
-  'adjustable-dumbbells-us': ["adjustable-dumbbells-uk-buying-guide", "folding-treadmills-us", "smartwatches-us-uk", 'stationary-exercise-bikes-us'],
-  'adjustable-dumbbells-uk-buying-guide': ["adjustable-dumbbells-us", "folding-treadmills-uk-buying-guide", "smartwatches-us-uk", 'exercise-bikes-uk-buying-guide'],
+  'adjustable-dumbbells-us': ['handheld-percussion-massagers-us-uk', "adjustable-dumbbells-uk-buying-guide", "folding-treadmills-us", "smartwatches-us-uk", 'stationary-exercise-bikes-us'],
+  'adjustable-dumbbells-uk-buying-guide': ['handheld-percussion-massagers-us-uk', "adjustable-dumbbells-us", "folding-treadmills-uk-buying-guide", "smartwatches-us-uk", 'exercise-bikes-uk-buying-guide'],
   'steam-mops-us': ["steam-mops-uk-buying-guide", "best-wet-dry-floor-cleaners-us", "cordless-vacuum-cleaners-us-uk"],
   'steam-mops-uk-buying-guide': ["steam-mops-us", "best-wet-dry-floor-cleaners-us", "robot-window-cleaners-us-uk", 'cordless-window-vacuums-uk-buying-guide'],
   'stationary-exercise-bikes-us': ["exercise-bikes-uk-buying-guide", "folding-treadmills-us", "adjustable-dumbbells-us"],
@@ -254,5 +254,6 @@ export const relatedGuideSlugs = {
   'desk-monitor-risers-us-uk': ['monitor-arms-us-uk', 'laptop-stands-us-uk', 'home-office-ergonomics-us-uk', 'standing-desks-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'smart-table-lamps-us-uk': ['smart-bulbs-lighting-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'smart-plugs-energy-monitoring-us-uk'],
   'cordless-outdoor-power-cleaners-us-uk': ['electric-pressure-washers-us-uk', 'cordless-leaf-blowers-us-uk', 'cordless-drills-us-uk'],
-  'compact-walking-pads-us-uk': ['folding-treadmills-us', 'folding-treadmills-uk-buying-guide', 'stationary-exercise-bikes-us', 'exercise-bikes-uk-buying-guide'],
+  'compact-walking-pads-us-uk': ['handheld-percussion-massagers-us-uk', 'folding-treadmills-us', 'folding-treadmills-uk-buying-guide', 'stationary-exercise-bikes-us', 'exercise-bikes-uk-buying-guide'],
+  'handheld-percussion-massagers-us-uk': ['adjustable-dumbbells-us', 'adjustable-dumbbells-uk-buying-guide', 'compact-walking-pads-us-uk'],
 } as const;
