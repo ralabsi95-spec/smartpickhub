@@ -1,0 +1,3 @@
+# UK primary groundwater sump systems (cohort 228)
+
+2027-01-01. Five documented specialist models Delta DMS116-1/V3, DMS216-1/V4, DMS084-1/V6, DMS164-1 Dual V3, Newton Titan-Pro CDM1 twin TAS250 automatic from exact 2026 product sheet. No unsupported flow/head comparison (conflicting headline values omitted), no DIY or promise of flood protection, professional duty-point, permitted discharge, distinct alarm/backup. GOV.UK flood precautions. Five deduped exact model expansions, no primary re-review. Candidate 271 guides/1289 products,881US/768UK, 15746raw/3027 independently qualified; 5361 primary reviewed. Regional test fixture updated to assert actual UK pair, while preserving unmatched category test with counterpart intentionally excluded. Exact deployment pending.

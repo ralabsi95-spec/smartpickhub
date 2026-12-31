@@ -1,0 +1,3 @@
+# UK matched sump pump battery-backup systems (cohort 229)
+
+2027-01-01. Delta DMS E023/E024/V3 standard/Plus and E026/E027/V4/6 standard/Plus, Newton Titan-Pro CDM1/CDM2 BB5K60 matched 2026 sheet. Conflicting old/new battery bundle details omitted, no hours or guaranteed protection, simultaneous pump exclusion clearly stated, qualified specialist matching and installation, no DIY wiring or substitution, alarm power separate and GOV.UK flood safety. Five unique exact model expansions, no primary re-review. Candidate 272 guides/1294 products,881US/773UK, 15751 raw/3032 independently qualified; 5361 primary reviewed. Exact deployment pending.
