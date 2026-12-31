@@ -38,7 +38,7 @@ export const relatedGuideSlugs = {
   'smart-home-security-cameras-us-uk': ['smart-home-alarm-systems-uk-buying-guide', 'smart-home-alarm-systems-us', 'smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', 'garage-door-openers-us', 'smart-garage-door-controllers-us'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-us', 'wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['wireless-charging-pads-stands-us-uk', 'travel-plug-adapters-us-uk', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
-  'webcams-video-calls-streaming-us-uk': ['usb-microphones-streaming-podcasting-us-uk', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
+  'webcams-video-calls-streaming-us-uk': ['phone-tripods-us', 'phone-tripods-uk-buying-guide', 'phone-gimbals-us-uk', 'usb-microphones-streaming-podcasting-us-uk', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
   '4k-usb-c-monitors-home-office-us-uk': ['desk-lamps-monitor-light-bars-us-uk', 'monitor-arms-us-uk', 'gaming-monitors-us-uk', 'portable-monitors-us-uk', 'home-office-ergonomics-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'desktop-computer-speakers-us-uk'],
   'thunderbolt-usb-c-docking-stations-us-uk': ['usb-data-hubs-us-uk', 'thunderbolt-5-docking-stations-us-uk', 'desktop-kvm-switches-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'portable-ssd-external-storage-us-uk', 'usb-c-gan-chargers-us-uk'],
   'portable-ssd-external-storage-us-uk': ['thunderbolt-5-docking-stations-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
@@ -193,4 +193,7 @@ export const relatedGuideSlugs = {
   'instant-cameras-uk-buying-guide': ['action-cameras-us', 'action-cameras-uk-buying-guide', 'instant-cameras-us', 'travel-backpacks-uk-buying-guide'],
   'laptop-backpacks-us': ['laptop-backpacks-uk-buying-guide', 'travel-backpacks-us', 'portable-monitors-us-uk', 'usb-c-gan-chargers-us-uk'],
   'laptop-backpacks-uk-buying-guide': ['laptop-backpacks-us', 'travel-backpacks-uk-buying-guide', 'portable-monitors-us-uk', 'usb-c-gan-chargers-us-uk'],
+  'phone-tripods-us': ['phone-tripods-uk-buying-guide', 'phone-gimbals-us-uk', 'webcams-video-calls-streaming-us-uk'],
+  'phone-tripods-uk-buying-guide': ['phone-tripods-us', 'phone-gimbals-us-uk', 'webcams-video-calls-streaming-us-uk'],
+  'phone-gimbals-us-uk': ['phone-tripods-us', 'phone-tripods-uk-buying-guide', 'webcams-video-calls-streaming-us-uk'],
 } as const;
