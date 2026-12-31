@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1177,
+    "productCount": 1180,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13590,7 +13590,7 @@
       "updatedAt": "2026-12-30",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US residential smart locks by deadbolt compatibility, physical key options, guest access and smart-home connectivity.",
+      "summary": "Compare six US residential smart locks by deadbolt compatibility, physical key options, separate or integrated keypad, and supported household connectivity.",
       "seoTitle": "Smart Door Locks US: Deadbolt, Retrofit and Keypad Guide",
       "seoDescription": "Compare five documented US smart deadbolt models. Check door fit, keypad, Apple Home Key, Wi-Fi, Matter, battery and safe authorised access.",
       "introduction": "A US smart lock should match the existing residential door and the way the household uses authorised entry. Many products in this guide replace a compatible single-cylinder deadbolt, while an interior retrofit can retain existing exterior hardware. A connected lock cannot make an unsuitable door, damaged frame or insecure account safe. This is a manufacturer-specification comparison, not independent testing or instructions to defeat a lock.",
@@ -13668,6 +13668,18 @@
           "reference": {
             "label": "FTC software update guidance",
             "url": "https://consumer.ftc.gov/consumer-alerts/2024/11/how-long-will-your-smart-device-get-software-updates-its-hard-know"
+          }
+        },
+        {
+          "heading": "Separate keypad versus an integrated replacement lock",
+          "body": "U200 has a separate keypad and a retrofit interior unit for documented compatible residential US deadbolt arrangements. An integrated replacement keypad such as U100 is a different hardware choice. Confirm the exact door type and selected kit with the manufacturer and qualified locksmith. Never choose a retrofit simply to avoid required permission or door safety requirements.",
+          "points": [
+            "Use a product only for a door you own or are authorized to manage. Preserve permitted emergency exit and independent backup access.",
+            "Fingerprint access is optional; discuss privacy with household members, minimize credential collection and remove access when authorization ends. Do not assume every ecosystem offers every feature."
+          ],
+          "reference": {
+            "label": "Aqara official regional compatibility guide",
+            "url": "https://www.aqara.com/en/product/smart-lock-u200/smart-lock-u200-faq/"
           }
         }
       ],
@@ -13756,6 +13768,23 @@
           "source": "https://www.kwikset.com/products/detail/halo-select-touchscreen-wi-fi-and-matter-enabled-smart-lock",
           "sourceNote": "Kwikset official Halo Select page and https://www.kwikset.com/support/answers/how-can-i-troubleshoot-matter-connectivity-on-my-halo-select-smart-lock. Distinct from Halo Select Plus.",
           "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Aqara Smart Lock U200 EL-D02D US kit",
+          "bestFor": "Authorized households needing an interior retrofit and separate keypad",
+          "us_identifier": "Aqara Smart Lock U200 EL-D02D US retrofit keypad kit",
+          "pros": [
+            "Manufacturer documents supported residential US deadbolt configurations and separate keypad in the named kit",
+            "Matter over Thread, optional fingerprint access and documented rechargeable battery"
+          ],
+          "cons": [
+            "Not universal across deadbolts, mortise or other door hardware; compatible controller required for third-party Matter functions",
+            "Check exact kit rather than assuming a lock-only variant includes keypad; preserve permitted emergency exit"
+          ],
+          "verdict": "Consider for an authorized compatible door where preserving exterior hardware and separate keypad are relevant, subject to locksmith assessment.",
+          "source": "https://us.aqara.com/products/smart-lock-u200",
+          "sourceNote": "US exact manufacturer store and EL-D02D specifications https://www.aqara.com/us/product/smart-lock-u200-specs/. No independent security or availability test; no lock-defeat or installation instructions.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
         }
       ],
       "faqs": [
@@ -13778,6 +13807,10 @@
         {
           "question": "How should I compare security claims?",
           "answer": "Check the exact standard and model certification, door condition, update support and access practices; no consumer lock eliminates all risk."
+        },
+        {
+          "question": "Does every Aqara U200 package include the separate keypad?",
+          "answer": "Check the exact regional bundle and model identifier. The EL-D02D kit is documented with a separate keypad; do not assume another suffix or lock-only package has equivalent contents."
         }
       ]
     },
@@ -13789,7 +13822,7 @@
       "updatedAt": "2026-12-30",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart lock models for compatible cylinders, multipoint handles and nightlatches, including retrofit and replacement options.",
+      "summary": "Compare seven UK smart locks for compatible cylinders, multipoint handles and nightlatches, including authorised retrofit, replacement and separate keypad options.",
       "seoTitle": "Smart Door Locks UK: Euro Cylinder, Multipoint and Retrofit",
       "seoDescription": "Compare five UK smart locks by door type, lift-to-lock requirements, key/keypad access, hub needs, battery and safe authorised entry.",
       "introduction": "UK doors often use different hardware from a US deadbolt. A Euro-profile cylinder, lift-to-lock multipoint system and timber-door nightlatch are different purchase decisions. Choose only a documented suitable product for your particular door; preserving appropriate hardware, insurer requirements and emergency exit comes before app convenience. This is a source-led consumer comparison for authorised households, not independent tests or lock-defeat advice.",
@@ -13867,6 +13900,18 @@
           "reference": {
             "label": "West Yorkshire Police cylinder security guidance",
             "url": "https://www.westyorkshire.police.uk/advice/home-security/home-security/euro-cylinder-advice"
+          }
+        },
+        {
+          "heading": "Replacement cylinder or separate keypad retrofit",
+          "body": "Nuki Ultra includes a matched Universal Cylinder, whereas Nuki Pro and compatible U200 arrangements take a different retrofit approach. U200 includes a separate keypad in the documented kit. Compatibility, permitted installation and safe emergency exit matter more than a smaller unit or an app. Consult a qualified locksmith, landlord where required, insurer and building/fire-safety specialist before changing the lock or a fire-resisting door.",
+          "points": [
+            "Do not modify doors certified for fire resistance or escape without appropriate professional approval. Never compromise emergency egress.",
+            "Use only authorized access, protect credentials, minimize optional fingerprint data, and confirm who can manage household access. No lock or biometric option guarantees security or privacy."
+          ],
+          "reference": {
+            "label": "London Fire Brigade security door guidance",
+            "url": "https://www.london-fire.gov.uk/media/7159/gn_11_lf_format.pdf#page=5"
           }
         }
       ],
@@ -13955,6 +14000,40 @@
           "source": "https://yalehome.co.uk/keyless-connected-smart-lock/",
           "sourceNote": "Yale UK Keyless Connected, exact black model https://yalehome.co.uk/keyless-connected-smart-lock-black/ and accessory requirements https://yalehome.co.uk/compatible-with-keyless/.",
           "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Aqara Smart Lock U200 UK keypad kit",
+          "bestFor": "Compatible UK cylinder and separate keypad access",
+          "uk_identifier": "Aqara Smart Door Lock U200 black UK separate keypad retrofit kit",
+          "pros": [
+            "Manufacturer documents selected Euro-profile and UK cylinder configurations and separate keypad",
+            "Matter over Thread, optional fingerprint access and local access data handling documented"
+          ],
+          "cons": [
+            "Check exact compatibility; not every multipoint, fire door, nightlatch or cylinder is supported",
+            "Third-party ecosystem needs supported Matter controller and Thread border router; kit contents vary"
+          ],
+          "verdict": "Consider only for a compatible authorized residential door assessed by a qualified locksmith, with the exact UK kit and building/insurer requirements.",
+          "source": "https://www.aqara.com/en/news/aqara-announces-global-availability-of-smart-lock-u200/",
+          "sourceNote": "Official global manufacturer compatibility and UK exact Boots black U200 https://www.boots.com/aqara-smart-door-lock-u200-black-10372481. Manufacturer FAQ https://www.aqara.com/en/product/smart-lock-u200/smart-lock-u200-faq/; no US model equivalence assumed. Do not infer outdoor rating for the whole assembly.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
+        },
+        {
+          "name": "Nuki Smart Lock Ultra UK Universal Cylinder kit",
+          "bestFor": "Authorized replacement-cylinder installation rather than keeping an existing cylinder",
+          "uk_identifier": "Nuki Smart Lock Ultra UK universal cylinder kit",
+          "pros": [
+            "Manufacturer lists included Universal Cylinder and integrated Wi-Fi",
+            "Compact unit and Matter ecosystem compatibility documented"
+          ],
+          "cons": [
+            "Replacement cylinder differs from Nuki Pro retrofit; door, cylinder dimensions, safety and insurer requirements must be professionally confirmed",
+            "Do not assume Nordics or other regional package is the same; keypad may be separate"
+          ],
+          "verdict": "Consider when a new compatible cylinder is appropriate and a locksmith confirms door assembly, insurance and emergency exit requirements.",
+          "source": "https://nuki.io/en-gb/products/smart-lock-ultra",
+          "sourceNote": "UK exact Universal Cylinder kit, distinct from Ultra Nordics and Pro 5th Gen. Manufacturer lists included cylinder https://nuki.io/en-gb/products/universal-cylinder-2nd-generation. No certification of installed assembly or independent security test.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
         }
       ],
       "faqs": [
@@ -13977,6 +14056,10 @@
         {
           "question": "Should I ask my insurer or landlord before installing?",
           "answer": "Check your actual policy, lease and building requirements. Preserve safe emergency exit and use an appropriately qualified locksmith where needed."
+        },
+        {
+          "question": "Does Nuki Ultra keep the existing cylinder like a retrofit?",
+          "answer": "The named UK Ultra kit includes a Universal Cylinder to be fitted where compatible; Nuki Pro is a different retaining-cylinder design. Have the exact door assembly, requirements and proposed install assessed by a qualified locksmith."
         }
       ]
     },
