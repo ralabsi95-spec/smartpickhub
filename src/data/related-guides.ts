@@ -103,8 +103,8 @@ export const relatedGuideSlugs = {
   'game-controllers-us-uk': ['gaming-monitors-us-uk', 'gaming-headsets-us-uk', 'mechanical-keyboards-us-uk'],
   'monitor-arms-us-uk': ['standing-desks-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'gaming-monitors-us-uk'],
   'desk-lamps-monitor-light-bars-us-uk': ['smart-bulbs-lighting-us-uk', 'monitor-arms-us-uk', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'sunrise-alarm-clocks-uk-buying-guide'],
-  'electric-blankets-uk-buying-guide': ['heated-blankets-us', 'heated-clothes-airers-uk-buying-guide', 'dehumidifiers-uk-buying-guide'],
-  'heated-blankets-us': ['electric-blankets-uk-buying-guide', 'dehumidifiers-us'],
+  'electric-blankets-uk-buying-guide': ['portable-electric-heaters-uk-buying-guide', 'heated-blankets-us', 'heated-clothes-airers-uk-buying-guide', 'dehumidifiers-uk-buying-guide'],
+  'heated-blankets-us': ['portable-electric-space-heaters-us', 'electric-blankets-uk-buying-guide', 'dehumidifiers-us'],
   'smart-thermostats-uk-buying-guide': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-us', 'portable-air-conditioners-uk-buying-guide', 'smart-home-security-cameras-us-uk'],
   'smart-thermostats-us': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-uk-buying-guide', 'portable-air-conditioners-us', 'wifi-7-home-mesh-routers-us-uk'],
   'laptop-stands-us-uk': ['standing-desks-us-uk', 'usb-data-hubs-us-uk', 'home-office-ergonomics-us-uk', 'monitor-arms-us-uk'],
@@ -222,4 +222,6 @@ export const relatedGuideSlugs = {
   'robot-lawn-mowers-us': ['robot-lawn-mowers-uk-buying-guide', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-us'],
   'robot-lawn-mowers-uk-buying-guide': ['robot-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-uk-buying-guide'],
   'garment-steamers-us': ['garment-steamers-uk-buying-guide', 'travel-plug-adapters-us-uk', 'carry-on-luggage-us'],
+  'portable-electric-space-heaters-us': ['portable-electric-heaters-uk-buying-guide', 'heated-blankets-us', 'smart-thermostats-us'],
+  'portable-electric-heaters-uk-buying-guide': ['portable-electric-space-heaters-us', 'electric-blankets-uk-buying-guide', 'smart-thermostats-uk-buying-guide'],
 } as const;
