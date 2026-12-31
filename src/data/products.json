@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1177,
+    "productCount": 1186,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -214,7 +214,7 @@
       "title": "Portable Power & Travel Tech: Power Banks and Compact Power Stations",
       "category": "Portable Power & Travel Tech",
       "publishedAt": "2026-11-16",
-      "summary": "Compare high-capacity USB-C power banks and compact portable power stations for mobile work, travel and backup use.",
+      "summary": "Compare USB-C power banks from compact phone backups to higher-output laptop models and compact regional power stations for mobile work, travel and backup use.",
       "introduction": "Portable power products vary significantly in capacity, output, weight, charging method and transport restrictions. A USB power bank is not interchangeable with a mains-output power station. Check device charging requirements, airline rules, regional plug versions and the manufacturer's current specifications before purchase.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -295,6 +295,40 @@
           "source": "https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971950363-Explorer-300-Plus-Basic-Information",
           "sourceNote": "Jackery Europe identifies model JE-300B, 288Wh LiFePO4 battery, approximately 3.75kg weight and regional AC specifications.",
           "availabilityNote": "Jackery's official US and Europe support pages show model JE-300B but materially different electrical variants: US AC input 100–120V and AC output 100V/60Hz; Europe AC input 220–240V and AC output 230V/50Hz. Select the correct regional unit for the destination country; do not assume the same model code means the same AC voltage. Confirm seller bundle and warranty. Sources: https://faq.jackery.com/hc/en-us/articles/52303549157787-Explorer-300-Plus-Basic-Information and https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971950363-Explorer-300-Plus-Basic-Information."
+        },
+        {
+          "name": "Anker Nano Power Bank A1259 10K with integrated USB-C cable",
+          "bestFor": "UK compatible phone top-up with compact USB-C cable",
+          "uk_identifier": "Anker Nano power bank A1259 10000mAh 30W integrated USB C UK",
+          "pros": [
+            "10,000 mAh stated cell capacity; up to 30 W USB-C output under documented conditions",
+            "Integrated USB-C cable and additional ports; maker states compact 4.09 × 2.06 × 1.02 in body"
+          ],
+          "cons": [
+            "Output depends on phone protocol, temperature/condition and simultaneously connected devices",
+            "No automatic continuity or full charge count; USB only, not router mains or medical backup"
+          ],
+          "verdict": "Consider for a compatible phone when portability and cable availability matter; confirm exact approved charger and recall status.",
+          "source": "https://www.anker.com/uk/products/a1259-built-in-cable-power-bank-10000mah",
+          "sourceNote": "UK maker exact A1259 specifications, distinct from recalled A1647/A1689 and other affected models in manufacturer current recall notice. No independent runtime, electrical safety or charging test.",
+          "availabilityNote": "UK exact model Amazon search only, not a verified direct listing. Confirm correct model/serial, compatible charging equipment, current recalls, local warranty and seller; no price, availability or full phone charge claim."
+        },
+        {
+          "name": "Belkin BoostCharge Power Bank BPB021hqBK 10K with integrated USB-C cable",
+          "bestFor": "UK compatible phone or small USB device backup",
+          "uk_identifier": "Belkin BoostCharge BPB021hqBK 10000mAh 20W integrated USB C power bank UK",
+          "pros": [
+            "10,000 mAh cell capacity; up to 20 W USB-C Power Delivery",
+            "Built-in USB-C cable and separate USB-C port documented"
+          ],
+          "cons": [
+            "Two-device connection changes available power; check exact USB protocol and phone connection",
+            "Not an AC UPS, medical backup, or guarantee of a full recharge; short cable and wear need attention"
+          ],
+          "verdict": "Compare for ordinary phone top-up if the charging profile and cable fit your device.",
+          "source": "https://www.belkin.com/uk/p/power-bank-10k-with-integrated-cable/BPB021hqBK.html",
+          "sourceNote": "UK exact BPB021hqBK product and UK BPB021 technical FAQ https://www.belkin.com/uk/support-article/?articleNum=336822. Distinct from recalled BPB002/PB0003. No independent durability or charging test.",
+          "availabilityNote": "UK exact model Amazon search only, not a verified direct listing. Confirm correct model/serial, compatible charging equipment, current recalls, local warranty and seller; no price, availability or full phone charge claim."
         }
       ],
       "buyingChecklist": [
@@ -305,8 +339,8 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Power Banks & Stations: US & UK Guide",
-      "seoDescription": "Compare USB-C power banks and compact power stations for travel and mobile work. Check capacity, output, ports, device compatibility and airline limits.",
-      "updatedAt": "2026-12-30",
+      "seoDescription": "Compare USB-C power banks and compact power stations by capacity, output, device compatibility, regional power, phone backup and transport limits.",
+      "updatedAt": "2026-12-31",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -321,6 +355,46 @@
             "label": "Anker UK Prime A1340 charging limits",
             "url": "https://www.anker.com/uk/products/a1340-250w-power-bank"
           }
+        },
+        {
+          "heading": "Compact phone top-up during a power cut",
+          "body": "UK local-authority preparedness guidance includes a charged phone power bank alongside independent battery lighting and radio. The A1259 and BPB021hqBK are compact 10,000 mAh cell-capacity models rather than laptop-output banks or mains-output stations. A cell-capacity label is not directly the usable USB energy; output depends on device charging profile, battery condition, conversion losses and simultaneous use. Keep a separate lighting/alert plan and follow official advice.",
+          "points": [
+            "Check the phone’s connector and supported USB charging profile; older Lightning phones need a compatible separate cable.",
+            "Do not rely on a phone power bank to provide uninterrupted AC, operate safety-critical or medical equipment, or guarantee network coverage. Use the existing regional UPS guide for an appropriately qualified mains backup decision.",
+            "Do not assume a small integrated solar panel can deliver a reliable phone recharge in an emergency; no unverified solar charging or runtime claim."
+          ],
+          "reference": {
+            "label": "Local authority power-cut preparedness guidance",
+            "url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/Winter-Advice/how-to-prepare-for-a-power-cut.aspx"
+          }
+        },
+        {
+          "heading": "Power bank recall and charging checks",
+          "body": "Lithium-ion devices can present fire risk when damaged, overheated or charged incorrectly. Manufacturer and regulator recall notices identify certain Anker models including A1647 and A1689, and Belkin BPB002 and Playa PB0003. They are not the named Anker A1259 or Belkin BPB021 models in this comparison, but no item is guaranteed free from defects or future recalls. Check the exact model and serial.",
+          "points": [
+            "Always use compatible genuine charging equipment, keep away from extreme temperatures and moisture, charge on a suitable uncovered surface and follow instructions. Do not continue charging damaged, swollen or overheating devices.",
+            "Follow official stop-use and battery disposal instructions for affected models. Never open, modify or improvise battery connections.",
+            "Check current airline rules before travelling; no carrier acceptance, availability or safety guarantee."
+          ],
+          "reference": {
+            "label": "London Fire Brigade battery and charger safety",
+            "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/batteries-and-chargers/"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a 10,000 mAh bank reliably recharge my phone twice?",
+          "answer": "Not necessarily. Stated cell capacity differs from usable USB energy. Actual top-up depends on the specific phone, charging profile, losses, temperature and battery condition."
+        },
+        {
+          "question": "Can a phone power bank replace a UPS?",
+          "answer": "No. Choose the properly rated power equipment for the exact supported load and intended backup function. A phone USB bank cannot be assumed to provide uninterrupted mains backup; no network or medical-equipment guarantee."
+        },
+        {
+          "question": "How do I check a recalled power bank?",
+          "answer": "Read the model and serial on the actual product and consult the current manufacturer and regulator recall notices. If affected follow official stop-use and remedy instructions; do not charge the recalled unit."
         }
       ]
     },
@@ -1597,7 +1671,7 @@
       "title": "Air Fryers for US & UK Kitchens: Single-Basket, Dual-Zone and Steam Models",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-11-16",
-      "summary": "Compare single-basket and dual-zone air fryers by usable capacity, cooking flexibility, cleaning, counter footprint and regional electrical specifications.",
+      "summary": "Compare six regional single-drawer, side-by-side dual-zone and vertical stacked air fryers by usable cooking space, controls, cleaning, countertop fit and electrical specifications.",
       "introduction": "Air fryers differ in basket layout, usable cooking space, controls and electrical requirements. A large headline capacity does not guarantee that a model will fit your counter or cook every food evenly. This guide compares four manufacturer-documented product families. US and UK variants are not interchangeable: check the exact model number, voltage, plug, capacity and included accessories on the local listing before ordering. These are research-led summaries, not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1677,6 +1751,42 @@
           "source": "https://cosori.co.uk/products/cosori-turbo-blaze-6l-air-fryer",
           "sourceNote": "COSORI UK lists the 6L TurboBlaze, nine functions and 30–230°C range; COSORI US identifies model CAF-DC601-KUS as 120V, 1725W and 6qt: https://cosori.com/products/turboblaze-air-fryer",
           "availabilityNote": "The US CAF-DC601-KUS is specified for AC 120V, 60Hz and 1,725W. The UK 6L model is a separate regional version, and its product page does not state the voltage in the listed specifications. Check the exact model number and rating plate/manual before purchase. Never assume the US 120V unit is suitable for UK or Jordan mains. Sources: https://cosori.com/products/turboblaze-air-fryer and https://cosori.co.uk/products/cosori-turbo-blaze-6l-air-fryer."
+        },
+        {
+          "name": "Ninja Double Stack XL (SL400UK / SL401)",
+          "us_identifier": "Ninja DoubleStack XL SL401 10 quart air fryer US",
+          "uk_identifier": "Ninja Double Stack XL SL400UK 9.5 litre air fryer UK",
+          "bestFor": "Two vertically arranged cooking baskets where width is limited",
+          "pros": [
+            "Manufacturer lists UK SL400UK 9.5 L two 4.75 L drawers, width 27.99 cm, depth 46.99 cm, height 38.51 cm",
+            "US SL401 10 qt, 13.07 in width, 20.83 in depth and 17.72 in height; independent regional specifications"
+          ],
+          "cons": [
+            "Narrower form does not reduce required depth, height or ventilation space",
+            "Total volume is split across two drawers; no guaranteed family serving count or measured cooking result"
+          ],
+          "verdict": "Compare for vertical arrangement where safe full clearance and access to both hot drawers fit.",
+          "source": "https://www.sharkninja.co.uk/ninja-double-stack-xl-9-5l-air-fryer-sl400uk/SL400UK.html",
+          "sourceNote": "UK exact SL400UK maker and cleaning instructions https://support.ninjakitchen.co.uk/hc/en-gb/article_attachments/13575457708700#page=8; US exact SL401 https://www.sharkninja.com/ninja-doublestack-xl-2-basket-10-qt-air-fryer/SL401.html. UK dishwasher-safe parts only according to exact manual; do not infer identical US package. No independent energy or cooking test.",
+          "availabilityNote": "Exact regional Amazon search only, not verified direct listing. Confirm exact model, regional rating, supplied accessories, required clearance, seller and current product safety notices; no price/stock claim."
+        },
+        {
+          "name": "Ninja Air Fryer Pro (AF140UK / AF141)",
+          "us_identifier": "Ninja AF141 Air Fryer Pro 5 quart US",
+          "uk_identifier": "Ninja AF140UK Pro 4.7 litre single drawer air fryer UK",
+          "bestFor": "Smaller single-drawer alternative to dual-zone formats",
+          "pros": [
+            "UK model AF140UK 4.7 L, exact product support; US AF141 5 qt and four functions including reheat and dehydrate",
+            "US maker lists 14.84 × 11.34 × 10.55 in L/W/H"
+          ],
+          "cons": [
+            "One drawer, not independently timed dual zones",
+            "UK and US capacity, supply and included accessories differ; no guaranteed portion, noise or energy benefit"
+          ],
+          "verdict": "Compare for smaller permitted loads and simple one-drawer use where the exact regional supply and countertop fit.",
+          "source": "https://www.sharkninja.com/ninja-air-fryer-pro-4-in-1/AF141.html",
+          "sourceNote": "US manufacturer AF141; UK exact official support https://support.sharkninja.co.uk/product/ninja-air-fryer-pro-47l-af140uk/01tHs00000DAjV2IAL and Argos https://www.argos.co.uk/product/4014016. No independent crispness, noise, energy or durability results.",
+          "availabilityNote": "Exact regional Amazon search only, not verified direct listing. Confirm exact model, regional rating, supplied accessories, required clearance, seller and current product safety notices; no price/stock claim."
         }
       ],
       "buyingChecklist": [
@@ -1687,8 +1797,8 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Air Fryers: Single Basket, Dual-Zone & Steam",
-      "seoDescription": "Compare single-basket, dual-zone and steam air fryers for UK and US kitchens. Check usable capacity, cooking flexibility, cleaning, footprint and regional power versions.",
-      "updatedAt": "2026-12-30",
+      "seoDescription": "Compare US and UK single-drawer and dual-zone air fryers, including vertical stacked designs, steam, viewing windows and usable capacity. Verify regional ratings and safety.",
+      "updatedAt": "2026-12-31",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1702,6 +1812,43 @@
           "reference": {
             "label": "Ninja AF400UK cleaning instructions",
             "url": "https://ninjakitchen.co.uk/INTERSHOP/web/WFS/SharkNinja-GB-Site/en_GB/ninja-responsive/GBP/ViewProductAttachment-OpenFile?DirectoryPath=&FileName=AF400UK_IB_MP_210429_Mv3_LR.pdf&LocaleId=&UnitName=SharkNinja-GB#page=4"
+          }
+        },
+        {
+          "heading": "Single drawer, side-by-side or vertical stacked",
+          "body": "Choose by actual basket shape, portions, independent temperature settings and fully installed footprint. The AF140UK/AF141 single-drawer models are smaller-capacity alternatives. SL400UK (9.5 L) and SL401 (10 qt) stack two drawers vertically, but their published regional widths, depths and heights differ. A narrow stacked format still needs adequate height, depth, drawer access and ventilation. Total litres or quarts are not contained in one drawer.",
+          "points": [
+            "Measure the correct unit and required heat clearance, not just nominal capacity.",
+            "Select compatible basket size and avoid exceeding permitted fill or blocking airflow. No guaranteed serving counts, cooking results or energy savings."
+          ],
+          "reference": {
+            "label": "Ninja UK stacked SL400UK specification",
+            "url": "https://www.sharkninja.co.uk/ninja-double-stack-xl-9-5l-air-fryer-sl400uk/SL400UK.html"
+          }
+        },
+        {
+          "heading": "Steam, viewing windows, synchronised zones and probes",
+          "body": "Philips NA555/09 UK and NA555/00 US document steam and dual drawers. Instant ClearCook DAF8132BK UK and 140-3090-01 US list viewing windows and independent cooking coordination. Ninja DZ550 US includes a thermometer; do not assume AF400UK has the same configuration. Smart controls or a thermometer feature do not guarantee food safety.",
+          "points": [
+            "Confirm the exact mode, accessories, probe compatibility and cleaning instructions.",
+            "Sync finish and matching settings are different tasks. Confirm the chosen model supports the specific function rather than assuming all dual-basket units are the same."
+          ],
+          "reference": {
+            "label": "Instant UK ClearCook exact product",
+            "url": "https://instantpot.co.uk/shop-all-products/instant/cooking-appliances/air-fryers/instant-vortex-plus-dual-drawer-8-in-1-air-fryer-with-clearcook-black/"
+          }
+        },
+        {
+          "heading": "Food and appliance safety",
+          "body": "Follow the exact regional manual, cooking instructions and appropriate food-safety guidance. Use a suitable food thermometer where appropriate; no appliance mode proves foods are safe. UK FSA advises reheating leftovers once until steaming hot throughout; US guidance advises safe internal temperatures for the specific food. US CPSC recalled specified older COSORI air fryers and UK OPSS recalled specified Tower models. They are not recommended here.",
+          "points": [
+            "Keep heat outlets clear, use only approved cookware/accessories, avoid damaged or recalled devices and unplug and cool before cleaning. Never immerse the housing or remove heating elements unless expressly manufacturer-authorized.",
+            "Use suitable regional electrical supply and qualified help if uncertain. Keep children away; no low-watt, caravan, dorm or restricted circuit suitability claim.",
+            "Check exact model/serial and current recalls; absence of a listed model is not a safety guarantee."
+          ],
+          "reference": {
+            "label": "US CPSC COSORI product recall",
+            "url": "https://www.cpsc.gov/Recalls/2023/Two-Million-COSORI-Air-Fryers-Recalled-by-Atekcity-Due-to-Fire-and-Burn-Hazards"
           }
         }
       ],
@@ -7298,18 +7445,20 @@
       "slug": "microwaves-uk-buying-guide",
       "title": "UK microwaves for reheating, grilling and baking",
       "category": "Microwaves",
-      "updatedAt": "2026-12-30",
-      "summary": "Compare three Panasonic microwaves by plate fit, worktop depth and cooking mode. Check when a grill, convection oven or built-in design makes sense.",
-      "introduction": "If you usually reheat one bowl of soup, start with the 20 litre solo. For bubbling cheese on a pasta bake, move up to the grill model. If you want to bake the dish from scratch while the main oven is busy, look for convection. These three Panasonic models illustrate the difference. The deciding measurement may be the width of your favourite dish including its handles.",
+      "updatedAt": "2026-12-31",
+      "summary": "Compare five UK microwaves by turntable or flatbed fit, solo, grill and convection modes, input versus cooking output and correct worktop clearance.",
+      "introduction": "Choose a microwave by actual dish size, worktop space and supported cooking mode. The 20 litre solo is an ordinary microwave; the grill model provides a separate browning mode and the combination models add convection. Flatbed options remove the rotating-tray constraint, not the need to check cookware dimensions and exact mode instructions. These manufacturer-documented regional models are not independently tested.",
       "seoTitle": "UK microwaves for reheating, grilling and baking | SmartPickHub",
-      "seoDescription": "Compare three Panasonic microwaves by plate fit, worktop depth and cooking mode. Check when a grill, convection oven or built-in design makes sense.",
+      "seoDescription": "Compare five UK microwaves by turntable or flatbed fit, solo, grill and convection modes, input versus cooking output and correct worktop clearance.",
       "editorialStatus": "Approved for publication",
       "publicationStatus": "published",
       "buyingChecklist": [
         "Measure the largest plate, the tallest covered bowl and the diagonal across your casserole handles.",
         "Mark out the appliance on the worktop, then add the clearances in its installation instructions.",
         "List two meals you cook every week and find the relevant modes in the UK manual.",
-        "Check which tray, rack and cookware the instructions allow for each mode."
+        "Check which tray, rack and cookware the instructions allow for each mode.",
+        "Verify exact rated electrical input, suitable UK supply and manufacturer installation clearance; do not improvise power or built-in fit.",
+        "Check door condition, recall status and mode-specific cookware. Follow local food safety guidance and do not heat sealed containers."
       ],
       "products": [
         {
@@ -7362,6 +7511,40 @@
           "source": "https://www.panasonic.com/uk/consumer/home-appliances/microwaves/combination-microwaves/nn-ct55jwbpq.html",
           "sourceNote": "Panasonic UK lists external dimensions, convection range and separate power ratings.",
           "availabilityNote": "Amazon UK search only. Match the complete model code, UK plug and supplied accessories with the seller before ordering."
+        },
+        {
+          "name": "Panasonic NN-SF464MBPQ 27L Flatbed Inverter Microwave",
+          "uk_identifier": "Panasonic NN-SF464MBPQ 27L flatbed inverter microwave UK",
+          "bestFor": "Rectangular dish fit without conventional rotating tray",
+          "pros": [
+            "27 L manufacturer stated capacity and flatbed cavity with inverter power control",
+            "Manufacturer lists cavity dimensions approximately 354 × 230 × 338 mm W/H/D"
+          ],
+          "cons": [
+            "External height and depth presentation varies across maker and retailer; use exact installation drawing and clearance",
+            "Nominal power or inverter does not guarantee even heating; no convection or grill claimed"
+          ],
+          "verdict": "Compare when rectangular cookware fit matters more than oven or grill modes.",
+          "source": "https://www.panasonic.com/uk/consumer/home-appliances/microwaves/microwave-only/nn-sf464mbpq.html",
+          "sourceNote": "UK exact manufacturer and retailer https://www.appliancesdirect.co.uk/p/nn-sf464mbpq. Maker graphic and specification presentation differ in some dimensions; no unverified height or power quoted.",
+          "availabilityNote": "Amazon UK exact-model search only, not a verified direct listing. Check exact regional model, supplied accessories, rating plate, manufacturer instructions, seller and current product safety notices. No supply, price or independent test claim."
+        },
+        {
+          "name": "Sharp YC-QC254AU-B 25L Flatbed Combination Microwave",
+          "uk_identifier": "Sharp YC-QC254AU-B 25L flatbed combination microwave UK",
+          "bestFor": "Flatbed combination format with convection and grill",
+          "pros": [
+            "25 L, 900 W rated microwave output, convection and grill modes",
+            "Manufacturer lists ten microwave power selections, weight/time defrost, child lock and supplied rack/tray"
+          ],
+          "cons": [
+            "Grill wattage described inconsistently as 1050 and 1200 W; no numeric grill rating here",
+            "Deeper worktop footprint; check exact clearance and cookware mode compatibility"
+          ],
+          "verdict": "Compare if a flatbed and verified convection mode are both needed; use only suitable cookware per exact mode.",
+          "source": "https://shop.sharpconsumer.uk/collections/flatbed-microwaves/products/sharp-yc-qc254au-b-25-litre-flatbed-microwave-with-grill",
+          "sourceNote": "Sharp UK exact SKU YC-QC254AU-B; maker nominal W/H/D 490×288×509mm, incompatible grill figures withheld. No independent heating, energy or safety test.",
+          "availabilityNote": "Amazon UK exact-model search only, not a verified direct listing. Check exact regional model, supplied accessories, rating plate, manufacturer instructions, seller and current product safety notices. No supply, price or independent test claim."
         }
       ],
       "faqs": [
@@ -7398,7 +7581,58 @@
           "answer": "For a budget under £100, prioritise plate fit and controls before presets. Above £300, write down which oven tasks the combination model would replace and include the cost of any extra trays. Compare UK parts and labour cover, registration deadlines and collection costs before paying more for a longer warranty. These are shopping budgets, not current quotes."
         }
       ],
-      "publishedAt": "2026-12-30"
+      "publishedAt": "2026-12-30",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Solo, grill or convection",
+          "body": "The NN-E27JWMBPQ offers a 20 L solo format and 255 mm turntable. NN-GD37HSBPQ adds a grill and documented 1,000 W microwave output. NN-CT55JWBPQ adds convection; Sharp YC-QC254AU-B is a flatbed combination unit with a documented 900 W microwave rating and convection/grill modes. Do not assume every combination oven includes steam or air frying.",
+          "points": [
+            "Choose the mode needed and follow exact cookware/attachment instructions.",
+            "Do not infer an oven mode from the word combination alone."
+          ],
+          "reference": {
+            "label": "Panasonic UK comparison of combination microwave",
+            "url": "https://www.panasonic.com/uk/consumer/home-appliances/microwaves/combination-microwaves/nn-ct55jwbpq.html"
+          }
+        },
+        {
+          "heading": "Flatbed versus rotating tray",
+          "body": "NN-SF464MBPQ has a 27 L flatbed cavity with manufacturer-stated approximately 354 × 230 × 338 mm W/H/D internal dimensions; Sharp YC-QC254AU-B is a 25 L combination flatbed. A different cavity arrangement can improve rectangular-dish fit but actual door, usable base and clearance matter.",
+          "points": [
+            "Measure your actual dish with handles and lid; verify exact internal and installation drawings.",
+            "Do not install a countertop appliance inside a cabinet unless that exact configuration is explicitly approved."
+          ],
+          "reference": {
+            "label": "Panasonic flatbed specification",
+            "url": "https://www.panasonic.com/uk/consumer/home-appliances/microwaves/microwave-only/nn-sf464mbpq.html"
+          }
+        },
+        {
+          "heading": "Rated cooking output is not input power",
+          "body": "A microwave rating of 900 or 1,000 W is not the appliance electrical input or the combined mode load. Check the exact rating plate and local supply before purchase. For caravans, a qualified assessment of exact manufacturer and site restrictions is essential; do not improvise power supplies.",
+          "points": [
+            "Follow approved ventilation and electrical requirements.",
+            "No energy, speed or temperature uniformity ranking from headline wattage."
+          ],
+          "reference": {
+            "label": "Sharp exact UK model information",
+            "url": "https://shop.sharpconsumer.uk/collections/flatbed-microwaves/products/sharp-yc-qc254au-b-25-litre-flatbed-microwave-with-grill"
+          }
+        },
+        {
+          "heading": "Reheating and defrosting safely",
+          "body": "UK Food Standards Agency advises only reheating leftovers once and making sure food is steaming hot throughout. Inverter controls, sensors and weight-based defrost programmes are not proof of uniform safe temperatures. Follow specific packet and appliance instructions; for raw or defrosted foods use appropriate cooking and handling guidance.",
+          "points": [
+            "Never heat sealed containers, use unsuitable materials, bypass door interlocks or open the housing. Stop use if door or seals are damaged.",
+            "Keep children away from hot food; a control lock is not protection against all hazards. Follow mode-specific cookware instructions."
+          ],
+          "reference": {
+            "label": "Food Standards Agency reheating advice",
+            "url": "https://food.blog.gov.uk/2026/09/02/starting-uni-this-september-heres-what-you-need-to-know-about-food-safety/"
+          }
+        }
+      ]
     },
     {
       "slug": "steam-irons-uk-buying-guide",
@@ -13590,7 +13824,7 @@
       "updatedAt": "2026-12-30",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US residential smart locks by deadbolt compatibility, physical key options, guest access and smart-home connectivity.",
+      "summary": "Compare six US residential smart locks by deadbolt compatibility, physical key options, separate or integrated keypad, and supported household connectivity.",
       "seoTitle": "Smart Door Locks US: Deadbolt, Retrofit and Keypad Guide",
       "seoDescription": "Compare five documented US smart deadbolt models. Check door fit, keypad, Apple Home Key, Wi-Fi, Matter, battery and safe authorised access.",
       "introduction": "A US smart lock should match the existing residential door and the way the household uses authorised entry. Many products in this guide replace a compatible single-cylinder deadbolt, while an interior retrofit can retain existing exterior hardware. A connected lock cannot make an unsuitable door, damaged frame or insecure account safe. This is a manufacturer-specification comparison, not independent testing or instructions to defeat a lock.",
@@ -13668,6 +13902,18 @@
           "reference": {
             "label": "FTC software update guidance",
             "url": "https://consumer.ftc.gov/consumer-alerts/2024/11/how-long-will-your-smart-device-get-software-updates-its-hard-know"
+          }
+        },
+        {
+          "heading": "Separate keypad versus an integrated replacement lock",
+          "body": "U200 has a separate keypad and a retrofit interior unit for documented compatible residential US deadbolt arrangements. An integrated replacement keypad such as U100 is a different hardware choice. Confirm the exact door type and selected kit with the manufacturer and qualified locksmith. Never choose a retrofit simply to avoid required permission or door safety requirements.",
+          "points": [
+            "Use a product only for a door you own or are authorized to manage. Preserve permitted emergency exit and independent backup access.",
+            "Fingerprint access is optional; discuss privacy with household members, minimize credential collection and remove access when authorization ends. Do not assume every ecosystem offers every feature."
+          ],
+          "reference": {
+            "label": "Aqara official regional compatibility guide",
+            "url": "https://www.aqara.com/en/product/smart-lock-u200/smart-lock-u200-faq/"
           }
         }
       ],
@@ -13756,6 +14002,23 @@
           "source": "https://www.kwikset.com/products/detail/halo-select-touchscreen-wi-fi-and-matter-enabled-smart-lock",
           "sourceNote": "Kwikset official Halo Select page and https://www.kwikset.com/support/answers/how-can-i-troubleshoot-matter-connectivity-on-my-halo-select-smart-lock. Distinct from Halo Select Plus.",
           "availabilityNote": "Exact US model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Aqara Smart Lock U200 EL-D02D US kit",
+          "bestFor": "Authorized households needing an interior retrofit and separate keypad",
+          "us_identifier": "Aqara Smart Lock U200 EL-D02D US retrofit keypad kit",
+          "pros": [
+            "Manufacturer documents supported residential US deadbolt configurations and separate keypad in the named kit",
+            "Matter over Thread, optional fingerprint access and documented rechargeable battery"
+          ],
+          "cons": [
+            "Not universal across deadbolts, mortise or other door hardware; compatible controller required for third-party Matter functions",
+            "Check exact kit rather than assuming a lock-only variant includes keypad; preserve permitted emergency exit"
+          ],
+          "verdict": "Consider for an authorized compatible door where preserving exterior hardware and separate keypad are relevant, subject to locksmith assessment.",
+          "source": "https://us.aqara.com/products/smart-lock-u200",
+          "sourceNote": "US exact manufacturer store and EL-D02D specifications https://www.aqara.com/us/product/smart-lock-u200-specs/. No independent security or availability test; no lock-defeat or installation instructions.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
         }
       ],
       "faqs": [
@@ -13778,6 +14041,10 @@
         {
           "question": "How should I compare security claims?",
           "answer": "Check the exact standard and model certification, door condition, update support and access practices; no consumer lock eliminates all risk."
+        },
+        {
+          "question": "Does every Aqara U200 package include the separate keypad?",
+          "answer": "Check the exact regional bundle and model identifier. The EL-D02D kit is documented with a separate keypad; do not assume another suffix or lock-only package has equivalent contents."
         }
       ]
     },
@@ -13789,7 +14056,7 @@
       "updatedAt": "2026-12-30",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart lock models for compatible cylinders, multipoint handles and nightlatches, including retrofit and replacement options.",
+      "summary": "Compare seven UK smart locks for compatible cylinders, multipoint handles and nightlatches, including authorised retrofit, replacement and separate keypad options.",
       "seoTitle": "Smart Door Locks UK: Euro Cylinder, Multipoint and Retrofit",
       "seoDescription": "Compare five UK smart locks by door type, lift-to-lock requirements, key/keypad access, hub needs, battery and safe authorised entry.",
       "introduction": "UK doors often use different hardware from a US deadbolt. A Euro-profile cylinder, lift-to-lock multipoint system and timber-door nightlatch are different purchase decisions. Choose only a documented suitable product for your particular door; preserving appropriate hardware, insurer requirements and emergency exit comes before app convenience. This is a source-led consumer comparison for authorised households, not independent tests or lock-defeat advice.",
@@ -13867,6 +14134,18 @@
           "reference": {
             "label": "West Yorkshire Police cylinder security guidance",
             "url": "https://www.westyorkshire.police.uk/advice/home-security/home-security/euro-cylinder-advice"
+          }
+        },
+        {
+          "heading": "Replacement cylinder or separate keypad retrofit",
+          "body": "Nuki Ultra includes a matched Universal Cylinder, whereas Nuki Pro and compatible U200 arrangements take a different retrofit approach. U200 includes a separate keypad in the documented kit. Compatibility, permitted installation and safe emergency exit matter more than a smaller unit or an app. Consult a qualified locksmith, landlord where required, insurer and building/fire-safety specialist before changing the lock or a fire-resisting door.",
+          "points": [
+            "Do not modify doors certified for fire resistance or escape without appropriate professional approval. Never compromise emergency egress.",
+            "Use only authorized access, protect credentials, minimize optional fingerprint data, and confirm who can manage household access. No lock or biometric option guarantees security or privacy."
+          ],
+          "reference": {
+            "label": "London Fire Brigade security door guidance",
+            "url": "https://www.london-fire.gov.uk/media/7159/gn_11_lf_format.pdf#page=5"
           }
         }
       ],
@@ -13955,6 +14234,40 @@
           "source": "https://yalehome.co.uk/keyless-connected-smart-lock/",
           "sourceNote": "Yale UK Keyless Connected, exact black model https://yalehome.co.uk/keyless-connected-smart-lock-black/ and accessory requirements https://yalehome.co.uk/compatible-with-keyless/.",
           "availabilityNote": "Exact UK model Amazon search, not verified direct listing. Confirm exact kit and regional warranty, compatibility, required accessories, app features and current terms with seller. No price, stock, security guarantee or universal fit asserted."
+        },
+        {
+          "name": "Aqara Smart Lock U200 UK keypad kit",
+          "bestFor": "Compatible UK cylinder and separate keypad access",
+          "uk_identifier": "Aqara Smart Door Lock U200 black UK separate keypad retrofit kit",
+          "pros": [
+            "Manufacturer documents selected Euro-profile and UK cylinder configurations and separate keypad",
+            "Matter over Thread, optional fingerprint access and local access data handling documented"
+          ],
+          "cons": [
+            "Check exact compatibility; not every multipoint, fire door, nightlatch or cylinder is supported",
+            "Third-party ecosystem needs supported Matter controller and Thread border router; kit contents vary"
+          ],
+          "verdict": "Consider only for a compatible authorized residential door assessed by a qualified locksmith, with the exact UK kit and building/insurer requirements.",
+          "source": "https://www.aqara.com/en/news/aqara-announces-global-availability-of-smart-lock-u200/",
+          "sourceNote": "Official global manufacturer compatibility and UK exact Boots black U200 https://www.boots.com/aqara-smart-door-lock-u200-black-10372481. Manufacturer FAQ https://www.aqara.com/en/product/smart-lock-u200/smart-lock-u200-faq/; no US model equivalence assumed. Do not infer outdoor rating for the whole assembly.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
+        },
+        {
+          "name": "Nuki Smart Lock Ultra UK Universal Cylinder kit",
+          "bestFor": "Authorized replacement-cylinder installation rather than keeping an existing cylinder",
+          "uk_identifier": "Nuki Smart Lock Ultra UK universal cylinder kit",
+          "pros": [
+            "Manufacturer lists included Universal Cylinder and integrated Wi-Fi",
+            "Compact unit and Matter ecosystem compatibility documented"
+          ],
+          "cons": [
+            "Replacement cylinder differs from Nuki Pro retrofit; door, cylinder dimensions, safety and insurer requirements must be professionally confirmed",
+            "Do not assume Nordics or other regional package is the same; keypad may be separate"
+          ],
+          "verdict": "Consider when a new compatible cylinder is appropriate and a locksmith confirms door assembly, insurance and emergency exit requirements.",
+          "source": "https://nuki.io/en-gb/products/smart-lock-ultra",
+          "sourceNote": "UK exact Universal Cylinder kit, distinct from Ultra Nordics and Pro 5th Gen. Manufacturer lists included cylinder https://nuki.io/en-gb/products/universal-cylinder-2nd-generation. No certification of installed assembly or independent security test.",
+          "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
         }
       ],
       "faqs": [
@@ -13977,6 +14290,10 @@
         {
           "question": "Should I ask my insurer or landlord before installing?",
           "answer": "Check your actual policy, lease and building requirements. Preserve safe emergency exit and use an appropriately qualified locksmith where needed."
+        },
+        {
+          "question": "Does Nuki Ultra keep the existing cylinder like a retrofit?",
+          "answer": "The named UK Ultra kit includes a Universal Cylinder to be fitted where compatible; Nuki Pro is a different retaining-cylinder design. Have the exact door assembly, requirements and proposed install assessed by a qualified locksmith."
         }
       ]
     },
