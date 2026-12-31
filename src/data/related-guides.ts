@@ -116,7 +116,7 @@ export const relatedGuideSlugs = {
   'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us'],
   'portable-jump-starters-us-uk': ['car-battery-chargers-us', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide', 'tire-inflators-us'],
   'mini-ovens-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'microwaves-uk-buying-guide', 'air-fryers-us-uk'],
-  'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us'],
+  'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us'],
   'rice-cookers-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide', 'microwaves-uk-buying-guide'],
   'rice-cookers-us': ['toaster-ovens-us', 'electric-kettles-us', 'air-fryers-us-uk'],
   'usb-microphones-streaming-podcasting-us-uk': ['webcams-video-calls-streaming-us-uk'],
@@ -233,4 +233,6 @@ export const relatedGuideSlugs = {
   'meal-prep-containers-uk-buying-guide': ['meal-prep-containers-us', 'food-vacuum-sealers-us-uk', 'microwaves-uk-buying-guide', 'food-thermometers-uk-buying-guide'],
   'desk-air-circulator-fans-us': ['desk-air-circulator-fans-uk-buying-guide', 'tower-fans-us-uk', 'portable-air-conditioners-us'],
   'desk-air-circulator-fans-uk-buying-guide': ['desk-air-circulator-fans-us', 'tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide'],
+  'pop-up-bread-toasters-us': ['pop-up-bread-toasters-uk-buying-guide', 'toaster-ovens-us', 'electric-kettles-us'],
+  'pop-up-bread-toasters-uk-buying-guide': ['pop-up-bread-toasters-us', 'mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide'],
 } as const;
