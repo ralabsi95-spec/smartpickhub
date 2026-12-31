@@ -148,8 +148,8 @@ export const relatedGuideSlugs = {
   'electric-pressure-washers-us-uk': ["cordless-leaf-blowers-us-uk", "cordless-drills-us-uk", "random-orbit-sanders-us-uk", 'robot-window-cleaners-us-uk'],
   'food-dehydrators-us': ["food-dehydrators-uk-buying-guide", "food-vacuum-sealers-us-uk", "food-thermometers-us"],
   'stand-mixers-us': ["stand-mixers-uk-buying-guide", "immersion-blenders-us", "kitchen-scales-us"],
-  'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us'],
-  'dishwashers-uk-buying-guide': ['dishwashers-us', 'water-leak-sensors-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide'],
+  'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us', 'countertop-dishwashers-us'],
+  'dishwashers-uk-buying-guide': ['dishwashers-us', 'water-leak-sensors-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide', 'tabletop-dishwashers-uk-buying-guide'],
   'whole-house-water-softeners-us': ['whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us'],
   'whole-house-water-softeners-uk-buying-guide': ['whole-house-water-softeners-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'washing-machines-uk-buying-guide'],
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk", 'steam-mops-uk-buying-guide', 'cordless-window-vacuums-uk-buying-guide'],
@@ -236,4 +236,6 @@ export const relatedGuideSlugs = {
   'pop-up-bread-toasters-us': ['pop-up-bread-toasters-uk-buying-guide', 'toaster-ovens-us', 'electric-kettles-us'],
   'pop-up-bread-toasters-uk-buying-guide': ['pop-up-bread-toasters-us', 'mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide'],
   'washing-machines-us': ['washing-machines-uk-buying-guide', 'water-leak-sensors-us', 'dishwashers-us', 'whole-house-water-softeners-us'],
+  'countertop-dishwashers-us': ['tabletop-dishwashers-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us'],
+  'tabletop-dishwashers-uk-buying-guide': ['countertop-dishwashers-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide'],
 } as const;
