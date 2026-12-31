@@ -143,7 +143,7 @@ export const relatedGuideSlugs = {
   'folding-treadmills-uk-buying-guide': ['folding-treadmills-us', 'smartwatches-us-uk', 'adjustable-dumbbells-uk-buying-guide', 'exercise-bikes-uk-buying-guide'],
   'document-scanners-us-uk': ["home-printers-us-uk", "small-office-laser-printers-us", "home-nas-storage-us-uk"],
   'food-vacuum-sealers-us-uk': ["food-dehydrators-uk-buying-guide", "food-thermometers-uk-buying-guide", "food-thermometers-us", 'food-dehydrators-us'],
-  'portable-compressor-fridge-freezers-us-uk': ["portable-power-stations-us-uk", "portable-power-travel-tech-us-uk", "food-thermometers-us", "food-thermometers-uk-buying-guide"],
+  'portable-compressor-fridge-freezers-us-uk': ["portable-power-stations-us-uk", "portable-power-travel-tech-us-uk", "food-thermometers-us", "food-thermometers-uk-buying-guide", "ice-coolers-us", "passive-cool-boxes-uk-buying-guide"],
   'desktop-computer-speakers-us-uk': ["portable-bluetooth-speakers-us-uk", "tv-soundbars-us-uk", "gaming-headsets-us-uk", "4k-usb-c-monitors-home-office-us-uk", 'ups-battery-backup-uk-buying-guide'],
   'electric-pressure-washers-us-uk': ["cordless-leaf-blowers-us-uk", "cordless-drills-us-uk", "random-orbit-sanders-us-uk", 'robot-window-cleaners-us-uk'],
   'food-dehydrators-us': ["food-dehydrators-uk-buying-guide", "food-vacuum-sealers-us-uk", "food-thermometers-us"],
@@ -210,4 +210,6 @@ export const relatedGuideSlugs = {
   'automatic-pet-feeders-uk-buying-guide': ['automatic-pet-feeders-us', 'pet-water-fountains-us', 'pet-water-fountains-uk-buying-guide', 'water-filter-jugs-uk-buying-guide'],
   'pet-water-fountains-us': ['automatic-pet-feeders-us', 'automatic-pet-feeders-uk-buying-guide', 'pet-water-fountains-uk-buying-guide', 'water-filter-pitchers-us'],
   'pet-water-fountains-uk-buying-guide': ['automatic-pet-feeders-us', 'automatic-pet-feeders-uk-buying-guide', 'pet-water-fountains-us', 'water-filter-jugs-uk-buying-guide'],
+  'ice-coolers-us': ['passive-cool-boxes-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-us'],
+  'passive-cool-boxes-uk-buying-guide': ['ice-coolers-us', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-uk-buying-guide'],
 } as const;
