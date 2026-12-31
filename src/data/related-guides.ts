@@ -152,7 +152,7 @@ export const relatedGuideSlugs = {
   'stand-mixers-us': ["stand-mixers-uk-buying-guide", "immersion-blenders-us", "kitchen-scales-us", 'electric-hand-mixers-us'],
   'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us', 'countertop-dishwashers-us'],
   'dishwashers-uk-buying-guide': ['dishwashers-us', 'water-leak-sensors-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide', 'tabletop-dishwashers-uk-buying-guide'],
-  'whole-house-water-softeners-us': ['under-sink-water-filters-us', 'whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us'],
+  'whole-house-water-softeners-us': ['under-sink-water-filters-us', 'whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us', 'under-sink-reverse-osmosis-systems-us'],
   'whole-house-water-softeners-uk-buying-guide': ['whole-house-water-softeners-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'washing-machines-uk-buying-guide', 'under-sink-water-filters-uk-buying-guide'],
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk", 'steam-mops-uk-buying-guide', 'cordless-window-vacuums-uk-buying-guide', 'cordless-window-vacuums-us'],
   'washing-machines-uk-buying-guide': ['unheated-clothes-airers-uk-buying-guide', "heated-clothes-airers-uk-buying-guide", "dishwashers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", "whole-house-water-softeners-uk-buying-guide", 'washer-dryers-uk-buying-guide', 'washing-machines-us', 'clothes-dryers-uk-buying-guide'],
@@ -255,7 +255,7 @@ export const relatedGuideSlugs = {
   'emergency-radios-uk-buying-guide': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'power-cut-torches-lanterns-uk-buying-guide': ['power-outage-flashlights-lanterns-us', 'emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'under-sink-water-filters-uk-buying-guide': ['under-sink-water-filters-us', 'water-filter-jugs-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'bidet-toilet-seats-uk-buying-guide'],
-  'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us', 'under-sink-water-filters-uk-buying-guide', 'bidet-toilet-seats-us'],
+  'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us', 'under-sink-water-filters-uk-buying-guide', 'bidet-toilet-seats-us', 'under-sink-reverse-osmosis-systems-us'],
   'emergency-weather-radios-us': ['power-outage-flashlights-lanterns-us', 'emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk'],
   'power-outage-flashlights-lanterns-us': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk'],
   'clothes-drying-racks-us': ['unheated-clothes-airers-uk-buying-guide', 'washing-machines-us', 'dehumidifiers-us', 'washer-dryers-us', 'clothes-dryers-us'],
@@ -301,4 +301,5 @@ export const relatedGuideSlugs = {
   'power-station-expansion-batteries-uk-buying-guide': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'power-station-expansion-batteries-us'],
   'bidet-toilet-seats-us': ['under-sink-water-filters-us', 'water-leak-sensors-us', 'household-tool-kits-us', 'bidet-toilet-seats-uk-buying-guide'],
   'bidet-toilet-seats-uk-buying-guide': ['bidet-toilet-seats-us', 'water-leak-sensors-uk-buying-guide', 'under-sink-water-filters-uk-buying-guide'],
+  'under-sink-reverse-osmosis-systems-us': ['under-sink-water-filters-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us'],
 } as const;
