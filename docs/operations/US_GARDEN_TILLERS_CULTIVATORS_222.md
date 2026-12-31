@@ -1,0 +1,3 @@
+# US tillers and cultivators (cohort 237)
+
+2027-01-01. Ryobi P2750, Greenworks 27062, WEN TC1318, Mantis 7940A, Troy-Bilt 21D-65M8B66 current manufacturer models; obsolete TC70016 and prior year Pony excluded. Light maintenance vs rear tine, conditional width/depth, outdoor combustion/cord/battery safety, no clay/breaking ground guarantee or DIY. CPSC https://www.cpsc.gov/Recall-Products/Power-Tillers-or-Cultivators and https://www.cpsc.gov/Recalls/2015/Husqvarna-Recalls-Tillers. 30 untouched US primary {'qualified': 15, 'alias': 7, 'held': 8}, 5 normalized exact expansions. Candidate 276 guides/1319 records,901US/786UK, 15784 raw/3172 independently qualified;5706 primary reviewed. Pending exact deployment.
