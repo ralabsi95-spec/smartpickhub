@@ -1,0 +1,3 @@
+# US garden sprayers (cohort 257)
+
+2027-01-01. Five model-specific sources. Size, carrying, manual/battery, filter/nozzle features and parts; no mixing/application instructions, dangerous chemicals, treatment results, range/runtime guarantees or pressure modifications. Safety labels https://www.epa.gov/pesticide-labels/introduction-pesticide-labels; recall reference https://www.cpsc.gov/Recalls/2025/Harbor-Freight-Tools-Recalls-Bauer-4-Gallon-Battery-Powered-Backpack-Sprayers-Due-to-Fire-Hazard. Bauer recall differentiated. No affected candidate model recommended. 30 primary {'held': 14, 'qualified': 14, 'alias': 2},5 exact model expansions. Candidate 293 guides/1406 records,944US/830UK,15877 raw/3456 independent;6117 primary reviewed. Pending exact deployment.
