@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 797,
+    "productCount": 814,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -27045,6 +27045,490 @@
         {
           "question": "Do I need both a distributor and a force gauge tamper?",
           "answer": "Not necessarily. They address different steps. First see whether your current tools already give a repeatable routine."
+        }
+      ]
+    },
+    {
+      "slug": "water-powered-backup-sump-pumps-us",
+      "title": "US Water-Powered Backup Sump Pumps: Municipal Supply Buying Guide",
+      "category": "Home & DIY Tools",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six water-powered emergency backups by municipal water requirements, conditional flow ratings and alarm options.",
+      "seoTitle": "Water-Powered Backup Sump Pumps US: City Water Buying Guide",
+      "seoDescription": "Compare Liberty SumpJet, Zoeller 540 FLEX and Basepump models. Check city water supply, pump capacity, backflow requirements and alarms.",
+      "introduction": "A water-powered emergency sump pump relies on the municipal drinking-water supply instead of a battery to move sump water. It is not a replacement for a primary pump. It can be useful during electrical outages where city water continues, but is unsuitable if a private well pump loses power. The correct choice requires a qualified plumber's assessment of water-service capacity, discharge, local code and potable-water backflow protection. No installation instructions or flood-prevention guarantee are offered.",
+      "buyingChecklist": [
+        "Keep an appropriately sized primary pump; a water-powered model is an emergency backup.",
+        "Ask a qualified plumber to confirm pressure and available flow during demand, expected pumping head and sump inflow.",
+        "Obtain a local-code assessment and written specification for approved backflow protection before buying; don't assume an included check valve is sufficient.",
+        "Compare curves at matching lift and supply conditions, rather than advertised maximum gallons per hour.",
+        "Consider water charges, alarm options, service access and what happens if the water supply or internet fails."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "When city water is and is not an independent backup",
+          "body": "With a private well that requires mains power, a water-powered backup may lose its source along with the primary pump. Municipal supply can also be interrupted. Keep the primary pump and ask the plumber whether a battery backup is a better fit.",
+          "points": [
+            "Static pressure is not the same as sufficient flow at operating conditions.",
+            "Get the condition-specific output and water-consumption estimate; neither a blanket pumping ratio nor a maximum GPH number guarantees performance.",
+            "Ask the installer to confirm the required potable-water protection and regulatory approval."
+          ],
+          "reference": {
+            "label": "Zoeller 540 FLEX data",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2024/12/fm3169-1.pdf"
+          }
+        },
+        {
+          "heading": "Compare published flow at the same lift",
+          "body": "Basepump provides a 10-foot lift table: RB750 lists 700 gallons/hour at 40 psi and 800 at 80 psi; HB1000 lists 950 and 1,200 under those stated static-pressure conditions.",
+          "points": [
+            "These are catalogue values, not independently measured results or a guarantee at home.",
+            "Ask the plumber to include estimated inflow and realistic water-supply restrictions.",
+            "An alarm does not increase pump capacity; decide whether local or remote warning is useful."
+          ],
+          "reference": {
+            "label": "Basepump model table",
+            "url": "https://basepump.com/basepump/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Liberty Pumps SumpJet SJ10",
+          "bestFor": "A municipal-water home with a separate existing alert system.",
+          "us_identifier": "Liberty Pumps SumpJet SJ10",
+          "pros": [
+            "No household electrical supply required for pumping",
+            "Automatic emergency backup using municipal water pressure"
+          ],
+          "cons": [
+            "Dependence on continuing city water pressure and delivery flow.",
+            "No alarm included; arrange independent high-water warning."
+          ],
+          "verdict": "Ask the plumber to compare the SJ10 curve against site conditions and quote required potable-water protection.",
+          "source": "https://www.libertypumps.com/wholesale/product/sj10-sumpjet/",
+          "sourceNote": "Liberty documents SJ10 as the basic water-powered model; pumping output varies with water pressure and head.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty Pumps SumpJet SJ10A",
+          "bestFor": "A municipal-water home needing a package with local high-water warning.",
+          "us_identifier": "Liberty Pumps SumpJet SJ10A",
+          "pros": [
+            "SJ10A includes indoor 115 V alarm with 9 V backup",
+            "Probe sensor and audible/visual warning"
+          ],
+          "cons": [
+            "Alarm battery does not power the pump.",
+            "Backup still depends on water service and approved plumbing."
+          ],
+          "verdict": "Choose over the SJ10 if the included local alert matches the household's needs.",
+          "source": "https://www.libertypumps.com/wholesale/product/sj10a-sumpjet/",
+          "sourceNote": "Liberty identifies SJ10A as the alarm-equipped package.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty Pumps SumpJet SJ10A-Eye",
+          "bestFor": "A household that wants remote monitoring alongside a municipal-water backup.",
+          "us_identifier": "Liberty Pumps SumpJet SJ10A-Eye",
+          "pros": [
+            "NightEye alarm package with remote notifications",
+            "Water pressure powers the pump independently of alarm connectivity"
+          ],
+          "cons": [
+            "Remote messages need working connectivity; outages can disable the router.",
+            "No promise of continued pumping if city supply fails."
+          ],
+          "verdict": "Choose the NightEye version only if the installer and household can verify alert behavior and the pump's water-service requirements.",
+          "source": "https://www.libertypumps.com/wholesale/product/sj10a-eye/",
+          "sourceNote": "Liberty documents NightEye alarm and pressure-dependent water-powered backup.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller 540 FLEX 540-0005",
+          "bestFor": "A municipal-water installation where the plumber needs flexibility in equipment placement.",
+          "us_identifier": "Zoeller 540 FLEX 540-0005",
+          "pros": [
+            "Manufacturer permits horizontal or vertical configurations",
+            "Technical data lists 40–80 psi operating range and water use up to two gallons removed per gallon supplied"
+          ],
+          "cons": [
+            "Pressure at rest alone does not establish pumping flow.",
+            "Listed potable-water backflow protection is a separate installation requirement."
+          ],
+          "verdict": "Ask for a site-specific output estimate and complete installation quote rather than selecting based on the maximum advertised ratio.",
+          "source": "https://zoellerpumps.com/product/540-flex/",
+          "sourceNote": "Zoeller identifies SKU 540-0005; data sheet FM3169 gives operating range and conditional pumping ratio.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Basepump RB750",
+          "bestFor": "A residential municipal-water home where measured supply can support the standard model.",
+          "us_identifier": "Basepump RB750",
+          "pros": [
+            "Manufacturer publishes output at 10 ft lift and several stated static pressures",
+            "Standard residential model with local alarm listed"
+          ],
+          "cons": [
+            "Actual capacity depends on pressure while water is flowing and discharge conditions.",
+            "Buy only with locally compliant backflow specification."
+          ],
+          "verdict": "Its table gives 700 gallons/hour at 10 ft and 40 psi static; use this as quote-comparison evidence rather than guaranteed site performance.",
+          "source": "https://basepump.com/basepump/",
+          "sourceNote": "Basepump lists RB750 and its published 10-foot performance table; official store identifies standard model.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Basepump HB1000",
+          "bestFor": "A household comparing a higher-output backup where the plumber confirms adequate supply flow.",
+          "us_identifier": "Basepump HB1000",
+          "pros": [
+            "Manufacturer table lists 950 gallons/hour at 10 ft lift and 40 psi static",
+            "Standard alarm and alternate package versions listed"
+          ],
+          "cons": [
+            "Higher supply-flow requirement than RB750.",
+            "A larger model is not suitable if the city supply cannot support it."
+          ],
+          "verdict": "Choose HB1000 only when the contractor confirms both required pumping capacity and available municipal flow.",
+          "source": "https://basepump.com/basepump/",
+          "sourceNote": "Basepump documents HB1000 and its conditional performance table.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will it work with a private well during a blackout?",
+          "answer": "Not if the well pump stops and cannot maintain adequate water supply. Ask a plumber about a backup that is independent of that source."
+        },
+        {
+          "question": "Does an included check valve satisfy drinking-water rules?",
+          "answer": "Do not assume so. Have the plumber or local water authority specify the listed backflow protection required at your property."
+        },
+        {
+          "question": "Does the alarm keep the pump running?",
+          "answer": "No. It alerts; the water-powered pump relies on water service. Remote alerts may stop during internet or power loss."
+        }
+      ]
+    },
+    {
+      "slug": "sump-pit-high-water-alarms-us",
+      "title": "US Sump Pit High-Water Alarms: Local vs Wi-Fi",
+      "category": "Home & DIY Tools",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six high-liquid alarms designed for sump pits, including compact reed/probe sensors and mechanical floats.",
+      "seoTitle": "Sump Pit High-Water Alarms US: Probe, Float and Wi-Fi",
+      "seoDescription": "Compare Zoeller APak and Liberty ALM-P1 models for sump basin sensor fit, battery backup, local warnings and remote alerts.",
+      "introduction": "An ordinary floor leak sensor detects water after it reaches the floor. A sump high-water alarm instead warns when the water level in the basin reaches the sensor. This is a separate decision from buying a pump: the alarm neither removes water nor guarantees that you can receive a remote message. Compare sensor fit, power backup, local sound and remote notifications and have the installer assess the basin.",
+      "buyingChecklist": [
+        "Choose high-liquid sensing for a pit rather than a floor-only sensor if you want earlier warning.",
+        "Ask the installer to confirm enough room for the sensor and correct indoor/outdoor enclosure rating.",
+        "Check whether local warning continues on backup battery and how battery condition is indicated.",
+        "For remote alerts, consider internet outages and whether someone can respond nearby.",
+        "Do not defeat existing pump controls or assume a high-water alarm reports pump flow; use professional assistance for installation and fault checks."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Reed, probe or mechanical float?",
+          "body": "The four Zoeller APak models offer two sensor types and local or Z-Control indication. The Liberty ALM-P1 options use a compact probe. Ask the installer to check the clearance and compatibility of the specific sensor.",
+          "points": [
+            "10-4011 and 10-4013 use the reed option; 10-4012 and 10-4014 use a mechanical float.",
+            "A larger visible float is not automatically a better fit for a crowded pit.",
+            "ALM-P1 and ALM-P1-EYE are separate models; don't assume an alarm from another pump has interchangeable sensors."
+          ],
+          "reference": {
+            "label": "Zoeller compact reed option",
+            "url": "https://zoellerpumps.com/product/standard-apak-indoor-alarm/"
+          }
+        },
+        {
+          "heading": "Local alarm vs remote notification",
+          "body": "A local audible alarm can notify people at home; Wi-Fi can bring attention to a problem when you are away, provided power, network and the message service remain available.",
+          "points": [
+            "The Z-Control models include remote alerting; the standard models are the local alternatives.",
+            "NightEye adds remote and low-temperature warning features on the EYE version.",
+            "No alarm proves pumping capacity. Keep a separate response plan and appropriate primary and backup pump."
+          ],
+          "reference": {
+            "label": "Liberty NightEye alarm",
+            "url": "https://www.libertypumps.com/wholesale/product/alm-p1-eye/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Zoeller APak Indoor Reed Sensor 10-4011",
+          "bestFor": "A compact sump basin requiring a local warning before overflow.",
+          "us_identifier": "Zoeller APak Indoor Reed Sensor 10-4011",
+          "pros": [
+            "Small reed sensor intended for sump pits",
+            "Audiovisual high-level warning and low-battery chirp"
+          ],
+          "cons": [
+            "Indoor-rated alarm; no Wi-Fi alerts on this standard version.",
+            "Does not report pump flow or replace a pump."
+          ],
+          "verdict": "Choose for a local warning when the fitter confirms sensor fit and accessible power.",
+          "source": "https://zoellerpumps.com/product/standard-apak-indoor-alarm/",
+          "sourceNote": "Zoeller lists model 10-4011, reed switch, 115 V alarm and battery support.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller APak Indoor Mechanical Float 10-4012",
+          "bestFor": "A basin with space for a mechanical float and local monitoring.",
+          "us_identifier": "Zoeller APak Indoor Mechanical Float 10-4012",
+          "pros": [
+            "Float-activated local high-water warning",
+            "Audio and visual indications plus low-battery warning"
+          ],
+          "cons": [
+            "The float requires unobstructed space.",
+            "No remote alert on the standard version."
+          ],
+          "verdict": "Compare with the reed version after the installer checks basin clearance.",
+          "source": "https://zoellerpumps.com/product/standard-apak-indoor-alarm-2/",
+          "sourceNote": "Zoeller distinguishes 10-4012 mechanical float from reed-sensor version.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller Z Control APak Reed Sensor 10-4013",
+          "bestFor": "A compact basin where remote status is worth adding to local alerts.",
+          "us_identifier": "Zoeller Z Control APak Reed Sensor 10-4013",
+          "pros": [
+            "Compact reed sensor and high-liquid warning",
+            "Z Control Wi-Fi notifications by text, email or push"
+          ],
+          "cons": [
+            "Remote messaging depends on working internet and configured service.",
+            "An alert does not establish that the sump pump has failed."
+          ],
+          "verdict": "Select this over 10-4011 if a remote contact can respond and the installer confirms fit.",
+          "source": "https://zoellerpumps.com/product/z-control-apak-indoor-alarm-with-reed-sensor/",
+          "sourceNote": "Zoeller identifies SKU 10-4013, reed sensor, local buzzer and Z-Control.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller Z Control APak Mechanical Float 10-4014",
+          "bestFor": "A sump basin with suitable float clearance and an owner who travels.",
+          "us_identifier": "Zoeller Z Control APak Mechanical Float 10-4014",
+          "pros": [
+            "Mechanical float high-water sensor",
+            "Local warning plus Wi-Fi text alerts"
+          ],
+          "cons": [
+            "Needs room for the float to move.",
+            "Remote delivery may be interrupted by power, network or service failures."
+          ],
+          "verdict": "Choose when both sensor clearance and remote monitoring are wanted; retain a local backup plan.",
+          "source": "https://zoellerpumps.com/product/z-control-apak-indoor-alarm-with-mechanical-float/",
+          "sourceNote": "Zoeller lists 10-4014 as Z-Control mechanical float version.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty Pumps ALM-P1",
+          "bestFor": "A compatible Liberty sump installation requiring a local probe-based alert.",
+          "us_identifier": "Liberty Pumps ALM-P1",
+          "pros": [
+            "Compact probe with audio and visual alarm",
+            "115 V indoor alarm with 9 V backup"
+          ],
+          "cons": [
+            "Check exact mounting suitability; a probe is not interchangeable with every float.",
+            "No remote connectivity claimed for ALM-P1."
+          ],
+          "verdict": "Use the exact ALM-P1 where the plumber confirms compatible probe location; consider the EYE version for remote alerts.",
+          "source": "https://www.libertypumps.com/wholesale/product/alm-p1/",
+          "sourceNote": "Liberty describes ALM-P1 indoor probe sensor and battery backup.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty Pumps ALM-P1-EYE NightEye",
+          "bestFor": "A compatible installation where temperature warnings and remote alerting matter.",
+          "us_identifier": "Liberty Pumps ALM-P1-EYE NightEye",
+          "pros": [
+            "NightEye wireless alarm with illuminated ring",
+            "Low basement temperature warning and provision for external alarm integration"
+          ],
+          "cons": [
+            "Network messaging requires working Wi-Fi and service.",
+            "Not a substitute for a dedicated backup pump or freeze-prevention system."
+          ],
+          "verdict": "Compare with ALM-P1 for the specific remote features you need and verify professional sensor fit.",
+          "source": "https://www.libertypumps.com/wholesale/product/alm-p1-eye/",
+          "sourceNote": "Liberty documents NightEye version, low-temperature warning and visual alarm.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a floor leak sensor equivalent?",
+          "answer": "No. A pit-level sensor can warn before water reaches the floor, while a floor sensor detects water at its own location. Both can be complementary."
+        },
+        {
+          "question": "Will Wi-Fi alerts work during a power cut?",
+          "answer": "Not necessarily. Even if the alarm has battery backup, the internet connection, router and remote service also need to work."
+        },
+        {
+          "question": "Does high water mean the pump motor is broken?",
+          "answer": "Not necessarily. Inflow, discharge issues or multiple faults can also lead to high water. Arrange qualified assessment rather than relying on the alarm alone."
+        }
+      ]
+    },
+    {
+      "slug": "backup-sump-pump-batteries-us",
+      "title": "US Replacement Sump Pump Backup Batteries: Exact System Fit",
+      "category": "Home & DIY Tools",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare five documented standby batteries for Basement Watchdog, Zoeller Aquanot and Liberty StormCell systems.",
+      "seoTitle": "Replacement Sump Pump Backup Batteries US: AGM and Fit",
+      "seoDescription": "Match five AGM or flooded maintenance-free batteries to exact sump backup controller, battery group, chemistry and case fit.",
+      "introduction": "When a sump pump backup battery is due for replacement, the controller, supported battery chemistry and enclosure matter more than simply finding a 12 V battery. Start with the full pump/controller model and revision. Compare the manufacturer-designated replacements, then arrange qualified service for the actual battery change. This guide does not infer compatibility from voltage or provide wiring instructions.",
+      "buyingChecklist": [
+        "Record the backup controller's model, revision and serial number and compare with the latest maker compatibility chart.",
+        "Confirm approved chemistry, battery group, dimensions and terminal arrangement with the manufacturer or service provider.",
+        "Do not substitute automotive starter or lithium batteries unless the exact controller documentation approves them.",
+        "Ask a qualified service provider about charging compatibility, enclosure, ventilation and safe handling; lead batteries require appropriate recycling.",
+        "Compare nominal capacity and reserve minutes as catalogue specifications, not a guarantee of backup hours."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Why battery group and chemistry matter",
+          "body": "A group number helps describe standardized physical dimensions, not automatic charger compatibility. Zoeller distinguishes its Group 27 AGM and Group 31 flooded options; Liberty publishes separate Group 27 and 31 AGM model codes.",
+          "points": [
+            "Read exact controller manual, not just pump brand or the old battery's label.",
+            "Do not assume a larger Ah rating fits the battery case or is approved for the charger.",
+            "For an older system, verify revision and serial support before buying a replacement."
+          ],
+          "reference": {
+            "label": "Liberty StormCell battery model sheet",
+            "url": "https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/StormCell_Batteries.pdf"
+          }
+        },
+        {
+          "heading": "Older Watchdog controllers and runtime",
+          "body": "Basement Watchdog states that its current systems support AGM batteries, but lists conditions for older Special and Big Dog configurations. Its compatibility FAQ should be checked against your particular controller.",
+          "points": [
+            "A nominal capacity figure does not tell you the pump's cycling frequency, head or remaining usable energy.",
+            "Do not mix old and new batteries or change the chemistry without explicit model approval and qualified assessment.",
+            "Ask about recycling the old battery and approved storage conditions."
+          ],
+          "reference": {
+            "label": "Watchdog AGM compatibility",
+            "url": "https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Basement Watchdog BW-27AGM",
+          "bestFor": "Owners of a confirmed compatible Watchdog backup or combination system.",
+          "us_identifier": "Basement Watchdog BW-27AGM",
+          "pros": [
+            "AGM standby battery with no routine electrolyte topping up",
+            "Exact manufacturer code BW-27AGM and dimensions published"
+          ],
+          "cons": [
+            "Some older Watchdog revisions are not AGM-compatible.",
+            "Heavy battery; check enclosure and safe professional replacement."
+          ],
+          "verdict": "Verify controller model and revision using the maker's compatibility FAQ before purchase, particularly older Special systems.",
+          "source": "https://basementwatchdog.com/product/maintenance-free-standby-battery/",
+          "sourceNote": "Watchdog identifies BW-27AGM and describes compatible current systems; earlier controller revisions require checks.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller Aquanot 10-1450 AGM",
+          "bestFor": "An Aquanot system confirmed for the manufacturer's Group 27 AGM option.",
+          "us_identifier": "Zoeller Aquanot 10-1450 AGM",
+          "pros": [
+            "Purpose-built standby battery; 12 V 100 Ah family specification",
+            "Sealed AGM design and three-year limited warranty listed"
+          ],
+          "cons": [
+            "Nominal Ah alone does not establish hours of pumping.",
+            "Exact controller and battery case fit still need confirmation."
+          ],
+          "verdict": "Use the model code and maker's Aquanot compatibility evidence rather than buying an automotive starter battery.",
+          "source": "https://zoellerpumps.com/product/aquanot-maintenance-free-battery/",
+          "sourceNote": "Zoeller Aquanot battery page and FM3110 catalogue identify 10-1450 as the AGM Group 27 option.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Zoeller Aquanot 10-0761 Flooded Maintenance Free",
+          "bestFor": "An Aquanot system confirmed for the maker's Group 31 flooded option.",
+          "us_identifier": "Zoeller Aquanot 10-0761 Flooded Maintenance Free",
+          "pros": [
+            "Manufacturer lists maintenance-free flooded standby option",
+            "12 V 100 Ah family specification"
+          ],
+          "cons": [
+            "Flooded and AGM batteries are different even when rated Ah matches.",
+            "Requires assessment of enclosure, ventilation and exact controller."
+          ],
+          "verdict": "Choose only with the installer confirming the specific flooded-battery option suitable for the system.",
+          "source": "https://zoellerpumps.com/product/aquanot-maintenance-free-battery/",
+          "sourceNote": "Zoeller FM3110 identifies 10-0761 as flooded Group 31, not AGM.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty StormCell B12V27-AGM",
+          "bestFor": "A confirmed Liberty 441 or StormCell system with Group 27 space.",
+          "us_identifier": "Liberty StormCell B12V27-AGM",
+          "pros": [
+            "98 Ah rating, 170-minute reserve capacity in maker's data",
+            "12 V AGM designated for sump backup"
+          ],
+          "cons": [
+            "No guaranteed runtime based on Ah.",
+            "Confirm exact battery support and case fit."
+          ],
+          "verdict": "Select the smaller Group 27 option if the specific controller and cabinet support it.",
+          "source": "https://www.libertypumps.com/wholesale/product/12-volt-battery/",
+          "sourceNote": "Liberty StormCell battery sheet identifies B12V27-AGM, 98 Ah, 170 RC minutes, 58 lb.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Liberty StormCell B12V31-AGM",
+          "bestFor": "A supported Liberty system with space for Group 31 AGM.",
+          "us_identifier": "Liberty StormCell B12V31-AGM",
+          "pros": [
+            "110 Ah rating, 200-minute reserve capacity in maker's data",
+            "12 V AGM standby construction"
+          ],
+          "cons": [
+            "Larger case requirements than Group 27.",
+            "The higher rating does not promise a proportional increase in actual pumping duration."
+          ],
+          "verdict": "Compare the two StormCell choices only after confirming charger, case size and duty requirement with the installer.",
+          "source": "https://www.libertypumps.com/wholesale/product/12-volt-battery/",
+          "sourceNote": "Liberty StormCell sheet identifies B12V31-AGM, 110 Ah, 200 RC minutes, 60 lb.",
+          "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I replace a sump battery with any 12 V battery?",
+          "answer": "No. The exact charger, battery chemistry, capacity range, enclosure and terminals must be supported by the backup controller."
+        },
+        {
+          "question": "Does 110 Ah guarantee more pumping hours than 98 Ah?",
+          "answer": "Not by itself. Output depends on discharge behavior, battery condition, charge level, pump workload and how often it runs."
+        },
+        {
+          "question": "Can I buy lithium as an automatic upgrade?",
+          "answer": "Do not assume compatibility. Only consider it if the exact system manufacturer explicitly approves the battery and charging configuration."
         }
       ]
     }
