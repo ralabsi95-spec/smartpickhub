@@ -1,0 +1,3 @@
+# garage-door-openers-us candidate 69
+
+31 Dec 2026. Exact #136 candidate head 5603e4e5235bdc329b41998ece4e76d49a81f0eb (159 guides/756 product records). Added 6 exact manufacturer-documented model records on distinct operator vs retrofit intent. 89 primary reviewed, 28 mapped, 61 held; 6 new qualified raw without duplicate (raw 14804; independently accepted 1363). No installation, wiring, access/security bypass, sensor defeat, unsafe troubleshooting, universal compatibility, exact stock/ASIN/price, unsupported data or personal testing claims. Professional fit and CPSC safety required. Source IDs repeated across two source files, normalized phrase unique. Candidate total 161 guides/768 products. Reserve unchanged.
