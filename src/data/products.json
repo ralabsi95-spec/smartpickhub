@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1440,
+    "productCount": 1443,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -27531,10 +27531,10 @@
       "title": "Best Battery Backup Sump Pumps US: Dedicated Backup and Combination Systems",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six exact US dedicated 12 V backup and primary+backup sump systems by system type, battery requirements, alerts and real installation constraints.",
+      "summary": "Compare nine US dedicated 12 V backup and primary+backup sump systems by basin size, documented discharge options, exact battery and charger, flow at lift and alerts.",
       "seoTitle": "Best Battery Backup Sump Pumps US | 12V & Combo",
       "seoDescription": "Compare Zoeller, Liberty and Wayne US backup sump systems: 12V dedicated vs matched primary/backup, battery compatibility, runtime and monitoring.",
       "introduction": "A dedicated battery-backup sump pump is a different purchase from a primary AC sump pump or small consumer computer UPS. Evaluate whether the existing primary can remain or needs replacement by a matched combination. Actual pumping demand, battery condition, head, installation and outage duration determine protection. This shortlist uses official model evidence, not independent runtime tests, flood guarantees or wiring advice.",
@@ -27544,7 +27544,8 @@
         "Use only approved battery type/size and manufacturer charging/maintenance guidance; verify if battery is separately supplied.",
         "Compare manufacturer backup flow at the actual head and runtime under comparable battery/duty conditions.",
         "Check local alarms versus remote status, connectivity and action plan when nobody is home.",
-        "Arrange qualified installation and service; verify exact model/serial recalls, safe battery disposal and electrical conditions."
+        "Arrange qualified installation and service; verify exact model/serial recalls, safe battery disposal and electrical conditions.",
+        "Compare actual basin dimensions and free movement of both floats; obtain exact model-specific pipe and battery selection from qualified installer, not generic adapters."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -27585,6 +27586,54 @@
           "reference": {
             "label": "CDC flood preparation guidance",
             "url": "https://www.cdc.gov/floods/safety/"
+          }
+        },
+        {
+          "heading": "Basin fit, float clearance and discharge compatibility",
+          "body": "WAYNE ESP25n maker specifies a basin diameter of at least 16 inches and a 1½-inch NPT discharge. Liberty PC 441-10A combination literature gives a minimum 15-inch diameter and 18-inch depth for that series. Superior 92900 documentation lists 1¼-inch and 1½-inch connection choices with the supplied compatible valve, plus tether float. These are model-specific minimums and do not establish fit in a particular sump.",
+          "points": [
+            "Record actual diameter, depth, primary and inlet position, clear float travel, discharge and service access; have the installer check manufacturer drawings and approved connections.",
+            "A narrow or shallow pit may rule out some packages. Do not improvise valves, adapters, discharge lines or mounting."
+          ],
+          "reference": {
+            "label": "Liberty PC 441-10A series dimensional documentation",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/PC_441-10A-Series.pdf#page=1"
+          }
+        },
+        {
+          "heading": "Approved battery group, case dimensions and charger choice",
+          "body": "Liberty documents the 441 using a 1.5 A charger and the 441-10A using a 10 A charger; the latter supports specified Group 27/31 lead-acid batteries, including AGM, gel and wet types per its literature. Zoeller Fit 508 documents Group 27/29/31 case capacity, with maximum battery dimensions 13 × 7.5 × 9.5 inches and model-specific 10-1450 AGM and 10-0761 wet battery options. WAYNE ESP25n recommends WSB1275 75 Ah. Superior 92900 manual specifies 12 V deep-cycle lead-acid or AGM, at least 40 Ah recommended, Group 24/27 case.",
+          "points": [
+            "Check actual approved battery chemistry, dimensions, charger and manufacturer-specific parts; group or amp-hour rating alone does not establish compatibility.",
+            "A larger charger rating is not a runtime or pump output guarantee. Do not substitute lithium, automotive batteries or unapproved multiple-battery/charging arrangements."
+          ],
+          "reference": {
+            "label": "Zoeller Aquanot Fit 508 technical data",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2025/10/Technical-Data-Aquanot-508-Fit-FM3124-60-Hz.pdf"
+          }
+        },
+        {
+          "heading": "Compare published flow at the same head and different duty cycles",
+          "body": "WAYNE ESP25n manufacturer curve lists 1,500 GPH at 10 ft of lift; Superior 92900 lists 1,080 GPH at 10 ft. These are different maker-rated results, not independent matched-battery tests. Liberty 441-10A literature illustrates duty-cycle sensitivity: with the specified Group 31 battery, up to 4.25 hours continuous versus up to six days under the stated cycling example of ten gallons per cycle at ten feet, four cycles per hour. No real installation is guaranteed that runtime.",
+          "points": [
+            "Compare each exact flow curve at the installer-estimated total dynamic head; battery state, demand and cycling matter.",
+            "Do not choose by maximum zero-head GPH alone, or use a continuous runtime figure as an outage guarantee."
+          ],
+          "reference": {
+            "label": "Liberty 441-10A charger and conditional runtime documentation",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model-441-10A.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Replacement parts and alternatives to a battery system",
+          "body": "Superior 92900 parts table identifies the tether float as 92050; confirm the exact current part and service compatibility before ordering. Water-powered backup models such as Liberty SJ10 depend on a suitable municipal water source and local backflow requirements instead of an electric battery; pressure and head affect performance. The separate water-powered backup guide explains this alternative.",
+          "points": [
+            "Ask the manufacturer or qualified installer about replacement controller, switch or charger for the exact system and current serial revision.",
+            "Never enter standing water to access electrical equipment. Use professional assessment and follow flood safety guidance."
+          ],
+          "reference": {
+            "label": "Superior 92900 exact model parts and safety manual",
+            "url": "https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en"
           }
         }
       ],
@@ -27696,6 +27745,57 @@
           "source": "https://www.waynepumps.com/product/esp25n/",
           "sourceNote": "Official exact ESP25n model, not older ESP25; no consumer computer UPS substitution suggested.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm included components/battery, current exact compatibility list, professional sizing/fitting and electrical requirements, charger and warranty, price, availability and recalls. No measured runtime or flood-protection guarantee."
+        },
+        {
+          "name": "Liberty Pumps StormCell 12V Backup Sump Pump System 441",
+          "bestFor": "Existing primary with dedicated backup and a slower-charging controller",
+          "us_identifier": "Liberty Pumps StormCell 12V Backup Sump Pump System 441",
+          "pros": [
+            "Manufacturer 1.5 A charging controller, supported Group 27/31 deep-cycle lead-acid battery",
+            "Separate backup pump and alarm; exact manual available"
+          ],
+          "cons": [
+            "Battery supplied separately; recharge and capacity depend on battery and conditions",
+            "Not a primary pump or standalone flood solution; verify installer compatibility"
+          ],
+          "verdict": "Consider if the approved charger, system, battery and site demands match.",
+          "source": "https://www.libertypumps.com/wholesale/product/model-441/",
+          "sourceNote": "Exact US manufacturer model 441 and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model_441.pdf#page=2",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
+        },
+        {
+          "name": "Liberty Pumps StormCell 12V Backup Sump Pump System 441-10A",
+          "bestFor": "Separate backup with 10 A charging controller when manufacturer fit is confirmed",
+          "us_identifier": "Liberty Pumps StormCell 12V Backup Sump Pump System 441-10A",
+          "pros": [
+            "10 A manufacturer-listed charger; documented Group 27/31 compatible batteries",
+            "Dedicated emergency backup distinct from PC matched combo"
+          ],
+          "cons": [
+            "Battery not included; larger charger rating is not pump flow or runtime",
+            "Verify full approved controller, battery and pipe configuration professionally"
+          ],
+          "verdict": "Compare as a separate backup against 441 and matched PC systems, not a charger retrofit.",
+          "source": "https://www.libertypumps.com/wholesale/product/model-441-10a/",
+          "sourceNote": "Exact US manufacturer model 441-10A and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model-441-10A.pdf#page=2",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
+        },
+        {
+          "name": "Superior Pump Emergency Battery Backup Sump Pump Kit",
+          "bestFor": "Tether-float dedicated backup with compatible basin clearance",
+          "us_identifier": "Superior Pump Emergency Battery Backup Sump Pump Kit 92900",
+          "pros": [
+            "Maker lists 1,380 GPH at zero lift and 1,080 GPH at 10 ft head, 2 A charger",
+            "12 V system and exact model parts manual; group 24/27 battery case"
+          ],
+          "cons": [
+            "Battery sold separately, tether float needs sufficient clearance",
+            "Lower rated flow than some alternatives under their respective test conditions; no actual protection guarantee"
+          ],
+          "verdict": "Consider only after professional basin and flow verification, including approved battery and actual lift.",
+          "source": "https://www.superiorpump.com/en/products/92900?hsLang=en",
+          "sourceNote": "Exact US manufacturer model 92900 and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
         }
       ],
       "faqs": [
@@ -27714,6 +27814,22 @@
         {
           "question": "Does Wi-Fi monitoring replace a backup pump?",
           "answer": "No. It provides status or alerts under supported connectivity conditions. It cannot pump water or replace a response plan."
+        },
+        {
+          "question": "Will a backup sump pump fit in a narrow basin?",
+          "answer": "Not automatically. Liberty PC 441-10A series literature lists a 15-inch diameter and 18-inch depth minimum; WAYNE ESP25n specifies 16-inch diameter or greater. Have an installer check actual free float movement, primary fit and discharge."
+        },
+        {
+          "question": "What batteries fit a Zoeller Fit 508?",
+          "answer": "The manufacturer documents Group 27, 29 and 31 case accommodation, maximum 13 × 7.5 × 9.5 inches, and listed Aquanot battery options. Verify exact approved chemistry, case and charging controller before purchasing."
+        },
+        {
+          "question": "Is the Liberty 441-10A motor stronger than the 441 because of its 10 A charger?",
+          "answer": "Do not infer that. 10 A and 1.5 A are maker-listed charger ratings, not pump output or guaranteed recharge and runtime. Compare the exact system curves and battery."
+        },
+        {
+          "question": "Is a water-powered backup better than a battery backup?",
+          "answer": "It depends on site conditions. Water-powered SJ10 needs adequate municipal supply and compliant professional plumbing and backflow assessment; a battery type needs approved battery capacity and charging. Neither guarantees prevention of flooding."
         }
       ]
     },
