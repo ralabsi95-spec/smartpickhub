@@ -1,0 +1,3 @@
+# US workshop air compressors (cohort 253)
+
+2027-01-01. Five exact manufacturer-documented models in guide. Receiver vs actual delivered air and duty, oil-free/lubricated and layout, supply and maintenance distinguished, no unsafe modifications or tool-specific compatibility/price/stock/performance guarantees. Safety https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.169; recall reference https://www.cpsc.gov/Recalls/2009/Campbell-Hausfeld-Recalls-Air-Compressors-Due-to-Fire-Hazard-Sold-Exclusively-at-Wal-Mart; no guarantee of recall absence. 15 primary {'qualified': 9, 'held': 6}, 5 explicit model phrases. Candidate 289 guides/1386 records,934US/820UK,15857 raw/3398 independently qualified;6027 primary reviewed. Pending exact release.
