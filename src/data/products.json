@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 784,
+    "productCount": 797,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4335,9 +4335,63 @@
           "source": "https://ecoair.org/products/dd1-simple",
           "sourceNote": "EcoAir's official DD1 Simple product information identifies the DD1 Simple MK3 as a desiccant model with rotary humidity control, Energy Saving and Turbo modes, laundry mode, 2L tank, 1–35°C operating range, 7.5L/day stated extraction at 20°C / 60% RH, 300W low-mode and 580W high-mode power, and 34 / 47 dB(A) noise. Manufacturer source: https://ecoair.org/products/dd1-simple",
           "availabilityNote": "Targeted Amazon UK check on 22 Dec 2026 returned an EcoAir DD1 Simple Blue MK3 page (ASIN B00474K8SY) with a matching MK3 model-family title/snippet; a separate EcoAir store result references a Pink MK3. Colour/edition and exact seller package are not fully confirmed from the search result, so treat this as a model-family destination, not a guaranteed exact colour/SKU match. DD1 Classic and DD1 Mini results were excluded."
+        },
+        {
+          "name": "Pro Breeze OmniDry 10L PB-D-40",
+          "bestFor": "A small heated room with limited floor space and no need for remote controls.",
+          "uk_identifier": "Pro Breeze OmniDry 10L PB-D-40",
+          "pros": [
+            "1.7 L tank and continuous-drain option",
+            "220–240 V compressor model with 5–35°C stated operating range",
+            "Approx. 24 × 18 × 34 cm body"
+          ],
+          "cons": [
+            "The small tank requires more frequent emptying if moisture remains high.",
+            "No Wi-Fi; the 38 dB specification does not establish noise under every mode."
+          ],
+          "verdict": "Choose for compact placement; compare extraction at your actual temperature and humidity rather than assuming 10 L/day.",
+          "source": "https://probreeze.com/products/omnidry-10l-quiet-low-energy-dehumidifier-white",
+          "sourceNote": "Pro Breeze UK identifies SKU PB-D-40, dimensions, rated voltage, tank and operating limits.",
+          "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Pro Breeze OmniDry 20L PB-D-24W-B-UK",
+          "bestFor": "Regular indoor laundry where a larger tank and phone-based controls are useful.",
+          "uk_identifier": "Pro Breeze OmniDry 20L PB-D-24W-B-UK",
+          "pros": [
+            "4 L tank and app control",
+            "Laundry setting, 24-hour timer and two 100 cm hoses listed",
+            "5–32°C stated operating range"
+          ],
+          "cons": [
+            "At 12.5 kg it is appreciably heavier than the 10 L model.",
+            "The maker's 36 dB figure cannot be used to rank noise unless the test modes match."
+          ],
+          "verdict": "Choose for the bigger tank and smart features rather than expecting double the water removal in your own room.",
+          "source": "https://probreeze.com/products/omnidry-20l-quiet-dehumidifier-with-laundry-mode-and-smart-app-control",
+          "sourceNote": "Pro Breeze UK confirms exact SKU, 220–240 V specification, hose dimensions and controls.",
+          "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "EcoAir DD3 Simple 10L",
+          "bestFor": "A cooler indoor room where manual humidity controls and a larger desiccant tank are preferred.",
+          "uk_identifier": "EcoAir DD3 Simple 10L desiccant dehumidifier",
+          "pros": [
+            "3.5 L tank and rotary humidity control",
+            "10 L/day specified at 20°C and 60% relative humidity",
+            "1–35°C operating range and laundry mode"
+          ],
+          "cons": [
+            "420 W low and 670 W high settings are substantial power draws.",
+            "Noise specified at 45 and 54 dB(A); not directly comparable to differently measured compressor figures."
+          ],
+          "verdict": "Compare this with the DD8L Pro for colder rooms. The 1°C operating limit is not a claim of 10 L/day extraction at 1°C.",
+          "source": "https://ecoair.org/products/dd3-simple",
+          "sourceNote": "EcoAir lists the exact DD3 Simple with 220–240 V 50 Hz supply, operating range and rated extraction conditions.",
+          "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
         }
       ],
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-31",
       "decisionSections": [
         {
           "heading": "Choose compressor or desiccant around room temperature",
@@ -4396,6 +4450,19 @@
             "For spare parts, match the appliance model/type number and manufacturer part code; do not infer fit from a similar model name.",
             "Follow the manufacturer's cleaning and maintenance instructions. Do not open sealed refrigeration circuits or attempt electrical repairs unless qualified."
           ]
+        },
+        {
+          "heading": "Compare compact, larger-tank and dial-controlled alternatives",
+          "body": "The OmniDry 10L and 20L differ in tank size and app control. Where a cooler room makes desiccant operation attractive, the DD3 Simple has a published extraction figure under a specified test condition.",
+          "points": [
+            "If a 1.7 L and a 4 L tank receive the same 4 L of water, the smaller tank would need at least two intermediate emptying trips. Actual daily collection varies.",
+            "The DD3 Simple's 10 L/day at 20°C/60% RH and 3.5 L tank can be compared with other models at the same conditions. Pro Breeze headline ratings do not establish the same test basis.",
+            "For a hose route, confirm the exact outlet diameter and included hose. For replacement filters, check the precise model; EcoAir lists FDE-100001 specifically for DD322 Classic and Simple, not every EcoAir model."
+          ],
+          "reference": {
+            "label": "Manufacturer product documentation",
+            "url": "https://ecoair.org/products/dd3-simple"
+          }
         }
       ],
       "faqs": [
@@ -4407,7 +4474,8 @@
           "question": "Which dehumidifier should I choose for a cold room?",
           "answer": "Check the manufacturer's recommended operating temperature and performance at lower temperatures. Desiccant models are often considered for colder spaces, while compressor performance can reduce as the air gets colder. Compare noise, power consumption and the exact operating range before choosing."
         }
-      ]
+      ],
+      "showDecisionSections": true
     },
     {
       "slug": "heated-clothes-airers-uk-buying-guide",
@@ -7035,16 +7103,16 @@
     },
     {
       "slug": "coffee-grinders-us",
-      "title": "US Coffee Grinders for Drip and Espresso: Four Baratza Models",
+      "title": "US Coffee Grinders for Drip and Espresso: Burrs, Dosing and Basket Fit",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US Baratza grinders by dose control, brew method and basket fit. Choose a grinder for a drip pot, a Breville Bambino or a shared kitchen.",
+      "summary": "Compare seven US electric and manual grinders by brew method, adjustment, dosing and basket fit. Choose for filter, home espresso or a shared kitchen.",
       "seoTitle": "US Coffee Grinders for Drip, Pour-Over and Espresso",
-      "seoDescription": "Compare Baratza Encore, Encore ESP, Virtuoso+ and Sette 270Wi for US 120 V kitchens. Choose manual, timed or weight-based dosing and check basket fit.",
-      "introduction": "For a morning drip pot, start with the Encore if you already weigh your beans. Choose the Virtuoso+ if you prefer to repeat a timed batch. For a Breville Bambino and weekend pour-over, start with the Encore ESP. For repeated espresso shots straight into a portafilter, compare the Sette 270Wi.",
+      "seoDescription": "Compare Baratza, Fellow, TIMEMORE and 1Zpresso grinders for US kitchens. Choose burr style, manual, single-dose, timed or weighed dosing and check basket fit.",
+      "introduction": "For a morning drip pot, start with the Encore if you already weigh your beans. Choose the Virtuoso+ if you prefer to repeat a timed batch. For a Breville Bambino and weekend pour-over, start with the Encore ESP. For repeated espresso shots straight into a portafilter, compare the Sette 270Wi. The three additional options cover a stepless conical electric grinder, a variable-speed flat-burr single-dose grinder and a manual espresso grinder. Compare how much work each dose takes, not just the burr diameter.",
       "buyingChecklist": [
         "Check the US rating plate before buying. Baratza lists 100–120 VAC, 50/60 Hz for these US versions. A similar name on a UK model does not establish electrical compatibility.",
         "Decide where the grounds should land. A bin works for a paper filter, a dosing cup helps transfer grounds into a narrow basket, and a supported portafilter can skip the transfer.",
@@ -7069,6 +7137,19 @@
             "For the Virtuoso+, weigh a sample after changing beans or grind size and adjust the timer. Its tenth-of-a-second control does not imply tenth-of-a-gram accuracy.",
             "For the Sette 270Wi, check whether the support arms fit your portafilter and whether it sits level. A built-in scale controls dose weight, but you still choose grind size and prepare the puck."
           ]
+        },
+        {
+          "heading": "Single dose, stepless or manual: what actually changes?",
+          "body": "A single-dose grinder starts with one measured portion instead of a full bean hopper. You can change beans without emptying the hopper, but a separate scale and a repeatable routine matter.",
+          "points": [
+            "Opus 2 uses a continuous adjustment dial; mark your filter and espresso settings. Fellow describes Ode Gen 2 as a brew grinder, not an espresso substitute.",
+            "Sculptor 064S II has 64 mm flat burrs, speed adjustment and a grounds knocker. Do not equate flat burrs or a knocker with a measured flavor or retention advantage.",
+            "J-Ultra requires no electrical outlet and adjusts in small steps. If you serve several people, hand-grinding time may be a more important trade-off than countertop space."
+          ],
+          "reference": {
+            "label": "Manufacturer product documentation",
+            "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder"
+          }
         }
       ],
       "products": [
@@ -7139,6 +7220,60 @@
           "sourceNote": "Baratza US specifies direct-to-portafilter dosing and integrated scale resolution. Resolution is not a guarantee of dose accuracy.",
           "availabilityNote": "US model search. Verify the product code and 120 V compatibility on the listing and rating label.",
           "us_identifier": "Baratza Sette 270Wi ZCG1279"
+        },
+        {
+          "name": "Fellow Opus 2",
+          "bestFor": "One electric grinder for espresso and filter, with continuously adjustable grind size.",
+          "us_identifier": "Fellow Opus 2 conical burr grinder US",
+          "pros": [
+            "48 mm conical burrs and stepless dial",
+            "Separate cups for filter and espresso; espresso cup fits 54 and 58 mm portafilters",
+            "Tool-free burr access and anti-static design"
+          ],
+          "cons": [
+            "Weigh each dose; auto stop does not measure output weight.",
+            "Switching to coarse settings means returning to your previous espresso position."
+          ],
+          "verdict": "Compare with Encore ESP if a stepless dial and easy cup transfer matter most.",
+          "source": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
+          "sourceNote": "Fellow US specifies burrs, adjustment, included cups and grinder maintenance. The original Opus is a different model.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "TIMEMORE Sculptor 064S II",
+          "bestFor": "Single-dose espresso buyers who want flat burrs and adjustable grind speed.",
+          "us_identifier": "TIMEMORE Sculptor 064S II 110V coffee grinder",
+          "pros": [
+            "64 mm flat burrs and 800–1600 RPM adjustment",
+            "Removable burr carrier and rotary grounds knocker",
+            "110 V, 150 W version documented by maker"
+          ],
+          "cons": [
+            "You supply the dose scale; grounds retention is not independently measured here.",
+            "Confirm exact Gen II and US voltage; older 064S and 064 variants differ."
+          ],
+          "verdict": "Choose if you enjoy adjusting a dedicated single-dose setup rather than filling a hopper for many timed drinks.",
+          "source": "https://www.timemore.com/products/timemore-electric-coffee-grinder-sculptor-064s-gen2",
+          "sourceNote": "TIMEMORE documents the 064S II 110 V model, flat burrs, speed range and 58 mm cup.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "1Zpresso J-Ultra",
+          "bestFor": "A small espresso setup without another motor or mains cord.",
+          "us_identifier": "1Zpresso J-Ultra manual espresso coffee grinder",
+          "pros": [
+            "48 mm espresso-oriented burrs",
+            "External adjustment with 8 micron burr movement per click",
+            "35–40 g nominal capacity and magnetic catch cup"
+          ],
+          "cons": [
+            "Hand grinding requires effort for each dose, especially repeated drinks.",
+            "Fine adjustment is stepped; the movement per click is not a measurement of coffee particle size."
+          ],
+          "verdict": "Compare with an electric grinder for households making many shots. Check seller service and exact J-Ultra version.",
+          "source": "https://1zpresso.coffee/j-ultra/",
+          "sourceNote": "1Zpresso specifies J-Ultra burr size, adjustment and capacity; its store advertises international shipping. Confirm US delivery and service terms.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
         }
       ],
       "faqs": [
@@ -7149,6 +7284,10 @@
         {
           "question": "Do I need a scale with a timed grinder?",
           "answer": "A timer can repeat a routine without a scale. To know how many grams reached the basket, weigh the empty container, zero the scale and check the grounds after grinding. This is especially useful after changing beans."
+        },
+        {
+          "question": "Does an 8-micron adjustment mean the grounds are 8 microns?",
+          "answer": "No. It describes the burr movement per click on the J-Ultra, not the measured size of the resulting coffee particles."
         }
       ]
     },
@@ -26725,6 +26864,187 @@
         {
           "question": "Do I need a pressure gauge?",
           "answer": "A gauge provides feedback, but it does not brew for you. Compare the actual included package and consider whether you want that feedback."
+        }
+      ]
+    },
+    {
+      "slug": "espresso-portafilters-and-prep-tools-us",
+      "title": "US Breville Espresso Portafilters and Prep Tools: 54 vs 58 mm",
+      "category": "Coffee & Kitchen Appliances",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Choose compatible Breville portafilters, funnels, tampers and distribution tools by exact machine, basket size and the problem they solve.",
+      "seoTitle": "Breville 54 vs 58 mm Espresso Prep Tools US Buying Guide",
+      "seoDescription": "Compare seven Breville US dosing, tamping and bottomless portafilter accessories. Check model compatibility and basket fit before buying.",
+      "introduction": "Do not buy a complete espresso accessory kit just because the accessories share a diameter. A bottomless portafilter serves a different purpose from a dosing funnel or a tamper. Start with the machine model on the rating label and the basket you already use. This guide uses Breville's US product documentation, not hands-on testing.",
+      "buyingChecklist": [
+        "Check the complete machine code and the accessory's compatible model list. Portafilter diameter alone does not confirm lug geometry or fit.",
+        "If replacing a basket, confirm its depth and exact specification, not just nominal diameter.",
+        "Keep a spouted portafilter if you prefer enclosed extraction; exposed hot coffee can spray from a bottomless one.",
+        "A funnel holds grounds in the basket area; a distributor rearranges them; a tamper compacts the dose. Buy only for a problem you have."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "54 mm or 58 mm? Start with the machine code",
+          "body": "Breville sells accessories in both sizes. The 54 mm dosing funnel specifically identifies the Barista Express BES870, Pro BES878 and Touch BES880. The 58 mm Force Gauge Tamper names the Dual Boiler BES920 and Oracle variants.",
+          "points": [
+            "A nominal basket diameter does not establish portafilter compatibility across manufacturers.",
+            "For a replacement portafilter, check the machine model list and included basket before comparing handles."
+          ],
+          "reference": {
+            "label": "Manufacturer product documentation",
+            "url": "https://www.breville.com/en-us/product/bea201neu0zna1"
+          }
+        },
+        {
+          "heading": "Choose a tool for the missing step, not the full collection",
+          "body": "A funnel helps keep the work area cleaner. A distributor can rearrange grounds, while a spring tamper is intended to repeat applied force. Bottomless holders let you see the extraction but can expose hot spray.",
+          "points": [
+            "Keep the equipment you already own if it handles the task.",
+            "Do not assume an accessory improves flavor: compare the workflow it changes and whether the exact size fits."
+          ],
+          "reference": {
+            "label": "Manufacturer product documentation",
+            "url": "https://www.breville.com/en-us/product/bea202wlw0zna1"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Breville Dosing Funnel 54 mm",
+          "bestFor": "Barista Express, Pro or Touch users losing grounds around their basket.",
+          "us_identifier": "Breville Dosing Funnel 54 mm BEA201NEU0ZNA1",
+          "pros": [
+            "Twist-on fit for specified Breville 54 mm holders",
+            "Keeps the basket rim surrounded during dosing"
+          ],
+          "cons": [
+            "Breville specifies BES870, BES878 and BES880; do not infer fit for other models.",
+            "The funnel does not change grind quality."
+          ],
+          "verdict": "Start here if the problem is mess during dosing rather than an uneven tamp.",
+          "source": "https://www.breville.com/en-us/product/bea201neu0zna1",
+          "sourceNote": "Breville US names the three supported machine codes.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Naked Portafilter 54 mm",
+          "bestFor": "A compatible Breville 54 mm machine when seeing extraction from beneath the basket is the buying goal.",
+          "us_identifier": "Breville Naked Portafilter 54 mm BEA204WLW0ZNA1",
+          "pros": [
+            "Open underside for visual feedback",
+            "Walnut handle and stainless steel construction"
+          ],
+          "cons": [
+            "Check the maker's exact machine compatibility before ordering; 54 mm alone is not a lock-in specification.",
+            "An uneven puck can spray hot liquid; use the ordinary spouted holder if you do not want this workflow."
+          ],
+          "verdict": "Buy only after confirming the exact machine; it is not a prerequisite for good espresso.",
+          "source": "https://www.breville.com/en-us/product/bea204wlw0zna1",
+          "sourceNote": "Breville US specifies compatibility with its 54 mm espresso machines.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Naked Portafilter 58 mm",
+          "bestFor": "An eligible Breville 58 mm machine for observing extraction beneath the basket.",
+          "us_identifier": "Breville Naked Portafilter 58 mm BEA304WLW0ZNA1",
+          "pros": [
+            "Bottomless format and walnut handle",
+            "58 mm Breville-specific design"
+          ],
+          "cons": [
+            "Do not substitute for another brand based on diameter alone.",
+            "Exposed extraction can spray hot liquid."
+          ],
+          "verdict": "Choose this over the 54 mm version only after checking machine and basket compatibility.",
+          "source": "https://www.breville.com/en-us/product/bea304wlw0zna1",
+          "sourceNote": "Breville US identifies its compatible 58 mm product family.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Force Gauge Tamper 54 mm",
+          "bestFor": "A compatible 54 mm Breville basket where repeatable tamp force is useful.",
+          "us_identifier": "Breville Force Gauge Tamper 54 mm BEA202WLW0ZNA1",
+          "pros": [
+            "Spring-loaded force indication and leveling plate",
+            "Maker lists 15.4–22 lb force range"
+          ],
+          "cons": [
+            "It does not correct grind size or dose.",
+            "It must match the basket; a 58 mm tamper is a different item."
+          ],
+          "verdict": "Choose if manual tamp inconsistency is the problem, not simply because a new machine has arrived.",
+          "source": "https://www.breville.com/en-us/product/bea202wlw0zna1",
+          "sourceNote": "Breville US lists 54 mm compatibility and spring mechanism.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Force Gauge Tamper 58 mm",
+          "bestFor": "A matching 58 mm Breville basket such as supported Dual Boiler or Oracle variants.",
+          "us_identifier": "Breville Force Gauge Tamper 58 mm BEA302WLW0ZNA1",
+          "pros": [
+            "Spring force gauge and self-leveling design",
+            "Maker names BES995, BES985 and BES920 among supported machines"
+          ],
+          "cons": [
+            "Confirm the basket and model, especially third-party baskets.",
+            "Additional tool adds storage and cleaning."
+          ],
+          "verdict": "Choose the 58 mm version only for known compatible baskets.",
+          "source": "https://www.breville.com/en-us/product/bea302wlw0zna1",
+          "sourceNote": "Breville US specifies 58 mm fit and lists supported models.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Distribution Duo 54 mm",
+          "bestFor": "Compatible 54 mm portafilter preparation where separate distribution and leveling are desired.",
+          "us_identifier": "Breville Distribution Duo 54 mm BEA203WLW0ZNA1",
+          "pros": [
+            "Removable pins and adjustable depth",
+            "Two-sided distribution and leveling tool"
+          ],
+          "cons": [
+            "Depth must match the basket and dose.",
+            "Does not replace the tamper or fix an inappropriate grind."
+          ],
+          "verdict": "Consider if grounds clump or settle unevenly; avoid buying another tool when the existing routine works.",
+          "source": "https://www.breville.com/en-us/product/bea203wlw0zna1",
+          "sourceNote": "Breville US identifies 54 mm compatibility, pins and adjustable height.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "Breville Distribution Duo 58 mm",
+          "bestFor": "Compatible 58 mm Breville basket users wanting the same two-stage preparation.",
+          "us_identifier": "Breville Distribution Duo 58 mm BEA303WLW0ZNA1",
+          "pros": [
+            "Eight removable pins",
+            "Three angled blades and adjustable leveling depth"
+          ],
+          "cons": [
+            "58 mm does not imply compatibility with every third-party basket.",
+            "There is another preparation step for each shot."
+          ],
+          "verdict": "Pick the matching size and clean the tool as directed by the maker.",
+          "source": "https://www.breville.com/en-us/product/bea303wlw0zna1",
+          "sourceNote": "Breville US identifies the 58 mm version and adjustable depth.",
+          "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is every 58 mm portafilter interchangeable?",
+          "answer": "No. Handle locking geometry, basket dimensions and machine design vary. Use the maker's exact compatibility list."
+        },
+        {
+          "question": "Do I need a bottomless portafilter to use a new tamper?",
+          "answer": "No. A correctly fitting tamper works with the compatible basket in a spouted holder as well. The bottomless version is a separate purchase decision."
+        },
+        {
+          "question": "Do I need both a distributor and a force gauge tamper?",
+          "answer": "Not necessarily. They address different steps. First see whether your current tools already give a repeatable routine."
         }
       ]
     }
