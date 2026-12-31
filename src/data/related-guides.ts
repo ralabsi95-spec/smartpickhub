@@ -116,7 +116,7 @@ export const relatedGuideSlugs = {
   'slow-cookers-uk-buying-guide': ['slow-cookers-us', 'food-thermometers-uk-buying-guide'],
   'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us'],
   'portable-jump-starters-us-uk': ['car-battery-chargers-us', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide', 'tire-inflators-us'],
-  'mini-ovens-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'microwaves-uk-buying-guide', 'air-fryers-us-uk', 'pop-up-bread-toasters-uk-buying-guide', 'induction-hobs-uk-buying-guide'],
+  'mini-ovens-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'microwaves-uk-buying-guide', 'air-fryers-us-uk', 'pop-up-bread-toasters-uk-buying-guide', 'induction-hobs-uk-buying-guide', 'built-in-ovens-uk-buying-guide'],
   'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us', 'induction-cooktops-us'],
   'rice-cookers-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide', 'microwaves-uk-buying-guide'],
   'rice-cookers-us': ['toaster-ovens-us', 'electric-kettles-us', 'air-fryers-us-uk'],
@@ -285,6 +285,7 @@ export const relatedGuideSlugs = {
   'leaf-vacuums-mulchers-uk-buying-guide': ['leaf-vacuums-mulchers-us', 'cordless-leaf-blowers-us-uk', 'garden-tillers-cultivators-uk-buying-guide'],
   'battery-electric-snow-blowers-us': ['battery-lawn-mowers-us', 'garden-tillers-cultivators-us', 'leaf-vacuums-mulchers-us', 'battery-electric-snow-blowers-uk-buying-guide'],
   'battery-electric-snow-blowers-uk-buying-guide': ['battery-electric-snow-blowers-us', 'battery-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-uk-buying-guide'],
-  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide', 'induction-cooktops-us'],
+  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide', 'induction-cooktops-us', 'built-in-ovens-uk-buying-guide'],
   'induction-cooktops-us': ['induction-hobs-uk-buying-guide', 'toaster-ovens-us', 'countertop-microwaves-us'],
+  'built-in-ovens-uk-buying-guide': ['induction-hobs-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide'],
 } as const;

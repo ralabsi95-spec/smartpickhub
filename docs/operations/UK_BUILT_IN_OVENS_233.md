@@ -1,0 +1,3 @@
+# UK built-in ovens (cohort 248)
+
+2027-01-01. NEFF B54CR71N0B, Bosch MBS533BB0B/NBS533BB0B/CMG7241B1B, AEG NBP9S831AB exact UK manufacturer sources. Single/double/built-under vs compact; cleaning and steam cooking distinguished, no unsupported probe or catalytic label, price/energy/cooking results or DIY. Qualified fitting, Electrical Safety First https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/kitchen/, OPSS https://www.gov.uk/product-safety-alerts-reports-recalls. 30 untouched UK primary {'qualified': 15, 'alias': 3, 'held': 12},5 exact model expansions. Candidate 284 guides/1358 records,916US/810UK, 15829 raw/3308 independently qualified;5907 primary reviewed. US wall oven counterpart next. Pending exact deployment.
