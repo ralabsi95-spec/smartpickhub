@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1126,
+    "productCount": 1133,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -39571,6 +39571,307 @@
         {
           "question": "How do I compare annual cartridge cost?",
           "answer": "Compare cartridge price with expected usage, rated gallon capacity and the maker’s maximum interval or other earlier replacement rule. Use the actual specified element and do not extend the schedule."
+        }
+      ]
+    },
+    {
+      "slug": "emergency-weather-radios-us",
+      "title": "Emergency Weather Radios US: NOAA Alerts, SAME and Backup Power",
+      "category": "Consumer Electronics",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare a desktop SAME alert receiver and two portable NOAA weather-band radios by reception, alert features and backup power.",
+      "seoTitle": "Emergency Weather Radios US: NOAA Alerts, SAME and Backup Power",
+      "seoDescription": "Compare US NOAA weather radios: desktop SAME alerts, portable AM/FM receivers, hand crank, USB and battery backup. Check local coverage and official advice.",
+      "introduction": "A US weather radio for household preparedness should be able to receive local NOAA Weather Radio broadcasts. A receiver designed to wake you with area-specific alerts serves a different role from a portable radio with weather-band listening and a hand crank. FEMA’s emergency supplies checklist includes a battery-powered or hand-crank radio with NOAA tone alert reception. This guide uses manufacturer documentation, not our own receiver, alert, battery or storm tests. No device guarantees receiving a warning or staying safe in an emergency.",
+      "buyingChecklist": [
+        "Check the local NOAA transmitter, coverage and current outage status; confirm the exact US radio variant.",
+        "Decide whether you need a dedicated SAME alert receiver, a portable receiver or both.",
+        "Check the alert standby behavior and power source in the exact manual; confirm normal operation before relying on it.",
+        "Keep compatible spare batteries, independent phone alert options and a household plan.",
+        "Follow official emergency instructions, never wait for a radio alert before leaving when told to evacuate."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "NOAA weather band versus SAME alerting",
+          "body": "NOAA Weather Radio broadcasts local weather and other authorized emergency information. Specific Area Message Encoding (SAME) lets compatible receivers recognize area-coded alerts. Simply listing the seven weather channels or a weather alert mode does not establish SAME filtering. The WR120 is a desktop SAME model; the ER310 and MMR-99 FCC are portable weather alert receivers.",
+          "points": [
+            "Check your county coverage and use the relevant manufacturer setup instructions; do not disable safety alerts for convenience.",
+            "If you require area-specific alerts, explicitly verify SAME support.",
+            "A receiver cannot transmit a call for help. Use official channels and independent emergency communication plans."
+          ],
+          "reference": {
+            "label": "National Weather Service NOAA Radio FAQ",
+            "url": "https://www.weather.gov/iln/nwr_faq"
+          }
+        },
+        {
+          "heading": "Battery backup for a desktop versus a portable radio",
+          "body": "The Midland WR120 is designed for normal AC operation with three AA alkaline backup cells. The ER310 offers rechargeable power and support for six AA cells plus solar and manual charging. The Sangean MMR-99 FCC supports USB-C input, solar and hand crank. A small panel or crank is a supplemental power method, not unlimited energy.",
+          "points": [
+            "Maintain compatible spare batteries and do not mix battery types or attempt to recharge disposables.",
+            "Check how the device is powered in standby and during listening. Manufacturer runtimes are not comparable without matching mode and conditions.",
+            "Use manufacturer-approved batteries, chargers and cables; stop using a damaged or overheating battery."
+          ],
+          "reference": {
+            "label": "Reference and specifications",
+            "url": "https://support.midlandusa.com/hc/en-us/articles/33020284947351-Midland-ER310-NOAA-Weather-Radio-Owner-s-Manual"
+          }
+        },
+        {
+          "heading": "Combined flashlights and USB output have tradeoffs",
+          "body": "Some portable radios provide light and USB power out. Midland documents that ER310 external-device charging suspends its radio functions. Keep an independent light and suitable separate phone power source instead of draining the radio while needing alerts. Sangean FCC MMR-99 has a documented USB-A output, not a guaranteed full phone charge.",
+          "points": [
+            "Do not treat audible sirens, flashing modes or an SOS light as an emergency call or guaranteed rescue aid.",
+            "Do not power essential medical equipment with these devices; arrange a suitable backup with the responsible provider.",
+            "Check exact model revision and supplied charging connector; ER310 is different from ER310PRO."
+          ],
+          "reference": {
+            "label": "Reference and specifications",
+            "url": "https://support.midlandusa.com/hc/en-us/articles/33020284947351-Midland-ER310-NOAA-Weather-Radio-Owner-s-Manual"
+          }
+        },
+        {
+          "heading": "Check actual reception and have other ways to get warnings",
+          "body": "Use the official NOAA station lookup and known outage map. Reception can vary within a building or a transmitter may be offline. Check receiver setup and current local coverage before severe weather, as well as any other official warning methods available to you.",
+          "points": [
+            "Do not assume an imported AM/FM or DAB receiver can receive NOAA channels.",
+            "Keep equipment accessible and periodically confirm normal reception and expected tests according to the instructions.",
+            "Follow local evacuation and shelter guidance regardless of radio operation."
+          ],
+          "reference": {
+            "label": "NOAA station coverage and status",
+            "url": "https://www.weather.gov/nwr/coverage/station_search.php"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Midland WR120 NOAA Weather and Emergency Alert Radio",
+          "bestFor": "Desktop area-coded alert receiver with backup cells",
+          "us_identifier": "Midland WR120 NOAA SAME weather alert radio US",
+          "pros": [
+            "SAME localized alert capability; weather-band receiver",
+            "Mains power and three AA alkaline backup batteries"
+          ],
+          "cons": [
+            "Not a hand-crank portable radio",
+            "Requires correct station/area setup and backup cell maintenance"
+          ],
+          "verdict": "Choose when a dedicated household weather-alert receiver is the main requirement; confirm coverage and setup.",
+          "source": "https://midlandusa.com/products/wr120-noaa-weather-and-emergency-alert-radio",
+          "sourceNote": "Midland exact US model and manual https://support.midlandusa.com/hc/en-us/articles/33029685920919-Midland-WR120-NOAA-Weather-Radio-Owner-s-Manual; no guaranteed alert activation. Older 74-200 recall distinct.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Midland ER310 Portable Emergency Crank Weather Radio",
+          "bestFor": "Portable NOAA weather, AM/FM and replaceable-cell fallback",
+          "us_identifier": "Midland ER310 portable emergency crank weather radio US",
+          "pros": [
+            "Weather alerts and AM/FM listening; hand crank, solar and USB charging",
+            "Rechargeable battery plus six AA backup option; integrated light"
+          ],
+          "cons": [
+            "External device charging suspends radio operation per manual",
+            "Not the ER310PRO; battery capacity differs in maker material, no capacity or runtime comparison"
+          ],
+          "verdict": "Consider when portable listening and alternative power options matter. Keep separate phone power and lighting.",
+          "source": "https://midlandusa.com/products/er310-portable-emergency-crank-weather-radio",
+          "sourceNote": "US product page and owner manual https://support.midlandusa.com/hc/en-us/articles/33020284947351-Midland-ER310-NOAA-Weather-Radio-Owner-s-Manual; older support FAQ gives different battery capacity so no capacity quoted.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Sangean MMR-99 FCC Weather Alert Radio (Forest Green)",
+          "bestFor": "USB-C rechargeable US weather-band radio",
+          "us_identifier": "Sangean MMR-99 FCC Forest Green NOAA weather radio US",
+          "pros": [
+            "All seven NOAA weather channels; AM/FM; hand crank and solar input",
+            "USB-C charging input and integrated light; USB-A output"
+          ],
+          "cons": [
+            "Must be the FCC US weather-alert variant, not DAB or ordinary AM/FM model",
+            "Do not assume SAME county filtering; alternative charging is finite"
+          ],
+          "verdict": "Consider for portable regional weather-band listening with USB-C top-up and check actual coverage.",
+          "source": "https://us.sangean.com/product/mmr-99-fcc-forest-green",
+          "sourceNote": "US regional FCC model page; not the international or DAB version and no guarantee of local reception.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do all NOAA weather radios have SAME?",
+          "answer": "No. Verify the explicitly documented SAME feature if you need area-specific alert filtering. Weather-band reception and alert mode alone do not establish it."
+        },
+        {
+          "question": "Will the radio always warn me in a power outage?",
+          "answer": "No. Receiver configuration, battery condition, station availability and local reception matter. Use multiple official warning sources and follow instructions from emergency officials."
+        },
+        {
+          "question": "Can I charge my phone and still receive alerts?",
+          "answer": "Check the exact model. ER310 documentation says external-device charging suspends radio operation. A separate phone power source avoids using the same battery for both tasks."
+        }
+      ]
+    },
+    {
+      "slug": "power-outage-flashlights-lanterns-us",
+      "title": "Power Outage Flashlights and Lanterns US: AA, D and Hands-Free Lights",
+      "category": "Home & DIY Tools",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four US battery-operated lights for room lighting, directional tasks and hands-free use, with different compatible cell types.",
+      "seoTitle": "Power Outage Flashlights and Lanterns US: AA, D and Hands-Free Lights",
+      "seoDescription": "Compare US power-outage lanterns, AA flashlights, D-cell options and AAA headlamps. Choose low-mode lighting, compatible spare batteries and safe storage.",
+      "introduction": "Start with a working flashlight, spare compatible batteries and a separate area light if needed. FEMA’s household emergency supply checklist includes a flashlight and extra batteries. These four US models have different beam layouts and cell requirements. Compare their specifications, not an unverified brightness or endurance ranking. No lamp guarantees safe movement or emergency evacuation; follow official instructions and use your household plan.",
+      "buyingChecklist": [
+        "Decide whether you need diffuse area light, a directed beam or a hands-free headlamp.",
+        "Compare cell size and number with the spare batteries you can store safely.",
+        "Choose useful lower output modes rather than treating peak output as continuous runtime.",
+        "Keep lamps where household members can reach them and keep batteries away from children.",
+        "Check exact product and date code against current recall notices."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Room light, directed beam or hands-free light",
+          "body": "The Streamlight Siege AA and Energizer Weatheready are area lanterns. A handheld Vision HD 2AA is for directed tasks, while the HDL30 headlamp keeps both hands available for ordinary household tasks. A directed light is not necessarily the best choice for people sharing a table.",
+          "points": [
+            "Use the lamp on a stable surface, safely away from combustible materials and exit routes.",
+            "Pick a lower mode suited to the job and prevent glare into others’ eyes.",
+            "Check controls and accessibility; a headlamp does not make a dangerous task safe."
+          ],
+          "reference": {
+            "label": "FEMA emergency supply checklist",
+            "url": "https://www.ready.gov/sites/default/files/2021-02/ready_checklist.pdf"
+          }
+        },
+        {
+          "heading": "AA, AAA or D cells: plan a spare supply",
+          "body": "The Siege AA uses three AA alkaline cells. The Energizer Weatheready Emergency Lantern documents AA or D operation; performance varies with battery type. Vision HD uses two AA and HDL30 takes three AAA. Check exact matching model, cell count, approved chemistry and pack contents.",
+          "points": [
+            "Replace cells as specified by the manufacturer; avoid mixing old and new cells, sizes or types.",
+            "Do not recharge disposable alkaline batteries or improvise adapters. Store spare batteries in appropriate original packaging away from metal objects.",
+            "Check stored lights periodically and replace leaking, damaged or expired cells appropriately."
+          ],
+          "reference": {
+            "label": "Reference and specifications",
+            "url": "https://www.streamlight.com/products/detail/siege-aa"
+          }
+        },
+        {
+          "heading": "Brightness and runtime are mode-specific",
+          "body": "A lantern’s low-output setting may operate longer than high, but you need enough light for the task. Maker ratings differ by mode and cell. We do not rank these by unmeasured runtime or use headline lumens as a guarantee of room coverage.",
+          "points": [
+            "Compare like-for-like output and runtime at the specified mode, with the specified batteries.",
+            "Avoid shining beams into faces or traffic. Water resistance and impact claims are not guarantees.",
+            "A USB power output, if available, shares battery energy with the lamp; use a separate phone charging plan."
+          ],
+          "reference": {
+            "label": "Reference and specifications",
+            "url": "https://energizer.com/product/lighting/area-lighting/energizer-weatheready-emergency-lantern/"
+          }
+        },
+        {
+          "heading": "Recall check before adding a lamp to your kit",
+          "body": "CPSC recalled Energizer Large Power Indicator Lantern model BGAAL9 with June 2024 date code because its lithium-ion batteries could overheat. It is not included in this comparison. Check model and date code, not just the brand or appearance, and follow current CPSC instructions if affected.",
+          "points": [
+            "Do not use or charge a recalled or damaged device.",
+            "For rechargeable products use approved equipment and avoid charging on soft or combustible surfaces.",
+            "Do not infer that a model not listed in a particular recall is guaranteed safe; check current official notices."
+          ],
+          "reference": {
+            "label": "CPSC Energizer lantern recall",
+            "url": "https://www.cpsc.gov/Recalls/2026/Energizer-Recalls-Rechargeable-Lanterns-Due-to-Overheating"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Streamlight Siege AA Lantern 44941",
+          "bestFor": "Compact area lighting with ordinary AA cells",
+          "us_identifier": "Streamlight Siege AA 44941 compact lantern US",
+          "pros": [
+            "Three AA alkaline batteries; battery-level indicator",
+            "Diffused area light, stand or hanging design"
+          ],
+          "cons": [
+            "Cells sold separately; lower output mode provides less light",
+            "Not the larger D-cell Siege or rechargeable Super Siege"
+          ],
+          "verdict": "Choose when small area light and standardized AA spares are priorities.",
+          "source": "https://www.streamlight.com/products/detail/siege-aa",
+          "sourceNote": "US maker and exact part number sheet https://www.streamlight.com/docs/default-source/info-sheet-with-part-numbers/siege-aa_sup.pdf#page=1. No water or runtime guarantee.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Energizer 360 Degree Weatheready LED Emergency Lantern",
+          "bestFor": "Larger area light with AA or D cell options",
+          "us_identifier": "Energizer 360 Degree Weatheready 500 lumen AA D emergency lantern US",
+          "pros": [
+            "Maker documents AA or D battery operation",
+            "High/energy-saving modes and USB output"
+          ],
+          "cons": [
+            "Battery mode changes performance; verify exact model and cell instructions",
+            "Not recalled BGAAL9 rechargeable model; avoid confusing similar-looking lanterns"
+          ],
+          "verdict": "Choose when area lighting and alternative cell formats are useful; keep independent phone power.",
+          "source": "https://energizer.com/product/lighting/area-lighting/energizer-weatheready-emergency-lantern/",
+          "sourceNote": "US Energizer exact model-family page; check model label. CPSC BGAAL9 June 2024 recall explicitly excluded; not a verified direct listing.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Energizer Vision HD 2AA Performance Metal Flashlight with Digital Focus",
+          "bestFor": "A directed handheld light using two AA cells",
+          "us_identifier": "Energizer Vision HD 2AA Performance Metal Flashlight Digital Focus 400 lumens US",
+          "pros": [
+            "Two AA alkaline cells; focusable beam and high/low modes",
+            "Manufacturer-rated IPX4 splash protection"
+          ],
+          "cons": [
+            "Directional beam rather than all-around lantern light",
+            "Not the 6AA, 9AA, or rechargeable Vision variants"
+          ],
+          "verdict": "Choose for ordinary household directed lighting if compatible spares are available.",
+          "source": "https://energizer.com/product/lighting/flashlights-lighting/vision-hd-2aa-performance-metal-light/",
+          "sourceNote": "US manufacturer documentation; no independent measurements.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Energizer HDL30 LED Headlamp 400 Lumen",
+          "bestFor": "Hands-free household lighting",
+          "us_identifier": "Energizer HDL30 400 lumen 3 AAA LED headlamp US",
+          "pros": [
+            "Three AAA batteries; adjustable light modes and head strap",
+            "Dimmable output for close tasks"
+          ],
+          "cons": [
+            "Requires AAA rather than the AA spares of other shortlisted lamps",
+            "Not a certified protection, evacuation or medical device"
+          ],
+          "verdict": "Consider when hands-free light for ordinary tasks is more useful than a handheld flashlight.",
+          "source": "https://energizer.com/product/lighting/hands-free-lighting/energizer-hdl30-led-headlamp-400-lumen/",
+          "sourceNote": "US manufacturer documentation; no independent measurements.",
+          "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which is more useful in a blackout, a lantern or a flashlight?",
+          "answer": "A lantern spreads light across an area; a flashlight directs light to the task. A headlamp can leave both hands free. Choose for your household’s needs and maintain an independent backup."
+        },
+        {
+          "question": "Can D batteries be replaced with AA cells in any lantern?",
+          "answer": "No. Only use alternative cell sizes if the exact manufacturer model documents that arrangement. Never improvise a battery adapter."
+        },
+        {
+          "question": "Does a high lumen figure mean a light will last all night?",
+          "answer": "No. Maximum brightness and runtime depend on mode, cell type and battery condition. Maintain spare batteries and appropriate lower modes."
         }
       ]
     }
