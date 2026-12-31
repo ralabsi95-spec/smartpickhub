@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1180,
+    "productCount": 1182,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -214,7 +214,7 @@
       "title": "Portable Power & Travel Tech: Power Banks and Compact Power Stations",
       "category": "Portable Power & Travel Tech",
       "publishedAt": "2026-11-16",
-      "summary": "Compare high-capacity USB-C power banks and compact portable power stations for mobile work, travel and backup use.",
+      "summary": "Compare USB-C power banks from compact phone backups to higher-output laptop models and compact regional power stations for mobile work, travel and backup use.",
       "introduction": "Portable power products vary significantly in capacity, output, weight, charging method and transport restrictions. A USB power bank is not interchangeable with a mains-output power station. Check device charging requirements, airline rules, regional plug versions and the manufacturer's current specifications before purchase.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -295,6 +295,40 @@
           "source": "https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971950363-Explorer-300-Plus-Basic-Information",
           "sourceNote": "Jackery Europe identifies model JE-300B, 288Wh LiFePO4 battery, approximately 3.75kg weight and regional AC specifications.",
           "availabilityNote": "Jackery's official US and Europe support pages show model JE-300B but materially different electrical variants: US AC input 100–120V and AC output 100V/60Hz; Europe AC input 220–240V and AC output 230V/50Hz. Select the correct regional unit for the destination country; do not assume the same model code means the same AC voltage. Confirm seller bundle and warranty. Sources: https://faq.jackery.com/hc/en-us/articles/52303549157787-Explorer-300-Plus-Basic-Information and https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971950363-Explorer-300-Plus-Basic-Information."
+        },
+        {
+          "name": "Anker Nano Power Bank A1259 10K with integrated USB-C cable",
+          "bestFor": "UK compatible phone top-up with compact USB-C cable",
+          "uk_identifier": "Anker Nano power bank A1259 10000mAh 30W integrated USB C UK",
+          "pros": [
+            "10,000 mAh stated cell capacity; up to 30 W USB-C output under documented conditions",
+            "Integrated USB-C cable and additional ports; maker states compact 4.09 × 2.06 × 1.02 in body"
+          ],
+          "cons": [
+            "Output depends on phone protocol, temperature/condition and simultaneously connected devices",
+            "No automatic continuity or full charge count; USB only, not router mains or medical backup"
+          ],
+          "verdict": "Consider for a compatible phone when portability and cable availability matter; confirm exact approved charger and recall status.",
+          "source": "https://www.anker.com/uk/products/a1259-built-in-cable-power-bank-10000mah",
+          "sourceNote": "UK maker exact A1259 specifications, distinct from recalled A1647/A1689 and other affected models in manufacturer current recall notice. No independent runtime, electrical safety or charging test.",
+          "availabilityNote": "UK exact model Amazon search only, not a verified direct listing. Confirm correct model/serial, compatible charging equipment, current recalls, local warranty and seller; no price, availability or full phone charge claim."
+        },
+        {
+          "name": "Belkin BoostCharge Power Bank BPB021hqBK 10K with integrated USB-C cable",
+          "bestFor": "UK compatible phone or small USB device backup",
+          "uk_identifier": "Belkin BoostCharge BPB021hqBK 10000mAh 20W integrated USB C power bank UK",
+          "pros": [
+            "10,000 mAh cell capacity; up to 20 W USB-C Power Delivery",
+            "Built-in USB-C cable and separate USB-C port documented"
+          ],
+          "cons": [
+            "Two-device connection changes available power; check exact USB protocol and phone connection",
+            "Not an AC UPS, medical backup, or guarantee of a full recharge; short cable and wear need attention"
+          ],
+          "verdict": "Compare for ordinary phone top-up if the charging profile and cable fit your device.",
+          "source": "https://www.belkin.com/uk/p/power-bank-10k-with-integrated-cable/BPB021hqBK.html",
+          "sourceNote": "UK exact BPB021hqBK product and UK BPB021 technical FAQ https://www.belkin.com/uk/support-article/?articleNum=336822. Distinct from recalled BPB002/PB0003. No independent durability or charging test.",
+          "availabilityNote": "UK exact model Amazon search only, not a verified direct listing. Confirm correct model/serial, compatible charging equipment, current recalls, local warranty and seller; no price, availability or full phone charge claim."
         }
       ],
       "buyingChecklist": [
@@ -305,8 +339,8 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Power Banks & Stations: US & UK Guide",
-      "seoDescription": "Compare USB-C power banks and compact power stations for travel and mobile work. Check capacity, output, ports, device compatibility and airline limits.",
-      "updatedAt": "2026-12-30",
+      "seoDescription": "Compare USB-C power banks and compact power stations by capacity, output, device compatibility, regional power, phone backup and transport limits.",
+      "updatedAt": "2026-12-31",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -321,6 +355,46 @@
             "label": "Anker UK Prime A1340 charging limits",
             "url": "https://www.anker.com/uk/products/a1340-250w-power-bank"
           }
+        },
+        {
+          "heading": "Compact phone top-up during a power cut",
+          "body": "UK local-authority preparedness guidance includes a charged phone power bank alongside independent battery lighting and radio. The A1259 and BPB021hqBK are compact 10,000 mAh cell-capacity models rather than laptop-output banks or mains-output stations. A cell-capacity label is not directly the usable USB energy; output depends on device charging profile, battery condition, conversion losses and simultaneous use. Keep a separate lighting/alert plan and follow official advice.",
+          "points": [
+            "Check the phone’s connector and supported USB charging profile; older Lightning phones need a compatible separate cable.",
+            "Do not rely on a phone power bank to provide uninterrupted AC, operate safety-critical or medical equipment, or guarantee network coverage. Use the existing regional UPS guide for an appropriately qualified mains backup decision.",
+            "Do not assume a small integrated solar panel can deliver a reliable phone recharge in an emergency; no unverified solar charging or runtime claim."
+          ],
+          "reference": {
+            "label": "Local authority power-cut preparedness guidance",
+            "url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/Winter-Advice/how-to-prepare-for-a-power-cut.aspx"
+          }
+        },
+        {
+          "heading": "Power bank recall and charging checks",
+          "body": "Lithium-ion devices can present fire risk when damaged, overheated or charged incorrectly. Manufacturer and regulator recall notices identify certain Anker models including A1647 and A1689, and Belkin BPB002 and Playa PB0003. They are not the named Anker A1259 or Belkin BPB021 models in this comparison, but no item is guaranteed free from defects or future recalls. Check the exact model and serial.",
+          "points": [
+            "Always use compatible genuine charging equipment, keep away from extreme temperatures and moisture, charge on a suitable uncovered surface and follow instructions. Do not continue charging damaged, swollen or overheating devices.",
+            "Follow official stop-use and battery disposal instructions for affected models. Never open, modify or improvise battery connections.",
+            "Check current airline rules before travelling; no carrier acceptance, availability or safety guarantee."
+          ],
+          "reference": {
+            "label": "London Fire Brigade battery and charger safety",
+            "url": "https://www.london-fire.gov.uk/safety/the-home/electrical-items/batteries-and-chargers/"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a 10,000 mAh bank reliably recharge my phone twice?",
+          "answer": "Not necessarily. Stated cell capacity differs from usable USB energy. Actual top-up depends on the specific phone, charging profile, losses, temperature and battery condition."
+        },
+        {
+          "question": "Can a phone power bank replace a UPS?",
+          "answer": "No. Choose the properly rated power equipment for the exact supported load and intended backup function. A phone USB bank cannot be assumed to provide uninterrupted mains backup; no network or medical-equipment guarantee."
+        },
+        {
+          "question": "How do I check a recalled power bank?",
+          "answer": "Read the model and serial on the actual product and consult the current manufacturer and regulator recall notices. If affected follow official stop-use and remedy instructions; do not charge the recalled unit."
         }
       ]
     },
