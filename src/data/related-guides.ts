@@ -5,7 +5,7 @@
  */
 export const relatedGuideSlugs = {
   'portable-air-conditioners-us': ['smart-thermostats-us', 'tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
-  'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk'],
+  'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-garage-door-controllers-us'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide'],
   'shipping-label-printers-uk-buying-guide': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-us', 'home-printers-us-uk'],
@@ -35,7 +35,7 @@ export const relatedGuideSlugs = {
   'home-office-ergonomics-us-uk': ['standing-desks-us-uk', 'ergonomic-office-chairs-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk'],
   'portable-power-travel-tech-us-uk': ['car-phone-mounts-us-uk', 'portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk'],
-  'smart-home-security-cameras-us-uk': ['smart-home-alarm-systems-uk-buying-guide', 'smart-home-alarm-systems-us', 'smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk'],
+  'smart-home-security-cameras-us-uk': ['smart-home-alarm-systems-uk-buying-guide', 'smart-home-alarm-systems-us', 'smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', 'garage-door-openers-us', 'smart-garage-door-controllers-us'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-us', 'wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
   'usb-c-gan-chargers-us-uk': ['wireless-charging-pads-stands-us-uk', 'travel-plug-adapters-us-uk', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'tablets-for-work-study-us-uk'],
   'webcams-video-calls-streaming-us-uk': ['usb-microphones-streaming-podcasting-us-uk', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'noise-cancelling-headphones-us-uk'],
@@ -153,7 +153,7 @@ export const relatedGuideSlugs = {
   'american-style-fridge-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", 'standalone-freezers-uk-buying-guide'],
   'standalone-freezers-uk-buying-guide': ["fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "american-style-fridge-freezers-uk-buying-guide"],
   'ups-battery-backup-uk-buying-guide': ["home-nas-storage-us-uk", "home-office-ergonomics-us-uk", "desktop-computer-speakers-us-uk", 'ups-battery-backup-us'],
-  'ups-battery-backup-us': ["ups-battery-backup-uk-buying-guide", "home-nas-storage-us-uk", "home-office-ergonomics-us-uk"],
+  'ups-battery-backup-us': ["ups-battery-backup-uk-buying-guide", "home-nas-storage-us-uk", "home-office-ergonomics-us-uk", 'garage-door-openers-us'],
   'primary-sump-pumps-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'battery-backup-sump-pumps-us'],
   'battery-backup-sump-pumps-us': ["primary-sump-pumps-us", "water-leak-sensors-us"],
   'heat-pump-water-heaters-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us', 'electric-tankless-water-heaters-us', 'indirect-water-heaters-us'],
@@ -163,4 +163,6 @@ export const relatedGuideSlugs = {
   'electric-tankless-water-heaters-us': ["gas-tankless-water-heaters-us", "electric-tank-water-heaters-us", "heat-pump-water-heaters-us", 'mini-tank-water-heaters-us'],
   'mini-tank-water-heaters-us': ["electric-tankless-water-heaters-us", "electric-tank-water-heaters-us", "water-leak-sensors-us"],
   'indirect-water-heaters-us': ["heat-pump-water-heaters-us", "gas-storage-water-heaters-us", "electric-tank-water-heaters-us"],
+  'garage-door-openers-us': ["smart-garage-door-controllers-us", "ups-battery-backup-us", "smart-home-security-cameras-us-uk"],
+  'smart-garage-door-controllers-us': ["garage-door-openers-us", "smart-home-security-cameras-us-uk", "video-doorbells-us-uk"],
 } as const;
