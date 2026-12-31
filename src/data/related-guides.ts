@@ -207,9 +207,9 @@ export const relatedGuideSlugs = {
   'phone-tripods-uk-buying-guide': ['phone-tripods-us', 'phone-gimbals-us-uk', 'webcams-video-calls-streaming-us-uk'],
   'phone-gimbals-us-uk': ['phone-tripods-us', 'phone-tripods-uk-buying-guide', 'webcams-video-calls-streaming-us-uk'],
   'household-tool-kits-us': ['household-tool-kits-uk-buying-guide', 'socket-sets-us', 'cordless-drills-us-uk'],
-  'household-tool-kits-uk-buying-guide': ['household-tool-kits-us', 'socket-sets-uk-buying-guide', 'cordless-drills-us-uk'],
+  'household-tool-kits-uk-buying-guide': ['household-tool-kits-us', 'socket-sets-uk-buying-guide', 'cordless-drills-us-uk', 'workshop-air-compressors-uk-buying-guide'],
   'socket-sets-us': ['socket-sets-uk-buying-guide', 'household-tool-kits-us', 'digital-calipers-us'],
-  'socket-sets-uk-buying-guide': ['socket-sets-us', 'household-tool-kits-uk-buying-guide', 'digital-calipers-uk-buying-guide'],
+  'socket-sets-uk-buying-guide': ['socket-sets-us', 'household-tool-kits-uk-buying-guide', 'digital-calipers-uk-buying-guide', 'workshop-air-compressors-uk-buying-guide'],
   'beginner-3d-printers-us': ['beginner-3d-printers-uk-buying-guide', 'digital-calipers-us'],
   'beginner-3d-printers-uk-buying-guide': ['beginner-3d-printers-us', 'digital-calipers-uk-buying-guide'],
   'water-filter-pitchers-us': ['under-sink-water-filters-us', 'water-filter-jugs-uk-buying-guide', 'electric-kettles-us', 'pet-water-fountains-us'],
@@ -291,4 +291,5 @@ export const relatedGuideSlugs = {
   'wall-ovens-us': ['built-in-ovens-uk-buying-guide', 'induction-cooktops-us', 'toaster-ovens-us', 'range-hoods-us'],
   'cooker-hoods-uk-buying-guide': ['induction-hobs-uk-buying-guide', 'built-in-ovens-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'range-hoods-us'],
   'range-hoods-us': ['cooker-hoods-uk-buying-guide', 'induction-cooktops-us', 'wall-ovens-us'],
+  'workshop-air-compressors-uk-buying-guide': ['household-tool-kits-uk-buying-guide', 'socket-sets-uk-buying-guide', 'tyre-inflators-uk-buying-guide'],
 } as const;

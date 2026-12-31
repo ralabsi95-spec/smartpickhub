@@ -1,0 +1,3 @@
+# UK workshop air compressors (cohort 252)
+
+2027-01-01. Five exact manufacturer-documented models in guide. Receiver vs actual delivered air and duty, oil-free/lubricated and layout, supply and maintenance distinguished, no unsafe modifications or tool-specific compatibility/price/stock/performance guarantees. Safety https://www.hse.gov.uk/pressure-systems/about.htm; recall reference https://www.gov.uk/product-safety-alerts-reports-recalls; no guarantee of recall absence. 15 primary {'qualified': 9, 'held': 6}, 5 explicit model phrases. Candidate 288 guides/1381 records,929US/820UK,15852 raw/3384 independently qualified;6012 primary reviewed. Pending exact release.
