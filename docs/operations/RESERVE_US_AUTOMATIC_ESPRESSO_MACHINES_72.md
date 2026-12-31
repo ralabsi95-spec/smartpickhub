@@ -1,0 +1,3 @@
+# automatic-espresso-machines-us candidate 72
+
+31 Dec 2026. Exact preceding staged candidate8382703f2f68f131f477c0fff66038fe3f010d20 (161/772). Added 7 distinct exact US models, no duplicate broad semi-automatic or UK bean-to-cup pages. 9 primary decisions reviewed for this route: 8 mapped and 1 held; 7 new qualified raw unique. Additional existing semi-auto route rows held in separate ledger (do not mark used without evidence). Manufacturer model sources contained in catalogue, no fabricated prices, availability, ASIN, testing or ranking; preserve exact variant and safety care. Candidate 163/784, raw 14821, independently accepted 1380, reserve unchanged.
