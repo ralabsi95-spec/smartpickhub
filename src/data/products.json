@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1152,
+    "productCount": 1153,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -5826,6 +5826,25 @@
           "source": "https://www.meaco.com/collections/arete/products/meacodry-arete-one-6l?variant=56834319155587",
           "sourceNote": "UK manufacturer model specification and matched-condition extraction table, not hands-on testing.",
           "availabilityNote": "Amazon UK exact-model search only; direct listing, stock, price and seller unverified. Check UK plug, model, safety notices and included accessories."
+        },
+        {
+          "name": "Wood’s MDX20P 20L Compressor Dehumidifier with Built-in Pump",
+          "bestFor": "Utility or laundry room where a fixed gravity drain route is unsuitable",
+          "uk_identifier": "Wood's MDX20P 20L Dehumidifier with Pump 7332857502448",
+          "pros": [
+            "Built-in automatic drain pump; 6 L collection tank and 10 mm hose connection listed",
+            "20 L/day at 30°C and 80% RH; 5–35°C stated operating range",
+            "Laundry setting, timer and washable filter"
+          ],
+          "cons": [
+            "20 L/day is a warm, humid test rating, not extraction at typical cool indoor conditions",
+            "The manual states automatic pumping starts when the tank reaches its full threshold; check exact permitted discharge route and inspect for leaks",
+            "UK retailer availability varies; verify the exact UK plug, model and included hose before buying"
+          ],
+          "verdict": "Consider only if your installation conditions and approved drain route suit the documented pump arrangement. Do not use the pump as a substitute for investigating damp or a leak.",
+          "source": "https://woods.se/en/products/dehumidifiers/woods-mdx20p/",
+          "sourceNote": "Exact manufacturer MDX20P EAN7332857502448 and UK retailer Harts of Stur and Ruislip Appliances match. Manufacturer/manual checked 2026-12-31. B&Q listed out of stock; no verified Amazon listing or stock. No claim for pump lift, continuous unattended operation or energy/noise superiority.",
+          "availabilityNote": "Amazon UK exact-model search only, not a verified direct listing. Confirm correct UK electrical rating and plug, seller, condition, current instructions, correct model with P suffix and availability."
         }
       ],
       "updatedAt": "2026-12-31",
@@ -5952,6 +5971,33 @@
             "label": "UK government damp and mould guidance",
             "url": "https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2"
           }
+        },
+        {
+          "heading": "Tank, gravity hose or built-in pump?",
+          "body": "For a utility room or suitable cellar, choose the drain arrangement before buying. Gravity drainage needs an approved downward route; a pump-equipped model may be considered where that route is impractical. Wood’s MDX20P has a built-in pump and a 6 L tank. Its instructions state that automatic pumping starts at the full-tank threshold. It is not the same as the MDX20 without pump. If there is no suitable drain, seek qualified advice; do not assume a pump prevents overflow or makes an electrically unsuitable space safe.",
+          "points": [
+            "Meaco’s separate Arete pump is documented for Arete One and Two 18, 20 and 25 L, not the 6, 10 or 12 L models. It is an optional accessory, not a factory built-in pump; the maker currently lists it unavailable, so verify supply before purchase.",
+            "Confirm power, permitted operating environment, the exact drain hose and discharge path with the manual. Keep connections secure and inspect for leaks or blocked outlets before relying on a drain.",
+            "Never remove the tank with auto drain active on MDX20P; switch off as instructed. Disconnect power before maintenance, avoid wet locations and leave internal electrical/refrigeration repairs to qualified service.",
+            "At lower temperatures the compressor model may collect less water; compare the stated 5–35°C operating range with actual conditions, not the headline litres/day. A dehumidifier does not resolve a structural damp problem."
+          ],
+          "reference": {
+            "label": "Wood’s MDX series exact pump instructions",
+            "url": "https://woods.se/wp-content/uploads/2024/10/woods_mdx_series_manual.pdf#page=6"
+          }
+        },
+        {
+          "heading": "Open-plan rooms and cool spaces: choose by moisture load",
+          "body": "A large open-plan living area with adequate airflow is a different decision from a small bedroom. Under Meaco’s matched 20°C/60% RH conditions, the Arete Two 25 L is listed at 10.85 L/day versus 5.40 L/day for its 12 L model, but actual removal varies. In cooler unheated rooms, compare the manufacturer’s lower-temperature extraction table and permitted conditions: the DD8L Pro describes 6.89 L/day at 10°C/60% RH on fan speed 3, while the Arete Two 12 L specifies 1.97 L/day at that temperature/humidity. Different modes and power matter. Neither size nor technology guarantees a room will dry.",
+          "points": [
+            "Choose by actual room temperature and moisture source, not floor area alone.",
+            "In a cold basement, consider whether a suitable socket and approved drain are available. If the area is wet, unsafe or flood damaged, seek appropriate professional help rather than using portable electrical equipment.",
+            "For a rental with condensation or mould, report the underlying issue and follow official building and ventilation guidance; no product guarantees prevention."
+          ],
+          "reference": {
+            "label": "Meaco UK matched-condition extraction table",
+            "url": "https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier"
+          }
         }
       ],
       "faqs": [
@@ -5966,6 +6012,10 @@
         {
           "question": "Should I buy a heated airer or a dehumidifier for laundry?",
           "answer": "Choose a heated airer if the main issue is warming and spacing wet laundry; a dehumidifier if moisture removal is needed in a suitable room. Compare actual energy use per completed load and maintain ventilation. Neither is a remedy for structural damp."
+        },
+        {
+          "question": "Is every continuous-drain dehumidifier fitted with a pump?",
+          "answer": "No. Many use a gravity hose. Wood’s MDX20P has a built-in pump whereas the separately sold Meaco Arete accessory is compatible only with specified 18, 20 and 25 L models. Check the exact manual and suitable drain, operating temperature and electrical conditions; a pump does not guarantee overflow protection."
         }
       ],
       "showDecisionSections": true
