@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1406,
+    "productCount": 1408,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -716,7 +716,7 @@
       "title": "Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes",
       "category": "Home Networking",
       "publishedAt": "2026-11-16",
-      "summary": "Compare four Wi-Fi 7 router and mesh-system families by wireless standard, wired ports, coverage design and regional compatibility.",
+      "summary": "Compare nine documented Wi-Fi 7 router, mesh and outdoor-extension options by wired ports, radio bands, mesh ecosystem, regional compatibility and network layout.",
       "introduction": "Wi-Fi 7 equipment is not automatically faster in every home. Real results depend on the broadband plan, client devices, radio conditions, building materials and whether a mesh system uses wireless or wired backhaul. Compare the exact hardware kit and regional version before buying; the models below are research-led options, not hands-on test winners.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -846,6 +846,42 @@
           "source": "https://www.tp-link.com/us/document/113752/",
           "sourceNote": "US manufacturer specification: https://www.tp-link.com/us/document/113752/; UK manufacturer specification: https://www.tp-link.com/uk/document/122351/. Verify exact hardware revision and included local adapter. No independent throughput or coverage test.",
           "availabilityNote": "Regional exact-model Amazon search only. Check actual hardware version, node count, local power, firmware support, seller and stock. No verified direct listing."
+        },
+        {
+          "name": "Amazon eero 7 Dual-Band Wi-Fi 7 Router",
+          "bestFor": "Existing eero users and smaller multi-gig home networks where dual-band is sufficient",
+          "us_identifier": "Amazon eero 7 dual band Wi-Fi 7 router US",
+          "uk_identifier": "Amazon eero 7 dual band Wi-Fi 7 router UK",
+          "pros": [
+            "Two auto-sensing 2.5GbE ports; dual-band Wi-Fi 7 and support for MLO",
+            "Manufacturer documents compatibility with earlier eero generations"
+          ],
+          "cons": [
+            "No 6 GHz band; requires eero app for setup and management",
+            "Mixed-generation nodes may reduce performance; optional subscription features differ"
+          ],
+          "verdict": "Compare this with tri-band eero Pro 7 when port speed, 6 GHz and client requirements justify the difference.",
+          "source": "https://www.eero.com/shop/eero-7",
+          "sourceNote": "US maker https://www.eero.com/shop/eero-7; UK maker https://eero.com/en-GB/shop/eero-7/buy; support https://www.eero.com/support/articles/eero-7. Manufacturer port and compatibility statements, not measured throughput or coverage.",
+          "availabilityNote": "Exact regional Amazon model search; verify actual pack, local adapter, subscription needs, seller and current availability."
+        },
+        {
+          "name": "TP-Link Deco BE25-Outdoor Wi-Fi 7 Mesh Unit",
+          "bestFor": "An existing Deco network needing a purpose-designed outdoor-rated node",
+          "us_identifier": "TP-Link Deco BE25-Outdoor BE5000 Wi-Fi 7 mesh US",
+          "uk_identifier": "TP-Link Deco BE25-Outdoor BE3600 Wi-Fi 7 mesh UK",
+          "pros": [
+            "Both regional manufacturer pages document IP65 rating and dual-band Wi-Fi 7",
+            "2.5GbE ports, PoE/AC power options and Deco ecosystem compatibility documented"
+          ],
+          "cons": [
+            "US BE5000 and UK BE3600 nominal radio specifications differ; confirm exact version",
+            "No 6 GHz; outdoor rating does not guarantee detached-building connectivity, power or installation suitability"
+          ],
+          "verdict": "Compare for an outdoor extension only if the backhaul, region-specific model, mounting and suitable power are confirmed.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/",
+          "sourceNote": "US manufacturer https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/; UK manufacturer https://www.tp-link.com/uk/home-networking/deco/deco-be25-outdoor/. IP rating and ports only; no independent coverage, weather or throughput test.",
+          "availabilityNote": "Exact regional Amazon searches, no direct listing confirmation. Check local SKU, ratings, approved supply and installation, firmware, seller and current availability."
         }
       ],
       "buyingChecklist": [
@@ -872,6 +908,18 @@
         {
           "question": "Does every Wi-Fi 7 router have 6GHz?",
           "answer": "No. ASUS RT-BE88U is dual-band Wi-Fi 7. Verify supported bands and regional hardware, and check that client devices support the features you want."
+        },
+        {
+          "question": "Can I use a Wi-Fi 7 mesh with an Xfinity or AT&T gateway?",
+          "answer": "Xfinity documents bridge mode, while AT&T BGW210/BGW320 documents IP passthrough. A supported mesh access-point mode may instead retain the existing gateway. Confirm the exact ISP service and gateway, firewall protection and feature tradeoffs before buying or changing settings."
+        },
+        {
+          "question": "Can I add Wi-Fi 7 nodes to my older mesh system?",
+          "answer": "Within the same ecosystem, TP-Link Deco, ASUS AiMesh and eero document certain mixed-model options, but available features and backhaul performance differ. Wi-Fi 7 client MLO is distinct from MLO backhaul; check exact model and firmware."
+        },
+        {
+          "question": "Can I extend a Wi-Fi 7 mesh outdoors?",
+          "answer": "Use a model explicitly rated for outdoor installation, such as the region-specific Deco BE25-Outdoor. Its IP rating is not a coverage guarantee; check suitable power, mounting, backlink and network ecosystem. Do not place indoor-only devices outdoors."
         }
       ],
       "seoDescription": "Compare Wi-Fi 7 routers and mesh systems for UK and US homes. Check node coverage, wired backhaul, Ethernet ports, broadband fit and device compatibility.",
@@ -940,10 +988,58 @@
             "label": "CISA home network and videoconferencing guidance",
             "url": "https://www.cisa.gov/sites/default/files/publications/CISA_Video_Conferencing_Tips_S508C.pdf#page=2"
           }
+        },
+        {
+          "heading": "US internet gateways: bridge mode, IP passthrough or access point?",
+          "body": "For an Xfinity gateway, Xfinity documents bridge mode to leave modem functionality and use a separate router; it can change gateway-managed features. AT&T identifies IP passthrough on BGW210/BGW320 and warns the downstream device needs appropriate firewall protection. These are different ISP arrangements, not proof that every plan or gateway works with a particular mesh. An access-point mode such as Deco’s leaves the existing router in charge; TP-Link documents that AP mode removes certain gateway features including IPTV/VLAN and DHCP management.",
+          "points": [
+            "Check the ISP gateway model, service plan, voice/TV requirements, authentication and allowed topology before buying or changing settings.",
+            "Do not bypass ISP equipment or disable security protections merely to use mesh. Confirm the downstream firewall and firmware support with the ISP and router maker."
+          ],
+          "reference": {
+            "label": "TP-Link router versus AP mode",
+            "url": "https://www.tp-link.com/us/support/faq/2399/"
+          }
+        },
+        {
+          "heading": "Mixing old and new nodes: what is actually compatible?",
+          "body": "TP-Link documents that Deco models can share a mesh but the main unit determines available features and slower nodes can constrain performance. ASUS describes mixed-generation AiMesh compatibility and specific limits for MLO backhaul between Wi-Fi 7 nodes; verify exact hardware and firmware. eero 7 and Pro 7 support older eero generations but mixed nodes can reduce performance; eero setup and management require the mobile app.",
+          "points": [
+            "Do not conflate client MLO with node-to-node MLO. ASUS current Wi-Fi 7 support describes same-model MLO backhaul and a first-hop restriction; check exact firmware before purchase.",
+            "Consider an ordinary dual-band eero 7 versus a tri-band eero Pro 7 if the added ports or 6 GHz band are actually useful. No guarantee of fast backhaul through walls."
+          ],
+          "reference": {
+            "label": "ASUS Wi-Fi 7 AiMesh compatibility",
+            "url": "https://www.asus.com/us/support/faq/1035087/"
+          }
+        },
+        {
+          "heading": "Outdoor mesh and Ethernet constraints",
+          "body": "Deco BE25-Outdoor has region-specific specifications (BE5000 US; BE3600 UK). Both manufacturer pages describe IP65 and PoE/AC options; neither uses 6 GHz. This is an outdoor-rated node, not an assurance of detached garage coverage. For wired backhaul TP-Link documents mode-specific topology and notes switches must forward required discovery traffic; any 1GbE link limits that path even if the other ports have higher ratings.",
+          "points": [
+            "Check the exact regional version, appropriate outdoor installation, power, cable route and the actual uplink before choosing. Do not use indoor-only hardware outside.",
+            "Deco BE85 US sheets list PPPoE and 10GbE plus 2.5GbE ports; IPTV/VLAN features depend on router versus AP mode. eero Pro 7 has two 5GbE ports; port labels do not prove Internet throughput."
+          ],
+          "reference": {
+            "label": "TP-Link outdoor model specifications (US)",
+            "url": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/"
+          }
+        },
+        {
+          "heading": "Older smart home devices and network management",
+          "body": "Legacy smart-home clients may be limited to 2.4 GHz or older encryption modes; ASUS documents that some clients can be incompatible with newer Wi-Fi 7 security features and TP-Link documents a dedicated IoT network on compatible Deco models. Choose a system with supported secure compatibility features rather than disabling encryption. eero setup and network management require its mobile app, and advanced parental-control or security options may be subscription-based.",
+          "points": [
+            "Check actual device capability, router firmware and feature mode; a separate network name does not by itself guarantee isolation.",
+            "Confirm what is included versus paid and whether the product meets your local management needs."
+          ],
+          "reference": {
+            "label": "TP-Link smart home compatibility guidance",
+            "url": "https://www.tp-link.com/us/support/faq/4420/"
+          }
         }
       ],
       "showDecisionSections": true,
-      "updatedAt": "2026-12-31"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "usb-c-gan-chargers-us-uk",
