@@ -28,6 +28,14 @@ const slugs = new Set();
 let productCount = 0;
 let requiredUkLinks = 0;
 for (const guide of guides) {
+  for (const { reference } of guide.decisionSections ?? []) {
+    if (reference === undefined) continue;
+    const url = reference?.url;
+    if (typeof url !== 'string' || !/^https?:\/\//i.test(url) || !URL.canParse(url)) {
+      errors.push('Invalid decision reference URL for ' + guide.slug + ': ' + reference?.label);
+    }
+  }
+
   if (typeof guide.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(guide.slug)) {
     errors.push('Invalid guide slug: ' + String(guide.slug));
   } else if (slugs.has(guide.slug)) {
