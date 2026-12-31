@@ -1,0 +1,3 @@
+# US quilting workspace and sewing decisions (cohort 225)
+
+2026-12-31. Added Brother PQ1600S and Janome 3160QDC-B on existing US guide, straight-stitch only vs multi-purpose with automatic cutters; exact needle-arm 5.7 x 8.7 in and extension table distinct, no blanket fabric/performance claim. Existing safety preserved, Elna eXcellence 740 recall distinct https://www.cpsc.gov/Recalls/2011/janome-america-inc-recalls-elna-sewing-machines-due-to-fire-hazard. 30 untouched US-SW rows from US_BATCH_01 source-specific, {'held': 12, 'qualified': 12, 'alias': 6}; no duplicate acceptance of prior expansion keys. Two deduplicated exact model expansions. Candidate 269 guides/1278 records, raw 15735, independent 3006, primary reviewed 5331. Pending deployment.
