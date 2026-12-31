@@ -1,0 +1,3 @@
+# Existing ergonomic mice guide improvement 68
+
+31 Dec 2026. Kept all four existing product records and added M575S (US + UK current manufacturer product pages) and TB800 EQ (US only manufacturer support and North America launch evidence), with control and hand fit comparison and clear software/return caveats. Do not duplicate existing broad ergonomics route; preserved prior tracking history. Existing Lift left variant explicitly addressed; no duplicate product row, no treatment claims. All 100 primary UK/US EM reviewed; 53 mapped, 47 held, 5 newly qualified raw distinct. Candidate 159 guides/756 product records; 14798 total distinct raw, 1357 independently accepted. Reserve unchanged. Exact regional model search only, no availability, ASIN or price claims.
