@@ -210,8 +210,10 @@ export const relatedGuideSlugs = {
   'automatic-pet-feeders-uk-buying-guide': ['automatic-pet-feeders-us', 'pet-water-fountains-us', 'pet-water-fountains-uk-buying-guide', 'water-filter-jugs-uk-buying-guide'],
   'pet-water-fountains-us': ['automatic-pet-feeders-us', 'automatic-pet-feeders-uk-buying-guide', 'pet-water-fountains-uk-buying-guide', 'water-filter-pitchers-us'],
   'pet-water-fountains-uk-buying-guide': ['automatic-pet-feeders-us', 'automatic-pet-feeders-uk-buying-guide', 'pet-water-fountains-us', 'water-filter-jugs-uk-buying-guide'],
-  'ice-coolers-us': ['passive-cool-boxes-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-us'],
-  'passive-cool-boxes-uk-buying-guide': ['ice-coolers-us', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-uk-buying-guide'],
+  'ice-coolers-us': ['passive-cool-boxes-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-us', 'outdoor-pizza-ovens-us'],
+  'passive-cool-boxes-uk-buying-guide': ['ice-coolers-us', 'portable-compressor-fridge-freezers-us-uk', 'food-thermometers-uk-buying-guide', 'outdoor-pizza-ovens-uk-buying-guide'],
   'countertop-blenders-us': ['countertop-blenders-uk-buying-guide', 'immersion-blenders-us', 'kitchen-scales-us'],
   'countertop-blenders-uk-buying-guide': ['countertop-blenders-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide'],
+  'outdoor-pizza-ovens-us': ['outdoor-pizza-ovens-uk-buying-guide', 'ice-coolers-us', 'food-thermometers-us'],
+  'outdoor-pizza-ovens-uk-buying-guide': ['outdoor-pizza-ovens-us', 'passive-cool-boxes-uk-buying-guide', 'food-thermometers-uk-buying-guide'],
 } as const;
