@@ -240,8 +240,8 @@ export const relatedGuideSlugs = {
   'tabletop-dishwashers-uk-buying-guide': ['countertop-dishwashers-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide'],
   'electric-hand-mixers-us': ['electric-hand-mixers-uk-buying-guide', 'stand-mixers-us', 'immersion-blenders-us'],
   'electric-hand-mixers-uk-buying-guide': ['electric-hand-mixers-us', 'stand-mixers-uk-buying-guide', 'hand-blenders-uk-buying-guide'],
-  'beard-trimmers-us': ['beard-trimmers-uk-buying-guide', 'electric-shavers-us', 'hair-dryers-us'],
-  'beard-trimmers-uk-buying-guide': ['beard-trimmers-us', 'electric-shavers-uk-buying-guide', 'hair-dryers-uk-buying-guide'],
+  'beard-trimmers-us': ['hair-clippers-us', 'beard-trimmers-uk-buying-guide', 'electric-shavers-us', 'hair-dryers-us'],
+  'beard-trimmers-uk-buying-guide': ['hair-clippers-uk-buying-guide', 'beard-trimmers-us', 'electric-shavers-uk-buying-guide', 'hair-dryers-uk-buying-guide'],
   'emergency-radios-uk-buying-guide': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'power-cut-torches-lanterns-uk-buying-guide': ['power-outage-flashlights-lanterns-us', 'emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us'],
@@ -249,4 +249,6 @@ export const relatedGuideSlugs = {
   'power-outage-flashlights-lanterns-us': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk'],
   'clothes-drying-racks-us': ['unheated-clothes-airers-uk-buying-guide', 'washing-machines-us', 'dehumidifiers-us'],
   'unheated-clothes-airers-uk-buying-guide': ['clothes-drying-racks-us', 'heated-clothes-airers-uk-buying-guide', 'washing-machines-uk-buying-guide', 'dehumidifiers-uk-buying-guide'],
+  'hair-clippers-us': ['hair-clippers-uk-buying-guide', 'beard-trimmers-us', 'electric-shavers-us'],
+  'hair-clippers-uk-buying-guide': ['hair-clippers-us', 'beard-trimmers-uk-buying-guide', 'electric-shavers-uk-buying-guide'],
 } as const;
