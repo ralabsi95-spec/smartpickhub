@@ -150,7 +150,7 @@ export const relatedGuideSlugs = {
   'stand-mixers-us': ["stand-mixers-uk-buying-guide", "immersion-blenders-us", "kitchen-scales-us", 'electric-hand-mixers-us'],
   'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us', 'countertop-dishwashers-us'],
   'dishwashers-uk-buying-guide': ['dishwashers-us', 'water-leak-sensors-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide', 'tabletop-dishwashers-uk-buying-guide'],
-  'whole-house-water-softeners-us': ['whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us'],
+  'whole-house-water-softeners-us': ['under-sink-water-filters-us', 'whole-house-water-softeners-uk-buying-guide', 'dishwashers-us', 'water-leak-sensors-us', 'primary-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us'],
   'whole-house-water-softeners-uk-buying-guide': ['whole-house-water-softeners-us', 'dishwashers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'washing-machines-uk-buying-guide'],
   'robot-window-cleaners-us-uk': ["robot-vacuum-mops-us-uk", "best-wet-dry-floor-cleaners-us", "electric-pressure-washers-us-uk", 'steam-mops-uk-buying-guide', 'cordless-window-vacuums-uk-buying-guide'],
   'washing-machines-uk-buying-guide': ["heated-clothes-airers-uk-buying-guide", "dishwashers-uk-buying-guide", "water-leak-sensors-uk-buying-guide", "whole-house-water-softeners-uk-buying-guide", 'washer-dryers-uk-buying-guide', 'washing-machines-us'],
@@ -202,7 +202,7 @@ export const relatedGuideSlugs = {
   'socket-sets-uk-buying-guide': ['socket-sets-us', 'household-tool-kits-uk-buying-guide', 'digital-calipers-uk-buying-guide'],
   'beginner-3d-printers-us': ['beginner-3d-printers-uk-buying-guide', 'digital-calipers-us'],
   'beginner-3d-printers-uk-buying-guide': ['beginner-3d-printers-us', 'digital-calipers-uk-buying-guide'],
-  'water-filter-pitchers-us': ['water-filter-jugs-uk-buying-guide', 'electric-kettles-us', 'pet-water-fountains-us'],
+  'water-filter-pitchers-us': ['under-sink-water-filters-us', 'water-filter-jugs-uk-buying-guide', 'electric-kettles-us', 'pet-water-fountains-us'],
   'water-filter-jugs-uk-buying-guide': ['water-filter-pitchers-us', 'electric-kettles-uk-buying-guide', 'pet-water-fountains-uk-buying-guide'],
   'solar-garden-lights-us': ['solar-garden-lights-uk-buying-guide', 'smart-bulbs-lighting-us-uk', 'smart-home-security-cameras-us-uk'],
   'solar-garden-lights-uk-buying-guide': ['solar-garden-lights-us', 'smart-bulbs-lighting-us-uk', 'smart-home-security-cameras-us-uk'],
@@ -244,4 +244,5 @@ export const relatedGuideSlugs = {
   'beard-trimmers-uk-buying-guide': ['beard-trimmers-us', 'electric-shavers-uk-buying-guide', 'hair-dryers-uk-buying-guide'],
   'emergency-radios-uk-buying-guide': ['power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'power-cut-torches-lanterns-uk-buying-guide': ['emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
+  'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us'],
 } as const;
