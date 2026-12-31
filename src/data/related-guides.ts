@@ -109,8 +109,8 @@ export const relatedGuideSlugs = {
   'smart-thermostats-us': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-uk-buying-guide', 'portable-air-conditioners-us', 'wifi-7-home-mesh-routers-us-uk'],
   'laptop-stands-us-uk': ['standing-desks-us-uk', 'usb-data-hubs-us-uk', 'home-office-ergonomics-us-uk', 'monitor-arms-us-uk'],
   'usb-data-hubs-us-uk': ['laptop-stands-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'desktop-kvm-switches-us-uk'],
-  'electric-kettles-us': ['rice-cookers-us', 'toaster-ovens-us', 'electric-kettles-uk-buying-guide', 'coffee-grinders-us', 'espresso-coffee-machines-us-uk'],
-  'electric-kettles-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'electric-kettles-us', 'coffee-grinders-uk-buying-guide', 'espresso-coffee-machines-us-uk'],
+  'electric-kettles-us': ['water-filter-pitchers-us', 'rice-cookers-us', 'toaster-ovens-us', 'electric-kettles-uk-buying-guide', 'coffee-grinders-us', 'espresso-coffee-machines-us-uk'],
+  'electric-kettles-uk-buying-guide': ['water-filter-jugs-uk-buying-guide', 'rice-cookers-uk-buying-guide', 'electric-kettles-us', 'coffee-grinders-uk-buying-guide', 'espresso-coffee-machines-us-uk'],
   'slow-cookers-us': ['slow-cookers-uk-buying-guide', 'food-thermometers-us'],
   'slow-cookers-uk-buying-guide': ['slow-cookers-us', 'food-thermometers-uk-buying-guide'],
   'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us'],
@@ -202,4 +202,6 @@ export const relatedGuideSlugs = {
   'socket-sets-uk-buying-guide': ['socket-sets-us', 'household-tool-kits-uk-buying-guide', 'digital-calipers-uk-buying-guide'],
   'beginner-3d-printers-us': ['beginner-3d-printers-uk-buying-guide', 'digital-calipers-us'],
   'beginner-3d-printers-uk-buying-guide': ['beginner-3d-printers-us', 'digital-calipers-uk-buying-guide'],
+  'water-filter-pitchers-us': ['water-filter-jugs-uk-buying-guide', 'electric-kettles-us'],
+  'water-filter-jugs-uk-buying-guide': ['water-filter-pitchers-us', 'electric-kettles-uk-buying-guide'],
 } as const;
