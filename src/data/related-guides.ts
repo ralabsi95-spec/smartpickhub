@@ -278,6 +278,7 @@ export const relatedGuideSlugs = {
   'battery-backup-sump-pumps-uk-buying-guide': ['battery-backup-sump-pumps-us', 'primary-sump-pumps-uk-buying-guide', 'sump-pit-high-water-alarms-uk-buying-guide'],
   '2-5gbe-network-switches-us-uk': ['wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', 'powerline-network-adapters-us-uk'],
   'battery-lawn-mowers-us': ['robot-lawn-mowers-us', 'garden-hose-timers-us-uk', 'cordless-outdoor-power-cleaners-us-uk', 'battery-lawn-mowers-uk-buying-guide', 'garden-tillers-cultivators-us'],
-  'battery-lawn-mowers-uk-buying-guide': ['battery-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'garden-hose-timers-us-uk'],
-  'garden-tillers-cultivators-us': ['battery-lawn-mowers-us', 'garden-hose-timers-us-uk', 'robot-lawn-mowers-us'],
+  'battery-lawn-mowers-uk-buying-guide': ['battery-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'garden-hose-timers-us-uk', 'garden-tillers-cultivators-uk-buying-guide'],
+  'garden-tillers-cultivators-us': ['battery-lawn-mowers-us', 'garden-hose-timers-us-uk', 'robot-lawn-mowers-us', 'garden-tillers-cultivators-uk-buying-guide'],
+  'garden-tillers-cultivators-uk-buying-guide': ['garden-tillers-cultivators-us', 'battery-lawn-mowers-uk-buying-guide', 'garden-hose-timers-us-uk'],
 } as const;
