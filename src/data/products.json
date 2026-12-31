@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1036,
+    "productCount": 1039,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -10576,12 +10576,12 @@
       "title": "Portable Monitors for Laptops, Travel and Consoles: UK & US Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compact 14-inch, mainstream 15.6-inch, touch and larger 17.3-inch portable screens with USB-C video and HDMI options. Match host power, ports, stand and resolution before ordering.",
+      "summary": "Compare compact 14-inch, touch, 15.6-inch OLED, a US 4K option and larger 17.3-inch portable screens. Match host power, ports, stand, resolution and operating system before ordering.",
       "seoTitle": "Portable Monitors UK & US: USB-C, HDMI, Touch and 17-inch",
-      "seoDescription": "Compare five portable monitors for travel, remote work and consoles. Check USB-C video and power, screen size, touch compatibility and refresh rate before buying.",
+      "seoDescription": "Compare eight portable monitors for travel, remote work and consoles, including 4K (US), OLED and higher-resolution touch. Check video, power and host compatibility.",
       "introduction": "A portable monitor can give a travelling laptop a second screen without turning a hotel desk into a permanent workstation. Start by checking the laptop’s actual video output and available power, not just the shape of its sockets. Choose a compact display for a small table, a larger screen for spreadsheets or supported console play, and touch only if the host supports touch input. This is a research-based comparison of published manufacturer specifications, not hands-on tests.",
       "buyingChecklist": [
         "Confirm that your specific USB-C port supports DisplayPort Alt Mode, Thunderbolt video or another documented supported display method. Some USB-C ports carry only charging or data.",
@@ -10608,9 +10608,9 @@
         },
         {
           "heading": "Size and resolution: readable workspace vs luggage footprint",
-          "body": "A Dell P1425 has 1920 × 1200 pixels on a 14-inch 16:10 panel. The 15.6-inch Full HD panels on the ViewSonic VA1655 and ASUS MB16ACV give a conventional 16:9 layout. The 17.3-inch MB17AHG has the same 1920 × 1080 resolution, so it is physically larger rather than displaying more native pixels.",
+          "body": "A Dell P1425 has 1920 × 1200 pixels on a 14-inch 16:10 panel. The 15.6-inch Full HD panels on the ViewSonic VA1655 and ASUS MB16ACV give a conventional 16:9 layout. The 17.3-inch MB17AHG has the same 1920 × 1080 resolution, so it is physically larger rather than displaying more native pixels. Lenovo M14t Gen 2 adds a 2240 × 1400 14-inch alternative, and the US ViewSonic VX1655-4K has 3840 × 2160 native pixels.",
           "points": [
-            "For documents and code, compare physical size, pixel dimensions and OS scaling. A denser 4K model is not automatically more readable on a small panel; none of these five is a 4K pick.",
+            "For documents and code, compare physical size, pixel dimensions and OS scaling. The US-only VX1655-4K has four times the native pixel count of Full HD but is not automatically more readable.",
             "Measure internal bag width and the depth required by the stand. A 17.3-inch screen is likely harder to fit on a narrow train table.",
             "Check stated colour space and brightness if editing photos. Manufacturer gamut claims do not establish independently measured calibration accuracy."
           ],
@@ -10643,6 +10643,45 @@
           "reference": {
             "label": "ASUS MB16AMTR UK touch and battery specifications",
             "url": "https://www.asus.com/uk/displays-desktops/monitors/zenscreen/asus-zenscreen-touch-mb16amtr/"
+          }
+        },
+        {
+          "heading": "4K versus Full HD on a 15.6-inch portable panel",
+          "body": "The US ViewSonic VX1655-4K is an IPS model with native 3840 × 2160 at a listed 60 Hz. Its specification lists mini-HDMI 1.4 and USB-C, so do not assume every input provides 4K at 60 Hz. Match the source and supported manual timings before paying for resolution. Four times the native pixel count of 1920 × 1080 does not mean four times the usable workspace after scaling.",
+          "points": [
+            "Check native timing, not just connector appearance.",
+            "Use the documented power source and do not exceed supported display timings.",
+            "The UK listing and variant are unverified, so this product is listed for US buyers only."
+          ],
+          "reference": {
+            "label": "ViewSonic VX1655-4K manual",
+            "url": "https://manuals.viewsonic.com/VX1655-4K"
+          }
+        },
+        {
+          "heading": "OLED for mixed visual tasks or IPS for persistent documents?",
+          "body": "ASUS MQ16AH uses a Full HD OLED panel. Its maker describes a screen-protection mechanism; prolonged static high-contrast content can still pose image-retention risk. Keep manufacturer protection enabled and verify the warranty. If your work consists mainly of persistent spreadsheets or toolbars, a conventional IPS panel can be a practical alternative. A larger stated gamut does not prove independent calibration accuracy.",
+          "points": [
+            "Consider reflections and the lighting of your work location.",
+            "Compare typical with typical brightness, not an HDR peak from one display against an ordinary figure from another.",
+            "Check current support and any required software; the ASUS documentation lists security-update support until 31 December 2026. Do not assume later updates."
+          ],
+          "reference": {
+            "label": "ASUS MQ16AH manual OLED protection guidance",
+            "url": "https://dlcdnets.asus.com/pub/ASUS/LCD%20Monitors/MQ16AH/ASUS_MQ16AH_UM_English.pdf#page=21"
+          }
+        },
+        {
+          "heading": "Compact touch screen versus active pen support",
+          "body": "The ThinkVision M14t Gen 2 provides a 14-inch 2240 × 1400 portable display with touch and compatible digital pen capability. It differs from the larger ASUS touch screen in screen size and resolution. Verify the exact pen bundle and USB data connection, operating system support and employer software policy; a second-screen touch display is not an independent tablet.",
+          "points": [
+            "A USB-C video connection must also provide the applicable USB data path for touch.",
+            "Do not assume a touch display supports a pressure-sensitive pen or that an arbitrary stylus works.",
+            "Check regional package, stand footprint and compatible power arrangement."
+          ],
+          "reference": {
+            "label": "Lenovo ThinkVision M14t Gen 2 support",
+            "url": "https://support.lenovo.com/us/en/solutions/m14t_gen2"
           }
         }
       ],
@@ -10736,6 +10775,60 @@
           "source": "https://www.asus.com/uk/displays-desktops/monitors/zenscreen/asus-zenscreen-mb17ahg/",
           "sourceNote": "ASUS UK and US model pages specify MB17AHG screen dimensions, refresh and inputs.",
           "availabilityNote": "Exact model search rather than a verified Amazon listing; check local bundle, seller, supplied cables, power supply and return policy. No live price or stock claim."
+        },
+        {
+          "name": "ASUS ZenScreen OLED MQ16AH",
+          "bestFor": "Full HD OLED option when color and contrast matter",
+          "pros": [
+            "15.6-inch 1920 × 1080 OLED at 60 Hz",
+            "Mini-HDMI, two USB-C DP Alt Mode inputs and separate USB-C power input"
+          ],
+          "cons": [
+            "OLED image retention remains possible; keep screen protections enabled",
+            "Glossy screen and software requirements may affect a work setup"
+          ],
+          "verdict": "Compare with IPS if you use static documents all day; verify the local warranty and support.",
+          "source": "https://www.asus.com/uk/displays-desktops/monitors/zenscreen/asus-zenscreen-oled-mq16ah/techspec/",
+          "sourceNote": "ASUS UK and US exact specification pages; US https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-oled-mq16ah/techspec/. OLED protection: https://dlcdnets.asus.com/pub/ASUS/LCD%20Monitors/MQ16AH/ASUS_MQ16AH_UM_English.pdf#page=21. No independent calibration or performance claim.",
+          "us_identifier": "ASUS ZenScreen OLED MQ16AH 15.6 portable monitor",
+          "uk_identifier": "ASUS ZenScreen OLED MQ16AH 15.6 portable monitor",
+          "availabilityNote": "Regional exact-model searches only, not verified listings. Confirm variant, cables, power supply, seller and return terms."
+        },
+        {
+          "name": "Lenovo ThinkVision M14t Gen 2",
+          "bestFor": "A compact higher-resolution touch display",
+          "pros": [
+            "14-inch 2240 × 1400 at 60 Hz; 16:10",
+            "USB-C video and compatible touch/pen capabilities; 65 W conditional power pass-through"
+          ],
+          "cons": [
+            "No HDMI input in the listed connection layout",
+            "Exact touch, stylus and software capability depends on the host and local bundle"
+          ],
+          "verdict": "Consider when compact 16:10 touch workspace matters; verify the exact locally supplied model and pen.",
+          "source": "https://support.lenovo.com/us/en/solutions/m14t_gen2",
+          "sourceNote": "Lenovo US model support; exact UK model 63FDUAT6WL PSREF https://psref.lenovo.com/Detail/ThinkVision/ThinkVision_M14t_Gen_2_Monitor?M=63FDUAT6WL and UK retailer evidence https://business.currys.co.uk/catalogue/computing/pc-monitors/lenovo-thinkvision-m14t-gen-2-led-monitor-14/P307088P (not a stock claim).",
+          "us_identifier": "Lenovo ThinkVision M14t Gen 2 14 inch touch portable monitor",
+          "uk_identifier": "Lenovo ThinkVision M14t Gen 2 63FDUAT6WL touch monitor",
+          "availabilityNote": "Regional exact-model searches only, not verified listings. Confirm variant, cables, power supply, seller and return terms."
+        },
+        {
+          "name": "ViewSonic VX1655-4K IPS Portable Monitor (US only)",
+          "bestFor": "US travelers needing a native 4K 15.6-inch panel",
+          "pros": [
+            "3840 × 2160 native IPS at listed 60 Hz",
+            "USB-C DP Alt Mode and mini-HDMI 1.4; up to 60 W conditional power pass-through"
+          ],
+          "cons": [
+            "Not the VX1655-4K-OLED; input timing and power requirements must be checked",
+            "4K on small screens can need scaling; UK destination not verified"
+          ],
+          "verdict": "Choose only if your host supports the intended timing and the denser panel is useful after scaling.",
+          "source": "https://www.viewsonic.com/us/products/monitors/high-resolution-portable-monitors/vx1655-4k-15-6-3840-x-2160p-uhd-portable-monitor-with-60-w-usb-c-and-mini-hdmi.html",
+          "sourceNote": "ViewSonic US exact IPS model, manual https://manuals.viewsonic.com/VX1655-4K. No UK listing/stock or guaranteed 4K60 over HDMI.",
+          "us_identifier": "ViewSonic VX1655-4K IPS portable monitor",
+          "marketOnly": "us",
+          "availabilityNote": "US exact-model search only; UK destination withheld. Confirm variant, cables, power supply, seller and return terms."
         }
       ],
       "faqs": [
@@ -10754,6 +10847,10 @@
         {
           "question": "Do I need a gaming portable monitor for a console?",
           "answer": "Not necessarily. Choose supported HDMI input, resolution, refresh rate and independent power before paying for higher refresh. The console and game determine the supported output mode."
+        },
+        {
+          "question": "Does a 4K portable display always run 4K at 60 Hz?",
+          "answer": "No. Confirm the source, display input and documented timing. A 4K panel does not guarantee 4K at 60 Hz through every input, and HDMI video does not provide normal monitor power."
         }
       ]
     },
@@ -10762,7 +10859,7 @@
       "title": "Desktop KVM Switches UK & US: Share Monitors, Keyboard and Mouse Between Computers",
       "category": "Computer Accessories",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare five desktop KVM switches for two, three or four computers; HDMI, DisplayPort and USB-C, one or two monitors, USB sharing, hotkeys and high-refresh compatibility.",
@@ -10828,6 +10925,19 @@
           ],
           "reference": {
             "label": "ATEN CS1822 UK product specifications",
+            "url": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1822/"
+          }
+        },
+        {
+          "heading": "When a USB-only switch is enough",
+          "body": "If each computer has its own monitor, you may need only a peripheral switch rather than a KVM. A USB hub expands ports on a host, while a switching device selects the active computer; they solve different problems. The desktop KVMs here combine screen switching and USB sharing. Do not buy a video KVM solely because you need more USB ports.",
+          "points": [
+            "For HDMI switching, confirm both host video and USB connections.",
+            "For two independent monitors, count two usable display outputs per host when the KVM requires them.",
+            "Never share unauthorized storage or peripherals between organizations; consumer KVMs are not isolation devices."
+          ],
+          "reference": {
+            "label": "ATEN CS1822 UK video and USB connections",
             "url": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1822/"
           }
         }
@@ -10940,6 +11050,10 @@
         {
           "question": "Is an ordinary desktop KVM suitable for sharing a work and personal PC?",
           "answer": "Check the employer’s policy first, including shared USB peripherals and storage. A normal consumer desktop KVM is not a certified secure separation device."
+        },
+        {
+          "question": "Is a powered USB hub the same as a KVM switch?",
+          "answer": "No. A USB hub expands available USB ports for a host; a KVM selects between supported computers and shares video and peripherals. If you do not need to switch video, compare a dedicated USB switching device instead."
         }
       ]
     },
