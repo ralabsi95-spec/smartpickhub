@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1153,
+    "productCount": 1158,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -330,7 +330,7 @@
       "category": "Smart Home Security",
       "publishedAt": "2026-11-16",
       "summary": "A practical comparison of wire-free and connected home security cameras, including storage, subscriptions, Wi-Fi and installation considerations.",
-      "introduction": "A security camera should be selected around its installation location, power source, Wi-Fi coverage, recording needs and ongoing service costs. Resolution alone does not determine whether a camera is right for a home. Check regional availability, subscription terms, privacy settings and compatibility before purchase.",
+      "introduction": "A security camera should be selected around its installation location, power source, Wi-Fi coverage, recording needs and ongoing service costs. Resolution alone does not determine whether a camera is right for a home. Check regional availability, subscription terms, privacy settings and compatibility before purchase. Use cameras only for legitimate, openly disclosed protection of property you own or are authorised to monitor. Avoid recording private areas, neighbouring premises, communal spaces or other people unnecessarily. We compare documented retail product features, not testing or a promise of safety or crime prevention.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -408,17 +408,234 @@
           "verdict": "A practical comparison choice for users invested in Google Home. Review the subscription limits and confirm that the listing is the battery model, not the wired variant.",
           "source": "https://store.google.com/product/nest_cam_battery_specs",
           "sourceNote": "Google Store specifications identify the battery model, 1080p HDR video, field of view, app requirement and event-history limits."
+        },
+        {
+          "name": "TP-Link Tapo C425 V2 Battery Outdoor Camera",
+          "bestFor": "Battery event clips and model-specific microSD encryption",
+          "pros": [
+            "2K and local microSD capacity up to 512 GB (card separate)",
+            "V2 manufacturer firmware/support lists microSD card encryption; battery power"
+          ],
+          "cons": [
+            "Motion-triggered clips rather than continuous recording",
+            "US V2 operating range −20 to 45°C; charging 0 to 45°C; actual results depend on setup"
+          ],
+          "verdict": "Choose for ordinary, openly installed home security where event clips suffice and the exact supported firmware/version fits your privacy needs.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c425/v2/",
+          "sourceNote": "US V2 page and UK V2 firmware register https://www.tp-link.com/uk/support/download/tapo-c425/v2/ confirm exact hardware and encryption support https://www.tp-link.com/us/support/faq/4662/. Do not assume V1 or every Tapo model is equivalent.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Tapo C425 V2 Battery Outdoor Security Camera",
+          "uk_identifier": "Tapo C425 V2 Battery Outdoor Security Camera UK"
+        },
+        {
+          "name": "TP-Link Tapo C325WB V2 Outdoor Camera",
+          "bestFor": "Fixed low-light camera for a suitable powered location",
+          "pros": [
+            "2K QHD 2560×1440, IP66 stated camera rating",
+            "V2 supports DC power/Wi-Fi or PoE and local microSD up to 512 GB"
+          ],
+          "cons": [
+            "V1 hardware differs; confirm V2 power requirements",
+            "Low-light colour requires light; infrared may be used when none is present; no guaranteed recognition"
+          ],
+          "verdict": "Consider for a fixed lawful exterior view where a suitable power or network connection exists.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c325wb/v2/",
+          "sourceNote": "Exact US V2 page and UK V2 https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-c325wb/v2/ confirm power and recording specifications. No independent night or network reliability test.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Tapo C325WB V2 Outdoor Security Camera",
+          "uk_identifier": "Tapo C325WB V2 Outdoor Security Camera UK"
+        },
+        {
+          "name": "Reolink Duo 3 PoE 16MP Outdoor Camera",
+          "bestFor": "Fixed wider view for an openly installed camera with wired network",
+          "pros": [
+            "Dual-lens 16MP combined image and IP67 stated rating",
+            "Local recording options with compatible microSD or recorder; scheduled/event/continuous modes listed"
+          ],
+          "cons": [
+            "A broad view can intrude on neighbours or public areas; choose only where proportionate and restrict the view",
+            "Requires suitable wired network/power; check recorder compatibility, hardware revision and storage limits"
+          ],
+          "verdict": "Consider if wired connectivity and a wider lawful view of your own property are needed; use minimum necessary coverage.",
+          "source": "https://support.reolink.com/c/duo-3-poe/",
+          "sourceNote": "Exact manufacturer support; US https://reolink.com/us/product/reolink-duo-3-poe/ and UK https://business.reolink.com/gb/product/reolink-duo-3-poe/ confirmed; differing microSD capacity copy means verify hardware-specific limit.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Reolink Duo 3 PoE 16MP Outdoor Camera",
+          "uk_identifier": "Reolink Duo 3 PoE 16MP Outdoor Camera UK"
+        },
+        {
+          "name": "eufy SoloCam E50 2-Cam Kit with HomeBase S380 (US)",
+          "bestFor": "Solar-assisted event recording with local hub option",
+          "pros": [
+            "US bundle E81801W2; included HomeBase S380 and solar panels",
+            "Maker lists 4K camera resolution; microSD slot or compatible HomeBase storage"
+          ],
+          "cons": [
+            "E50 manufacturer FAQ explicitly excludes 24/7 recording",
+            "Dual-screen mode resolution differs from headline 4K; solar dependability varies; check hub firmware and disk cost"
+          ],
+          "verdict": "Compare for home event clips with a compatible local hub, not for uninterrupted continuous coverage.",
+          "source": "https://us.eufy.com/products/e81801w2",
+          "sourceNote": "US manufacturer exact 2-camera kit. Manufacturer support specifies required firmware for existing HomeBase 3; US S3 Pro discontinued, not included as new model.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "eufy SoloCam E50 E81801W2 2 Cam Kit HomeBase S380",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eufy SoloCam E42 2-Cam Kit with HomeBase S380 (UK)",
+          "bestFor": "UK solar-assisted outdoor camera kit and compatible local hub",
+          "pros": [
+            "UK manufacturer kit E8173321, 4K stated camera resolution",
+            "Local microSD support up to 128 GB (card separate) and HomeBase S380 included"
+          ],
+          "cons": [
+            "Solar-assisted battery cannot guarantee continuous recording or year-round charging",
+            "Check direct-power conditions, recording modes, firmware and included storage; UK bundle is not US E50"
+          ],
+          "verdict": "Compare the exact UK kit if you want local event storage and can limit its coverage to your own premises.",
+          "source": "https://uk.eufy.com/products/e8173321",
+          "sourceNote": "Exact UK manufacturer kit, no matching US retail evidence established for this kit; do not infer model equivalence or claim autonomous tracking performance.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "uk_identifier": "eufy SoloCam E42 E8173321 2 Cam Kit HomeBase S380 UK"
         }
       ],
       "buyingChecklist": [
         "Check 2.4GHz/5GHz Wi-Fi support, router range and whether a hub is required.",
         "Compare local storage with cloud subscriptions and identify which features stop without a plan.",
         "Check weather rating, mounting position, field of view and night illumination.",
-        "Review privacy settings, account requirements, event-history limits and power options."
+        "Review privacy settings, account requirements, event-history limits and power options.",
+        "Use openly installed cameras only for legitimate protection of premises you own or are authorized to monitor. Restrict the view, minimise recording of other people and disable unnecessary audio.",
+        "Check supported encryption of saved footage separately from transport encryption, update firmware and use unique passwords and multi-factor authentication where available."
       ],
       "publicationStatus": "published",
       "seoTitle": "Smart Home Security Cameras: Buying Guide",
-      "seoDescription": "Compare battery, solar and wired smart security cameras. Check storage options, subscriptions, Wi-Fi requirements, power and installation before choosing."
+      "seoDescription": "Compare battery, solar and wired smart security cameras. Check storage options, subscriptions, Wi-Fi requirements, power and installation before choosing.",
+      "showDecisionSections": true,
+      "updatedAt": "2026-12-31",
+      "decisionSections": [
+        {
+          "heading": "US and UK choices by power and existing setup",
+          "body": "For battery operation, the Tapo C425 V2 supports event clips. Its optional solar panel is separate; direct sunlight and use vary. In the US the E50 kit offers solar-assisted clips with HomeBase S380. In the UK the E42 kit is a separate documented bundle. Do not assume a regional version or solar panel guarantees full-time recording.",
+          "points": [
+            "Compare exact power source, approved accessories and regional version.",
+            "No guarantee of battery duration, solar yield, safety or availability.",
+            "Choose the least intrusive recording mode necessary for protecting your own property."
+          ],
+          "reference": {
+            "label": "US E50 kit",
+            "url": "https://us.eufy.com/products/e81801w2"
+          }
+        },
+        {
+          "heading": "No mandatory recording subscription is not no cost",
+          "body": "A local card or hub may allow recording without a cloud recording subscription; it still requires a compatible card or drive, an account or app in many cases, and power/network equipment. Tapo Care is an optional paid cloud recording service on supported models. HomeBase S380 has 16 GB built-in and supports compatible expansion up to 16 TB according to eufy; a larger compatible drive is typically separate. Do not assume all alerts, backups or remote functions are included.",
+          "points": [
+            "Compare total equipment and any optional service costs in the selected market.",
+            "Use only necessary recording and keep recordings only as long as justified.",
+            "No claim about current subscription price or guaranteed footage retention."
+          ],
+          "reference": {
+            "label": "eufy HomeBase and recorder comparison",
+            "url": "https://us.eufy.com/blogs/security-camera/eufy-nvr-vs-homebase"
+          }
+        },
+        {
+          "heading": "Protecting locally stored recordings",
+          "body": "Local does not automatically mean encrypted. The Tapo C425 V2 is listed in the manufacturer’s microSD encryption support guidance. The UK V2 firmware register confirms this feature was added. Verify the exact model, hardware revision and current supported firmware before relying on it. Network encryption and encryption of stored files are different features. Do not assume privacy zones automatically protect every part of a feed.",
+          "points": [
+            "Use unique account credentials, firmware updates and multi-factor authentication when offered.",
+            "Limit access to people authorised to view the recordings; do not publish footage of others without a lawful basis.",
+            "Check whether storage remains usable if a device or card fails; keep any required recordings securely."
+          ],
+          "reference": {
+            "label": "TP-Link microSD encryption support",
+            "url": "https://www.tp-link.com/us/support/faq/4662/"
+          }
+        },
+        {
+          "heading": "Low-light modes and image quality limits",
+          "body": "Tapo C325WB V2 is specified as 2K and has low-light colour and infrared modes. Colour requires some light; when there is no light the manufacturer describes infrared operation. A 4K number is not proof of better image quality in every scene. Avoid lighting that disturbs neighbours and do not use a security camera to identify or follow people unnecessarily.",
+          "points": [
+            "Compare the actual lighting and stated resolution in the mode you plan to use.",
+            "Do not rely on claims of guaranteed recognition or incident detection.",
+            "The E50 dual-screen mode may differ from headline 4K resolution."
+          ],
+          "reference": {
+            "label": "Tapo C325WB V2 specifications",
+            "url": "https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-c325wb/v2/"
+          }
+        },
+        {
+          "heading": "Wi-Fi, wired power and recording modes",
+          "body": "Ordinary household Wi-Fi depends on signal and environment. For a suitable wired installation, C325WB V2 supports PoE (V1 differs) and the Duo 3 PoE uses a wired connection. Reolink lists scheduled, event and continuous recording; these options are not a reason to collect footage continuously if a limited event mode suffices. Battery C425 V2 records motion clips and the E50 FAQ excludes continuous recording.",
+          "points": [
+            "Check exact hardware, recorder compatibility and power requirements; use qualified installation help if needed.",
+            "Do not expose camera feeds publicly or disable access protections.",
+            "No connection or recording-availability guarantee."
+          ],
+          "reference": {
+            "label": "Reolink exact product support",
+            "url": "https://support.reolink.com/c/duo-3-poe/"
+          }
+        },
+        {
+          "heading": "Cold-weather suitability and alert limitations",
+          "body": "C425 V2 US specification allows operation from −20 to 45°C but charging only from 0 to 45°C. Duo 3 PoE lists −10 to 55°C and IP67. Check your exact hardware version, regional manual and climate; a weather rating does not prove safe operation in all conditions. Camera alerts for people, animals or vehicles can miss events and produce false alerts.",
+          "points": [
+            "Check operating and charging temperature separately.",
+            "Do not equate detection categories with identifying specific individuals; use only ordinary, necessary event notifications.",
+            "No guarantee of safety, alert accuracy or prevention of theft or injury."
+          ],
+          "reference": {
+            "label": "Tapo C425 V2 manufacturer specifications",
+            "url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c425/v2/"
+          }
+        },
+        {
+          "heading": "Minimise the view and audio: privacy comes first",
+          "body": "A wider view is not always a better purchase. UK ICO guidance advises keeping the camera view within your own property where possible; filming beyond a property boundary can create data-protection obligations. US FTC guidance recommends securing camera accounts and feeds. Consider local rules, consent, neighbours and visitors; avoid private spaces, unnecessary audio, facial recognition and tracking people.",
+          "points": [
+            "Point an openly installed camera only toward the areas you are authorised to monitor.",
+            "Use narrower coverage, privacy blocking and audio-off settings where appropriate; review the view after any change.",
+            "Check local privacy and recording requirements before installation; seek qualified advice if unsure."
+          ],
+          "reference": {
+            "label": "ICO home CCTV guidance",
+            "url": "https://ico.org.uk/for-the-public/home-cctv-systems"
+          }
+        },
+        {
+          "heading": "Account security and subscriptions",
+          "body": "Before buying, compare the vendor’s supported security updates, password and multi-factor options, permissions for shared users and storage controls. A camera does not replace locks, alarms or attention to the safety of your home. Do not use secret recording or monitoring of individuals; a product does not establish legal compliance.",
+          "points": [
+            "Keep accounts and software up to date.",
+            "Use the minimum number of cameras and least intrusive settings necessary.",
+            "No crime-prevention, security, privacy or safety guarantee."
+          ],
+          "reference": {
+            "label": "FTC secure your home security cameras",
+            "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does local storage always mean no paid subscription?",
+          "answer": "No. A supported model may save recordings on a card or hub without paid cloud recording, but some alerts, cloud backups or other features may require a plan. Include any compatible storage and equipment costs."
+        },
+        {
+          "question": "Does solar power mean continuous video recording?",
+          "answer": "No. Battery C425 V2 records event clips and E50 does not support continuous recording. Compare the exact documented recording mode and only record as much as necessary."
+        },
+        {
+          "question": "Is local microSD always encrypted?",
+          "answer": "No. Confirm the specific revision and firmware; Tapo C425 V2 is listed as supporting card encryption. Transport encryption does not establish encryption of files at rest."
+        },
+        {
+          "question": "Can I aim an outdoor camera toward the street or a neighbour?",
+          "answer": "Keep the view within your own authorised property where possible and avoid recording other people unnecessarily. Local laws may impose additional requirements for recording beyond your boundary; use official guidance and seek qualified advice where needed."
+        }
+      ]
     },
     {
       "slug": "wifi-7-home-mesh-routers-us-uk",
