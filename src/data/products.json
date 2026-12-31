@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1189,
+    "productCount": 1193,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -42155,6 +42155,170 @@
         {
           "question": "Do the devices include all attachments and a charging brick?",
           "answer": "Not necessarily. The exact regional product pages document included heads and cables. Check the actual package and manufacturer-approved charging requirements."
+        }
+      ]
+    },
+    {
+      "slug": "portable-usb-c-multiport-hubs-us-uk",
+      "title": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
+      "category": "Computing & Accessories",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four compact USB-C multiport adapters with display output, Ethernet, data and pass-through charging. Distinguish USB-data hubs from video adapters and externally powered docks.",
+      "seoTitle": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
+      "seoDescription": "Compare portable USB-C multiport hubs by HDMI mode, USB data, 2.5Gb Ethernet, SD reader, host support and pass-through power. Check exact laptop capabilities.",
+      "introduction": "A portable USB-C multiport hub with video output is distinct from a data-only hub or a larger externally powered Thunderbolt desk dock. The connector shape alone does not establish display capability, charging, data speed or external monitor count. Choose the device by the exact host port, operating system, required ports and power budget. These four market-documented adapters are compared by manufacturer specifications, not independent benchmarking.",
+      "buyingChecklist": [
+        "Check that the exact host port supports the required data, display and charging functions before ordering.",
+        "Verify monitor resolution and refresh mode, operating system, cable and monitor support; do not assume dual ports provide two independent desktops.",
+        "Compare USB-C PD input rating with actual maximum host output and required charger/cable, which may be separate.",
+        "Check exact SD or microSD type and Ethernet rate; shared USB bandwidth and device capabilities affect actual transfers.",
+        "Confirm exact model, firmware and OS compatibility, regional seller and cable/charger requirements."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Video output is not built into every USB-C port",
+          "body": "A data-only USB-C port is different from a host port with DisplayPort Alternate Mode or a suitable USB4/Thunderbolt display path. The adapters compared here have HDMI outputs; check the host-specific display support before buying. The Anker 555 HDMI supports a documented up to 4K60 with a compatible host, while Anker 553 uses two HDMI connectors with conditional limits.",
+          "points": [
+            "Check exact host and monitor specifications and supported cable.",
+            "Do not buy a data-only hub expecting display output, or infer video on an adapter’s USB-C data or PD port."
+          ],
+          "reference": {
+            "label": "USB-IF/VESA DisplayPort Alt Mode overview",
+            "url": "https://www.usb.org/sites/default/files/D2T1-4%20-%20VESA%20DP%20Alt%20Mode%20over%20USB%20Type-C.pdf#page=21"
+          }
+        },
+        {
+          "heading": "Two HDMI ports and Mac versus Windows",
+          "body": "Anker 553 A8380 supports two HDMI outputs and documents Windows MST on a compatible host. It explicitly notes Mac HDMI screens mirror rather than produce two independent external desktops. US and UK copy describe differing high-resolution dual-display figures; compare the precise host/table instead of assuming dual 4K60. For compatible host systems requiring distinct external displays or more bandwidth, compare the full docking station guide.",
+          "points": [
+            "Verify maximum external displays in the exact laptop specifications.",
+            "No universal Windows or macOS compatibility or DisplayLink equivalent is claimed. Check host/OS and any required supported driver."
+          ],
+          "reference": {
+            "label": "Anker 553 UK compatibility and display notes",
+            "url": "https://app.anker.com/uk/products/a8380"
+          }
+        },
+        {
+          "heading": "High refresh, Ethernet and media import",
+          "body": "The Satechi ST-P8KEM V3 manual documents up to 4K120 or 8K30 with a supported Windows host and 4K60 on compatible macOS hosts. The ST-U4MGEM separate model includes 2.5Gb Ethernet; its maker notes region/host display limitations including Mac up to 4K60. V3 instead has gigabit Ethernet and a full-size UHS-II SD reader, not a claimed UHS-II microSD slot. 555/553 list UHS-I SD/microSD slots.",
+          "points": [
+            "Check host, monitor and cable bandwidth; refresh rates are conditional and not performance measurements.",
+            "A 2.5GbE adapter needs a compatible switch/router and connection for corresponding link rates; it does not make internet service faster.",
+            "Use the card slot and format actually listed. No benchmark or simultaneous maximum-speed promise."
+          ],
+          "reference": {
+            "label": "Satechi V3 exact model manual",
+            "url": "https://support.satechi.com/hc/en-us/articles/52676885535259-User-Manual-USB-C-Multiport-Adapter-8K-With-Ethernet-V3-ST-P8KEM-ST-P8KES-ST-P8KED"
+          }
+        },
+        {
+          "heading": "Pass-through input versus host output",
+          "body": "Anker 555 and 553 list up to 100 W PD input and 85 W maximum host output. Satechi V3 manual likewise lists up to 85 W host charging. ST-U4MGEM manual documents a 100 W charging port with about 15 W used by the adapter; confirm actual maximum host output and negotiated requirements. Higher-power laptops may need their own suitable charger.",
+          "points": [
+            "Confirm the exact supported PD charger, cable and host; avoid unapproved adapters or improvised power connections.",
+            "Do not assume data ports charge devices or carry video unless specified. Do not treat a small travel adapter as an externally powered desk dock."
+          ],
+          "reference": {
+            "label": "Anker A8383 port specifications",
+            "url": "https://www.anker.com/products/a8383"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Anker 555 USB-C Hub A8383 8-in-1",
+          "us_identifier": "Anker 555 USB C hub A8383 8 in 1 US",
+          "uk_identifier": "Anker 555 USB C hub A8383 8 in 1 UK",
+          "bestFor": "Portable one-display adapter with SD and microSD",
+          "pros": [
+            "HDMI up to 4K60 on compatible host, 1GbE and UHS-I SD/microSD",
+            "USB 10Gbps data ports and 100W PD input/85W maximum host charging"
+          ],
+          "cons": [
+            "USB-C data ports not display outputs; verify host and charger separately",
+            "No simultaneous maximum bandwidth or universal monitor support"
+          ],
+          "verdict": "Compare for a compatible laptop needing a single HDMI monitor and conventional card-reader/network ports.",
+          "source": "https://www.anker.com/products/a8383",
+          "sourceNote": "Exact US and UK https://www.anker.com/uk/products/a8383; regional specs/FAQ, not tested for every host.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Anker 553 USB-C Hub A8380 8-in-1 Dual HDMI",
+          "us_identifier": "Anker 553 USB C hub A8380 dual HDMI US",
+          "uk_identifier": "Anker 553 USB C hub A8380 dual HDMI UK",
+          "bestFor": "Two HDMI connectors for documented compatible Windows hosts",
+          "pros": [
+            "Two HDMI outputs, 1GbE, UHS-I SD/microSD, 100W PD input/85W host",
+            "Manufacturer documents Windows MST, macOS mirrors displays from these HDMI outputs"
+          ],
+          "cons": [
+            "Differing regional copy on maximum dual-display resolution; verify exact host/table, no dual 4K60 claim",
+            "Mac mirror behavior, not two independent extended external screens via hub HDMI"
+          ],
+          "verdict": "Consider only where the documented host/OS display mode matches your use; do not assume two independent Mac displays.",
+          "source": "https://www.anker.com/products/a8380",
+          "sourceNote": "Exact UK maker https://www.anker.com/uk/products/a8380 and detailed compatibility https://app.anker.com/uk/products/a8380. US and UK high-res dual-mode copy differs; exact confirmation required.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Satechi USB-C Multiport Adapter 8K Ethernet V3 ST-P8KEM",
+          "us_identifier": "Satechi ST-P8KEM USB C Multiport Adapter 8K Ethernet V3 US",
+          "uk_identifier": "Satechi ST-P8KEM USB C Multiport Adapter 8K Ethernet V3 UK",
+          "bestFor": "Windows high-refresh display option and full-size SD UHS-II",
+          "pros": [
+            "Exact maker manual specifies 4K120 or 8K30 on compatible Windows; Mac 4K60",
+            "1GbE, UHS-II full-size SD, 100W input with up to 85W host charging"
+          ],
+          "cons": [
+            "No microSD UHS-II claim; USB-C data ports are not video output",
+            "8K/high refresh needs compatible host, monitor and cable; no claim 8K on Mac"
+          ],
+          "verdict": "Compare for a supported Windows high-refresh or UHS-II card-reader need, subject to exact compatibility.",
+          "source": "https://satechi.com/products/usb-c-multiport-adapter-8k-with-ethernet-v3",
+          "sourceNote": "Exact space-gray ST-P8KEM manufacturer manual https://support.satechi.com/hc/en-us/articles/52676885535259-User-Manual-USB-C-Multiport-Adapter-8K-With-Ethernet-V3-ST-P8KEM-ST-P8KES-ST-P8KED and UK supplier https://qxlstore.com/satechi-usbc-multiport-adapter-8k-laptop-dock-port-replicator-wired-usb-gen-type-st-p8kem. Maker marketing includes 144Hz; manual 120Hz used here, no measured throughput.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "Satechi USB4 Multiport with 2.5G Ethernet ST-U4MGEM",
+          "us_identifier": "Satechi ST-U4MGEM USB4 multiport adapter 2.5G Ethernet US",
+          "uk_identifier": "Satechi ST-U4MGEM USB4 multiport adapter 2.5G Ethernet UK",
+          "bestFor": "Portable adapter with faster-capable wired network port",
+          "pros": [
+            "Manufacturer documents 2.5GbE, HDMI, USB data, 3.5mm audio, PD input",
+            "Maker documents up to 8K conditional HDMI and up to 4K60 on macOS"
+          ],
+          "cons": [
+            "No SD/microSD slot claim; different from V3",
+            "Compatible network required for higher link rate, about 15W consumed by adapter; no universal host charging or display guarantee"
+          ],
+          "verdict": "Compare if a documented 2.5Gb port matters more than internal card readers.",
+          "source": "https://support.satechi.com/hc/en-us/articles/39078821977115-Quick-Start-Guide-USB4-Multiport-w2-5G-Ethernet-ST-U4MGEM",
+          "sourceNote": "Official exact model quick-start; Micro Center US https://www.microcenter.com/product/666010/satechi-usb-4-multiport-with-25g-ethernet and MegaMac UK https://www.megamac.co.uk/collections/last-chance-sale/products/satechi-usb-4-multiport-adapter-with-2-5g-ethernet-st-u4mgem exact part code. No speed, stock or availability guarantee.",
+          "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does every USB-C laptop port support HDMI displays?",
+          "answer": "No. The host must support a documented display path such as DisplayPort Alt Mode or compatible USB4/Thunderbolt. Check exact laptop and adapter specifications."
+        },
+        {
+          "question": "Can the Anker 553 provide two different extended Mac screens?",
+          "answer": "The manufacturer states its two HDMI outputs mirror on macOS. Check exact host display limits and a separately compatible docking solution if independent screens are needed."
+        },
+        {
+          "question": "Does a 100 W PD input deliver 100 W to the laptop?",
+          "answer": "No. Some adapters reserve power for their own operation; A8383 and A8380 state up to 85 W host delivery. Check the charger, negotiated host power and exact model."
+        },
+        {
+          "question": "Does 2.5Gb Ethernet mean faster internet?",
+          "answer": "Not necessarily. Link speed needs compatible equipment and network conditions, and internet speed depends on the service provision. No actual speed measurement was conducted."
         }
       ]
     }
