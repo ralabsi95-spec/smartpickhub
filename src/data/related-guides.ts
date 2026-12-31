@@ -20,7 +20,7 @@ export const relatedGuideSlugs = {
   'digital-calipers-us': ['beginner-3d-printers-us', 'socket-sets-us', 'digital-calipers-uk-buying-guide', 'cordless-drills-us-uk'],
   'home-weather-stations-us-uk': ['indoor-hygrometers-us-uk'],
   'indoor-air-quality-monitors-us-uk': ['indoor-hygrometers-us-uk', 'home-air-purifiers-us-uk'],
-  'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'dishwashers-us', 'whole-house-water-softeners-us', 'primary-sump-pumps-us', 'battery-backup-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us', 'mini-tank-water-heaters-us', 'sump-pit-high-water-alarms-us'],
+  'water-leak-sensors-us': ['water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'dishwashers-us', 'whole-house-water-softeners-us', 'primary-sump-pumps-us', 'battery-backup-sump-pumps-us', 'heat-pump-water-heaters-us', 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us', 'mini-tank-water-heaters-us', 'sump-pit-high-water-alarms-us', 'bidet-toilet-seats-us'],
   'dehumidifiers-us': ['heated-blankets-us', 'water-leak-sensors-us', 'indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide'],
   'indoor-hygrometers-us-uk': ['home-weather-stations-us-uk', 'indoor-air-quality-monitors-us-uk', 'dehumidifiers-us', 'humidifiers-uk-buying-guide', 'humidifiers-us', 'dehumidifiers-uk-buying-guide'],
   'humidifiers-uk-buying-guide': ['indoor-hygrometers-us-uk', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-us'],
@@ -255,7 +255,7 @@ export const relatedGuideSlugs = {
   'emergency-radios-uk-buying-guide': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'power-cut-torches-lanterns-uk-buying-guide': ['power-outage-flashlights-lanterns-us', 'emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'under-sink-water-filters-uk-buying-guide': ['under-sink-water-filters-us', 'water-filter-jugs-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'water-leak-sensors-uk-buying-guide'],
-  'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us', 'under-sink-water-filters-uk-buying-guide'],
+  'under-sink-water-filters-us': ['water-filter-pitchers-us', 'whole-house-water-softeners-us', 'water-leak-sensors-us', 'under-sink-water-filters-uk-buying-guide', 'bidet-toilet-seats-us'],
   'emergency-weather-radios-us': ['power-outage-flashlights-lanterns-us', 'emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk'],
   'power-outage-flashlights-lanterns-us': ['emergency-weather-radios-us', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk'],
   'clothes-drying-racks-us': ['unheated-clothes-airers-uk-buying-guide', 'washing-machines-us', 'dehumidifiers-us', 'washer-dryers-us', 'clothes-dryers-us'],
@@ -299,4 +299,5 @@ export const relatedGuideSlugs = {
   'garden-sprayers-us': ['garden-hose-timers-us-uk', 'garden-tillers-cultivators-us', 'battery-lawn-mowers-us', 'garden-sprayers-uk-buying-guide'],
   'power-station-expansion-batteries-us': ['portable-power-stations-us-uk', 'home-nas-storage-us-uk', 'portable-power-travel-tech-us-uk', 'power-station-expansion-batteries-uk-buying-guide'],
   'power-station-expansion-batteries-uk-buying-guide': ['portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk', 'power-station-expansion-batteries-us'],
+  'bidet-toilet-seats-us': ['under-sink-water-filters-us', 'water-leak-sensors-us', 'household-tool-kits-us'],
 } as const;
