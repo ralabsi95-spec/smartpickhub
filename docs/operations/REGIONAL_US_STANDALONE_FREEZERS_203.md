@@ -1,0 +1,7 @@
+# Regional US standalone freezer counterpart (cohort 219)
+
+31 Dec 2026. Four exact US models GE FCM7STWW, Whirlpool WZC3209LW, GE FUF17DLRWW, Whynter CUF-210SS; maker referenced; convertible whole compartment vs simultaneous zones, chest vs upright, lid/door clearance, manual vs frost-free, specific garage conditions only. USDA 0°F and conditional outage guidance; no outage guarantee, unsupported energy savings or stock claim. Older Haier HNCM070E, ESNCM053E, Black & Decker BFE53 recalled and excluded. No improvised electrical work, child safety/approved disposal. Exact search only. Native unavailable; full connector JSON validation, unrelated records preserved, actual regional helper {"current":346,"paired":167,"category":17}; native CI, original cover and dual previews still required. Cumulative candidate265 guides/1259 products,864 US/755 UK. Raw15708/qualified2908/primary5161 unchanged until exact full ledger reconciliation. Candidate phrases not yet credited:
+- GE 7 cu ft Manual Defrost Chest Freezer FCM7STWW US — https://www.geappliances.com/appliance/GE-7-0-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM7STWW
+- Whirlpool 9 cu ft Convertible Chest Freezer WZC3209LW US — https://www.whirlpool.com/owners-center-pdp.WZC3209LW.html
+- GE 17.3 cu ft Frost-Free Upright Freezer FUF17DLRWW US — https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-3-Cu-Ft-Frost-Free-Garage-Ready-Upright-Freezer-FUF17DLRWW
+- Whynter 2.1 cu ft Compact Upright Freezer CUF-210SS US — https://whynter.com/product/cuf-210ss-2/
