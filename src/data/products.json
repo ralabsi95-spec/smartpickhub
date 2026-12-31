@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1044,
+    "productCount": 1047,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3486,11 +3486,11 @@
     },
     {
       "slug": "smartwatches-us-uk",
-      "title": "Smartwatches for Everyday Use and Sport: Apple and Garmin Compared",
+      "title": "Smartwatches for Everyday Use and Sport: Apple, Galaxy, Pixel and Garmin",
       "category": "Wearables & Fitness Tech",
       "publishedAt": "2026-11-16",
-      "summary": "Compare smartwatch families by phone compatibility, display, battery expectations, sport features and case design.",
-      "introduction": "Start with phone compatibility and the activities you actually track. Compare case size, battery life under your own usage pattern, GPS needs, cellular availability, app ecosystem and regional feature support. Health and fitness metrics are consumer features, not medical diagnoses.",
+      "summary": "Compare iPhone and Android smartwatch options, with sport profiles, case and band fit, charging needs, app requirements and conditional battery estimates.",
+      "introduction": "Start with phone compatibility and the activities you actually track. Compare case size, battery life under your own usage pattern, GPS needs, cellular availability, app ecosystem and regional feature support. Health and fitness metrics are consumer features, not medical diagnoses. The comparison uses exact manufacturer documentation, not sensor validation, health outcomes or independently measured runtime; check each local version before purchase.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -3557,17 +3557,170 @@
           "verdict": "A sport-focused alternative for users who prioritise training data over a general app ecosystem.",
           "source": "https://www.garmin.com/en-GB/compare/?compareProduct=886785",
           "sourceNote": "Garmin's official UK comparison lists Forerunner 265 specifications including AMOLED display, multi-band GPS, 5 ATM rating and battery figures. The 970 is a newer higher-tier family option; compare features before choosing."
+        },
+        {
+          "name": "Samsung Galaxy Watch9 40mm Bluetooth",
+          "us_identifier": "Samsung Galaxy Watch9 40mm Bluetooth SM-L340NZKAXAA",
+          "uk_identifier": "Samsung Galaxy Watch9 40mm Bluetooth SM-L340NZKAEUB",
+          "bestFor": "Compatible Android phone users who prefer a smaller case",
+          "pros": [
+            "40 mm case with 1.34-inch display listed",
+            "Bluetooth/Wi-Fi model; 390 mAh stated battery capacity"
+          ],
+          "cons": [
+            "Requires compatible Android 13+ and Google Mobile Services; features may differ on non-Samsung phones",
+            "Bluetooth version is not a standalone cellular model"
+          ],
+          "verdict": "Consider for compatible Android notifications, ordinary workouts and smaller case preference; check band fit.",
+          "source": "https://www.samsung.com/us/watches/galaxy-watch9/buy/galaxy-watch9-40mm-graphite-bluetooth-sku-sm-l340nzkaxaa/",
+          "sourceNote": "Manufacturer regional model and specifications, UK: https://www.samsung.com/uk/watches/galaxy-watch/galaxy-watch9-40mm-graphite-bluetooth-sm-l340nzkaeub/. No independent sensor, performance, health or battery testing.",
+          "availabilityNote": "Amazon US/UK exact model or case-size search, not verified individual listings. Confirm exact regional version, phone/OS, band, carrier, charging kit and seller. No current offer or price."
+        },
+        {
+          "name": "Google Pixel Watch 5 45mm Bluetooth Wi-Fi",
+          "us_identifier": "Google Pixel Watch 5 45mm Bluetooth Wi Fi",
+          "uk_identifier": "Google Pixel Watch 5 45mm Bluetooth Wi Fi",
+          "bestFor": "Compatible Android owners who prefer a larger display",
+          "pros": [
+            "45 mm case; 465 mAh typical battery",
+            "Manufacturer estimates up to 40 hours with always-on display under specified conditions"
+          ],
+          "cons": [
+            "Android 12+ compatible phone and Google account required; check exact app requirements",
+            "Larger size, Bluetooth/Wi-Fi version not LTE; no guaranteed runtime"
+          ],
+          "verdict": "Consider if the larger case, supported Android apps and charging routine suit the buyer.",
+          "source": "https://store.google.com/us/product/pixel_watch_5_specs?hl=en-US",
+          "sourceNote": "Manufacturer regional model and specifications, UK: https://store.google.com/gb/product/pixel_watch_5_specs?hl=en-GB. No independent sensor, performance, health or battery testing.",
+          "availabilityNote": "Amazon US/UK exact model or case-size search, not verified individual listings. Confirm exact regional version, phone/OS, band, carrier, charging kit and seller. No current offer or price."
+        },
+        {
+          "name": "Garmin Forerunner 570 42mm",
+          "us_identifier": "Garmin Forerunner 570 42mm GPS running smartwatch",
+          "uk_identifier": "Garmin Forerunner 570 42mm GPS running smartwatch 010-02970-00",
+          "bestFor": "Ordinary running, cycling and pool-workout recording",
+          "pros": [
+            "42 mm size and AMOLED; multiple sport profiles",
+            "Maker estimates up to 10 days smartwatch mode and 18 hours GPS-only for 42 mm under stated conditions"
+          ],
+          "cons": [
+            "Always-on display and music reduce rated runtime; metrics vary",
+            "December 2026 firmware 19.28 addresses a pool-swim distance issue; confirm current software before relying on workout logs"
+          ],
+          "verdict": "Consider for sport logging and a suitable band rather than treating estimates as clinical or navigation accuracy.",
+          "source": "https://www.garmin.com/en-US/compare/?compareProduct=1463821&compareProduct=741137",
+          "sourceNote": "Manufacturer regional model and specifications, UK: https://support.garmin.com/en-GB/?partNumber=010-02970-00. No independent sensor, performance, health or battery testing.",
+          "availabilityNote": "Amazon US/UK exact model or case-size search, not verified individual listings. Confirm exact regional version, phone/OS, band, carrier, charging kit and seller. No current offer or price."
         }
       ],
       "buyingChecklist": [
         "Check phone compatibility first; some watch features are restricted to a particular mobile ecosystem.",
         "Compare GPS accuracy, battery life in smartwatch and activity modes, display size and comfort.",
         "Check whether cellular connectivity requires a supported carrier plan in your country.",
-        "Treat health sensors as wellness features unless the manufacturer and local regulator specify otherwise."
+        "Treat health sensors as wellness features unless the manufacturer and local regulator specify otherwise.",
+        "Avoid buying watches based on unverified blood glucose or medical claims.",
+        "Check case size against wrist circumference, actual band range and charging kit.",
+        "Check local privacy controls, required account, update support and any optional subscriptions."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Smartwatches: Apple & Garmin Compared",
-      "seoDescription": "Compare Apple and Garmin smartwatch families by phone compatibility, display, battery expectations, sport features and case design."
+      "seoTitle": "Smartwatches UK & US: Apple, Galaxy, Pixel and Garmin",
+      "seoDescription": "Compare smartwatches for iPhone and Android by case size, charging, GPS workout modes and compatibility. Consumer wellness metrics are not a clinical diagnosis.",
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "iPhone or Android: choose the supported ecosystem first",
+          "body": "The current Apple Watch Series 12, SE 3 and Ultra 4 require an iPhone 11 or later with iOS 27 or later per Apple. Samsung Galaxy Watch9 requires compatible Android 13 or later with Google Mobile Services; Pixel Watch 5 specifies compatible Android 12 or newer and a Google account. Different phone brands and regional versions can limit particular app functions. Check requirements immediately before purchase.",
+          "points": [
+            "Do not buy a newer Galaxy or Pixel Watch to pair with an iPhone.",
+            "Check manufacturer account, app and operating-system requirements.",
+            "Compare Bluetooth/Wi-Fi and supported cellular only if you actually need the latter."
+          ],
+          "reference": {
+            "label": "Apple current model comparison",
+            "url": "https://www.apple.com/watch/compare/"
+          }
+        },
+        {
+          "heading": "Smaller or larger case and band fit",
+          "body": "Case labels are not wrist-size ratings. Compare the Galaxy Watch9 40 mm case, Garmin 570 42 mm and Pixel Watch 5 45 mm. The Pixel configuration page identifies a larger case/band option for wrists 150–215 mm, but actual replacement band range depends on which band you buy. Measure circumference and try fit if possible.",
+          "points": [
+            "Check the exact band length and connector; do not assume bands cross generations.",
+            "A larger display can be easier to read, but may be less comfortable during sleep or training.",
+            "Stop wearing a device that causes irritation; follow manufacturer cleaning guidance."
+          ],
+          "reference": {
+            "label": "Google UK Pixel Watch configuration",
+            "url": "https://store.google.com/gb/config/pixel_watch_5?hl=en-GB"
+          }
+        },
+        {
+          "heading": "GPS, running and cycling activity profiles",
+          "body": "Built-in GPS can record a workout on supported devices. Garmin’s Forerunner 570 lists running, cycling and pool swim profiles. GPS availability, route accuracy and battery time depend on settings, environment and device mode. No smartwatch in this guide is ranked by independently tested GPS accuracy. For ordinary cycling, compare accessible workout screens and compatible sensors; do not interact with the watch while riding.",
+          "points": [
+            "Choose the sport profile or metrics you actually use.",
+            "Check sensor and phone/app compatibility.",
+            "Do not rely on consumer GPS or SOS features as your sole navigation or emergency resource."
+          ],
+          "reference": {
+            "label": "Garmin Forerunner 570 activity documentation",
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-25E3235D-44D2-4384-A591-DD1D71BEBCB1/EN-GB/GUID-D9FD15B1-91BB-4CCA-82EB-158745D846EC.html"
+          }
+        },
+        {
+          "heading": "Battery: compare the same operating mode",
+          "body": "Garmin rates its Forerunner 570 42 mm up to 10 days in smartwatch mode, up to 18 hours GPS-only. Pixel Watch 5 45 mm is rated up to 40 hours with always-on display in its maker test. These estimates are from different test conditions and should not be treated as a direct ranking. Charging schedule matters if you also log sleep.",
+          "points": [
+            "Compare always-on display, GPS, cellular and music settings separately.",
+            "Availability of a charger, age of device and weather can affect usage.",
+            "Use only approved charging accessories and stop use of an overheating or damaged device."
+          ],
+          "reference": {
+            "label": "Garmin 570 battery-mode information",
+            "url": "https://www8.garmin.com/manuals/webhelp/GUID-25E3235D-44D2-4384-A591-DD1D71BEBCB1/EN-GB/GUID-6E1935AD-17DC-48E6-8C54-B2FC79917B0B.html"
+          }
+        },
+        {
+          "heading": "Pool swimming and update support",
+          "body": "A water-resistance rating does not make a watch suitable for all water activities or permanent immersion. Garmin documents pool swimming on the Forerunner 570; its December 2026 software 19.28 release addresses an issue where pause/resume could produce inaccurate swim distance. Confirm current supported software and the precise activity rating before choosing. No promise of exact distance, navigation or safety is made.",
+          "points": [
+            "Follow the manufacturer’s water-use limitations and maintenance guidance.",
+            "This guide does not recommend scuba diving, high-speed water sports or using a smartwatch as safety equipment.",
+            "Confirm the exact model and current recall status."
+          ],
+          "reference": {
+            "label": "Garmin official firmware release notes",
+            "url": "https://support.garmin.com/en-US/?identifier=3614413688&tab=software"
+          }
+        },
+        {
+          "heading": "Wellness tracking, privacy and medical limits",
+          "body": "Sleep duration, workout and activity metrics can be consumer estimates; they do not diagnose disease or replace professional advice. The US FDA has warned against buying watches or rings that claim to measure blood glucose on their own without piercing skin. Do not use such readings for treatment decisions. Check feature availability by country and phone; no clinical outcome or regulatory clearance claim is made about the compared devices.",
+          "points": [
+            "If you have symptoms or medical questions, speak to a qualified clinician rather than interpreting consumer metrics.",
+            "Check privacy permissions, local account requirements and optional subscription terms; avoid unnecessary data sharing.",
+            "Do not buy or use a recalled product; consult current manufacturer and regulator notices."
+          ],
+          "reference": {
+            "label": "FDA safety communication on unauthorised glucose claims",
+            "url": "https://www.fda.gov/medical-devices/safety-communications/do-not-use-smartwatches-or-smart-rings-measure-blood-glucose-levels-fda-safety-communication?mod=article_inline"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can Galaxy Watch9 or Pixel Watch 5 work with iPhone?",
+          "answer": "They require compatible Android phones; check exact model, operating system and app requirements. Apple Watch uses a compatible iPhone. Some Garmin watches support both Android and iOS through compatible Garmin Connect versions."
+        },
+        {
+          "question": "Does longer quoted battery life mean the watch will last longer in my use?",
+          "answer": "Not necessarily. Compare modes, display settings, GPS, cellular, music, battery condition and each manufacturer’s test assumptions."
+        },
+        {
+          "question": "Can a smartwatch diagnose a sleep or heart condition?",
+          "answer": "This guide makes no such diagnosis or medical claims. Consumer wellness metrics are estimates; discuss medical concerns with your clinician. Do not change medication or treatment based on watch readings."
+        }
+      ]
     },
     {
       "slug": "home-printers-us-uk",
