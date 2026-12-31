@@ -85,7 +85,7 @@ export const relatedGuideSlugs = {
   'hand-blenders-uk-buying-guide': ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'stand-mixers-uk-buying-guide', 'countertop-blenders-uk-buying-guide'],
   'stand-mixers-uk-buying-guide': ['hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide', 'stand-mixers-us'],
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk', 'food-vacuum-sealers-us-uk', 'food-dehydrators-us'],
-  'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk'],
+  'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'desk-air-circulator-fans-us', 'desk-air-circulator-fans-uk-buying-guide'],
   'thunderbolt-5-docking-stations-us-uk': ['thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'home-nas-storage-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'smart-door-locks-us': ['smart-home-alarm-systems-us', 'smart-door-locks-uk-buying-guide', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
   'smart-door-locks-uk-buying-guide': ['smart-home-alarm-systems-uk-buying-guide', 'smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk'],
@@ -231,4 +231,6 @@ export const relatedGuideSlugs = {
   'paper-shredders-uk-buying-guide': ['paper-shredders-us', 'home-printers-us-uk', 'document-scanners-us-uk'],
   'meal-prep-containers-us': ['meal-prep-containers-uk-buying-guide', 'food-vacuum-sealers-us-uk', 'countertop-microwaves-us', 'food-thermometers-us'],
   'meal-prep-containers-uk-buying-guide': ['meal-prep-containers-us', 'food-vacuum-sealers-us-uk', 'microwaves-uk-buying-guide', 'food-thermometers-uk-buying-guide'],
+  'desk-air-circulator-fans-us': ['desk-air-circulator-fans-uk-buying-guide', 'tower-fans-us-uk', 'portable-air-conditioners-us'],
+  'desk-air-circulator-fans-uk-buying-guide': ['desk-air-circulator-fans-us', 'tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide'],
 } as const;
