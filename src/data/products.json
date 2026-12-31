@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1152,
+    "productCount": 1163,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -330,7 +330,7 @@
       "category": "Smart Home Security",
       "publishedAt": "2026-11-16",
       "summary": "A practical comparison of wire-free and connected home security cameras, including storage, subscriptions, Wi-Fi and installation considerations.",
-      "introduction": "A security camera should be selected around its installation location, power source, Wi-Fi coverage, recording needs and ongoing service costs. Resolution alone does not determine whether a camera is right for a home. Check regional availability, subscription terms, privacy settings and compatibility before purchase.",
+      "introduction": "A security camera should be selected around its installation location, power source, Wi-Fi coverage, recording needs and ongoing service costs. Resolution alone does not determine whether a camera is right for a home. Check regional availability, subscription terms, privacy settings and compatibility before purchase. Use cameras only for legitimate, openly disclosed protection of property you own or are authorised to monitor. Avoid recording private areas, neighbouring premises, communal spaces or other people unnecessarily. We compare documented retail product features, not testing or a promise of safety or crime prevention.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -408,17 +408,234 @@
           "verdict": "A practical comparison choice for users invested in Google Home. Review the subscription limits and confirm that the listing is the battery model, not the wired variant.",
           "source": "https://store.google.com/product/nest_cam_battery_specs",
           "sourceNote": "Google Store specifications identify the battery model, 1080p HDR video, field of view, app requirement and event-history limits."
+        },
+        {
+          "name": "TP-Link Tapo C425 V2 Battery Outdoor Camera",
+          "bestFor": "Battery event clips and model-specific microSD encryption",
+          "pros": [
+            "2K and local microSD capacity up to 512 GB (card separate)",
+            "V2 manufacturer firmware/support lists microSD card encryption; battery power"
+          ],
+          "cons": [
+            "Motion-triggered clips rather than continuous recording",
+            "US V2 operating range −20 to 45°C; charging 0 to 45°C; actual results depend on setup"
+          ],
+          "verdict": "Choose for ordinary, openly installed home security where event clips suffice and the exact supported firmware/version fits your privacy needs.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c425/v2/",
+          "sourceNote": "US V2 page and UK V2 firmware register https://www.tp-link.com/uk/support/download/tapo-c425/v2/ confirm exact hardware and encryption support https://www.tp-link.com/us/support/faq/4662/. Do not assume V1 or every Tapo model is equivalent.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Tapo C425 V2 Battery Outdoor Security Camera",
+          "uk_identifier": "Tapo C425 V2 Battery Outdoor Security Camera UK"
+        },
+        {
+          "name": "TP-Link Tapo C325WB V2 Outdoor Camera",
+          "bestFor": "Fixed low-light camera for a suitable powered location",
+          "pros": [
+            "2K QHD 2560×1440, IP66 stated camera rating",
+            "V2 supports DC power/Wi-Fi or PoE and local microSD up to 512 GB"
+          ],
+          "cons": [
+            "V1 hardware differs; confirm V2 power requirements",
+            "Low-light colour requires light; infrared may be used when none is present; no guaranteed recognition"
+          ],
+          "verdict": "Consider for a fixed lawful exterior view where a suitable power or network connection exists.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c325wb/v2/",
+          "sourceNote": "Exact US V2 page and UK V2 https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-c325wb/v2/ confirm power and recording specifications. No independent night or network reliability test.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Tapo C325WB V2 Outdoor Security Camera",
+          "uk_identifier": "Tapo C325WB V2 Outdoor Security Camera UK"
+        },
+        {
+          "name": "Reolink Duo 3 PoE 16MP Outdoor Camera",
+          "bestFor": "Fixed wider view for an openly installed camera with wired network",
+          "pros": [
+            "Dual-lens 16MP combined image and IP67 stated rating",
+            "Local recording options with compatible microSD or recorder; scheduled/event/continuous modes listed"
+          ],
+          "cons": [
+            "A broad view can intrude on neighbours or public areas; choose only where proportionate and restrict the view",
+            "Requires suitable wired network/power; check recorder compatibility, hardware revision and storage limits"
+          ],
+          "verdict": "Consider if wired connectivity and a wider lawful view of your own property are needed; use minimum necessary coverage.",
+          "source": "https://support.reolink.com/c/duo-3-poe/",
+          "sourceNote": "Exact manufacturer support; US https://reolink.com/us/product/reolink-duo-3-poe/ and UK https://business.reolink.com/gb/product/reolink-duo-3-poe/ confirmed; differing microSD capacity copy means verify hardware-specific limit.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "Reolink Duo 3 PoE 16MP Outdoor Camera",
+          "uk_identifier": "Reolink Duo 3 PoE 16MP Outdoor Camera UK"
+        },
+        {
+          "name": "eufy SoloCam E50 2-Cam Kit with HomeBase S380 (US)",
+          "bestFor": "Solar-assisted event recording with local hub option",
+          "pros": [
+            "US bundle E81801W2; included HomeBase S380 and solar panels",
+            "Maker lists 4K camera resolution; microSD slot or compatible HomeBase storage"
+          ],
+          "cons": [
+            "E50 manufacturer FAQ explicitly excludes 24/7 recording",
+            "Dual-screen mode resolution differs from headline 4K; solar dependability varies; check hub firmware and disk cost"
+          ],
+          "verdict": "Compare for home event clips with a compatible local hub, not for uninterrupted continuous coverage.",
+          "source": "https://us.eufy.com/products/e81801w2",
+          "sourceNote": "US manufacturer exact 2-camera kit. Manufacturer support specifies required firmware for existing HomeBase 3; US S3 Pro discontinued, not included as new model.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "us_identifier": "eufy SoloCam E50 E81801W2 2 Cam Kit HomeBase S380",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eufy SoloCam E42 2-Cam Kit with HomeBase S380 (UK)",
+          "bestFor": "UK solar-assisted outdoor camera kit and compatible local hub",
+          "pros": [
+            "UK manufacturer kit E8173321, 4K stated camera resolution",
+            "Local microSD support up to 128 GB (card separate) and HomeBase S380 included"
+          ],
+          "cons": [
+            "Solar-assisted battery cannot guarantee continuous recording or year-round charging",
+            "Check direct-power conditions, recording modes, firmware and included storage; UK bundle is not US E50"
+          ],
+          "verdict": "Compare the exact UK kit if you want local event storage and can limit its coverage to your own premises.",
+          "source": "https://uk.eufy.com/products/e8173321",
+          "sourceNote": "Exact UK manufacturer kit, no matching US retail evidence established for this kit; do not infer model equivalence or claim autonomous tracking performance.",
+          "availabilityNote": "Amazon exact-model search in the named market only, not a verified ASIN or listing. Confirm hardware revision, regional power kit, accessories, firmware support, seller, and current local storage/cloud terms.",
+          "uk_identifier": "eufy SoloCam E42 E8173321 2 Cam Kit HomeBase S380 UK"
         }
       ],
       "buyingChecklist": [
         "Check 2.4GHz/5GHz Wi-Fi support, router range and whether a hub is required.",
         "Compare local storage with cloud subscriptions and identify which features stop without a plan.",
         "Check weather rating, mounting position, field of view and night illumination.",
-        "Review privacy settings, account requirements, event-history limits and power options."
+        "Review privacy settings, account requirements, event-history limits and power options.",
+        "Use openly installed cameras only for legitimate protection of premises you own or are authorized to monitor. Restrict the view, minimise recording of other people and disable unnecessary audio.",
+        "Check supported encryption of saved footage separately from transport encryption, update firmware and use unique passwords and multi-factor authentication where available."
       ],
       "publicationStatus": "published",
       "seoTitle": "Smart Home Security Cameras: Buying Guide",
-      "seoDescription": "Compare battery, solar and wired smart security cameras. Check storage options, subscriptions, Wi-Fi requirements, power and installation before choosing."
+      "seoDescription": "Compare battery, solar and wired smart security cameras. Check storage options, subscriptions, Wi-Fi requirements, power and installation before choosing.",
+      "showDecisionSections": true,
+      "updatedAt": "2026-12-31",
+      "decisionSections": [
+        {
+          "heading": "US and UK choices by power and existing setup",
+          "body": "For battery operation, the Tapo C425 V2 supports event clips. Its optional solar panel is separate; direct sunlight and use vary. In the US the E50 kit offers solar-assisted clips with HomeBase S380. In the UK the E42 kit is a separate documented bundle. Do not assume a regional version or solar panel guarantees full-time recording.",
+          "points": [
+            "Compare exact power source, approved accessories and regional version.",
+            "No guarantee of battery duration, solar yield, safety or availability.",
+            "Choose the least intrusive recording mode necessary for protecting your own property."
+          ],
+          "reference": {
+            "label": "US E50 kit",
+            "url": "https://us.eufy.com/products/e81801w2"
+          }
+        },
+        {
+          "heading": "No mandatory recording subscription is not no cost",
+          "body": "A local card or hub may allow recording without a cloud recording subscription; it still requires a compatible card or drive, an account or app in many cases, and power/network equipment. Tapo Care is an optional paid cloud recording service on supported models. HomeBase S380 has 16 GB built-in and supports compatible expansion up to 16 TB according to eufy; a larger compatible drive is typically separate. Do not assume all alerts, backups or remote functions are included.",
+          "points": [
+            "Compare total equipment and any optional service costs in the selected market.",
+            "Use only necessary recording and keep recordings only as long as justified.",
+            "No claim about current subscription price or guaranteed footage retention."
+          ],
+          "reference": {
+            "label": "eufy HomeBase and recorder comparison",
+            "url": "https://us.eufy.com/blogs/security-camera/eufy-nvr-vs-homebase"
+          }
+        },
+        {
+          "heading": "Protecting locally stored recordings",
+          "body": "Local does not automatically mean encrypted. The Tapo C425 V2 is listed in the manufacturer’s microSD encryption support guidance. The UK V2 firmware register confirms this feature was added. Verify the exact model, hardware revision and current supported firmware before relying on it. Network encryption and encryption of stored files are different features. Do not assume privacy zones automatically protect every part of a feed.",
+          "points": [
+            "Use unique account credentials, firmware updates and multi-factor authentication when offered.",
+            "Limit access to people authorised to view the recordings; do not publish footage of others without a lawful basis.",
+            "Check whether storage remains usable if a device or card fails; keep any required recordings securely."
+          ],
+          "reference": {
+            "label": "TP-Link microSD encryption support",
+            "url": "https://www.tp-link.com/us/support/faq/4662/"
+          }
+        },
+        {
+          "heading": "Low-light modes and image quality limits",
+          "body": "Tapo C325WB V2 is specified as 2K and has low-light colour and infrared modes. Colour requires some light; when there is no light the manufacturer describes infrared operation. A 4K number is not proof of better image quality in every scene. Avoid lighting that disturbs neighbours and do not use a security camera to identify or follow people unnecessarily.",
+          "points": [
+            "Compare the actual lighting and stated resolution in the mode you plan to use.",
+            "Do not rely on claims of guaranteed recognition or incident detection.",
+            "The E50 dual-screen mode may differ from headline 4K resolution."
+          ],
+          "reference": {
+            "label": "Tapo C325WB V2 specifications",
+            "url": "https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-c325wb/v2/"
+          }
+        },
+        {
+          "heading": "Wi-Fi, wired power and recording modes",
+          "body": "Ordinary household Wi-Fi depends on signal and environment. For a suitable wired installation, C325WB V2 supports PoE (V1 differs) and the Duo 3 PoE uses a wired connection. Reolink lists scheduled, event and continuous recording; these options are not a reason to collect footage continuously if a limited event mode suffices. Battery C425 V2 records motion clips and the E50 FAQ excludes continuous recording.",
+          "points": [
+            "Check exact hardware, recorder compatibility and power requirements; use qualified installation help if needed.",
+            "Do not expose camera feeds publicly or disable access protections.",
+            "No connection or recording-availability guarantee."
+          ],
+          "reference": {
+            "label": "Reolink exact product support",
+            "url": "https://support.reolink.com/c/duo-3-poe/"
+          }
+        },
+        {
+          "heading": "Cold-weather suitability and alert limitations",
+          "body": "C425 V2 US specification allows operation from −20 to 45°C but charging only from 0 to 45°C. Duo 3 PoE lists −10 to 55°C and IP67. Check your exact hardware version, regional manual and climate; a weather rating does not prove safe operation in all conditions. Camera alerts for people, animals or vehicles can miss events and produce false alerts.",
+          "points": [
+            "Check operating and charging temperature separately.",
+            "Do not equate detection categories with identifying specific individuals; use only ordinary, necessary event notifications.",
+            "No guarantee of safety, alert accuracy or prevention of theft or injury."
+          ],
+          "reference": {
+            "label": "Tapo C425 V2 manufacturer specifications",
+            "url": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-c425/v2/"
+          }
+        },
+        {
+          "heading": "Minimise the view and audio: privacy comes first",
+          "body": "A wider view is not always a better purchase. UK ICO guidance advises keeping the camera view within your own property where possible; filming beyond a property boundary can create data-protection obligations. US FTC guidance recommends securing camera accounts and feeds. Consider local rules, consent, neighbours and visitors; avoid private spaces, unnecessary audio, facial recognition and tracking people.",
+          "points": [
+            "Point an openly installed camera only toward the areas you are authorised to monitor.",
+            "Use narrower coverage, privacy blocking and audio-off settings where appropriate; review the view after any change.",
+            "Check local privacy and recording requirements before installation; seek qualified advice if unsure."
+          ],
+          "reference": {
+            "label": "ICO home CCTV guidance",
+            "url": "https://ico.org.uk/for-the-public/home-cctv-systems"
+          }
+        },
+        {
+          "heading": "Account security and subscriptions",
+          "body": "Before buying, compare the vendor’s supported security updates, password and multi-factor options, permissions for shared users and storage controls. A camera does not replace locks, alarms or attention to the safety of your home. Do not use secret recording or monitoring of individuals; a product does not establish legal compliance.",
+          "points": [
+            "Keep accounts and software up to date.",
+            "Use the minimum number of cameras and least intrusive settings necessary.",
+            "No crime-prevention, security, privacy or safety guarantee."
+          ],
+          "reference": {
+            "label": "FTC secure your home security cameras",
+            "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does local storage always mean no paid subscription?",
+          "answer": "No. A supported model may save recordings on a card or hub without paid cloud recording, but some alerts, cloud backups or other features may require a plan. Include any compatible storage and equipment costs."
+        },
+        {
+          "question": "Does solar power mean continuous video recording?",
+          "answer": "No. Battery C425 V2 records event clips and E50 does not support continuous recording. Compare the exact documented recording mode and only record as much as necessary."
+        },
+        {
+          "question": "Is local microSD always encrypted?",
+          "answer": "No. Confirm the specific revision and firmware; Tapo C425 V2 is listed as supporting card encryption. Transport encryption does not establish encryption of files at rest."
+        },
+        {
+          "question": "Can I aim an outdoor camera toward the street or a neighbour?",
+          "answer": "Keep the view within your own authorised property where possible and avoid recording other people unnecessarily. Local laws may impose additional requirements for recording beyond your boundary; use official guidance and seek qualified advice where needed."
+        }
+      ]
     },
     {
       "slug": "wifi-7-home-mesh-routers-us-uk",
@@ -5826,6 +6043,25 @@
           "source": "https://www.meaco.com/collections/arete/products/meacodry-arete-one-6l?variant=56834319155587",
           "sourceNote": "UK manufacturer model specification and matched-condition extraction table, not hands-on testing.",
           "availabilityNote": "Amazon UK exact-model search only; direct listing, stock, price and seller unverified. Check UK plug, model, safety notices and included accessories."
+        },
+        {
+          "name": "Wood’s MDX20P 20L Compressor Dehumidifier with Built-in Pump",
+          "bestFor": "Utility or laundry room where a fixed gravity drain route is unsuitable",
+          "uk_identifier": "Wood's MDX20P 20L Dehumidifier with Pump 7332857502448",
+          "pros": [
+            "Built-in automatic drain pump; 6 L collection tank and 10 mm hose connection listed",
+            "20 L/day at 30°C and 80% RH; 5–35°C stated operating range",
+            "Laundry setting, timer and washable filter"
+          ],
+          "cons": [
+            "20 L/day is a warm, humid test rating, not extraction at typical cool indoor conditions",
+            "The manual states automatic pumping starts when the tank reaches its full threshold; check exact permitted discharge route and inspect for leaks",
+            "UK retailer availability varies; verify the exact UK plug, model and included hose before buying"
+          ],
+          "verdict": "Consider only if your installation conditions and approved drain route suit the documented pump arrangement. Do not use the pump as a substitute for investigating damp or a leak.",
+          "source": "https://woods.se/en/products/dehumidifiers/woods-mdx20p/",
+          "sourceNote": "Exact manufacturer MDX20P EAN7332857502448 and UK retailer Harts of Stur and Ruislip Appliances match. Manufacturer/manual checked 2026-12-31. B&Q listed out of stock; no verified Amazon listing or stock. No claim for pump lift, continuous unattended operation or energy/noise superiority.",
+          "availabilityNote": "Amazon UK exact-model search only, not a verified direct listing. Confirm correct UK electrical rating and plug, seller, condition, current instructions, correct model with P suffix and availability."
         }
       ],
       "updatedAt": "2026-12-31",
@@ -5952,6 +6188,33 @@
             "label": "UK government damp and mould guidance",
             "url": "https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2"
           }
+        },
+        {
+          "heading": "Tank, gravity hose or built-in pump?",
+          "body": "For a utility room or suitable cellar, choose the drain arrangement before buying. Gravity drainage needs an approved downward route; a pump-equipped model may be considered where that route is impractical. Wood’s MDX20P has a built-in pump and a 6 L tank. Its instructions state that automatic pumping starts at the full-tank threshold. It is not the same as the MDX20 without pump. If there is no suitable drain, seek qualified advice; do not assume a pump prevents overflow or makes an electrically unsuitable space safe.",
+          "points": [
+            "Meaco’s separate Arete pump is documented for Arete One and Two 18, 20 and 25 L, not the 6, 10 or 12 L models. It is an optional accessory, not a factory built-in pump; the maker currently lists it unavailable, so verify supply before purchase.",
+            "Confirm power, permitted operating environment, the exact drain hose and discharge path with the manual. Keep connections secure and inspect for leaks or blocked outlets before relying on a drain.",
+            "Never remove the tank with auto drain active on MDX20P; switch off as instructed. Disconnect power before maintenance, avoid wet locations and leave internal electrical/refrigeration repairs to qualified service.",
+            "At lower temperatures the compressor model may collect less water; compare the stated 5–35°C operating range with actual conditions, not the headline litres/day. A dehumidifier does not resolve a structural damp problem."
+          ],
+          "reference": {
+            "label": "Wood’s MDX series exact pump instructions",
+            "url": "https://woods.se/wp-content/uploads/2024/10/woods_mdx_series_manual.pdf#page=6"
+          }
+        },
+        {
+          "heading": "Open-plan rooms and cool spaces: choose by moisture load",
+          "body": "A large open-plan living area with adequate airflow is a different decision from a small bedroom. Under Meaco’s matched 20°C/60% RH conditions, the Arete Two 25 L is listed at 10.85 L/day versus 5.40 L/day for its 12 L model, but actual removal varies. In cooler unheated rooms, compare the manufacturer’s lower-temperature extraction table and permitted conditions: the DD8L Pro describes 6.89 L/day at 10°C/60% RH on fan speed 3, while the Arete Two 12 L specifies 1.97 L/day at that temperature/humidity. Different modes and power matter. Neither size nor technology guarantees a room will dry.",
+          "points": [
+            "Choose by actual room temperature and moisture source, not floor area alone.",
+            "In a cold basement, consider whether a suitable socket and approved drain are available. If the area is wet, unsafe or flood damaged, seek appropriate professional help rather than using portable electrical equipment.",
+            "For a rental with condensation or mould, report the underlying issue and follow official building and ventilation guidance; no product guarantees prevention."
+          ],
+          "reference": {
+            "label": "Meaco UK matched-condition extraction table",
+            "url": "https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier"
+          }
         }
       ],
       "faqs": [
@@ -5966,6 +6229,10 @@
         {
           "question": "Should I buy a heated airer or a dehumidifier for laundry?",
           "answer": "Choose a heated airer if the main issue is warming and spacing wet laundry; a dehumidifier if moisture removal is needed in a suitable room. Compare actual energy use per completed load and maintain ventilation. Neither is a remedy for structural damp."
+        },
+        {
+          "question": "Is every continuous-drain dehumidifier fitted with a pump?",
+          "answer": "No. Many use a gravity hose. Wood’s MDX20P has a built-in pump whereas the separately sold Meaco Arete accessory is compatible only with specified 18, 20 and 25 L models. Check the exact manual and suitable drain, operating temperature and electrical conditions; a pump does not guarantee overflow protection."
         }
       ],
       "showDecisionSections": true
@@ -20013,9 +20280,9 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six regional smart plug choices for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
+      "summary": "Compare eight regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
       "seoTitle": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
-      "seoDescription": "Choose a US or UK smart plug with the right socket, supported load, connectivity and energy monitoring. Compare Matter, Thread, Hue and outdoor lighting options.",
+      "seoDescription": "Choose regional smart plugs or power strips by socket, permitted load, energy history, Matter, Thread, Hue and outdoor lighting options.",
       "introduction": "A smart plug switches power to a compatible device; it does not make the appliance itself smarter. Choose the intended socket and electrical rating first, then decide whether energy history, remote control or a particular automation platform matters. This specification-based guide focuses on compatible lights and ordinary permitted low-risk loads. It is not a recommendation to remotely energize heaters, cooking appliances, medical equipment or EV chargers, and it does not claim measured energy savings or meter accuracy.",
       "buyingChecklist": [
         "Check the actual regional plug and voltage and the exact device load category, including inrush and motor limits. Never rely only on a general maximum wattage.",
@@ -20077,6 +20344,31 @@
           "reference": {
             "label": "Tapo P400M US outdoor plug",
             "url": "https://www.tapo.com/us/product/tapo-p400m-smart-plug/v1/1-pack"
+          }
+        },
+        {
+          "heading": "One smart plug or a separately switched power strip?",
+          "body": "The US Tapo P316M has six individually switched AC outlets, three USB ports and documented per-socket energy reporting. The UK P304M has four individually switched sockets and a 1.5 m cord; its manufacturer documents energy tracking without establishing equivalent reporting in every third-party app. Compare the actual control and meter needs for ordinary compatible low-risk electronics, not the number of outlets alone.",
+          "points": [
+            "Match the regional plug and voltage; choose a strip instead of chaining adaptors.",
+            "Check physical adaptor spacing, button accessibility, Wi-Fi and Matter controller requirements. Do not automate equipment that must not restart unexpectedly."
+          ],
+          "reference": {
+            "label": "US P316M technical specifications",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p316m/"
+          }
+        },
+        {
+          "heading": "A strip shares one electrical supply",
+          "body": "The US P316M has a manufacturer-rated aggregate 15 A ceiling; the UK P304M has an aggregate 13 A ceiling. Neither is a per-outlet allowance. Actual usable loads depend on the exact appliance and strip manuals, regional voltage, circuit and permitted load types. A smart shutoff and surge feature do not establish electrical safety or replace protection in the installation.",
+          "points": [
+            "Use only a suitable grounded wall outlet; no daisy-chaining, improvised adapters or overload. Keep indoor strips dry, ventilated and accessible.",
+            "Never connect space heaters, cooking appliances, medical or safety-critical equipment or EV chargers to these comparisons. If outlet capacity is uncertain, use a qualified electrician.",
+            "Check current recalls: US ANNQUAN EX-D112-05 and EX-D106-25 and UK Wish 2207-0242 are excluded."
+          ],
+          "reference": {
+            "label": "Electrical Safety First extension lead guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
           }
         }
       ],
@@ -20187,6 +20479,41 @@
           "source": "https://www.meross.com/en-gc/smart_plug_and_switch/wifi-outlet/45",
           "sourceNote": "Manufacturer regional family lists UK variant, verify exact three-pin model, controller support and ratings; EU edition differs.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "TP-Link Tapo P316M US Smart Power Strip",
+          "bestFor": "US desk with separately controlled compatible devices",
+          "us_identifier": "TP Link Tapo P316M US six outlet energy monitoring smart power strip",
+          "pros": [
+            "Six independently switched AC sockets and three USB ports",
+            "Manufacturer documents per-socket energy reporting and Matter over Wi-Fi"
+          ],
+          "cons": [
+            "Indoor US mains edition; shared total limit, not a separate 15 A allowance for every socket",
+            "USB output and permitted loads have separate limits; supported app features vary"
+          ],
+          "verdict": "Compare when multiple ordinary compatible low-risk devices need individual switching and meter history. Never use for space heaters, cooking or safety-critical loads.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p316m/",
+          "sourceNote": "US manufacturer technical table specifies 100–125 V, 60 Hz, 15 A total, 1875 W maximum at 125 V, not at every voltage and not permission for every load; ETL and FCC listed by manufacturer. Follow exact version manual and lower individual load limits. No independent safety, surge or meter test.",
+          "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link Tapo P304M UK Smart Power Strip",
+          "bestFor": "UK desk with four separately controlled compatible outlets",
+          "uk_identifier": "TP Link Tapo P304M UK four socket energy monitoring smart power strip",
+          "pros": [
+            "Four independently switched sockets, physical buttons and a 1.5 m cord",
+            "Manufacturer documents energy tracking and Matter support"
+          ],
+          "cons": [
+            "UK plug and socket edition; shared total load ceiling",
+            "2.4 GHz Wi-Fi; third-party app energy history may differ"
+          ],
+          "verdict": "Compare for individual UK desk outlet control rather than chaining adaptors. Keep high-risk loads directly on suitable supplies.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p304m/",
+          "sourceNote": "UK manufacturer lists 250 V rating, 13 A maximum load in total and UKCA/CE; confirm exact instructions and appliance limits. Do not treat the marketing watt rating at 250 V as an allowable load at every voltage. No independent safety, surge or meter test.",
+          "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim."
         }
       ],
       "faqs": [
@@ -20205,6 +20532,10 @@
         {
           "question": "Can an indoor plug be used outdoors under a cover?",
           "answer": "No. Choose an outdoor-rated regional model and correctly protected electrical installation according to its instructions."
+        },
+        {
+          "question": "Does each smart strip outlet have the full total amp rating?",
+          "answer": "No. The strip, wall outlet and wiring share an aggregate limit. Check both device manuals and the exact load category, never chain strips or use a strip for a space heater. A meter or automated switch does not prevent overload by itself."
         }
       ]
     },
@@ -40656,6 +40987,163 @@
         {
           "question": "Can I change height with the screen on the riser?",
           "answer": "Remove the monitor and accessories before adjusting discrete riser parts, following the exact manufacturer instructions."
+        }
+      ]
+    },
+    {
+      "slug": "smart-table-lamps-us-uk",
+      "title": "Smart Table Lamps US & UK: Portable and Colour Accent Lighting",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare three integrated smart table lamps by portability, wall-wash versus diffused light, direct controls, app and regional power compatibility.",
+      "seoTitle": "Smart Table Lamps US & UK: Portable and Colour Accent Lighting",
+      "seoDescription": "Compare Hue Go, Bloom and Govee Table Lamp 2 by portable battery, accent light design, touch controls and exact US/UK product variants.",
+      "introduction": "A smart table lamp includes the light source and housing rather than requiring a compatible replacement bulb. These models are accent lights for ordinary rooms, not emergency lighting, permanent ceiling fittings, therapeutic light equipment, or guaranteed reading or office lighting. Compare the shape and direction of light, physical switches and app requirements before purchase. The comparison uses manufacturer specifications for the named regional variants, not independent tests.",
+      "buyingChecklist": [
+        "Decide whether the lamp needs to move away from a socket or remain fixed at a table.",
+        "Check output at a stated colour temperature, light distribution, physical dimensions, preferred brightness and actual task lighting needs.",
+        "Confirm regional adapter, plug, battery charging instructions and compatible controller or app.",
+        "Keep electrical parts dry, use a stable surface, avoid covering the lamp, and follow maker limits. Do not improvise adapters or battery replacements.",
+        "Check current product safety notices and regional model identifiers."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Integrated lamp versus a smart bulb",
+          "body": "An integrated lamp is a complete fixture. If a favourite existing lamp already accepts an appropriate replaceable bulb, changing only the bulb may be more practical. Hue Bloom casts light over a wall; Govee H6022 provides decorative diffused light and optional effects; the Hue Go table lamp offers a rechargeable base and portable design.",
+          "points": [
+            "Check whether the light source is listed as integrated and whether authorized repair or replacement is possible.",
+            "Compare the actual lamp footprint and control location rather than colour count alone."
+          ],
+          "reference": {
+            "label": "Hue Bloom US specifications",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-bloom-table-lamp/046677560188"
+          }
+        },
+        {
+          "heading": "Portable lamp versus mains-powered accent light",
+          "body": "The white Hue Go table lamp is distinct from the bowl-shaped Hue Go accent light. Manufacturer documentation for US 046677576448 and UK 8719514404571 lists a battery and charging base; the UK edition lists IP54 for the main lamp, not blanket outdoor charging permission. Use only according to the exact regional manual. The Bloom and H6022 models in this guide are mains-adapter options.",
+          "points": [
+            "Keep charger, mains connection and lamp dry unless the exact instructions expressly permit a particular condition.",
+            "Battery runtime depends on brightness, effects and condition; no all-night or emergency lighting guarantee."
+          ],
+          "reference": {
+            "label": "UK Hue Go table lamp exact variant",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-hue-go-portable-table-lamp/8719514404571"
+          }
+        },
+        {
+          "heading": "Light output and direction",
+          "body": "Hue Go documentation lists 530 lumens at 4000 K, and the UK page lists 370 lumens at 2700 K. Bloom lists 500 lumens at 4000 K. These are nominal output figures; neither measures illumination on a particular work surface. H6022 documents adjustable white colour temperature from 2700 K to 6500 K, but no comparable measured desk illuminance is available here.",
+          "points": [
+            "Choose wall-wash for decoration or diffuse light for general ambience; assess actual task illumination separately.",
+            "Use steady comfortable light rather than rapid effects if flashing or changing colours are uncomfortable."
+          ],
+          "reference": {
+            "label": "Govee H6022 manufacturer information",
+            "url": "https://us.govee.com/products/led-table-lamp-2"
+          }
+        },
+        {
+          "heading": "Physical controls and controller requirements",
+          "body": "Hue Go has on-device controls; Hue Go and Bloom support Bluetooth and Zigbee through the compatible Hue ecosystem. A Bridge enables additional features. H6022 supports direct touch and the Govee app, with optional supported voice integration. Check current phone compatibility, controller requirements, software support and privacy terms rather than assuming all commands work in every ecosystem.",
+          "points": [
+            "Prefer a physical control if an app or voice assistant is not wanted.",
+            "Avoid unnecessary optional microphone/music effects and account permissions if you do not need them."
+          ],
+          "reference": {
+            "label": "Hue Go US exact model controls",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-hue-go-portable-table-lamp/046677576448"
+          }
+        },
+        {
+          "heading": "Charging, regional supply and recall checks",
+          "body": "Use the correct supplied or expressly approved regional adapter and charging base. Do not use a damaged cable, swollen or overheating battery or an affected recalled item. BlockBlueLight rechargeable portable lamps were recalled in the US and specific batches of the multi-mode sleep lamp in the UK; they are not included here.",
+          "points": [
+            "Keep away from water, combustibles and places where the lamp can fall or be covered.",
+            "Check exact model/serial and current notices. No product is guaranteed free from recalls or electrical faults."
+          ],
+          "reference": {
+            "label": "CPSC rechargeable portable lamp recall",
+            "url": "https://www.cpsc.gov/Recalls/2025/Rechargeable-Portable-Lamps-with-Lithium-Ion-Batteries-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-BlockBlueLight"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Philips Hue Go Portable Table Lamp White",
+          "bestFor": "Portable accent lighting with a charging base",
+          "us_identifier": "Philips Hue Go portable table lamp white 046677576448 US",
+          "uk_identifier": "Philips Hue Go portable table lamp white 8719514404571 UK",
+          "pros": [
+            "Integrated light, rechargeable battery, charging base and direct controls",
+            "Nominal 530 lumens at 4000 K; Bluetooth and Hue Bridge ecosystem"
+          ],
+          "cons": [
+            "Runtime varies; integrated light and battery require exact repair guidance",
+            "Regional adapter and weather-use limits differ; no outdoor charging claim"
+          ],
+          "verdict": "Choose when moving the lamp between suitable locations is more important than fixed placement.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-hue-go-portable-table-lamp/046677576448",
+          "sourceNote": "Exact white tabletop model, not bowl-shaped Go. UK source https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-hue-go-portable-table-lamp/8719514404571 documents IP54 for main unit and 370 lm at 2700 K; regional plug and base must match, no independent runtime or safety test.",
+          "availabilityNote": "Exact regional Amazon model searches only, not verified direct listings. Confirm model, compatible regional adapter and plug, version, supported app, seller and current recall notices. No current price or stock claim."
+        },
+        {
+          "name": "Philips Hue Bloom Table Lamp White",
+          "bestFor": "Stationary compact wall accent",
+          "us_identifier": "Philips Hue Bloom table lamp white 046677560188 US",
+          "uk_identifier": "Philips Hue Bloom table lamp white 8718699770983 UK",
+          "pros": [
+            "Integrated colour and white lighting with nominal 500 lumens at 4000 K",
+            "Bluetooth and Hue Bridge ecosystem; indirect wall-wash form"
+          ],
+          "cons": [
+            "Mains-powered, indoor IP20, not a cordless table lamp",
+            "Not a guaranteed reading or desk task-light solution"
+          ],
+          "verdict": "Choose for a fixed wall or shelf accent where the regional power connection and light direction fit.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-bloom-table-lamp/046677560188",
+          "sourceNote": "Exact US white model; UK source https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-bloom-table-lamp/8718699770983. No comparative light distribution or durability test.",
+          "availabilityNote": "Exact regional Amazon model searches only, not verified direct listings. Confirm model, compatible regional adapter and plug, version, supported app, seller and current recall notices. No current price or stock claim."
+        },
+        {
+          "name": "Govee Smart Table Lamp 2 H6022",
+          "bestFor": "Diffused decorative lighting with touch controls",
+          "us_identifier": "Govee Smart Table Lamp 2 H6022 US",
+          "uk_identifier": "Govee Smart Table Lamp 2 H6022 UK",
+          "pros": [
+            "Touch and app control with optional compatible voice integration",
+            "Manufacturer documents adjustable white colour temperature 2700–6500 K and selectable effects"
+          ],
+          "cons": [
+            "Mains adapter and app ecosystem; confirm the exact regional adapter",
+            "No measured task illuminance, long-term app support or sleep outcome claimed"
+          ],
+          "verdict": "Choose for decorative table lighting when you value direct touch controls and optional colour scenes.",
+          "source": "https://us.govee.com/products/led-table-lamp-2",
+          "sourceNote": "Manufacturer exact H6022 US and UK https://uk.govee.com/products/led-table-lamp-2. UK maker store showed sold-out copy; named model evidenced by CPC/Farnell https://cpc.farnell.com/govee/h6022/govee-aura-smart-table-lamp/dp/LA11765; no claim of current availability. Avoid inferring H6020 equivalence.",
+          "availabilityNote": "Exact regional Amazon model searches only, not verified direct listings. Confirm model, compatible regional adapter and plug, version, supported app, seller and current recall notices. No current price or stock claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the Hue Go portable table lamp the same as the bowl-shaped Hue Go?",
+          "answer": "No. The named white table-lamp variants use a stem and charging base. Check exact identifiers, regional adapter and included charger."
+        },
+        {
+          "question": "Do I need a smart hub for a table lamp?",
+          "answer": "It depends on model and desired functions. Direct controls or Bluetooth may suffice; advanced Hue functions require a compatible Bridge. Check the current app and ecosystem requirements."
+        },
+        {
+          "question": "Does a smart lamp replace a desk task light?",
+          "answer": "Not automatically. Nominal lumens do not establish brightness at the work surface. Evaluate light direction, glare, distance and actual illumination."
+        },
+        {
+          "question": "Can I charge a portable lamp outdoors?",
+          "answer": "Only if the exact regional instructions expressly permit the charging arrangement and conditions. A weather rating for the lamp itself does not establish a weather rating for its adapter or charging base."
         }
       ]
     }
