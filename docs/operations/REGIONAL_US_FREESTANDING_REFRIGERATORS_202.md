@@ -1,0 +1,11 @@
+# Regional freestanding refrigerator freezers US counterpart (cohort 218)
+
+31 Dec 2026. Candidate guide `fridge-freezers-us` fills UK guide's US category-only shopping choice with four US-market exact model identifiers: Whirlpool WRT112CZJZ, GE GTE18GSNRSS, Whirlpool WRB322DMBM, LG LRDCS2603S. Manufacturer documentation per catalogue; separate conventional top-freezer and bottom-freezer scope; excludes French-door/side-by-side and integrated panel-ready intent. GE GTS19KYNRFS discontinued excluded; Frigidaire support-only record held. No price/stock, energy/cooling/noise/safety performance claims. FDA 40°F/0°F appliance thermometers and Energy Star label comparison; separate CPSC GE French-door recall, not a guarantee of safety. Exact US search destinations only; paired regional CTA and reciprocal links. Native execution unavailable this wake; connector exact catalogue baseline, parsed full JSON, preserved every unrelated guide and existing tags; plain JS metadata/count/key checks and actual market-shopping helper evaluated 264 guides, 345 current/165 paired/18 category choices. Full native CI, generated cover, image audit and two exact previews required before merge.
+
+Candidate model-specific phrase review (not accepted, not included in raw or qualified totals pending full expansion-ledger exact dedup):
+- Whirlpool 24-inch Top Freezer Refrigerator 11.6 cu ft WRT112CZJZ US — https://www.whirlpool.com/kitchen/refrigeration/refrigerators/top-freezer/p.24-inch-wide-small-space-top-freezer-refrigerator-11.6-cu.-ft.wrt112czjz.html
+- GE ENERGY STAR Top Freezer Refrigerator 17.5 cu ft GTE18GSNRSS US — https://www.geappliances.com/appliance/GE-ENERGY-STAR-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTE18GSNRSS
+- Whirlpool Bottom Freezer Refrigerator 22 cu ft WRB322DMBM US — https://www.whirlpool.com/kitchen/refrigeration/refrigerators/bottom-freezer/p.WRB322DMBM.html
+- LG 33-inch Bottom Freezer Refrigerator 25.5 cu ft LRDCS2603S US — https://www.lg.com/us/refrigerators/lg-lrdcs2603s-bottom-freezer-refrigerator
+
+Candidate cumulative 264 guides / 1255 records; 860 US / 755 UK destinations. Raw 15708, independently qualified 2908, primary reviewed 5161 unchanged. Verify candidates against complete raw union in next available native execution; do not double count. Full release gates pending.
