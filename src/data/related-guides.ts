@@ -117,7 +117,7 @@ export const relatedGuideSlugs = {
   'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us'],
   'portable-jump-starters-us-uk': ['car-battery-chargers-us', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide', 'tire-inflators-us'],
   'mini-ovens-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'microwaves-uk-buying-guide', 'air-fryers-us-uk', 'pop-up-bread-toasters-uk-buying-guide', 'induction-hobs-uk-buying-guide'],
-  'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us'],
+  'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us', 'induction-cooktops-us'],
   'rice-cookers-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide', 'microwaves-uk-buying-guide'],
   'rice-cookers-us': ['toaster-ovens-us', 'electric-kettles-us', 'air-fryers-us-uk'],
   'usb-microphones-streaming-podcasting-us-uk': ['webcams-video-calls-streaming-us-uk'],
@@ -285,5 +285,6 @@ export const relatedGuideSlugs = {
   'leaf-vacuums-mulchers-uk-buying-guide': ['leaf-vacuums-mulchers-us', 'cordless-leaf-blowers-us-uk', 'garden-tillers-cultivators-uk-buying-guide'],
   'battery-electric-snow-blowers-us': ['battery-lawn-mowers-us', 'garden-tillers-cultivators-us', 'leaf-vacuums-mulchers-us', 'battery-electric-snow-blowers-uk-buying-guide'],
   'battery-electric-snow-blowers-uk-buying-guide': ['battery-electric-snow-blowers-us', 'battery-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-uk-buying-guide'],
-  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide'],
+  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide', 'induction-cooktops-us'],
+  'induction-cooktops-us': ['induction-hobs-uk-buying-guide', 'toaster-ovens-us', 'countertop-microwaves-us'],
 } as const;

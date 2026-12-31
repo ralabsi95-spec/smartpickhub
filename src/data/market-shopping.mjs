@@ -1,6 +1,7 @@
 // Explicit subject equivalences, not product or voltage equivalences.
 // Exact same-subject regional suffix pairs are resolved automatically below.
 const alternateSubjects = [
+  ['induction-hobs-uk-buying-guide', 'induction-cooktops-us'],
   ['microwaves-uk-buying-guide', 'countertop-microwaves-us'],
   ['home-printers-us-uk', 'small-office-laser-printers-us'],
   ['hand-blenders-uk-buying-guide', 'immersion-blenders-us'],
