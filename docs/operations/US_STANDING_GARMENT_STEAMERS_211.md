@@ -1,0 +1,3 @@
+# US standing vs handheld garment steamers (cohort 226)
+
+2026-12-31. Existing US guide broadened, same route and regional CTA, +2 Rowenta US IS3250U1 and IS8440U1. Maker-verified 47/44 oz, 3/4 levels, 38/35 g/min, fixed vs adjustable height, 1700/1800 W as applicable; no tested result, hygiene claim, price or stock. Existing CPSC HGS011 expanded recall and burn safety retained. 30 untouched source-specific US-GS primary rows {'qualified': 10, 'alias': 6, 'held': 14}, two exact new model expansions. Candidate 269 guides/1280 records, raw 15737, independent 3018, primary reviewed 5361. Pending exact deployment.
