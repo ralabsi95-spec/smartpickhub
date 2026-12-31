@@ -33,7 +33,7 @@ export const relatedGuideSlugs = {
   'microwaves-uk-buying-guide': ['countertop-microwaves-us', 'rice-cookers-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide', 'meal-prep-containers-uk-buying-guide'],
   'steam-irons-uk-buying-guide': ['steam-irons-us', 'garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['standing-desks-us-uk', 'ergonomic-office-chairs-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
-  'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk'],
+  'portable-power-stations-us-uk': ['emergency-radios-uk-buying-guide', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk'],
   'portable-power-travel-tech-us-uk': ['car-phone-mounts-us-uk', 'portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk'],
   'smart-home-security-cameras-us-uk': ['smart-home-alarm-systems-uk-buying-guide', 'smart-home-alarm-systems-us', 'smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', 'garage-door-openers-us', 'smart-garage-door-controllers-us', 'solar-garden-lights-us'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-us', 'wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk'],
@@ -242,4 +242,6 @@ export const relatedGuideSlugs = {
   'electric-hand-mixers-uk-buying-guide': ['electric-hand-mixers-us', 'stand-mixers-uk-buying-guide', 'hand-blenders-uk-buying-guide'],
   'beard-trimmers-us': ['beard-trimmers-uk-buying-guide', 'electric-shavers-us', 'hair-dryers-us'],
   'beard-trimmers-uk-buying-guide': ['beard-trimmers-us', 'electric-shavers-uk-buying-guide', 'hair-dryers-uk-buying-guide'],
+  'emergency-radios-uk-buying-guide': ['power-cut-torches-lanterns-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
+  'power-cut-torches-lanterns-uk-buying-guide': ['emergency-radios-uk-buying-guide', 'portable-power-stations-us-uk', 'portable-power-travel-tech-us-uk'],
 } as const;
