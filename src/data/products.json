@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1009,
+    "productCount": 1010,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4605,6 +4605,25 @@
           "source": "https://ecoair.org/products/dd3-simple",
           "sourceNote": "EcoAir lists the exact DD3 Simple with 220–240 V 50 Hz supply, operating range and rated extraction conditions.",
           "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm model, seller, warranty and availability before ordering."
+        },
+        {
+          "name": "MeacoDry Arete One 6L Compact Dehumidifier",
+          "bestFor": "Small, heated spaces with modest moisture loads and a limited floor area.",
+          "uk_identifier": "MeacoDry Arete One 6L Compact Dehumidifier UK",
+          "pros": [
+            "1.8 litre tank and 400 × 300 × 210 mm stated dimensions",
+            "2.63 litres per day at 20°C and 60% RH, drawing 101 W in that test",
+            "Laundry mode and two fan speeds; published noise starts at 32 dB"
+          ],
+          "cons": [
+            "At 10°C and 60% RH the published extraction falls to 1.25 litres per day",
+            "No app or on/off timer; drainage hose and castors not included",
+            "Not a solution for leaks, structural damp or mould"
+          ],
+          "verdict": "Choose for compactness if the measured moisture load is modest; larger models extract more under matched conditions.",
+          "source": "https://www.meaco.com/collections/arete/products/meacodry-arete-one-6l?variant=56834319155587",
+          "sourceNote": "UK manufacturer model specification and matched-condition extraction table, not hands-on testing.",
+          "availabilityNote": "Amazon UK exact-model search only; direct listing, stock, price and seller unverified. Check UK plug, model, safety notices and included accessories."
         }
       ],
       "updatedAt": "2026-12-31",
@@ -4679,6 +4698,58 @@
             "label": "Manufacturer product documentation",
             "url": "https://ecoair.org/products/dd3-simple"
           }
+        },
+        {
+          "heading": "Compact versus full-size: compare water removed in the same conditions",
+          "body": "The Arete One 6L occupies a smaller footprint than the Arete Two 12L, and their maker lists 2.63 versus 5.40 litres per day at 20°C and 60% RH. The 6L tank is 1.8 litres; compare refill frequency, placement clearance and the actual moisture load before choosing. Neither rating is a universal drying capacity.",
+          "points": [
+            "6L: 101 W at those test conditions and no app or built-in on/off timer.",
+            "12L: 136 W at the same test conditions; verify suitable placement and controls.",
+            "Do not use near baths, showers or wet locations unless the exact electrical and installation instructions permit it."
+          ],
+          "reference": {
+            "label": "Meaco UK compact model specification",
+            "url": "https://www.meaco.com/collections/arete/products/meacodry-arete-one-6l?variant=56834319155587"
+          }
+        },
+        {
+          "heading": "Compare electricity per litre, not just watts",
+          "body": "Using the maker’s 20°C/60% RH figures and treating the stated draw as constant over 24 hours, the 12L uses 3.26 kWh for 5.40 L (about 1.65 L/kWh); 20L uses 4.97 kWh for 8.50 L (1.71 L/kWh); 25L uses 6.00 kWh for 10.85 L (1.81 L/kWh). This calculation is not a real-world efficiency certificate or a drying-time prediction.",
+          "points": [
+            "Compare like-for-like test temperature and humidity.",
+            "At lower humidity or different fan speeds the relationship can change.",
+            "Use actual measured energy and your own tariff to compare costs."
+          ],
+          "reference": {
+            "label": "Meaco Arete Two 25L matched-condition specification",
+            "url": "https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier"
+          }
+        },
+        {
+          "heading": "Bedrooms, noise and control features",
+          "body": "The Meaco UK pages list starting sound levels of 32 dB for the compact One 6L and 35 dB for the Two 12L. These are minimum manufacturer figures, not assured sleep comfort. Fan speed, compressor cycling, room acoustics, and placement matter.",
+          "points": [
+            "Check sound ratings at your intended setting and whether lights or alerts can be reduced.",
+            "Avoid placing the machine where airflow is obstructed.",
+            "A humidistat can manage moisture but not identify a building defect."
+          ],
+          "reference": {
+            "label": "Meaco UK 12L model specification",
+            "url": "https://www.meaco.com/products/meacodry-arete-two-12l-dual-dehumidifier-hepa-air-purifier"
+          }
+        },
+        {
+          "heading": "Laundry: drying versus removing moisture",
+          "body": "A heated airer warms wet fabrics; a dehumidifier extracts moisture from air. Both may support laundry routines, but neither fixes a leak or inadequate ventilation. The UK government guidance prioritises identifying damp sources and improving the building and ventilation, not simply buying appliances.",
+          "points": [
+            "Dry outside when feasible and use appropriate ventilation when indoors.",
+            "Do not put electrical units in a bathroom or wet area without explicit suitability and safe installation.",
+            "Persistent damp or mould warrants investigation and reporting to the responsible property owner or professional."
+          ],
+          "reference": {
+            "label": "UK government damp and mould guidance",
+            "url": "https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2"
+          }
         }
       ],
       "faqs": [
@@ -4689,6 +4760,10 @@
         {
           "question": "Which dehumidifier should I choose for a cold room?",
           "answer": "Check the manufacturer's recommended operating temperature and performance at lower temperatures. Desiccant models are often considered for colder spaces, while compressor performance can reduce as the air gets colder. Compare noise, power consumption and the exact operating range before choosing."
+        },
+        {
+          "question": "Should I buy a heated airer or a dehumidifier for laundry?",
+          "answer": "Choose a heated airer if the main issue is warming and spacing wet laundry; a dehumidifier if moisture removal is needed in a suitable room. Compare actual energy use per completed load and maintain ventilation. Neither is a remedy for structural damp."
         }
       ],
       "showDecisionSections": true
@@ -4849,7 +4924,7 @@
           "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Confirm model code, UK rated mains plug, cover/package contents, local seller and support. No current price, stock, drying speed or US electrical compatibility asserted."
         }
       ],
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2026-12-31",
       "decisionSections": [
         {
           "heading": "Choose between heated rails and an enclosed drying pod",
@@ -4945,9 +5020,75 @@
             "label": "Electrical Safety First appliance power guidance",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/ratings-of-electrical-appliances/"
           }
+        },
+        {
+          "heading": "Compact versus tall rack: check the floor area and useful rail length",
+          "body": "The Lakeland Mini lists 60 × 63 cm floor dimensions and 13 m rail space; the Deluxe lists 70 × 74 cm and 21 m. Their stated load limits are both 15 kg, which does not mean the same number of garments will fit with suitable spacing. The folded Mini is stated as 8 cm deep.",
+          "points": [
+            "Measure access and open space, not only folded dimensions.",
+            "Check the maker’s per-tier limits and stable placement.",
+            "If you need a wide winged rack, measure the full wing span and access route."
+          ],
+          "reference": {
+            "label": "Lakeland compact 3-tier model",
+            "url": "https://www.lakeland.co.uk/products/dry-soon-mini-3-tier-heated-airer"
+          }
+        },
+        {
+          "heading": "Cover plus timer: verify the actual bundle",
+          "body": "A Deluxe 3-tier cover is sold specifically for that model family. The Deluxe has a built-in timer; compare the cover as a separate item unless the actual listing says it is included. The Minky sureDRI 4-tier has a manufacturer-listed included cover.",
+          "points": [
+            "Only use a cover the exact instructions permit.",
+            "Never substitute sheets, blankets or a generic cover over the heating structure.",
+            "A timer is not permission to leave an appliance running unattended."
+          ],
+          "reference": {
+            "label": "Lakeland exact Deluxe cover",
+            "url": "https://www.lakeland.co.uk/products/dry-soon-deluxe-3-tier-heated-airer-patterned-cover"
+          }
+        },
+        {
+          "heading": "Heated rack or dehumidifier for wet laundry?",
+          "body": "Warming clothes and removing the moisture they release are different tasks. A heated rack alone does not remove moisture from the home. Where damp is persistent, investigate leaks, heating and ventilation rather than assuming laundry equipment will prevent mould.",
+          "points": [
+            "Use appropriate ventilation and avoid obstructing ventilation openings.",
+            "Keep electrical appliances out of unsuitable wet locations.",
+            "Compare actual elapsed time and energy for the same laundry load, rather than rated watts alone."
+          ],
+          "reference": {
+            "label": "UK government damp and mould guidance",
+            "url": "https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2"
+          }
+        },
+        {
+          "heading": "Check the precise model and batch against recalls",
+          "body": "OPSS lists a recall for Lakeland Dry:Soon Airer with Heater model 53432, batch 2345. That wooden enclosed model is distinct from the listed metal Deluxe and Mini racks. A separate notice covers Dunelm winged airer 30752153. The shape or family name does not establish recall status.",
+          "points": [
+            "Check the rating label and batch before buying, especially second-hand.",
+            "Stop using affected products and follow the official recall instructions.",
+            "A shortlisted model is not guaranteed to be recall-free."
+          ],
+          "reference": {
+            "label": "OPSS Lakeland recall notice",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-lakeland-dry-soon-airer-with-heater-2410-0083"
+          }
         }
       ],
-      "showDecisionSections": true
+      "showDecisionSections": true,
+      "faqs": [
+        {
+          "question": "Is the smallest heated airer always cheaper to run?",
+          "answer": "No. Lower rated wattage does not establish total energy per load; compare actual time until laundry is dry and the electricity used."
+        },
+        {
+          "question": "Does a heated airer prevent mould?",
+          "answer": "No. Water evaporates into the room; appropriate ventilation and investigation of persistent damp remain necessary."
+        },
+        {
+          "question": "Can I use any cover on a heated rack?",
+          "answer": "No. Use only the exact manufacturer-permitted cover and follow instructions for supervision, clearances and electrical safety."
+        }
+      ]
     },
     {
       "slug": "water-flossers-uk-buying-guide",
