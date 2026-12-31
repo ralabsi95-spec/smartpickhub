@@ -45,7 +45,7 @@ export const relatedGuideSlugs = {
   'food-thermometers-us': ['slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us'],
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk', 'portable-carpet-spot-cleaners-us', 'portable-carpet-spot-cleaners-uk-buying-guide'],
-  'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk', 'electric-pressure-washers-us-uk'],
+  'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide'],
   'cordless-drills-us-uk': ['household-tool-kits-uk-buying-guide', 'household-tool-kits-us', 'random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk', 'laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk', 'robot-window-cleaners-us-uk'],
   'noise-cancelling-headphones-us-uk': ['gaming-headsets-us-uk', 'wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
@@ -219,4 +219,6 @@ export const relatedGuideSlugs = {
   'portable-carpet-spot-cleaners-us': ['portable-carpet-spot-cleaners-uk-buying-guide', 'cordless-vacuum-cleaners-us-uk', 'best-wet-dry-floor-cleaners-us'],
   'portable-carpet-spot-cleaners-uk-buying-guide': ['portable-carpet-spot-cleaners-us', 'cordless-vacuum-cleaners-us-uk', 'steam-mops-uk-buying-guide'],
   'water-flossers-us': ['water-flossers-uk-buying-guide', 'electric-toothbrushes-us-uk', 'electric-shavers-us'],
+  'robot-lawn-mowers-us': ['robot-lawn-mowers-uk-buying-guide', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-us'],
+  'robot-lawn-mowers-uk-buying-guide': ['robot-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-uk-buying-guide'],
 } as const;
