@@ -1119,11 +1119,12 @@
           "cons": [
             "Maximum speed depends on a compatible 20Gbps host connection",
             "IP65 is not an immersion rating; the drive must be clean and dry after exposure",
-            "The PRO USB 3.2 Gen 2x2 version should not be confused with other SanDisk Extreme or newer USB4 models"
+            "The PRO USB 3.2 Gen 2x2 version should not be confused with other SanDisk Extreme or newer USB4 models",
+            "Some Extreme PRO Portable V2 units were covered by a firmware notice; verify exact serial and support status before choosing."
           ],
-          "verdict": "A rugged, high-speed choice for moving large files outdoors or between workstations. Confirm the precise model generation and host interface because SanDisk sells several similarly named portable SSDs.",
+          "verdict": "A conditional option only after confirming exact model, serial and firmware/support status with SanDisk. If that cannot be confirmed, prefer another model. Keep independent backups.",
           "source": "https://www.sandisk.com/products/ssd/external-ssd/portable-ssd-sandisk-extreme-pro-usb-3-2?sku=SDSSDE81",
-          "sourceNote": "SanDisk's official product specifications list USB 3.2 Gen 2x2, up to 2,000MB/s read/write, IP65, 3m drop protection and five-year limited warranty."
+          "sourceNote": "SanDisk's official product specifications list USB 3.2 Gen 2x2, up to 2,000MB/s read/write, IP65, 3m drop protection and five-year limited warranty. Firmware notice: https://community.sandisk.com/portable-external-ssd/post/sandisk-extreme-portable-ssd-v2-sandisk-extreme-pro-portable-ssd-v2-and-19EbVMLH3MD0qsh."
         },
         {
           "name": "Crucial X10 Pro Portable SSD",
@@ -1138,11 +1139,12 @@
           "cons": [
             "Maximum speeds require the supported USB 3.2 Gen 2x2 interface; slower ports reduce throughput",
             "IP55 protects against limited dust and water exposure but is not waterproof or submersible",
-            "Device compatibility and formatting requirements vary by host and operating system"
+            "Device compatibility and formatting requirements vary by host and operating system",
+            "Micron announced an end to Crucial consumer-channel shipments in February 2026; verify current stock and regional warranty support."
           ],
-          "verdict": "A creator-oriented option for high-speed transfers and editing workflows. Check USB port bandwidth and the exact device compatibility notes before relying on it for direct editing.",
+          "verdict": "Consider existing X10 Pro stock only when the seller provides verifiable model and warranty terms. Micron announced consumer-channel exit while committing to continued warranty service and support.",
           "source": "https://www.crucial.com/content/dam/crucial/ssd-products/x10-pro/flyer/crucial-X10-productflyer.pdf",
-          "sourceNote": "Crucial's official X10 Pro flyer lists up to 2,100/2,000MB/s, capacities up to 4TB, IP55 and supported device families."
+          "sourceNote": "Crucial's official X10 Pro flyer lists up to 2,100/2,000MB/s, capacities up to 4TB, IP55 and supported device families. Consumer-channel exit announcement: https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx."
         },
         {
           "name": "Kingston XS2000 Portable SSD",
@@ -1182,7 +1184,71 @@
           "answer": "Reliability depends on the drive model, controller and NAND design, thermal behaviour, firmware, usage and handling. Review the manufacturer's warranty and support terms, and keep a separate backup of important files. No portable SSD should be treated as the only copy of valuable data."
         }
       ],
-      "seoDescription": "Compare portable SSDs by capacity, USB or Thunderbolt interface, host compatibility, durability and security. Check real device support before choosing external storage."
+      "seoDescription": "Compare portable SSDs by capacity, USB or Thunderbolt interface, host compatibility, durability and security. Check real device support before choosing external storage.",
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will a USB4 laptop make a 20Gbps SSD faster?",
+          "body": "Not necessarily. USB-C is the connector; the host and cable determine the shared protocol. The T9’s advertised peak requires the exact USB 3.2 Gen 2x2 connection; a USB4 port can negotiate a lower USB 3.2 mode. For video editing, sustained performance and the actual host matter more than a logo.",
+          "points": [
+            "Check the laptop specification for USB 3.2 Gen 2x2 support; do not infer it from USB4 or Thunderbolt.",
+            "Samsung’s sequential test figure is conditional and not a measured result for your editing workload."
+          ],
+          "reference": {
+            "label": "USB-IF USB4 compatibility and shared capability",
+            "url": "https://www.usb.org/usb4"
+          }
+        },
+        {
+          "heading": "Should you buy 2TB or 4TB?",
+          "body": "A 2 TB drive can hold a smaller active project collection, while a 4 TB drive gives more room when working files and revisions grow. For Mac Time Machine, Apple recommends a backup device with at least twice the Mac storage capacity; a 1 TB Mac points to 2 TB, a 2 TB Mac to 4 TB as a planning minimum. Actual space depends on data use and version history.",
+          "points": [
+            "Dedicate the backup volume to backup, and keep another independently recoverable copy.",
+            "Never erase or format a drive holding the only copy of a file; verify copies before any change."
+          ],
+          "reference": {
+            "label": "Apple Time Machine capacity guidance",
+            "url": "https://support.apple.com/en-gb/104984"
+          }
+        },
+        {
+          "heading": "Which features matter for travel and photos?",
+          "body": "Kingston specifies IP55 for XS2000 with the included sleeve and lists capacities up to 4 TB. This is limited water and dust resistance, not waterproof storage. The T9 documents AES 256-bit hardware encryption; confirm software and password recovery requirements before trusting it with important files.",
+          "points": [
+            "Check sleeves, cables and drop-protection conditions on the exact model.",
+            "Encryption is not a backup; store recovery credentials safely and keep independent copies."
+          ],
+          "reference": {
+            "label": "Kingston XS2000 design and ratings",
+            "url": "https://www.kingston.com/en/external-ssd/xs2000-external-usb-c-solid-state-drive"
+          }
+        },
+        {
+          "heading": "Check SanDisk Extreme PRO firmware before purchase",
+          "body": "SanDisk issued a firmware notice covering certain Extreme Portable V2, Extreme PRO Portable V2 and WD My Passport SSD devices that could disconnect unexpectedly. Confirm the exact serial and eligibility with SanDisk support before choosing a V2 unit. If the seller cannot establish model and support status, choose a different drive.",
+          "points": [
+            "Do not infer that every unit is affected or that an update guarantees against data loss.",
+            "If you already own a drive, keep independent verified copies before any manufacturer-directed update."
+          ],
+          "reference": {
+            "label": "SanDisk official community firmware notice",
+            "url": "https://community.sandisk.com/portable-external-ssd/post/sandisk-extreme-portable-ssd-v2-sandisk-extreme-pro-portable-ssd-v2-and-19EbVMLH3MD0qsh"
+          }
+        },
+        {
+          "heading": "What does Crucial’s consumer exit mean?",
+          "body": "Micron announced in December 2025 that it would end Crucial consumer-channel shipments after February 2026, while stating that existing warranty service and support would continue. X10 Pro remains in this comparison for buyers checking older stock and owners, not as a claim that new shipments or local inventory are available.",
+          "points": [
+            "Confirm current seller terms and warranty coverage for exact model and region.",
+            "Compare current alternatives if the seller cannot confirm the product and support."
+          ],
+          "reference": {
+            "label": "Micron announcement on Crucial consumer business",
+            "url": "https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx"
+          }
+        }
+      ]
     },
     {
       "slug": "air-fryers-us-uk",
@@ -2767,6 +2833,30 @@
           "reference": {
             "label": "CISA ransomware prevention and recovery guide",
             "url": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf"
+          }
+        },
+        {
+          "heading": "How does a two-bay enclosure compare with four bays?",
+          "body": "For identical compatible 8 TB disks, two disks mirrored in RAID 1 give roughly 8 TB nominal protected capacity before overhead; four disks in a supported RAID 5 configuration give roughly 24 TB before overhead. These are arithmetic examples, not supported drive-capacity promises. Actual available space is lower and the permitted arrays differ by NAS and firmware.",
+          "points": [
+            "Check the exact drive compatibility table before buying a disk set.",
+            "Budget a separate restore-tested backup rather than filling all bays for maximum capacity."
+          ],
+          "reference": {
+            "label": "Synology RAID calculator and volume overhead",
+            "url": "https://www.synology.com/en-us/support/RAID_calculator?drives=4+TB%7C4+TB&raid=RAID_1%7CRAID_0"
+          }
+        },
+        {
+          "heading": "When is optional 10GbE worth paying for?",
+          "body": "QNAP documents optional 10GbE through a supported PCIe card for TS-464-8G. A 10GbE link does not guarantee that disks, clients or applications can sustain that rate. It may be useful for a compatible workstation or several clients, but first compare the whole network and storage workload.",
+          "points": [
+            "Check the exact expansion card, client ports, switch and cabling compatibility.",
+            "For home photos and backups, compare storage capacity and restore needs before paying for a faster link."
+          ],
+          "reference": {
+            "label": "QNAP TS-464-8G hardware specifications",
+            "url": "https://www.qnap.com/en-us/product/ts-464/specs/hardware"
           }
         }
       ],
