@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1276,
+    "productCount": 1278,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37616,9 +37616,9 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US domestic sewing machines by stitch controls, buttonhole type, speed adjustment, workspace and accessory compatibility.",
+      "summary": "Compare seven US domestic sewing and quilting machines by stitch controls, buttonhole type, speed adjustment, workspace and accessory compatibility.",
       "seoTitle": "Sewing Machines US: Beginner, Mechanical and Computerized Models",
-      "seoDescription": "Compare five US sewing machines by stitch controls, buttonhole type, speed adjustment, workspace and compatible accessories.",
+      "seoDescription": "Compare seven US sewing and quilting machines: mechanical or computerized controls, workspace, thread cutters, buttonholes and compatible accessories.",
       "introduction": "For mending, garment sewing and occasional quilts, start with your most common fabric and the controls you can use comfortably. A long stitch list is less important than clear controls, appropriate feet and a machine that fits your table. These are household sewing machines, not industrial machines or dedicated embroidery systems. The comparison uses US manufacturer specifications and instructions, not hands-on or laboratory tests.",
       "buyingChecklist": [
         "Decide between mechanical dials and computerized controls.",
@@ -37669,6 +37669,19 @@
           }
         },
         {
+          "heading": "Dedicated straight-stitch quilting versus a multi-purpose machine",
+          "body": "Brother PQ1600S lists a 5.7 by 8.7 inch space between needle and arm, a separate 11.1 by 23.3 inch extension table and a push-button thread cutter. It has just one straight stitch, with no built-in buttonhole. Janome 3160QDC-B is a multi-purpose computerized option with an automatic thread cutter, included extension table and hard cover; its stated machine weight is around 12 pounds. Neither model is a dedicated longarm or a guarantee of performance through a particular quilt sandwich.",
+          "points": [
+            "If a large quilt is the primary task, compare the clearance under the arm, not the extension table alone.",
+            "Janome identifies horizontal rotary hook, 7 mm stitch width and low-shank compatible accessories, including an open-toe even feed foot with guide. Confirm exact model and accessory part, and whether it is supplied.",
+            "For classes, compare weight and case, but use safe lifting and carrying as detailed in the manual."
+          ],
+          "reference": {
+            "label": "Brother PQ1600S US specifications",
+            "url": "https://www.brother-usa.com/p/quilting/PQ1600S"
+          }
+        },
+        {
           "heading": "Needle, electrical and recall safety",
           "body": "Moving needles can injure fingers, and damaged needles may break. Keep fingers clear, stop and switch off before threading or changing needles or feet, and unplug before cleaning, maintenance or leaving the machine. Follow the exact manual and seek qualified repair for damage; no electrical or guard modifications. Check CPSC notices for the exact model and serial before choosing used or new equipment.",
           "points": [
@@ -37679,6 +37692,18 @@
           "reference": {
             "label": "Brother needle-change safety guidance",
             "url": "https://support.brother.com/g/b/sp/faqend.aspx?c=us&faqid=faqh00000633_021&lang=en&prod=hf_cs7000xeus"
+          }
+        },
+        {
+          "heading": "Recall check for used sewing equipment",
+          "body": "CPSC recall of Elna eXcellence 740 by Janome America concerned that exact machine, not the Janome 3160QDC-B. Check current notices using exact model and serial before purchase; no model is certified safe by this comparison.",
+          "points": [
+            "Follow official stop-use and remedy instructions for an affected product.",
+            "Do not remove needle guards or modify electrical equipment."
+          ],
+          "reference": {
+            "label": "CPSC Elna sewing machine recall",
+            "url": "https://www.cpsc.gov/Recalls/2011/janome-america-inc-recalls-elna-sewing-machines-due-to-fire-hazard"
           }
         }
       ],
@@ -37767,6 +37792,40 @@
           "source": "https://www.janome.com/product/hd-1000/",
           "sourceNote": "US manufacturer specification; not independently tested for sewing quality, noise, reliability or maximum material thickness.",
           "availabilityNote": "Amazon US exact-model search, not a verified individual listing. Verify actual US model, bundle, recommended supplies, seller, recalls and availability."
+        },
+        {
+          "name": "Brother PQ1600S Straight Stitch Sewing and Quilting Machine",
+          "bestFor": "A dedicated straight-stitch machine for quilt workspace",
+          "us_identifier": "Brother PQ1600S Straight Stitch Sewing and Quilting Machine",
+          "pros": [
+            "5.7 x 8.7 inch manufacturer-listed needle-to-arm workspace and 11.1 x 23.3 inch extension table",
+            "Push-button thread cutter; rated maximum 1,500 stitches/minute"
+          ],
+          "cons": [
+            "Straight stitch only; no built-in buttonhole",
+            "Not a longarm machine and maximum speed does not establish usable performance or suitable fabric thickness"
+          ],
+          "verdict": "Compare if straight-stitch workspace is important and zigzag or buttonholes are not required.",
+          "source": "https://www.brother-usa.com/p/quilting/PQ1600S",
+          "sourceNote": "Exact US manufacturer model and published specifications; not independently measured for fabric capacity, speed in use or stitch quality.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm seller, exact bundle, approved accessories, recall status and availability."
+        },
+        {
+          "name": "Janome 3160QDC-B Computerized Sewing and Quilting Machine",
+          "bestFor": "Portable domestic quilting with automatic thread cutter",
+          "us_identifier": "Janome 3160QDC-B Computerized Sewing and Quilting Machine",
+          "pros": [
+            "Manufacturer lists 12 pound machine weight, extension table and hard cover",
+            "Automatic thread cutter; horizontal rotary hook and compatible low-shank 7 mm accessories"
+          ],
+          "cons": [
+            "Check exact walking/even-feed foot compatibility and actual bundle",
+            "Extension table supports fabric but does not expand throat space"
+          ],
+          "verdict": "Compare if classes, automatic thread trimming and multipurpose sewing matter more than straight-stitch-only workspace.",
+          "source": "https://www.janome.com/product/3160qdc-b/",
+          "sourceNote": "Exact US manufacturer model and published specifications; not independently measured for fabric capacity, speed in use or stitch quality.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm seller, exact bundle, approved accessories, recall status and availability."
         }
       ],
       "faqs": [
@@ -37785,6 +37844,10 @@
         {
           "question": "Can I use any bobbin or foot with these machines?",
           "answer": "No. Match the exact model and manufacturer accessory guidance. Turn the machine off before needle, bobbin or foot changes and follow the manual."
+        },
+        {
+          "question": "Does a bigger extension table mean more space under the sewing machine arm?",
+          "answer": "No. An extension table supports fabric outside the machine. Needle-to-arm clearance limits the space for rolled or folded material passing under the arm. Check both measurements separately."
         }
       ]
     },
