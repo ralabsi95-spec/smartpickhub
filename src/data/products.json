@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1163,
+    "productCount": 1177,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17141,10 +17141,10 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart heating-control kits by boiler type, cylinder control, supported receiver, room sensors, subscription options and professional compatibility.",
+      "summary": "Compare five UK smart heating-control kits and three radiator-valve add-ons by boiler type, cylinder control, supported receiver, room zoning, battery and hub requirements.",
       "seoTitle": "Smart Thermostats UK: Combi Boilers, Hot Water and OpenTherm",
-      "seoDescription": "Compare five UK smart thermostat kits for combi and system boilers. Check OpenTherm, relay, hot water cylinder, room zoning, app features and professional installation.",
-      "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these five manufacturer-documented UK kits; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
+      "seoDescription": "Compare UK smart thermostat kits and radiator-valve add-ons for compatible combi and system boilers. Check OpenTherm, cylinder control, hub and room zoning.",
+      "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these manufacturer-documented UK kits and three radiator valve add-ons; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
       "buyingChecklist": [
         "Identify boiler/heat pump manufacturer, exact model and whether hot water is on demand or stored in a cylinder. Use existing manuals or ask your installer.",
         "Confirm whether the appliance supports a documented on/off relay, OpenTherm or proprietary control system; do not infer support from a connector or brand.",
@@ -17218,6 +17218,31 @@
           "reference": {
             "label": "HSE domestic gas safety",
             "url": "https://www.hse.gov.uk/gas/domestic/faqownerocc.htm"
+          }
+        },
+        {
+          "heading": "A smart radiator head is not a whole heating system controller",
+          "body": "The tado X, Wiser second-generation and Hive add-ons control compatible individual wet radiators through supported existing valve bodies and their own ecosystem. They do not automatically create separate piped circuits or guarantee independent boiler demand. Hive documents that its valves without compatible Hive Active Heating only control individual radiators when central heating is running. Some homes have manual valves or different heating technology and need a qualified assessment.",
+          "points": [
+            "Check the exact valve body and hub generation first; tado X is not compatible with V3+. A Hive Hub alone does not imply Heat On Demand.",
+            "Ask the heating engineer whether the boiler/system supports room-level control safely while preserving required minimum flow and protection. No DIY gas, electric, valve-body or pressure-system alteration."
+          ],
+          "reference": {
+            "label": "Hive radiator valve compatibility and FAQ",
+            "url": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve"
+          }
+        },
+        {
+          "heading": "Compare the complete room-control cost and power source",
+          "body": "tado X uses a removable rechargeable pack with a separate USB-C cable requirement; Wiser Gen2 accepts the specified AA alkaline or NiMH cells; Hive documents two AA alkaline cells. Compare the actual number of compatible radiators, required hub and controllers, battery type, accessible physical controls and qualified installation. The cheapest single add-on may not be the cheapest complete system.",
+          "points": [
+            "Use only the specified compatible battery type or pack and charging equipment; never mix or recharge disposable cells.",
+            "Keep heating controls accessible and operational; check local behavior during hub, network or battery interruptions. Obtain landlord permission and professional advice where appropriate.",
+            "No savings promise: performance depends on original system, building, controls and behaviour. Never compromise safe temperatures or system protection to chase a savings claim."
+          ],
+          "reference": {
+            "label": "Wiser second-generation radiator thermostat specifications",
+            "url": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation"
           }
         }
       ],
@@ -17306,6 +17331,57 @@
           "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/y6h920rw4026-t6r-hw-smart-programmable-thermostat-hot-water-table-stand-y6h920rw4026/",
           "sourceNote": "Exact Y6H920RW4026 product, not wall-mounted 5031 or spare-only T6R; reference manufacturer compatibility.",
           "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "tado Smart Radiator Thermostat X add-on",
+          "bestFor": "Compatible tado X room-by-room radiator expansion",
+          "uk_identifier": "tado Smart Radiator Thermostat X single add on UK",
+          "pros": [
+            "Removable rechargeable pack and six included adapters, M30 x 1.5 mm connection documented",
+            "Matter/Thread; Bridge X or another specifically supported Thread border router"
+          ],
+          "cons": [
+            "Not compatible with V3+ Internet Bridge or devices; USB-C charging cable not included",
+            "Requires a compatible valve body and suitable system configuration; not boiler control by itself"
+          ],
+          "verdict": "Consider for a supported X system where removable battery charging suits; verify valve and control compatibility first.",
+          "source": "https://shop.tado.com/en-gb/products/smart-radiator-thermostat-x",
+          "sourceNote": "Manufacturer exact UK add-on, not starter kit. No fit percentage or battery runtime/energy saving promise.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "Drayton Wiser Radiator Thermostat 2nd Generation add-on",
+          "bestFor": "Expanding compatible Wiser heating kit",
+          "uk_identifier": "Drayton Wiser Radiator Thermostat second generation single add on UK",
+          "pros": [
+            "Documented Zigbee ecosystem and 5–30°C selectable range",
+            "Specified two AA alkaline or AA NiMH rechargeable batteries; twist-top control"
+          ],
+          "cons": [
+            "Existing compatible Wiser kit required; check generation and valve body",
+            "IP30: do not assume suitable for wet or exposed locations; no tested battery or noise result"
+          ],
+          "verdict": "Consider when adding a supported radiator to an existing Wiser system; confirm qualified system assessment.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation",
+          "sourceNote": "Manufacturer exact second-generation add-on technical table: 79.5 mm height, 52 mm diameter; 2 × IEC LR6 1.5 V alkaline or 1.2 V IEC HR6 NiMH. No independent comfort, battery or savings test.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "Hive Radiator Valve UK add-on",
+          "bestFor": "Existing Hive Hub and compatible wet radiator system",
+          "uk_identifier": "Hive Radiator Valve single smart thermostatic radiator valve UK",
+          "pros": [
+            "Room schedules via Hive app; two supplied AA alkaline cells",
+            "Can be used with a compatible Hive Hub without Hive thermostat, subject to limitations"
+          ],
+          "cons": [
+            "Requires compatible thermostatic valve body and hub; without compatible Hive Active Heating it only regulates radiator heat while heating is already running",
+            "Manual valve bodies need qualified assessment and replacement if necessary"
+          ],
+          "verdict": "Consider for compatible Hive room control; confirm boiler-demand function, hub and valve fit rather than buying by brand alone.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve",
+          "sourceNote": "Manufacturer exact UK smart radiator valve add-on and FAQ distinguishing individual radiator regulation from Heat On Demand with compatible Hive Active Heating. No installation instructions or savings guarantee.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
         }
       ],
       "faqs": [
@@ -17324,6 +17400,14 @@
         {
           "question": "Can I install a smart thermostat myself on any boiler?",
           "answer": "This guide does not provide wiring instructions. Arrange qualified installation and follow applicable gas and electrical safety requirements."
+        },
+        {
+          "question": "Can a smart radiator valve call for heat without a matching boiler thermostat?",
+          "answer": "Not necessarily. It regulates a compatible radiator. Hive explicitly distinguishes individual valve operation while heating is running from compatible Hive Active Heating demand control. Have the whole system checked by a qualified heating professional."
+        },
+        {
+          "question": "Can I fit a UK smart radiator valve to any radiator or US heating system?",
+          "answer": "No. This guide covers compatible UK wet radiator systems only. Valve bodies, pipework, controllers and heating technology vary. Obtain professional compatibility advice; no US product equivalence is assumed."
         }
       ]
     },
@@ -41144,6 +41228,510 @@
         {
           "question": "Can I charge a portable lamp outdoors?",
           "answer": "Only if the exact regional instructions expressly permit the charging arrangement and conditions. A weather rating for the lamp itself does not establish a weather rating for its adapter or charging base."
+        }
+      ]
+    },
+    {
+      "slug": "cordless-outdoor-power-cleaners-us-uk",
+      "title": "Cordless Power Cleaners US & UK: Portable Garden and Outdoor Rinsing",
+      "category": "Garden & Outdoor",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four regional battery-powered outdoor cleaners by documented water source, carry format, compatible battery kit and intended surfaces.",
+      "seoTitle": "Cordless Power Cleaners US & UK: Portable Garden and Outdoor Rinsing",
+      "seoDescription": "Compare US and UK cordless outdoor power cleaners: draw hose, integrated water tank, battery platform and safe surface compatibility.",
+      "introduction": "A cordless outdoor cleaner can be practical for small permitted cleaning and rinsing tasks when a mains socket is inconvenient. These products are not interchangeable with higher-powered corded pressure washers and are not for use on people, animals or hazardous materials. Choose a tool by the lawful ordinary outdoor surface, manufacturer-approved clean water source and available battery platform. This is a specification-based buying comparison, not testing or operating instructions.",
+      "buyingChecklist": [
+        "Check intended surface and exact manufacturer-approved cleaning method; choose a gentler alternative when uncertain.",
+        "Confirm supplied water-source arrangement, clean-water requirement and total transport weight.",
+        "Distinguish maximum pressure from working pressure and check documented flow under comparable conditions. Do not select only by a peak label.",
+        "Confirm regional battery and charger, attachments and exact package.",
+        "Review the manual and safety/recall notices; treat spray as a serious injury hazard and keep people and pets away."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Does a cordless cleaner need mains water?",
+          "body": "The US Ryobi RY121850 and Worx WG620 document portable fresh-water draw options. UK Ryobi RY18PW22A-0 has a draw hose; Bosch Fontus includes its own 15 L tank and a mains water connection. The tank format adds bulk but may avoid carrying a separate water vessel for permitted tasks.",
+          "points": [
+            "Use only the exact approved water source; never draw contaminated water or unsupported chemicals.",
+            "Check water-carrying weight and transport limits; no assumption of potable water or suitability for every source."
+          ],
+          "reference": {
+            "label": "Bosch Fontus UK product specification",
+            "url": "https://www.bosch-diy.com/gb/en/p/fontus-18v-06008b6102"
+          }
+        },
+        {
+          "heading": "Portable cleaner versus corded pressure washer",
+          "body": "These portable devices are designed around mobility and bounded tasks. Ryobi lists a maximum pressure for its US RY121850 and UK RY18PW22A-0; Bosch lists a different maximum for Fontus. Worx WG620 lists both a maximum and rated figure. Different pressure figures or units do not establish comparative cleaning performance, and no performance test is claimed here.",
+          "points": [
+            "Match the surface and permitted use, not the largest pressure number.",
+            "For extensive hard-surface cleaning consider a suitable corded model or professional service. Never use a high-pressure jet on a person or animal."
+          ],
+          "reference": {
+            "label": "US Worx WG620 specifications",
+            "url": "https://www.worx.com/en-us/20v-hydroshot-portable-power-cleaner-wg620"
+          }
+        },
+        {
+          "heading": "Battery, charger and total kit cost",
+          "body": "RY121850 and UK RY18PW22A-0 are listed as tool-only variants; Bosch 06008B6102 is the battery-not-included Fontus variant, with a distinct included-battery package. The named US WG620 documentation lists a 4 Ah battery and charger. Confirm the exact seller package before buying.",
+          "points": [
+            "Use only a documented compatible battery and regional charger, keep charging equipment dry, and stop using damaged or overheating batteries.",
+            "Do not assume runtime from amp-hours alone or adapt incompatible battery platforms."
+          ],
+          "reference": {
+            "label": "US Ryobi exact model",
+            "url": "https://www.ryobitools.com/en-us/products/46396036766"
+          }
+        },
+        {
+          "heading": "Protect surfaces, bystanders and electrical equipment",
+          "body": "Even small cordless water-spray tools can cause injuries. CDC advises keeping people away from pressure spray and seeking medical care promptly after a spray wound, even if it seems minor. Choose approved eye protection and follow the exact manufacturer instructions. Do not direct spray at skin, animals, electrics, fragile materials, suspected hazardous surfaces or sockets.",
+          "points": [
+            "Keep children and pets away and use only permitted ordinary surfaces. Disconnect power before cleaning/servicing; do not defeat guards or controls.",
+            "Do not operate damaged equipment; use a qualified service provider for faults."
+          ],
+          "reference": {
+            "label": "CDC pressure washer safety guidance",
+            "url": "https://www.cdc.gov/natural-disasters/safety/pressure-washer-safety.html"
+          }
+        },
+        {
+          "heading": "Exact recall and regional checks",
+          "body": "CPSC recalled Ryobi RY142300, RY142300VNM and RY142711VNM corded pressure washers; they are not the cordless RY121850. UK OPSS identified unsafe Yongkang TZ-C03AE and HOIIME cool-PKC0980-UK-zk cordless washers, which are excluded. No product is guaranteed free of defects or recalls.",
+          "points": [
+            "Check actual serial/model with official alerts and follow any stop-use instructions.",
+            "Choose a regional seller and documented compatible charger; do not improvise connections."
+          ],
+          "reference": {
+            "label": "UK OPSS cordless washer safety report",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-yongkang-champagne-industry-and-trade-co-dot-ltd-cordless-pressure-washer-sold-via-amazon-2604-0089"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Ryobi ONE+ HP EZClean RY121850",
+          "bestFor": "US existing ONE+ battery system",
+          "us_identifier": "Ryobi RY121850 18V ONE+ HP EZClean power cleaner tool only US",
+          "pros": [
+            "Manufacturer documents 20 ft siphon hose, 2 litre bottle adapter and garden hose adapter",
+            "18V ONE+ platform, three selectable levels"
+          ],
+          "cons": [
+            "Battery and charger separate in named tool-only model",
+            "Not a substitute for a suitable dedicated high-powered washer; actual runtime and cleaning performance vary"
+          ],
+          "verdict": "Consider for ordinary compatible outdoor rinsing if you own the documented platform and water source.",
+          "source": "https://www.ryobitools.com/en-us/products/46396036766",
+          "sourceNote": "US exact maker model RY121850; maximum 600 PSI is not comparable to other working-pressure figures. No runtime, pressure, safety or durability test.",
+          "availabilityNote": "Exact regional Amazon model search only, not a verified listing. Check manufacturer manual, battery/charger bundle, regional plug, seller and current safety notices; no price or stock claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Worx Hydroshot WG620",
+          "bestFor": "US portable fresh-water draw and included battery package",
+          "us_identifier": "Worx WG620 20V Power Share Hydroshot portable power cleaner kit US",
+          "pros": [
+            "Manufacturer documents 20 ft draw hose, 4 Ah battery and charger in named kit",
+            "20V Power Share platform"
+          ],
+          "cons": [
+            "Manufacturer lists separate maximum and rated pressure values; no comparable cleaning test",
+            "Fresh water only per maker, check compatible attachments and package"
+          ],
+          "verdict": "Consider for a portable kit when intended surfaces and water source fit exact instructions.",
+          "source": "https://www.worx.com/en-us/20v-hydroshot-portable-power-cleaner-wg620",
+          "sourceNote": "Maker exact WG620 spec table has 415 maximum PSI and 320 rated PSI; no equivalence or performance ranking inferred.",
+          "availabilityNote": "Exact regional Amazon model search only, not a verified listing. Check manufacturer manual, battery/charger bundle, regional plug, seller and current safety notices; no price or stock claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ryobi 18V ONE+ RY18PW22A-0",
+          "bestFor": "UK existing compatible ONE+ battery platform",
+          "uk_identifier": "Ryobi RY18PW22A-0 18V ONE+ 22 bar cordless power washer UK",
+          "pros": [
+            "Maker lists 22 bar cordless cleaner and fresh-water draw hose",
+            "Tool-only regional model"
+          ],
+          "cons": [
+            "Battery and charger sold separately; verify exact compatible regional charger",
+            "No claim of equivalent performance to US EZClean or corded pressure washer"
+          ],
+          "verdict": "Consider for a compatible UK battery platform and smaller permitted outdoor jobs.",
+          "source": "https://uk.ryobitools.eu/cleaning-tools/cordless-garden-cleaning-tools/cordless-power-washers/ry18pw22a/ry18pw22a-0/",
+          "sourceNote": "Manufacturer exact UK RY18PW22A-0 page; no cleaning, runtime or safety test.",
+          "availabilityNote": "Exact regional Amazon model search only, not a verified listing. Check manufacturer manual, battery/charger bundle, regional plug, seller and current safety notices; no price or stock claim."
+        },
+        {
+          "name": "Bosch Fontus 18V 06008B6102",
+          "bestFor": "UK integrated clean-water tank and trolley",
+          "uk_identifier": "Bosch Fontus 18V 06008B6102 cordless outdoor cleaner 15L tool only UK",
+          "pros": [
+            "15 L tank plus mains water connection; telescopic handle, 4 m hose",
+            "18V POWER FOR ALL ALLIANCE battery system; exact order 06008B6102 without battery or charger"
+          ],
+          "cons": [
+            "Larger body and additional water weight; check carry/transport suitability",
+            "Do not assume 06008B6171 battery bundle is included; water and run time vary"
+          ],
+          "verdict": "Consider if integrated storage is preferable to a separate source and transport weight fits.",
+          "source": "https://www.bosch-diy.com/gb/en/p/fontus-18v-06008b6102",
+          "sourceNote": "UK exact order 06008B6102 with separate 06008B6171 battery/charger kit, maximum 20 bar. No comparable performance or runtime test.",
+          "availabilityNote": "Exact regional Amazon model search only, not a verified listing. Check manufacturer manual, battery/charger bundle, regional plug, seller and current safety notices; no price or stock claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can cordless power cleaners draw water without a garden tap?",
+          "answer": "Some exact models have a documented fresh-water draw hose or integrated tank. Use only the water sources and connections authorized in the manual."
+        },
+        {
+          "question": "Is advertised maximum pressure enough to choose a washer?",
+          "answer": "No. Peak and rated pressure are different; actual water flow, surface compatibility and intended task matter. We do not claim comparative cleaning results."
+        },
+        {
+          "question": "Are cordless spray tools safe to use on people or pets?",
+          "answer": "No. Never aim these tools at people or animals. Treat a pressure-spray injury as potentially serious and seek medical attention promptly."
+        },
+        {
+          "question": "Does a tool-only version include a battery and charger?",
+          "answer": "Not necessarily. Check the exact package identifier and the manufacturer or seller contents. The Bosch 06008B6102 is not the 06008B6171 battery-included kit."
+        }
+      ]
+    },
+    {
+      "slug": "compact-walking-pads-us-uk",
+      "title": "Compact Walking Pads US & UK: Foldable Decks, Space and Safety",
+      "category": "Fitness & Wellness",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four regional compact walking treadmills by deck size, user-weight limits, storage format, handle configuration and safe operation.",
+      "seoTitle": "Compact Walking Pads US & UK: Foldable Decks, Space and Safety",
+      "seoDescription": "Compare compact walking pads by measured deck space, folding or fixed frame, regional weight limits and safety. Check storage and exact manufacturer instructions before purchase.",
+      "introduction": "A compact walking pad is a motorised treadmill with a shallow deck, sometimes with a folding frame or handle. It is not automatically safer or simpler than a full-size treadmill. The named products are compared for ordinary adult walking based on model specifications, not on exercise results, clinical outcomes or independent durability, noise and safety tests. Do not use moving equipment while distracted by desk tasks. A compact handle-free design may be inappropriate if you need reliable hand support or have balance or mobility concerns.",
+      "buyingChecklist": [
+        "Measure open deck footprint, clearance required by the exact manual, storage dimensions and the route to storage.",
+        "Check the stated maximum user weight and walking surface, not just product dimensions.",
+        "Confirm the exact approved operating mode, stop controls, handle requirements and electrical supply.",
+        "Keep children and pets away; follow manufacturer guidance on safe storage and unplugging when not in use.",
+        "Check local service, delivery, return and current regulator safety notices."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Folding deck versus fixed low-profile pad",
+          "body": "The WalkingPad C2 and Z1 fold across the deck and are materially different from a full-size folding running treadmill. JTX MoveLight has a low-profile handle-free frame with listed assembled dimensions of 147 × 60 × 12.5 cm. UREVO Strol 2E is a dual-mode design with a folding handle. None of the stored dimensions tells you the clearance needed for safe operation.",
+          "points": [
+            "Measure the actual deployed footprint plus the machine-specific required safety space.",
+            "Check the manual for permitted storage position; disconnect power and do not move a treadmill alone if the weight is unsuitable."
+          ],
+          "reference": {
+            "label": "WalkingPad Z1 UK manufacturer specifications",
+            "url": "https://uk.walkingpad.com/products/walkingpad-z1-lightest-foldable-walking-treadmill-3-72mph-240-lbs"
+          }
+        },
+        {
+          "heading": "User weight and belt area",
+          "body": "C2 lists a maximum user weight of 220 lb/100 kg and a nominal 120 × 40 cm walking area. Z1 lists 242 lb/110 kg and the UK documentation lists 121 × 40 cm walking area. JTX lists 100 kg and 122 × 45 cm. Strol 2E manufacturer lists 265 lb and 15 × 40.2 in. These are product ratings, not clinical recommendations or a guarantee of comfortable stride or safe use.",
+          "points": [
+            "Choose only a suitable deck and rating confirmed in the exact regional manual.",
+            "If you require hand support, have balance concerns or are returning after injury, seek professional advice rather than relying on a handle-free pad."
+          ],
+          "reference": {
+            "label": "UREVO Strol 2E model specification",
+            "url": "https://www.urevo.com/products/strol-2e-treadmill"
+          }
+        },
+        {
+          "heading": "Speed settings and stopping controls",
+          "body": "WalkingPad C2 and Z1 are intended here for ordinary walking only; C2 maker lists 0.5–6 km/h in UK and up to 3.7 mph in US. Strol 2E documents different limits for its handle-down walking and raised-handle modes, with a safety key in the package. Do not use an unsupported mode or bypass a stop mechanism.",
+          "points": [
+            "Check the exact remote, physical stop controls, safety key function and required position of the handle in the manual.",
+            "Keep attention on walking; avoid simultaneous computer work or other distractions. Do not use a desk or furniture as improvised hand support."
+          ],
+          "reference": {
+            "label": "WalkingPad regional manuals directory",
+            "url": "https://uk.walkingpad.com/pages/manuals-guides"
+          }
+        },
+        {
+          "heading": "Electrical, storage and child safety",
+          "body": "A moving belt poses entrapment, fall and other injury hazards. Use a dry level suitable floor and documented local power connection, tether or stop controls as specified. Keep children, pets and other bystanders away; turn off, disconnect and store safely as instructed. Stop using abnormal, overheating or damaged equipment and arrange authorized service.",
+          "points": [
+            "Do not leave a powered treadmill accessible to children and do not bypass any interlock or safety control.",
+            "Never assume a low deck is appropriate for everyone, or treat a step/calorie display as a medical measurement."
+          ],
+          "reference": {
+            "label": "CPSC walking-pad product safety warning",
+            "url": "https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Sperax-Walking-Pads-and-Treadmills-Immediately-Due-to-Risk-of-Serious-Injury-from-Fall-Burn-and-Fire-Hazards"
+          }
+        },
+        {
+          "heading": "Compare real purchase cost and security of support",
+          "body": "Some sellers offer returns but collection or delivery costs and regional service conditions differ. No price, quietness, calorie or exercise outcome is independently measured here. CPSC issued a stop-use warning for Sperax walking pads and treadmills; UK OPSS recalled affected Volta VT40IT incline treadmill batches. These are excluded.",
+          "points": [
+            "Confirm exact unit and serial against current safety alerts and follow applicable stop-use directions.",
+            "Check warranty coverage, delivery to your address, parts availability and repair process before ordering."
+          ],
+          "reference": {
+            "label": "OPSS Volta treadmill recall",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-volta-vt40it-incline-treadmill-2608-0247"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "WalkingPad C2 Foldable Walking Treadmill",
+          "bestFor": "Compact folding deck within the documented 100 kg limit",
+          "us_identifier": "KingSmith WalkingPad C2 foldable walking treadmill US",
+          "uk_identifier": "KingSmith WalkingPad C2 foldable walking treadmill UK",
+          "pros": [
+            "Manufacturer lists 120 × 40 cm walking area and 220 lb/100 kg maximum user weight",
+            "Folds across the deck; US maker lists open size 56.9 × 20.4 × 4.9 inches"
+          ],
+          "cons": [
+            "Handle-free deck; no support or fall prevention guarantee",
+            "Confirm exact electrical rating, clearance and controls; no measured noise, comfort or calorie result"
+          ],
+          "verdict": "Consider only for appropriate ordinary adult walking and a compatible level space.",
+          "source": "https://www.walkingpad.com/products/walkingpad-c2-foldable-walking-machine",
+          "sourceNote": "US manufacturer exact C2 and UK https://uk.walkingpad.com/products/walkingpad-c2-foldable-walking-machine-for-uk; check regional manual https://uk.walkingpad.com/pages/manuals-guides. Maximum nominal speed 3.7 mph US/6 km/h UK; not an instruction to use that speed.",
+          "availabilityNote": "Exact model regional Amazon search only; not a verified listing. Confirm manual, regional voltage/plug and model rating, safety notices, local repair and return support, and current seller terms; no stock or price claim."
+        },
+        {
+          "name": "WalkingPad Z1 Foldable Walking Treadmill",
+          "bestFor": "Folding deck with higher stated user-weight rating",
+          "us_identifier": "KingSmith WalkingPad Z1 folding under desk treadmill US",
+          "uk_identifier": "KingSmith WalkingPad Z1 folding under desk treadmill UK",
+          "pros": [
+            "242 lb/110 kg maximum user weight; UK maker lists walking area 121 × 40 cm",
+            "US maker lists open size 56.1 × 22 × 4.1 inches"
+          ],
+          "cons": [
+            "Handle-free design, storage and clearance need checking",
+            "No independent noise, stability, endurance or exercise-result tests"
+          ],
+          "verdict": "Compare if the documented deck and weight ceiling suit; choose another format where hand support is needed.",
+          "source": "https://www.walkingpad.com/products/walkingpad-z1-under-desk-treadmill",
+          "sourceNote": "UK exact Z1 page https://uk.walkingpad.com/products/walkingpad-z1-lightest-foldable-walking-treadmill-3-72mph-240-lbs lists 110 kg and 6 km/h. Do not infer variant equivalence beyond documented spec.",
+          "availabilityNote": "Exact model regional Amazon search only; not a verified listing. Confirm manual, regional voltage/plug and model rating, safety notices, local repair and return support, and current seller terms; no stock or price claim."
+        },
+        {
+          "name": "UREVO Strol 2E Dual-Mode Treadmill",
+          "bestFor": "US model with conditional dual-mode handle configuration",
+          "us_identifier": "UREVO Strol 2E folding treadmill handle US",
+          "pros": [
+            "Manufacturer lists 265 lb maximum load, 15 × 40.2 in belt and supplied safety key",
+            "Different documented walking and raised-handle modes"
+          ],
+          "cons": [
+            "Confirm exact version/approved handle position and use controls as instructed",
+            "Handle presence is not a balance or injury-prevention guarantee; verify dimensions/storage"
+          ],
+          "verdict": "Compare where a manufacturer-approved handle configuration matters, rather than using a desk as support.",
+          "source": "https://www.urevo.com/products/strol-2e-treadmill",
+          "sourceNote": "US manufacturer exact Strol 2E page lists 0.6–4 mph walking mode and 0.6–6.2 mph raised-handle mode; no recommendation to run or change mode outside instructions.",
+          "availabilityNote": "Exact model regional Amazon search only; not a verified listing. Confirm manual, regional voltage/plug and model rating, safety notices, local repair and return support, and current seller terms; no stock or price claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "JTX MoveLight Walking Pad",
+          "bestFor": "UK fixed low-profile deck with wider stated belt",
+          "uk_identifier": "JTX MoveLight under desk walking pad UK",
+          "pros": [
+            "Manufacturer lists 122 × 45 cm deck and 100 kg weight ceiling",
+            "Nominal assembled measurements 147 × 60 × 12.5 cm"
+          ],
+          "cons": [
+            "Handle-free design and larger open footprint than some folding models",
+            "Check actual transport and permissible storage arrangement; no measured quietness or safety result"
+          ],
+          "verdict": "Consider for a suitable adult who wants a wider stated walking area and has the space for this deck.",
+          "source": "https://www.jtxfitness.com/products/jtx-movelight",
+          "sourceNote": "UK exact JTX MoveLight manufacturer product table, no medical or comfort claims.",
+          "availabilityNote": "Exact model regional Amazon search only; not a verified listing. Confirm manual, regional voltage/plug and model rating, safety notices, local repair and return support, and current seller terms; no stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I safely walk while doing computer work?",
+          "answer": "Do not use moving equipment while distracted. Choose an appropriate walking space, follow the exact manual and keep attention on the machine and surroundings."
+        },
+        {
+          "question": "Is a handle-free walking pad appropriate if I have poor balance?",
+          "answer": "Not necessarily. A low deck is not a fall-prevention measure. Seek professional advice when balance, mobility or other health concerns affect exercise choices."
+        },
+        {
+          "question": "Can children use or access a stored walking pad?",
+          "answer": "Keep children and pets away from a moving treadmill and prevent access when not in use. Switch off, disconnect and store according to the exact manufacturer guidance."
+        },
+        {
+          "question": "Is a claimed quiet motor evidence of low noise in my flat?",
+          "answer": "No. Surface, structure, speed and use change measured sound. Check comparable measurements and building requirements; no independent noise measurement is provided here."
+        }
+      ]
+    },
+    {
+      "slug": "handheld-percussion-massagers-us-uk",
+      "title": "Handheld Percussion Massagers US & UK: Size, Controls and Attachments",
+      "category": "Fitness & Wellness",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare three documented handheld percussion massagers by design, physical controls, included attachments, charging and safety limitations.",
+      "seoTitle": "Handheld Percussion Massagers US & UK: Size, Controls and Attachments",
+      "seoDescription": "Compare exact Theragun Mini, Prime and Hypervolt Go 2 variants by size, included attachments, controls and manufacturer safety guidance, without clinical claims.",
+      "introduction": "Handheld percussion massagers move an attachment repeatedly. This guide compares packaging, form factor and controls, not treatment or recovery effectiveness. A higher motor or force figure is not evidence of a better health outcome. These products are not a recommendation for neck or spinal use, pain treatment, injury rehabilitation or any medical condition. Review the exact contraindications and ask a qualified healthcare professional before use if you have health concerns.",
+      "buyingChecklist": [
+        "Check exact model generation and included attachments rather than compatibility claims alone.",
+        "Compare size, grip and physical controls and whether an optional app is necessary for your intended features.",
+        "Confirm regional charging equipment and battery instructions; no improvised replacements.",
+        "Read manufacturer contraindications fully; do not choose a device based on pain, diagnosis or treatment marketing.",
+        "Check current safety and recall notices, seller support and return conditions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Compact form versus a larger grip",
+          "body": "Theragun Mini Gen 3 lists a 116 × 135 × 96 mm device, travel lock and three included attachments. Hypervolt Go 2 uses a compact straight-handle form and lists two attachments; Theragun Prime Gen 6 has a larger triangular grip, five selectable settings and two included attachments. Shape and control accessibility may be more useful purchase criteria than an untested power ranking.",
+          "points": [
+            "Compare the actual dimensions, button placement and ability to hold the device comfortably.",
+            "Do not infer clinically suitable intensity or improved recovery from the number of settings."
+          ],
+          "reference": {
+            "label": "Theragun Mini UK exact generation",
+            "url": "https://www.therabody.co.uk/products/theragun-mini-gen-3-black"
+          }
+        },
+        {
+          "heading": "Included attachments and optional apps",
+          "body": "Mini Gen 3 includes Dampener, Standard Ball and Thumb attachments; Prime Gen 6 includes two attachments, and Hypervolt Go 2 includes flat and bullet designs. Some optional compatible accessories are sold separately. The names of attachments do not establish a safe treatment method or suitability for painful areas. Check the exact manual and box.",
+          "points": [
+            "Do not swap accessories across generations unless specifically supported by the manufacturer.",
+            "Compare physical controls and app requirements, and avoid optional health-data permissions you do not need."
+          ],
+          "reference": {
+            "label": "Theragun Prime US exact generation",
+            "url": "https://www.therabody.com/products/theragun-prime-gen-6-massage-gun"
+          }
+        },
+        {
+          "heading": "Charging and transport",
+          "body": "These devices have rechargeable batteries. Theragun Mini Gen 3 and Prime Gen 6 document USB-C cables; Go 2 documents a USB-A to USB-C cable. Wall adapters and allowed power supplies depend on the actual regional package. Travel lock is a documented Mini Gen 3 feature, not a substitute for airline battery rules.",
+          "points": [
+            "Use only approved chargers and cable/power specifications, keep dry, and stop using damaged, leaking, swollen or overheating equipment.",
+            "Check airline and regulator battery transport requirements if carrying one. No battery runtime or travel acceptance guarantee."
+          ],
+          "reference": {
+            "label": "Hyperice Go 2 exact specification",
+            "url": "https://hyperice.com/products/hypervolt-go-2-black"
+          }
+        },
+        {
+          "heading": "Safety exclusions are more important than extra settings",
+          "body": "Read the exact model manual and precautions before purchase. Therabody lists multiple contraindications and Hyperice recommends medical approval in circumstances such as pregnancy, recent injury or surgery, implanted devices and some health conditions. Avoid use on the head, face, throat, neck or spine, bony areas, injured, bruised or broken skin and any area excluded by the manufacturer. Do not use to treat suspected blood clots or other illness.",
+          "points": [
+            "Ask a qualified clinician before use if pregnant, taking blood thinners, or if you have any relevant health condition, altered sensation or concern. This is not a medical protocol.",
+            "Stop use if pain, bruising or other symptoms occur and seek appropriate medical advice. Do not use on children as a general consumer recommendation."
+          ],
+          "reference": {
+            "label": "Therabody manufacturer precautions",
+            "url": "https://www.therabody.com/pages/precautions"
+          }
+        },
+        {
+          "heading": "Product safety and claims",
+          "body": "CPSC recalled Massimo EM003 percussion massage guns because the batteries could overheat. These models are excluded. Check the exact unit and any product-safety update. No independent test of pain relief, recovery, battery endurance, noise, speed accuracy or injury prevention was conducted.",
+          "points": [
+            "Do not rely on a massage device for medical assessment or delay appropriate care.",
+            "Check the UK OPSS or US CPSC current notices and follow official stop-use instructions."
+          ],
+          "reference": {
+            "label": "CPSC Massimo percussion recall",
+            "url": "https://www.cpsc.gov/Recalls/2021/Massimo-Motor-Sports-Recalls-Percussion-Massage-Guns-Due-to-Fire-Hazard-Sold-Exclusively-at-Costco"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Therabody Theragun Mini 3rd Gen Black",
+          "bestFor": "Compact physical design and travel lock",
+          "us_identifier": "Therabody Theragun Mini generation 3 black massage gun US",
+          "uk_identifier": "Therabody Theragun Mini generation 3 black massage gun UK",
+          "pros": [
+            "Manufacturer lists compact dimensions and built-in travel lock",
+            "Three supplied attachments and USB-C cable"
+          ],
+          "cons": [
+            "Exact charger requirements and optional app/attachment support need checking",
+            "Compact size does not establish safer use, therapeutic effect or endurance"
+          ],
+          "verdict": "Compare for size and included accessories only after reviewing manufacturer contraindications.",
+          "source": "https://www.therabody.com/products/theragun-mini-gen-3-black",
+          "sourceNote": "US exact Gen 3, UK https://www.therabody.co.uk/products/theragun-mini-gen-3-black; exact UK retailer evidence https://www.johnlewis.com/therabody-theragun-mini-3-0/black/p113270447. No availability claim, no independent test.",
+          "availabilityNote": "Exact model Amazon US/UK regional searches only, not verified direct listings. Confirm exact generation, attachments, charging equipment, manual, seller and safety notices; no live price or stock claim."
+        },
+        {
+          "name": "Therabody Theragun Prime 6th Gen",
+          "bestFor": "Larger triangular grip and selectable controls",
+          "us_identifier": "Therabody Theragun Prime generation 6 massage gun US",
+          "uk_identifier": "Therabody Theragun Prime generation 6 massage gun UK",
+          "pros": [
+            "Five selectable settings and triangular grip documented",
+            "Two included attachments and USB-C charging cable"
+          ],
+          "cons": [
+            "Larger body than Mini; additional accessories may be separate",
+            "No force, amplitude or clinical outcome ranking; check precautions"
+          ],
+          "verdict": "Compare when the larger control/grip layout is the buying consideration; not a medical recommendation.",
+          "source": "https://www.therabody.com/products/theragun-prime-gen-6-massage-gun",
+          "sourceNote": "Exact manufacturer Gen 6 US and UK https://www.therabody.co.uk/products/theragun-prime-gen-6-massage-gun; UK retailer https://www.boots.com/therabody-theragun-prime-generation-6-10373098. No independent test.",
+          "availabilityNote": "Exact model Amazon US/UK regional searches only, not verified direct listings. Confirm exact generation, attachments, charging equipment, manual, seller and safety notices; no live price or stock claim."
+        },
+        {
+          "name": "Hyperice Hypervolt Go 2 Black",
+          "bestFor": "Compact straight-handle device with simple selectable settings",
+          "us_identifier": "Hyperice Hypervolt Go 2 black handheld percussion massage device US",
+          "uk_identifier": "Hyperice Hypervolt Go 2 black handheld percussion massage device UK",
+          "pros": [
+            "Manufacturer lists three settings and two head attachments",
+            "Nominal device weight 1.5 lb and supplied USB-A to USB-C cable"
+          ],
+          "cons": [
+            "Wall adapter and exact compatible charging requirement need checking",
+            "No clinical, noise, durability or endurance test; review manual contraindications"
+          ],
+          "verdict": "Compare for straightforward physical controls and compact size, not an effectiveness claim.",
+          "source": "https://hyperice.com/products/hypervolt-go-2-black",
+          "sourceNote": "US manufacturer exact Go 2; UK regional retailer https://www.boots.com/hyperice-hypervolt-go-2-portable-handheld-percussion-massage-device-10351490; manufacturer safety instructions https://hyperice.zendesk.com/hc/en-us/articles/8249077208859-Safety-Instructions-Hypervolt-Go-2. No claim of identical package/adapter or availability.",
+          "availabilityNote": "Exact model Amazon US/UK regional searches only, not verified direct listings. Confirm exact generation, attachments, charging equipment, manual, seller and safety notices; no live price or stock claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a higher speed or deeper percussion mean better results?",
+          "answer": "No. Product settings or mechanical specifications do not establish a better medical or recovery outcome. Review safety precautions and consult a qualified professional for medical concerns."
+        },
+        {
+          "question": "Can I use a massage gun on my neck or spine?",
+          "answer": "This comparison does not recommend neck, head, spinal or other vulnerable-area use. Follow exact manufacturer exclusions and seek qualified clinical advice for symptoms."
+        },
+        {
+          "question": "Can I use a massager after an injury or during pregnancy?",
+          "answer": "Do not rely on a general buying guide. Manufacturer precautions list these as situations requiring medical advice or avoidance. Consult an appropriate clinician before using."
+        },
+        {
+          "question": "Do the devices include all attachments and a charging brick?",
+          "answer": "Not necessarily. The exact regional product pages document included heads and cables. Check the actual package and manufacturer-approved charging requirements."
         }
       ]
     }
