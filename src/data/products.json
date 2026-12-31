@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1163,
+    "productCount": 1166,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17141,10 +17141,10 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart heating-control kits by boiler type, cylinder control, supported receiver, room sensors, subscription options and professional compatibility.",
+      "summary": "Compare five UK smart heating-control kits and three radiator-valve add-ons by boiler type, cylinder control, supported receiver, room zoning, battery and hub requirements.",
       "seoTitle": "Smart Thermostats UK: Combi Boilers, Hot Water and OpenTherm",
-      "seoDescription": "Compare five UK smart thermostat kits for combi and system boilers. Check OpenTherm, relay, hot water cylinder, room zoning, app features and professional installation.",
-      "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these five manufacturer-documented UK kits; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
+      "seoDescription": "Compare UK smart thermostat kits and radiator-valve add-ons for compatible combi and system boilers. Check OpenTherm, cylinder control, hub and room zoning.",
+      "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these manufacturer-documented UK kits and three radiator valve add-ons; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
       "buyingChecklist": [
         "Identify boiler/heat pump manufacturer, exact model and whether hot water is on demand or stored in a cylinder. Use existing manuals or ask your installer.",
         "Confirm whether the appliance supports a documented on/off relay, OpenTherm or proprietary control system; do not infer support from a connector or brand.",
@@ -17218,6 +17218,31 @@
           "reference": {
             "label": "HSE domestic gas safety",
             "url": "https://www.hse.gov.uk/gas/domestic/faqownerocc.htm"
+          }
+        },
+        {
+          "heading": "A smart radiator head is not a whole heating system controller",
+          "body": "The tado X, Wiser second-generation and Hive add-ons control compatible individual wet radiators through supported existing valve bodies and their own ecosystem. They do not automatically create separate piped circuits or guarantee independent boiler demand. Hive documents that its valves without compatible Hive Active Heating only control individual radiators when central heating is running. Some homes have manual valves or different heating technology and need a qualified assessment.",
+          "points": [
+            "Check the exact valve body and hub generation first; tado X is not compatible with V3+. A Hive Hub alone does not imply Heat On Demand.",
+            "Ask the heating engineer whether the boiler/system supports room-level control safely while preserving required minimum flow and protection. No DIY gas, electric, valve-body or pressure-system alteration."
+          ],
+          "reference": {
+            "label": "Hive radiator valve compatibility and FAQ",
+            "url": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve"
+          }
+        },
+        {
+          "heading": "Compare the complete room-control cost and power source",
+          "body": "tado X uses a removable rechargeable pack with a separate USB-C cable requirement; Wiser Gen2 accepts the specified AA alkaline or NiMH cells; Hive documents two AA alkaline cells. Compare the actual number of compatible radiators, required hub and controllers, battery type, accessible physical controls and qualified installation. The cheapest single add-on may not be the cheapest complete system.",
+          "points": [
+            "Use only the specified compatible battery type or pack and charging equipment; never mix or recharge disposable cells.",
+            "Keep heating controls accessible and operational; check local behavior during hub, network or battery interruptions. Obtain landlord permission and professional advice where appropriate.",
+            "No savings promise: performance depends on original system, building, controls and behaviour. Never compromise safe temperatures or system protection to chase a savings claim."
+          ],
+          "reference": {
+            "label": "Wiser second-generation radiator thermostat specifications",
+            "url": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation"
           }
         }
       ],
@@ -17306,6 +17331,57 @@
           "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/y6h920rw4026-t6r-hw-smart-programmable-thermostat-hot-water-table-stand-y6h920rw4026/",
           "sourceNote": "Exact Y6H920RW4026 product, not wall-mounted 5031 or spare-only T6R; reference manufacturer compatibility.",
           "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "tado Smart Radiator Thermostat X add-on",
+          "bestFor": "Compatible tado X room-by-room radiator expansion",
+          "uk_identifier": "tado Smart Radiator Thermostat X single add on UK",
+          "pros": [
+            "Removable rechargeable pack and six included adapters, M30 x 1.5 mm connection documented",
+            "Matter/Thread; Bridge X or another specifically supported Thread border router"
+          ],
+          "cons": [
+            "Not compatible with V3+ Internet Bridge or devices; USB-C charging cable not included",
+            "Requires a compatible valve body and suitable system configuration; not boiler control by itself"
+          ],
+          "verdict": "Consider for a supported X system where removable battery charging suits; verify valve and control compatibility first.",
+          "source": "https://shop.tado.com/en-gb/products/smart-radiator-thermostat-x",
+          "sourceNote": "Manufacturer exact UK add-on, not starter kit. No fit percentage or battery runtime/energy saving promise.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "Drayton Wiser Radiator Thermostat 2nd Generation add-on",
+          "bestFor": "Expanding compatible Wiser heating kit",
+          "uk_identifier": "Drayton Wiser Radiator Thermostat second generation single add on UK",
+          "pros": [
+            "Documented Zigbee ecosystem and 5–30°C selectable range",
+            "Specified two AA alkaline or AA NiMH rechargeable batteries; twist-top control"
+          ],
+          "cons": [
+            "Existing compatible Wiser kit required; check generation and valve body",
+            "IP30: do not assume suitable for wet or exposed locations; no tested battery or noise result"
+          ],
+          "verdict": "Consider when adding a supported radiator to an existing Wiser system; confirm qualified system assessment.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation",
+          "sourceNote": "Manufacturer exact second-generation add-on technical table: 79.5 mm height, 52 mm diameter; 2 × IEC LR6 1.5 V alkaline or 1.2 V IEC HR6 NiMH. No independent comfort, battery or savings test.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "Hive Radiator Valve UK add-on",
+          "bestFor": "Existing Hive Hub and compatible wet radiator system",
+          "uk_identifier": "Hive Radiator Valve single smart thermostatic radiator valve UK",
+          "pros": [
+            "Room schedules via Hive app; two supplied AA alkaline cells",
+            "Can be used with a compatible Hive Hub without Hive thermostat, subject to limitations"
+          ],
+          "cons": [
+            "Requires compatible thermostatic valve body and hub; without compatible Hive Active Heating it only regulates radiator heat while heating is already running",
+            "Manual valve bodies need qualified assessment and replacement if necessary"
+          ],
+          "verdict": "Consider for compatible Hive room control; confirm boiler-demand function, hub and valve fit rather than buying by brand alone.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve",
+          "sourceNote": "Manufacturer exact UK smart radiator valve add-on and FAQ distinguishing individual radiator regulation from Heat On Demand with compatible Hive Active Heating. No installation instructions or savings guarantee.",
+          "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
         }
       ],
       "faqs": [
@@ -17324,6 +17400,14 @@
         {
           "question": "Can I install a smart thermostat myself on any boiler?",
           "answer": "This guide does not provide wiring instructions. Arrange qualified installation and follow applicable gas and electrical safety requirements."
+        },
+        {
+          "question": "Can a smart radiator valve call for heat without a matching boiler thermostat?",
+          "answer": "Not necessarily. It regulates a compatible radiator. Hive explicitly distinguishes individual valve operation while heating is running from compatible Hive Active Heating demand control. Have the whole system checked by a qualified heating professional."
+        },
+        {
+          "question": "Can I fit a UK smart radiator valve to any radiator or US heating system?",
+          "answer": "No. This guide covers compatible UK wet radiator systems only. Valve bodies, pipework, controllers and heating technology vary. Obtain professional compatibility advice; no US product equivalence is assumed."
         }
       ]
     },
