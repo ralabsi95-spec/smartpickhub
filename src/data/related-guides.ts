@@ -31,7 +31,7 @@ export const relatedGuideSlugs = {
   'best-wet-dry-floor-cleaners-us': ['cordless-vacuum-cleaners-us-uk', 'robot-vacuum-mops-us-uk', 'robot-window-cleaners-us-uk', 'steam-mops-us', 'steam-mops-uk-buying-guide'],
   'food-thermometers-uk-buying-guide': ['slow-cookers-uk-buying-guide', 'food-thermometers-us', 'air-fryers-us-uk', 'microwaves-uk-buying-guide', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide'],
   'microwaves-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide'],
-  'steam-irons-uk-buying-guide': ['garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
+  'steam-irons-uk-buying-guide': ['steam-irons-us', 'garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['standing-desks-us-uk', 'ergonomic-office-chairs-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
   'portable-power-stations-us-uk': ['portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk'],
   'portable-power-travel-tech-us-uk': ['car-phone-mounts-us-uk', 'portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk'],
@@ -221,7 +221,8 @@ export const relatedGuideSlugs = {
   'water-flossers-us': ['water-flossers-uk-buying-guide', 'electric-toothbrushes-us-uk', 'electric-shavers-us'],
   'robot-lawn-mowers-us': ['robot-lawn-mowers-uk-buying-guide', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-us'],
   'robot-lawn-mowers-uk-buying-guide': ['robot-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-uk-buying-guide'],
-  'garment-steamers-us': ['garment-steamers-uk-buying-guide', 'travel-plug-adapters-us-uk', 'carry-on-luggage-us'],
+  'garment-steamers-us': ['steam-irons-us', 'garment-steamers-uk-buying-guide', 'travel-plug-adapters-us-uk', 'carry-on-luggage-us'],
   'portable-electric-space-heaters-us': ['portable-electric-heaters-uk-buying-guide', 'heated-blankets-us', 'smart-thermostats-us'],
   'portable-electric-heaters-uk-buying-guide': ['portable-electric-space-heaters-us', 'electric-blankets-uk-buying-guide', 'smart-thermostats-uk-buying-guide'],
+  'steam-irons-us': ['steam-irons-uk-buying-guide', 'garment-steamers-us'],
 } as const;
