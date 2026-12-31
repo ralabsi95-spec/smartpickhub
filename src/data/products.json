@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1186,
+    "productCount": 1189,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1065,8 +1065,8 @@
       "title": "Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK",
       "category": "Webcams & Video Conferencing",
       "publishedAt": "2026-11-16",
-      "summary": "A specification-led comparison of webcams for remote work, online meetings and streaming, covering resolution, framing, focus, mounting and software requirements.",
-      "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests.",
+      "summary": "Compare seven regional webcams for ordinary video calls and creator recording, covering resolution, frame rate, privacy shutter, focus, mounting, software and USB requirements.",
+      "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests. Use only for your own video calls or recordings with the knowledge and permission of participants, not monitoring other people or private areas.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -1144,6 +1144,60 @@
           "verdict": "A simpler option for Full HD video calls and streaming where ease of setup matters more than 4K resolution. Check the host operating-system requirements and port arrangement.",
           "source": "https://www.elgato.com/ww/en/p/facecam-neo",
           "sourceNote": "Elgato's official technical specifications list supported resolutions, autofocus optics, field of view, fixed USB-C connection, UVC support and operating-system requirements."
+        },
+        {
+          "name": "Logitech MX Brio 4K Webcam",
+          "us_identifier": "Logitech MX Brio 4K webcam 960-001545 US",
+          "uk_identifier": "Logitech MX Brio 4K webcam 960-001554 UK",
+          "bestFor": "4K30 own-presenter capture and desktop Show Mode",
+          "pros": [
+            "Documented 4K30 or 1080p60 output in supported modes",
+            "Integrated rotating physical shutter and Show Mode for user-directed desk presentation"
+          ],
+          "cons": [
+            "Meeting app may limit resolution/frame rate; not 4K60",
+            "Confirm host software and USB bandwidth; do not assume Windows Hello support just because the original Brio 4K supports it"
+          ],
+          "verdict": "Compare when 4K30 capture and intentionally showing your own desk materials are important.",
+          "source": "https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001545",
+          "sourceNote": "Exact regional Logitech model pages US 960-001545 and UK 960-001554 https://www.logitech.com/en-gb/shop/p/mx-brio-4k-webcam.960-001554; no independent image, noise or privacy test.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
+        },
+        {
+          "name": "Logitech Brio 500 Webcam",
+          "us_identifier": "Logitech Brio 500 webcam 960-001420 US",
+          "uk_identifier": "Logitech Brio 500 webcam 960-001422 UK",
+          "bestFor": "Ordinary HD calls with built-in physical shutter",
+          "pros": [
+            "1080p30 or 720p60 manufacturer listed; attached USB-C cable and integrated shutter",
+            "Show Mode and optional user-directed framing through supported Logi Tune software"
+          ],
+          "cons": [
+            "Does not support 1080p60 or 4K; check host USB and supported software",
+            "Physical lens shutter does not mute the microphone or prevent every other privacy issue"
+          ],
+          "verdict": "Compare if simple HD meetings and an integrated shutter meet your needs.",
+          "source": "https://www.logitech.com/en-us/shop/p/brio-500-webcam.960-001420",
+          "sourceNote": "Exact regional sources https://secure.logitech.com/en-gb/shop/p/brio-500-webcam.960-001422 and maker setup guide https://www.logitech.com/assets/66219/4/brio-500.pdf; 1080p30/720p60 documented in https://www.logitech.com/en-us/discover/a/best-webcams-for-home-office. No comparative camera/audio test.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
+        },
+        {
+          "name": "Elgato Facecam 4K Black",
+          "us_identifier": "Elgato Facecam 4K 60 fps black webcam US",
+          "uk_identifier": "Elgato Facecam 4K 60 fps black webcam UK",
+          "bestFor": "4K60 local creator video with separate microphone",
+          "pros": [
+            "Manufacturer lists 2160p60 MJPEG over USB 3.0 and 2160p30 NV12/MJPEG, 1080p60",
+            "Fixed-focus lens, 90° field, detachable 2 m USB-C 3.0 cable, 1/4-inch mount"
+          ],
+          "cons": [
+            "No built-in microphone; 4K60 is compressed only, and HDR has different mode limits",
+            "Fixed lens focus range is 30–120 cm at 4K per maker; check supported host OS and bandwidth, USB-A adapter separate"
+          ],
+          "verdict": "Compare for consensual creator recording at a supported resolution and distance with separate audio.",
+          "source": "https://www.elgato.com/us/en/p/facecam-4k",
+          "sourceNote": "Exact UK product https://www.elgato.com/uk/en/p/facecam-4k and maker technical specifications https://www.elgato.com/uk/en/explorer/products/camera/facecam-4k-tech-specs/. No claim of 4K60 uncompressed, 4K60 video call or low-light performance.",
+          "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
         }
       ],
       "buyingChecklist": [
@@ -1154,7 +1208,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Best Webcams for Video Calls & Streaming",
-      "seoDescription": "Compare 4K and 1080p webcams for video calls and streaming, including resolution, framing, focus, mounting and software compatibility.",
+      "seoDescription": "Compare seven US and UK 1080p and 4K webcams: privacy covers, 4K60 formats, field of view, USB connections and desk presentation controls.",
       "faqs": [
         {
           "question": "How do I choose a webcam in the UK?",
@@ -1163,6 +1217,58 @@
         {
           "question": "Is a dedicated webcam better than a laptop camera or phone?",
           "answer": "A dedicated webcam can offer more flexible positioning, a wider field of view or better controls, but a recent phone or laptop camera may already be sufficient. Compare your lighting, mounting needs, software workflow and audio setup before buying another device."
+        }
+      ],
+      "updatedAt": "2026-12-31",
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "4K resolution is not 4K60 everywhere",
+          "body": "MX Brio and the original Brio 4K support 4K30 and 1080p60 capture modes; Brio 500 lists 1080p30 and 720p60. Facecam 4K specifies 2160p60 MJPEG over USB 3.0, not uncompressed 4K60; 2160p30 NV12 is supported, and HDR limits differ. The calling application, network and host may deliver a lower resolution or frame rate.",
+          "points": [
+            "Check device, cable, USB data rate, application and exact video format rather than USB-C connector alone.",
+            "Do not assume documented capture means the remote participant sees identical image quality."
+          ],
+          "reference": {
+            "label": "Elgato exact 4K video format specifications",
+            "url": "https://www.elgato.com/uk/en/explorer/products/camera/facecam-4k-tech-specs/"
+          }
+        },
+        {
+          "heading": "Privacy shutter and your own framing",
+          "body": "The Brio 500 and MX Brio feature built-in physical lens covers; the original Brio 4K describes an attachable shutter. A cover blocks the intended camera view but does not mute a microphone or guarantee account security. The original Brio lists 65°, 78° and 90° diagonal presets. Choose the minimum necessary field of view for your own authorized call; use a wider image only when participants know and agree.",
+          "points": [
+            "Avoid background private documents and unintended people; disable unwanted auto-framing and audio when not needed.",
+            "Do not record or stream people without appropriate knowledge and permission. No privacy assurance."
+          ],
+          "reference": {
+            "label": "Brio 500 maker setup guide",
+            "url": "https://www.logitech.com/assets/66219/4/brio-500.pdf"
+          }
+        },
+        {
+          "heading": "Choose mounting, focus and audio for the intended use",
+          "body": "MX Brio and Brio 500 feature Show Mode for intentionally showing your own desk material; Insta360 Link 2 lists DeskView. Check exact camera position and unobstructed stable mount rather than assuming an ordinary clip fits every curved monitor. Facecam 4K is fixed focus (30–120 cm at 4K), has a tripod thread and no microphone. It lists 2 m detachable USB-C cable, while Brio 500 has an attached USB-C cable. Original Brio documentation includes a USB-A connection.",
+          "points": [
+            "Use a stable compatible mount and a separate microphone when a camera has none.",
+            "For remote meetings, check the documented specific app and regional model; do not assume a confidential meeting is appropriate for recording."
+          ],
+          "reference": {
+            "label": "MX Brio manufacturer documentation",
+            "url": "https://www.logitech.com/en-us/shop/p/mx-brio-4k-webcam.960-001545"
+          }
+        },
+        {
+          "heading": "Software features and legitimate owner authentication",
+          "body": "Original Logitech Brio 4K lists Windows Hello support for compatible Windows owner sign-in, distinct from ordinary video capture. Do not infer the same support for MX Brio or other devices. Manual focus in Brio support and exposure controls in Facecam 4K documentation are useful comparison criteria. A larger sensor or HDR capability does not establish superior low-light results or comparable performance in every environment.",
+          "points": [
+            "Verify OS, driver support and organization policies. Avoid unnecessary optional app access and use authorized owner sign-in only.",
+            "Use normal visible video calls, not identification or tracking of other people; no biometric-surveillance recommendation."
+          ],
+          "reference": {
+            "label": "Original Brio 4K manufacturer datasheet",
+            "url": "https://www.logitech.com/content/dam/logitech/en_gb/video-collaboration/pdf/brio-datasheet.pdf"
+          }
         }
       ]
     },
