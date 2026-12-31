@@ -1,0 +1,11 @@
+# Compact walking pads US & UK (batch 180)
+
+31 December 2026. New distinct compact walking-deck comparison, not full-size folding treadmill, no competing running guide. Four exact models and independent US/UK regional identifiers:
+- WalkingPad C2 US/UK 120×40 cm deck, 220lb/100kg ceiling, folding, 3.7mph/6kmh maker nominal. https://www.walkingpad.com/products/walkingpad-c2-foldable-walking-machine https://uk.walkingpad.com/products/walkingpad-c2-foldable-walking-machine-for-uk
+- WalkingPad Z1 US/UK 242lb/110kg, UK 121×40cm, folding. https://www.walkingpad.com/products/walkingpad-z1-under-desk-treadmill https://uk.walkingpad.com/products/walkingpad-z1-lightest-foldable-walking-treadmill-3-72mph-240-lbs
+- UREVO Strol 2E US 265lb, 15×40.2in belt, folding handle and supplied safety key, distinct exact manufacturer-approved modes. https://www.urevo.com/products/strol-2e-treadmill
+- JTX MoveLight UK 122×45cm belt, 100kg, assembled 147×60×12.5cm. https://www.jtxfitness.com/products/jtx-movelight
+
+No recommendation for distracted simultaneous desk work, no child/pet access, no bypass of stops, no unsupported modes, no improvised hand support or electrical connections. Qualified advice when balance/mobility/medical concerns; no health, injury-prevention, calorie, noise, reliability or safety guarantee. Exact regional instructions https://uk.walkingpad.com/pages/manuals-guides. CPSC stop-use warning Sperax https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Sperax-Walking-Pads-and-Treadmills-Immediately-Due-to-Risk-of-Serious-Injury-from-Fall-Burn-and-Fire-Hazards and UK affected Volta VT40IT recall https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-volta-vt40it-incline-treadmill-2608-0247 excluded; no exact selected recall surfaced, not assurance. Exact-model affiliate search only, not listing/stock/price. Original guide cover pipeline, reciprocal links and performance tracker.
+
+13 reserve reviewed: 3 accepted (UK/US and small-space distinction),4 held generic overlap/price,6 research excluded supporting only. 8 independent expansion keys. No invention of demand or KD. Candidate 251 guides/1174 products,823 US/698 UK destinations; 15,603 raw,2,592 independent (915 reserve+1677 expansion),4,756 reviewed/915 accepted/1,644 held/2,197 excluded/29 remaining. Await full exact publication gates.

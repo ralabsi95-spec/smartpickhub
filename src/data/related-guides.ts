@@ -139,8 +139,8 @@ export const relatedGuideSlugs = {
   'stationary-exercise-bikes-us': ["exercise-bikes-uk-buying-guide", "folding-treadmills-us", "adjustable-dumbbells-us"],
   'exercise-bikes-uk-buying-guide': ["stationary-exercise-bikes-us", "folding-treadmills-uk-buying-guide", "adjustable-dumbbells-uk-buying-guide"],
   'cordless-window-vacuums-uk-buying-guide': ["robot-window-cleaners-us-uk", "steam-mops-uk-buying-guide", "dehumidifiers-uk-buying-guide"],
-  'folding-treadmills-us': ['folding-treadmills-uk-buying-guide', 'smartwatches-us-uk', 'adjustable-dumbbells-us', 'stationary-exercise-bikes-us'],
-  'folding-treadmills-uk-buying-guide': ['folding-treadmills-us', 'smartwatches-us-uk', 'adjustable-dumbbells-uk-buying-guide', 'exercise-bikes-uk-buying-guide'],
+  'folding-treadmills-us': ['compact-walking-pads-us-uk', 'folding-treadmills-uk-buying-guide', 'smartwatches-us-uk', 'adjustable-dumbbells-us', 'stationary-exercise-bikes-us'],
+  'folding-treadmills-uk-buying-guide': ['compact-walking-pads-us-uk', 'folding-treadmills-us', 'smartwatches-us-uk', 'adjustable-dumbbells-uk-buying-guide', 'exercise-bikes-uk-buying-guide'],
   'document-scanners-us-uk': ["home-printers-us-uk", "small-office-laser-printers-us", "home-nas-storage-us-uk", 'paper-shredders-us', 'paper-shredders-uk-buying-guide'],
   'food-vacuum-sealers-us-uk': ["food-dehydrators-uk-buying-guide", "food-thermometers-uk-buying-guide", "food-thermometers-us", 'food-dehydrators-us', 'meal-prep-containers-us', 'meal-prep-containers-uk-buying-guide'],
   'portable-compressor-fridge-freezers-us-uk': ["portable-power-stations-us-uk", "portable-power-travel-tech-us-uk", "food-thermometers-us", "food-thermometers-uk-buying-guide", "ice-coolers-us", "passive-cool-boxes-uk-buying-guide"],
@@ -254,4 +254,5 @@ export const relatedGuideSlugs = {
   'desk-monitor-risers-us-uk': ['monitor-arms-us-uk', 'laptop-stands-us-uk', 'home-office-ergonomics-us-uk', 'standing-desks-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'smart-table-lamps-us-uk': ['smart-bulbs-lighting-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'smart-plugs-energy-monitoring-us-uk'],
   'cordless-outdoor-power-cleaners-us-uk': ['electric-pressure-washers-us-uk', 'cordless-leaf-blowers-us-uk', 'cordless-drills-us-uk'],
+  'compact-walking-pads-us-uk': ['folding-treadmills-us', 'folding-treadmills-uk-buying-guide', 'stationary-exercise-bikes-us', 'exercise-bikes-uk-buying-guide'],
 } as const;
