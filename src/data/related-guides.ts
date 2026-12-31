@@ -69,7 +69,7 @@ export const relatedGuideSlugs = {
   'small-office-laser-printers-us': ['shipping-label-printers-us', 'home-printers-us-uk', 'home-office-ergonomics-us-uk', 'document-scanners-us-uk'],
   'home-printers-us-uk': ['shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us', 'small-office-laser-printers-us', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'document-scanners-us-uk'],
   'sewing-machines-uk-buying-guide': ['garment-steamers-uk-buying-guide'],
-  'garment-steamers-uk-buying-guide': ['sewing-machines-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide'],
+  'garment-steamers-uk-buying-guide': ['garment-steamers-us', 'sewing-machines-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide'],
   'electric-shavers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'water-flossers-uk-buying-guide', 'electric-shavers-us', 'hair-dryers-uk-buying-guide'],
   'car-battery-chargers-uk-buying-guide': ['portable-jump-starters-us-uk', 'car-battery-chargers-us', 'tyre-inflators-uk-buying-guide', 'dash-cams-us-uk'],
   'tyre-pressure-gauges-uk-buying-guide': ['tire-pressure-gauges-us', 'tyre-inflators-uk-buying-guide'],
@@ -221,4 +221,5 @@ export const relatedGuideSlugs = {
   'water-flossers-us': ['water-flossers-uk-buying-guide', 'electric-toothbrushes-us-uk', 'electric-shavers-us'],
   'robot-lawn-mowers-us': ['robot-lawn-mowers-uk-buying-guide', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-us'],
   'robot-lawn-mowers-uk-buying-guide': ['robot-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'solar-garden-lights-uk-buying-guide'],
+  'garment-steamers-us': ['garment-steamers-uk-buying-guide', 'travel-plug-adapters-us-uk', 'carry-on-luggage-us'],
 } as const;
