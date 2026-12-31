@@ -285,8 +285,9 @@ export const relatedGuideSlugs = {
   'leaf-vacuums-mulchers-uk-buying-guide': ['leaf-vacuums-mulchers-us', 'cordless-leaf-blowers-us-uk', 'garden-tillers-cultivators-uk-buying-guide'],
   'battery-electric-snow-blowers-us': ['battery-lawn-mowers-us', 'garden-tillers-cultivators-us', 'leaf-vacuums-mulchers-us', 'battery-electric-snow-blowers-uk-buying-guide'],
   'battery-electric-snow-blowers-uk-buying-guide': ['battery-electric-snow-blowers-us', 'battery-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-uk-buying-guide'],
-  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide', 'induction-cooktops-us', 'built-in-ovens-uk-buying-guide'],
+  'induction-hobs-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'dishwashers-uk-buying-guide', 'induction-cooktops-us', 'built-in-ovens-uk-buying-guide', 'cooker-hoods-uk-buying-guide'],
   'induction-cooktops-us': ['induction-hobs-uk-buying-guide', 'toaster-ovens-us', 'countertop-microwaves-us', 'wall-ovens-us'],
-  'built-in-ovens-uk-buying-guide': ['induction-hobs-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'wall-ovens-us'],
+  'built-in-ovens-uk-buying-guide': ['induction-hobs-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'microwaves-uk-buying-guide', 'wall-ovens-us', 'cooker-hoods-uk-buying-guide'],
   'wall-ovens-us': ['built-in-ovens-uk-buying-guide', 'induction-cooktops-us', 'toaster-ovens-us'],
+  'cooker-hoods-uk-buying-guide': ['induction-hobs-uk-buying-guide', 'built-in-ovens-uk-buying-guide', 'mini-ovens-uk-buying-guide'],
 } as const;
