@@ -497,3 +497,22 @@ main { padding-block: clamp(1.5rem,4vw,3.2rem); }
 .related-guides h2 { margin: 0 0 .85rem; font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -.025em; }
 .related-guides ul { display: grid; gap: .65rem; margin: 0; padding-left: 1.2rem; }
 .related-guides a { text-decoration: underline; text-underline-offset: .15em; }
+
+/* First-screen marketplace access: preserve the established per-product CTA placements. */
+.market-shopping { margin: 1rem 0 1.2rem; padding: .9rem; background: #fff; border: 1px solid var(--sh-line, #dbe3ee); border-radius: 1rem; box-shadow: 0 4px 16px rgb(24 56 65 / 5%); }
+.market-shopping h2 { margin: 0 0 .25rem; color: #172033; font-size: 1.2rem; line-height: 1.3; }
+.market-shopping-intro { margin: .2rem 0 .7rem; color: #405866; font-size: .83rem; }
+.market-shopping-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .65rem; }
+.market-shopping-card { display:flex; flex-direction:column; align-items:stretch; min-width:0; padding: .65rem; border: 1px solid #d6e7e3; border-radius: .75rem; background:#f5faf9; scroll-margin-top:1rem; }
+.market-shopping-card h3 { margin:0 0 .25rem; color:#244b4b; font-size: .93rem; }
+.market-shopping-model { margin:0 0 .45rem; color:#405866; font-size:.78rem; line-height:1.4; overflow-wrap:anywhere; flex:1; }
+.market-shopping-model strong { color:#172033; font-size:.85rem; }
+.market-shopping-card .button { text-align:center; min-height:44px; display:flex; justify-content:center; align-items:center; white-space:normal; padding:.55rem .5rem; font-size:.85rem; }
+.market-shopping-more { margin-top:.15rem; font-size:.78rem; min-height:36px; display:flex; align-items:center; overflow-wrap:anywhere; color:var(--sh-teal-dark,#08665f); }
+.market-alternative { font-size:.82rem; color:#405866; margin:.45rem 0 0; }
+@media (max-width: 480px) {
+  .market-shopping { padding:.65rem; }
+  .market-shopping-grid { gap:.4rem; }
+  .market-shopping-card { padding:.5rem; }
+  .market-shopping-card .button { min-height:48px; }
+}
