@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import data from '../../data/products.json';
 import { buildAffiliateUrl } from '../../config/affiliate';
 import { relatedGuideSlugs } from '../../data/related-guides';
+import { getMarketShoppingChoices } from '../../data/market-shopping.mjs';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
   us_identifier?: string;
@@ -57,6 +58,7 @@ const markets = [
   products.some((product) => product.us_identifier) && 'US',
   products.some((product) => product.uk_identifier) && 'UK'
 ].filter(Boolean).join(' and ');
+const marketShopping = getMarketShoppingChoices(guide, data.guides);
 const relatedSlugs = relatedGuideSlugs[guide.slug as keyof typeof relatedGuideSlugs] ?? [];
 const relatedGuides = relatedSlugs
   .map((slug) => data.guides.find((candidate) => candidate.slug === slug))
@@ -121,6 +123,24 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <p class="guide-summary">{guide.summary}</p>
       <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt}{markets && ` · ${markets} marketplace links`}</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
+      <section class="market-shopping" id="quick-shopping" aria-labelledby="market-shopping-heading">
+        <h2 id="market-shopping-heading">Quick shop by market</h2>
+        <p class="market-shopping-intro">Choose your region. Paid Amazon links open model searches or clearly labelled category searches; confirm the local model, power requirements and seller before buying.</p>
+        <div class="market-shopping-grid">
+          {marketShopping.map((choice) => (
+            <div class="market-shopping-card" id={`quick-market-${choice.market}`}>
+              <h3>{choice.label === 'US' ? 'United States' : 'United Kingdom'}</h3>
+              {choice.kind === 'category' ? (
+                <p class="market-shopping-model"><strong>{choice.identifier}</strong><br />Category search &ndash; not a reviewed local model.{choice.installerCheck && <> Ask a qualified local professional before choosing.</>}</p>
+              ) : (
+                <p class="market-shopping-model"><strong>{choice.productName}</strong><br />{choice.kind === 'paired' ? `From our ${choice.label} buying guide` : 'First listed model in this guide; not a test ranking.'}</p>
+              )}
+              <a class={choice.market === 'uk' ? 'button secondary' : 'button'} href={buildAffiliateUrl(choice.market as 'us' | 'uk', choice.identifier)} rel="sponsored nofollow noopener" target="_blank" data-market-shopping={choice.market} data-shopping-kind={choice.kind} aria-label={`Search Amazon ${choice.label} for ${choice.productName ?? choice.identifier}${choice.kind === 'category' ? ', category not a reviewed model' : ''}`}>Search Amazon {choice.label}</a>
+              {choice.kind === 'paired' ? <a class="market-shopping-more" href={`/guides/${choice.guideSlug}/`}>Read the {choice.label} model guide</a> : choice.kind === 'current' ? <a class="market-shopping-more" href="#quick-comparison">Compare other listed models</a> : <a class="market-shopping-more" href="/guides/">Explore our buying guides</a>}
+            </div>
+          ))}
+        </div>
+      </section>
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
         <img src={coverImage} alt={'Original SmartPickHub editorial cover for ' + guide.title} width="720" height="1080" fetchpriority="high" decoding="async" />
@@ -212,6 +232,8 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
                 {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
                 {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
               </div>
+              {!product.us_identifier && product.uk_identifier && <p class="market-alternative"><a href="#quick-market-us">Shopping in the US? See US-market options.</a></p>}
+              {!product.uk_identifier && product.us_identifier && <p class="market-alternative"><a href="#quick-market-uk">Shopping in the UK? See UK-market options.</a></p>}
             </div>
           ) : null}
           {product.image?.reviewStatus === 'approved' && product.image?.url ? (

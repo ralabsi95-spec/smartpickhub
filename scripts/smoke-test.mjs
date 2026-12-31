@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
 
 const root = 'dist';
 const errors = [];
@@ -225,9 +226,9 @@ for (const file of htmlFiles) {
       try { url = new URL(href.replace(/&amp;/g, '&').replace(/&#38;/g, '&')); } catch { continue; }
       const host = url.hostname.toLowerCase();
       if (host === 'www.amazon.com' || host === 'amazon.com') {
-        amazonLinks.push({ market: 'us', url, rel: attr(anchor, 'rel') });
+        amazonLinks.push({ market: 'us', url, rel: attr(anchor, 'rel'), quickMarket: attr(anchor, 'data-market-shopping'), shoppingKind: attr(anchor, 'data-shopping-kind') });
       } else if (host === 'www.amazon.co.uk' || host === 'amazon.co.uk') {
-        amazonLinks.push({ market: 'uk', url, rel: attr(anchor, 'rel') });
+        amazonLinks.push({ market: 'uk', url, rel: attr(anchor, 'rel'), quickMarket: attr(anchor, 'data-market-shopping'), shoppingKind: attr(anchor, 'data-shopping-kind') });
       }
     }
     const usLinks = amazonLinks.filter(link => link.market === 'us');
@@ -235,9 +236,30 @@ for (const file of htmlFiles) {
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
     const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * 2;
-    if (usLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US links for products with verified US identifiers (' + expectedUsLinks + '); found ' + usLinks.length);
+    const productUsLinks = usLinks.filter(link => !link.quickMarket);
+    if (productUsLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US product links (' + expectedUsLinks + '); found ' + productUsLinks.length);
     const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * 2;
-    if (ukLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK links for products with UK identifiers (' + expectedUkLinks + '); found ' + ukLinks.length);
+    const productUkLinks = ukLinks.filter(link => !link.quickMarket);
+    if (productUkLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK product links (' + expectedUkLinks + '); found ' + productUkLinks.length);
+    const earlyStart = html.indexOf('id="quick-shopping"');
+    const earlyEnd = earlyStart < 0 ? -1 : html.indexOf('</section>', earlyStart);
+    const introductionStart = html.indexOf('class="guide-introduction"');
+    const coverStart = html.indexOf('class="guide-cover"');
+    if (!(earlyStart >= 0 && earlyEnd > earlyStart && coverStart > earlyEnd && (introductionStart === -1 || introductionStart > earlyEnd))) routeErrors.push('both-market quick shopping must precede guide introduction and cover');
+    const quickHtml = earlyStart >= 0 && earlyEnd > earlyStart ? html.slice(earlyStart, earlyEnd) : '';
+    if (!quickHtml.includes('Paid Amazon links')) routeErrors.push('quick marketplace panel must identify paid links');
+    const choices = getMarketShoppingChoices(guide, allGuides);
+    const quickLinks = amazonLinks.filter(link => link.quickMarket);
+    if (quickLinks.length !== 2) routeErrors.push('expected exactly two early marketplace actions; found ' + quickLinks.length);
+    for (const choice of choices) {
+      const matching = quickLinks.filter(link => link.market === choice.market && link.quickMarket === choice.market);
+      if (matching.length !== 1 || matching[0].shoppingKind !== choice.kind || !matchesIdentifier(matching[0].url, choice.identifier)) {
+        routeErrors.push('early marketplace action does not match reviewed ' + choice.market + ' selection');
+      }
+      if (!quickHtml.includes('id="quick-market-' + choice.market + '"')) routeErrors.push('quick market region anchor missing: ' + choice.market);
+      if (choice.kind === 'paired' && !quickHtml.includes('/guides/' + choice.guideSlug + '/')) routeErrors.push('paired regional guide link missing');
+      if (choice.kind === 'category' && !quickHtml.includes('Category search')) routeErrors.push('unreviewed other-market category search not explicitly labelled');
+    }
     for (const link of usLinks) {
       if (link.url.searchParams.get('tag') !== 'smartpickh0bc-20') routeErrors.push('Amazon US tracking ID mismatch; expected smartpickh0bc-20, received ' + String(link.url.searchParams.get('tag')));
       if (!hasToken(link.rel, 'sponsored') || !hasToken(link.rel, 'nofollow')) routeErrors.push('Amazon US affiliate link missing sponsored/nofollow rel attributes');
@@ -249,8 +271,8 @@ for (const file of htmlFiles) {
       if (!(link.url.pathname.startsWith('/s') && link.url.searchParams.has('k')) && !/^\/dp\/[A-Z0-9]{10}$/.test(link.url.pathname)) routeErrors.push('Amazon UK link is neither a search URL nor a verified ASIN URL');
     }
     for (const product of guide.products) {
-      if (product.us_identifier && !usLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
-      if (product.uk_identifier && !ukLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
+      if (product.us_identifier && !productUsLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
+      if (product.uk_identifier && !productUkLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
       const productSectionId = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
       const productSectionStart = html.indexOf(productSectionId);
       const productSectionEnd = productSectionStart >= 0 ? html.indexOf('</section>', productSectionStart) : -1;

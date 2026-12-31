@@ -45,7 +45,7 @@ jobs:
       - name: Test product intake dry-run end-to-end in isolated workspace
         run: npm run import:integration-test
       - name: Test production and preview verification without external submissions
-        run: node --test scripts/ping-indexnow.test.mjs scripts/verify-cloudflare-previews.test.mjs
+        run: node --test scripts/ping-indexnow.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs
       - name: Validate catalogue and affiliate destinations
         run: npm run validate
       - name: Generate keyword research universe
