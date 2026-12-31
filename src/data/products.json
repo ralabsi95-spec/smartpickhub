@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1020,
+    "productCount": 1023,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -2654,6 +2654,54 @@
           "source": "https://www.garmin.com/en-GB/p/pn/010-02899-10/",
           "sourceNote": "Garmin UK exact product listing confirms Dash Cam Mini 3 part number 010-02899-10, 1080p video, 140-degree field of view and built-in Clarity polariser. Garmin's same page compares X110, X210 and X310 resolution tiers. Confirm the exact package and whether a microSD card is included before purchase.",
           "availabilityNote": "UK retail part number 010-02899-10 is manufacturer-confirmed. Some jurisdictions regulate or prohibit dash cams or recording; buyers must check local privacy and road-use rules."
+        },
+        {
+          "name": "VIOFO A229 Ultra 2CH Road Dash Cam",
+          "bestFor": "Dual road-facing 4K recordings",
+          "us_identifier": "VIOFO A229 Ultra 2CH Road Dash Cam US",
+          "uk_identifier": "VIOFO A229 Ultra 2CH Road Dash Cam UK",
+          "pros": [
+            "Both exterior-facing channels are specified at 3840 × 2160; dual HDR supported"
+          ],
+          "cons": [
+            "Larger files; glare, speed, lighting and lens conditions may limit clarity; check exact 2CH package"
+          ],
+          "verdict": "Choose for two native 4K road views if the memory, mounting and power requirements fit.",
+          "source": "https://www.viofo.com/products/viofo-a229-ultra-2ch-4k-front-4k-rear-dashcam-with-dual-sony-starvis-2-sensors?country=US&currency=USD&variant=41926672449599",
+          "sourceNote": "Regional US manufacturer source: https://www.viofo.com/products/viofo-a229-ultra-2ch-4k-front-4k-rear-dashcam-with-dual-sony-starvis-2-sensors?country=US&currency=USD&variant=41926672449599; UK model source: https://viofouk.co.uk/product/vio-a229u-2ch/. Specification-led road-facing comparison only, no performance or surveillance claim.",
+          "availabilityNote": "Regional exact-model Amazon search, not a verified direct listing. Verify the actual kit, approved accessories, local electrical compatibility, seller, firmware, recalls and availability."
+        },
+        {
+          "name": "Thinkware U3000 PRO Front and Rear Dash Cam",
+          "bestFor": "Front 4K and rear 2K road documentation",
+          "us_identifier": "Thinkware U3000 PRO Front and Rear Dash Cam US",
+          "uk_identifier": "Thinkware U3000 PRO Front and Rear Dash Cam UK",
+          "pros": [
+            "Manufacturer specifies 4K front and 2K rear with HDR"
+          ],
+          "cons": [
+            "Exact package and permitted power options differ; optional connected services not required for normal recording"
+          ],
+          "verdict": "Choose for the two-channel resolution and supported recording configuration; do not infer protection or automatic evidence.",
+          "source": "https://thinkwarestore.com/product/u3000-pro-front-rear/",
+          "sourceNote": "Regional US manufacturer source: https://thinkwarestore.com/product/u3000-pro-front-rear/; UK model source: https://thinkwaredashcam.eu/product/u3000-pro-front-rear/. Specification-led road-facing comparison only, no performance or surveillance claim.",
+          "availabilityNote": "Regional exact-model Amazon search, not a verified direct listing. Verify the actual kit, approved accessories, local electrical compatibility, seller, firmware, recalls and availability."
+        },
+        {
+          "name": "Nextbase 522GW Dash Cam",
+          "bestFor": "Forward recording with optional rear-window camera",
+          "us_identifier": "Nextbase 522GW Dash Cam US",
+          "uk_identifier": "Nextbase 522GW Dash Cam UK",
+          "pros": [
+            "Front-only 1440p at 30fps; dedicated road-facing rear-window module optional"
+          ],
+          "cons": [
+            "Manual and rear-module FAQ specify front/rear 1440p/720p or 1080p/1080p; check exact firmware and bundle. No rear module assumed included."
+          ],
+          "verdict": "Choose if front-only or lower-resolution optional rear coverage suits your needs.",
+          "source": "https://nextbase.com/dash-cams/522gw-dash-cam/",
+          "sourceNote": "Regional US manufacturer source: https://nextbase.com/dash-cams/522gw-dash-cam/; UK model source: https://global.nextbase.com/dash-cams/522gw-dash-cam/?setCurrencyId=3. Specification-led road-facing comparison only, no performance or surveillance claim.",
+          "availabilityNote": "Regional exact-model Amazon search, not a verified direct listing. Verify the actual kit, approved accessories, local electrical compatibility, seller, firmware, recalls and availability."
         }
       ],
       "buyingChecklist": [
@@ -2664,7 +2712,103 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Dash Cameras: Resolution & Parking Features",
-      "seoDescription": "Compare dash cameras by resolution, field of view, parking features, GPS, glare handling and installation requirements for your vehicle."
+      "seoDescription": "Compare dash cameras by resolution, field of view, parking features, GPS, glare handling and installation requirements for your vehicle.",
+      "showDecisionSections": true,
+      "updatedAt": "2026-12-31",
+      "decisionSections": [
+        {
+          "heading": "One camera or two road-facing cameras?",
+          "body": "Garmin’s X series offers compact front-facing formats; the VIOFO A229 Ultra 2CH lists dual native 4K, and Thinkware U3000 PRO lists 4K front and 2K rear. The Nextbase 522GW can add a separate rear-window module; the rear resolution is linked to the front setting. These are not interchangeable recording capacities.",
+          "points": [
+            "Check exactly what comes in a front/rear kit.",
+            "Do not assume both cameras are 4K from a front-only 4K headline.",
+            "Keep the camera aimed at the road, not occupants or private areas."
+          ],
+          "reference": {
+            "label": "VIOFO UK two-channel specifications",
+            "url": "https://viofouk.co.uk/product/vio-a229u-2ch/"
+          }
+        },
+        {
+          "heading": "Resolution and night footage: why test conditions matter",
+          "body": "The number of pixels is only one factor. Existing lighting, speed, reflections, lens condition, dynamic range and compression affect clarity. No camera guarantees readable plates or usable footage at night. Nextbase’s manual and FAQ give paired resolution settings; prefer the manual to conflicting generic marketing text.",
+          "points": [
+            "Compare documented front and rear resolutions with the cameras connected.",
+            "Check manufacturer-approved filters only for ordinary road glare; do not claim better night footage.",
+            "Choose a model within your storage needs and avoid relying on advertised clarity as evidence."
+          ],
+          "reference": {
+            "label": "Nextbase exact 522GW manual",
+            "url": "https://cdn.nextbase.com/nextbase-en-gb/2019/03/NBDVR522GW-User-Manual_R3.pdf#page=23"
+          }
+        },
+        {
+          "heading": "Memory cards, retention and total cost",
+          "body": "Recorded duration depends on channel count, bitrate and memory-card capacity. A dual-camera configuration uses more recording storage than one channel at matching quality. Consult the maker’s compatibility table rather than assuming any large-capacity card works.",
+          "points": [
+            "Use a manufacturer-supported card designed for repeated recording.",
+            "Check local storage features and whether paid services are optional.",
+            "Keep only footage needed for a legitimate reason, store it securely and share only when appropriate."
+          ],
+          "reference": {
+            "label": "Thinkware recording capacity guidance",
+            "url": "https://support.thinkware.com/hc/en-us/articles/57320415477907-How-long-can-my-microSD-card-record"
+          }
+        },
+        {
+          "heading": "Heat, glare and reliable storage",
+          "body": "A supercapacitor in a dash cam is a brief energy buffer for a controlled stop, not a rechargeable supply for long recordings. Thinkware describes a supercapacitor and thermal protection for the U3000 PRO. Check the exact stated operating temperature and card compatibility; a heat-resistant label does not guarantee uninterrupted operation in a hot parked vehicle.",
+          "points": [
+            "Check temperature limits for the camera, mount and memory card.",
+            "A manufacturer-compatible polarising filter may reduce daytime windscreen reflections but can reduce light reaching the lens; do not assume night benefit.",
+            "Follow the exact mounting and power instructions and do not leave equipment operating outside its permitted conditions."
+          ],
+          "reference": {
+            "label": "Thinkware UK U3000 PRO specifications",
+            "url": "https://thinkwaredashcam.eu/product/u3000-pro-front-rear/"
+          }
+        },
+        {
+          "heading": "Mounting and power: keep the driver’s view clear",
+          "body": "Vehicle voltage, connector and accessory requirements differ. A rear-window camera requires a suitable mounting position and cable arrangement. Do not block the windscreen, driver’s view or airbags; ask a qualified installer if there is uncertainty. Do not interact with the camera or phone while driving.",
+          "points": [
+            "Check local vehicle mounting rules and exact vehicle compatibility.",
+            "Professional fitting for hardwired equipment is preferable to improvised connections.",
+            "Avoid recording while parked unless lawful, necessary and supported by the vehicle manual; no guarantee of battery protection or capture."
+          ],
+          "reference": {
+            "label": "UK Department for Transport guidance on clear view",
+            "url": "https://www.gov.uk/government/publications/stickers-or-other-items-in-front-and-rear-windscreens/view-to-the-front-and-windscreen-obscuration"
+          }
+        },
+        {
+          "heading": "Privacy and optional services",
+          "body": "Road-facing footage may contain information about people outside your vehicle. Keep audio and cabin recording off unless genuinely justified and lawful. Do not use these devices to secretly monitor people, track a person, or publish identifiable footage indiscriminately. UK business users should consult the ICO’s dedicated dashcam guidance; other markets have their own rules.",
+          "points": [
+            "Notify passengers and others as applicable, and avoid unnecessary collection.",
+            "Check whether normal road recording works without optional cloud services.",
+            "Protect clips and accounts, and verify applicable laws before recording or sharing."
+          ],
+          "reference": {
+            "label": "ICO guidance for small business dashcam use",
+            "url": "https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/blogs/dashcams-and-uk-gdpr-what-small-businesses-need-to-know/"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does 4K front recording mean the rear camera is also 4K?",
+          "answer": "No. A229 Ultra 2CH lists both cameras at 4K; U3000 PRO specifies 4K front and 2K rear. Check the exact package."
+        },
+        {
+          "question": "Is cloud access required for a road-facing dash cam?",
+          "answer": "Not for every model. Check local recording and storage features; optional services may depend on fees, network and firmware. Respect privacy and avoid collecting unnecessary data."
+        },
+        {
+          "question": "Can I install a hardwired camera myself?",
+          "answer": "Check the vehicle and camera instructions and applicable rules. If uncertain, use a qualified installer; do not improvise wiring or obstruct airbags."
+        }
+      ]
     },
     {
       "slug": "portable-projectors-us-uk",
