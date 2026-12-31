@@ -156,8 +156,9 @@ export const relatedGuideSlugs = {
   'ups-battery-backup-us': ["ups-battery-backup-uk-buying-guide", "home-nas-storage-us-uk", "home-office-ergonomics-us-uk"],
   'primary-sump-pumps-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'battery-backup-sump-pumps-us'],
   'battery-backup-sump-pumps-us': ["primary-sump-pumps-us", "water-leak-sensors-us"],
-  'heat-pump-water-heaters-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us'],
-  'electric-tank-water-heaters-us': ["heat-pump-water-heaters-us", "water-leak-sensors-us", "whole-house-water-softeners-us", 'gas-storage-water-heaters-us'],
+  'heat-pump-water-heaters-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'electric-tank-water-heaters-us', 'gas-storage-water-heaters-us', 'gas-tankless-water-heaters-us', 'electric-tankless-water-heaters-us'],
+  'electric-tank-water-heaters-us': ["heat-pump-water-heaters-us", "water-leak-sensors-us", "whole-house-water-softeners-us", 'gas-storage-water-heaters-us', 'electric-tankless-water-heaters-us'],
   'gas-storage-water-heaters-us': ["heat-pump-water-heaters-us", "electric-tank-water-heaters-us", "water-leak-sensors-us", 'gas-tankless-water-heaters-us'],
-  'gas-tankless-water-heaters-us': ["gas-storage-water-heaters-us", "heat-pump-water-heaters-us", "water-leak-sensors-us"],
+  'gas-tankless-water-heaters-us': ["gas-storage-water-heaters-us", "heat-pump-water-heaters-us", "water-leak-sensors-us", 'electric-tankless-water-heaters-us'],
+  'electric-tankless-water-heaters-us': ["gas-tankless-water-heaters-us", "electric-tank-water-heaters-us", "heat-pump-water-heaters-us"],
 } as const;
