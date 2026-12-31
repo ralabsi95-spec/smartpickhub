@@ -44,7 +44,7 @@ export const relatedGuideSlugs = {
   'portable-ssd-external-storage-us-uk': ['thunderbolt-5-docking-stations-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-power-travel-tech-us-uk'],
   'food-thermometers-us': ['slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us'],
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
-  'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
+  'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk', 'portable-carpet-spot-cleaners-us', 'portable-carpet-spot-cleaners-uk-buying-guide'],
   'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk', 'electric-pressure-washers-us-uk'],
   'cordless-drills-us-uk': ['household-tool-kits-uk-buying-guide', 'household-tool-kits-us', 'random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk', 'laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk', 'robot-window-cleaners-us-uk'],
@@ -216,4 +216,6 @@ export const relatedGuideSlugs = {
   'countertop-blenders-uk-buying-guide': ['countertop-blenders-us', 'hand-blenders-uk-buying-guide', 'kitchen-scales-uk-buying-guide'],
   'outdoor-pizza-ovens-us': ['outdoor-pizza-ovens-uk-buying-guide', 'ice-coolers-us', 'food-thermometers-us'],
   'outdoor-pizza-ovens-uk-buying-guide': ['outdoor-pizza-ovens-us', 'passive-cool-boxes-uk-buying-guide', 'food-thermometers-uk-buying-guide'],
+  'portable-carpet-spot-cleaners-us': ['portable-carpet-spot-cleaners-uk-buying-guide', 'cordless-vacuum-cleaners-us-uk', 'best-wet-dry-floor-cleaners-us'],
+  'portable-carpet-spot-cleaners-uk-buying-guide': ['portable-carpet-spot-cleaners-us', 'cordless-vacuum-cleaners-us-uk', 'steam-mops-uk-buying-guide'],
 } as const;
