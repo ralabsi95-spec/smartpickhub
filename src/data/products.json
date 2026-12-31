@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 701,
+    "productCount": 704,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1724,7 +1724,7 @@
       "title": "Home Air Purifiers: Room Size, Filters and Smart Features",
       "category": "Air Quality & Home",
       "publishedAt": "2026-11-16",
-      "summary": "Compare home air purifiers by intended room size, filter replacement, particle filtration, noise modes and connected controls.",
+      "summary": "Compare seven US and UK air purifier choices by clean-air delivery, actual room volume, particle and carbon media, controls and filter upkeep.",
       "introduction": "Choose an air purifier by the room's measured floor area and the manufacturer's clean-air delivery guidance, not by model name alone. Check replacement filter cost and availability, operating noise at the speed you will actually use, sensor features and whether the unit's filter claims match your needs.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1791,6 +1791,62 @@
           "source": "https://levoit.com/products/vital-200s-p-smart-air-purifier",
           "sourceNote": "Levoit US identifies Vital 200S-P and model LAP-V201S-WUS. The current Levoit UK air-purifier collection did not list an exact Vital 200S counterpart in this review; do not treat the UK Vital 100S or another model as identical.",
           "availabilityNote": "The US Vital 200S-P uses a power adapter and the cited US page does not establish a UK plug/adapter bundle. No exact UK counterpart was confirmed in the UK store collection reviewed. Do not buy the US package for UK/Jordan mains without confirming adapter input rating and local warranty. UK range: https://levoit.co.uk/collections/air-purifiers."
+        },
+        {
+          "name": "Levoit Vital 100S / Vital 100S-P (regional versions)",
+          "bestFor": "Compact pet-household design with washable pre-filter",
+          "us_identifier": "Levoit Vital 100S-P LAP-V102S-WUS air purifier US",
+          "uk_identifier": "Levoit Vital 100S smart air purifier UK",
+          "pros": [
+            "US manufacturer states 143 cfm and 222 ft² at 4.8 air changes per hour; UK page states 243 m³/h and 224 ft² at 5 ACH",
+            "Washable pre-filter, replaceable particle and activated-carbon media",
+            "Auto/sleep modes, filter indicator and VeSync app"
+          ],
+          "cons": [
+            "The 1 ACH room-area headline is not the 4.8–5 ACH room figure",
+            "Washable pre-filter does not mean washable disposable main filter; verify adapter, filter SKU and app support for your market"
+          ],
+          "verdict": "Compare for smaller rooms and accessible pre-filter maintenance; no allergy-treatment or gas-removal guarantee.",
+          "source": "https://levoit.com/products/vital-100s-p-smart-air-purifier",
+          "sourceNote": "Official exact US LAP-V102S-WUS, power adapter package; separate UK model https://levoit.co.uk/products/levoit-vital-100s-smart-air-purifier with published 243 m³/h (different presentation), do not assume adapters or filters interchangeable.",
+          "availabilityNote": "Exact regional model Amazon search, not a verified listing. Confirm regional plug/adapter, model suffix, exact replacement filter, return terms and current price/availability. No measured air-cleaning, clinical outcome or ozone-free guarantee."
+        },
+        {
+          "name": "Coway Airmega 150 (US)",
+          "bestFor": "US compact three-stage alternative with filter indicator",
+          "us_identifier": "Coway Airmega 150 US air purifier",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer lists smoke/dust/pollen CADR of 153/161/220 cfm and 214 ft² at 4.8 ACH",
+            "Three-stage pre-filter, deodorization and particle filter arrangement",
+            "Filter change indicators, automatic particle-sensor speed control and washable pre-filter"
+          ],
+          "cons": [
+            "Higher pollen CADR does not substitute for smoke CADR when comparing fine smoke particles",
+            "Verify exact US replacement cartridge and user manual; no absolute ozone or odor-removal claim"
+          ],
+          "verdict": "Compare for a smaller US room where direct controls and pre-filter access are more important than app features.",
+          "source": "https://cowaymega.com/products/airmega-150",
+          "sourceNote": "Official Coway US product Model 150, 214 ft² at 4.8 ACH; no UK version inferred.",
+          "availabilityNote": "Exact regional model Amazon search, not a verified listing. Confirm regional plug/adapter, model suffix, exact replacement filter, return terms and current price/availability. No measured air-cleaning, clinical outcome or ozone-free guarantee."
+        },
+        {
+          "name": "WINIX ZERO AZBU330-HWE (UK)",
+          "bestFor": "UK higher declared CADR with separate washable pre-filter",
+          "uk_identifier": "Winix ZERO AZBU330-HWE air purifier UK",
+          "pros": [
+            "390 m³/h declared CADR, washable pre-filter and replaceable Filter A",
+            "Manufacturer lists activated-carbon and particle filter stages",
+            "Exact ZERO manual specifies 220–240 V and control for optional PlasmaWave"
+          ],
+          "cons": [
+            "PlasmaWave is enabled at power-on according to manual; if using this model for particle filtration, follow the manufacturer controls to keep that feature off and verify status after restart",
+            "The large room marketing figure is not necessarily a 4.8–5 ACH figure; do not infer a gas-removal or ozone-free guarantee"
+          ],
+          "verdict": "Compare if the UK-market model and actual room volume fit the declared CADR, choosing particle filtration without ozone-producing features.",
+          "source": "https://winixeurope.eu/en/air-purifiers/air-purifier-winix-zero/",
+          "sourceNote": "Official manufacturer UK/EU sales region (+UK mainland delivery https://winixeurope.eu/en/shipments-and-payments/) and exact AZBU330-HWE manual https://winixeurope.eu/wp-content/uploads/2022/11/ZERO_AZBU330-HWE_181231.pdf; confirm UK plug/packaging, not US 5300-2.",
+          "availabilityNote": "Exact regional model Amazon search, not a verified listing. Confirm regional plug/adapter, model suffix, exact replacement filter, return terms and current price/availability. No measured air-cleaning, clinical outcome or ozone-free guarantee."
         }
       ],
       "buyingChecklist": [
@@ -1800,9 +1856,9 @@
         "Check sensor claims, app/cloud dependencies, ozone-related claims and regional electrical requirements."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Home Air Purifiers: Buying Guide",
-      "seoDescription": "Compare home air purifiers by room-size guidance, filtration, replacement-filter costs, noise levels and smart features before choosing a model.",
-      "updatedAt": "2026-12-30",
+      "seoTitle": "Home Air Purifiers US & UK | CADR, Room Size & Filters",
+      "seoDescription": "Compare exact US and UK Levoit, Coway and Winix air purifiers by CADR, room size and air changes, particle vs carbon filters and maintenance.",
+      "updatedAt": "2026-12-31",
       "faqs": [
         {
           "question": "Does a particle filter remove litter odors and gases as well as pet dander?",
@@ -1810,7 +1866,61 @@
         },
         {
           "question": "What CADR would a 1,000-square-foot room need at 4.8 air changes per hour?",
-          "answer": "For an 8-foot ceiling, room volume is 8,000 cubic feet. At 4.8 air changes per hour the theoretical clean-air requirement is 38,400 cubic feet per hour, or 640 cfm. Taller ceilings require more. Compare reported particulate CADR at the relevant fan speed and matching particle type; this calculation is a sizing example, not a universal target or a promise of real-room circulation. The US Levoit Core 400S-P lists 358 ft² at 4.8 ACH versus 1,718 ft² at 1 ACH, so the larger headline cannot be treated as a 4.8 ACH rating. The current four-model shortlist does not establish a single-unit 1,000 ft² solution at 4.8 ACH. Consider correctly sized units distributed in the actual space or seek appropriate ventilation/filtration guidance."
+          "answer": "For an 8-foot ceiling, room volume is 8,000 cubic feet. At 4.8 air changes per hour the theoretical clean-air requirement is 38,400 cubic feet per hour, or 640 cfm. Taller ceilings require more. Compare reported particulate CADR at the relevant fan speed and matching particle type; this calculation is a sizing example, not a universal target or a promise of real-room circulation. The US Levoit Core 400S-P lists 358 ft² at 4.8 ACH versus 1,718 ft² at 1 ACH, so the larger headline cannot be treated as a 4.8 ACH rating. The current regional shortlist does not establish a single-unit 1,000 ft² solution at 4.8 ACH. Consider correctly sized units distributed in the actual space or seek appropriate ventilation/filtration guidance."
+        },
+        {
+          "question": "Can I compare 390 m³/h directly with 143 cfm?",
+          "answer": "Convert to the same unit and check whether the declared CADR is for the same particle type and test method. 143 cfm is approximately 243 m³/h; the numerical comparison is not proof of equivalent real-world performance."
+        },
+        {
+          "question": "Does a sleep or smart mode deliver the maximum rated CADR?",
+          "answer": "Not necessarily. Lower fan speeds may reduce delivery; choose a speed and noise level consistent with the room and actual requirements. Some app functions may depend on connectivity."
+        },
+        {
+          "question": "Does a HEPA claim guarantee odor, allergy or infection protection?",
+          "answer": "No. Particle filtration and gas removal differ. Source control, safe ventilation and appropriate health guidance remain necessary. This is specification-based shopping guidance, not a medical treatment recommendation."
+        }
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose CADR for the room volume and pollutant",
+          "body": "CADR measures clean-air delivery for particles under standardized conditions. Compare like units and, where published, like particle ratings: the Coway Airmega 150 lists 153 cfm for smoke and 220 for pollen; these are not interchangeable. US Vital 100S-P specifies 143 cfm and 222 ft² at 4.8 ACH; the separately listed UK Vital 100S specifies 243 m³/h and 224 ft² at 5 ACH. WINIX ZERO lists 390 m³/h. These are manufacturer declarations, not our test results.",
+          "points": [
+            "Match room floor area and ceiling height, using consistent units. An illustrative 20 m² room with a 2.4 m ceiling has 48 m³ volume; 243 m³/h divided by 48 m³ is about 5 theoretical air changes per hour under ideal assumptions.",
+            "A 1 ACH marketing area is much larger than the area for several air changes per hour. Account for fan speed, room layout and obstructions.",
+            "Smoke CADR is relevant to fine particles; an air cleaner does not make smoke exposure safe or eliminate gases. Follow official air-quality advice."
+          ],
+          "reference": {
+            "label": "EPA guide to home air cleaners",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+          }
+        },
+        {
+          "heading": "Particle filtration and gas or odor removal differ",
+          "body": "A particle filter can capture airborne dust, smoke particles and pollen; gases and odors require appropriate sorbent materials. EPA explains that portable filter devices do not remove every pollutant and recommends source reduction and clean-air ventilation. A device is not a substitute for cleaning, medical advice or appropriate ventilation.",
+          "points": [
+            "Use a washable pre-filter only as the model manufacturer directs. Verify the separate main filter or carbon cartridge and replacement schedule.",
+            "Do not infer odor, VOC, pathogen or allergy-treatment outcomes from a particle rating, or assume a washable pre-filter means the HEPA element may be washed.",
+            "For wildfire smoke, follow public-health guidance; select appropriate particle filtration rather than relying on ozone-producing technologies."
+          ],
+          "reference": {
+            "label": "EPA wildfire indoor filtration guidance",
+            "url": "https://www.epa.gov/wildfires/indoor-air-filtration"
+          }
+        },
+        {
+          "heading": "Noise, controls and ozone-related features",
+          "body": "The original Core models and Vital range include different app/filter options. US Coway Airmega 150 describes a simple three-stage design and local controls. UK WINIX ZERO includes optional PlasmaWave; the exact manual says it is enabled at power-on and can be disabled with its control. EPA advises avoiding air cleaners that intentionally produce ozone; do not assume that a marketing technology label establishes no emissions.",
+          "points": [
+            "Compare the noise at the fan speed you actually need; a quiet sleep setting may move less air.",
+            "For particle filtration, choose a mechanical filter design and avoid ozone-producing features. If choosing WINIX ZERO, check its manual and verify the optional PlasmaWave feature is off after restart; no model is described here as clinically effective or guaranteed ozone-free.",
+            "Check market-specific voltage/plug, filter SKU, app dependence and support instead of assuming similarly named regional packages are interchangeable."
+          ],
+          "reference": {
+            "label": "WINIX ZERO exact operating manual",
+            "url": "https://winixeurope.eu/wp-content/uploads/2022/11/ZERO_AZBU330-HWE_181231.pdf"
+          }
         }
       ]
     },
