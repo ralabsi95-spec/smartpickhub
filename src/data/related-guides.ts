@@ -68,7 +68,7 @@ export const relatedGuideSlugs = {
   'smartwatches-us-uk': ['wireless-earbuds-us-uk', 'tablets-for-work-study-us-uk', 'portable-power-travel-tech-us-uk', 'folding-treadmills-us', 'folding-treadmills-uk-buying-guide'],
   'small-office-laser-printers-us': ['shipping-label-printers-us', 'home-printers-us-uk', 'home-office-ergonomics-us-uk', 'document-scanners-us-uk'],
   'home-printers-us-uk': ['shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us', 'small-office-laser-printers-us', 'home-office-ergonomics-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'document-scanners-us-uk'],
-  'sewing-machines-uk-buying-guide': ['garment-steamers-uk-buying-guide'],
+  'sewing-machines-uk-buying-guide': ['sewing-machines-us', 'garment-steamers-uk-buying-guide'],
   'garment-steamers-uk-buying-guide': ['garment-steamers-us', 'sewing-machines-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'cabin-luggage-uk-airline-size-buying-guide'],
   'electric-shavers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'water-flossers-uk-buying-guide', 'electric-shavers-us', 'hair-dryers-uk-buying-guide'],
   'car-battery-chargers-uk-buying-guide': ['portable-jump-starters-us-uk', 'car-battery-chargers-us', 'tyre-inflators-uk-buying-guide', 'dash-cams-us-uk'],
@@ -224,5 +224,6 @@ export const relatedGuideSlugs = {
   'garment-steamers-us': ['steam-irons-us', 'garment-steamers-uk-buying-guide', 'travel-plug-adapters-us-uk', 'carry-on-luggage-us'],
   'portable-electric-space-heaters-us': ['portable-electric-heaters-uk-buying-guide', 'heated-blankets-us', 'smart-thermostats-us'],
   'portable-electric-heaters-uk-buying-guide': ['portable-electric-space-heaters-us', 'electric-blankets-uk-buying-guide', 'smart-thermostats-uk-buying-guide'],
-  'steam-irons-us': ['steam-irons-uk-buying-guide', 'garment-steamers-us'],
+  'steam-irons-us': ['sewing-machines-us', 'steam-irons-uk-buying-guide', 'garment-steamers-us'],
+  'sewing-machines-us': ['sewing-machines-uk-buying-guide', 'steam-irons-us', 'garment-steamers-us'],
 } as const;
