@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 924,
+    "productCount": 930,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -31278,6 +31278,248 @@
         {
           "question": "Can I use an impact wrench with an adaptor?",
           "answer": "Keep these sets for manual use. An adaptor changes the connection and cannot establish an impact rating."
+        }
+      ]
+    },
+    {
+      "slug": "beginner-3d-printers-us",
+      "title": "Beginner 3D Printers US | Match the Print to Your Bench",
+      "category": "Consumer Electronics",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare three ELEGOO filament printers by working clearance, build volume and calibration. See when a large tray needs the Max and what the base Carbon 2 omits.",
+      "seoTitle": "Beginner 3D Printers US | Match the Print to Your Bench",
+      "seoDescription": "Compare three ELEGOO filament printers by working clearance, build volume and calibration. See when a large tray needs the Max and what the base Carbon 2 omits.",
+      "introduction": "Measure two things before ordering your first filament printer. How wide is the largest object you plan to make in one piece? How far can the machine move before it meets a wall? The Neptune 4 Pro and Max need considerably more room in use than their frames suggest.",
+      "buyingChecklist": [
+        "Preview your actual model in the slicer with supports and an adhesion brim enabled where needed.",
+        "Check the US plug, nameplate and voltage requirements in the exact model manual before connecting power. Ask the manufacturer if unclear.",
+        "Plan ventilation and source control for particles and vapors. A closed chamber alone cannot establish safe air quality.",
+        "Use a stable surface away from children and pets. Supervise prints and keep clear of hot parts and moving axes."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Will it fit a 20-inch-deep workbench?",
+          "body": "Twenty inches gives you 508 mm. The Pro body is 445 mm deep, yet ELEGOO lists 475 × 550 × 735 mm for maximum activity including rack and tray. A wall and shelf lip that limit the entire depth to 508 mm leave a 42 mm shortfall.",
+          "points": [
+            "Mark out the moving area before adding space for leads and service access.",
+            "The 225 mm square print area is a separate measurement. Check the part and any brim together."
+          ],
+          "reference": {
+            "label": "ELEGOO Neptune 4 Pro Type-C specifications",
+            "url": "https://us.elegoo.com/products/elegoo-neptune-4-pro-fdm-3d-printer"
+          }
+        },
+        {
+          "heading": "When does a bigger bed earn the space?",
+          "body": "A 12-inch square tray measures 304.8 mm on each side. Flat in one piece, it exceeds both smaller beds. The Max allows 420 mm on each side but calls for a 658 × 950 × 960 mm operating envelope. Consider two separate bins if you rarely print something that large.",
+          "points": [
+            "The Max lists 500 mm/s as a maximum and 250 mm/s as a default. Neither predicts the time for a tray.",
+            "Compare slicer estimates for the same file, material, layer height and wall count."
+          ],
+          "reference": {
+            "label": "ELEGOO Neptune 4 Max Type-C specifications",
+            "url": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer"
+          }
+        },
+        {
+          "heading": "Does the enclosed model include color switching?",
+          "body": "The US Carbon 2 page lists CANVAS separately. If your first project is a two-tone storage label, printing the lettering separately may meet the need without a color feeder. Check the package name before comparing offers.",
+          "points": [
+            "The 256 mm cube adds 31 mm of nominal width over the Pro but loses 9 mm of height.",
+            "Confirm door opening, spool access and ventilation clearance from the installation instructions."
+          ],
+          "reference": {
+            "label": "ELEGOO Centauri Carbon 2 specifications",
+            "url": "https://us.elegoo.com/products/centauri-carbon-2"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ELEGOO Neptune 4 Pro Type-C",
+          "bestFor": "Small organizers on a dedicated bench",
+          "us_identifier": "ELEGOO Neptune 4 Pro Type-C",
+          "pros": [
+            "225 × 225 × 265 mm build volume with a segmented heated bed",
+            "121-point automatic bed leveling and USB or LAN transfer"
+          ],
+          "cons": [
+            "The listed 445 mm machine depth expands to 550 mm in operation",
+            "Replacement parts must match the Type-C revision"
+          ],
+          "verdict": "Choose the Pro for small single-color projects when the bench allows the full bed travel.",
+          "source": "https://us.elegoo.com/products/elegoo-neptune-4-pro-fdm-3d-printer",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Neptune 4 Pro Type-C, checked 2026-12-31.",
+          "availabilityNote": "Amazon US model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "ELEGOO Neptune 4 Max Type-C",
+          "bestFor": "A large one-piece storage tray",
+          "us_identifier": "ELEGOO Neptune 4 Max Type-C",
+          "pros": [
+            "420 × 420 × 480 mm nominal build volume",
+            "Wi-Fi and USB transfer plus 121-point automatic leveling"
+          ],
+          "cons": [
+            "Maximum activity depth reaches 950 mm including the rack and tray",
+            "The 18.1 kg machine needs substantial stable support"
+          ],
+          "verdict": "Pick the Max only if your regular projects exceed the smaller beds and the operating space is available.",
+          "source": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Neptune 4 Max Type-C, checked 2026-12-31.",
+          "availabilityNote": "Amazon US model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "ELEGOO Centauri Carbon 2",
+          "bestFor": "Enclosed single-color projects",
+          "us_identifier": "ELEGOO Centauri Carbon 2",
+          "pros": [
+            "Enclosed CoreXY machine with automatic calibration",
+            "256 × 256 × 256 mm nominal build volume"
+          ],
+          "cons": [
+            "The US base printer leaves out the CANVAS system",
+            "Less vertical room than the Neptune 4 Pro"
+          ],
+          "verdict": "Choose this base model if an enclosure matters and you do not need automatic color changes.",
+          "source": "https://us.elegoo.com/products/centauri-carbon-2",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Centauri Carbon 2, checked 2026-12-31.",
+          "availabilityNote": "Amazon US model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does automatic calibration remove all setup?",
+          "answer": "No. Confirm assembly, plate seating and the correct printer profile. Watch the first layer and follow the manual if it fails to adhere."
+        },
+        {
+          "question": "Does Type-C mean I can power the printer from a laptop?",
+          "answer": "No. It identifies the Neptune revision here. Use only the power arrangement specified for that exact machine."
+        }
+      ]
+    },
+    {
+      "slug": "beginner-3d-printers-uk-buying-guide",
+      "title": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
+      "category": "Consumer Electronics",
+      "publishedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "seoTitle": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
+      "seoDescription": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "introduction": "A tray with four colour-coded compartments offers two routes. Print separate inserts on a Neptune and assemble them, or use the Carbon 2 Combo to change colours during a print. If the tray has to span 280 mm in one piece, the Plus has the largest bed here.",
+      "buyingChecklist": [
+        "Measure the design in its intended orientation and leave room for supports or an extra border.",
+        "Verify a UK plug and the correct mains specification for the supplied revision. Resolve any mismatch with the supplier before use.",
+        "Provide effective ventilation and emission controls even with an enclosed printer. Keep hot and moving parts away from children and pets.",
+        "Supervise operation and follow the manufacturer’s cooling and handling instructions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "How much space does the smaller Neptune use?",
+          "body": "The standard Neptune 4 measures 475 × 445 × 515 mm at rest. ELEGOO gives 475 × 550 × 735 mm for machine activity including rack and tray. With only 600 mm of unobstructed depth, 50 mm remains before allowing for cables and access.",
+          "points": [
+            "Check shelf height with the spool in place. Avoid enclosing the machine in a cramped cupboard.",
+            "The Type-C label identifies this revision. Confirm parts compatibility and use the listed LAN or USB transfer options."
+          ],
+          "reference": {
+            "label": "ELEGOO Neptune 4 Type-C specifications",
+            "url": "https://uk.elegoo.com/products/elegoo-neptune-4-fdm-3d-printer"
+          }
+        },
+        {
+          "heading": "Will the Plus avoid a join in the print?",
+          "body": "A 280 × 280 mm square base exceeds the smaller options. Centred on the Plus, that leaves a nominal 20 mm border per side before supports and bed exclusions. Check the sliced layout before relying on that margin.",
+          "points": [
+            "A 750 mm maximum activity depth exceeds a 600 mm gap by 150 mm. Do not block the bed travel.",
+            "Automatic bed levelling samples 121 points. It cannot correct an unsuitable model orientation or poor plate preparation."
+          ],
+          "reference": {
+            "label": "ELEGOO Neptune 4 Plus Type-C specifications",
+            "url": "https://uk.elegoo.com/products/neptune-4-plus-fdm-3d-printer"
+          }
+        },
+        {
+          "heading": "Is a four-colour system useful for a first project?",
+          "body": "For a set of separate sorting cups, printing one colour per batch avoids repeated changes. For lettering that shares a layer with the background, the CANVAS system in the Combo can switch between colours during that layer.",
+          "points": [
+            "Compare the slicer’s material and time estimates with a single-colour version, including any purge structure.",
+            "Check spool and filament compatibility before ordering four reels. A base Carbon 2 listing alone does not confirm the Combo contents."
+          ],
+          "reference": {
+            "label": "ELEGOO Centauri Carbon 2 Combo specifications",
+            "url": "https://uk.elegoo.com/products/centauri-carbon-2-combo"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ELEGOO Neptune 4 Type-C",
+          "bestFor": "Small parts sent over a wired connection",
+          "uk_identifier": "ELEGOO Neptune 4 Type-C",
+          "pros": [
+            "225 × 225 × 265 mm nominal build volume",
+            "USB and LAN transfer with 121-point automatic bed levelling"
+          ],
+          "cons": [
+            "Needs more depth during movement than the chassis alone suggests",
+            "Type-C revision requires compatible replacement parts"
+          ],
+          "verdict": "Start with the standard Neptune 4 for single-colour drawer dividers if the full moving area fits.",
+          "source": "https://uk.elegoo.com/products/elegoo-neptune-4-fdm-3d-printer",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Neptune 4 Type-C, checked 2026-12-31.",
+          "availabilityNote": "Amazon UK model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "ELEGOO Neptune 4 Plus Type-C",
+          "bestFor": "Wide organisers and tall display pieces",
+          "uk_identifier": "ELEGOO Neptune 4 Plus Type-C",
+          "pros": [
+            "320 × 320 × 385 mm nominal build volume",
+            "Wi-Fi and USB transfer with 121-point automatic levelling"
+          ],
+          "cons": [
+            "Maximum activity dimensions reach 578 × 750 × 860 mm",
+            "At 14.4 kg it needs a suitable permanent surface"
+          ],
+          "verdict": "Choose the Plus when a project exceeds 256 mm along one axis and splitting it would leave an awkward seam.",
+          "source": "https://uk.elegoo.com/products/neptune-4-plus-fdm-3d-printer",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Neptune 4 Plus Type-C, checked 2026-12-31.",
+          "availabilityNote": "Amazon UK model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "ELEGOO Centauri Carbon 2 Combo",
+          "bestFor": "Colour-coded labels in a single print",
+          "uk_identifier": "ELEGOO Centauri Carbon 2 Combo",
+          "pros": [
+            "CANVAS four-colour system and automatic calibration",
+            "Enclosed chamber with a 256 × 256 × 256 mm build volume"
+          ],
+          "cons": [
+            "Smaller build area than the Plus",
+            "Colour swaps can add time and purge waste"
+          ],
+          "verdict": "Choose the Combo if changing colours within a layer is part of the design. Check that the bundle includes CANVAS.",
+          "source": "https://uk.elegoo.com/products/centauri-carbon-2-combo",
+          "sourceNote": "ELEGOO regional specifications for ELEGOO Centauri Carbon 2 Combo, checked 2026-12-31.",
+          "availabilityNote": "Amazon UK model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which one works without Wi-Fi?",
+          "answer": "The Neptune 4 lists USB and wired LAN file transfer, and the Plus also lists USB. Check the file format and setup requirements for your revision."
+        },
+        {
+          "question": "Can an enclosed model go in any spare room?",
+          "answer": "No. An enclosure helps manage the print environment. Consider emissions, ventilation, clearances and supervision before choosing a room. This guide covers adult-operated filament printers only."
         }
       ]
     }
