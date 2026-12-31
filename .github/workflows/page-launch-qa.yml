@@ -121,7 +121,11 @@ jobs:
                   return {
                     headingImmediatelyBeforeEarly: !early || children.indexOf(early) === children.indexOf(heading) + 1,
                     lowerAfterContext: !context || Boolean(lower && (context.compareDocumentPosition(lower) & Node.DOCUMENT_POSITION_FOLLOWING)),
-                    affiliateRelValid: links.every((a) => ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\s+/).includes(token))),
+                    affiliateRelValid: links.every((a) => a.hasAttribute('data-market-alternative')
+                      ? a.getAttribute('href') === '#quick-market-' + a.dataset.marketAlternative &&
+                        Boolean(document.getElementById('quick-market-' + a.dataset.marketAlternative)) &&
+                        !a.rel.split(/\s+/).includes('sponsored') && a.target !== '_blank'
+                      : ['sponsored', 'nofollow', 'noopener'].every((token) => a.rel.split(/\s+/).includes(token))),
                     buttonsVisible: links.every((a) => a.getBoundingClientRect().width > 0)
                   };
                 });

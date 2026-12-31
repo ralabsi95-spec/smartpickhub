@@ -227,13 +227,13 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
           </div>
           {product.us_identifier || product.uk_identifier ? (
             <div class="early-product-actions">
-              <p class="affiliate-link-label">Quick marketplace links (paid links):</p>
+              <p class="affiliate-link-label">Quick shopping options (Amazon links are paid):</p>
               <div class="product-actions">
                 {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
                 {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
+                {!product.us_identifier && product.uk_identifier && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
+                {!product.uk_identifier && product.us_identifier && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
               </div>
-              {!product.us_identifier && product.uk_identifier && <p class="market-alternative"><a href="#quick-market-us">Shopping in the US? See US-market options.</a></p>}
-              {!product.uk_identifier && product.us_identifier && <p class="market-alternative"><a href="#quick-market-uk">Shopping in the UK? See UK-market options.</a></p>}
             </div>
           ) : null}
           {product.image?.reviewStatus === 'approved' && product.image?.url ? (
@@ -255,10 +255,12 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
           {product.availabilityNote && <p class="availability-note"><strong>Availability check:</strong> {product.availabilityNote}</p>}
           {product.source && <p class="manufacturer-source"><strong>Manufacturer source:</strong> <a href={product.source} target="_blank" rel="noopener noreferrer">View official specifications</a>. {product.sourceNote}</p>}
           <p class="affiliate-context">Amazon links below open marketplace search results for the model phrase unless a verified direct product page is explicitly identified. Confirm the exact model, seller, regional variant and current terms before ordering.</p>
-          <p class="affiliate-link-label">Affiliate links (paid links):</p>
+          <p class="affiliate-link-label">Shopping options (Amazon links are paid):</p>
           <div class="product-actions">
             {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
             {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
+            {!product.us_identifier && product.uk_identifier && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
+            {!product.uk_identifier && product.us_identifier && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
           </div>
         </section>
       ))}

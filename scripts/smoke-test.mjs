@@ -291,6 +291,16 @@ for (const file of htmlFiles) {
         const lowerActions = lowerActionsStart >= 0 ? productSection.slice(lowerActionsStart) : '';
         if (product.us_identifier && !lowerActions.includes('Search Amazon US')) routeErrors.push('lower Amazon US button is missing for ' + product.name);
         if (product.uk_identifier && !lowerActions.includes('Search Amazon UK')) routeErrors.push('lower Amazon UK button is missing for ' + product.name);
+        for (const market of ['us','uk']) {
+          const other = market === 'us' ? 'uk' : 'us';
+          if (!product[market + '_identifier'] && product[other + '_identifier']) {
+            for (const [placement, actions] of [['early',earlyActions],['lower',lowerActions]]) {
+              if (!actions.includes('data-market-alternative="' + market + '"') || !actions.includes('href="#quick-market-' + market + '"')) {
+                routeErrors.push(placement + ' alternative market button missing for ' + product.name + ' (' + market + ')');
+              }
+            }
+          }
+        }
       }
       if (productSection && product.image?.reviewStatus === 'approved' && product.image?.url) {
         if (!productSection.includes(product.image.url)) routeErrors.push('verified product image is not rendered for ' + product.name);
