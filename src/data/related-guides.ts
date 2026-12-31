@@ -46,7 +46,7 @@ export const relatedGuideSlugs = {
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk'],
   'cordless-leaf-blowers-us-uk': ['cordless-drills-us-uk', 'electric-pressure-washers-us-uk'],
-  'cordless-drills-us-uk': ['random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk'],
+  'cordless-drills-us-uk': ['random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk', 'laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk', 'robot-window-cleaners-us-uk'],
   'noise-cancelling-headphones-us-uk': ['gaming-headsets-us-uk', 'wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
   'wireless-earbuds-us-uk': ['noise-cancelling-headphones-us-uk', 'smartwatches-us-uk', 'portable-power-travel-tech-us-uk'],
@@ -181,4 +181,8 @@ export const relatedGuideSlugs = {
   'sunrise-alarm-clocks-us': ['sunrise-alarm-clocks-uk-buying-guide', 'white-noise-machines-us', 'smart-bulbs-lighting-us-uk'],
   'sunrise-alarm-clocks-uk-buying-guide': ['sunrise-alarm-clocks-us', 'smart-bulbs-lighting-us-uk', 'desk-lamps-monitor-light-bars-us-uk'],
   'white-noise-machines-us': ['sunrise-alarm-clocks-us', 'carry-on-luggage-us', 'portable-bluetooth-speakers-us-uk'],
+  'laser-distance-measures-us': ['laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide', 'cordless-drills-us-uk'],
+  'laser-distance-measures-uk-buying-guide': ['laser-distance-measures-us', 'stud-finders-us', 'wall-scanners-uk-buying-guide', 'cordless-drills-us-uk'],
+  'stud-finders-us': ['laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'wall-scanners-uk-buying-guide', 'cordless-drills-us-uk'],
+  'wall-scanners-uk-buying-guide': ['laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'cordless-drills-us-uk'],
 } as const;
