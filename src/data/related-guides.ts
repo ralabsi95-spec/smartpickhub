@@ -63,7 +63,7 @@ export const relatedGuideSlugs = {
   'dash-cams-us-uk': ['car-phone-mounts-us-uk', 'tire-pressure-gauges-us', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide'],
   'portable-projectors-us-uk': ['tv-soundbars-us-uk', 'portable-power-travel-tech-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'home-nas-storage-us-uk': ['portable-ssd-external-storage-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-home-security-cameras-us-uk', 'document-scanners-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
-  'electric-toothbrushes-us-uk': ['water-flossers-uk-buying-guide', 'electric-shavers-uk-buying-guide', 'electric-shavers-us'],
+  'electric-toothbrushes-us-uk': ['water-flossers-us', 'water-flossers-uk-buying-guide', 'electric-shavers-uk-buying-guide', 'electric-shavers-us'],
   'gaming-mice-us-uk': ['gaming-monitors-us-uk', 'mechanical-keyboards-us-uk', 'gaming-headsets-us-uk', 'home-office-ergonomics-us-uk', 'noise-cancelling-headphones-us-uk', 'webcams-video-calls-streaming-us-uk'],
   'smartwatches-us-uk': ['wireless-earbuds-us-uk', 'tablets-for-work-study-us-uk', 'portable-power-travel-tech-us-uk', 'folding-treadmills-us', 'folding-treadmills-uk-buying-guide'],
   'small-office-laser-printers-us': ['shipping-label-printers-us', 'home-printers-us-uk', 'home-office-ergonomics-us-uk', 'document-scanners-us-uk'],
@@ -79,7 +79,7 @@ export const relatedGuideSlugs = {
   'water-leak-sensors-uk-buying-guide': ['water-leak-sensors-us', 'dehumidifiers-uk-buying-guide', 'dishwashers-uk-buying-guide', 'whole-house-water-softeners-uk-buying-guide', 'washing-machines-uk-buying-guide', 'washer-dryers-uk-buying-guide', 'american-style-fridge-freezers-uk-buying-guide'],
   'dehumidifiers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk', 'heated-clothes-airers-uk-buying-guide', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'humidifiers-uk-buying-guide', 'cordless-window-vacuums-uk-buying-guide'],
   'heated-clothes-airers-uk-buying-guide': ['electric-blankets-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'garment-steamers-uk-buying-guide', 'washing-machines-uk-buying-guide', 'washer-dryers-uk-buying-guide'],
-  'water-flossers-uk-buying-guide': ['electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
+  'water-flossers-uk-buying-guide': ['water-flossers-us', 'electric-toothbrushes-us-uk', 'electric-shavers-uk-buying-guide'],
   'portable-air-conditioners-uk-buying-guide': ['smart-thermostats-uk-buying-guide', 'tower-fans-us-uk', 'portable-air-conditioners-us', 'dehumidifiers-uk-buying-guide', 'home-air-purifiers-us-uk'],
   'kitchen-scales-uk-buying-guide': ['kitchen-scales-us', 'stand-mixers-uk-buying-guide'],
   'hand-blenders-uk-buying-guide': ['electric-tin-openers-uk-buying-guide', 'immersion-blenders-us', 'stand-mixers-uk-buying-guide', 'countertop-blenders-uk-buying-guide'],
@@ -218,4 +218,5 @@ export const relatedGuideSlugs = {
   'outdoor-pizza-ovens-uk-buying-guide': ['outdoor-pizza-ovens-us', 'passive-cool-boxes-uk-buying-guide', 'food-thermometers-uk-buying-guide'],
   'portable-carpet-spot-cleaners-us': ['portable-carpet-spot-cleaners-uk-buying-guide', 'cordless-vacuum-cleaners-us-uk', 'best-wet-dry-floor-cleaners-us'],
   'portable-carpet-spot-cleaners-uk-buying-guide': ['portable-carpet-spot-cleaners-us', 'cordless-vacuum-cleaners-us-uk', 'steam-mops-uk-buying-guide'],
+  'water-flossers-us': ['water-flossers-uk-buying-guide', 'electric-toothbrushes-us-uk', 'electric-shavers-us'],
 } as const;
