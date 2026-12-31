@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1010,
+    "productCount": 1013,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -507,6 +507,54 @@
           "source": "https://www.netgear.com/uk/home/wifi/mesh/rbe773",
           "sourceNote": "NETGEAR's UK RBE773 page identifies the Orbi 770 Series Wi-Fi 7 3-pack (router plus two satellites), tri-band speeds up to 11Gbps, coverage claims up to 6,750 sq. ft. and 2.5Gbps multi-gig connectivity. Coverage and throughput are manufacturer estimates; confirm the exact pack contents, regional radio settings and any optional Armor/parental-control subscription before purchase.",
           "availabilityNote": "NETGEAR's UK page confirms the RBE773 3-pack contains one RBE771 router, two RBE770 satellites and three power adapters. The product page does not state the adapters' AC input range in the captured specifications; verify the rating label on the supplied UK adapters and exact regional pack before purchase. Do not infer electrical input voltage solely from the UK page URL. Official UK product page: https://www.netgear.com/uk/home/wifi/mesh/rbe773"
+        },
+        {
+          "name": "TP-Link Archer BE550 Wi-Fi 7 Router",
+          "bestFor": "Single-router home with 2.5GbE clients",
+          "us_identifier": "TP-Link Archer BE550 Wi-Fi 7 Router US",
+          "uk_identifier": "TP-Link Archer BE550 Wi-Fi 7 Router UK",
+          "pros": [
+            "Three bands including 6GHz; one 2.5GbE WAN plus four 2.5GbE LAN ports"
+          ],
+          "cons": [
+            "No 10GbE ports; actual coverage depends on walls, clients and placement; optional paid security features"
+          ],
+          "verdict": "Choose if a single router reaches the needed rooms and your wired devices max out at 2.5GbE.",
+          "source": "https://www.tp-link.com/us/home-networking/wifi-router/archer-be550/",
+          "sourceNote": "US manufacturer specification: https://www.tp-link.com/us/home-networking/wifi-router/archer-be550/; UK manufacturer specification: https://www.tp-link.com/uk/home-networking/wifi-router/archer-be550/. Verify exact hardware revision and included local adapter. No independent throughput or coverage test.",
+          "availabilityNote": "Regional exact-model Amazon search only. Check actual hardware version, node count, local power, firmware support, seller and stock. No verified direct listing."
+        },
+        {
+          "name": "ASUS RT-BE88U Dual-Band Wi-Fi 7 Router",
+          "bestFor": "Wired-heavy home with a 10GbE uplink and multiple Ethernet clients",
+          "us_identifier": "ASUS RT-BE88U Dual-Band Wi-Fi 7 Router US",
+          "uk_identifier": "ASUS RT-BE88U Dual-Band Wi-Fi 7 Router UK",
+          "pros": [
+            "10GbE RJ45 WAN/LAN and 10GbE SFP+; four 2.5GbE ports including WAN/LAN; 2.4/5GHz dual-band with MLO"
+          ],
+          "cons": [
+            "No 6GHz radio; compatible provider equipment/transceiver required for SFP+; AiMesh compatibility model-specific"
+          ],
+          "verdict": "Choose for the wired interface mix, not if 6GHz is a requirement.",
+          "source": "https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/techspec/",
+          "sourceNote": "US manufacturer specification: https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/techspec/; UK manufacturer specification: https://www.asus.com/uk/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-be88u/. Verify exact hardware revision and included local adapter. No independent throughput or coverage test.",
+          "availabilityNote": "Regional exact-model Amazon search only. Check actual hardware version, node count, local power, firmware support, seller and stock. No verified direct listing."
+        },
+        {
+          "name": "TP-Link Deco BE85 Wi-Fi 7 Mesh System",
+          "bestFor": "Multi-node network with a 10GbE wired backbone",
+          "us_identifier": "TP-Link Deco BE85 Wi-Fi 7 Mesh System US",
+          "uk_identifier": "TP-Link Deco BE85 Wi-Fi 7 Mesh System UK",
+          "pros": [
+            "Two 10GbE WAN/LAN interfaces per unit (one combo RJ45/SFP+) plus two 2.5GbE; US and UK datasheets describe wired backhaul"
+          ],
+          "cons": [
+            "Hardware revisions and nominal radio rates differ; combo interface is one port, not simultaneous independent ports; no guaranteed coverage"
+          ],
+          "verdict": "Choose for a multi-node wired plan where cable, switch and client capacity justify the higher-speed ports.",
+          "source": "https://www.tp-link.com/us/document/113752/",
+          "sourceNote": "US manufacturer specification: https://www.tp-link.com/us/document/113752/; UK manufacturer specification: https://www.tp-link.com/uk/document/122351/. Verify exact hardware revision and included local adapter. No independent throughput or coverage test.",
+          "availabilityNote": "Regional exact-model Amazon search only. Check actual hardware version, node count, local power, firmware support, seller and stock. No verified direct listing."
         }
       ],
       "buyingChecklist": [
@@ -525,9 +573,86 @@
         {
           "question": "Is a Wi-Fi 7 mesh system worth it?",
           "answer": "It is most useful when your broadband, client devices and home layout can benefit from its features. Older phones and laptops will not gain Wi-Fi 7 capabilities simply by connecting to a new mesh system. Check whether wired backhaul is possible and whether the system's ports match your network needs."
+        },
+        {
+          "question": "Do I need 10GbE for a 2 Gbps broadband plan?",
+          "answer": "Not by default. A compatible 2.5GbE WAN and LAN path can support a 2 Gbps plan subject to protocol overhead, ISP and client limits. Use 10GbE where equipment and local traffic justify it."
+        },
+        {
+          "question": "Does every Wi-Fi 7 router have 6GHz?",
+          "answer": "No. ASUS RT-BE88U is dual-band Wi-Fi 7. Verify supported bands and regional hardware, and check that client devices support the features you want."
         }
       ],
-      "seoDescription": "Compare Wi-Fi 7 routers and mesh systems for UK and US homes. Check node coverage, wired backhaul, Ethernet ports, broadband fit and device compatibility."
+      "seoDescription": "Compare Wi-Fi 7 routers and mesh systems for UK and US homes. Check node coverage, wired backhaul, Ethernet ports, broadband fit and device compatibility.",
+      "decisionSections": [
+        {
+          "heading": "Single router or mesh kit?",
+          "body": "For a smaller home where one access point reaches the intended rooms, a single model such as Archer BE550 avoids extra nodes. For multiple floors, brick or concrete walls or distant rooms, compare mesh node locations and inter-node connections rather than marketing square-foot coverage. A mesh system can still have weak client links.",
+          "points": [
+            "Measure or observe current coverage in actual rooms.",
+            "Plan node locations with suitable upstream signals and power.",
+            "Do not buy a multi-node kit solely because it lists a larger theoretical coverage area."
+          ],
+          "reference": {
+            "label": "TP-Link UK Archer BE550",
+            "url": "https://www.tp-link.com/uk/home-networking/wifi-router/archer-be550/"
+          }
+        },
+        {
+          "heading": "2.5GbE versus 10GbE and fibre internet",
+          "body": "The Archer BE550 has a 2.5GbE WAN and four 2.5GbE LAN ports. ASUS RT-BE88U offers a 10GbE copper WAN/LAN and a separate SFP+ interface. Deco BE85 has a pair of 10GbE interfaces per unit, one a combo port. A 2 Gbps internet plan needs an end-to-end multi-gigabit path, but a 10GbE local NAS can benefit even on a slower internet plan.",
+          "points": [
+            "Confirm ISP modem/ONT handoff, authentication, VLAN and bridge requirements with the provider.",
+            "An SFP+ Ethernet port is not necessarily compatible with the ISP optical access network.",
+            "Check cable, switch, client and each port assigned to WAN or LAN; no guaranteed throughput."
+          ],
+          "reference": {
+            "label": "TP-Link US Deco BE85 datasheet",
+            "url": "https://www.tp-link.com/us/document/113752/"
+          }
+        },
+        {
+          "heading": "Wired backhaul across floors and thick walls",
+          "body": "An Ethernet connection between nodes avoids relying entirely on radio propagation across obstructions. A wireless node needs a strong upstream link; placement inside an existing dead zone is often a poor choice. Compare compatible backhaul and switch requirements with the exact router or access-point mode.",
+          "points": [
+            "Check available Ethernet runs and port speeds.",
+            "A 6GHz label does not guarantee penetration through masonry or concrete.",
+            "Follow the manufacturer’s topology instructions; do not disable network protections to force compatibility."
+          ],
+          "reference": {
+            "label": "TP-Link UK Ethernet backhaul guidance",
+            "url": "https://www.tp-link.com/uk/support/faq/1794/"
+          }
+        },
+        {
+          "heading": "Wi-Fi 7 features depend on the client and region",
+          "body": "The RT-BE88U uses only 2.4 and 5GHz despite its Wi-Fi 7 classification, while the Archer BE550 also supports 6GHz. Multi-Link Operation and 320MHz channels need appropriate equipment support and permitted radio settings. Aggregate advertised speeds are not a single device’s measured rate.",
+          "points": [
+            "Check client radio specification and operating-system support.",
+            "Buy the intended regional revision and do not cross-flash firmware.",
+            "Compare the wired path before buying for gaming, video meetings or many connected devices."
+          ],
+          "reference": {
+            "label": "ASUS UK RT-BE88U",
+            "url": "https://www.asus.com/uk/networking-iot-servers/wifi-routers/asus-gaming-routers/rt-be88u/"
+          }
+        },
+        {
+          "heading": "VPN, parental controls and update support",
+          "body": "ASUS documents VPN and guest-network features for RT-BE88U; TP-Link also describes VPN support and HomeShield. Do not assume parental control, VLAN isolation, VPN throughput or advanced filtering are equivalent across models, modes or subscription tiers. Evaluate current support terms and update availability before purchase.",
+          "points": [
+            "Check whether the exact feature requires a recurring subscription; no subscription is necessary for ordinary routing.",
+            "Keep software current using the vendor’s intended update mechanism, and use strong account credentials and current encryption.",
+            "Confirm what the provider supports without treating a router as a guarantee of privacy or security."
+          ],
+          "reference": {
+            "label": "CISA home network and videoconferencing guidance",
+            "url": "https://www.cisa.gov/sites/default/files/publications/CISA_Video_Conferencing_Tips_S508C.pdf#page=2"
+          }
+        }
+      ],
+      "showDecisionSections": true,
+      "updatedAt": "2026-12-31"
     },
     {
       "slug": "usb-c-gan-chargers-us-uk",
