@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2001,
+    "productCount": 2066,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12467,10 +12467,10 @@
       "title": "Cordless Leaf Blowers for US Yards and UK Gardens",
       "category": "Cordless Leaf Blowers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four cordless blower options by regional model, air volume, nozzle speed, loaded weight and battery runtime on low, high and boost.",
+      "summary": "Compare cordless handheld and backpack leaf blowers for US and UK by airflow mode, force, loaded weight, battery sets, noise figures and approved accessories.",
       "seoTitle": "Cordless Leaf Blowers for US Yards and UK Gardens",
       "seoDescription": "Compare four cordless blower options by regional model, air volume, nozzle speed, loaded weight and battery runtime on low, high and boost.",
       "introduction": "For a few dry leaves around steps, start with a broom or a blower that gives you gentle control. For a long drive, compare the volume of air you can sustain across several passes. If you already own compatible batteries, check that route before committing to another charger.",
@@ -12532,6 +12532,42 @@
           "reference": {
             "label": "Makita UK DUB184 specifications",
             "url": "https://www.makitauk.com/data/sr/productinfo/generated/dub184_2.pdf#page=1"
+          }
+        },
+        {
+          "heading": "STIHL BGA 50 versus BGA 60, and Bosch 18V versus 36V",
+          "body": "STIHL UK lists BGA 50 round-nozzle force 11N and BGA 60 15N; both use AK battery system. Bosch UniversalLeafBlower 18V-130 lists up to 245km/h and two speeds; AdvancedLeafBlower 36V-750 lists up to 780m³/h and variable speed. These figures indicate different specifications, not matched debris clearing performance.",
+          "points": [
+            "The STIHL kit choices differ; BGA60 UK bare tool is part BA040115900, while BGA50 kit includes AK20 and AL101. https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372.",
+            "Bosch 18V and 36V systems differ; compare existing batteries, loaded weight, and verified exact pack. 36V spec https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070."
+          ],
+          "reference": {
+            "label": "STIHL BGA60 UK technical specifications",
+            "url": "https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802"
+          }
+        },
+        {
+          "heading": "Runtime, noise and boost: compare like conditions",
+          "body": "The EGO UK manual documents LB6150E approximately 100min low/10min boost with 2.5Ah and LB6700E approximately 200min low/15min boost with 5Ah. Since battery size and mode differ, these are not a direct endurance comparison. The same manual lists operator-ear sound-pressure values 88/91 dB(A) and separate measured sound-power levels 98/100 dB(A), with stated uncertainty.",
+          "points": [
+            "Do not compare LpA at operator ear with LwA sound power or infer neighbour exposure. Wear the specified hearing/eye protection and observe applicable local noise and dust rules.",
+            "Use the appropriate manufacturer-permitted mode; do not assume higher force always improves clearing of wet leaves, gravel, artificial surfaces or moss. Avoid scattering stones and hazardous dust."
+          ],
+          "reference": {
+            "label": "EGO UK exact 6150/6700 model manual",
+            "url": "https://egopowerplus.co.uk/sites/default/files/2026-03/OP_EGO_LB6150E%20LB6700E_EV01.31_260116.pdf"
+          }
+        },
+        {
+          "heading": "Handheld, backpack, vacuum or ground-use attachment?",
+          "body": "The EGO LB6000E backpack maker lists 1020m³/h on boost and 5.7kg without battery. The harness changes loaded weight distribution; fit and local conditions matter. A blower moves debris but does not collect it; for collecting and mulching see the existing leaf vacuum guides. Manufacturer-approved gutter attachment AGC1001 UK/AGC1000 US is an accessory, not a general solution.",
+          "points": [
+            "Check exact gutter attachment compatibility by blower model; never use a ladder, roof, tree or unstable position. Keep away from overhead power lines and falling debris; hire suitable assistance for unsafe access. https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit; https://egopowerplus.com/blower-gutter-attachment-agc1000/.",
+            "Avoid blowing hazardous materials, road traffic, loose gravel or dust towards people or wildlife. Confirm local noise limits; check regulator notices for tool and battery models. https://www.cpsc.gov/Recall-Products/Leaf-Blowers."
+          ],
+          "reference": {
+            "label": "STIHL leaf blower safety guidance",
+            "url": "https://www.stihlusa.com/en/guides-projects/maintenance-safety/leaf-blower-safety-tips"
           }
         }
       ],
@@ -12607,6 +12643,148 @@
           "source": "https://egopowerplus.com/blower-765cfm-lb7650/",
           "sourceNote": "EGO US quotes up to 200 mph with the tapered nozzle. Use the UK manual above for the LB7650E.",
           "availabilityNote": "Regional model search. Check the exact kit code and included battery and charger."
+        },
+        {
+          "name": "STIHL BGA 50 AK Cordless Blower",
+          "bestFor": "Smaller or medium routine yard cleanup with AK battery kit",
+          "pros": [
+            "Maker UK 11N stated round-nozzle force",
+            "Exact UK and US set references AK20 and AL101"
+          ],
+          "cons": [
+            "Check actual model/pack and region; authorized dealer may be needed",
+            "Runtime varies with speed, debris and pack; not guaranteed wet-leaf performance"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372",
+          "sourceNote": "Exact regional maker models https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372 https://www.stihlusa.com/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-battery-powered-blower-1029003. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "STIHL BGA 50 AK20 AL101 UK blower kit",
+          "us_identifier": "STIHL BGA 50 AK20 AL101 US blower kit"
+        },
+        {
+          "name": "STIHL BGA 60 AK Cordless Blower",
+          "bestFor": "Higher stated force and adjustable controls for approved yard work",
+          "pros": [
+            "Maker UK 15N round-nozzle force, 36V rated AK system",
+            "Variable controls, boost function and adjustable tube"
+          ],
+          "cons": [
+            "UK bare-tool listing and US set differ; verify pack",
+            "Higher force does not establish matched cleanup time, noise or runtime"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802",
+          "sourceNote": "Exact regional maker models https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802 https://www.stihlusa.com/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-1047002. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "STIHL BGA 60 BA040115900 UK bare blower",
+          "us_identifier": "STIHL BGA 60 US cordless blower"
+        },
+        {
+          "name": "Bosch UniversalLeafBlower 18V-130 06008A0670",
+          "bestFor": "Compact 18V option when lighter clearing and two speeds are sufficient",
+          "pros": [
+            "UK maker airspeed up to 245km/h",
+            "Exact kit 2.5Ah battery and charger, two-speed control"
+          ],
+          "cons": [
+            "Maximum speed is not air volume and not a matched performance ranking",
+            "Check quoted runtime conditions and specific load"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalleafblower-18v-130-06008a0670",
+          "sourceNote": "Exact regional maker models https://www.bosch-diy.com/gb/en/p/universalleafblower-18v-130-06008a0670 . Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "Bosch UniversalLeafBlower 18V-130 06008A0670 UK kit"
+        },
+        {
+          "name": "Bosch AdvancedLeafBlower 36V-750 06008C6070",
+          "bestFor": "Larger leaf loads needing variable speed and compatible 36V battery",
+          "pros": [
+            "Maker up to 780m³/h, variable control and brushless motor",
+            "Exact 2Ah kit, 36V platform distinct from 18V"
+          ],
+          "cons": [
+            "Not interchangeable with Bosch 18V battery system",
+            "No claim wet-leaf performance or runtime is guaranteed"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070",
+          "sourceNote": "Exact regional maker models https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070 . Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "Bosch AdvancedLeafBlower 36V-750 06008C6070 UK kit"
+        },
+        {
+          "name": "EGO LB6150E UK / LB6151 US Cordless Blower",
+          "bestFor": "Intermediate handheld blower with documented boost and kit options",
+          "pros": [
+            "UK maker up to1045m³/h and 18.5N in boost; US maker 615CFM",
+            "Variable controls and compatible regional 56V battery platform"
+          ],
+          "cons": [
+            "Product pack differs by region; verify exact tool-only vs kit",
+            "UK manual boost approximately 10min with specified 2.5Ah not low speed runtime"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/lb6150e-handheld-leaf-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/lb6150e-handheld-leaf-blower https://egopowerplus.com/blower-615cfm-lb6151/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6150E UK 56V leaf blower",
+          "us_identifier": "EGO LB6151 US 615 CFM blower kit"
+        },
+        {
+          "name": "EGO LB6700E UK / LB6703 US Cordless Blower",
+          "bestFor": "Higher stated handheld air volume than LB6150 class",
+          "pros": [
+            "UK maker up to1138m³/h and 21N; US maker 670CFM",
+            "Variable speed and boost, documented battery-dependent figures"
+          ],
+          "cons": [
+            "UK manual runtime measured with different battery than LB6150E; not direct comparison",
+            "No verified sound or wet-leaf clearance advantage"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/lb6700e-handheld-leaf-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/lb6700e-handheld-leaf-blower https://egopowerplus.com/blower-670cfm-lb6700/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6700E UK 56V leaf blower",
+          "us_identifier": "EGO LB6703 US 670 CFM cordless blower"
+        },
+        {
+          "name": "EGO LB6000E UK / LB6000 US Backpack Blower",
+          "bestFor": "Backpack harness for longer ground-level garden clearing where fit suits user",
+          "pros": [
+            "UK maker 1020m³/h boost, 5.7kg bare with tube; US maker 600CFM",
+            "Backpack support and variable output"
+          ],
+          "cons": [
+            "Extra battery weight and harness fit; not a guarantee of comfort",
+            "Not compatible with all handheld accessories; no ladder or roof use"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/LB6000E-powerful-backpack-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/LB6000E-powerful-backpack-blower https://egopowerplus.com/blower-600cfm/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6000E UK backpack blower",
+          "us_identifier": "EGO LB6000 US 600 CFM backpack blower"
+        },
+        {
+          "name": "EGO AGC1001 UK / AGC1000 US Gutter Attachment",
+          "bestFor": "Manufacturer-approved ground-use accessory only for listed compatible blowers",
+          "pros": [
+            "UK AGC1001 maker names compatible LB5300E and LB5800E; US AGC1000 lists exact compatible handheld models",
+            "Separate exact accessory; do not assume backpack fit"
+          ],
+          "cons": [
+            "No ladder, roof or unstable surface use; falling debris risk",
+            "If unable to work safely from ground away from power lines, use qualified service"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit https://egopowerplus.com/blower-gutter-attachment-agc1000/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO AGC1001 UK gutter cleaning pack",
+          "us_identifier": "EGO AGC1000 US gutter attachment"
         }
       ],
       "faqs": [
@@ -12621,6 +12799,14 @@
         {
           "question": "Can I use a battery blower early in the morning?",
           "answer": "Check council or municipal rules, seasonal restrictions and property policies. Battery power alone does not establish permission. Keep debris on your property and away from roads, drains and neighbours."
+        },
+        {
+          "question": "Does a higher airspeed mean it moves more leaves?",
+          "answer": "Not necessarily. Air volume, force, nozzle and debris conditions also matter. Manufacturer ratings are not matched clearing tests."
+        },
+        {
+          "question": "Can I use the EGO handheld gutter accessory on a backpack blower?",
+          "answer": "Do not assume compatibility. Confirm the exact brand-approved model list, and use only from a safe ground-level position; employ qualified help if access is unsafe."
         }
       ]
     },
@@ -26714,10 +26900,10 @@
       "title": "Best Electric Pressure Washers for Home Outdoor Cleaning (US & UK)",
       "category": "DIY & Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six corded domestic pressure washers by stated pressure, water flow, hose and connector compatibility, storage, electrical supply and safety.",
+      "summary": "Compare corded domestic pressure washers by stated pressure, rated flow, hose and connector fit, storage, electrical requirements and household safety.",
       "seoTitle": "Best Electric Pressure Washers US & UK | Home Buying Guide",
       "seoDescription": "Compare Ryobi, Kärcher and Bosch electric pressure washers by PSI/bar, hose, flow, kit contents and safe home outdoor use.",
       "introduction": "Choose equipment for the material and task, not the biggest pressure number. Corded domestic pressure washers need a compatible water supply and compliant regional electricity. This is a manufacturer-specification comparison, not a field test or instructions for using a high-pressure jet. Pressure washers can cause severe injury and electrical shock; follow the operator and surface manufacturer instructions and do not use damaged or recalled equipment. US and UK model numbers and supply differ.",
@@ -26768,6 +26954,42 @@
           "reference": {
             "label": "CDC pressure-washer safety guidance",
             "url": "https://www.cdc.gov/natural-disasters/safety/pressure-washer-safety.html"
+          }
+        },
+        {
+          "heading": "Compare compact K3/Bosch with K4, K5, Nilfisk Core 150 and K7",
+          "body": "The UK Bosch EasyAquatak 110 lists max110bar and 3m hose; K3 Horizontal max120bar, max380L/h and 4m hose. K4 Power Control Flex lists max130bar, max420L/h, 8m hose and 1.8kW. K5 Premium Power Control Flex lists max145bar and 2.1kW in the exact UK variant. Nilfisk Core 150-10 lists max150bar and Qmax/Qiec 468/378L/h plus 10m hose. K7 Comfort Premium UK lists max180bar, 550L/h and 2.8kW.",
+          "points": [
+            "Do not compare nominal pressure or flow as a measured speed ranking. Assess cleaning task, approved surface, water, compliant supply, hose reach, storage and weight.",
+            "K4 exact spec https://www.kaercher.com/gb/en/home-and-garden/products/k-4-power-control-flex-p13243020; K5 exact model https://www.kaercher.com/uk/home-garden/pressure-washers/k-5-premium-power-control-flex-13247160.html; K7 UK spec https://prod.prod.globalwebsite.app.kaercher.com/uk/home-garden/pressure-washers/k-7-comfort-premium-13175020.html. Kärcher US explicitly does not authorize K7 or Classic models for US sale: https://kaercher.com/us/en/home-and-garden/products/pressure-washers-c5182."
+          ],
+          "reference": {
+            "label": "Nilfisk exact UK Core 150 specification",
+            "url": "https://www.nilfisk.com/global/consumer/products/pressure-washers/core-compact/core-150-10-powercontrol-uk%2B128471331/"
+          }
+        },
+        {
+          "heading": "Patio cleaner bundle versus accessory, low water supply and fragile surfaces",
+          "body": "K3 Classic Home 1.676-221.0 includes T1 surface cleaner and named detergent. Nilfisk Core 150 standard is different from patio and car bundles; its UK shop documents a 13A protected supply and manufacturer-listed suction accessory. Check model-specific requirements and compatibility rather than buying extensions, foam cannons or hoses by visual similarity.",
+          "points": [
+            "Confirm surface manufacturer instructions; vulnerable paint, seals, wood, paving joints and suspect asbestos may be damaged or dangerous. No universal recommendation for conservatories, roofs or decking.",
+            "Verify compliant electrical supply, minimum permitted water delivery, hose/gun rating and approved suction or detergent accessories. If unsure, choose a qualified service; never bypass a breaker or safety device. https://shop.nilfisk.com/en-en/products/core-150-10-powercontrol-uk-high-pressure-washer."
+          ],
+          "reference": {
+            "label": "Kärcher UK K3 Classic Home exact kit",
+            "url": "https://kue.prod.globalwebsite.app.kaercher.com/uk/home-garden/pressure-washers/k-3-classic-home-16762210.html"
+          }
+        },
+        {
+          "heading": "US spray-gun model and recall distinction",
+          "body": "CPSC has a specific historic recall of Greenworks/Powerworks spray guns sold with identified models and accessories; current manufacturer recall list must be checked for the actual unit. The GPW1804TN 5110202 page specifies 1800 PSI/1.1 GPM and 20ft reel hose; the particular label is not the GPW1803 listed among affected older models. That does not mean any used or substitute spray gun is safe.",
+          "points": [
+            "Verify model/date and spray gun against official regulator and maker recall information; follow the official remedy if affected. https://www.greenworkstools.com/pages/product-recall.",
+            "Pressure injuries need urgent medical assessment even if small. Do not point equipment at people, animals or electrical items; follow the existing safety guidance."
+          ],
+          "reference": {
+            "label": "CPSC specific Greenworks/Powerworks spray-gun recall",
+            "url": "https://www.cpsc.gov/Recalls/2021/One-Million-Greenworks-and-Powerworks-Pressure-Washer-Spray-Guns-Recalled-Due-to-Impact-Injury-Hazard-Distributed-by-Hongkong-Sun-Rise-Trading"
           }
         }
       ],
@@ -26882,6 +27104,127 @@
           "sourceNote": "Official UK order number06008A7C70, published 1900W input, max flow and pressure.",
           "availabilityNote": "Exact UK model search on Amazon, not a verified direct listing. Confirm model/serial, local electrical supply, accessory set, seller, current price and safety notices. No stock or independent cleaning performance claims.",
           "uk_identifier": "Bosch UniversalAquatak 135 06008A7C70 pressure washer UK"
+        },
+        {
+          "name": "Bosch EasyAquatak 110 06008A7F70 Pressure Washer",
+          "bestFor": "Compact corded washer for approved smaller outdoor tasks",
+          "pros": [
+            "Official max110bar, 4.8kg machine weight and 3m hose",
+            "Manufacturer lists variable fan nozzle and 450ml detergent nozzle"
+          ],
+          "cons": [
+            "Short hose and exact supply requirements matter",
+            "Not a universal safe setting or surface cleaner bundle"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://www.bosch-diy.com/gb/en/p/easyaquatak-110-06008a7f70",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "uk_identifier": "Bosch EasyAquatak 110 06008A7F70 Pressure Washer UK"
+        },
+        {
+          "name": "Kärcher K3 Horizontal 1.602-822.0 Pressure Washer",
+          "bestFor": "Light compact corded machine for occasional approved cleaning",
+          "pros": [
+            "UK max120bar and max380L/h, 3.7kg without accessories",
+            "4m hose and detergent suction hose listed"
+          ],
+          "cons": [
+            "4m hose may limit reach; not identical to Home kit",
+            "Check exact warranty terms and water supply, not all surfaces suit jet"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://www.kaercher.com/gb/en/home-and-garden/products/k-3-horizontal-p16028220",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "uk_identifier": "Kärcher K3 Horizontal 1.602-822.0 Pressure Washer UK"
+        },
+        {
+          "name": "Kärcher K3 Classic Home 1.676-221.0 Pressure Washer",
+          "bestFor": "Bundle with specified compatible patio cleaner for approved surface",
+          "pros": [
+            "Manufacturer UK lists 120bar max, 6m hose and T1 surface cleaner",
+            "Includes 500ml Patio and Deck detergent"
+          ],
+          "cons": [
+            "Not universal fit for other pressure washer tools or fragile decking",
+            "Confirm local mains and manufacturer-approved material suitability"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://kue.prod.globalwebsite.app.kaercher.com/uk/home-garden/pressure-washers/k-3-classic-home-16762210.html",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "uk_identifier": "Kärcher K3 Classic Home 1.676-221.0 Pressure Washer UK"
+        },
+        {
+          "name": "Nilfisk Core 150-10 PowerControl 128471331 Pressure Washer",
+          "bestFor": "Larger corded washer with longer hose and pressure regulation",
+          "pros": [
+            "Maker maximum150bar, Qmax/Qiec 468/378L/h and 10m hose",
+            "Internal hose reel and model-specific Click&Clean compatibility"
+          ],
+          "cons": [
+            "Requires specified 13A protected supply; consult qualified electrician if unclear",
+            "Standard package not equivalent to patio/car wash variants; check included kit"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://www.nilfisk.com/global/consumer/products/pressure-washers/core-compact/core-150-10-powercontrol-uk%2B128471331/",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "uk_identifier": "Nilfisk Core 150-10 PowerControl 128471331 Pressure Washer UK"
+        },
+        {
+          "name": "Kärcher K7 Comfort Premium 1.317-502.0 Pressure Washer",
+          "bestFor": "Larger household outdoor hard surfaces where maker and surface instructions permit",
+          "pros": [
+            "UK exact page 180bar max, max550L/h and 2.8kW",
+            "PremiumFlex hose reel and pressure range advertised"
+          ],
+          "cons": [
+            "Not an authorised US model; heavier 18.8kg bare machine",
+            "High-pressure spray hazards and substantial utility requirements; not a commercial-duty guarantee"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://prod.prod.globalwebsite.app.kaercher.com/uk/home-garden/pressure-washers/k-7-comfort-premium-13175020.html",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "uk_identifier": "Kärcher K7 Comfort Premium 1.317-502.0 Pressure Washer UK"
+        },
+        {
+          "name": "Kärcher K1800PS 1.106-201.0 Electric Pressure Washer",
+          "bestFor": "US frame washer with removable detergent tank",
+          "pros": [
+            "US maker 1800 PSI stated pressure",
+            "Removable detergent tank, foot switch and three nozzles"
+          ],
+          "cons": [
+            "Different from Cube and PSB variants; use approved exact connections",
+            "Check pressure-washer safety notices and exact regional supply"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://kue.prod.globalwebsite.app.kaercher.com/us/home-garden/electric-pressure-washers/k1800ps-11062010.html",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "us_identifier": "Kärcher K1800PS 1.106-201.0 Electric Pressure Washer US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks GPW1804TN 5110202 Electric Pressure Washer",
+          "bestFor": "US household model with reel and integrated detergent tank",
+          "pros": [
+            "Manufacturer 1800 PSI/1.1 GPM stated values",
+            "20ft high-pressure hose with reel and onboard soap tank"
+          ],
+          "cons": [
+            "Check exact model/date/spray-gun recall applicability; historical CPSC affected models/accessories distinct",
+            "No assurance actual pressure and flow maxima coincide, or of fragile surface suitability"
+          ],
+          "verdict": "Choose for suitable outdoor surface and household duty only, exact regional power and manufacturer-approved water and accessory requirements. No performance or safety guarantee; never modify components.",
+          "source": "https://www.greenworkstools.com/collections/pressure-washers/products/1800-psi-1-1-gpm-cold-water-electric-pressure-washer",
+          "sourceNote": "Exact regional maker model/specification. Max pressure and flow not necessarily simultaneous; no hands-on cleaning comparison.",
+          "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
+          "us_identifier": "Greenworks GPW1804TN 5110202 Electric Pressure Washer US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -26900,6 +27243,14 @@
         {
           "question": "Can I use a machine with a recalled spray gun?",
           "answer": "Do not use unrepaired recalled equipment. Follow the official manufacturer or regulator remedy and verify the exact model and serial."
+        },
+        {
+          "question": "Is the Nilfisk Core 150 necessarily faster than the Kärcher K5?",
+          "answer": "No. Manufacturer maximum pressures are 150 and 145bar respectively for the models compared, with different water and power specifications. Matched cleaning performance was not tested."
+        },
+        {
+          "question": "Does the K3 always come with a patio cleaner?",
+          "answer": "No. The K3 Classic Home exact kit includes the T1; other K3 variants do not automatically include it."
         }
       ]
     },
@@ -66294,6 +66645,1430 @@
         {
           "question": "Can I buy a replacement disc without replacing the processor?",
           "answer": "Yes if the manufacturer identifies the exact model-code compatibility. Do not improvise sharp or mismatched parts."
+        }
+      ]
+    },
+    {
+      "slug": "travel-organizers-us-uk",
+      "title": "Travel Organisers US & UK: Tech Pouches, Hanging Toiletry Bags and Passport Wallets",
+      "category": "Travel & Luggage",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare compact and larger electronics organisers, hanging wash bags and document wallets by capacity, access, packed fit and travel screening requirements.",
+      "seoTitle": "Best Travel Organisers US & UK: Tech, Toiletries and Documents",
+      "seoDescription": "Compare Thule PowerShuttle sizes, hanging Osprey and Thule toiletry organisers and Pacsafe travel wallets; practical carry-on security and liquids rules.",
+      "introduction": "Packing cubes group clothes. For small items that need quick access, a tech pouch, hanging toiletry kit and a separate document wallet solve different problems. The most useful organiser is the smallest one that actually holds your equipment and fits inside your fully packed carry-on. Product descriptions here are manufacturer specifications rather than independent durability, security or waterproof tests.",
+      "buyingChecklist": [
+        "Lay out plugs, coiled cables and devices; compare actual contents with pouch dimensions and pocket shape.",
+        "Choose a hanging toiletry organiser with removable wipeable sections if needed, but use a security-compliant liquids bag whenever required.",
+        "Keep passports, necessary medication and cabin-only batteries accessible rather than buried in luggage.",
+        "A document wallet is an organisation aid; RFID-labelled materials do not establish theft prevention or fraud protection.",
+        "Measure packed exterior and total weight of the complete carry-on and consult operating airline and all airports."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Cable and tech organisers: small, flat or deep?",
+          "body": "Thule PowerShuttle 3205037 is 11.5×4.5×21.5cm; 3205040 is 22×5×14.5cm and has a broader flat shape; 3205044 is 18×9×24cm, deeper for bulky chargers. Choose based on actual plug dimensions and cable bending room instead of a generic litre rating.",
+          "points": [
+            "Use only suitable equipment in good condition. Avoid tight cable bends and excessive packing pressure on devices.",
+            "Pouches do not make batteries safe for checked baggage. FAA rules require spare lithium batteries and power banks in the cabin, even if your bag is gate checked. https://www.faa.gov/hazmat/packsafe/lithium-batteries."
+          ],
+          "reference": {
+            "label": "Thule UK medium PowerShuttle exact model",
+            "url": "https://www.thule.com/en-gb/products-_-3205040"
+          }
+        },
+        {
+          "heading": "Hanging wash bag versus transparent cabin liquids bag",
+          "body": "The larger Thule 3205068 organiser has a stowable hanging strap and removable wipeable pouch. Osprey Ultralight Zip Organiser is a compact 2L format with a removable see-through pouch. Neither whole hanging kit automatically satisfies screening requirements. TSA’s general 3-1-1 rule uses 3.4oz/100ml containers in one quart-size clear zip-top bag per passenger.",
+          "points": [
+            "UK airport rules may differ: many apply a 100ml container restriction, some allow larger quantities, and a separate transparent resealable one-litre bag may be required. Check departure, transit and return airports. https://www.gov.uk/hand-luggage-restrictions/liquids.",
+            "Keep liquids accessible and separate from electronics; check rules for exemptions or special items with official airport/security guidance. Do not claim generic pouch leakproofing or screening guarantees."
+          ],
+          "reference": {
+            "label": "US TSA travel checklist",
+            "url": "https://www.tsa.gov/sites/default/files/tsa-travel-checklist.pdf"
+          }
+        },
+        {
+          "heading": "Passport and document wallets without false security promises",
+          "body": "Pacsafe RFIDsafe compact organiser lists zip folder and document slots. Its larger wallet has two passport pockets and a quick-access pocket. Confirm actual document dimensions and access needs. Manufacturer describes RFID-blocking material but we have not tested its effectiveness and it is not protection against loss, theft or all fraud.",
+          "points": [
+            "Keep passports and boarding documents in a secure, accessible location, and do not bury them in a bag that may be checked.",
+            "Do not rely on one wallet as the only copy or protection; a compatible attachment strap may be sold separately. Check local terms."
+          ],
+          "reference": {
+            "label": "Pacsafe UK travel wallet specification",
+            "url": "https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet"
+          }
+        },
+        {
+          "heading": "Which items should stay in a clothing packing cube?",
+          "body": "Use ordinary cubes for garments, compression cubes for packing organisation and separate laundry or shoe pouches when keeping clothing apart. These do not replace travel toiletry, electronics or document organisers; our separate packing-cubes guide covers those products. More organisers themselves occupy space.",
+          "points": [
+            "Choose only features you will use, and measure the fully packed carry-on with all accessories.",
+            "Compression reduces volume rather than the luggage weight. Do not squeeze electronics, batteries or liquid containers in a compression bag."
+          ],
+          "reference": {
+            "label": "UK hand luggage restrictions overview",
+            "url": "https://www.gov.uk/hand-luggage-restrictions"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Thule Subterra 2 PowerShuttle Small 3205037",
+          "bestFor": "Slim cable and earbuds organiser for light trips",
+          "uk_identifier": "Thule Subterra 2 PowerShuttle Small 3205037 UK",
+          "us_identifier": "Thule Subterra 2 PowerShuttle Small 3205037 US",
+          "pros": [
+            "Manufacturer 11.5×4.5×21.5cm / 4.5×1.8×8.5in",
+            "Elastic and zip pockets for compact cables and small electronics"
+          ],
+          "cons": [
+            "Larger plugs or power bricks may not fit; measure actual contents",
+            "Not a waterproof or battery fire-protection case"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://www.thule.com/en-gb/products-_-3205037",
+          "sourceNote": "Regional manufacturer exact model: https://www.thule.com/en-gb/products-_-3205037; https://www.thule.com/en-us/products-_-3205037. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Thule Subterra 2 PowerShuttle Medium 3205040",
+          "bestFor": "Flat organiser for chargers, cable loops and a small notebook",
+          "uk_identifier": "Thule Subterra 2 PowerShuttle Medium 3205040 UK",
+          "us_identifier": "Thule Subterra 2 PowerShuttle Medium 3205040 US",
+          "pros": [
+            "Maker 22×5×14.5cm / 8.7×2×5.7in",
+            "Padded compartments, elastic and zip pockets"
+          ],
+          "cons": [
+            "Depth restricts larger adapters; measure interior fit",
+            "Not tested crush or water protection"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://www.thule.com/en-gb/products-_-3205040",
+          "sourceNote": "Regional manufacturer exact model: https://www.thule.com/en-gb/products-_-3205040; https://www.thule.com/en-us/products-_-3205040. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Thule Subterra 2 PowerShuttle Large 3205044",
+          "bestFor": "Larger pouch for multiple cables and bulky electronics",
+          "uk_identifier": "Thule Subterra 2 PowerShuttle Large 3205044 UK",
+          "us_identifier": "Thule Subterra 2 PowerShuttle Large 3205044 US",
+          "pros": [
+            "Maker documents 18×9×24cm / 7.1×3.5×9.4in",
+            "separate compartments"
+          ],
+          "cons": [
+            "Takes more space inside packed hand luggage",
+            "Do not assume a power bank can travel in checked luggage in this or any pouch"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://www.thule.com/en-gb/products-_-3205044",
+          "sourceNote": "Regional manufacturer exact model: https://www.thule.com/en-gb/products-_-3205044; https://www.thule.com/en-us/products-_-3205044. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Thule Subterra 2 Toiletry Bag 3205068",
+          "bestFor": "Hanging toiletry kit with removable wipeable pouch",
+          "uk_identifier": "Thule Subterra 2 Toiletry Bag 3205068 UK",
+          "us_identifier": "Thule Subterra 2 Toiletry Bag 3205068 US",
+          "pros": [
+            "Manufacturer 26.5×14×15cm / 10.4×5.5×5.9in",
+            "Stowable hanging strap and removable liquids pouch"
+          ],
+          "cons": [
+            "Large hanging kit is not itself the required clear security liquids bag",
+            "Check rules at all airports and do not assume leak proof"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://www.thule.com/en-gb/organizers/toiletry-bags/thule-subterra-toiletry-bag-_-3205068",
+          "sourceNote": "Regional manufacturer exact model: https://www.thule.com/en-gb/organizers/toiletry-bags/thule-subterra-toiletry-bag-_-3205068; https://www.thule.com/en-us/organizers/toiletry-bags/thule-subterra-toiletry-bag-_-3205068. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Osprey Ultralight Zip Organiser S23",
+          "bestFor": "Light hanging wash bag for smaller set of essentials",
+          "uk_identifier": "Osprey Ultralight Zip Organiser S23 UK",
+          "us_identifier": "Osprey Ultralight Zip Organiser S23 US",
+          "pros": [
+            "Maker 2L UK model and removable see-through pouch",
+            "Hanging loop and mesh compartments"
+          ],
+          "cons": [
+            "Not automatically airport-compliant or waterproof",
+            "Check fit for full-size bottles; prefer small travel-sized containers where restrictions apply"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://www.osprey.com/gb/osprey-ul-zip-organiser-s23",
+          "sourceNote": "Regional manufacturer exact model: https://www.osprey.com/gb/osprey-ul-zip-organiser-s23; https://www.osprey.com/ultralight-zip-organizer-ulziporgs23-489. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Pacsafe RFIDsafe Compact Travel Organizer",
+          "bestFor": "Smaller zip folder for travel documents, cards and currencies",
+          "uk_identifier": "Pacsafe RFIDsafe Compact Travel Organizer UK",
+          "us_identifier": "Pacsafe RFIDsafe Compact Travel Organizer US",
+          "pros": [
+            "Manufacturer lists passport, boarding pass and small-item compartments",
+            "Maker describes RFID-blocking material and attachment point"
+          ],
+          "cons": [
+            "Fit varies by passport/document size; no independent RFID performance claim",
+            "Does not prevent theft, loss, all scanning or electronic fraud"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-compact-travel-organizer",
+          "sourceNote": "Regional manufacturer exact model: https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-compact-travel-organizer; https://pacsafe.com/products/pacsafe-rfidsafe-rfid-blocking-compact-travel-organizer. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Pacsafe RFIDsafe Travel Wallet",
+          "bestFor": "Multi-document wallet where two passport pockets suit the trip",
+          "uk_identifier": "Pacsafe RFIDsafe Travel Wallet UK",
+          "us_identifier": "Pacsafe RFIDsafe Travel Wallet US",
+          "pros": [
+            "Official UK/US maker describes two passport pockets and separate document/card storage",
+            "External attachment point accepts separately sold compatible strap"
+          ],
+          "cons": [
+            "Do not put all indispensable documents or cash in one unprotected checked bag",
+            "No proven theft prevention or universal RFID protection"
+          ],
+          "verdict": "Confirm exact regional product, actual contents fit and packed exterior. This is organisation, not a guarantee of security, leak protection or airport acceptance.",
+          "source": "https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet",
+          "sourceNote": "Regional manufacturer exact model: https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet; https://pacsafe.com/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet. No independent water, RFID or durability test claims.",
+          "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a separate clear bag if I have a hanging toiletry kit?",
+          "answer": "Sometimes. Follow current security requirements at departure, transfer and return airports; the entire wash bag is not automatically acceptable."
+        },
+        {
+          "question": "Can a tech pouch go in the hold with a power bank inside?",
+          "answer": "No. Spare lithium batteries and power banks must be carried in the cabin under FAA rules. Remove them before gate checking and verify airline restrictions."
+        },
+        {
+          "question": "Is an RFID-blocking wallet theft-proof?",
+          "answer": "No. RFID-labelled material does not guarantee protection against theft, loss or every type of fraud."
+        },
+        {
+          "question": "Are packing cubes and tech organisers interchangeable?",
+          "answer": "They are different formats; check pocket fit, device access and packing weight. Do not compress electronics."
+        }
+      ]
+    },
+    {
+      "slug": "cordless-portable-pressure-cleaners-us-uk",
+      "title": "Cordless Pressure Cleaners US & UK: Tank-Fed, Handheld and Hybrid Options",
+      "category": "DIY & Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare cordless portable power cleaners, tank-fed low pressure rinsers and a higher-pressure hybrid washer by task, water source, battery kit and safety.",
+      "seoTitle": "Best Cordless Pressure Cleaners US & UK: Battery and Water Tank Options",
+      "seoDescription": "Compare Bosch Fontus, Kärcher OC7, Ryobi EZClean, Worx Hydroshot and Greenworks hybrid pressure washer with water, pack and safety limits.",
+      "introduction": "A portable battery power cleaner is often chosen for rinsing muddy equipment or small outdoor jobs away from a mains socket. Some draw from a clean water container, others have a built-in tank; a higher-pressure hybrid washer is a different class. Compare the actual approved task, source, current regional battery pack and manufacturer specifications. Do not assume a portable cleaner delivers the same pressure, flow or sustained work as a corded machine.",
+      "buyingChecklist": [
+        "Choose built-in tank or handheld filtered-suction format based on the approved fresh-water source and refill needs.",
+        "Compare stated maximum versus rated pressure and flow; neither number proves cleaning speed or surface safety.",
+        "Verify exact included battery, charger, hose/adapter and any battery fit restriction.",
+        "Check local water restrictions and appropriate runoff handling; follow equipment and surface manuals, not generic settings.",
+        "Keep children, pets and bystanders away and never aim spray at people, animals, electrical systems or damaged/fragile materials."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Integrated tank versus suction hose",
+          "body": "Bosch Fontus 18V uses a 15L tank; Fontus 18V-6 has 6L. Kärcher OC7-18 UK documents a filtered 5m suction hose or approved tap connection. Ryobi and Worx handheld cleaners are similarly portable when the exact water source and filter conditions are satisfied. Choose a tank for carried water or a documented suction arrangement instead of assuming mains-free means water-free.",
+          "points": [
+            "Compare weight with filled tank, refill access, required inlet conditions and cleaning area. Use only manufacturer-approved clean water and compatible accessories; local water and runoff rules still apply.",
+            "Avoid muddy, salt or chemically contaminated water unless specifically permitted; the manufacturer’s permitted inlet and filter requirements govern."
+          ],
+          "reference": {
+            "label": "Bosch UK Fontus 18V product specifications",
+            "url": "https://www.bosch-diy.com/gb/en/p/fontus-18v-06008b6171"
+          }
+        },
+        {
+          "heading": "Portable pressure class versus higher-pressure hybrid",
+          "body": "UK Ryobi RY18PW22A-140 is a 22bar class and Worx WG621E lists up to 24bar; US Ryobi RY121850 lists up to 600 PSI. Worx US WG620 advertises 415 max PSI while its manual reports rated 320 PSI under stated hose conditions. These are not interchangeable tests. Greenworks PW18HYB is a high-pressure hybrid washer, listing 1800 max PSI on 120V AC and different battery performance.",
+          "points": [
+            "Choose a lower-pressure machine only where the equipment and material maker permits water cleaning; no universal safe paint, bike or deck setting. For larger approved hard surfaces see the separate corded-pressure-washer guide.",
+            "Greenworks manufacturer battery-source figures differ among pages; check the exact revision and power mode, and do not use the AC maximum as its cordless rating. https://www.greenworkstools.com/products/60v-1800-psi-1-1-gpm-hybrid-ac-dc-pressure-washer."
+          ],
+          "reference": {
+            "label": "Worx Hydroshot exact US manual",
+            "url": "https://www.worx.com/media/wysiwyg/pdp-pages/manuals/WG620M.pdf"
+          }
+        },
+        {
+          "heading": "Bare tool, kit and actual runtime",
+          "body": "The UK Ryobi -140 kit documents 4Ah battery and charger; the US RY121850 bare tool uses approved 18V ONE+ packs and states up to 25 minutes with a 4Ah battery at medium pressure. Greenworks hybrid needs two approved 60V batteries for cordless operation, and the manufacturer warns some 8Ah packs prevent lid closure. Never use a battery that prevents the cover closing.",
+          "points": [
+            "Confirm the named kit, physical pack fit, compatible charger and manual-specific runtime conditions before purchase. Do not improvise connectors or enclosure modifications.",
+            "Maximum runtime does not establish duration under your target task. Keep electrical components and charging protected from water and obtain service for damaged equipment."
+          ],
+          "reference": {
+            "label": "Ryobi exact US EZClean model",
+            "url": "https://www.ryobitools.com/en-us/products/46396036766"
+          }
+        },
+        {
+          "heading": "Safety and model recall differences",
+          "body": "CDC explains that pressure spray injuries can appear less severe than they are and need prompt medical attention. Specific Ryobi corded pressure washer models RY142300, RY142300VNM and RY142711VNM are recalled; these are not the EZClean models in this guide. Greenworks historic recall concerns specified spray guns and models, so confirm the actual device and accessory against current recalls.",
+          "points": [
+            "Keep children, animals and other people away. Do not point the spray at skin, electrical items or vulnerable surfaces; use appropriate protection and exact instructions.",
+            "If an injection injury occurs seek urgent medical care. If equipment is damaged or recalled, stop using it and follow official remedy. https://www.cpsc.gov/Recalls/2025/TTI-Outdoor-Power-Equipment-Recalls-RYOBI-Pressure-Washers-Due-to-Projectile-Hazard-Risk-of-Serious-Injury; https://www.greenworkstools.com/pages/product-recall."
+          ],
+          "reference": {
+            "label": "CDC pressure washer safety",
+            "url": "https://www.cdc.gov/natural-disasters/safety/pressure-washer-safety.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch Fontus 18V 06008B6171 Portable Outdoor Cleaner",
+          "bestFor": "Tank-fed low-pressure format for approved outdoor rinsing",
+          "pros": [
+            "Manufacturer 15L built-in tank and 4m hose, 18V kit",
+            "Separate spray selections and SmartBrush"
+          ],
+          "cons": [
+            "Not a conventional high-pressure patio washer",
+            "Actual runtime, weight with full tank and water refill matter"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://www.bosch-diy.com/gb/en/p/fontus-18v-06008b6171",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "uk_identifier": "Bosch Fontus 18V 06008B6171 Portable Outdoor Cleaner UK"
+        },
+        {
+          "name": "Bosch Fontus 18V-6 06008B6200 Bike Cleaner",
+          "bestFor": "Compact tank-fed low-pressure cleaner for suitable gear",
+          "pros": [
+            "Manufacturer 6L built-in tank and two power modes",
+            "Four spray patterns and 18V system"
+          ],
+          "cons": [
+            "Lower tank volume than 15L Fontus; check required refill",
+            "Do not aim at bearings/seals or assume water resistance of equipment"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://www.bosch-diy.com/gb/en/p/fontus-18v-6-bike-cleaner-06008b6200",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "uk_identifier": "Bosch Fontus 18V-6 06008B6200 Bike Cleaner UK"
+        },
+        {
+          "name": "Kärcher OC7-18 Handheld 1.328-147.0 Cordless Cleaner",
+          "bestFor": "Handheld filtered-suction or compatible tap water supply",
+          "pros": [
+            "UK maker up to 24bar and included 5m filtered suction hose",
+            "Two-stage regulation and specific foam jet included"
+          ],
+          "cons": [
+            "Confirm battery and charger inclusion in exact package",
+            "Medium pressure, not a replacement for a high-pressure washer; no safe universal nozzle"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://kue.prod.globalwebsite.app.kaercher.com/uk/home-garden/cordless-pressure-washers/handheld-cleaner/oc-7-18-handheld-cordless-pressure-washer-13281470.html",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "uk_identifier": "Kärcher OC7-18 Handheld 1.328-147.0 Cordless Cleaner UK"
+        },
+        {
+          "name": "Ryobi RY18PW22A-140 ONE+ 22bar Power Washer Kit",
+          "bestFor": "18V portable cleaner kit where a compatible water source is available",
+          "pros": [
+            "UK maker 4Ah battery and charger included in exact kit",
+            "Siphoning hose and up to 24-minute maker runtime under specified conditions"
+          ],
+          "cons": [
+            "22bar class is not the same as corded 130bar washer",
+            "Do not assume runtime at all settings; check approved source and surface"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://uk.ryobitools.eu/cleaning-tools/cordless-garden-cleaning-tools/cordless-power-washers/ry18pw22a/ry18pw22a-140/",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "uk_identifier": "Ryobi RY18PW22A-140 ONE+ 22bar Power Washer Kit UK"
+        },
+        {
+          "name": "Worx Hydroshot WG621E Portable Power Cleaner",
+          "bestFor": "Handheld PowerShare cleaner for small permitted rinsing tasks",
+          "pros": [
+            "UK maker up to 24bar and 185L/h stated maximum",
+            "2Ah kit and 5m hose documented"
+          ],
+          "cons": [
+            "Check actual pressure/flow and runtime; not measured simultaneous output",
+            "Use approved fresh water, keep battery dry and obey surface instructions"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://uk.worx.com/20v-24bar-pressure-washer-hydroshot185l-h-fast-cleaning-1-55kg-compact-design-x1-2-0ah-battery-included-powershare-compatible-wg621e/",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "uk_identifier": "Worx Hydroshot WG621E Portable Power Cleaner UK"
+        },
+        {
+          "name": "Ryobi RY121850 ONE+ HP EZClean Power Cleaner",
+          "bestFor": "US battery platform owner comparing three pressure settings",
+          "pros": [
+            "US maker up to 600 PSI and included 20ft siphon hose",
+            "Up to 25min in medium setting on specified 4Ah battery"
+          ],
+          "cons": [
+            "Bare tool SKU; approved battery/charger sold separately unless exact kit",
+            "Not an all-surface safe pressure and not a full-size conventional washer"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://www.ryobitools.com/en-us/products/46396036766",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "us_identifier": "Ryobi RY121850 ONE+ HP EZClean Power Cleaner US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Worx Hydroshot WG620 Portable Power Cleaner",
+          "bestFor": "Portable US 20V cleaner for fresh-water source",
+          "pros": [
+            "Manufacturer headline 415 max PSI, manual rated 320 PSI when garden hose connected",
+            "US kit documents 4Ah battery and charger"
+          ],
+          "cons": [
+            "Marketing max does not equal rated working performance",
+            "Fresh water only; check exact nozzle, surface suitability and pack"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://www.worx.com/en-us/20v-hydroshot-portable-power-cleaner-wg620",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "us_identifier": "Worx Hydroshot WG620 Portable Power Cleaner US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks PW18HYB 5109402T Hybrid Pressure Washer",
+          "bestFor": "US user needing a higher-pressure machine with alternative approved power",
+          "pros": [
+            "Manufacturer 120V AC or two compatible 60V batteries",
+            "1800 max PSI AC, 25ft hose and specified suction hose"
+          ],
+          "cons": [
+            "Maker’s battery-output figures vary by product page; check exact manual rather than assume equivalence",
+            "Tool only; some 60V packs exceed battery-lid fit; never modify lid or seals"
+          ],
+          "verdict": "Use only for manufacturer-approved material/task and clean water source and exact battery/charger. Follow the operator and surface instructions. Do not substitute parts or aim spray at people, pets or electrics.",
+          "source": "https://www.greenworkstools.com/products/60v-1800-psi-1-1-gpm-hybrid-ac-dc-pressure-washer",
+          "sourceNote": "Regional manufacturer exact product and pack; no matched cleaning, battery endurance, flow or water-saving tests.",
+          "availabilityNote": "Exact Amazon region model search only, not verified direct listing, stock or price. Confirm packaging, battery/charger, inlet requirements and recalls.",
+          "us_identifier": "Greenworks PW18HYB 5109402T Hybrid Pressure Washer US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a cordless cleaner work without a tap?",
+          "answer": "Some include a tank or a compatible filtered suction hose. Check the precise manufacturer-approved clean water source and capacity; they still require water."
+        },
+        {
+          "question": "Is a cordless power cleaner the same as a full-size pressure washer?",
+          "answer": "Not necessarily. Many portable models are designed for small tasks and different pressure classes; compare approved material and actual documented pressure/flow."
+        },
+        {
+          "question": "Can I use any battery on a cordless cleaner?",
+          "answer": "No. Confirm the exact manufacturer-approved platform, physical pack fit and charger. Never alter a battery cover or electrical connector."
+        },
+        {
+          "question": "Do high pressure numbers mean it is safe for car paint or bicycles?",
+          "answer": "No. Use only methods permitted by both material/equipment and washer instructions; vulnerable paint, bearings, seals and electrics can be damaged."
+        }
+      ]
+    },
+    {
+      "slug": "garden-shredders-wood-chippers-us-uk",
+      "title": "Garden Shredders and Electric Wood Chippers US & UK: Blade, Turbine and Cordless",
+      "category": "DIY & Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare UK and US household garden shredders by documented branch size, mechanism, power requirements and bag or bin collection.",
+      "seoTitle": "Garden Shredders & Electric Wood Chippers US & UK: Buying Guide",
+      "seoDescription": "Compare Bosch AXT, Einhell and WEN household garden shredders by branch capacity, blade or turbine, corded versus cordless and collector.",
+      "introduction": "A household garden shredder is not a leaf vacuum or a professional tree-service chipper. Choose one for the type and diameter of material permitted in its exact instructions, local power and storage requirements. These are specification-based comparisons of domestic machines, not recommendations to process oversized branches or undertake tree work. The published maximum diameter is an upper limit rather than a promise of continuous performance.",
+      "buyingChecklist": [
+        "Compare permitted material, stated branch diameter, weight and storage access; oversized or uncertain material needs an appropriate professional disposal option.",
+        "Select a regional corded machine or an explicitly compatible battery platform with the right charger.",
+        "Decide whether a bag or rigid collector better fits your approved storage and disposal needs.",
+        "Check the exact manual and recall registers for model, serial number and safety requirements. Never bypass guards or interlocks.",
+        "Do not assume a quiet label, power number, hopper size or advertised branch limit predicts actual noise or throughput."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Turbine versus knife, and branch size",
+          "body": "Bosch UK lists AXT25TC turbine mechanism at 45mm maximum and AXT Rapid 2200 blade machine at 40mm; Einhell GC-KS is also rated to 40mm. These are manufacturer limits and not equivalent cutting tests. The 30.5kg AXT has a collection box; the 12.1kg Rapid is easier to compare for storage by weight, not by presumed cutting performance.",
+          "points": [
+            "Compare the exact branch type, size and permitted condition in the manual. Larger material, roots, stones and contaminated material are not appropriate merely because they fit an opening.",
+            "No matched noise, throughput or blockage comparison is available. Do not rely on quiet or easy-unblock claims."
+          ],
+          "reference": {
+            "label": "Bosch AXT25TC official UK specifications",
+            "url": "https://www.bosch-diy.com/gb/en/p/axt-25-tc-0600803371"
+          }
+        },
+        {
+          "heading": "Cordless twin batteries versus mains",
+          "body": "Einhell REDAXXO 36/25 uses a pair of compatible 18V packs (36V total) and states 25mm maximum. It comes with a 55L sack and no battery or charger. The UK GC-KS corded machine states 40mm and supplies a 50L collection bag.",
+          "points": [
+            "Include the correct batteries and charger in total ownership cost; compare approved pack compatibility, not a single 18V label.",
+            "No-load runtime is not loaded work duration. Confirm material-specific limits and manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Einhell REDAXXO exact UK model",
+            "url": "https://www.einhell.co.uk/p/3430710-redaxxo-36-25/"
+          }
+        },
+        {
+          "heading": "US electric chippers: compare bag and bin",
+          "body": "WEN 41121 states 1.5in and 41130 1.75in; the latter has an enclosed 13-gallon collector. 41119 has a 12-gallon bag, but some manufacturer catalogue descriptions differ on diameter, so verify the precise manual. All three are US 15A class products, not equivalent to UK mains units.",
+          "points": [
+            "Check outlet, circuit, local electrical rules, cord and weather limits in the matching manual. No import or voltage conversion is recommended.",
+            "Compare collector shape, weight and safe storage space; actual capacity and throughput depend on permitted material."
+          ],
+          "reference": {
+            "label": "WEN 41130 US product specifications",
+            "url": "https://wenproducts.com/products/wen-41130-electric-wood-chipper-and-shredder-15-amp-with-13-gallon-enclosed-collection-bin"
+          }
+        },
+        {
+          "heading": "Storage, material and safety boundaries",
+          "body": "Hedge cuttings and dry branches are not equivalent; Einhell describes allowed small woody and garden material for REDAXXO, subject to exact instructions. Do not assume wet, tangled or thorny material is suitable. Chippers and shredders present serious entanglement, ejection and blade hazards. NIOSH guidance on professional chippers illustrates why guards and training matter; follow the household model manual rather than industrial procedures.",
+          "points": [
+            "Keep children, pets and bystanders away; never reach into the hopper or discharge, defeat a safety lock or use damaged equipment. If jammed or damaged, stop using it and obtain manufacturer guidance/service.",
+            "Search official recalls at https://www.cpsc.gov/Recalls and https://www.gov.uk/product-safety-alerts-reports-recalls; use only exact model-compatible parts, e.g. documented REDAXXO 3405931, and authorized service. https://www.einhell.co.uk/p/3405931."
+          ],
+          "reference": {
+            "label": "NIOSH chipper hazard overview",
+            "url": "https://www.cdc.gov/niosh/bulletin/2015/wood-chipper.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch AXT 25 TC 0600803371 Turbine Garden Shredder",
+          "bestFor": "Turbine mechanism and larger stated branch capacity",
+          "pros": [
+            "2500W UK maker specification, stated maximum 45mm",
+            "Integral collection box and automatic material draw-in"
+          ],
+          "cons": [
+            "30.5kg listed weight; consider transport and storage",
+            "Diameter is a stated limit, not guaranteed performance for every species or condition"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://www.bosch-diy.com/gb/en/p/axt-25-tc-0600803371",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "uk_identifier": "Bosch AXT 25 TC 0600803371 Turbine Garden Shredder UK"
+        },
+        {
+          "name": "Bosch AXT Rapid 2200 0600853672 Garden Shredder",
+          "bestFor": "Lighter blade-type machine for smaller garden tasks",
+          "pros": [
+            "2200W and stated 40mm maximum",
+            "Maker lists 12.1kg and reversible cutting blade"
+          ],
+          "cons": [
+            "Less maximum branch diameter than AXT25TC",
+            "Do not infer noise or throughput advantage from weight"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://www.bosch-diy.com/gb/en/p/axt-rapid-2200-0600853672",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "uk_identifier": "Bosch AXT Rapid 2200 0600853672 Garden Shredder UK"
+        },
+        {
+          "name": "Einhell GC-KS 2540 3430334 Electric Knife Shredder",
+          "bestFor": "Mains power and bag collection",
+          "pros": [
+            "2500W, maker states maximum 40mm",
+            "50L collection sack, 9.89kg listed weight"
+          ],
+          "cons": [
+            "Bag rather than rigid collector",
+            "Check local mains, manual and branch type; no comparative throughput test"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://www.einhell.co.uk/p/3430334-gc-ks-2540-ex-uk/",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "uk_identifier": "Einhell GC-KS 2540 3430334 Electric Knife Shredder UK"
+        },
+        {
+          "name": "Einhell REDAXXO 36/25 3430710 Cordless Knife Shredder",
+          "bestFor": "Cordless choice for comparatively small approved material",
+          "pros": [
+            "Uses two compatible 18V PXC batteries; stated maximum 25mm",
+            "55L bag and wheeled chassis"
+          ],
+          "cons": [
+            "Battery and charger sold separately; not a single 18V tool",
+            "Published no-load runtime is not actual loaded runtime"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://www.einhell.co.uk/p/3430710-redaxxo-36-25/",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "uk_identifier": "Einhell REDAXXO 36/25 3430710 Cordless Knife Shredder UK"
+        },
+        {
+          "name": "WEN 41121 15 Amp Electric Wood Chipper Shredder",
+          "bestFor": "US corded machine with bag and stated small-branch limit",
+          "pros": [
+            "15A and stated maximum 1.5in",
+            "Rolling wheels and handle"
+          ],
+          "cons": [
+            "Check exact circuit and manual requirements",
+            "Bag collection, no matched material or noise test"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://wenproducts.com/collections/lawn-garden/products/15-amp-rolling-electric-wood-chipper-and-shredder",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "us_identifier": "WEN 41121 15 Amp Electric Wood Chipper Shredder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "WEN 41130 15 Amp Electric Wood Chipper with 13 Gallon Bin",
+          "bestFor": "US corded choice with rigid collection bin",
+          "pros": [
+            "Maker states 1.75in maximum",
+            "13 US gallon enclosed collector and wheels"
+          ],
+          "cons": [
+            "Larger stated maximum does not establish faster work",
+            "Verify exact electrical supply and approved materials"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://wenproducts.com/products/wen-41130-electric-wood-chipper-and-shredder-15-amp-with-13-gallon-enclosed-collection-bin",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "us_identifier": "WEN 41130 15 Amp Electric Wood Chipper with 13 Gallon Bin US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "WEN 41119 15 Amp Electric Wood Chipper with 12 Gallon Bag",
+          "bestFor": "US corded bag collection alternative",
+          "pros": [
+            "12 US gallon collection bag and 15A motor",
+            "Wheeled design"
+          ],
+          "cons": [
+            "Manufacturer catalogue descriptions differ for maximum branch diameter; verify exact current manual before purchase",
+            "Do not rely on highest published diameter or comparative noise claims"
+          ],
+          "verdict": "Confirm local electrical compatibility and permitted material in exact manual. Keep all guards intact; never reach into the machine; obtain manufacturer service for a jam or damage.",
+          "source": "https://wenproducts.com/products/wen-41119-electric-wood-chipper-and-shredder-15-amp-with-12-gallon-collection-bag",
+          "sourceNote": "Exact regional manufacturer model documentation, no independent performance tests.",
+          "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
+          "us_identifier": "WEN 41119 15 Amp Electric Wood Chipper with 12 Gallon Bag US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a bigger maximum branch size always better?",
+          "answer": "No. It is the stated upper limit for permitted material rather than an endurance or throughput measurement. Choose the documented material and suitable storage format."
+        },
+        {
+          "question": "Can the Einhell REDAXXO use one 18V battery?",
+          "answer": "No. The UK model requires two compatible 18V Power X-Change batteries; battery and charger are separate."
+        },
+        {
+          "question": "Can I use a leaf vacuum as a branch shredder?",
+          "answer": "No. Leaf vacuums and wood shredders are different classes. Use only material permitted in the exact equipment manual."
+        },
+        {
+          "question": "What if the shredder jams or requires replacement blades?",
+          "answer": "Stop use and follow the exact manual or authorized service. Never defeat guards or reach into the machine. Confirm the exact part number and model before purchase."
+        }
+      ]
+    },
+    {
+      "slug": "hedge-trimmers-us-uk",
+      "title": "Hedge Trimmers US & UK: Corded, Cordless and Long-Reach Buying Guide",
+      "category": "DIY & Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare conventional and ground-level long-reach hedge trimmers by blade length, battery platform, exact kit, handling and safety.",
+      "seoTitle": "Best Hedge Trimmers US & UK: Cordless, Corded & Long Reach",
+      "seoDescription": "Compare Bosch, STIHL, Husqvarna and EGO hedge trimmers by blade length, power platform, loaded weight, kit and safety limits.",
+      "introduction": "A hedge trimmer should fit the actual height, width and permitted material of the hedge as well as the user’s ability to handle it safely. A longer blade may cover a wider face but can add leverage and weight. Look at the exact regional model, battery or mains requirements, handle and blade geometry rather than treating voltage or advertised branch capacity as measured work speed. Comparisons here are based on manufacturer specifications, not hands-on testing.",
+      "buyingChecklist": [
+        "Choose blade length, loaded weight and handle geometry for safe handling; blade length is not a permitted reach or cut diameter.",
+        "Check the manufacturer-approved material and maximum capacity in the exact model manual. A wider tooth gap is not proof of faster work.",
+        "Compare local corded supply or exact battery interoperability and whether a kit includes its charger.",
+        "For taller hedges consider approved ground-level equipment only; if stable access or clearance from lines cannot be maintained, use a qualified service.",
+        "Check active bird nests, local rules, property boundaries and product recall status before purchase or work."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "45–50cm conventional cutters versus 60–66cm",
+          "body": "Husqvarna 215iHD45 is 45cm; Bosch 18V-50 and STIHL HSA50 are 50cm class UK models. Bosch 36V-65-28 lists 65cm, STIHL HSA60 60cm, EGO HT2600E 66cm. US models use inch dimensions and may have different kit contents. A longer blade changes handling as well as span.",
+          "points": [
+            "Compare loaded weight, handle options and manufacturer permitted branch thickness. Tooth spacing, stated capacity and actual performance are not the same measurement.",
+            "For conifer or box hedge choices consult the exact manufacturer material guidance, not generic promises of cutting thick branches."
+          ],
+          "reference": {
+            "label": "Bosch UK hedge trimmer comparison",
+            "url": "https://www.bosch-diy.com/gb/en/garden-tools/hedge-trimmers"
+          }
+        },
+        {
+          "heading": "Corded vs cordless: platform, kit and total cost",
+          "body": "Bosch 480W UniversalHedgeCut 50 is a UK mains alternative. UniversalHedgeCut 18V-50 0600849K05 excludes a battery, while SKU 0600849K70 lists 2.5Ah and charger. The 36V-65-28 uses a distinct 36V system. Husqvarna 215iHD45 B70/C80 kit, STIHL AK and EGO 56V each have separate compatibility rules.",
+          "points": [
+            "Compare exact kit contents and loaded weight. No battery exchange across unrelated platforms. Verify local supply, weather and cable limits of a corded model.",
+            "Runtime changes with battery capacity, material and conditions; do not infer measured comparative runtime or noise from marketing."
+          ],
+          "reference": {
+            "label": "Bosch UK 18V kit documentation",
+            "url": "https://www.bosch-diy.com/gb/en/p/universalhedgecut-18v-50-0600849k70"
+          }
+        },
+        {
+          "heading": "STIHL HSA 50 versus HSA 60 and HLA 56",
+          "body": "HSA50 is the conventional 50cm class UK choice; HSA60 has a 60cm blade and rotates its handle. HLA56 is a separate AK long-reach model, not an attachment for either. UK and US sources differ in stated articulation range; check the manual for the actual revision.",
+          "points": [
+            "Consider the actual balance, permitted ground-level position, and exact battery. Do not work from a ladder, near electrical lines, or above a position you can safely control. If unsuitable, hire qualified help.",
+            "HLA56 cannot use every Kombi or pole-pruner accessory. Confirm documented model and pack before buying."
+          ],
+          "reference": {
+            "label": "STIHL UK HLA56",
+            "url": "https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hla-56-ak-system-93677"
+          }
+        },
+        {
+          "heading": "Model-specific recalls, safe maintenance and wildlife",
+          "body": "CPSC recall covers EGO HT2410 manufactured before 30 March 2019, also sold in kits; older STIHL HSA65 has a separate CPSC recall. These are not the HT2601, HT2501 or HSA50/60 models compared here. Check the exact serial and official current recall notices, particularly used equipment. UK government hedge guidance says to ensure nests are not in use and check local protection rules.",
+          "points": [
+            "Do not use recalled or damaged equipment. Do not bypass controls or attempt unauthorized blade servicing; consult the manufacturer or qualified service. https://www.cpsc.gov/Recalls/2016/STIHL-Recalls-Battery-Powered-Hedge-Trimmers.",
+            "Use manufacturer safety instructions and appropriate protection. Check property/wildlife requirements, https://www.gov.uk/government/publications/over-the-garden-hedge/over-the-garden-hedge."
+          ],
+          "reference": {
+            "label": "CPSC EGO HT2410 safety recall",
+            "url": "https://www.cpsc.gov/Recalls/2023/Chervon-North-America-Recalls-EGO-Power-Cordless-Brushless-Hedge-Trimmers-Due-to-Laceration-Hazard"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch UniversalHedgeCut 18V-50 0600849K05",
+          "bestFor": "Bosch 18V POWER FOR ALL owner comparing 50cm class",
+          "pros": [
+            "Manufacturer 50cm blade and 20mm tooth opening",
+            "2.60kg excluding battery; exact SKU bare tool"
+          ],
+          "cons": [
+            "18V POWER FOR ALL is not Bosch 36V or Professional battery system",
+            "Weight and runtime depend on compatible pack; no loaded comparison"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalhedgecut-18v-50-0600849k05",
+          "sourceNote": "Regional manufacturer exact model sources https://www.bosch-diy.com/gb/en/p/universalhedgecut-18v-50-0600849k05. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "Bosch UniversalHedgeCut 18V-50 0600849K05 UK"
+        },
+        {
+          "name": "Bosch AdvancedHedgeCut 36V-65-28 060084A301",
+          "bestFor": "Longer 65cm battery hedge trimmer for suitable hedges",
+          "pros": [
+            "Maker 65cm and stated 28mm branch limit",
+            "36V POWER FOR ALL and 3.5kg bare tool listing"
+          ],
+          "cons": [
+            "Different platform to Bosch 18V; exact SKU excludes battery and charger",
+            "Longer blade and loaded weight may not suit every user"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.bosch-diy.com/gb/en/p/advancedhedgecut-36v-65-28-060084a301",
+          "sourceNote": "Regional manufacturer exact model sources https://www.bosch-diy.com/gb/en/p/advancedhedgecut-36v-65-28-060084a301. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "Bosch AdvancedHedgeCut 36V-65-28 060084A301 UK"
+        },
+        {
+          "name": "Bosch UniversalHedgeCut 50 06008C0571 Corded",
+          "bestFor": "Corded 50cm format where approved power access is practical",
+          "pros": [
+            "480W mains model and 26mm tooth spacing",
+            "50cm blade; no charging required"
+          ],
+          "cons": [
+            "Cord routing and electrical safety limit where suitable",
+            "Maker noise marketing not directly compared with cordless products"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalhedgecut-50-06008c0571",
+          "sourceNote": "Regional manufacturer exact model sources https://www.bosch-diy.com/gb/en/p/universalhedgecut-50-06008c0571. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "Bosch UniversalHedgeCut 50 06008C0571 UK"
+        },
+        {
+          "name": "Husqvarna 215iHD45 B70 C80 kit",
+          "bestFor": "45cm BLi-X homeowner kit",
+          "pros": [
+            "36V BLi-X and 45cm blade",
+            "UK kit B70 battery and C80 charger; listed bare 3.2kg"
+          ],
+          "cons": [
+            "Do not assume all battery configurations identical",
+            "Compare loaded weight and blade length, not claimed throughput"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.husqvarna.com/uk/products-category/hedge-trimmers/215ihd45-with-battery-and-charger/",
+          "sourceNote": "Regional manufacturer exact model sources https://www.husqvarna.com/uk/products-category/hedge-trimmers/215ihd45-with-battery-and-charger/. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "Husqvarna 215iHD45 970 53 65-03 hedge trimmer UK"
+        },
+        {
+          "name": "Husqvarna 322iHD60 Cordless Hedge Trimmer",
+          "bestFor": "60cm BLi-X class for longer suitable hedge faces",
+          "pros": [
+            "Manufacturer 36V BLi-X and adjustable output",
+            "Model has IPX4 rating as specified by maker"
+          ],
+          "cons": [
+            "Check exact pack and exposure limits in its manual",
+            "No matched noise or workload comparison versus 215iHD45"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.husqvarna.com/uk/hedge-trimmers/322ihd60/",
+          "sourceNote": "Regional manufacturer exact model sources https://www.husqvarna.com/uk/hedge-trimmers/322ihd60/. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "Husqvarna 322iHD60 hedge trimmer UK"
+        },
+        {
+          "name": "STIHL HSA 50 AK Cordless Hedge Trimmer",
+          "bestFor": "Standard homeowner AK model for shorter blade preference",
+          "pros": [
+            "UK 50cm cutter; US model documented in AK platform",
+            "Two-handed control and wrap handle design"
+          ],
+          "cons": [
+            "Check exact HSA 50 or HSA 50.1 regional revision and pack",
+            "No verified workload/charge equivalence across regions"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-50-ak-system-183477",
+          "sourceNote": "Regional manufacturer exact model sources https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-50-ak-system-183477 https://www.stihlusa.com/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-50-ak-system-1027629. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "STIHL HSA 50 hedge trimmer AK UK",
+          "us_identifier": "STIHL HSA 50 AK hedge trimmer US"
+        },
+        {
+          "name": "STIHL HSA 60 AK Cordless Hedge Trimmer",
+          "bestFor": "Longer conventional AK cutter and rotating handle",
+          "pros": [
+            "UK 60cm blade and rotating handle; US variant rotating handle",
+            "UK maker specifies vibration reduction system"
+          ],
+          "cons": [
+            "Compare loaded weight and safe handling with HSA50",
+            "No direct cross-region runtime or vibration comparison"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-60-ak-system-183459",
+          "sourceNote": "Regional manufacturer exact model sources https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-60-ak-system-183459 https://www.stihlusa.com/en/p/hedge-trimmers-long-reach-hedge-trimmers-hsa-60-ak-system-1027628. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "STIHL HSA 60 hedge trimmer AK UK",
+          "us_identifier": "STIHL HSA 60 AK hedge trimmer US"
+        },
+        {
+          "name": "STIHL HLA 56 AK Long-Reach Hedge Trimmer",
+          "bestFor": "Long-reach format where safe ground-level access is possible",
+          "pros": [
+            "UK 45cm blade and stated 210cm overall length",
+            "US model documents 11.1lb with AK20 and adjustable head"
+          ],
+          "cons": [
+            "Regional published articulation figures differ; follow exact manual",
+            "Not for power-line proximity or ladder use; no universal shaft compatibility"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hla-56-ak-system-93677",
+          "sourceNote": "Regional manufacturer exact model sources https://www.stihl.co.uk/en/p/hedge-trimmers-long-reach-hedge-trimmers-hla-56-ak-system-93677 https://www.stihlusa.com/en/p/hedge-trimmers-long-reach-hedge-trimmers-hla-56-ak-system-1027236. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "STIHL HLA 56 AK long reach hedge trimmer UK",
+          "us_identifier": "STIHL HLA 56 AK extended reach hedge trimmer US"
+        },
+        {
+          "name": "EGO HT2600E UK / HT2601 US 56V Hedge Trimmer",
+          "bestFor": "Longer EGO cutter choice with region-specific kit",
+          "pros": [
+            "UK 66cm, 30.5mm stated capacity; US 26in, 1.2in capacity",
+            "US HT2601 kit includes 2.5Ah battery; maker conditional 60 minute claim"
+          ],
+          "cons": [
+            "UK model not same pack as US kit; confirm local contents",
+            "No independent runtime or thicker-branch cutting comparison"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://egopowerplus.co.uk/products/hedge-trimmers/ht2600e-hedge-trimmer",
+          "sourceNote": "Regional manufacturer exact model sources https://egopowerplus.co.uk/products/hedge-trimmers/ht2600e-hedge-trimmer https://egopowerplus.com/26-inch-hedge-trimmer-ht2601/. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "uk_identifier": "EGO HT2600E 66cm hedge trimmer UK",
+          "us_identifier": "EGO HT2601 26 inch hedge trimmer US"
+        },
+        {
+          "name": "EGO HT2501 25-inch Hedge Trimmer Kit",
+          "bestFor": "US two-speed EGO kit and rotating handle",
+          "pros": [
+            "25in blade and stated 1.25in cutting capacity",
+            "Two speed choices and five-position rotating handle"
+          ],
+          "cons": [
+            "Compare full kit mass and permitted material",
+            "No matched cutting or vibration comparison"
+          ],
+          "verdict": "Choose only manufacturer-approved material and operating position, compatible packs and working conditions. Keep clear of blades, power lines, children and pets; use a qualified service when unable to work safely.",
+          "source": "https://egopowerplus.com/25inch-hedge-trimmer-ht2501/",
+          "sourceNote": "Regional manufacturer exact model sources https://egopowerplus.com/25inch-hedge-trimmer-ht2501/. No independent matched cutting, vibration, noise or runtime tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm authorized dealer, model revision, kit and recall status.",
+          "us_identifier": "EGO HT2501 25 inch hedge trimmer US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a long blade the same as long reach?",
+          "answer": "No. Blade length and the dedicated shaft/reach design are distinct. Consider only manufacturer-approved equipment and stable ground-level access, well clear of power lines."
+        },
+        {
+          "question": "What is the difference between STIHL HSA50 and HSA60?",
+          "answer": "The UK HSA50 is 50cm and HSA60 is 60cm with rotating handle. Both are AK system models; check the exact local variant, weight and kit."
+        },
+        {
+          "question": "Will a Bosch 18V battery fit its 36V hedge trimmer?",
+          "answer": "No. These are distinct systems; confirm the precise compatible battery and charger for your model."
+        },
+        {
+          "question": "Can I buy a replacement blade and sharpen it myself?",
+          "answer": "Buy only the exact manufacturer-approved part where documented and use the manufacturer or qualified service. Stop using damaged equipment, and check recall status before buying secondhand."
+        }
+      ]
+    },
+    {
+      "slug": "electric-cordless-chainsaws-us-uk",
+      "title": "Electric and Cordless Chainsaws US & UK: Regional Kits and Compatibility",
+      "category": "DIY & Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Specification-led comparison of household corded and battery chainsaws, exact regional packs and compatible parts, with clear training and safety boundaries.",
+      "seoTitle": "Electric and Cordless Chainsaws US & UK: Buying Guide",
+      "seoDescription": "Compare Bosch, STIHL, Husqvarna and EGO chainsaw models by bar size, battery kit, regional compatibility and safe purchase boundaries.",
+      "introduction": "Chainsaws pose serious injury risks. For a trained and competent adult considering a household model for an approved ground-level wood task, the main purchase decisions are local power, exact bar and chain system, loaded weight, compatible battery or corded supply, and protective equipment. This guide is a specification comparison, not training, felling advice or a recommendation to handle storm-damaged wood. If the task involves trees, overhead work, unstable or tensioned timber, power lines or any uncertainty, use qualified help.",
+      "buyingChecklist": [
+        "Choose a manufacturer-documented regional model for the permitted task; bar length is not a guarantee of safe timber diameter.",
+        "Check exact battery platform and included charger or local corded electrical requirements.",
+        "Compare weight with the actual pack, bar and chain, and whether the user can safely handle it; no model is safe by specification alone.",
+        "Confirm manufacturer-approved chain, bar, lubrication and safety equipment with the actual model and serial number.",
+        "Check current product recalls and obtain appropriate training and protective equipment; leave hazardous tree work to qualified professionals."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Compact bar sizes and household power choices",
+          "body": "Bosch UniversalChain 18 has a 20cm bar, compared with 30cm for the UK STIHL MSA60/70 and 35cm for Bosch Corded UniversalChain35. US EGO CS1201 is a 12-inch kit. Bar length and permitted material are different; do not use a bar length as a safe maximum diameter.",
+          "points": [
+            "Compare the exact loaded model weight, battery kit or appropriate mains supply and material limits. The Bosch 18V and 36V systems are distinct.",
+            "No product recommendation for storm-damaged branches, standing trees, overhead work or uncertain timber; use a trained arborist."
+          ],
+          "reference": {
+            "label": "Bosch UK chainsaw range",
+            "url": "https://www.bosch-diy.com/gb/en/garden-tools/chainsaws"
+          }
+        },
+        {
+          "heading": "Husqvarna 225i versus 230i and exact pack",
+          "body": "Both UK variants above list 40-B140 and 40-C80 kit contents, but the 225i 14in kit specifies 3/8 mini whereas the 230i 14in kit specifies 0.325 mini. The 230i also lists a 12in variant. Similar bar length does not make cutting assemblies interchangeable.",
+          "points": [
+            "Compare exact regional part references with the manufacturer or authorized dealer; no modifications or substitution.",
+            "A new model name or peak power does not demonstrate matched cutting speed, durability or safety."
+          ],
+          "reference": {
+            "label": "Husqvarna 230i UK kit documentation",
+            "url": "https://www.husqvarna.com/uk/chainsaws/230i-with-battery-and-charger/"
+          }
+        },
+        {
+          "heading": "EGO 14-inch versus 16-inch and conditional runtime",
+          "body": "The UK CS1410E and CS1610E manual reports 35 and 40cm bars respectively. The US CS1401 maker condition is up to100 cuts of specified 4x4 timber using 2.5Ah; CS1604 states up to250 under 4x4 conditions with 5Ah. These are different packs and demonstrations, not a same-pack comparison or promise for real timber.",
+          "points": [
+            "Use exact regional manual and battery information, and verify parts with an authorized dealer. For UK CS1410E the manual lists AC1400/AC1401 and AG1400/AG1401 as recommended references; CS1610E lists AC1600/AC1601 and AG1600/AG1601.",
+            "Manufacturer documentation uses differing weight scopes; compare loaded weights rather than assuming advertised bare weight."
+          ],
+          "reference": {
+            "label": "EGO UK exact manual",
+            "url": "https://egopowerplus.co.uk/sites/default/files/2026-03/OP_EGO_CS1610E%20CS1410E_EV02.31_260119.pdf"
+          }
+        },
+        {
+          "heading": "Safety equipment, training and recalls",
+          "body": "HSE guidance for chainsaw work stresses competence and appropriate PPE including protection for the head, eyes/face, ears, legs and feet. Such equipment does not remove the need for training and safe conditions. CPSC lists a distinct STIHL MSA300 braking-system recall; this does not identify the MSA60 or MSA70 models reviewed here. Check your exact model and serial in official recall listings.",
+          "points": [
+            "Never use damaged or recalled equipment, bypass controls or change cutting assemblies outside the manufacturer specifications. Seek authorized service for faults and maintenance; this guide is not an operating or repair procedure.",
+            "Confirm oil type and package contents; some UK STIHL kits do not include chain oil. See manufacturer advice https://www.stihl.co.uk/en/product-advisors/stihl-chainsaw-buying-guide and current US recalls https://www.cpsc.gov/Recalls/2023/STIHL-Recalls-MSA-300-Chain-Saws-Due-to-Laceration-Hazard."
+          ],
+          "reference": {
+            "label": "HSE chainsaw PPE guidance",
+            "url": "https://www.hse.gov.uk/treework/safety-topics/chainppe.htm"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch UniversalChain 18 06008B8001 Cordless",
+          "bestFor": "Compact 18V homeowner platform for suitable small wood tasks",
+          "pros": [
+            "20cm bar and 18V POWER FOR ALL platform",
+            "Exact SKU bare tool; separate 2.5Ah kit 06008B8070"
+          ],
+          "cons": [
+            "Bar length is not actual cutting diameter",
+            "Smaller capacity and no interchangeable Bosch 36V packs"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalchain-18-06008b8001",
+          "sourceNote": "Exact regional manufacturer source https://www.bosch-diy.com/gb/en/p/universalchain-18-06008b8001. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "Bosch UniversalChain 18 06008B8001 chainsaw UK"
+        },
+        {
+          "name": "Bosch UniversalChain 35 06008B8371 Corded",
+          "bestFor": "35cm corded alternative with suitable local power",
+          "pros": [
+            "1800W and 35cm bar documented",
+            "No battery purchase required; exact UK mains model"
+          ],
+          "cons": [
+            "Corded supply and outdoor electrical safety limits",
+            "No comparative cutting speed guarantee or safe universal diameter"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalchain-35-06008b8371",
+          "sourceNote": "Exact regional manufacturer source https://www.bosch-diy.com/gb/en/p/universalchain-35-06008b8371. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "Bosch UniversalChain 35 06008B8371 electric chainsaw UK"
+        },
+        {
+          "name": "STIHL MSA 60 C-B AK 12-inch",
+          "bestFor": "AK system compact homeowner choice",
+          "pros": [
+            "UK 30cm bar kit AK20 and AL101; 1/4 inch PM3 chain",
+            "US AK20 manufacturer conditional runtime up to40 minutes"
+          ],
+          "cons": [
+            "Verify actual package and loaded weight; region-specific configurations",
+            "Do not interpret manufacturer runtime as sustained cutting time"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://prod.cs.stihl.co.uk/en/p/chainsaws-msa-60-ak-system-164145",
+          "sourceNote": "Exact regional manufacturer source https://prod.cs.stihl.co.uk/en/p/chainsaws-msa-60-ak-system-164145 https://www.stihlusa.com/en/p/chainsaws-msa-60-ak-system-1027460. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "STIHL MSA 60 C-B AK chainsaw UK",
+          "us_identifier": "STIHL MSA 60 C-B AK chainsaw US"
+        },
+        {
+          "name": "STIHL MSA 70 C-B AK Chainsaw",
+          "bestFor": "Alternative AK system model, compare exact kit versus MSA60",
+          "pros": [
+            "UK 30cm bar and 1/4 inch PM3 chain",
+            "Maker specifies AK30S compatibility; UK bare unit option"
+          ],
+          "cons": [
+            "No measured same-material comparison here",
+            "Chain oil and correct safety gear/additional pack not necessarily included"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://www.stihl.co.uk/en/p/chainsaws-msa-70-ak-system-164137",
+          "sourceNote": "Exact regional manufacturer source https://www.stihl.co.uk/en/p/chainsaws-msa-70-ak-system-164137 https://www.stihlusa.com/en/p/chainsaws-msa-70-ak-system-1027461. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "STIHL MSA 70 C-B AK chainsaw UK",
+          "us_identifier": "STIHL MSA 70 C-B AK chainsaw US"
+        },
+        {
+          "name": "Husqvarna 225i 970 54 75-13 BLi-X Kit",
+          "bestFor": "14in BLi-X kit owner comparing 225i against newer 230i",
+          "pros": [
+            "UK kit 14in and 3/8 inch mini chain specification",
+            "40-B140 battery with 40-C80 charger documented"
+          ],
+          "cons": [
+            "Do not assume 230i cutting assembly fits despite similar length",
+            "No independent matched runtime or noise comparison"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://www.husqvarna.com/uk/chainsaws/225i-with-battery-and-charger/",
+          "sourceNote": "Exact regional manufacturer source https://www.husqvarna.com/uk/chainsaws/225i-with-battery-and-charger/. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "Husqvarna 225i 970 54 75-13 chainsaw kit UK"
+        },
+        {
+          "name": "Husqvarna 230i 970 83 83-13 BLi-X Kit",
+          "bestFor": "14in BLi-X kit with distinct cutting assembly",
+          "pros": [
+            "UK 14in 0.325 inch mini system and 40-B140/40-C80 kit",
+            "Separate 12in kit variant 970 83 83-12"
+          ],
+          "cons": [
+            "Different specified chain family from 225i; exact manual governs",
+            "Do not substitute parts or extrapolate marketed performance"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://www.husqvarna.com/uk/chainsaws/230i-with-battery-and-charger/",
+          "sourceNote": "Exact regional manufacturer source https://www.husqvarna.com/uk/chainsaws/230i-with-battery-and-charger/. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "Husqvarna 230i 970 83 83-13 chainsaw kit UK"
+        },
+        {
+          "name": "EGO CS1410E UK / CS1401 US 56V Chainsaw",
+          "bestFor": "35cm/14in class EGO platform regional choices",
+          "pros": [
+            "UK 35cm bar in exact manual; US 14in model",
+            "US 2.5Ah kit maker states up to100 cuts of specified 4x4 timber"
+          ],
+          "cons": [
+            "Regional model and included packs differ",
+            "Claim not matched to UK duty cycle, no universal capacity"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://egopowerplus.co.uk/products/chainsaws/cs1410e",
+          "sourceNote": "Exact regional manufacturer source https://egopowerplus.co.uk/products/chainsaws/cs1410e https://egopowerplus.com/14-inch-chain-saw/. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "EGO CS1410E 35cm chainsaw UK",
+          "us_identifier": "EGO CS1401 14 inch chainsaw US"
+        },
+        {
+          "name": "EGO CS1610E UK / CS1604 US 56V Chainsaw",
+          "bestFor": "40cm/16in EGO class with appropriate pack",
+          "pros": [
+            "UK 40cm bar in manual; US 16in class",
+            "US 5Ah kit maker conditional up to250 cuts on 4x4"
+          ],
+          "cons": [
+            "US figure uses bigger pack than CS1401; not equal-pack test",
+            "UK maker weight varies by documentation scope; confirm actual loaded weight"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://egopowerplus.co.uk/products/chainsaws/cs1610e",
+          "sourceNote": "Exact regional manufacturer source https://egopowerplus.co.uk/products/chainsaws/cs1610e https://egopowerplus.com/16-inch-chain-saw/. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "uk_identifier": "EGO CS1610E 40cm chainsaw UK",
+          "us_identifier": "EGO CS1604 16 inch chainsaw US"
+        },
+        {
+          "name": "EGO CS1201 12-inch Compact Chainsaw Kit",
+          "bestFor": "Shorter-bar US 56V kit",
+          "pros": [
+            "12in bar and included 2.5Ah pack; 8.4lb with battery stated",
+            "Documented automatic lubrication feature"
+          ],
+          "cons": [
+            "Less bar length than 14/16in variants; no safe universal cut size",
+            "No independent test of weight handling or actual workload"
+          ],
+          "verdict": "Only consider for trained, competent adult users within exact manual and safe ground-level tasks. For trees, storm debris, hazardous work or uncertainty, obtain a qualified arborist. Use appropriate protective equipment and do not alter the tool.",
+          "source": "https://egopowerplus.com/12-inch-chain-saw-cs1200/",
+          "sourceNote": "Exact regional manufacturer source https://egopowerplus.com/12-inch-chain-saw-cs1200/. Specification comparison only; no independent cutting, noise, runtime or safety trials.",
+          "availabilityNote": "Exact model Amazon regional search only, not a verified listing, price or stock. Check authorized seller, exact regional variant, included pack and current recall status.",
+          "us_identifier": "EGO CS1201 12 inch compact chainsaw US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 14-inch bar mean every 14-inch log is safe to cut?",
+          "answer": "No. Actual permitted material and capacity depend on the exact manual and safe conditions. Unstable, tensioned, standing or storm-damaged wood requires qualified help."
+        },
+        {
+          "question": "Can I use the same chain on Husqvarna 225i and 230i?",
+          "answer": "Do not assume so. UK 14-inch kits specify different chain systems. Confirm exact manufacturer-approved cutting assembly and model with the authorized dealer."
+        },
+        {
+          "question": "Does a larger battery guarantee more work?",
+          "answer": "No. Runtime depends on model, material, pack and conditions. Manufacturer demonstrations using different batteries are not directly comparable."
+        },
+        {
+          "question": "What additional costs should I consider?",
+          "answer": "Exact compatible battery and charger if not included, authorized service, proper protective equipment, suitable chain oil and training. Do not substitute unapproved parts or attempt hazardous tree work."
+        }
+      ]
+    },
+    {
+      "slug": "lawn-scarifiers-dethatchers-us-uk",
+      "title": "Lawn Scarifiers and Dethatchers US & UK: Corded, Cordless and Roller Types",
+      "category": "DIY & Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare electric lawn scarifiers, dethatchers and lawn rakers with documented roller types, working widths, battery kits and collector compatibility.",
+      "seoTitle": "Best Lawn Scarifiers & Dethatchers US & UK: Buying Guide",
+      "seoDescription": "Compare Einhell, Hyundai, Greenworks and WEN lawn scarifiers and dethatchers by width, roller, collection, power source and lawn condition.",
+      "introduction": "Scarifying or dethatching removes surplus surface organic material such as moss or accumulated thatch. It is not the same as core aeration, which addresses compaction by removing soil plugs. A healthy lawn may not need scarification every year. Choose a machine only after considering the actual turf, soil and region. UK and US electricity, battery products, grass varieties and seasonal conditions differ.",
+      "buyingChecklist": [
+        "Identify whether excessive surface thatch or compaction is the issue; compacted clay may need a hollow-tine aerator rather than a scarifier.",
+        "Compare working width, collector format, loaded weight and storage space, particularly on smaller accessible lawns.",
+        "Choose spring tine or blade reel only for its documented purpose, not as a guaranteed cure for moss or soil problems.",
+        "Verify exact local mains or battery platform and included rollers, collector, charger and batteries.",
+        "Follow manufacturer instructions and regional horticultural advice; avoid damaged equipment, unsuitable turf, and bystanders."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Scarifier blades, spring tines and genuine aeration",
+          "body": "The RHS explains scarification removes surface thatch including moss, while hollow-tine aeration addresses compaction. The University of Minnesota Extension similarly distinguishes excess thatch from soil management. Machine labels such as aerator may refer to surface raking, not extraction of soil cores. Do not assume every lawn needs a machine.",
+          "points": [
+            "For compacted clay or waterlogged soil obtain appropriate local horticultural advice and consider hollow-tine aeration, rather than treating deep blade settings as a substitute.",
+            "UK autumn guidance and US regional grass-species timing differ; avoid universal calendars. See https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/how-to-control-thatch-in-your-lawn."
+          ],
+          "reference": {
+            "label": "RHS UK lawn care guidance",
+            "url": "https://www.rhs.org.uk/lawns/autumn-care"
+          }
+        },
+        {
+          "heading": "Working width and actual lawn area",
+          "body": "Einhell GC-SC 18/28 uses one 18V PXC pack and 28cm width; the 36/35 model uses two and is 35cm. The latter manufacturer lists up to300m² for two 4Ah packs and up to550m² for two 8Ah packs under its own conditions. Hyundai HYSC1800E has 38cm working width and 45L collector. US Greenworks 14 and 15in and WEN 16in models are different regional power options.",
+          "points": [
+            "Manufacturer area figures are conditional on battery, turf and material; compare pack cost and access rather than promising 100, 200 or 500m² in actual work.",
+            "Width does not establish real throughput. Assess maneuvering space, obstacles, folding storage and collector removal."
+          ],
+          "reference": {
+            "label": "Einhell UK 36/35 exact model",
+            "url": "https://www.einhell.co.uk/p/3420685-ge-sa-36-35-li-solo/"
+          }
+        },
+        {
+          "heading": "Corded, cordless and collector kit choices",
+          "body": "The Einhell 1231/1 includes documented blade and aerator roller options. UK Hyundai is a 38cm mains model. US Greenworks DT13B00 is 13A corded; DHF301 14in includes 4Ah; DHF410 is 15in tool-only despite the URL saying 14; DT1504 is a 15in battery kit with 5Ah and rapid charger. WEN DT1516 is the 16in 15A alternative.",
+          "points": [
+            "Verify the exact local kit and electrical supply requirements, roller contents, collector and compatible battery. No battery platform may be assumed interchangeable.",
+            "Compare the documented depth choices and storage options; no universal depth or superiority claim."
+          ],
+          "reference": {
+            "label": "Greenworks US 15in bare model",
+            "url": "https://www.greenworkstools.com/products/40v-14-dethatcher-scarifier-tool-only"
+          }
+        },
+        {
+          "heading": "Legacy Bosch and manufacturer-confirmed replacement parts",
+          "body": "Bosch legacy ALR900 and AVR1100 models have documented raking and verticutting formats, 900W versus 1100W, 32cm width and 50L nominal boxes in the linked manual. Current exact regional availability has not been verified, so they are not active product picks. For Einhell GC-SA1231/1, the UK maker names blade roller 3405582 and aerating roller 3405572. For GE-SA/GE-SC36/35 it lists bag 3405960.",
+          "points": [
+            "Confirm exact model and approved part number rather than assuming fit from width. https://www.einhell.co.uk/p/3405582-blade-roller-for-gc-sc-sa-1231-1/; https://www.einhell.co.uk/p/3405572-aerating-roll-gc-es-sa-1231-1/; https://www.einhell.co.uk/p/3405960-collection-bag-for-ge-sc-sa-36-35-li/.",
+            "Do not install unapproved parts or bypass operator controls. Follow official instructions and contact manufacturer service for faults; check current recalls at https://www.cpsc.gov/Recalls and https://www.gov.uk/product-safety-alerts-reports-recalls."
+          ],
+          "reference": {
+            "label": "Bosch official legacy ALR900/AVR1100 manual",
+            "url": "https://www.bosch-diy.com/storage/ro-ro/avr-1100-100052580-original-pdf-244058-ro-ro.pdf"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Einhell GC-SA 1231/1 3420641 Corded Scarifier Aerator",
+          "bestFor": "31cm corded two-roller choice",
+          "pros": [
+            "1200W, 31cm working width, 8.22kg listed weight",
+            "Three position working depth and blade/aerator rollers"
+          ],
+          "cons": [
+            "Check exact local electrical requirements and roller contents",
+            "Surface tine aeration is not deep soil core aeration"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.einhell.co.uk/p/3420641-gc-sa-1231-1-ex-uk/",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "uk_identifier": "Einhell GC-SA 1231/1 3420641 Corded Scarifier Aerator UK"
+        },
+        {
+          "name": "Einhell GC-SC 18/28 Li-Solo 3420604 Cordless Scarifier",
+          "bestFor": "Narrower 28cm single PXC pack for smaller accessible lawns",
+          "pros": [
+            "One compatible 18V battery required, 28cm width",
+            "12 blades, 5.93kg stated model weight"
+          ],
+          "cons": [
+            "Battery/charger and optional collection bag separate",
+            "Manufacturer area claims vary by battery; no actual guarantee"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.einhell.co.uk/p/3420604-gc-sc-18-28-li-solo/",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "uk_identifier": "Einhell GC-SC 18/28 Li-Solo 3420604 Cordless Scarifier UK"
+        },
+        {
+          "name": "Einhell GE-SA 36/35 Li-Solo 3420685 Cordless Scarifier",
+          "bestFor": "35cm two-roller cordless choice for existing twin PXC packs",
+          "pros": [
+            "Two 18V compatible batteries, 35cm working width",
+            "Maker documents 16 scarifying blades and second 24-claw roller"
+          ],
+          "cons": [
+            "Battery and charger not included; check collector in exact kit",
+            "Published area estimates depend on pack and conditions"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.einhell.co.uk/p/3420685-ge-sa-36-35-li-solo/",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "uk_identifier": "Einhell GE-SA 36/35 Li-Solo 3420685 Cordless Scarifier UK"
+        },
+        {
+          "name": "Hyundai HYSC1800E 38cm Electric Scarifier Aerator",
+          "bestFor": "Wider mains-powered scarifier with collector",
+          "pros": [
+            "1800W, 38cm working width, 45L collector",
+            "Foldable handles and operator presence control"
+          ],
+          "cons": [
+            "Cord limits and local electrical compatibility",
+            "Gross package weight is not unloaded operating weight"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://hyundaipowerequipment.co.uk/products/hyundai-15-38cm-electric-lawn-scarifier-aerator-lawn-rake-1800w-230v-hysc1800e",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "uk_identifier": "Hyundai HYSC1800E 38cm Electric Scarifier Aerator UK"
+        },
+        {
+          "name": "Greenworks DT13B00 2533502 13A 14-inch Corded Dethatcher Scarifier",
+          "bestFor": "US corded 14-inch two-in-one machine",
+          "pros": [
+            "13A and 14in nominal working width",
+            "Foldable handles, dethatcher and scarifier formats"
+          ],
+          "cons": [
+            "Check local outlet/circuit and cord limits",
+            "No measured lawn coverage or recovery guarantee"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.greenworkstools.com/products/13-amp-14-inch-corded-dethatcher-scarifier",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "us_identifier": "Greenworks DT13B00 2533502 13A 14-inch Corded Dethatcher Scarifier US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks DHF301 2505102 40V 14-inch Cordless Dethatcher Kit",
+          "bestFor": "14-inch cordless kit with compatible 4Ah pack",
+          "pros": [
+            "40V, 14in path; stated 4Ah battery and charger",
+            "Compare dimensions and collection options with other 40V models"
+          ],
+          "cons": [
+            "Do not assume includes the same rollers as DHF410",
+            "Runtime and area depend on actual lawn and battery condition"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.greenworkstools.com/products/40v-14-cordless-dethatcher-scarifier-w-4-0ah-battery-charger",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "us_identifier": "Greenworks DHF301 2505102 40V 14-inch Cordless Dethatcher Kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks DHF410 2543502 40V 15-inch Dethatcher Scarifier",
+          "bestFor": "15-inch bare 40V two-reel model",
+          "pros": [
+            "15in width and two included reel formats",
+            "Five-position depth adjustment documented"
+          ],
+          "cons": [
+            "Exact SKU tool only; not a 14in model despite URL",
+            "Do not infer matched lawn productivity from width"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.greenworkstools.com/products/40v-14-dethatcher-scarifier-tool-only",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "us_identifier": "Greenworks DHF410 2543502 40V 15-inch Dethatcher Scarifier US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks DT1504 2543602 40V 15-inch Dethatcher Scarifier Kit",
+          "bestFor": "15-inch two-in-one alternative including battery kit",
+          "pros": [
+            "5Ah battery with rapid charger documented",
+            "Two reel formats and five-position depth adjustment"
+          ],
+          "cons": [
+            "Kit SKU differs from DHF410, check precise contents",
+            "No matched runtime or performance evidence"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://www.greenworkstools.com/products/40v-15-cordless-battery-brushless-dethatcher-scarifier-w-5-0ah-usb-battery-and-rapid-charger",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "us_identifier": "Greenworks DT1504 2543602 40V 15-inch Dethatcher Scarifier Kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "WEN DT1516 16-inch 15 Amp Dethatcher Scarifier",
+          "bestFor": "Wider US mains option with collection bag",
+          "pros": [
+            "16in path, 15A motor and five depth positions",
+            "Dethatcher head with steel tines plus scarifier head"
+          ],
+          "cons": [
+            "Check circuit and outdoor electrical suitability",
+            "No evidence more depth or width always improves turf"
+          ],
+          "verdict": "Choose only for diagnosed turf need and compatible local power, surface and manufacturer instructions. Keep people and pets away, follow exact safety guidance, and do not defeat controls or use damaged equipment.",
+          "source": "https://wenproducts.com/products/wen-dt1516-16-inch-15-amp-2-in-1-electric-dethatcher-and-scarifier-with-collection-bag",
+          "sourceNote": "Exact regional model manufacturer specification; no independent matched coverage, turf recovery, weight or collection tests.",
+          "availabilityNote": "Exact regional Amazon model search only; current direct listing, stock and price not verified. Check exact package, model and current recalls.",
+          "us_identifier": "WEN DT1516 16-inch 15 Amp Dethatcher Scarifier US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a scarifier a core aerator?",
+          "answer": "No. A scarifier removes surface material; hollow-tine core aeration addresses soil compaction differently. Some scarifier makers call a surface tine reel an aerator, so check the mechanism."
+        },
+        {
+          "question": "Can I dethatch 500 square metres on one charge?",
+          "answer": "It depends on the exact machine, compatible battery packs, turf and conditions. Some maker estimates exceed 500m² with larger packs; actual coverage has not been tested here."
+        },
+        {
+          "question": "Are scarifier rollers interchangeable between brands?",
+          "answer": "Do not assume so. Match the exact model and documented manufacturer part number; consult service support for the correct replacement."
+        },
+        {
+          "question": "Is it better to scarify every year?",
+          "answer": "Not necessarily. Assess accumulated thatch, turf health and local grass type and timing, and follow regional horticultural advice."
         }
       ]
     }
