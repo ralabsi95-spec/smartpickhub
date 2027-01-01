@@ -95,8 +95,10 @@ const structuredData = {
       description: guide.summary,
       datePublished: guide.publishedAt,
       dateModified: contentGuide.updatedAt ?? guide.publishedAt,
-      author: { '@type': 'Organization', name: 'SmartPickHub' },
-      publisher: { '@type': 'Organization', name: 'SmartPickHub' },
+      author: { '@type': 'Organization', '@id': new URL('/#organization', Astro.site).toString(), name: 'SmartPickHub', url: new URL('/about/', Astro.site).toString() },
+      publisher: { '@type': 'Organization', '@id': new URL('/#organization', Astro.site).toString(), name: 'SmartPickHub' },
+      image: [new URL(socialImage, Astro.site).toString()],
+      inLanguage: 'en',
       mainEntityOfPage: canonicalUrl,
       mainEntity: { '@id': `${canonicalUrl}#product-comparison` }
     },
@@ -122,7 +124,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <a class="pill guide-category-link" href={categoryHref(guide.category)} aria-label={"Browse " + guide.category + " buying guides"}>{guide.category}</a>
       <h1>{guide.title}</h1>
       <p class="guide-summary">{guide.summary}</p>
-      <p class="guide-meta">Research-led guide · Updated {contentGuide.updatedAt ?? guide.publishedAt}{markets && ` · ${markets} marketplace links`}</p>
+      <p class="guide-meta">By <a href="/about/" rel="author">SmartPickHub</a> · <a href="/how-we-research/">Research-led guide</a> · Updated <time datetime={contentGuide.updatedAt ?? guide.publishedAt}>{contentGuide.updatedAt ?? guide.publishedAt}</time>{contentGuide.updatedAt && contentGuide.updatedAt !== guide.publishedAt && <> · Published <time datetime={guide.publishedAt}>{guide.publishedAt}</time></>}{markets && ' · ' + markets + ' marketplace links'}</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
       <section class="market-shopping" id="quick-shopping" aria-labelledby="market-shopping-heading">
         <h2 id="market-shopping-heading">Quick shop by market</h2>

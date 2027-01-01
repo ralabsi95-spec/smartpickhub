@@ -519,3 +519,5 @@ main { padding-block: clamp(1.5rem,4vw,3.2rem); }
 
 /* Category deep-links reuse the existing visual pill and provide a 24px target. */
 .guide-category-link { display:inline-flex; align-items:center; min-height:24px; text-decoration:underline; text-underline-offset:.16em; }
+
+.guide-meta a { text-decoration: underline; text-underline-offset: .15em; }

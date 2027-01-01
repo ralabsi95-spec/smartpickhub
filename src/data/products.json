@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2745,
+    "productCount": 2746,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1788,11 +1788,11 @@
     },
     {
       "slug": "thunderbolt-usb-c-docking-stations-us-uk",
-      "title": "Best Thunderbolt and USB-C Docking Stations for Laptop Setups: US & UK Guide",
+      "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "A specification-led guide to laptop docking stations, comparing host connectivity, display support, charging power, ports and operating-system limitations.",
-      "introduction": "Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
+      "summary": "Choose a Thunderbolt hub for additional high-speed downstream ports, or a larger dock for a fixed desk with video, Ethernet and charging. Compare exact host, display and charging limits.",
+      "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -1870,6 +1870,24 @@
           "verdict": "A flexible option for mixed peripheral and display setups, especially where the extra video outputs are useful. Confirm the exact laptop's display architecture before assuming all outputs can be used.",
           "source": "https://plugable.com/products/tbt4-udz",
           "sourceNote": "Plugable's official TBT4-UDZ page confirms 16 ports, 100W advertised/98W certified host charging and 2.5Gb Ethernet. Its support article clarifies display support: compatible Thunderbolt 4/USB4 Windows systems with DP 1.4 HBR3 DSC may drive up to four 4K60 displays; base M1/M2 Macs are limited to one external display; M1/M2/M3/M4 Pro/Max and M4/M5 supported Macs can drive two. USB-C-only hosts require DP Alt Mode and have lower display limits; USB-C monitors, Linux and ChromeOS are not supported. Confirm exact laptop GPU/USB-C capabilities before buying. Sources: https://plugable.com/products/tbt4-udz ; https://kb.plugable.com/en_US/what-are-the-display-output-capabilities-for-the-tbt4-udz."
+        },
+        {
+          "name": "CalDigit Thunderbolt 4 Element Hub",
+          "us_identifier": "CalDigit Thunderbolt 4 Element Hub US",
+          "bestFor": "Compact multi-Thunderbolt hub rather than full workstation dock",
+          "pros": [
+            "Four TB4 ports including one host and three downstream, four USB-A 10Gbps ports",
+            "Up to 60W host charging; supported USB-C display adapters may be required"
+          ],
+          "cons": [
+            "No dedicated Ethernet or HDMI port claimed; match actual host/display and cable",
+            "Older generation; manufacturer US store notes open-box alternatives, no current new-stock guarantee"
+          ],
+          "verdict": "Verify exact computer limits, included power supply and regional package before buying.",
+          "source": "https://www.caldigit.com/thunderbolt-4-element-hub/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US manufacturer: https://us.caldigit.com/products/thunderbolt-4-element-hub; UK manufacturer: https://uk.caldigit.com/products/thunderbolt-4-element-hub; official support: https://www.caldigit.com/element-hub-support/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "CalDigit Thunderbolt 4 Element Hub UK"
         }
       ],
       "buyingChecklist": [
@@ -1879,10 +1897,22 @@
         "Review Ethernet speed, USB port generations, SD reader and any display-driver dependency."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Thunderbolt & USB-C Docks: Buying Guide",
-      "seoDescription": "Compare Thunderbolt and USB-C laptop docks by display support, charging power, ports and operating-system compatibility. Check your laptop's exact connection limits.",
+      "seoTitle": "How to Choose a Thunderbolt Hub or USB-C Dock | US & UK",
+      "seoDescription": "Choose by laptop port, downstream Thunderbolt ports, display limits and charging; compare a compact hub with full USB-C and Thunderbolt docking stations.",
       "showDecisionSections": true,
       "decisionSections": [
+        {
+          "heading": "How do I choose a Thunderbolt hub rather than a docking station?",
+          "body": "Choose a compact Thunderbolt hub when the priority is several compatible downstream ports for storage and peripherals. CalDigit Element Hub has one TB4 host connection, three downstream TB4 ports, four USB-A ports and up to 60W host charging. A full dock such as CalDigit TS4 adds more built-in desk connections and up to 98W charging. Check the exact laptop, displays, adapters and power budget.",
+          "points": [
+            "If your laptop only has ordinary USB-C, the plug shape does not guarantee Thunderbolt data or display features.",
+            "Prefer the portable USB-C multiport guide for a small travel adapter and our Thunderbolt 5 guide for documented newer TB5 workstation capabilities."
+          ],
+          "reference": {
+            "label": "CalDigit Element Hub official port and power specifications",
+            "url": "https://www.caldigit.com/thunderbolt-4-element-hub/"
+          }
+        },
         {
           "heading": "Will your laptop actually drive two or three displays?",
           "body": "The Plugable TBT4-UDZ has four physical display sockets, but the host determines the available extended displays. The company documents up to four 4K/60Hz screens on supported Windows machines, while some older Macs can drive only one. Check your exact processor, host connection and graphics configuration rather than counting dock sockets.",
@@ -1944,8 +1974,12 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "faqs": [
+        {
+          "question": "What is the difference between a Thunderbolt hub and a USB-C docking station?",
+          "answer": "A Thunderbolt hub mainly expands a compatible high-speed host connection into several downstream ports. A larger dock generally combines more built-in desk ports and charging. Neither can guarantee more native displays or higher laptop power than the host and exact device support."
+        },
         {
           "question": "Does USB-C alone guarantee dual 4K displays?",
           "answer": "No. Check host video, GPU, operating system and exact dock support. Plugable documents different limits for compatible Windows machines and Mac generations."
@@ -3540,11 +3574,11 @@
     },
     {
       "slug": "espresso-coffee-machines-us-uk",
-      "title": "Home Espresso Machines: UK Sage Models Compared (US Breville Equivalents)",
+      "title": "Sage & Breville Espresso Machines: UK Models and US Buying Options",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-11-16",
-      "summary": "A UK-first comparison of Sage espresso machines, using UK SES model identifiers and electrical specifications while identifying the corresponding US Breville BES families.",
-      "introduction": "These five portafilter machines range from the compact Bambino Plus to the more automated Oracle Jet. Choose how much grinding, dosing and tamping you want to do yourself. UK Sage models use SES identifiers and US Breville models use BES identifiers. Match the local voltage, accessories and service terms before ordering.",
+      "summary": "Compare five Sage UK and Breville US portafilter-machine families, from Bambino Plus to Oracle Jet. Choose the grinding, dosing, tamping and milk workflow; verify the local model and voltage.",
+      "introduction": "Choose your workflow before the model name. Bambino Plus uses a separate grinder with automatic milk texturing; Barista Express and Pro include grinding but leave milk preparation more hands-on; Express Impress assists tamping and Oracle Jet adds further automation. Sage UK SES and Breville US BES families may differ in regional voltage, package and service terms. Check the exact local listing and use only the appropriate regional model.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -3564,7 +3598,7 @@
           ],
           "verdict": "A compact UK-market option for buyers who value assisted milk texturing and are happy to pair the machine with a separate grinder.",
           "source": "https://www.sageappliances.com/en-gb/product/bes500",
-          "sourceNote": "Primary reference: Sage UK Bambino Plus product page and SES500 UK instruction booklet. The UK family is identified as Sage SES500; the corresponding US family is sold as Breville BES500. UK manual rating: 220–240V, 50–60Hz, 1300–1600W. Verify the full model suffix and package.",
+          "sourceNote": "Primary reference: Sage UK Bambino Plus product page and SES500 UK instruction booklet. The UK family is identified as Sage SES500; the corresponding US family is sold as Breville BES500. UK manual rating: 220–240V, 50–60Hz, 1300–1600W. Verify the full model suffix and package. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes500. Regional power, package and terms must be checked independently.",
           "availabilityNote": "UK-first naming is used here. Choose the Sage SES500 UK electrical package with the correct plug and 220–240V rating. Breville BES500 is the US regional identifier and must not be assumed electrically or commercially identical. Confirm colour suffix, accessories, seller and warranty on the retailer/manufacturer listing."
         },
         {
@@ -3584,7 +3618,7 @@
           ],
           "verdict": "An all-in-one UK-market option for buyers who want an integrated grinder but still prefer control over espresso preparation and milk steaming.",
           "source": "https://www.sageappliances.com/en-gb/product/bes870",
-          "sourceNote": "Primary reference: Sage UK Barista Express product page and SES870 UK instruction booklet. UK family identifier: Sage SES870; corresponding US family: Breville BES870. Sage documentation describes the 16-setting integrated grinder, 54mm portafilter, 18g dose reference and PID temperature control. UK manual rating: 220–240V, 50–60Hz, 1560–1850W.",
+          "sourceNote": "Primary reference: Sage UK Barista Express product page and SES870 UK instruction booklet. UK family identifier: Sage SES870; corresponding US family: Breville BES870. Sage documentation describes the 16-setting integrated grinder, 54mm portafilter, 18g dose reference and PID temperature control. UK manual rating: 220–240V, 50–60Hz, 1560–1850W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes870. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES870 UK package for UK mains and warranty. Breville BES870 is the US regional identifier; do not assume the plug, electrical package, included accessories or warranty are interchangeable. Check the full model suffix and retailer listing."
         },
         {
@@ -3604,7 +3638,7 @@
           ],
           "verdict": "A more digitally guided integrated-grinder option for buyers who want a quick-start workflow but still want to texture milk manually.",
           "source": "https://www.sageappliances.com/en-gb/product/bes878",
-          "sourceNote": "Primary reference: Sage UK Barista Pro product page and SES878 UK instruction booklet. UK family identifier: Sage SES878; corresponding US family: Breville BES878. Sage UK documents 30 grinder settings, ThermoJet and a stated 3-second heat-up. UK manual rating: 220–240V, 50–60Hz, 1380–1650W.",
+          "sourceNote": "Primary reference: Sage UK Barista Pro product page and SES878 UK instruction booklet. UK family identifier: Sage SES878; corresponding US family: Breville BES878. Sage UK documents 30 grinder settings, ThermoJet and a stated 3-second heat-up. UK manual rating: 220–240V, 50–60Hz, 1380–1650W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes878. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES878 UK electrical package for UK mains. Breville BES878 is the US regional identifier and may differ in plug, electrical package, suffix, accessories and warranty. Verify the exact UK variant with the seller."
         },
         {
@@ -3624,7 +3658,7 @@
           ],
           "verdict": "A highly assisted UK-market workflow candidate for buyers who value automated preparation and milk texturing more than compact size or fully manual control.",
           "source": "https://www.sageappliances.com/en-gb/product/BES985",
-          "sourceNote": "Primary reference: Sage UK Oracle Jet product page and SES985 UK instruction booklet. UK family identifier: Sage SES985; corresponding US family: Breville BES985. Sage documentation describes automatic grind/dose/tamp, 58mm portafilter, 22g dose reference, 45 grind settings, Auto MilQ and touchscreen guidance. UK manual rating: 220–240V, 50–60Hz, 1400–1600W.",
+          "sourceNote": "Primary reference: Sage UK Oracle Jet product page and SES985 UK instruction booklet. UK family identifier: Sage SES985; corresponding US family: Breville BES985. Sage documentation describes automatic grind/dose/tamp, 58mm portafilter, 22g dose reference, 45 grind settings, Auto MilQ and touchscreen guidance. UK manual rating: 220–240V, 50–60Hz, 1400–1600W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes985. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES985 UK electrical package for UK mains and confirm the exact suffix, accessories and warranty. Breville BES985 is the US regional identifier; do not assume electrical or package equivalence. Verify that a retailer listing is for a new UK-market unit rather than an Amazon Renewed or other used/refurbished offer."
         },
         {
@@ -3640,7 +3674,7 @@
           ],
           "verdict": "Choose the Impress over the standard Express if repeating the dose and tamp is the difficult part of your routine. Keep the Bambino Plus on your shortlist if you already have a suitable grinder.",
           "source": "https://www.breville.com/en-us/product/bes876",
-          "sourceNote": "Breville US lists BES876 with a 54 mm portafilter, assisted tamp and 120 V supply. See the linked UK Sage specification above for SES876.",
+          "sourceNote": "Breville US lists BES876 with a 54 mm portafilter, assisted tamp and 120 V supply. See the linked UK Sage specification above for SES876. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes876. Regional power, package and terms must be checked independently.",
           "uk_identifier": "Sage Barista Express Impress SES876BSS4GUK1",
           "us_identifier": "Breville Barista Express Impress BES876BSS1BNA1",
           "availabilityNote": "Check for Impress in the name. The standard Express has a different model number."
@@ -3654,9 +3688,9 @@
         "Treat manufacturer heat-up and feature claims as model-specific published specifications, not independent performance testing."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Sage Espresso Machines: UK Guide & US Equivalents",
-      "seoDescription": "Compare UK Sage espresso machines with US Breville equivalents, including SES/BES model identifiers, electrical details and key buying considerations.",
-      "updatedAt": "2026-12-30",
+      "seoTitle": "Sage & Breville Espresso Machines Compared | UK & US",
+      "seoDescription": "Compare five Sage UK and Breville US espresso-machine families from Bambino Plus to Oracle Jet; choose separate or built-in grinder, dosing, tamping and milk workflow.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -3684,6 +3718,36 @@
             "label": "Sage Bambino Plus care and cleaning manual",
             "url": "https://assets.sageappliances.com/BES500/SES500_EU_UG8_L25_LR.pdf#page=15"
           }
+        },
+        {
+          "heading": "Which Sage or Breville machine fits your espresso routine?",
+          "body": "Bambino Plus is compact and uses a separate grinder with automated milk texturing. Barista Express includes a grinder and manual milk texture; Express Impress offers assisted dosing/tamping with manual milk. Barista Pro has a built-in grinder and a different control/heating layout. Oracle Jet offers more integrated grind, dose, tamp and milk automation. These are documented workflows, not proof of greater taste or faster real-world preparation.",
+          "points": [
+            "Select the UK Sage version for UK power and package requirements, or the exact US Breville version for the US.",
+            "If you want bean-to-cup automatic brewing rather than portafilter operation, compare our regional automatic espresso guides."
+          ],
+          "reference": {
+            "label": "Breville Oracle Jet US manufacturer details",
+            "url": "https://www.breville.com/en-us/product/bes985"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which Sage or Breville espresso machine should a beginner choose?",
+          "answer": "Choose by the tasks you want to learn. Bambino Plus needs a separate grinder and offers automatic milk texturing; Barista Express includes a grinder, and Express Impress assists dosing and tamping. The best fit depends on desired control, workspace and budget; none guarantees expertise or taste."
+        },
+        {
+          "question": "Are Sage and Breville espresso machines the same in the UK and US?",
+          "answer": "There are corresponding model families, but regional identifiers, electrical specifications, accessories, warranty and service can differ. UK Sage uses SES codes and US Breville uses BES codes for these families. Confirm the exact local model and compatible power supply."
+        },
+        {
+          "question": "What is the difference between Bambino Plus and Oracle Jet?",
+          "answer": "Bambino Plus has a compact portafilter layout, no integrated grinder and automatic milk texturing. Oracle Jet incorporates automated grinding, dosing, tamping and milk functions in a larger workstation. Compare the exact regional model and workflow."
+        },
+        {
+          "question": "Does a higher pump-pressure rating guarantee better espresso?",
+          "answer": "No. Manufacturer ratings do not on their own establish taste, extraction quality or delivered pressure in every workflow. Choose by documented controls, suitable grind and basket fit and use the machine as instructed."
         }
       ]
     },
@@ -3692,7 +3756,7 @@
       "title": "Tablets for Work, Study and Everyday Use: iPad and Galaxy Tab Compared",
       "category": "Tablets & Mobile Computing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare iPad and Galaxy Tab models by size, stylus, keyboard, storage, external display support and intended workload.",
+      "summary": "Compare iPad and Galaxy Tab choices for office work and study by required apps and files, compatible keyboard or pen, screen size, external displays and total setup cost.",
       "introduction": "A tablet's value depends on the tasks and accessories it must support. Compare display size, storage, keyboard and stylus compatibility, cellular options and the cost of the complete setup. Current chip generations and available configurations vary by country. This guide now compares both iPadOS and selected Samsung Android devices. Choose the operating system required for your applications and organization first, not a processor ranking; the specifications are sourced from manufacturers, not hands-on tests.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3837,15 +3901,15 @@
         "Confirm regional warranty, cellular band support and charger/accessory package."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Best Tablet for Work & Study? iPad and Galaxy Tab Compared",
+      "seoTitle": "Best iPad and Tablets for Office Work & Study | US & UK",
       "faqs": [
         {
           "question": "Is an iPad a good choice for work?",
           "answer": "An iPad can suit reading, note-taking, meetings, drawing and mobile workflows, but check the applications and file-handling tasks your work requires. Include the keyboard, stylus, storage and any cellular option in the total cost. Some desktop-class workflows may still be easier on a laptop."
         },
         {
-          "question": "Which iPad should I choose for work and study?",
-          "answer": "Choose by workload and portability rather than model name alone. Compare screen size, storage, supported Apple Pencil and keyboard accessories, multitasking needs and the cost of the complete setup. Confirm compatibility against the exact iPad generation before buying accessories."
+          "question": "Which iPad should I choose for office work and study?",
+          "answer": "Choose the iPad A16 for basic supported office and reading tasks if its accessory and storage limits fit. Compare iPad Air M4 for a larger mobile workstation setup, iPad Pro M5 if your specific applications need its display or features, and iPad mini for portability rather than a larger typing workspace. Check the exact apps, files, keyboard, storage and external-display needs before buying."
         },
         {
           "question": "Can Galaxy Tab S10 FE drive an HDMI monitor with a USB-C dock?",
@@ -3860,8 +3924,8 @@
           "answer": "No. Manufacturer packages differ. The selected Galaxy Tab Wi-Fi models list an S Pen in their respective package; Apple Pencil is a separate model-specific accessory. Verify the exact local listing."
         }
       ],
-      "seoDescription": "Compare iPad and Galaxy Tab for school, notes and work: pen and keyboard support, screen size, external displays and complete setup cost.",
-      "updatedAt": "2026-12-31",
+      "seoDescription": "Choose an iPad or Galaxy Tab for office work and study by required apps, files, keyboard, display and total setup cost; compare model-specific accessory support.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
