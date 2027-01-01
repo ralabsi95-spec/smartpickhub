@@ -1,0 +1,3 @@
+# US GARAGE DOOR OPENERS 411 — garage-door-openers-us
+
+9 exact additional records; 9 exact expansions; 37 prior candidate dispositions {'qualified': 25, 'mapped': 10, 'held': 2}. Cohort428: nine exact US openers, 28 primary plus nine held candidate decisions. Only compatible professionally assessed door geometry; no bypass, force, programming or spring repair instructions. Model-specific recalls https://www.cpsc.gov/Recalls/2014/Genie-Recalls-Garage-Door-Openers and https://www.cpsc.gov/Recalls/2023/Chamberlain-Group-Recalls-LiftMaster-myQ-Garage-Door-Control-Panels-Due-to-Entrapment-Hazard-Recall-Alert. Candidate364/2790,1736US/1647UK,364 covers,17681 raw/7510 independently qualified. No spend.
