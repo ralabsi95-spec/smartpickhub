@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2661,
+    "productCount": 2670,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -23047,7 +23047,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven US inflators by cordless, accessory-socket or RV-specific battery-clamp power, pressure controls, duty cycle and hose reach. Choose for routine checks, not tire repair.",
+      "summary": "Compare 18 US tire inflators by power source, pressure-specific airflow, cooling interval, valve fit, preset and actual hose or cable reach.",
       "seoTitle": "Portable Tire Inflators US: Cordless, 12V and Auto Stop",
       "seoDescription": "Compare seven US tire inflators, including cordless, 12V and RV-specific battery-clamp options, preset controls and safe pressure checks.",
       "introduction": "A tire inflator is a maintenance tool for a serviceable tire, not a repair for a puncture or structural damage. Choose power source and supported tire size first, then gauge, hose and cooling requirements. The five candidates below are compared using manufacturer specifications, not measured speed or pressure accuracy. The pressure on your vehicle placard when tires are cold is the target, not the maximum shown on a pump or tire sidewall.",
@@ -23138,6 +23138,42 @@
           "reference": {
             "label": "Makita US DMP181ZX exact specifications",
             "url": "https://makitatools.com/products/details/DMP181ZX"
+          }
+        },
+        {
+          "heading": "Cordless battery, 12V socket and clamps are not interchangeable",
+          "body": "Slime 40086 has a built-in rechargeable battery and 12V backup; RIDGID R87044 uses a removable 18V tool battery or included vehicle cord. VIAIR EVC85P Digital draws 15A through a fused accessory plug; EVC88P Digital uses battery clamps and 20A, not the vehicle cabin socket. Match the actual vehicle circuit and instructions.",
+          "points": [
+            "Do not bypass or uprate a fuse or assume all 12V sockets can supply the current.",
+            "For tool-only models verify battery and charger inclusion; CRAFTSMAN CMCE520B also supports the documented US wall-power mode."
+          ],
+          "reference": {
+            "label": "VIAIR EVC85P Digital model specifications",
+            "url": "https://viaircorp.com/products/evc85p-digital-portable-compressor"
+          }
+        },
+        {
+          "heading": "Pressure rating, airflow and cooling intervals are different",
+          "body": "VIAIR EVC85P Digital is rated 1.77 CFM at zero pressure and 20min duty at 30psi; EVC88P Digital 1.97 CFM at zero pressure and 25min at 30psi. Milwaukee M18 published values differ between zero and 35psi. RYOBI PCL031B 16 SCFM refers to its separate high-volume inflatable mode, not high-pressure tire airflow.",
+          "points": [
+            "Compare matched pressure and duty test conditions, not unmatched headline PSI or free-air CFM.",
+            "WORX WX092L manual specifies a 2.5-minute run and 7.5-minute off interval at 120psi; follow the exact model manual and do not exceed cooling limits."
+          ],
+          "reference": {
+            "label": "Milwaukee M18 official instruction manual",
+            "url": "https://documents.milwaukeetool.com/58-14-0222d1.pdf"
+          }
+        },
+        {
+          "heading": "Preset pressure, reach and verified cold tire pressure",
+          "body": "Digital preset stop, memory and work-light availability vary. Milwaukee M18 2848-20 documents four stored PSI presets; Slime and RIDGID list preset stopping but do not assume identical memory functions. Compare cord and hose separately and check the exact valve and chuck.",
+          "points": [
+            "NHTSA advises using the vehicle placard cold tire pressure, not the maximum printed on the tire sidewall. Confirm pressure with a reliable gauge.",
+            "A Presta adapter helps only when documented for the intended valve and pressure. Do not inflate visibly damaged or rapidly leaking tires; seek professional help."
+          ],
+          "reference": {
+            "label": "NHTSA tire safety guidance",
+            "url": "https://www.nhtsa.gov/vehicle-safety/tires"
           }
         }
       ],
@@ -23294,6 +23330,159 @@
           "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
           "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
           "us_identifier": "Makita DMP181ZX 18V LXT High Pressure Inflator US"
+        },
+        {
+          "name": "Slime 40086 Cordless Pro Power tire inflator",
+          "us_identifier": "Slime 40086 Cordless Pro Power tire inflator US",
+          "bestFor": "Built-in rechargeable battery and vehicle-power backup",
+          "pros": [
+            "Built-in Li-ion, USB-C charging, 9.84ft detachable 12V backup and 15ft extension",
+            "Digital display 0–99psi, preset shutoff and LED"
+          ],
+          "cons": [
+            "No guaranteed runtime; check vehicle socket rating",
+            "Hose/cord reach and duty depend on model setup"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://slime.com/products/cordless-pro-power-tire-inflator",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Slime 40078 Expert Pro Power tire inflator",
+          "us_identifier": "Slime 40078 Expert Pro Power tire inflator US",
+          "bestFor": "Vehicle socket inflator with extended reach",
+          "pros": [
+            "12V accessory socket, 0–99psi digital display, preset stop and work light",
+            "27ft total coil extension air hose"
+          ],
+          "cons": [
+            "Do not assume suitable for every truck tire",
+            "Match socket and current/cooling requirements"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://slime.com/collections/pro-power-tire-inflators/products/expert-heavy-duty-tire-inflator",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "VIAIR EVC85P Digital twist-on portable compressor",
+          "us_identifier": "VIAIR EVC85P Digital twist-on portable compressor US",
+          "bestFor": "Fused 12V socket compact compressor",
+          "pros": [
+            "60psi max working; 1.77 CFM at 0psi, duty 20min at 30psi",
+            "15A/180W, 10ft power and 3ft hose, fused accessory plug, Presta adapter"
+          ],
+          "cons": [
+            "Check socket current limit; never replace fuse with larger value",
+            "Free-air CFM differs from flow at target tire pressure"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://viaircorp.com/products/evc85p-digital-portable-compressor",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "VIAIR EVC88P Digital clamp portable compressor",
+          "us_identifier": "VIAIR EVC88P Digital clamp portable compressor US",
+          "bestFor": "Separate battery-clamp higher-working-pressure model",
+          "pros": [
+            "120psi working maximum; 1.97 CFM at 0psi, 25min duty at 30psi",
+            "20A draw, 10ft power and 16ft hose, preset and supplied Presta adapter"
+          ],
+          "cons": [
+            "Battery clamps not a cabin socket; follow exact vehicle and compressor instructions",
+            "Distinct from EVC88P7 7-way variant"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://viaircorp.com/products/evc88p-digital-portable-compressor",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "RIDGID R87044 18V digital inflator",
+          "us_identifier": "RIDGID R87044 18V digital inflator US",
+          "bestFor": "Dual removable tool battery or 12V vehicle power",
+          "pros": [
+            "18V battery sold separately or included 12V vehicle cord, up to 150psi",
+            "Preset stop, quick chuck and Presta adapter"
+          ],
+          "cons": [
+            "Tool battery and charger not included; check exact kit",
+            "Vehicle outlet must suit manufacturer current rating"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://powertools.ridgid.com/products/648846071091",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.ridgid.com/us/en/18v-digital-inflator-r87044.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "CRAFTSMAN CMCE520B V20 cordless inflator",
+          "us_identifier": "CRAFTSMAN CMCE520B V20 cordless inflator US",
+          "bestFor": "Three power modes and large-volume accessory hose",
+          "pros": [
+            "Removable V20 battery, 12V vehicle adapter or US AC wall power",
+            "Digital preset and separate high-pressure/high-volume hoses"
+          ],
+          "cons": [
+            "Tool battery separate; avoid wrong accessory port for tire",
+            "Not a voltage converter; use exact regional AC power"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://www.craftsman.com/en-us/product/cmce520b/v20-cordless-inflator-tool-only",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "RYOBI ONE+ PCL031B dual function inflator deflator",
+          "us_identifier": "RYOBI ONE+ PCL031B dual function inflator deflator US",
+          "bestFor": "Tool battery inflator with separate high-volume mode",
+          "pros": [
+            "18V ONE+ battery separate, up to 160psi high-pressure mode",
+            "Separate inflatable high-volume up to 16 SCFM, quick chuck, Presta adapter"
+          ],
+          "cons": [
+            "16 SCFM high-volume rating is not tire airflow",
+            "Use correct pressure port and rated cooling intervals"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://www.ryobitools.com/products/33287215430",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Milwaukee M12 2475-20 compact inflator",
+          "us_identifier": "Milwaukee M12 2475-20 compact inflator US",
+          "bestFor": "Compact detachable 12V tool battery model",
+          "pros": [
+            "M12 battery, up to 120psi, 26in hose, brass Schrader and included Presta adapter",
+            "Preset auto stop; battery sold separately"
+          ],
+          "cons": [
+            "M12 battery not same as vehicle socket connection",
+            "Follow model duty-cycle and placard pressure instructions"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://www.milwaukeetool.com/products/details/m12-compact-inflator/2475-20",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://documents.milwaukeetool.com/58-14-2477d4.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "WORX WX092L 20V PowerShare portable inflator",
+          "us_identifier": "WORX WX092L 20V PowerShare portable inflator US",
+          "bestFor": "Cordless preset and documented cool-down cycle",
+          "pros": [
+            "20V removable PowerShare battery, up to 150psi, LED and digital preset",
+            "Exact manual specifies 2.5min on/7.5min off at 120psi"
+          ],
+          "cons": [
+            "No memory feature claimed, no hose reach claim due variant",
+            "Higher PSI rating is not continuous duty or tested tire inflation speed"
+          ],
+          "verdict": "Check the vehicle placard cold tire pressure, exact valve, socket/current rating, hose reach and manufacturer duty-cycle limit. Verify pressure with a reliable gauge. Do not inflate damaged or rapidly leaking tires; seek appropriate professional assistance. No inflation-time, roadside-safety or universal vehicle fit claim.",
+          "source": "https://www.worx.com/en-us/20v-power-share-portable-inflator-wx092l",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.worx.com/media/wysiwyg/pdp-pages/manuals/WX092LM.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
