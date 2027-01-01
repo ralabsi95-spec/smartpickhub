@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3667,
+    "productCount": 3753,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1084,7 +1084,7 @@
       "title": "Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes",
       "category": "Home Networking",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 21 US/UK Wi-Fi 7 mesh/router choices by local radio configuration, wired-port and backhaul capabilities, documented device ceilings, exact ISP topology and approved mount options.",
+      "summary": "Compare 32 US/UK Wi-Fi 7 mesh routers, nodes and compatible accessories by actual bands, Ethernet link ratings, compatible ecosystem, backhaul and conditional provider/device requirements.",
       "introduction": "Wi-Fi 7 equipment is not automatically faster in every home. Real results depend on the broadband plan, client devices, radio conditions, building materials and whether a mesh system uses wireless or wired backhaul. Compare the exact hardware kit and regional version before buying; the models below are research-led options, not hands-on test winners.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1462,6 +1462,204 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.tp-link.com/uk/document/109112/.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "uk"
+        },
+        {
+          "name": "eero Max 7 Tri Band Wi Fi 7 Mesh Router",
+          "us_identifier": "eero Max 7 Tri Band Wi Fi 7 Mesh Router US",
+          "bestFor": "Multiple multi-gig auto sensing ports",
+          "pros": [
+            "2.4/5/6GHz; two10GbE and two2.5GbE auto sensing",
+            "Compatible eero TrueMesh ecosystem; app required"
+          ],
+          "cons": [
+            "Link rate not actual throughput; check ONT/client/cable",
+            "No cross-brand mesh pairing promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/shop/eero-max-7",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.eero.com/en-GB/shop/eero-max-7/buy ; https://eero.com/support/articles/eero-max-7.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "eero Max 7 Tri Band Wi Fi 7 Mesh Router UK"
+        },
+        {
+          "name": "eero Outdoor 7 Wi Fi 7 Mesh Node",
+          "us_identifier": "eero Outdoor 7 Wi Fi 7 Mesh Node US",
+          "bestFor": "Weather-rated compatible outdoor node",
+          "pros": [
+            "2.4/5GHz dual band, no6GHz",
+            "IP66 stated, one2.5GbE with PoE+802.3at"
+          ],
+          "cons": [
+            "One port; approved regional power and professional placement",
+            "No reach or universal pairing promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/support/articles/eero-outdoor-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eero PoE 7 Tri Band Mesh Router",
+          "us_identifier": "eero PoE 7 Tri Band Mesh Router US",
+          "bestFor": "PoE-capable two10GbE node",
+          "pros": [
+            "2.4/5/6GHz 2×2 each; one10GbE PoE+ and one10GbE",
+            "25.5W802.3at or specified27W USB-C per maker"
+          ],
+          "cons": [
+            "Power source separate if specified, exact app/ecosystem",
+            "No coverage or throughput guarantee"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.eero.com/support/articles/eero-poe-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE68 v1 Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE68 v1 Wi Fi 7 Mesh US",
+          "bestFor": "Mixed 10/2.5/1Gb auto port layout",
+          "pros": [
+            "2.4/5/6GHz; one each10Gb/2.5Gb/1Gb auto WAN/LAN",
+            "USB3.0, wired/wireless backhaul, router/AP"
+          ],
+          "cons": [
+            "Each physical port has distinct limit",
+            "Check actual network/client conditions"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be68/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE75 v1 Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE75 v1 Wi Fi 7 Mesh US",
+          "bestFor": "10Gb combo and three multi-gig ports",
+          "pros": [
+            "2.4/5/6GHz; one10Gb RJ45/SFP+ combo and three2.5Gb auto ports",
+            "Supported wired/wireless backhaul, router/AP"
+          ],
+          "cons": [
+            "Combo is one active interface, not two independent10Gb",
+            "Check approved module"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be75/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE95 v1 Quad Band Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE95 v1 Quad Band Wi Fi 7 Mesh US",
+          "bestFor": "Quad-band and multi-gig configuration",
+          "pros": [
+            "2.4/5/6/6GHz, one10Gb+one10Gb combo+two2.5Gb per node",
+            "Deco ecosystem and combined backhaul"
+          ],
+          "cons": [
+            "Extra6GHz not proof of exclusive dedicated backhaul",
+            "No universal interoperability or throughput"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be95/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BT6 Tri Band Wi Fi 7 Mesh",
+          "us_identifier": "ASUS ZenWiFi BT6 Tri Band Wi Fi 7 Mesh US",
+          "bestFor": "2.5Gb WAN and three 1Gb LAN ports",
+          "pros": [
+            "2.4/5/6GHz; one2.5Gb WAN and3×1Gb LAN",
+            "Wired AiMesh/browser ASUSWRT, guest SSID and parental schedules"
+          ],
+          "cons": [
+            "1Gb link may be limiting; not measured throughput",
+            "Guest SSID not arbitrary VLAN isolation"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/us/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bt6/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BD4 Dual Band Wi Fi 7 Mesh",
+          "us_identifier": "ASUS ZenWiFi BD4 Dual Band Wi Fi 7 Mesh US",
+          "bestFor": "Dual-band two multi-gig ports",
+          "pros": [
+            "2.4/5GHz only, two2.5Gb auto WAN/LAN",
+            "AiMesh wired backhaul, ASUSWRT"
+          ],
+          "cons": [
+            "No6GHz; confirm exact compatible nodes",
+            "No actual range/rate promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/us/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bd4/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "NETGEAR Orbi RBE970 Add On Satellite",
+          "us_identifier": "NETGEAR Orbi RBE970 Add On Satellite US",
+          "bestFor": "Model-specific 970-series satellite",
+          "pros": [
+            "Quad band2.4+5+5+6; one10Gb and two2.5Gb LAN",
+            "Specified RBE971S/RBE972S/RBE973S family, dedicated5GHz boosted via6GHz MLO"
+          ],
+          "cons": [
+            "Not universal Orbi or standalone router",
+            "No exclusive dedicated6GHz or coverage guarantee"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.netgear.com/home/wifi/mesh/rbe970/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.netgear.com/hub/wifi/mesh/orbi-enhanced-dedicated-backhaul/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eero 45W USB C Replacement Power Adapter Type A",
+          "us_identifier": "eero 45W USB C Replacement Power Adapter Type A US",
+          "bestFor": "Exact maker listed regional accessory",
+          "pros": [
+            "Manufacturer compatibility table includes Max7 and specified other models",
+            "45W USB-C US Type A listed"
+          ],
+          "cons": [
+            "Not universal USB-C or all eero models",
+            "No performance/coverage improvement"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/support/articles/what-eero-power-adapters-and-ethernet-cables-are-available",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BD4 Outdoor UK",
+          "uk_identifier": "ASUS ZenWiFi BD4 Outdoor UK UK",
+          "bestFor": "Weather-rated dual-band compatible node",
+          "pros": [
+            "2.4/5GHz, IP65 stated, two2.5Gb Ethernet",
+            "Designated WAN PoE-IN802.3at or approved mains per instructions"
+          ],
+          "cons": [
+            "No weather-exposure or reach guarantee from IP rating",
+            "Use exact regional source and professional outdoor cabling"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bd4-outdoor/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -1654,6 +1852,32 @@
             "label": "TP-Link UK Virgin Media support",
             "url": "https://www.tp-link.com/uk/support/faq/3857/"
           }
+        },
+        {
+          "heading": "Link port budgets, bands and service fit",
+          "body": "eero Max7 has two10Gb and two2.5Gb; Deco BE68 one each10/2.5/1Gb, BE75 shared combo plus three2.5Gb. ASUS BD4 omits6GHz despite Wi-Fi7. A multi-gig service requires compatible provider equipment, port roles, backhaul and clients, not a guarantee of actual speed.",
+          "points": [
+            "A combo port is one active interface.",
+            "Additional 6GHz radio is not automatically exclusive dedicated backhaul; Orbi970 is documented5GHz boosted via6GHz MLO.",
+            "Check actual network and provider requirements."
+          ],
+          "reference": {
+            "label": "eero Max7 exact ports",
+            "url": "https://eero.com/support/articles/eero-max-7"
+          }
+        },
+        {
+          "heading": "Provider requirements, outdoor nodes and web management",
+          "body": "Xfinity bridge, Fios services, Spectrum modem eligibility, GFiber Fiber Jack and Frontier activation have provider-specific limits; check them rather than assuming replacement. eero Outdoor7 and ASUS BD4 Outdoor specify distinct power/rating, not detached-building reach. ASUSWRT browser management, exact parental controls and eero power adapter require compatible model.",
+          "points": [
+            "Do not modify provider/sensitive account settings.",
+            "Legacy WPA2/WPA3 support depends on exact client and band.",
+            "No site, throughput, coverage, security or subscription-free universal claim."
+          ],
+          "reference": {
+            "label": "ASUS official browser setup support",
+            "url": "https://www.asus.com/us/support/faq/1035087/"
+          }
         }
       ],
       "showDecisionSections": true,
@@ -1779,7 +2003,7 @@
       "title": "Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK",
       "category": "Webcams & Video Conferencing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 17 regional webcams and conference cameras for openly permitted video calls or creator capture: resolution/FPS, field of view, autofocus range, physical shutter, lighting, digital versus optical PTZ, USB and app limits.",
+      "summary": "Compare 27 US/UK webcams, conference or overhead cameras and compatible mounting accessories by exact video mode, focus range, audio, USB, field and mount requirements.",
       "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests. Use only for your own video calls or recordings with the knowledge and permission of participants, not monitoring other people or private areas.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2092,6 +2316,186 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.averusa.com/business/downloads/cam520pro3-datasheet.pdf.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Insta360 Link 2C 4K Webcam",
+          "us_identifier": "Insta360 Link 2C webcam US",
+          "bestFor": "Fixed body with digital auto framing",
+          "pros": [
+            "4K30 or1080p60,79.5° diagonal/67° horizontal, AF10cm–∞ per maker",
+            "Physical shutter, USB-C USB2 cable with A adapter, magnetic1/4 thread mount"
+          ],
+          "cons": [
+            "Digital framing not motorized Link2 gimbal",
+            "Virtual camera50/60fps unsupported; host/platform limits"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.insta360.com/specs/link2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://store.insta360.com/gb/product/link-2?c=3401 ; https://store.insta360.com/product/link-2?c=3403.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Insta360 Link 2C webcam UK"
+        },
+        {
+          "name": "EMEET S600 4K Webcam",
+          "us_identifier": "EMEET S600 webcam US",
+          "bestFor": "Adjustable digital field and physical cover",
+          "pros": [
+            "4K30 or1080p60, PDAF;40–73° diagonal software adjusted",
+            "Two omni microphones, rotary cover and1/4 thread mount"
+          ],
+          "cons": [
+            "Check current software/OS, cable description varies",
+            "No measured AF or audio-quality claim"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://emeet.com/products/webcam-s600",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://emeet.com/en-uk/products/webcam-s600.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "EMEET S600 webcam UK"
+        },
+        {
+          "name": "EMEET S800 4K Webcam",
+          "us_identifier": "EMEET S800 webcam US",
+          "bestFor": "Dual focus technologies and regional USB mode",
+          "pros": [
+            "4K30 or1080p60, ToF+PDAF;40–73° software FOV",
+            "10–300cm maker pickup range, two omnis, gear cover,1/4 thread"
+          ],
+          "cons": [
+            "USB3 for4K, USB2 maker max1080p; verify cable/host",
+            "Range not independent reliable autofocus proof"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://emeet.com/products/webcam-s800",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://emeet.com/en-uk/products/webcam-s800 ; https://emeet.com/pages/s800-faq.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "EMEET S800 webcam UK"
+        },
+        {
+          "name": "Logitech C922 Pro Stream Webcam",
+          "us_identifier": "Logitech C922 960-001087 US",
+          "bestFor": "1080p30 or 720p60 stream choices",
+          "pros": [
+            "78° diagonal, glass AF, two omni mics",
+            "USB-A and included tripod"
+          ],
+          "cons": [
+            "No included physical shutter claim",
+            "Actual streaming platform mode depends on software/host"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.logitech.com/en-us/shop/p/c922-pro-stream-webcam.960-001087",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://www.logitech.com/en-gb/shop/p/c922-pro-stream-webcam.960-001088.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech C922 960-001088 UK"
+        },
+        {
+          "name": "Meeting Owl 4 Plus Conference Camera",
+          "us_identifier": "Meeting Owl 4 Plus conference camera US",
+          "bestFor": "Visible group camera with documented speaker switching",
+          "pros": [
+            "360° room camera, 4K UHD maker output, eight mics/two speakers",
+            "Primary USB-C host and power, compatible Owl pair support"
+          ],
+          "cons": [
+            "No unspecified frame rate or arbitrary multi-camera pairing",
+            "Third paired device specific Whiteboard Owl; participants consent"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://owllabs.com/products/meeting-owl-4-plus",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://owllabs.co.uk/products/meeting-owl-4-plus ; https://support.owllabs.com/product/s/knowledge/how-many-devices-can-i-pair?language=en_US.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Meeting Owl 4 Plus conference camera UK"
+        },
+        {
+          "name": "AVer CAM570 Conference Camera",
+          "us_identifier": "AVer CAM570 Conference Camera US",
+          "bestFor": "Conference room optical zoom and tracking selection",
+          "pros": [
+            "4K30/1080p60 conditional,12× optical+3×digital maker total36×",
+            "95° secondary lens, audio tracking sensors for framing"
+          ],
+          "cons": [
+            "Separate speakerphone/mic required; not built-in meeting audio",
+            "Some PIP modes unavailable at4K/60fps; visible consent"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.averusa.com/products/conference-camera/cam570",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.averusa.com/business/downloads/cam570-datasheet.pdf#page=2.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Logitech Reach Overhead Content Camera",
+          "us_identifier": "Logitech Reach 960-001670 US",
+          "bestFor": "Overhead documents and visual aids",
+          "pros": [
+            "1080p60 USB-C, AF, maker calls4.3× lossless zoom",
+            "Repositionable arm/base or clamp"
+          ],
+          "cons": [
+            "Not optical zoom or standard monitor webcam",
+            "No built-in microphone assumption; use visible content with consent"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.logitech.com/en-us/shop/p/reach-overhead-content-camera.960-001670",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://www.logitech.com/en-gb/shop/p/reach-overhead-content-camera.960-001685.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech Reach 960-001685 UK"
+        },
+        {
+          "name": "Elgato Mini Mount Tabletop Camera Stand",
+          "us_identifier": "Elgato Mini Mount US",
+          "bestFor": "Independent tabletop placement for compatible camera",
+          "pros": [
+            "Compact tabletop stand,1/4 thread for compatible camera",
+            "Separate from monitor thickness or curvature"
+          ],
+          "cons": [
+            "Verify actual thread and load rating",
+            "Phone clamp55–80mm is phone width, not monitor thickness"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.elgato.com/us/en/p/mini-mount",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK/support: https://www.elgato.com/uk/en/p/mini-mount.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Elgato Mini Mount UK"
+        },
+        {
+          "name": "Logitech BRIO Original Clip 993-001668",
+          "us_identifier": "Logitech BRIO Original Clip 993-001668 US",
+          "bestFor": "Exact original BRIO model spare clip",
+          "pros": [
+            "Manufacturer US spares lists exact993-001668",
+            "For original BRIO, not MX Brio"
+          ],
+          "cons": [
+            "Not every Brio or regional SKU; verify exact model",
+            "No universal monitor curve or thickness fit"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.logitech.com/en-us/shop/c/spare-parts?refine=c_filtersparepartscategories%3Dwebcams",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Poly Studio P5 Webcam",
+          "uk_identifier": "Poly Studio P5 Webcam UK",
+          "bestFor": "Compact physical shutter webcam",
+          "pros": [
+            "1080p30/720p30,80° field,4× digital",
+            "Directional mic, physical shutter, USB-A2 and removable clamp/tripod"
+          ],
+          "cons": [
+            "Digital not optical zoom, no audio performance claim",
+            "No universal video platform or mounting fit"
+          ],
+          "verdict": "For ordinary visible conferencing or content creation with participant consent. Compare actual USB connection, host OS/software, supported resolution and frame-rate combination, mount and audio. A shutter is not a privacy or security guarantee; no covert recording, unverified platform modes, meeting quality, focus reliability or performance promise.",
+          "source": "https://www.hp.com/gb-en/poly/video-conferencing/personal-video-and-webcams/studio-p5.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -2201,6 +2605,32 @@
           "reference": {
             "label": "Logitech StreamCam exact model",
             "url": "https://www.logitech.com/en-us/shop/p/streamcam.960-001281"
+          }
+        },
+        {
+          "heading": "Monitor shape does not determine camera image field",
+          "body": "Curved and ultrawide screens vary in bezel shape and clamp support. Independent tabletop stand such as Elgato Mini Mount supports the documented1/4 thread where compatible. Link2C and EMEET S800 list AF ranges and digital framing, but close focus range is not tested reliability. Logitech Reach is an overhead content camera, not an optical-zoom webcam.",
+          "points": [
+            "Match actual thread, supported weight and monitor mounting surface.",
+            "FOV and resolution depend on exact mode, software and camera.",
+            "A physical shutter is distinct from software controls; no privacy guarantee."
+          ],
+          "reference": {
+            "label": "Insta360 Link2 family exact specifications",
+            "url": "https://www.insta360.com/specs/link2"
+          }
+        },
+        {
+          "heading": "Speaker switching and compatible multi-camera setups",
+          "body": "Meeting Owl4+ is a visible 360° room camera with documented speaker switching and specific compatible pair workflows. AVer CAM570 has optical zoom and audio-triggered framing sensors but needs separate microphone/speakerphone. C922 provides1080p30 or720p60; software/platform determines actual stream output.",
+          "points": [
+            "Use for ordinary consented meetings, not hidden monitoring.",
+            "Do not assume any two webcam streams can pair or support every platform.",
+            "Check mode, USB, host software and external audio requirements."
+          ],
+          "reference": {
+            "label": "Owl official pairing documentation",
+            "url": "https://support.owllabs.com/product/s/knowledge/how-many-devices-can-i-pair?language=en_US"
           }
         }
       ]
@@ -10425,7 +10855,7 @@
       "editorialStatus": "Approved for publication",
       "seoTitle": "Travel Backpacks UK: Underseat 24–28L & 30–40L Carry-On",
       "seoDescription": "Compare UK travel backpacks from underseat bags to larger carry-ons. Check actual external dimensions, harness, laptop fit, packing and airline limits.",
-      "summary": "Compare 23 UK travel backpacks from compact underseat choices to larger carry-on packs by real dimensions, packing layout, laptop storage, carrying fit and warranty scope.",
+      "summary": "Compare 26 UK travel backpacks by actual outer size, exact laptop pocket, opening, weight and carry layout; verify current ticket allowance.",
       "introduction": "A travel backpack is not simply a larger daypack. Capacity, external dimensions, harness fit, access style and laptop protection all affect whether it works for a short trip or longer carry-on journey. Airline baggage rules are separate from a manufacturer's “carry-on” description and vary by carrier, fare and route. This guide compares published product specifications; it does not guarantee acceptance by any airline or claim hands-on comfort testing.",
       "buyingChecklist": [
         "Airline policy snapshot checked 31 December 2026: Ryanair free small personal bag 40 × 30 × 20 cm; overhead bag 55 × 40 × 20 cm only with Priority & 2 Cabin Bags.",
@@ -10851,6 +11281,57 @@
           "sourceNote": "Official UK manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not verified direct Amazon listing, stock or price. Confirm current seller and exact regional model.",
           "uk_identifier": "Osprey Transporter Travel Pack 36 S25 UK"
+        },
+        {
+          "name": "Aer Go Pack 2 20L Travel Daypack",
+          "uk_identifier": "Aer Go Pack 2 20L Travel Daypack UK",
+          "bestFor": "Lightweight pack-flat daypack",
+          "pros": [
+            "Maker17×11×5.5in /43×28×14cm;1.3lb",
+            "Suspended up-to16in laptop pocket, luggage pass-through and bottle pockets"
+          ],
+          "cons": [
+            "Screen diagonal not actual dimensions",
+            "Measure packed exterior; no underseat allowance guarantee"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://aersf.com/collections/gift-guide-slings/products/go-pack-2?country=GB",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Osprey Sojourn Porter 30 F26 Travel Backpack",
+          "uk_identifier": "Osprey Sojourn Porter 30 F26 Travel Backpack UK",
+          "bestFor": "F26 travel pack with stow harness",
+          "pros": [
+            "51×36×27cm /20.1×14.2×10.6in,1.22kg",
+            "Separate direct zip laptop compartment, stowable harness/hipbelt"
+          ],
+          "cons": [
+            "Laptop max size unspecified",
+            "Depth exceeds several common cabin limits"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.osprey.com/gb/sojourn-porter-30-backpack-f26?colour=Black&size=One+Size",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "CabinZero Classic Tech 28L Backpack Absolute Black",
+          "uk_identifier": "CabinZero Classic Tech 28L Backpack Absolute Black UK",
+          "bestFor": "External laptop opening and compact dimensions",
+          "pros": [
+            "39×29.5×20cm,713g; maker up to15.6in laptop max3cm thickness",
+            "External padded access, clamshell, trolley sleeve and compression"
+          ],
+          "cons": [
+            "Distinct from original Classic28",
+            "Measure actual laptop and pack"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.cabinzero.com/products/classic-tech-backpack-28l?variant=57003870716291",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "decisionSections": [
@@ -10990,6 +11471,19 @@
           "reference": {
             "label": "Peak Design UK warranty terms",
             "url": "https://support.peakdesign.com/en-gb/pages/warranty"
+          }
+        },
+        {
+          "heading": "Actual laptop size and packed dimensions, not a label",
+          "body": "CabinZero Classic Tech28 specifies39×29.5×20cm,713g and up to15.6in laptop max3cm thickness. Aer Go Pack2 20L states43×28×14cm. Osprey Porter30 F26 states51×36×27cm, distinct from earlier revision.",
+          "points": [
+            "Capacity litres do not establish allowance.",
+            "Check actual laptop and loaded bag size.",
+            "Stated weight and straps are not guaranteed comfort."
+          ],
+          "reference": {
+            "label": "CabinZero exact Classic Tech28",
+            "url": "https://www.cabinzero.com/products/classic-tech-backpack-28l?variant=57003870716291"
           }
         }
       ],
@@ -16051,10 +16545,10 @@
       "title": "Coffee Grinders for UK Kitchens: Filter, Espresso and Dosing",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven UK burr grinders by brewing method, grind adjustment, manual or electric dosing, cleaning and counter space.",
+      "summary": "Compare 14 UK coffee grinders by burr type, adjustment, documented brew range, measured dose/hopper choice and exact local fit.",
       "seoTitle": "UK Coffee Grinders: Filter, Espresso and Dosing Compared",
       "seoDescription": "Compare UK Baratza, Sage, Wilfa, Fellow Opus 2 and 1Zpresso J-Ultra grinders for filter, espresso, timed and weighed doses.",
       "introduction": "If most mornings start with a cafetière or pour-over, begin with the Baratza Encore or Wilfa Zense. If you also use a portafilter espresso machine, the Encore ESP offers a more concentrated espresso adjustment range. The Sage Smart Grinder Pro adds timed dosing for repeated drinks, while the Wilfa Uniform Evo combines fine adjustment with a scale in its lid. These are manufacturer-documented comparisons, not hands-on taste or noise tests. Choose the exact UK model and check the plug, rating and available accessories before ordering. If counter space or fine espresso adjustment matters, compare the hand-powered J-Ultra with the electric stepless Opus 2; neither removes the need to weigh your dose.",
@@ -16185,6 +16679,125 @@
           "source": "https://fellowproducts.com/products/opus-2-conical-burr-grinder",
           "sourceNote": "Fellow documents 48 mm burrs, dial and cups. Ozone Coffee UK identifies the 220–240 V UK plug version, at https://ozonecoffee.co.uk/products/fellow-opus-2-conical-burr-grinder. The original Opus is a distinct product.",
           "availabilityNote": "UK exact-model search, not an inspected Amazon offer. Confirm the regional rating, seller and warranty; no stock or pricing promise."
+        },
+        {
+          "name": "Niche Zero UK G Plug Coffee Grinder",
+          "uk_identifier": "Niche Zero UK G Plug Coffee Grinder UK",
+          "bestFor": "Conical burr single-dose workflow",
+          "pros": [
+            "63mm conical burr, stepless adjustment",
+            "220–240V UK G plug; weigh single dose and supplied cup"
+          ],
+          "cons": [
+            "No measured retention/static/noise claim",
+            "Check exact grind instructions and local appliance"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.nichecoffee.co.uk/products/niche-zero?country=GB&currency=GBP",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Niche Duo UK G Plug Coffee Grinder",
+          "uk_identifier": "Niche Duo UK G Plug Coffee Grinder UK",
+          "bestFor": "Flat burr single-dose with selectable burr bundle",
+          "pros": [
+            "83mm flat burr, stepless",
+            "Separate espresso/filter burr choices per selected package"
+          ],
+          "cons": [
+            "Do not assume both sets included",
+            "No quantitative retention or extraction claims"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.nichecoffee.co.uk/products/niche-duo?currency=GBP",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi KG79 Coffee Grinder",
+          "uk_identifier": "DeLonghi KG79 Coffee Grinder UK",
+          "bestFor": "Stepped grind levels and cups selector",
+          "pros": [
+            "16 grind levels; cup count1–12 selector",
+            "Removable upper grinding wheel"
+          ],
+          "cons": [
+            "Cup selector not exact dose mass; no espresso-grade fine adjustment claim",
+            "Check manufacturer care"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/coffee-grinders-kg79-kg-series-grinder/KG79.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Bodum Bistro 11750-01UK Coffee Grinder",
+          "uk_identifier": "Bodum Bistro 11750-01UK Coffee Grinder UK",
+          "bestFor": "Hopper conical burr electric format",
+          "pros": [
+            "220g model; stainless conical burr",
+            "12 coarseness settings, removable upper ring/hopper/grounds container"
+          ],
+          "cons": [
+            "Do not infer espresso performance from adjustment count",
+            "Follow exact regional model and care"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.bodum.com/gb/en/11750-01uk-bistro",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Mazzer Mini g UK Plug Coffee Grinder",
+          "uk_identifier": "Mazzer Mini g UK Plug Coffee Grinder UK",
+          "bestFor": "Weight-dispensing flat burr espresso-oriented model",
+          "pros": [
+            "64mm flat 233M steel burrs, weight-based dispensing",
+            "60g canister; maker58mm portafilter support"
+          ],
+          "cons": [
+            "No assumed Sage54mm direct cradle fit",
+            "No measured grind/dose repeatability claim"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://shop.mazzer.com/en-gb/products/mini-g-uk-plug",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "1Zpresso X Ultra Manual Coffee Grinder",
+          "uk_identifier": "1Zpresso X Ultra Manual Coffee Grinder UK",
+          "bestFor": "Manual dose cup and external adjustment",
+          "pros": [
+            "25–30g grounds capacity,590g;60 clicks/rev",
+            "12.5µm burr movement per click (not particle size), magnetic cup and brush/blower/case"
+          ],
+          "cons": [
+            "No actual grind-size uniformity or universal setting promise",
+            "No washing/soaking; follow exact manual"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://1zpresso.coffee/product/xultra/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://1zpresso.coffee/manual-xultra-en/ ; https://1zpresso.coffee/grind-setting/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "1Zpresso Q Air Manual Coffee Grinder",
+          "uk_identifier": "1Zpresso Q Air Manual Coffee Grinder UK",
+          "bestFor": "Compact manual filter/pour-over choice",
+          "pros": [
+            "15–20g grounds,365g;14.5×15×4.6cm maker",
+            "Heptagonal stainless conical burr,30 clicks/rev internal"
+          ],
+          "cons": [
+            "Not documented espresso model",
+            "Actual dose depends on beans and intended recipe"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://1zpresso.coffee/product/qair/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://1zpresso.coffee/q/ ; https://1zpresso.coffee/grind-setting/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -16231,6 +16844,19 @@
           "reference": {
             "label": "Fellow Opus 2 product documentation",
             "url": "https://fellowproducts.com/products/opus-2-conical-burr-grinder"
+          }
+        },
+        {
+          "heading": "Brew method, adjustment and dose architecture",
+          "body": "Niche Zero63mm conical and Duo83mm flat use stepless single-dose workflows; check selected Duo burr set. DeLonghi KG79 and Bodum11750-01UK use stepped controls. 1Zpresso Q Air is a compact manual pour-over choice while X Ultra has documented external click adjustment. A cup count or burr diameter does not prove fine adjustment or espresso results.",
+          "points": [
+            "Choose documented brew method; Moka and AeroPress guidance do not imply universal click settings.",
+            "A single-dose design is not a proven low-retention measurement.",
+            "Compare exact holder/cup and portafilter fit; no assumed Sage54mm or dual-boiler compatibility."
+          ],
+          "reference": {
+            "label": "Niche Zero exact UK model",
+            "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=GB&currency=GBP"
           }
         }
       ]
@@ -17206,7 +17832,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare US coffee grinders for espresso and filter by burr type, actual adjustments, timed or weight-based dosing, single-dose workflow, regional electrical version and compatible accessories.",
+      "summary": "Compare 25 US coffee grinders by manual or electric control, burr type, documented brew-method scope, capacity, cleaning and exact accessories.",
       "seoTitle": "US Coffee Grinders for Drip, Pour-Over and Espresso",
       "seoDescription": "Compare Baratza, Fellow, TIMEMORE and 1Zpresso grinders for US kitchens. Choose burr style, manual, single-dose, timed or weighed dosing and check basket fit.",
       "introduction": "For a morning drip pot, start with the Encore if you already weigh your beans. Choose the Virtuoso+ if you prefer to repeat a timed batch. For a Breville Bambino and weekend pour-over, start with the Encore ESP. For repeated espresso shots straight into a portafilter, compare the Sette 270Wi. The three additional options cover a stepless conical electric grinder, a variable-speed flat-burr single-dose grinder and a manual espresso grinder. Compare how much work each dose takes, not just the burr diameter.",
@@ -17270,6 +17896,19 @@
           "reference": {
             "label": "Mazzer Philos US exact burr and adjustment selection",
             "url": "https://shop-us.mazzer.com/products/philos"
+          }
+        },
+        {
+          "heading": "Dedicated brewed-coffee and moka/manual formats",
+          "body": "Fellow Ode Gen2 explicitly supports brewed filter/pour-over/immersion, not espresso. OXO Compact8720800 has50g capacity and removable burrs, while Capresso575 uses stepped conical burr controls. AeroPress manual and Bialetti manual are distinct brew-method choices; 1Zpresso manual settings differ by model.",
+          "points": [
+            "Choose declared grind range and exact adjustment, not a generic count or claimed grind quality.",
+            "Burr movement per click is not measured coffee particle size.",
+            "Unplug electric grinders and use exact cleaning instructions; avoid water on parts unless manufacturer permits."
+          ],
+          "reference": {
+            "label": "Fellow exact espresso limitation",
+            "url": "https://help.fellowproducts.com/hc/en-us/articles/10034632333339-Is-Ode-Gen-2-suitable-for-grinding-espresso"
           }
         }
       ],
@@ -17581,6 +18220,125 @@
           "verdict": "Choose the exact US electrical version, compare documented burr and dosing workflow and confirm actual portafilter or dosing-cup clearance. Specifications do not establish comparative retention, flavour, noise or real grind particle size. Follow exact manual for cleaning.",
           "source": "https://shop-us.mazzer.com/products/i200d",
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://shop-us.mazzer.com/products/philos.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fellow Ode Brew Grinder Gen 2",
+          "us_identifier": "Fellow Ode Brew Grinder Gen 2 US",
+          "bestFor": "Filter/pour-over/immersion grinder, not espresso",
+          "pros": [
+            "64mm stainless flat burr,100g capacity,120V140W",
+            "Magnetic cup, knocker and anti-static hardware"
+          ],
+          "cons": [
+            "Maker explicitly not espresso",
+            "No measured retention/static claim"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://fellowproducts.com/collections/grinders/products/ode-brew-grinder-gen-2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.fellowproducts.com/hc/en-us/articles/10034632333339-Is-Ode-Gen-2-suitable-for-grinding-espresso.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "OXO Brew Compact Burr Grinder 8720800",
+          "us_identifier": "OXO Brew Compact Burr Grinder 8720800 US",
+          "bestFor": "Compact counter grinder with removable burrs",
+          "pros": [
+            "50g,2.95lb, stainless conical,15 settings plus29 micro adjustments",
+            "Removable upper/lower burrs; exact replacement upper assembly listed"
+          ],
+          "cons": [
+            "French press/pour-over documented, not assumed espresso",
+            "No particle distribution or static claim"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.oxo.com/oxo-brew-compact-burr-grinder.html?___store=oxo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.oxo.com/replacement-upper-assembly-for-compact-grinder.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Capresso Infinity Plus 575 Black",
+          "us_identifier": "Capresso Infinity Plus 575 Black US",
+          "bestFor": "Stepped electric conical burr model",
+          "pros": [
+            "Solid steel conical burr,16 fineness settings",
+            "Exact #570/575 manual specifies removable upper burr dry brush care,120V regional"
+          ],
+          "cons": [
+            "Not stepless or universal espresso promise",
+            "Check exact model and clean as directed"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.capresso.com/infinity-plus-conical-burr-grinder-black.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.capresso.com/media/wysiwyg/capresso_575-570_infinity-plus-grinder_IB.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AeroPress Manual Coffee Grinder",
+          "us_identifier": "AeroPress Manual Coffee Grinder US",
+          "bestFor": "Manual grinder with foldaway crank",
+          "pros": [
+            "60+ settings, titanium-coated stainless conical burr",
+            "Magnetic foldaway crank, designed to nest with compatible AeroPress brewer"
+          ],
+          "cons": [
+            "Do not assume every brewer size fits",
+            "No taste or grinder performance claim"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://aeropress.com/products/aeropress-manual-coffee-grinder",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://aeropress.com/pages/aeropress-manual-grinder-instructions-page.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Bialetti Manual Coffee Grinder",
+          "us_identifier": "Bialetti Manual Coffee Grinder US",
+          "bestFor": "Manual moka-oriented stepped grind design",
+          "pros": [
+            "Six adjustable grind settings, maker Moka use",
+            "No electric motor or local supply needed"
+          ],
+          "cons": [
+            "No stated burr diameter or measured particle size",
+            "Follow exact brew-method instructions, no taste guarantee"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://www.bialetti.com/us_en/manual-coffee-grinder.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "1Zpresso X Ultra Manual Coffee Grinder",
+          "us_identifier": "1Zpresso X Ultra Manual Coffee Grinder US",
+          "bestFor": "Manual dose cup and external adjustment",
+          "pros": [
+            "25–30g grounds capacity,590g;60 clicks/rev",
+            "12.5µm burr movement per click (not particle size), magnetic cup and brush/blower/case"
+          ],
+          "cons": [
+            "No actual grind-size uniformity or universal setting promise",
+            "No washing/soaking; follow exact manual"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://1zpresso.coffee/product/xultra/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://1zpresso.coffee/manual-xultra-en/ ; https://1zpresso.coffee/grind-setting/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "1Zpresso Q Air Manual Coffee Grinder",
+          "us_identifier": "1Zpresso Q Air Manual Coffee Grinder US",
+          "bestFor": "Compact manual filter/pour-over choice",
+          "pros": [
+            "15–20g grounds,365g;14.5×15×4.6cm maker",
+            "Heptagonal stainless conical burr,30 clicks/rev internal"
+          ],
+          "cons": [
+            "Not documented espresso model",
+            "Actual dose depends on beans and intended recipe"
+          ],
+          "verdict": "Choose exact brew method, manufacturer supported grind range, adjustment mechanism, dose/hopper capacity, compatibility and local electrical rating. Follow exact cleaning manual; unplug electric grinder before approved maintenance. No measured grind uniformity, taste, espresso extraction, retention, static, noise, speed or universal compatibility guarantee.",
+          "source": "https://1zpresso.coffee/product/qair/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://1zpresso.coffee/q/ ; https://1zpresso.coffee/grind-setting/.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
@@ -27176,7 +27934,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 18 US travel backpacks by capacity, packed dimensions, laptop sizing, clamshell opening, carrying fit and compression or convertible layouts.",
+      "summary": "Compare 25 US travel backpacks by actual packed dimensions, laptop sleeve, weight, clamshell/stowable straps and current allowance.",
       "seoTitle": "Travel Backpacks US: Personal Item, Carry-On and Laptop Fit",
       "seoDescription": "Compare Osprey, Cotopaxi, Aer, Thule and Tortuga travel packs by exterior size, capacity, clamshell opening, expansion and laptop fit.",
       "introduction": "Choose a travel backpack by the size you may actually carry on the aircraft, the load you can comfortably carry, and how often you need to open it in transit. A 35 L label does not automatically indicate airline compliance. A bag with a shorter torso fit or more structured laptop compartment can be useful even if its volume is smaller. This is a documented model comparison, not personal travel, durability or comfort testing.",
@@ -27302,6 +28060,32 @@
           "reference": {
             "label": "Pacsafe EXP45 exact model specifications",
             "url": "https://pacsafe.com/products/venturesafe-exp45-anti-theft-carry-on-travel-pack"
+          }
+        },
+        {
+          "heading": "Measured personal-item envelope and actual packed size",
+          "body": "American Airlines and Spirit state18×14×8in personal item. Aer Go Pack2 stated17×11×5.5in is numerically within those dimensions unloaded, but actual packed dimensions and ticket control. TOM BIHN Synik22 depth7.1–9.4in varies, and Eagle Lite28 at19in exceeds18in length.",
+          "points": [
+            "Verify current flight, fare, aircraft and fully packed dimensions.",
+            "Techonaut30 length19.7in and Porter30 depth10.6in exceed that stated envelope.",
+            "No guaranteed personal-item acceptance."
+          ],
+          "reference": {
+            "label": "American Airlines official baggage rules",
+            "url": "https://www.aa.com/web/i18n/travel-info/baggage/carry-on-baggage.html"
+          }
+        },
+        {
+          "heading": "Empty weight and actual laptop compartment",
+          "body": "Aer1.3lb, Eagle Lite28 2lb and Techonaut30 fabric-specific1000–1235g are different choices. Synik22 sleeve max12.35×8.65×0.75in, Techonaut30 max16×10×0.75in, not diagonal measures.",
+          "points": [
+            "Check actual laptop and fabric selected.",
+            "Stowing harness changes carry layout, not protection or comfort.",
+            "Refer to exact airline current policy."
+          ],
+          "reference": {
+            "label": "TOM BIHN Synik22 model",
+            "url": "https://www.tombihn.com/products/synik-22?variant=42949883691197"
           }
         }
       ],
@@ -27609,6 +28393,142 @@
           ],
           "verdict": "Measure the actual fully packed exterior, straps, compression and handles, check the specific airline and fare limit and weight, and check loaded carrying comfort and device fit. Not a universal underseat, cabin, weatherproof or theft-protection guarantee.",
           "source": "https://www.osprey.com/transportertm-travel-pack-36",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aer Go Pack 2 20L Travel Daypack",
+          "us_identifier": "Aer Go Pack 2 20L Travel Daypack US",
+          "bestFor": "Lightweight pack-flat daypack",
+          "pros": [
+            "Maker17×11×5.5in /43×28×14cm;1.3lb",
+            "Suspended up-to16in laptop pocket, luggage pass-through and bottle pockets"
+          ],
+          "cons": [
+            "Screen diagonal not actual dimensions",
+            "Measure packed exterior; no underseat allowance guarantee"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://aersf.com/collections/bundle-and-save/products/go-pack-2?country=US",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Osprey Sojourn Porter 30 F26 Travel Backpack",
+          "us_identifier": "Osprey Sojourn Porter 30 F26 Travel Backpack US",
+          "bestFor": "F26 travel pack with stow harness",
+          "pros": [
+            "51×36×27cm /20.1×14.2×10.6in,1.22kg",
+            "Separate direct zip laptop compartment, stowable harness/hipbelt"
+          ],
+          "cons": [
+            "Laptop max size unspecified",
+            "Depth exceeds several common cabin limits"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.osprey.com/sojourn-portertm-30l-travel-pack",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eagle Creek Tour Lite Travel Pack 28L Model",
+          "us_identifier": "Eagle Creek Tour Lite Travel Pack 28L Model US",
+          "bestFor": "Light pack with maker actual27L",
+          "pros": [
+            "Model label28L, maker capacity27L;19×12×7in/48×30×15cm as stated",
+            "2lb/900g,15in sleeve, clamshell and stow straps"
+          ],
+          "cons": [
+            "Maker units inconsistent, measure actual",
+            "19in exceeds AA stated18in personal item length"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://eaglecreek.com/products/tour-lite-travel-pack-28l",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eagle Creek Tour Lite Travel Pack 38L",
+          "us_identifier": "Eagle Creek Tour Lite Travel Pack 38L US",
+          "bestFor": "Larger lightweight clamshell pack",
+          "pros": [
+            "38L,21×14×9in /55×35×23cm maker,2lb7oz/1.1kg",
+            "15in padded sleeve, trolley sleeve/stowable straps"
+          ],
+          "cons": [
+            "Measure packed dimensions and exact ticket",
+            "No universal laptop or comfort guarantee"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://eaglecreek.com/products/tour-lite-travel-pack-38l",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Tortuga Lite Travel Backpack 40L",
+          "us_identifier": "Tortuga Lite Travel Backpack 40L US",
+          "bestFor": "Front-opening pack with removable hipbelt",
+          "pros": [
+            "22×14×8in /55×35×20cm stated,3.5lb/1.6kg",
+            "Up to16in laptop, clamshell, stow straps, torso19–21in"
+          ],
+          "cons": [
+            "Measure actual laptop/torso",
+            "No universal cabin acceptance or protection"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.tortugabackpacks.com/products/travel-backpack-lite-40l",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TOM BIHN Synik 22 Travel Backpack",
+          "us_identifier": "TOM BIHN Synik 22 Travel Backpack US",
+          "bestFor": "Variable-depth backpack",
+          "pros": [
+            "16H×11.4W×7.1–9.4Din depending packing,22L",
+            "420 Spectron1100g incl frame; max sleeve12.35×8.65×0.75in"
+          ],
+          "cons": [
+            "Loaded depth may exceed8in allowance",
+            "Fabric weights vary, check physical laptop"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.tombihn.com/products/synik-22?variant=42949883691197",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TOM BIHN Techonaut 30 Travel Backpack",
+          "us_identifier": "TOM BIHN Techonaut 30 Travel Backpack US",
+          "bestFor": "Separate end section and stow straps",
+          "pros": [
+            "19.7×12.6×8in /500×320×205mm as stated variable depth,30L",
+            "420 Spectron1000g/630d1150g/1050d1235g; sleeve max16×10×0.75in"
+          ],
+          "cons": [
+            "Physical sleeve dimensions not diagonal",
+            "19.7in length not typical18in personal item"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.tombihn.com/collections/travel-bags/products/techonaut-30",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Osprey Sojourn Porter 46 F26 Travel Backpack",
+          "us_identifier": "Osprey Sojourn Porter 46 F26 Travel Backpack US",
+          "bestFor": "Larger F26 travel pack",
+          "pros": [
+            "55×35×23cm /21.7×13.8×9.1in,1.43kg",
+            "Duffel-style opening, separate laptop compartment, compression"
+          ],
+          "cons": [
+            "Laptop size unspecified, check actual",
+            "Different revision F23; no cabin claim"
+          ],
+          "verdict": "Measure fully packed outer dimensions including pockets, handles and bulges, exact ticket/airline allowance and laptop actual dimensions. No universal fit, cabin or personal-item acceptance, comfort, damage or theft protection guarantee.",
+          "source": "https://www.osprey.com/sojourn-portertm-46l-travel-pack",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
@@ -44725,14 +45645,14 @@
     },
     {
       "slug": "washing-machines-uk-buying-guide",
-      "title": "Best Washing Machines for UK Kitchens and Utility Rooms: 7–11 kg",
+      "title": "Best Washing Machines for UK Kitchens and Utility Rooms: 7–12 kg",
       "category": "Laundry",
       "publishedAt": "2026-12-31",
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 22 UK freestanding and integrated washer records by full versus cabinet depth, programme load, energy, water and labelled spin noise; two historical discontinued Beko models remain separately identified.",
-      "seoTitle": "Best Washing Machines UK | 7–11 kg, Slim & Integrated",
+      "summary": "Compare 31 UK washer and compatible built-under accessory records by complete dimensions, programme load, energy, water and spin labels; historical discontinued models are identified.",
+      "seoTitle": "Best Washing Machines UK | 7–12 kg, Slim & Integrated",
       "seoDescription": "Compare Beko, Haier, LG, Samsung and Bosch UK washing machines. Check full depth, integrated fit, Eco 40–60 labels, load ratings and programme limits.",
       "introduction": "Start with the real space and regular wash load. A 7 kg shallow-body appliance may be right for some compact spaces; a 9–11 kg machine may suit different loads. Integrated appliances require a compatible cabinet and furniture door, unlike a standard freestanding washer. Specifications are manufacturer-declared: this guide does not provide independent wash, noise, energy or durability tests. It covers washing machines only, not combination washer-dryers or spare-part installations. On 1 January 2027 we checked the current Beko range and replaced two discontinued models in the new-purchase comparison with BWC7121W and BM3WT31041W; their old records remain at the end for existing owners.",
       "buyingChecklist": [
@@ -44869,6 +45789,19 @@
           "reference": {
             "label": "Miele WEJ885 exact UK model",
             "url": "https://www.miele.co.uk/product/12774970/w1-front-loader-washing-machine-wej885-wcs-pwashandtdosandsteam"
+          }
+        },
+        {
+          "heading": "Built-under, integrated and stacked washers are distinct configurations",
+          "body": "The LG F2X50 body measures 475 mm, but its back-to-door depth is 535 mm and door-open depth is 1015 mm. Hotpoint BI WMHG91485/81485 integrated machines are approximately 54.5 cm body depth. Miele UBS W1/G is a conditional manufacturer building-under kit for eligible straight-fascia ChromeEdition appliances, not a furniture-door integration kit. Haier HASTKU10 specifies a 47–62 cm washer family but requires an exact permitted pair and installer; check actual clearances, not nominal depths.",
+          "points": [
+            "A compatible built-under kit, furniture-door integrated appliance and stacked pair are not interchangeable.",
+            "The Hotpoint manuals describe a single duvet under 3.5 kg and no more than three quarters drum volume; king-size bedding fit is not established.",
+            "Use model-specific installation and programme drawings, never infer fit solely from nominal 60 cm width."
+          ],
+          "reference": {
+            "label": "Miele UK approved building-under accessory",
+            "url": "https://www.miele.co.uk/product/9709940/building-under-kit-ubs-w1-g"
           }
         }
       ],
@@ -45258,6 +46191,159 @@
           "source": "https://www.miele.co.uk/product/11359360/w1-front-loader-washing-machine-wer865-wps-pwashandtdosand9kg-lotus-white",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG F2X50S9NLB washing machine",
+          "bestFor": "Shallow-body 9 kg freestanding choice",
+          "pros": [
+            "600×850×475 mm body; 535 mm back-to-door and 1015 mm door open",
+            "A; 49 kWh/100 Eco cycles, 48 L, 228 min and 1200 rpm rated spin"
+          ],
+          "cons": [
+            "Body depth is not installed depth",
+            "Check programme load and provision for hoses and door"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.lg.com/uk/laundry/washing-machines/f2x50s9nlb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LG F2X50S9NLB washing machine UK"
+        },
+        {
+          "name": "LG F2X50S9TBB washing machine",
+          "bestFor": "Shallow-body 9 kg with alternative labelled energy and water values",
+          "pros": [
+            "600×850×475 mm body; 535 mm back-to-door, 1015 mm door open",
+            "A; 34 kWh/100 Eco cycles, 50 L, 228 min, 1200 rpm; TurboWash 39 listed"
+          ],
+          "cons": [
+            "TurboWash has separate programme conditions",
+            "Check space and exact local model"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.lg.com/uk/laundry/washing-machines/f2x50s9tbb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LG F2X50S9TBB washing machine UK"
+        },
+        {
+          "name": "Hotpoint BI WMHG91485 UK integrated washing machine",
+          "bestFor": "9 kg integrated washer with documented bulky-item restrictions",
+          "pros": [
+            "9 kg, B; 56 kWh/100 Eco, 50 L, 3h48, 70 dB labelled spin",
+            "Approx.54.5 cm body depth; maker lists 82×60×55 cm rounded HWD"
+          ],
+          "cons": [
+            "Single duvet programme below 3.5 kg and max three quarters of drum; not documented king-size fit",
+            "Furniture door and correct installation required"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.hotpoint.co.uk/hotpoint-bi-wmhg-91485-uk-integrated-washing-machine-869991664150/p",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual: https://digitalassets-cdn.thron.com/api/v1/content-delivery/shares/xoxl70/contents/do-139f1fdc-ea22-4410-8091-1610574e6483/pdf/doc.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hotpoint BI WMHG91485 UK integrated washing machine UK"
+        },
+        {
+          "name": "Hotpoint BI WMHG81485 UK integrated washing machine",
+          "bestFor": "8 kg integrated washer with documented programme loads",
+          "pros": [
+            "54.5 cm body; B, 55 kWh/100 Eco, 3h38",
+            "Bed & Bath 8 kg and Rapid 30 4.5 kg; single duvet below 3.5 kg"
+          ],
+          "cons": [
+            "Do not assume bulky items fit based on drum kg",
+            "Nominal 1400 rpm differs from measured label value 1351 rpm"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.hotpoint.co.uk/hotpoint-bi-wmhg-81485-uk-integrated-washing-machine-869991664160/p?idsku=65423",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual: https://digitalassets-cdn.thron.com/api/v1/content-delivery/shares/xoxl70/contents/do-e4ee7a95-12ae-4fc2-9470-88d352acb84b/pdf/doc.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hotpoint BI WMHG81485 UK integrated washing machine UK"
+        },
+        {
+          "name": "Samsung WW11DG6B25LEU1 washing machine",
+          "bestFor": "11 kg freestanding with bedding and quick programme options",
+          "pros": [
+            "600×850×600 mm net, full depth 640 mm; A",
+            "48 kWh/100 Eco, 54 L, 4 h, nominal 1400 rpm; Quick 15 listed"
+          ],
+          "cons": [
+            "Programme loads and connected features require exact conditions",
+            "No specific duvet size or actual running-cost guarantee"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.samsung.com/uk/washers-and-dryers/washing-machines/ww6000d-front-loading-smartthings-ai-energy-mode-a-10-percent-extra-energy-efficiency-11kg-white-ww11dg6b25leu1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Samsung WW11DG6B25LEU1 washing machine UK"
+        },
+        {
+          "name": "LG F4X7011TSB washing machine",
+          "bestFor": "11 kg with labelled Eco values and Bed Sheets/Duvet modes",
+          "pros": [
+            "600×850×565 mm body, 620 mm back-to-door",
+            "A, 31 kWh/100 Eco, 46 L, 240 min, 1360 rpm labelled"
+          ],
+          "cons": [
+            "Actual large-item fit depends on specific care label and programme",
+            "Check full dimensions and delivery route"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.lg.com/uk/laundry/washing-machines/f4x7011tsb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LG F4X7011TSB washing machine UK"
+        },
+        {
+          "name": "Miele WEA125 WCS 12721200 washing machine",
+          "bestFor": "8 kg ChromeEdition straight-fascia washer to investigate approved built-under fit",
+          "pros": [
+            "850×596×636 mm HWD; 600 mm excluding door, 1054 mm door open",
+            "A, 43 kWh/100 Eco, 48 L, 219 min, 1400 rpm"
+          ],
+          "cons": [
+            "Not inherently a cabinet-door integrated washer",
+            "Verify approved exact model, required kit and niche with manufacturer and qualified fitter"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.miele.co.uk/product/12721200/w1-front-loader-washing-machine-wea125-wcs-8kg-active-lotus-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Miele WEA125 WCS 12721200 washing machine UK"
+        },
+        {
+          "name": "Miele WCD020 WPS 12693550 washing machine",
+          "bestFor": "8 kg option with declared Eco data",
+          "pros": [
+            "636 mm depth; A, 47 kWh/100 Eco",
+            "47 L, 219 min"
+          ],
+          "cons": [
+            "Exact installation and available clearance must be checked",
+            "No guarantee of leak prevention or all programme load limits"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.miele.co.uk/product/12693550/w1-front-loader-washing-machine-wcd020-wps-8kg",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Miele WCD020 WPS 12693550 washing machine UK"
+        },
+        {
+          "name": "Miele UBS W1/G 9709940 building-under kit",
+          "bestFor": "Verified manufacturer kit route for eligible straight-fascia ChromeEdition W1",
+          "pros": [
+            "Maker describes use with eligible ChromeEdition straight-fascia machines",
+            "Niche height from 82 cm under specified conditions"
+          ],
+          "cons": [
+            "Not an integrated furniture-door solution or universal kit",
+            "Confirm exact appliance compatibility and qualified fitting; no unapproved top removal"
+          ],
+          "verdict": "Confirm complete installed dimensions, exact programme limits, electrical and plumbing guidance and professional fitting. Declared label values do not establish running cost, washing quality or fit.",
+          "source": "https://www.miele.co.uk/product/9709940/building-under-kit-ubs-w1-g",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Miele UBS W1/G 9709940 building-under kit UK"
         }
       ],
       "faqs": [
@@ -45280,6 +46366,10 @@
         {
           "question": "Are Beko WTL72051W and WTL104121W still current models?",
           "answer": "Beko UK marks both discontinued as of our 1 January 2027 source check. For a new purchase compare the currently catalogued BWC7121W and BM3WT31041W or other supported models; if you already own an older machine use exact part-number support. Availability and fit must be confirmed separately."
+        },
+        {
+          "question": "Can a 9 kg integrated washing machine wash king-size bedding?",
+          "answer": "Not automatically. Confirm the bedding manufacturer care instructions and washer-specific programme size and mass limits; Hotpoint BI WMHG manuals specify a single duvet below 3.5 kg and no more than three quarters of the drum. A nominal drum kg rating does not establish king-size fit."
         }
       ]
     },
@@ -46540,7 +47630,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK four-door, French-door and side-by-side fridge freezers by actual body and door-included depth, compartment volume, delivery, plumbed or tank-fed ice and energy labels.",
+      "summary": "Compare 24 UK American-style refrigerator/freezer models by actual body and installation dimensions, door architecture, compartment volume, energy label and exact dispenser/ice type.",
       "seoTitle": "Best American Fridge Freezers UK | Water, Fit & Capacity",
       "seoDescription": "Compare Samsung, LG and Haier UK American and French-door fridge freezers, 70–91cm widths, plumbing, tank water, ice, capacity and energy.",
       "introduction": "A large-format fridge freezer changes the buying decision: the parcel may not pass a doorway, side-by-side shelves differ from multi-door storage, and ice/water systems can introduce plumbing or tank maintenance. Compare exact regional models, actual installed dimensions and the kind of access you need. No physical test or cooling ranking is claimed. For conventional tall or integrated appliances, use our separate guides.",
@@ -46615,6 +47705,32 @@
           "reference": {
             "label": "Haier HCW99F18DHMB exact energy label",
             "url": "https://d15v10x8t3bz3x.cloudfront.net/Libretti/2026/4/17768602/EL-0000009592_000"
+          }
+        },
+        {
+          "heading": "Body width, clearance and actual door architecture",
+          "body": "Fisher Paykel RF505/RF500 have790mm bodies, while Samsung RF50C532817mm and LG GML844835mm. None establishes a narrow side-by-side under900mm; these are French/quad/multi-door models. RF505 installation drawing requires different space for chassis versus flush-door opening (full swing can require950mm width). Compare drawing, ventilation and actual access, not just width.",
+          "points": [
+            "RF540 is exactly900mm and Haier/Beko exceed900mm.",
+            "LG counter-depth is a manufacturer designation, not flush fit across kitchens.",
+            "Do not assume adjustable shelves span full width or all drawers open at90°."
+          ],
+          "reference": {
+            "label": "Fisher Paykel RF505 exact installation guide",
+            "url": "https://dam.fisherpaykel.com/KZ3PKN00/at/5xmzgj3tj57nn3t3xhgvmf8m/FP-InstallGuide-en-RF505ANUX1-RF505ANUB1-RF505ANX1-RF505BRNX1-RF505BRNB1-RF505BRNUX1-RF505BRNQX1-RefrigeratorFreezer-0-432957C-NZ-AU-UK-IE-SG.pdf"
+          }
+        },
+        {
+          "heading": "Plumbed water, manual twist and automatic ice are different",
+          "body": "Fisher Paykel RF505/500/540 document plumbed water and auto ice, Samsung RF50/48 water tanks and manual twist ice. LG GMK960 door water-only plus separate automatic ice differs from dispenser types. Beko ASD2442VPS lists non-plumbed2L water only, no auto ice claim. Haier exact feed needs manual verification.",
+          "points": [
+            "Check actual compartment figures: Samsung labels gross; maker totals and component rounding can differ.",
+            "Annual kWh is manufacturer label, not predicted household cost.",
+            "Qualified installer verifies safe water feed, clearances and filter model; no generic interchangeable filter."
+          ],
+          "reference": {
+            "label": "Samsung exact non-plumbed twist ice model",
+            "url": "https://www.samsung.com/uk/refrigerators/built-in-french-door/rf5000c-french-door-smartthings-495l-silver-rf50c532es9-eu/"
           }
         }
       ],
@@ -46878,6 +47994,159 @@
           "source": "https://www.haier-europe.com/en_GB/products/34006218-hcw99f18dhmb-uk?variant=46964633075901",
           "sourceNote": "Official exact UK manufacturer specification; additional exact label: https://d15v10x8t3bz3x.cloudfront.net/Libretti/2026/4/17768602/EL-0000009592_000.",
           "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Verify exact UK suffix, site, delivery and installation requirements."
+        },
+        {
+          "name": "Fisher Paykel RF505ANUX1 French Door Fridge Freezer",
+          "uk_identifier": "Fisher Paykel RF505ANUX1 French Door Fridge Freezer UK",
+          "bestFor": "Narrower body with plumbed automatic ice",
+          "pros": [
+            "790×1725×707mm WHD, maker total511L fridge371/freezer139 (rounded separately)",
+            "E274kWh/year, door water and internal automatic ice, adjustable shelves"
+          ],
+          "cons": [
+            "Freestanding body width not opening: exact drawing full swing varies by location",
+            "Plumbed qualified installer; filter part discrepancy requires maker revision confirmation"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.fisherpaykel.com/uk/cooling/freestanding/511l-series-7-french-door-refrigerator-freezer-ice-and-water-rf505anux1-27142.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://dam.fisherpaykel.com/KZ3PKN00/at/5xmzgj3tj57nn3t3xhgvmf8m/FP-InstallGuide-en-RF505ANUX1-RF505ANUB1-RF505ANX1-RF505BRNX1-RF505BRNB1-RF505BRNUX1-RF505BRNQX1-RefrigeratorFreezer-0-432957C-NZ-AU-UK-IE-SG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fisher Paykel RF500QNUX1 Quad Door Fridge Freezer",
+          "uk_identifier": "Fisher Paykel RF500QNUX1 Quad Door Fridge Freezer UK",
+          "bestFor": "Four-door plumbed narrow body",
+          "pros": [
+            "790×1790×692mm, fridge324/freezer174L total498;E300kWh/year",
+            "Door water, internal automatic ice, adjustable shelves; maker niche830W×1810H×640Dmm"
+          ],
+          "cons": [
+            "Body692mm deeper than stated niche depth, no flush fit assurance",
+            "Door swing/full access and actual filter revision must be checked"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.fisherpaykel.com/uk/cooling/freestanding/498l-series-7-quad-door-refrigerator-freezer-ice-and-water-rf500qnux1-26770.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://dam.fisherpaykel.com/KZ3PKN00/at/jnmtgg7hgrw3n948g33x7/FP-InstallGuide-en-RF500QNUB1-RF500QNUX1-RF500QNB1-RF500QNX1-RF500QNUX1-FreestandingQuadDoorRefrigeratorFreezer-0-431116B-NZ-AU-UK-IE-EU-SG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fisher Paykel RF540ANUX6 French Door Fridge Freezer",
+          "uk_identifier": "Fisher Paykel RF540ANUX6 French Door Fridge Freezer UK",
+          "bestFor": "Wider French doors and bottom drawer",
+          "pros": [
+            "900×1790×695mm,417/152L total569;E297kWh/year",
+            "Water and automatic ice, bottom full-extension freezer drawer"
+          ],
+          "cons": [
+            "Exactly900mm not under90cm; actual swing/clearance greater",
+            "Qualified installer confirms water and exact filter"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.fisherpaykel.com/uk/cooling/freestanding/569l-series-7-french-door-refrigerator-freezer-ice-and-water-rf540anux6-26682.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://dam.fisherpaykel.com/KZ3PKN00/at/45j5t483bxhvw4xfqqsv4w3/FP-InstallGuide-en-RF522A-RF540A-RF610A-E372B-E402B-E442B-E522B-RF372B-RF402B-RF442B-RF522B-RF522W-RefrigeratorFreezer-0-867220E-NZ-AU-UK-IE-EU-HK-SG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Samsung RF50C532ES9/EU French Door Fridge Freezer",
+          "uk_identifier": "Samsung RF50C532ES9/EU French Door Fridge Freezer UK",
+          "bestFor": "Non-plumbed water and manual twist ice",
+          "pros": [
+            "817×1776×715mm, maker GROSS330/165L total495;E301kWh/year",
+            "Non-plumbed water tank and manual twist ice, three fridge shelves"
+          ],
+          "cons": [
+            "Gross capacity not directly comparable with unspecified usable volumes",
+            "625mm body without door not complete operating depth; no built-in assumption"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.samsung.com/uk/refrigerators/built-in-french-door/rf5000c-french-door-smartthings-495l-silver-rf50c532es9-eu/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Samsung RF48A401EB4/EU French Door Fridge Freezer",
+          "uk_identifier": "Samsung RF48A401EB4/EU French Door Fridge Freezer UK",
+          "bestFor": "Narrower French door/two lower doors",
+          "pros": [
+            "833×1793×740mm, maker GROSS329/159L total488;E298kWh/year",
+            "Water tank, twist ice/manual, three glass fridge shelves"
+          ],
+          "cons": [
+            "Manual ice not automatic ice output",
+            "Check actual UK sale/installation and operating depth"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.samsung.com/uk/business/refrigerators/french-door/rf4000tm-488l-black-rf48a401eb4-eu/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG GML844MC7E Counter Depth Multi Door Fridge Freezer",
+          "uk_identifier": "LG GML844MC7E Counter Depth Multi Door Fridge Freezer UK",
+          "bestFor": "Maker counter-depth designation plus plumbed ice/water",
+          "pros": [
+            "835×1787×734mm maker overall body, doorless depth617;E314kWh/year",
+            "Published total506L and listed fridge286/freezer209, source mismatch retained; Slim Spaceplus ice cube/crushed"
+          ],
+          "cons": [
+            "Hinge dimension differs in listing; verify exact drawing and volume figures",
+            "Plumbing required; counter-depth name not universal flush fit"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.lg.com/uk/fridge-freezers/multi-door-fridge-freezers/gml844mc7e/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG GMK960EV2E Multi Door Fridge Freezer",
+          "uk_identifier": "LG GMK960EV2E Multi Door Fridge Freezer UK",
+          "bestFor": "Larger model with water-only door and separate ice",
+          "pros": [
+            "914×1792×729mm,385/261L total646;E353kWh/year",
+            "Plumbed; door water only plus separate automatic ice, folding shelf"
+          ],
+          "cons": [
+            "Folding shelf not evidence full width",
+            "Qualified installer and door clearance required"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.lg.com/uk/fridge-freezers/multi-door-fridge-freezers/gmk960ev2e/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Haier HSR5918DIMP 34005223 Side by Side Fridge Freezer",
+          "uk_identifier": "Haier HSR5918DIMP 34005223 Side by Side Fridge Freezer UK",
+          "bestFor": "Side-by-side automatic ice feature comparison",
+          "pros": [
+            "908×1775×659mm,333/178L total511;D253kWh/year",
+            "Maker lists automatic ice features and water, 90° stop"
+          ],
+          "cons": [
+            "Confirm exact water feed in manual, no assumed plumbing or tank",
+            "Not under900mm; stop not proof of full-access fit"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.haier-europe.com/en_GB/products/34005223-hsr5918dimp-uk",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Beko ASD2442VPS EAN8690842608919 American Style Fridge Freezer",
+          "uk_identifier": "Beko ASD2442VPS EAN8690842608919 American Style Fridge Freezer UK",
+          "bestFor": "Non-plumbed water only side-by-side",
+          "pros": [
+            "910×1790×705mm,364/212L total576;E328kWh/year",
+            "Non-plumbed2L refillable water tank, side-by-side layout"
+          ],
+          "cons": [
+            "No automatic ice claim, not under900mm",
+            "Actual opening and door swing require confirmation"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/american-style-fridge-freezers/product/american-style-fridge-freezer-harvestfresh-asd2442v-black-steel-stainless-steel-effect",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -77683,7 +78952,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK washer-dryer stacking kits, a standalone plinth and an approved foot-pad example by exact appliance model, shelf access, installation and safe compatibility.",
+      "summary": "Compare nine UK stacking kits and standalone accessories by exact manufacturer-approved pairs, shelf access, installation and safety.",
       "seoTitle": "Best Washer-Dryer Stacking Kits UK: Exact Model Fit and Shelves",
       "seoDescription": "Compare Bosch, LG and Miele washer-dryer stacking kits, shelf and drawer options, standalone plinth restrictions and precise model compatibility.",
       "introduction": "A 60 cm washer and dryer do not automatically make a safe stack. The full model numbers, dryer design, permitted washer, kit revision, available space and professional installation matter. This guide compares manufacturer-documented UK parts, including standalone accessories that are not stacking kits. Never substitute generic straps, stacked plinths, or an unsupported appliance combination. Have an appropriate qualified installer confirm exact fit and perform the installation.",
@@ -77742,6 +79011,18 @@
           "reference": {
             "label": "Bosch UK stacking guidance",
             "url": "https://www.bosch-home.co.uk/en/c/spotlight/blt17eb4ea18e2a1195/customer-service/get-support/tumble-dryers/stacking-kit-buying-guide"
+          }
+        },
+        {
+          "heading": "Depth range and shelf rating are not structural compatibility",
+          "body": "Haier HASTKU10 documents a 47–62 cm depth family and a 12 kg pull-out shelf limit; Bosch 17008114 specifies washers deeper than 55 cm with a 16 kg shelf limit. Neither shelf rating establishes dryer weight capacity or approves an arbitrary washer/dryer pair.",
+          "points": [
+            "Verify the exact permitted models and kit code with the manufacturer and installer.",
+            "Check total installed height, depth, floor and service/door/shelf clearance."
+          ],
+          "reference": {
+            "label": "Haier official stacking kit specification",
+            "url": "https://www.haier-europe.com/en_GB/products/35602564-hastku10"
           }
         }
       ],
@@ -77864,6 +79145,40 @@
           "source": "https://www.lg.com/uk/appliance-accessories/laundry-accessories/4620er4002b/",
           "sourceNote": "Exact UK manufacturer part code 4620ER4002B and documented compatibility conditions, not a universal fit or hands-on test. ",
           "availabilityNote": "Exact-model Amazon UK search, not a confirmed listing. Verify complete washer and dryer model numbers, current part revision, seller, and professional fitting eligibility before buying."
+        },
+        {
+          "name": "Haier HASTKU10 35602564 washer dryer stacking kit",
+          "bestFor": "A specified compatible Haier front-load pair with pull-out shelf",
+          "pros": [
+            "Maker documents appliance depth family 47–62 cm",
+            "Kit 61.9×56.7×9.2 cm; 12 kg shelf rating only"
+          ],
+          "cons": [
+            "Exact pair approval required, not universal depth fit",
+            "Shelf rating is not the load-bearing rating of the dryer stack"
+          ],
+          "verdict": "Have the complete pair and cabinet/floor assessed by a qualified installer before buying.",
+          "source": "https://www.haier-europe.com/en_GB/products/35602564-hastku10",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official guidance: https://www.haier-europe.com/en_GB/blogs/news/stacking-washer-tumble-dryer-guide",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Haier HASTKU10 35602564 washer dryer stacking kit UK"
+        },
+        {
+          "name": "Bosch 17008114 washing machine dryer stacking kit",
+          "bestFor": "Approved Bosch stack with shelf where both E-numbers qualify",
+          "pros": [
+            "Manufacturer specifies washers deeper than 55 cm for this kit",
+            "16 kg shelf rating only"
+          ],
+          "cons": [
+            "Exact compatible E-numbers and approved pair required",
+            "Do not treat width or shelf capacity as stack compatibility"
+          ],
+          "verdict": "Match the exact manufacturer-approved washer/dryer combination and arrange qualified fitting.",
+          "source": "https://www.bosch-home.co.uk/en/product/laundry/accessories-for-installation-and-built-in/stacking-kits-for-washing-machines-and-dryers/17008114",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch 17008114 washing machine dryer stacking kit UK"
         }
       ],
       "faqs": [
@@ -77886,6 +79201,10 @@
         {
           "question": "Should I buy anti-vibration feet before fixing a rocking washer?",
           "answer": "First have the installation, floor, transit restraints and appliance condition checked. A genuine model-approved foot pad is distinct from a stacking bracket and cannot make an unapproved arrangement safe."
+        },
+        {
+          "question": "Does a stacking shelf weight rating establish the dryer weight limit?",
+          "answer": "No. The manufacturer shelf rating applies to the shelf only. Check the exact approved appliance and kit combination with a qualified installer."
         }
       ]
     },
@@ -84462,7 +85781,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Choose exact UK refrigerator spares by model, E-Nr, serial, shelf location, hinge arrangement, filter type and professional repair diagnosis rather than generic dimensions.",
+      "summary": "Compare model-specific UK refrigerator/freezer accessories and replacement parts by exact maker model, part code and configuration; verify revision and source.",
       "seoTitle": "Fridge Freezer Parts UK: Door Seals, Shelves, Hinges & Filters",
       "seoDescription": "Compare genuine UK Bosch and Samsung fridge freezer replacement parts by exact manufacturer compatibility, shelf position, filter code and professional diagnosis.",
       "introduction": "The best replacement part is the one the appliance manufacturer identifies for the full model and production revision. A broken shelf or specified water filter is a different purchase from an electrical or cooling fault. This guide compares model-specific manufacturer-listed UK parts and explains how to identify the correct category before you order; no fit is guaranteed for an unspecified fridge. An appliance engineer should assess electrical, refrigeration and heavy-door faults.",
@@ -84521,6 +85840,19 @@
           "reference": {
             "label": "Food Standards Agency chilling guidance",
             "url": "https://www.food.gov.uk/print/pdf/node/195"
+          }
+        },
+        {
+          "heading": "Exact Fisher Paykel filter revisions",
+          "body": "FWC3/847200 documented for RF540ANUX6, and FWC5/868686 named RF500Q family. RF505ANUX1 product page and installer guide cite different filter models; check actual revision/nameplate and manufacturer rather than recommending either.",
+          "points": [
+            "Match existing part code and exact model generation.",
+            "No universal filter fit or water treatment claim.",
+            "Use manufacturer approved parts and professional service where required."
+          ],
+          "reference": {
+            "label": "Fisher Paykel exact 847200 part",
+            "url": "https://www.fisherpaykel.com/uk/accessories/cooling-accessories/water-filter-847200-847200.html"
           }
         }
       ],
@@ -84694,6 +86026,40 @@
           "source": "https://www.samsung.com/uk/home-appliance-accessories/accessory-filter-haf-qin-haf-qin-exp/",
           "sourceNote": "Exact manufacturer-listed UK spare part/accessory HAF-QIN/EXP. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
           "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Fisher Paykel 847200 FWC3 Refrigerator Water Filter",
+          "uk_identifier": "Fisher Paykel 847200 FWC3 Refrigerator Water Filter UK",
+          "bestFor": "Exact RF540ANUX6 documented replacement",
+          "pros": [
+            "Manufacturer part847200/FWC3, verified RF540ANUX6 model",
+            "Check existing filter label and regional manufacturer instructions"
+          ],
+          "cons": [
+            "RF505ANUX1 source/manual discrepancy: do not infer fit",
+            "No universal water filtration/health claim"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.fisherpaykel.com/uk/accessories/cooling-accessories/water-filter-847200-847200.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://dam.fisherpaykel.com/KZ3PKN00/at/45j5t483bxhvw4xfqqsv4w3/FP-InstallGuide-en-RF522A-RF540A-RF610A-E372B-E402B-E442B-E522B-RF372B-RF402B-RF442B-RF522B-RF522W-RefrigeratorFreezer-0-867220E-NZ-AU-UK-IE-EU-HK-SG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fisher Paykel 868686 FWC5 Refrigerator Water Filter",
+          "uk_identifier": "Fisher Paykel 868686 FWC5 Refrigerator Water Filter UK",
+          "bestFor": "Exact supported RF500Q family part",
+          "pros": [
+            "Manufacturer868686/FWC5 lists RF500Q family",
+            "Verify exact RF500QNUX1 configuration and current installed part"
+          ],
+          "cons": [
+            "Not interchangeable with other filters just by shape",
+            "No filtration performance claim; use maker instructions"
+          ],
+          "verdict": "Check exact appliance body, door opening, minimum niche and ventilation, local rating, installer water feed and actual delivery path. Compare maker-declared compartment and label kWh values, not predicted cost. No guaranteed fit, ice output, stock, food safety or installation claim. Qualified installer for any plumbing.",
+          "source": "https://www.fisherpaykel.com/uk/spare-parts/water-filter-868686-868686.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://dam.fisherpaykel.com/KZ3PKN00/at/jnmtgg7hgrw3n948g33x7/FP-InstallGuide-en-RF500QNUB1-RF500QNUX1-RF500QNB1-RF500QNX1-RF500QNUX1-FreestandingQuadDoorRefrigeratorFreezer-0-431116B-NZ-AU-UK-IE-EU-SG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -104915,6 +106281,460 @@
         {
           "question": "Are stainless dish racks dishwasher-safe?",
           "answer": "Not necessarily. Follow each exact model care instructions, including plastic and coating components."
+        }
+      ]
+    },
+    {
+      "slug": "monitor-colour-calibrators-us-uk",
+      "title": "Monitor Color Calibrators US & UK: Colorimeters, HDR Measurement and Printer Profiling",
+      "category": "Electronics",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight display calibration and color profiling tools by declared sensor range, supported panel technology, software features, multiple displays, ICC workflow and printer profiling.",
+      "seoTitle": "Best Monitor Color Calibrators US & UK: Calibrite, Spyder, HDR & Profiling",
+      "seoDescription": "Compare exact Calibrite Display and Datacolor Spyder calibration tools for sensor luminance range, supported panel types, software, displays and printer profiles.",
+      "introduction": "A monitor calibration device measures emitted light and works with compatible software to build a profile or adjust a supported monitor. A colorimeter designed for screens is distinct from a spectrophotometer that also measures printed targets. Choose by actual panel technology, supported OS and luminance, profile settings and whether you need printer or hardware-level calibration.",
+      "buyingChecklist": [
+        "Check exact screen technology and peak luminance against maker measurement range.",
+        "Distinguish software ICC profiles from compatible hardware monitor LUT calibration.",
+        "Confirm current OS/software version and activation or licensing requirements.",
+        "Compare supported display count, white point/gamma choices and validation utilities.",
+        "For printer profiles or projector/camera workflows verify exact sensor and included target; no guaranteed visual match."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Sensor measurement range is not display brightness or accuracy",
+          "body": "Calibrite chart specifies1000nit Display123,3000nit Pro HL and10000nit Plus HL measurement maxima; ColorChecker Studio1000nit standard-luminance spectrophotometer. Datacolor current software tier comparison specifies1200/3000/12000nit Express/Spyder/SpyderPro. Verify exact compatible panel and software rather than selecting solely on a number.",
+          "points": [
+            "Measurement maximum is not the brightness your display can produce or a measured color-error value.",
+            "Some software supports standard ICC profiles but not arbitrary hardware monitor LUTs.",
+            "Check exact OLED/mini-LED/XDR support and OS version."
+          ],
+          "reference": {
+            "label": "Calibrite official 2026 manufacturer comparison",
+            "url": "https://calibrite.com/us/wp-content/uploads/sites/2/2026/03/817173332-calibrite-calibrator-comparison-chart-usa_0126.pdf#page=1"
+          }
+        },
+        {
+          "heading": "Two displays, advanced validation and print workflow",
+          "body": "Display123 software supports two connected screens, Pro/Plus and Studio chart four; SpyderExpress three with supported computer and current software. ColorChecker Studio includes a spectrophotometer and documented RGB/CMYK print profiling, whereas display-only colorimeters do not. SpyderPro supports specific video monitor 3D LUT export with compatible workflow.",
+          "points": [
+            "Display count depends on supported computer/GPU and software.",
+            "Check exact licenses and optional upgrades; do not assume additional features included.",
+            "A printed image depends on printer/paper/lighting and profiles, no guaranteed match."
+          ],
+          "reference": {
+            "label": "Datacolor official software-tier comparison",
+            "url": "https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Calibrite Display 123 CCDIS123 Colorimeter",
+          "us_identifier": "Calibrite Display 123 CCDIS123 Colorimeter US",
+          "bestFor": "Simple standard display profile with two monitor limit",
+          "pros": [
+            "Maker1000nit measurement maximum, USB-C",
+            "PROFILER Native/Photo brightness choices; up to two connected displays"
+          ],
+          "cons": [
+            "No projector or third-party hardware calibration per comparison",
+            "No arbitrary OLED/HDR or precision guarantee"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://calibrite.com/us/product/display-123/?noredirect=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://calibrite.com/product/display-123/?noredirect=en-GB ; https://calibrite.com/us/wp-content/uploads/sites/2/2026/03/817173332-calibrite-calibrator-comparison-chart-usa_0126.pdf#page=1.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Calibrite Display 123 CCDIS123 Colorimeter UK"
+        },
+        {
+          "name": "Calibrite Display Pro HL CCDIS3HL Colorimeter",
+          "us_identifier": "Calibrite Display Pro HL CCDIS3HL Colorimeter US",
+          "bestFor": "High luminance and configurable display profile",
+          "pros": [
+            "Maker3000nit measurement maximum, standard/mini-LED/OLED/Apple XDR supported as listed",
+            "USB-C with USB-A adapter, customizable white point/gamma, up to four displays"
+          ],
+          "cons": [
+            "Hardware calibration needs exact compatible monitor/software",
+            "Sensor range not achieved display brightness or accuracy"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://calibrite.com/us/product/display-pro-hl/?noredirect=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://calibrite.com/product/display-pro-hl/?noredirect=en-GB ; https://calibrite.com/us/wp-content/uploads/sites/2/2026/03/817173332-calibrite-calibrator-comparison-chart-usa_0126.pdf#page=1.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Calibrite Display Pro HL CCDIS3HL Colorimeter UK"
+        },
+        {
+          "name": "Calibrite Display Plus HL Colorimeter",
+          "us_identifier": "Calibrite Display Plus HL Colorimeter US",
+          "bestFor": "Higher luminance and conditional HDR/hardware workflow",
+          "pros": [
+            "Maker10000nit sensor maximum; support for specified display technologies",
+            "Configurable white point/gamma and ambient measurement, up to four displays"
+          ],
+          "cons": [
+            "Apple hardware-level workflow requires supported exact model and macOS26.4 or later for Pro Display Calibrator",
+            "No universal HDR or display accuracy claim"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://calibrite.com/us/product/display-plus-hl/?noredirect=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://calibrite.com/product/display-plus-hl/?noredirect=en-GB ; https://calibrite.com/us/wp-content/uploads/sites/2/2026/03/817173332-calibrite-calibrator-comparison-chart-usa_0126.pdf#page=1.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Calibrite Display Plus HL Colorimeter UK"
+        },
+        {
+          "name": "Calibrite ColorChecker Studio Spectrophotometer",
+          "us_identifier": "Calibrite ColorChecker Studio Spectrophotometer US",
+          "bestFor": "Combined display and printer profiling",
+          "pros": [
+            "Spectrophotometer, RGB/CMYK printer profiling and included ColorChecker Classic Mini",
+            "1000nit standard luminance maximum, USB-A, up to four displays per chart"
+          ],
+          "cons": [
+            "Different workflow from high-luminance-only colorimeters",
+            "Check scanner/camera target and software requirements; no print match guarantee"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://calibrite.com/us/product/colorchecker-studio/?noredirect=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://calibrite.com/product/colorchecker-studio/?noredirect=en-GB ; https://calibrite.com/us/wp-content/uploads/sites/2/2026/03/817173332-calibrite-calibrator-comparison-chart-usa_0126.pdf#page=1.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Calibrite ColorChecker Studio Spectrophotometer UK"
+        },
+        {
+          "name": "Calibrite Display SL Colorimeter",
+          "us_identifier": "Calibrite Display SL Colorimeter US",
+          "bestFor": "Standard-luminance LCD calibration option",
+          "pros": [
+            "Maker SL sensor for current LCDs, PROFILER software",
+            "Monitor uniformity/validation/quick check utilities"
+          ],
+          "cons": [
+            "Not high-luminance HL or arbitrary OLED compatibility",
+            "Check exact OS and panel type; no faster or accuracy promise"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://calibrite.com/us/product/display-sl/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Datacolor SpyderExpress Colorimeter",
+          "us_identifier": "Datacolor SpyderExpress Colorimeter US",
+          "bestFor": "Simplified standard targets and three display limit",
+          "pros": [
+            "Maker comparison1200nit maximum, up to three connected displays per workstation",
+            "Gamma2.2 and6500K preset workflow"
+          ],
+          "cons": [
+            "Advanced OLED and custom targets depend on exact license tier",
+            "No universal display or free upgrade claim"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://www.datacolor.com/spyder/products/spyder-express/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://www.photospecialist.co.uk/products/datacolor-spyder-express ; https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Datacolor SpyderExpress Colorimeter UK"
+        },
+        {
+          "name": "Datacolor Spyder SP2024 Colorimeter",
+          "us_identifier": "Datacolor Spyder SP2024 Colorimeter US",
+          "bestFor": "Configurable monitor calibration with supported updated software",
+          "pros": [
+            "Maker current comparison3000nit maximum with supported software, specified display technologies",
+            "Selectable white point/gamma and monitor preview, multi-display per computer capability"
+          ],
+          "cons": [
+            "Check version/licence and exact display model; not every hardware LUT supported",
+            "No quantitative accuracy or timing claim"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://www.datacolor.com/spyder/products/spyder/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://www.wexphotovideo.com/datacolor-spyder-3196669/ ; https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Datacolor Spyder SP2024 Colorimeter UK"
+        },
+        {
+          "name": "Datacolor SpyderPro 2024 with Supported Current Software",
+          "us_identifier": "Datacolor SpyderPro 2024 with Supported Current Software US",
+          "bestFor": "Advanced high-luminance and conditional 3D LUT workflow",
+          "pros": [
+            "Current maker software comparison12000nit maximum for named SpyderPro tier",
+            "Compatible video monitor 3D LUT export and display matching/room light features"
+          ],
+          "cons": [
+            "Older product listing/software may differ; verify latest support/license",
+            "No guaranteed monitor-to-monitor match, color result or hardware calibration"
+          ],
+          "verdict": "Check actual display technology, supported luminance range, measurement/profile software, operating system and whether the monitor supports hardware LUT calibration or software ICC profiling. Manufacturer sensor-range rating does not guarantee color accuracy, matching prints, HDR or all screen/OS compatibility.",
+          "source": "https://www.datacolor.com/spyder/products/spyder-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://www.wexphotovideo.com/datacolor-spyderpro-3196670/ ; https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
+          "uk_identifier": "Datacolor SpyderPro 2024 with Supported Current Software UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a calibration sensor with a higher nit rating make my display brighter?",
+          "answer": "No. It states a measurement range, not the display’s output or achieved color accuracy."
+        },
+        {
+          "question": "Can a monitor colorimeter profile every printer?",
+          "answer": "No. Printer profiling typically requires a compatible spectrophotometer and printed target workflow. Verify exact included hardware/software."
+        },
+        {
+          "question": "Do all monitor calibrators perform hardware calibration?",
+          "answer": "No. Software ICC profiling and monitor hardware LUT calibration require different display/software support; check the exact compatibility."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-food-waste-caddies-us-uk",
+      "title": "Kitchen Food Waste Caddies US & UK: Countertop, Door Mount, Filters and Liners",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten food waste caddies and exact compatible accessories by temporary collection capacity, lid or vent, removable bucket, placement, filter and liner fit.",
+      "seoTitle": "Best Kitchen Food Waste Caddies US & UK: Countertop, Door Mount and Filters",
+      "seoDescription": "Compare exact OXO, Joseph Joseph, simplehuman and IKEA food-scrap bins and compatible liners/filters by volume, placement, lid design and cleaning.",
+      "introduction": "A kitchen food-waste caddy collects organic scraps temporarily before your chosen collection or composting process. It does not itself turn scraps into compost. Choose capacity, placement and cleaning based on how often you empty it and the actual local collection requirements. Filters, vents and lids are different design choices, not promises that odours or pests disappear.",
+      "buyingChecklist": [
+        "Choose compact countertop, larger carry bin, narrow door mount or compatible dock.",
+        "Measure lid opening, loaded footprint and cabinet clearance as appropriate.",
+        "Check removable bucket and which parts are explicitly dishwasher-safe.",
+        "Select exact compatible liner or filter, and verify local collection acceptance.",
+        "Empty and clean per actual needs and instructions; keep bags away from children."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Temporary capacity, placement and lid designs",
+          "body": "OXO small2.83L and large6.62L models use handles and flip-up lids. Joseph Joseph Compo4L is slim17.3×29.7×12cm with door bracket; Stack4L is ventilated, Collect4L has separate liner storage. Simplehuman4L can dock to a compatible bin or detach for countertop use; IKEA HALLBAR10L is larger ventilated waste bin.",
+          "points": [
+            "Measure actual clearance with lid open and bin loaded.",
+            "Vents and filters do not guarantee odour or pest prevention.",
+            "Do not place a mounted bin without checking exact support, clearances and permissions."
+          ],
+          "reference": {
+            "label": "Joseph Joseph Compo exact UK dimensions",
+            "url": "https://www.josephjoseph.com/products/compo-food-waste-caddy-grey?variant=39319361454152"
+          }
+        },
+        {
+          "heading": "Removable buckets, exact liners and filters",
+          "body": "CleanCaddy SKU3000001 lists dishwasher-safe steel bucket but lid/ring/handle wipe clean. Joseph Joseph replacement carbon filters list specific Stack/Totem/Titan compatibility; IW2 SKU30007 is4L,50-pack, and Simplehuman names Code Z for its caddy. Local waste service rules determine whether any liner is accepted.",
+          "points": [
+            "No universal filter or generic liner fit.",
+            "Check local compost/organics programme requirements even for a marketed compostable liner.",
+            "Follow exact part care, empty collected waste regularly and keep bags away from young children."
+          ],
+          "reference": {
+            "label": "Joseph Joseph exact IW2 liner compatibility",
+            "url": "https://us.josephjoseph.com/products/food-waste-bin-liners-iw2-white"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "OXO Easy Clean Compost Bin 0.75 Gallon 2.83L",
+          "us_identifier": "OXO Easy Clean Compost Bin 0.75 Gallon 2.83L US",
+          "bestFor": "Small countertop temporary scraps caddy",
+          "pros": [
+            "0.75 US gal /2.83L maker capacity",
+            "Flip-up lid, rotating handle and smooth interior"
+          ],
+          "cons": [
+            "Not a composter or guaranteed sealed pest/odor control",
+            "Follow actual local liner and care instructions"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://www.oxo.com/easy-clean-compost-bin-small.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/easy-clean-compost-bin-charcoal-2-83-l/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Easy Clean Compost Bin 0.75 Gallon 2.83L UK"
+        },
+        {
+          "name": "OXO Easy Clean Compost Bin 1.75 Gallon 6.62L",
+          "us_identifier": "OXO Easy Clean Compost Bin 1.75 Gallon 6.62L US",
+          "bestFor": "Larger countertop caddy",
+          "pros": [
+            "1.75 US gal/6.62L, stay-open lid and folding handle",
+            "Designed for liner or no-liner use according to maker"
+          ],
+          "cons": [
+            "Larger loaded footprint/weight, check countertop and collection",
+            "No odor, leakage or composting performance promise"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://www.oxo.com/easy-clean-compost-bin-1-75.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/compost-bin-charcoal/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Easy Clean Compost Bin 1.75 Gallon 6.62L UK"
+        },
+        {
+          "name": "Joseph Joseph Stack 4L Grey Food Waste Caddy",
+          "us_identifier": "Joseph Joseph Stack 4L Grey Food Waste Caddy US",
+          "bestFor": "Ventilated design with replacement filter",
+          "pros": [
+            "4L, ventilated layout and replaceable lid filter",
+            "Maker recommends filter replacement around3 months for best performance"
+          ],
+          "cons": [
+            "Not guaranteed odor-free or pest proof",
+            "Check exact filter and local liner acceptance"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/stack-4-food-waste-bin-gray",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/stack-4-food-waste-bin-grey.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Joseph Joseph Stack 4L Grey Food Waste Caddy UK"
+        },
+        {
+          "name": "Joseph Joseph Collect 4L Stainless Steel Food Waste Caddy",
+          "us_identifier": "Joseph Joseph Collect 4L Stainless Steel Food Waste Caddy US",
+          "bestFor": "Steel outer body and separate liner storage",
+          "pros": [
+            "4L, integrated filter and flip-top lid",
+            "Storage for pack of compatible IW2 liners under inner bucket"
+          ],
+          "cons": [
+            "Not fully sealed or compost processor",
+            "Follow model-specific cleaning for bucket/lid"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/collect-4l-food-waste-caddy-stainless-steel",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/collect-4l-food-waste-caddy-stainless-steel?variant=40076378734664.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Joseph Joseph Collect 4L Stainless Steel Food Waste Caddy UK"
+        },
+        {
+          "name": "Joseph Joseph Compo 4L Grey Food Waste Caddy",
+          "us_identifier": "Joseph Joseph Compo 4L Grey Food Waste Caddy US",
+          "bestFor": "Slim door-mounted or countertop option",
+          "pros": [
+            "17.3H×29.7W×12Dcm;4L, flip top and wide opening",
+            "Door-mounting bracket and adjustable vent documented"
+          ],
+          "cons": [
+            "Check actual cabinet door clearance, load and permissions",
+            "Not universal mount or pest-proof seal"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/compo-food-waste-caddy-gray",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/compo-food-waste-caddy-grey?variant=39319361454152.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Joseph Joseph Compo 4L Grey Food Waste Caddy UK"
+        },
+        {
+          "name": "Joseph Joseph CleanCaddy 4L Stainless Steel Waste Caddy 3000001",
+          "us_identifier": "Joseph Joseph CleanCaddy 4L Stainless Steel Waste Caddy 3000001 US",
+          "bestFor": "Dishwasher-safe steel bucket with separate removable parts",
+          "pros": [
+            "4L,15.8×30.3×16cm,0.75kg stated",
+            "Replaceable filter, removable liner ring and easy-carry handle"
+          ],
+          "cons": [
+            "Bucket dishwasher-safe, lid/ring/handle wipe-clean only",
+            "Check exact filter/liner; no odor or leak guarantee"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/cleancaddy-4l-food-waste-caddy-with-odor-filter-stainless-steel",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "simplehuman 4L Compost Caddy",
+          "us_identifier": "simplehuman 4L Compost Caddy US",
+          "bestFor": "Magnetic dock and detachable countertop configuration",
+          "pros": [
+            "4L and magnetic docking to compatible simplehuman bins",
+            "Detaches for countertop; exact Code Z liners maker lists"
+          ],
+          "cons": [
+            "Not every bin, check exact compatible dock",
+            "Liner acceptance varies; no odor or pest guarantee"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://www.simplehuman.com/products/compost-caddy",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.simplehuman.co.uk/products/compost-caddy.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "simplehuman 4L Compost Caddy UK"
+        },
+        {
+          "name": "IKEA HALLBAR 80433882 Organic Waste Bin 10L",
+          "uk_identifier": "IKEA HALLBAR 80433882 Organic Waste Bin 10L UK",
+          "bestFor": "Larger ventilated organic-waste bin",
+          "pros": [
+            "10L exact model, ventilation holes and lid",
+            "Compatible waste-sorting family per manufacturer"
+          ],
+          "cons": [
+            "Measure actual cupboard clearance, need appropriate removal/cleaning",
+            "Not airtight, compost appliance or collection acceptance guarantee"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://www.ikea.com/gb/en/p/hallbar-bin-with-lid-for-organic-waste-light-grey-80433882/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Joseph Joseph Replacement Activated Carbon Odour Filters Two Pack",
+          "us_identifier": "Joseph Joseph Replacement Activated Carbon Odour Filters Two Pack US",
+          "bestFor": "Exact Stack/Totem/Titan filter replacement",
+          "pros": [
+            "Two filters in pack; named compatible Stack caddies and specified bins",
+            "Manufacturer recommended change around3 months"
+          ],
+          "cons": [
+            "Not all food caddies or universal carbon fit",
+            "No guaranteed odour removal or filter life"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/replacement-odour-filters-black",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/replacement-odour-filters-black.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Joseph Joseph Replacement Activated Carbon Odour Filters Two Pack UK"
+        },
+        {
+          "name": "Joseph Joseph IW2 4L 30007 Food Waste Caddy Liners 50 Pack",
+          "us_identifier": "Joseph Joseph IW2 4L 30007 Food Waste Caddy Liners 50 Pack US",
+          "bestFor": "Exact IntelligentWaste 4L compatible liner",
+          "pros": [
+            "4L,50 per pack, exact SKU30007",
+            "Listed compatible IntelligentWaste food caddies"
+          ],
+          "cons": [
+            "Check local organics collection accepts the material; not universal compost facility",
+            "Keep bags away from children; store cool/dry and follow maker guidance"
+          ],
+          "verdict": "A food-waste caddy temporarily collects scraps, not an appliance that composts them. Check local collection and accepted liners/materials, actual lid clearance, placement and exact cleaning instructions; empty regularly as appropriate. No odor, pest, leak, biodegradation or health guarantee. Keep bags away from young children.",
+          "source": "https://us.josephjoseph.com/products/food-waste-bin-liners-iw2-white",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/food-waste-bin-liners-iw2-white.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Joseph Joseph IW2 4L 30007 Food Waste Caddy Liners 50 Pack UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a countertop food-waste caddy make compost?",
+          "answer": "No. It temporarily collects material for a separate composting or collection process. Check local waste requirements."
+        },
+        {
+          "question": "Can I use any compostable bag in a food-waste caddy?",
+          "answer": "Check the actual bin dimensions and local collection rules. Manufacturer-labelled compostable does not establish every facility accepts it."
+        },
+        {
+          "question": "Does a carbon filter make a bin odour-free?",
+          "answer": "No. It is a design feature with model-specific care and replacement; actual conditions, emptying and cleaning matter."
         }
       ]
     }
