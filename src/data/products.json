@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1718,
+    "productCount": 1722,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -50840,10 +50840,10 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "summary": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
       "seoTitle": "Best Power Station Expansion Batteries US: Compatibility Guide",
-      "seoDescription": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
-      "introduction": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
+      "seoDescription": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "introduction": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
       "buyingChecklist": [
         "Confirm the full host model, generation, regional version, manufacturer compatibility table and current safety notices.",
         "Choose the approved battery and cable kit listed for the exact host; never improvise, modify or substitute connection hardware.",
@@ -50855,10 +50855,11 @@
       "decisionSections": [
         {
           "heading": "EcoFlow DELTA compatibility: read the full name",
-          "body": "The DELTA 3 Series Smart Extra Battery adds 1,024Wh to documented DELTA 3 or DELTA 3 Plus hosts. DELTA 2 Max Smart Extra Battery adds 2,048Wh and the DELTA 2 Max station documents up to two compatible packs. EcoFlow’s compatibility chart also addresses DELTA 2. The older DELTA Max (2000) EFD310 is subject to a CPSC recall, so do not treat its name as interchangeable with DELTA 2 Max.",
+          "body": "The DELTA 3 Series Smart Extra Battery adds 1,024Wh to documented DELTA 3 or DELTA 3 Plus hosts. DELTA 2 Max Smart Extra Battery adds 2,048Wh and the DELTA 2 Max station documents up to two compatible packs. EcoFlow’s compatibility chart also addresses DELTA 2. The older DELTA Max (2000) EFD310 is subject to a CPSC recall, so do not treat its name as interchangeable with DELTA 2 Max. The original DELTA 2 manual specifies one compatible add-on; EFD330-EB adds nominal 1,024Wh. DELTA 2 Max EFD350-EB adds nominal 2,048Wh and the exact Max host supports up to two compatible packs. Original DELTA Pro EFD500-EB adds 3,600Wh and its own supported maximum-two pack arrangement, while DELTA Pro 3 EFD521-EB is 4,096Wh. Confirm exact host generation and approved pack rather than treating model families as mutually interchangeable.",
           "points": [
             "Confirm exact host name, generation and current manufacturer compatibility table before purchase.",
-            "An approved model and cable are required; do not substitute or construct a cable or battery."
+            "An approved model and cable are required; do not substitute or construct a cable or battery.",
+            "DELTA Pro Ultra is a separate inverter/battery ecosystem; fixed integration requires qualified electrical assessment. Do not treat its module as a universal portable add-on. See official DELTA Pro Ultra: https://us.ecoflow.com/products/delta-pro-ultra."
           ],
           "reference": {
             "label": "EcoFlow Smart Extra Battery compatibility table",
@@ -50879,10 +50880,11 @@
         },
         {
           "heading": "BLUETTI and Jackery: match host, kit and generation",
-          "body": "BLUETTI’s B300K and B500K add nominal 2,764.8Wh and 5,120Wh respectively, with model-specific host configurations. AC200L, AC300 and AC500 are documented options; B300K also lists AC200MAX and Apex 300. AC500 requires specific approved cable kit. Jackery’s newer Battery Pack 2000 Plus v2 explicitly excludes the older Explorer 2000 Plus; confirm the exact host, including any inconsistency about HomePower 1000 Plus v2. The original Explorer 2000 Plus has its own pack and the Explorer 2000 v2 is non-expandable.",
+          "body": "BLUETTI’s B300K and B500K add nominal 2,764.8Wh and 5,120Wh respectively, with model-specific host configurations. AC200L, AC300 and AC500 are documented options; B300K also lists AC200MAX and Apex 300. AC500 requires specific approved cable kit. Jackery’s newer Battery Pack 2000 Plus v2 explicitly excludes the older Explorer 2000 Plus; confirm the exact host, including any inconsistency about HomePower 1000 Plus v2. The original Explorer 2000 Plus has its own pack and the Explorer 2000 v2 is non-expandable. The AC200L manufacturer page documents model-dependent pack limits: up to two B210, one B230, or two B300/B300K. The US B300K flyer gives specific single-host pack limits (AC200L and AC200MAX up to two; AC300 up to four; AC500 and Apex 300 up to six), not blanket compatibility for every cable, mixed pack or installation. BLUETTI B210 is listed as discontinued in its US site map; its documented standalone limited DC functionality is relevant to existing owners, not a current-stock claim. Third-party modules are not supported merely by matching nominal voltage.",
           "points": [
             "Pay attention to the manufacturer-selected station and accessory bundle, not just battery Wh.",
-            "B300K includes a limited USB-A port but added storage does not make it a standalone AC power station."
+            "B300K includes a limited USB-A port but added storage does not make it a standalone AC power station.",
+            "Check the actual BLUETTI US AC200L product table: https://www.bluettipower.com/products/ac200l-portable-power-station?Product+Model=AC200L; verify B300K exact host-specific configuration: https://s4.bluettipower.com/b2b-optimization/B300K%20flyer%20en%20V2.0.pdf#page=2. Use only the verified manufacturer-approved accessory, never fabricate or modify one."
           ],
           "reference": {
             "label": "BLUETTI B300K exact host and accessory documentation",
@@ -50894,7 +50896,8 @@
           "body": "An extra battery adds nominal watt-hours but typically relies on the main inverter and charging system. A separate complete station may be worth comparing if independent AC outlets or redundancy are more important than integrated capacity. Compare real delivered pack cost plus approved accessories divided by added nominal kWh, total carry weight and charging requirements. No price or runtime is assumed.",
           "points": [
             "A capacity figure is not a usable AC energy test; account for inverter losses, rated output and appliance startup demands.",
-            "Check the exact warranty, storage temperature and charging instructions for each module; do not rely on a general cycle-life promise."
+            "Check the exact warranty, storage temperature and charging instructions for each module; do not rely on a general cycle-life promise.",
+            "Manufacturer-listed standalone limited USB/DC and charge functions differ by battery. BLUETTI B210 documented limited DC output does not make it a standalone AC power station; the maker lists it discontinued. Compare official supported modes and exact product generation instead of assuming every pack works alone."
           ],
           "reference": {
             "label": "Jackery newer Plus v2 battery information",
@@ -51016,6 +51019,74 @@
           "source": "https://www.jackery.com/products/jackery-battery-pack-homepower-2000-plus-v2",
           "sourceNote": "Exact US documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
           "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Smart Extra Battery",
+          "bestFor": "Existing compatible DELTA 2 host requiring an older exact 1,024Wh add-on",
+          "us_identifier": "EcoFlow DELTA 2 Smart Extra Battery EFD330-EB",
+          "pros": [
+            "EcoFlow compatibility page identifies 1,024Wh add-on for DELTA 2",
+            "Exact model EFD330-EB in DELTA 3 manual; DELTA 2 permits one supported pack"
+          ],
+          "cons": [
+            "Verify current model support and seller availability; older generation",
+            "Do not confuse with DELTA Max EFD310 recall or assume arbitrary DELTA pairing"
+          ],
+          "verdict": "Compare only after exact manufacturer compatibility and current safety confirmation.",
+          "source": "https://us.ecoflow.com/pages/smart-extra-batteries",
+          "sourceNote": "Exact US manufacturer model EFD330-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/delta-3-portable-power-station?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "EcoFlow DELTA Pro Smart Extra Battery",
+          "bestFor": "Original DELTA Pro owners adding documented storage",
+          "us_identifier": "EcoFlow DELTA Pro Smart Extra Battery EFD500-EB",
+          "pros": [
+            "Manufacturer lists 3,600Wh add-on and up to two supported batteries on original Pro",
+            "Exact model EFD500-EB distinguished from EFD521-EB"
+          ],
+          "cons": [
+            "Heavy pack and host-specific approved kit; no added AC output guarantee",
+            "Check current availability and safety notices, not interchangeable with all Pro systems"
+          ],
+          "verdict": "Compare for fully verified original Pro configuration only.",
+          "source": "https://us.ecoflow.com/products/delta-pro-smart-extra-battery?variant=40558805385289",
+          "sourceNote": "Exact US manufacturer model EFD500-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/alternator-charger-500w?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "EcoFlow DELTA Pro 3 Smart Extra Battery",
+          "bestFor": "Current compatible DELTA Pro 3 host needing 4,096Wh nominal extra storage",
+          "us_identifier": "EcoFlow DELTA Pro 3 Smart Extra Battery EFD521-EB",
+          "pros": [
+            "US maker documents 4,096Wh pack",
+            "Official documentation distinguishes EFD521-EB from EFD500-EB"
+          ],
+          "cons": [
+            "Confirm exact host and manufacturer-approved configuration; no arbitrary mixing",
+            "For household integration, qualified professional assessment only"
+          ],
+          "verdict": "Choose only for supported exact host and approved equipment.",
+          "source": "https://us.ecoflow.com/products/delta-pro-3-extra-battery",
+          "sourceNote": "Exact US manufacturer model EFD521-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/alternator-charger-500w?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "Anker SOLIX BP2000 Expansion Battery Gen 2",
+          "bestFor": "C2000 Gen 2 owner seeking documented additional storage",
+          "us_identifier": "Anker SOLIX BP2000 Expansion Battery Gen 2 BP2000 Gen 2",
+          "pros": [
+            "US manufacturer lists total 4,096Wh for supported C2000 Gen 2 combination",
+            "Includes documented battery-to-host cable; exclusive Gen 2 host"
+          ],
+          "cons": [
+            "Explicitly not compatible with F2000 (older BP2000 different)",
+            "No assumption of higher inverter output or actual runtime"
+          ],
+          "verdict": "Choose only if exact host is C2000 Gen 2.",
+          "source": "https://us.ankersolix.com/products/c2000-gen2-expansion-battery",
+          "sourceNote": "Exact US manufacturer model BP2000 Gen 2; additional supporting evidence: https://us.ankersolix.com/products/c2000-gen2-expansion-battery. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
         }
       ],
       "faqs": [
