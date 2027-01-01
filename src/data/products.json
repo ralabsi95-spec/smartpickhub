@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2258,
+    "productCount": 2267,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20810,10 +20810,10 @@
       "title": "Monitor Arms US & UK: Single, Dual, Ultrawide and Freestanding",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
+      "summary": "Compare 14 monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
       "seoTitle": "Monitor Arms US & UK: VESA, Weight Capacity and Desk Mounts",
       "seoDescription": "Compare five single, dual and heavy-duty monitor mounts by load range, VESA fit, clamp or freestanding base, curved-screen geometry and desk safety.",
       "introduction": "A monitor arm can free working space and help adjust screen position, but it also transfers substantial loads to a mounting surface. Start with the monitor weight without its original stand, VESA pattern and mounting geometry. Then check the mount’s documented range, including minimum load for a counterbalanced arm, and the desk’s material, condition and load limits. This is a specification-led guide, not a load test or a guarantee of ergonomic outcomes.",
@@ -20877,6 +20877,30 @@
           "reference": {
             "label": "OSHA monitor workstation guidance",
             "url": "https://www.osha.gov/etools/computer-workstations/components/monitors"
+          }
+        },
+        {
+          "heading": "Check counterbalance range, screen geometry and desk loading",
+          "body": "Ergotron LX Pro 45-682 and tall-pole 45-695 state 1.8–10kg for the display. StarTech H1M1AG1 lists up to 20kg/49 inches, ARMPIVOTB2 lists up to 14kg, and ARMPIVOTE2 up to 8kg with its stated aspect-ratio conditions. A curved display may project further forward and exert a different moment. Even if its weight falls inside the rating, verify exact compatibility against manufacturer diagrams.",
+          "points": [
+            "Use the screen mass without its original stand but with any attached adapter/accessories. Check VESA hole pattern, depth, correct hardware, and actual desk material/load and compatible clamp/grommet thickness.",
+            "Do not improvise a mount or overload a desk. Check movement path, cable slack, wall clearance and standing-desk stability; use qualified mounting support if uncertain."
+          ],
+          "reference": {
+            "label": "StarTech heavy curved monitor specification",
+            "url": "https://www.startech.com/en-us/products/h1m1ag1-monitor-arm"
+          }
+        },
+        {
+          "heading": "Stacking height, side-by-side width and access",
+          "body": "LX Pro 45-690 stacking model lists 37cm max outside display height for stacking and 1.8–10kg individual range. The older LX 45-509 tall-pole kit provides a 23-inch pole and lists 53cm maximum outside display height for stacking. LX Pro 45-686 is the side-by-side T-bracket model with its own total and per-arm constraints. For compact side-by-side monitors, ARMBARDUOG lists 8kg per display and an actual portrait width limit.",
+          "points": [
+            "Measure screen outside width/height, bezel thickness, cable exits and clearance. Observe all individual and total load limits; two panels of the same diagonal can weigh or protrude very differently.",
+            "For long reach versus a wall-adjacent setup, compare actual extension, motion stop, wall clearance and cable routing; not every dual mount is independently articulating."
+          ],
+          "reference": {
+            "label": "Ergotron LX Pro stacking exact limits",
+            "url": "https://www.ergotron.com/en-us/products/product-details/45-690"
           }
         }
       ],
@@ -20969,6 +20993,168 @@
           "source": "https://duronic.com/collections/office/products/duronic-monitor-arm-stand-dm35d2-freestanding-double-pc-desk-mount-aluminium-for-two-13-27-led-lcd-computer-or-tv-screens-vesa-75-100-brackets-tilt-15-15-swivel-180-rotate-360",
           "sourceNote": "Duronic exact DM35D2 page lists freestanding model, screen sizes and per-display load.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Match model number, correct regional kit or power supply, installation requirements, local warranty and seller. No stock, price or independent performance guarantee."
+        },
+        {
+          "name": "Ergotron LX Pro 45-682-292 desk monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-682-292 desk monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-682-292 desk monitor arm UK",
+          "bestFor": "Single desk arm with wide adjustment",
+          "pros": [
+            "Manufacturer 1.8–10kg monitor weight range, 75x75/100x100 VESA",
+            "Standard 5-inch pole, extension and built-in rotation stop"
+          ],
+          "cons": [
+            "Check lower and upper counterbalance weight limits",
+            "Desk structure and clamp limits must be suitable; no guarantee for hollow/glass desktops"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-682",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-682.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm UK",
+          "bestFor": "Higher single-monitor positioning",
+          "pros": [
+            "Manufacturer 1.8–10kg range and 75/100 VESA",
+            "Tall pole and documented adjustment/rotation control"
+          ],
+          "cons": [
+            "Check monitor height and wall/desk clearance",
+            "Height and reach do not establish suitability for every display"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-695",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-695.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm UK",
+          "bestFor": "Two monitors sharing side-by-side base",
+          "pros": [
+            "Two arms with 75/100 VESA; manufacturer total 3.6–18.1kg",
+            "Side-by-side T-bracket and separate extensions"
+          ],
+          "cons": [
+            "Check each screen weight, total limit and actual panel width; do not simply divide total load",
+            "Not the vertical stacking tall pole model"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-686",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-686.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-690-292 dual stacking monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-690-292 dual stacking monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-690-292 dual stacking monitor arm UK",
+          "bestFor": "Stackable monitors within size/height limits",
+          "pros": [
+            "Per-display manufacturer 1.8–10kg and 75/100 VESA",
+            "12-inch pole, two independent arms; stacking screen outside height max 37cm"
+          ],
+          "cons": [
+            "Screen height including bezels matters more than advertised diagonal",
+            "Check total load, desk and motion clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-690",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-690.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX 45-509-224 dual stacking arm tall pole",
+          "us_identifier": "Ergotron LX 45-509-224 dual stacking arm tall pole US",
+          "uk_identifier": "Ergotron LX 45-509-224 dual stacking arm tall pole UK",
+          "bestFor": "Taller stack with separate monitor movement",
+          "pros": [
+            "23-inch pole kit, two arms; 75/100 VESA",
+            "Maker maximum outside display height 53cm for stacking and width 102cm for side-by-side"
+          ],
+          "cons": [
+            "Check exact per-display weight and total specification on selected model; not the LX Pro 45-690",
+            "Heavy base and tall load need adequate desk structure and clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-509",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-509.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech H1M1AG1 heavy-duty curved monitor arm",
+          "us_identifier": "StarTech H1M1AG1 heavy-duty curved monitor arm US",
+          "uk_identifier": "StarTech H1M1AG1 heavy-duty curved monitor arm UK",
+          "bestFor": "Large curved or ultrawide display within exact limits",
+          "pros": [
+            "Manufacturer up to 49 inches and 20kg, 75/100 VESA",
+            "Mechanical spring, max reach 62.1cm, adjustable articulation"
+          ],
+          "cons": [
+            "Weight and curved depth/centre of gravity affect fit; verify exact monitor",
+            "Use certified professional installation guidance where applicable; no desk suitability guarantee"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/h1m1ag1-monitor-arm",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/h1m1ag1-monitor-arm.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMPIVOTE2 gas-assisted monitor arm",
+          "us_identifier": "StarTech ARMPIVOTE2 gas-assisted monitor arm US",
+          "uk_identifier": "StarTech ARMPIVOTE2 gas-assisted monitor arm UK",
+          "bestFor": "Extended reach and height for compatible display",
+          "pros": [
+            "Manufacturer up to 8kg and VESA 75/100; 32-inch 16:9 or up to 49-inch 32:9 stated",
+            "Max VESA height 610mm; extension up to 590mm, clamp or grommet"
+          ],
+          "cons": [
+            "Check minimum/max desk thickness for each attachment and actual VESA screws",
+            "Do not equate diagonal with safe weight; cable slack for movement"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armpivote2",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armpivote2.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount",
+          "us_identifier": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount US",
+          "uk_identifier": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount UK",
+          "bestFor": "Heavier screen with shorter reach",
+          "pros": [
+            "Manufacturer 14kg, 75/100 VESA; up to 30-inch 16:9 or 49-inch 32:9",
+            "8.3-inch reach, clamp or grommet and landscape/portrait"
+          ],
+          "cons": [
+            "Not a match for every curved monitor or non-VESA adapter",
+            "Verify panel thickness, weight and desk capacity"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armpivotb2",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armpivotb2.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMBARDUOG dual low-profile monitor mount",
+          "us_identifier": "StarTech ARMBARDUOG dual low-profile monitor mount US",
+          "uk_identifier": "StarTech ARMBARDUOG dual low-profile monitor mount UK",
+          "bestFor": "Two compatible displays side-by-side near a wall",
+          "pros": [
+            "Manufacturer each 13–27 inches and 8kg, 75/100 VESA",
+            "Desk clamp/grommet, low-profile base and 360-degree display rotation"
+          ],
+          "cons": [
+            "Fixed bar design not independent articulated sweep; check actual width and portrait limits",
+            "Manufacturer portrait max width 58.4cm for ultrawide, check clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armbarduog",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armbarduog.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
         }
       ],
       "faqs": [
