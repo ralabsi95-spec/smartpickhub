@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1804,
+    "productCount": 1860,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -882,6 +882,74 @@
           "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/",
           "sourceNote": "US manufacturer https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/; UK manufacturer https://www.tp-link.com/uk/home-networking/deco/deco-be25-outdoor/. IP rating and ports only; no independent coverage, weather or throughput test.",
           "availabilityNote": "Exact regional Amazon searches, no direct listing confirmation. Check local SKU, ratings, approved supply and installation, firmware, seller and current availability."
+        },
+        {
+          "name": "TP-Link Deco BE25 indoor mesh Wi-Fi 7",
+          "bestFor": "Wired 2.5GbE mesh without a 6GHz radio",
+          "uk_identifier": "TP-Link Deco BE25 indoor mesh Wi-Fi 7 BE3600 dual-band",
+          "pros": [
+            "Dual-band 2.4/5GHz and 2 x 2.5GbE ports",
+            "Supports compatible Deco wired/wireless backhaul"
+          ],
+          "cons": [
+            "No 6GHz band or 320MHz 6GHz channel",
+            "Two wired ports may be limiting if both uplink and backhaul used"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be25/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "TP-Link Deco BE65 mesh Wi-Fi 7",
+          "bestFor": "6GHz tri-band and 2.5GbE wired devices",
+          "uk_identifier": "TP-Link Deco BE65 mesh Wi-Fi 7 BE65 UK tri-band",
+          "pros": [
+            "UK documentation lists tri-band and 4 x 2.5GbE",
+            "USB port and compatible Deco mesh"
+          ],
+          "cons": [
+            "Hardware revisions have differing aggregate link rates; check label",
+            "No 5/10GbE port on documented UK BE65"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be65/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "TP-Link Deco BE65 Pro mesh Wi-Fi 7",
+          "bestFor": "5GbE wired uplink/backhaul where compatible",
+          "uk_identifier": "TP-Link Deco BE65 Pro mesh Wi-Fi 7 BE65 Pro UK BE9300",
+          "pros": [
+            "UK manufacturer lists two 5GbE plus one 2.5GbE ports",
+            "Tri-band with 6GHz and compatible client MLO support"
+          ],
+          "cons": [
+            "Not a 10GbE wired model",
+            "Advanced HomeShield features may require plan; actual speed and latency depend on layout/client"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-pro/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "ASUS ZenWiFi BQ16 mesh Wi-Fi 7",
+          "bestFor": "Quad-band mesh with 10GbE wired ports",
+          "uk_identifier": "ASUS ZenWiFi BQ16 mesh Wi-Fi 7 BQ16 UK BE25000",
+          "pros": [
+            "UK manufacturer documents quad-band and dual 10GbE ports",
+            "AiMesh and documented no-subscription network security features"
+          ],
+          "cons": [
+            "BQ16 Pro is not assumed equivalent or UK available",
+            "10GbE ports do not guarantee wireless throughput; large kit may not suit every home"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bq16/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
         }
       ],
       "buyingChecklist": [
@@ -1035,6 +1103,18 @@
           "reference": {
             "label": "TP-Link smart home compatibility guidance",
             "url": "https://www.tp-link.com/us/support/faq/4420/"
+          }
+        },
+        {
+          "heading": "UK Deco BE25, BE65, BE65 Pro and ASUS BQ16 compared",
+          "body": "Choose by the wired port and supported spectrum, not the highest advertised aggregate speed. UK Deco BE25 is dual-band with two 2.5GbE ports; BE65 adds 6GHz and four 2.5GbE ports; BE65 Pro has two 5GbE and one 2.5GbE port. ASUS BQ16 UK documents quad-band and dual 10GbE. Hardware revision and UK supply matter. Do not assume BE65 Pro or BQ16 Pro from similar names.",
+          "points": [
+            "Use existing wired backhaul across dense walls where available. Check actual broadband gateway requirements and provider-approved configuration rather than claiming universal direct ONT compatibility.",
+            "Verify exact regional 6GHz and client MLO/320MHz support. Advertised aggregate rates do not equal internet or individual device throughput."
+          ],
+          "reference": {
+            "label": "UK TP-Link Deco BE65 Pro port specification",
+            "url": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-pro/"
           }
         }
       ],
@@ -6673,9 +6753,43 @@
           "source": "https://woods.se/en/products/dehumidifiers/woods-mdx20p/",
           "sourceNote": "Exact manufacturer MDX20P EAN7332857502448 and UK retailer Harts of Stur and Ruislip Appliances match. Manufacturer/manual checked 2026-12-31. B&Q listed out of stock; no verified Amazon listing or stock. No claim for pump lift, continuous unattended operation or energy/noise superiority.",
           "availabilityNote": "Amazon UK exact-model search only, not a verified direct listing. Confirm correct UK electrical rating and plug, seller, condition, current instructions, correct model with P suffix and availability."
+        },
+        {
+          "name": "MeacoDry Arete H13 HEPA replacement filter three pack",
+          "bestFor": "Replacement filter for the compatible 10L or 12L Arete One or Two",
+          "uk_identifier": "MeacoDry Arete H13 HEPA replacement filter three pack Arete One or Two 10L 12L",
+          "pros": [
+            "Manufacturer-confirmed fit for four named variants",
+            "Three replacement filters per pack"
+          ],
+          "cons": [
+            "Not sized for 18L, 20L or 25L units",
+            "Maker advises some reduction in extraction and increased noise with filter; no clinical claims"
+          ],
+          "verdict": "Match exact appliance model and manufacturer compatibility before ordering this accessory, not a replacement appliance.",
+          "source": "https://www.meaco.com/collections/filters/products/meacodryarete10l-12lhepafilter",
+          "sourceNote": "UK manufacturer accessory page documents Arete One or Two 10L 12L compatibility. No hands-on testing.",
+          "availabilityNote": "Exact Amazon UK accessory search only, not a verified direct listing or live stock."
+        },
+        {
+          "name": "MeacoDry Arete Active Charcoal replacement filter three pack",
+          "bestFor": "Replacement charcoal filter for specified larger Arete models",
+          "uk_identifier": "MeacoDry Arete Active Charcoal replacement filter three pack Arete One or Two 18L 20L 25L",
+          "pros": [
+            "Official compatibility includes listed One and Two models",
+            "Three filters; specified as additional to standard dust filter"
+          ],
+          "cons": [
+            "Not the 10L/12L size",
+            "May slightly reduce extraction and increase noise; no guaranteed odour or health outcome"
+          ],
+          "verdict": "Match exact appliance model and manufacturer compatibility before ordering this accessory, not a replacement appliance.",
+          "source": "https://www.meaco.com/products/aretecharcoal20l-25l",
+          "sourceNote": "UK manufacturer accessory page documents Arete One or Two 18L 20L 25L compatibility. No hands-on testing.",
+          "availabilityNote": "Exact Amazon UK accessory search only, not a verified direct listing or live stock."
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "decisionSections": [
         {
           "heading": "Choose compressor or desiccant around room temperature",
@@ -6825,6 +6939,18 @@
           "reference": {
             "label": "Meaco UK matched-condition extraction table",
             "url": "https://www.meaco.com/products/meacodry-arete-two-25l-dual-dehumidifier-hepa-air-purifier"
+          }
+        },
+        {
+          "heading": "Replacement HEPA and charcoal filters: match the exact size",
+          "body": "Meaco documents distinct filters for different Arete chassis. The H13 three-pack fits Arete One and Two 10L and 12L. The larger active-charcoal three-pack fits Arete One and Two 18L, 20L and 25L. Do not order by family name alone. Meaco notes the added filter can slightly reduce water removal and increase noise; the dust filter remains part of the system.",
+          "points": [
+            "Check the exact model label and the manufacturer accessory compatibility list.",
+            "No filter or dehumidifier substitutes for investigating persistent damp or provides a medical treatment."
+          ],
+          "reference": {
+            "label": "Meaco UK exact replacement HEPA filter",
+            "url": "https://www.meaco.com/collections/filters/products/meacodryarete10l-12lhepafilter"
           }
         }
       ],
@@ -7002,9 +7128,26 @@
           "source": "https://www.glamhaus.co.uk/glamhaus-electric-heated-clothes-airer-and-dryer-gl300-1",
           "sourceNote": "Glamhaus exact product code 283249A; manual GL300 verifies 300W, max 16kg, 1–9 hour timer, 30–70°C setting and cover; measured operating temperature differs. Manual: https://www.homefrontproducts.co.uk/files/static/GL300_clothes_airer_Manual.pdf",
           "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Confirm model code, UK rated mains plug, cover/package contents, local seller and support. No current price, stock, drying speed or US electrical compatibility asserted."
+        },
+        {
+          "name": "Minky sureDRI 4 Tier Heated Airer replacement cover",
+          "bestFor": "Matching cover for a compatible Minky four-tier airer",
+          "uk_identifier": "Minky sureDRI 4 Tier Heated Airer replacement cover Minky sureDRI 4 Tier",
+          "pros": [
+            "Official cover page names four-tier compatibility",
+            "Designed with vents and folds for storage"
+          ],
+          "cons": [
+            "Not a universal three-tier or winged cover",
+            "Follow appliance manual, load limits and safe operation; not independent drying-time evidence"
+          ],
+          "verdict": "Match exact appliance model and manufacturer compatibility before ordering this accessory, not a replacement appliance.",
+          "source": "https://minky.com/collections/heated-clothes-airers/products/minky-suredri-4-tier-heated-airer-cover",
+          "sourceNote": "UK manufacturer accessory page documents Minky sureDRI 4 Tier compatibility. No hands-on testing.",
+          "availabilityNote": "Exact Amazon UK accessory search only, not a verified direct listing or live stock."
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "decisionSections": [
         {
           "heading": "Choose between heated rails and an enclosed drying pod",
@@ -7151,6 +7294,18 @@
           "reference": {
             "label": "OPSS Lakeland recall notice",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-lakeland-dry-soon-airer-with-heater-2410-0083"
+          }
+        },
+        {
+          "heading": "Exact replacement cover and per-arm load",
+          "body": "Minky lists a separate sureDRI 4 Tier cover compatible with that airer. It is not interchangeable with a Dry:Soon or winged rack cover. Minky’s four-tier 300W 23m airer lists a 20kg overall limit and separate per-arm/per-layer limits. The 20kg figure is not permission to concentrate the load on one arm.",
+          "points": [
+            "Use only the cover approved for your specific frame; follow the manual and restrictions for ventilation and safe placement.",
+            "Verify individual arm and tier limits and distribute laundry as the manufacturer specifies."
+          ],
+          "reference": {
+            "label": "Minky sureDRI 4 Tier exact product and load limits",
+            "url": "https://minky.com/collections/clothes-airers/products/minky-heated-clothes-airer-suredri-4-tier-airer-cover-included"
           }
         }
       ],
@@ -14285,7 +14440,7 @@
       "title": "Thunderbolt 5 Docking Stations US & UK: 140W, Multi-Display and Fast Storage",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare five dedicated Thunderbolt 5 docks for demanding workstations, from extra downstream TB5 ports to HDMI outputs, 10GbE and media card readers.",
@@ -14379,6 +14534,18 @@
             "label": "OWC 11-port Thunderbolt 5 dock specifications",
             "url": "https://www.owc.com/solutions/thunderbolt-5-dock"
           }
+        },
+        {
+          "heading": "Direct display ports and a replacement Thunderbolt 5 cable",
+          "body": "The Belkin INC031 has HDMI 2.1 and DisplayPort 2.1 together with two downstream Thunderbolt 5 ports and 2.5GbE. Verify its host compatibility chart: Belkin excludes Thunderbolt 3 laptops and monitors. The separately documented UK and US packages have region-specific power cords. A compatible TB5 cable from Belkin or CalDigit may replace a short host cable; CalDigit lists distinct 1m passive and 2m active braided cables, both rated up to 240W PD and 80Gbps bidirectional.",
+          "points": [
+            "Bandwidth Boost up to 120Gbps is asymmetric, not 120Gbps in each direction. Laptop, dock, cable, display and negotiated USB Power Delivery all determine real results.",
+            "For more than one display, verify the exact host chipset, resolutions and refresh rates. Do not treat generic USB-C, Thunderbolt 3, 4 and 5 as interchangeable. Belkin FAQ: https://www.belkin.com/uk/support-article/?articleNum=337899."
+          ],
+          "reference": {
+            "label": "CalDigit UK 2m active Thunderbolt 5 cable",
+            "url": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided"
+          }
         }
       ],
       "products": [
@@ -14471,6 +14638,78 @@
           "source": "https://www.owc.com/solutions/thunderbolt-5-dock",
           "sourceNote": "Official OWC 11-port page; UK regional evidence https://www.megamac.co.uk/collections/owc-trending/products/owc-11-port-thunderbolt-5-dock-owctb5dock11p and https://flexxmemory.co.uk/products/owc-thunderbolt-5-dock-11-port-hub-with-140w-charging-8k-display-sd-4-0-2-5gb-ethernet. Regional suffix and kit must be checked.",
           "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "Belkin Connect Thunderbolt 5 Dock INC031",
+          "bestFor": "A compatible laptop with direct HDMI and DisplayPort connectors and 2.5GbE",
+          "uk_identifier": "Belkin INC031kqSGY Thunderbolt 5 Dock 140W",
+          "us_identifier": "Belkin INC031ttSGY Thunderbolt 5 Dock 140W",
+          "pros": [
+            "14 ports; documented 140W host PD and 2.5GbE",
+            "HDMI 2.1, DisplayPort 2.1, SD/microSD and two downstream TB5 ports"
+          ],
+          "cons": [
+            "Belkin FAQ explicitly excludes TB3 laptops and monitors, despite cable backward compatibility",
+            "Actual display count depends on host graphics and supported OS; separate UK/US mains package"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://www.belkin.com/uk/p/thunderbolt-5-dock/INC031kqSGY.html",
+          "sourceNote": "Manufacturer UK exact model/length: https://www.belkin.com/uk/p/thunderbolt-5-dock/INC031kqSGY.html; separately documented US offer https://www.belkin.com/p/thunderbolt-5-dock/INC031ttSGY.html. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "Belkin Connect Thunderbolt 5 Cable 1m",
+          "bestFor": "Replacement 1m certified-class cable for compatible host and dock",
+          "uk_identifier": "Belkin INZ005hq1MBK Thunderbolt 5 1m 240W cable",
+          "us_identifier": "Belkin INZ005 Thunderbolt 5 1m 240W cable",
+          "pros": [
+            "80Gbps bidirectional and asymmetric Bandwidth Boost",
+            "Up to 240W PD; vendor documents backward-compatible ports"
+          ],
+          "cons": [
+            "Host and device limits still apply; cable alone cannot enable 140W or extra displays",
+            "One metre length only"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://www.belkin.com/uk/p/thunderbolt-5-cable/INZ005hq1MBK.html",
+          "sourceNote": "Manufacturer UK exact model/length: https://www.belkin.com/uk/p/thunderbolt-5-cable/INZ005hq1MBK.html; separately documented US offer https://www.belkin.com/p/thunderbolt-5-cable/P-INZ005.html. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "CalDigit Thunderbolt 5 Pro passive braided cable 1m",
+          "bestFor": "Compatible desk setup with shorter one-metre routing",
+          "uk_identifier": "CalDigit Thunderbolt 5 Pro cable 1.0m braided passive 240W",
+          "us_identifier": "CalDigit Thunderbolt 5 Pro cable 1.0m braided passive 240W",
+          "pros": [
+            "Maker UK and US identify passive 1m and up to 240W PD",
+            "Documented 80Gbps bidirectional performance"
+          ],
+          "cons": [
+            "Verify port protocol and actual charging requirements; no guaranteed SSD throughput",
+            "Not the longer active variant"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://uk.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-1-0m-braided",
+          "sourceNote": "Manufacturer UK exact model/length: https://uk.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-1-0m-braided; separately documented US offer https://us.caldigit.com/products/thunderbolt-5-pro-cable-1m. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "CalDigit Thunderbolt 5 Pro active braided cable 2m",
+          "bestFor": "Longer cable routing between a compatible laptop and desk dock",
+          "uk_identifier": "CalDigit Thunderbolt 5 Pro active 2.0m braided 240W cable",
+          "us_identifier": "CalDigit Thunderbolt 5 Pro active 2.0m braided 240W cable",
+          "pros": [
+            "Maker identifies active 2m version, 80Gbps bidirectional and up to 240W PD",
+            "Separate UK and US variant pages verify intended length"
+          ],
+          "cons": [
+            "Higher cable rating does not change host graphics or port limits",
+            "Do not confuse with passive 1m or an ordinary USB-C charging lead"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided",
+          "sourceNote": "Manufacturer UK exact model/length: https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided; separately documented US offer https://us.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-2m-braided. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
         }
       ],
       "faqs": [
@@ -61274,6 +61513,1282 @@
         {
           "question": "Can I depend on a standby generator for critical life-support equipment?",
           "answer": "Do not rely on an ordinary home standby generator alone. Coordinate a medically appropriate redundant backup and emergency plan with your equipment provider and healthcare/emergency service."
+        }
+      ]
+    },
+    {
+      "slug": "standby-generator-transfer-switches-accessories-us",
+      "title": "Standby Generator Transfer Switches and Accessories US: Exact Model Compatibility",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare US automatic transfer switch and service accessory codes by professionally specified service class, rating, generator/controller compatibility and documented manufacturer options.",
+      "seoTitle": "Standby Generator Transfer Switches US: Generac, Kohler and Service Kits",
+      "seoDescription": "Compare US service entrance and non-service automatic transfer switch models, SPD configurations and exact approved maintenance kits. Licensed design and service only.",
+      "introduction": "Transfer equipment is a safety-critical part of a permanently installed standby generator. Incorrect equipment or installation can expose utility workers and occupants to electric shock, fire and other hazards. Only a licensed electrical contractor and authorized generator professional should specify, install or service the exact components. This guide identifies documented US model choices and maintenance kit codes for comparison, not wiring, neutral switching, fuel, testing or service procedures.",
+      "buyingChecklist": [
+        "Obtain a licensed written specification of exact service entrance vs non-service category, rating, existing utility and compatible generator/controller.",
+        "Check precise model number and successor designation against the current manufacturer table; never assume same-size parts are interchangeable.",
+        "Confirm surge protection scope and load management requirements with your licensed installer.",
+        "For service kits match exact generator model, production revision, engine and approved current contents; have the authorized technician do servicing.",
+        "Never backfeed household outlets or bypass equipment. Confirm safe outdoor generator location, CO alarms and model/serial recalls."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Transfer switch category and rating are not generator capacity",
+          "body": "A service-entrance-rated transfer switch and a non-service-entrance model serve different professionally specified purposes. Ratings of 100A, 150A or 200A do not indicate how much power a generator delivers or establish that an existing service is compatible. Do not infer suitability from physical size or matching number.",
+          "points": [
+            "A licensed electrician must determine the actual electrical service arrangement, compatible controller, required equipment protection and utility approval. Do not open or modify equipment, transfer components or neutral arrangements yourself.",
+            "A failed transfer or control fault requires qualified service; never bypass safety equipment or connect a generator to a household outlet."
+          ],
+          "reference": {
+            "label": "CPSC generator backfeed safety warning",
+            "url": "https://www.cpsc.gov/Newsroom/News-Releases/2012/Hurricane-Isaac-Warning-Keep-Generators-Outside-and-Far-Away-from-Homes-CPSC-and-USFA-Warn-Carbon-Monoxide-from-Generators-Can-Kill"
+          }
+        },
+        {
+          "heading": "Next-generation Generac model choices",
+          "body": "Generac’s 2026 published next-generation ATS table distinguishes RXSW100A3 service-entrance and RXSC100A3 non-service-entrance; G0099550 is the 150A service model, G0099520 200A service model, G0099510 200A service with integrated SPD and G0099530 200A non-service. Verify actual current exact variant, rather than assuming an older code or a bundle contains the same accessory.",
+          "points": [
+            "Generac identifies RXSW200A3SPD as discontinued and G0099510 as successor; this is not a promise of drop-in compatibility. The exact electrical design and applicable code determine approved replacement.",
+            "The manufacturer states integrated SPD scope is household loads, not protection of the complete generator or ATS. The licensed provider should assess required protection."
+          ],
+          "reference": {
+            "label": "Generac next-generation ATS variant table",
+            "url": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch"
+          }
+        },
+        {
+          "heading": "Kohler controller-specific transfer equipment",
+          "body": "Kohler identifies RXT-JFNC-200ASEQS5 as a service-entrance model and RXT-JFNC-0100A-QS7 as standard. Both product pages list compatible single-phase Kohler RDC2/DC2 controllers. They do not imply compatibility with unrelated generator brands, controller generations or existing service arrangements.",
+          "points": [
+            "Have a licensed professional verify actual unit and duty, approved transfer and load management equipment. Do not attempt to reconfigure the controller or use arbitrary relays.",
+            "Compare complete professionally installed package cost and written warranty, not a switch-only advertised cost."
+          ],
+          "reference": {
+            "label": "Kohler exact RXT service-entrance model",
+            "url": "https://www.kohlerhomeenergy.rehlko.com/products/automatic-transfer-switches/rxt-jfnc-200aseqs5"
+          }
+        },
+        {
+          "heading": "Exact service kit rather than a generic kit",
+          "body": "The Generac manufacturer compatibility table identifies G006482-0 for listed 7171 and 7172 models, and G006485-0 for listed 7043, 7209 and 7210. The older published table must be checked against the actual model, production revision and current authorized supplier documentation. Do not extrapolate these codes to all models with the same advertised kW.",
+          "points": [
+            "Ask the authorized technician to confirm exact current compatible part and perform scheduled service. Fuel, combustion, startup, oil, electrical and safety procedures are outside this purchase guide.",
+            "Check written warranty and current manufacturer/CPSC notices by model and serial: https://www.cpsc.gov/Recalls. Maintain the professionally approved outdoor site and working CO protections."
+          ],
+          "reference": {
+            "label": "Generac official maintenance kit compatibility table",
+            "url": "https://www.generac.com/globalassets/products/residential/standby-generators/maintenance-kits/maintenance-kit-air-cooled-engines-specsheet.pdf#page=2"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Generac 100A Service Entrance Automatic Transfer Switch",
+          "bestFor": "A licensed 100A service-entrance design requiring approved exact equipment",
+          "us_identifier": "Generac 100A Service Entrance Automatic Transfer Switch RXSW100A3",
+          "pros": [
+            "Manufacturer 2026 variant table retains RXSW100A3 in service-entrance category",
+            "Distinct from non-service RXSC100A3"
+          ],
+          "cons": [
+            "100A is a transfer equipment rating, not generator power output",
+            "Exact local service/utility and generator control compatibility requires licensed design"
+          ],
+          "verdict": "Compare only if an electrician specifies this exact approved model.",
+          "source": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch",
+          "sourceNote": "Exact US manufacturer-listed model/kit RXSW100A3; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac 100A Non-Service Entrance Automatic Transfer Switch",
+          "bestFor": "A professionally designed non-service-entrance transfer requirement",
+          "us_identifier": "Generac 100A Non-Service Entrance Automatic Transfer Switch RXSC100A3",
+          "pros": [
+            "2026 manufacturer model table identifies 100A NSE option",
+            "Distinct from service-rated variants"
+          ],
+          "cons": [
+            "Cannot substitute for a service-entrance switch just because amperage matches",
+            "Licensed electrician must confirm exact service design and approved controls"
+          ],
+          "verdict": "Compare only for the licensed specified equipment category.",
+          "source": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch",
+          "sourceNote": "Exact US manufacturer-listed model/kit RXSC100A3; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac 150A Service Entrance Automatic Transfer Switch",
+          "bestFor": "A licensed 150A service-entrance design without integrated SPD listed",
+          "us_identifier": "Generac 150A Service Entrance Automatic Transfer Switch G0099550",
+          "pros": [
+            "Next-generation model replaces prior RXSW150A3 per manufacturer table",
+            "Exact variant distinction by service class and SPD configuration"
+          ],
+          "cons": [
+            "No assumption it upgrades existing service or powers every household circuit",
+            "Verify applicable surge protection and licensed approved installation"
+          ],
+          "verdict": "Choose only on exact professional specification.",
+          "source": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch",
+          "sourceNote": "Exact US manufacturer-listed model/kit G0099550; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac 200A Service Entrance Automatic Transfer Switch",
+          "bestFor": "A licensed 200A service-entrance design without integrated SPD listed",
+          "us_identifier": "Generac 200A Service Entrance Automatic Transfer Switch G0099520",
+          "pros": [
+            "Manufacturer 2026 model table distinguishes successor to RXSW200A3",
+            "Exact named service-entrance category"
+          ],
+          "cons": [
+            "A 200A rating is not a generator output claim",
+            "No drop-in replacement assumption; check exact revision and local approvals"
+          ],
+          "verdict": "Compare if the professional verifies the current successor equipment.",
+          "source": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch",
+          "sourceNote": "Exact US manufacturer-listed model/kit G0099520; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac 200A Service Entrance Automatic Transfer Switch With SPD",
+          "bestFor": "A professionally specified service-entrance switch with integrated surge protection",
+          "us_identifier": "Generac 200A Service Entrance Automatic Transfer Switch With SPD G0099510",
+          "pros": [
+            "Manufacturer identifies G0099510 as next-generation 200A SPD variant",
+            "Manufacturer documents replacement for discontinued RXSW200A3SPD"
+          ],
+          "cons": [
+            "Integrated SPD manufacturer describes protection of household loads, not entire generator/ATS",
+            "Not a substitute for complete professionally assessed protection or utility requirements"
+          ],
+          "verdict": "Compare only if exact approved equipment and SPD scope match the design.",
+          "source": "https://support.generac.com/s/article/What-is-a-Surge-Protection-Device",
+          "sourceNote": "Exact US manufacturer-listed model/kit G0099510; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac 200A Non-Service Entrance Automatic Transfer Switch",
+          "bestFor": "A professionally selected 200A non-service-entrance transfer configuration",
+          "us_identifier": "Generac 200A Non-Service Entrance Automatic Transfer Switch G0099530",
+          "pros": [
+            "Generator maker identifies G0099530 as next-generation successor to RXSC200A3",
+            "Service class distinct from G0099520/G0099510"
+          ],
+          "cons": [
+            "No automatic interchangeability with those service entrance models",
+            "Licensed electrician must verify exact control and approved service arrangement"
+          ],
+          "verdict": "Compare on written licensed design only.",
+          "source": "https://support.generac.com/s/article/What-is-the-Next-Generation-Automatic-Transfer-Switch",
+          "sourceNote": "Exact US manufacturer-listed model/kit G0099530; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Kohler RXT 200A Service Entrance Automatic Transfer Switch",
+          "bestFor": "A licensed compatible single-phase Kohler RDC2/DC2 installation",
+          "us_identifier": "Kohler RXT 200A Service Entrance Automatic Transfer Switch RXT-JFNC-200ASEQS5",
+          "pros": [
+            "Manufacturer identifies exact service-entrance model and load management capability",
+            "Declared aluminum enclosure and model-specific limited warranty"
+          ],
+          "cons": [
+            "Do not assume other-brand controller or arbitrary service suitability",
+            "Load management and installation must be fully assessed by licensed contractor"
+          ],
+          "verdict": "Choose only if the complete approved Kohler system uses this precise model.",
+          "source": "https://www.kohlerhomeenergy.rehlko.com/products/automatic-transfer-switches/rxt-jfnc-200aseqs5",
+          "sourceNote": "Exact US manufacturer-listed model/kit RXT-JFNC-200ASEQS5; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Kohler RXT 100A Standard Automatic Transfer Switch",
+          "bestFor": "A licensed compatible standard Kohler transfer arrangement",
+          "us_identifier": "Kohler RXT 100A Standard Automatic Transfer Switch RXT-JFNC-0100A-QS7",
+          "pros": [
+            "Maker states exact 100A standard model and RDC2/DC2 compatibility",
+            "Declared load-control feature for approved system design"
+          ],
+          "cons": [
+            "Standard category is distinct from named service-entrance model",
+            "No arbitrary transfer switch substitution or user installation"
+          ],
+          "verdict": "Compare only when the licensed installation specification matches.",
+          "source": "https://www.kohlerhomeenergy.rehlko.com/products/automatic-transfer-switches/rxt-jfnc-0100a-qs7",
+          "sourceNote": "Exact US manufacturer-listed model/kit RXT-JFNC-0100A-QS7; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac Scheduled Maintenance Kit for Matching 10kW Units",
+          "bestFor": "An authorized service provider maintaining a specified matching engine/model",
+          "us_identifier": "Generac Scheduled Maintenance Kit for Matching 10kW Units G006482-0",
+          "pros": [
+            "Manufacturer compatibility table explicitly lists 7171/7172",
+            "Kit has exact model-specific consumables"
+          ],
+          "cons": [
+            "Document is an older compatibility sheet; confirm exact production year and current parts support",
+            "No DIY engine or combustion service; qualified technician only"
+          ],
+          "verdict": "Order only at the authorized provider’s direction for the confirmed model/revision.",
+          "source": "https://www.generac.com/globalassets/products/residential/standby-generators/maintenance-kits/maintenance-kit-air-cooled-engines-specsheet.pdf#page=2",
+          "sourceNote": "Exact US manufacturer-listed model/kit G006482-0; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        },
+        {
+          "name": "Generac Scheduled Maintenance Kit for Matching 22/24kW Units",
+          "bestFor": "An authorized service provider maintaining listed model 7043/7209/7210",
+          "us_identifier": "Generac Scheduled Maintenance Kit for Matching 22/24kW Units G006485-0",
+          "pros": [
+            "Manufacturer table identifies exact older compatible 22/24kW units",
+            "Distinct model kit from G006482-0"
+          ],
+          "cons": [
+            "Do not extrapolate to newer 26kW 7291 or similar nameplates",
+            "Confirm production year, manual revision and current approved parts first"
+          ],
+          "verdict": "Compare only for authorized, model-specific service.",
+          "source": "https://www.generac.com/globalassets/products/residential/standby-generators/maintenance-kits/maintenance-kit-air-cooled-engines-specsheet.pdf#page=2",
+          "sourceNote": "Exact US manufacturer-listed model/kit G006485-0; documented product category and fit evidence, not independent electrical safety, service or compatibility testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Obtain licensed installer or authorized service provider confirmation of exact model/revision, utility and local approval, current stock and warranty. No DIY wiring, fuel installation or service instructions."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 200A transfer switch make the generator a 200A power source?",
+          "answer": "No. The switch rating and available generator output are separate. Only a licensed professional can specify a compatible complete system."
+        },
+        {
+          "question": "Are service entrance and non-service entrance switches interchangeable?",
+          "answer": "No. Confirm the specified equipment category, actual service and local approvals with the licensed electrician."
+        },
+        {
+          "question": "Can I replace older RXSW200A3SPD with G0099510 myself?",
+          "answer": "No. The newer model is a listed successor, not an automatic drop-in approval. Licensed assessment and installation are required."
+        },
+        {
+          "question": "Will an integrated surge protection device protect every component?",
+          "answer": "Do not assume so. The manufacturer specifies protection scope; a licensed professional must assess the full approved system."
+        },
+        {
+          "question": "Can I use a 22kW maintenance kit on any 22kW generator?",
+          "answer": "No. Model, generation, production year and exact engine matter. Have an authorized service provider verify and use the proper current kit."
+        }
+      ]
+    },
+    {
+      "slug": "residential-rooftop-solar-panels-us",
+      "title": "Residential Rooftop Solar US: Panel Models, Inverter Choices and Installer Quotes",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare exact US rooftop PV modules, integrated AC modules and inverters by documented nameplate, site-specific roof fit, approved grid design, installer scope and consumer quote terms.",
+      "seoTitle": "Best Residential Solar Panels US: Rooftop Modules and Inverter Quotes",
+      "seoDescription": "Compare US rooftop solar panel and inverter models, site assessment and installer quotes by certified equipment, warranty, energy yield and approved system design.",
+      "introduction": "A home rooftop solar array is an engineered electrical and structural project, not a plug-in product purchase. Select modules and inverters through a qualified licensed installer and local authority/utility approval. Roof age, usable area, orientation, shade, measured electricity consumption and local tariffs all affect suitability. This guide compares exact North American equipment documents and consumer quote questions, not a system design, installation directions or a prediction of savings.",
+      "buyingChecklist": [
+        "Use actual electricity bills, suitable roof condition and shading/site assessment; ask a qualified installer for a site-specific annual production model.",
+        "Compare identical model revision, nameplate rating, dimensions, efficiency and relevant safety certification in regional documentation.",
+        "Have the installer verify compatible modules, inverter, rapid shutdown, racking, utility interconnection and applicable building/fire/electrical requirements.",
+        "Distinguish normal grid-tied operation from a certified backup system; no DIY roof, electrical or battery work.",
+        "Compare written quotes, cash vs finance terms, total cost, product/workmanship/labor warranty, service and actual local utility agreements."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Nameplate, efficiency and usable roof area",
+          "body": "The Qcells Q.TRON BLK M-G2+ range includes a 440W nameplate variant; REC Alpha Pure-RX documents 450–470W variants; Silfab Prime lists distinct SIL-430 QD and SIL-440 QD. These ratings are manufacturer standard-condition figures. More watts per module may help a limited usable roof, but the actual site-specific yield depends on roof, shading and system design.",
+          "points": [
+            "Compare regional technical sheet, dimensions, nameplate efficiency, temperature behaviour and manufacturer warranty. Do not convert different STC conditions into an unsupported annual-yield claim.",
+            "Ask a licensed installer to estimate actual production and structural/fire-safe usable space. Roof area or house square footage alone is not a system-size recommendation."
+          ],
+          "reference": {
+            "label": "REC North American Alpha Pure-RX product",
+            "url": "https://www.recgroup.com/en-us/rec-alpha-pure-rx"
+          }
+        },
+        {
+          "heading": "Roof and climate are professional design constraints",
+          "body": "Manufacturer mechanical tests and power temperature coefficients are useful comparison inputs, not proof that the installed array can withstand a particular hurricane, hail, snow, roof load or severe event. Roof age, roofing material, structural design, wind/snow zones and local setbacks affect the complete system.",
+          "points": [
+            "Have the qualified installer and relevant roof professional assess suitability and approved racking/roof attachment. Do not climb, drill, mount, open or alter solar equipment yourself.",
+            "Ask for exact module revision and current safety certifications/approval, plus the written roof penetration and workmanship warranty."
+          ],
+          "reference": {
+            "label": "DOE homeowner solar guide",
+            "url": "https://www.energy.gov/cmei/systems/homeowners-guide-solar"
+          }
+        },
+        {
+          "heading": "Microinverter, string inverter and outage backup",
+          "body": "Qcells AC modules integrate a conversion device; Enphase IQ8M/IQ8A are module-level devices. Fronius Primo GEN24 and SolarEdge Home Hub represent distinct professionally engineered inverter architectures; SolarEdge storage/backup requires compatible equipment and Backup Interface. Normal grid-tied PV may shut down during outages for safety.",
+          "points": [
+            "The installer must verify exact certified compatibility, utility interconnection, rapid shutdown and safe approved battery/backup equipment. A module rating or inverter name alone does not establish fit or backup capability.",
+            "Check current local utility or authority-approved model requirements; California Energy Commission lists module and inverter data but explicitly advises verifying local interconnection requirements. https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists."
+          ],
+          "reference": {
+            "label": "DOE solar and resilience basics",
+            "url": "https://www.energy.gov/cmei/systems/solar-and-resilience-basics"
+          }
+        },
+        {
+          "heading": "Compare installed quotes rather than component price",
+          "body": "Request equivalent scopes from qualified licensed, insured installers. Compare installed cost per stated DC capacity, model list, permitted energy estimate assumptions, equipment, labor, utility paperwork, roof work and warranties. A manufacturer module warranty may exclude labor or require a qualified installer.",
+          "points": [
+            "Use NABCEP professional certification directory to verify a credential separately from state/local licensing: https://directories.nabcep.org/. Ask about actual similar installations and local service.",
+            "Compare cash price, loan dealer fees, contract term and payment schedule against lease/PPA ownership responsibilities. CFPB warns about misleading financing and assumed savings; do not assume incentives or net-metering rates, verify current written terms with utility and appropriate tax/financial professionals. https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-solar-financing/."
+          ],
+          "reference": {
+            "label": "DOE choosing a solar installer",
+            "url": "https://www.energy.gov/cmei/systems/articles/decisions-decisions-choosing-solar-installer"
+          }
+        },
+        {
+          "heading": "When rooftop solar is not a fit",
+          "body": "A shaded, aging or unsuitable roof or a tenancy can make rooftop solar unattractive. DOE describes community solar as another possibility where available. When selling or purchasing a home, examine equipment ownership, lease/PPA assignment, warranty transfer and obligations. The economics and eligibility vary by location; no promise of return or utility credit.",
+          "points": [
+            "Ask for actual local electricity tariff, export agreement, quote assumptions and contract terms before choosing. Never treat an advertised payback as a guarantee.",
+            "Check current exact equipment recall notices. CPSC’s 2019 Delta/Eltek THEIA HE-t inverter recall is specific to those products, not a universal inverter assessment. Do not handle energized or recalled equipment; use professional manufacturer remedy. https://www.cpsc.gov/Recalls/2019/Delta-Electronics-Recalls-Solar-Inverters-Due-to-Fire-and-Impact-Hazards."
+          ],
+          "reference": {
+            "label": "DOE buying a home with solar panels",
+            "url": "https://www.energy.gov/cmei/systems/consumers-guide-buying-house-solar-panels"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Qcells Q.TRON Full Black Rooftop Solar Module",
+          "bestFor": "Limited roof area being professionally assessed for a high-power module",
+          "us_identifier": "Qcells Q.TRON Full Black Rooftop Solar Module Q.TRON BLK M-G2+ 440W",
+          "pros": [
+            "North American maker lists 420–440W series, up to 22.5% efficiency",
+            "Documented UL/IEC module standards in exact regional sheet"
+          ],
+          "cons": [
+            "Do not infer installed output from STC nameplate or roof dimensions",
+            "Verify actual revision, compatible inverter/racking, region and approved fire/wind design"
+          ],
+          "verdict": "Compare in an equivalent licensed installer system quote.",
+          "source": "https://us.qcells.com/q-tron-blk-m-g2/",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant Q.TRON BLK M-G2+ 440W; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test. https://media.qcells.com/v/1FhTENgd/",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Qcells Q.TRON Full Black AC Module",
+          "bestFor": "A professionally specified integrated microinverter architecture",
+          "us_identifier": "Qcells Q.TRON Full Black AC Module Q.TRON BLK M-G2+/AC 440W",
+          "pros": [
+            "Manufacturer identifies 415–440W AC module range and module-level monitoring",
+            "Module and microinverter warranty described as integrated package"
+          ],
+          "cons": [
+            "AC module is distinct from DC-only M-G2+; confirm exact compatible system version",
+            "Not automatic outage power; approved backup equipment and local grid approval required"
+          ],
+          "verdict": "Compare for approved module-level conversion design.",
+          "source": "https://us.qcells.com/q-tron-blk-m-g2-ac/",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant Q.TRON BLK M-G2+/AC 440W; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "REC Alpha Pure-RX Rooftop Solar Module 450W",
+          "bestFor": "A professionally assessed module variant with lower wattage in the documented range",
+          "us_identifier": "REC Alpha Pure-RX Rooftop Solar Module 450W REC450AA Pure-RX",
+          "pros": [
+            "REC North America sheet lists exact 450W variant",
+            "Maker reports HJT technology and documented performance warranty"
+          ],
+          "cons": [
+            "Actual yield depends on orientation, shading, heat and other system factors",
+            "Verify exact product/labor/performance warranty conditions and installer credentials"
+          ],
+          "verdict": "Compare on actual usable roof and complete quote.",
+          "source": "https://www.recgroup.com/en-us/rec-alpha-pure-rx",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant REC450AA Pure-RX; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test. https://www.recgroup.com/sites/default/files/2026-07/DS_Alpha_Pure-RX_UL_V7_June2026_0.pdf",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "REC Alpha Pure-RX Rooftop Solar Module 470W",
+          "bestFor": "Limited suitable roof area where higher panel nameplate rating is desired",
+          "us_identifier": "REC Alpha Pure-RX Rooftop Solar Module 470W REC470AA Pure-RX",
+          "pros": [
+            "REC North America documents 470W variant and up to 22.6% panel efficiency",
+            "Published negative temperature coefficient and declared long-term power warranty"
+          ],
+          "cons": [
+            "High efficiency or temperature coefficient alone does not predict site annual energy",
+            "Different module and racking fit; verify actual revision and warranty scope"
+          ],
+          "verdict": "Compare against professionally modelled site yield and installed cost.",
+          "source": "https://www.recgroup.com/en-us/rec-alpha-pure-rx",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant REC470AA Pure-RX; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test. https://www.recgroup.com/sites/default/files/2026-07/DS_Alpha_Pure-RX_UL_V7_June2026_0.pdf",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Silfab Prime Rooftop Solar Module 430W",
+          "bestFor": "A documented North American residential 430W option",
+          "us_identifier": "Silfab Prime Rooftop Solar Module 430W SIL-430 QD",
+          "pros": [
+            "Exact manufacturer model and lab-load specifications",
+            "Published prime series n-type module documentation"
+          ],
+          "cons": [
+            "Lab mechanical load does not establish hurricane/hail protection for entire roof",
+            "Confirm installed system permits, fire ratings and compatible equipment"
+          ],
+          "verdict": "Compare in quote for the actual roof and required certification.",
+          "source": "https://silfabsolar.com/our-solar-panels/silfab-prime/sil-430-qd/",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant SIL-430 QD; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Silfab Prime Rooftop Solar Module 440W",
+          "bestFor": "A documented higher nameplate option in the Prime series",
+          "us_identifier": "Silfab Prime Rooftop Solar Module 440W SIL-440 QD",
+          "pros": [
+            "Exact regional model with published 440W variant",
+            "Manufacturer publishes test and technical document set"
+          ],
+          "cons": [
+            "Do not assume identical clips, frame or fastening to EPIC variant",
+            "No independent low-light or roof-specific yield claim"
+          ],
+          "verdict": "Compare exact version and licensed system installation.",
+          "source": "https://silfabsolar.com/our-solar-panels/silfab-prime/sil-440-qd/",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant SIL-440 QD; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Silfab Prime EPIC Enabled Rooftop Solar Module",
+          "bestFor": "A professionally assessed integrated frame/racking ecosystem choice",
+          "us_identifier": "Silfab Prime EPIC Enabled Rooftop Solar Module SIL-440 QD EPIC ENABLED",
+          "pros": [
+            "Exact manufacturer EPIC-enabled 440W variant",
+            "Specific frame design and documented load conditions"
+          ],
+          "cons": [
+            "Racking compatibility and structural assessment are model-specific; not universal",
+            "Do not infer lab load rating as wind-event performance of the assembled roof"
+          ],
+          "verdict": "Compare only where the installer specifies approved EPIC/racking system.",
+          "source": "https://silfabsolar.com/our-solar-panels/silfab-prime/",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant SIL-440 QD EPIC ENABLED; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test. https://silfabsolar.com/our-solar-panels/silfab-prime/sil-440-qd-epic-enabled/",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Enphase IQ8M Residential Microinverter",
+          "bestFor": "An assessed module-level US conversion architecture",
+          "us_identifier": "Enphase IQ8M Residential Microinverter IQ8M-72-2-US",
+          "pros": [
+            "North American exact model in official microinverter data sheet",
+            "Manufacturer documents approved grid/rapid-shutdown scope"
+          ],
+          "cons": [
+            "Requires professional module matching and approved controllers; not arbitrary PV compatibility",
+            "Microinverter alone is not whole-home battery backup"
+          ],
+          "verdict": "Compare only within approved installer-specified grid and backup design.",
+          "source": "https://enphase.com/download/iq8m-and-iq8a-microinverters-data-sheet",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant IQ8M-72-2-US; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Enphase IQ8A Residential Microinverter",
+          "bestFor": "A different documented module-level conversion option",
+          "us_identifier": "Enphase IQ8A Residential Microinverter IQ8A-72-2-US",
+          "pros": [
+            "Exact US model with distinct manufacturer AC rating",
+            "Manufacturer identifies specific compatibility and grid-support installation requirements"
+          ],
+          "cons": [
+            "Do not assume compatibility based on nominal module wattage alone",
+            "Verify grid and backup architecture, product revision and actual local listing"
+          ],
+          "verdict": "Compare after exact modules and utility-approved system design confirmed.",
+          "source": "https://enphase.com/download/iq8m-and-iq8a-microinverters-data-sheet",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant IQ8A-72-2-US; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "SolarEdge Home Hub Residential Inverter",
+          "bestFor": "A professionally designed compatible optimizer and storage ecosystem",
+          "us_identifier": "SolarEdge Home Hub Residential Inverter SE7600H-US",
+          "pros": [
+            "Manufacturer North American data sheet identifies exact inverter model",
+            "Compatible backup requires manufacturer-approved battery and separate Backup Interface"
+          ],
+          "cons": [
+            "Not a universal inverter for arbitrary modules or batteries; site-specific compatibility required",
+            "No automatic outage operation without approved complete system"
+          ],
+          "verdict": "Compare only for precisely engineered approved SolarEdge architecture.",
+          "source": "https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-hub-inverter-single-phase-inverter-with-backup-datasheet-nam.pdf",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant SE7600H-US; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test. https://www.solaredge.com/us/products/residential/pv-inverters/solaredge-home-hub-inverters",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        },
+        {
+          "name": "Fronius Primo GEN24 Residential Solar Inverter",
+          "bestFor": "A professionally designed US string-inverter system",
+          "us_identifier": "Fronius Primo GEN24 Residential Solar Inverter Primo GEN24 6.0 208-240 US",
+          "pros": [
+            "Manufacturer documents regional 6.0 model and PV Point feature",
+            "Full backup requires approved battery and switching equipment; distinct from simple grid-tied output"
+          ],
+          "cons": [
+            "Verify exact current region-specific grid listing and supported battery feature availability",
+            "No installation, connection or DIY backup assumptions"
+          ],
+          "verdict": "Compare only in a qualified installer design with approved grid interface.",
+          "source": "https://www.fronius.com/en-us/usa/solar-energy/installers-partners/technical-data/all-products/inverters/fronius-primo-gen24/primo-gen24-6-0-208-240",
+          "sourceNote": "Exact North American manufacturer model or documented rating variant Primo GEN24 6.0 208-240 US; manufacturer laboratory/nameplate specifications, no independent annual yield or installation test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Compare as an installer-supplied quote, not a DIY purchase; confirm exact current module revision, permitted system compatibility and warranty, local utility approval and current safety alerts."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a 470W panel always better than a 430W panel?",
+          "answer": "No. Compare actual dimensions, professionally assessed usable roof, compatible inverter, system yield, warranty and total installed quote."
+        },
+        {
+          "question": "Will rooftop solar power my house when the utility goes out?",
+          "answer": "Not automatically. Normal grid-tied systems may shut down for safety. A licensed installer must design and approve a compatible backup architecture."
+        },
+        {
+          "question": "Can I connect a new panel to an existing inverter myself?",
+          "answer": "No. Have a qualified installer verify exact compatible equipment, protections and utility/local requirements. Never work on energized PV equipment."
+        },
+        {
+          "question": "How many panels does a 2,000-square-foot house need?",
+          "answer": "Floor area alone does not establish a system size. Actual electricity usage, roof/shade, local solar resource and professionally modelled yield determine appropriate options."
+        },
+        {
+          "question": "Does financing or leasing solar guarantee savings?",
+          "answer": "No. Compare binding cash and loan/lease/PPA contract terms, actual utility tariff and modeled yield. Eligibility and financial outcomes vary by location and household."
+        }
+      ]
+    },
+    {
+      "slug": "residential-rooftop-solar-panels-uk",
+      "title": "Residential Rooftop Solar UK: Panels, Inverters and MCS Installer Quotes",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare documented UK solar panel and inverter models, MCS installer scope, roof fit, generation estimates and export tariff eligibility.",
+      "seoTitle": "Best Solar Panels UK: Rooftop PV and MCS Installer Quotes",
+      "seoDescription": "Compare UK rooftop solar modules, inverter architectures, roof fit, MCS installer quotes and Smart Export Guarantee eligibility without assumed savings.",
+      "introduction": "Domestic rooftop solar is a professionally designed structural and electrical system. Start with measured household electricity use, roof condition, orientation and shade, not bedroom count. This guide compares documented regional equipment and questions for a qualified installer; it does not provide installation instructions, promise savings or claim live prices.",
+      "buyingChecklist": [
+        "Ask an MCS-certified installer to assess the roof, usable area, structure, shade and relevant local planning requirements.",
+        "Compare exact model/revision, module nameplate, dimensions, measured conditions and complete system warranties.",
+        "Confirm DNO connection requirements, compatible equipment and current product certification with your installer.",
+        "Request like-for-like written quotes, generation assumptions, product/workmanship warranties and maintenance responsibilities.",
+        "Verify actual export tariff eligibility and current terms; never assume outage power without approved backup."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Roof fit, climate and realistic generation",
+          "body": "Choose an appropriate roof layout with a professional; the 450W and 470W REC modules have distinct nameplate ratings under standard test conditions. A higher rating is not proof of higher annual output on a different roof. East-west orientation and shade can change when and how much electricity is produced.",
+          "points": [
+            "Use actual bills, professional shading and structural assessment; roof size and bedroom count do not determine a recommended system size.",
+            "Ask the installer for site-specific generation estimates and current roof, wind, planning or conservation/listed-building requirements. Do not work at roof height or on electrical equipment."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust rooftop installation",
+            "url": "https://energysavingtrust.org.uk/solar-panel-installation/"
+          }
+        },
+        {
+          "heading": "Regional equipment and inverter architecture",
+          "body": "REC documents the two selected variants in its IEC data and 2024 MCS certificate appendix. Confirm the exact current certification and model revision before purchase. Enphase IQ8MC, IQ8AC and IQ8HC are module-level choices; SolarEdge Home Hub uses a compatible optimised system.",
+          "points": [
+            "Compare actual approved system, module fit and monitoring, not nameplate figures alone. The installer must confirm local DNO connection and any export restrictions.",
+            "A certified battery/backup system is distinct from standard grid-connected PV; do not modify connections yourself."
+          ],
+          "reference": {
+            "label": "Enphase UK launch",
+            "url": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom"
+          }
+        },
+        {
+          "heading": "Compare MCS quotes and warranty responsibilities",
+          "body": "Request multiple equivalent written quotes from certified installers. Compare declared capacity, professional generation assumptions, equipment and installation scope, roof work, labour, aftercare and ownership of monitoring. Product warranty and performance warranty are not the same as workmanship cover.",
+          "points": [
+            "Ask for current product and installer certification, written manufacturer warranty conditions, and maintenance plan.",
+            "Compare actual cash/finance terms and cost with or without separately quoted compatible storage; do not infer national prices or a guaranteed payback."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust reliable installers",
+            "url": "https://energysavingtrust.org.uk/advice/finding-reliable-installers/"
+          }
+        },
+        {
+          "heading": "Self-consumption, export and existing systems",
+          "body": "Use actual consumption patterns and supplier tariff to decide whether to include storage, an EV charger or a heat pump. The Smart Export Guarantee applies to eligible installations in Great Britain; Northern Ireland has separate arrangements. Suppliers determine eligibility requirements and contract terms.",
+          "points": [
+            "Verify the current criteria directly with the supplier and appropriate certificate/connection documentation. Do not assume a fixed tariff. https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg.",
+            "For an existing inverter or battery, ask the installer to check precise models, current approval and any required connection changes. A standard grid-tied array alone does not guarantee electricity during an outage."
+          ],
+          "reference": {
+            "label": "Ofgem Smart Export Guarantee generators",
+            "url": "https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/generators"
+          }
+        },
+        {
+          "heading": "Panels versus roof tiles and alternative roof areas",
+          "body": "Integrated solar tiles may be relevant during roof replacement or where appearance matters, but suitability, certification, cost and usable area differ from standard modules. Flat, extension, garage and outbuilding roofs need their own professional structural and planning assessments.",
+          "points": [
+            "Discuss roof type, roof warranty, weatherproofing and access with qualified professionals.",
+            "A solar thermal system heats water rather than producing electricity; compare your specific household needs instead of treating the two technologies as equivalent."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust solar roof tiles",
+            "url": "https://energysavingtrust.org.uk/solar-roof-tiles"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "REC Alpha Pure-RX Rooftop Solar Module 450W",
+          "bestFor": "A professionally assessed 450W nameplate option",
+          "uk_identifier": "REC Alpha Pure-RX Rooftop Solar Module 450W REC450AA Pure-RX",
+          "pros": [
+            "Manufacturer IEC sheet lists 450W class",
+            "2024 MCS certificate appendix identifies REC450AA Pure-RX"
+          ],
+          "cons": [
+            "Confirm current MCS listing, revision and complete system approval",
+            "No implied annual yield or installer labour cover"
+          ],
+          "verdict": "Compare in a written like-for-like installer quote.",
+          "source": "https://www.recgroup.com/en/rec-alpha-pure-rx",
+          "sourceNote": "Exact model or documented rating variant REC450AA Pure-RX, with additional manufacturer evidence: https://www.recgroup.com/sites/default/files/2024-07/MCS%20PV0335%20Issue%2002%20REC%20Solar_12.01.2024.pdf; https://www.recgroup.com/sites/default/files/2024-06/ds_rec_alpha_pure-rx_series_iec_eng_web.pdf. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "REC Alpha Pure-RX Rooftop Solar Module 470W",
+          "bestFor": "A suitable limited roof where higher documented module power is relevant",
+          "uk_identifier": "REC Alpha Pure-RX Rooftop Solar Module 470W REC470AA Pure-RX",
+          "pros": [
+            "IEC sheet lists 470W class and up to 22.6% module efficiency",
+            "2024 MCS certificate appendix identifies REC470AA Pure-RX"
+          ],
+          "cons": [
+            "Roof layout and shading remain decisive",
+            "Check current warranty conditions and certified installer requirements"
+          ],
+          "verdict": "Compare actual physical fit and site yield with the installer.",
+          "source": "https://www.recgroup.com/en/rec-alpha-pure-rx",
+          "sourceNote": "Exact model or documented rating variant REC470AA Pure-RX, with additional manufacturer evidence: https://www.recgroup.com/sites/default/files/2024-07/MCS%20PV0335%20Issue%2002%20REC%20Solar_12.01.2024.pdf; https://www.recgroup.com/sites/default/files/2024-06/ds_rec_alpha_pure-rx_series_iec_eng_web.pdf. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "Enphase IQ8MC Residential Microinverter",
+          "bestFor": "Module-level conversion with documented 330W peak UK launch rating",
+          "uk_identifier": "Enphase IQ8MC Residential Microinverter IQ8MC-72-M-INT",
+          "pros": [
+            "UK manufacturer launch explicitly names IQ8MC",
+            "International data sheet lists exact model and UK grid compliance conditions"
+          ],
+          "cons": [
+            "Installer must verify compatible module, revision and DNO approval",
+            "Not standalone outage backup"
+          ],
+          "verdict": "Compare in exact approved Enphase system quote.",
+          "source": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom",
+          "sourceNote": "Exact model or documented rating variant IQ8MC-72-M-INT, with additional manufacturer evidence: https://enphase.com/en-mt/download/iq8mc-iq8ac-and-iq8hc-microinverters-data-sheet. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "Enphase IQ8AC Residential Microinverter",
+          "bestFor": "Module-level architecture with documented 366W peak UK launch rating",
+          "uk_identifier": "Enphase IQ8AC Residential Microinverter IQ8AC-72-M-INT",
+          "pros": [
+            "Manufacturer lists distinct IQ8AC model",
+            "Monitoring ecosystem and approved compatible equipment are documented"
+          ],
+          "cons": [
+            "Higher peak rating alone does not guarantee annual generation",
+            "Requires professional compatibility and local grid assessment"
+          ],
+          "verdict": "Compare module match and complete approved system cost.",
+          "source": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom",
+          "sourceNote": "Exact model or documented rating variant IQ8AC-72-M-INT, with additional manufacturer evidence: https://enphase.com/en-mt/download/iq8mc-iq8ac-and-iq8hc-microinverters-data-sheet. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "Enphase IQ8HC Residential Microinverter",
+          "bestFor": "Module-level architecture assessed for higher conversion rating",
+          "uk_identifier": "Enphase IQ8HC Residential Microinverter IQ8HC-72-M-INT",
+          "pros": [
+            "UK launch identifies 384W peak rating",
+            "Regional data sheet identifies exact IQ8HC model"
+          ],
+          "cons": [
+            "Roof shade and system design determine realised yield",
+            "Not a universal replacement or backup device"
+          ],
+          "verdict": "Compare only in professionally verified compatible system.",
+          "source": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom",
+          "sourceNote": "Exact model or documented rating variant IQ8HC-72-M-INT, with additional manufacturer evidence: https://enphase.com/en-mt/download/iq8mc-iq8ac-and-iq8hc-microinverters-data-sheet. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "SolarEdge Home Hub Residential Inverter 3kW",
+          "bestFor": "A professionally assessed smaller single-phase optimiser system",
+          "uk_identifier": "SolarEdge Home Hub Residential Inverter 3kW SE3000H",
+          "pros": [
+            "UK launch identifies 3 to 6kW family",
+            "Manufacturer regional data sheet lists SE3000H rating"
+          ],
+          "cons": [
+            "Confirm exact inverter revision and approved optimisers/battery",
+            "Backup requires approved compatible switching equipment"
+          ],
+          "verdict": "Compare specified capacity variant in certified installer quote.",
+          "source": "https://www.solaredge.com/uk/products/residential/pv-inverters/solaredge-home-hub-inverters",
+          "sourceNote": "Exact model or documented rating variant SE3000H, with additional manufacturer evidence: https://knowledge-center.solaredge.com/sites/kc/files/se-home-hub-single-phase-inverter-datasheet-row.pdf; https://corporate.solaredge.com/en/this-is-solaredge/news-and-media/local-announcements/se-home-hub-inverter-for-homeowners-in-the-uk. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "SolarEdge Home Hub Residential Inverter 3.68kW",
+          "bestFor": "An installer-assessed 3.68kW rating variant",
+          "uk_identifier": "SolarEdge Home Hub Residential Inverter 3.68kW SE3680H",
+          "pros": [
+            "Data sheet names SE3680H",
+            "UK manufacturer documents storage and backup ecosystem"
+          ],
+          "cons": [
+            "DNO approval and export limitations must be assessed individually",
+            "Manufacturer MultiRange variant may use shared part number"
+          ],
+          "verdict": "Compare actual quoted model and grid approval, not rating alone.",
+          "source": "https://www.solaredge.com/uk/products/residential/pv-inverters/solaredge-home-hub-inverters",
+          "sourceNote": "Exact model or documented rating variant SE3680H, with additional manufacturer evidence: https://knowledge-center.solaredge.com/sites/kc/files/se-home-hub-single-phase-inverter-datasheet-row.pdf; https://corporate.solaredge.com/en/this-is-solaredge/news-and-media/local-announcements/se-home-hub-inverter-for-homeowners-in-the-uk. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        },
+        {
+          "name": "SolarEdge Home Hub Residential Inverter 5kW",
+          "bestFor": "A professionally assessed larger single-phase system",
+          "uk_identifier": "SolarEdge Home Hub Residential Inverter 5kW SE5000H",
+          "pros": [
+            "Regional data sheet lists SE5000H rating",
+            "UK manufacturer documents compatible battery and optimiser ecosystem"
+          ],
+          "cons": [
+            "Check site electrical design, approvals and exact variant",
+            "Outage supply is not automatic from inverter alone"
+          ],
+          "verdict": "Compare only with approved system and qualified installation scope.",
+          "source": "https://www.solaredge.com/uk/products/residential/pv-inverters/solaredge-home-hub-inverters",
+          "sourceNote": "Exact model or documented rating variant SE5000H, with additional manufacturer evidence: https://knowledge-center.solaredge.com/sites/kc/files/se-home-hub-single-phase-inverter-datasheet-row.pdf; https://corporate.solaredge.com/en/this-is-solaredge/news-and-media/local-announcements/se-home-hub-inverter-for-homeowners-in-the-uk. Manufacturer figures, not a hands-on test or site yield assessment.",
+          "availabilityNote": "Exact Amazon UK model search, not verified stock or a direct product listing. Obtain a qualified installer quote and verify revision, current UK certification and local connection approval before choosing."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a 4kW solar system for a three-bedroom house?",
+          "answer": "Bedroom count alone does not determine a system size. Ask a qualified installer to use actual energy consumption, suitable roof area, shading and professionally estimated generation."
+        },
+        {
+          "question": "Do all UK solar panels qualify for export payments?",
+          "answer": "No. Confirm current scheme and supplier eligibility, installer and product certification and connection documentation. The Ofgem SEG applies in Great Britain, not automatically across the UK."
+        },
+        {
+          "question": "Will a microinverter power my house during a power cut?",
+          "answer": "Not on its own. Approved compatible backup equipment and professional design are essential."
+        },
+        {
+          "question": "Can I add a panel to my existing rooftop array myself?",
+          "answer": "No. A qualified installer must assess exact compatibility, appropriate certification and local connection requirements."
+        }
+      ]
+    },
+    {
+      "slug": "air-source-heat-pumps-uk",
+      "title": "Air Source Heat Pumps UK: Compare Models, Heating Systems and MCS Quotes",
+      "category": "Home Climate",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare UK air-to-water heat pump models, professional sizing, radiators and hot-water compatibility, operating conditions and certified installer quotes.",
+      "seoTitle": "Best Air Source Heat Pumps UK: Models and MCS Installer Quotes",
+      "seoDescription": "Compare Vaillant, Mitsubishi and Daikin heat pumps by exact model, room heat loss, radiators, SCOP, noise, cylinder and qualified UK installer quotes.",
+      "introduction": "A domestic air-to-water system is not a portable space heater or a DIY replacement for a boiler. A certified professional should calculate room-by-room heat loss and inspect radiators, pipes, hot-water storage, site and electrical supply. Compare documented model variants under equivalent conditions and full installation quotes, not a universal ranking or a promise of cheaper bills.",
+      "buyingChecklist": [
+        "Obtain a room-by-room heat-loss calculation and professional design for your actual dwelling.",
+        "Compare capacity and COP under equivalent outdoor and water temperatures; compare seasonal efficiency under matching climate and label conditions.",
+        "Ask for radiator/underfloor, pipework, storage cylinder and controls compatibility.",
+        "Check professional location, noise, building/planning rules and refrigerant safety assessment; no DIY alteration.",
+        "Compare equivalent written installation, commissioning, warranty, maintenance and tariff assumptions; verify grant eligibility with official schemes."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Size from measured heat loss, not bedrooms",
+          "body": "The UK Vaillant aroTHERM plus family documents 3.5, 5 and 7kW examples; Mitsubishi Ecodan R290 includes 5, 6, 8.5, 10 and 12kW classes. A rated output is not a universal recommended size. Delivered heating output varies with outdoor and water temperatures. Oversizing and undersizing both have consequences.",
+          "points": [
+            "Require a qualified installer to specify real design heat loss, measured property characteristics and expected output at comparable conditions.",
+            "Insulation, air leakage, solid walls and actual emitters matter more than property age or number of bedrooms."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust heat loss guidance",
+            "url": "https://greenheattoolkit.energysavingtrust.org.uk/t/heat-pump-installers-toolkit/heat-pump-system-design/heat-loss-calculations-detailed-guidance/"
+          }
+        },
+        {
+          "heading": "Compare SCOP, temperatures and controls",
+          "body": "Instantaneous COP and seasonal SCOP are different metrics. Compare the same climate, water temperature and test standard; a maximum advertised temperature may be for specific use, not an economical operating condition. Defrost, auxiliary heat and controls affect actual consumption.",
+          "points": [
+            "Ask for complete system energy estimate and operating assumptions, including cold weather, defrost and hot water.",
+            "R290 and R32 are distinct refrigerant choices; qualified personnel must assess refrigerant and installation safety. Do not adjust commissioning, safety or refrigerant settings yourself."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust sizing and performance",
+            "url": "https://greenheattoolkit.energysavingtrust.org.uk/t/heat-pump-installers-toolkit/heat-pump-system-design/sizing-a-heat-pump/"
+          }
+        },
+        {
+          "heading": "Existing radiators, pipes and hot water",
+          "body": "Emitters that worked with a boiler may need a professional assessment at lower water temperatures. Radiator surface area, underfloor loops and pipework are considered as a whole. Daikin integrated cylinder combinations illustrate one possible space-saving architecture, not a universal package.",
+          "points": [
+            "Ask the installer to assess existing radiators, microbore pipes, cylinder capacity, hot-water recovery and approved controls.",
+            "Never alter pressure, hot-water hygiene settings, electrical equipment or refrigerant circuits yourself. Ask for written commissioning and safe operation instructions."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust heat pump installation",
+            "url": "https://energysavingtrust.org.uk/heat-pump-installation-a-step-by-step-guide/"
+          }
+        },
+        {
+          "heading": "Outdoor location, noise and house type",
+          "body": "Manufacturer sound power and sound pressure at a particular distance are different figures. Compare on the same basis and request an installer assessment of neighbours, boundary and building restrictions. England permitted-development rules are conditional and devolved rules/local restrictions may differ.",
+          "points": [
+            "Check outdoor dimensions and site assessment including refrigerant clearances, drainage, structural support and qualified servicing access.",
+            "Ask the local authority about listed properties, conservation areas or flats; avoid assuming every installation is exempt. Building rules: https://www.planningportal.co.uk/permission/common-projects/heat-pumps/building-regulations/."
+          ],
+          "reference": {
+            "label": "Planning Portal air source heat pumps",
+            "url": "https://www.planningportal.co.uk/permission/common-projects/heat-pumps/planning-permission-air-source-heat-pump/"
+          }
+        },
+        {
+          "heading": "Installed costs, tariffs and grant eligibility",
+          "body": "Compare current written equivalent quotes, with itemised radiator/cylinder and control work, commissioning and warranty/aftercare. Running cost depends on electricity tariff, previous fuel and measured heating demand, not an unconditional saving. Solar or batteries may contribute, but winter generation and load timing matter.",
+          "points": [
+            "Boiler Upgrade Scheme is for eligible England and Wales installations; verify funding and product/installer criteria directly. Scotland has a different scheme: https://www.homeenergyscotland.org/home-energy-scotland-grant-loan. Northern Ireland has separate advice and funding arrangements.",
+            "Compare actual import tariffs, contract terms, estimated annual electricity and previous heating fuel cost; obtain at least three professional quotes. Ask about service interval and warranty exclusions."
+          ],
+          "reference": {
+            "label": "Ofgem property-owner grant guidance",
+            "url": "https://www.ofgem.gov.uk/environmental-and-social-schemes/boiler-upgrade-scheme-bus/property-owners"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Vaillant aroTHERM plus 3.5kW",
+          "bestFor": "Low professionally assessed design heat loss",
+          "uk_identifier": "Vaillant aroTHERM plus 3.5kW VWL 35/6",
+          "pros": [
+            "UK official product table lists exact 3.5kW class",
+            "R290 monobloc architecture and documented model-specific label"
+          ],
+          "cons": [
+            "Not selected by floor area alone",
+            "Compare delivered output under local design conditions and installed sound assessment"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://professional.vaillant.co.uk/for-installers/products/arotherm-plus-air-source-heat-pump-3-5kw-146499.html",
+          "sourceNote": "Exact UK manufacturer model or specified variant VWL 35/6; UK product and technical sheet. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Vaillant aroTHERM plus 5kW",
+          "bestFor": "An installer-assessed 5kW nameplate class",
+          "uk_identifier": "Vaillant aroTHERM plus 5kW VWL 55/6",
+          "pros": [
+            "Exact UK listed model and 1100mm width",
+            "Published flow-temperature envelope is model-specific"
+          ],
+          "cons": [
+            "Higher flow temperatures can reduce efficiency",
+            "Verify compatible controller, cylinder and UK electrical revision"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://professional.vaillant.co.uk/for-installers/products/arotherm-plus-air-source-heat-pump-5kw-146560.html",
+          "sourceNote": "Exact UK manufacturer model or specified variant VWL 55/6; UK product and technical sheet. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Vaillant aroTHERM plus 7kW",
+          "bestFor": "An assessed intermediate-capacity system",
+          "uk_identifier": "Vaillant aroTHERM plus 7kW VWL 75/6",
+          "pros": [
+            "Exact UK model and published efficiency classes at 35 and 55C",
+            "Documented controller/cylinder ecosystem"
+          ],
+          "cons": [
+            "Rated capacity and peak flow temperature are not equivalent to annual performance",
+            "Higher installation space than smaller class in product table"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://professional.vaillant.co.uk/for-installers/products/arotherm-plus-air-source-heat-pump-7kw-146561.html",
+          "sourceNote": "Exact UK manufacturer model or specified variant VWL 75/6; UK technical table. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Mitsubishi Electric Ecodan R290 5kW",
+          "bestFor": "Lower documented capacity in the UK Ecodan R290 range",
+          "uk_identifier": "Mitsubishi Electric Ecodan R290 5kW PUZ-WZ50VAA",
+          "pros": [
+            "Exact 5kW model in 2025 manufacturer residential catalogue",
+            "MELCloud-capable ecosystem"
+          ],
+          "cons": [
+            "Compatibility depends on selected indoor controls and cylinder",
+            "Do not infer winter delivered capacity from label"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://les.mitsubishielectric.co.uk/products/residential-heating/outdoor/ecodan-r290",
+          "sourceNote": "Exact UK manufacturer model or specified variant PUZ-WZ50VAA; https://library.mitsubishielectric.co.uk/pdf/download_full/5518. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Mitsubishi Electric Ecodan R290 6kW",
+          "bestFor": "An assessed 6kW class where heating demand warrants it",
+          "uk_identifier": "Mitsubishi Electric Ecodan R290 6kW PUZ-WZ60VAA",
+          "pros": [
+            "Exact catalogue model and separate R290 variant",
+            "Published manufacturer operating envelope"
+          ],
+          "cons": [
+            "No universal microbore or radiator suitability",
+            "Professional refrigerant and outdoor location safety assessment needed"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://les.mitsubishielectric.co.uk/products/residential-heating/outdoor/ecodan-r290",
+          "sourceNote": "Exact UK manufacturer model or specified variant PUZ-WZ60VAA; https://library.mitsubishielectric.co.uk/pdf/download_full/5518. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Mitsubishi Electric Ecodan R290 8.5kW",
+          "bestFor": "Intermediate class for a higher assessed heat loss",
+          "uk_identifier": "Mitsubishi Electric Ecodan R290 8.5kW PUZ-WZ85VAA",
+          "pros": [
+            "UK product range identifies 8.5kW class",
+            "Exact VAA model listed in manufacturer documentation"
+          ],
+          "cons": [
+            "VAA and YAA variants are not interchangeable",
+            "Assess sound at property boundary and suitable electrical supply"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://les.mitsubishielectric.co.uk/products/residential-heating/outdoor/ecodan-r290",
+          "sourceNote": "Exact UK manufacturer model or specified variant PUZ-WZ85VAA; https://library.mitsubishielectric.co.uk/pdf/download_full/5483. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Mitsubishi Electric Ecodan R290 10kW",
+          "bestFor": "An installer-assessed higher heating demand",
+          "uk_identifier": "Mitsubishi Electric Ecodan R290 10kW PUZ-WZ100VAA",
+          "pros": [
+            "Exact VAA model and sound data in maker document",
+            "Documented R290 series and compatible controls"
+          ],
+          "cons": [
+            "Never select size by large home description alone",
+            "No claim that every radiator or pipe circuit is suitable"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://les.mitsubishielectric.co.uk/products/residential-heating/outdoor/ecodan-r290",
+          "sourceNote": "Exact UK manufacturer model or specified variant PUZ-WZ100VAA; https://library.mitsubishielectric.co.uk/pdf/download_full/5483. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Mitsubishi Electric Ecodan R290 12kW",
+          "bestFor": "Higher rated variant for a measured heat-loss requirement",
+          "uk_identifier": "Mitsubishi Electric Ecodan R290 12kW PUZ-WZ120VAA",
+          "pros": [
+            "Exact 12kW class listed by UK maker",
+            "Model-specific technical documentation"
+          ],
+          "cons": [
+            "Oversizing can harm system performance",
+            "Check current regional revision and whole-system design"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://les.mitsubishielectric.co.uk/products/residential-heating/outdoor/ecodan-r290",
+          "sourceNote": "Exact UK manufacturer model or specified variant PUZ-WZ120VAA; https://library.mitsubishielectric.co.uk/pdf/download_full/5483. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Daikin Altherma 4 H integrated cylinder system",
+          "bestFor": "Qualified installer quote including domestic hot-water storage",
+          "uk_identifier": "Daikin Altherma 4 H integrated cylinder system EPVX10A4V EPSK06-10AV3",
+          "pros": [
+            "UK manufacturer identifies exact indoor/outdoor combination",
+            "Published integrated tank family and R290 platform"
+          ],
+          "cons": [
+            "Confirm selected cylinder volume and exact outdoor variant",
+            "No configuration, commissioning or hot-water safety adjustment by buyer"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://www.daikin.co.uk/en_gb/products/product.html/EPVX10A4V---EPSK06-10AV3.html",
+          "sourceNote": "Exact UK manufacturer model or specified variant EPVX10A4V EPSK06-10AV3; UK combination product documentation. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        },
+        {
+          "name": "Daikin Altherma 4 H integrated cylinder high capacity family",
+          "bestFor": "Installer-assessed alternative package with domestic hot-water storage",
+          "uk_identifier": "Daikin Altherma 4 H integrated cylinder high capacity family EPVX10A9W EPSK08-10AW1",
+          "pros": [
+            "Exact UK manufacturer listed combination",
+            "Documented integrated storage and backup heating features"
+          ],
+          "cons": [
+            "Do not infer electrical compatibility from family name",
+            "Compare verified complete quote and operating conditions"
+          ],
+          "verdict": "Compare within a written MCS installer system quote after room-by-room heat loss, radiator and hot-water assessment.",
+          "source": "https://www.daikin.co.uk/en_gb/products/product.html/EPVX10A9W---EPSK08-10AW1.html",
+          "sourceNote": "Exact UK manufacturer model or specified variant EPVX10A9W EPSK08-10AW1; UK combination product documentation. Manufacturer ratings under specified conditions, no independent test.",
+          "availabilityNote": "Exact Amazon UK model search only, not a verified direct listing or stock. Request a qualified system installer quote; refrigerant, electrical, pressure and hot-water work must be undertaken by appropriately qualified professionals."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which heat pump size suits a three-bedroom house?",
+          "answer": "Bedroom count does not determine size. A qualified installer needs room-by-room heat loss and output at the relevant design conditions."
+        },
+        {
+          "question": "Are existing radiators and microbore always compatible?",
+          "answer": "No. A qualified installer must assess the actual emitters and pipework at the intended conditions."
+        },
+        {
+          "question": "Does a larger heat pump mean lower bills?",
+          "answer": "Not necessarily. Compare matched test conditions, correct sizing, tariffs, controls and installation scope."
+        },
+        {
+          "question": "Is the UK Boiler Upgrade Scheme available everywhere?",
+          "answer": "No. It applies to eligible England and Wales installations; check devolved arrangements for Scotland and Northern Ireland."
+        }
+      ]
+    },
+    {
+      "slug": "home-battery-storage-uk",
+      "title": "Home Battery Storage UK: Compare Solar Retrofit, Grid Charging and Backup",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare UK home energy storage by usable capacity, power, existing inverter compatibility, approved backup, tariff economics and certified installation.",
+      "seoTitle": "Best Home Battery Storage UK: Solar Retrofit and Backup Systems",
+      "seoDescription": "Compare UK home batteries from Tesla, Enphase and SolarEdge by usable energy, inverter fit, safe siting, backup capability and installers.",
+      "introduction": "A fixed home battery is not a portable power station or a DIY electrical project. Compare your actual electricity use, existing solar equipment, approved grid connection and backup needs with a qualified installer. Battery kWh are stored energy while kW or kVA describe output capability; neither alone promises that a battery will run an entire house. Obtain a complete installed quote and consider safety, service continuity and warranty.",
+      "buyingChecklist": [
+        "Use measured consumption and solar surplus rather than bedroom count to compare usable capacity, reserve and output.",
+        "Verify existing inverter, phase, current regional certification and approved DNO connection.",
+        "Compare AC-to-AC efficiency at comparable conditions, warranty retention, cycle/throughput terms and standby consumption evidence.",
+        "Have qualified professionals assess approved siting, protection, fire safety, backup scope and commissioning; never open or alter equipment.",
+        "Compare complete quotes, actual electricity and export tariff terms, aftercare, manufacturer solvency and safety alerts."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Usable energy, output and time",
+          "body": "Tesla Powerwall 3 documents 13.5kWh nominal AC battery energy; Enphase IQ Battery 5P lists 5kWh usable capacity per unit; SolarEdge Home Battery 400V lists 9.7kWh usable energy in regional data. These metrics are not identical to energy delivered in every situation.",
+          "points": [
+            "Separate nominal and usable energy, protective reserves, continuous output and short-duration peak rating. Compare matched efficiency and temperature conditions, not AC-to-AC against DC-only results.",
+            "Compare measured household load and solar surplus. Heat pump or EV use may rapidly consume stored energy; a larger battery is not automatically economical. Ask for site-specific modelling, not a universal runtime promise."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust energy storage",
+            "url": "https://energysavingtrust.org.uk/advice/storing-energy"
+          }
+        },
+        {
+          "heading": "Retrofit, AC/DC coupling and expansion",
+          "body": "AC-coupled systems may suit some existing PV installations; a DC-coupled battery requires an exact supported inverter and approved architecture. Tesla Powerwall 3 includes an integrated solar inverter; its separate expansion unit is not a standalone inverter. Enphase 5P and FlexPhase have distinct model codes; SolarEdge 400V and 48V are different ecosystems.",
+          "points": [
+            "Ask for written exact compatibility, revision, current certification, phase and expansion limits; do not connect arbitrary batteries or replace modules yourself.",
+            "The installer must handle local network requirements including applicable G98/G99 and export limitation assessment. Request appropriate connection documentation."
+          ],
+          "reference": {
+            "label": "Energy Networks Association connection process",
+            "url": "https://www.energynetworks.org/newsroom/online-platform-ena-connect-direct-reaches-nearly-100-000-applications"
+          }
+        },
+        {
+          "heading": "Approved backup is different from stored energy",
+          "body": "A grid-connected battery may not provide electricity during a power cut unless explicitly designed and approved for backup. The Enphase FlexPhase datasheet requires IQ System Controller 3 INT for backup; Tesla and SolarEdge likewise require compatible equipment and site design.",
+          "points": [
+            "Compare whole-home versus selected essential circuits, confirmed continuous/peak output, reserve and actual protected loads with the installer.",
+            "Do not rely on domestic battery backup for life-critical medical equipment; arrange a separate professionally advised continuity plan where needed."
+          ],
+          "reference": {
+            "label": "Enphase regional FlexPhase data",
+            "url": "https://enphase.com/en-gb/media/27600"
+          }
+        },
+        {
+          "heading": "Safe siting, recalls and warranty continuity",
+          "body": "Battery location, approved protection and ventilation, access, structural support and fire safety must be assessed by qualified professionals. The UK government describes PAS 63100 as a domestic battery fire-safety baseline. No chemical type, enclosure or laboratory result makes an installed battery risk-free.",
+          "points": [
+            "OPSS September 2026 alert concerns affected Tesla Powerwall 2 units, not a statement about Powerwall 3: https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-tesla-powerwall-2-2609-0219. OPSS has a separate LG RESU ESS affected-cell recall: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-resu-ess-home-batteries-lg-ess-battery-division-2103-0025. Use official serial/affected-unit guidance and qualified manufacturer remedy.",
+            "GivEnergy Ltd entered administration 9 April 2026; ESA advises existing owners to contact the seller/installer for support and never tamper with the battery. Do not assume its previous hardware warranty remains enforceable. https://esa-uk.org/givenergy-faqs/. Check actual warranty issuer, software access, aftercare and end-of-life responsibility for any proposed purchase."
+          ],
+          "reference": {
+            "label": "UK government domestic battery fire safety context",
+            "url": "https://www.gov.uk/government/calls-for-evidence/assessing-the-case-for-community-batteries/assessing-the-case-for-community-batteries-call-for-evidence-accessible-webpage"
+          }
+        },
+        {
+          "heading": "Tariff savings and complete installed quote",
+          "body": "Compare actual grid import time-of-use tariffs, solar self-consumption, export arrangements, degradation, standby losses and full installed cost. Eligibility and contract terms vary; do not assume a named tariff or automatic exporting of grid-charged electricity.",
+          "points": [
+            "Get equivalent itemised quotations, current MCS installer and product certification, written ongoing service conditions and warranty. https://www.mcscertified.com/wp-content/uploads/2026/09/MCS-Installer-Operating-Requirements_MCS2.0_2026.pdf.",
+            "Ofgem SEG applies to eligible Great Britain generators; verify supplier terms for PV and storage separately. https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/generators. HMRC Notice 708/6 describes qualifying installed electrical battery storage and the temporary zero VAT treatment; ask the installer to verify the applicable supply/date and current rules: https://www.gov.uk/guidance/vat-on-energy-saving-materials-and-heating-equipment-notice-7086."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust energy storage economics",
+            "url": "https://energysavingtrust.org.uk/advice/storing-energy"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Tesla Powerwall 3 Home Battery",
+          "bestFor": "A new professionally specified solar and storage or approved retrofit system",
+          "uk_identifier": "Tesla Powerwall 3 Home Battery Powerwall 3 13.5 kWh UK",
+          "pros": [
+            "UK datasheet identifies 13.5kWh nominal AC battery energy",
+            "Integrated solar inverter and compatible Tesla Gateway ecosystem"
+          ],
+          "cons": [
+            "Actual delivered energy and output vary with approved settings, load and temperature",
+            "Outage backup needs the approved architecture and qualified installation; Powerwall 2 is a different model subject to a UK alert"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.tesla.com/en_GB/powerwall",
+          "sourceNote": "Exact UK regional product or documented variant Powerwall 3 13.5 kWh UK; https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-uk/Powerwall-3-Datasheet-EN.pdf. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Tesla Powerwall 3 Expansion",
+          "bestFor": "Increasing energy capacity in an approved existing Powerwall 3 system",
+          "uk_identifier": "Tesla Powerwall 3 Expansion 1807000-xx-y 13.5kWh",
+          "pros": [
+            "UK maker documents exact expansion model family and 13.5kWh usable battery energy",
+            "Separate capacity module designed for compatible Powerwall 3"
+          ],
+          "cons": [
+            "Not a standalone home battery or additional inverter",
+            "Verify exact suffix and approved system expansion limits, no DIY fitting"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/BackupGateway/2/en-gb/GUID-4437D18F-8C6F-4782-B475-6AC3C9FF56B5.html",
+          "sourceNote": "Exact UK regional product or documented variant 1807000-xx-y 13.5kWh; https://www.tesla.com/en_GB/support/energy/powerwall/learn/what-expect-powerwall-3. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Enphase IQ Battery 5P",
+          "bestFor": "An assessed module-level AC-coupled storage system",
+          "uk_identifier": "Enphase IQ Battery 5P IQBATTERY-5P-1P-INT",
+          "pros": [
+            "UK launch documents 5kWh modular battery",
+            "International datasheet identifies exact single-phase model"
+          ],
+          "cons": [
+            "Check exact UK output rating and approved backup equipment, not international power headline",
+            "Limited usable energy per unit; actual runtime depends on load and reserve"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom",
+          "sourceNote": "Exact UK regional product or documented variant IQBATTERY-5P-1P-INT; https://enphase.com/en-gb/media/17081. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Enphase IQ Battery 5P with FlexPhase",
+          "bestFor": "An assessed AC-coupled single or three-phase design",
+          "uk_identifier": "Enphase IQ Battery 5P with FlexPhase IQBATTERY-5P-3P-INT",
+          "pros": [
+            "Manufacturer EMEA datasheet identifies exact model and 5kWh usable capacity",
+            "UK warranty schedule identifies this exact order code"
+          ],
+          "cons": [
+            "Verify current regional availability and applicable phase/output limitations",
+            "Backup requires IQ System Controller 3 INT within the approved architecture"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://enphase.com/en-gb/media/27600",
+          "sourceNote": "Exact UK regional product or documented variant IQBATTERY-5P-3P-INT; https://enphase.com/en-gb/download/warranty-update-enphase-energy-limited-warranty-5p-battery-flexphase-uk-2025-09. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "SolarEdge Home Battery 400V",
+          "bestFor": "A compatible professionally assessed SolarEdge single-phase storage system",
+          "uk_identifier": "SolarEdge Home Battery 400V BAT-10K1P 9.7kWh",
+          "pros": [
+            "Regional datasheet identifies 9.7kWh usable energy under stated conditions",
+            "UK maker documents compatible inverter and monitoring ecosystem"
+          ],
+          "cons": [
+            "Not universal DC compatibility; exact inverter model and revision matter",
+            "Check warranty conditions, site temperature and approved backup equipment"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.solaredge.com/uk/products/residential/storage-and-backup/solaredge-home-battery-400v",
+          "sourceNote": "Exact UK regional product or documented variant BAT-10K1P 9.7kWh; https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-battery-400v-datasheet-eng.pdf. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "SolarEdge Home Battery 48V",
+          "bestFor": "Modular storage for a compatible SolarEdge three-phase design",
+          "uk_identifier": "SolarEdge Home Battery 48V BAT-05K48M0B-02",
+          "pros": [
+            "UK maker documents 48V product family and modular architecture",
+            "Regional sheet distinguishes 4.6/4.85kWh usable variants with conditions"
+          ],
+          "cons": [
+            "Confirm exact revision/capacity and inverter compatibility with UK installer",
+            "Do not combine variants arbitrarily or assume backup is included"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.solaredge.com/uk/products/residential/storage-and-backup/solaredge-home-battery-48v",
+          "sourceNote": "Exact UK regional product or documented variant BAT-05K48M0B-02; https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-battery-48V-datasheet-eng-row.pdf; https://marketing.solaredge.com/en-gb/solaredge-home-battery-uk-information-22. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use a home battery without solar panels?",
+          "answer": "Some certified systems support grid charging without PV. Compare current tariff terms, losses, installed cost and professional approval."
+        },
+        {
+          "question": "Does every battery work with any solar inverter?",
+          "answer": "No. The exact inverter model, firmware, battery architecture and approved compatibility must be assessed by qualified professionals."
+        },
+        {
+          "question": "Does a 13.5kWh battery automatically back up the house?",
+          "answer": "No. An approved backup system, protected loads, output capability, state of charge and reserve determine what it can support."
+        },
+        {
+          "question": "Is a retired GivEnergy warranty still valid?",
+          "answer": "Do not assume this. GivEnergy Ltd entered administration, and the Energy Storage Association advises contacting the installer or seller for support. Verify the party legally responsible for the actual warranty."
         }
       ]
     }
