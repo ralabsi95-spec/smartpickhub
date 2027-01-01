@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1852,
+    "productCount": 1856,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -882,6 +882,74 @@
           "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/",
           "sourceNote": "US manufacturer https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/; UK manufacturer https://www.tp-link.com/uk/home-networking/deco/deco-be25-outdoor/. IP rating and ports only; no independent coverage, weather or throughput test.",
           "availabilityNote": "Exact regional Amazon searches, no direct listing confirmation. Check local SKU, ratings, approved supply and installation, firmware, seller and current availability."
+        },
+        {
+          "name": "TP-Link Deco BE25 indoor mesh Wi-Fi 7",
+          "bestFor": "Wired 2.5GbE mesh without a 6GHz radio",
+          "uk_identifier": "TP-Link Deco BE25 indoor mesh Wi-Fi 7 BE3600 dual-band",
+          "pros": [
+            "Dual-band 2.4/5GHz and 2 x 2.5GbE ports",
+            "Supports compatible Deco wired/wireless backhaul"
+          ],
+          "cons": [
+            "No 6GHz band or 320MHz 6GHz channel",
+            "Two wired ports may be limiting if both uplink and backhaul used"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be25/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "TP-Link Deco BE65 mesh Wi-Fi 7",
+          "bestFor": "6GHz tri-band and 2.5GbE wired devices",
+          "uk_identifier": "TP-Link Deco BE65 mesh Wi-Fi 7 BE65 UK tri-band",
+          "pros": [
+            "UK documentation lists tri-band and 4 x 2.5GbE",
+            "USB port and compatible Deco mesh"
+          ],
+          "cons": [
+            "Hardware revisions have differing aggregate link rates; check label",
+            "No 5/10GbE port on documented UK BE65"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be65/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "TP-Link Deco BE65 Pro mesh Wi-Fi 7",
+          "bestFor": "5GbE wired uplink/backhaul where compatible",
+          "uk_identifier": "TP-Link Deco BE65 Pro mesh Wi-Fi 7 BE65 Pro UK BE9300",
+          "pros": [
+            "UK manufacturer lists two 5GbE plus one 2.5GbE ports",
+            "Tri-band with 6GHz and compatible client MLO support"
+          ],
+          "cons": [
+            "Not a 10GbE wired model",
+            "Advanced HomeShield features may require plan; actual speed and latency depend on layout/client"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-pro/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "ASUS ZenWiFi BQ16 mesh Wi-Fi 7",
+          "bestFor": "Quad-band mesh with 10GbE wired ports",
+          "uk_identifier": "ASUS ZenWiFi BQ16 mesh Wi-Fi 7 BQ16 UK BE25000",
+          "pros": [
+            "UK manufacturer documents quad-band and dual 10GbE ports",
+            "AiMesh and documented no-subscription network security features"
+          ],
+          "cons": [
+            "BQ16 Pro is not assumed equivalent or UK available",
+            "10GbE ports do not guarantee wireless throughput; large kit may not suit every home"
+          ],
+          "verdict": "Compare the exact UK hardware revision, pack size and port requirements before ordering.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bq16/",
+          "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
         }
       ],
       "buyingChecklist": [
@@ -1035,6 +1103,18 @@
           "reference": {
             "label": "TP-Link smart home compatibility guidance",
             "url": "https://www.tp-link.com/us/support/faq/4420/"
+          }
+        },
+        {
+          "heading": "UK Deco BE25, BE65, BE65 Pro and ASUS BQ16 compared",
+          "body": "Choose by the wired port and supported spectrum, not the highest advertised aggregate speed. UK Deco BE25 is dual-band with two 2.5GbE ports; BE65 adds 6GHz and four 2.5GbE ports; BE65 Pro has two 5GbE and one 2.5GbE port. ASUS BQ16 UK documents quad-band and dual 10GbE. Hardware revision and UK supply matter. Do not assume BE65 Pro or BQ16 Pro from similar names.",
+          "points": [
+            "Use existing wired backhaul across dense walls where available. Check actual broadband gateway requirements and provider-approved configuration rather than claiming universal direct ONT compatibility.",
+            "Verify exact regional 6GHz and client MLO/320MHz support. Advertised aggregate rates do not equal internet or individual device throughput."
+          ],
+          "reference": {
+            "label": "UK TP-Link Deco BE65 Pro port specification",
+            "url": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-pro/"
           }
         }
       ],
