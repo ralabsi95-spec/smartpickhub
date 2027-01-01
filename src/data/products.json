@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2870,
+    "productCount": 2878,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4441,7 +4441,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 14 network-attached storage and expansion choices from Synology, QNAP, ASUSTOR and UGREEN by bay count, network ports, M.2 slots, expansion, backup and software support.",
+      "summary": "Compare 22 home and small-office NAS choices across SATA, M.2, hybrid bays, network connections, memory and backup or software compatibility.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -4687,6 +4687,150 @@
           "source": "https://www.synology.com/en-us/products/DX525",
           "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DX525.",
           "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-673A-8G six-bay NAS",
+          "us_identifier": "QNAP TS-673A-8G six-bay NAS US",
+          "bestFor": "Six SATA bays and choice of supported OS",
+          "pros": [
+            "Six 3.5 in SATA, two M.2 NVMe, two 2.5GbE",
+            "8 GB DDR4, expandable to 64 GB; optional compatible ECC and PCIe network expansion"
+          ],
+          "cons": [
+            "QuTS hero and QTS differ; maker recommends 16GB+ for QuTS hero",
+            "Check workload compatibility and memory module pairing"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-673a",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/ts-673a.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-673A-8G six-bay NAS UK"
+        },
+        {
+          "name": "QNAP TS-h973AX-8G hybrid NAS",
+          "us_identifier": "QNAP TS-h973AX-8G hybrid NAS US",
+          "bestFor": "Separate 3.5 and 2.5 in storage with 10GbE",
+          "pros": [
+            "Five 3.5 in and four 2.5 in bays; first two smaller bays accept supported U.2 NVMe or SATA",
+            "One 10GbE and two 2.5GbE, QuTS hero ZFS"
+          ],
+          "cons": [
+            "Not nine 3.5 in HDD bays",
+            "8GB variant does not imply standard ECC; verify supported modules"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-h973ax",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/ts-h973ax/specs/hardware.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-h973AX-8G hybrid NAS UK"
+        },
+        {
+          "name": "ASUSTOR Lockerstor 6 Gen3 AS6806T",
+          "us_identifier": "ASUSTOR Lockerstor 6 Gen3 AS6806T US",
+          "bestFor": "Six SATA and four M.2 hybrid storage",
+          "pros": [
+            "Six SATA, four M.2 NVMe, dual 10GbE and dual 5GbE",
+            "16GB DDR5 ECC, max64GB per maker"
+          ],
+          "cons": [
+            "ADM is not a ZFS claim; ECC disabled when mixed with non-ECC",
+            "Check switch, drives and network workloads"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=87",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=87.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Lockerstor 6 Gen3 AS6806T UK"
+        },
+        {
+          "name": "ASUSTOR Flashstor 6 Gen2 FS6806X",
+          "us_identifier": "ASUSTOR Flashstor 6 Gen2 FS6806X US",
+          "bestFor": "All-M.2 storage and built-in 10GbE",
+          "pros": [
+            "Six M.2 NVMe, Ryzen V3C14, 10GbE",
+            "8GB DDR5 and optional supported ECC"
+          ],
+          "cons": [
+            "No SATA drives; not fanless",
+            "Verify compatible SSD endurance, cooling and capacity"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=90",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product/FS68.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Flashstor 6 Gen2 FS6806X UK"
+        },
+        {
+          "name": "ASUSTOR Flashstor 6 FS6706T first generation",
+          "us_identifier": "ASUSTOR Flashstor 6 FS6706T first generation US",
+          "bestFor": "All-M.2 storage with dual 2.5GbE",
+          "pros": [
+            "Six M.2 PCIe 3 NVMe slots",
+            "Intel N5105, 4GB DDR4, two 2.5GbE"
+          ],
+          "cons": [
+            "Older distinct generation; no 10GbE claim",
+            "Not fanless; check app and SSD compatibility"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product?p_id=79",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=79.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Flashstor 6 FS6706T first generation UK"
+        },
+        {
+          "name": "Synology DiskStation DS1825+ eight-bay NAS",
+          "us_identifier": "Synology DiskStation DS1825+ eight-bay NAS US",
+          "bestFor": "Expandable SATA storage and optional faster networking",
+          "pros": [
+            "Eight SATA bays; two built-in 2.5GbE",
+            "Optional supported 10/25GbE card; up to 18 bays with two DX525 expansion units"
+          ],
+          "cons": [
+            "Expansion units sold separately; drive compatibility model-specific",
+            "Three-year warranty; extension to five only where offered"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.synology.com/en-us/products/DS1825%2B",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-uk/products/DS1825%2B.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "Synology DiskStation DS1825+ eight-bay NAS UK"
+        },
+        {
+          "name": "QNAP TS-433-4G four-bay NAS",
+          "us_identifier": "QNAP TS-433-4G four-bay NAS US",
+          "bestFor": "Four SATA bays and ARM workloads",
+          "pros": [
+            "ARM Cortex A55, fixed 4GB",
+            "One 2.5GbE and one 1GbE; compatible ARM container images"
+          ],
+          "cons": [
+            "No RAM upgrade or app/transcoding guarantee",
+            "Check software platform and exact drive compatibility"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-433/specs/hardware/TS-433-4G.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ukstore.qnap.com/ts-433-4g.html.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-433-4G four-bay NAS UK"
+        },
+        {
+          "name": "UGREEN NASync DXP6800 Ultra six-bay NAS",
+          "us_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS US",
+          "bestFor": "Six SATA two M.2 and dual 10GbE",
+          "pros": [
+            "Intel Core 5 120U, six SATA and two M.2, dual 10GbE/Thunderbolt 4",
+            "8GB DDR5 expandable to 96GB, supported RAID modes"
+          ],
+          "cons": [
+            "Raw maker capacity is not usable capacity",
+            "Verify supported disks, platform software and exact regional model"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ai-uk.ugreen.com/products/dxp6800-ultra.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS UK"
         }
       ],
       "buyingChecklist": [
@@ -4798,6 +4942,45 @@
           "reference": {
             "label": "Synology DS425+ documented backup choices",
             "url": "https://www.synology.com/en-uk/products/DS425%2B"
+          }
+        },
+        {
+          "heading": "Hybrid SATA, all-NVMe and network links",
+          "body": "The TS-h973AX has five 3.5-inch bays and four smaller bays; this is not nine HDD bays. Flashstor models use M.2 only. Lockerstor 6 Gen3 and DXP6800 Ultra list dual 10GbE, but performance also depends on network clients, switch, disks and workload.",
+          "points": [
+            "Verify enclosure, protocol and drive compatibility for every bay.",
+            "For containers check actual CPU architecture, available memory and supported image; avoid an unconditional Plex transcoding promise.",
+            "Prefer exact regional disk lists and comparable workload evidence, not line-rate transfer guarantees."
+          ],
+          "reference": {
+            "label": "ASUSTOR Lockerstor 6 Gen3 specifications",
+            "url": "https://www.asustor.com/en/product/spec?p_id=87"
+          }
+        },
+        {
+          "heading": "ZFS, ECC and RAID capacity",
+          "body": "QNAP documents QTS/QuTS hero choice and optional compatible ECC on TS-673A. Lockerstor 6 Gen3 documents ECC but that does not establish ZFS support. With four equal compatible drives of capacity X, RAID5 theoretical raw usable data capacity is 3X and RAID6 2X before formatting or reservation. Check actual model and expansion support.",
+          "points": [
+            "RAID is not a backup; keep independent copies including an offsite or cloud copy and verify restores.",
+            "Mixed capacity or vendor RAID variants change usable capacity; no rebuild duration guarantee.",
+            "For UPS-controlled shutdown verify supported USB/SNMP communication, NAS model, UPS model and configuration."
+          ],
+          "reference": {
+            "label": "QNAP UPS compatibility guidance",
+            "url": "https://www.qnap.com/en-us/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips"
+          }
+        },
+        {
+          "heading": "Remote access and backup planning",
+          "body": "Prefer manufacturer-supported secure access or an appropriately managed VPN without directly exposing NAS administration to the public internet. Check service support and use MFA where available, current firmware and least privilege. A remote service or RAID feature is not a security or backup guarantee.",
+          "points": [
+            "Schedule and test independent backups including an offsite or cloud copy.",
+            "Check exact app platform and entitlement, including Plex hardware transcode support and subscription where required.",
+            "Review applicable warranty extension by territory rather than assuming five years standard."
+          ],
+          "reference": {
+            "label": "UGREEN regional NAS software and access features",
+            "url": "https://ai-uk.ugreen.com/pages/nasync-dh-vs-dxp"
           }
         }
       ],
