@@ -12,11 +12,12 @@ const brief = {
     {model:'Sage Barista Pro (UK SES878) / Breville Barista Pro (US BES878)', decision:'More grinder settings', detail:'The maker lists 30 settings. Compare workflow and cleaning, not an untested espresso quality result.'}
   ],
   'home-printers-us-uk': [
-    {model:'Brother HL-L3240CDW Colour LED Printer', decision:'Print only', detail:'Choose a print-only paper device if copying or scanning is unnecessary; verify the local model.'},
-    {model:'Brother MFC-L8390CDW Colour LED All-in-One Printer', decision:'Scan two-sided stacks', detail:'The UK model lists a 50-sheet two-sided automatic feeder; check actual regional scan specification.'}
+    {model:'Brother HL-L3240CDW Colour LED Printer', decision:'UK print only', detail:'Choose this UK print-only paper device if copying or scanning is unnecessary; US shoppers should use a local model.'},
+    {model:'Brother MFC-L8390CDW Colour LED All-in-One Printer', decision:'UK two-sided scan', detail:'The UK model lists a 50-sheet two-sided automatic feeder; check actual regional scan specification.'},
+    {model:'Brother MFC-J6960DW US', decision:'US larger two-sided scan workflow', detail:'The US model lists a 50-sheet single-pass duplex ADF and 11 × 17-class multifunction capability; check permitted sizes by mode.'}
   ],
   'portable-projectors-us-uk': [
-    {model:'XGIMI MoGo 4 Portable Projector', decision:'Battery option', detail:'Maker runtime is conditional on Eco mode; look at brightness conditions and the complete travel setup.'},
+    {model:'XGIMI MoGo 4 Portable Projector', decision:'Portable built-in battery option', detail:'Maker runtime is conditional on Eco mode; verify charging, brightness conditions and complete travel setup.'},
     {model:'Epson EF-21G Mini Laser Projector', decision:'Plug-in projection', detail:'Full HD with published white and colour light output; compare room lighting and measurement basis, not unrelated lumen ratings.'}
   ],
   'tablets-for-work-study-us-uk': [
@@ -49,12 +50,12 @@ const brief = {
   'wireless-charging-pads-stands-us-uk': [
     {model:'Belkin WIA001 Qi 10W flat wireless charging pad', decision:'Ordinary Qi phone pad', detail:'Nonmagnetic flat pad; maximum depends on the exact phone and included power supply.'},
     {model:'Anker MagGo A25M8 Qi2 tri-fold 3-in-1 charging pad', decision:'Three compatible devices when travelling', detail:'15 W phone plus 5 W watch plus 5 W earbuds is 25 W total, not 25 W phone output.'},
-    {model:'Anker Prime A25N1 Qi2.2 25W foldable 3-in-1 charging station', decision:'Supported higher-power magnetic phone', detail:'Up to 25 W on supported phone and software; verify watch, case and power supply requirements.'}
+    {model:'Anker Prime A25N1 Qi2.2 25W foldable 3-in-1 charging station', decision:'Supported higher-power magnetic phone', detail:'Up to 25 W on supported phone and software; check compatible watch/case and maker-recommended 45 W USB-C supply.'}
   ],
   'travel-plug-adapters-us-uk': [
     {model:'Masterplug TAEUR2-MP two socket UK to Europe travel adaptor', decision:'UK plug to supported European outlet', detail:'Two UK sockets; verify the exact destination socket, local voltage, earthing and combined load.'},
     {model:'Ceptics PAK-30W-7 Type G travel adapter', decision:'US plugs to a supported Type G outlet', detail:'Two US sockets plus USB-C up to 30 W with compatible devices. Does not change mains voltage.'},
-    {model:'Epicka TA-105S 45W universal travel adapter', decision:'Multiple USB devices on a compatible route', detail:'Three USB-C and two USB-A ports; check power sharing and exact socket, voltage and earth requirements.'}
+    {model:'Epicka TA-105S 45W universal travel adapter', decision:'Multiple USB devices on a compatible route', detail:'Three USB-C and two USB-A ports; check power sharing, socket and voltage. Do not assume protective-earth support.'}
   ]
 };
 export function getDecisionBrief(guide) {
