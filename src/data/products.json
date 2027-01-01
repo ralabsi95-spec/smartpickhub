@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3945,
+    "productCount": 3949,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37534,9 +37534,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread and outdoor light control.",
+      "summary": "Compare 18 documented smart plugs and power strips across US/UK by actual regional rating, compatible controller, local/app control, energy-monitoring support and separately or jointly controlled outlets.",
       "seoTitle": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
-      "seoDescription": "Choose regional smart plugs or power strips by socket, permitted load, energy history, Matter, Thread, Hue and outdoor lighting options.",
+      "seoDescription": "Compare US/UK smart plugs, energy monitoring, Zigbee/Wi-Fi, local control, individual versus grouped USB outlets, total load limits and exact regional fit.",
       "introduction": "A smart plug switches power to a compatible device; it does not make the appliance itself smarter. Choose the intended socket and electrical rating first, then decide whether energy history, remote control or a particular automation platform matters. This specification-based guide focuses on compatible lights and ordinary permitted low-risk loads. It is not a recommendation to remotely energize heaters, cooking appliances, medical equipment or EV chargers, and it does not claim measured energy savings or meter accuracy.",
       "buyingChecklist": [
         "Check the actual regional plug and voltage and the exact device load category, including inrush and motor limits. Never rely only on a general maximum wattage.",
@@ -37647,6 +37647,32 @@
           "reference": {
             "label": "Electrical Safety First extension safety",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
+          }
+        },
+        {
+          "heading": "Local LAN control, Zigbee metering and no-cloud assumptions",
+          "body": "Tapo P115 maker describes local LAN app control after setup if the internet fails. THIRDREALITY Gen2 uses Zigbee3.0 and needs a compatible hub, with documented energy-metering feature. This does not establish measurement accuracy, no cloud use at any stage or uninterrupted network control.",
+          "points": [
+            "Check actual hub/controller/app requirements and initial setup conditions.",
+            "Energy monitoring is not a guaranteed accurate meter for billing or energy savings.",
+            "Use only manufacturer-approved noncritical loads; no unattended heating or safety-critical control."
+          ],
+          "reference": {
+            "label": "THIRDREALITY manufacturer exact manual",
+            "url": "https://thirdreality.com/wp-content/uploads/2024/09/Smart-Plug-Gen2_UM_20240925.88.pdf"
+          }
+        },
+        {
+          "heading": "Individually controlled AC, always-on outlets and grouped USB",
+          "body": "Tapo P306 specifies three controlled AC, three always-on AC and three USB controlled together, total 15A/1875W rated maximum. Meross MSS425FHK US has four individual AC and four USB controlled as a group, with total strip rating. A surge feature or 15A figure is not a universal appliance or safety guarantee.",
+          "points": [
+            "Check actual aggregate and individual load limits, load class and connected appliance instructions.",
+            "Do not daisy-chain, modify equipment, automate unattended heaters or critical devices; consult electrician where needed.",
+            "Verify actual outlet clearance and manufacturer mounting instructions; no guaranteed adjacent outlet access."
+          ],
+          "reference": {
+            "label": "Tapo P306 exact total and control specs",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p306/v1/"
           }
         }
       ],
@@ -37895,6 +37921,78 @@
           "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/",
           "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/. Manufacturer-listed functions, no independent tests.",
           "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P115 US Mini Energy Monitoring Smart Plug",
+          "bestFor": "Mini energy monitor with documented local LAN control",
+          "pros": [
+            "100–125V50/60Hz,15A maker nameplate; 2.4GHz Wi-Fi and Bluetooth setup",
+            "Maker describes energy monitoring and LAN control using app while internet offline after setup"
+          ],
+          "cons": [
+            "Initial setup/account may need internet; not a completely no-cloud guarantee",
+            "15A rating does not establish permission for all appliances or load types; measurement tolerance not asserted"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/v1%20%284-pack%29/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer device-load guidance https://www.tp-link.com/us/support/faq/4821/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link Tapo P115 US Mini Energy Monitoring Smart Plug US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "THIRDREALITY 3RSP02028BZ Smart Plug Gen2 Power Metering",
+          "bestFor": "Zigbee energy monitoring with compatible hub",
+          "pros": [
+            "Zigbee3.0 energy monitoring,100–120VAC50/60Hz,15A maximum maker",
+            "Compatible hub required; maker lists local integrations with Home Assistant/Hubitat/SmartThings"
+          ],
+          "cons": [
+            "Verify supported hub/controller firmware, app requirements and exact load type",
+            "No stated energy measurement accuracy or energy saving guarantee"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.thirdreality.com/products/smart-plug-gen2-power-metering",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US manual https://thirdreality.com/wp-content/uploads/2024/09/Smart-Plug-Gen2_UM_20240925.88.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "THIRDREALITY 3RSP02028BZ Smart Plug Gen2 Power Metering US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Tapo P306 V1 US Smart WiFi Outlet Extender",
+          "bestFor": "Individual AC, always-on AC and grouped USB options",
+          "pros": [
+            "3 individually controllable AC,3 always-on AC,3 grouped-controllable USB (1 USB-C,2 USB-A)",
+            "100–125V50/60Hz,15A/1875W maximum total rating;2.4GHz Wi-Fi/BT setup; maker MOV surge protection"
+          ],
+          "cons": [
+            "Total not per outlet; confirm load-specific limitations and actual wall receptacle fit",
+            "Manufacturer surge feature is not a guarantee of protection; no daisy-chain or wiring modifications"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p306/v1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Tapo P306 V1 US Smart WiFi Outlet Extender US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Meross MSS425FHK US Smart Power Strip",
+          "bestFor": "HomeKit-compatible strip with individual AC and grouped USB",
+          "pros": [
+            "Four individual AC outlets and four grouped USB ports; maker 4.0A total USB",
+            "US 15A rated strip, 2.4GHz Wi-Fi, HomeKit; remote HomeKit may require compatible home hub"
+          ],
+          "cons": [
+            "15A is a total device ceiling, not permission to use all outlets at that load",
+            "Check exact controller, local outlet and device load limits; surge feature not protection guarantee"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://shop.meross.com/products/meross-smart-power-strip-compatible-with-apple-homekit-siri-amazon-alexa-google-home-and-smartthings-4-ac-outlets-4-usb-ports-and-1-8m-extension-cord-voice-and-remote-control-us-version",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Meross MSS425FHK US Smart Power Strip US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -37917,6 +38015,14 @@
         {
           "question": "Does each smart strip outlet have the full total amp rating?",
           "answer": "No. The strip, wall outlet and wiring share an aggregate limit. Check both device manuals and the exact load category, never chain strips or use a strip for a space heater. A meter or automated switch does not prevent overload by itself."
+        },
+        {
+          "question": "Does a 15A smart plug work with any appliance rated 15A or less?",
+          "answer": "No. Check manufacturer-approved load classes, inrush, total rating and appliance instructions; avoid unattended heating and critical devices. Do not use a nameplate ceiling alone as a compatibility assurance."
+        },
+        {
+          "question": "Are all sockets on an outlet extender individually controlled?",
+          "answer": "No. Tapo P306 has three individually controlled AC outlets, three always-on AC and three grouped USB ports; Meross group differs. Check exact model."
         }
       ]
     },
