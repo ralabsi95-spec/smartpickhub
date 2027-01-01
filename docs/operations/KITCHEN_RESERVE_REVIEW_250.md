@@ -1,0 +1,3 @@
+# Supplemental #250 kitchen reserve review
+
+Three unique prior held source phrases now evidence-supported: best large slow cooker, best rice cooker and best hand mixer. Original source rows, prior status/reasons preserved. Match the actual US and UK existing guides, no competing URLs; newly clarified decisions, including UK rice cooker summary corrected to eight cookers and five compatible accessories; US eight cookers and one pan. Do not count regionless same-intent synonyms twice, no new raw rows; three independent qualifications only. No price ranking, hands-on tests or guarantees. Price-bound, heavy dough and broad cordless performance claims remain held.
