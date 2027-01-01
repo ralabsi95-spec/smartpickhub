@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3667,
+    "productCount": 3678,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1084,7 +1084,7 @@
       "title": "Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes",
       "category": "Home Networking",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 21 US/UK Wi-Fi 7 mesh/router choices by local radio configuration, wired-port and backhaul capabilities, documented device ceilings, exact ISP topology and approved mount options.",
+      "summary": "Compare 32 US/UK Wi-Fi 7 mesh routers, nodes and compatible accessories by actual bands, Ethernet link ratings, compatible ecosystem, backhaul and conditional provider/device requirements.",
       "introduction": "Wi-Fi 7 equipment is not automatically faster in every home. Real results depend on the broadband plan, client devices, radio conditions, building materials and whether a mesh system uses wireless or wired backhaul. Compare the exact hardware kit and regional version before buying; the models below are research-led options, not hands-on test winners.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1462,6 +1462,204 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.tp-link.com/uk/document/109112/.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "uk"
+        },
+        {
+          "name": "eero Max 7 Tri Band Wi Fi 7 Mesh Router",
+          "us_identifier": "eero Max 7 Tri Band Wi Fi 7 Mesh Router US",
+          "bestFor": "Multiple multi-gig auto sensing ports",
+          "pros": [
+            "2.4/5/6GHz; two10GbE and two2.5GbE auto sensing",
+            "Compatible eero TrueMesh ecosystem; app required"
+          ],
+          "cons": [
+            "Link rate not actual throughput; check ONT/client/cable",
+            "No cross-brand mesh pairing promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/shop/eero-max-7",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.eero.com/en-GB/shop/eero-max-7/buy ; https://eero.com/support/articles/eero-max-7.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "eero Max 7 Tri Band Wi Fi 7 Mesh Router UK"
+        },
+        {
+          "name": "eero Outdoor 7 Wi Fi 7 Mesh Node",
+          "us_identifier": "eero Outdoor 7 Wi Fi 7 Mesh Node US",
+          "bestFor": "Weather-rated compatible outdoor node",
+          "pros": [
+            "2.4/5GHz dual band, no6GHz",
+            "IP66 stated, one2.5GbE with PoE+802.3at"
+          ],
+          "cons": [
+            "One port; approved regional power and professional placement",
+            "No reach or universal pairing promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/support/articles/eero-outdoor-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eero PoE 7 Tri Band Mesh Router",
+          "us_identifier": "eero PoE 7 Tri Band Mesh Router US",
+          "bestFor": "PoE-capable two10GbE node",
+          "pros": [
+            "2.4/5/6GHz 2×2 each; one10GbE PoE+ and one10GbE",
+            "25.5W802.3at or specified27W USB-C per maker"
+          ],
+          "cons": [
+            "Power source separate if specified, exact app/ecosystem",
+            "No coverage or throughput guarantee"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.eero.com/support/articles/eero-poe-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE68 v1 Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE68 v1 Wi Fi 7 Mesh US",
+          "bestFor": "Mixed 10/2.5/1Gb auto port layout",
+          "pros": [
+            "2.4/5/6GHz; one each10Gb/2.5Gb/1Gb auto WAN/LAN",
+            "USB3.0, wired/wireless backhaul, router/AP"
+          ],
+          "cons": [
+            "Each physical port has distinct limit",
+            "Check actual network/client conditions"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be68/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE75 v1 Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE75 v1 Wi Fi 7 Mesh US",
+          "bestFor": "10Gb combo and three multi-gig ports",
+          "pros": [
+            "2.4/5/6GHz; one10Gb RJ45/SFP+ combo and three2.5Gb auto ports",
+            "Supported wired/wireless backhaul, router/AP"
+          ],
+          "cons": [
+            "Combo is one active interface, not two independent10Gb",
+            "Check approved module"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be75/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP Link Deco BE95 v1 Quad Band Wi Fi 7 Mesh",
+          "us_identifier": "TP Link Deco BE95 v1 Quad Band Wi Fi 7 Mesh US",
+          "bestFor": "Quad-band and multi-gig configuration",
+          "pros": [
+            "2.4/5/6/6GHz, one10Gb+one10Gb combo+two2.5Gb per node",
+            "Deco ecosystem and combined backhaul"
+          ],
+          "cons": [
+            "Extra6GHz not proof of exclusive dedicated backhaul",
+            "No universal interoperability or throughput"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be95/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BT6 Tri Band Wi Fi 7 Mesh",
+          "us_identifier": "ASUS ZenWiFi BT6 Tri Band Wi Fi 7 Mesh US",
+          "bestFor": "2.5Gb WAN and three 1Gb LAN ports",
+          "pros": [
+            "2.4/5/6GHz; one2.5Gb WAN and3×1Gb LAN",
+            "Wired AiMesh/browser ASUSWRT, guest SSID and parental schedules"
+          ],
+          "cons": [
+            "1Gb link may be limiting; not measured throughput",
+            "Guest SSID not arbitrary VLAN isolation"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/us/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bt6/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BD4 Dual Band Wi Fi 7 Mesh",
+          "us_identifier": "ASUS ZenWiFi BD4 Dual Band Wi Fi 7 Mesh US",
+          "bestFor": "Dual-band two multi-gig ports",
+          "pros": [
+            "2.4/5GHz only, two2.5Gb auto WAN/LAN",
+            "AiMesh wired backhaul, ASUSWRT"
+          ],
+          "cons": [
+            "No6GHz; confirm exact compatible nodes",
+            "No actual range/rate promise"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/us/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bd4/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "NETGEAR Orbi RBE970 Add On Satellite",
+          "us_identifier": "NETGEAR Orbi RBE970 Add On Satellite US",
+          "bestFor": "Model-specific 970-series satellite",
+          "pros": [
+            "Quad band2.4+5+5+6; one10Gb and two2.5Gb LAN",
+            "Specified RBE971S/RBE972S/RBE973S family, dedicated5GHz boosted via6GHz MLO"
+          ],
+          "cons": [
+            "Not universal Orbi or standalone router",
+            "No exclusive dedicated6GHz or coverage guarantee"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.netgear.com/home/wifi/mesh/rbe970/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.netgear.com/hub/wifi/mesh/orbi-enhanced-dedicated-backhaul/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "eero 45W USB C Replacement Power Adapter Type A",
+          "us_identifier": "eero 45W USB C Replacement Power Adapter Type A US",
+          "bestFor": "Exact maker listed regional accessory",
+          "pros": [
+            "Manufacturer compatibility table includes Max7 and specified other models",
+            "45W USB-C US Type A listed"
+          ],
+          "cons": [
+            "Not universal USB-C or all eero models",
+            "No performance/coverage improvement"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://eero.com/support/articles/what-eero-power-adapters-and-ethernet-cables-are-available",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ZenWiFi BD4 Outdoor UK",
+          "uk_identifier": "ASUS ZenWiFi BD4 Outdoor UK UK",
+          "bestFor": "Weather-rated dual-band compatible node",
+          "pros": [
+            "2.4/5GHz, IP65 stated, two2.5Gb Ethernet",
+            "Designated WAN PoE-IN802.3at or approved mains per instructions"
+          ],
+          "cons": [
+            "No weather-exposure or reach guarantee from IP rating",
+            "Use exact regional source and professional outdoor cabling"
+          ],
+          "verdict": "Verify exact regional model, modem/ONT or provider service requirements, Ethernet port roles, client capabilities, backhaul and supported mesh ecosystem. Port link rating does not establish usable throughput, coverage, security or latency. Use only compatible power and manufacturer/qualified installer guidance.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bd4-outdoor/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -1653,6 +1851,32 @@
           "reference": {
             "label": "TP-Link UK Virgin Media support",
             "url": "https://www.tp-link.com/uk/support/faq/3857/"
+          }
+        },
+        {
+          "heading": "Link port budgets, bands and service fit",
+          "body": "eero Max7 has two10Gb and two2.5Gb; Deco BE68 one each10/2.5/1Gb, BE75 shared combo plus three2.5Gb. ASUS BD4 omits6GHz despite Wi-Fi7. A multi-gig service requires compatible provider equipment, port roles, backhaul and clients, not a guarantee of actual speed.",
+          "points": [
+            "A combo port is one active interface.",
+            "Additional 6GHz radio is not automatically exclusive dedicated backhaul; Orbi970 is documented5GHz boosted via6GHz MLO.",
+            "Check actual network and provider requirements."
+          ],
+          "reference": {
+            "label": "eero Max7 exact ports",
+            "url": "https://eero.com/support/articles/eero-max-7"
+          }
+        },
+        {
+          "heading": "Provider requirements, outdoor nodes and web management",
+          "body": "Xfinity bridge, Fios services, Spectrum modem eligibility, GFiber Fiber Jack and Frontier activation have provider-specific limits; check them rather than assuming replacement. eero Outdoor7 and ASUS BD4 Outdoor specify distinct power/rating, not detached-building reach. ASUSWRT browser management, exact parental controls and eero power adapter require compatible model.",
+          "points": [
+            "Do not modify provider/sensitive account settings.",
+            "Legacy WPA2/WPA3 support depends on exact client and band.",
+            "No site, throughput, coverage, security or subscription-free universal claim."
+          ],
+          "reference": {
+            "label": "ASUS official browser setup support",
+            "url": "https://www.asus.com/us/support/faq/1035087/"
           }
         }
       ],
