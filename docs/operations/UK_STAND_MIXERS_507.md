@@ -1,0 +1,3 @@
+# UK STAND MIXERS 507 — stand-mixers-uk-buying-guide
+
+8 exact additional model records; 16 exact model or distinct choice expansions; {'qualified': 1} prior dispositions. Cohort523 preliminary Dec31 GSC exact query “what’s a good stand mixer for whipping cream, kneading dough and making cake batter?” 1 impression 0 clicks position8 for this exact existing URL. Direct answer, exact models and recipe limits; no ranking/CTR causality. No competing URL. Kenwood GO maximum cream and KitchenAid ingredient limits support decision, not claims of measured mixing. Candidate407/3611,2308US/2167UK,407 covers,19171 raw/9689 independently qualified. No spend.
