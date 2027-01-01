@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2634,
+    "productCount": 2642,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17725,11 +17725,11 @@
       "title": "4×6 Thermal Shipping Label Printers US: USPS, UPS and Online Seller Workflows",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare four US direct thermal shipping printers for one desktop, mobile or shared network packing. Consider 4×6 formats, supplies, application requirements and barcode readability.",
+      "summary": "Compare 12 US direct-thermal shipping label printers by 4×6 and printable width, USB/Bluetooth app/Wi-Fi or wired LAN, supplies, carrier workflows and barcode sample checks.",
       "seoTitle": "4×6 Thermal Shipping Label Printers US: Rollo, Brother & DYMO",
       "seoDescription": "Compare US shipping label printers for USPS, UPS, FedEx and online sellers. Choose USB or Wi-Fi, check label-stock compatibility, drivers and ongoing costs.",
       "introduction": "For an eBay, Shopify or other online seller, a 4×6 thermal printer can simplify the packing station when orders become frequent. The printer puts the carrier-created label onto compatible heat-sensitive stock; it does not purchase postage by itself. Start with the label format your actual shipping workflow supports, then decide how many computers or mobile devices need to print. This comparison relies on published model and carrier documentation rather than independent product testing.",
@@ -17791,6 +17791,54 @@
           "reference": {
             "label": "UPS WorldShip supported thermal label-stock setup",
             "url": "https://www.ups.com/worldshiphelp/WSA/ENU/AppHelp/mergedProjects/CORE/PRINT/Set_Up_for_Thermal_4_x_6_1_4_Labels.htm"
+          }
+        },
+        {
+          "heading": "USB, Bluetooth app, wired LAN and true Wi-Fi are different workflows",
+          "body": "Brother QL-1100C and Zebra ZD220d work as USB packing-station choices. MUNBYN RW130B and RW941B support documented mobile Bluetooth app workflows; check whether the desktop requires a USB driver or supports the actual Bluetooth version. Arkscan 2054A-LAN uses wired Ethernet. Zebra ZD421d can be configured with optional networking; verify exact SKU. Zebra ZSB DP14 uses cloud-connected Wi-Fi and Bluetooth for setup, not native print.",
+          "points": [
+            "Do not assume a USB model supports wireless or a phone pairing option equals a desktop print driver.",
+            "For a shared station, confirm actual device network mode, driver and current software or account requirements."
+          ],
+          "reference": {
+            "label": "Zebra ZD400 series exact options",
+            "url": "https://www.zebra.com/us/en/products/spec-sheets/printers/desktop/zd400-series.html"
+          }
+        },
+        {
+          "heading": "Carrier and ecommerce label workflow, not brand certification",
+          "body": "USPS Click-N-Ship supports label printing preferences; UPS documents thermal printing options, and FedEx desktop software documents label formats. eBay supports printing shipping labels through its carrier workflow; Shopify lists exact supported models including defined ZD220/ZD421 variants, Rollo X1038 and DYMO 5XL. Check exact model and OS before setup: downloading a correctly sized PDF is not the same as native platform certification.",
+          "points": [
+            "Confirm current carrier label format, label scaling and compatible operating-system drivers; do not reshape the barcode.",
+            "Print a sample on the intended stock and verify readability before a batch. Platform integration and rates are not guaranteed."
+          ],
+          "reference": {
+            "label": "Shopify official list of supported label printers",
+            "url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/label-printers/supported-printers"
+          }
+        },
+        {
+          "heading": "Carrier-specific sources and printable format",
+          "body": "USPS Click-N-Ship preferences allow thermal format selection where available. UPS has dedicated thermal printing instructions for supported label formats. FedEx documents desktop workflows for its shipping software. Use the current official carrier or marketplace workflow and verify actual printer/media combination.",
+          "points": [
+            "eBay sellers should select the documented 4×6 label option when using a compatible thermal printer; do not infer that every model is natively supported.",
+            "Label roll width and printable width differ; check actual media and printer specifications."
+          ],
+          "reference": {
+            "label": "UPS official thermal label printing guide",
+            "url": "https://www.ups.com/us/en/support/shipping-support/print-shipping-labels/thermal-printing-of-labels"
+          }
+        },
+        {
+          "heading": "Continuous media and temporary inventory labels",
+          "body": "Brother QL-1100C uses dedicated DK supply formats, including a continuous 2.4-inch roll and automatic cutter. Zebra ZD220d/ZD421d support specified roll/fanfold and continuous media modes. Direct thermal is appropriate for some temporary shipping/inventory labels; durable asset tags may need a distinct thermal-transfer media/ribbon workflow.",
+          "points": [
+            "For address labels choose the exact width and cutter format; for 4×6 choose actual printable width and carrier layout.",
+            "Confirm compatible label roll, fanfold or cartridge rather than treating all thermal supplies as interchangeable."
+          ],
+          "reference": {
+            "label": "Brother QL-1100C official specifications",
+            "url": "https://www.brother-usa.com/p/desktop-label-printers/QL1100C"
           }
         }
       ],
@@ -17862,6 +17910,142 @@
           "source": "https://www.dymo.com/label-makers-printers/labelwriter-label-printers/dymo-labelwriter-5xl-label-printer/SAP_2112554.html",
           "sourceNote": "DYMO US item 2112554 product page plus official 5-series label compatibility article.",
           "availabilityNote": "Exact regional model search, not an independently verified Amazon listing. Check model suffix/configuration, supplies, cable and local seller before ordering; no live price or stock claim."
+        },
+        {
+          "name": "Brother QL-1100C USB direct thermal label printer",
+          "us_identifier": "Brother QL-1100C USB direct thermal label printer US",
+          "bestFor": "USB desktop labels and automatic cutter",
+          "pros": [
+            "300dpi, up to 4in printable width, auto cutter",
+            "Compatible DK-1247 4.07×6.4in shipping and DK-2205 2.4in continuous rolls; Windows/Mac P-touch Editor"
+          ],
+          "cons": [
+            "69 labels/min rating is standard address labels, not 4×6",
+            "Windows-specific auto-crop function; verify driver and correct DK media"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://www.brother-usa.com/p/desktop-label-printers/QL1100C",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zebra ZD220d 203dpi direct thermal USB label printer",
+          "us_identifier": "Zebra ZD220d 203dpi direct thermal USB label printer US",
+          "bestFor": "Simple USB shipping workstation",
+          "pros": [
+            "4.09in/104mm print width at 203dpi, up to 4ips",
+            "USB 2.0, roll or fanfold, continuous/die-cut, ZPL/EPL"
+          ],
+          "cons": [
+            "Do not confuse with thermal-transfer version",
+            "No assumed Wi-Fi or Ethernet; check exact supported media"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://www.zebra.com/us/en/products/printers/desktop/zd200-series/zd220.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.zebra.com/us/en/support-downloads/printers/desktop/ZD200d.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zebra ZD421d 203dpi direct thermal label printer",
+          "us_identifier": "Zebra ZD421d 203dpi direct thermal label printer US",
+          "bestFor": "Configurable desktop label workflow",
+          "pros": [
+            "104mm maximum standard 203dpi print width; 300dpi separately configurable",
+            "USB and USB Host standard, optional network configurations; roll/fanfold and continuous/mark/gap"
+          ],
+          "cons": [
+            "Confirm actual Ethernet/Wi-Fi/Bluetooth hardware option and SKU",
+            "Direct-thermal d variant, not thermal-transfer ribbon model"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://www.zebra.com/us/en/products/printers/desktop/zd400-series/zd421.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.zebra.com/us/en/products/spec-sheets/printers/desktop/zd400-series.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MUNBYN RealWriter RW130B ITPP130B Bluetooth thermal label printer",
+          "us_identifier": "MUNBYN RealWriter RW130B ITPP130B Bluetooth thermal label printer US",
+          "bestFor": "Mobile app label jobs and desktop USB",
+          "pros": [
+            "203dpi, maker listed width 40–110mm",
+            "iOS/Android Bluetooth via app; Windows USB or supported Bluetooth driver; Mac USB"
+          ],
+          "cons": [
+            "Verify exact iOS/Android app and current desktop driver",
+            "No guarantee native Mac Bluetooth printing or measured throughput"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://munbyn.com/products/bluetooth-thermal-label-printer-p130b?variant=44646536577262",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.munbyn.com/hc/en-us/articles/29853243695891--Bluetooth-connection-method-How-to-connect-to-the-ITPP130B-printer-using-Bluetooth-on-Windows.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MUNBYN RW941B ITPP941B Bluetooth thermal label printer",
+          "us_identifier": "MUNBYN RW941B ITPP941B Bluetooth thermal label printer US",
+          "bestFor": "4×6 label format with app workflow",
+          "pros": [
+            "203dpi direct thermal, mobile Bluetooth through compatible app",
+            "Windows/Mac USB and manufacturer-described Editor Bluetooth workflow"
+          ],
+          "cons": [
+            "App connection differs from native desktop driver",
+            "Check actual hardware version and supported labels"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://munbyn.com/products/bluetooth-thermal-label-printer-941b",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.munbyn.com/hc/en-us/articles/36614652423699-How-to-Print-with-a-Bluetooth-Printer-Using-the-Munbyn-Editor.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Arkscan 2054A-USB direct thermal shipping label printer",
+          "us_identifier": "Arkscan 2054A-USB direct thermal shipping label printer US",
+          "bestFor": "Wired labels with broad driver and media support",
+          "pros": [
+            "203dpi, up to 108mm print width; 20–112mm media",
+            "USB 2.0 up to 5ips, roll or fanfold, listed Windows/Mac/Linux drivers"
+          ],
+          "cons": [
+            "Actual driver and barcode emulation must suit the software",
+            "USB-only configuration; no native networking assumed"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://www.arkscan.com/label-printer-2054a",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.arkscan.com/index.php?catid=102&id=158&option=com_content&view=article.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Arkscan 2054A-LAN Ethernet direct thermal label printer",
+          "us_identifier": "Arkscan 2054A-LAN Ethernet direct thermal label printer US",
+          "bestFor": "Wired shared-network packing station",
+          "pros": [
+            "203dpi, up to 108mm print width, 20–112mm media, up to 5ips",
+            "USB and wired LAN configuration; Windows/Mac drivers"
+          ],
+          "cons": [
+            "Ethernet variant is not Wi-Fi; configure supported driver/network",
+            "Check exact listing suffix and label compatibility"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://www.arkscan.com/label-printer-2054a",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.arkscan.com/images/products/2054A/2054A_LAN_User_Manual.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zebra ZSB DP14 4-inch WiFi direct thermal label printer",
+          "us_identifier": "Zebra ZSB DP14 4-inch WiFi direct thermal label printer US",
+          "bestFor": "Cloud-connected cartridge workflow",
+          "pros": [
+            "300dpi, up to 4.25ips, 4-inch format and compatible ZSB-LC1 4×6 cartridge",
+            "Specific Wi-Fi cloud designer/apps for supported operating systems"
+          ],
+          "cons": [
+            "Bluetooth is setup, not native Bluetooth printing; check current service/account and media availability",
+            "Different from newer DP24 version; no claim ongoing stock/plan cost"
+          ],
+          "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
+          "source": "https://zsbsupport.zebra.com/s/faqs",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.zebra.com/content/dam/zebra_dam/en/spec-sheets/zsb-series-spec-sheet-en-us.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
