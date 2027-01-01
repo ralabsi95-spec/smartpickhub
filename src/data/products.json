@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4113,
+    "productCount": 4178,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1888,7 +1888,7 @@
       "title": "USB-C GaN Chargers: Multi-Port Laptop and Phone Charging for US & UK",
       "category": "USB-C Charging & Travel Tech",
       "publishedAt": "2026-11-16",
-      "summary": "A practical comparison of multi-port USB-C GaN wall chargers, focusing on power sharing, port mix, supported charging standards and regional plug versions.",
+      "summary": "Compare 12 USB-C GaN chargers: single or multiport, 30–200W headline ratings, actual sharing and PD/PPS/EPR compatibility, local plug types.",
       "introduction": "Choose a USB-C charger by checking the maximum output of the port you will use, how total power is shared when several devices are connected, and whether your laptop supports the charger's charging protocol. A 100W label does not mean every port supplies 100W simultaneously. Check the exact regional plug, cable rating and device requirements before buying.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1969,6 +1969,150 @@
           "source": "https://eu.ugreen.com/en-ch/pages/nexode",
           "sourceNote": "UGREEN's EU Nexode comparison identifies SKU 35539, 100–240V~ 50/60Hz 3A max input, 200W maximum combined output, three USB-C ports and one USB-A port. Individual port maxima are USB-C1 140W, USB-C2 100W, USB-C3 30W and USB-A 22.5W; these are port-specific ceilings, not additive simultaneous output. The charger's combined output remains capped at 200W, with power allocation depending on the ports in use. Official EU specifications: https://eu.ugreen.com/en-es/pages/nexode",
           "availabilityNote": "The EU specification lists universal 100–240V~ 50/60Hz input, but check the supplied mains lead/plug for the UK retailer and use an appropriate UK-rated lead where needed. Do not add the individual port maxima (140W + 100W + 30W + 22.5W) as simultaneous power: the unit is rated 200W maximum combined output. Port allocation changes with the connected devices and active ports. Official specification: https://eu.ugreen.com/en-es/pages/nexode"
+        },
+        {
+          "name": "Anker Nano 30W GaN Charger A2147",
+          "bestFor": "Single-port compact phone or tablet power",
+          "pros": [
+            "30W maximum USB-C, compact GaN design",
+            "US exact model A2147"
+          ],
+          "cons": [
+            "Check device PD profile/cable; not a 65W laptop supply",
+            "Use US plug only where suitable; no speed or safety guarantee"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2147",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker Nano 30W GaN Charger A2147 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Anker Nano 3 47W 523 Charger A2039",
+          "bestFor": "Two USB-C devices with documented allocation",
+          "pros": [
+            "45W single port maximum; 47W combined",
+            "27W+20W simultaneous maker allocation"
+          ],
+          "cons": [
+            "45W single does not mean47W per port",
+            "Confirm suitable power profile and cable; no device speed promise"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2039-nano-47w-charger?variant=43955147210902",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker Nano 3 47W 523 Charger A2039 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Anker 735 Nano II 65W GaN Charger A2667",
+          "bestFor": "Laptop and smaller-device multiport mix",
+          "pros": [
+            "Single supported USB-C up to65W, two USB-C and one USB-A",
+            "Manufacturer notes no Samsung 45W Super Fast Charging 2.0 support"
+          ],
+          "cons": [
+            "Check 3-port allocation table; total is shared",
+            "Separate regional plug variants; not the similarly named A2668"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2667",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/a2667?variant=47420397813935",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker 735 Nano II 65W GaN Charger A2667 US",
+          "uk_identifier": "Anker 735 Nano II 65W GaN Charger A2667 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011",
+          "bestFor": "Two phone/tablet charging ports",
+          "pros": [
+            "45W single, 25W+20W when both ports used",
+            "PD3.0 and PPS; exact regional plug versions"
+          ],
+          "cons": [
+            "Not two 45W ports simultaneously",
+            "Confirm device/cable supports profile and plug fits local mains"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/dual-usb-c-gan-wall-charger-with-pps-45w/P-WCH011.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-45w/P-WCH011.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011 US",
+          "uk_identifier": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013",
+          "bestFor": "Laptop plus phone allocation",
+          "pros": [
+            "65W single; top45W + bottom20W when both used",
+            "PD3.0/PPS, two USB-C ports"
+          ],
+          "cons": [
+            "45W while sharing may not meet higher laptop requirement",
+            "Confirm exact regional plug/approved cable"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013dqWH.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013myBK.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013 US",
+          "uk_identifier": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013 UK"
+        },
+        {
+          "name": "Belkin UltraCharge Retractable 45W GaN WCH023",
+          "bestFor": "Integrated retractable cable plus USB-C socket",
+          "pros": [
+            "45W single, shared25W+20W per manufacturer support",
+            "Built-in retractable USB-C cable plus port, PD3.1/PPS"
+          ],
+          "cons": [
+            "Check cable wear and compatible power; do not assume two full-power outputs",
+            "Local foldable plug differs by version; use exact regional variant"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/retractable-gan-wall-charger-45w/WCH023dqWH.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/retractable-gan-wall-charger-45w/WCH023myWH.html; support https://www.belkin.com/support-article/?articleNum=337684",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin UltraCharge Retractable 45W GaN WCH023 US",
+          "uk_identifier": "Belkin UltraCharge Retractable 45W GaN WCH023 UK"
+        },
+        {
+          "name": "Anker 140W Four-Port PD 3.1 GaN Charger A2697",
+          "bestFor": "Higher single-port EPR power option",
+          "pros": [
+            "USB-C1/2 up to140W each when singly supported, USB-C3 up to40W",
+            "140W total, dual C1 or C2 + C3 allocation100W+40W; display"
+          ],
+          "cons": [
+            "140W needs compatible host/cable PD3.1 EPR, not universal",
+            "No two140W simultaneously; check exact package and regional plug"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2697-anker-charger-140w-4-port?variant=44320558088342",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/a2697-anker-charger-140w-4-port?variant=55120801661302",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker 140W Four-Port PD 3.1 GaN Charger A2697 US",
+          "uk_identifier": "Anker 140W Four-Port PD 3.1 GaN Charger A2697 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014",
+          "bestFor": "Four-device PD3.1/PPS shared output",
+          "pros": [
+            "140W total, three USB-C and one USB-A",
+            "Maker regional US foldable plug and non-US interchangeable tips; exact port allocation table"
+          ],
+          "cons": [
+            "140W is not per-port simultaneous; verify table and EPR device/cable",
+            "Use only supplied approved local plug, no interchangeable generic adapters"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/support-article/?articleNum=335765",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/support-article?articleNum=335766; output https://www.belkin.com/uk/support-article/?articleNum=335917",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014 US",
+          "uk_identifier": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014 UK"
         }
       ],
       "buyingChecklist": [
@@ -1979,8 +2123,8 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "USB-C GaN Chargers: US & UK Buying Guide",
-      "seoDescription": "Compare multi-port USB-C GaN chargers for laptops, phones and tablets. Check total wattage, power sharing, charging standards and regional plug versions.",
-      "updatedAt": "2026-12-30",
+      "seoDescription": "Compare 12 US and UK USB-C GaN chargers by actual port power, 30–200W total, single versus shared allocations, cable and PD/PPS/EPR compatibility.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1995,6 +2139,38 @@
             "label": "Belkin WCH015 port specifications",
             "url": "https://www.belkin.com/support-article?articleNum=336311"
           }
+        },
+        {
+          "heading": "Phone or two devices: single-port output versus allocation",
+          "body": "Belkin WCH011 states45W single or25+20W dual; WCH013 states65W single or45+20W. Anker A2039 lists45W single or27+20W total47W. Compare your required port output with the allocation when all devices are connected.",
+          "points": [
+            "Check device-supported PD/PPS profile and rated cable.",
+            "Headline combined wattage is not output for each port.",
+            "Select exact local plug and do not use damaged connectors."
+          ],
+          "reference": {
+            "label": "Belkin WCH013 official UK model",
+            "url": "https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013myBK.html"
+          }
+        },
+        {
+          "heading": "140W EPR and higher-output laptop power",
+          "body": "Anker A2697 and Belkin WCH014 document 140W total and compatible single-port output. EPR requires a compatible laptop, cable and charger; lower supported modes may apply. Adding a second device changes the available power.",
+          "points": [
+            "Review manufacturer port-allocation table, not just rated total.",
+            "USB-C connector alone does not establish power protocol or cable rating.",
+            "Check regional plug, input label, ventilation and exact instructions; no universal safety or charging-time promise."
+          ],
+          "reference": {
+            "label": "Belkin WCH014 exact output support",
+            "url": "https://www.belkin.com/uk/support-article/?articleNum=335917"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 140W charger deliver 140W to every USB-C laptop?",
+          "answer": "No. Host, cable and charger must all support the applicable PD/EPR profile; other connected ports share the total budget. Check the exact allocation and laptop requirement."
         }
       ]
     },
@@ -2640,7 +2816,7 @@
       "title": "4K USB-C Monitors for Home Offices and Creators: US & UK Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-11-16",
-      "summary": "Compare four 27-inch 4K monitor options for desk productivity and creative workflows, focusing on USB-C power delivery, colour coverage, connectivity and ergonomic adjustment.",
+      "summary": "Compare 14 documented 27–32-inch native 4K USB-C and Thunderbolt monitors by actual host charging, hub ports, refresh, Ethernet/KVM and stand fit.",
       "introduction": "A 4K monitor is not automatically the best choice for every desk. Compare USB-C power delivery against your laptop's requirements, the colour space needed for your work, refresh rate, stand adjustment and available video inputs. Check the exact regional model and included cables before ordering. These summaries use manufacturer specifications and are not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2719,6 +2895,186 @@
           "verdict": "A mainstream business-monitor option for a tidy USB-C desk setup. Compare it directly with the U2723QE and confirm the exact charging wattage for your region and laptop.",
           "source": "https://www.delltechnologies.com/asset/en-gb/products/electronics-and-accessories/technical-support/dell-27-4k-usb-c-hub-monitor-p2723qe-datasheet.pdf",
           "sourceNote": "Dell's official P2723QE datasheet lists 27-inch 4K 60Hz, IPS, USB-C hub, and height/tilt/swivel/pivot stand adjustment."
+        },
+        {
+          "name": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor",
+          "bestFor": "27in higher refresh hub with 140W host PD",
+          "pros": [
+            "Native3840×2160 up to120Hz; TB4 upstream140W EPR",
+            "2.5GbE, second-host USB-C data upstream for KVM, HDMI2.1 FRL, DP1.4, adjustable stand"
+          ],
+          "cons": [
+            "140W requires capable host/cable; second upstream data only",
+            "Check actual display bandwidth/DSC and OS support"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/apd/210-bqhr",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/u2725qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor US",
+          "uk_identifier": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor UK"
+        },
+        {
+          "name": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor",
+          "bestFor": "Larger 4K and higher-host-power docking",
+          "pros": [
+            "31.5in3840×2160 up to120Hz, TB4 upstream140W EPR",
+            "2.5GbE, KVM second-host data, HDMI/DP; height/tilt/swivel/pivot"
+          ],
+          "cons": [
+            "Downstream15W port is not laptop charging; host/cable capability matters",
+            "Check desk width and exact GPU/display configuration"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-32-4k-thunderbolt-hub-monitor-u3225qe/u3225qe_monitor/3pvpj",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-ultrasharp-32-4k-thunderbolt-hub-monitor-u3225qe/u3225qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor US",
+          "uk_identifier": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor UK"
+        },
+        {
+          "name": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor",
+          "bestFor": "27in 90W USB-C hub format",
+          "pros": [
+            "3840×2160 up to100Hz, USB-C DP1.4 Alt Mode and5Gbps data,90W host PD",
+            "1GbE, HDMI2.1/DP1.4 and front15W USB-C, adjustable stand"
+          ],
+          "cons": [
+            "No KVM claim; front output separate from host PD",
+            "Check supported refresh, laptop power and cable"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe/p2725qe_monitor/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe-686cm-270/p2725qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor US",
+          "uk_identifier": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor UK"
+        },
+        {
+          "name": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor",
+          "bestFor": "Larger 90W Ethernet hub choice",
+          "pros": [
+            "31.5in3840×2160 up to100Hz, USB-C DP1.4 Alt/90W and5Gbps data",
+            "1GbE, HDMI2.1/DP1.4, three USB-A downstream, separate15W USB-C"
+          ],
+          "cons": [
+            "No KVM claim; check host USB-C capability",
+            "Actual link speed varies with hardware/configuration"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-32-plus-4k-usbc-hub-monitor-p3225qe/p3225qe/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-pro-32-plus-4k-usbc-hub-monitor-p3225qe/p3225qe/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor US",
+          "uk_identifier": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor UK"
+        },
+        {
+          "name": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor",
+          "bestFor": "32in 96W USB-C and adjustable stand",
+          "pros": [
+            "Native UHD60Hz,96W host USB-C PD/DP Alt Mode",
+            "DP1.4 incl daisy-chain, two HDMI2.1 TMDS, USB hub, VESA100 and height130mm"
+          ],
+          "cons": [
+            "No Ethernet/KVM claim; chain support depends on OS and display host",
+            "No calibrated or measured image accuracy claim"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-pa329crv/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.asus.com/uk/displays-desktops/monitors/proart/proart-display-pa329crv/techspec/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor US",
+          "uk_identifier": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor UK"
+        },
+        {
+          "name": "BenQ MA270U 27-inch 4K Monitor",
+          "bestFor": "27in 90W host charging with separate ports",
+          "pros": [
+            "Native UHD60Hz, USB-C90W host DP Alt/data",
+            "Two HDMI2.0, separate15W USB-C and USB-A hub; height115mm, pivot/tilt/swivel"
+          ],
+          "cons": [
+            "No Ethernet/KVM claim; verify laptop/OS features",
+            "No visual matching/colour accuracy guarantee"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.benq.com/en-us/monitor/ma-series-for-macbook/ma270u/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/monitor/ma-series-for-macbook/ma270u/spec.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ MA270U 27-inch 4K Monitor US",
+          "uk_identifier": "BenQ MA270U 27-inch 4K Monitor UK"
+        },
+        {
+          "name": "BenQ MA320U 31.5-inch 4K Monitor",
+          "bestFor": "32in 90W host and separate accessory charging",
+          "pros": [
+            "Native UHD60Hz,90W host DP Alt and data",
+            "Two HDMI2.0, two USB-A5Gbps/7.5W and one downstream USB-C5Gbps/15W; height115mm"
+          ],
+          "cons": [
+            "Actual USB data throughput depends on host",
+            "No Ethernet/KVM or image-quality claim"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.benq.com/en-us/monitor/ma-series-for-macbook/ma320u/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/monitor/ma-series-for-macbook/ma320u/spec.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ MA320U 31.5-inch 4K Monitor US",
+          "uk_identifier": "BenQ MA320U 31.5-inch 4K Monitor UK"
+        },
+        {
+          "name": "LG 32U850SA-W 31.5-inch 4K Smart Monitor",
+          "bestFor": "Smart apps, detachable camera and 90W host",
+          "pros": [
+            "Native UHD60Hz, top USB-C DP Alt/display/data/90W",
+            "Two HDMI, webOS, detachable camera/speakers, height110mm/pivot/tilt,VESA100"
+          ],
+          "cons": [
+            "Other USB-C downstream are not display input; UK cable may not be included",
+            "Apps/account/region vary; check compatible cable separately"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.lg.com/us/monitors/lg-32u850sa-w-4k-uhd-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.lg.com/uk/monitors/smart-monitors/32u850sa-w/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG 32U850SA-W 31.5-inch 4K Smart Monitor US",
+          "uk_identifier": "LG 32U850SA-W 31.5-inch 4K Smart Monitor UK"
+        },
+        {
+          "name": "LG 32U721SA-W 31.5-inch 4K Smart Monitor",
+          "bestFor": "65W USB-C for lower-power laptop setups",
+          "pros": [
+            "Native3840×2160, USB-C display/data/65W",
+            "Two HDMI2.0 and two USB, webOS smart apps"
+          ],
+          "cons": [
+            "65W may not meet higher power laptop requirements",
+            "No Ethernet/KVM claim; smart apps depend on region/account"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.lg.com/us/monitors/lg-32u721sa-w-smart-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.lg.com/uk/monitors/smart-monitors/32u721sa-w/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG 32U721SA-W 31.5-inch 4K Smart Monitor US",
+          "uk_identifier": "LG 32U721SA-W 31.5-inch 4K Smart Monitor UK"
+        },
+        {
+          "name": "Philips 27B1U7903/01 27-inch 4K Thunderbolt Monitor",
+          "bestFor": "UK Thunderbolt 4 docking with 90W host PD",
+          "pros": [
+            "Native3840×2160, TB4 with90W host power and1GbE",
+            "Second Thunderbolt port, exact UK /01 suffix"
+          ],
+          "cons": [
+            "Check host support, cable, display chaining and actual refresh",
+            "No universal chain, measured colour or quality claims"
+          ],
+          "verdict": "Check exact host, power and ports before purchase.",
+          "source": "https://www.philips.co.uk/c-p/27B1U7903_01/professional-monitor-4k-uhd-mini-led-thunderbolt-4-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact model",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips 27B1U7903/01 27-inch 4K Thunderbolt Monitor UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -2729,7 +3085,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "4K USB-C Monitors: US & UK Buying Guide",
-      "seoDescription": "Compare 27-inch 4K monitors for work and creative setups. Check USB-C power, colour coverage, ports and ergonomic adjustments.",
+      "seoDescription": "Compare 14 US and UK 4K USB-C monitors with 65–140W host power, hub/network ports, model-specific KVM and 27–32in desk fit.",
       "faqs": [
         {
           "question": "What should I check when choosing a 4K USB-C monitor?",
@@ -2738,6 +3094,10 @@
         {
           "question": "Does every USB-C 4K monitor charge a laptop?",
           "answer": "No. USB-C video support and USB Power Delivery are separate capabilities. Check the monitor's specified power output and compare it with your laptop's requirement; some monitors provide limited charging or no laptop charging at all."
+        },
+        {
+          "question": "Does a 15W downstream USB-C socket charge a laptop at 90W?",
+          "answer": "No. Host USB-C input power and accessory downstream output are distinct. Check the labeled host port, laptop and cable capability."
         }
       ],
       "showDecisionSections": true,
@@ -2789,9 +3149,35 @@
             "label": "Apple: supported external displays",
             "url": "https://support.apple.com/en-us/122212"
           }
+        },
+        {
+          "heading": "Host power and video connection are different from downstream charging",
+          "body": "Dell UltraSharp U2725QE/U3225QE offer TB4 140W EPR host PD, while Pro P2725QE/P3225QE use USB-C 90W and 1GbE. Other choices include ASUS PA329CRV 96W, BenQ MA series90W and LG 32U721SA-W65W. Downstream15W ports are not laptop inputs.",
+          "points": [
+            "Verify source supports display via USB-C DP Alt/TB and compatible power/cable; USB-C shape alone is insufficient.",
+            "EPR needs supported host and cable; charging depends on actual model and workload.",
+            "Check monitor refresh capability against laptop bandwidth, OS and cable."
+          ],
+          "reference": {
+            "label": "Dell U2725QE manufacturer",
+            "url": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/apd/210-bqhr"
+          }
+        },
+        {
+          "heading": "Network, KVM and desk footprint",
+          "body": "Dell U2725QE/U3225QE list a dedicated second-host USB-C data upstream for KVM and2.5GbE. Pro P series list1GbE; no KVM claim. A smart monitor may provide regional apps but not replace every laptop dock.",
+          "points": [
+            "Measure screen width, stand depth, adjustment range and VESA mount.",
+            "Confirm exact KVM second-host video/data connections and OS support.",
+            "Compare documented port speed separately from measured throughput; no universal display chain guarantee."
+          ],
+          "reference": {
+            "label": "Dell P2725QE exact model",
+            "url": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe/p2725qe_monitor/-"
+          }
         }
       ],
-      "updatedAt": "2026-12-31"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "thunderbolt-usb-c-docking-stations-us-uk",
@@ -9403,11 +9789,11 @@
     },
     {
       "slug": "home-printers-us-uk",
-      "title": "Home and Small-Office Printers: UK Buying Guide to Colour and Mono Laser Models",
+      "title": "Home and Small-Office Printers US & UK: Ink Tank, Cartridge, Laser and LED",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-11-16",
-      "summary": "Compare UK-focused Brother laser and LED printers for home offices and small businesses, including colour or mono output, duplex printing, scanning, networking and toner costs.",
-      "introduction": "For black-and-white invoices sent from a laptop, start with the Brother HL-L2445DW. Choose the DCP-L2660DW if you also copy paperwork. If signed contracts arrive with text on both sides, shortlist the MFC-L8390CDW and HP 3302fdw for automatic two-sided scanning.",
+      "summary": "Compare 14 documented printers by refillable ink, cartridges, mono/colour toner, regional supplies, duplex printing versus scanning, and paper feed.",
+      "introduction": "Start with your usual documents, colour needs and page frequency. The original UK A4 toner shortlist includes mono and colour laser/LED models. US and UK home inkjet choices add cartridge or refillable tank workflows. Match current regional supplies and paper size, then decide if a flatbed, ADF, two-sided scan or print-only device suits you.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -9521,17 +9907,161 @@
           "verdict": "A good fit for batches of signed forms. If you switch between plain A4 and stacks of headed paper, compare the larger multipurpose tray on the Brother MFC-L8390CDW.",
           "source": "https://support.hp.com/gb-en/product/product-specs/hp-color-laserjet-pro-mfp-3301-3304-3388-printer-series/model/2101440361",
           "sourceNote": "HP UK specifies colour laser model 3302fdw (499Q8F), print, copy, scan and fax, a 50-sheet duplex feeder, 250-sheet Tray 2, one-sheet Tray 1, Ethernet and dual-band Wi-Fi."
+        },
+        {
+          "name": "Epson EcoTank ET-2980 C11CL41201 Black",
+          "bestFor": "Home refillable ink tank and flatbed",
+          "pros": [
+            "100-sheet tray, automatic duplex printing",
+            "Flatbed scan/copy, USB/Wi-Fi; US 502 bottles"
+          ],
+          "cons": [
+            "No ADF documented; scan loose pages individually",
+            "Check exact regional ink and paper compatibility"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://epson.com/For-Home/Printers/Inkjet/EcoTank-ET-2980-Wireless-All-in-One-Color-Supertank-Printer-%E2%80%93-Black/p/C11CL41201",
+          "sourceNote": "Exact manufacturer or regional product evidence. Ink https://epson.com/InkFinder/i/C11CL41201",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson EcoTank ET-2980 C11CL41201 Black US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson EcoTank ET-2950",
+          "bestFor": "A4 refillable tank home multifunction",
+          "pros": [
+            "A4 print/copy/scan, automatic duplex on compatible A4 plain paper",
+            "100-sheet rear feed, dual-band Wi-Fi; UK102 bottles"
+          ],
+          "cons": [
+            "Check media type and duplex eligibility",
+            "No ADF claim; not US ET-2980 supply family"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://www.epson.co.uk/en_GB/products/printers/inkjet/consumer/ecotank-et-2950-a4-multifunction-wi-fi-ink-tank-printer%2C-with-up-to-3-years-of-ink-included/p/45294",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK ink https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/102-ecotank-ink-series/p/22050",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Epson EcoTank ET-2950 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Epson EcoTank ET-3950",
+          "bestFor": "Refillable multifunction with ADF duplex scanning",
+          "pros": [
+            "Automatic duplex print and scan,250-sheet front tray; USB/Wi-Fi",
+            "US C11CL43201 uses502 bottles; UK uses102 and maker lists Ethernet"
+          ],
+          "cons": [
+            "Do not interchange regional bottles; check exact supplier",
+            "No fax claim; compare duplex print and scan separately"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://epson.com/For-Home/Printers/Inkjet/EcoTank-ET-3950-Wireless-All-in-One-Color-Supertank-Printer-%E2%80%93-White/p/C11CL43201",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.epson.co.uk/en_GB/products/printers/inkjet/consumer/ecotank-et-3950-a4-multifunction-wi-fi-ink-tank-printer%2C-with-up-to-3-years-of-ink-included/p/44868; US supplies https://epson.com/InkFinder/i/C11CL43201",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson EcoTank ET-3950 C11CL43201 US",
+          "uk_identifier": "Epson EcoTank ET-3950 UK"
+        },
+        {
+          "name": "Epson EcoTank ET-4950 C11CL40201",
+          "bestFor": "Refillable ADF and fax for home office",
+          "pros": [
+            "250-sheet tray, ADF duplex print/scan/copy and fax",
+            "Ethernet/Wi-Fi; US502 ink bottles"
+          ],
+          "cons": [
+            "Check exact media and match regional bottle codes",
+            "Compare usage and actual costs; no cost per page guarantee"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://epson.com/For-Home/Printers/Inkjet/EcoTank-ET-4950-Wireless-All-in-One-Color-Supertank-Printer-%E2%80%93-Black/p/C11CL40201",
+          "sourceNote": "Exact manufacturer or regional product evidence. Ink https://epson.com/InkFinder/i/C11CL40201",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson EcoTank ET-4950 C11CL40201 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon PIXMA TR7820",
+          "bestFor": "Two-cartridge home multifunction with feeder",
+          "pros": [
+            "PG285 black/CL286 colour, automatic duplex printing",
+            "Up to35-sheet Letter plain-paper ADF, dual-band Wi-Fi/USB; replaceable maintenance cartridge"
+          ],
+          "cons": [
+            "Duplex scan not established; check original and output separately",
+            "Confirm cartridge and maintenance part before buying"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://www.usa.canon.com/shop/p/pixma-tr7820",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon PIXMA TR7820 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon PIXMA TS7650i 6256C008",
+          "bestFor": "3-in-1 home cartridge option",
+          "pros": [
+            "PG585/CL586, automatic duplex printing",
+            "Print/copy/scan, front/rear paper feed and Wi-Fi,2.7in touchscreen"
+          ],
+          "cons": [
+            "No ADF claim; check media weight and duplex eligibility",
+            "Do not assume PG595 fits this model"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://www.canon.co.uk/store/canon-pixma-ts7650i-wireless-colour-3-in-1-inkjet-photo-printer/6256C008/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Canon PIXMA TS7650i 6256C008 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon PIXMA TS7750i 6258C008",
+          "bestFor": "Cartridge multifunction with ADF",
+          "pros": [
+            "PG585/CL586, multi-sheet ADF copy/scan",
+            "Automatic duplex print, wireless direct"
+          ],
+          "cons": [
+            "Duplex print does not establish duplex scanning",
+            "Check cartridge and original media sizes"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://www.canon.co.uk/store/canon-pixma-ts7750i-wireless-colour-3-in-1-inkjet-photo-printer/6258C008/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Canon PIXMA TS7750i 6258C008 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon PIXMA TS6550i 7179C008",
+          "bestFor": "Compact cartridge 3-in-1 with OLED",
+          "pros": [
+            "PG595 black/CL586 colour, optional XL variants",
+            "Print/copy/scan, dual-band Wi-Fi,1.42in OLED"
+          ],
+          "cons": [
+            "No ADF or duplex claim established here",
+            "Black cartridge family differs from TS7650i; check exact SKU"
+          ],
+          "verdict": "Confirm exact regional model, supply family, paper size and duplex print/scan independently. No measured speed, ink cost, photo quality or availability guarantee.",
+          "source": "https://www.canon.co.uk/store/canon-pixma-ts6550i-wireless-colour-3-in-1-inkjet-photo-printer/7179C008/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Ink https://www.canon.co.uk/store/pixma-ts-6550i-cartridges/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Canon PIXMA TS6550i 7179C008 UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
-        "All six support automatic two-sided A4 printing, a 250-sheet main tray, Ethernet and Wi-Fi. Feeder capacities refer to originals for scanning or copying.",
+        "The original six UK toner models support automatic two-sided A4 printing, 250-sheet main tray, Ethernet and Wi-Fi. Inkjet choices differ; confirm exact model paper/feeder/duplex.",
         "For 100 pages of text, duplex printing uses 50 sheets. To digitise those sheets later without turning them over, choose a feeder explicitly marked two-sided.",
-        "Check the UK model suffix, mains voltage and driver support before ordering. Compare replacement toner yields and any separate drum or waste-toner parts against your monthly page count."
+        "Check regional suffix, mains and driver support. Compare exact replacement bottles, cartridges, toner and separate components against actual usage, not advertised blanket savings."
       ],
       "publicationStatus": "published",
-      "seoTitle": "UK A4 Laser and LED Printers for Home and Small Offices",
-      "seoDescription": "Compare six Brother and HP A4 printers for UK offices. Choose mono or colour, print-only or multifunction, and check duplex scanning and tray capacity.",
-      "updatedAt": "2026-12-30",
+      "seoTitle": "Home Printers US & UK: Ink Tank, Inkjet, A4 Laser and LED",
+      "seoDescription": "Compare 14 US and UK home printers: refillable tanks, ink cartridges or laser/LED toner, exact supplies, automatic duplex and document feed.",
+      "updatedAt": "2027-01-01",
       "a4Comparison": {
         "Brother MFC-L8390CDW": "Copy and scan · 50-sheet two-sided feeder · 30-sheet multipurpose tray",
         "Brother MFC-L3740CDW": "Copy and scan · 50-sheet feeder",
@@ -9557,6 +10087,42 @@
             "For one computer, USB avoids network setup. For several desks, connect the printer by Ethernet near the router or use Wi-Fi where a cable cannot reach.",
             "A laptop on Wi-Fi can still print to a wired printer on the same local network. Check that guest isolation allows access and that anyone scanning to a shared folder has permission to save files there."
           ]
+        },
+        {
+          "heading": "Refillable tank, two cartridges or toner",
+          "body": "Epson ET-2980 US and ET-2950 UK provide a flatbed and 100-sheet feed; US uses502 bottles, UK102. ET-3950 adds a 250-sheet front tray and duplex scanning, with regional ink differences. Canon TR7820 uses PG285/CL286 in the US; UK TS7650i/TS7750i PG585/CL586 and TS6550i PG595/CL586.",
+          "points": [
+            "Compare actual print frequency, colour needs, supply price and maintenance requirements; no fixed cost per page.",
+            "Do not substitute supply family based on similar printer name or colour cartridge.",
+            "Check ADF versus flatbed and duplex printing versus duplex scanning independently."
+          ],
+          "reference": {
+            "label": "Epson ET-3950 exact US supply family",
+            "url": "https://epson.com/InkFinder/i/C11CL43201"
+          }
+        },
+        {
+          "heading": "Regional paper and connectivity",
+          "body": "Check Letter versus A4, supported media, duplex restrictions and paper path. An ADF supports loose originals, while a flatbed accommodates bound pages. ET-4950 US includes fax and Ethernet; TS7750i UK adds an ADF but automatic duplex printing is not proof of duplex scanning.",
+          "points": [
+            "Use the exact regional model and approved power connection.",
+            "Check local network and operating system support; subscriptions are not assumed required.",
+            "Confirm actual dimensions and supply availability from current seller."
+          ],
+          "reference": {
+            "label": "Canon TR7820 US official product",
+            "url": "https://www.usa.canon.com/shop/p/pixma-tr7820"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will the US EcoTank ET-3950 ink bottles fit the UK model?",
+          "answer": "The US manufacturer lists 502, while UK material lists 102. Confirm the exact regional bottle family rather than assuming interchangeability."
+        },
+        {
+          "question": "Does an automatic document feeder scan both sides?",
+          "answer": "Not necessarily. Verify duplex scanning separately from automatic duplex printing and the capacity of the document feeder."
         }
       ]
     },
@@ -17192,12 +17758,12 @@
       "title": "US Office Laser Printers for Letter and Legal Paper",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three US laser printers for switching between Letter and Legal paper, printing both sides and copying full-length originals.",
+      "summary": "Compare seven US office laser printers for Letter/Legal paper, mono/colour output, separate toner supplies and duplex print or scan.",
       "seoTitle": "US Laser Printers for Letter and Legal Paper Compared",
-      "seoDescription": "Compare two color all-in-ones and a mono laser for US Letter and Legal printing. See which trays, feeders and scanner glass fit 14-inch forms.",
+      "seoDescription": "Compare 7 US laser printers with documented paper input and duplex features, mono or colour, ADF and flatbed choices, Letter/Legal and exact toner.",
       "introduction": "For color work with fragile Legal originals, choose the Brother MFC-L8900CDW. Its glass fits the entire page. For loose forms that can go through a feeder, consider the HP 3301fdw. If every job starts as a file and black toner is all you need, the Brother HL-L2460DW prints both sizes double-sided.",
       "buyingChecklist": [
         "Measure a typical original. US Letter is 8.5 × 11 inches and Legal is 8.5 × 14 inches. A 13-inch setting can cut off a signature line.",
@@ -17258,6 +17824,74 @@
           "source": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
           "sourceNote": "Brother USA lists a monochrome print-only model with a 250-sheet tray. Both the paper tray and duplex printing rows include Letter and Legal.",
           "availabilityNote": "US model search. Match the full model number and US electrical specification before ordering."
+        },
+        {
+          "name": "Brother MFC-L5710DW Mono Laser All-in-One",
+          "bestFor": "Single-pass duplex document workflow",
+          "pros": [
+            "TN920 toner and DR920 drum;50-sheet ADF and duplex print/scan/copy",
+            "Gigabit Ethernet, dual-band Wi-Fi and USB; main tray Letter/Legal, multipurpose up to14in"
+          ],
+          "cons": [
+            "Confirm Legal scan glass vs feeder and exact duplex media",
+            "Separate supply units; actual yield varies"
+          ],
+          "verdict": "Verify US model, actual Letter/Legal print and scan media limits, feeder versus glass, duplex functions and exact replacement supplies. No measured speed/cost or availability claims.",
+          "source": "https://www.brother-usa.com/p/laser-printers/MFCL5710DW",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother MFC-L5710DW Mono Laser All-in-One US"
+        },
+        {
+          "name": "Canon Color imageCLASS MF753Cdw II Laser All-in-One",
+          "bestFor": "Colour laser with two-sided feeder",
+          "pros": [
+            "Canon069/069H toner,50-sheet single-pass duplex ADF",
+            "250-sheet standard,50-sheet multipurpose feed; USB/Ethernet/Wi-Fi, print/scan/copy/fax"
+          ],
+          "cons": [
+            "Check Legal scan glass length and exact duplex media in manual",
+            "High-capacity cartridge choice does not establish a fixed cost per page"
+          ],
+          "verdict": "Verify US model, actual Letter/Legal print and scan media limits, feeder versus glass, duplex functions and exact replacement supplies. No measured speed/cost or availability claims.",
+          "source": "https://www.usa.canon.com/shop/p/imageclass-mf753cdw-ii",
+          "sourceNote": "Exact manufacturer or regional product evidence. Support https://www.usa.canon.com/support/p/imageclass-mf753cdw-ii",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon Color imageCLASS MF753Cdw II Laser All-in-One US"
+        },
+        {
+          "name": "Brother MFC-L2820DW Mono Laser All-in-One",
+          "bestFor": "Compact mono duplex print with ADF",
+          "pros": [
+            "TN830 toner / DR830 drum,250-sheet standard tray",
+            "Letter and Legal automatic duplex printing, manual feed up to14in, ADF"
+          ],
+          "cons": [
+            "No duplex scanning claim; verify actual original size limits",
+            "Check exact supply SKU and driver support"
+          ],
+          "verdict": "Verify US model, actual Letter/Legal print and scan media limits, feeder versus glass, duplex functions and exact replacement supplies. No measured speed/cost or availability claims.",
+          "source": "https://www.brother-usa.com/p/laser-printers/MFCL2820DW",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother MFC-L2820DW Mono Laser All-in-One US"
+        },
+        {
+          "name": "Brother MFC-L5700DW Business Mono Laser All-in-One",
+          "bestFor": "Mono office with Legal ADF length",
+          "pros": [
+            "50-sheet ADF, maker maximum input8.5×14in",
+            "Letter/Legal duplex printing and multipurpose feed up to14in"
+          ],
+          "cons": [
+            "Do not assume duplex scanning or Legal flatbed from ADF dimensions",
+            "Check current regional consumables, exact model and warranty"
+          ],
+          "verdict": "Verify US model, actual Letter/Legal print and scan media limits, feeder versus glass, duplex functions and exact replacement supplies. No measured speed/cost or availability claims.",
+          "source": "https://www.brother-usa.com/p/laser-printers/MFCL5700DW?Condition=New&pid=MFCL5700DW",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother MFC-L5700DW Business Mono Laser All-in-One US"
         }
       ],
       "faqs": [
@@ -17268,8 +17902,41 @@
         {
           "question": "Why is the bottom missing from a Legal copy?",
           "answer": "Open a scan of the original first. If the signature is already missing, check the scan area and try a Legal-capable feeder or glass. If the scan is complete, check the output tray and copy size. Fitting 14 inches onto 11 inches requires reducing the page to about 79% or less before allowing for margins. Keep Legal paper for forms that must stay full size."
+        },
+        {
+          "question": "Does Letter and Legal duplex printing mean two-sided Legal scanning?",
+          "answer": "No. Verify the feeder maximum and explicitly supported duplex scanning media separately from printer tray and duplex print limits."
         }
-      ]
+      ],
+      "decisionSections": [
+        {
+          "heading": "Duplex printing and scanning are separate decisions",
+          "body": "Brother MFC-L5710DW and Canon MF753Cdw II list single-pass duplex scanning. Brother MFC-L2820DW supports Letter and Legal duplex printing, but duplex scanning is not established. MFC-L5700DW specifies an8.5×14in maximum ADF input; that is not the same as its scanner glass.",
+          "points": [
+            "Check fragile originals on the exact glass, not a feeder if unsuitable.",
+            "Confirm supported length, paper weight, both sides, and actual output on a sample.",
+            "Do not assume every duplex feature works at every paper size."
+          ],
+          "reference": {
+            "label": "Brother MFC-L5710DW official model",
+            "url": "https://www.brother-usa.com/p/laser-printers/MFCL5710DW"
+          }
+        },
+        {
+          "heading": "Toner, separate drums and paper feed",
+          "body": "Brother MFC-L5710DW uses TN920 and DR920; MFC-L2820DW uses TN830 and DR830. Canon MF753Cdw II lists 069/069H and 250-sheet cassette plus50-sheet multipurpose tray. Choose based on actual colour needs, feed workload and supplied media.",
+          "points": [
+            "Check current exact consumables, starter versus replacement, and local supply.",
+            "Keep paper sizes separate and check driver/feeder settings.",
+            "No fixed cost, page yield or speed ranking from these specifications."
+          ],
+          "reference": {
+            "label": "Canon MF753Cdw II support",
+            "url": "https://www.usa.canon.com/support/p/imageclass-mf753cdw-ii"
+          }
+        }
+      ],
+      "showDecisionSections": true
     },
     {
       "slug": "bean-to-cup-coffee-machines-uk-buying-guide",
@@ -17686,12 +18353,12 @@
       "title": "Portable Bluetooth Speakers: UK and US Buying Guide",
       "category": "Audio & Home Entertainment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Choose a pocket speaker, all-day travel model or larger portable speaker by size, battery modes, IP protection and compatible stereo pairing.",
+      "summary": "Compare 14 US and UK portable Bluetooth speakers by physical size, documented battery modes, charging, pairing protocol and stated water/dust tests.",
       "seoTitle": "Portable Bluetooth Speakers UK & US: Mini, Waterproof, Battery",
-      "seoDescription": "Compare JBL Go 4, Flip 7, Charge 6 and Bose SoundLink Flex 2nd Gen for travel, water resistance, battery life and stereo pairing.",
+      "seoDescription": "Compare 14 portable Bluetooth speakers by compact size, model-specific pairing, battery conditions, USB charging and IP rating, US and UK.",
       "introduction": "If pocket size is the priority, start with the JBL Go 4. The Flip 7 is a step up for a day out, while the Charge 6 trades extra carry space for longer stated playback and phone charging. The Bose SoundLink Flex (2nd Gen) is an alternative if you want to switch between two paired devices or use a compatible Bose stereo setup. These comparisons use manufacturer specifications, not listening-room or battery tests. UK and US model-search links are separated; check the local package and warranty before buying.",
       "buyingChecklist": [
         "Choose the carrying size first. A palm-size speaker fits in a small bag; a larger model makes more sense if you can carry it by a handle and want a larger battery. Published dimensions and weight matter more than a marketing label such as mini.",
@@ -17772,6 +18439,186 @@
           "verdict": "Consider this if switching between a phone and laptop or using Bose's compatible speaker ecosystem is your priority. The listed battery method differs from JBL claims, so treat the comparison as guidance rather than a battery ranking.",
           "source": "https://www.bose.co.uk/p/waterproof/bose-soundlink-flex-portable-speaker-2nd-gen/SLFLXII-SPEAKERWIRELESS-DDPMNT-WW.html",
           "sourceNote": "Bose UK and US official specifications document IP67, Bluetooth and 12-hour claim with defined test conditions. UK pairing support https://support.bose.co.uk/article/product-specifications-bose-soundlink-flex-portable-speaker-2nd-gen ; US model https://www.bose.com/p/speakers/bose-soundlink-flex-portable-speaker-2nd-gen/SLFLXII-SPEAKERWIRELESS.html?dwvar_SLFLXII-SPEAKERWIRELESS_color=BLACK&quantity=1 . Distinguish 2nd generation."
+        },
+        {
+          "name": "Sony SRS-XB100 Portable Bluetooth Speaker",
+          "bestFor": "Small travel speaker with speakerphone",
+          "pros": [
+            "76mm diameter×95mm,274g; IP67 stated",
+            "BT5.3 SBC/AAC, USB-C charging, two identical XB100 stereo pair; maker16h at volume step36"
+          ],
+          "cons": [
+            "No Party Connect or USB audio claim",
+            "Actual playback depends on level and usage; keep ports dry"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.sony.com/electronics/support/speakers-wireless-speakers/srs-xb100/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/support/speakers-wireless-speakers/srs-xb100/specifications; battery https://helpguide.sony.net/speaker/7856/v1/en/contents/TP1000948069.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony SRS-XB100 Portable Bluetooth Speaker US",
+          "uk_identifier": "Sony SRS-XB100 Portable Bluetooth Speaker UK"
+        },
+        {
+          "name": "Sony ULT FIELD 1 SRS-ULT10",
+          "bestFor": "Portable woofer/tweeter design with stereo pairing",
+          "pros": [
+            "IP67 maker rating;83×42mm woofer and16mm tweeter",
+            "Music Center, USB-C rechargeable and Stereo Pair"
+          ],
+          "cons": [
+            "No Party Connect; use exact supported pairing",
+            "Battery conditions/size not verified here; no loudness claim"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.sony.com/electronics/support/speakers-wireless-speakers/srs-ult10/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/support/speakers-wireless-speakers/srs-ult10/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ULT FIELD 1 SRS-ULT10 US",
+          "uk_identifier": "Sony ULT FIELD 1 SRS-ULT10 UK"
+        },
+        {
+          "name": "Sony ULT FIELD 3 SRS-ULT30",
+          "bestFor": "Carry strap and supported group pairing",
+          "pros": [
+            "IP67, removable carry strap, Stereo Pair and Party Connect",
+            "USB-C PD5V/9V, smartphone charging output; maker STAMINA/Battery Care modes"
+          ],
+          "cons": [
+            "Battery figure varies with mode, volume and charging other devices",
+            "Confirm protocol and exact compatible speakers; no USB audio inference"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.sony.com/electronics/support/speakers-wireless-speakers/srs-ult30/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/support/speakers-wireless-speakers/srs-ult30/specifications; battery conditions https://helpguide.sony.net/speaker/7866/v1/en/contents/TP1001870455.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ULT FIELD 3 SRS-ULT30 US",
+          "uk_identifier": "Sony ULT FIELD 3 SRS-ULT30 UK"
+        },
+        {
+          "name": "Ultimate Ears WONDERBOOM 4",
+          "bestFor": "Small portable speaker with matching stereo option",
+          "pros": [
+            "IP67, outdoor/podcast EQ",
+            "Up to14h maker heading varying with usage; two compatible same-generation models for stereo"
+          ],
+          "cons": [
+            "Not compatible with Wonderboom1/2 or BOOM/Megaboom/Hyperboom grouping",
+            "No guaranteed runtime or immersion permission"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.ultimateears.com/en-us/shop/p/wonderboom-4",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.ultimateears.com/en-gb/shop/p/wonderboom-4",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ultimate Ears WONDERBOOM 4 US",
+          "uk_identifier": "Ultimate Ears WONDERBOOM 4 UK"
+        },
+        {
+          "name": "Ultimate Ears BOOM 4",
+          "bestFor": "PartyUp compatible portable speaker",
+          "pros": [
+            "IP67, PartyUp app compatible model grouping",
+            "15h maker headline, varies with volume/bass"
+          ],
+          "cons": [
+            "PartyUp not Wonderboom stereo protocol",
+            "No loudness, sound quality or runtime guarantee"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.ultimateears.com/en-us/shop/p/boom-4",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.ultimateears.com/en-gb/shop/p/boom-4",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ultimate Ears BOOM 4 US",
+          "uk_identifier": "Ultimate Ears BOOM 4 UK"
+        },
+        {
+          "name": "Ultimate Ears MEGABOOM 4",
+          "bestFor": "Larger PartyUp compatible format",
+          "pros": [
+            "IP67 maker listed; PartyUp supported",
+            "20h manufacturer headline, varies with high volume/bass; Magic Button"
+          ],
+          "cons": [
+            "Do not apply battery rating from another model",
+            "Check actual compatible PartyUp versions; keep charge port dry"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.ultimateears.com/en-us/shop/p/megaboom-4",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.ultimateears.com/en-gb/shop/p/megaboom-4; ratings https://www.ultimateears.com/en-us/discover/c/waterproof",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ultimate Ears MEGABOOM 4 US",
+          "uk_identifier": "Ultimate Ears MEGABOOM 4 UK"
+        },
+        {
+          "name": "Marshall Willen II Black Brass 1006714",
+          "bestFor": "Compact square mono speaker with mic",
+          "pros": [
+            "100.5×100.5×43.4mm,360g; IP67, mono,2in10W driver",
+            "Built-in mic, USB-C charging, two-device connection documented"
+          ],
+          "cons": [
+            "17+h maker headline without matched test conditions; compare actual usage",
+            "LE Audio-ready is not proof Auracast works now; no USB audio claim"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.marshall.com/us/en/product/willen-ii?pid=1006714",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.marshall.com/gb/en/product/willen-ii?color=black%2Band%2Bbrass&pid=1006714",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Marshall Willen II Black Brass 1006714 US",
+          "uk_identifier": "Marshall Willen II Black Brass 1006714 UK"
+        },
+        {
+          "name": "Marshall Emberton III Cream 1006885",
+          "bestFor": "Wider stereo portable design",
+          "pros": [
+            "160×68×76.9mm,670g; IP67, stereo, mic",
+            "USB-C charging;32+h maker headline with conditions not established here"
+          ],
+          "cons": [
+            "Do not claim matching actual runtime or strap inclusion for cream variant",
+            "Check exact current feature support, not future LE readiness"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.marshall.com/us/en/product/emberton-iii?pid=1006885",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.marshall.com/gb/en/product/emberton-iii?color=cream&pid=1006885",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Marshall Emberton III Cream 1006885 US",
+          "uk_identifier": "Marshall Emberton III Cream 1006885 UK"
+        },
+        {
+          "name": "Soundcore Boom 2 Portable Bluetooth Speaker",
+          "bestFor": "Larger handled format and power-bank feature",
+          "pros": [
+            "IPX7, USB power-bank function; TWS same model or compatible PartyCast2",
+            "Manufacturer24h at50% volume with BassUp and lights off"
+          ],
+          "cons": [
+            "IPX7 does not specify dust rating; not an immersion recommendation",
+            "Other settings or power bank usage change playback time"
+          ],
+          "verdict": "Check actual size, charging, compatible pairing protocol and manufacturer battery test conditions. Water/dust ratings are limited test conditions, not permission for immersion or charging while wet. No sound quality, loudness, battery or durability guarantee.",
+          "source": "https://www.soundcore.com/products/boom2-bluetooth-speaker-for-bass",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.soundcore.com/products/boom2-bluetooth-speaker-for-bass?currency=GBP&stkn=d33f25621a03&variant=48958932517024; battery https://service.soundcore.com/article-description/soundcore-Boom-2-FAQ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Soundcore Boom 2 Portable Bluetooth Speaker US",
+          "uk_identifier": "Soundcore Boom 2 Portable Bluetooth Speaker UK"
+        },
+        {
+          "name": "Soundcore Select 4 Go A31X1",
+          "bestFor": "Compact 5W stated output for personal portability",
+          "pros": [
+            "IP67 maker rating,5W stated output",
+            "20h at40% volume/Balanced EQ; TWS another compatible Select4Go latest revision"
+          ],
+          "cons": [
+            "Output watts not a measured loudness result; verify exact revision",
+            "Runtime and water resistance limited; do not charge wet"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.soundcore.com/products/a31x1021",
+          "sourceNote": "Exact manufacturer or regional product evidence. Battery https://service.soundcore.com/article-description/Soundcore-Select-4-Go-FAQ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Soundcore Select 4 Go A31X1 US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -17786,20 +18633,53 @@
         {
           "question": "Can I link two different Bluetooth speakers for stereo?",
           "answer": "Do not assume it. JBL explicitly supports stereo pairing two identical Go 4, Flip 7 or Charge 6 models respectively, and compatible Auracast speakers can share a broadcast. Bose supports stereo with identical compatible Bose units. Check exact generation, firmware and pairing protocol before buying two; multi-speaker playback is not necessarily left/right stereo."
+        },
+        {
+          "question": "Can Bluetooth speakers from the same brand always play together?",
+          "answer": "No. Check the exact model/firmware and named protocol; stereo pairing, multi-speaker grouping and multipoint source connections are different."
         }
-      ]
+      ],
+      "decisionSections": [
+        {
+          "heading": "Pairing protocols and charging are separate choices",
+          "body": "Sony XB100 and ULT FIELD1 use compatible same-model stereo pairing, not Party Connect; ULT FIELD3 supports Party Connect. Ultimate Ears BOOM4/MEGABOOM4 use compatible PartyUp grouping, not WONDERBOOM4 stereo. Soundcore Boom2 supports same-model TWS and compatible PartyCast2.",
+          "points": [
+            "Check exact model and firmware pairing support; do not assume brand-wide interoperability.",
+            "USB-C charging is not proof of USB audio input.",
+            "Power-bank output can reduce playback duration."
+          ],
+          "reference": {
+            "label": "Sony ULT FIELD3 specifications",
+            "url": "https://www.sony.com/electronics/support/speakers-wireless-speakers/srs-ult30/specifications"
+          }
+        },
+        {
+          "heading": "Battery tests and water ratings",
+          "body": "Sony XB100 maker16h at volume step36 and Soundcore Boom2 maker24h at50% volume with BassUp/lights off are condition-specific. Marshall/UE headline figures vary with usage. Boom2 IPX7 is not a dust rating; IP67 is a distinct specification.",
+          "points": [
+            "No immersion recommendation; use only within specified conditions and dry charge ports.",
+            "Volume, EQ, lights, calls and charging other devices change runtime.",
+            "Output power does not establish actual loudness or sound quality."
+          ],
+          "reference": {
+            "label": "Soundcore Boom2 battery FAQ",
+            "url": "https://service.soundcore.com/article-description/soundcore-Boom-2-FAQ"
+          }
+        }
+      ],
+      "showDecisionSections": true
     },
     {
       "slug": "tv-soundbars-us-uk",
       "title": "TV Soundbars: UK and US Guide to Dialogue, Atmos and Subwoofers",
       "category": "Audio & Home Entertainment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare a compact optical bar, HDMI eARC all-in-one, and 3.1.2-channel soundbar with subwoofer. Check TV ports, dialogue settings and installation space.",
+      "summary": "Compare 13 US and UK TV soundbars by physical bar/sub/rear arrangement, virtual versus actual upward channels, ARC/eARC/optical and source HDMI passthrough.",
       "seoTitle": "TV Soundbars UK & US: Dialogue, HDMI eARC and Dolby Atmos",
-      "seoDescription": "Compare Sonos Ray, Beam Gen 2 and Samsung HW-Q600F for compact or no-subwoofer setups, optical vs HDMI eARC, dialogue and Dolby Atmos.",
+      "seoDescription": "Compare 13 TV soundbars US and UK: one-bar, separate sub or physical rears, virtual vs up-firing channels, HDMI ARC/eARC, optical and source inputs.",
       "introduction": "Start with the port on your TV, not its brand or the largest channel number. The Sonos Ray is a compact optical-input option for a small cabinet. The Beam (Gen 2) offers HDMI ARC/eARC and virtualised height effects for supported Dolby Atmos content without requiring a separate subwoofer. The Samsung HW-Q600F adds dedicated up-firing speakers and a subwoofer; use the UK /XU or US /ZA model and confirm TV compatibility. These are manufacturer-documented trade-offs, not listening tests.",
       "buyingChecklist": [
         "Check that your TV actually has an optical output or HDMI port labelled ARC/eARC. Standard HDMI sockets do not automatically send TV sound back. Match the TV, bar, source format and cable; optical is an alternative but does not deliver the same high-bandwidth Atmos formats as HDMI eARC.",
@@ -17863,6 +18743,186 @@
           "verdict": "Choose this if you have room for the subwoofer and clear space above the up-firing speakers. For a console at 120 Hz, verify the TV/console chain before using the bar as a passthrough device. Use the exact regional suffix rather than importing a different power package.",
           "source": "https://www.samsung.com/uk/audio-devices/soundbar/q600f-q-series-soundbar-with-subwoofer-black-hw-q600f-xu/",
           "sourceNote": "Samsung UK HW-Q600F/XU and US HW-Q600F/ZA product pages specify 3.1.2ch, eARC, Atmos, Game Pro features and 4K/60 Hz passthrough; UK business spec confirms bracket and subwoofer power. US: https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbar-3-1-2-ch-subwoofer-sku-hw-q600f-za/ . US manufacturer support notes no SmartThings app for Q600F. Verify Q-Symphony model compatibility."
+        },
+        {
+          "name": "Sony HT-S400 2.1 Soundbar",
+          "bestFor": "Simple bar and included subwoofer",
+          "pros": [
+            "2.1 actual fronts plus separate wireless subwoofer requiring mains",
+            "HDMI ARC output and optical; S-Force virtual surround, Dolby Digital"
+          ],
+          "cons": [
+            "No HDMI source input; no Atmos or video passthrough claim",
+            "Verify local mains and TV ARC/optical support; wireless sub still needs outlet"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://electronics.sony.com/audio/soundbars/all-soundbars/p/hts400?sku=hts400",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/sound-bars/ht-s400/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-S400 2.1 Soundbar US",
+          "uk_identifier": "Sony HT-S400 2.1 Soundbar UK"
+        },
+        {
+          "name": "Sony HT-S2000 3.1 Soundbar",
+          "bestFor": "One-bar design with virtual height",
+          "pros": [
+            "Three fronts plus built-in dual sub; virtual surround/height",
+            "HDMI eARC/ARC output and optical, optional SA-SW3/SW5 and SA-RS3S"
+          ],
+          "cons": [
+            "Optional sub/rears not included; confirm exact compatibility",
+            "No source HDMI passthrough; check TV audio and regional adapter"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://electronics.sony.com/audio/soundbars/all-soundbars/p/hts2000-uc2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s2000/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-S2000 3.1 Soundbar US",
+          "uk_identifier": "Sony HT-S2000 3.1 Soundbar UK"
+        },
+        {
+          "name": "Sony HT-A3000 3.1 Soundbar",
+          "bestFor": "Integrated sub with optional compatible surround system",
+          "pros": [
+            "Three front channels and dual built-in sub; virtual spatial engines",
+            "eARC/ARC output and optical, Wi-Fi/Bluetooth; optional SA-SW3/SW5 and SA-RS3S/RS5"
+          ],
+          "cons": [
+            "Optional hardware not included; check supported combination and firmware",
+            "No source HDMI passthrough; codec support depends on connection and TV"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars/ht-a3000/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/sound-bars/ht-a3000/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-A3000 3.1 Soundbar US",
+          "uk_identifier": "Sony HT-A3000 3.1 Soundbar UK"
+        },
+        {
+          "name": "Samsung HW-Q800F 5.1.2 Soundbar",
+          "bestFor": "Physical side/top drivers and separate supplied sub",
+          "pros": [
+            "5.1.2 configuration, sub included, optional compatible SWA-9500S rears",
+            "HDMI source input/eARC output; maker lists4K60 passthrough"
+          ],
+          "cons": [
+            "Rears not included; sub/rears require power; regional models differ",
+            "Do not assume 4K120 or universal TV passthrough"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.samsung.com/us/support/televisions-home-audio/home-audio/?modelCode=HW-Q800F%2FZA",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.samsung.com/uk/audio-devices/soundbar/q800f-q-series-soundbar-with-subwoofer-black-hw-q800f-xu/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsung HW-Q800F ZA US",
+          "uk_identifier": "Samsung HW-Q800F XU UK"
+        },
+        {
+          "name": "Samsung HW-Q990F 11.1.4 Soundbar",
+          "bestFor": "Physical sub and separate included rear enclosures",
+          "pros": [
+            "11.1.4 system with separate sub and two rear enclosures including physical up-firing channels",
+            "eARC and4K120 passthrough manufacturer listed"
+          ],
+          "cons": [
+            "Verify regional power and each rear outlet; check actual TV/source signal",
+            "No guaranteed spatial effect or room coverage"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://images.samsung.com/is/content/samsung/p6pim/us/hw-q990f-za/specsheet/us-specsheet-hw-q990f-za-545838425.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.samsung.com/uk/audio-devices/soundbar/q990f-q-series-soundbar-with-subwoofer-and-rear-speakers-black-hw-q990f-xu/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsung HW-Q990F ZA US",
+          "uk_identifier": "Samsung HW-Q990F XU UK"
+        },
+        {
+          "name": "Sonos Arc Ultra Soundbar",
+          "bestFor": "Single enclosure with spatial rendering",
+          "pros": [
+            "14 physical drivers in one bar, maker9.1.4 spatial rendering",
+            "HDMI eARC/ARC only; separately sold optical adapter; Sub/Era300 optional"
+          ],
+          "cons": [
+            "No physically separate included rear speakers or source HDMI passthrough",
+            "Lossless formats depend on eARC TV/source and compatible settings"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.sonos.com/en-us/shop/arc-ultra",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sonos.com/en-gb/shop/arc-ultra-black",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sonos Arc Ultra Soundbar US",
+          "uk_identifier": "Sonos Arc Ultra Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 300MK2 5.0 Soundbar",
+          "bestFor": "One bar with HDMI source input and virtual height",
+          "pros": [
+            "5.0 bar with five racetrack drivers plus four tweeters; virtual Atmos height",
+            "One HDMI source input, eARC output, optical,4K HDR10+/Dolby Vision passthrough"
+          ],
+          "cons": [
+            "No separate sub, rear or physical upward driver claim",
+            "Check exact supported format; USB playback differs by region"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-300MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/BAR-300MK2.html?dwvar_BAR-300MK2_color=Black-UK-Current",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 300MK2 5.0 Soundbar US",
+          "uk_identifier": "JBL Bar 300MK2 5.0 Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 500MK2 5.1 Soundbar",
+          "bestFor": "Separate included sub and virtual height",
+          "pros": [
+            "5.1 includes separate wireless10in sub; no included rears",
+            "HDMI source input/eARC output, optical,4K Dolby Vision passthrough"
+          ],
+          "cons": [
+            "Sub needs mains; virtual height not separate upward speaker",
+            "USB media playback US only per maker; check region and TV"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-500MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/JBLBAR500M2BLKEP.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 500MK2 5.1 Soundbar US",
+          "uk_identifier": "JBL Bar 500MK2 5.1 Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 800MK2 7.1 Soundbar",
+          "bestFor": "Detachable rear pair with virtual Atmos height",
+          "pros": [
+            "7.1 actual detachable battery rear pair and separate10in mains sub",
+            "HDMI eARC/optical, rears dock for charging; virtual, not physical up-firing"
+          ],
+          "cons": [
+            "Confirm rear battery/recharge and sub outlet",
+            "No guaranteed Atmos effect or physical upward driver claim"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://uk.jbl.com/BAR-800MK2.html/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "JBL Bar 800MK2 7.1 Soundbar UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "JBL Bar 1000MK2 7.1.4 Soundbar",
+          "bestFor": "Detachable surround and physical up-firing",
+          "pros": [
+            "7.1.4, two upward bar drivers plus two upward detachable rear drivers; separate10in mains sub",
+            "Three HDMI source inputs, eARC output and optical,4K HDR10+/Dolby Vision passthrough"
+          ],
+          "cons": [
+            "Check actual source/TV supported formats and regional power; USB media US only",
+            "Recharge rear units as directed; no room coverage or sound quality assurance"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-1000MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/BAR-1000MK2.html/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar US",
+          "uk_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar UK"
         }
       ],
       "faqs": [
@@ -17881,8 +18941,41 @@
         {
           "question": "Can I wall mount a soundbar below any television?",
           "answer": "Measure the available width, cable clearance and TV sensors, and confirm the bracket or optional mount designed for the exact bar. A wall below the TV may work for Ray, Beam or Q600F if installed according to its instructions. Do not block up-firing channels or assume a generic TV mounting bracket supports the bar."
+        },
+        {
+          "question": "Does a 9.1.4 soundbar necessarily come with separate rear speakers?",
+          "answer": "No. A channel rendering label can refer to a single bar with multiple internal drivers. Check physical boxes, included rear speakers, upward-facing hardware and optional components separately."
         }
-      ]
+      ],
+      "decisionSections": [
+        {
+          "heading": "Physical speakers versus virtual or rendered channels",
+          "body": "Sony HT-S2000 and HT-A3000 use a single 3.1 bar with built-in sub drivers and virtual height. Sonos Arc Ultra renders maker9.1.4 with14 drivers in a single enclosure, not included separate rears. Samsung Q990F and JBL1000MK2 have physical separate rear units and physical up-firing channels.",
+          "points": [
+            "Check what is included, what is optional and exact rear/sub compatibility.",
+            "Wireless usually refers to signal; separate mains or rechargeable battery may still be necessary.",
+            "No guaranteed height, room coverage or sound quality from channel count alone."
+          ],
+          "reference": {
+            "label": "Sonos Arc Ultra official model",
+            "url": "https://www.sonos.com/en-us/shop/arc-ultra"
+          }
+        },
+        {
+          "heading": "TV-return port versus HDMI source input",
+          "body": "Sony S400 has ARC and optical, while S2000/A3000 and Sonos Arc Ultra have eARC/ARC return without HDMI source passthrough. JBL300/500MK2 add a separate source input; Samsung Q800F lists4K60 pass and Q990F4K120. Actual TV and source format support determine playback.",
+          "points": [
+            "Check exact TV ARC/eARC ports, audio output/passthrough and source format.",
+            "Do not infer Dolby Atmos or video passthrough from optical or HDMI label alone.",
+            "Measure under-screen clearance and confirm regional power for all included hardware."
+          ],
+          "reference": {
+            "label": "JBL Bar 300MK2 official product",
+            "url": "https://www.jbl.com/BAR-300MK2.html"
+          }
+        }
+      ],
+      "showDecisionSections": true
     },
     {
       "slug": "humidifiers-uk-buying-guide",
@@ -63563,12 +64656,12 @@
       "title": "Beginner 3D Printers US | Match the Print to Your Bench",
       "category": "Consumer Electronics",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three ELEGOO filament printers by working clearance, build volume and calibration. See when a large tray needs the Max and what the base Carbon 2 omits.",
+      "summary": "Compare ten US filament printers for ordinary adult-supervised hobby projects by build volume, working clearance, enclosure, levelling and single/multicolour package.",
       "seoTitle": "Beginner 3D Printers US | Match the Print to Your Bench",
-      "seoDescription": "Compare three ELEGOO filament printers by working clearance, build volume and calibration. See when a large tray needs the Max and what the base Carbon 2 omits.",
+      "seoDescription": "Compare 10 US beginner FDM 3D printers by nominal build volume, actual bench space, enclosure, auto levelling and included colour feeder.",
       "introduction": "Measure two things before ordering your first filament printer. How wide is the largest object you plan to make in one piece? How far can the machine move before it meets a wall? The Neptune 4 Pro and Max need considerably more room in use than their frames suggest.",
       "buyingChecklist": [
         "Preview your actual model in the slicer with supports and an adhesion brim enabled where needed.",
@@ -63612,6 +64705,32 @@
           "reference": {
             "label": "ELEGOO Centauri Carbon 2 specifications",
             "url": "https://us.elegoo.com/products/centauri-carbon-2"
+          }
+        },
+        {
+          "heading": "Open frame and factory enclosure",
+          "body": "Ender-3 V3 SE and KE and Adventurer 5M are open frame; 5M Pro and K2 Combo add factory enclosure, with their exact model dimensions and supported materials. Enclosure/filter alone does not make the air safe.",
+          "points": [
+            "Use an appropriately ventilated workspace, not a bedroom or cramped cupboard, and keep children and pets clear.",
+            "Measure moving bed and spool, service access, door and cables.",
+            "Follow exact manufacturer guidance and supervise normal operation."
+          ],
+          "reference": {
+            "label": "NIOSH 3D printing safety",
+            "url": "https://www.cdc.gov/niosh/bulletin/2024/safe-3d-printing.html"
+          }
+        },
+        {
+          "heading": "Compare automatic levelling and colour bundle",
+          "body": "SPARKX i7 nominal build260×260×255mm and body470×423×456mm differ from its spool height680mm. Its CFS Mini Autofill is not multicolour; CFS Lite Color Combo is a distinct package. AD5X includes four-colour IFS, and K2 Combo adds its specified CFS.",
+          "points": [
+            "Never assume feeder or filament compatibility from the printer brand alone.",
+            "Auto levelling supports setup but does not replace the manufacturer checks.",
+            "For ordinary desk/craft organizers, compare the actual part and build volume, not advertised maximum speed."
+          ],
+          "reference": {
+            "label": "Creality SPARKX i7 official model",
+            "url": "https://store.creality.com/products/sparkx-i7-3d-printer?store="
           }
         }
       ],
@@ -63666,6 +64785,125 @@
           "source": "https://us.elegoo.com/products/centauri-carbon-2",
           "sourceNote": "ELEGOO regional specifications for ELEGOO Centauri Carbon 2, checked 2026-12-31.",
           "availabilityNote": "Amazon US model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "Creality Ender-3 V3 SE FDM 3D Printer",
+          "bestFor": "Open frame for modest ordinary craft projects",
+          "pros": [
+            "220×220×250mm nominal build volume",
+            "CR Touch automatic bed level/auto Z offset, direct drive; maker PLA/PETG/TPU, SD card"
+          ],
+          "cons": [
+            "Bed travel and spool take more space than nominal build volume",
+            "Auto levelling does not remove setup or first layer checks"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://store.creality.com/products/ender-3-v3-se-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creality Ender-3 V3 SE FDM 3D Printer US"
+        },
+        {
+          "name": "Creality Ender-3 V3 KE FDM 3D Printer",
+          "bestFor": "Open frame with USB or Wi-Fi transfer",
+          "pros": [
+            "220×220×240mm nominal build volume, automatic levelling",
+            "USB/Wi-Fi; maker PLA/PETG and TPU95A listed"
+          ],
+          "cons": [
+            "Confirm exact US version and compatible spool/material",
+            "No speed/quality claim; do not leave running unattended"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://store.creality.com/products/ender-3-v3-ke-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creality Ender-3 V3 KE FDM 3D Printer US"
+        },
+        {
+          "name": "Flashforge Adventurer 5M FDM 3D Printer",
+          "bestFor": "Open frame CoreXY for everyday PLA/PETG",
+          "pros": [
+            "220×220×220mm nominal volume, automatic levelling",
+            "Maker supports PLA/PETG; use exact US-rated hardware"
+          ],
+          "cons": [
+            "Factory standard 5M is open; not an enclosed Pro or ABS-series recommendation",
+            "Confirm actual space, ventilation and power label"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://www.flashforge.com/products/adventurer-5m-3d-printer?country=US",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Flashforge Adventurer 5M FDM 3D Printer US"
+        },
+        {
+          "name": "Flashforge Adventurer 5M Pro FDM 3D Printer",
+          "bestFor": "Factory enclosure for ordinary hobby items",
+          "pros": [
+            "220×220×220mm nominal volume, automatic leveling and replaceable nozzle",
+            "1.75mm FDM PLA/PETG; maker includes HEPA and carbon filtration"
+          ],
+          "cons": [
+            "Enclosure/filter does not establish safe air quality; effective ventilation still necessary",
+            "No unattended use or emission reduction guarantee"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://www.flashforge.com/products/adventurer-5m-pro-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Flashforge Adventurer 5M Pro FDM 3D Printer US"
+        },
+        {
+          "name": "Flashforge AD5X FDM 3D Printer",
+          "bestFor": "Open-frame multicolour ordinary craft labels",
+          "pros": [
+            "220×220×220mm, automatic levelling; four-colour IFS",
+            "PLA/PETG; maker TPU95A single-colour only; optional enclosure not base"
+          ],
+          "cons": [
+            "IFS not interchangeable with Adventurer 5M/Pro, verify package",
+            "Use supervised ventilated area and approved materials"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://www.flashforge.com/products/flashforge-ad5x-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Flashforge AD5X FDM 3D Printer US"
+        },
+        {
+          "name": "Creality SPARKX i7 FFF 3D Printer",
+          "bestFor": "Larger ordinary organizer design envelope",
+          "pros": [
+            "260×260×255mm nominal build, automatic levelling; USB/Wi-Fi",
+            "Body470×423×456mm, spool-holder height680mm; PLA/PETG/TPU as maker lists"
+          ],
+          "cons": [
+            "Autofill CFS Mini does not add multicolour; CFS Lite Color Combo separate",
+            "Verify actual spool clearance, exact kit, material restrictions and regional power"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://store.creality.com/products/sparkx-i7-3d-printer?store=",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creality SPARKX i7 FFF 3D Printer US"
+        },
+        {
+          "name": "Creality K2 Combo Enclosed FDM 3D Printer",
+          "bestFor": "Factory enclosure and separately identified colour feeder package",
+          "pros": [
+            "260×260×260mm nominal volume, automatic levelling",
+            "Base printer404×436×545mm, USB/2.4GHz Wi-Fi; Combo adds CFS"
+          ],
+          "cons": [
+            "Base K2 differs from K2 Pro/Plus and has no active chamber heat",
+            "Check exact kit, approved PLA/PETG and operating space; enclosure not emission safety assurance"
+          ],
+          "verdict": "For ordinary household craft and organizer projects only. Check physical operating envelope, exact regional power, approved materials/spools and manufacturer instructions. Use supervised ventilated workspace away from children, pets and sleeping areas; no speed/quality/safety guarantee.",
+          "source": "https://store.creality.com/products/k2-combo-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creality K2 Combo Enclosed FDM 3D Printer US"
         }
       ],
       "faqs": [
@@ -63676,6 +64914,10 @@
         {
           "question": "Does Type-C mean I can power the printer from a laptop?",
           "answer": "No. It identifies the Neptune revision here. Use only the power arrangement specified for that exact machine."
+        },
+        {
+          "question": "Does an enclosed filament printer eliminate the need for ventilation?",
+          "answer": "No. Enclosure and filters are construction features, not an air-quality guarantee. Use effective source control and ventilation, follow manufacturer and qualified safety guidance, and supervise hot/moving components."
         }
       ]
     },
@@ -63684,12 +64926,12 @@
       "title": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
       "category": "Consumer Electronics",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "summary": "Compare eleven UK beginner filament printers by nominal volume, physical workspace, factory enclosure, automatic levelling and exact colour package.",
       "seoTitle": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
-      "seoDescription": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "seoDescription": "Compare 11 UK FDM 3D printers for ordinary hobby projects: build volume, open or enclosed frame, auto levelling, working space and colour bundle.",
       "introduction": "A tray with four colour-coded compartments offers two routes. Print separate inserts on a Neptune and assemble them, or use the Carbon 2 Combo to change colours during a print. If the tray has to span 280 mm in one piece, the Plus has the largest bed here.",
       "buyingChecklist": [
         "Measure the design in its intended orientation and leave room for supports or an extra border.",
@@ -63733,6 +64975,32 @@
           "reference": {
             "label": "ELEGOO Centauri Carbon 2 Combo specifications",
             "url": "https://uk.elegoo.com/products/centauri-carbon-2-combo"
+          }
+        },
+        {
+          "heading": "Physical setup and ventilation",
+          "body": "Ender-3 V3 Plus lists300×300×330mm nominal volume but requires its actual motion envelope. Adventurer 5M and 5M Pro share220mm cube volume, not the same frame. Kobra S1 has a250mm enclosed cube; factory enclosure is not a guarantee of clean air.",
+          "points": [
+            "Set up in an effectively ventilated, supervised workspace, not cramped sleeping space.",
+            "Measure bed motion, spool and cable clearance or enclosed door opening.",
+            "Follow exact model manual and keep children/pets away."
+          ],
+          "reference": {
+            "label": "NIOSH 3D printing safety",
+            "url": "https://www.cdc.gov/niosh/bulletin/2024/safe-3d-printing.html"
+          }
+        },
+        {
+          "heading": "Base printer versus colour bundles",
+          "body": "AD5X integrates four-colour IFS but 5M/5M Pro are distinct. SPARKX i7 Autofill CFS Mini is not multicolour, while compatible Color Combo CFS Lite is separately specified. K2 Combo includes CFS; Kobra S1 ACE Pro is separate from base.",
+          "points": [
+            "Verify kit name, approved material/spool and regional plug/voltage.",
+            "Check nominal volume against actual ordinary craft/object footprint.",
+            "Avoid performance comparisons based only on maximum quoted speed."
+          ],
+          "reference": {
+            "label": "Creality K2 Combo UK exact model",
+            "url": "https://store.creality.com/uk/products/creality-k2-combo-3d-printer"
           }
         }
       ],
@@ -63787,6 +65055,142 @@
           "source": "https://uk.elegoo.com/products/centauri-carbon-2-combo",
           "sourceNote": "ELEGOO regional specifications for ELEGOO Centauri Carbon 2 Combo, checked 2026-12-31.",
           "availabilityNote": "Amazon UK model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "Creality Ender-3 V3 SE FDM 3D Printer",
+          "bestFor": "Open frame for compact hobby footprint",
+          "pros": [
+            "220×220×250mm nominal build volume",
+            "CR Touch bed levelling/auto Z offset, direct drive, SD card; maker PLA/PETG/TPU"
+          ],
+          "cons": [
+            "Allow full bed movement, cable and spool clearance",
+            "Check exact supplied UK plug and manufacturer setup"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/ender-3-v3-se-3d-printer?country=GB&currency=GBP",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality Ender-3 V3 SE FDM 3D Printer UK"
+        },
+        {
+          "name": "Creality Ender-3 V3 Plus FDM 3D Printer",
+          "bestFor": "Larger nominal open-frame build size",
+          "pros": [
+            "300×300×330mm maker build volume",
+            "One-click auto levelling, USB/Wi-Fi, ordinary PLA/PETG maker listed"
+          ],
+          "cons": [
+            "Measure full operating envelope rather than build size alone",
+            "Supervised ventilated workspace, no speed/quality comparison"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/ender-3-v3-plus-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality Ender-3 V3 Plus FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge Adventurer 5M FDM 3D Printer",
+          "bestFor": "Open frame CoreXY ordinary craft option",
+          "pros": [
+            "220×220×220mm nominal volume, automatic levelling",
+            "Manufacturer lists PLA/PETG; regional rated hardware must be checked"
+          ],
+          "cons": [
+            "Factory standard is open; optional enclosure does not make it 5M Pro",
+            "No ABS-series claim for base; proper ventilation required"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/adventurer-5m-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge Adventurer 5M FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge Adventurer 5M Pro FDM 3D Printer",
+          "bestFor": "Factory enclosed filament model",
+          "pros": [
+            "220×220×220mm nominal size, automatic levelling, replaceable nozzle",
+            "Maker1.75mm FDM and PLA/PETG; included HEPA and carbon"
+          ],
+          "cons": [
+            "Filtration is not clean-air or unattended-use guarantee",
+            "Confirm actual supplied voltage, clearances and source control"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/adventurer-5m-pro-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge Adventurer 5M Pro FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge AD5X FDM 3D Printer",
+          "bestFor": "Integrated four-colour IFS for ordinary craft items",
+          "pros": [
+            "220×220×220mm volume, one-click auto levelling",
+            "IFS4 colours, PLA/PETG, TPU95A single-colour only in maker guidance"
+          ],
+          "cons": [
+            "Base enclosure is optional; IFS not interchangeable with 5M/5M Pro",
+            "Check material and spool restrictions, exact kit and local power"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/ad5x-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge AD5X FDM 3D Printer UK"
+        },
+        {
+          "name": "Creality SPARKX i7 FFF 3D Printer",
+          "bestFor": "Larger build format with separate bundle choices",
+          "pros": [
+            "260×260×255mm nominal build, auto levelling, USB/Wi-Fi",
+            "Body470×423×456mm, spool holder height680mm, maker PLA/PETG/TPU"
+          ],
+          "cons": [
+            "CFS Mini Autofill differs from multicolour CFS Lite Color Combo",
+            "Confirm exact bundle & spool/working clearance; no capacity claim for optional accessories"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/sparkx-i7-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality SPARKX i7 FFF 3D Printer UK"
+        },
+        {
+          "name": "Creality K2 Combo Enclosed FDM 3D Printer",
+          "bestFor": "Enclosed 260mm cube and bundled CFS",
+          "pros": [
+            "260×260×260mm nominal, automatic levelling, USB/2.4GHz Wi-Fi",
+            "Base404×436×545mm; Combo adds CFS, maker PLA/PETG"
+          ],
+          "cons": [
+            "K2 is not Pro or Plus; base no active chamber heating",
+            "Check actual spool/door/ventilation clearance and supplied regional kit"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/creality-k2-combo-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality K2 Combo Enclosed FDM 3D Printer UK"
+        },
+        {
+          "name": "Anycubic Kobra S1 Enclosed CoreXY FDM Printer",
+          "bestFor": "Enclosed 250mm cube, separate ACE package",
+          "pros": [
+            "250×250×250mm, LeviQ3 levelling/Z offset",
+            "Maker PLA/PETG/TPU; USB print-only, slicer/app; ACE Pro separate"
+          ],
+          "cons": [
+            "TPU direct feed only per maker, not through ACE; exact package varies",
+            "Ventilation required; no unattended or performance claim"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.anycubic.com/collections/fdm-3d-printer/products/kobra-s1",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Anycubic Kobra S1 Enclosed CoreXY FDM Printer UK"
         }
       ],
       "faqs": [
@@ -63797,6 +65201,10 @@
         {
           "question": "Can an enclosed model go in any spare room?",
           "answer": "No. An enclosure helps manage the print environment. Consider emissions, ventilation, clearances and supervision before choosing a room. This guide covers adult-operated filament printers only."
+        },
+        {
+          "question": "Are all automatic levelling printers ready to print without supervision?",
+          "answer": "No. Follow manufacturer setup and first-layer checks, use appropriate ventilation and keep hot and moving components clear during supervised operation."
         }
       ]
     },

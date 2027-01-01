@@ -190,7 +190,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">{a4Comparison ? 'A4 copying, feeder and extra paper input' : 'Key decision point'}</th></tr></thead>
+          <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">{a4Comparison ? 'Copying, feeder and paper input' : 'Key decision point'}</th></tr></thead>
           <tbody>
             {products.map((product) => (
               <tr>
