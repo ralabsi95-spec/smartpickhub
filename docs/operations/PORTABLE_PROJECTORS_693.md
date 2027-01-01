@@ -1,0 +1,3 @@
+# Cohort 693 — Portable projector regional model choices
+
+Seven new exact models, five dual and two US; native resolution vs supported input, ANSI/ISO/LED labels not converted, true battery vs external supply, USB-C power vs video. GV31 exact recall excluded; official CPSC https://www.cpsc.gov/Recalls/2026/BenQ-America-Recalls-GV31-Portable-Projectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards and OPSS https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-benq-gv31-portable-mini-projector-2605-0190 . No weather/daylight, brightness quality, app longevity, battery runtime, safety, stock/price or listing guarantees.
