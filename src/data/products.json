@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3156,
+    "productCount": 3162,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -48653,10 +48653,10 @@
       "title": "US Water-Powered Backup Sump Pumps: Municipal Supply Buying Guide",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six water-powered emergency backups by municipal water requirements, conditional flow ratings and alarm options.",
+      "summary": "Compare 12 US water-powered backup pump, package and independent alarm records by municipal supply, matched pressure/head conditions, local approved backflow protection, pit fit and local or remote alert limits.",
       "seoTitle": "Water-Powered Backup Sump Pumps US: City Water Buying Guide",
       "seoDescription": "Compare Liberty SumpJet, Zoeller 540 FLEX and Basepump models. Check city water supply, pump capacity, backflow requirements and alarms.",
       "introduction": "A water-powered emergency sump pump relies on the municipal drinking-water supply instead of a battery to move sump water. It is not a replacement for a primary pump. It can be useful during electrical outages where city water continues, but is unsuitable if a private well pump loses power. The correct choice requires a qualified plumber's assessment of water-service capacity, discharge, local code and potable-water backflow protection. No installation instructions or flood-prevention guarantee are offered.",
@@ -48693,6 +48693,45 @@
           "reference": {
             "label": "Basepump model table",
             "url": "https://basepump.com/basepump/"
+          }
+        },
+        {
+          "heading": "Measure pressure and flow at matching conditions",
+          "body": "Basepump publishes RB750 and HB1000 results at static supply pressure and10ft lift: at40PSI 700GPH and950GPH respectively, at60PSI750GPH and1000GPH. Zoeller 540 publishes40PSI at10ft total dynamic head12.7GPM,15ft7.4GPM and20ft2GPM. Liberty SJ10 inlet range20–100PSI and model chart has specific flowing pressure/head conditions. These are different test definitions, not a same-condition brand ranking.",
+          "points": [
+            "Qualified plumber verifies supply pressure at required flow and exact lift/head.",
+            "Static pressure with faucets/pump off is not same as flowing inlet pressure.",
+            "Do not select solely by nominal PSI or claim flood prevention."
+          ],
+          "reference": {
+            "label": "Basepump exact performance table",
+            "url": "https://basepump.com/basepump/"
+          }
+        },
+        {
+          "heading": "Municipal water, backflow and continuous availability",
+          "body": "Water-powered backup depends on municipal supply with adequate pressure/flow during outage. Basepump claims two gallons sump water per one gallon municipal water at90PSI static and10ft lift; do not extrapolate that ratio or claim it is lowest consumption. Included dual checks in kits do not establish utility approval. Midland and Grand Rapids examples require utility assessment and high-hazard approved protection in applicable cases.",
+          "points": [
+            "Licensed plumber and local utility determine exact approved backflow device and testing.",
+            "A vented dual check is not blanket code compliance; do not substitute or bypass protection.",
+            "Verify municipal supply availability and permitted discharge, including water use during extended outage."
+          ],
+          "reference": {
+            "label": "City of Midland official water-driven sump pump advisory",
+            "url": "https://cityofmidlandmi.gov/1605/Water-Driven-Sump-Pump-Advisory"
+          }
+        },
+        {
+          "heading": "Kit fit and separate alarms",
+          "body": "RB750-EZ and HB1000-PRO are kit configurations, not stronger pumps. The maker lists small-pit placement conditions; installer confirms actual fit, primary pump and float clearance. Basepump and Zoeller list independent alarm options. Local battery backup is not a promise of remote alerts during a network or power outage.",
+          "points": [
+            "Confirm exact sensor, controller distinction and power needs.",
+            "Wi-Fi alarms require network/internet/server; use independent local alert where appropriate.",
+            "No standalone alarm will prevent flooding; qualified risk and backup assessment."
+          ],
+          "reference": {
+            "label": "Zoeller 540 FLEX exact technical sheet",
+            "url": "https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/"
           }
         }
       ],
@@ -48798,6 +48837,108 @@
           "source": "https://basepump.com/basepump/",
           "sourceNote": "Basepump documents HB1000 and its conditional performance table.",
           "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Basepump RB750-EZ water-powered backup kit",
+          "us_identifier": "Basepump RB750-EZ water-powered backup kit US",
+          "bestFor": "Same RB750 core with included kit accessories",
+          "pros": [
+            "RB750 ejector and kit of fittings, alarm and brass dual check",
+            "Separate vented-check RB750-EZ-V variant per manufacturer"
+          ],
+          "cons": [
+            "Kit is not a higher output pump; dual check may not satisfy utility requirements",
+            "Model-specific pressure/flow and fit assessment required"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/basepump-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump HB1000-PRO water-powered backup kit",
+          "us_identifier": "Basepump HB1000-PRO water-powered backup kit US",
+          "bestFor": "Same HB1000 core with more included kit accessories",
+          "pros": [
+            "HB1000 ejector, fittings, alarm and dual check package",
+            "Separate vented-check HB1000-PRO-V option"
+          ],
+          "cons": [
+            "Does not increase core output; local approved backflow may differ",
+            "Manufacturer small basin guidance must be validated for primary pump and float clearance"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/basepump-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump BWA-SW sump and floor high water alarm",
+          "us_identifier": "Basepump BWA-SW sump and floor high water alarm US",
+          "bestFor": "Independent local sump/floor alert",
+          "pros": [
+            "Sump and floor sensor configuration per manufacturer",
+            "Separate audible warning rather than pump controller"
+          ],
+          "cons": [
+            "Confirm exact sensors and power condition",
+            "Alarm does not pump water or prevent flooding"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/buy-online/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump BWA-WiFi Proteus high water alarm",
+          "us_identifier": "Basepump BWA-WiFi Proteus high water alarm US",
+          "bestFor": "Conditional remote level alert",
+          "pros": [
+            "Email/phone alerts via supported service",
+            "Separate alarm, not pump output or automatic controller"
+          ],
+          "cons": [
+            "Mains, Wi-Fi/internet and remote service required for remote alert",
+            "No remote alert guarantee in power outage"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/proteus-wi-fi-high-water-alarm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller APAK 10-4011 indoor alarm with reed float",
+          "us_identifier": "Zoeller APAK 10-4011 indoor alarm with reed float US",
+          "bestFor": "Separate local alert option for 540 FLEX",
+          "pros": [
+            "Indoor115V, 2AA local backup; 15ft sensor and6ft cord",
+            "Manufacturer 540 FLEX technical sheet identifies alarm option"
+          ],
+          "cons": [
+            "Not a pump controller; check actual placement with installer",
+            "Indoor use only and local backup conditional"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://zoellerpumps.com/product/standard-apak-indoor-alarm/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Z Control APAK 10-4013 WiFi reed sensor alarm",
+          "us_identifier": "Zoeller Z Control APAK 10-4013 WiFi reed sensor alarm US",
+          "bestFor": "Connected alert with local battery backup",
+          "pros": [
+            "Indoor115V, 2AA local backup and reed sensor",
+            "540 FLEX documented alarm option; remote requires connectivity"
+          ],
+          "cons": [
+            "Remote alert not guaranteed on outage or network fail",
+            "Independent high water alarm, not pump control"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://zoellerpumps.com/product/z-control-apak-indoor-alarm-with-reed-sensor/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
