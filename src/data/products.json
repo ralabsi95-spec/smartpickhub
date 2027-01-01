@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4562,
+    "productCount": 4566,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -26145,12 +26145,12 @@
       "title": "Digital Calipers US: Choose a Measuring Tool by Range, Accuracy and Features",
       "category": "DIY & Tools",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US digital calipers for practical non-critical DIY measurements. Decide between fractional display, absolute encoding, IP ratings and digital data output.",
+      "summary": "Compare eight documented US digital caliper choices for ordinary bench checks by 150/200mm range, readable units and increment, jaw access, depth rod and documented data output. A displayed digit or maker tolerance is not independent calibration.",
       "seoTitle": "Digital Calipers US: 6-Inch Models and Measurement Accuracy",
-      "seoDescription": "Compare exact US digital calipers from four model families. Learn about 6-inch measuring range, fraction modes, accuracy, IP ratings and data output.",
+      "seoDescription": "Compare 8 US digital calipers: 150/200 mm range, metric/inch display, stated accuracy, data output and compatible cables.",
       "introduction": "A six-inch digital caliper is a useful everyday dimension tool for ordinary household projects and model building. It lets you compare a part's width, an opening or a recess, with suitable measurement technique. Choose by jaw geometry, manufacturer's stated tolerance, unit conversion and storage needs. This is a manufacturer-specification comparison, not hands-on measurement or a recommendation for regulated critical inspection.",
       "buyingChecklist": [
         "Check the maximum dimension, jaw length and depth rod for the pieces you actually measure.",
@@ -26187,6 +26187,19 @@
             "Protect the jaws and slide from drops and debris and follow the battery instructions.",
             "For shallow noncritical measurements, choose the correct reference face rather than forcing the caliper into the feature."
           ]
+        },
+        {
+          "heading": "Choose display units and data-output needs before model size",
+          "body": "Mitutoyo 500-197-32 has a manufacturer-listed 200 mm range with metric and inch display and no SPC output; 500-156-30 is metric-only with SPC output. Starrett EC799A-6/150 W/SLC and EC799B-6/150 W/SLC similarly differ in documented data output at the stated 150 mm range.",
+          "points": [
+            "Do not assume all similar product numbers have the same cable, output or units.",
+            "Choose jaw geometry and reach for ordinary measurement and compare the exact accuracy interval separately from resolution.",
+            "Critical acceptance or safety-related measurements require qualified methods and appropriately calibrated tools; no such conformity claim here."
+          ],
+          "reference": {
+            "label": "Mitutoyo ABSOLUTE model series and model-specific specifications",
+            "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/"
+          }
         }
       ],
       "products": [
@@ -26257,6 +26270,74 @@
           "source": "https://www.igaging.com/page12.html",
           "sourceNote": "iGaging exact OriginCal table identifies item 100-700-33, 0–6 inches, 0.0005 inch/0.01 mm/128th inch readout, 0.001 inch accuracy and YES data output.",
           "availabilityNote": "Exact model search for the named market only; seller, stock, price and calibration certificate are not independently verified."
+        },
+        {
+          "name": "Mitutoyo ABSOLUTE Digimatic 500-197-32",
+          "bestFor": "Longer dual-unit bench caliper without data output",
+          "pros": [
+            "0–200 mm / 8 in; 0.01 mm and 0.0005 in display increments",
+            "Maker lists ±0.02 mm / ±0.001 in and no SPC output"
+          ],
+          "cons": [
+            "No independent calibration guarantee",
+            "Verify object, range and actual jaw fit"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Mitutoyo ABSOLUTE Digimatic 500-197-32 US"
+        },
+        {
+          "name": "Mitutoyo ABSOLUTE Digimatic 500-156-30",
+          "bestFor": "Metric-only longer model with compatible data output",
+          "pros": [
+            "0–200 mm metric only; 0.01 mm increment",
+            "SPC output and carbide OD jaws per maker"
+          ],
+          "cons": [
+            "Not dual-unit; check compatible data cable/host",
+            "No inferred accuracy, IP or durability guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Mitutoyo ABSOLUTE Digimatic 500-156-30 US"
+        },
+        {
+          "name": "Starrett EC799A-6/150 W/SLC",
+          "bestFor": "General 150mm electronic caliper without output",
+          "pros": [
+            "0–150 mm, 0.0005 in / 0.01 mm display increment",
+            "Integrated depth rod, no data output; maker ±0.02 mm across stated 150mm range"
+          ],
+          "cons": [
+            "Included standard letter not an independent calibration guarantee",
+            "Do not use as proof of critical inspection conformity"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.starrett.com/products/precision-measuring-tools/precision-hand-tools/slide-calipers/electronic-calipers/EC799A-6/150%20W/SLC",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Starrett EC799A-6/150 W/SLC US"
+        },
+        {
+          "name": "Starrett EC799B-6/150 W/SLC",
+          "bestFor": "Comparable range with compatible SPC output option",
+          "pros": [
+            "0–150 mm model; same class of display increment",
+            "Maker specifies SPC output option"
+          ],
+          "cons": [
+            "Check exact cable and documented accuracy segments",
+            "No inferred certification or calibrated accuracy guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://checkout.starrett.com/ec799b-6-150-electronic-caliper-with-slc/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Starrett EC799B-6/150 W/SLC US"
         }
       ],
       "faqs": [
@@ -26271,6 +26352,10 @@
         {
           "question": "Which six-inch caliper works with digital recording?",
           "answer": "Check the exact output model and compatible interface. iGaging lists data output for OriginCal 100-700-33; Mitutoyo 500-196-32 and Starrett 798A-6/150 have no stated output."
+        },
+        {
+          "question": "Do electronic calipers automatically transmit measurement data?",
+          "answer": "No. A digital display does not imply a data-output feature. For example 500-197-32 is a no-SPC model while 500-156-30 offers documented SPC output. Verify the exact model and compatible cable/host."
         }
       ]
     },
