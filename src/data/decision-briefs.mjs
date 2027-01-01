@@ -40,6 +40,21 @@ const brief = {
   'colour-product-label-printers-us-uk': [
     {model:'Epson ColorWorks CW-C4000e (UK) / CW-C4000 (US)', decision:'Four-inch-class colour product labels', detail:'Pigment ink and compatible label stock. Check actual print width, not only media width.'},
     {model:'Primera LX610e (UK) / LX610 (US)', decision:'Custom shapes on compatible media', detail:'Integrated digital contour cutter; distinguish contour cutting from ordinary cross cutting.'}
+  ],
+  'integrated-fridge-freezers-uk-buying-guide': [
+    {model:'Liebherr ICNb 5123 Plus NoFrost integrated fridge freezer', decision:'1772–1788 mm fixed-door niche', detail:'Automatic freezer defrost, 183.3 L fresh plus 69.9 L freezer. Verify installer drawings and panel limits.'},
+    {model:'Siemens KI96NVFD0G tall integrated fridge freezer', decision:'1940 mm niche with fixed flat hinge', detail:'215 L fridge and 75 L freezer. Match the furniture door mounting and ventilation drawing.'},
+    {model:'Siemens KI96NNSE0 tall integrated fridge freezer', decision:'1940 mm niche with sliding hinge', detail:'Same declared compartment totals, different furniture hinge system. Do not assume the panels interchange.'}
+  ],
+  'wireless-charging-pads-stands-us-uk': [
+    {model:'Belkin WIA001 Qi 10W flat wireless charging pad', decision:'Ordinary Qi phone pad', detail:'Nonmagnetic flat pad; maximum depends on the exact phone and included power supply.'},
+    {model:'Anker MagGo A25M8 Qi2 tri-fold 3-in-1 charging pad', decision:'Three compatible devices when travelling', detail:'15 W phone plus 5 W watch plus 5 W earbuds is 25 W total, not 25 W phone output.'},
+    {model:'Anker Prime A25N1 Qi2.2 25W foldable 3-in-1 charging station', decision:'Supported higher-power magnetic phone', detail:'Up to 25 W on supported phone and software; verify watch, case and power supply requirements.'}
+  ],
+  'travel-plug-adapters-us-uk': [
+    {model:'Masterplug TAEUR2-MP two socket UK to Europe travel adaptor', decision:'UK plug to supported European outlet', detail:'Two UK sockets; verify the exact destination socket, local voltage, earthing and combined load.'},
+    {model:'Ceptics PAK-30W-7 Type G travel adapter', decision:'US plugs to a supported Type G outlet', detail:'Two US sockets plus USB-C up to 30 W with compatible devices. Does not change mains voltage.'},
+    {model:'Epicka TA-105S 45W universal travel adapter', decision:'Multiple USB devices on a compatible route', detail:'Three USB-C and two USB-A ports; check power sharing and exact socket, voltage and earth requirements.'}
   ]
 };
 export function getDecisionBrief(guide) {
