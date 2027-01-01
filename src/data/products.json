@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1891,
+    "productCount": 1896,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -63507,6 +63507,187 @@
         {
           "question": "Can I use occupancy sensing as a medical or emergency alarm?",
           "answer": "No. These consumer devices are not a substitute for qualified safety or medical systems and may miss or falsely report occupancy."
+        }
+      ]
+    },
+    {
+      "slug": "whole-home-electricity-energy-monitors-us-uk",
+      "title": "Whole-Home Electricity Monitors US & UK: Smart Meter, Circuits and Solar",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare professionally installed energy-monitoring systems and supplier meter alternatives for actual electricity use, circuit detail, solar import/export and local or cloud data.",
+      "seoTitle": "Best Whole-Home Energy Monitors US & UK: Monitor Electricity Safely",
+      "seoDescription": "Compare Shelly EM Gen3, Gen4, Pro 3EM v2 and Emporia Vue 3 by regional fit, measurement scope, cloud/local data and electrician quotes.",
+      "introduction": "If you want to know where electricity is going, start with your existing supplier or utility meter and consider the extra detail needed. A fixed circuit monitor is not an ordinary smart plug and should be installed only by a qualified professional. Personal energy data can reveal household routines; check access and retention. This guide compares documented monitoring choices, not wiring, installation or electrical diagnostics.",
+      "buyingChecklist": [
+        "Decide whether the supplier meter, existing app or plug-level monitoring of compatible low-risk devices already answers your question.",
+        "Ask a qualified electrician to assess supply type, equipment approval, measurement scope, space and safe complete installation.",
+        "Compare total-home versus additional circuit monitoring, actual historical retention and local/cloud support.",
+        "For solar, compare import/export and generation scope using professionally approved equipment and current utility data; do not assume a single meter sees all flows.",
+        "Compare complete installed quote, warranty, data privacy and ongoing access; measurements are not guaranteed bill savings."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Supplier meter versus additional home monitor",
+          "body": "In Great Britain, a smart meter sends readings to the supplier and an in-home display can show current usage and cost. The UK Glow Display and CAD is another consumer-access-device option for compatible enrolled meter customers; the manufacturer notes limitations including some communications hubs. Ask the supplier before buying a duplicate system. US utility dashboard options vary by provider.",
+          "points": [
+            "A power plug records one compatible device; it cannot measure a whole home. Do not place one between high-load, heat-producing or fixed equipment.",
+            "Do not open or alter a utility meter or consumer unit. Customer access devices need eligible meter/account consent and supported communications. Glow UK compatibility: https://shop.glowmarkt.com/products/display-and-cad-combined-for-smart-meter-customers."
+          ],
+          "reference": {
+            "label": "Ofgem smart-meter guidance",
+            "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/get-help-your-smart-meter"
+          }
+        },
+        {
+          "heading": "Single-phase and multi-channel monitoring",
+          "body": "Shelly EM Gen3 and Gen4 document two-channel single-phase measurement options. Shelly Pro 3EM v2 is a professional DIN rail product with multi-channel measurement. In the US, Emporia Vue 3 has separate packages with main monitoring and 8 or 16 circuit sensors. The exact supply and site assessment matters more than the number on the box.",
+          "points": [
+            "Ask the electrician to confirm the correct approved model, actual installation constraints, scope and measurement limits. No consumer panel or wiring work.",
+            "Do not infer whole-home coverage from an individual current-transformer rating or number of sensors. Ask the installer to document what is measured and what is omitted."
+          ],
+          "reference": {
+            "label": "Shelly Pro 3EM v2 specification",
+            "url": "https://www.shelly.com/products/shelly-pro-3em-v2"
+          }
+        },
+        {
+          "heading": "Cloud data, local retention and app choices",
+          "body": "Emporia describes app and cloud access with no supported local device access. Shelly documents local records and integrations that vary by generation. Gen4 supports newer connectivity options; check actual feature exposure and current regional support before purchasing.",
+          "points": [
+            "Compare retention, export, privacy and what happens during internet interruption; a vendor app statement is not a guarantee of every third-party feature.",
+            "On-device history, app data and supplier billing are not interchangeable. Use the supplier’s actual meter/tariff for billing disputes."
+          ],
+          "reference": {
+            "label": "Emporia Vue support and cloud scope",
+            "url": "https://help.emporiaenergy.com/en/articles/14809158-how-your-vue-works"
+          }
+        },
+        {
+          "heading": "Solar, import/export and professional scope",
+          "body": "A home with solar, battery storage or EV charging may have multiple electricity flows. Ask the qualified installer to identify the intended scope and whether the approved model can report production and consumption separately. A monitoring device does not itself make grid exporting, load automation or savings suitable or authorised.",
+          "points": [
+            "Compare actual readings over a relevant period against the utility’s own data, accounting for different intervals and coverage.",
+            "Do not alter protective, load-control or inverter settings. Use the manufacturer, supplier and electrician for any electrical change."
+          ],
+          "reference": {
+            "label": "UK government smart meter data guidance",
+            "url": "https://www.gov.uk/guidance/smart-meters-how-they-work"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Shelly EM Gen3 50A energy monitor",
+          "bestFor": "Professionally assessed limited single-phase metering channels",
+          "pros": [
+            "Documented two-channel measurement capability and included 50A clamp variant",
+            "Manufacturer describes on-device history and app integration"
+          ],
+          "cons": [
+            "Not a universal whole-house specification; electrician must assess actual installation and approvals",
+            "Hardware requires professional installation, data retention differs from newer variant"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-em-gen3",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-em-gen3; US product https://us.shelly.com/products/shelly-em-gen3-50a. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly EM Gen3 50A clamp UK energy monitor",
+          "us_identifier": "Shelly EM Gen3 50A clamp US energy monitor"
+        },
+        {
+          "name": "Shelly EM Gen4 energy monitor",
+          "bestFor": "Professionally assessed measurement with newer local integration choices",
+          "pros": [
+            "Manufacturer lists single-phase two-channel meter and newer Wi-Fi/Zigbee/Matter features",
+            "Documented 30-day local history at one-minute resolution under specified conditions"
+          ],
+          "cons": [
+            "Actual platform exposure and sensing fit depend on configuration and exact variant",
+            "Not a plug-in meter or rated permission for remote load switching"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-em-gen4",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-em-gen4; US product https://us.shelly.com/products/shelly-em-gen4. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly EM Gen4 50A smart energy meter UK",
+          "us_identifier": "Shelly EM Gen4 50A smart energy meter US"
+        },
+        {
+          "name": "Shelly Pro 3EM v2 120A energy monitor",
+          "bestFor": "Professionally specified multi-channel or three-phase monitoring",
+          "pros": [
+            "Separate v2 DIN rail variant and manufacturer 120A transformer family",
+            "Metering of consumption and production and documented network/local records"
+          ],
+          "cons": [
+            "Not the original discontinued European Pro 3EM offer; verify v2 and approved local installation",
+            "Three channels are not arbitrary panel/circuit compatibility; electrician only"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-pro-3em-v2",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-pro-3em-v2; US product https://us.shelly.com/products/shelly-pro-3em-v2. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly Pro 3EM v2 120A DIN energy meter UK",
+          "us_identifier": "Shelly Pro 3EM-120 V2 DIN energy meter US"
+        },
+        {
+          "name": "Emporia Vue 3 Home Energy Monitor 8 circuit sensors",
+          "bestFor": "Qualified US residential whole-home and selected circuit monitoring",
+          "pros": [
+            "Manufacturer lists distinct main-plus-8-sensor package",
+            "Cloud/app viewing of energy by monitored circuits"
+          ],
+          "cons": [
+            "No supported local device access; internet dependency",
+            "Electrician must confirm panel, service, correct kit and local approval"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+          "sourceNote": "Official manufacturer documentation ; US product https://shop.emporiaenergy.com/products/emporia-vue-3. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "us_identifier": "Emporia Vue 3 Home Energy Monitor 8 sensors US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Emporia Vue 3 Home Energy Monitor 16 circuit sensors",
+          "bestFor": "Qualified US residential monitoring with more individual circuits",
+          "pros": [
+            "Manufacturer lists separate 16-sensor package and whole-home monitoring",
+            "Detailed circuit-level reporting through Emporia app"
+          ],
+          "cons": [
+            "Number of sensors is not universal panel fit or guaranteed accurate coverage",
+            "No local access; installation and current compatible service assessed professionally"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+          "sourceNote": "Official manufacturer documentation ; US product https://shop.emporiaenergy.com/products/emporia-vue-3. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "us_identifier": "Emporia Vue 3 Home Energy Monitor 16 sensors US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a clamp monitor if I already have a smart meter?",
+          "answer": "Not necessarily. Your existing meter or supplier app may already show total consumption. Consider extra circuit-level detail only when useful."
+        },
+        {
+          "question": "Can I fit current sensors inside my electrical panel myself?",
+          "answer": "No. Have a qualified electrician assess and install any fixed panel or consumer-unit monitoring equipment."
+        },
+        {
+          "question": "Can a home monitor guarantee lower bills?",
+          "answer": "No. Monitoring informs decisions. Actual savings depend on behaviour, tariffs, compatibility and installation costs."
+        },
+        {
+          "question": "Does a circuit monitor replace the billing meter?",
+          "answer": "No. Personal energy monitors are not automatically billing meters; refer to your supplier or utility for billing data."
         }
       ]
     }
