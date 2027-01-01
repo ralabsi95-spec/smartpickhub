@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3282,
+    "productCount": 3291,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -32527,10 +32527,10 @@
       "title": "USB Microphones for Streaming and Podcasts in the US and UK",
       "category": "USB Microphones",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Choose a USB mic for solo speech or a shared desk. Compare pickup patterns, live monitoring, vibration control and the option to add XLR later.",
+      "summary": "Compare 13 US/UK USB microphones by pickup pattern, USB versus XLR output or separate input, direct monitoring versus system audio, included stand and supported OS/app or console. No room-noise or quality guarantee.",
       "seoTitle": "USB Microphones for Streaming and Podcasts in the US and UK",
       "seoDescription": "Choose a USB mic for solo speech or a shared desk. Compare pickup patterns, live monitoring, vibration control and the option to add XLR later.",
       "introduction": "If a keyboard dominates your recordings, first decide where a microphone could sit close to your mouth without blocking the screen. For one person in a busy room, start with the Shure MV7+. For two people sharing a mic, start with seating and pickup pattern. For quiet narration, the RØDE offers a simple way to hear yourself as you record.",
@@ -32592,6 +32592,45 @@
           "reference": {
             "label": "Logitech US Yeti controls",
             "url": "https://www.logitechg.com/en-us/shop/p/yeti-premium-usb-microphone.988-000101"
+          }
+        },
+        {
+          "heading": "USB, XLR output or built-in extra input",
+          "body": "RØDE PodMic USB provides XLR or USB output; MV7i provides USB output plus combo analog input for a second supported source, not XLR output. Existing MV7+ has different connections. A second input cannot separate keyboard sound from speech already picked up by one microphone.",
+          "points": [
+            "Check actual host and input type, and multitrack mode if relevant.",
+            "Do not infer universal phone compatibility or instrument handling.",
+            "Use openly with permission and avoid recording unapproved conversations."
+          ],
+          "reference": {
+            "label": "Shure MV7i exact guide",
+            "url": "https://www.shure.com/en-US/docs/guide/MV7i"
+          }
+        },
+        {
+          "heading": "Direct voice monitoring versus system playback",
+          "body": "AT2020USB-X and NT-USB+ document direct monitoring controls. Wave3 MK.2 has wired monitor and software mixer. Wave Neo manual states headphone jack is system playback only, not direct microphone monitoring. SoloCast2 and Seiren V3 Mini have tap mute but no guaranteed accidental mute prevention.",
+          "points": [
+            "Check monitoring path, jack role and host compatibility.",
+            "Use exact detachable cable or approved replacement; no assumed universal cable features.",
+            "Speakers can create acoustic feedback; no headset-free echo guarantee."
+          ],
+          "reference": {
+            "label": "Elgato Wave Neo exact manual",
+            "url": "https://www.elgato.com/ww/en/s/user-manual/wave-neo"
+          }
+        },
+        {
+          "heading": "Portable setup, instrument and software support",
+          "body": "RØDE NT-USB+ documents vocals and guitar use; AT2020USB-X manual gives acoustic guitar context. Compact SoloCast2 and Seiren Mini have desk stands, while Wave Neo has removable riser. Wave3 MK.2 lists Windows11+/macOS14.2+; SoloCast2 names PS5 and PC/Mac, not all capture or console chat workflows.",
+          "points": [
+            "Match USB-C iPad/Android UAC2 and OS/version where maker supports them.",
+            "Choose body, mount and cable according to actual desk/travel setup.",
+            "Room acoustics and recording placement matter; no audio quality or dictation claim."
+          ],
+          "reference": {
+            "label": "Audio Technica AT2020USB-X exact manual",
+            "url": "https://docs.audio-technica.com/all/AT2020USB-X_UM_142420320_V1_EN_web_220816.pdf"
           }
         }
       ],
@@ -32667,6 +32706,168 @@
           "source": "https://hyperx.com/products/hyperx-quadcast-2-usb-microphone",
           "sourceNote": "HyperX US lists the pickup patterns and cable accessories. The UK page covers the mount and controls.",
           "availabilityNote": "Regional Amazon model searches, not verified direct listings. Check the exact model and included accessories."
+        },
+        {
+          "name": "Shure MV7i smart microphone and interface",
+          "us_identifier": "Shure MV7i US",
+          "bestFor": "USB mic with additional analog input",
+          "pros": [
+            "Dynamic cardioid USB-C output, combo XLR/quarter-inch instrument INPUT",
+            "Two channels with mixdown/multitrack modes and3.5mm monitoring, 48V mic phantom supported"
+          ],
+          "cons": [
+            "Not MV7+ XLR output or noise separation of one captured signal",
+            "Separate stand, supported host/app and exact compatible input"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.shure.com/en-US/products/microphones/mv7i",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.shure.com/en-GB/products/microphones/mv7i; documentation https://www.shure.com/en-US/docs/guide/MV7i.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Shure MV7i UK"
+        },
+        {
+          "name": "RØDE NT-USB+ cardioid condenser microphone",
+          "us_identifier": "Rode NT-USB Plus US",
+          "bestFor": "Desk vocals or acoustic recording with direct monitoring",
+          "pros": [
+            "USB-C24bit48kHz, included desk tripod/ring mount/pop filter",
+            "3.5mm direct monitoring with level/blend, supported USB-C tablet/Android host"
+          ],
+          "cons": [
+            "Not XLR output; exact app/host conditions",
+            "No guaranteed room noise isolation"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://rode.com/en-us/products/nt-usb-plus",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://rode.com/en-gb/products/nt-usb-plus; documentation https://rode.com/en-gb/user-guides/nt-usb-plus.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Rode NT-USB Plus UK"
+        },
+        {
+          "name": "RØDE PodMic USB dynamic microphone",
+          "us_identifier": "Rode PodMic USB US",
+          "bestFor": "Metal body, USB or XLR output",
+          "pros": [
+            "Dynamic cardioid, all-metal construction, XLR OUT or USB-C OUT",
+            "3.5mm USB monitoring with level and external pop filter"
+          ],
+          "cons": [
+            "Separate stand; distinguish XLR-only PodMic",
+            "No guaranteed noise rejection"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://rode.com/en-us/products/podmic-usb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://rode.com/en-gb/products/podmic-usb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Rode PodMic USB UK"
+        },
+        {
+          "name": "Elgato Wave:3 MK.2 USB microphone",
+          "us_identifier": "Elgato Wave 3 MK.2 US",
+          "bestFor": "Supported software mixer and direct monitor",
+          "pros": [
+            "Cardioid condenser24bit48kHz, USB-C 2.0 HS, direct wired monitor",
+            "Wave Link, onboard DSP, stand/cable and mount adapter; maker Windows11+/macOS14.2+"
+          ],
+          "cons": [
+            "Check exact software/OS/capture app; console not assumed",
+            "Not old Wave:3 revision; no tested DSP or noise guarantee"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.elgato.com/us/en/p/wave-3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/wave-3.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Elgato Wave 3 MK.2 UK"
+        },
+        {
+          "name": "Elgato Wave Neo USB microphone",
+          "us_identifier": "Elgato Wave Neo US",
+          "bestFor": "Compact desktop with optional riser",
+          "pros": [
+            "Cardioid USB-C condenser, desk stand and10cm riser",
+            "Foam filter,1.5m C-A cable and system audio headphone playback"
+          ],
+          "cons": [
+            "Manual says headphone jack system playback only, not direct mic voice monitoring",
+            "Wave Link desktop features depend on host/app"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.elgato.com/us/en/p/wave-neo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/wave-neo; documentation https://www.elgato.com/ww/en/s/user-manual/wave-neo.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Elgato Wave Neo UK"
+        },
+        {
+          "name": "HyperX SoloCast 2 AR0A0AA USB microphone",
+          "us_identifier": "HyperX SoloCast 2 AR0A0AA US",
+          "bestFor": "Compact pivot stand and named console support",
+          "pros": [
+            "Cardioid condenser, removable USB-C to A cable, weighted pivot base",
+            "Tap mute,3/8 and5/8 mount; PC/Mac/PS4/PS5 named"
+          ],
+          "cons": [
+            "No headphone monitoring claim; Pro model distinct",
+            "Console microphone compatibility does not guarantee streaming/chat workflow"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://hyperx.com/products/hyperx-solocast-2-gaming-usb-condenser-microphone",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.hp.com/gb-en/shop/products/accessories/hyperx-solocast-2-blk-mic-ar0a0aa.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "HyperX SoloCast 2 AR0A0AA UK"
+        },
+        {
+          "name": "Razer Seiren V3 Mini RZ19-05050100-R3U1 / R3M1",
+          "us_identifier": "Razer Seiren V3 Mini RZ19-05050100-R3U1 US",
+          "bestFor": "Small desk supercardioid USB mic",
+          "pros": [
+            "14mm supercardioid condenser, wired USB, removable desktop stand",
+            "Tap mute; compatible boom mounting conditional"
+          ],
+          "cons": [
+            "Pattern does not guarantee background rejection or accidental tap avoidance",
+            "No headphone monitoring claim"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.razer.com/streaming-microphones/razer-seiren-v3-mini/RZ19-05050100-R3U1",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/streaming-microphones/razer-seiren-v3-mini/RZ19-05050100-R3M1.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Razer Seiren V3 Mini RZ19-05050100-R3M1 UK"
+        },
+        {
+          "name": "Audio-Technica AT2020USB-X USB microphone",
+          "us_identifier": "Audio Technica AT2020USB-X US",
+          "bestFor": "Acoustic recording with direct monitoring",
+          "pros": [
+            "Cardioid condenser,16/24bit up to96kHz, direct monitor blend/volume",
+            "AT8702 desk stand and C-A2m cable/A-C adaptor, Windows11"
+          ],
+          "cons": [
+            "Check computer/app sample rates and room conditions",
+            "No loud guitar amp or ASMR result guarantee"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.audio-technica.com/en-us/at2020usb-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.audio-technica.com/en-gb/at2020usb-x; documentation https://docs.audio-technica.com/all/AT2020USB-X_UM_142420320_V1_EN_web_220816.pdf.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Audio Technica AT2020USB-X UK"
+        },
+        {
+          "name": "Logitech G Yeti Nano US988-000088 / UK988-000205",
+          "us_identifier": "Logitech Yeti Nano 988-000088 US",
+          "bestFor": "Compact stand and two pickup patterns",
+          "pros": [
+            "Cardioid and omni, tilting metal desk stand",
+            "USB and headphone output"
+          ],
+          "cons": [
+            "Not XLR, regional finishes differ",
+            "Omni may capture room sound; no noise rejection promise"
+          ],
+          "verdict": "Record only openly with permission. Match exact host OS/USB, pickup pattern, cable, software, mounting and monitor path. Room acoustics, distance and gain affect recording; no noise removal, transcription, microphone quality or console compatibility guarantee.",
+          "source": "https://www.logitechg.com/en-us/shop/p/yeti-nano-usb-microphone.988-000088",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.logitechg.com/en-gb/shop/p/yeti-nano-usb-microphone.988-000205.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech Yeti Nano 988-000205 UK"
         }
       ],
       "faqs": [
