@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1483,
+    "productCount": 1490,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -52553,6 +52553,237 @@
         {
           "question": "How do I check if a home EV charger is eligible for a rebate?",
           "answer": "Use the current local utility or authority approved equipment list, exact model and installation requirements. Eligibility and amounts vary; do not assume a rebate based on brand or ENERGY STAR alone."
+        }
+      ]
+    },
+    {
+      "slug": "home-ev-chargers-uk-buying-guide",
+      "title": "Home EV Chargers UK: 7kW, 22kW, Tethered and Solar Charging",
+      "category": "Car Technology",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare seven documented UK EV chargepoint variants by power, Type 2 connector, cable reach, smart tariffs, solar integration, load management and professional installation.",
+      "seoTitle": "Best Home EV Chargers UK: 7kW, 22kW, Solar and Smart Tariffs",
+      "seoDescription": "Compare myenergi zappi, Ohme and Hypervolt UK home EV chargers by tethered or socket, single/three phase, solar, tariffs and installer requirements.",
+      "introduction": "A home EV chargepoint is high-load electrical equipment that must suit the actual vehicle, property, parking arrangement and supply. In Great Britain, the seller must meet the applicable Electric Vehicles (Smart Charge Points) Regulations; Northern Ireland is outside the scope of that particular regulatory guidance. Ask a qualified chargepoint installer for the exact local requirements, compliance documents, property permissions and any distribution-network assessment. Compare manufacturer-rated models, not a guarantee of fit, compliance, tariff savings or charging speed.",
+      "buyingChecklist": [
+        "Identify exact car/year, native AC inlet, supported onboard AC power and typical home dwell time.",
+        "Measure charge port, parking and safe cable routing including tethered length or approved separate lead.",
+        "Have a qualified installer assess single/three-phase supply, available load, earthing/protection, DNO notification or approval and country-specific rules.",
+        "Check current technical file and statement of compliance for the exact GB model, and current product safety notices.",
+        "Compare smart tariff and vehicle integration, solar surplus, battery/eddi priorities and supported monitoring hardware with the provider.",
+        "Obtain total installer quote, property/landlord permissions and current OZEV eligibility before purchase, not assumed grants or savings."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "7 kW vs 22 kW is a supply and vehicle decision",
+          "body": "myenergi’s current zappi 2.1 multiphase models use the listed 22 kW series SKUs for either documented 7 kW single-phase or 22 kW three-phase setup. zappi GLO, Ohme Home Pro/ePod and Hypervolt Home 3 Pro are documented 7–7.4 kW single-phase choices. The vehicle may accept less than the charger rating.",
+          "points": [
+            "Ask a qualified installer and, where relevant, DNO to assess the actual supply and household loads; do not assume 22 kW is available at a home.",
+            "Choose according to actual travel and overnight time, vehicle AC limit, and total installed cost. No configuration, circuit or wiring guidance is provided."
+          ],
+          "reference": {
+            "label": "myenergi zappi multiphase model documentation",
+            "url": "https://www.myenergi.com/news/product-update-introducing-zappi-2-1-multiphase/"
+          }
+        },
+        {
+          "heading": "Tethered versus untethered and measured cable reach",
+          "body": "A tethered model includes its fixed cable; an untethered Type 2 socket needs a suitably approved cable for the vehicle. zappi 2.1 and GLO tethered options list 6.5 m; Ohme Home Pro offers exact 5 m and 8 m variants; Hypervolt lists 5, 7.5 and 10 m Type 2, with 10 m only Type 2. Check the exact vehicle inlet, especially older Type 1 vehicles and connector/cable support.",
+          "points": [
+            "Measure actual port position, safe parking and access before selecting cable length or installer-approved wall/post location.",
+            "Do not join cables, use improvised extensions or route across public spaces without authorised safe provision; myenergi advises against extending a tethered cable."
+          ],
+          "reference": {
+            "label": "myenergi approved cable guidance",
+            "url": "https://support.myenergi.com/hc/en-gb/articles/52059023256977-Can-I-extend-the-cable-on-a-tethered-zappi"
+          }
+        },
+        {
+          "heading": "Solar surplus, storage and managing home capacity",
+          "body": "zappi ECO modes distinguish using grid and surplus together, waiting for sufficient surplus and fastest available charging. myenergi documents supported eddi/libbi priority coordination and linked-system load management. Ohme describes Solar Boost and CT-dependent features; Hypervolt lists automatic load management and eco modes. These are distinct ecosystems, dependent on compatible sensors and actual professionally assessed installation.",
+          "points": [
+            "Ask the installer to confirm relevant solar/storage model, monitoring hardware, network, available load and supported behavior. A home with limited service cannot be assessed from fuse-size labels alone.",
+            "For multiple chargers use a manufacturer-supported professionally assessed system; do not daisy-chain or modify charging equipment."
+          ],
+          "reference": {
+            "label": "myenergi solar and priority integration",
+            "url": "https://support.myenergi.com/hc/en-gb/articles/50261817047697-Gridpay-Solar"
+          }
+        },
+        {
+          "heading": "Smart tariffs, mobile/Wi-Fi connectivity and access control",
+          "body": "Ohme documents mobile 4G multi-network connectivity and smart tariff scheduling; Hypervolt specifies 2.4 GHz Wi-Fi and myenergi GLO uses app, Wi-Fi/Bluetooth and optional RFID access. Octopus lists current charger support including Ohme and Hypervolt; actual tariff eligibility and integration can depend on the vehicle, account, model, location and current terms. The zappi datasheet documents Ethernet for the multiphase family.",
+          "points": [
+            "Check signal strength or approved connection choice, model features, any ongoing service/data terms, and exact energy supplier compatibility.",
+            "Compare manual off-peak schedules versus supported tariff automation or solar-priority charging under current terms. No savings, specific rate or tariff eligibility promised."
+          ],
+          "reference": {
+            "label": "Octopus current charger compatibility overview",
+            "url": "https://octopus.energy/our-chargers/"
+          }
+        },
+        {
+          "heading": "GB smart charging requirements and parking permissions",
+          "body": "GOV.UK says the smart chargepoint rules apply to private domestic/workplace chargepoints sold for Great Britain, with stated device-level requirements and statement of compliance. A product label alone does not establish a complete installation is safe. Property owners, renters and flat owners must check rights and permissions for parking and installation; cross-pavement schemes need local authority-approved arrangements, not a loose cable across a pavement.",
+          "points": [
+            "Ask the qualified installer whether the network operator must be informed before or after installation and which local protection and approvals apply.",
+            "Check the current OZEV scheme and exact model eligibility before installation; no grant approval, price or rights to a public parking space are implied."
+          ],
+          "reference": {
+            "label": "GOV.UK smart chargepoint seller guidance",
+            "url": "https://www.gov.uk/guidance/regulations-electric-vehicle-smart-charge-points"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "myenergi zappi 2.1 Multiphase Type 2 Tethered White",
+          "bestFor": "A compatible Type 2 AC vehicle with installer-assessed single- or three-phase supply",
+          "uk_identifier": "myenergi zappi 2.1 Multiphase Type 2 Tethered White ZAPPI-2H22TW-G",
+          "pros": [
+            "Current multiphase documentation rates 7 kW single-phase or 22 kW three-phase, vehicle dependent",
+            "6.5 m tethered cable, documented ECO/ECO+/FAST charging modes"
+          ],
+          "cons": [
+            "22 kW requires the suitable three-phase supply and vehicle AC capability, not a household assumption",
+            "Solar and storage outcomes depend on installed compatible ecosystem and actual generation"
+          ],
+          "verdict": "Compare exact local model and professional supply assessment; choose tethered if approved Type 2 matches.",
+          "source": "https://www.myenergi.com/product/zappi-ev-charger/",
+          "sourceNote": "Exact UK product/variant ZAPPI-2H22TW-G and manufacturer-rated features, not independent testing or an installation approval. https://www.myenergi.com/wp-content/uploads/2024/10/4.-zappi-Multiphase-Datasheet.pdf; https://www.myenergi.com/news/product-update-introducing-zappi-2-1-multiphase/",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "myenergi zappi 2.1 Multiphase Untethered Type 2 Socket Black",
+          "bestFor": "A household needing a Type 2 socket and suitable separate approved cable",
+          "uk_identifier": "myenergi zappi 2.1 Multiphase Untethered Type 2 Socket Black ZAPPI-2H22UB-G",
+          "pros": [
+            "Multiphase 7/22 kW documented variant, Type 2 locking socket",
+            "Compatible with documented myenergi solar generation management modes"
+          ],
+          "cons": [
+            "No tethered cable included; obtain properly approved compatible vehicle cable",
+            "Not an assurance of compatibility with every vehicle or solar/storage arrangement"
+          ],
+          "verdict": "Compare socket flexibility and exact approved cable before ordering.",
+          "source": "https://www.myenergi.com/product/zappi-ev-charger/",
+          "sourceNote": "Exact UK product/variant ZAPPI-2H22UB-G and manufacturer-rated features, not independent testing or an installation approval. https://www.myenergi.com/wp-content/uploads/2024/10/4.-zappi-Multiphase-Datasheet.pdf",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "myenergi zappi GLO Type 2 Tethered",
+          "bestFor": "A single-phase site where a compact screen-free charger and RFID access are useful",
+          "uk_identifier": "myenergi zappi GLO Type 2 Tethered ZAPPI-3AS07T-G",
+          "pros": [
+            "UK product page documents 7 kW single-phase, 6.5 m Type 2 tethered cable",
+            "App control, optional tap-to-charge RFID and documented solar ecosystem integration"
+          ],
+          "cons": [
+            "Screen-free model depends on supported app and commissioned system, unlike screen-based 2.1",
+            "Do not assume it has all 2.1 hardware or three-phase capability"
+          ],
+          "verdict": "Choose if compact layout, access controls and approved installation fit the need.",
+          "source": "https://www.myenergi.com/product/zappi-glo/",
+          "sourceNote": "Exact UK product/variant ZAPPI-3AS07T-G and manufacturer-rated features, not independent testing or an installation approval. https://support.myenergi.com/hc/article_attachments/44673214333457",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "Ohme Home Pro Type 2 5m",
+          "bestFor": "Supported single-phase Type 2 vehicle and a suitable short tethered cable reach",
+          "uk_identifier": "Ohme Home Pro Type 2 5m OHME0002GB002",
+          "pros": [
+            "Documented 7.4 kW maximum and 5 m tethered Type 2 cable",
+            "4G multi-network SIM, supplier tariff integration and supported solar feature"
+          ],
+          "cons": [
+            "Check current mobile connectivity/support terms and exact tariff/device eligibility",
+            "Cannot assume 7.4 kW available for every vehicle or home"
+          ],
+          "verdict": "Compare where the specific supplied cable and supported smart tariff fit the routine.",
+          "source": "https://ohme-ev.com/product/ohme-home-pro/",
+          "sourceNote": "Exact UK product/variant OHME0002GB002 and manufacturer-rated features, not independent testing or an installation approval. https://ohme-ev.com/wp-content/uploads/2023/08/Smart-charging-regulations-certificate.pdf",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "Ohme Home Pro Type 2 8m",
+          "bestFor": "A supported single-phase Type 2 vehicle needing the documented longer tethered cable",
+          "uk_identifier": "Ohme Home Pro Type 2 8m OHME0002GB002-8M",
+          "pros": [
+            "Exact 8 m product code in maker compliance documentation",
+            "Same Home Pro 7.4 kW family with mobile network and app scheduling"
+          ],
+          "cons": [
+            "Longer cable is not permission to route across public footways or use extensions",
+            "Verify current exact regional variant and installation requirements"
+          ],
+          "verdict": "Buy the longer approved variant only if measured parking and professional placement need it.",
+          "source": "https://ohme-ev.com/product/ohme-home-pro/",
+          "sourceNote": "Exact UK product/variant OHME0002GB002-8M and manufacturer-rated features, not independent testing or an installation approval. https://ohme-ev.com/wp-content/uploads/2023/08/Smart-charging-regulations-certificate.pdf",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "Ohme ePod Type 2 Socket",
+          "bestFor": "A compact untethered installation where a compatible separate cable is preferred",
+          "uk_identifier": "Ohme ePod Type 2 Socket OHMEX1GB003",
+          "pros": [
+            "Manufacturer 7.4 kW rating, Type 2 socket and 4G multi-network connectivity",
+            "Maker documents supported Type 1 or Type 2 vehicle cable options and tariff scheduling"
+          ],
+          "cons": [
+            "Separate approved cable needed; vehicle and cable ratings matter",
+            "Check local mobile signal, support terms and compatible solar/load-management setup"
+          ],
+          "verdict": "Consider for socket flexibility and professional confirmation of supplied hardware.",
+          "source": "https://ohme-ev.com/product/ohme-epod/",
+          "sourceNote": "Exact UK product/variant OHMEX1GB003 and manufacturer-rated features, not independent testing or an installation approval. https://ohme-ev.com/wp-content/uploads/2023/08/Smart-charging-regulations-certificate.pdf",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        },
+        {
+          "name": "Hypervolt Home 3 Pro Tethered Type 2 10m",
+          "bestFor": "An installer-approved single-phase location and measured cable reach requiring longer tethered variant",
+          "uk_identifier": "Hypervolt Home 3 Pro Tethered Type 2 10m Home 3 Pro 10m Type 2",
+          "pros": [
+            "UK technical sheet lists 7.4 kW single phase and Type 2 10 m option",
+            "IP66 enclosure, Wi-Fi 2.4 GHz, documented automatic load management and solar modes"
+          ],
+          "cons": [
+            "Enclosure rating is not location approval; 10 m cable must be routed safely",
+            "Check actual model variant, mobile/network and smart tariff support, required external protection and vehicle AC limit"
+          ],
+          "verdict": "Compare where longer approved tether and site fit are confirmed by installer.",
+          "source": "https://support.hypervolt.co.uk/en/knowledge-base/home-3-pro-technical-specification",
+          "sourceNote": "Exact UK product/variant Home 3 Pro 10m Type 2 and manufacturer-rated features, not independent testing or an installation approval. ",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm genuine GB/UK version, vehicle, country-specific compliance statement, qualified local installer, exact cable/connector and current supply. No stock, installed price or grant guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I install a 22 kW EV charger in any UK home?",
+          "answer": "No. A suitable three-phase supply, actual vehicle AC capability and qualified professional assessment are required. Many homes use single-phase 7–7.4 kW equipment; even a multiphase model is limited by the approved supply and vehicle."
+        },
+        {
+          "question": "What is the difference between tethered and untethered?",
+          "answer": "The tethered model has a fixed cable; an untethered Type 2 socket accepts a separately selected compatible lead. Check exact cable rating and vehicle AC inlet. Do not use unsuitable adapters or extensions."
+        },
+        {
+          "question": "What is the best charger for solar panels and a home battery?",
+          "answer": "Compare supported equipment and control options rather than assuming every inverter and battery integrates. myenergi documents zappi, eddi and libbi priority coordination, while other chargers have their own solar/load management features. Ask the installer to confirm the actual system."
+        },
+        {
+          "question": "Can I use Ohme or Hypervolt with Intelligent Octopus Go?",
+          "answer": "Octopus documents support for selected Ohme and Hypervolt arrangements. Confirm current exact charger/vehicle, account and tariff eligibility with the provider; rates and terms may vary."
+        },
+        {
+          "question": "Can I charge from my home without a driveway?",
+          "answer": "Do not trail an ordinary cable across a public footway. Check the local highway authority, property permissions and any approved cross-pavement arrangement; grants and off-street parking rules have separate eligible cases."
+        },
+        {
+          "question": "Does an integrated PEN protection feature mean a charger is automatically safe to install?",
+          "answer": "No. The exact product documents are only part of a compliant installation. A suitably qualified installer must determine the actual supply, earthing and external protection and applicable rules."
         }
       ]
     }
