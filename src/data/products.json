@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2468,
+    "productCount": 2477,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -76762,6 +76762,263 @@
         {
           "question": "Can a head shaver guarantee no razor bumps?",
           "answer": "No. Individual skin and grooming factors vary. Avoid damaged heads or irritated skin and seek medical advice for persistent symptoms."
+        }
+      ]
+    },
+    {
+      "slug": "memory-card-readers-us-uk",
+      "title": "Memory Card Readers US & UK: SD, microSD and CFexpress",
+      "category": "Storage & Backup",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare USB-A and USB-C SD, microSD, CFexpress Type A/B and documented XQD readers by card protocol, host link, slots and real transfer limits.",
+      "seoTitle": "Best Memory Card Readers US & UK: SD, microSD & CFexpress",
+      "seoDescription": "Choose a standalone SD, microSD or CFexpress card reader by UHS-I/II, Type A/B, USB-A/C or USB4, exact media compatibility and backup workflow.",
+      "introduction": "A card reader is a small but consequential purchase for photographers, action-camera owners and anyone moving files from removable media. Buy the reader that matches the physical card and its protocol first, then the actual host port and destination drive. A connector that fits does not guarantee a compatible card or full transfer rate. This comparison is based on manufacturer specifications, not hands-on measured transfer speeds.",
+      "buyingChecklist": [
+        "Read the card label: full SD vs microSD; UHS-I/II; CFexpress Type A or B. Do not assume physical resemblance to XQD means protocol compatibility.",
+        "Check the host port, USB interface generation and cable, including USB-A versus USB-C. A Type-C shape alone does not establish USB4 or 10Gbps.",
+        "Pick one native slot or a dual-slot reader based on actual media; verify simultaneous slot and host support.",
+        "Compare published transfer ceilings under matched conditions; card speed, host, cable, disk and file mix can constrain results.",
+        "Verify copies and retain an independent backup before formatting or deleting media. Eject according to the host instructions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Full-size SD, microSD, and UHS-I versus UHS-II",
+          "body": "Kingston MLP supports full SDHC/SDXC UHS-II with UHS-I backward compatibility; MLPM supports native microSDHC/SDXC, without a full-size native slot. Lexar Professional USB-C Dual-Slot provides both SD and microSD UHS-II. SanDisk SDDR-C751-GNANN provides full-size SD through USB-C and a declared maximum sequential read of 250 MB/s.",
+          "points": [
+            "Choose the card slot you actually use; a full SD adapter may not preserve every microSD performance feature. Check the exact media and adapter specifications.",
+            "USB-A versus USB-C affects physical connector; USB Gen1 is a 5Gbps link, not a guaranteed sequential file transfer. Verify supported standard, cable and host."
+          ],
+          "reference": {
+            "label": "Kingston exact full SD and microSD reader models",
+            "url": "https://www.kingston.com/unitedkingdom/en/memory-card-readers/mobilelite-plus-sd-reader"
+          }
+        },
+        {
+          "heading": "CFexpress Type A and Type B are different card formats",
+          "body": "Lexar RW530 and Sony MRW-G2 support CFexpress Type A plus SD. Lexar RW520 supports Type B plus SD; Sony MRW-G1 supports Type B plus specifically documented Sony XQD G/M series. Type A and Type B are physically different, and generic XQD, CFast or CompactFlash support must never be inferred.",
+          "points": [
+            "Check the camera/manual and the exact card label; do not try to insert an incompatible format.",
+            "Choose multi-slot readers only if both actual formats are supported; do not infer simultaneous-speed guarantees."
+          ],
+          "reference": {
+            "label": "CompactFlash Association card types",
+            "url": "https://compactflash.org/card-types/"
+          }
+        },
+        {
+          "heading": "USB Gen2 versus USB4 and actual ingest speed",
+          "body": "Lexar RW520 and Sony MRW-G1/MRW-G2 list 10Gbps USB Gen2 links. ProGrade PG05.7 US model lists a USB4 40Gbps link and CFexpress Type B/SDXC UHS-II; this is a link ceiling, not a 40Gbps file-transfer promise. The card may use an earlier protocol; host ports and cable must support the selected link.",
+          "points": [
+            "Consider the slowest element: card, reader, host port, cable, destination drive and small-file overhead. 10Gbps is a theoretical link rate, not a guaranteed 1.25GB/s payload.",
+            "Use the manufacturer-specified host/cable configuration; check format and speed limits before buying USB4 solely for transfer gains."
+          ],
+          "reference": {
+            "label": "ProGrade exact USB4 Type B and SD US specifications",
+            "url": "https://shop.progradedigital.com/products/dual-slot-cfexpress-type-b-sdxc-reader"
+          }
+        },
+        {
+          "heading": "Make the transfer verifiable rather than merely fast",
+          "body": "Copy files to a destination drive with enough free space and confirm copied files are readable and complete. Retain the card until an independent backup is verified. Portable SSDs and NAS storage are separate purchases for preserving your media; a reader itself is not backup storage.",
+          "points": [
+            "Avoid removing a card or reader during a transfer. Close files and eject according to the host instructions.",
+            "If a phone or tablet is the host, verify actual USB data/host mode, power and supported file systems. No universal mobile compatibility claim."
+          ],
+          "reference": {
+            "label": "CompactFlash Association technical standards",
+            "url": "https://compactflash.org/compactflash-association-announces-cfexpress-4.0-logical-and-physical-specifications/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Kingston MobileLite Plus SD MLP card reader",
+          "us_identifier": "Kingston MobileLite Plus SD MLP card reader US",
+          "bestFor": "Full-size SD on USB-A",
+          "pros": [
+            "SDHC/SDXC UHS-II and backward UHS-I support",
+            "USB-A Gen1 5Gbps, 51.8×33.5×9mm"
+          ],
+          "cons": [
+            "No native microSD slot listed",
+            "Card, host and destination may limit transfer"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://www.kingston.com/en/memory/search?partid=MLP",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.kingston.com/unitedkingdom/en/memory-card-readers/mobilelite-plus-sd-reader.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Kingston MobileLite Plus SD MLP card reader UK"
+        },
+        {
+          "name": "Kingston MobileLite Plus microSD MLPM card reader",
+          "us_identifier": "Kingston MobileLite Plus microSD MLPM card reader US",
+          "bestFor": "Native microSD on USB-A",
+          "pros": [
+            "microSDHC/SDXC UHS-II and UHS-I",
+            "USB-A Gen1 5Gbps, 36.6×20×7.5mm"
+          ],
+          "cons": [
+            "Not full-width SD slot",
+            "USB port type must be available or correctly adapted"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://www.kingston.com/en/memory-card-readers/mobilelite-plus-microsd-reader",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.kingston.com/unitedkingdom/en/memory-card-readers/mobilelite-plus-microsd-reader.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Kingston MobileLite Plus microSD MLPM card reader UK"
+        },
+        {
+          "name": "SanDisk QuickFlow SDDR-C751-GNANN SD card reader",
+          "us_identifier": "SanDisk QuickFlow SDDR-C751-GNANN SD card reader US",
+          "bestFor": "USB-C full-size SD UHS-I/II",
+          "pros": [
+            "USB-C Gen1, SD UHS-I/II",
+            "Manufacturer sequential read up to250 MB/s and write170 MB/s"
+          ],
+          "cons": [
+            "Actual card/host test conditions matter; not universal phone support",
+            "No CFexpress slot"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://www.sandisk.com/products/accessories/memory-card-readers/sandisk-quickflow-sd-memory-card-reader-usb-c",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.sandisk.com/en-gb/products/accessories/memory-card-readers/sandisk-quickflow-sd-memory-card-reader-usb-c?sku=SDDR-C751-GNANN.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "SanDisk QuickFlow SDDR-C751-GNANN SD card reader UK"
+        },
+        {
+          "name": "Lexar Professional USB-C Dual-Slot Reader",
+          "us_identifier": "Lexar Professional USB-C Dual-Slot Reader US",
+          "bestFor": "Native SD and microSD on one reader",
+          "pros": [
+            "SD and microSD UHS-II, USB-C Gen1",
+            "Maker up to312 MB/s read, attached cable"
+          ],
+          "cons": [
+            "No CFexpress slot; simultaneous performance not promised",
+            "Check phone/tablet host USB and file system support"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://americas.lexar.com/product/professional-usb-c-dual-slot-reader/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.lexar.com/gb/products/Lexar-Professional-USB-C-Dual-Slot-Reader/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Lexar Professional USB-C Dual-Slot Reader UK"
+        },
+        {
+          "name": "Lexar RW530 LRW530U-RNBNG CFexpress Type A SD card reader",
+          "us_identifier": "Lexar RW530 LRW530U-RNBNG CFexpress Type A SD card reader US",
+          "bestFor": "Type A and SD creator workflow",
+          "pros": [
+            "CFexpress Type A and SD, USB 3.2 Gen2 10Gbps",
+            "59.98×98×19.08mm body"
+          ],
+          "cons": [
+            "Type B explicitly not supported",
+            "Do not assume card type from USB-C connector"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://americas.lexar.com/product/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-reader/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.lexar.com/gb/products/Lexar-Professional-CFexpress-Type-A--SD-USB-3-2-Gen-2-Reader/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Lexar RW530 LRW530U-RNBNG CFexpress Type A SD card reader UK"
+        },
+        {
+          "name": "Lexar RW520 LRW520U-RNBNG CFexpress Type B SD card reader",
+          "us_identifier": "Lexar RW520 LRW520U-RNBNG CFexpress Type B SD card reader US",
+          "bestFor": "Type B and SD creator workflow",
+          "pros": [
+            "Gen2 10Gbps, included C-to-C and A-to-C cables",
+            "Maker max1050MB/s CFexpress and 312MB/s SD under specified conditions"
+          ],
+          "cons": [
+            "Type A and XQD not established",
+            "Host/card/destination and concurrent slots can limit real transfer"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://americas.lexar.com/product/lexar-professional-cfexpresstm-type-b-sdtm-usb-3-2-gen-2-reader/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.lexar.com/gb/products/Lexar-Professional-CFexpressTM-Type-B--SDTM-USB-3-2-Gen-2-Reader/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Lexar RW520 LRW520U-RNBNG CFexpress Type B SD card reader UK"
+        },
+        {
+          "name": "Sony MRW-G2 CFexpress Type A SD card reader",
+          "us_identifier": "Sony MRWG2 CFexpress Type A SD card reader US",
+          "bestFor": "Sony Type A and SD UHS-I/II",
+          "pros": [
+            "USB Gen2 10Gbps, bus power, A/C connectivity",
+            "CFexpress Type A and SDHC/SDXC UHS-I/II per model"
+          ],
+          "cons": [
+            "Not Type B; check exact card type and host",
+            "No measured transfer-time claim"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://electronics.sony.com/imaging/imaging-accessories/media/p/mrwg2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.sony.co.uk/electronics/card-readers/mrw-g2.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Sony MRWG2 SYM CFexpress Type A SD card reader UK"
+        },
+        {
+          "name": "Sony MRW-G1 CFexpress Type B XQD card reader",
+          "us_identifier": "Sony MRWG1T1 CFexpress Type B XQD card reader US",
+          "bestFor": "Creator using documented Sony XQD cards",
+          "pros": [
+            "CFexpress Type B plus specified Sony XQD G/M series",
+            "10Gbps USB Gen2, bus power with A and C cables"
+          ],
+          "cons": [
+            "Does not establish all-brand XQD, SD or Type A support",
+            "Confirm exact card before purchase"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://electronics.sony.com/imaging/imaging-accessories/media/p/mrwg1-t1?sku=mrwg1-t1",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.sony.co.uk/electronics/card-readers/mrw-g1.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Sony MRWG1 SYM CFexpress Type B XQD card reader UK"
+        },
+        {
+          "name": "ProGrade Digital PG05.7 USB4 CFexpress Type B SDXC card reader",
+          "us_identifier": "ProGrade Digital PG05.7 USB4 CFexpress Type B SDXC card reader US",
+          "bestFor": "US faster host-link Type B/SD ingest",
+          "pros": [
+            "USB4 up to40Gbps link and Type B/SDXC UHS-II slots",
+            "Backward CFexpress 2.0 support documented"
+          ],
+          "cons": [
+            "Link capacity not card throughput; no XQD support claimed",
+            "US exact listing only; see documented UK alternatives"
+          ],
+          "verdict": "Choose the exact removable-media format and host interface. Manufacturer transfer ratings are maximum link or sequential figures, not measured migration times. Verify the copy and retain independent backups before erasing media.",
+          "source": "https://shop.progradedigital.com/products/dual-slot-cfexpress-type-b-sdxc-reader",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US regional model only.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can one reader support both CFexpress Type A and Type B?",
+          "answer": "Only if the exact manufacturer specification explicitly lists both formats. Type A and Type B are physically different; most readers here support one type plus SD or documented XQD variants. Match the card standard before buying."
+        },
+        {
+          "question": "Does a USB-C card reader always support 10Gbps or USB4?",
+          "answer": "No. USB-C is a connector shape. The reader, host and cable must support the required USB generation, and the card and destination can still limit actual transfer speeds."
+        },
+        {
+          "question": "Can I use an SD reader for a microSD card?",
+          "answer": "A compatible full-size SD adapter may work for supported microSD media, but check the adapter and reader protocols. A native microSD slot avoids the extra adapter; choose both native slots only if you routinely use both formats."
+        },
+        {
+          "question": "Will a Type B reader read any XQD card?",
+          "answer": "No. Sony MRW-G1 documents specific Sony XQD G/M series support. Do not assume other Type B readers or all XQD brands are compatible without an explicit manufacturer statement."
+        },
+        {
+          "question": "Are maximum transfer figures real guaranteed file-copy speeds?",
+          "answer": "No. Manufacturer figures use specified conditions. Actual transfer time depends on the card, host interface, cable, destination storage and file sizes; independent testing has not been performed here."
         }
       ]
     }
