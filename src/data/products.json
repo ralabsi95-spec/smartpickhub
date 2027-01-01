@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2227,
+    "productCount": 2234,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -19931,10 +19931,10 @@
       "title": "Mechanical Keyboards US & UK: ISO, ANSI, 75%, TKL and Full Size",
       "category": "Gaming Peripherals",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented keyboards for work and gaming. Choose layout, switch type, connection and regional key legends before purchasing.",
+      "summary": "Compare 12 documented keyboards for work and gaming. Choose layout, switch type, connection and regional key legends before purchasing.",
       "seoTitle": "Mechanical Keyboards US & UK: ISO, ANSI, Hot-Swap and Gaming",
       "seoDescription": "Compare five mechanical keyboards including compact 75%, TKL and full size, UK ISO vs US ANSI, hot-swap, switch feel and connection modes.",
       "introduction": "Mechanical keyboards differ in physical key layout, switch construction, connection and programmability. A US ANSI board and a UK ISO board can look similar in product photos but have different Enter, Shift and symbol locations. Decide which keys you need, then choose the regional layout and switch variant. The five candidates are based on manufacturer documentation, not independent latency, typing noise, comfort or durability measurements.",
@@ -19998,6 +19998,42 @@
           "reference": {
             "label": "Keychron V1 Max technical specification",
             "url": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard"
+          }
+        },
+        {
+          "heading": "Three different layouts, two switch heights",
+          "body": "Keychron K2 Max is normal-profile 75%; K3 Max is a low-profile 75% option. K10 Max and V6 Max have full number pads, with V6 Max adding a gasket mount. Select the exact ANSI US or UK ISO keyboard, not only the operating-system language; physical Enter, Shift and key legends differ.",
+          "points": [
+            "Check whether the exact bundle is fully assembled and hot-swappable. K3 Max RGB hot-swap supports specified low-profile mechanical switches, not normal-height MX switches or optical switches.",
+            "Choose the physical function-row/number-pad arrangement and desk footprint before switch properties. For UK key legends, buy the UK ISO configuration and verify actual package."
+          ],
+          "reference": {
+            "label": "Keychron K3 Max UK layout and switches",
+            "url": "https://www.keychron.uk/collections/k3-series-keyboard/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard-iso-layout-collection"
+          }
+        },
+        {
+          "heading": "Magnetic Hall-effect and mechanical contact switches are different",
+          "body": "Keychron Q1 HE supports specified Gateron double-rail magnetic switches and adjustable actuation. Corsair K70 MAX uses its MGX magnetic switch system and wired connection. Normal-profile mechanical hot-swap sockets on K2/K10/V6 Max do not establish compatibility with magnetic switches.",
+          "points": [
+            "Rapid trigger and adjustable actuation describe input behaviour, not a measured latency advantage. Check supported firmware, game/tournament input rules and the actual connection mode before relying on a feature.",
+            "Choose conventional typing settings for daily work if adjustable actuation is unnecessary. Do not assume any switch is universally interchangeable based on stem appearance."
+          ],
+          "reference": {
+            "label": "Keychron Q1 HE switch specification",
+            "url": "https://www.keychron.com/products/keychron-q1-he-qmk-wireless-custom-keyboard"
+          }
+        },
+        {
+          "heading": "Office low-profile alternative and remapping requirements",
+          "body": "Logitech MX Mechanical Mini is a compact low-profile Bluetooth/Logi Bolt keyboard with three-device switching. Choose the Tactile Quiet variant, US graphite 920-010550 and UK graphite 920-010779, with correct key legends. It is not a conventional socketed custom board. Keychron QMK/Launcher support depends on the exact model, browser and wired configuration; iCUE features similarly depend on supported operating system.",
+          "points": [
+            "Current USB-C charging cable does not imply a wired keyboard data mode. Verify receiver type, device support and whether the keyboard retains preferences without the app.",
+            "For shared desks compare actual switch feel, typing noise, return conditions, layout and illumination. No manufacturer switch name or RGB effect guarantees acoustic performance."
+          ],
+          "reference": {
+            "label": "Logitech MX Mechanical Mini UK specifications",
+            "url": "https://www.logitech.com/en-gb/shop/p/mx-mechanical-mini.920-010779"
           }
         }
       ],
@@ -20091,6 +20127,132 @@
           "source": "https://www.keychron.com/collections/all-products/products/keychron-c2-pro-8k-qmk-via-wired-mechanical-keyboard?page=1",
           "sourceNote": "Official C2 Pro 8K ANSI product; do not confuse older 1000 Hz C2 Pro.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Confirm the model generation, regional hardware variant, connectors, seller and current price. No stock or independent performance guarantee."
+        },
+        {
+          "name": "Keychron K2 Max RGB hot-swappable 75%",
+          "us_identifier": "Keychron K2 Max RGB hot-swappable 75% US ANSI",
+          "uk_identifier": "Keychron K2 Max RGB hot-swappable 75% UK ISO",
+          "bestFor": "Compact normal-profile keyboard with function row",
+          "pros": [
+            "75% physical layout; QMK/Keychron Launcher and wired/2.4GHz/Bluetooth",
+            "Hot-swappable variant supports compatible normal-profile MX switches"
+          ],
+          "cons": [
+            "Specify RGB hot-swappable version rather than assuming every K2 Max is socketed",
+            "Confirm UK ISO/US ANSI and exact keycap set"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.keychron.com/collections/xbox-keyboard/products/keychron-k2-max-qmk-wireless-mechanical-keyboard",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.keychron.uk/collections/k-max-series-iso-keyboard/products/keychron-k2-max-qmk-wireless-mechanical-keyboard-iso-layout-collection.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Keychron K3 Max RGB hot-swappable low-profile",
+          "us_identifier": "Keychron K3 Max RGB hot-swappable low-profile US ANSI",
+          "uk_identifier": "Keychron K3 Max RGB hot-swappable low-profile UK ISO",
+          "bestFor": "Low-profile 75% keyboard with compatible switches",
+          "pros": [
+            "Low-profile 75% layout, Bluetooth/2.4GHz/wired",
+            "RGB hot-swappable variant and included Windows/macOS keycaps"
+          ],
+          "cons": [
+            "Specified Gateron/Keychron low-profile mechanical switches only; not normal MX or optical",
+            "Check precise regional layout and variant, no measured noise or comfort claim"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.keychron.com/collections/ultra-slim-keyboards/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.keychron.uk/collections/k3-series-keyboard/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard-iso-layout-collection.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Keychron K10 Max RGB hot-swappable full-size",
+          "us_identifier": "Keychron K10 Max RGB hot-swappable full-size US ANSI",
+          "uk_identifier": "Keychron K10 Max RGB hot-swappable full-size UK ISO",
+          "bestFor": "Full number pad and regional ANSI/UK ISO choice",
+          "pros": [
+            "Full-size layout, normal-profile hot-swap option and PBT keycaps",
+            "Bluetooth/2.4GHz/wired and supported QMK/Launcher remapping"
+          ],
+          "cons": [
+            "Larger desk footprint; check cable and receiver",
+            "Socketed variant only, not all K10 Max editions"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.keychron.com/products/keychron-k10-max-qmk-wireless-mechanical-keyboard",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.keychron.uk/products/keychron-k10-max-qmk-wireless-custom-mechanical-keyboard-iso-layout-collection.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Keychron V6 Max fully assembled knob",
+          "us_identifier": "Keychron V6 Max fully assembled knob US ANSI",
+          "uk_identifier": "Keychron V6 Max fully assembled knob UK ISO",
+          "bestFor": "Full-size gasket-mount customizable keyboard",
+          "pros": [
+            "Full-size, gasket-mounted design and PBT caps",
+            "QMK/VIA, Bluetooth/2.4GHz/wired and hot-swappable compatible normal MX switches"
+          ],
+          "cons": [
+            "Barebone version lacks installed switches/caps; select assembled knob model",
+            "Match regional keycap legends; gasket design does not prove quieter typing"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.keychron.com/collections/aesthetic-keyboard/products/keychron-v6-max-qmk-via-wireless-custom-mechanical-keyboard",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.keychron.uk/products/keychron-v6-max-qmk-wireless-custom-mechanical-keyboard-iso-layout-collection.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Keychron Q1 HE Hall effect assembled knob",
+          "us_identifier": "Keychron Q1 HE Hall effect assembled knob US ANSI",
+          "uk_identifier": "Keychron Q1 HE Hall effect assembled knob UK ISO",
+          "bestFor": "75% adjustable-actuation magnetic switch model",
+          "pros": [
+            "Manufacturer adjustable actuation and rapid trigger; double-gasket design",
+            "Documented Gateron double-rail magnetic switch compatibility and multiple connection options"
+          ],
+          "cons": [
+            "Magnetic switches not automatically interchangeable with ordinary MX or all Hall-effect switches",
+            "Check firmware/software, game rules and exact regional layout; no measured latency claim"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.keychron.com/products/keychron-q1-he-qmk-wireless-custom-keyboard",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.keychron.uk/collections/compact-keyboards/products/keychron-q1-he-qmk-wireless-custom-keyboard-iso-layout-collection.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Logitech MX Mechanical Mini tactile quiet",
+          "us_identifier": "Logitech MX Mechanical Mini graphite tactile quiet 920-010550 US",
+          "uk_identifier": "Logitech MX Mechanical Mini graphite tactile quiet 920-010779 UK",
+          "bestFor": "Low-profile compact office model with multi-device switch",
+          "pros": [
+            "Manufacturer low-profile mechanical feedback, Bluetooth/Logi Bolt and backlighting",
+            "Easy-Switch supports three paired devices"
+          ],
+          "cons": [
+            "USB-C cable charging not necessarily wired keyboard input; no hot-swap claim",
+            "Tactile Quiet is maker variant name, not independent measured silence; check physical layout"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.logitech.com/en-us/shop/p/mx-mechanical-mini",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.logitech.com/en-gb/shop/p/mx-mechanical-mini.920-010779. Exact US SKU is also in the Logitech specification sheet https://cdn.cs.1worldsync.com/bb/85/bb855e69-8961-43b1-918b-b35bbc1d5426.pdf#page=2; UK code and UK QWERTY tactile variant https://www.cclonline.com/920-010779-logitech-mx-mechanical-mini-wireless-illuminated-performance-keyboard-graphite/.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
+        },
+        {
+          "name": "Corsair K70 MAX RGB magnetic mechanical wired",
+          "us_identifier": "Corsair K70 MAX CH-910961G-NA US",
+          "uk_identifier": "Corsair K70 MAX CH-910961G-UK UK",
+          "bestFor": "Full-size wired magnetic switch controls",
+          "pros": [
+            "Exact regional K70 MAX model and adjustable CORSAIR MGX actuation",
+            "Rapid-trigger feature, RGB and iCUE configuration"
+          ],
+          "cons": [
+            "Not conventional MX switch hot-swap; check compatibility",
+            "Wired USB connection and supported software; check competition rules, no gaming advantage guaranteed"
+          ],
+          "verdict": "Choose actual physical layout, switch technology, supported software and connection. No independent speed, noise, comfort or measured gaming-performance claim.",
+          "source": "https://www.corsair.com/us/en/p/keyboards/ch-910961g-na/k70-max-rgb-magnetic-mechanical-gaming-keyboard-adjustable-corsair-mgx-switches-steel-grey-ch-910961g-na",
+          "sourceNote": "Official US manufacturer model; UK layout documented at https://www.corsair.com/uk/en/p/keyboards/ch-910961g-uk/k70-max-rgb-magnetic-mechanical-gaming-keyboard-adjustable-corsair-mgx-switches-steel-grey-uk-ch-910961g-uk.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Verify layout, switch, assembly version, cable/receiver and seller."
         }
       ],
       "faqs": [
