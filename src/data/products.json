@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3538,
+    "productCount": 3553,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20586,7 +20586,7 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 14 UK direct-thermal label printer configurations for Royal Mail/Evri label formats, USB, wired or wireless networking, printable width, media and address rolls.",
+      "summary": "Compare 20 UK shipping printers and approved label media by exact roll/fanfold support, printable width, interface, sensor, carrier PDF format and regional driver.",
       "seoTitle": "4×6 Shipping Label Printers UK: Royal Mail, USB, Wi-Fi & Bluetooth",
       "seoDescription": "Compare five UK thermal label printers for parcel dispatch, including Brother, MUNBYN and Zebra. Check 6×4 stock, actual-size PDF, connection and label cost.",
       "introduction": "If you send parcels from a spare room or a small packing bench, a thermal label printer can remove the cutting and taping of paper labels. For UK orders, match the carrier’s actual 6×4 format and your shipping platform before buying. Direct thermal models use heat-sensitive media, not ink or toner, but compatible replacement labels still cost money. This is a comparison of official specifications and UK product documentation, not a hands-on test or a guarantee of carrier acceptance.",
@@ -20696,6 +20696,32 @@
           "reference": {
             "label": "Evri International official documentation",
             "url": "https://international.evri.com/helpcentre/category?category=documentation"
+          }
+        },
+        {
+          "heading": "Carrier PDF format is a workflow, not printer certification",
+          "body": "DPD myDPD official guide identifies a standard 4×4in format and an optional6×4in label; actual selected PDF and workflow determine printer media and scale. DHL UK describes browser PDF printing and eligible label-free QR options; the exact printer and downloaded label requirements still need verification.",
+          "points": [
+            "Check actual downloaded label and supported media/sensing before purchase.",
+            "No blanket DPD/DHL certified printer claim.",
+            "Direct thermal label printer and A4 workflow are different choices."
+          ],
+          "reference": {
+            "label": "DPD official myDPD format guide",
+            "url": "https://help.dpd.co.uk/mydpd/user_guides/Customer%20Portal%20User%20Guide%201.0%20%281%29.pdf#page=26"
+          }
+        },
+        {
+          "heading": "Media dimensions and exact compatible rolls",
+          "body": "Brother TD4410D has max media118mm versus print104.1mm. Exact BDE-1J152102-102 is102×152mm and manufacturer lists specified TD models. TSC DA210/DA220 and Citizen CL-S521II differ in interface and roll limits. Zebra ZD621d direct thermal variant is not its thermal-transfer counterpart.",
+          "points": [
+            "Confirm roll core/diameter, gap marking and actual printable width.",
+            "Optional wireless board differs from standard wired interface.",
+            "Verify OS/driver, carrier workflow and printer configuration."
+          ],
+          "reference": {
+            "label": "Brother exact label roll compatibility",
+            "url": "https://store.brother.co.uk/supplies/label-printers/labels/bde/bde1j152102102"
           }
         }
       ],
@@ -20937,6 +20963,108 @@
           "source": "https://uk.munbyn.com/products/munbyn-realwriter-403b-bluetooth-thermal-label-printer-panda",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother TD-4410D Direct Thermal 203dpi",
+          "uk_identifier": "Brother TD-4410D Direct Thermal 203dpi UK",
+          "bestFor": "Wired USB desktop shipping printer",
+          "pros": [
+            "Max media118mm vs print104.1mm, roll127mm OD, roll/fanfold and supported sensor types",
+            "USB2/serial,203dpi"
+          ],
+          "cons": [
+            "No native Ethernet or wireless",
+            "Verify exact OS driver, media and label size"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://store.brother.co.uk/devices/label-printer/td/td4410d",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother.co.uk/-/media/product-downloads/devices/label-printers/td/td4550dnwbfc/en/td-brochure.pdf#page=14.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TSC DA210 Direct Thermal USB 203dpi",
+          "uk_identifier": "TSC DA210 Direct Thermal USB 203dpi UK",
+          "bestFor": "USB shipping label configuration",
+          "pros": [
+            "203dpi,19–114mm media, 127mm roll OD",
+            "USB2 standard; supports specified gap/blackmark/continuous/fanfold"
+          ],
+          "cons": [
+            "Bluetooth factory option not standard",
+            "Confirm exact host software and media"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://emea.tscprinters.com/en/products/da-series-4-inch-performance-desktop-printers",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://fs.tscprinters.com/system/files/31-1580003-00_da210_user-manual_en_e_0.pdf#page=8.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TSC DA220 Direct Thermal Ethernet 203dpi",
+          "uk_identifier": "TSC DA220 Direct Thermal Ethernet 203dpi UK",
+          "bestFor": "Network configuration with specific optional interfaces",
+          "pros": [
+            "203dpi,19–114mm media with specified roll/fanfold",
+            "USB/host/serial/Ethernet listed for relevant configuration"
+          ],
+          "cons": [
+            "Optional Wi-Fi/Bluetooth must match actual variant",
+            "No generic AirPrint or carrier compatibility"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://emea.tscprinters.com/en/products/da-series-4-inch-performance-desktop-printers",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://fs.tscprinters.com/system/files/31-1580003-00_da210_user-manual_en_e_0.pdf#page=8.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Citizen CL-S521II Direct Thermal 203dpi",
+          "uk_identifier": "Citizen CL-S521II Direct Thermal 203dpi UK",
+          "bestFor": "Desktop roll and interface option",
+          "pros": [
+            "USB/RS232; optional Ethernet/WLAN board",
+            "Internal125mm OD/1in core, external200mm only appropriate holder"
+          ],
+          "cons": [
+            "Not standard wireless; check exact board and drivers",
+            "Verify gap/notch/blackmark and material"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.citizen-systems.com/en/products/printer/label/cl-s521ii/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.citizen-systems.com/resource/support/generated/printer/cl-s521ii/datasheet-cl-s521ii-en.pdf#page=2.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zebra ZD621d Direct Thermal 203dpi Configuration",
+          "uk_identifier": "Zebra ZD621d Direct Thermal 203dpi Configuration UK",
+          "bestFor": "Direct thermal only with wired network selection",
+          "pros": [
+            "USB2/host/Ethernet standard, optional wireless configuration",
+            "15–108mm media,127mm roll OD; roll/fanfold/sensor support"
+          ],
+          "cons": [
+            "Not thermal transfer ZD621 or 300dpi configuration",
+            "Check exact interface, media, software license and model"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.zebra.com/gb/en/products/spec-sheets/printers/desktop/zd600-series.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-media/r-zd421-zd621-ug-general-media-and-print-specifications.html.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother BDE-1J152102-102 102x152mm Label Rolls",
+          "uk_identifier": "Brother BDE-1J152102-102 102x152mm Label Rolls UK",
+          "bestFor": "Exact listed die-cut media for TD models",
+          "pros": [
+            "102×152mm die-cut,350 labels/roll,8 rolls/box",
+            "Maker lists TD4210D/4410D/4420DN/4520DN/4550DNWB"
+          ],
+          "cons": [
+            "No generic fit or carrier certification",
+            "Check exact media and destination label size"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://store.brother.co.uk/supplies/label-printers/labels/bde/bde1j152102102",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -20963,7 +21091,7 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 12 US direct-thermal shipping label printers by 4×6 and printable width, USB/Bluetooth app/Wi-Fi or wired LAN, supplies, carrier workflows and barcode sample checks.",
+      "summary": "Compare 21 US shipping printers and approved label media by exact media, roll core and diameter, sensor, interface, driver and direct thermal configuration.",
       "seoTitle": "4×6 Thermal Shipping Label Printers US: Rollo, Brother & DYMO",
       "seoDescription": "Compare US shipping label printers for USPS, UPS, FedEx and online sellers. Choose USB or Wi-Fi, check label-stock compatibility, drivers and ongoing costs.",
       "introduction": "For an eBay, Shopify or other online seller, a 4×6 thermal printer can simplify the packing station when orders become frequent. The printer puts the carrier-created label onto compatible heat-sensitive stock; it does not purchase postage by itself. Start with the label format your actual shipping workflow supports, then decide how many computers or mobile devices need to print. This comparison relies on published model and carrier documentation rather than independent product testing.",
@@ -21073,6 +21201,19 @@
           "reference": {
             "label": "Brother QL-1100C official specifications",
             "url": "https://www.brother-usa.com/p/desktop-label-printers/QL1100C"
+          }
+        },
+        {
+          "heading": "US wired and wireless variants and genuine rolls",
+          "body": "Brother TD4410D USB/serial differs from TD4420DN Ethernet, TD4520DN300dpi network and TD4550DNWB wired/wireless. Exact RD009U1S media is 4×6in and lists TD4410D,TD4420DN,TD4550DNWB but does not list TD4520DN. TSC DA210 USB is distinct from DA220 network configuration.",
+          "points": [
+            "Verify exact printer variant and optional board.",
+            "Check actual label PDF, printable width and media sensor.",
+            "No generic marketplace or carrier support, throughput or barcode quality claim."
+          ],
+          "reference": {
+            "label": "Brother RD009U1S compatibility",
+            "url": "https://www.brother-usa.com/p/label-printer-rolls/RD009U1S"
           }
         }
       ],
@@ -21279,6 +21420,159 @@
           "verdict": "Match exact direct-thermal configuration, label media and actual printable width, operating-system driver, connection and carrier label workflow. Printer specifications do not guarantee every label or platform compatibility, barcode readability or measured throughput.",
           "source": "https://zsbsupport.zebra.com/s/faqs",
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.zebra.com/content/dam/zebra_dam/en/spec-sheets/zsb-series-spec-sheet-en-us.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother TD-4410D Direct Thermal 203dpi",
+          "us_identifier": "Brother TD-4410D Direct Thermal 203dpi US",
+          "bestFor": "Wired USB desktop shipping printer",
+          "pros": [
+            "Max media118mm vs print104.1mm, roll127mm OD, roll/fanfold and supported sensor types",
+            "USB2/serial,203dpi"
+          ],
+          "cons": [
+            "No native Ethernet or wireless",
+            "Verify exact OS driver, media and label size"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.brother-usa.com/p/industrial-thermal-printers/TD4410D",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother.co.uk/-/media/product-downloads/devices/label-printers/td/td4550dnwbfc/en/td-brochure.pdf#page=14.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TSC DA210 Direct Thermal USB 203dpi",
+          "us_identifier": "TSC DA210 Direct Thermal USB 203dpi US",
+          "bestFor": "USB shipping label configuration",
+          "pros": [
+            "203dpi,19–114mm media, 127mm roll OD",
+            "USB2 standard; supports specified gap/blackmark/continuous/fanfold"
+          ],
+          "cons": [
+            "Bluetooth factory option not standard",
+            "Confirm exact host software and media"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://usca.tscprinters.com/en/products/da-series-4-inch-performance-desktop-printers",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://fs.tscprinters.com/system/files/31-1580003-00_da210_user-manual_en_e_0.pdf#page=8.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "TSC DA220 Direct Thermal Ethernet 203dpi",
+          "us_identifier": "TSC DA220 Direct Thermal Ethernet 203dpi US",
+          "bestFor": "Network configuration with specific optional interfaces",
+          "pros": [
+            "203dpi,19–114mm media with specified roll/fanfold",
+            "USB/host/serial/Ethernet listed for relevant configuration"
+          ],
+          "cons": [
+            "Optional Wi-Fi/Bluetooth must match actual variant",
+            "No generic AirPrint or carrier compatibility"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://usca.tscprinters.com/en/products/da-series-4-inch-performance-desktop-printers",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://fs.tscprinters.com/system/files/31-1580003-00_da210_user-manual_en_e_0.pdf#page=8.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Citizen CL-S521II Direct Thermal 203dpi",
+          "us_identifier": "Citizen CL-S521II Direct Thermal 203dpi US",
+          "bestFor": "Desktop roll and interface option",
+          "pros": [
+            "USB/RS232; optional Ethernet/WLAN board",
+            "Internal125mm OD/1in core, external200mm only appropriate holder"
+          ],
+          "cons": [
+            "Not standard wireless; check exact board and drivers",
+            "Verify gap/notch/blackmark and material"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.citizen-systems.com/us/products/printer/label/cl-s521ii",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.citizen-systems.com/resource/support/generated/printer/cl-s521ii/datasheet-cl-s521ii-en.pdf#page=2.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zebra ZD621d Direct Thermal 203dpi Configuration",
+          "us_identifier": "Zebra ZD621d Direct Thermal 203dpi Configuration US",
+          "bestFor": "Direct thermal only with wired network selection",
+          "pros": [
+            "USB2/host/Ethernet standard, optional wireless configuration",
+            "15–108mm media,127mm roll OD; roll/fanfold/sensor support"
+          ],
+          "cons": [
+            "Not thermal transfer ZD621 or 300dpi configuration",
+            "Check exact interface, media, software license and model"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.zebra.com/us/en/products/printers/desktop/zd600-series/zd621.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-media/r-zd421-zd621-ug-general-media-and-print-specifications.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother TD-4420DN US Direct Thermal 203dpi",
+          "us_identifier": "Brother TD-4420DN US Direct Thermal 203dpi US",
+          "bestFor": "USB serial and Ethernet model",
+          "pros": [
+            "203dpi, USB/serial/Ethernet",
+            "Specified TD media sensing and direct thermal"
+          ],
+          "cons": [
+            "Different from wireless model",
+            "Verify exact media width and approved software"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.brother-usa.com/p/industrial-thermal-printers/TD4420DN",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother.co.uk/-/media/product-downloads/devices/label-printers/td/td4550dnwbfc/en/td-brochure.pdf#page=14.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother TD-4520DN US Direct Thermal 300dpi",
+          "us_identifier": "Brother TD-4520DN US Direct Thermal 300dpi US",
+          "bestFor": "300dpi wired network variant",
+          "pros": [
+            "300dpi, USB and network; documented ZPL II/EPL2/DPL emulation",
+            "Exact US model; supported driver conditions"
+          ],
+          "cons": [
+            "No blanket host language or marketplace support",
+            "Resolution not measured barcode quality"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.brother-usa.com/p/industrial-thermal-printers/TD4520DN",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother.co.uk/-/media/product-downloads/devices/label-printers/td/td4550dnwbfc/en/td-brochure.pdf#page=14.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother TD-4550DNWB US Direct Thermal 300dpi",
+          "us_identifier": "Brother TD-4550DNWB US Direct Thermal 300dpi US",
+          "bestFor": "Wired and wireless documented model",
+          "pros": [
+            "300dpi,USB/RS232/Ethernet/Wi-Fi/Bluetooth MFi",
+            "Exact US model with manufacturer interface options"
+          ],
+          "cons": [
+            "Check supported app, OS and wireless configuration",
+            "No claim AirPrint or carrier certification"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.brother-usa.com/p/industrial-thermal-printers/TD4550DNWB",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother.co.uk/-/media/product-downloads/devices/label-printers/td/td4550dnwbfc/en/td-brochure.pdf#page=14.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother RD009U1S 4x6 Gap Label Roll",
+          "us_identifier": "Brother RD009U1S 4x6 Gap Label Roll US",
+          "bestFor": "Exact compatible Brother label media",
+          "pros": [
+            "4×6in gap,1in core,5in OD,510 labels/roll,8 rolls/case",
+            "Listed TD4410D/4420DN/4550DNWB only in exact source"
+          ],
+          "cons": [
+            "TD4520DN not listed; do not assume fit",
+            "No universal carrier/media compatibility"
+          ],
+          "verdict": "Verify actual media width, printable width, roll core and OD, gap/black-mark sensing, feeder, interface variant and supported host software and label PDF. Check exact carrier workflow, not blanket printer/marketplace compatibility or performance/cost guarantee. Direct thermal and thermal transfer are different configurations.",
+          "source": "https://www.brother-usa.com/p/label-printer-rolls/RD009U1S",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
