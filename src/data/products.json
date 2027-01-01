@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2535,
+    "productCount": 2544,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37926,7 +37926,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine US dedicated 12 V backup and primary+backup sump systems by basin size, documented discharge options, exact battery and charger, flow at lift and alerts.",
+      "summary": "Compare US battery backup sump pumps and compatible systems by exact manual flow at head and voltage, battery/charger requirements, separate float, alarms and installation.",
       "seoTitle": "Best Battery Backup Sump Pumps US | 12V & Combo",
       "seoDescription": "Compare Zoeller, Liberty and Wayne US backup sump systems: 12V dedicated vs matched primary/backup, battery compatibility, runtime and monitoring.",
       "introduction": "A dedicated battery-backup sump pump is a different purchase from a primary AC sump pump or small consumer computer UPS. Evaluate whether the existing primary can remain or needs replacement by a matched combination. Actual pumping demand, battery condition, head, installation and outage duration determine protection. This shortlist uses official model evidence, not independent runtime tests, flood guarantees or wiring advice.",
@@ -38026,6 +38026,30 @@
           "reference": {
             "label": "Superior 92900 exact model parts and safety manual",
             "url": "https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en"
+          }
+        },
+        {
+          "heading": "Compare backup-only and combination pumps at the same head and voltage",
+          "body": "Current Watchdog manuals list BWE 1000GPH, BWSP 1850GPH and BWD12-120C 2200GPH at10ft. CITE-33 primary 3100GPH and backup1000GPH at10ft are separate ratings; CITS-50 primary3540 and backup1850GPH likewise. Some website summary tables conflict with exact manuals, so prefer the stated manual and do not add flows.",
+          "points": [
+            "Liberty 442-10A-EYE and 442-25A-EYE both list 30GPM (1800GPH) at10ft at fixed12.1V battery terminals. Factory AC-on fully charged conditions list 35 and42GPM respectively; these are different conditions, not proof of better battery-mode flow.",
+            "A charger current rating or larger enclosure may change recharge or compatible battery configuration, not a promise of outage runtime. Qualified assessment of real head, inflow, power and site installation required."
+          ],
+          "reference": {
+            "label": "Liberty 442 exact conditional flow table",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/442-Series.pdf#page=4"
+          }
+        },
+        {
+          "heading": "Exact approved batteries, separate float and monitoring dependencies",
+          "body": "Watchdog BWE, BWSP, BWD12-120C and compatible combo manuals specify BW-27AGM as an approved maintenance-free battery choice; verify exact system, serial and instructions. Liberty 442-10A-EYE and 442-25A-EYE are 12V systems with different documented enclosure and charger configurations. Do not substitute lithium or automotive batteries, or combine incompatible ages/types.",
+          "points": [
+            "Liberty LNV75 is an automatic-transfer inverter for expressly listed compatible Liberty sump pump series, not a dedicated backup pump. It has no pump curve itself. Do not assume LNV100 24V or other inverter models are sump-compatible.",
+            "Remote BW-WiFi2 supports the listed Big Dog, Special and Big Combo exact versions; verify serial. Router and internet may fail during an outage. A controller alarm, separate float and battery system are separate from flood prevention, and actual failure notifications differ by model."
+          ],
+          "reference": {
+            "label": "Basement Watchdog exact remote notification module",
+            "url": "https://basementwatchdog.com/product/wifi-module-remote-notification/"
           }
         }
       ],
@@ -38188,6 +38212,159 @@
           "source": "https://www.superiorpump.com/en/products/92900?hsLang=en",
           "sourceNote": "Exact US manufacturer model 92900 and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en",
           "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
+        },
+        {
+          "name": "Basement Watchdog Emergency BWE 12V battery backup sump pump",
+          "us_identifier": "Basement Watchdog Emergency BWE 12V battery backup sump pump US",
+          "bestFor": "US separate entry backup",
+          "pros": [
+            "Current exact manual 2000GPH at0ft and 1000 at10ft, 12V DC",
+            "Dual float, alarm/controller and battery box, automatic charging, 115VAC charger"
+          ],
+          "cons": [
+            "Use specified compatible BW-27AGM per current manual, no automotive/lithium substitution",
+            "Separate backup flow and runtime depend on load/head, not primary flow"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/emergency-battery-backup-pump/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/06/03-21-25-BWE-US-manual-web.pdf#page=3; https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog Special CONNECT BWSP 12V backup sump pump",
+          "us_identifier": "Basement Watchdog Special CONNECT BWSP 12V backup sump pump US",
+          "bestFor": "US monitored backup with multistage charger",
+          "pros": [
+            "Current manual 2600GPH at0ft and1850 at10ft, 12V 1.6A charging",
+            "Dual independently positioned float and battery/power/pump alarm features; optional exact WiFi module"
+          ],
+          "cons": [
+            "Activation alert not proof of diagnosed failure; verify current controller",
+            "Check exact compatible BW-27AGM and site/float fit with qualified installer"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/special-connect-battery-backup-pump/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2024/07/BWSP_manual_04-17-23_web1.pdf; https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog Big Dog CONNECT BWD12-120C battery backup sump pump",
+          "us_identifier": "Basement Watchdog Big Dog CONNECT BWD12-120C battery backup sump pump US",
+          "bestFor": "US higher charger capacity monitored backup",
+          "pros": [
+            "Current manual 3500GPH at0ft and2200 at10ft, 20A multistage charging",
+            "Dual float, monitored battery/power/pump failure, optional BW-WiFi2"
+          ],
+          "cons": [
+            "12V compatible BW-27AGM only as specified; runtime not extrapolated",
+            "Remote notification depends on separate module/network power"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/big-dog-connect-backup-sump-pump/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/05/BWD-Manual-No-Fluid-Sensor-02-28-24.pdf; https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog CITE-33 Combo AC backup sump pump system",
+          "us_identifier": "Basement Watchdog CITE-33 Combo AC backup sump pump system US",
+          "bestFor": "US preassembled 1/3HP primary and separate backup",
+          "pros": [
+            "Manufacturer primary 3720GPH at0ft and3100 at10ft; backup2000 at0ft and1000 at10ft",
+            "Two dual float sets and compatible BW-27AGM, charging/monitoring"
+          ],
+          "cons": [
+            "Do not add individual flow ratings as simultaneous system flow",
+            "WiFi module not confirmed for this exact model; site clearance required"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/combo-ac-backup-pump/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog CITS-50 Big Combo CONNECT sump pump system",
+          "us_identifier": "Basement Watchdog CITS-50 Big Combo CONNECT sump pump system US",
+          "bestFor": "US 1/2HP primary and separate 12V backup",
+          "pros": [
+            "Primary 4400GPH at0ft/3540 at10ft; current backup manual 2600/1850GPH",
+            "Two dual float sets, 1.6A charger and optional BW-WiFi2"
+          ],
+          "cons": [
+            "Manual minimum pit dimension not universal fit; verify actual assembly dimensions and unobstructed float",
+            "Exact compatible BW-27AGM, no flood or runtime guarantee"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/big-combo-ac-backup-pumps/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/06/CITS-50-US-manual-06-17-25-web.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Liberty StormCell 442-10A-EYE backup sump pump system",
+          "us_identifier": "Liberty StormCell 442-10A-EYE backup sump pump system US",
+          "bestFor": "US 12V single compatible battery and 10A charger",
+          "pros": [
+            "Separate Group27/31 wet-cell/AGM/gel per exact manual, battery not included",
+            "Rated 30GPM at10ft at 12.1V (1800GPH), versus 35GPM fully charged AC on; LCD/alerts and NightEye"
+          ],
+          "cons": [
+            "Conditions differ: do not compare fully charged AC-on flow to outage flow",
+            "High-water sensor and remote alerts not independent flood protection"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://www.libertypumps.com/wholesale/product/442-series/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/1074000_EN.pdf; https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/442-Series.pdf#page=4.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Liberty StormCell 442-25A-EYE backup sump pump system",
+          "us_identifier": "Liberty StormCell 442-25A-EYE backup sump pump system US",
+          "bestFor": "US larger 25A charger and documented dual enclosure",
+          "pros": [
+            "12V DC not 24V; dual compatible Group27/31 enclosure, charger and auto-run features",
+            "30GPM at10ft fixed 12.1V, versus 42GPM AC on, documented alarm and NightEye"
+          ],
+          "cons": [
+            "Same fixed battery-voltage pump curve as 10A version; no superior outage-flow guarantee",
+            "72h internal standby alarm not pump runtime; confirm battery system/fit"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://www.libertypumps.com/wholesale/product/442-series/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/1074000_EN.pdf; https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/442-Series.pdf#page=4.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Liberty LNV75 approved sump pump inverter",
+          "us_identifier": "Liberty LNV75 approved sump pump inverter US",
+          "bestFor": "US supported inverter accessory not separate backup pump",
+          "pros": [
+            "120V single-phase specified compatible Liberty sump series 230/250/280/290/450",
+            "12V Group31 deep-cycle lead acid only; 1800W continuous, 15A maximum pump run, automatic transfer"
+          ],
+          "cons": [
+            "No independent pump flow: use approved primary pump curve and installer check",
+            "LNV100 24V intended for other listed pump types; not a universal sump inverter or lithium compatible"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://www.libertypumps.com/en-us/wp/dom/Products/Accessories/lnv-series",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.libertypumps.com/wholesale/wp-content/uploads/sites/3/LNV-Series.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog BW-WiFi2 remote monitoring module",
+          "us_identifier": "Basement Watchdog BW-WiFi2 remote monitoring module US",
+          "bestFor": "US exact compatible optional WiFi alert accessory",
+          "pros": [
+            "Manufacturer supports BWD12-120C, specified BWSP USB data port/serial and CITS-50",
+            "App text/email/push alerts subject to supported configuration, manufacturer states no fees"
+          ],
+          "cons": [
+            "Not a pump, battery, cellular or independent outage internet source",
+            "Confirm exact supported serial; not inferred for BWE or CITE-33"
+          ],
+          "verdict": "Have a qualified installer evaluate primary and backup flow at actual head, float clearance, exact approved battery/charger, discharge design and supply. Remote alerts, backup power and published pump curves cannot guarantee prevention of flooding.",
+          "source": "https://basementwatchdog.com/product/wifi-module-remote-notification/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/07/BW-WiFi2-Manual-12-22-23-Web.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
