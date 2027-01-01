@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2994,
+    "productCount": 3002,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1995,7 +1995,7 @@
       "title": "Best Portable SSDs for Fast External Storage: US & UK Buying Guide",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare portable SSDs by interface bandwidth, real-world host compatibility, capacity, ruggedness and security before choosing external storage.",
+      "summary": "Compare 17 US and UK portable SSD choices by protocol, host/cable compatibility, conditional phone or console workflow, capacity and enclosure or supplied sleeve.",
       "introduction": "Portable SSD performance depends on the drive and the port on the computer, phone or tablet. A USB 3.2 Gen 2x2 drive may not reach its advertised maximum on a host that supports only 10Gbps USB, and USB4 or Thunderbolt compatibility should be checked separately. Maximum sequential speeds are manufacturer test figures, not guaranteed everyday transfer rates. For important files, a portable SSD should supplement a tested backup strategy rather than serve as the only copy.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2166,6 +2166,150 @@
           "source": "https://www.kingston.com/unitedkingdom/en/ssd/ironkey-vp80es-encrypted-external-ssd",
           "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.kingston.com/en/ssd/ironkey-vp80es-encrypted-external-ssd. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
           "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "OWC Envoy Ultra Thunderbolt 5 2TB OWCTB5ENVU02",
+          "us_identifier": "OWC Envoy Ultra Thunderbolt 5 2TB OWCTB5ENVU02 US",
+          "bestFor": "High-bandwidth Thunderbolt 5 host with conditional support",
+          "pros": [
+            "Up to6000MB/s under manufacturer specified 2TB AJA 64GB conditions",
+            "Built-in cable, compatible selected TB/USB4 hosts"
+          ],
+          "cons": [
+            "TB3 support constraints vary; not ordinary USB-C universal",
+            "IP67 housing does not include waterproof exposed connector; keep dry"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://www.owc.com/solutions/envoy-ultra",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.scan.co.uk/products/owc-envoy-ultra-2tb-6000mb-sthunderbolt-5-usb-c; https://www.owc.com/eu/solutions/envoy-ultra.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "OWC Envoy Ultra Thunderbolt 5 2TB OWCTB5ENVU02 UK"
+        },
+        {
+          "name": "OWC Envoy Pro FX 2TB OWCTB3ENVPFX02",
+          "us_identifier": "OWC Envoy Pro FX 2TB OWCTB3ENVPFX02 US",
+          "bestFor": "Thunderbolt and USB fallback choice",
+          "pros": [
+            "Up to2800MB/s over Thunderbolt; USB10Gbps fallback",
+            "IP67 case and removable cable with tethered USB-A adapter"
+          ],
+          "cons": [
+            "USB fallback not Thunderbolt peak speed",
+            "Keep connector dry; no immersion use or data guarantee"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://www.owc.com//news/owc-announces-envoy-pro-fx-as-fastest-most-compatible-waterproof-and-ultra-rugged-drive-available",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.awd-it.co.uk/owc-envoy-pro-fx-2tb-thunderbolt-3-external-ssd-2800mb-s-read-black-owctb3envpfx02.html; https://www.owc.com/eu/blog/which-envoy-is-right-for-me-how-to-choose-an-external-drive.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "OWC Envoy Pro FX 2TB OWCTB3ENVPFX02 UK"
+        },
+        {
+          "name": "Lexar SL500 magnetic set 2TB LSL500M002T-RNBNG",
+          "us_identifier": "Lexar SL500 magnetic set 2TB LSL500M002T-RNBNG US",
+          "bestFor": "Magnetic phone-compatible portable storage",
+          "pros": [
+            "USB20Gbps; up to2000/1800 MB/s peak read/write",
+            "IP54, magnetic sleeve, ring and strap"
+          ],
+          "cons": [
+            "Phone recording depends on exact device, codec, power and file format",
+            "Magnetic attachment and rating do not prevent data loss"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://americas.lexar.com/product/lexar-sl500-portable-ssd-with-magnetic-set/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.lexar.com/gb/news/Lexar-to-Showcase-New-Workflow-and-Other-Products-at-NAB-2024/; https://resources.lexar.com/download/1658/documents/14069/lexar-productsheet-sl500-portable-ssd-with-magnetic-set-en-final-2.pdf#page=2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "Lexar SL500 magnetic set 2TB LSL500M002T-RNBNG UK"
+        },
+        {
+          "name": "Lexar ARMOR 700 portable SSD 2TB",
+          "us_identifier": "Lexar ARMOR 700 portable SSD 2TB US",
+          "bestFor": "USB20Gbps and documented IP66 housing",
+          "pros": [
+            "Up to2000/2000 MB/s manufacturer peak",
+            "IP66 water jet rating and USB-C/A cable"
+          ],
+          "cons": [
+            "Not submersible; keep connector dry",
+            "Software protection and host compatibility conditional"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://americas.lexar.com/product/lexar-armor-700-portable-ssd/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.lexar.com/gb/news/Lexar-Launches-Innovative-Products-at-DJI-Retail-Flagship-Store/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "Lexar ARMOR 700 portable SSD 2TB UK"
+        },
+        {
+          "name": "Seagate Game Drive PS5 External SSD 2TB STMH2000100",
+          "us_identifier": "Seagate Game Drive PS5 External SSD 2TB STMH2000100 US",
+          "bestFor": "PS5 extended USB storage and PS4 direct play support",
+          "pros": [
+            "2TB exact model; manufacturer up to1050 MB/s",
+            "USB external game storage workflow"
+          ],
+          "cons": [
+            "PS5 titles must be copied back to appropriate internal storage for play",
+            "Not an internal M.2 expansion; confirm current console rules"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://www.seagate.com/products/gaming-drives/playstation-gaming/game-drive-ps5-external-ssd/?sku=STMH2000100",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.seagate.com/gb/en/products/gaming-drives/playstation-gaming/game-drive-ps5-external-ssd/; https://www.playstation.com/en-gb/support/hardware/ps5-extended-storage/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "Seagate Game Drive PS5 External SSD 2TB STMH2000100 UK"
+        },
+        {
+          "name": "Seagate Ultra Compact SSD 2TB",
+          "us_identifier": "Seagate Ultra Compact SSD 2TB US",
+          "bestFor": "Direct USB-C compact storage with sleeve",
+          "pros": [
+            "10Gbps USB, up to1000 MB/s manufacturer rating",
+            "IP54 and removable rubber sleeve"
+          ],
+          "cons": [
+            "Check physical clearance and phone power/OTG",
+            "No common sustained benchmark or guaranteed protection"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://www.seagate.com/stories/articles/introducing-the-seagate-ultra-compact-ssd-the-lightning-fast-ultra-compact-storage-solution-for-on-the-go-professionals-pr/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.seagate.com/gb/en/support/external-hard-drives/portable-hard-drives/ultra-compact-ssd/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "Seagate Ultra Compact SSD 2TB UK"
+        },
+        {
+          "name": "Transcend ESD410C portable SSD 2TB",
+          "us_identifier": "Transcend ESD410C portable SSD 2TB US",
+          "bestFor": "20Gbps USB and compact cable-attached enclosure",
+          "pros": [
+            "USB20Gbps, up to2000 MB/s stated",
+            "IPX5 water rating, 79 × 42 × 14.5 mm"
+          ],
+          "cons": [
+            "IPX5 does not establish dust rating or immersion",
+            "Check exact OTG/mobile compatibility and connector"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://us.transcend-info.com/product/portable-ssd/esd410c",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://cdn.transcend-info.com/products/images/modelpic/1319/Transcend-ESD410C.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Seagate One Touch SSD 2TB STKG2000400",
+          "us_identifier": "Seagate One Touch SSD 2TB STKG2000400 US",
+          "bestFor": "USB10Gbps portable drive and supported mobile workflows",
+          "pros": [
+            "Up to1030 MB/s manufacturer peak; USB10Gbps",
+            "exFAT and conditional Android OTG support"
+          ],
+          "cons": [
+            "Confirm current model packaging, host power and support",
+            "No stock claim or sustained speed guarantee"
+          ],
+          "verdict": "Compare actual host protocol, cable, power, capacity, file system and sustained workload. Manufacturer peak rates and enclosure ratings are conditional; no data protection or speed guarantee. Preserve independent backups and keep connectors dry.",
+          "source": "https://www.seagate.com/products/external-hard-drives/one-touch-ssd/?sku=STKG2000400",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.seagate.com/gb/en/support/external-hard-drives/portable-hard-drives/seagate-one-touch-ssd/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, current stock or price. Check actual cable, host and capacity.",
+          "uk_identifier": "Seagate One Touch SSD 2TB STKG2000400 UK"
         }
       ],
       "buyingChecklist": [
@@ -2272,6 +2416,32 @@
           "reference": {
             "label": "Kingston IronKey exact datasheet",
             "url": "https://www.kingston.com/datasheets/ikvp80es_en.pdf"
+          }
+        },
+        {
+          "heading": "Thunderbolt, USB 20 Gbps and USB 10 Gbps are different",
+          "body": "OWC Envoy Ultra targets Thunderbolt 5 and selected compatible hosts; Pro FX combines Thunderbolt with USB fallback. USB-C connector shape alone does not identify the protocol or rated speed. Lexar SL500 and ARMOR700 list 20Gbps USB, which needs matching host and cable.",
+          "points": [
+            "Compare actual workloads and sustained write conditions, not a guarantee based on peak sequential claims.",
+            "IP67 housing, IP66 jets and IPX5 are different ratings; keep connectors dry and never deliberately immerse a drive.",
+            "Envoy Ultra has fixed cable; choose a correctly rated compatible replacement only where a removable cable is supported."
+          ],
+          "reference": {
+            "label": "OWC Envoy Ultra specifications",
+            "url": "https://www.owc.com/solutions/envoy-ultra"
+          }
+        },
+        {
+          "heading": "Phones, gaming consoles and media libraries",
+          "body": "Apple ProRes external recording requires the exact supported USB-C iPhone model, file system, write performance and power specified for the mode. PS5 games on USB extended storage must be copied back for play, while supported PS4 games can play directly. Xbox storage requirements likewise differ by game generation; use current console instructions.",
+          "points": [
+            "For Final Cut Pro libraries Apple documents APFS on suitable external storage; iPhone recording file system requirements can differ. Formatting erases data, so back up first.",
+            "Do not rely on a single portable drive as backup; maintain independent copies.",
+            "The historical UK Samsung T7 Touch MU-PC1T0K/WW documents fingerprint/password security; do not infer current availability or absolute data security."
+          ],
+          "reference": {
+            "label": "PlayStation official external storage guidance",
+            "url": "https://www.playstation.com/en-gb/support/hardware/ps5-extended-storage/"
           }
         }
       ]
