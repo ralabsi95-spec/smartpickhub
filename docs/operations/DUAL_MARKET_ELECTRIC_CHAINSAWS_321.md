@@ -1,0 +1,3 @@
+# Cohort 336 — UK/US electric and cordless chainsaws
+
+New guide +9 products (4 dual,4 UK-only,1 US-only), 13 exact regional buyer decisions and 30 canonical CS reviewed 14 qualified/7 mapped/9 held. Exact Husqvarna 225i vs230i assembly differences, Bosch 18V vs mains, STIHL MSA60/70, EGO regional kits and conditional manufacturer runtime, documented part compatibility only. HSE PPE/training and CPSC MSA300 recall; no operation/repair/felling, storm timber or unsupported safe diameter claims. Candidate347/2057,1253US/1226UK,347 covers,16665raw/5239 independent(919+2739+1581), canonical200 remaining. No cost.

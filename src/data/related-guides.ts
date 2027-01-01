@@ -46,7 +46,7 @@ export const relatedGuideSlugs = {
   'food-thermometers-us': ['countertop-microwaves-us', 'slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us', 'fridge-freezers-us', 'standalone-freezers-us'],
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk', 'portable-carpet-spot-cleaners-us', 'portable-carpet-spot-cleaners-uk-buying-guide', 'upright-carpet-cleaners-uk-buying-guide'],
-  'cordless-leaf-blowers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', 'cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'wire-free-robot-lawn-mowers-us', 'cordless-portable-pressure-cleaners-us-uk', 'garden-shredders-wood-chippers-us-uk', 'hedge-trimmers-us-uk'],
+  'cordless-leaf-blowers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', 'cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'wire-free-robot-lawn-mowers-us', 'cordless-portable-pressure-cleaners-us-uk', 'garden-shredders-wood-chippers-us-uk', 'hedge-trimmers-us-uk', 'electric-cordless-chainsaws-us-uk'],
   'cordless-drills-us-uk': ['household-tool-kits-uk-buying-guide', 'household-tool-kits-us', 'random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk', 'laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk', 'robot-window-cleaners-us-uk'],
   'noise-cancelling-headphones-us-uk': ['gaming-headsets-us-uk', 'wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
@@ -348,6 +348,7 @@ export const relatedGuideSlugs = {
   'food-processors-us-uk': ['countertop-blenders-us', 'countertop-blenders-uk-buying-guide', 'stand-mixers-us', 'stand-mixers-uk-buying-guide'],
   'travel-organizers-us-uk': ['packing-cubes-us-uk', 'travel-backpacks-us', 'travel-backpacks-uk-buying-guide', 'carry-on-luggage-us', 'cabin-luggage-uk-airline-size-buying-guide'],
   'cordless-portable-pressure-cleaners-us-uk': ['electric-pressure-washers-us-uk', 'cordless-leaf-blowers-us-uk'],
-  'garden-shredders-wood-chippers-us-uk': ['cordless-leaf-blowers-us-uk', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'hedge-trimmers-us-uk'],
-  'hedge-trimmers-us-uk': ['cordless-leaf-blowers-us-uk', 'garden-shredders-wood-chippers-us-uk', 'leaf-vacuums-mulchers-uk-buying-guide'],
+  'garden-shredders-wood-chippers-us-uk': ['cordless-leaf-blowers-us-uk', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'hedge-trimmers-us-uk', 'electric-cordless-chainsaws-us-uk'],
+  'hedge-trimmers-us-uk': ['cordless-leaf-blowers-us-uk', 'garden-shredders-wood-chippers-us-uk', 'leaf-vacuums-mulchers-uk-buying-guide', 'electric-cordless-chainsaws-us-uk'],
+  'electric-cordless-chainsaws-us-uk': ['garden-shredders-wood-chippers-us-uk', 'hedge-trimmers-us-uk', 'cordless-leaf-blowers-us-uk'],
 } as const;
