@@ -93,3 +93,5 @@ Additional primary guidance:
 ## Further owner clip — 1 January 2027
 
 https://www.facebook.com/reel/1390621396394581 describes a free local directory-discovery tool for genuine city-based businesses. It is primarily local SEO, not applicable to SmartPickHub as an online-only global publisher. Use the concept only for identifying topical editorial sources or relevant consumer resources using free evidence; no irrelevant local directory submissions, fabricated local presence, account changes, mass posting or outreach without permission. No external tool installation or signup.
+
+Owner clip https://www.facebook.com/reel/2389165341623466 expressly describes black-hat ranking through cloned products and self-serving listicles. Reject this practice even with a disclosure. Comparisons must remain reader-first, genuinely differentiated, evidence-backed and transparent; never create sham alternatives, deceptive rankings or duplicate sites/pages. Google spam policy applies regardless of disclosure.
