@@ -89,3 +89,7 @@ Additional primary guidance:
 - https://www.facebook.com/reel/2056957881688326 proposes compiling free dofollow backlinks. Reject mass acquisition for ranking manipulation; genuine editorial and topical discoverability only, not lists as checklists to submit automatically.
 - https://www.facebook.com/reel/4938114719845426 repeats local SEO homepage/service/FAQ/sitemap/GBP practices. Apply clear value proposition, meaningful intent, FAQ and sitemap monitoring; no fabricated reviews, location variants or ineligible profiles. Never claim every sitemap URL is indexed.
 - https://www.facebook.com/reel/1364344418974728 available caption and visual showed a clean website presentation but no verified complete spoken transcript. No new claim or action adopted from it. Preserve our accessible, useful current site design.
+
+## Further owner clip — 1 January 2027
+
+https://www.facebook.com/reel/1390621396394581 describes a free local directory-discovery tool for genuine city-based businesses. It is primarily local SEO, not applicable to SmartPickHub as an online-only global publisher. Use the concept only for identifying topical editorial sources or relevant consumer resources using free evidence; no irrelevant local directory submissions, fabricated local presence, account changes, mass posting or outreach without permission. No external tool installation or signup.
