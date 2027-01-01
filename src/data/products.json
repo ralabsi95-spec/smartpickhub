@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2746,
+    "productCount": 2755,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -26225,10 +26225,10 @@
       "title": "Smart Thermostats US: 24V HVAC, Heat Pumps and Electric Baseboards",
       "category": "Smart Home",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US thermostat candidates by HVAC control type, C-wire requirements, sensors, heat pump stages and separate line-voltage compatibility.",
+      "summary": "Compare 14 US smart thermostats by low or line voltage, exact system type and stages, common-power requirements, supported accessories, controls and professional installation.",
       "seoTitle": "Smart Thermostats US: HVAC, C-Wire, Heat Pumps and Baseboard",
       "seoDescription": "Compare US smart thermostats for compatible 24V furnaces, heat pumps and separate electric baseboard systems. Check C-wire, sensors and qualified installation.",
       "introduction": "Smart thermostats must match the actual equipment and electrical control system, not only the wall unit appearance. Most central HVAC controls use 24VAC, whereas electric baseboard systems may use 120/208/240V line voltage and require a specifically rated device. Never connect low-voltage controls to line voltage. This comparison covers five documented US models and is not wiring advice. Use the equipment and thermostat compatibility checkers, and have a qualified HVAC technician or electrician verify the system and install correctly.",
@@ -26305,6 +26305,42 @@
           "reference": {
             "label": "ENERGY STAR product selection guidance",
             "url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats"
+          }
+        },
+        {
+          "heading": "24V heat pump versus conventional or line-voltage heating",
+          "body": "ecobee Enhanced supports documented conventional and heat-pump stages plus selected single-wire accessories. Sensi Touch2 requires a common power wire for supported systems. Mysa Baseboard Lite and Gen3 are line-voltage models for specific electric heating equipment, not low-voltage central HVAC thermostats. A qualified installer must confirm actual voltage, equipment and stage support.",
+          "points": [
+            "The Mysa Gen3 has different rated load from Lite and V2; not interchangeable solely by product name.",
+            "Do not attach low-voltage controls to mains-voltage equipment or assume a central HVAC thermostat fits a PTAC."
+          ],
+          "reference": {
+            "label": "ecobee official HVAC system compatibility",
+            "url": "https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US"
+          }
+        },
+        {
+          "heading": "Common power, PEK or Power Connector are conditional",
+          "body": "ecobee PEK is not compatible with heat-only boilers or dual-transformer systems, and Enhanced cannot use both a supported accessory and PEK. Sensi Touch2 requires common power for its systems; Sensi Lite has specific requirements for heat-only, cooling-only, zone and heat pump. Nest 2020 may need a compatible Power Connector depending on system.",
+          "points": [
+            "An adapter is not equivalent to universal common power. An HVAC professional should assess the exact system and appropriate solution; no wiring directions.",
+            "Check auxiliary versus emergency heat behavior from the actual heat-pump equipment and thermostat manual, not terminal labels alone."
+          ],
+          "reference": {
+            "label": "ecobee PEK official exclusions",
+            "url": "https://support.ecobee.com/s/articles/pek-compatibility?language=en_US"
+          }
+        },
+        {
+          "heading": "Accessories, multistage cooling and fan coil compatibility",
+          "body": "ecobee Enhanced supports selected one-wire humidity/ventilation accessories, while Premium has documented two-wire options. T10+ thermostat kit THX321WFS3001W/U supports one accessory without an EIM; YTHM1004R3001/U includes EIM for supported multistage and three accessory controls. Some 24V fan coils/PTACs have multiple fan speeds requiring exact professional review.",
+          "points": [
+            "Check heating and cooling stages separately; Google documentation on Y3 capability is not consistent enough to assert generic three-stage cooling support here.",
+            "Heat pump AUX/emergency, humidity accessories and HRV/ERV require their own compatibility checks. Do not wire from generic labels or assume two products share the same terminal features."
+          ],
+          "reference": {
+            "label": "Resideo T10+ EIM exact kit specifications",
+            "url": "https://www.resideo.com/us/en/pro/products/air/thermostats/wifi-thermostats/t10-pro-smart-thermostat-kit-w-eim-room-outdoor-return-supply-sensors-ythm1004r3001-u/"
           }
         }
       ],
@@ -26393,6 +26429,159 @@
           "source": "https://getmysa.com/en-us/products/mysa-baseboard",
           "sourceNote": "US Mysa page and exact V2 vs Gen3 https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite note V2/Lite are current US models and ratings differ. No wiring instruction.",
           "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "ecobee Smart Thermostat Enhanced US",
+          "us_identifier": "ecobee Smart Thermostat Enhanced US US",
+          "bestFor": "24V heat pump or conventional plus selected accessory choice",
+          "pros": [
+            "Conventional 2H/2C, heat pump 2H/2C plus one AUX according to maker",
+            "Selected 24V PTAC/fan coil up to three fan speeds; one-wire supported humidity/ventilation accessory"
+          ],
+          "cons": [
+            "PEK not compatible with heat-only or dual-transformer systems; accessory and PEK cannot be combined",
+            "Not a direct line-voltage thermostat; qualified assessment"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-enhanced/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US; https://support.ecobee.com/s/articles/How-do-I-add-accessories-to-my-ecobee-thermostat?language=en_US; https://support.ecobee.com/s/articles/pek-compatibility?language=en_US.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "ecobee Smart Thermostat Essential US",
+          "us_identifier": "ecobee Smart Thermostat Essential US US",
+          "bestFor": "Basic 24V system with simpler controls",
+          "pros": [
+            "Maker compatibility conventional 2H/1C or 1H/2C; basic compatible heat-pump equipment",
+            "Requires common power or compatible PEK separately; Alexa/Google/HomeKit documented"
+          ],
+          "cons": [
+            "No HVAC accessory control; check exact supported stage count",
+            "PEK not universal; no Matter claim"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-essential/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US; https://support.ecobee.com/s/articles/pek-compatibility?language=en_US.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Copeland Sensi Touch 2 ST76 smart thermostat US",
+          "us_identifier": "Copeland Sensi Touch 2 ST76 smart thermostat US US",
+          "bestFor": "24V heat pump with compatible humidity control",
+          "pros": [
+            "Common power required on all systems; conventional 2H/2C or heat pump up to 4H/2C",
+            "Compatible humidity/dehumidity accessories, optional Sensi room sensors, 2.4GHz Wi-Fi"
+          ],
+          "cons": [
+            "Check actual system and accessory requirements; pro install when needed",
+            "No assumed Matter or Apple platform support"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://sensi.copeland.com/en-us/for-homeowners/thermostats",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://sensi.copeland.com/documents/sensi-touch-2-smart-thermostat-submittal-sheet-en-8947268.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Copeland Sensi Lite ST25 smart thermostat US",
+          "us_identifier": "Copeland Sensi Lite ST25 smart thermostat US US",
+          "bestFor": "Basic 24V compatible HVAC and common-power distinction",
+          "pros": [
+            "Conventional up to 1H/2C or 2H/1C; heat pump 2H/1C",
+            "20–30VAC, common power required for heat-only/cool-only/heat pump/zone systems"
+          ],
+          "cons": [
+            "No humidity/dehumidity accessory control; system power requirements differ",
+            "Combined conventional power option not universal"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://sensi.copeland.com/en-us/products/sensi-thermostat-comparison",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T10+ THX321WFS3001W/U US",
+          "us_identifier": "Honeywell Home Resideo T10+ THX321WFS3001W/U US US",
+          "bestFor": "Professional 24V RedLINK room sensor kit",
+          "pros": [
+            "Room sensor with RedLINK 3.0, supported heat pump up to 3H/2C or 2H/2C conventional without EIM",
+            "One compatible humidity/dehumidity or ventilation accessory"
+          ],
+          "cons": [
+            "Does not include EIM multi-accessory configuration; exact equipment required",
+            "Professional assessment, no assumed line voltage"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.resideo.com/us/en/pro/products/air/thermostats/programmable/t10-pro-smart-thermostat-with-redlinkr-30-includes-room-sensor-thx321wfs3001w-u/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home T10+ YTHM1004R3001/U EIM kit US",
+          "us_identifier": "Honeywell Home T10+ YTHM1004R3001/U EIM kit US US",
+          "bestFor": "Professional multi-accessory system kit",
+          "pros": [
+            "EIM and included room/outdoor/return/supply sensors; up to 4H/2C heat pump or 3H/2C conventional with EIM",
+            "Up to three supported humidity/dehumidity/ventilation controls with compatible equipment"
+          ],
+          "cons": [
+            "Separate kit from thermostat-only installation; no universal compatibility",
+            "Professional HVAC verification and install"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.resideo.com/us/en/pro/products/air/thermostats/wifi-thermostats/t10-pro-smart-thermostat-kit-w-eim-room-outdoor-return-supply-sensors-ythm1004r3001-u/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Google Nest Thermostat 2020 non-Learning US",
+          "us_identifier": "Google Nest Thermostat 2020 non-Learning US US",
+          "bestFor": "Basic low-voltage Nest with Matter voice platform",
+          "pros": [
+            "24V HVAC supply and two AAA backup; Google Home and Matter-compatible platform controls",
+            "Common wire or compatible Power Connector may be required for certain systems"
+          ],
+          "cons": [
+            "Distinct from fourth-generation Learning model; no Nest temperature sensor",
+            "Heat-only/zone/heat pump compatibility must be checked"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://store.google.com/us/product/nest_thermostat_specs?hl=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.google.com/googlehome/answer/9246656?hl=en.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Mysa Baseboard Lite US line voltage smart thermostat",
+          "us_identifier": "Mysa Baseboard Lite US line voltage smart thermostat US",
+          "bestFor": "Electric baseboard or compatible resistive/fan heater",
+          "pros": [
+            "120/208/240VAC listed, 16A; maker lists 1900W at120,3300W at208,3800W at240",
+            "Listed electric baseboard, convector, fan forced and ceiling equipment compatibility"
+          ],
+          "cons": [
+            "Not 24V central HVAC, hydronic boiler or floor heating; no Matter claim",
+            "Qualified electrician checks exact load and voltage; no DIY electrical work"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://getmysa.com/en-us/products/mysa-baseboard",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Mysa Baseboard Gen3 US line voltage smart thermostat",
+          "us_identifier": "Mysa Baseboard Gen3 US line voltage smart thermostat US",
+          "bestFor": "Newer line voltage model with Matter-compatible external ecosystem",
+          "pros": [
+            "16.7A listed, 2000W at120V and 4000W at240V",
+            "Matter external platform controls require Mysa setup and compatible hub for remote/automation; schedules in Mysa app"
+          ],
+          "cons": [
+            "Not same voltage/load spec as V2 or Lite; no floor or boiler support assumed",
+            "Qualified professional assessment for mains load"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://getmysa.com/products/mysa-smart-thermostat-for-electric-baseboard-heaters-gen3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.getmysa.com/articles/9673914058-mysa-baseboard-3-overview-and-product-specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
