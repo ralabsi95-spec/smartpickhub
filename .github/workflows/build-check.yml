@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22.23.4
@@ -46,6 +48,13 @@ jobs:
         run: npm run import:integration-test
       - name: Test production and preview verification without external submissions
         run: node --test scripts/ping-indexnow.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs
+      - name: Test editorial delta safeguard
+        run: node --test scripts/editorial-quality-preflight.test.mjs
+      - name: Review objective defects in new or changed model cards
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: node scripts/editorial-quality-preflight.mjs --base-ref "$EDITORIAL_BASE"
+        env:
+          EDITORIAL_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
       - name: Validate catalogue and affiliate destinations
         run: npm run validate
       - name: Generate keyword research universe
