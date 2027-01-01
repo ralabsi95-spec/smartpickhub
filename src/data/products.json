@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2359,
+    "productCount": 2367,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13755,10 +13755,10 @@
       "title": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
+      "summary": "Compare UK water leak alarms for kitchens, utility rooms and other accessible leak-prone areas: point contacts, extendable sensing cable, remote probe, standalone and connected local alerts.",
       "seoTitle": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "seoDescription": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
       "introduction": "Open the cupboard beneath the sink and look for the first place water would collect. A small alarm there can be more useful than a long cable laid outside a raised cabinet lip. For a leak behind fitted appliances, decide whether you need to reach one hidden spot or sense water along a whole run.",
@@ -13800,6 +13800,30 @@
             "Condensation can bridge exposed contacts. Investigate moisture before drying and repositioning the unit according to its manual.",
             "IP67 on a detector does not extend to its hub. Keep powered equipment dry and accessible."
           ]
+        },
+        {
+          "heading": "Select actual sensing geometry and UK power",
+          "body": "Eve Water Guard uses a UK Type G plug and its 2m cable senses along its length, extendable to the manufacturer 150m maximum. Shelly Flood Gen4 uses four AA batteries and a 2m continuous cable, also rated up to 150m. Shelly Flood S Gen4 instead uses point contacts and CR123A. Meross MS420 includes a 1.5m remote probe rather than a continuous sensing rope.",
+          "points": [
+            "For appliances or a cupboard, position the detector where a leak will actually reach the sensing surfaces while avoiding routine splashes and accessible electrical hazards. No sensor assures every leak will be detected.",
+            "Check exact replacement cable and body compatibility; genuine Shelly extension is compatible with the selected Flood Gen4 and maximum total length. Use the exact radio and plug variant for SmartPickHub UK."
+          ],
+          "reference": {
+            "label": "Shelly Flood Gen4 manufacturer specifications",
+            "url": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4"
+          }
+        },
+        {
+          "heading": "Local siren, hub and notifications are independent choices",
+          "body": "The original Aqara SJCGQ11LM and later T1 WL-S02D require a compatible Aqara hub for sound/app alerts; T1 uses Zigbee 3.0 and supported Matter bridging. Neither is confirmed as a standalone sounder. Shelly Flood Gen4 and Flood S have flood-mode buzzers; Economic mode disables audible warning. Meross MS405HMA has a sub-G linked sensor and hub, while MS420 uses Bluetooth with supported MSH450P hub.",
+          "points": [
+            "Eve Water Guard uses Thread/Bluetooth and requires an appropriate Apple home hub for remote alerts; it is not assumed to be Matter-over-Thread. A holiday-home alert still depends on actual power, connectivity, configuration and a person able to respond.",
+            "The MS420 freeze function measures ambient conditions where the sensor is placed. Investigate condensation and conductive contact, and verify actual app/hub notification settings using manufacturer instructions without disabling protection. A sensor alone cannot stop water."
+          ],
+          "reference": {
+            "label": "Aqara T1 UK compatibility and support",
+            "url": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq"
+          }
         }
       ],
       "products": [
@@ -13870,6 +13894,142 @@
           "sourceNote": "The UK L Series brochure identifies the single pack and regional cable code.",
           "uk_identifier": "Resideo L1 RWLD3006-01",
           "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Eve Water Guard Thread generation",
+          "uk_identifier": "Eve Water Guard Thread generation UK",
+          "bestFor": "UK continuous cable coverage",
+          "pros": [
+            "2m full-length sensing cable extends up to 150m, local 100dB siren and red LED",
+            "Manufacturer UK Type G plug option, Bluetooth/Thread and Apple Home"
+          ],
+          "cons": [
+            "Plug-powered; no battery backup claim",
+            "Remote notifications require compatible Apple home hub; no confirmed compatible automatic valve"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.evehome.com/en/eve-water-guard",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Flood Gen4 S4SN-0071A",
+          "uk_identifier": "Shelly Flood Gen4 S4SN-0071A UK",
+          "bestFor": "UK cable sensor with selectable connection modes",
+          "pros": [
+            "4 AA, 2m continuous sensing cable extends to 150m, IP44 wall body",
+            "Wi-Fi 2.4GHz, BLE/Zigbee/Matter-over-WiFi in supported modes; built-in buzzer"
+          ],
+          "cons": [
+            "Economic/rain modes alter audible behaviour; radios not simultaneously enabled",
+            "Check exact network, app and automation compatibility"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Flood S Gen4 S4SN-0071Z",
+          "uk_identifier": "Shelly Flood S Gen4 S4SN-0071Z UK",
+          "bestFor": "UK compact battery point sensor",
+          "pros": [
+            "CR123A, direct 2.4GHz Wi-Fi, BLE/Zigbee/Matter-over-WiFi in supported modes",
+            "Built-in local buzzer in supported flood modes; UKCA/PSTI documentation"
+          ],
+          "cons": [
+            "Point contact sensor, not a long cable or freeze measurement",
+            "Economic mode disables sound; verify actual selected operating mode"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://kb.shelly.cloud/knowledge-base/shelly-flood-s-gen4",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.shelly.com/products/shelly-flood-s-gen4.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Aqara Water Leak Sensor SJCGQ11LM",
+          "uk_identifier": "Aqara Water Leak Sensor SJCGQ11LM UK",
+          "bestFor": "UK Zigbee point contacts and compatible hub",
+          "pros": [
+            "Replaceable CR2032, Zigbee, floor contact sensing",
+            "Compatible Aqara hub sounds and provides app notifications"
+          ],
+          "cons": [
+            "No built-in sounder; hub/network are required for remote alerts",
+            "Separate actuator requires exact supported valve and professional advice"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://eu.aqara.com/products/aqara-water-leak-sensor",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Aqara Water Leak Sensor T1 WL-S02D",
+          "uk_identifier": "Aqara Water Leak Sensor T1 WL-S02D UK",
+          "bestFor": "UK Zigbee 3.0 model, separate from original",
+          "pros": [
+            "CR2032 replaceable; UK model conformity explicitly identified",
+            "Aqara hub alarms/app alerts, Matter via supported bridge"
+          ],
+          "cons": [
+            "Not Matter-over-Thread, and no standalone sounder claim",
+            "Check hub firmware/platform and exact UK model"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-specs",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq; https://www.aqara.com/wp-content/uploads/2025/11/Water-Leak-Sensor-T1-UK-Declaration-of-Conformity-1.pdf.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Meross MS405HMA water leak sensor kit",
+          "uk_identifier": "Meross MS405HMA water leak sensor kit UK",
+          "bestFor": "UK hub-based point leak alerts",
+          "pros": [
+            "Top/bottom sensing contacts, 2 AAA, 433MHz MS405 with MSH450 hub",
+            "Both sensor and hub audible alerts as specified, IP66, Matter bridge"
+          ],
+          "cons": [
+            "Select UK plug bundle; hub and connection affect remote notifications",
+            "Maker stated alarm not independently measured"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://shop.meross.com/products/smart-water-leak-sensor-ms405",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.meross.com/en-gc/smart-sensor/smart%20water%20leak%20sensor%20MS405/203.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Meross MS420 water leak sensor kit",
+          "uk_identifier": "Meross MS420 water leak sensor kit UK",
+          "bestFor": "UK probe and freeze/level modes",
+          "pros": [
+            "CR123A Bluetooth sensor, MSH450P hub for smart features",
+            "1.5m remote probe, adjustable buzzer, leak/drip/freeze/level modes, IP66"
+          ],
+          "cons": [
+            "Remote probe not a continuous rope; use appropriate mode",
+            "Select UK plug, Matter via hub not Thread; ambient measurement not a pipe-freezing guarantee"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://shop.meross.com/products/matter-water-leak-sensor-ms420",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.meross.com/en-gc/smart-home-security/MS420/222.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Leak Sensor Cable extension for Flood Gen4",
+          "uk_identifier": "Shelly Leak Sensor Cable extension for Flood Gen4 UK",
+          "bestFor": "UK genuine compatible replacement cable",
+          "pros": [
+            "Official Shelly cable extension for supported Flood Gen4",
+            "Total continuous sensing length up to manufacturer 150m maximum"
+          ],
+          "cons": [
+            "Not standalone alarm; confirm exact body/model and approved cable",
+            "Do not exceed length or treat all cable probes as interchangeable"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.shelly.com/products/leak-sensor-cable",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
         }
       ],
       "faqs": [
