@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1426,
+    "productCount": 1443,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -27531,10 +27531,10 @@
       "title": "Best Battery Backup Sump Pumps US: Dedicated Backup and Combination Systems",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six exact US dedicated 12 V backup and primary+backup sump systems by system type, battery requirements, alerts and real installation constraints.",
+      "summary": "Compare nine US dedicated 12 V backup and primary+backup sump systems by basin size, documented discharge options, exact battery and charger, flow at lift and alerts.",
       "seoTitle": "Best Battery Backup Sump Pumps US | 12V & Combo",
       "seoDescription": "Compare Zoeller, Liberty and Wayne US backup sump systems: 12V dedicated vs matched primary/backup, battery compatibility, runtime and monitoring.",
       "introduction": "A dedicated battery-backup sump pump is a different purchase from a primary AC sump pump or small consumer computer UPS. Evaluate whether the existing primary can remain or needs replacement by a matched combination. Actual pumping demand, battery condition, head, installation and outage duration determine protection. This shortlist uses official model evidence, not independent runtime tests, flood guarantees or wiring advice.",
@@ -27544,7 +27544,8 @@
         "Use only approved battery type/size and manufacturer charging/maintenance guidance; verify if battery is separately supplied.",
         "Compare manufacturer backup flow at the actual head and runtime under comparable battery/duty conditions.",
         "Check local alarms versus remote status, connectivity and action plan when nobody is home.",
-        "Arrange qualified installation and service; verify exact model/serial recalls, safe battery disposal and electrical conditions."
+        "Arrange qualified installation and service; verify exact model/serial recalls, safe battery disposal and electrical conditions.",
+        "Compare actual basin dimensions and free movement of both floats; obtain exact model-specific pipe and battery selection from qualified installer, not generic adapters."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -27585,6 +27586,54 @@
           "reference": {
             "label": "CDC flood preparation guidance",
             "url": "https://www.cdc.gov/floods/safety/"
+          }
+        },
+        {
+          "heading": "Basin fit, float clearance and discharge compatibility",
+          "body": "WAYNE ESP25n maker specifies a basin diameter of at least 16 inches and a 1½-inch NPT discharge. Liberty PC 441-10A combination literature gives a minimum 15-inch diameter and 18-inch depth for that series. Superior 92900 documentation lists 1¼-inch and 1½-inch connection choices with the supplied compatible valve, plus tether float. These are model-specific minimums and do not establish fit in a particular sump.",
+          "points": [
+            "Record actual diameter, depth, primary and inlet position, clear float travel, discharge and service access; have the installer check manufacturer drawings and approved connections.",
+            "A narrow or shallow pit may rule out some packages. Do not improvise valves, adapters, discharge lines or mounting."
+          ],
+          "reference": {
+            "label": "Liberty PC 441-10A series dimensional documentation",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/PC_441-10A-Series.pdf#page=1"
+          }
+        },
+        {
+          "heading": "Approved battery group, case dimensions and charger choice",
+          "body": "Liberty documents the 441 using a 1.5 A charger and the 441-10A using a 10 A charger; the latter supports specified Group 27/31 lead-acid batteries, including AGM, gel and wet types per its literature. Zoeller Fit 508 documents Group 27/29/31 case capacity, with maximum battery dimensions 13 × 7.5 × 9.5 inches and model-specific 10-1450 AGM and 10-0761 wet battery options. WAYNE ESP25n recommends WSB1275 75 Ah. Superior 92900 manual specifies 12 V deep-cycle lead-acid or AGM, at least 40 Ah recommended, Group 24/27 case.",
+          "points": [
+            "Check actual approved battery chemistry, dimensions, charger and manufacturer-specific parts; group or amp-hour rating alone does not establish compatibility.",
+            "A larger charger rating is not a runtime or pump output guarantee. Do not substitute lithium, automotive batteries or unapproved multiple-battery/charging arrangements."
+          ],
+          "reference": {
+            "label": "Zoeller Aquanot Fit 508 technical data",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2025/10/Technical-Data-Aquanot-508-Fit-FM3124-60-Hz.pdf"
+          }
+        },
+        {
+          "heading": "Compare published flow at the same head and different duty cycles",
+          "body": "WAYNE ESP25n manufacturer curve lists 1,500 GPH at 10 ft of lift; Superior 92900 lists 1,080 GPH at 10 ft. These are different maker-rated results, not independent matched-battery tests. Liberty 441-10A literature illustrates duty-cycle sensitivity: with the specified Group 31 battery, up to 4.25 hours continuous versus up to six days under the stated cycling example of ten gallons per cycle at ten feet, four cycles per hour. No real installation is guaranteed that runtime.",
+          "points": [
+            "Compare each exact flow curve at the installer-estimated total dynamic head; battery state, demand and cycling matter.",
+            "Do not choose by maximum zero-head GPH alone, or use a continuous runtime figure as an outage guarantee."
+          ],
+          "reference": {
+            "label": "Liberty 441-10A charger and conditional runtime documentation",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model-441-10A.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Replacement parts and alternatives to a battery system",
+          "body": "Superior 92900 parts table identifies the tether float as 92050; confirm the exact current part and service compatibility before ordering. Water-powered backup models such as Liberty SJ10 depend on a suitable municipal water source and local backflow requirements instead of an electric battery; pressure and head affect performance. The separate water-powered backup guide explains this alternative.",
+          "points": [
+            "Ask the manufacturer or qualified installer about replacement controller, switch or charger for the exact system and current serial revision.",
+            "Never enter standing water to access electrical equipment. Use professional assessment and follow flood safety guidance."
+          ],
+          "reference": {
+            "label": "Superior 92900 exact model parts and safety manual",
+            "url": "https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en"
           }
         }
       ],
@@ -27696,6 +27745,57 @@
           "source": "https://www.waynepumps.com/product/esp25n/",
           "sourceNote": "Official exact ESP25n model, not older ESP25; no consumer computer UPS substitution suggested.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm included components/battery, current exact compatibility list, professional sizing/fitting and electrical requirements, charger and warranty, price, availability and recalls. No measured runtime or flood-protection guarantee."
+        },
+        {
+          "name": "Liberty Pumps StormCell 12V Backup Sump Pump System 441",
+          "bestFor": "Existing primary with dedicated backup and a slower-charging controller",
+          "us_identifier": "Liberty Pumps StormCell 12V Backup Sump Pump System 441",
+          "pros": [
+            "Manufacturer 1.5 A charging controller, supported Group 27/31 deep-cycle lead-acid battery",
+            "Separate backup pump and alarm; exact manual available"
+          ],
+          "cons": [
+            "Battery supplied separately; recharge and capacity depend on battery and conditions",
+            "Not a primary pump or standalone flood solution; verify installer compatibility"
+          ],
+          "verdict": "Consider if the approved charger, system, battery and site demands match.",
+          "source": "https://www.libertypumps.com/wholesale/product/model-441/",
+          "sourceNote": "Exact US manufacturer model 441 and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model_441.pdf#page=2",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
+        },
+        {
+          "name": "Liberty Pumps StormCell 12V Backup Sump Pump System 441-10A",
+          "bestFor": "Separate backup with 10 A charging controller when manufacturer fit is confirmed",
+          "us_identifier": "Liberty Pumps StormCell 12V Backup Sump Pump System 441-10A",
+          "pros": [
+            "10 A manufacturer-listed charger; documented Group 27/31 compatible batteries",
+            "Dedicated emergency backup distinct from PC matched combo"
+          ],
+          "cons": [
+            "Battery not included; larger charger rating is not pump flow or runtime",
+            "Verify full approved controller, battery and pipe configuration professionally"
+          ],
+          "verdict": "Compare as a separate backup against 441 and matched PC systems, not a charger retrofit.",
+          "source": "https://www.libertypumps.com/wholesale/product/model-441-10a/",
+          "sourceNote": "Exact US manufacturer model 441-10A and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.libertypumps.com/Portals/0/Files/Sales%20Literature/Model-441-10A.pdf#page=2",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
+        },
+        {
+          "name": "Superior Pump Emergency Battery Backup Sump Pump Kit",
+          "bestFor": "Tether-float dedicated backup with compatible basin clearance",
+          "us_identifier": "Superior Pump Emergency Battery Backup Sump Pump Kit 92900",
+          "pros": [
+            "Maker lists 1,380 GPH at zero lift and 1,080 GPH at 10 ft head, 2 A charger",
+            "12 V system and exact model parts manual; group 24/27 battery case"
+          ],
+          "cons": [
+            "Battery sold separately, tether float needs sufficient clearance",
+            "Lower rated flow than some alternatives under their respective test conditions; no actual protection guarantee"
+          ],
+          "verdict": "Consider only after professional basin and flow verification, including approved battery and actual lift.",
+          "source": "https://www.superiorpump.com/en/products/92900?hsLang=en",
+          "sourceNote": "Exact US manufacturer model 92900 and published conditional specification; no hands-on test, flood protection or actual installed performance claim. https://www.superiorpump.com/hubfs/SUPERIOR%20PUMP/PRODUCTS/DOCS/92900-92910%20NewElect-Manual.pdf?hsLang=en",
+          "availabilityNote": "Exact US Amazon model search rather than confirmed listing; verify local stock, compatible manufacturer-approved battery, included parts and qualified fit assessment."
         }
       ],
       "faqs": [
@@ -27714,6 +27814,22 @@
         {
           "question": "Does Wi-Fi monitoring replace a backup pump?",
           "answer": "No. It provides status or alerts under supported connectivity conditions. It cannot pump water or replace a response plan."
+        },
+        {
+          "question": "Will a backup sump pump fit in a narrow basin?",
+          "answer": "Not automatically. Liberty PC 441-10A series literature lists a 15-inch diameter and 18-inch depth minimum; WAYNE ESP25n specifies 16-inch diameter or greater. Have an installer check actual free float movement, primary fit and discharge."
+        },
+        {
+          "question": "What batteries fit a Zoeller Fit 508?",
+          "answer": "The manufacturer documents Group 27, 29 and 31 case accommodation, maximum 13 × 7.5 × 9.5 inches, and listed Aquanot battery options. Verify exact approved chemistry, case and charging controller before purchasing."
+        },
+        {
+          "question": "Is the Liberty 441-10A motor stronger than the 441 because of its 10 A charger?",
+          "answer": "Do not infer that. 10 A and 1.5 A are maker-listed charger ratings, not pump output or guaranteed recharge and runtime. Compare the exact system curves and battery."
+        },
+        {
+          "question": "Is a water-powered backup better than a battery backup?",
+          "answer": "It depends on site conditions. Water-powered SJ10 needs adequate municipal supply and compliant professional plumbing and backflow assessment; a battery type needs approved battery capacity and charging. Neither guarantees prevention of flooding."
         }
       ]
     },
@@ -50689,6 +50805,557 @@
         {
           "question": "Are bidet attachments and bidet toilet seats the same?",
           "answer": "No. An attachment sits beneath a compatible existing seat, while the replacement seat includes the seating assembly. Check the full fixture and mounting stability, not just product label."
+        }
+      ]
+    },
+    {
+      "slug": "bidet-toilet-seats-uk-buying-guide",
+      "title": "Bidet Toilet Seats UK: Shower Toilet Retrofit and Matched Systems",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four UK-catalogue shower toilet enhancement models by exact ceramic pairing, side or concealed connections, warm-water features and professionally assessed installation requirements.",
+      "seoTitle": "Best Bidet Toilet Seats UK: Retrofit and Shower Toilet Fit",
+      "seoDescription": "Compare Geberit Tuma and TOTO WASHLET UK models, ceramic fit, warm-water features, category 5 backflow and professional bathroom installation assessment.",
+      "introduction": "In the UK, buying a shower toilet seat is not simply a question of bowl dimensions. The water supply must be protected from contamination, the bathroom electrical installation must be appropriate and the ceramic must match the product documentation. Compare the complete supported system and installed price before committing to any seat. These four products are manufacturer-documented comparisons, not independently tested recommendations or guarantees of compliance.",
+      "buyingChecklist": [
+        "Ask a qualified plumber and the water supplier about category 5 backflow protection and any notification requirement for the specific installation.",
+        "Identify the exact ceramic model and check the manufacturer-approved fit or matched toilet documentation.",
+        "Have a registered electrician assess the bathroom location, compatible supply and protective measures; never improvise with extension leads.",
+        "Compare the complete product, compatible connection set, approved professional installation, servicing and current warranty.",
+        "Check the exact UK model and current manufacturer safety notices; avoid importing a US 120 V seat."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Category 5 protection is a buying requirement, not a generic fitting",
+          "body": "Water Regs UK describes a combined bidet and WC as a fluid category 5 contamination risk. It advises that integral protection must be verified against UK requirements; the water supplier can check the proposed arrangement. Notification is required in Scotland and Northern Ireland and may be required in England and Wales. The guidance is not a product-specific permission or legal guarantee.",
+          "points": [
+            "Discuss the exact product and proposed installation with an appropriately qualified plumber and the local water supplier before purchase.",
+            "Do not assume a standard check valve, hose attachment, imported seat or a product label is adequate. No installation instructions are provided."
+          ],
+          "reference": {
+            "label": "Water Regs UK combined toilet and bidet guidance",
+            "url": "https://www.waterregsuk.co.uk/topics/all-faqs/what-backflow-protection-is-required-for-a-combined-toilet-and-bidet/"
+          }
+        },
+        {
+          "heading": "Retrofit ceramic fit versus a specified matched WC",
+          "body": "Geberit lists Tuma Classic 146.078.11.1 and Tuma Comfort 146.278.11.1 as enhancement solutions for existing ceramics, both requiring confirmation of ceramic compatibility. Its UK catalogue provides a fit-template enquiry and calls for an installation-specific water connection set. TOTO RG Lite TCF34120GGB is the documented UK side-connection version; the RX TCF894CG has a different matched WC and concealed connection arrangement.",
+          "points": [
+            "Record the exact ceramic and request model-specific dimensions and compatibility documentation.",
+            "Compare a complete installed matched system with a supported retrofit, not a seat-only price for an incompatible WC."
+          ],
+          "reference": {
+            "label": "Geberit UK Tuma Classic catalogue",
+            "url": "https://catalog.geberit.co.uk/en-GB/product/PRO_515697"
+          }
+        },
+        {
+          "heading": "Warm water, heated seat and drying: choose what you will use",
+          "body": "The UK Geberit catalogue lists continuous-flow water heating for both Tuma models. Comfort adds heated seating, dryer and odour extraction; Classic omits those features. The TOTO RG Lite UK has heated seating and wash controls; RX adds a documented deodoriser and has a different matched configuration. These are maker-listed features, not measured wash effectiveness, running cost or health outcomes.",
+          "points": [
+            "Choose required daily features first and consider service and installation cost.",
+            "Check the exact local model and dealer support rather than treating all WASHLET or Tuma variants as interchangeable."
+          ],
+          "reference": {
+            "label": "Geberit UK Tuma Comfort catalogue",
+            "url": "https://catalog.geberit.co.uk/en-GB/product/PRO_202578"
+          }
+        },
+        {
+          "heading": "Bathroom electrics and complete installed cost",
+          "body": "The Tuma UK catalogue specifies 230 V, 50 Hz and IPX4 for both models. This does not establish that a particular bathroom outlet or installation is safe. Electrical Safety First advises using a registered electrician and avoiding extension leads in bathrooms.",
+          "points": [
+            "Ask a registered electrician to assess the exact location, circuit and manufacturer installation requirements.",
+            "Request a complete installed quotation including approved compatible parts and servicing. A US-market comparison is linked separately and is not a substitute for UK models."
+          ],
+          "reference": {
+            "label": "Electrical Safety First bathroom safety guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Geberit AquaClean Tuma Classic WC Enhancement Solution",
+          "bestFor": "Existing ceramic assessed for retrofit fit; warm-water wash without a heated seat or dryer",
+          "uk_identifier": "Geberit AquaClean Tuma Classic WC Enhancement Solution 146.078.11.1",
+          "pros": [
+            "230 V/50 Hz; continuous-flow water heating documented",
+            "Soft-close seat and adjustable wash settings"
+          ],
+          "cons": [
+            "Manufacturer requires ceramic compatibility check and installation-specific water connection set",
+            "No heated seat, dryer or odour extraction"
+          ],
+          "verdict": "Consider a simpler supported retrofit after a professional confirms the complete arrangement.",
+          "source": "https://catalog.geberit.co.uk/en-GB/product/PRO_515697",
+          "sourceNote": "Exact UK catalogue model 146.078.11.1; documented features, not hands-on test results. ",
+          "availabilityNote": "Exact-model Amazon UK search, not a confirmed listing. Confirm local model, seller, full compatible components and current manufacturer documentation. Arrange professional water and electrical assessment before ordering."
+        },
+        {
+          "name": "Geberit AquaClean Tuma Comfort WC Enhancement Solution",
+          "bestFor": "Verified ceramic retrofit where heated seat and dryer are useful",
+          "uk_identifier": "Geberit AquaClean Tuma Comfort WC Enhancement Solution 146.278.11.1",
+          "pros": [
+            "230 V/50 Hz, heated seat, dryer and odour extraction documented",
+            "Adjustable spray plus continuous-flow water heating"
+          ],
+          "cons": [
+            "More features to maintain; separate water connection choice depends on installation",
+            "Not a universal replacement seat; manufacturer ceramic template required"
+          ],
+          "verdict": "Compare the extra features and total installed cost with Classic, using the same supported ceramic.",
+          "source": "https://catalog.geberit.co.uk/en-GB/product/PRO_202578",
+          "sourceNote": "Exact UK catalogue model 146.278.11.1; documented features, not hands-on test results. ",
+          "availabilityNote": "Exact-model Amazon UK search, not a confirmed listing. Confirm local model, seller, full compatible components and current manufacturer documentation. Arrange professional water and electrical assessment before ordering."
+        },
+        {
+          "name": "TOTO WASHLET RG Lite UK Side Connections",
+          "bestFor": "Supported TOTO WC with side connection arrangement",
+          "uk_identifier": "TOTO WASHLET RG Lite UK Side Connections TCF34120GGB",
+          "pros": [
+            "UK-specific model code; heated seat and remote-controlled wash settings",
+            "EWATER+ wand cleaning and descaling programme documented"
+          ],
+          "cons": [
+            "Confirm specific TOTO WC and required connection hardware",
+            "Do not infer fit or UK installation compliance from brand or product code alone"
+          ],
+          "verdict": "Consider only with a documented compatible TOTO WC and UK professional approval of the arrangement.",
+          "source": "https://eu.toto.com/en/products/product-details/TCF34120GGB",
+          "sourceNote": "Exact UK catalogue model TCF34120GGB; documented features, not hands-on test results. https://eu.toto.com/fileadmin/catalog/Broschueren_2025/Washlet_Leaflet/TOTO_leaflet_HygMyg_6p_2024_12_screen_ENG_UK.pdf",
+          "availabilityNote": "Exact-model Amazon UK search, not a confirmed listing. Confirm local model, seller, full compatible components and current manufacturer documentation. Arrange professional water and electrical assessment before ordering."
+        },
+        {
+          "name": "TOTO WASHLET RX EWATER+",
+          "bestFor": "Specified matched TOTO toilet with concealed connections",
+          "uk_identifier": "TOTO WASHLET RX EWATER+ TCF894CG",
+          "pros": [
+            "Heated seat, deodoriser and remote; EWATER+ wand cleaning documented",
+            "Manufacturer-specific matched toilet and accessory documentation"
+          ],
+          "cons": [
+            "Requires a compatible matched toilet and appropriate connecting components",
+            "Not equivalent to the UK RG Lite side-connection option; total installed cost may differ"
+          ],
+          "verdict": "Compare the matched concealed-connection system rather than an unmatched seat alone.",
+          "source": "https://eu.toto.com/en/products/product-details/TCF894CG",
+          "sourceNote": "Exact UK catalogue model TCF894CG; documented features, not hands-on test results. https://eu.toto.com/fileadmin/catalog/Broschueren_2025/Washlet_Leaflet/TOTO_leaflet_HygMyg_6p_2024_12_screen_ENG_UK.pdf; https://eu.toto.com/app/assets/download/product/toilet/rx/specsheet_rx.pdf",
+          "availabilityNote": "Exact-model Amazon UK search, not a confirmed listing. Confirm local model, seller, full compatible components and current manufacturer documentation. Arrange professional water and electrical assessment before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I fit any bidet toilet seat to a UK toilet?",
+          "answer": "No. The exact ceramic and water protection requirements must be assessed. Geberit offers specified retrofit models and fit templates; TOTO documents compatible ceramics for its WASHLET models. Ask an appropriately qualified plumber and registered electrician before committing."
+        },
+        {
+          "question": "What backflow protection should I check before buying a UK shower toilet?",
+          "answer": "Water Regs UK identifies combined toilet and bidet installations as fluid category 5 risk. Ask your plumber and water supplier to confirm compliant protection and any notification for the actual installation; a model name or connector is not proof."
+        },
+        {
+          "question": "What is the difference between Tuma Classic and Comfort?",
+          "answer": "Both UK catalogue models have continuous-flow warm-water heating. Comfort adds heated seating, drying and odour extraction; Classic does not. Compare compatible installation, total cost and servicing."
+        },
+        {
+          "question": "Can I use an American bidet seat in a UK bathroom?",
+          "answer": "Do not assume US and UK products are interchangeable. A US electric seat may have a different rated supply, fittings, ceramic geometry and backflow requirements. Use the UK-specific documentation and professional assessment."
+        },
+        {
+          "question": "Is the Amazon UK search a complete installed price?",
+          "answer": "No. The model search helps locate an exact product; availability, compatible toilet, approved connection parts, professional installation and current costs must be checked separately."
+        }
+      ]
+    },
+    {
+      "slug": "under-sink-reverse-osmosis-systems-us",
+      "title": "Under-Sink Reverse Osmosis Systems US: Tank vs Tankless and Filter Fit",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six US under-sink RO models by tank or powered tankless design, cabinet fit, rated output, model-specific replacement filters and water efficiency.",
+      "seoTitle": "Best Under-Sink Reverse Osmosis Systems US: Tank vs Tankless",
+      "seoDescription": "Compare APEC, iSpring and Waterdrop RO systems by tank and cabinet fit, pressure, replacement filters, water efficiency and certified claims.",
+      "introduction": "Reverse osmosis is one option for point-of-use water treatment; it is not automatically the right filter for every home. Start with the actual water supply and the treatment claim you need, then compare the complete system, installation space, recurring filter cost and water use. This is a manufacturer-documented buying comparison, not a water-quality test. If you are concerned about unsafe drinking water, consult your water supplier or a qualified water-treatment professional and follow official advisories. Do not assume any of these devices disinfects or makes unsafe water safe.",
+      "buyingChecklist": [
+        "Check water supplier information or suitable testing and verify the exact system’s certified contaminant reduction claims.",
+        "Measure full cabinet clearance, sink, disposal and service access; tank models need room for both the filter and separate tank.",
+        "Have a qualified plumber assess supply pressure, potable connection, dedicated faucet, approved drain arrangement and any refrigerator kit.",
+        "Check whether the unit needs a suitable electrical outlet, and ask a qualified electrician where needed.",
+        "Compare exact consumables, recurring filter and membrane costs, water use, warranty and local installation quotation."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Cabinet clearance: separate tank or powered tankless",
+          "body": "APEC lists ROES-50 assembly dimensions of 15.5 × 5.25 × 17 inches and a separate nominal four-gallon tank of 11 × 11 × 15 inches. Waterdrop G3P600 lists a narrow powered tankless assembly about 18.11 × 5.67 × 17.73 inches. These figures exclude space for actual plumbing and service access; tankless does not mean zero clearance.",
+          "points": [
+            "Record cabinet width, height, depth, any disposal, pipework and room to replace cartridges.",
+            "Check the exact unit drawing and fitting plan with a qualified installer, not sink style alone. Dedicated faucet and optional refrigerator feeding must be model-approved."
+          ],
+          "reference": {
+            "label": "APEC ROES-50 dimensions and specifications",
+            "url": "https://www.apecwater.com/products/roes-50"
+          }
+        },
+        {
+          "heading": "Feed pressure, flow rates and power are different measurements",
+          "body": "APEC specifies ROES-50 feed pressure 40–85 psi and rates output at defined pressure and temperature; note that 50 GPD at 60 psi and 30 GPD at 50 psi are not interchangeable conditions. iSpring standard RCC7 and RCC7AK are documented as non-electric tank systems, while the Waterdrop G3P600/800 require power. GPD describes rated daily membrane output rather than guaranteed tap delivery.",
+          "points": [
+            "Ask a qualified installer to verify the actual potable-water feed pressure and approved plumbing and electrical conditions against the exact system.",
+            "For models with a storage tank, nominal tank size is not usable delivered volume; for powered tankless models check outlet and service access."
+          ],
+          "reference": {
+            "label": "APEC model-specific pressure and rated production",
+            "url": "https://www.apecwater.com/products/roes-50"
+          }
+        },
+        {
+          "heading": "Replacement filters and annual ownership cost",
+          "body": "APEC separates ESSENCE ROES-50 complete filter set from ULTIMATE RO-90 and its documented 90 GPD membrane. iSpring RCC7 has F7-GAC cartridge pack; RCC7AK includes FA15 mineral stage and separate F9K filter set. Waterdrop G3P600 uses WD-G3P600-RO while G3P800 uses WD-G3P800-N2RO, not interchangeable by assumption.",
+          "points": [
+            "Confirm exact full model, filter stage, connector or housing version and certification; avoid guessing compatibility from cartridge appearance.",
+            "Annual cost estimate: multiply each matched filter price by its expected replacement frequency, include membrane cost spread across its expected interval and account for water and electricity; use current supplier quotes and your actual use. Makers give condition-dependent intervals, not guarantees."
+          ],
+          "reference": {
+            "label": "iSpring RCC7AK replacement filter details",
+            "url": "https://www.ispringfilter.com/products/ispring-6-stage-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization"
+          }
+        },
+        {
+          "heading": "Wastewater ratio and water use",
+          "body": "EPA explains that RO tends to consume more water than other point-of-use treatment technologies; consider WaterSense-labelled systems where RO is suitable, using the current product listings and performance data. Waterdrop maker figures list 2:1 product-to-drain for G3P600 and 3:1 for G3P800; compare the same ratio orientation and documented conditions, not marketing slogans.",
+          "points": [
+            "Compare actual product and reject water use for the intended household and supply.",
+            "Check current local water and electricity rates rather than assuming a guaranteed saving."
+          ],
+          "reference": {
+            "label": "EPA WaterSense point-of-use reverse osmosis guidance",
+            "url": "https://www.epa.gov/watersense/point-use-reverse-osmosis-systems"
+          }
+        },
+        {
+          "heading": "Check exact certified reduction claims, not TDS alone",
+          "body": "NSF/ANSI 58 concerns RO system performance requirements and the specific reduction claims for which a product is certified. Check the exact certified model and claim in the performance data sheet. A TDS reading alone does not establish safe drinking water.",
+          "points": [
+            "Choose treatment for a demonstrated water-quality concern; consult the water supplier or qualified treatment professional when needed.",
+            "No guarantee of disinfection, contaminant removal or health outcome is made. Follow official water advisories."
+          ],
+          "reference": {
+            "label": "NSF/ANSI 58 and claim-specific certification",
+            "url": "https://www.nsf.org/knowledge-library/nsf-ansi-58-reverse-osmosis-drinking-water-treatment-systems"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "APEC ESSENCE Under-Sink RO Water System",
+          "bestFor": "A separate storage tank and basic five-stage system fit the cabinet",
+          "us_identifier": "APEC ESSENCE Under-Sink RO Water System ROES-50",
+          "pros": [
+            "Maker-rated 50 gallons/day at 60 psi and 30 at 50 psi under stated 77°F conditions",
+            "Documented 4-gallon nominal tank and separate 15.5 × 5.25 × 17 inch assembly"
+          ],
+          "cons": [
+            "Tank and service space required; actual usable storage differs from nominal volume",
+            "Production depends on feed conditions and consumables"
+          ],
+          "verdict": "Compare installed space, documented pressure range and replacement kit first.",
+          "source": "https://www.apecwater.com/products/roes-50",
+          "sourceNote": "Exact US manufacturer model ROES-50; ratings and design from documented specifications, not independent output or contaminant testing. https://www.apecwater.com/collections/roes-50-replacement-filters",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        },
+        {
+          "name": "APEC ULTIMATE Under-Sink RO Water System",
+          "bestFor": "A tank-based model with higher nominal membrane capacity",
+          "us_identifier": "APEC ULTIMATE Under-Sink RO Water System RO-90",
+          "pros": [
+            "Manufacturer describes 90 GPD and five filtration stages",
+            "Dedicated RO-90 replacement membrane is documented"
+          ],
+          "cons": [
+            "Different name and parts from ROES-50; do not order a guessed ROES-90 kit",
+            "Storage tank and maintenance access still required; nominal capacity is not faucet delivery"
+          ],
+          "verdict": "Compare exact RO-90 kit and matched installation requirements.",
+          "source": "https://www.apecwater.com/products/ro-90-detail",
+          "sourceNote": "Exact US manufacturer model RO-90; ratings and design from documented specifications, not independent output or contaminant testing. https://www.apecwater.com/products/ww-fi-membrane90-water-filters",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        },
+        {
+          "name": "iSpring Five-Stage Under-Sink RO System",
+          "bestFor": "Tank-based system without an electric pump outlet requirement",
+          "us_identifier": "iSpring Five-Stage Under-Sink RO System RCC7",
+          "pros": [
+            "75 GPD manufacturer rating, no electrical power required for this model",
+            "F7-GAC replacement cartridge pack is documented"
+          ],
+          "cons": [
+            "Separate tank occupies cabinet space",
+            "Confirm actual pressure, filter stages and membrane separately; rating is not daily household output"
+          ],
+          "verdict": "Consider if the actual feed conditions and room for the tank fit the documented model.",
+          "source": "https://www.ispringfilter.com/products/5-stage-essence-ro-water-filtration-system-ispring-rcc7-5-stage-residential-under-sink-reverse-osmosis-water-filter-system-wqa-certified-75-gpd",
+          "sourceNote": "Exact US manufacturer model RCC7; ratings and design from documented specifications, not independent output or contaminant testing. https://www.ispringfilter.com/products/ispring-7pk-gac-f7-gac-filter-replacement-supply-set-for-5-stage-reverse-osmosis-ro-water-filtration-systems-1-year-supply",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        },
+        {
+          "name": "iSpring Six-Stage Under-Sink RO System with Remineralization",
+          "bestFor": "A storage-tank system with a separate mineral cartridge preference",
+          "us_identifier": "iSpring Six-Stage Under-Sink RO System with Remineralization RCC7AK",
+          "pros": [
+            "75 GPD catalogue rating, no electric supply needed for standard model",
+            "Includes documented FA15 mineral stage and model-specific replacement options"
+          ],
+          "cons": [
+            "Additional cartridge needs replacement; no medical or health benefit is claimed",
+            "Requires same installation and tank fit checks; TDS can rise after mineral stage"
+          ],
+          "verdict": "Choose the mineral stage only for preference and documented compatibility, not a health claim.",
+          "source": "https://www.ispringfilter.com/products/ispring-6-stage-75-gpd-high-capacity-under-sink-reverse-osmosis-drinking-water-filter-system-with-alkaline-remineralization",
+          "sourceNote": "Exact US manufacturer model RCC7AK; ratings and design from documented specifications, not independent output or contaminant testing. ",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        },
+        {
+          "name": "Waterdrop G3P600 Tankless Reverse Osmosis System",
+          "bestFor": "A compact powered tankless unit with a suitable under-sink outlet",
+          "us_identifier": "Waterdrop G3P600 Tankless Reverse Osmosis System WD-G3P600-W",
+          "pros": [
+            "600 GPD catalogue capacity; compact cabinet unit listed as about 18.11 × 5.67 × 17.73 inches",
+            "Maker offers exact WD-G3P600-RO membrane and filter status indication"
+          ],
+          "cons": [
+            "Needs electrical power and maintenance clearance; capacity is not measured faucet flow",
+            "Proprietary membrane is not the G3P800 membrane"
+          ],
+          "verdict": "Compare the exact local model, certified claim sheet and recurring filter cost.",
+          "source": "https://www.waterdropfilter.com/products/waterdrop-reverse-osmosis-water-filtration-system",
+          "sourceNote": "Exact US manufacturer model WD-G3P600-W; ratings and design from documented specifications, not independent output or contaminant testing. https://www.waterdropfilter.com/a/s/products/g3p600-ro-system-replacement-filters",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        },
+        {
+          "name": "Waterdrop G3P800 Tankless Reverse Osmosis System",
+          "bestFor": "Powered tankless alternative with higher nominal daily rating",
+          "us_identifier": "Waterdrop G3P800 Tankless Reverse Osmosis System WD-G3P800-W",
+          "pros": [
+            "800 GPD catalogue rating; maker lists a 3:1 product-to-drain ratio",
+            "Model-specific WD-G3P800-N2RO membrane and digital filter reminders"
+          ],
+          "cons": [
+            "Requires power and specific replacement parts; rated wastewater ratio is not guaranteed at the home",
+            "Additional bundle variants and filter sets must be matched exactly"
+          ],
+          "verdict": "Compare water efficiency under documented conditions and total replacement cost instead of nominal GPD alone.",
+          "source": "https://www.waterdropfilter.com/products/tankless-reverse-osmosis-system-wd-g3p800-w-fc-1",
+          "sourceNote": "Exact US manufacturer model WD-G3P800-W; ratings and design from documented specifications, not independent output or contaminant testing. https://www.waterdropfilter.com/products/wd-g3p800-n2ro-for-g3p800-reverse-osmosis-system",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Check current model, filter and kit details, warranty, seller and professional suitability. No stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do all under-sink RO systems need an electrical outlet?",
+          "answer": "No. The standard iSpring RCC7/RCC7AK are documented without electrical power, whereas powered tankless Waterdrop G3P600/G3P800 need a suitable supply. Check the exact system, especially pump versions."
+        },
+        {
+          "question": "How do I choose a tank versus a tankless RO system?",
+          "answer": "Measure space for the filter, separate tank and servicing, then compare the actual supply requirements, nominal output and filter cost. Tankless typically avoids separate storage but often needs power; rated GPD does not guarantee tap flow."
+        },
+        {
+          "question": "Can I put a G3P800 membrane in a G3P600?",
+          "answer": "Do not assume so. Waterdrop identifies WD-G3P600-RO for the G3P600 and WD-G3P800-N2RO for the G3P800. Check the exact model and the maker’s current parts documentation."
+        },
+        {
+          "question": "Is NSF/ANSI 58 proof that every contaminant is removed?",
+          "answer": "No. Check the exact product certification and the specific reduction claims in the performance data sheet. Seek qualified advice for water-quality concerns and follow official notices."
+        },
+        {
+          "question": "What does a 2:1 product-to-drain ratio mean?",
+          "answer": "The stated orientation means two parts treated output and one part reject water under the maker’s documented conditions. Real use can vary; compare orientation, conditions and current WaterSense information."
+        },
+        {
+          "question": "Can RO filters replace my existing under-sink filter?",
+          "answer": "Sometimes, but not by assumption. RO has a different treatment process, reject-water arrangement, storage or power requirements and specific certification claims. Compare the actual water treatment need and professional installation cost."
+        }
+      ]
+    },
+    {
+      "slug": "under-sink-reverse-osmosis-systems-uk-buying-guide",
+      "title": "Under-Sink Reverse Osmosis Systems UK: Tank, Tankless and Filter Costs",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare four UK catalogue RO systems by integrated or separate tank, powered direct flow, pressure, replacement parts and whole-life cost.",
+      "seoTitle": "Best Under-Sink Reverse Osmosis Systems UK: Tank vs Tankless",
+      "seoDescription": "Compare Aquaphor and Ecosoft UK RO models by tank design, water pressure, replacement cartridges and installation requirements.",
+      "introduction": "UK households should start with their water supplier’s water-quality information, not an assumption that mains tap water needs treatment. The Drinking Water Inspectorate (DWI) explains that public water in England and Wales is already routinely tested; additional domestic treatment is not needed as a health protection measure. If you choose reverse osmosis for a documented preference or specific assessed need, compare complete local models, cabinet fit and continuing support. This guide is not a water test or a recommendation to disregard a drinking water notice.",
+      "buyingChecklist": [
+        "Obtain the water supplier’s local report and identify the actual concern; seek appropriate professional advice for unsafe or private supplies.",
+        "Check the exact UK version and water-fittings compliance documentation with a qualified installer and water supplier.",
+        "Measure complete installation and maintenance space for the tank or powered direct-flow appliance.",
+        "Confirm real feed pressure, electrical supply if needed, drainage and approved faucet arrangements with qualified professionals.",
+        "Check the price and current availability of every exact replacement cartridge and membrane before choosing a unit."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Is reverse osmosis the right purchase for your water?",
+          "body": "DWI advises checking local water-quality reports before installing domestic treatment. Many aesthetic issues do not need RO; a different treatment or correction at the source may be a better choice. RO also makes a reject-water stream. Private or suspected unsafe supplies require appropriate risk assessment, testing and specialist water-treatment advice.",
+          "points": [
+            "Do not assume low TDS means safe drinking water or that an RO product makes an unsafe supply safe.",
+            "Ask the supplier or qualified installer to confirm the correct treatment and documentation for the actual supply; follow official water notices."
+          ],
+          "reference": {
+            "label": "DWI domestic water filters and softeners",
+            "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/domestic-water-filters-and-softeners/"
+          }
+        },
+        {
+          "heading": "Integral tank, external tank or direct flow",
+          "body": "Aquaphor RO-101S UK catalogue shows a five-litre integral tank, whereas Osmo Pro 50 and Osmo Pro 100 EU have a separate ten-litre reservoir. Ecosoft CROSS 60 has a powered tankless layout, listed at 435 mm high, 140 mm wide and 458 mm deep. Add room for compatible pipework and filter changes.",
+          "points": [
+            "Compare the whole cabinet footprint and access, not only the filter housing width.",
+            "Tank size is not guaranteed usable delivery; maker flow and membrane ratings are not interchangeable."
+          ],
+          "reference": {
+            "label": "Aquaphor UK RO-101S specifications",
+            "url": "https://aquaphor.com/en-gb/reverse-osmosis/ro-101s-v2"
+          }
+        },
+        {
+          "heading": "UK pressure and powered systems",
+          "body": "Aquaphor lists RO-101S nominal operating range 2–6.5 bar; its Osmo Pro 50 catalogue has a higher stated minimum around 3.5 bar. CROSS 60 uses a 230 V/50 Hz pump; consult the maker and installer for the actual supply, especially dynamic pressure and electrical requirements. The catalogue gives 1 L/min rated direct flow and 50% recovery under its specifications.",
+          "points": [
+            "Ask a qualified plumber and electrician as appropriate to verify local water fitting, drain and electrical requirements. No DIY installation or performance guarantee.",
+            "Water recovery is the product-water fraction of feed, not a universal running-cost claim. Compare conditions and current local water charges."
+          ],
+          "reference": {
+            "label": "Ecosoft CROSS 60 UK specifications",
+            "url": "https://www.ecosoft.com/en-gb/product-ecosoft/ecosoft-cross-60-direct-flow-ro-system"
+          }
+        },
+        {
+          "heading": "Replacement cartridge availability can change the buying decision",
+          "body": "Aquaphor lists RO-50S for RO-101S; Osmo Pro models use their documented Pro series. Ecosoft’s exact CROSS 60 membrane is CSVRO400DFRO. Check every matched consumable before ordering: some high-output models from other brands have listed the main membrane as temporarily unavailable in their UK shop. A discounted appliance is poor value if its maintenance parts cannot be sourced.",
+          "points": [
+            "Use a current dealer quote for the complete model-specific kit, frequency, membrane and installation costs. Never assume cartridges swap across brands or variants.",
+            "Ask about continued local supply for all replacement stages and the membrane, not only the cartridges in the initial bundle."
+          ],
+          "reference": {
+            "label": "Ecosoft CROSS 60 replacement membrane",
+            "url": "https://www.ecosoft.com/en-gb/product-ecosoft/ecosoft-400-gpd-membrane-element-cross-60"
+          }
+        },
+        {
+          "heading": "Check membrane stock before committing to a model",
+          "body": "At the 1 January 2027 catalogue check, Waterdrop UK listed the G3P600-RO membrane as sold out even though the appliance itself was listed. This is a dated supply observation, not a product quality defect or a guarantee of continuing unavailability. That model was left off the shortlist pending confirmation of continued local membrane supply.",
+          "points": [
+            "Check current authorised local availability of the exact membrane before purchase.",
+            "Do not use an incompatible cartridge to substitute for missing supply."
+          ],
+          "reference": {
+            "label": "Waterdrop UK G3P600 model and replacement membrane listing",
+            "url": "https://www.waterdropfilter.co.uk/products/waterdrop-reverse-osmosis-water-filtration-system"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Aquaphor Morion Under-Sink RO System",
+          "bestFor": "A compact integral storage tank rather than a separate reservoir",
+          "uk_identifier": "Aquaphor Morion Under-Sink RO System RO-101S",
+          "pros": [
+            "5 L integral tank; maker lists 50 GPD (190 L/day) membrane capacity",
+            "Specific K5, K2, RO-50S and K7M consumables; documented pressure range 2–6.5 bar"
+          ],
+          "cons": [
+            "Nominal daily output and tank size do not guarantee usable flow or fit",
+            "Confirm exact local version and current matched cartridge availability"
+          ],
+          "verdict": "Consider when integrated tank layout matches the cabinet and service access.",
+          "source": "https://aquaphor.com/en-gb/reverse-osmosis/ro-101s-v2",
+          "sourceNote": "Exact UK catalogue model RO-101S; maker ratings and design only, no independent tests or water-quality claims. https://aquaphor.com/en-gb/replacement-reverse-osmosis-filters",
+          "availabilityNote": "Exact Amazon UK model search, not a confirmed listing. Verify full UK version, seller, current compatible consumables, water-fittings documentation and qualified installation before ordering."
+        },
+        {
+          "name": "Aquaphor Osmo Pro Under-Sink RO System",
+          "bestFor": "Separate 10 L tank when cabinet permits",
+          "uk_identifier": "Aquaphor Osmo Pro Under-Sink RO System Osmo Pro 50",
+          "pros": [
+            "10 L nominal external tank and 50 GPD membrane rating in UK catalogue",
+            "Pro 1, Pro 50 and Pro M components specifically documented"
+          ],
+          "cons": [
+            "Needs space for separate tank; stated minimum pressure higher than Morion",
+            "Requires model-specific filter and membrane matching, not generic appearance"
+          ],
+          "verdict": "Compare pressure and complete reservoir footprint first.",
+          "source": "https://aquaphor.com/en-gb/reverse-osmosis/osmo-pro-50",
+          "sourceNote": "Exact UK catalogue model Osmo Pro 50; maker ratings and design only, no independent tests or water-quality claims. https://aquaphor.com/en-gb/replacement-reverse-osmosis-filters",
+          "availabilityNote": "Exact Amazon UK model search, not a confirmed listing. Verify full UK version, seller, current compatible consumables, water-fittings documentation and qualified installation before ordering."
+        },
+        {
+          "name": "Aquaphor Osmo Pro 100 EU RO System",
+          "bestFor": "Separate 10 L tank and the maker-described two-membrane configuration",
+          "uk_identifier": "Aquaphor Osmo Pro 100 EU RO System Osmo Pro 100 EU",
+          "pros": [
+            "UK catalogue documents two membranes and a 10 L reservoir",
+            "Uses Pro series cartridges and separate reservoir"
+          ],
+          "cons": [
+            "Do not infer actual tap output from model name or number of membranes",
+            "Confirm correct exact membrane and cartridge configuration from current local documentation"
+          ],
+          "verdict": "Compare with Osmo Pro 50 only after checking the actual supplied configuration and total service cost.",
+          "source": "https://aquaphor.com/en-gb/reverse-osmosis/osmo-pro-100-eu",
+          "sourceNote": "Exact UK catalogue model Osmo Pro 100 EU; maker ratings and design only, no independent tests or water-quality claims. https://aquaphor.com/en-gb/replacement-reverse-osmosis-filters",
+          "availabilityNote": "Exact Amazon UK model search, not a confirmed listing. Verify full UK version, seller, current compatible consumables, water-fittings documentation and qualified installation before ordering."
+        },
+        {
+          "name": "Ecosoft CROSS 60 Direct Flow Reverse Osmosis Filter",
+          "bestFor": "Powered tankless design with a suitable location and local service support",
+          "uk_identifier": "Ecosoft CROSS 60 Direct Flow Reverse Osmosis Filter MO3400PECO",
+          "pros": [
+            "UK catalogue specifies 435 × 140 × 458 mm and 230 V/50 Hz power",
+            "Maker-rated 1 L/min direct flow, 400 GPD membrane, exact CSVRO400DFRO membrane listing"
+          ],
+          "cons": [
+            "Requires power and approved plumbing; rated flow/recovery not measured in your home",
+            "Check actual dynamic pressure with supplier and the complete cartridge set before buying"
+          ],
+          "verdict": "Consider when an approved powered direct-flow installation and consumables fit the need.",
+          "source": "https://www.ecosoft.com/en-gb/product-ecosoft/ecosoft-cross-60-direct-flow-ro-system",
+          "sourceNote": "Exact UK catalogue model MO3400PECO; maker ratings and design only, no independent tests or water-quality claims. https://www.ecosoft.com/en-gb/product-ecosoft/ecosoft-400-gpd-membrane-element-cross-60",
+          "availabilityNote": "Exact Amazon UK model search, not a confirmed listing. Verify full UK version, seller, current compatible consumables, water-fittings documentation and qualified installation before ordering."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do UK mains water customers need a reverse osmosis filter for safety?",
+          "answer": "DWI explains that public supplies in England and Wales are routinely tested and do not need additional treatment as a health-protection measure. Get the local water report before buying and seek appropriate help for water-safety concerns."
+        },
+        {
+          "question": "How do I choose a tank versus tankless RO system in a UK kitchen?",
+          "answer": "Measure the entire assembly and any reservoir, confirm filter-changing clearance and compare rated flow, actual pressure and power needs. The RO-101S has an integrated five-litre tank; Osmo Pro models have external tanks; CROSS 60 is powered direct flow."
+        },
+        {
+          "question": "Are UK and US RO systems interchangeable?",
+          "answer": "No by assumption. Connections, pressure documentation, rated power and water-fittings requirements can differ. Buy the exact locally documented model and confirm fit with a qualified installer."
+        },
+        {
+          "question": "How can I check replacement RO filter cost?",
+          "answer": "Identify the exact complete system code and all required cartridges and membrane; request current prices and availability from local suppliers and use manufacturer condition-dependent replacement guidance for a recurring cost estimate."
+        },
+        {
+          "question": "Does a filter make water from a private supply safe?",
+          "answer": "Do not assume so. A private supply needs suitable risk assessment, water analysis and specialist treatment selection. DWI provides separate guidance for private supplies; follow official notices and professional advice."
         }
       ]
     }

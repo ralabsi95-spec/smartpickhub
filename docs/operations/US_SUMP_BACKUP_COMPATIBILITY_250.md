@@ -1,0 +1,3 @@
+# US battery backup sump pump compatibility (cohort 265)
+
+2027-01-01. Existing route improved with exact Liberty 441, 441-10A and Superior 92900; matched basin sizes, 12V approved batteries, charger distinction, conditional flow at 10 ft and documented duty-cycle example, model-specific float, water-powered alternative. No DIY plumbing/electrics, wiring/charger swap, flood or runtime guarantee, no entering flooded electrical areas. CPSC current recall search performed; verify model/serial with maker. 50 untouched primary {'alias': 9, 'qualified': 20, 'held': 21},3 exact-model expansions. Candidate 299 guides/1443 records,967US/846UK,15927 raw/3631 qualified;6397 primary reviewed. Pending exact deployment.
