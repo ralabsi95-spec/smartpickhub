@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3011,
+    "productCount": 3077,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -896,7 +896,7 @@
       "title": "Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes",
       "category": "Home Networking",
       "publishedAt": "2026-11-16",
-      "summary": "Compare documented Wi-Fi 7 router, mesh and outdoor-extension options by wired ports, radio bands, ecosystem, regional compatibility and installation.",
+      "summary": "Compare 21 US/UK Wi-Fi 7 mesh/router choices by local radio configuration, wired-port and backhaul capabilities, documented device ceilings, exact ISP topology and approved mount options.",
       "introduction": "Wi-Fi 7 equipment is not automatically faster in every home. Real results depend on the broadband plan, client devices, radio conditions, building materials and whether a mesh system uses wireless or wired backhaul. Compare the exact hardware kit and regional version before buying; the models below are research-led options, not hands-on test winners.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1130,6 +1130,150 @@
           "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bq16/",
           "sourceNote": "Manufacturer UK model specification; aggregate link-rate figures are not measured or guaranteed throughput.",
           "availabilityNote": "Exact Amazon UK model search, not a verified direct listing or live stock. UK power adaptor and hardware revision must match."
+        },
+        {
+          "name": "TP-Link Deco BE22 UK dual band mesh",
+          "uk_identifier": "TP-Link Deco BE22 UK dual band mesh UK",
+          "bestFor": "Entry dual-band Wi-Fi 7 with wired backhaul",
+          "pros": [
+            "BE3600 dual band, two1GbE WAN/LAN per node",
+            "150×150×62mm; Ethernet/wireless backhaul support"
+          ],
+          "cons": [
+            "No 6GHz band; ports cap wired rate",
+            "Match actual ISP hub and compatible clients"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be22/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "NETGEAR Orbi RBE373 UK 3-pack",
+          "uk_identifier": "NETGEAR Orbi RBE373 UK 3-pack UK",
+          "bestFor": "Dual-band system with 2.5Gb wired options",
+          "pros": [
+            "UK manufacturer aggregate3.6Gbps, up to70 devices ceiling",
+            "Router+2 satellites; 2.5Gb WAN and LAN"
+          ],
+          "cons": [
+            "US RBE373 published rate differs; do not transfer",
+            "No guarantee of 70 simultaneous high-throughput clients"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.netgear.com/uk/home/wifi/mesh/rbe373/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "NETGEAR Orbi RBE873 UK 3-pack",
+          "uk_identifier": "NETGEAR Orbi RBE873 UK 3-pack UK",
+          "bestFor": "Tri-band system and more wired port choices",
+          "pros": [
+            "Shared 5/6GHz backhaul, manufacturer up to150 devices",
+            "10Gb WAN and 4×2.5Gb router LAN; satellite 2.5Gb backhaul"
+          ],
+          "cons": [
+            "Device ceiling is not concurrent measured throughput",
+            "Check actual clients and ISP speed"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.netgear.com/uk/home/wifi/mesh/rbe873/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "NETGEAR Orbi RBE973SB UK black 3-pack",
+          "uk_identifier": "NETGEAR Orbi RBE973SB UK black 3-pack UK",
+          "bestFor": "Quad-band and dedicated backhaul option",
+          "pros": [
+            "Manufacturer up to200 devices, dedicated backhaul",
+            "10Gb WAN/LAN and 2.5Gb LAN"
+          ],
+          "cons": [
+            "No claim of actual delivered client count or speed",
+            "Check exact satellite and regional configuration"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.netgear.com/uk/home/wifi/mesh/rbe973sb/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS ZenWiFi BT8 UK BE14000",
+          "uk_identifier": "ASUS ZenWiFi BT8 UK BE14000 UK",
+          "bestFor": "Tri-band incl6GHz and wired 2.5Gb",
+          "pros": [
+            "Tri-band BE14000 aggregate class",
+            "Dual2.5Gb ports and optional wired AiMesh"
+          ],
+          "cons": [
+            "Aggregate rate is not one device throughput",
+            "Confirm exact regional Wi-Fi client and topology"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bt8/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS ZenWiFi BT10 UK BE18000",
+          "uk_identifier": "ASUS ZenWiFi BT10 UK BE18000 UK",
+          "bestFor": "Tri-band and higher wired ports",
+          "pros": [
+            "Tri-band incl6GHz; BE18000 aggregate",
+            "Dual10Gb ports listed"
+          ],
+          "cons": [
+            "Not guarantee of 10Gb internet or wireless transfer",
+            "Check wired equipment and ISP capacity"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bt10/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS ZenWiFi BQ16 Pro US BE30000",
+          "us_identifier": "ASUS ZenWiFi BQ16 Pro US BE30000 US",
+          "bestFor": "US quad-band distinct from UK BQ16",
+          "pros": [
+            "2.4/5/6/6GHz bands; aggregate BE30000",
+            "Dual10Gb ports"
+          ],
+          "cons": [
+            "Not UK BQ16 non-Pro or a verified UK Pro model",
+            "Follow local spectrum and regional supply"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.asus.com/us/networking-iot-servers/whole-home-mesh-systems/asus-zenwifi/asus-zenwifi-bq16-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link Deco BE65-PoE UK BE9300",
+          "uk_identifier": "TP-Link Deco BE65-PoE UK BE9300 UK",
+          "bestFor": "Compatible PoE wall/ceiling mesh placement",
+          "pros": [
+            "Tri-band BE9300; two5Gb WAN/LAN",
+            "802.3at PoE or approved adapter; included mounts and maker up to200 clients"
+          ],
+          "cons": [
+            "Confirm compatible power and supported mount/surface",
+            "No guaranteed device throughput or universal mount"
+          ],
+          "verdict": "Match local regulatory model, ISP service, wired port and compatible client/backhaul. Manufacturer aggregate physical link ratings and device ceilings are not measured internet speed or simultaneous throughput. Follow provider and manufacturer requirements; no universal coverage, security or compatibility promise.",
+          "source": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-poe/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.tp-link.com/uk/document/109112/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -1295,6 +1439,32 @@
           "reference": {
             "label": "UK TP-Link Deco BE65 Pro port specification",
             "url": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-pro/"
+          }
+        },
+        {
+          "heading": "Compare aggregate speed, backhaul and device ceilings",
+          "body": "The UK RBE373 manufacturer ceiling is up to70 devices, RBE873 150 and RBE973SB 200, but these are not measured simultaneous network capacity. The actual result depends on available internet bandwidth, client radios, traffic, wired backhaul and building. UK BE22 is dual-band without 6GHz; BT8/BT10 add a 6GHz band, while the US BQ16 Pro is a different regional model from the UK non-Pro.",
+          "points": [
+            "Compare actual port capacities and compatible hosts, not just aggregate labels.",
+            "Use the exact local radio model and manufacturer setup instructions.",
+            "BE65-PoE lists manufacturer mounting options; verify surface and approved power."
+          ],
+          "reference": {
+            "label": "TP-Link BE65-PoE model specifications",
+            "url": "https://www.tp-link.com/uk/home-networking/deco/deco-be65-poe/"
+          }
+        },
+        {
+          "heading": "Sky, BT and Virgin Media: check the exact service topology",
+          "body": "A mesh router is not automatically a broadband modem or replacement for ISP telephone/IPTV services. For UK Sky and BT, check whether service is full fibre with ONT or FTTC/DSL with an ISP-compatible modem/hub. Virgin Media compatibility depends on exact hub and available mode; retaining ISP equipment may be necessary. Manufacturer support pages explain the applicable setup choices.",
+          "points": [
+            "Confirm exact service and hub model with provider before replacing equipment. Access point mode may change available router features.",
+            "Do not assume every service supports bridge/modem mode or direct replacement.",
+            "Keep firmware maintained and use secure administrator credentials; no universal coverage or security promise."
+          ],
+          "reference": {
+            "label": "TP-Link UK Virgin Media support",
+            "url": "https://www.tp-link.com/uk/support/faq/3857/"
           }
         }
       ],
@@ -10481,7 +10651,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare UK portable air conditioners by cooling capacity, room-size guidance, noise, energy use, heating modes, window kits and installation requirements.",
+      "summary": "Compare 24 UK portable air-conditioning and exact compatible accessory records by actual cooling output, separate split or exhaust configuration, model-specific window fit and maintenance.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -10616,6 +10786,32 @@
           "reference": {
             "label": "Meaco compatible parts catalogue",
             "url": "https://www.meaco.com/collections/meacocool-spares"
+          }
+        },
+        {
+          "heading": "Split portable cooling versus single exhaust and actual output",
+          "body": "Midea PortaSplit has a separate outdoor heat exchanger and interconnect, not a dual-hose monobloc. Use only an approved safe setup with structural suitability and permission; involve a qualified professional if uncertain. DeLonghi PACEL110ERFWIFI lists 2.9kW and 11000 BTU/h under specified methods, while the PACES72YOUNG is 8300 BTU. Do not treat either as exact 3.0kW or 8000 BTU.",
+          "points": [
+            "Cooling output and electrical input are distinct. Split SEER and monobloc EER are not directly comparable.",
+            "No guaranteed room size; actual load depends on windows, sunlight, building and occupancy.",
+            "Never exhaust a monobloc indoors; avoid unsecured external handling or modification."
+          ],
+          "reference": {
+            "label": "Midea PortaSplit UK safety instructions",
+            "url": "https://www.midea.com/content/dam/midea-aem/uk/air-treatment/porta-split-air-conditioner/Portasplit-User-Manual-ENG.pdf"
+          }
+        },
+        {
+          "heading": "Replacement duct, window kit and drain fit",
+          "body": "AEG AWKIT5 specifies 150mm round ducts and measured side-hinged openings; EWS01 is a distinct fabric seal with a model compatibility list. Meaco white 2m duct and MC drainage hose are exact accessories, not universal adapters or extensions. Compare model code, original connector, actual opening and manufacturer limits.",
+          "points": [
+            "Do not lengthen a hose or modify the cooling appliance.",
+            "Verify drainage mode and safe location in the exact manual; dry and cool modes may differ.",
+            "The DeLonghi remote sensor monitors near the user; washable mesh on electriQ is not particle-filter certification."
+          ],
+          "reference": {
+            "label": "Meaco cooling support and duct guidance",
+            "url": "https://www.meaco.com/pages/help-centre-air-conditioners"
           }
         }
       ],
@@ -10886,6 +11082,159 @@
           "source": "https://www.meaco.com/products/meacocool-mc-series-cooling-heating-remote-control",
           "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
           "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "Midea PortaSplit UK portable split air conditioner",
+          "uk_identifier": "Midea PortaSplit UK portable split air conditioner UK",
+          "bestFor": "Portable split with separate outdoor heat exchanger",
+          "pros": [
+            "12,000 BTU /3.5kW listed cooling; inverter",
+            "A++ cooling/A+ heating, split SEER methodology"
+          ],
+          "cons": [
+            "Not a dual-hose or hose-free monobloc; requires separate outdoor unit and approved setup",
+            "Obtain owner permission and professional structural/safe accessible placement confirmation; no exterior high-level handling"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.midea.com/uk/air-treatment/porta-split-air-conditioner.portasplit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.midea.com/content/dam/midea-aem/uk/air-treatment/porta-split-air-conditioner/Portasplit-User-Manual-ENG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACES72YOUNG 0151453007",
+          "uk_identifier": "DeLonghi Pinguino PACES72YOUNG 0151453007 UK",
+          "bestFor": "Compact nominal 8300 BTU class",
+          "pros": [
+            "8300 BTU manufacturer rating",
+            "Remote, three fan speeds and separate dry function"
+          ],
+          "cons": [
+            "Not exactly 8000 BTU or guaranteed room fit",
+            "Verify exhaust/window fit and model rating"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-compact-portable-air-conditioner-pac-es72-young/PACES72YOUNG.html?pid=0151453007",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACEL110ERFWIFI 0151462012",
+          "uk_identifier": "DeLonghi Pinguino PACEL110ERFWIFI 0151462012 UK",
+          "bestFor": "Remote temperature sensor and connected controls",
+          "pros": [
+            "11,000 BTU/h /2.9kW maker values under respective protocols",
+            "Cool Surround remote sensor, app, fan and dry modes"
+          ],
+          "cons": [
+            "Not literally 3.0kW and not dual hose",
+            "No comparative noise or savings claim"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacel110erfwifi/PACEL110ERFWIFI.html?pid=0151462012",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Meaco Cirro 12000 BTU smart portable air conditioner",
+          "uk_identifier": "Meaco Cirro 12000 BTU smart portable air conditioner UK",
+          "bestFor": "Connected 12000 BTU conventional portable unit",
+          "pros": [
+            "720×430×360mm HWD listed",
+            "Sash/flexible window kits, fan/dry/sleep features"
+          ],
+          "cons": [
+            "Distinct from Cirro+ 14000 inverter; no heating claim",
+            "Verify actual kit fit and outdoor exhaust"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/collections/air-conditioners/products/meaco-cirro-12000-btu-super-quiet-smart-portable-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent10W 10000 BTU portable air conditioner",
+          "uk_identifier": "electriQ EcoSilent10W 10000 BTU portable air conditioner UK",
+          "bestFor": "Single exhaust hose and washable mesh filter choice",
+          "pros": [
+            "10,000 BTU cooling class; 1.12kW cooling input listed",
+            "2m exhaust/fishtail adapter; Wi-Fi and three modes"
+          ],
+          "cons": [
+            "Electrical input is not cooling output",
+            "Washable mesh is not HEPA; no comparative quietness"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.electriq.co.uk/p/ecosilent10w/electriq-ecosilent10w",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG AWKIT5 9009236382 side-hinged rigid window kit",
+          "uk_identifier": "AEG AWKIT5 9009236382 side-hinged rigid window kit UK",
+          "bestFor": "Exact compatible AEG window kit with rigid panels",
+          "pros": [
+            "Round150mm exhaust for listed model families",
+            "Window height1000–1350mm, with extension1350–1700; width900–1260 per maker"
+          ],
+          "cons": [
+            "Model/window type and frame thickness must match actual fit",
+            "Not universal; measure and follow exact instructions"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.aeg.co.uk/vacuums-home-comfort/air-comfort/accessories/air-conditioning-filter/awkit5/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/accessories/window-kit-for-side-hinged-window/p/9009236382.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG EWS01 9001690917 fabric window and door seal kit",
+          "uk_identifier": "AEG EWS01 9001690917 fabric window and door seal kit UK",
+          "bestFor": "Specified compatible AEG seal for listed openings",
+          "pros": [
+            "Fabric sections including 140×30, 80×30 and two triangular pieces",
+            "Maker lists specific AirFlower and ChillFlex family models"
+          ],
+          "cons": [
+            "No interchange with other diameter/model or all tilt-turn windows",
+            "Compatible door/window orientation must be confirmed"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/hoses/ews01-universal-window-and-door-seal-kit/p/9001690917",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MeacoCool white 2m replacement duct 34675073712287",
+          "uk_identifier": "MeacoCool white 2m replacement duct 34675073712287 UK",
+          "bestFor": "Exact manufacturer replacement duct",
+          "pros": [
+            "2m white duct, maker listed Cirro12000/Cirro+ and MC Pro from2020 models",
+            "Replacement rather than an extension"
+          ],
+          "cons": [
+            "No unverified diameter or universal fit",
+            "Do not extend duct or discharge into indoor corridor"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/products/meacocool-mc-series-duct",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MeacoCool MC series drainage hose 44145027285226",
+          "uk_identifier": "MeacoCool MC series drainage hose 44145027285226 UK",
+          "bestFor": "Exact specified MC Series drain accessory",
+          "pros": [
+            "Manufacturer replacement drain hose",
+            "Use only on models and modes stated in manual"
+          ],
+          "cons": [
+            "Not assumed compatible with Cirro, Midea or other brands",
+            "Follow safe discharge and manual, no unattended operation guarantee"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/products/meacocool-drainage-hose",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -34961,7 +35310,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 13 document scanners by feeder capacity, duplex speed, connectivity, OCR, paper handling and local or cloud workflows. US and UK models are clearly distinguished.",
+      "summary": "Compare 21 US and UK document scanner records by automatic feeder, direct flatbed, native A3 glass, battery or USB-powered portable formats, duplex throughput and local workflow.",
       "seoTitle": "Best Document Scanners US & UK | Duplex, OCR & ADF",
       "seoDescription": "Compare Brother, ScanSnap, Epson and Canon document scanners. Choose compact or high-capacity ADF, USB and Wi-Fi, OCR and secure workflows.",
       "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These 13 models use manufacturer-rated test conditions, not observed throughput or OCR accuracy. We separate region-specific Epson and Canon models rather than assuming different versions match.",
@@ -35036,6 +35385,31 @@
           "reference": {
             "label": "Brother ADS-4900W specification",
             "url": "https://www.brother-usa.com/p/desktop-scanners/ADS4900W"
+          }
+        },
+        {
+          "heading": "50-sheet feeder versus flatbed, A3 and optical resolution",
+          "body": "Epson DS-530II lists 50 sheets at 80gsm and 35ppm/70ipm at 300dpi. DS-1630 and DS-1660W combine a 50-sheet feeder with flatbed; their duplex speeds are different. Canon LiDE models provide single flatbed scanning, while DS-51000WN has native A3 glass. Use flatbed for suitable fragile originals rather than forcing them through rollers.",
+          "points": [
+            "Compare actual optical resolution and same scan mode; interpolated resolution and different source paths are not equivalent.",
+            "Native A3 glass is different from a folded A4 or software stitch workflow.",
+            "Check supported media weights and current OS/software."
+          ],
+          "reference": {
+            "label": "Epson DS-1630 exact optical specifications",
+            "url": "https://files.support.epson.com/docid/cpd5/cpd51808/source/scanners/source/specifications/references/ds1630/spex_general_scanner_ds1630.html"
+          }
+        },
+        {
+          "heading": "Portable USB feeder versus battery manual feed",
+          "body": "Canon P-215II and existing Brother ADS-1300 offer 20-sheet feeder workflows; the Canon lists different USB 2 and USB 3 speeds. Ricoh iX100 provides rechargeable simplex manual feed, not an ADF. Compare host power, batch size and supported local workflow.",
+          "points": [
+            "Use appropriate local scanning/permissions for sensitive records; no unapproved cloud transfers.",
+            "OCR result and legal accuracy require review."
+          ],
+          "reference": {
+            "label": "Ricoh iX100 exact specification",
+            "url": "https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_specification.html?model=ix100"
           }
         }
       ],
@@ -35278,6 +35652,150 @@
           "sourceNote": "Official manufacturer regional product specifications.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
           "uk_identifier": "Epson WorkForce ES-550W document scanner UK"
+        },
+        {
+          "name": "Canon CanoScan LiDE 400 flatbed scanner",
+          "us_identifier": "Canon CanoScan LiDE 400 flatbed scanner US",
+          "bestFor": "Flatbed photos and fragile documents",
+          "pros": [
+            "A4/letter flatbed, optical4800×4800 dpi",
+            "USB-C power/data, vertical stand and Z-lid up to21mm"
+          ],
+          "cons": [
+            "No ADF; one physical flatbed scan at a time",
+            "Check software and actual resolution/scan method"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.usa.canon.com/shop/p/canoscan-lide-400",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.canon.co.uk/store/canon-canoscan-lide-400-flatbed-scanner-black/2996C010/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Canon CanoScan LiDE 400 flatbed scanner UK"
+        },
+        {
+          "name": "Canon CanoScan LiDE 300 2995C010 flatbed scanner",
+          "uk_identifier": "Canon CanoScan LiDE 300 2995C010 flatbed scanner UK",
+          "bestFor": "USB-powered single-document flatbed",
+          "pros": [
+            "A4 flatbed optical2400×4800dpi",
+            "Four EZ buttons and Z-lid up to21mm"
+          ],
+          "cons": [
+            "No feeder; published A4 300dpi timing is conditional",
+            "Check current OS/software support"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.canon.co.uk/store/canon-canoscan-lide-300-flatbed-scanner-black/2995C010/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon imageFORMULA P-215II mobile document scanner",
+          "us_identifier": "Canon imageFORMULA P-215II mobile document scanner US",
+          "bestFor": "Portable USB-powered 20-sheet feeder",
+          "pros": [
+            "20-sheet ADF and USB power",
+            "USB3 mono15ppm/30ipm and colour10ppm/20ipm maker conditions"
+          ],
+          "cons": [
+            "Not battery-powered; USB2 limits differ",
+            "Check supported driver and actual media weight"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.usa.canon.com/shop/p/imageformula-p-215ii-mobile-document-scanner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.canon.co.uk/store/canon-imageformula-p-215ii-mobile-document-scanner/9705B003/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Canon imageFORMULA P-215II mobile document scanner UK"
+        },
+        {
+          "name": "Ricoh ScanSnap iX100 PA03688-B005 portable scanner",
+          "us_identifier": "Ricoh ScanSnap iX100 PA03688-B005 portable scanner US",
+          "bestFor": "Battery-powered single-sheet mobile scanning",
+          "pros": [
+            "Rechargeable battery and Wi-Fi/direct/USB",
+            "Maker5.2sec/page and conditional260 documents per charge"
+          ],
+          "cons": [
+            "Simplex manual feed, not automatic document feeder",
+            "Verify local scanning and optional cloud account rules"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://store.pfu-us.ricoh.com/pa03688-b005/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_specification.html?model=ix100.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson DS-1630 B11B239201 flatbed and ADF scanner",
+          "us_identifier": "Epson DS-1630 B11B239201 flatbed and ADF scanner US",
+          "bestFor": "Flatbed for photos and standard document feeder",
+          "pros": [
+            "50 sheets at80gsm; 25ppm simplex/10ipm duplex at300dpi",
+            "Optical1200×2400 flatbed, feeder600dpi"
+          ],
+          "cons": [
+            "Different optical resolutions for each path",
+            "Fragile items only on appropriate flatbed; no assumed legal OCR accuracy"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-1630-Flatbed-Color-Document-Scanner/p/B11B239201",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.support.epson.com/docid/cpd5/cpd51808/source/scanners/source/specifications/references/ds1630/spex_general_scanner_ds1630.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson WorkForce DS-1660W flatbed and ADF scanner",
+          "uk_identifier": "Epson WorkForce DS-1660W flatbed and ADF scanner UK",
+          "bestFor": "Network A4 hybrid flatbed/feeder",
+          "pros": [
+            "50-sheet feeder, 25ppm simplex/10ipm duplex at200/300dpi",
+            "WLAN/Wi-Fi Direct/USB"
+          ],
+          "cons": [
+            "A4, not A3 glass; consider DS-51000WN for native A3",
+            "Check software and actual scan settings"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-1660w/p/18804",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Epson WorkForce DS-51000WN A3 flatbed scanner",
+          "uk_identifier": "Epson WorkForce DS-51000WN A3 flatbed scanner UK",
+          "bestFor": "Native A3 glass for larger originals",
+          "pros": [
+            "A3 flatbed with network/Wi-Fi5 and USB host",
+            "Maker 4sec/page A4 at300dpi condition"
+          ],
+          "cons": [
+            "No ADF; size and scan timings depend on settings",
+            "A3 flatbed is distinct from stitched A4 pages"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-51000wn-networked-%26amp%3B-wi-fi-a3-flatbed-scanner/p/52302",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Epson WorkForce DS-530II 50-sheet duplex scanner",
+          "us_identifier": "Epson WorkForce DS-530II 50-sheet duplex scanner US",
+          "bestFor": "50-sheet feeder and one-pass duplex workflow",
+          "pros": [
+            "50 sheets at80gsm, 35ppm/70ipm at300dpi",
+            "Optical600dpi feeder, USB and supplied OCR software"
+          ],
+          "cons": [
+            "Not a flatbed; separate newer DS-530III generation",
+            "Check exact OS and software versions"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-530-II-Color-Duplex-Document-Scanner/p/B11B261202",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-530ii/p/30511.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Epson WorkForce DS-530II 50-sheet duplex scanner UK"
         }
       ],
       "faqs": [
@@ -43802,7 +44320,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare thirteen exact US conventional electric resistance storage water heaters by nominal and rated capacity, first-hour output, installation fit, grid-capable and protection features.",
+      "summary": "Compare 18 exact US conventional electric resistance tank models by actual and nominal capacity, first-hour rating, lowboy versus taller format, grid-ready/leak controls and professional installation needs.",
       "seoTitle": "Best Electric Tank Water Heaters US | Short, Tall & Lowboy",
       "seoDescription": "Compare thirteen exact US conventional electric resistance storage water heaters by nominal and rated capacity, first-hour output, installation fit, grid-capable and protection features.",
       "introduction": "A conventional electric resistance storage water heater is different from a heat pump or an instantaneous tankless heater. Choose the exact tank shape, connection orientation, actual hot-water demand and compatibility with the existing site. Product first-hour and efficiency figures below are manufacturer declarations, not independent tests, installation approval or savings estimates.",
@@ -43890,6 +44408,32 @@
           "reference": {
             "label": "A. O. Smith EMHS-40W exact mobile-home model",
             "url": "https://www.hotwater.com/products/mobile-home-proline/emhs-40w-100/100317020.html"
+          }
+        },
+        {
+          "heading": "Nominal volume, first-hour rating and space",
+          "body": "Rheem XE28S06SB55U1 is rated 28 gallons even though the family is marketed as 30 gallons. The 50-gallon medium Gladiator Demand Response model lists 48in height and 22.25in width/depth. A. O. Smith professional-wholesaler-only PNS-50 lists nominal50 gallons, first hour57 gallons and 0.95 UEF, while PESU-50 lists nominal50, first hour67 and 0.92 UEF. PETU-55 lists nominal55 and first hour75. These are manufacturer comparisons, not verified marketplace offers.",
+          "points": [
+            "First-hour output differs from tank volume; compare labelled metrics, not promised simultaneous showers.",
+            "Have a licensed installer verify actual footprint, service access, approved site, connections, electrical supply and local requirements.",
+            "Rheem lowboy family describes HUD manufactured-housing compliance; confirm exact model and site with a licensed installer."
+          ],
+          "reference": {
+            "label": "A O Smith PNS-50 exact professional model",
+            "url": "https://www.hotwater.com/products/standard-electric-proline/pns-50-110/100227545.html"
+          }
+        },
+        {
+          "heading": "Leak sensors, warranty and tank construction",
+          "body": "Gladiator models list built-in detection and automatic water shutoff, with conditional manufacturer test results and connected status controls. Marathon MR50238 uses nonmetallic tank construction; A. O. Smith lists glass lining, anode and sediment-reducing features on specific models. These do not guarantee leak prevention, corrosion immunity or extended life.",
+          "points": [
+            "Compare the written warranty including tank, parts, labor, registration and territory.",
+            "Have a qualified installer set appropriate safe operating conditions and maintain the unit.",
+            "Do not change temperature, electrical configuration or relief devices yourself; use licensed service."
+          ],
+          "reference": {
+            "label": "Rheem exact compatible medium 50 gallon model",
+            "url": "https://www.rheem.com/product/rheem-performance-platinum-gladiator-with-demand-response-xe50m12cg45u0/"
           }
         }
       ],
@@ -44120,6 +44664,91 @@
           "source": "https://www.hotwater.com/products/standard-electric-proline-master/hns-40-110/100274386.html",
           "sourceNote": "Exact A. O. Smith US manufacturer model HNS-40 110; published rated conditions only, no independent installed efficiency or output test.",
           "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "Rheem Performance Platinum Gladiator XE40M12CS45U0 electric tank",
+          "us_identifier": "Rheem Performance Platinum Gladiator XE40M12CS45U0 electric tank US",
+          "bestFor": "40-gallon electric tank with integrated leak controls",
+          "pros": [
+            "40 gallon maker specification; leak detection and automatic shutoff",
+            "EcoNet and vacuum-condition-dependent leak protection; limited 12yr tank/parts"
+          ],
+          "cons": [
+            "Automatic shutoff cannot guarantee absence of damage",
+            "Confirm electrical rating and actual installation space with licensed installer"
+          ],
+          "verdict": "For professional selection and installation only: match the exact rated supply, capacity, space, service clearance, connections, local code and model-specific warranty. Have a licensed electrician/plumber confirm. No DIY wiring, internal repair, leakproofing, generic mobile-home fit or demand guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-platinum-gladiator-xe40m12cs45u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance Platinum Gladiator XE50T12CS45U0 electric tank",
+          "us_identifier": "Rheem Performance Platinum Gladiator XE50T12CS45U0 electric tank US",
+          "bestFor": "50-gallon taller model with leak detection",
+          "pros": [
+            "50 gallon maker listing; leak detection/shutoff and connected controls",
+            "Manufacturer limited 12yr tank/parts, 3yr in-home labor subject to terms"
+          ],
+          "cons": [
+            "Check exact full height and service access",
+            "No interchangeable electrical/capacity or water-damage guarantee"
+          ],
+          "verdict": "For professional selection and installation only: match the exact rated supply, capacity, space, service clearance, connections, local code and model-specific warranty. Have a licensed electrician/plumber confirm. No DIY wiring, internal repair, leakproofing, generic mobile-home fit or demand guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-platinum-gladiator-xe50t12cs45u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Gladiator Demand Response XE50M12CG45U0 electric tank",
+          "us_identifier": "Rheem Gladiator Demand Response XE50M12CG45U0 electric tank US",
+          "bestFor": "50-gallon medium configuration and grid-ready interface",
+          "pros": [
+            "50 gallon, 48in height and 22.25in width/depth per maker",
+            "0.92 UEF, built-in leak detection/shutoff, demand-response EcoPort"
+          ],
+          "cons": [
+            "Utility program/compatible equipment varies; no savings promise",
+            "Professional must confirm supply and access requirements"
+          ],
+          "verdict": "For professional selection and installation only: match the exact rated supply, capacity, space, service clearance, connections, local code and model-specific warranty. Have a licensed electrician/plumber confirm. No DIY wiring, internal repair, leakproofing, generic mobile-home fit or demand guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-platinum-gladiator-with-demand-response-xe50m12cg45u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Marathon MR50238 nonmetallic 50 gallon electric water heater",
+          "us_identifier": "Rheem Marathon MR50238 nonmetallic 50 gallon electric water heater US",
+          "bestFor": "Non-metallic storage tank construction",
+          "pros": [
+            "50 gallon exact listed model; non-metallic insulated design",
+            "Model-specific registration and residential warranty conditions"
+          ],
+          "cons": [
+            "Not a leakproof or lifetime-component guarantee",
+            "Check exact written terms and licensed installation fit"
+          ],
+          "verdict": "For professional selection and installation only: match the exact rated supply, capacity, space, service clearance, connections, local code and model-specific warranty. Have a licensed electrician/plumber confirm. No DIY wiring, internal repair, leakproofing, generic mobile-home fit or demand guarantee.",
+          "source": "https://www.rheem.com/product/rheem-marathon-mr50238/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance XE28S06SB55U1 Lowboy Side Connections",
+          "us_identifier": "Rheem Performance XE28S06SB55U1 Lowboy Side Connections US",
+          "bestFor": "Height-restricted lowboy and side connections",
+          "pros": [
+            "Rated28 gallons per exact SKU; 0.94 UEF listing",
+            "Side water connections, six-year limited tank/parts warranty; maker states HUD compliance"
+          ],
+          "cons": [
+            "Nominal family size differs from actual rated capacity",
+            "Do not assume fit in a crawlspace or manufactured home; licensed site verification required"
+          ],
+          "verdict": "For professional selection and installation only: match the exact rated supply, capacity, space, service clearance, connections, local code and model-specific warranty. Have a licensed electrician/plumber confirm. No DIY wiring, internal repair, leakproofing, generic mobile-home fit or demand guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-electric-lowboy-with-side-connections-xe28s06sb55u1/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -89681,6 +90310,908 @@
         {
           "question": "Can I add the top load and drawer capacity together?",
           "answer": "No. Follow separately stated load limits and the full manufacturer system instructions; no generic additive capacity guarantee."
+        }
+      ]
+    },
+    {
+      "slug": "rechargeable-aa-aaa-battery-chargers-us-uk",
+      "title": "Rechargeable AA & AAA Battery Chargers US & UK: NiMH Slots and Size",
+      "category": "Consumer Electronics",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine documented household NiMH chargers by individual or paired slots, conditional charge time, LCD or indicators, USB input, battery size and local power.",
+      "seoTitle": "Best AA AAA NiMH Battery Chargers US & UK: Individual Slots & Multi-Size",
+      "seoDescription": "Compare Panasonic eneloop and Energizer NiMH chargers by AA/AAA slot independence, charge time, display, USB input and supported C/D/9V sizes.",
+      "introduction": "A household removable-cell charger must match the battery chemistry, size and capacity. These models are intended for the manufacturer-approved rechargeable NiMH cells rather than disposable alkaline, primary lithium or Li-ion cells. Choose the slot behavior, compatible size and regional power before comparing conditional charge time.",
+      "buyingChecklist": [
+        "Confirm rechargeable NiMH chemistry and supported cell capacity; do not charge primary or Li-ion batteries.",
+        "Choose an individual-slot design for one or three cells only if the model explicitly supports it; paired chargers may need 2/4.",
+        "Compare the same capacity and cell count when comparing rated times.",
+        "Choose simple status indicator or LCD/diagnostic function according to actual needs.",
+        "Check exact mains plug or USB input and included cells/cables; follow the maker instructions and do not leave charging unattended."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Individual slots versus pair-based charging",
+          "body": "Panasonic BQ-CC17 and BQ-CC55 support individually monitored 1–4 AA/AAA NiMH cells; CHPRO and Maxi need 2 or4 approved cells. Compare exact chemistry and capacity. BQ-CC55 lists ~1.5h for 1–2 1900–2000mAh AA or ~3h for 3–4 under maker conditions.",
+          "points": [
+            "Do not extrapolate from a different number of slots or cell capacity.",
+            "Never charge a disposable or unsupported rechargeable cell.",
+            "Confirm exact marked chemistry and manufacturer instructions before use."
+          ],
+          "reference": {
+            "label": "Panasonic eneloop charger documentation",
+            "url": "https://www.panasonic.com/global/energy/products/eneloop/en/lineup/charger-bq-cc55.html"
+          }
+        },
+        {
+          "heading": "Multi-size, LCD and USB input",
+          "body": "US Energizer CHFC2 and UK Universal support specified C/D and 9V NiMH in addition to AA/AAA, but have different instructions. BQ-CC65 includes LCD, while CC87 uses USB Micro-B input that needs an appropriate supply.",
+          "points": [
+            "Use the precise approved regional cord or USB source.",
+            "A charging port or time estimate does not imply compatibility with other cells, input voltage or device runtimes."
+          ],
+          "reference": {
+            "label": "Energizer Universal UK model",
+            "url": "https://energizer.com/eu/uk/product/energizer-universal-charger/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Panasonic eneloop BQ-CC17 NiMH charger",
+          "us_identifier": "Panasonic eneloop BQ-CC17 NiMH charger US",
+          "bestFor": "One to four independently monitored AA/AAA cells",
+          "pros": [
+            "1–4 individually, single-colour per-slot indicators",
+            "1900–2000mAh AA maker timing about7h; 2450–2550mAh about9h"
+          ],
+          "cons": [
+            "Time depends on capacity, temperature and state",
+            "Check exact US plug; no primary or Li-ion cells"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://www.panasonic.com/global/energy/products/eneloop/en/lineup/charger-bq-cc17.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Panasonic eneloop BQ-CC55 US / BQ-CC55U UK charger",
+          "us_identifier": "Panasonic eneloop BQ-CC55 US NiMH charger",
+          "bestFor": "Independent slots with three-colour status and shorter conditional time",
+          "pros": [
+            "1–4 AA/AAA NiMH; three-colour indicators",
+            "1900–2000mAh AA about1.5h for1–2 or3h for3–4 per maker"
+          ],
+          "cons": [
+            "Times vary with cell capacity and state",
+            "Check exact regional plug and use only approved cells"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://www.panasonic.com/global/energy/products/eneloop/en/lineup/charger-bq-cc55.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK regional source: https://www.panasonic.com/global/energy/products/eneloop/en/global-network/eu/manuals.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify approved cell chemistry, plug and package.",
+          "uk_identifier": "Panasonic eneloop BQ-CC55U UK NiMH charger"
+        },
+        {
+          "name": "Panasonic eneloop BQ-CC65 NiMH LCD charger",
+          "us_identifier": "Panasonic eneloop BQ-CC65 NiMH LCD charger US",
+          "bestFor": "Independent slots and detailed LCD status",
+          "pros": [
+            "Four individually monitored slots and LCD",
+            "Manufacturer refresh/diagnostic function; rated charge times conditional"
+          ],
+          "cons": [
+            "Mains USB output feature pauses charging, not a cell-powered output claim",
+            "Regional cord and approved NiMH only"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://www.panasonic.com/global/energy/products/eneloop/en/lineup/charger-bq-cc65.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Panasonic eneloop BQ-CC87 USB input NiMH charger",
+          "us_identifier": "Panasonic eneloop BQ-CC87 USB input NiMH charger US",
+          "bestFor": "Four independent slots and USB Micro-B input",
+          "pros": [
+            "5V USB Micro-B input with cable; supply adapter not included",
+            "1900–2000mAh AA approx2.25h for1–2 or4.5h for3–4"
+          ],
+          "cons": [
+            "Check documented power supply and exact cable",
+            "Do not charge primary cells; no output/runtime promises"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://www.panasonic.com/global/energy/products/eneloop/en/lineup/charger-bq-cc87.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Energizer Recharge Pro CHPRO AA AAA NiMH charger",
+          "us_identifier": "Energizer Recharge Pro CHPRO US NiMH charger",
+          "bestFor": "Pair-based AA/AAA charging with status",
+          "pros": [
+            "2 or4 AA/AAA per approved instructions; LED/audio status",
+            "Maker nominal US3h / UK4h, conditions differ"
+          ],
+          "cons": [
+            "Not a single-cell charging choice",
+            "Compare matched capacity and package; use correct mains"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://energizer.com/product/power/battery-chargers/nimh-pro-charger/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK regional source: https://energizer.com/eu/uk/product/energizer-pro-charger/; https://energizer.com/wp-content/uploads/2023/11/chpro-global.pdf.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify approved cell chemistry, plug and package.",
+          "uk_identifier": "Energizer Recharge Pro CHPRO UK NiMH charger"
+        },
+        {
+          "name": "Energizer Recharge Universal CHFC2 US charger",
+          "us_identifier": "Energizer Recharge Universal CHFC2 US charger US",
+          "bestFor": "Larger supported NiMH sizes including 9V",
+          "pros": [
+            "Up to4 AA/AAA/C/D or2 9V NiMH",
+            "LCD; manufacturer3h headline for four AA only"
+          ],
+          "cons": [
+            "Do not assume mixed sizes or universal chemistries",
+            "Charge time depends on exact type and capacity"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://energizer.com/product/power/battery-chargers/universal-battery-charger/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://data.energizer.com/pdfs/chfc2_na.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Energizer Universal Charger UK NiMH multi-size",
+          "uk_identifier": "Energizer Universal Charger UK NiMH multi-size UK",
+          "bestFor": "Supported AA/AAA/C/D and 9V NiMH sizes",
+          "pros": [
+            "2/4 AA/AAA/C/D or1/2 9V per maker",
+            "LED bar; four AA approx5h stated"
+          ],
+          "cons": [
+            "Do not assume US CHFC2 interchangeability",
+            "Exact regional cord and supported battery chemistry only"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://energizer.com/eu/uk/product/energizer-universal-charger/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Energizer Maxi CHVCM4 UK NiMH charger",
+          "uk_identifier": "Energizer Maxi CHVCM4 UK NiMH charger UK",
+          "bestFor": "Paired AA/AAA with a four-AA kit",
+          "pros": [
+            "2/4 NiMH cells and red/green LEDs",
+            "Four AA rechargeable cells included per UK model"
+          ],
+          "cons": [
+            "5h figure specific to500mAh AAA conditions",
+            "No single-slot or Li-ion charging"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://energizer.com/eu/uk/product/energizer-maxi-charger/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://data.energizer.com/pdfs/chvcm4_eu.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Energizer Base Charger UK NiMH AA AAA",
+          "uk_identifier": "Energizer Base Charger UK NiMH AA AAA UK",
+          "bestFor": "Basic paired overnight-length nominal timing",
+          "pros": [
+            "2 or4 AA/AAA NiMH",
+            "Maker nominal8h charging estimate"
+          ],
+          "cons": [
+            "Not for odd cell counts or unsupported chemistry",
+            "Use only exact approved capacity and regional supply"
+          ],
+          "verdict": "Use only the exact manufacturer-approved rechargeable NiMH cell size and capacity, correct regional power and current manual. Do not charge primary alkaline/lithium cells, 14500 Li-ion or other unsupported chemistries. No unattended charging, emergency device or fixed runtime guarantee.",
+          "source": "https://energizer.com/eu/uk/product/energizer-base-charger/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I charge one AA battery in a four-slot charger?",
+          "answer": "Only if the model explicitly supports individual slots. Certain chargers require two or four compatible NiMH cells."
+        },
+        {
+          "question": "Can a NiMH AA charger charge ordinary alkaline or lithium AA cells?",
+          "answer": "No. Use only the exact approved rechargeable NiMH chemistry and capacity. Never charge disposable alkaline, primary lithium or unsupported Li-ion cells."
+        },
+        {
+          "question": "Why do charge-time claims differ?",
+          "answer": "Cell capacity, number of cells, temperature and state affect time; compare manufacturer ratings for the same conditions and use the current manual."
+        }
+      ]
+    },
+    {
+      "slug": "office-paper-staplers-us-uk",
+      "title": "Office Paper Staplers US & UK: Manual, Electric and Long-Arm",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine exact paper staplers by sheet rating, paper weight, flat clinch, long-arm insertion depth, electric workflows and compatible staples.",
+      "seoTitle": "Best Office Paper Staplers US & UK: Compact, Flat Clinch, Electric & Long-Arm",
+      "seoDescription": "Compare Swingline, Bostitch, Leitz and Rapid paper staplers by stated sheet capacity, paper weight, depth, cassette and regional power.",
+      "introduction": "Paper staplers are selected by typical document thickness, staple compatibility, insertion depth and how often you fasten sheets. A 60-sheet claim depends on the stated paper weight and correct consumable. These are office paper products only, not construction staple guns.",
+      "buyingChecklist": [
+        "Check rated sheet count and paper weight (US 20lb versus UK 80gsm conditions).",
+        "Match exact staple length/family or cassette; do not substitute incompatible consumables.",
+        "Choose compact half-strip, full-strip, long-arm or electric workflow.",
+        "Measure required insertion depth; a long-arm model reaches booklet folds.",
+        "Follow paper-only safety instructions, keep fingers clear and use correct local power."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Rated sheet count, staple family and flat clinch",
+          "body": "Swingline Optima 60 electric lists 60 sheets with S7035550 but 25 with S7035450. Optima 70 manual uses 3/8in Optima High Capacity staples. Leitz 55520084 uses P5 25/10 and Rapid SO60 uses its specified Omnipress staples. Compare correct consumables and stated paper weight rather than headline capacity alone.",
+          "points": [
+            "Flat clinch can reduce protrusion in filed stacks; no measured effort or jam-free claim.",
+            "Check actual document thickness and instructions before use."
+          ],
+          "reference": {
+            "label": "Swingline Optima 60 exact model",
+            "url": "https://www.swingline.com/p/staplers/electric-staplers/optima-60-electric-stapler-60-sheets-silver-s7048210/"
+          }
+        },
+        {
+          "heading": "Long-arm versus small desk and electric workflow",
+          "body": "Leitz NeXXt longarm lists a 300mm insertion depth for booklet work. Compact 747 half-strip provides a different desk footprint. Rapid 5025E has a 1500-staple cassette and uses an approved regional adapter.",
+          "points": [
+            "Compare available desk space and exact replacement staple/cassette pack costs.",
+            "Use paper only, keep fingers clear, and follow safe manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Leitz longarm technical model",
+            "url": "https://www.leitz.com/en-gb/products/stapling--punching/desktop-staplers/leitz-nexxt-metal-longarm-stapler/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Swingline 747 Half Strip S70747100 stapler",
+          "us_identifier": "Swingline 747 Half Strip S70747100 stapler US",
+          "bestFor": "Compact manual desk paperwork",
+          "pros": [
+            "25 sheets at 20lb stated paper weight",
+            "Half-strip, die-cast metal base"
+          ],
+          "cons": [
+            "Lower magazine capacity than full strip",
+            "Use compatible staples and paper only"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.swingline.com/p/staplers/desktop-staplers/compact-staplers/747-half-strip-business-stapler-25-sheets-black-s70747100/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Swingline Optima 40 S7087845 manual stapler",
+          "us_identifier": "Swingline Optima 40 S7087845 manual stapler US",
+          "bestFor": "40 sheet flat-clinch paper fastening",
+          "pros": [
+            "40 sheets 20lb, 210-staple magazine",
+            "Compatible 1/4in Optima or S.F.4 Premium, front loading"
+          ],
+          "cons": [
+            "Verify staple family exactly",
+            "No measured effort or jam-free claim"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.swingline.com/p/staplers/desktop-staplers/full-size-staplers/optima-40-desk-stapler-reduced-effort-40-sheets-silver-s7087845/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Swingline Optima 70 S7087875 manual stapler",
+          "us_identifier": "Swingline Optima 70 S7087875 manual stapler US",
+          "bestFor": "High-capacity manual paper stacks",
+          "pros": [
+            "2–70 sheets 20lb, flat clinch",
+            "210-staple magazine, 3/8in Optima High Capacity staples"
+          ],
+          "cons": [
+            "Do not substitute ordinary staples",
+            "Capacity at stated paper weight only"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.swingline.com/p/staplers/heavy-duty-and-specialty-staplers/optima-70-desk-stapler-reduced-effort-70-sheets-silver-s7087875/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Swingline Optima 60 electric S7048210A stapler",
+          "us_identifier": "Swingline Optima 60 electric S7048210A stapler US",
+          "bestFor": "Frequent electric paper fastening",
+          "pros": [
+            "60 sheets with S7035550 high-capacity consumable, 25 with S7035450",
+            "Adjustable depth, low-staple alert and front load"
+          ],
+          "cons": [
+            "Correct US power and exact consumable only",
+            "Not manual Optima70; do not service powered mechanism"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.swingline.com/p/staplers/electric-staplers/optima-60-electric-stapler-60-sheets-silver-s7048210/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bostitch PHD-60 personal heavy duty stapler",
+          "us_identifier": "Bostitch PHD-60 personal heavy duty stapler US",
+          "bestFor": "Compact manual high-capacity office stapling",
+          "pros": [
+            "Manufacturer 2–60 sheets",
+            "Dedicated SB35PHD staples and bypass clinch"
+          ],
+          "cons": [
+            "Not universal ordinary staples",
+            "No measured jam-free or effort claim"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://bostitchoffice.com/personal-heavy-duty-stapler-black.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://bostitchoffice.com/heavy-duty-staples-for-phd60-stapler.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Leitz NeXXt 55600095 longarm stapler",
+          "uk_identifier": "Leitz NeXXt 55600095 longarm stapler UK",
+          "bestFor": "Booklets and extended fold depth",
+          "pros": [
+            "40 sheets 80gsm with appropriate staples; 300mm insertion depth",
+            "Adjustable A6–A2 guide, 24/8 appropriate for listed higher capacity"
+          ],
+          "cons": [
+            "Check exact thickness and staple size per model instructions",
+            "Not a construction staple gun"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.leitz.com/en-gb/products/stapling--punching/desktop-staplers/leitz-nexxt-metal-longarm-stapler/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Leitz Heavy Duty Flat Clinch 55520084 stapler",
+          "uk_identifier": "Leitz Heavy Duty Flat Clinch 55520084 stapler UK",
+          "bestFor": "Higher-volume filed paper stacks",
+          "pros": [
+            "60 sheets 80gsm; 60mm insertion depth",
+            "P5 25/10 staples and magazine110"
+          ],
+          "cons": [
+            "Requires model-compatible consumable",
+            "Do not extrapolate paper weight or capacity"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.leitz.com/en-gb/products/stapling--punching/heavy-duty-staplers/leitz-heavy-duty-flat-clinch-stapler/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Rapid SO60 Supreme Omnipress 5000553 manual stapler",
+          "uk_identifier": "Rapid SO60 Supreme Omnipress 5000553 manual stapler UK",
+          "bestFor": "Full-strip flat-clinch paper fastening",
+          "pros": [
+            "60 sheets 80gsm and 40mm insertion depth",
+            "Top-loading dedicated Omnipress60, 39×72×173mm"
+          ],
+          "cons": [
+            "Not generic staple compatibility",
+            "No measured comparative force"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.rapid.com/en-gb/products/stapling--punching/desktop-staplers/rapid-supreme-omnipress-fullstrip-stapler-so60_5000553/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Rapid 5025E 25095210 electric stapler",
+          "uk_identifier": "Rapid 5025E 25095210 electric stapler UK",
+          "bestFor": "Frequent 25-sheet electric office fastening",
+          "pros": [
+            "25 sheets 80gsm, 6.5mm insertion depth",
+            "LED guide and 1500-staple model-specific cassette"
+          ],
+          "cons": [
+            "Check exact local plug and cassette",
+            "Keep fingers clear; no powered repair instructions"
+          ],
+          "verdict": "Office paper fastening only. Confirm exact paper weight, sheet capacity, staple/cassette and regional adapter. Follow instructions, keep fingers clear and do not substitute incompatible staples or service electrical parts.",
+          "source": "https://www.rapid.com/en-gb/products/stapling--punching/electric-staplers/rapid-contactless-electric-stapler-5025e/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 60-sheet stapler use any regular staple?",
+          "answer": "No. Exact paper weight and approved staple or cassette determine rated capacity. Follow the specific model instructions."
+        },
+        {
+          "question": "Why buy a long-arm office stapler?",
+          "answer": "A long-arm stapler has additional insertion depth for folds or booklet work. Check the actual depth required."
+        },
+        {
+          "question": "Can an electric stapler be used with a different adapter?",
+          "answer": "Use only the specified approved local power supply and consumables. Do not service or modify powered parts."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-dry-erase-whiteboards-us-uk",
+      "title": "Dry-Erase Whiteboards US & UK: Magnetic Glass, Steel, Desktop & Planning",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine exact dry-erase whiteboards by light-use melamine, magnetic steel/enamel or glass, desk or wall placement, mobile easel and project grid.",
+      "seoTitle": "Best Dry-Erase Whiteboards US & UK: Glass, Magnetic, Desktop & Planner",
+      "seoDescription": "Compare Quartet and Nobo whiteboards by surface, magnet compatibility, actual dimensions, wall or desktop placement and project-grid or mobile choices.",
+      "introduction": "A dry-erase board should suit how and where it will be used. Melamine boards may be nonmagnetic, painted or enamel steel may support magnet notes, and magnetic glass models often require compatible strong magnets. Compare actual dimensions, frame, mounting and whether a grid or blank surface serves your workflow.",
+      "buyingChecklist": [
+        "Choose light-use nonmagnetic, magnetic steel/enamel, magnetic glass or desktop pad according to intended use.",
+        "Check actual outer size and writable area, not nominal size alone.",
+        "Verify exact compatible dry-erase markers, eraser and magnets; glass boards may need specific stronger magnets.",
+        "Choose suitable manufacturer-specified wall fixings or stable freestanding placement, and lock mobile base before use.",
+        "Keep small strong magnets away from young children; no scratch/shatter guarantee."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Surface type and magnetic compatibility",
+          "body": "Nobo Essence 1915270 is nonmagnetic melamine; Premium Plus uses magnetic enamel. Quartet Infinity magnetic glass requires compatible stronger magnets and Euro 79378 uses painted steel. Compare cleaning and magnet instructions rather than promising stain resistance.",
+          "points": [
+            "Use maker-approved markers and cleaning methods.",
+            "Surface guarantees apply according to terms and do not imply whole-board warranty."
+          ],
+          "reference": {
+            "label": "Nobo enamel board",
+            "url": "https://www.noboeurope.com/en-gb/products/design-ranges/premium-plus-whiteboards/nobo-premium-plus-enamel-magnetic-whiteboard-900x600mm/"
+          }
+        },
+        {
+          "heading": "Wall, tabletop, planning grid or mobile board",
+          "body": "Quartet GDP186 is an 18×6in desktop pad; PP32P2 has a printed 16 row/29 column grid; Nano-Clean mobile easel has dual sides and locking wheels. UK Nobo freestanding 1905265 avoids a wall mount but has a 140mm footprint depth and 6.72kg weight.",
+          "points": [
+            "Verify actual usable desk or wall space and suitable mounting.",
+            "Use compatible secure fixings, stable surfaces and manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Nobo freestanding desktop board",
+            "url": "https://www.noboeurope.com/en-gb/products/visual-communication/whiteboards/nobo-freestanding-magnetic-glass-desktop-whiteboard-600x430mm/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Quartet Infinity G3624W magnetic glass dry erase board",
+          "us_identifier": "Quartet Infinity G3624W magnetic glass dry erase board US",
+          "bestFor": "36×24in wall board with magnetic glass",
+          "pros": [
+            "Frameless steel-backed magnetic glass",
+            "36×24in stated size"
+          ],
+          "cons": [
+            "Requires appropriate stronger glass-board magnets",
+            "Verify actual wall/fixings, no shatter-proof claim"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.quartet.com/p/dry-erase-boards/glass-boards/infinity-magnetic-glass-whiteboards-dry-erase-36-x-24-white-g3624w/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Quartet Euro 79378 magnetic dry erase board",
+          "us_identifier": "Quartet Euro 79378 magnetic dry erase board US",
+          "bestFor": "Everyday painted-steel wall board",
+          "pros": [
+            "36×24in, magnetic painted steel",
+            "Aluminium frame"
+          ],
+          "cons": [
+            "Different surface and magnet compatibility from glass",
+            "Use approved cleaning products"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.quartet.com/p/dry-erase-boards/whiteboards/magnetic-dry-erase-board-36-x-24-euro-frame-79378/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Quartet GDP186 glass dry erase desktop computer pad",
+          "us_identifier": "Quartet GDP186 glass dry erase desktop computer pad US",
+          "bestFor": "Narrow desktop notes and stationery storage",
+          "pros": [
+            "18×6in angled glass pad",
+            "Pull-out stationery drawer"
+          ],
+          "cons": [
+            "No magnetic claim",
+            "Check monitor/keyboard clearance and stable placement"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.quartet.com/p/dry-erase-boards/glass-boards/quartet-glass-dry-erase-desktop-computer-pad-18-x-6-white-surface-frameless/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Quartet Prestige 2 PP32P2 project planner whiteboard",
+          "us_identifier": "Quartet Prestige 2 PP32P2 project planner whiteboard US",
+          "bestFor": "Printed project planning grid",
+          "pros": [
+            "36×24in magnetic painted steel",
+            "16 row/29 column chart with customizable headings"
+          ],
+          "cons": [
+            "Preprinted grid is less flexible than blank",
+            "Confirm wall fixings and marker type"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.quartet.com/p/dry-erase-boards/calendar-planning-boards/quartet-prestige-2-magnetic-total-erase-project-planner-3-x-2-board-with-16-row29-column-char/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Quartet Nano-Clean Q284836A01 magnetic mobile easel",
+          "us_identifier": "Quartet Nano-Clean Q284836A01 magnetic mobile easel US",
+          "bestFor": "Double-sided mobile meeting board",
+          "pros": [
+            "48×36in, double-sided painted steel",
+            "Locking wheeled base, tilt/flip and tray"
+          ],
+          "cons": [
+            "Check floor footprint and lock before use",
+            "Manufacturer warranty terms not stain-proof guarantee"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.quartet.com/p/easels/mobile-dry-erase-easels/nano-clean-magnetic-mobile-easel-silver-q284836a01/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Nobo Essence Melamine 1915270 whiteboard",
+          "uk_identifier": "Nobo Essence Melamine 1915270 whiteboard UK",
+          "bestFor": "Light-use nonmagnetic board",
+          "pros": [
+            "Nominal900×600mm, actual891×591×8mm",
+            "3.21kg, corner fix and tray"
+          ],
+          "cons": [
+            "Nonmagnetic; not for frequent magnet notes",
+            "Check suitable wall and care instructions"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.noboeurope.com/en-gb/products/visual-communication/whiteboards/nobo-essence-melamine-whiteboard-900x600mm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Nobo Premium Plus Enamel 1915144 magnetic whiteboard",
+          "uk_identifier": "Nobo Premium Plus Enamel 1915144 magnetic whiteboard UK",
+          "bestFor": "Frequent-use magnetic enamel surface",
+          "pros": [
+            "Nominal900×600mm; actual903×594×14mm, 4.12kg",
+            "Portrait/landscape mount; 25yr surface guarantee terms"
+          ],
+          "cons": [
+            "Surface guarantee is not entire board warranty",
+            "Verify appropriate wall fixings"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.noboeurope.com/en-gb/products/design-ranges/premium-plus-whiteboards/nobo-premium-plus-enamel-magnetic-whiteboard-900x600mm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Nobo Infinity 1915714 frameless magnetic whiteboard",
+          "uk_identifier": "Nobo Infinity 1915714 frameless magnetic whiteboard UK",
+          "bestFor": "Expansion using exact compatible adjoining panels",
+          "pros": [
+            "900×600mm UV-cured steel, magnetic",
+            "4.47kg, 15mm depth, 15yr surface guarantee"
+          ],
+          "cons": [
+            "Use exact maker mounting system; no universal mixed fit",
+            "Surface guarantee terms only"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.noboeurope.com/en-gb/products/visual-communication/whiteboards/nobo-infinity-frameless-magnetic-whiteboard-900x600mm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Nobo Freestanding Glass Desktop Whiteboard 1905265",
+          "uk_identifier": "Nobo Freestanding Glass Desktop Whiteboard 1905265 UK",
+          "bestFor": "No wall mount desktop divider board",
+          "pros": [
+            "Nominal600×430mm, actual574×432×140mm",
+            "6.72kg, double-sided glass, supplied compatible magnets/pen"
+          ],
+          "cons": [
+            "Check stable desk footprint and compatible high-power magnets",
+            "Not a lightweight portable pad; 25yr surface guarantee only"
+          ],
+          "verdict": "Compare actual writable surface, frame/footprint, magnet compatibility, marker and mount. Use manufacturer instructions and suitable fixings or stable desk, keep small strong magnets away from children. No scratch, shatter or stain-proof guarantee.",
+          "source": "https://www.noboeurope.com/en-gb/products/visual-communication/whiteboards/nobo-freestanding-magnetic-glass-desktop-whiteboard-600x430mm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are all dry-erase whiteboards magnetic?",
+          "answer": "No. Nonmagnetic melamine boards and magnetic steel/enamel/glass models are distinct. Check the exact board and magnet compatibility."
+        },
+        {
+          "question": "Can I use ordinary magnets on a glass whiteboard?",
+          "answer": "Some magnetic glass boards require stronger compatible magnets. Use the model’s instructions and supplied or specified accessories."
+        },
+        {
+          "question": "Can a desktop whiteboard avoid drilling?",
+          "answer": "A documented freestanding desktop model can avoid wall mounting; measure the available stable desk footprint and follow the maker instructions."
+        }
+      ]
+    },
+    {
+      "slug": "fabric-shavers-lint-removers-us-uk",
+      "title": "Fabric Shavers & Lint Removers US & UK: AA, Rechargeable and Manual",
+      "category": "Laundry",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine exact garment fabric shavers and manual lint-removal tools by power, head or mesh settings, collection containers, care and compatible replacement parts.",
+      "seoTitle": "Best Fabric Shavers & Lint Removers US & UK: Rechargeable, AA & Manual",
+      "seoDescription": "Compare Conair, Steamery, Gleener, Tefal, Beldray and JML fabric shavers by battery, mesh or depth settings, lint collection and safe garment handling.",
+      "introduction": "Fabric shavers remove surface pilling from suitable textiles; a lint brush serves a different loose-fibre purpose. Choose the appropriate head or manual edge, power source, collection container and fabric-care instructions. These tools are not for skin, body hair or clothing while being worn. Results depend on the material and use.",
+      "buyingChecklist": [
+        "Check garment care and whether the manufacturer permits the actual textile; test a hidden spot.",
+        "Choose AA, rechargeable, or battery-free manual operation.",
+        "Compare guarded head dimensions, depth or mesh choices, and collector access.",
+        "Check exact approved replacement battery, brush, mesh or collector part where specified.",
+        "Lay garment flat, avoid seams and loose/fragile fabric, use light contact, and follow switch-off and cleaning instructions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Motorised or battery-free and head choices",
+          "body": "Conair CLS1X uses AA batteries and three depth choices; CLS2X is a distinct rechargeable model. Steamery Pilo Core and Pilo Icon have compatible mesh/battery designs, while Gleener uses nonmotorised edges and a lint brush. Beldray lists different conditional runtimes, not directly comparable measured performance.",
+          "points": [
+            "Select the actual fabric and correct maker setting; do not infer that a larger head is always better.",
+            "Use only the specified battery or power source and follow charging instructions.",
+            "Do not use on a body or clothing being worn."
+          ],
+          "reference": {
+            "label": "Conair exact fabric shaver manual",
+            "url": "https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dw4bf83032/Instructional%20Booklets/CLS1X.pdf"
+          }
+        },
+        {
+          "heading": "Collectors, spare parts and delicate garment limitations",
+          "body": "Tefal lists exact brush and tank parts for JB1013E0. Beldray BEL02088 uses a magnetic collector, while JML A001934 includes a brush and lint trap. Collector and mesh design affect handling, not proof of fabric safety.",
+          "points": [
+            "Lay suitable fabric flat, test a hidden spot, avoid seams, loose threads, embellishments and delicate snagged areas.",
+            "Switch off and disconnect before manufacturer-directed cleaning. Keep guarded blades intact and away from children."
+          ],
+          "reference": {
+            "label": "Tefal exact compatible spare parts",
+            "url": "https://www.tefal.co.uk/accessories-store/csp/1830007120"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Conair CLS1X battery operated fabric shaver",
+          "us_identifier": "Conair CLS1X battery operated fabric shaver US",
+          "bestFor": "AA-powered garment pilling removal",
+          "pros": [
+            "Two AA batteries, not included; 2in cutting head",
+            "Three depth settings and detachable collector"
+          ],
+          "cons": [
+            "Check fabric and distance setting; not for every textile",
+            "Keep guarded head clear of loose seams"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://www.conair.com/battery-operated-fabric-shaver/CLS1X.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dw4bf83032/Instructional%20Booklets/CLS1X.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Conair CLS2X rechargeable fabric shaver",
+          "us_identifier": "Conair CLS2X rechargeable fabric shaver US",
+          "bestFor": "Rechargeable corded/cordless garment maintenance",
+          "pros": [
+            "Three distance settings, 2in head and detachable catcher",
+            "Manual lists 12h full charge and about25min minimum cordless under conditions"
+          ],
+          "cons": [
+            "Use supplied compatible US adapter only",
+            "Runtime varies; do not use on garments worn on body"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://www.conair.com/rechargeable-fabric-shaver/CLS2X.html?lang=en_US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dwdd400ee1/Instructional%20Booklets/CLS2X.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Steamery Pilo Core Cotton fabric shaver",
+          "us_identifier": "Steamery Pilo Core Cotton fabric shaver US",
+          "bestFor": "Rechargeable model with replaceable battery",
+          "pros": [
+            "USB-C and removable manufacturer replaceable battery",
+            "Universal mesh per maker; 1.25h runtime and 2h charge stated"
+          ],
+          "cons": [
+            "Universal mesh does not mean safe for all fabrics",
+            "Use only approved replacement battery and care instructions"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://steamery.us/products/pilo-core-fabric-shaver-cotton",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Steamery Pilo Icon Sage fabric shaver",
+          "us_identifier": "Steamery Pilo Icon Sage fabric shaver US",
+          "bestFor": "Two mesh choices and larger collector",
+          "pros": [
+            "Fine/heavier pill mesh covers, USB-C",
+            "Removable replaceable battery, larger container than Core"
+          ],
+          "cons": [
+            "Check exact approved mesh and garment care",
+            "No measured runtime or fabric safety guarantee"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://steamery.us/products/pilo-icon-fabric-shaver-sage/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Gleener 4-in-1 battery-free fabric shaver and lint brush Slate Blue",
+          "us_identifier": "Gleener 4-in-1 battery-free fabric shaver and lint brush Slate Blue US",
+          "bestFor": "Manual pilling edges and lint brush",
+          "pros": [
+            "Three interchangeable nonmotorised edges",
+            "Lint brush; no battery or razor blades"
+          ],
+          "cons": [
+            "Requires manual gentle use and suitable fabric",
+            "Test hidden area; not all textiles"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://www.gleener.com/products/gleener-fabric-shaver-lint-brush",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Tefal JB1013E0 lint remover",
+          "uk_identifier": "Tefal JB1013E0 lint remover UK",
+          "bestFor": "AA-powered tool with documented parts",
+          "pros": [
+            "Two AA included and four settings per maker",
+            "Detachable lint container; listed replacement brush/tank"
+          ],
+          "cons": [
+            "FS-9100028823 brush and FS-9100028839 tank are exact parts",
+            "Do not use on skin/worn clothing or unsupported fabric"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://www.tefal.co.uk/instructions-for-use/csp/1830007120",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.tefal.co.uk/accessories-store/csp/1830007120.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Beldray Easy Empty BEL02088 cordless lint remover",
+          "uk_identifier": "Beldray Easy Empty BEL02088 cordless lint remover UK",
+          "bestFor": "Rechargeable unit with magnetic collection container",
+          "pros": [
+            "USB-C, two speed settings and magnetic lint container",
+            "11.2×11×8cm; up to150min maker estimate"
+          ],
+          "cons": [
+            "Conditional runtime not comparable across models",
+            "Use specified care and safe charging"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://beldray.com/easy-empty-electric-lint-remover-cordless/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Beldray BEL01034EU7 Rose Gold fabric shaver",
+          "uk_identifier": "Beldray BEL01034EU7 Rose Gold fabric shaver UK",
+          "bestFor": "Rechargeable larger head option",
+          "pros": [
+            "12.5×8×8cm; larger head and easy-empty container",
+            "Up to45min operating time per maker"
+          ],
+          "cons": [
+            "Not measured against other heads",
+            "Use only on suitable flat fabric with guard intact"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://beldray.com/cordless-lint-remover-rechargeable-45-minutes-operating-time-xl-head-rose-gold-black/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "JML Bobble Off V3 A001934 fabric lint remover",
+          "uk_identifier": "JML Bobble Off V3 A001934 fabric lint remover UK",
+          "bestFor": "Compact battery-powered guarded cutter",
+          "pros": [
+            "Two AA not included; guarded rotating blades and lint trap",
+            "Cleaning brush, net0.13kg stated"
+          ],
+          "cons": [
+            "Not body/hair shaver; no all-fabric safety promise",
+            "Switch off before instructed cleaning"
+          ],
+          "verdict": "For suitable fabric laid flat only, not on worn garments, skin or body. Test a hidden spot and follow care instructions. Switch off and disconnect before instructed cleaning; keep guarded blades and children apart. No all-fabric safety, damage-free or performance guarantee.",
+          "source": "https://www.jmldirect.com/offers/products-on-sales/bobble-off-v3-bobble-and-lint-remover-keeps-fabrics-looking-brand-new",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use a fabric shaver on clothing I am wearing?",
+          "answer": "No. Lay the suitable garment flat and follow the manufacturer instructions; these are not personal shavers."
+        },
+        {
+          "question": "Are all fabrics suitable for electric pilling removal?",
+          "answer": "No. Read the garment care and product instructions, test an inconspicuous spot, and avoid loose seams, thin or snagged textiles and embellishments."
+        },
+        {
+          "question": "Is a lint brush the same as a fabric shaver?",
+          "answer": "No. A brush addresses loose lint or fibres; a fabric shaver or specified manual edge addresses surface pills on suitable fabric. Choose according to the garment instructions."
         }
       ]
     }
