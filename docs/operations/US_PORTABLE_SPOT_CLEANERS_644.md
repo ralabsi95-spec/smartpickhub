@@ -1,0 +1,3 @@
+# Cohort 644 — US portable carpet and upholstery extractors
+
+Six exact maker models, clean/dirty capacity confirmed individually, hose/cord/tool sizes, rechargeable conditional use, approved steam/wash surface compatibility. No sanitation/allergy/drying/stain performance claims or chemical mixing; follow actual care label, patch and maker-approved formula. Conflicting maker runtime for 3682 omitted; no legacy/discontinued variants or recalled adjacent product families. CPSC exact model/serial check not blanket clearance. No current price, stock or ASIN. Existing guide and both-market choice preserved.

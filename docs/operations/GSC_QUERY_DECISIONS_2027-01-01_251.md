@@ -1,0 +1,3 @@
+# GSC decision improvements (Jan 1, 2027)
+
+Search Console Dec 26-Jan 1 preliminary query/page sample: document scanner budget / large home paperwork one impression position 11; Philips vs SteamOne travel one impression position 6; Philips vs Tefal one impression position 7 (the last already covered). Zero clicks, no demand inference. Add decision-first budget comparison and direct FAQ to existing scanner route, fix stale count. Add explicit travel design comparison to existing UK steamer route, without adding SteamOne as UK affiliate because local plug/supply was not established. Manufacturer pages: Brother ADS-1300 and ADS-4300N, Philips STH5030/20, SteamOne S-Travel EUTR150B and James 2. No new page, no ranking/stock/price claims, no count inflation.
