@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3191,
+    "productCount": 3199,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -28832,10 +28832,10 @@
       "title": "USB Data Hubs US & UK: USB-A, USB-C, Powered and Portable",
       "category": "Computer Accessories",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five USB expansion hubs by upstream host connector, downstream port mix, shared bandwidth and power supply. Distinct from display docking stations.",
+      "summary": "Compare 13 US/UK USB data expansion hubs by upstream data protocol, downstream connector mix, shared 5/10Gbps bandwidth, bus versus external peripheral power, with no assumed display or host charge.",
       "seoTitle": "USB Data Hubs US & UK: 5Gbps, 10Gbps and Powered USB Hubs",
       "seoDescription": "Compare five USB data hubs with USB-A/USB-C, bus or external power, shared speeds and charging limits. Check ports and device compatibility before buying.",
       "introduction": "A USB data hub adds peripheral data ports to a compatible host. It is not automatically a Thunderbolt dock, video adapter, laptop charger or KVM switch. A connector shape is not a speed or function guarantee. Choose the upstream host port, then the number and types of downstream ports and available power. We compare exact manufacturer specifications, not measured throughput, drive compatibility or electrical performance.",
@@ -28899,6 +28899,32 @@
           "reference": {
             "label": "Sabrent HB-UM43 model",
             "url": "https://sabrent.com/products/hb-um43"
+          }
+        },
+        {
+          "heading": "USB-C data-only laptop ports: what actually works",
+          "body": "A laptop USB-C port with actual USB data capability can use compatible USB data hubs even without DisplayPort Alt Mode. This is not a native display docking station: plain data hubs cannot create Alt Mode video or guarantee host charging. Verify actual laptop port protocol; some USB-C-shaped ports are limited to USB2 480Mbps, charging only or other functions.",
+          "points": [
+            "Choose port mix and expected data speed based on manufacturer host specs.",
+            "A separate documented graphics adapter is another category; plain data hubs do not provide screen output.",
+            "Connecting peripheral power is not the same as charging the laptop."
+          ],
+          "reference": {
+            "label": "Satechi ST-UC4PHM exact data-only guide",
+            "url": "https://support.satechi.com/hc/en-us/articles/39275082599579-Quick-Start-Guide-4-Port-USB-C-Hub-ST-UC4PHM"
+          }
+        },
+        {
+          "heading": "5Gbps versus 10Gbps; bus power or separate adapter",
+          "body": "StarTech HB31CM1A3CB and HB31C3A1CB share10Gbps with bus power; HB31C3A1CS and HB31C4AS have supplied adapters for peripherals. 5G4AC-USB-C-HUB has optional aux input; Plugable and Sabrent are bus-powered5Gbps options. Uplink rate is aggregate, not independently available to each port simultaneously.",
+          "points": [
+            "Match actual host speed and device protocol.",
+            "High-draw drives may need supported powered hub or direct connection.",
+            "Use exact adapter and safely eject storage; no performance guarantee."
+          ],
+          "reference": {
+            "label": "StarTech powered HB31C3A1CS exact model",
+            "url": "https://www.startech.com/en-us/products/hb31c3a1cs"
           }
         }
       ],
@@ -28992,6 +29018,150 @@
           "source": "https://www.startech.com/en-us/products/hb31c2a2cme",
           "sourceNote": "Official US and UK https://www.startech.com/en-gb/products/hb31c2a2cme exact model notes 36W adapter/30W shared charging, regional power cords; no wiring advice.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model, hardware variant, dimensions, regional power adapter (if applicable), device and port compatibility, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "StarTech HB31CM1A3CB 10Gbps data hub",
+          "us_identifier": "StarTech HB31CM1A3CB 10Gbps data hub US",
+          "bestFor": "Three USB-C and one USB-A downstream",
+          "pros": [
+            "USB-C upstream attached32cm cable",
+            "10Gbps shared, bus up to15W shared"
+          ],
+          "cons": [
+            "No host PD/video assumption",
+            "Power and speed shared across active devices"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31cm1a3cb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31cm1a3cb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31CM1A3CB 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C3A1CB 10Gbps data hub",
+          "us_identifier": "StarTech HB31C3A1CB 10Gbps data hub US",
+          "bestFor": "Three USB-A and one USB-C downstream",
+          "pros": [
+            "10Gbps shared, attached25cm USB-C lead",
+            "Bus power up to15W shared"
+          ],
+          "cons": [
+            "No native display expansion or assumed PD",
+            "Check host protocol and power available"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c3a1cb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c3a1cb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C3A1CB 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C3A1CS self-powered 10Gbps data hub",
+          "us_identifier": "StarTech HB31C3A1CS self-powered 10Gbps data hub US",
+          "bestFor": "Powered three A plus one C",
+          "pros": [
+            "Supplied universal24W adapter and removable1m cable",
+            "One designated BC1.2 peripheral-charge port, no host PD passthrough"
+          ],
+          "cons": [
+            "Powering peripherals is not charging laptop",
+            "Shared uplink bandwidth, confirm exact regional plug"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c3a1cs",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c3a1cs.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C3A1CS self-powered 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C4AS self-powered 10Gbps data hub",
+          "us_identifier": "StarTech HB31C4AS self-powered 10Gbps data hub US",
+          "bestFor": "Powered four USB-A ports",
+          "pros": [
+            "1m removable C host cable and supplied24W adapter with regional clips",
+            "Designated BC1.2 port, 7.5W with PC or12W without per maker"
+          ],
+          "cons": [
+            "Not an extra fifth port or host PD passthrough",
+            "No display connection; shared speed and power"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c4as",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c4as.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C4AS self-powered 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub",
+          "us_identifier": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub US",
+          "bestFor": "Four A ports with optional auxiliary power",
+          "pros": [
+            "30cm attached C host;5Gbps shared",
+            "Optional15W USB-C 5V3A aux input, adapter separately purchased"
+          ],
+          "cons": [
+            "Aux input for peripherals not laptop charging",
+            "Per-port limit subject to total power budget"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/5g4ac-usb-c-hub",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/5g4ac-usb-c-hub.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub UK"
+        },
+        {
+          "name": "Plugable USBC-HUB4A 5Gbps four-port hub",
+          "us_identifier": "Plugable USBC-HUB4A 5Gbps four-port hub US",
+          "bestFor": "Simple bus-powered four USB-A",
+          "pros": [
+            "Attached USB-C upstream and four USB-A data5Gbps",
+            "Maker page includes US and UK regional seller links"
+          ],
+          "cons": [
+            "No phone or host charging; high-draw drive may need powered/direct link",
+            "No native display output"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://plugable.com/products/USBC-HUB4A",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://plugable.com/products/USBC-HUB4A.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Plugable USBC-HUB4A 5Gbps four-port hub UK"
+        },
+        {
+          "name": "Sabrent HB-MNCB four USB-A data hub",
+          "us_identifier": "Sabrent HB-MNCB four USB-A data hub US",
+          "bestFor": "Bus-powered USB-C expansion",
+          "pros": [
+            "Four USB-A USB3.0 data ports/5Gbps shared",
+            "Compact bus-powered connection"
+          ],
+          "cons": [
+            "No display or PD output documented",
+            "High draw devices need suitable host/powered solution"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://sabrent.com/products/hb-mncb",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Satechi ST-UC4PHM four-port USB-C data hub",
+          "us_identifier": "Satechi ST-UC4PHM four-port USB-C data hub US",
+          "bestFor": "Four C data-only ports",
+          "pros": [
+            "5Gbps shared and four USB-C data connections",
+            "Maker explicitly excludes charging and video"
+          ],
+          "cons": [
+            "Port shape does not imply DisplayPort Alt Mode or PD",
+            "Power for running accessories not charging; check device"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://support.satechi.com/hc/en-us/articles/39275082599579-Quick-Start-Guide-4-Port-USB-C-Hub-ST-UC4PHM",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://business.currys.co.uk/catalogue/computing/components-upgrades/usb-hubs/satechi-st-uc4phm-4-port-usb-type-c-hub/N527006W.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Satechi ST-UC4PHM four-port USB-C data hub UK"
         }
       ],
       "faqs": [
