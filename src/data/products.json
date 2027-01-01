@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3415,
+    "productCount": 3425,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -27901,7 +27901,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
+      "summary": "Compare 22 US/UK monitor arm records by exact display size, weight, VESA, geometry, clamp/grommet range, triple mounts and laptop or USB hub options.",
       "seoTitle": "Monitor Arms US & UK: VESA, Weight Capacity and Desk Mounts",
       "seoDescription": "Compare five single, dual and heavy-duty monitor mounts by load range, VESA fit, clamp or freestanding base, curved-screen geometry and desk safety.",
       "introduction": "A monitor arm can free working space and help adjust screen position, but it also transfers substantial loads to a mounting surface. Start with the monitor weight without its original stand, VESA pattern and mounting geometry. Then check the mount’s documented range, including minimum load for a counterbalanced arm, and the desk’s material, condition and load limits. This is a specification-led guide, not a load test or a guarantee of ergonomic outcomes.",
@@ -27989,6 +27989,32 @@
           "reference": {
             "label": "Ergotron LX Pro stacking exact limits",
             "url": "https://www.ergotron.com/en-us/products/product-details/45-690"
+          }
+        },
+        {
+          "heading": "Diagonal, screen depth and monitor geometry are distinct",
+          "body": "StarTech ARMTRIO specifies three 27in screens with 8kg per display; ARMPIVOTHDB supports different aspect sizes and max9kg. Ergotron HX Heavy Duty Pivot requires both specified weight and display depth; choose the exact compatible display variant. A 49in diagonal alone is not enough.",
+          "points": [
+            "Confirm exact VESA pattern, screen weight without stand and documented aspect/depth range.",
+            "Measure supported desk thickness and construction/total load; qualified fitter for wall mount.",
+            "Mechanical spring, gas cylinder and pole arrangements differ; no universal fit."
+          ],
+          "reference": {
+            "label": "Ergotron HX Heavy Duty Pivot exact spec",
+            "url": "https://www.ergotron.com/en-us/products/product-details/45-647"
+          }
+        },
+        {
+          "heading": "Laptop trays, thick desks and real hubs",
+          "body": "StarTech A2-LAPTOP-DESK-MOUNT has separate laptop tray and monitor support; ARMPIVOTV2 clamp specifies10–88mm while grommet10–75mm. AV:Link129.529UK documents a USB hub; passive passthrough is not the same feature, and do not infer charging watts.",
+          "points": [
+            "Check actual thickness, edge geometry and load rating separately.",
+            "Measure laptop dimensions, monitor mount and cable access.",
+            "Check actual ports, charging rating and regional exact part."
+          ],
+          "reference": {
+            "label": "StarTech pole mount product specification",
+            "url": "https://www.startech.com/en-us/products/armpivotv2"
           }
         }
       ],
@@ -28243,6 +28269,149 @@
           "source": "https://www.startech.com/en-us/products/armbarduog",
           "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armbarduog.",
           "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMTRIO Triple Monitor Desk Mount",
+          "us_identifier": "StarTech ARMTRIO Triple Monitor Desk Mount US",
+          "bestFor": "Three specified screens",
+          "pros": [
+            "Up to27in,8kg per display, VESA75/100",
+            "10–80mm clamp, articulated outer mounts"
+          ],
+          "cons": [
+            "Check total load and surface construction",
+            "Do not exceed screen or desk rating"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armtrio",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armtrio.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMTRIO Triple Monitor Desk Mount UK"
+        },
+        {
+          "name": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm",
+          "us_identifier": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm US",
+          "bestFor": "Specified wide or ultrawide screen",
+          "pros": [
+            "32in16:9 or43in32:9 max9kg; VESA75/100",
+            "10–80mm clamp/grommet"
+          ],
+          "cons": [
+            "Aspect ratio and size limits differ",
+            "Screen depth and construction must be checked"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivothdb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivothdb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm UK"
+        },
+        {
+          "name": "StarTech ARMPIVWALL Gas Assisted Wall Mount",
+          "us_identifier": "StarTech ARMPIVWALL Gas Assisted Wall Mount US",
+          "bestFor": "Qualified wall installation",
+          "pros": [
+            "34in max9kg, VESA75/100",
+            "24.4in extension stated"
+          ],
+          "cons": [
+            "Qualified fitter confirms wall construction and load",
+            "Not for every wall or hollow partition"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivwall",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivwall.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVWALL Gas Assisted Wall Mount UK"
+        },
+        {
+          "name": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount",
+          "us_identifier": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount US",
+          "bestFor": "Separate laptop and monitor support",
+          "pros": [
+            "Maker supports32in monitor and separate padded adjustable laptop tray",
+            "Clamp/grommet selection"
+          ],
+          "cons": [
+            "Laptop tray and screen limits differ; check actual weight and dimensions",
+            "Desk construction and cable access must be verified"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/a2-laptop-desk-mount",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/a2-laptop-desk-mount.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount UK"
+        },
+        {
+          "name": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm",
+          "us_identifier": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm US",
+          "bestFor": "Specified 40in monitor mechanical spring",
+          "pros": [
+            "40in max8kg, VESA75/100",
+            "10–50mm clamp; mechanical spring"
+          ],
+          "cons": [
+            "Not gas cylinder; do not confuse ARMPIVOTE2",
+            "Check screen dimensions and desk compatibility"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivot2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivot2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm UK"
+        },
+        {
+          "name": "StarTech ARMPIVOTV2 Pole Monitor Mount",
+          "us_identifier": "StarTech ARMPIVOTV2 Pole Monitor Mount US",
+          "bestFor": "Simple pole for specified 34in ultrawide",
+          "pros": [
+            "32in16:9 or34in21:9 max8kg",
+            "Clamp10–88mm; grommet10–75mm, portrait width max71cm"
+          ],
+          "cons": [
+            "Not fully articulated spring arm",
+            "Maximum clamp thickness is not proof desk structure supports load"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivotv2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivotv2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOTV2 Pole Monitor Mount UK"
+        },
+        {
+          "name": "Ergotron HX Heavy Duty Pivot 45-647-224",
+          "us_identifier": "Ergotron HX Heavy Duty Pivot 45-647-224 US",
+          "bestFor": "Specific heavy deep ultrawide monitor",
+          "pros": [
+            "28–42lb /12.7–19.1kg and15.2–30.4cm depth required",
+            "Check exact49in Odyssey G9 variants and maker pivot compatibility"
+          ],
+          "cons": [
+            "Standard HX is not same model",
+            "Never infer fit from screen diagonal alone"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-647",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.ergotron.com/en-gb/products/product-details/45-647.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Ergotron HX Heavy Duty Pivot 45-647-224 UK"
+        },
+        {
+          "name": "AV:Link 129.529UK Dual Monitor Arm with USB Hub",
+          "uk_identifier": "AV:Link 129.529UK Dual Monitor Arm with USB Hub UK",
+          "bestFor": "Dual gas arms and documented USB hub",
+          "pros": [
+            "17–32in,2–9kg per display, VESA75/100, clamp max80mm",
+            "USB-A3.0 and USB-C3.0 hub, sync/charging described"
+          ],
+          "cons": [
+            "No supported charging wattage established",
+            "Check both monitor ratings and actual desk construction"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://avsl.com/product/129.529UK-full-motion-gas-spring-desktop-monitor-arms-with-usb-hub",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -28272,7 +28441,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 23 US/UK task lighting and compatible mount records by replaceable bulb, clamp opening, weighted base, recharge/output charging, magnifier and manufacturer illuminance at specified distance.",
+      "summary": "Compare 25 US/UK desk lamps and monitor light bars by layout, clamp or exact screen support, controls, power and manufacturer illumination conditions.",
       "seoTitle": "Desk Lamps & Monitor Light Bars US & UK: LED, Dimming and Glare",
       "seoDescription": "Compare six LED desk lamps and monitor light bars. Check illumination coverage and distance, colour temperature, clamp fit, dimming, USB power and glare.",
       "introduction": "A useful task lamp illuminates your work without causing distracting reflections or placing a bright light directly in your line of sight. A monitor-mounted bar saves desk surface but must fit the screen’s shape and power needs; a desk lamp can illuminate paper away from the screen. Compare lux only at the stated distance and setting. This guide uses published specifications, not independent brightness, flicker, glare or health tests.",
@@ -28424,6 +28593,19 @@
           "reference": {
             "label": "Daylight Omega5 exact product",
             "url": "https://daylightcompany.com/en-us/products/omega-5"
+          }
+        },
+        {
+          "heading": "Monitor layout, lamp height and restart memory",
+          "body": "ScreenBar Max is a desk-clamp overhead lamp for compatible monitor layout, with maker specified top height and clamp thickness. iScreenBar mounts only to specified 24-inch iMac generations. Existing ScreenBar Halo2 manual separately documents restore-on power behavior when previously on, restoring brightness and color temperature; not a generic lightbar feature.",
+          "points": [
+            "Verify exact desk and monitor model, included adapter and maker clearance.",
+            "Do not treat power-loss memory as universal or guarantee of unattended operation.",
+            "Illumination area is maker test data, not health or eye comfort evidence."
+          ],
+          "reference": {
+            "label": "BenQ Halo2 exact manual",
+            "url": "https://esupportdownload.benq.com/esupport/E-READING%20LAMP/UserManual/ScreenBar%20Halo%202/ScreenBar%20Halo%202_UM_DE_EN_ES_FR_IT_JA_NL_SV_ZH-TW_250325163016.pdf#page=6"
           }
         }
       ],
@@ -28840,6 +29022,42 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/omega-5.",
           "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
           "uk_identifier": "Daylight Omega5 D25110 UK"
+        },
+        {
+          "name": "BenQ ScreenBar Max Dual Monitor Desk Lamp",
+          "us_identifier": "BenQ ScreenBar Max Dual Monitor Desk Lamp US",
+          "bestFor": "Wide overhead lamp for specified dual monitor desk",
+          "pros": [
+            "85×37.4×75.5cm, monitor top max71cm above desk and clamp max6cm",
+            "Maker dedicated100–240V adapter max36W; optional separate base"
+          ],
+          "cons": [
+            "Maker 500lx area is not an independent result",
+            "Measure actual desk and supported edge; no health claim"
+          ],
+          "verdict": "Check actual desk area, monitor layout, supported mounting edge or exact monitor compatibility, power rating and published illumination conditions. Follow exact manufacturer instructions. No eye-health, flicker, blue-light, visual-comfort or productivity guarantee.",
+          "source": "https://www.benq.com/en-us/lighting/dual-monitor-desk-lamp/screenbar-max/spec.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.benq.eu/en-uk/lighting/dual-monitor-desk-lamp/screenbar-max/spec.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "BenQ ScreenBar Max Dual Monitor Desk Lamp UK"
+        },
+        {
+          "name": "BenQ iScreenBar for Compatible 24-inch iMac",
+          "us_identifier": "BenQ iScreenBar for Compatible 24-inch iMac US",
+          "bestFor": "Model-specific magnetic display light",
+          "pros": [
+            "Specified iMac M1 2021/M3 2023/M4 2024 24in models",
+            "5V/2.1A USB-C, magnetic mounting"
+          ],
+          "cons": [
+            "Not generic Studio Display or other monitor compatibility",
+            "Check exact model and supported power"
+          ],
+          "verdict": "Check actual desk area, monitor layout, supported mounting edge or exact monitor compatibility, power rating and published illumination conditions. Follow exact manufacturer instructions. No eye-health, flicker, blue-light, visual-comfort or productivity guarantee.",
+          "source": "https://www.benq.com/en-us/lighting/monitor-light/iscreenbar/spec.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.benq.eu/en-uk/lighting/monitor-light/iscreenbar/spec.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "BenQ iScreenBar for Compatible 24-inch iMac UK"
         }
       ],
       "faqs": [
