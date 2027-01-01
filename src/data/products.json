@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3639,
+    "productCount": 3647,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -68051,7 +68051,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight portable USB-C multiport adapters by native host display support, direct plug and case fit, data/Ethernet, PD budget and video connector.",
+      "summary": "Compare 16 US/UK portable USB-C multiport hubs by host video requirements, actual data ports, card slots, PD input/delivered rating, display architecture and exact conditional compatibility.",
       "seoTitle": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
       "seoDescription": "Compare portable USB-C multiport hubs by HDMI mode, USB data, 2.5Gb Ethernet, SD reader, host support and pass-through power. Check exact laptop capabilities.",
       "introduction": "A portable USB-C multiport hub with video output is distinct from a data-only hub or a larger externally powered Thunderbolt desk dock. The connector shape alone does not establish display capability, charging, data speed or external monitor count. Choose the device by the exact host port, operating system, required ports and power budget. These four market-documented adapters are compared by manufacturer specifications, not independent benchmarking.",
@@ -68124,6 +68124,32 @@
           "reference": {
             "label": "StarTech DKT30ICHPD exact model",
             "url": "https://www.startech.com/en-us/products/dkt30ichpd"
+          }
+        },
+        {
+          "heading": "Native USB-C receiver/card slots and DeX/EliteBook checks",
+          "body": "Belkin AVC009 original revision documents both UHS-II card slots, but V2 should not be assumed identical. AVC023 has separate USB-C data and PD input and manufacturer conditional video-enabled Samsung DeX compatibility. HP Travel Hub G3 uses an exact USB-C host with video and PD support; EliteBook840 G11 is a documented example, not every EliteBook.",
+          "points": [
+            "Check host DP Alternate Mode and PD, exact hub revision and regional kit.",
+            "Do not infer charging from a data-only USB-C port.",
+            "Output display and resolution depend on screen, host, cable and software."
+          ],
+          "reference": {
+            "label": "Belkin original AVC009 exact card media FAQ",
+            "url": "https://www.belkin.com/uk/support-article/?articleNum=318373"
+          }
+        },
+        {
+          "heading": "MST, DisplayLink and ultrawide are distinct capabilities",
+          "body": "StarTech120B and154B document conditional MST/DSC multi-display on compatible host; 102B uses DisplayLink driver and OS permissions instead. Plugable USBC-10IN1E documents5120×1440 up to144Hz with specific DP1.4 DSC/HDMI2.1 and OS conditions, not every ultrawide. AnkerA83S1 documents Steam Deck compatibility only for supported setup; Valve official dock is separate vendor-documented option.",
+          "points": [
+            "Verify GPU, OS, display count and resolution, not all Mac/Windows configurations.",
+            "Bus-powered operation without external source is not a software charging-disable feature.",
+            "PD maximum input is not delivered wattage; host/cable/adapter limits differ."
+          ],
+          "reference": {
+            "label": "Plugable exact ultrawide and port specifications",
+            "url": "https://plugable.com/products/usbc-10in1e"
           }
         }
       ],
@@ -68271,6 +68297,150 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.belkin.com/uk/p/usb-c-11-in-1-multiport-dock/P-INC004.html.",
           "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
           "uk_identifier": "Belkin INC004 UK"
+        },
+        {
+          "name": "Belkin AVC009 Original 7 in 1 USB-C Multiport Hub",
+          "us_identifier": "Belkin AVC009 original 7 in 1 hub US",
+          "bestFor": "Dual native UHS-II readers with single HDMI",
+          "pros": [
+            "Two USB-A5Gbps, HDMI1.4 4K30,3.5mm TRRS; SD and microSD UHS-II original revision",
+            "100W PD input minus15W hub,85W maximum host listed"
+          ],
+          "cons": [
+            "Not AVC009fqSGY-V2; verify exact revision",
+            "5Gbps shared, host must support DP Alt and PD"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.belkin.com/p/usb-c-7-in-1-multiport-hub/P-AVC009.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.belkin.com/uk/p/usb-c-7-in-1-multiport-hub/P-AVC009.html ; https://www.belkin.com/uk/support-article/?articleNum=318373 ; https://www.belkin.com/support-article?articleNum=318374.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Belkin AVC009 original 7 in 1 hub UK"
+        },
+        {
+          "name": "Belkin AVC023 7 Port USB-C Hub Dual USB-C Ports",
+          "us_identifier": "Belkin AVC023fqSGY US",
+          "bestFor": "Separate data USB-C and PD, supported DeX model",
+          "pros": [
+            "HDMI2.0 4K60 conditional; two USB-A5Gbps plus USB-C5Gbps data",
+            "Separate100W PD input minus15W, SD/microSD"
+          ],
+          "cons": [
+            "No Ethernet/audio or UHS-II claim",
+            "Compatible phone video/DeX and power support required"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.belkin.com/support-product/?sku=AVC023fqSGY",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.belkin.com/uk/p/7-port-usb-c-hub-with-dual-usb-c-ports/AVC023hqBK.html ; https://www.belkin.com/support-article/?articleNum=337424.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Belkin AVC023hqBK UK"
+        },
+        {
+          "name": "HP USB-C Travel Hub G3 Regional 86T46AA",
+          "us_identifier": "HP USB-C Travel Hub G3 86T46AA ABA US",
+          "bestFor": "Conditional EliteBook DP Alt and PD hub",
+          "pros": [
+            "Two USB-A10Gbps, USB-C10Gbps data plus PD input",
+            "HDMI max4K60 compatible host;65/90W supported adapter options not supplied"
+          ],
+          "cons": [
+            "Check exact host, e.g. EliteBook840 G11 documented DP/USB-PD, not all EliteBooks",
+            "No universal laptop charging or bundled supply"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hp-usb-c-travel-hub-g3-p-86t46aa-aba-1",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.hp.com/gb-en/shop/products/accessories/hp-usb-c-travel-hub-g3-86t46aa-abb ; https://kaas.hpcloud.hp.com/pdf-public/pdf_10145544_en-US-1.pdf#page=11.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "HP USB-C Travel Hub G3 86T46AA ABB UK"
+        },
+        {
+          "name": "StarTech 120B-USBC-MULTIPORT Dual HDMI Hub",
+          "us_identifier": "StarTech 120B-USBC-MULTIPORT US",
+          "bestFor": "Conditional dual HDMI with MST and DSC",
+          "pros": [
+            "Two HDMI2.0b, dual4K60 requires DP1.4+DSC+MST capable GPU",
+            "Two USB-A5Gbps, SD/microSD, GbE,100→85W stated"
+          ],
+          "cons": [
+            "DP1.2 lower limits; no general Mac dual extended mode",
+            "Windows/ChromeOS/specified Ubuntu conditions"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.startech.com/en-us/products/120b-usbc-multiport",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.startech.com/en-gb/products/120b-usbc-multiport.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 120B-USBC-MULTIPORT UK"
+        },
+        {
+          "name": "StarTech 154B-USBC-MULTIPORT Triple Display Hub",
+          "us_identifier": "StarTech 154B-USBC-MULTIPORT US",
+          "bestFor": "Conditional DP and HDMI three-screen architecture",
+          "pros": [
+            "Two DP1.4 and HDMI2.0b, up to2×4K60+1×4K30 with documented conditions",
+            "Two USB-A5Gbps/two USB-A2.0, GbE, SD/microSD/audio,100→85W stated"
+          ],
+          "cons": [
+            "Requires compatible DP1.4/DSC/MST GPU documented Intel11th gen+ example",
+            "Not general Mac or all Windows display guarantee"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.startech.com/en-us/products/154b-usbc-multiport",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.startech.com/en-gb/products/154b-usbc-multiport.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 154B-USBC-MULTIPORT UK"
+        },
+        {
+          "name": "StarTech 102B-USBC-MULTIPORT DisplayLink Hub",
+          "us_identifier": "StarTech 102B-USBC-MULTIPORT US",
+          "bestFor": "DisplayLink driver-based display architecture",
+          "pros": [
+            "DL-6950 dual HDMI4K60 conditional; USB-A10Gbps and USB-C10Gbps data",
+            "SD4 reader, GbE,100→82W optional adapter; bus powered possible"
+          ],
+          "cons": [
+            "Driver/permissions required; not native MST or driver-free",
+            "No guaranteed HDCP or host charging; not dual card slots"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.startech.com/en-us/products/102b-usbc-multiport",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and support: https://www.startech.com/en-gb/products/102b-usbc-multiport.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 102B-USBC-MULTIPORT UK"
+        },
+        {
+          "name": "Plugable USBC-10IN1E USB-C Hub",
+          "us_identifier": "Plugable USBC-10IN1E USB-C Hub US",
+          "bestFor": "Exact US conditional ultrawide high-refresh choice",
+          "pros": [
+            "One HDMI; maker5120×1440 up to144Hz under specified DP1.4 DSC/HDMI2.1/OS conditions",
+            "Two USB-C10Gbps data, USB-A10/5Gbps,2.5GbE, SD/microSD,140→125W with EPR PD3.1"
+          ],
+          "cons": [
+            "USB-C ports no video; host, display/cable and OS exact requirements",
+            "No UK availability assumed or universal refresh/PD"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://plugable.com/products/usbc-10in1e",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://plugable.com/blogs/news/best-docking-station-ultrawide-monitor.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Anker A83S1 Handheld Game Console USB-C Hub",
+          "us_identifier": "Anker A83S1 Handheld Game Console USB-C Hub US",
+          "bestFor": "Documented Steam Deck model-specific hub",
+          "pros": [
+            "HDMI4K60 with supported screen/cable/host, GbE, two USB-A5Gbps and USB-C5Gbps data",
+            "100W PD input; maker45W+ adapter for Steam Deck"
+          ],
+          "cons": [
+            "Not ROG Ally X/AYANEO/Switch per maker; actual game/host limits",
+            "USB-C data port not video, no charging guarantee"
+          ],
+          "verdict": "Check exact USB-C host data, DisplayPort Alt Mode/MST/DSC or DisplayLink driver and permissions, OS/GPU display count, cable and PD host/adapter support. Data-port connector is not guaranteed video or power. No universal dual-monitor, refresh, firmware, charging or host compatibility claim.",
+          "source": "https://www.anker.com/products/a83s1",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://service.anker.com/article-description/Anker-USB-C-Hub-6-in-1-For-Handheld-Game-Console-User-Guide-A83S1.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
