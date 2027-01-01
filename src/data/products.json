@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1658,
+    "productCount": 1671,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -57479,6 +57479,334 @@
         {
           "question": "Will a motion strip make a staircase safe?",
           "answer": "No. It may provide supplementary light but can fail to detect movement. Retain proper ordinary lighting and follow installation guidance."
+        }
+      ]
+    },
+    {
+      "slug": "smart-dimmer-switches-us",
+      "title": "Smart Dimmer Switches US: No-Neutral, Matter and Lamp Controls",
+      "category": "Smart Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare documented US dimmer models, hubs and accessories by neutral requirement, Matter connectivity, approved load type, multi-location fit and plug-in alternatives.",
+      "seoTitle": "Best Smart Dimmer Switches US: No-Neutral, Matter and LED Compatibility",
+      "seoDescription": "Compare Lutron Caséta, Leviton and Eve US smart dimmers by neutral requirement, LED/ELV compatibility, Matter, supported companions and plug-in lamps.",
+      "introduction": "Choose an in-wall dimmer only after a licensed electrician verifies the actual US electrical circuit, approved load and matching manufacturer configuration. This buying guide does not provide wiring instructions: do not open or alter a wallbox, assume a wire function from colour or age, substitute ground for neutral, or attempt fixed electrical work. Smart connectivity is not evidence of electrical compatibility. These are manufacturer-documented specifications, not independent safety, flicker, load or reliability testing.",
+      "buyingChecklist": [
+        "Ask a licensed electrician to confirm neutral availability, circuit, load type, actual connected load and compatible electrical ratings.",
+        "Distinguish dimmable LED, incandescent, electronic and magnetic low-voltage driver requirements; never use an ordinary lighting dimmer for motors.",
+        "Identify if one or multiple switches control the light, and compare only the exact approved companion arrangements.",
+        "Check app, hub or Matter controller, Wi-Fi/Thread, software support and compatible device generation.",
+        "For a supported plug-in lamp, consider a properly rated plug-in dimmer instead of a fixed wiring project; verify lamp suitability."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "No neutral is a product requirement, not a wiring workaround",
+          "body": "Lutron DVRF-6L and PD-6WCL are manufacturer-listed no-neutral dimmers; Leviton DN6HD requires its MLWSB bridge for smart features and still has other electrical requirements. DNKIT includes the bridge and DN6HD. D36HD, D26HD and Eve Dimmer Switch require a neutral. Only an electrician can assess an existing circuit and safe fit.",
+          "points": [
+            "Do not infer wire availability from building age, label or color. Do not use ground as neutral or bypass protection.",
+            "Compare the total compatible equipment and professional installation cost. No-neutral does not guarantee fit with every historic circuit or lamp."
+          ],
+          "reference": {
+            "label": "Leviton neutral requirement comparison",
+            "url": "https://leviton.com/support/resources/product-support/decora-smart-support/decora-smart-wi-fi/do-i-need-a-neutral-wire-for-in-wall-devices"
+          }
+        },
+        {
+          "heading": "Matter ready versus firmware upgrade and Thread",
+          "body": "Leviton D36HD and D2ELV are specified Matter-ready, while D26HD/D2MSD/D23LP have a documented firmware path. Updating some Apple Home pairings can require re-enrolment. Eve uses Matter over Thread and needs a matching controller and border router. TP-Link published a December 2026 lifecycle list naming S505D US V1 end of support October 2026; that version is withheld from new recommendations.",
+          "points": [
+            "Matter does not make electrical loads interchangeable. Verify supported firmware, controller and currently supported model version before purchase.",
+            "A Lutron Caséta Smart Hub is a different ecosystem control method; do not infer Matter support. No service or local connectivity guarantee."
+          ],
+          "reference": {
+            "label": "Leviton Matter model/firmware support",
+            "url": "https://leviton.com/products/residential/smart-home/matter"
+          }
+        },
+        {
+          "heading": "LED wattage, ELV and MLV are distinct compatibility checks",
+          "body": "Diva and Original list 150 W dimmable LEDs versus 600 W incandescent/halogen. DN6HD documents LED/CFL, incandescent and MLV limits. Leviton D2ELV specifically supports ELV and approved LED/CFL loads but excludes MLV and motors; Lutron PD-5NE lists other compatible low-voltage categories. These are model-specific manufacturer limits, not permission to select by wattage alone.",
+          "points": [
+            "An electrician should evaluate the fixture driver, phase, load, exact compatibility and any derating. Do not experiment with wiring or non-approved controllers.",
+            "Ordinary wall dimmers are not designed to dim incompatible smart bulbs. Choose a compatible smart-lighting approach instead of mixing products arbitrarily."
+          ],
+          "reference": {
+            "label": "Leviton model-specific phase compatibility",
+            "url": "https://leviton.com/support/resources/product-support/decora-smart-support/decora-smart-wi-fi/are-leviton-decora-smart-dimmers-forward-phase-or-reverse-phase"
+          }
+        },
+        {
+          "heading": "Multi-location control and plug-in alternative",
+          "body": "A primary dimmer and an additional companion control are not interchangeable. Leviton DAWDC pairs with certain compatible primary dimmers and DN6HD via its required bridge; it does not directly drive a load. For a supported floor or table lamp the D23LP is an indoor plug-in dimmer with stated rating rather than a wallbox project.",
+          "points": [
+            "Have a licensed electrician handle fixed installations and verify exact companion compatibility. Do not change a safety or emergency lighting circuit.",
+            "A plug-in dimmer is for compatible dimmable lighting only, not an appliance, motor, space heater or higher load. Maintain conventional usable light even when connectivity fails."
+          ],
+          "reference": {
+            "label": "Leviton Anywhere Dimmer Companion compatibility",
+            "url": "https://leviton.com/products/dawdc-1bw"
+          }
+        },
+        {
+          "heading": "Professional installation and care",
+          "body": "Eve explicitly says authorized electricians must connect and install its dimmer. That approach is appropriate for all of these in-wall models. Check the exact US product and current recall status, and stop using damaged, overheating or recalled equipment. This guide does not specify legal requirements or installation technique.",
+          "points": [
+            "Use approved regional equipment only. Keep access to normal light and do not depend on app/voice/motion for essential safety-critical lighting.",
+            "Read model-specific support information; TP-Link EOS notice https://static.tp-link.com/upload/manual/2026/202612/20261225/EOS%20List_Smart%20Home-V8.pdf#page=21 is model/version-specific, not a conclusion about every TP-Link switch."
+          ],
+          "reference": {
+            "label": "Eve manufacturer authorized-electrician guidance",
+            "url": "https://www.evehome.com/en-us/support/eve-dimmer-switch"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Lutron Caséta Diva Smart Dimmer White",
+          "bestFor": "US no-neutral retrofit where electrician confirms compatible dimmable lighting",
+          "us_identifier": "Lutron Caséta Diva Smart Dimmer White DVRF-6L-WH",
+          "pros": [
+            "Maker lists no neutral required, up to 150 W dimmable LED or 600 W incandescent/halogen",
+            "Paddle/slider controls and compatible Caséta multi-location ecosystem"
+          ],
+          "cons": [
+            "Not compatible with every fixture or circuit; check full load and approved configuration",
+            "Smart Hub needed for app integration; no claim of universal Matter support"
+          ],
+          "verdict": "Compare if a compatible no-neutral retrofit and local paddle are priorities.",
+          "source": "https://www.casetawireless.com/us/en/products/dimmers-switches/diva-smart-dimmer-switch",
+          "sourceNote": "Exact US manufacturer model/part DVRF-6L-WH; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Lutron Caséta Original Smart Dimmer White",
+          "bestFor": "No-neutral compatible dimmable lighting with button controls",
+          "us_identifier": "Lutron Caséta Original Smart Dimmer White PD-6WCL-WH",
+          "pros": [
+            "Manufacturer lists no-neutral model up to 150 W dimmable LED or 600 W incandescent/halogen",
+            "Caséta platform and supported remote options"
+          ],
+          "cons": [
+            "Not a generic ELV/MLV driver control; confirm exact lamp compatibility",
+            "App features require compatible hub; professional electrical assessment needed"
+          ],
+          "verdict": "Compare against Diva if the button interface is preferred.",
+          "source": "https://www.casetawireless.com/us/en/products/dimmers-switches/original-smart-dimmer-switch",
+          "sourceNote": "Exact US manufacturer model/part PD-6WCL-WH; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Lutron Caséta Original ELV Smart Dimmer White",
+          "bestFor": "A compatible ELV/MLV or LED fixture needing manufacturer-specified control",
+          "us_identifier": "Lutron Caséta Original ELV Smart Dimmer White PD-5NE-WH",
+          "pros": [
+            "Maker documents neutral required, up to 250 W dimmable LED or 400 W stated incandescent/halogen/MLV/ELV",
+            "Supported Caséta hub and Pico remote ecosystem"
+          ],
+          "cons": [
+            "Not a no-neutral substitute; exact fixture/phase and ratings require electrician confirmation",
+            "No claim of broad smart-bulb compatibility; no wiring instruction"
+          ],
+          "verdict": "Compare if a qualified electrician identifies a supported ELV/MLV/LED application.",
+          "source": "https://www.casetawireless.com/us/en/products/dimmers-switches/original-smart-dimmer-switch-elv-lighting",
+          "sourceNote": "Exact US manufacturer model/part PD-5NE-WH; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Lutron Caséta Smart Hub",
+          "bestFor": "Compatible Caséta dimmers requiring app and ecosystem control",
+          "us_identifier": "Lutron Caséta Smart Hub L-BDG2-WH",
+          "pros": [
+            "Maker lists US model L-BDG2-WH and Clear Connect RF to Caséta devices",
+            "Adds remote/app features and supported ecosystem integration"
+          ],
+          "cons": [
+            "Accessory only, no in-wall dimming load control by itself",
+            "Verify exact ecosystem support; do not assume generic Matter bridge capability"
+          ],
+          "verdict": "Choose only for a confirmed compatible Caséta system.",
+          "source": "https://www.casetawireless.com/us/en/products/expansion-kits-and-smart-bridge/smart-hub-formerly-smart-bridge",
+          "sourceNote": "Exact US manufacturer model/part L-BDG2-WH; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart No-Neutral Dimmer",
+          "bestFor": "Existing compatible US wallbox without neutral and with supported bridge",
+          "us_identifier": "Leviton Decora Smart No-Neutral Dimmer DN6HD-1RW",
+          "pros": [
+            "Maker lists no-neutral product with mandatory MLWSB bridge for smart features",
+            "300 W LED/CFL, 600 W incandescent/halogen, 600 VA MLV stated by maker"
+          ],
+          "cons": [
+            "Ground and other electrical requirements still apply; licensed electrician assessment required",
+            "Standalone pack does not include MLWSB; no universal compatibility"
+          ],
+          "verdict": "Compare if the compatible no-neutral installation and bridge requirements are confirmed.",
+          "source": "https://leviton.com/products/dn6hd-1rw",
+          "sourceNote": "Exact US manufacturer model/part DN6HD-1RW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart No-Neutral Dimmer and Wi-Fi Bridge Kit",
+          "bestFor": "Starting a Leviton no-neutral smart system with required matched bridge",
+          "us_identifier": "Leviton Decora Smart No-Neutral Dimmer and Wi-Fi Bridge Kit DNKIT",
+          "pros": [
+            "Exact manufacturer kit includes DN6HD dimmer and MLWSB bridge",
+            "Compatible optional wire-free companion ecosystem"
+          ],
+          "cons": [
+            "Kit does not make an unsuitable circuit valid; electrician must assess ground/load/compatibility",
+            "Check whether bridge already owned to avoid duplicate purchase"
+          ],
+          "verdict": "Compare the kit versus standalone dimmer if no compatible bridge is already present.",
+          "source": "https://store.leviton.com/products/decora-smart-no-neutral-dimmer-wi-fi-bridge-kit-for-older-homes-without-a-neutral-wire-dnkit-1",
+          "sourceNote": "Exact US manufacturer model/part DNKIT; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart Wi-Fi Dimmer Third Generation",
+          "bestFor": "Neutral-required circuit with Matter-ready manufacturer configuration",
+          "us_identifier": "Leviton Decora Smart Wi-Fi Dimmer Third Generation D36HD-1RW",
+          "pros": [
+            "Maker identifies Matter ready out of the box and supported Wi-Fi integration",
+            "Documented wired or wire-free multi-location options using compatible companions"
+          ],
+          "cons": [
+            "Requires neutral and proper US circuit/fixture; not suitable for no-neutral by assumption",
+            "Matter controller required for Matter features; platform capabilities can differ"
+          ],
+          "verdict": "Compare if Matter readiness and compatible neutral-equipped installation matter.",
+          "source": "https://store.leviton.com/collections/decora-dimmers/products/decora-smart-dimmer-switch-wi-fi-works-with-matter-my-leviton-alexa-google-assistant-apple-home-siri-wired-or-wire-free-3-way-neutral-wire-required-d36hd-1rw-white",
+          "sourceNote": "Exact US manufacturer model/part D36HD-1RW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart Wi-Fi Dimmer Second Generation",
+          "bestFor": "A supported neutral-required dimmer or existing second-generation system",
+          "us_identifier": "Leviton Decora Smart Wi-Fi Dimmer Second Generation D26HD-1BW",
+          "pros": [
+            "Manufacturer documents compatible dimmable lighting and approved companion options",
+            "Supported Matter firmware update through My Leviton"
+          ],
+          "cons": [
+            "Do not assume existing Apple Home pairing is preserved after update; may require re-enrolment",
+            "Neutral required; exact supported fixture and app version to be checked"
+          ],
+          "verdict": "Compare if the current supported generation meets requirements and firmware status is confirmed.",
+          "source": "https://leviton.com/products/d26hd-1bw",
+          "sourceNote": "Exact US manufacturer model/part D26HD-1BW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart Motion Sensing Dimmer",
+          "bestFor": "Neutral-required lighting where supplementary motion and ambient sensing are useful",
+          "us_identifier": "Leviton Decora Smart Motion Sensing Dimmer D2MSD-1BW",
+          "pros": [
+            "Maker specifies integrated motion and ambient light sensing, compatible dimmable loads",
+            "Optional Matter firmware update for supported model"
+          ],
+          "cons": [
+            "Motion not a guarantee of visibility or stair safety; preserve normal controls",
+            "Requires suitable neutral, model-specific companion and electrical assessment"
+          ],
+          "verdict": "Compare for convenience lighting only with normal controls retained.",
+          "source": "https://leviton.com/products/d2msd-1bw",
+          "sourceNote": "Exact US manufacturer model/part D2MSD-1BW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart ELV/LED Phase Selectable Dimmer",
+          "bestFor": "Compatible electronic low-voltage or approved dimmable LED load with neutral",
+          "us_identifier": "Leviton Decora Smart ELV/LED Phase Selectable Dimmer D2ELV-1BW",
+          "pros": [
+            "Maker lists phase-selectable ELV/LED and Matter-ready support",
+            "120 V 60 Hz; 600 VA ELV, 300 W dimmable LED/CFL, 600 W incandescent/halogen ratings"
+          ],
+          "cons": [
+            "Manufacturer explicitly excludes MLV and motor loads; not a general fan controller",
+            "Electrician must identify suitable driver/fixture and phase; no DIY adjustment guidance"
+          ],
+          "verdict": "Compare only for a verified matching ELV or approved dimmable load.",
+          "source": "https://leviton.com/products/d2elv-1bw",
+          "sourceNote": "Exact US manufacturer model/part D2ELV-1BW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart Mini Plug-In Dimmer",
+          "bestFor": "Compatible plug-in table or floor lamp without wallbox modification",
+          "us_identifier": "Leviton Decora Smart Mini Plug-In Dimmer D23LP-1RW",
+          "pros": [
+            "Maker lists dimmable 100 W LED/CFL or 300 W incandescent/halogen and Matter firmware support",
+            "Plug-in 120 V product avoids in-wall electrical modification for supported lamps"
+          ],
+          "cons": [
+            "Not an appliance plug or fan control, not for incompatible smart bulbs",
+            "Verify standard outlet, fixture, load and exact firmware; no extension cord assumption"
+          ],
+          "verdict": "Compare when the light is a compatible plug-in lamp rather than fixed lighting.",
+          "source": "https://leviton.com/products/d23lp-1rw",
+          "sourceNote": "Exact US manufacturer model/part D23LP-1RW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Leviton Decora Smart Anywhere Dimmer Companion",
+          "bestFor": "Additional control point with supported primary dimmer or plug-in",
+          "us_identifier": "Leviton Decora Smart Anywhere Dimmer Companion DAWDC-1BW",
+          "pros": [
+            "Maker lists compatibility with D36HD/D26HD/D2MSD/D2ELV/D23LP and DN6HD via MLWSB",
+            "Wireless additional control, not an independent powered load dimmer"
+          ],
+          "cons": [
+            "Check exact device/bridge and compatible mounting; not interchangeable with wired companion",
+            "No universal pairing or range guarantee"
+          ],
+          "verdict": "Choose only for a documented compatible primary system.",
+          "source": "https://leviton.com/products/dawdc-1bw",
+          "sourceNote": "Exact US manufacturer model/part DAWDC-1BW; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        },
+        {
+          "name": "Eve Dimmer Switch Matter over Thread",
+          "bestFor": "Neutral-required single-pole dimmer with compatible Thread controller",
+          "us_identifier": "Eve Dimmer Switch Matter over Thread Eve Dimmer Switch US",
+          "pros": [
+            "US maker documents Matter and Thread, single-pole requirement and local controls",
+            "Manufacturer FAQ specifies authorized electrician installation"
+          ],
+          "cons": [
+            "Requires neutral and compatible Matter controller/Thread border router",
+            "Not designed to dim incompatible smart bulbs; no multi-way fit claim"
+          ],
+          "verdict": "Compare if the compatible Thread ecosystem and exact circuit are professionally confirmed.",
+          "source": "https://www.evehome.com/en-us/eve-dimmer-switch",
+          "sourceNote": "Exact US manufacturer model/part Eve Dimmer Switch US; documented electrical and platform requirements, not independent electrical or reliability tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not a verified direct listing. Verify model, actual load, supported features, current availability, US electrical rating, and approved parts with a licensed electrician. No installation or wiring instruction."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I fit a smart dimmer if there is no neutral in my switch box?",
+          "answer": "Potentially, but only if a licensed electrician confirms the exact compatible no-neutral model, circuit and load. Lutron DVRF-6L and Leviton DN6HD are documented options with different hub requirements."
+        },
+        {
+          "question": "Does Matter mean any dimmer works with any light?",
+          "answer": "No. Matter is a connectivity standard, not an electrical compatibility rule. Verify the actual load, controller and exact model requirements separately."
+        },
+        {
+          "question": "Is an ELV dimmer the same as MLV?",
+          "answer": "No. Electronic and magnetic low-voltage drivers can have different requirements. Leviton D2ELV specifically excludes MLV. Ask an electrician to verify the fixture and exact dimmer."
+        },
+        {
+          "question": "Can I avoid wallbox work for a table lamp?",
+          "answer": "For a suitable dimmable plug-in lamp, a properly rated plug-in dimmer such as D23LP may be an option. Do not use it for arbitrary appliances or motors."
+        },
+        {
+          "question": "Does every Leviton dimmer support Matter automatically?",
+          "answer": "No. The D36HD/D2ELV are documented as ready, while listed second-generation models have a firmware path. Follow manufacturer support and check controller compatibility."
         }
       ]
     }
