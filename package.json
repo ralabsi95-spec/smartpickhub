@@ -8,7 +8,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "validate": "node scripts/validate-catalogue.mjs && node scripts/test-market-only-validation.mjs",
+    "validate": "node scripts/validate-catalogue.mjs && node scripts/test-market-only-validation.mjs && node --test scripts/guide-navigation.test.mjs",
     "prebuild": "npm run validate && npm run audit:images && npm run images",
     "keywords": "node scripts/build-keyword-universe.mjs",
     "smoke": "node scripts/smoke-test.mjs",

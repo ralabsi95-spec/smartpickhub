@@ -1,0 +1,3 @@
+# UK FOLDING TREADMILLS 405 — folding-treadmills-uk-buying-guide
+
+8 exact additional records; 8 exact expansions; 17 prior candidate dispositions {'mapped': 3, 'qualified': 14}. Cohort422: eight UK exact models, seventeen primary candidate dispositions; UK specs deliberately separate from US, no guaranteed medical, weight loss, noise or floor capacity. Specific OPSS cases https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-jtx-fitness-run-rise-treadmill-2409-0138 and https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-volta-vt40it-incline-treadmill-2608-0247. Candidate364/2745,1708US/1629UK,364 covers,17635 raw/7381 independently qualified. No spend.

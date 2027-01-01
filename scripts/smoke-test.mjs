@@ -206,6 +206,14 @@ for (const file of htmlFiles) {
     const itemLists = graph.filter(item => item['@type'] === 'ItemList');
     const itemList = itemLists[0];
     if (!article) routeErrors.push('guide JSON-LD missing Article type');
+    else {
+      const updated = guide.updatedAt ?? guide.publishedAt;
+      if (article.author?.name !== 'SmartPickHub' || article.author?.url !== new URL('/about/', siteUrl).href) routeErrors.push('Article must identify the visible publishing organisation');
+      if (article.datePublished !== guide.publishedAt || article.dateModified !== updated) routeErrors.push('Article dates must match the actual catalogue dates, not build time');
+      if (!article.image?.includes(new URL('/images/pinterest/' + guide.slug + '.png', siteUrl).href)) routeErrors.push('Article image must match its original editorial cover');
+      const byline = html.match(/<p class="guide-meta">([\s\S]*?)<\/p>/i)?.[1] ?? '';
+      if (!byline.includes('href="/about/"') || !byline.includes('rel="author"') || !byline.includes('href="/how-we-research/"') || !byline.includes('datetime="' + updated + '"')) routeErrors.push('Visible author, research method and actual update time missing');
+    }
     if (itemLists.length !== 1) routeErrors.push('guide JSON-LD must expose exactly one ItemList node (avoid duplicate comparison lists)');
     if (!itemList) routeErrors.push('guide JSON-LD missing ItemList type');
     if (itemList) {

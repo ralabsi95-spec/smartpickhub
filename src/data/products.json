@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2711,
+    "productCount": 2764,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1788,11 +1788,11 @@
     },
     {
       "slug": "thunderbolt-usb-c-docking-stations-us-uk",
-      "title": "Best Thunderbolt and USB-C Docking Stations for Laptop Setups: US & UK Guide",
+      "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "A specification-led guide to laptop docking stations, comparing host connectivity, display support, charging power, ports and operating-system limitations.",
-      "introduction": "Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
+      "summary": "Choose a Thunderbolt hub for additional high-speed downstream ports, or a larger dock for a fixed desk with video, Ethernet and charging. Compare exact host, display and charging limits.",
+      "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -1870,6 +1870,24 @@
           "verdict": "A flexible option for mixed peripheral and display setups, especially where the extra video outputs are useful. Confirm the exact laptop's display architecture before assuming all outputs can be used.",
           "source": "https://plugable.com/products/tbt4-udz",
           "sourceNote": "Plugable's official TBT4-UDZ page confirms 16 ports, 100W advertised/98W certified host charging and 2.5Gb Ethernet. Its support article clarifies display support: compatible Thunderbolt 4/USB4 Windows systems with DP 1.4 HBR3 DSC may drive up to four 4K60 displays; base M1/M2 Macs are limited to one external display; M1/M2/M3/M4 Pro/Max and M4/M5 supported Macs can drive two. USB-C-only hosts require DP Alt Mode and have lower display limits; USB-C monitors, Linux and ChromeOS are not supported. Confirm exact laptop GPU/USB-C capabilities before buying. Sources: https://plugable.com/products/tbt4-udz ; https://kb.plugable.com/en_US/what-are-the-display-output-capabilities-for-the-tbt4-udz."
+        },
+        {
+          "name": "CalDigit Thunderbolt 4 Element Hub",
+          "us_identifier": "CalDigit Thunderbolt 4 Element Hub US",
+          "bestFor": "Compact multi-Thunderbolt hub rather than full workstation dock",
+          "pros": [
+            "Four TB4 ports including one host and three downstream, four USB-A 10Gbps ports",
+            "Up to 60W host charging; supported USB-C display adapters may be required"
+          ],
+          "cons": [
+            "No dedicated Ethernet or HDMI port claimed; match actual host/display and cable",
+            "Older generation; manufacturer US store notes open-box alternatives, no current new-stock guarantee"
+          ],
+          "verdict": "Verify exact computer limits, included power supply and regional package before buying.",
+          "source": "https://www.caldigit.com/thunderbolt-4-element-hub/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US manufacturer: https://us.caldigit.com/products/thunderbolt-4-element-hub; UK manufacturer: https://uk.caldigit.com/products/thunderbolt-4-element-hub; official support: https://www.caldigit.com/element-hub-support/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "CalDigit Thunderbolt 4 Element Hub UK"
         }
       ],
       "buyingChecklist": [
@@ -1879,10 +1897,22 @@
         "Review Ethernet speed, USB port generations, SD reader and any display-driver dependency."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Thunderbolt & USB-C Docks: Buying Guide",
-      "seoDescription": "Compare Thunderbolt and USB-C laptop docks by display support, charging power, ports and operating-system compatibility. Check your laptop's exact connection limits.",
+      "seoTitle": "How to Choose a Thunderbolt Hub or USB-C Dock | US & UK",
+      "seoDescription": "Choose by laptop port, downstream Thunderbolt ports, display limits and charging; compare a compact hub with full USB-C and Thunderbolt docking stations.",
       "showDecisionSections": true,
       "decisionSections": [
+        {
+          "heading": "How do I choose a Thunderbolt hub rather than a docking station?",
+          "body": "Choose a compact Thunderbolt hub when the priority is several compatible downstream ports for storage and peripherals. CalDigit Element Hub has one TB4 host connection, three downstream TB4 ports, four USB-A ports and up to 60W host charging. A full dock such as CalDigit TS4 adds more built-in desk connections and up to 98W charging. Check the exact laptop, displays, adapters and power budget.",
+          "points": [
+            "If your laptop only has ordinary USB-C, the plug shape does not guarantee Thunderbolt data or display features.",
+            "Prefer the portable USB-C multiport guide for a small travel adapter and our Thunderbolt 5 guide for documented newer TB5 workstation capabilities."
+          ],
+          "reference": {
+            "label": "CalDigit Element Hub official port and power specifications",
+            "url": "https://www.caldigit.com/thunderbolt-4-element-hub/"
+          }
+        },
         {
           "heading": "Will your laptop actually drive two or three displays?",
           "body": "The Plugable TBT4-UDZ has four physical display sockets, but the host determines the available extended displays. The company documents up to four 4K/60Hz screens on supported Windows machines, while some older Macs can drive only one. Check your exact processor, host connection and graphics configuration rather than counting dock sockets.",
@@ -1944,8 +1974,12 @@
           }
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "faqs": [
+        {
+          "question": "What is the difference between a Thunderbolt hub and a USB-C docking station?",
+          "answer": "A Thunderbolt hub mainly expands a compatible high-speed host connection into several downstream ports. A larger dock generally combines more built-in desk ports and charging. Neither can guarantee more native displays or higher laptop power than the host and exact device support."
+        },
         {
           "question": "Does USB-C alone guarantee dual 4K displays?",
           "answer": "No. Check host video, GPU, operating system and exact dock support. Plugable documents different limits for compatible Windows machines and Mac generations."
@@ -3540,11 +3574,11 @@
     },
     {
       "slug": "espresso-coffee-machines-us-uk",
-      "title": "Home Espresso Machines: UK Sage Models Compared (US Breville Equivalents)",
+      "title": "Sage & Breville Espresso Machines: UK Models and US Buying Options",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-11-16",
-      "summary": "A UK-first comparison of Sage espresso machines, using UK SES model identifiers and electrical specifications while identifying the corresponding US Breville BES families.",
-      "introduction": "These five portafilter machines range from the compact Bambino Plus to the more automated Oracle Jet. Choose how much grinding, dosing and tamping you want to do yourself. UK Sage models use SES identifiers and US Breville models use BES identifiers. Match the local voltage, accessories and service terms before ordering.",
+      "summary": "Compare five Sage UK and Breville US portafilter-machine families, from Bambino Plus to Oracle Jet. Choose the grinding, dosing, tamping and milk workflow; verify the local model and voltage.",
+      "introduction": "Choose your workflow before the model name. Bambino Plus uses a separate grinder with automatic milk texturing; Barista Express and Pro include grinding but leave milk preparation more hands-on; Express Impress assists tamping and Oracle Jet adds further automation. Sage UK SES and Breville US BES families may differ in regional voltage, package and service terms. Check the exact local listing and use only the appropriate regional model.",
       "editorialStatus": "Approved for publication",
       "products": [
         {
@@ -3564,7 +3598,7 @@
           ],
           "verdict": "A compact UK-market option for buyers who value assisted milk texturing and are happy to pair the machine with a separate grinder.",
           "source": "https://www.sageappliances.com/en-gb/product/bes500",
-          "sourceNote": "Primary reference: Sage UK Bambino Plus product page and SES500 UK instruction booklet. The UK family is identified as Sage SES500; the corresponding US family is sold as Breville BES500. UK manual rating: 220–240V, 50–60Hz, 1300–1600W. Verify the full model suffix and package.",
+          "sourceNote": "Primary reference: Sage UK Bambino Plus product page and SES500 UK instruction booklet. The UK family is identified as Sage SES500; the corresponding US family is sold as Breville BES500. UK manual rating: 220–240V, 50–60Hz, 1300–1600W. Verify the full model suffix and package. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes500. Regional power, package and terms must be checked independently.",
           "availabilityNote": "UK-first naming is used here. Choose the Sage SES500 UK electrical package with the correct plug and 220–240V rating. Breville BES500 is the US regional identifier and must not be assumed electrically or commercially identical. Confirm colour suffix, accessories, seller and warranty on the retailer/manufacturer listing."
         },
         {
@@ -3584,7 +3618,7 @@
           ],
           "verdict": "An all-in-one UK-market option for buyers who want an integrated grinder but still prefer control over espresso preparation and milk steaming.",
           "source": "https://www.sageappliances.com/en-gb/product/bes870",
-          "sourceNote": "Primary reference: Sage UK Barista Express product page and SES870 UK instruction booklet. UK family identifier: Sage SES870; corresponding US family: Breville BES870. Sage documentation describes the 16-setting integrated grinder, 54mm portafilter, 18g dose reference and PID temperature control. UK manual rating: 220–240V, 50–60Hz, 1560–1850W.",
+          "sourceNote": "Primary reference: Sage UK Barista Express product page and SES870 UK instruction booklet. UK family identifier: Sage SES870; corresponding US family: Breville BES870. Sage documentation describes the 16-setting integrated grinder, 54mm portafilter, 18g dose reference and PID temperature control. UK manual rating: 220–240V, 50–60Hz, 1560–1850W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes870. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES870 UK package for UK mains and warranty. Breville BES870 is the US regional identifier; do not assume the plug, electrical package, included accessories or warranty are interchangeable. Check the full model suffix and retailer listing."
         },
         {
@@ -3604,7 +3638,7 @@
           ],
           "verdict": "A more digitally guided integrated-grinder option for buyers who want a quick-start workflow but still want to texture milk manually.",
           "source": "https://www.sageappliances.com/en-gb/product/bes878",
-          "sourceNote": "Primary reference: Sage UK Barista Pro product page and SES878 UK instruction booklet. UK family identifier: Sage SES878; corresponding US family: Breville BES878. Sage UK documents 30 grinder settings, ThermoJet and a stated 3-second heat-up. UK manual rating: 220–240V, 50–60Hz, 1380–1650W.",
+          "sourceNote": "Primary reference: Sage UK Barista Pro product page and SES878 UK instruction booklet. UK family identifier: Sage SES878; corresponding US family: Breville BES878. Sage UK documents 30 grinder settings, ThermoJet and a stated 3-second heat-up. UK manual rating: 220–240V, 50–60Hz, 1380–1650W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes878. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES878 UK electrical package for UK mains. Breville BES878 is the US regional identifier and may differ in plug, electrical package, suffix, accessories and warranty. Verify the exact UK variant with the seller."
         },
         {
@@ -3624,7 +3658,7 @@
           ],
           "verdict": "A highly assisted UK-market workflow candidate for buyers who value automated preparation and milk texturing more than compact size or fully manual control.",
           "source": "https://www.sageappliances.com/en-gb/product/BES985",
-          "sourceNote": "Primary reference: Sage UK Oracle Jet product page and SES985 UK instruction booklet. UK family identifier: Sage SES985; corresponding US family: Breville BES985. Sage documentation describes automatic grind/dose/tamp, 58mm portafilter, 22g dose reference, 45 grind settings, Auto MilQ and touchscreen guidance. UK manual rating: 220–240V, 50–60Hz, 1400–1600W.",
+          "sourceNote": "Primary reference: Sage UK Oracle Jet product page and SES985 UK instruction booklet. UK family identifier: Sage SES985; corresponding US family: Breville BES985. Sage documentation describes automatic grind/dose/tamp, 58mm portafilter, 22g dose reference, 45 grind settings, Auto MilQ and touchscreen guidance. UK manual rating: 220–240V, 50–60Hz, 1400–1600W. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes985. Regional power, package and terms must be checked independently.",
           "availabilityNote": "Choose the Sage SES985 UK electrical package for UK mains and confirm the exact suffix, accessories and warranty. Breville BES985 is the US regional identifier; do not assume electrical or package equivalence. Verify that a retailer listing is for a new UK-market unit rather than an Amazon Renewed or other used/refurbished offer."
         },
         {
@@ -3640,7 +3674,7 @@
           ],
           "verdict": "Choose the Impress over the standard Express if repeating the dose and tamp is the difficult part of your routine. Keep the Bambino Plus on your shortlist if you already have a suitable grinder.",
           "source": "https://www.breville.com/en-us/product/bes876",
-          "sourceNote": "Breville US lists BES876 with a 54 mm portafilter, assisted tamp and 120 V supply. See the linked UK Sage specification above for SES876.",
+          "sourceNote": "Breville US lists BES876 with a 54 mm portafilter, assisted tamp and 120 V supply. See the linked UK Sage specification above for SES876. Corresponding US manufacturer family: https://www.breville.com/en-us/product/bes876. Regional power, package and terms must be checked independently.",
           "uk_identifier": "Sage Barista Express Impress SES876BSS4GUK1",
           "us_identifier": "Breville Barista Express Impress BES876BSS1BNA1",
           "availabilityNote": "Check for Impress in the name. The standard Express has a different model number."
@@ -3654,9 +3688,9 @@
         "Treat manufacturer heat-up and feature claims as model-specific published specifications, not independent performance testing."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Sage Espresso Machines: UK Guide & US Equivalents",
-      "seoDescription": "Compare UK Sage espresso machines with US Breville equivalents, including SES/BES model identifiers, electrical details and key buying considerations.",
-      "updatedAt": "2026-12-30",
+      "seoTitle": "Sage & Breville Espresso Machines Compared | UK & US",
+      "seoDescription": "Compare five Sage UK and Breville US espresso-machine families from Bambino Plus to Oracle Jet; choose separate or built-in grinder, dosing, tamping and milk workflow.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -3684,6 +3718,36 @@
             "label": "Sage Bambino Plus care and cleaning manual",
             "url": "https://assets.sageappliances.com/BES500/SES500_EU_UG8_L25_LR.pdf#page=15"
           }
+        },
+        {
+          "heading": "Which Sage or Breville machine fits your espresso routine?",
+          "body": "Bambino Plus is compact and uses a separate grinder with automated milk texturing. Barista Express includes a grinder and manual milk texture; Express Impress offers assisted dosing/tamping with manual milk. Barista Pro has a built-in grinder and a different control/heating layout. Oracle Jet offers more integrated grind, dose, tamp and milk automation. These are documented workflows, not proof of greater taste or faster real-world preparation.",
+          "points": [
+            "Select the UK Sage version for UK power and package requirements, or the exact US Breville version for the US.",
+            "If you want bean-to-cup automatic brewing rather than portafilter operation, compare our regional automatic espresso guides."
+          ],
+          "reference": {
+            "label": "Breville Oracle Jet US manufacturer details",
+            "url": "https://www.breville.com/en-us/product/bes985"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which Sage or Breville espresso machine should a beginner choose?",
+          "answer": "Choose by the tasks you want to learn. Bambino Plus needs a separate grinder and offers automatic milk texturing; Barista Express includes a grinder, and Express Impress assists dosing and tamping. The best fit depends on desired control, workspace and budget; none guarantees expertise or taste."
+        },
+        {
+          "question": "Are Sage and Breville espresso machines the same in the UK and US?",
+          "answer": "There are corresponding model families, but regional identifiers, electrical specifications, accessories, warranty and service can differ. UK Sage uses SES codes and US Breville uses BES codes for these families. Confirm the exact local model and compatible power supply."
+        },
+        {
+          "question": "What is the difference between Bambino Plus and Oracle Jet?",
+          "answer": "Bambino Plus has a compact portafilter layout, no integrated grinder and automatic milk texturing. Oracle Jet incorporates automated grinding, dosing, tamping and milk functions in a larger workstation. Compare the exact regional model and workflow."
+        },
+        {
+          "question": "Does a higher pump-pressure rating guarantee better espresso?",
+          "answer": "No. Manufacturer ratings do not on their own establish taste, extraction quality or delivered pressure in every workflow. Choose by documented controls, suitable grind and basket fit and use the machine as instructed."
         }
       ]
     },
@@ -3692,7 +3756,7 @@
       "title": "Tablets for Work, Study and Everyday Use: iPad and Galaxy Tab Compared",
       "category": "Tablets & Mobile Computing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare iPad and Galaxy Tab models by size, stylus, keyboard, storage, external display support and intended workload.",
+      "summary": "Compare iPad and Galaxy Tab choices for office work and study by required apps and files, compatible keyboard or pen, screen size, external displays and total setup cost.",
       "introduction": "A tablet's value depends on the tasks and accessories it must support. Compare display size, storage, keyboard and stylus compatibility, cellular options and the cost of the complete setup. Current chip generations and available configurations vary by country. This guide now compares both iPadOS and selected Samsung Android devices. Choose the operating system required for your applications and organization first, not a processor ranking; the specifications are sourced from manufacturers, not hands-on tests.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3837,15 +3901,15 @@
         "Confirm regional warranty, cellular band support and charger/accessory package."
       ],
       "publicationStatus": "published",
-      "seoTitle": "Best Tablet for Work & Study? iPad and Galaxy Tab Compared",
+      "seoTitle": "Best iPad and Tablets for Office Work & Study | US & UK",
       "faqs": [
         {
           "question": "Is an iPad a good choice for work?",
           "answer": "An iPad can suit reading, note-taking, meetings, drawing and mobile workflows, but check the applications and file-handling tasks your work requires. Include the keyboard, stylus, storage and any cellular option in the total cost. Some desktop-class workflows may still be easier on a laptop."
         },
         {
-          "question": "Which iPad should I choose for work and study?",
-          "answer": "Choose by workload and portability rather than model name alone. Compare screen size, storage, supported Apple Pencil and keyboard accessories, multitasking needs and the cost of the complete setup. Confirm compatibility against the exact iPad generation before buying accessories."
+          "question": "Which iPad should I choose for office work and study?",
+          "answer": "Choose the iPad A16 for basic supported office and reading tasks if its accessory and storage limits fit. Compare iPad Air M4 for a larger mobile workstation setup, iPad Pro M5 if your specific applications need its display or features, and iPad mini for portability rather than a larger typing workspace. Check the exact apps, files, keyboard, storage and external-display needs before buying."
         },
         {
           "question": "Can Galaxy Tab S10 FE drive an HDMI monitor with a USB-C dock?",
@@ -3860,8 +3924,8 @@
           "answer": "No. Manufacturer packages differ. The selected Galaxy Tab Wi-Fi models list an S Pen in their respective package; Apple Pencil is a separate model-specific accessory. Verify the exact local listing."
         }
       ],
-      "seoDescription": "Compare iPad and Galaxy Tab for school, notes and work: pen and keyboard support, screen size, external displays and complete setup cost.",
-      "updatedAt": "2026-12-31",
+      "seoDescription": "Choose an iPad or Galaxy Tab for office work and study by required apps, files, keyboard, display and total setup cost; compare model-specific accessory support.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -25883,10 +25947,10 @@
       "title": "Smart Thermostats UK: Combi Boilers, Hot Water and Room Zoning",
       "category": "Smart Home",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart heating-control kits and three radiator-valve add-ons by boiler type, cylinder control, supported receiver, room zoning, battery and hub requirements.",
+      "summary": "Compare 17 UK smart heating-control configurations and radiator add-ons by combi or system boiler, receiver, separate hot water, OpenTherm, actual zones and ecosystem compatibility.",
       "seoTitle": "Smart Thermostats UK: Combi Boilers, Hot Water and OpenTherm",
       "seoDescription": "Compare UK smart thermostat kits and radiator-valve add-ons for compatible combi and system boilers. Check OpenTherm, cylinder control, hub and room zoning.",
       "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these manufacturer-documented UK kits and three radiator valve add-ons; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
@@ -25988,6 +26052,54 @@
           "reference": {
             "label": "Wiser second-generation radiator thermostat specifications",
             "url": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation"
+          }
+        },
+        {
+          "heading": "Combi heating-only versus cylinder hot water",
+          "body": "Hive OTR1 is an eligible single-zone compatible OpenTherm combi receiver; Hive SLR2b is the dual-channel conventional/cylinder configuration. tado wired X and Resideo T6/T6R heating-only kits are not independent stored-cylinder programmers. Ideal Halo Combi 222142 and Heat/System 222143 are distinct model-specific solutions.",
+          "points": [
+            "Check boiler model, existing controls, receiver and whether domestic hot water is instantaneous or stored.",
+            "OpenTherm support alone does not guarantee independent cylinder scheduling or temperature regulation."
+          ],
+          "reference": {
+            "label": "Hive official OpenTherm receiver guidance",
+            "url": "https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=250115083012820"
+          }
+        },
+        {
+          "heading": "S-plan, Y-plan and actual heating zones",
+          "body": "Existing T6R-HW and Wiser two/three-channel kits support specific compatible heating and cylinder layouts. Wiser Gen2 three-channel kit provides two heating circuits plus applicable separate hot-water control, while the two-channel configuration is not automatically two heating circuits. Confirm actual system topology with a qualified installer.",
+          "points": [
+            "Do not use a generic channel-count label to decide compatibility with valves and cylinder controls.",
+            "For a home without an existing room thermostat, have a heating professional assess the boiler/control system and the appropriate supported wireless kit. No wiring changes are described here."
+          ],
+          "reference": {
+            "label": "Drayton official boiler system and kit selection",
+            "url": "https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained"
+          }
+        },
+        {
+          "heading": "tado X versus V3+, and smart thermostat ecosystems",
+          "body": "tado X and V3+ devices cannot be combined in one tado home; a compatible non-OpenTherm boiler supported by older V3+ may not be supported by X. Hive valves, Wiser radiator controls and evohome room/zoning components have their exact ecosystems. Evohome cylinder control requires documented compatible additional components; check current product lifecycle.",
+          "points": [
+            "A shared radio term or app does not automatically make different-generation receivers or valves interchangeable.",
+            "Ideal Halo is model-specific, and even an OpenTherm boiler requires manufacturer compatibility assessment."
+          ],
+          "reference": {
+            "label": "tado official X and V3+ compatibility",
+            "url": "https://support.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines"
+          }
+        },
+        {
+          "heading": "What hot water control actually means",
+          "body": "tado distinguishes supported OpenTherm domestic-hot-water target controls from UK stored-cylinder time scheduling. Hive dual-channel supports schedule/boost, not universal cylinder temperature adjustment. Ideal Halo Heat/System offers scheduling only for its compatible equipment. Select by actual hot-water system rather than the presence of the words OpenTherm or smart.",
+          "points": [
+            "Consult a qualified professional about safe hot water control and boiler/receiver/zone selection.",
+            "No energy-savings guarantee or universal protocol compatibility; verify actual current app and hub requirements."
+          ],
+          "reference": {
+            "label": "tado official X hot water capabilities",
+            "url": "https://help.tado.com/en/articles/9701263-can-i-control-hot-water-with-my-smart-thermostat-x"
           }
         }
       ],
@@ -26127,6 +26239,159 @@
           "source": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve",
           "sourceNote": "Manufacturer exact UK smart radiator valve add-on and FAQ distinguishing individual radiator regulation from Heat On Demand with compatible Hive Active Heating. No installation instructions or savings guarantee.",
           "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "tado Wired Smart Thermostat X 2nd gen Starter Kit UK",
+          "uk_identifier": "tado Wired Smart Thermostat X 2nd gen Starter Kit UK UK",
+          "bestFor": "Replacement of compatible existing wired room thermostat",
+          "pros": [
+            "Relay or OpenTherm for compatible appliance only",
+            "Requires Bridge X or compatible Thread border router; X ecosystem separate from V3+"
+          ],
+          "cons": [
+            "No independent stored-cylinder programmer in wired kit",
+            "Do not assume proprietary V3+ boiler compatibility transfers to X"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://shop.tado.com/en-gb/products/wired-smart-thermostat-x-2nd-gen-starter-kit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Hive Thermostat full display OTR1 single channel combi kit UK",
+          "uk_identifier": "Hive Thermostat full display OTR1 single channel combi kit UK UK",
+          "bestFor": "Single-zone compatible combi heating",
+          "pros": [
+            "Full display thermostat, OTR1 receiver and hub; eligible single-zone OpenTherm combi only",
+            "Hive app via hub, local Zigbee and compatible Hive radiator valves"
+          ],
+          "cons": [
+            "No stored-cylinder control, multi-zone uses supported relay configuration",
+            "Confirm exact receiver variant and boiler compatibility professionally"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-thermostat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=250115083012820.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Hive Thermostat full display SLR2b dual channel kit UK",
+          "uk_identifier": "Hive Thermostat full display SLR2b dual channel kit UK UK",
+          "bestFor": "Conventional boiler and stored hot water",
+          "pros": [
+            "Full display and exact dual-channel SLR2b receiver/hub configuration",
+            "Separate heating and hot-water schedule/boost for compatible cylinder system"
+          ],
+          "cons": [
+            "Does not adjust cylinder hot-water temperature or imply OpenTherm",
+            "Extra heating zone requires actual compatible system topology"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-thermostat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.hivehome.com/compliance.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Drayton Wiser Gen2 3 Channel smart room and radiator thermostat kit UK",
+          "uk_identifier": "Drayton Wiser Gen2 3 Channel smart room and radiator thermostat kit UK UK",
+          "bestFor": "Two heating circuits plus separate cylinder option",
+          "pros": [
+            "3-channel HubR, one room stat, temperature/humidity sensor and two smart radiator stats",
+            "Documented two heating circuits plus optional separate cylinder control"
+          ],
+          "cons": [
+            "Two-channel Wiser kit has different heating plus DHW topology",
+            "Confirm actual fully pumped system and supported zones with installer"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/2nd-generation-3-channel-smart-room-thermostat-and-smart-radiator-thermostat-kit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T6 Wired Y6H910WF1011 UK",
+          "uk_identifier": "Honeywell Home Resideo T6 Wired Y6H910WF1011 UK UK",
+          "bestFor": "Wall-mounted one-channel heating controller",
+          "pros": [
+            "Exact UK wired T6 kit and receiver, compatible relay/OpenTherm heating",
+            "Wall thermostat control and app features per maker"
+          ],
+          "cons": [
+            "Not independent stored hot water control",
+            "Not same as T6R-HW model or universal boiler fit"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/y6h910wf1011-wall-mounted-t6-wired-smart-thermostat-kit-uk-am-pm-y6h910wf1011/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T6R Y6H910RW4022 UK heating only",
+          "uk_identifier": "Honeywell Home Resideo T6R Y6H910RW4022 UK heating only UK",
+          "bestFor": "Table stand wireless heating kit",
+          "pros": [
+            "Exact RF receiver/thermostat kit, Wi-Fi app; compatible relay/OpenTherm",
+            "Original catalogue identifies heating-only variant"
+          ],
+          "cons": [
+            "Distinct from separate T6R-HW, generic page wording not proof of cylinder control",
+            "Check exact UK receiver and appliance with professional"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/emea/en/products/comfort/thermostats/smart-thermostats/y6h910rw4022-table-stand-t6-wireless-smart-thermostat-kit-uk-am-pm-y6h910rw4022/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://homecomfort.resideo.com/sites/Romania/ro-RO/Pages/Product.aspx?cat=HW-TOEM&catpath=&pid=Y6H910RW4022%28HW%29.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home evohome ATP951M3118 controller OpenTherm bridge UK",
+          "uk_identifier": "Honeywell Home evohome ATP951M3118 controller OpenTherm bridge UK UK",
+          "bestFor": "Multi-zone ecosystem with exact bridge",
+          "pros": [
+            "Controller plus OpenTherm bridge, up to 12 supported zones",
+            "Optional compatible HR92UK/HR91 controls; 2.4GHz Wi-Fi"
+          ],
+          "cons": [
+            "Separate supported stored-water sensor components required for cylinder; one kit now listed spare-only",
+            "No universal boiler compatibility or new spare availability assumption"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/atp951m3118-evohome-thermostat-pack-controller-and-openthermr-bridge-atp951m3118/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://evohome.resideo.com/gb/en/; https://www.resideo.com/gb/en/products/comfort/zoning-underfloor-heating/thermostats/atf500dhw-evohome-stored-domestic-hot-water-kit-spare-only-atf500dhw/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ideal Halo Heat System WiFi 222143 UK",
+          "uk_identifier": "Ideal Halo Heat System WiFi 222143 UK UK",
+          "bestFor": "Ideal-specific heat/system boiler and cylinder controls",
+          "pros": [
+            "Compatible listed Ideal heat/system boiler models; OpenTherm boiler communications",
+            "Smart Wiring Centre, heating/hot-water scheduling, Zigbee and optional compatible second-zone setup"
+          ],
+          "cons": [
+            "Not generic OpenTherm controller for any boiler",
+            "Professional verification of boiler generation, cylinder/zone configuration"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://idealheating.com/products/halo-heat-system-wi-fi",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://idealheating.com/_gatsby/file/54db4e1446d94ceb4b2cf730a27130c2/Halo%20Heat%20%26%20System%20Wi-Fi%20Spec%20Sheet.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ideal Halo Combi WiFi 222142 UK",
+          "uk_identifier": "Ideal Halo Combi WiFi 222142 UK UK",
+          "bestFor": "Model-specific Ideal combi heating only",
+          "pros": [
+            "Compatible listed Ideal Logic/Vogue combi generations, Smart Interface and app",
+            "Heating-only controls for supported combi version"
+          ],
+          "cons": [
+            "Older generations may require a different bracket or professional assessment",
+            "Not stored-cylinder control or universal combi system"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://idealheating.com/products/halo-combi-wi-fi",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://idealheating.com/_gatsby/file/cf547effa1decfa09e9c13b404d45cbc/D.O.C-Halo-Combi.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -26161,10 +26426,10 @@
       "title": "Smart Thermostats US: 24V HVAC, Heat Pumps and Electric Baseboards",
       "category": "Smart Home",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US thermostat candidates by HVAC control type, C-wire requirements, sensors, heat pump stages and separate line-voltage compatibility.",
+      "summary": "Compare 14 US smart thermostats by low or line voltage, exact system type and stages, common-power requirements, supported accessories, controls and professional installation.",
       "seoTitle": "Smart Thermostats US: HVAC, C-Wire, Heat Pumps and Baseboard",
       "seoDescription": "Compare US smart thermostats for compatible 24V furnaces, heat pumps and separate electric baseboard systems. Check C-wire, sensors and qualified installation.",
       "introduction": "Smart thermostats must match the actual equipment and electrical control system, not only the wall unit appearance. Most central HVAC controls use 24VAC, whereas electric baseboard systems may use 120/208/240V line voltage and require a specifically rated device. Never connect low-voltage controls to line voltage. This comparison covers five documented US models and is not wiring advice. Use the equipment and thermostat compatibility checkers, and have a qualified HVAC technician or electrician verify the system and install correctly.",
@@ -26241,6 +26506,42 @@
           "reference": {
             "label": "ENERGY STAR product selection guidance",
             "url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats"
+          }
+        },
+        {
+          "heading": "24V heat pump versus conventional or line-voltage heating",
+          "body": "ecobee Enhanced supports documented conventional and heat-pump stages plus selected single-wire accessories. Sensi Touch2 requires a common power wire for supported systems. Mysa Baseboard Lite and Gen3 are line-voltage models for specific electric heating equipment, not low-voltage central HVAC thermostats. A qualified installer must confirm actual voltage, equipment and stage support.",
+          "points": [
+            "The Mysa Gen3 has different rated load from Lite and V2; not interchangeable solely by product name.",
+            "Do not attach low-voltage controls to mains-voltage equipment or assume a central HVAC thermostat fits a PTAC."
+          ],
+          "reference": {
+            "label": "ecobee official HVAC system compatibility",
+            "url": "https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US"
+          }
+        },
+        {
+          "heading": "Common power, PEK or Power Connector are conditional",
+          "body": "ecobee PEK is not compatible with heat-only boilers or dual-transformer systems, and Enhanced cannot use both a supported accessory and PEK. Sensi Touch2 requires common power for its systems; Sensi Lite has specific requirements for heat-only, cooling-only, zone and heat pump. Nest 2020 may need a compatible Power Connector depending on system.",
+          "points": [
+            "An adapter is not equivalent to universal common power. An HVAC professional should assess the exact system and appropriate solution; no wiring directions.",
+            "Check auxiliary versus emergency heat behavior from the actual heat-pump equipment and thermostat manual, not terminal labels alone."
+          ],
+          "reference": {
+            "label": "ecobee PEK official exclusions",
+            "url": "https://support.ecobee.com/s/articles/pek-compatibility?language=en_US"
+          }
+        },
+        {
+          "heading": "Accessories, multistage cooling and fan coil compatibility",
+          "body": "ecobee Enhanced supports selected one-wire humidity/ventilation accessories, while Premium has documented two-wire options. T10+ thermostat kit THX321WFS3001W/U supports one accessory without an EIM; YTHM1004R3001/U includes EIM for supported multistage and three accessory controls. Some 24V fan coils/PTACs have multiple fan speeds requiring exact professional review.",
+          "points": [
+            "Check heating and cooling stages separately; Google documentation on Y3 capability is not consistent enough to assert generic three-stage cooling support here.",
+            "Heat pump AUX/emergency, humidity accessories and HRV/ERV require their own compatibility checks. Do not wire from generic labels or assume two products share the same terminal features."
+          ],
+          "reference": {
+            "label": "Resideo T10+ EIM exact kit specifications",
+            "url": "https://www.resideo.com/us/en/pro/products/air/thermostats/wifi-thermostats/t10-pro-smart-thermostat-kit-w-eim-room-outdoor-return-supply-sensors-ythm1004r3001-u/"
           }
         }
       ],
@@ -26329,6 +26630,159 @@
           "source": "https://getmysa.com/en-us/products/mysa-baseboard",
           "sourceNote": "US Mysa page and exact V2 vs Gen3 https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite note V2/Lite are current US models and ratings differ. No wiring instruction.",
           "availabilityNote": "Exact regional model search on Amazon, not verified direct listing. Confirm model generation, regional kit and included hub/receiver/sensors, local support, current price and exact equipment compatibility with a qualified installer before purchase. No savings, price, stock or installation guarantee."
+        },
+        {
+          "name": "ecobee Smart Thermostat Enhanced US",
+          "us_identifier": "ecobee Smart Thermostat Enhanced US US",
+          "bestFor": "24V heat pump or conventional plus selected accessory choice",
+          "pros": [
+            "Conventional 2H/2C, heat pump 2H/2C plus one AUX according to maker",
+            "Selected 24V PTAC/fan coil up to three fan speeds; one-wire supported humidity/ventilation accessory"
+          ],
+          "cons": [
+            "PEK not compatible with heat-only or dual-transformer systems; accessory and PEK cannot be combined",
+            "Not a direct line-voltage thermostat; qualified assessment"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-enhanced/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US; https://support.ecobee.com/s/articles/How-do-I-add-accessories-to-my-ecobee-thermostat?language=en_US; https://support.ecobee.com/s/articles/pek-compatibility?language=en_US.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "ecobee Smart Thermostat Essential US",
+          "us_identifier": "ecobee Smart Thermostat Essential US US",
+          "bestFor": "Basic 24V system with simpler controls",
+          "pros": [
+            "Maker compatibility conventional 2H/1C or 1H/2C; basic compatible heat-pump equipment",
+            "Requires common power or compatible PEK separately; Alexa/Google/HomeKit documented"
+          ],
+          "cons": [
+            "No HVAC accessory control; check exact supported stage count",
+            "PEK not universal; no Matter claim"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-essential/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.ecobee.com/s/articles/What-types-of-HVAC-systems-are-ecobee-thermostats-compatible-with?language=en_US; https://support.ecobee.com/s/articles/pek-compatibility?language=en_US.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Copeland Sensi Touch 2 ST76 smart thermostat US",
+          "us_identifier": "Copeland Sensi Touch 2 ST76 smart thermostat US US",
+          "bestFor": "24V heat pump with compatible humidity control",
+          "pros": [
+            "Common power required on all systems; conventional 2H/2C or heat pump up to 4H/2C",
+            "Compatible humidity/dehumidity accessories, optional Sensi room sensors, 2.4GHz Wi-Fi"
+          ],
+          "cons": [
+            "Check actual system and accessory requirements; pro install when needed",
+            "No assumed Matter or Apple platform support"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://sensi.copeland.com/en-us/for-homeowners/thermostats",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://sensi.copeland.com/documents/sensi-touch-2-smart-thermostat-submittal-sheet-en-8947268.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Copeland Sensi Lite ST25 smart thermostat US",
+          "us_identifier": "Copeland Sensi Lite ST25 smart thermostat US US",
+          "bestFor": "Basic 24V compatible HVAC and common-power distinction",
+          "pros": [
+            "Conventional up to 1H/2C or 2H/1C; heat pump 2H/1C",
+            "20–30VAC, common power required for heat-only/cool-only/heat pump/zone systems"
+          ],
+          "cons": [
+            "No humidity/dehumidity accessory control; system power requirements differ",
+            "Combined conventional power option not universal"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://sensi.copeland.com/en-us/products/sensi-thermostat-comparison",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T10+ THX321WFS3001W/U US",
+          "us_identifier": "Honeywell Home Resideo T10+ THX321WFS3001W/U US US",
+          "bestFor": "Professional 24V RedLINK room sensor kit",
+          "pros": [
+            "Room sensor with RedLINK 3.0, supported heat pump up to 3H/2C or 2H/2C conventional without EIM",
+            "One compatible humidity/dehumidity or ventilation accessory"
+          ],
+          "cons": [
+            "Does not include EIM multi-accessory configuration; exact equipment required",
+            "Professional assessment, no assumed line voltage"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.resideo.com/us/en/pro/products/air/thermostats/programmable/t10-pro-smart-thermostat-with-redlinkr-30-includes-room-sensor-thx321wfs3001w-u/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home T10+ YTHM1004R3001/U EIM kit US",
+          "us_identifier": "Honeywell Home T10+ YTHM1004R3001/U EIM kit US US",
+          "bestFor": "Professional multi-accessory system kit",
+          "pros": [
+            "EIM and included room/outdoor/return/supply sensors; up to 4H/2C heat pump or 3H/2C conventional with EIM",
+            "Up to three supported humidity/dehumidity/ventilation controls with compatible equipment"
+          ],
+          "cons": [
+            "Separate kit from thermostat-only installation; no universal compatibility",
+            "Professional HVAC verification and install"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://www.resideo.com/us/en/pro/products/air/thermostats/wifi-thermostats/t10-pro-smart-thermostat-kit-w-eim-room-outdoor-return-supply-sensors-ythm1004r3001-u/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Google Nest Thermostat 2020 non-Learning US",
+          "us_identifier": "Google Nest Thermostat 2020 non-Learning US US",
+          "bestFor": "Basic low-voltage Nest with Matter voice platform",
+          "pros": [
+            "24V HVAC supply and two AAA backup; Google Home and Matter-compatible platform controls",
+            "Common wire or compatible Power Connector may be required for certain systems"
+          ],
+          "cons": [
+            "Distinct from fourth-generation Learning model; no Nest temperature sensor",
+            "Heat-only/zone/heat pump compatibility must be checked"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://store.google.com/us/product/nest_thermostat_specs?hl=en-US",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.google.com/googlehome/answer/9246656?hl=en.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Mysa Baseboard Lite US line voltage smart thermostat",
+          "us_identifier": "Mysa Baseboard Lite US line voltage smart thermostat US",
+          "bestFor": "Electric baseboard or compatible resistive/fan heater",
+          "pros": [
+            "120/208/240VAC listed, 16A; maker lists 1900W at120,3300W at208,3800W at240",
+            "Listed electric baseboard, convector, fan forced and ceiling equipment compatibility"
+          ],
+          "cons": [
+            "Not 24V central HVAC, hydronic boiler or floor heating; no Matter claim",
+            "Qualified electrician checks exact load and voltage; no DIY electrical work"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://getmysa.com/en-us/products/mysa-baseboard",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.getmysa.com/articles/8541575474-mysa-for-baseboards-v3-vs-v2-vs-lite.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Mysa Baseboard Gen3 US line voltage smart thermostat",
+          "us_identifier": "Mysa Baseboard Gen3 US line voltage smart thermostat US",
+          "bestFor": "Newer line voltage model with Matter-compatible external ecosystem",
+          "pros": [
+            "16.7A listed, 2000W at120V and 4000W at240V",
+            "Matter external platform controls require Mysa setup and compatible hub for remote/automation; schedules in Mysa app"
+          ],
+          "cons": [
+            "Not same voltage/load spec as V2 or Lite; no floor or boiler support assumed",
+            "Qualified professional assessment for mains load"
+          ],
+          "verdict": "Match the exact US model to documented HVAC system voltage, equipment stages, accessories, transformer/common power and control type. Have a qualified HVAC professional or electrician verify compatibility and installation. Do not rely on wire color or attempt wiring changes; no energy-savings, universal compatibility or thermostat control guarantee.",
+          "source": "https://getmysa.com/products/mysa-smart-thermostat-for-electric-baseboard-heaters-gen3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.getmysa.com/articles/9673914058-mysa-baseboard-3-overview-and-product-specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -32263,10 +32717,10 @@
       "title": "Best Folding Treadmills for Home: US Buying Guide",
       "category": "Wearables & Fitness Tech",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three US-market folding treadmills by belt size, folded footprint, model-specific safety, delivery, power requirements and ownership costs.",
+      "summary": "Compare 11 US folding treadmills by actual use and folded dimensions, belt size, rated user mass, speed and incline, controls, app and structural clearance.",
       "seoTitle": "Best Folding Treadmills US | Space, Deck & Safety",
       "seoDescription": "Compare folding treadmills in the US: running deck, space, incline, folded dimensions, safety and delivery. Manufacturer-based buying guide.",
       "introduction": "For US homes, compare a 20- or 22-inch deck, the machine’s actual weight, folded height and compatible household supply, before paying for a console or speed specification. The 7.0 AT, 7.4 AT and current F63 are fold-up home machines, not lightweight walking pads. Check the exact model and serial for recalls before buying new or used; a search cannot certify future safety. No treadmill is safe to leave accessible to children or pets, and none is a substitute for medical advice.",
@@ -32317,6 +32771,42 @@
           "reference": {
             "label": "Manufacturer console and specification details",
             "url": "https://www.soletreadmills.com/products/sole-f63"
+          }
+        },
+        {
+          "heading": "Fold-up versus horizontal storage and actual exercise clearance",
+          "body": "Horizon T202 folds to 48×34×62in and 7.8 AT to 42×37×71in; SOLE models fold upward with different stored heights. Sunny SF-T726025 folds horizontally to 58.9×30.7×7.7in, not a shorter floor footprint. Compare the machine fully open, rear/side safety clearance specified by the manual and overhead clearance at maximum deck elevation.",
+          "points": [
+            "Maximum user mass is not the machine mass; combine machine, user and dynamic loading when assessing floor suitability.",
+            "For an upstairs room consult a qualified building professional or owner as appropriate; no noise or floor-capacity guarantee."
+          ],
+          "reference": {
+            "label": "Sunny SF-T726025 exact folded dimensions",
+            "url": "https://sunnyhealthfitness.com/products/one-click-folding-treadmill-18-inch-sf-t726025"
+          }
+        },
+        {
+          "heading": "Belt size, speed and stride fit",
+          "body": "Horizon T202 and current SOLE F65/F80 have 20×60-inch decks; 7.8 AT and SOLE F83/F85 list 22×60-inch decks. SOLE F50 uses 20×55; Sunny SF-T726025 47.2×18.1. Compare actual stride and comfortable pace rather than assuming every tall or distance runner fits a given belt.",
+          "points": [
+            "Speed and incline figures are rated settings, not a guarantee of training or health outcomes.",
+            "Check incline representation: levels and percentages are not always identical; follow exact current-generation model specs."
+          ],
+          "reference": {
+            "label": "Horizon 7.8 AT manufacturer specifications",
+            "url": "https://www.horizonfitness.com/products/horizon-7-8-at-treadmill"
+          }
+        },
+        {
+          "heading": "Controls, paid app features and safety tether",
+          "body": "Horizon models specify accessible adjustment dials and documented Bluetooth features; the exact 7.8AT revision should be checked against the maker FTMS/Zwift compatibility guide. SOLE lists on-machine controls and its own program access, but third-party streaming or workout services may have separate requirements. Current F80/F83/F85 include touchscreens.",
+          "points": [
+            "A chest-strap compatibility listing is not clinical accuracy, and not every model includes a chest strap.",
+            "Use the exact safety tether as instructed. CPSC recall concerns specific Horizon T101-05 units; check serial/model and follow recall remedy if affected, not a general recall-free guarantee."
+          ],
+          "reference": {
+            "label": "Horizon official model-specific FTMS compatibility",
+            "url": "https://help.horizonfitness.com/hc/en-us/articles/47020136016276-How-Do-I-connect-to-Zwift-or-Peloton-Using-Bluetooth-FTMS-or-a-Bluetooth-Heart-Rate-Strap"
           }
         }
       ],
@@ -32374,6 +32864,142 @@
           "source": "https://www.soletreadmills.com/products/sole-f63",
           "sourceNote": "Official current US F63 page; avoid applying current specs to older F63 units. No independent noise, cushioning or durability claims.",
           "availabilityNote": "Exact US model search on Amazon, not a verified direct listing. Confirm generation, electrical supply, seller, delivery and returns, current price, warranty and exact model/serial against official recall notices. No stock or hands-on performance claim."
+        },
+        {
+          "name": "Horizon Fitness T202 US folding treadmill",
+          "us_identifier": "Horizon Fitness T202 US folding treadmill US",
+          "bestFor": "60-inch deck and quick controls",
+          "pros": [
+            "76×34×57in assembled, 48×34×62 folded; 187lb unit, 325lb user limit",
+            "0.5–12mph, 12 incline levels, 20×60in belt, 7.25in step, EasyDial, tablet rack"
+          ],
+          "cons": [
+            "Check current model revision and FTMS/app compatibility",
+            "120V/60Hz; qualified electrician if supply unsuitable"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.horizonfitness.com/products/t202-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.horizonfitness.com/hc/en-us/articles/53711959224980-Horizon-Fitness-T202-Treadmill-General-Information; https://help.horizonfitness.com/hc/en-us/articles/47020139356948-T202-06-Treadmill-Operating-Instructions.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Horizon Fitness 7.8 AT US folding treadmill",
+          "us_identifier": "Horizon Fitness 7.8 AT US folding treadmill US",
+          "bestFor": "Wide longer deck and higher rated user mass",
+          "pros": [
+            "76×37×64in assembled, 42×37×71 folded; 330lb unit, 375lb user limit",
+            "0.5–12mph, 15 incline levels, 22×60in belt, 8.75in step, QuickDial and tablet holders"
+          ],
+          "cons": [
+            "Heavy machine; check delivery route and floor structure",
+            "Verify exact 7.8AT revision for app connectivity and safe clearance"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.horizonfitness.com/products/horizon-7-8-at-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.horizonfitness.com/hc/en-us/articles/47020136016276-How-Do-I-connect-to-Zwift-or-Peloton-Using-Bluetooth-FTMS-or-a-Bluetooth-Heart-Rate-Strap.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F50 current brushless folding treadmill US",
+          "us_identifier": "SOLE F50 current brushless folding treadmill US US",
+          "bestFor": "Shorter folding deck and basic controls",
+          "pros": [
+            "70×34×49in assembled, 39×34×62 folded; 170.6lb unit, 300lb user limit",
+            "0.5–10mph, 0–12 incline levels, 20×55in deck, dial handles and kick release"
+          ],
+          "cons": [
+            "55in deck shorter than 60in models; verify own stride and space",
+            "Tablet holder/HR accessory compatibility does not mean included accessories"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.soletreadmills.com/products/sole-f50",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F65 current brushless folding treadmill US",
+          "us_identifier": "SOLE F65 current brushless folding treadmill US US",
+          "bestFor": "60in deck and 350lb rated user mass",
+          "pros": [
+            "77×36×55in assembled, 48×36×66 folded, 350lb user limit",
+            "0.5–12mph, 15 incline levels, 20×60in deck, LED and handle roller"
+          ],
+          "cons": [
+            "Current version not older 325lb or wider deck configuration",
+            "Verify transport weight and actual upright storage height"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.soletreadmills.com/products/sole-f65",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F80 current brushless folding treadmill US",
+          "us_identifier": "SOLE F80 current brushless folding treadmill US US",
+          "bestFor": "Touchscreen folding treadmill with 60in belt",
+          "pros": [
+            "77×36×59in assembled, 48×36×66 folded, 223lb machine, 350lb user limit",
+            "0.5–12mph, 0–15%, 20×60in belt; 10.1in touchscreen, Wi-Fi and kick release"
+          ],
+          "cons": [
+            "Not older 22in F80; check exact revision",
+            "HR chest/armband compatible, not stated included or clinical measurement"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.soletreadmills.com/products/sole-f80-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F83 current brushless folding treadmill US",
+          "us_identifier": "SOLE F83 current brushless folding treadmill US US",
+          "bestFor": "Wide 22-inch belt and swivelling screen",
+          "pros": [
+            "78×38×58in assembled, 48×38×66 folded, 350lb user limit",
+            "0.5–12mph, 0–15%, 22×60in deck, 10.1in swivel/tilt console and release lever"
+          ],
+          "cons": [
+            "Check space and actual transport mass before delivery",
+            "No subscription or app capabilities assumed outside maker terms"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.soletreadmills.com/products/sole-f83",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F85 current brushless folding treadmill US",
+          "us_identifier": "SOLE F85 current brushless folding treadmill US US",
+          "bestFor": "Large touchscreen and hydraulic-assist release",
+          "pros": [
+            "78×38×60in assembled, 48×38×66 folded; 250lb machine, 350lb user limit",
+            "0.5–12mph, 0–15%, 22×60in belt, 15.6in screen, hydraulic assist stated"
+          ],
+          "cons": [
+            "Current US model not older 400lb/decline version",
+            "Do not assume third-party streaming or workouts included; check current terms"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://www.soletreadmills.com/products/sole-f85-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Sunny Health Fitness SF-T726025 one-click folding treadmill",
+          "us_identifier": "Sunny Health Fitness SF-T726025 one-click folding treadmill US",
+          "bestFor": "Horizontal flat-fold storage design",
+          "pros": [
+            "58.9×30.7×49.8in open, 58.9×30.7×7.7 folded; 102.1lb unit, 300lb user limit",
+            "0.5–9mph, 15 incline levels 2–12%, 47.2×18.1in belt, transport wheels and device holder"
+          ],
+          "cons": [
+            "Folded length remains almost 59in; do not use while folded",
+            "Not a flat 0% incline setting according to listing; check manual and stride"
+          ],
+          "verdict": "Adult use per exact model manual; verify in-use clearance, ceiling, floor structure, electrical supply and rated user mass. Keep children/pets clear, use the safety tether as instructed, lock/unplug when folding or storing. No medical, weight-loss, mechanical noise, training outcome or universal apartment suitability claims.",
+          "source": "https://sunnyhealthfitness.com/products/one-click-folding-treadmill-18-inch-sf-t726025",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -32400,10 +33026,10 @@
       "title": "Best Folding Treadmills for Home: UK Buying Guide",
       "category": "Wearables & Fitness Tech",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three UK-market folding treadmills by belt size, folded footprint, model-specific safety, delivery, power requirements and ownership costs.",
+      "summary": "Compare 11 UK folding treadmills by actual room and stored dimensions, belt length/width, user and machine mass, rated speed and incline, app modes and safe clearance.",
       "seoTitle": "Best Folding Treadmills UK | Space, Deck & Safety",
       "seoDescription": "Compare folding treadmills in the UK: running deck, space, incline, folded dimensions, safety and delivery. Manufacturer-based buying guide.",
       "introduction": "UK homes have very different storage constraints. RUN100 and RUN500 use low-profile flat folding; Jet 100z takes an upright storage approach. Compare the actual running area and folded footprint before ordering. This is a manufacturer-specification shortlist, not a hands-on test. Check the exact model and serial for recalls before buying new or used; a search cannot certify future safety. No treadmill is safe to leave accessible to children or pets, and none is a substitute for medical advice.",
@@ -32454,6 +33080,54 @@
           "reference": {
             "label": "Manufacturer console and specification details",
             "url": "https://www.reebokfitnessequipment.co.uk/collections/treadmills/products/reebok-jet-100z-folding-treadmill"
+          }
+        },
+        {
+          "heading": "Flat folding versus upright footprint in a UK home",
+          "body": "JTX SlimLine folds horizontally to 158×73×26.5cm; updated Sprint-7 folds upward to 118×86×152. SOLE F65 UK folded height is 183.5cm and F80 181.5cm. Compare actual storage orientation, full open footprint and the manufacturer-required use clearance, not just folded area.",
+          "points": [
+            "Check delivery route, ceiling at full incline and actual room layout.",
+            "For an upstairs flat consider machine mass, person and dynamic loading; consult a qualified building professional if uncertain, and confirm tenancy or building restrictions. No acoustic promise."
+          ],
+          "reference": {
+            "label": "JTX SlimLine exact UK dimensions and features",
+            "url": "https://www.jtxfitness.com/products/jtx-slimline"
+          }
+        },
+        {
+          "heading": "Belt width, length and incline setting",
+          "body": "SOLE F65/F80/F85 UK list 152.5×56cm belts; Sprint-8 Pro 153×55 and Carbon TLX 152×51. JTX SlimLine is shorter 122×45. Longer/wider deck can be useful for individual stride and running pace but not a guaranteed tall-user fit. JTX Sprint models specify incline percent, while SOLE UK listing uses powered levels, not automatically percentages.",
+          "points": [
+            "Maximum user rating differs from machine own mass; check both.",
+            "Choose controls and rated pace, keep within instructions, no medical or fitness outcome guarantees."
+          ],
+          "reference": {
+            "label": "SOLE F65 upgraded exact UK specifications",
+            "url": "https://www.solefitness.co.uk/products/sole-fitness-f65-folding-treadmill"
+          }
+        },
+        {
+          "heading": "Bluetooth data, workout apps and independent controls",
+          "body": "JTX updated Sprint-7 supports Zwift data with manual controls, and maker lists Kinomap compatibility with model-specific controls. ProForm Carbon TLX Bluetooth audio is not the same as native FTMS data and full iFIT membership content can require payment. SOLE UK models provide onboard/manual controls; verify exact app support and terms.",
+          "points": [
+            "Choose tablet holder and controls suitable for the actual user, not just headline screen size.",
+            "Check safety key/emergency stop and folding lock in your exact manual. Do not assume every safety key is magnetic. Keep children and pets clear."
+          ],
+          "reference": {
+            "label": "JTX Sprint-7 current UK connectivity",
+            "url": "https://www.jtxfitness.com/products/jtx-sprint-7"
+          }
+        },
+        {
+          "heading": "Model-specific UK recall and safety checks",
+          "body": "UK OPSS has an alert for defined JTX RunRise barcode/batches, not a blanket JTX brand statement. UK OPSS also lists a specific Volta VT40IT incline treadmill recall. Excluded those exact affected model lines from this guide; if you own a recalled machine, check the notice and follow its remedy.",
+          "points": [
+            "Do not infer that other products are recall-free; use the precise model and serial/batch to check current alerts.",
+            "Use safety tether as instructed, lock/unplug when folding or moving, and confirm regional electrical supply without modifying safety protections."
+          ],
+          "reference": {
+            "label": "UK OPSS JTX RunRise model-specific alert",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-jtx-fitness-run-rise-treadmill-2409-0138"
           }
         }
       ],
@@ -32511,6 +33185,142 @@
           "source": "https://www.reebokfitnessequipment.co.uk/collections/treadmills/products/reebok-jet-100z-folding-treadmill",
           "sourceNote": "Official UK model page plus model manual https://www.reebokfitness.info/_files/ugd/253a43_30214ee818e74b34bb0afa8112ec95cf.pdf (RVJF-10021Z; not the US-voltage variant).",
           "availabilityNote": "Exact UK model search on Amazon, not a verified direct listing. Confirm generation, electrical supply, seller, delivery and returns, current price, warranty and exact model/serial against official recall notices. No stock or hands-on performance claim."
+        },
+        {
+          "name": "JTX SlimLine JTXSlimLine UK flat folding treadmill",
+          "uk_identifier": "JTX SlimLine JTXSlimLine UK flat folding treadmill UK",
+          "bestFor": "Flat storage and compact use",
+          "pros": [
+            "152×70×125cm assembled, 158×73×26.5 folded; 43kg machine, 100kg user limit",
+            "122×45cm deck, max 16kph, no incline, side handle controls, safety key and transport wheels"
+          ],
+          "cons": [
+            "Folded length exceeds use footprint; verify storage clearance",
+            "No Bluetooth; on-machine programs and manual controls"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.jtxfitness.com/products/jtx-slimline",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "JTX Sprint-7 2026 5060202540112 UK treadmill",
+          "uk_identifier": "JTX Sprint-7 2026 5060202540112 UK treadmill UK",
+          "bestFor": "Updated 2026 fold-up with app compatibility",
+          "pros": [
+            "180×86×147cm open, 118×86×152 folded, 96kg machine/130kg user limit",
+            "145×50cm deck, max 22kph, 12% incline, 20cm flat/33cm inclined deck height"
+          ],
+          "cons": [
+            "Confirm updated exact SKU; Zwift data only, manually control according to maker",
+            "No generic assurance Kinomap fees/control on other revisions"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.jtxfitness.com/products/jtx-sprint-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "JTX Sprint-8 Pro UK folding treadmill",
+          "uk_identifier": "JTX Sprint-8 Pro UK folding treadmill UK",
+          "bestFor": "Long 153cm deck and powered incline",
+          "pros": [
+            "193×92×154cm open, 132×90×156 folded, 117kg machine, 130kg user limit",
+            "153×55cm deck, max20kph, 12% incline and documented Bluetooth/Zwift/Kinomap"
+          ],
+          "cons": [
+            "Check actual room height at incline and structural loading",
+            "App connectivity/control and charges depend on exact service"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.jtxfitness.com/products/jtx-sprint-8-pro",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F65 upgraded UK folding treadmill",
+          "uk_identifier": "SOLE F65 upgraded UK folding treadmill UK",
+          "bestFor": "Wide belt and upright folding storage",
+          "pros": [
+            "209.5×96×170.5cm open, 108×96×183.5 folded; 121kg machine, 150kg user limit",
+            "152.5×56cm deck, 1–20kph, 15 powered incline levels, handlebar controls"
+          ],
+          "cons": [
+            "UK variant differs from US generation; incline levels not declared percentages",
+            "Check actual overhead clearance, delivery and floor strength"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.solefitness.co.uk/products/sole-fitness-f65-folding-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F80 upgraded UK folding treadmill",
+          "uk_identifier": "SOLE F80 upgraded UK folding treadmill UK",
+          "bestFor": "Full-width deck with touchscreen",
+          "pros": [
+            "209.5×96×167.5cm open, 112×96×181.5 folded, 124.5kg unit and 150kg user limit",
+            "152.5×56cm deck, 20kph max, 15 incline levels, 10.1in touchscreen and manual mode"
+          ],
+          "cons": [
+            "Do not replace with US model specs",
+            "Third-party content/connectivity terms may differ"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.solefitness.co.uk/products/sole-fitness-f80-folding-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SOLE F85 upgraded UK folding treadmill",
+          "uk_identifier": "SOLE F85 upgraded UK folding treadmill UK",
+          "bestFor": "UK incline and decline level choice",
+          "pros": [
+            "209.5×96×167.5cm open, 108×96×183.5 folded, 145kg unit, 150kg user limit",
+            "152.5×56cm deck, 22kph, 15 incline and 6 decline levels, supported app choices"
+          ],
+          "cons": [
+            "High machine mass requires safe floor and moving assessment",
+            "Incline/decline levels are not necessarily percentages; verify exact UK version"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.solefitness.co.uk/products/sole-fitness-f85-folding-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "ProForm Carbon TLX UK folding treadmill",
+          "uk_identifier": "ProForm Carbon TLX UK folding treadmill UK",
+          "bestFor": "Fold-up deck with powered incline",
+          "pros": [
+            "188.8×89.2×150.1cm open, 93.2×87.9×174 folded; 136kg user limit",
+            "152×51cm deck, 0–20kph setting, 0–12% incline, Bluetooth audio"
+          ],
+          "cons": [
+            "113kg is boxed weight, not stated machine mass",
+            "iFIT full membership content may be paid; no Zwift or Kinomap assumption"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.proformfitness.co.uk/treadmill/carbon-series/proform-carbon-tlx",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Reebok Jet 300 Series Bluetooth UK folding treadmill",
+          "uk_identifier": "Reebok Jet 300 Series Bluetooth UK folding treadmill UK",
+          "bestFor": "Long deck and onboard controls",
+          "pros": [
+            "192×86×143.5cm open, 124.5×86×163 folded; 140kg user limit",
+            "150×51cm deck, 1–20kph, 15 powered incline levels, handlebar controls and tablet holder"
+          ],
+          "cons": [
+            "Distinct from Jet 300+; verify exact revision and connection purpose",
+            "Check actual floor and folded height; no noise claims"
+          ],
+          "verdict": "For adult use per exact model instructions. Verify open and folded space, required rear/side clearance, full incline/ceiling, delivery route, floor structure, user rating and regional electrical supply. Safety tether, children/pets clear, unplug and lock for folding as directed. No medical, weight-loss, noise or floor-suitability guarantee.",
+          "source": "https://www.reebokfitnessequipment.co.uk/products/reebok-jet-300-series-bluetooth-folding-treadmill",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.reebokfitness.info/_files/ugd/253a43_1349b59422d34974aff2880752d97c82.pdf?index=true.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -33945,7 +34755,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare corded domestic pressure washers by stated pressure, rated flow, hose and connector fit, storage, electrical requirements and household safety.",
+      "summary": "Compare 22 US/UK corded domestic pressure washers by working or maximum pressure and matched flow, regional power, hose reach, connector and detergent or nozzle configuration.",
       "seoTitle": "Best Electric Pressure Washers US & UK | Home Buying Guide",
       "seoDescription": "Compare Ryobi, Kärcher and Bosch electric pressure washers by PSI/bar, hose, flow, kit contents and safe home outdoor use.",
       "introduction": "Choose equipment for the material and task, not the biggest pressure number. Corded domestic pressure washers need a compatible water supply and compliant regional electricity. This is a manufacturer-specification comparison, not a field test or instructions for using a high-pressure jet. Pressure washers can cause severe injury and electrical shock; follow the operator and surface manufacturer instructions and do not use damaged or recalled equipment. US and UK model numbers and supply differ.",
@@ -34031,6 +34841,42 @@
           ],
           "reference": {
             "label": "CPSC specific Greenworks/Powerworks spray-gun recall",
+            "url": "https://www.cpsc.gov/Recalls/2021/One-Million-Greenworks-and-Powerworks-Pressure-Washer-Spray-Guns-Recalled-Due-to-Impact-Injury-Hazard-Distributed-by-Hongkong-Sun-Rise-Trading"
+          }
+        },
+        {
+          "heading": "Match pressure and flow at the same operating condition",
+          "body": "Greenworks GPW2702A specifies 2700 maximum PSI at 1.2 GPM and 2.3 GPM at 100 PSI; these are not simultaneous maxima. Nilfisk Excellent 160-10 publishes maximum pressure and Qmax/QIEC flow separately. Bosch UniversalAquatak family manual distinguishes rated and maximum conditions. Use exact regional manufacturer ratings rather than multiplying unmatched numbers.",
+          "points": [
+            "Compare a stated working or rated pair only when the manufacturer gives that pair.",
+            "Maximum inlet temperature is an inlet limit, not evidence the washer heats water."
+          ],
+          "reference": {
+            "label": "Greenworks GPW2702A exact operator manual",
+            "url": "https://www.greenworkstools.com/cdn/shop/files/P0806169-01_5128402_GW_2700PSI__Pressure_Washer__Operator_Manual_V1_Vector_Offline_20241108.pdf"
+          }
+        },
+        {
+          "heading": "Home surfaces, detergent and adjustable nozzle choices",
+          "body": "For cars, decking and concrete, check the actual surface manufacturer cleaning limits and the washer manual. Adjustable fan/nozzle design, separate foam attachment or onboard tank affects workflow but does not guarantee the surface will be unharmed. Kärcher K5 FC includes a foam cannon, K2100PS a removable onboard tank, and Bosch 125 offers a 3-in-1 nozzle.",
+          "points": [
+            "Use only compatible manufacturer-approved accessories and detergent; avoid unsafe high-pressure jets on fragile or damaged surfaces.",
+            "A 1/4-inch quick-connect nozzle adapter is not necessarily the hose or gun connector. Exact M22 thread/seat and manufacturer part fit matter; do not improvise."
+          ],
+          "reference": {
+            "label": "Kärcher K5 FC exact US configuration",
+            "url": "https://kue.prod.globalwebsite.app.kaercher.com/us/home-garden/electric-pressure-washers/k-5-fc-16105000.html"
+          }
+        },
+        {
+          "heading": "Power region, reel, induction and safety features",
+          "body": "US Greenworks GPW2702A specifies inline GFCI and thermal relief valve; induction or brushless motor claims are model-specific and not an independent longevity guarantee. UK Nilfisk Excellent uses a 10m reel and UK-rated supply. Use only the exact regional model and manual.",
+          "points": [
+            "Check inlet supply and electrical requirements, never operate indoors or aim at people, animals or electrical equipment; avoid ladders and unsafe connections.",
+            "CPSC announced a model/date-specific Greenworks/Powerworks spray gun recall in 2021. Check the exact model/date and remedy if affected; no blanket model-safety assurance."
+          ],
+          "reference": {
+            "label": "CPSC specific spray gun recall notice",
             "url": "https://www.cpsc.gov/Recalls/2021/One-Million-Greenworks-and-Powerworks-Pressure-Washer-Spray-Guns-Recalled-Due-to-Impact-Injury-Hazard-Distributed-by-Hongkong-Sun-Rise-Trading"
           }
         }
@@ -34267,6 +35113,168 @@
           "availabilityNote": "Exact Amazon market model search only, not verified direct listing, price or stock. Check exact model, local safety instructions, seller and recall notices.",
           "us_identifier": "Greenworks GPW1804TN 5110202 Electric Pressure Washer US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Kärcher K2100PS 1.106-220.0 electric pressure washer",
+          "us_identifier": "Kärcher K2100PS 1.106-220.0 electric pressure washer US",
+          "bestFor": "Brushless induction and onboard detergent",
+          "pros": [
+            "2100 PSI TruPressure maker rating; 1.2 GPM separately listed",
+            "120V/13A, 25ft hose, removable 1-gal tank and four nozzles"
+          ],
+          "cons": [
+            "Not a simultaneous PSI/GPM test claim",
+            "Check exact surface limits and hose connections"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.kaercher.com/us/home-garden/electric-pressure-washers/k2100ps-11062200.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "RYOBI RY142500 electric pressure washer",
+          "us_identifier": "RYOBI RY142500 electric pressure washer US",
+          "bestFor": "Brushless 120V washer with 25ft hose",
+          "pros": [
+            "2500 PSI and 1.2 GPM manufacturer-listed separately, 120V/60Hz/13A",
+            "Brushless, 25ft hose, detergent tank, 1/4-in quick-connect nozzle interface"
+          ],
+          "cons": [
+            "No assumed matched test condition for independent maxima",
+            "Nozzle quick-connect is not hose coupling compatibility"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.ryobitools.com/en-us/products/46396052186",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Greenworks GPW2702A 5128402 cold water electric pressure washer",
+          "us_identifier": "Greenworks GPW2702A 5128402 cold water electric pressure washer US",
+          "bestFor": "Documented paired pressure and flow figures",
+          "pros": [
+            "2700 maximum PSI at 1.2 GPM; 2.3 GPM at 100 PSI",
+            "120V/60Hz 14A, brushless, 25ft hose, 35ft inline GFCI cord, thermal relief valve documented"
+          ],
+          "cons": [
+            "Do not multiply 2700 PSI by 2.3 GPM; ratings specify different conditions",
+            "Protection features are not a safety guarantee; use exact manual"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.greenworkstools.com/tools/support/service/product/2700-psi-2-3-gpm-cold-water-electric-pressure-washer",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.greenworkstools.com/cdn/shop/files/P0806169-01_5128402_GW_2700PSI__Pressure_Washer__Operator_Manual_V1_Vector_Offline_20241108.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kärcher K5 FC 1.610-500.0 electric pressure washer",
+          "us_identifier": "Kärcher K5 FC 1.610-500.0 electric pressure washer US",
+          "bestFor": "25ft hose and separate foam cannon",
+          "pros": [
+            "2000 PSI and 1.2 GPM separately listed, 120V",
+            "25ft hose, foam cannon and detergent suction"
+          ],
+          "cons": [
+            "No universal foam or paint compatibility",
+            "Confirm exact US connector type rather than assuming other regional model fit"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://kue.prod.globalwebsite.app.kaercher.com/us/home-garden/electric-pressure-washers/k-5-fc-16105000.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kärcher K2 Horizontal M22 1.600-943.0 pressure washer",
+          "us_identifier": "Kärcher K2 Horizontal M22 1.600-943.0 pressure washer US",
+          "bestFor": "Compact washer with documented M22 connection",
+          "pros": [
+            "1700 PSI and 1.2 GPM separately listed; 120V/1.49kW",
+            "Compact shape, high-pressure hose/gun M22 configuration"
+          ],
+          "cons": [
+            "M22 hose fit is not interchangeable with nozzle quick-connect",
+            "Confirm exact thread/seat and manufacturer-approved accessories"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://kue.prod.globalwebsite.app.kaercher.com/us/home-garden/electric-pressure-washers/k-2-horizontal-m22-16009430.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Nilfisk Excellent 160-10 UK 128471413 pressure washer",
+          "uk_identifier": "Nilfisk Excellent 160-10 UK 128471413 pressure washer UK",
+          "bestFor": "UK 10m integrated hose reel and foam kit",
+          "pros": [
+            "Maximum 160bar, Qmax/QIEC 450/348 L/h separately specified",
+            "230–240V/50Hz/13A, 2.1kW, integrated 10m reel and multipurpose lance/foam blaster"
+          ],
+          "cons": [
+            "Max pressure and IEC flow not simultaneous test pair",
+            "Verify UK electrical supply and exact gun/accessory fit"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.nilfisk.com/global/consumer/products/pressure-washers/excellent-dynamic/excellent-160-10-uk%2B128471413/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Nilfisk Premium 180-10 UK 128471148 pressure washer",
+          "uk_identifier": "Nilfisk Premium 180-10 UK 128471148 pressure washer UK",
+          "bestFor": "UK induction washer and published flow figures",
+          "pros": [
+            "Maximum 180bar, Qmax/QIEC 610/540 L/h, 2.9kW",
+            "230V/50Hz/12.6A, induction, stated maximum inlet temperature 60°C"
+          ],
+          "cons": [
+            "Maximum inlet temperature does not mean hot-water heating",
+            "No guaranteed flow at headline maximum pressure"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.nilfisk.com/global/consumer/products/pressure-washers/premium/premium-180-10-uk%2B128471148/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch UniversalAquatak 125 06008A7A70 pressure washer",
+          "uk_identifier": "Bosch UniversalAquatak 125 06008A7A70 pressure washer UK",
+          "bestFor": "Compact kit with adjustable 3-in-1 nozzle",
+          "pros": [
+            "1500W, max 125bar/6 L/min listed; 5m hose and 450mL detergent nozzle",
+            "Family manual lists rated 75bar/5.3 L/min, 6 L/min inlet minimum, max 40°C inlet; check exact regional plate"
+          ],
+          "cons": [
+            "Rated and max measurements are distinct",
+            "Never assume paint, timber or masonry safety from nozzle alone"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalaquatak-125-06008a7a70",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.bosch-diy.com/storage/en-my/universalaquatak-130-100043713-original-pdf-449897-en-my.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch AdvancedAquatak 140 06008A7D70 pressure washer",
+          "uk_identifier": "Bosch AdvancedAquatak 140 06008A7D70 pressure washer UK",
+          "bestFor": "8m hose reel and adjustable spray set",
+          "pros": [
+            "Max 140bar; 8m hose reel, adjustable fan/rotary/detergent nozzles",
+            "550mL detergent attachment, stated 40°C maximum inlet"
+          ],
+          "cons": [
+            "No matched flow or rated pressure asserted if not documented",
+            "Check surface and exact maker connector"
+          ],
+          "verdict": "Use outdoors only as specified by the exact manual; verify regional electrical supply, water inlet and rated pressure/flow, hose and compatible nozzles. Never aim at people, animals or electrical equipment, use from ladders, or improvise fittings. Check surface manufacturer limits, avoid damage, and follow recall instructions if affected.",
+          "source": "https://www.bosch-diy.com/gb/en/p/advancedaquatak-140-06008a7d70",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -82663,6 +83671,247 @@
         {
           "question": "Can every travel pillow attach to an aircraft headrest?",
           "answer": "No. Seat design and airline rules vary; only attach a compatible product where permitted, and follow crew instructions to remove it when requested."
+        }
+      ]
+    },
+    {
+      "slug": "compact-travel-umbrellas-us-uk",
+      "title": "Compact Travel Umbrellas US & UK: Folded Size, Canopy Span and Closure",
+      "category": "Travel Essentials",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine compact travel umbrellas by folded length, carried weight, measured canopy span or arc, manual or automatic closure and repair options.",
+      "seoTitle": "Best Compact Travel Umbrellas US & UK: Size, Cover and Closure",
+      "seoDescription": "Compare Davek, BLUNT, Fulton and Totes folding travel umbrellas by actual folded length, weight, canopy measurement method, closure and case.",
+      "introduction": "A compact umbrella is useful only if the actual folded length fits your bag and the open canopy covers your intended use. Manufacturers report canopy size in different ways, so a curved arc is not the same as straight diameter. Compare closure, weight, case and repair terms rather than relying on unverified wind claims. Do not use an umbrella in lightning or severe wind.",
+      "buyingChecklist": [
+        "Measure available bag length and shape, including case and handle.",
+        "Compare straight span/diameter separately from canopy arc or rib length.",
+        "Choose manual folding or automatic open-close according to handling space and preferences.",
+        "Check listed weight, materials, sleeve and actual repair/warranty terms.",
+        "Avoid opening near people, electrical lines or during unsafe weather; close if control is lost."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Pocket size and actual canopy measurements",
+          "body": "Fulton Tiny 1 lists 15cm folded, 85cm straight span and approximately 160g. Davek Mini lists seven inches folded and a 38-inch canopy arc, which is not straight diameter. Davek Commuter publishes both 101cm arc and 89cm straight diameter. Compare like measurement with like.",
+          "points": [
+            "A longer canopy can add coverage but may add stored size and weight; Fulton Tornado 1 lists a 120cm span and 37cm folded.",
+            "Measure the exact folded case against the intended pocket or bag; do not rely on compact marketing."
+          ],
+          "reference": {
+            "label": "Davek manufacturer comparison and canopy dimensions",
+            "url": "https://davekny.com/pages/comparison"
+          }
+        },
+        {
+          "heading": "Manual, automatic and reverse-close choices",
+          "body": "Davek Mini and BLUNT Neo offer manual opening; Davek Commuter and Solo are automatic open-close. Totes InBrella reverses wet fabric inward when folding. Each mechanism differs, but none guarantees dry storage or safe use in strong wind.",
+          "points": [
+            "Keep fingers clear of moving shaft and ribs and open away from other people.",
+            "Close the umbrella if conditions make it difficult to control; avoid lightning and overhead power lines."
+          ],
+          "reference": {
+            "label": "Totes exact InBrella reverse-close model",
+            "url": "https://www.totes.com/products/reverse-close-water-repellent-auto-open-close-umbrella"
+          }
+        },
+        {
+          "heading": "Repair and sleeve choices for commuting",
+          "body": "BLUNT Metro and Neo use a modular repair approach and include sleeves. Davek lists repair/replace terms that vary by region and may include shipping requirements. A warranty does not establish wind performance or free coverage for lost umbrellas.",
+          "points": [
+            "Check exact warranty terms, coverage, shipping and repair process before purchase.",
+            "Dry the umbrella open in an appropriate safe location according to its instructions before long-term storage."
+          ],
+          "reference": {
+            "label": "BLUNT Metro UK manufacturer details",
+            "url": "https://bluntumbrellas.co.uk/products/2020-blunt-metro"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Davek Mini compact travel umbrella",
+          "us_identifier": "Davek Mini compact travel umbrella US",
+          "bestFor": "Small manual-folding model",
+          "pros": [
+            "7in closed length, 38in canopy arc, 8oz/225g listed",
+            "Manual open and close"
+          ],
+          "cons": [
+            "Arc measurement is not straight diameter",
+            "Small folded size does not guarantee broad coverage or wind safety"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://davekny.com/products/the-davek-mini",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://davek.co.uk/products/the-davek-mini; https://davekny.com/pages/comparison.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Davek Mini compact travel umbrella UK"
+        },
+        {
+          "name": "Davek Commuter compact umbrella",
+          "us_identifier": "Davek Commuter compact umbrella US",
+          "bestFor": "Auto open/close with measured arc and diameter",
+          "pros": [
+            "23cm/9in folded, 101cm arc versus 89cm straight diameter",
+            "340g, fiberglass reinforcement and auto open/close"
+          ],
+          "cons": [
+            "Compare straight span to straight span, not arc",
+            "Automatic shaft needs clear handling space"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://davekny.com/collections/travel-umbrellas/products/the-davek-commuter",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://davek.co.uk/products/the-davek-commuter; https://davekny.com/pages/comparison.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Davek Commuter compact umbrella UK"
+        },
+        {
+          "name": "Davek Solo compact folding umbrella",
+          "us_identifier": "Davek Solo compact folding umbrella US",
+          "bestFor": "Larger auto-folding canopy option",
+          "pros": [
+            "11.75in/29cm folded, 43in stated canopy arc",
+            "510g, steel/fiberglass/aluminium frame and auto open/close"
+          ],
+          "cons": [
+            "Larger and heavier than Mini; arc is not diameter",
+            "Check regional repair/replacement terms; not free loss replacement"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://davekny.com/products/the-davek-solo-2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://davek.co.uk/products/the-davek-solo-2; https://davekny.com/pages/comparison.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Davek Solo compact folding umbrella UK"
+        },
+        {
+          "name": "BLUNT Metro compact travel umbrella",
+          "us_identifier": "BLUNT Metro compact travel umbrella US",
+          "bestFor": "Modular repairable umbrella with sleeve",
+          "pros": [
+            "100cm/39.4in open diameter, 37.5cm closed, 385g",
+            "Modular repair approach and spinning canopy, sleeve"
+          ],
+          "cons": [
+            "Longer folded body than many pocket options",
+            "No wind safety or repair outcome guarantee"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://bluntumbrellas.com/products/blunt-metro",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://bluntumbrellas.co.uk/products/2020-blunt-metro.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "BLUNT Metro compact travel umbrella UK"
+        },
+        {
+          "name": "BLUNT Neo compact umbrella",
+          "us_identifier": "BLUNT Neo compact umbrella US",
+          "bestFor": "Shorter modular manual model",
+          "pros": [
+            "98cm open diameter, 26cm folded, 305g",
+            "Manual opening, modular design and sleeve"
+          ],
+          "cons": [
+            "Different closure than Metro; check exact mechanism",
+            "No severe-weather guarantee"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://bluntumbrellas.com/products/neo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://bluntumbrellas.co.uk/products/neo?variant=57240897814903.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "BLUNT Neo compact umbrella UK"
+        },
+        {
+          "name": "Fulton Tiny 1 L500-001 black compact umbrella",
+          "uk_identifier": "Fulton Tiny 1 L500-001 black compact umbrella UK",
+          "bestFor": "Flat pocket-format manual umbrella",
+          "pros": [
+            "15cm folded, 85cm span, approx 160g listed",
+            "Flat case, aluminium/fiberglass frame"
+          ],
+          "cons": [
+            "Smaller straight span and compact handle; check coverage",
+            "UK exact variant only"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://www.fultonumbrellas.com/products/tiny-1-black",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Fulton Storm 1 black compact umbrella",
+          "uk_identifier": "Fulton Storm 1 black compact umbrella UK",
+          "bestFor": "Short folded body and wider canopy",
+          "pros": [
+            "18cm folded, 95cm span and wrap case",
+            "Manufacturer compact model design"
+          ],
+          "cons": [
+            "No assumption about tested wind resistance",
+            "Measure folded case and actual intended bag"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://www.fultonumbrellas.com/products/storm-black",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Fulton Tornado 1 black 3-stage umbrella",
+          "uk_identifier": "Fulton Tornado 1 black 3-stage umbrella UK",
+          "bestFor": "Larger-span folding model",
+          "pros": [
+            "37cm folded, 120cm span, three-stage automatic frame",
+            "8 ribs, 68cm rib length and EVA handle"
+          ],
+          "cons": [
+            "Larger stored size; not a tiny pocket umbrella",
+            "No safety guarantee in heavy wind or lightning"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://www.fultonumbrellas.com/products/tornado-no-1-black",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Totes InBrella 8418 43in reverse close umbrella",
+          "us_identifier": "Totes InBrella 8418 43in reverse close umbrella US",
+          "bestFor": "Reverse folding wet surface inward",
+          "pros": [
+            "11.25in folded, 43in canopy listed, auto open/close",
+            "Reverse-close folding configuration"
+          ],
+          "cons": [
+            "Canopy size measurement method unspecified; do not compare directly to straight diameter",
+            "Not guaranteed dry storage or wind safety"
+          ],
+          "verdict": "Compare folded length, actual weight, straight canopy span versus measured arc, closure and repair terms. A wind-resistant label is not a severe-weather safety guarantee; do not use in lightning, uncontrolled wind or near power lines. Open/close clear of people, avoid shaft pinches and follow maker care.",
+          "source": "https://www.totes.com/products/reverse-close-water-repellent-auto-open-close-umbrella",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is canopy arc the same as open diameter?",
+          "answer": "No. An arc follows the curved canopy; straight diameter or span measures across the open umbrella. Compare identical measurement methods for coverage."
+        },
+        {
+          "question": "Which umbrella fits a small travel pocket?",
+          "answer": "Measure the available space including case and handle. Fulton Tiny 1 lists 15cm folded and Davek Mini seven inches, but actual pocket shape matters."
+        },
+        {
+          "question": "Does wind-resistant mean safe in severe weather?",
+          "answer": "No. Do not use an umbrella during lightning or severe uncontrolled wind, near overhead power lines, or when it is difficult to hold safely."
+        },
+        {
+          "question": "Can a broken compact umbrella be repaired?",
+          "answer": "Some manufacturers offer modular parts or repair programmes. Check the exact model, region, terms and shipping, not a blanket lifetime repair guarantee."
         }
       ]
     }
