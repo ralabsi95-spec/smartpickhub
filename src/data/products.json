@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3043,
+    "productCount": 3051,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -35140,7 +35140,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 13 document scanners by feeder capacity, duplex speed, connectivity, OCR, paper handling and local or cloud workflows. US and UK models are clearly distinguished.",
+      "summary": "Compare 21 US and UK document scanner records by automatic feeder, direct flatbed, native A3 glass, battery or USB-powered portable formats, duplex throughput and local workflow.",
       "seoTitle": "Best Document Scanners US & UK | Duplex, OCR & ADF",
       "seoDescription": "Compare Brother, ScanSnap, Epson and Canon document scanners. Choose compact or high-capacity ADF, USB and Wi-Fi, OCR and secure workflows.",
       "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These 13 models use manufacturer-rated test conditions, not observed throughput or OCR accuracy. We separate region-specific Epson and Canon models rather than assuming different versions match.",
@@ -35215,6 +35215,31 @@
           "reference": {
             "label": "Brother ADS-4900W specification",
             "url": "https://www.brother-usa.com/p/desktop-scanners/ADS4900W"
+          }
+        },
+        {
+          "heading": "50-sheet feeder versus flatbed, A3 and optical resolution",
+          "body": "Epson DS-530II lists 50 sheets at 80gsm and 35ppm/70ipm at 300dpi. DS-1630 and DS-1660W combine a 50-sheet feeder with flatbed; their duplex speeds are different. Canon LiDE models provide single flatbed scanning, while DS-51000WN has native A3 glass. Use flatbed for suitable fragile originals rather than forcing them through rollers.",
+          "points": [
+            "Compare actual optical resolution and same scan mode; interpolated resolution and different source paths are not equivalent.",
+            "Native A3 glass is different from a folded A4 or software stitch workflow.",
+            "Check supported media weights and current OS/software."
+          ],
+          "reference": {
+            "label": "Epson DS-1630 exact optical specifications",
+            "url": "https://files.support.epson.com/docid/cpd5/cpd51808/source/scanners/source/specifications/references/ds1630/spex_general_scanner_ds1630.html"
+          }
+        },
+        {
+          "heading": "Portable USB feeder versus battery manual feed",
+          "body": "Canon P-215II and existing Brother ADS-1300 offer 20-sheet feeder workflows; the Canon lists different USB 2 and USB 3 speeds. Ricoh iX100 provides rechargeable simplex manual feed, not an ADF. Compare host power, batch size and supported local workflow.",
+          "points": [
+            "Use appropriate local scanning/permissions for sensitive records; no unapproved cloud transfers.",
+            "OCR result and legal accuracy require review."
+          ],
+          "reference": {
+            "label": "Ricoh iX100 exact specification",
+            "url": "https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_specification.html?model=ix100"
           }
         }
       ],
@@ -35457,6 +35482,150 @@
           "sourceNote": "Official manufacturer regional product specifications.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
           "uk_identifier": "Epson WorkForce ES-550W document scanner UK"
+        },
+        {
+          "name": "Canon CanoScan LiDE 400 flatbed scanner",
+          "us_identifier": "Canon CanoScan LiDE 400 flatbed scanner US",
+          "bestFor": "Flatbed photos and fragile documents",
+          "pros": [
+            "A4/letter flatbed, optical4800×4800 dpi",
+            "USB-C power/data, vertical stand and Z-lid up to21mm"
+          ],
+          "cons": [
+            "No ADF; one physical flatbed scan at a time",
+            "Check software and actual resolution/scan method"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.usa.canon.com/shop/p/canoscan-lide-400",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.canon.co.uk/store/canon-canoscan-lide-400-flatbed-scanner-black/2996C010/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Canon CanoScan LiDE 400 flatbed scanner UK"
+        },
+        {
+          "name": "Canon CanoScan LiDE 300 2995C010 flatbed scanner",
+          "uk_identifier": "Canon CanoScan LiDE 300 2995C010 flatbed scanner UK",
+          "bestFor": "USB-powered single-document flatbed",
+          "pros": [
+            "A4 flatbed optical2400×4800dpi",
+            "Four EZ buttons and Z-lid up to21mm"
+          ],
+          "cons": [
+            "No feeder; published A4 300dpi timing is conditional",
+            "Check current OS/software support"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.canon.co.uk/store/canon-canoscan-lide-300-flatbed-scanner-black/2995C010/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon imageFORMULA P-215II mobile document scanner",
+          "us_identifier": "Canon imageFORMULA P-215II mobile document scanner US",
+          "bestFor": "Portable USB-powered 20-sheet feeder",
+          "pros": [
+            "20-sheet ADF and USB power",
+            "USB3 mono15ppm/30ipm and colour10ppm/20ipm maker conditions"
+          ],
+          "cons": [
+            "Not battery-powered; USB2 limits differ",
+            "Check supported driver and actual media weight"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.usa.canon.com/shop/p/imageformula-p-215ii-mobile-document-scanner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.canon.co.uk/store/canon-imageformula-p-215ii-mobile-document-scanner/9705B003/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Canon imageFORMULA P-215II mobile document scanner UK"
+        },
+        {
+          "name": "Ricoh ScanSnap iX100 PA03688-B005 portable scanner",
+          "us_identifier": "Ricoh ScanSnap iX100 PA03688-B005 portable scanner US",
+          "bestFor": "Battery-powered single-sheet mobile scanning",
+          "pros": [
+            "Rechargeable battery and Wi-Fi/direct/USB",
+            "Maker5.2sec/page and conditional260 documents per charge"
+          ],
+          "cons": [
+            "Simplex manual feed, not automatic document feeder",
+            "Verify local scanning and optional cloud account rules"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://store.pfu-us.ricoh.com/pa03688-b005/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_specification.html?model=ix100.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson DS-1630 B11B239201 flatbed and ADF scanner",
+          "us_identifier": "Epson DS-1630 B11B239201 flatbed and ADF scanner US",
+          "bestFor": "Flatbed for photos and standard document feeder",
+          "pros": [
+            "50 sheets at80gsm; 25ppm simplex/10ipm duplex at300dpi",
+            "Optical1200×2400 flatbed, feeder600dpi"
+          ],
+          "cons": [
+            "Different optical resolutions for each path",
+            "Fragile items only on appropriate flatbed; no assumed legal OCR accuracy"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-1630-Flatbed-Color-Document-Scanner/p/B11B239201",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.support.epson.com/docid/cpd5/cpd51808/source/scanners/source/specifications/references/ds1630/spex_general_scanner_ds1630.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson WorkForce DS-1660W flatbed and ADF scanner",
+          "uk_identifier": "Epson WorkForce DS-1660W flatbed and ADF scanner UK",
+          "bestFor": "Network A4 hybrid flatbed/feeder",
+          "pros": [
+            "50-sheet feeder, 25ppm simplex/10ipm duplex at200/300dpi",
+            "WLAN/Wi-Fi Direct/USB"
+          ],
+          "cons": [
+            "A4, not A3 glass; consider DS-51000WN for native A3",
+            "Check software and actual scan settings"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-1660w/p/18804",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Epson WorkForce DS-51000WN A3 flatbed scanner",
+          "uk_identifier": "Epson WorkForce DS-51000WN A3 flatbed scanner UK",
+          "bestFor": "Native A3 glass for larger originals",
+          "pros": [
+            "A3 flatbed with network/Wi-Fi5 and USB host",
+            "Maker 4sec/page A4 at300dpi condition"
+          ],
+          "cons": [
+            "No ADF; size and scan timings depend on settings",
+            "A3 flatbed is distinct from stitched A4 pages"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-51000wn-networked-%26amp%3B-wi-fi-a3-flatbed-scanner/p/52302",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Epson WorkForce DS-530II 50-sheet duplex scanner",
+          "us_identifier": "Epson WorkForce DS-530II 50-sheet duplex scanner US",
+          "bestFor": "50-sheet feeder and one-pass duplex workflow",
+          "pros": [
+            "50 sheets at80gsm, 35ppm/70ipm at300dpi",
+            "Optical600dpi feeder, USB and supplied OCR software"
+          ],
+          "cons": [
+            "Not a flatbed; separate newer DS-530III generation",
+            "Check exact OS and software versions"
+          ],
+          "verdict": "Match media size, condition, optical resolution, supported host/driver and local scanning or cloud permissions. Use a flatbed for suitable fragile originals; confirm exact feeder paper limits. No OCR legal-accuracy, privacy or throughput guarantee.",
+          "source": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-530-II-Color-Duplex-Document-Scanner/p/B11B261202",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-530ii/p/30511.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Verify current driver and included supplies.",
+          "uk_identifier": "Epson WorkForce DS-530II 50-sheet duplex scanner UK"
         }
       ],
       "faqs": [
