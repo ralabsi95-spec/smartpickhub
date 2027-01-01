@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4168,
+    "productCount": 4178,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -18674,12 +18674,12 @@
       "title": "TV Soundbars: UK and US Guide to Dialogue, Atmos and Subwoofers",
       "category": "Audio & Home Entertainment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare a compact optical bar, HDMI eARC all-in-one, and 3.1.2-channel soundbar with subwoofer. Check TV ports, dialogue settings and installation space.",
+      "summary": "Compare 13 US and UK TV soundbars by physical bar/sub/rear arrangement, virtual versus actual upward channels, ARC/eARC/optical and source HDMI passthrough.",
       "seoTitle": "TV Soundbars UK & US: Dialogue, HDMI eARC and Dolby Atmos",
-      "seoDescription": "Compare Sonos Ray, Beam Gen 2 and Samsung HW-Q600F for compact or no-subwoofer setups, optical vs HDMI eARC, dialogue and Dolby Atmos.",
+      "seoDescription": "Compare 13 TV soundbars US and UK: one-bar, separate sub or physical rears, virtual vs up-firing channels, HDMI ARC/eARC, optical and source inputs.",
       "introduction": "Start with the port on your TV, not its brand or the largest channel number. The Sonos Ray is a compact optical-input option for a small cabinet. The Beam (Gen 2) offers HDMI ARC/eARC and virtualised height effects for supported Dolby Atmos content without requiring a separate subwoofer. The Samsung HW-Q600F adds dedicated up-firing speakers and a subwoofer; use the UK /XU or US /ZA model and confirm TV compatibility. These are manufacturer-documented trade-offs, not listening tests.",
       "buyingChecklist": [
         "Check that your TV actually has an optical output or HDMI port labelled ARC/eARC. Standard HDMI sockets do not automatically send TV sound back. Match the TV, bar, source format and cable; optical is an alternative but does not deliver the same high-bandwidth Atmos formats as HDMI eARC.",
@@ -18743,6 +18743,186 @@
           "verdict": "Choose this if you have room for the subwoofer and clear space above the up-firing speakers. For a console at 120 Hz, verify the TV/console chain before using the bar as a passthrough device. Use the exact regional suffix rather than importing a different power package.",
           "source": "https://www.samsung.com/uk/audio-devices/soundbar/q600f-q-series-soundbar-with-subwoofer-black-hw-q600f-xu/",
           "sourceNote": "Samsung UK HW-Q600F/XU and US HW-Q600F/ZA product pages specify 3.1.2ch, eARC, Atmos, Game Pro features and 4K/60 Hz passthrough; UK business spec confirms bracket and subwoofer power. US: https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbar-3-1-2-ch-subwoofer-sku-hw-q600f-za/ . US manufacturer support notes no SmartThings app for Q600F. Verify Q-Symphony model compatibility."
+        },
+        {
+          "name": "Sony HT-S400 2.1 Soundbar",
+          "bestFor": "Simple bar and included subwoofer",
+          "pros": [
+            "2.1 actual fronts plus separate wireless subwoofer requiring mains",
+            "HDMI ARC output and optical; S-Force virtual surround, Dolby Digital"
+          ],
+          "cons": [
+            "No HDMI source input; no Atmos or video passthrough claim",
+            "Verify local mains and TV ARC/optical support; wireless sub still needs outlet"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://electronics.sony.com/audio/soundbars/all-soundbars/p/hts400?sku=hts400",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/sound-bars/ht-s400/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-S400 2.1 Soundbar US",
+          "uk_identifier": "Sony HT-S400 2.1 Soundbar UK"
+        },
+        {
+          "name": "Sony HT-S2000 3.1 Soundbar",
+          "bestFor": "One-bar design with virtual height",
+          "pros": [
+            "Three fronts plus built-in dual sub; virtual surround/height",
+            "HDMI eARC/ARC output and optical, optional SA-SW3/SW5 and SA-RS3S"
+          ],
+          "cons": [
+            "Optional sub/rears not included; confirm exact compatibility",
+            "No source HDMI passthrough; check TV audio and regional adapter"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://electronics.sony.com/audio/soundbars/all-soundbars/p/hts2000-uc2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/support/sound-bars-home-theater-systems-sound-bars-surround-speakers/ht-s2000/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-S2000 3.1 Soundbar US",
+          "uk_identifier": "Sony HT-S2000 3.1 Soundbar UK"
+        },
+        {
+          "name": "Sony HT-A3000 3.1 Soundbar",
+          "bestFor": "Integrated sub with optional compatible surround system",
+          "pros": [
+            "Three front channels and dual built-in sub; virtual spatial engines",
+            "eARC/ARC output and optical, Wi-Fi/Bluetooth; optional SA-SW3/SW5 and SA-RS3S/RS5"
+          ],
+          "cons": [
+            "Optional hardware not included; check supported combination and firmware",
+            "No source HDMI passthrough; codec support depends on connection and TV"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.sony.com/electronics/support/sound-bars-home-theater-systems-sound-bars/ht-a3000/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sony.co.uk/electronics/sound-bars/ht-a3000/specifications",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony HT-A3000 3.1 Soundbar US",
+          "uk_identifier": "Sony HT-A3000 3.1 Soundbar UK"
+        },
+        {
+          "name": "Samsung HW-Q800F 5.1.2 Soundbar",
+          "bestFor": "Physical side/top drivers and separate supplied sub",
+          "pros": [
+            "5.1.2 configuration, sub included, optional compatible SWA-9500S rears",
+            "HDMI source input/eARC output; maker lists4K60 passthrough"
+          ],
+          "cons": [
+            "Rears not included; sub/rears require power; regional models differ",
+            "Do not assume 4K120 or universal TV passthrough"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.samsung.com/us/support/televisions-home-audio/home-audio/?modelCode=HW-Q800F%2FZA",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.samsung.com/uk/audio-devices/soundbar/q800f-q-series-soundbar-with-subwoofer-black-hw-q800f-xu/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsung HW-Q800F ZA US",
+          "uk_identifier": "Samsung HW-Q800F XU UK"
+        },
+        {
+          "name": "Samsung HW-Q990F 11.1.4 Soundbar",
+          "bestFor": "Physical sub and separate included rear enclosures",
+          "pros": [
+            "11.1.4 system with separate sub and two rear enclosures including physical up-firing channels",
+            "eARC and4K120 passthrough manufacturer listed"
+          ],
+          "cons": [
+            "Verify regional power and each rear outlet; check actual TV/source signal",
+            "No guaranteed spatial effect or room coverage"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://images.samsung.com/is/content/samsung/p6pim/us/hw-q990f-za/specsheet/us-specsheet-hw-q990f-za-545838425.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.samsung.com/uk/audio-devices/soundbar/q990f-q-series-soundbar-with-subwoofer-and-rear-speakers-black-hw-q990f-xu/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsung HW-Q990F ZA US",
+          "uk_identifier": "Samsung HW-Q990F XU UK"
+        },
+        {
+          "name": "Sonos Arc Ultra Soundbar",
+          "bestFor": "Single enclosure with spatial rendering",
+          "pros": [
+            "14 physical drivers in one bar, maker9.1.4 spatial rendering",
+            "HDMI eARC/ARC only; separately sold optical adapter; Sub/Era300 optional"
+          ],
+          "cons": [
+            "No physically separate included rear speakers or source HDMI passthrough",
+            "Lossless formats depend on eARC TV/source and compatible settings"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.sonos.com/en-us/shop/arc-ultra",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.sonos.com/en-gb/shop/arc-ultra-black",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sonos Arc Ultra Soundbar US",
+          "uk_identifier": "Sonos Arc Ultra Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 300MK2 5.0 Soundbar",
+          "bestFor": "One bar with HDMI source input and virtual height",
+          "pros": [
+            "5.0 bar with five racetrack drivers plus four tweeters; virtual Atmos height",
+            "One HDMI source input, eARC output, optical,4K HDR10+/Dolby Vision passthrough"
+          ],
+          "cons": [
+            "No separate sub, rear or physical upward driver claim",
+            "Check exact supported format; USB playback differs by region"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-300MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/BAR-300MK2.html?dwvar_BAR-300MK2_color=Black-UK-Current",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 300MK2 5.0 Soundbar US",
+          "uk_identifier": "JBL Bar 300MK2 5.0 Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 500MK2 5.1 Soundbar",
+          "bestFor": "Separate included sub and virtual height",
+          "pros": [
+            "5.1 includes separate wireless10in sub; no included rears",
+            "HDMI source input/eARC output, optical,4K Dolby Vision passthrough"
+          ],
+          "cons": [
+            "Sub needs mains; virtual height not separate upward speaker",
+            "USB media playback US only per maker; check region and TV"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-500MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/JBLBAR500M2BLKEP.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 500MK2 5.1 Soundbar US",
+          "uk_identifier": "JBL Bar 500MK2 5.1 Soundbar UK"
+        },
+        {
+          "name": "JBL Bar 800MK2 7.1 Soundbar",
+          "bestFor": "Detachable rear pair with virtual Atmos height",
+          "pros": [
+            "7.1 actual detachable battery rear pair and separate10in mains sub",
+            "HDMI eARC/optical, rears dock for charging; virtual, not physical up-firing"
+          ],
+          "cons": [
+            "Confirm rear battery/recharge and sub outlet",
+            "No guaranteed Atmos effect or physical upward driver claim"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://uk.jbl.com/BAR-800MK2.html/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "JBL Bar 800MK2 7.1 Soundbar UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "JBL Bar 1000MK2 7.1.4 Soundbar",
+          "bestFor": "Detachable surround and physical up-firing",
+          "pros": [
+            "7.1.4, two upward bar drivers plus two upward detachable rear drivers; separate10in mains sub",
+            "Three HDMI source inputs, eARC output and optical,4K HDR10+/Dolby Vision passthrough"
+          ],
+          "cons": [
+            "Check actual source/TV supported formats and regional power; USB media US only",
+            "Recharge rear units as directed; no room coverage or sound quality assurance"
+          ],
+          "verdict": "Match actual TV HDMI ARC/eARC or optical and supported source formats, physical speakers and TV stand clearance. Confirm regional power, included sub/rear pieces and compatible optional accessories. No sound quality, room coverage or playback-format guarantee.",
+          "source": "https://www.jbl.com/BAR-1000MK2.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.jbl.com/BAR-1000MK2.html/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar US",
+          "uk_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar UK"
         }
       ],
       "faqs": [
@@ -18761,8 +18941,41 @@
         {
           "question": "Can I wall mount a soundbar below any television?",
           "answer": "Measure the available width, cable clearance and TV sensors, and confirm the bracket or optional mount designed for the exact bar. A wall below the TV may work for Ray, Beam or Q600F if installed according to its instructions. Do not block up-firing channels or assume a generic TV mounting bracket supports the bar."
+        },
+        {
+          "question": "Does a 9.1.4 soundbar necessarily come with separate rear speakers?",
+          "answer": "No. A channel rendering label can refer to a single bar with multiple internal drivers. Check physical boxes, included rear speakers, upward-facing hardware and optional components separately."
         }
-      ]
+      ],
+      "decisionSections": [
+        {
+          "heading": "Physical speakers versus virtual or rendered channels",
+          "body": "Sony HT-S2000 and HT-A3000 use a single 3.1 bar with built-in sub drivers and virtual height. Sonos Arc Ultra renders maker9.1.4 with14 drivers in a single enclosure, not included separate rears. Samsung Q990F and JBL1000MK2 have physical separate rear units and physical up-firing channels.",
+          "points": [
+            "Check what is included, what is optional and exact rear/sub compatibility.",
+            "Wireless usually refers to signal; separate mains or rechargeable battery may still be necessary.",
+            "No guaranteed height, room coverage or sound quality from channel count alone."
+          ],
+          "reference": {
+            "label": "Sonos Arc Ultra official model",
+            "url": "https://www.sonos.com/en-us/shop/arc-ultra"
+          }
+        },
+        {
+          "heading": "TV-return port versus HDMI source input",
+          "body": "Sony S400 has ARC and optical, while S2000/A3000 and Sonos Arc Ultra have eARC/ARC return without HDMI source passthrough. JBL300/500MK2 add a separate source input; Samsung Q800F lists4K60 pass and Q990F4K120. Actual TV and source format support determine playback.",
+          "points": [
+            "Check exact TV ARC/eARC ports, audio output/passthrough and source format.",
+            "Do not infer Dolby Atmos or video passthrough from optical or HDMI label alone.",
+            "Measure under-screen clearance and confirm regional power for all included hardware."
+          ],
+          "reference": {
+            "label": "JBL Bar 300MK2 official product",
+            "url": "https://www.jbl.com/BAR-300MK2.html"
+          }
+        }
+      ],
+      "showDecisionSections": true
     },
     {
       "slug": "humidifiers-uk-buying-guide",
