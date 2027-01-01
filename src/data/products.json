@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4278,
+    "productCount": 4284,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -74761,10 +74761,10 @@
       "title": "Power Cut Torches and Lanterns UK: AA, USB-C and Wind-Up Lights",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three UK lights for directional walking light and room illumination, including replaceable-cell and wind-up options.",
+      "summary": "Compare nine UK household power-cut lights by area versus directed light, replaceable AA/AAA or rechargeable power, crank/solar support and documented mode ratings.",
       "seoTitle": "Power Cut Torches and Lanterns UK: AA, USB-C and Wind-Up Lights",
       "seoDescription": "Compare UK LED torches and lanterns for power cuts by beam shape, battery fallback, USB charging and usable low modes.",
       "introduction": "A handheld torch is useful for locating objects and moving around a room; a lantern spreads light across a shared area. Start with the equipment you already have and choose a backup battery arrangement that matches your household. Government preparedness guidance recommends a torch and spare batteries. These are manufacturer specifications, not measured illumination, emergency-readiness or endurance tests.",
@@ -74828,6 +74828,32 @@
             "label": "UK Be Ready household guidance",
             "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
           }
+        },
+        {
+          "heading": "Directed torch or shared-area lantern",
+          "body": "Ledlenser P4 Core uses two AAA cells and documents60lm/9h mid mode; ML6 is an area lantern, with standard550lm/4h and brief750lm boost for15 seconds. Outwell Carnelian DC200 and Solaris M provide dimmable area light. Choose format by intended household task, not brightness rankings.",
+          "points": [
+            "Compare lumen and runtime at the same named mode; boost is not sustained output.",
+            "Do not infer whole room coverage or operating reliability from ratings.",
+            "Keep separate lighting and official information channels during an outage."
+          ],
+          "reference": {
+            "label": "Ledlenser ML6 exact maker model",
+            "url": "https://ledlenser.co.uk/products/ml6"
+          }
+        },
+        {
+          "heading": "Replaceable batteries and supplementary hand-crank/solar",
+          "body": "VARTA F20 uses ordinary supplied AA, while Dynamo L10RH has rechargeable Li-ion and USB-C or crank power. Outwell Solaris M lists approved replaceable 18650 rechargeable cells and solar assistance. Crank or solar input does not establish a full battery recharge.",
+          "points": [
+            "Only use exact maker-approved battery types; do not mix old/new or different chemistries.",
+            "Keep chargers dry, follow model instructions, and avoid charging damaged packs.",
+            "Check IP rating only for tested conditions; never assume unrestricted wet use."
+          ],
+          "reference": {
+            "label": "UK government preparedness guidance",
+            "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
+          }
         }
       ],
       "products": [
@@ -74881,6 +74907,108 @@
           "source": "https://ledlenser.co.uk/collections/everyday-use/products/p5r-rechargeable-torch-750-lumens",
           "sourceNote": "UK manufacturer model information, not independent testing.",
           "availabilityNote": "Amazon UK exact-model search only. Confirm the regional version, exact package, seller, battery and charging accessories, recall status, stock and return terms; direct listing and price are not verified."
+        },
+        {
+          "name": "Ledlenser P4 Core 2021 Battery Operated Torch",
+          "bestFor": "Compact directed light with replaceable cells",
+          "pros": [
+            "Two AAA alkaline or approved NiMH; focus-adjustable penlight",
+            "60lm mid mode/9h stated; IP54, pocket clip"
+          ],
+          "cons": [
+            "Mid mode pair not maximum-mode runtime",
+            "Use only maker-approved cells; no waterproof or emergency guarantee"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://ledlenser.co.uk/products/p4-core-battery-operated-torch",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ledlenser P4 Core 2021 Battery Operated Torch UK"
+        },
+        {
+          "name": "Ledlenser ML6 Rechargeable Lantern",
+          "bestFor": "Area light with removable base and hook",
+          "pros": [
+            "Supplied18650 Li-ion; USB charging, output from stored battery",
+            "Maker standard550lm/4h and separate750lm boost only15sec"
+          ],
+          "cons": [
+            "Do not interpret boost as sustained output; connector type not assumed",
+            "USB out reduces light battery duration; no phone charge guarantee"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://ledlenser.co.uk/products/ml6",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ledlenser ML6 Rechargeable Lantern UK"
+        },
+        {
+          "name": "Outwell Carnelian DC 200 Rechargeable Lantern",
+          "bestFor": "Dimmable warm area light and USB-C",
+          "pros": [
+            "1200mAh Li-ion, USB-C recharge,2700K warm white",
+            "200lm stated max,10–100% adjustment, carrying/hanging handle"
+          ],
+          "cons": [
+            "No matched runtime or IP rating confirmed here",
+            "Use approved charging instructions, not for assured emergency lighting"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://www.outwell.com/en-gb/ecommerce/accessories/lighting/lanterns/carnelian-dc-200",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Outwell Carnelian DC 200 Rechargeable Lantern UK"
+        },
+        {
+          "name": "Outwell Solaris M Rechargeable Solar Lantern",
+          "bestFor": "Area light with supplementary solar and USB-C",
+          "pros": [
+            "300lm 360-degree area light, dimmable, warm yellow/white settings",
+            "Integrated solar panel, USB-C in/out, maker replaceable18650 rechargeable cells"
+          ],
+          "cons": [
+            "Solar is supplementary, not guaranteed recharge; approved exact chemistry/voltage/capacity only",
+            "Runtime not established; use maker conditions, no arbitrary cell substitution"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://www.outwell.com/en-gb/ecommerce/accessories/solaris-m",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Outwell Solaris M Rechargeable Solar Lantern UK"
+        },
+        {
+          "name": "VARTA Day Light Multi LED F20 Type16632",
+          "bestFor": "Simple standard AA directed torch",
+          "pros": [
+            "Two supplied AA alkaline, one mode",
+            "163.5mm length and lanyard"
+          ],
+          "cons": [
+            "Maker older UK page and catalogue disagree on lumen/runtime pair; omitted",
+            "Confirm exact local version and conditions; no reliability claim"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://www.varta-ag.com/uk/consumer/product-categories/lights/day-light-multi-led-f20",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VARTA Day Light Multi LED F20 Type16632 UK"
+        },
+        {
+          "name": "VARTA Dynamo Lantern L10RH Type17670",
+          "bestFor": "USB-C or manual crank lantern",
+          "pros": [
+            "350mAh Li-ion per catalogue, USB-C or hand-crank charging",
+            "Three modes with warm white/red,50lm max, IP54 and hook"
+          ],
+          "cons": [
+            "Crank input varies, no guaranteed runtime; not waterproof",
+            "Keep dry charging components and follow exact instructions"
+          ],
+          "verdict": "Match ordinary household area or directed lighting, battery type and manufacturer mode-specific ratings. Keep charger dry, use approved cells only and follow guidance. No guaranteed emergency operation, runtime, beam or weather safety.",
+          "source": "https://www.varta-ag.com/en/about-varta/news-press/details/brings-light-into-the-dark-at-all-times-the-dynamo-lantern-l10rh",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK documentation https://www.varta-ag.com/uk/consumer/service/downloads-consumer; catalogue https://www.varta-ag.com/fileadmin/varta/consumer/downloads/general-catalogue/en/9018212241_EN_GC_SS2026_v00_SS-MQ.pdf#page=67",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "VARTA Dynamo Lantern L10RH Type17670 UK"
         }
       ],
       "faqs": [
@@ -74895,6 +75023,10 @@
         {
           "question": "Does winding guarantee light for the whole outage?",
           "answer": "No. Manual charging is a supplemental energy source; light mode, battery condition and winding effort affect use. Maintain a separate backup."
+        },
+        {
+          "question": "Can a lantern’s boost lumen rating be compared to another model’s low-mode runtime?",
+          "answer": "No. Match the same mode and test conditions. A short boost only lasts the time specified; actual operating time depends on model, battery and setting."
         }
       ]
     },
