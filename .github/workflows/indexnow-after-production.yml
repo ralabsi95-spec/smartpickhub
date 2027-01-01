@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: smartpickhub-indexnow-production
@@ -58,11 +59,34 @@ jobs:
           echo "Cloudflare did not serve the tested commit within 10 minutes."
           exit 1
 
-      - name: Identify material changed URLs from exact tested release and its first parent
+      - name: Read prior confirmed and attempt-only artifact ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | .name' > /tmp/smartpickhub-indexnow-ledger.txt
+
+      - name: Identify material changed URLs from last confirmed ancestor
         run: node scripts/select-indexnow-delta.mjs
         env:
           EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
           INDEXNOW_DELTA_FILE: /tmp/smartpickhub-indexnow-delta.json
+          INDEXNOW_LEDGER_FILE: /tmp/smartpickhub-indexnow-ledger.txt
+
+      - name: Record conservative per-release attempt before notification
+        if: env.INDEXNOW_ALREADY_ATTEMPTED != 'true'
+        env:
+          EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          mkdir -p test-reports
+          printf '%s\n' "$EXPECTED_DEPLOYMENT_SHA" > test-reports/indexnow-attempt.txt
+      - uses: actions/upload-artifact@v4
+        if: env.INDEXNOW_ALREADY_ATTEMPTED != 'true'
+        with:
+          name: sp-indexnow-attempt-${{ github.event.workflow_run.head_sha }}
+          path: test-reports/indexnow-attempt.txt
+          if-no-files-found: error
+          retention-days: 90
 
       - name: Notify IndexNow after live robots, sitemap and key checks
         run: npm run indexnow
@@ -70,3 +94,13 @@ jobs:
           PUBLIC_SITE_URL: https://smartpickhub.net
           EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
           INDEXNOW_DELTA_FILE: /tmp/smartpickhub-indexnow-delta.json
+          INDEXNOW_CONFIRMATION_FILE: test-reports/indexnow-confirmation.json
+
+      - name: Persist confirmed checkpoint only after accepted notification or verified empty delta
+        uses: actions/upload-artifact@v4
+        if: success() && hashFiles('test-reports/indexnow-confirmation.json') != ''
+        with:
+          name: sp-indexnow-confirmed-${{ github.event.workflow_run.head_sha }}
+          path: test-reports/indexnow-confirmation.json
+          if-no-files-found: error
+          retention-days: 90

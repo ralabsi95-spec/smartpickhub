@@ -25,7 +25,7 @@ export function parseRelatedMap(text) {
     if(entry[2].replace(/['"][a-z0-9-]+['"]/g,'').replace(/[\s,]/g,'')!=='')return null;
     out.set(entry[1],ids);
   }
-  return out;
+  return {entries:out,remainder:text.replace(match[0],'export const relatedGuideSlugs = {} as const;')};
 }
 export function parseDecisionBriefBlocks(text) {
   if(typeof text!=='string')return null;
@@ -52,7 +52,8 @@ export function planIndexNowDelta(before, after, changedPaths,context={}) {
   const homeState = gs => [gs.length,gs.reduce((n,g)=>n+(g.products??[]).length,0),gs.slice(0,6).map(g=>[g.slug,g.title,g.summary,g.category])];
   if(json(homeState([...previous.values()]))!==json(homeState([...current.values()])))paths.add('/');
   if(changed.length)reasons.push(changed.length+' materially changed published guide records');
-  const oldRelated=parseRelatedMap(context.relatedBefore), newRelated=parseRelatedMap(context.relatedAfter);
+  const oldMap=parseRelatedMap(context.relatedBefore), newMap=parseRelatedMap(context.relatedAfter);
+  const oldRelated=oldMap?.entries,newRelated=newMap?.entries;
   if(oldRelated&&newRelated){
     for(const [slug,ids] of newRelated)if(current.has(slug)){
       const oldIds=oldRelated.get(slug)??[];
@@ -71,7 +72,7 @@ export function planIndexNowDelta(before, after, changedPaths,context={}) {
       allGuides();reasons.push('Shared guide rendering or shopping configuration: '+f);continue;
     }
     if(f==='src/data/related-guides.ts'){
-      if(!oldRelated||!newRelated){allGuides();reasons.push('Related map cannot be safely scoped');}
+      if(!oldRelated||!newRelated||oldMap.remainder!==newMap.remainder){allGuides();reasons.push('Related map code changed or cannot be safely scoped');}
       continue;
     }
     if(f==='src/data/decision-briefs.mjs'){
@@ -112,13 +113,31 @@ export function selectEligibleUrls(pageUrls, manifest, expectedSha) {
   return pageUrls.filter(u=>requested.has(u));
 }
 
+export function chooseConfirmedBase(firstParentNewestFirst, artifactNames, expectedSha) {
+  if (firstParentNewestFirst[0]!==expectedSha) throw Error('First-parent chain does not start at expected release');
+  const confirmed=new Set(), attempted=new Set();
+  for(const name of artifactNames){
+    const m=String(name).trim().match(/^sp-indexnow-(confirmed|attempt)-([a-f0-9]{40})$/);
+    if(!m)continue;
+    (m[1]==='confirmed'?confirmed:attempted).add(m[2]);
+  }
+  return {
+    confirmedBase:firstParentNewestFirst.slice(1).find(sha=>confirmed.has(sha))??null,
+    alreadyAttempted:confirmed.has(expectedSha)||attempted.has(expectedSha),
+  };
+}
+
 if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]){
   const sha=process.env.EXPECTED_DEPLOYMENT_SHA;
   const destination=process.env.INDEXNOW_DELTA_FILE;
   if(!/^[a-f0-9]{40}$/.test(sha??'')||!destination)throw Error('Exact EXPECTED_DEPLOYMENT_SHA and INDEXNOW_DELTA_FILE required');
   const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:100*1024*1024}).trim();
   if(git('rev-parse','HEAD')!==sha)throw Error('Release checkout mismatch');
-  const baseSha=git('rev-parse',sha+'^1');
+  const ledgerFile=process.env.INDEXNOW_LEDGER_FILE;
+  if(!ledgerFile)throw Error('Artifact ledger lookup is required to avoid replay or lost deltas');
+  const ledger=fs.readFileSync(ledgerFile,'utf8').split('\n').filter(Boolean);
+  const selection=chooseConfirmedBase(git('rev-list','--first-parent',sha).split('\n'),ledger,sha);
+  const baseSha=selection.confirmedBase??git('rev-parse',sha+'^1');
   const before=JSON.parse(git('show',baseSha+':src/data/products.json'));
   const after=JSON.parse(git('show',sha+':src/data/products.json'));
   const changedPaths=git('diff','--name-only',baseSha,sha).split('\n').filter(Boolean);
@@ -128,6 +147,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]){
     briefBefore:snapshot(baseSha,'src/data/decision-briefs.mjs'),briefAfter:snapshot(sha,'src/data/decision-briefs.mjs'),
     compareQuickMarketChoices:!changedPaths.some(f=>['src/data/market-shopping.mjs','src/data/product-safety-holds.mjs'].includes(f)),
   })};
+  manifest.baselineConfirmed=Boolean(selection.confirmedBase);
+  manifest.alreadyAttempted=selection.alreadyAttempted;
+  if(!selection.confirmedBase){manifest.mode='all';manifest.paths=[];manifest.reasons.push('No confirmed ancestor ledger yet; conservative one-time or recovery sitemap scope.');}
+  if(process.env.GITHUB_ENV)fs.appendFileSync(process.env.GITHUB_ENV,'INDEXNOW_ALREADY_ATTEMPTED='+String(selection.alreadyAttempted)+'\n');
   fs.writeFileSync(destination,JSON.stringify(manifest,null,2)+'\n');
   console.log('IndexNow material delta: '+manifest.mode+'; '+manifest.paths.length+' explicit route(s); '+manifest.reasons.join('; '));
 }

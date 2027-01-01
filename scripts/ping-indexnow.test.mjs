@@ -143,3 +143,5 @@ test('missing or stale delta fails closed after exact live verification; no POST
   run(t,{env:{INDEXNOW_DELTA_FILE:''},failure:true});
   run(t,{delta:{expectedSha:'c'.repeat(40),baseSha:'b'.repeat(40),mode:'selected',paths:['/']},failure:true});
 });
+
+test('known exact prior attempt verifies live but never replays POST',t=>run(t,{delta:{expectedSha:sha,baseSha:'b'.repeat(40),mode:'selected',paths:['/'],alreadyAttempted:true}}));

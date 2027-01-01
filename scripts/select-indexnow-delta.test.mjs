@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { planIndexNowDelta,selectEligibleUrls } from './select-indexnow-delta.mjs';
+import { planIndexNowDelta,selectEligibleUrls,chooseConfirmedBase } from './select-indexnow-delta.mjs';
 const g=(slug,verdict='Choose documented design')=>({slug,title:slug,summary:slug,category:'Home',publicationStatus:'published',editorialStatus:'Approved for publication',products:[{name:'One',verdict}]});
 const a=g('alpha'),b=g('beta'),sha='a'.repeat(40),base='b'.repeat(40),urls=['https://smartpickhub.net/','https://smartpickhub.net/guides/','https://smartpickhub.net/guides/alpha/','https://smartpickhub.net/guides/beta/'];
 test('changed card content notifies only changed guide; unchanged guide and homepage excluded',()=>{const v=planIndexNowDelta({guides:[a,b]},{guides:[g('alpha','Specific new buying decision'),b]},['src/data/products.json']);assert.deepEqual(v.paths,['/guides/alpha/']);assert.deepEqual(selectEligibleUrls(urls,{...v,expectedSha:sha,baseSha:base},sha),[urls[2]]);});
@@ -21,4 +21,22 @@ test('one changed decision brief block selects just that guide if rendering code
  const after=prior.replace("model:'One'","model:'New One'");
  const delta=planIndexNowDelta({guides:[a,b]},{guides:[a,b]},['src/data/decision-briefs.mjs'],{briefBefore:prior,briefAfter:after});
  assert.deepEqual(delta.paths,['/guides/alpha/']);
+});
+
+test('skipped preceding commit accumulates changes since last confirmed ancestor',()=>{
+ const current='c'.repeat(40), skipped='b'.repeat(40), ack='a'.repeat(40);
+ const r=chooseConfirmedBase([current,skipped,ack],['sp-indexnow-confirmed-'+ack,'sp-indexnow-attempt-'+skipped],current);
+ assert.deepEqual(r,{confirmedBase:ack,alreadyAttempted:false});
+ const delta=planIndexNowDelta({guides:[a,b]},{guides:[g('alpha','changed in skipped commit'),g('beta','changed later')]},['src/data/products.json']);
+ assert.deepEqual(delta.paths,['/guides/alpha/','/guides/beta/']);
+});
+test('same release attempt prevents blindly replaying; unknown ancestor not accepted',()=>{
+ const now='c'.repeat(40), prev='b'.repeat(40), alien='f'.repeat(40);
+ assert.deepEqual(chooseConfirmedBase([now,prev],['sp-indexnow-confirmed-'+alien,'sp-indexnow-attempt-'+now],now),{confirmedBase:null,alreadyAttempted:true});
+});
+test('related map transformations outside map trigger conservative shared-guide scope',()=>{
+ const prior="export const relatedGuideSlugs = {\n  'alpha': ['beta'],\n  'beta': ['alpha'],\n} as const;";
+ const after=prior+"\nrelatedGuideSlugs.alpha.push('extra');";
+ const delta=planIndexNowDelta({guides:[a,b]},{guides:[a,b]},['src/data/related-guides.ts'],{relatedBefore:prior,relatedAfter:after});
+ assert.deepEqual(delta.paths,['/guides/alpha/','/guides/beta/']);
 });
