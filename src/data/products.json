@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1759,
+    "productCount": 1766,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -28216,12 +28216,12 @@
       "title": "Best Conventional Electric Tank Water Heaters US: Short, Tall and Lowboy",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six exact US conventional electric resistance storage water heaters by nominal and rated capacity, first-hour output, fit and protection features.",
+      "summary": "Compare thirteen exact US conventional electric resistance storage water heaters by nominal and rated capacity, first-hour output, installation fit, grid-capable and protection features.",
       "seoTitle": "Best Electric Tank Water Heaters US | Short, Tall & Lowboy",
-      "seoDescription": "Compare A. O. Smith and Rheem US conventional electric storage water heaters: 28, 38, 40, 50 and 55 gallon nominal, first-hour rating and replacement fit.",
+      "seoDescription": "Compare thirteen exact US conventional electric resistance storage water heaters by nominal and rated capacity, first-hour output, installation fit, grid-capable and protection features.",
       "introduction": "A conventional electric resistance storage water heater is different from a heat pump or an instantaneous tankless heater. Choose the exact tank shape, connection orientation, actual hot-water demand and compatibility with the existing site. Product first-hour and efficiency figures below are manufacturer declarations, not independent tests, installation approval or savings estimates.",
       "buyingChecklist": [
         "Compare declared first-hour rating and rated storage against real household peak demand, not just a model number or nominal volume.",
@@ -28229,7 +28229,8 @@
         "Have qualified electrical service verify the exact model electrical requirements and existing circuit.",
         "Check current EnergyGuide data; do not use family maximum UEF or ambiguous product marketing as exact model values.",
         "Evaluate local code, potable water and anti-scald protection, temperature/pressure relief, drainage and expected water conditions with a qualified installer.",
-        "Verify exact manufactured-housing suitability where relevant and current model/serial recall, warranty and dealer terms."
+        "Verify exact manufactured-housing suitability where relevant and current model/serial recall, warranty and dealer terms.",
+        "Ask about exact utility demand-response program compatibility, manufacturer warranty, current recall notices and approved maintenance parts; only a qualified installer should specify changes."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -28270,6 +28271,42 @@
           "reference": {
             "label": "CPSC tap-water scald safety",
             "url": "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf"
+          }
+        },
+        {
+          "heading": "Recovery, household demand and electric supply are separate choices",
+          "body": "PNNL Building America provides a first-hour sizing method for storage water heaters. A larger household may need more peak-hour hot water, but bathroom count alone is not enough. The EETU-40 lists a 55-gallon first-hour rating; PETU-55 states 75 gallons; EELBU-50 lowboy lists 48 nominal and 55 FHR. Compare like-for-like rated conditions. Higher element input does not imply fit with an existing circuit.",
+          "points": [
+            "Ask a qualified installer to confirm demand, electrical supply, actual tank dimensions, clearances, access, connection position, required expansion/relief and drain protection. Do not install or alter wiring, pressure relief, temperature controls or plumbing yourself.",
+            "For around 80-gallon storage, compare currently documented heat-pump choices such as manufacturer HPTU-80CTA, a different category. Do not assume a conventional commercial tank is lawful or suitable for an ordinary home: https://www.hotwater.com/products/HPTU-80CTA-SG130.html."
+          ],
+          "reference": {
+            "label": "PNNL first-hour rating methodology",
+            "url": "https://basc.pnnl.gov/redcalc/tool/dhw-first-hour-rating"
+          }
+        },
+        {
+          "heading": "Smart grid port and compatible utility programme",
+          "body": "A. O. Smith EETU-40, EETU-50, EELBU-50 and PETU-55 identify CTA-2045 EcoPort communication for local demand response. The local utility must supply or approve the exact compatible module and program. HESFA-50 adds connected and leak-protection features; verify the exact model and consumer program terms.",
+          "points": [
+            "Do not infer that a port means enrollment, rebate, lower bill or a compatible arbitrary control module. Obtain utility and qualified-installer confirmation.",
+            "Exact manufacturer warranty and regional installation conditions apply; compare written tank/parts/labor/exclusions and transferability terms rather than assuming the longest headline is best."
+          ],
+          "reference": {
+            "label": "Manufacturer exact grid-capable EETU-40",
+            "url": "https://www.hotwater.com/products/grid-capable-proline/eetu-40-100/100364461.html"
+          }
+        },
+        {
+          "heading": "Manufactured housing and specific replacement parts",
+          "body": "EMHS-40W 100 is labelled a 120V mobile-home water heater by the manufacturer and is identified as HUD-compliant. This does not mean any standard 120V outlet or other manufactured-home site is suitable. Check the full model, actual nameplate, applicable local requirements and approved professional installation.",
+          "points": [
+            "Temperature-pressure relief valves, expansion control, mixing valves, anodes, thermostats, elements and drain parts must match exact appliance and site design. Ask the qualified installer to specify approved parts; no repair or bypass instructions are provided.",
+            "A 2016 CPSC Rheem Performance Platinum recall concerns particular 40/50/80-gallon units with overheating controls. Verify current model and serial eligibility; affected products require the official remedy. https://www.cpsc.gov/Recalls/2016/Rheem-Recalls-to-Repair-Water-Heaters"
+          ],
+          "reference": {
+            "label": "A. O. Smith EMHS-40W exact mobile-home model",
+            "url": "https://www.hotwater.com/products/mobile-home-proline/emhs-40w-100/100317020.html"
           }
         }
       ],
@@ -28381,6 +28418,125 @@
           "source": "https://www.rheem.com/product/rheem-performance-platinum-gladiator-xe55t12cs45u0/",
           "sourceNote": "Official exact XE55T12CS45U0, no family maximum substituted or current price/guaranteed savings claim.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm dealer, current EnergyGuide, construction variant, model and serial recalls, applicable manufacturer warranty, professional fitting, actual price and availability. No installed safety, savings or output guarantee."
+        },
+        {
+          "name": "A. O. Smith ProLine Grid-Capable 40-Gallon Tall Electric Tank",
+          "bestFor": "Professionally assessed 40-gallon tall replacement with utility demand-response option",
+          "us_identifier": "A. O. Smith ProLine Grid-Capable 40-Gallon Tall Electric Tank EETU-40 100",
+          "pros": [
+            "Maker lists 55 gallon first-hour rating and 0.93 UEF",
+            "Documented CTA-2045 EcoPort communication option"
+          ],
+          "cons": [
+            "Utility-supplied compatible module and actual program eligibility required",
+            "Professional electrical/plumbing assessment and approved protection required"
+          ],
+          "verdict": "Compare if measured demand, fit and utility choices support exact model.",
+          "source": "https://www.hotwater.com/products/grid-capable-proline/eetu-40-100/100364461.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model EETU-40 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine Grid-Capable 50-Gallon Tall Electric Tank",
+          "bestFor": "A professionally specified tall 50-gallon grid-capable replacement",
+          "us_identifier": "A. O. Smith ProLine Grid-Capable 50-Gallon Tall Electric Tank EETU-50 100",
+          "pros": [
+            "Exact regional model with 4,500W stated elements and CTA-2045 port",
+            "Manufacturer identifies utility module requirement"
+          ],
+          "cons": [
+            "Confirm matching EnergyGuide and actual UEF/FHR, not family-wide figures",
+            "No demand-response savings guarantee; professional installation only"
+          ],
+          "verdict": "Compare if the full site assessment supports this capacity and form.",
+          "source": "https://www.hotwater.com/products/grid-capable-proline/eetu-50-100/100362914.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model EETU-50 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine Grid-Capable Blanketed Lowboy Electric Tank",
+          "bestFor": "A professionally assessed lower-clearance grid-capable tank",
+          "us_identifier": "A. O. Smith ProLine Grid-Capable Blanketed Lowboy Electric Tank EELBU-50 100",
+          "pros": [
+            "Manufacturer lists nominal 48 gallons, 55 gallons FHR and 0.92 UEF",
+            "Exact lowboy form and CTA-2045 utility communication option"
+          ],
+          "cons": [
+            "Do not assume every crawl/closet location or manufactured home is suitable",
+            "Confirm access, approved clearances, drainage and site design with installer"
+          ],
+          "verdict": "Compare if an installer verifies actual lowboy fit and demand.",
+          "source": "https://www.hotwater.com/products/grid-capable-proline/eelbu-50-100/100362933.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model EELBU-50 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine Grid-Capable 55-Gallon Tall Electric Tank",
+          "bestFor": "Larger professionally approved normal storage requirement",
+          "us_identifier": "A. O. Smith ProLine Grid-Capable 55-Gallon Tall Electric Tank PETU-55 100",
+          "pros": [
+            "Maker lists 55 gallons nominal and 75 gallons first-hour rating",
+            "Documented CTA-2045 communication and 0.92 UEF"
+          ],
+          "cons": [
+            "No guarantee of simultaneous fixture needs; compare actual demand and rated label",
+            "Utility enrollment separate from installed electrical compatibility"
+          ],
+          "verdict": "Compare only after accurate peak-hour demand and approved fit.",
+          "source": "https://www.hotwater.com/products/grid-capable-proline/petu-55-100/100362921.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model PETU-55 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine Master Smart Grid-Capable 50-Gallon Short Electric Tank",
+          "bestFor": "A qualified replacement requiring documented leak protection and connected features",
+          "us_identifier": "A. O. Smith ProLine Master Smart Grid-Capable 50-Gallon Short Electric Tank HESFA-50 100",
+          "pros": [
+            "Manufacturer lists 5,500W elements and CTA-2045 port",
+            "iCOMM connectivity and model-specific limited warranty/optional extension"
+          ],
+          "cons": [
+            "Higher element rating may require a different professionally approved electrical supply; no DIY changes",
+            "Leak protection does not prevent every water damage event or guarantee safe settings"
+          ],
+          "verdict": "Compare only when professional assessment confirms exact supply and protection needs.",
+          "source": "https://www.hotwater.com/products/HESFA-50-SG100.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model HESFA-50 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine 40-Gallon 120-Volt Mobile Home Electric Tank",
+          "bestFor": "An exact approved manufactured-housing replacement identified by a professional",
+          "us_identifier": "A. O. Smith ProLine 40-Gallon 120-Volt Mobile Home Electric Tank EMHS-40W 100",
+          "pros": [
+            "Manufacturer identifies 120V model and HUD-compliant manufactured-housing application",
+            "Documented 40-gallon first-hour rating and 0.95 UEF"
+          ],
+          "cons": [
+            "120V does not establish suitability for an ordinary plug or branch circuit; verify exact nameplate and approved installation",
+            "Qualified installer must verify local manufactured-home requirements and actual supply"
+          ],
+          "verdict": "Choose only for a professionally approved model-specific manufactured-housing application.",
+          "source": "https://www.hotwater.com/products/mobile-home-proline/emhs-40w-100/100317020.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model EMHS-40W 100; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
+        },
+        {
+          "name": "A. O. Smith ProLine Master 40-Gallon Short Electric Tank",
+          "bestFor": "An installer-confirmed short top-connection model",
+          "us_identifier": "A. O. Smith ProLine Master 40-Gallon Short Electric Tank HNS-40 110",
+          "pros": [
+            "Manufacturer lists 40g nominal, 55g first-hour and 0.95 UEF",
+            "Documented top connections and model-specific construction"
+          ],
+          "cons": [
+            "Short shape does not prove access or clearance; installer must check actual location",
+            "Confirm exact current EnergyGuide, warranty and circuit qualification"
+          ],
+          "verdict": "Compare for an approved short top-connect fit.",
+          "source": "https://www.hotwater.com/products/standard-electric-proline-master/hns-40-110/100274386.html",
+          "sourceNote": "Exact A. O. Smith US manufacturer model HNS-40 110; published rated conditions only, no independent installed efficiency or output test.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Manufacturer indicates professional wholesale/contractor purchase channel; confirm precise model/label, professional installation, local warranty, authorized seller and current safety notices."
         }
       ],
       "faqs": [
