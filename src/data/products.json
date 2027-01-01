@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4296,
+    "productCount": 4301,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -73397,10 +73397,10 @@
       "title": "Pop-Up Bread Toasters UK: Two Slice, Four Slice and Long Slot",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three regional upright toasters by bread fit, slice count, paired controls, cleaning and safety.",
+      "summary": "Compare eight UK pop-up toasters by two or four slices, long vs wide slots, mechanical selector versus electronic controls, and easy crumb tray access.",
       "seoTitle": "Pop-Up Bread Toasters UK: Two Slice, Four Slice and Long Slot",
       "seoDescription": "Compare UK two-slot, four-slot and long-slot pop-up toasters. Check bread dimensions, browning controls, crumb tray and safe use.",
       "introduction": "This guide covers traditional upright electric bread toasters, not toaster ovens or sandwich presses. The decision is usually a choice between fitting long slices, saving worktop space and serving different browning preferences. All specifications are from regional manufacturers; no comparative browning-speed or durability tests have been conducted.",
@@ -73472,6 +73472,32 @@
             "label": "Official recall example",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bosch-styline-toaster-2307-0173"
           }
+        },
+        {
+          "heading": "Slot geometry and selector versus long-slot format",
+          "body": "Dualit NewGen two- and four-slice models specify28mm width,140mm height and120mm front-to-back slot length, with individual slot selection. Sage BTA730UK uses two long slots for up to four typical slices, and Russell Hobbs24310 offers a two-slice extra-long format. Measure actual bread; do not assume long-slot width.",
+          "points": [
+            "Confirm exact physical slot and counter sizes, not nominal slice count.",
+            "A manual ejector/selector works differently from a pop-up electronic control.",
+            "Do not force oversized pieces or handle inside hot/connected appliance."
+          ],
+          "reference": {
+            "label": "Dualit exact 4-slice specifications",
+            "url": "https://www.dualit.com/products/4-slice-newgen?currency=GBP"
+          }
+        },
+        {
+          "heading": "Cleaning, repair service and power",
+          "body": "Dualit publishes removable crumb trays and replacement-part support; check exact model and service instructions instead of doing electrical repairs. Sage and other models use distinct shade/progress control interfaces. A2.2kW rating of the four-slice Dualit is input, not measured energy per slice or performance.",
+          "points": [
+            "Use UK plug and electrical label, not US similarly named models.",
+            "Unplug and allow to cool before cleaning per manual.",
+            "Do not infer timing, energy savings or safe use from marketing features."
+          ],
+          "reference": {
+            "label": "Sage BTA720UK maker specifications",
+            "url": "https://www.sageappliances.com/en-gb/product/bta720?sku=BTA720UK"
+          }
         }
       ],
       "products": [
@@ -73519,6 +73545,91 @@
           "source": "https://www.breville.co.uk/kettles-and-toasters/toasters/breville-edge-silver-4-slice-toaster/VTR023.html",
           "sourceNote": "Regional manufacturer model page; capacity and functions are specifications, not an independent browning, speed or reliability test.",
           "availabilityNote": "Exact-model regional Amazon search only. Check model, electrical label, seller, condition and recall information; no direct listing or current stock verified."
+        },
+        {
+          "name": "Dualit 2 Slice NewGen Classic Toaster",
+          "bestFor": "Mechanical one-or-two slot selector",
+          "pros": [
+            "Two28×140×120mm slots (W/H/front-to-back)",
+            "One/two-slot selector, mechanical timer/manual ejector, Peek&Pop and removable crumb tray"
+          ],
+          "cons": [
+            "Compare actual bread length and thickness; slot height not full slice fit",
+            "Use exact manual/approved accessories; repairability not lifetime guarantee"
+          ],
+          "verdict": "Check actual bread dimensions and slot, choose UK appliance with correct plug, follow manual and let cool/unplug before crumb tray cleaning. No toasting, energy or safety guarantee; never force bread or insert utensils.",
+          "source": "https://www.dualit.com/products/2-slice-newgen",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dualit 2 Slice NewGen Classic Toaster UK"
+        },
+        {
+          "name": "Dualit 4 Slice NewGen Classic Toaster",
+          "bestFor": "Four individual slots with selectable count",
+          "pros": [
+            "Four28×140×120mm slots, selectable one/two/three/four",
+            "2.2kW stated UK input, removable crumb tray and manual ejector"
+          ],
+          "cons": [
+            "Input rating not energy per slice or speed; confirm socket/clearance",
+            "Check exact model parts through manufacturer; no DIY electrical repairs"
+          ],
+          "verdict": "Check actual bread dimensions and slot, choose UK appliance with correct plug, follow manual and let cool/unplug before crumb tray cleaning. No toasting, energy or safety guarantee; never force bread or insert utensils.",
+          "source": "https://www.dualit.com/products/4-slice-newgen?currency=GBP",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dualit 4 Slice NewGen Classic Toaster UK"
+        },
+        {
+          "name": "Sage A Bit More BTA720UK 2 Slice Toaster",
+          "bestFor": "Two slots with progress and additional controls",
+          "pros": [
+            "Two extra-wide/deep slots; LED progress indicator",
+            "A Bit More, A Quick Look, Bagel/Frozen functions and removable crumb tray"
+          ],
+          "cons": [
+            "Actual slot dimensions not confirmed, measure bread",
+            "No guaranteed even browning or timing"
+          ],
+          "verdict": "Check actual bread dimensions and slot, choose UK appliance with correct plug, follow manual and let cool/unplug before crumb tray cleaning. No toasting, energy or safety guarantee; never force bread or insert utensils.",
+          "source": "https://www.sageappliances.com/en-gb/product/bta720?sku=BTA720UK",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage A Bit More BTA720UK 2 Slice Toaster UK"
+        },
+        {
+          "name": "Sage A Bit More BTA730UK 4 Slice Long Slot Toaster",
+          "bestFor": "Long-slot format for larger slices",
+          "pros": [
+            "Two long slots, four-slice capacity, LED progress",
+            "A Bit More, A Quick Look, Crumpet/Frozen controls; front crumb tray"
+          ],
+          "cons": [
+            "Long slot and width are different; check actual bread size",
+            "Not US Breville model/voltage; no result guarantee"
+          ],
+          "verdict": "Check actual bread dimensions and slot, choose UK appliance with correct plug, follow manual and let cool/unplug before crumb tray cleaning. No toasting, energy or safety guarantee; never force bread or insert utensils.",
+          "source": "https://www.sageappliances.com/en-gb/product/bta730?sku=BTA730UK",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage A Bit More BTA730UK 4 Slice Long Slot Toaster UK"
+        },
+        {
+          "name": "Russell Hobbs Luna Copper 2 Slice Long Slot Toaster 24310",
+          "bestFor": "Two extra-long slot UK model",
+          "pros": [
+            "Two extra-long slots for varied bread shapes",
+            "Exact Luna Copper24310 regional model"
+          ],
+          "cons": [
+            "Check actual slot width/height and bread fit; no measured speed claim",
+            "Follow exact manual and crumb tray cleaning restrictions"
+          ],
+          "verdict": "Check actual bread dimensions and slot, choose UK appliance with correct plug, follow manual and let cool/unplug before crumb tray cleaning. No toasting, energy or safety guarantee; never force bread or insert utensils.",
+          "source": "https://uk.russellhobbs.com/luna-toaster-2-slice-long-slot-copper-24310",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Russell Hobbs Luna Copper 2 Slice Long Slot Toaster 24310 UK"
         }
       ],
       "faqs": [
@@ -73533,6 +73644,10 @@
         {
           "question": "Can I make cheese on toast in a normal pop-up toaster?",
           "answer": "Do not turn a toaster sideways or add dripping toppings. Use an appliance specifically designed for that purpose."
+        },
+        {
+          "question": "Does a wider slot also mean a longer slot?",
+          "answer": "No. Width, front-to-back length and height are separate dimensions. Measure actual bread including crust and compare exact model specifications."
         }
       ]
     },
