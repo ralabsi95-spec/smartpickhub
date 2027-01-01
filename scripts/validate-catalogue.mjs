@@ -55,8 +55,8 @@ for (const guide of guides) {
   const names = new Set();
   for (const product of guide.products) {
     productCount++;
-    // A US-only card on a mixed guide must explicitly opt in and have no UK destination.
-    if ('marketOnly' in product && (product.marketOnly !== 'us' || !guide.slug.endsWith('-us-uk'))) {
+    // An explicitly regional card on a mixed guide must have only its documented local destination.
+    if ('marketOnly' in product && (!['us', 'uk'].includes(product.marketOnly) || !guide.slug.endsWith('-us-uk'))) {
       errors.push('Invalid marketOnly on ' + product.name);
     }
     const usOnly = guide.slug.endsWith('-us') || product.marketOnly === 'us';
@@ -111,6 +111,7 @@ for (const guide of guides) {
     for (const spec of markets) {
       const identifier = product[spec.key];
       if (usOnly && spec.market === 'uk' && identifier) errors.push('UK destination on US-only product: ' + guide.slug);
+      if (product.marketOnly === 'uk' && spec.market === 'us' && identifier) errors.push('US destination on UK-only product: ' + guide.slug);
       if (typeof identifier !== 'string' || !identifier.trim()) continue;
       if (/^[A-Z0-9]{10}$/.test(identifier)) {
         errors.push('ASIN-shaped identifier needs an explicit manual verification record before direct-link use: ' + product.name + ' (' + spec.market + ').');
