@@ -168,7 +168,7 @@ export const relatedGuideSlugs = {
   'standalone-freezers-uk-buying-guide': ['countertop-ice-makers-us-uk', "fridge-freezers-uk-buying-guide", "integrated-fridge-freezers-uk-buying-guide", "american-style-fridge-freezers-uk-buying-guide", 'standalone-freezers-us', 'fridge-freezer-replacement-parts-uk-buying-guide'],
   'ups-battery-backup-uk-buying-guide': ["home-nas-storage-us-uk", "home-office-ergonomics-us-uk", "desktop-computer-speakers-us-uk", 'ups-battery-backup-us'],
   'ups-battery-backup-us': ["ups-battery-backup-uk-buying-guide", "home-nas-storage-us-uk", "home-office-ergonomics-us-uk", 'garage-door-openers-us'],
-  'primary-sump-pumps-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'battery-backup-sump-pumps-us', 'water-powered-backup-sump-pumps-us', 'sump-pit-high-water-alarms-us', 'primary-sump-pumps-uk-buying-guide', 'backup-sump-pump-batteries-us'],
+  'primary-sump-pumps-us': ["water-leak-sensors-us", "whole-house-water-softeners-us", 'battery-backup-sump-pumps-us', 'water-powered-backup-sump-pumps-us', 'sump-pit-high-water-alarms-us', 'primary-sump-pumps-uk-buying-guide', 'backup-sump-pump-batteries-us', 'variable-speed-pool-pumps-us'],
   'water-powered-backup-sump-pumps-us': ["primary-sump-pumps-us", "battery-backup-sump-pumps-us", "sump-pit-high-water-alarms-us"],
   'sump-pit-high-water-alarms-us': ["primary-sump-pumps-us", "water-leak-sensors-us", "battery-backup-sump-pumps-us", "water-powered-backup-sump-pumps-us", 'sump-pit-high-water-alarms-uk-buying-guide'],
   'backup-sump-pump-batteries-us': ["battery-backup-sump-pumps-us", "sump-pit-high-water-alarms-us", "primary-sump-pumps-us"],
@@ -269,7 +269,7 @@ export const relatedGuideSlugs = {
   'handheld-percussion-massagers-us-uk': ['adjustable-dumbbells-us', 'adjustable-dumbbells-uk-buying-guide', 'compact-walking-pads-us-uk'],
   'portable-usb-c-multiport-hubs-us-uk': ['usb-data-hubs-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'thunderbolt-5-docking-stations-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
   'countertop-ice-makers-us-uk': ['fridge-freezers-uk-buying-guide', 'standalone-freezers-uk-buying-guide', 'ice-coolers-us', 'portable-compressor-fridge-freezers-us-uk', 'fridge-freezers-us'],
-  'garden-hose-timers-us-uk': ['robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'cordless-outdoor-power-cleaners-us-uk', 'battery-lawn-mowers-us', 'garden-tillers-cultivators-us', 'home-weather-stations-us-uk', 'garden-sprayers-uk-buying-guide', 'garden-sprayers-us'],
+  'garden-hose-timers-us-uk': ['robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'cordless-outdoor-power-cleaners-us-uk', 'battery-lawn-mowers-us', 'garden-tillers-cultivators-us', 'home-weather-stations-us-uk', 'garden-sprayers-uk-buying-guide', 'garden-sprayers-us', 'variable-speed-pool-pumps-us'],
   'overlockers-sergers-us-uk': ['sewing-machines-uk-buying-guide', 'sewing-machines-us', 'steam-irons-uk-buying-guide', 'steam-irons-us'],
   'clothes-dryers-us': ['washer-dryers-us', 'washing-machines-us', 'clothes-drying-racks-us', 'heated-clothes-airers-uk-buying-guide', 'clothes-dryers-uk-buying-guide', 'washer-dryer-stacking-kits-us'],
   'clothes-dryers-uk-buying-guide': ['clothes-dryers-us', 'washer-dryers-uk-buying-guide', 'washing-machines-uk-buying-guide', 'heated-clothes-airers-uk-buying-guide', 'washer-dryer-stacking-kits-uk-buying-guide'],
@@ -332,4 +332,5 @@ export const relatedGuideSlugs = {
   'countertop-reverse-osmosis-systems-uk-buying-guide': ['countertop-reverse-osmosis-systems-us', 'under-sink-reverse-osmosis-systems-uk-buying-guide', 'under-sink-water-filters-uk-buying-guide', 'water-filter-jugs-uk-buying-guide'],
   'electric-bikes-us': ['stationary-exercise-bikes-us', 'electric-bikes-uk-buying-guide'],
   'electric-bikes-uk-buying-guide': ['electric-bikes-us', 'exercise-bikes-uk-buying-guide'],
+  'variable-speed-pool-pumps-us': ['primary-sump-pumps-us', 'garden-hose-timers-us-uk'],
 } as const;

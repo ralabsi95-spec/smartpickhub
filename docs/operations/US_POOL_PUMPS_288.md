@@ -1,0 +1,3 @@
+# Cohort 303 — US variable-speed inground pool pumps
+
+7 exact records Pentair 011065/011066/011075/011076, Jandy VSFHP185DV2A/VSFHP185DVSP (exact manufacturer no-relay model SKU confirmed), Hayward EPA W3SP3202VSPX1 115V exact certified configuration. Exact WEF comparison, whole hydraulic/electrical/suction safety professional assessment, CPSC Pool Safely/anti-entrapment and electrical protection, recalled PureLine PL1152/PL2152 excluded. No wiring, bonding, pressure, flow/RPM settings or troubleshooting. 50 US-PP source 17qualified/7alias/26held, 7 exact expansions. Candidate329/1780,1119US/1031UK,329 covers,16336raw/4464 independent(919+2410+1135),7265 primary reviewed. No additional spend.
