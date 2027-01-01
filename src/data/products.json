@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2166,
+    "productCount": 2174,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20179,10 +20179,10 @@
       "title": "Desk Lamps and Monitor Light Bars US & UK: Reading, Work and Crafts",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six task-lighting models for documents, computer desks, adjustable brightness and colour temperature. Choose fit and power first; no medical claims.",
+      "summary": "Compare 14 task-lighting models for documents, computer desks, adjustable brightness and colour temperature. Choose fit and power first; no medical claims.",
       "seoTitle": "Desk Lamps & Monitor Light Bars US & UK: LED, Dimming and Glare",
       "seoDescription": "Compare six LED desk lamps and monitor light bars. Check illumination coverage and distance, colour temperature, clamp fit, dimming, USB power and glare.",
       "introduction": "A useful task lamp illuminates your work without causing distracting reflections or placing a bright light directly in your line of sight. A monitor-mounted bar saves desk surface but must fit the screen’s shape and power needs; a desk lamp can illuminate paper away from the screen. Compare lux only at the stated distance and setting. This guide uses published specifications, not independent brightness, flicker, glare or health tests.",
@@ -20259,6 +20259,42 @@
           "reference": {
             "label": "HSE lighting and glare guidance",
             "url": "https://www.hse.gov.uk/humanfactors/topics/lighting.htm"
+          }
+        },
+        {
+          "heading": "Measure monitor thickness, curve and camera clearance",
+          "body": "ScreenBar Pro specifies 0.43–6.5cm thickness and 1000–1800R curvature in the manufacturer documentation. It uses USB-C 5V up to 1.7A; this is lighting power, not a requirement for audio/data. The maker describes an optional camera mounting solution; check that the exact webcam and bracket clear the light bar. For ultrawide or dual monitors measure the actual area to illuminate, not just screen diagonal.",
+          "points": [
+            "For a shallow bezel, curved back or sensor array, compare the exact product fit list and avoid resting weight on fragile panels.",
+            "A monitor light bar is not always appropriate with a laptop, low shelf or irregular monitor housing. A separate adjustable task lamp may be more suitable."
+          ],
+          "reference": {
+            "label": "BenQ ScreenBar Pro specifications",
+            "url": "https://www.benq.com/en-us/lighting/monitor-light/screenbar-pro/spec.html"
+          }
+        },
+        {
+          "heading": "For paperwork and detailed work, choose reach and lighting distance",
+          "body": "Daylight Lumi White current generation has a 51cm shade, 100cm reach and stated 4500 lux at 30cm; Luminos is a larger clamp task lamp with 112cm reach. Electra offers 2500 lux at 30cm. Magnificent Pro adds 1.75x magnification and specifies light at a shorter 15cm distance. These figures are different measurement contexts, not an independent performance ranking.",
+          "points": [
+            "A longer arm can reach over drawings, sewing or craft projects, but needs a suitable mounting edge and clear sweep. Check ceiling/shelf height and stable mounting, particularly on a moving standing desk.",
+            "Position the task lamp so your dominant hand does not shadow the work. Adjust brightness, colour temperature and direction to avoid reflections; no claim of medical or ergonomic cure."
+          ],
+          "reference": {
+            "label": "Daylight Lumi current-generation specifications",
+            "url": "https://daylightcompany.com/en-us/products/lumi-white"
+          }
+        },
+        {
+          "heading": "Replaceable bulbs and integrated charging are distinct options",
+          "body": "IKEA TERTIAL uses a separately purchased bulb with different regional bases: US E26 and UK E27. Match the regional lamp, socket type and maker wattage limits. OttLite Direct includes a USB charging output rated 5V/2.1A; that is not the input power for the lamp. OttLite Slimline offers five brightness settings and adjustable height for craft work.",
+          "points": [
+            "Compare switch reach, clamp vs weighted base, bulb replacement and cable route under actual desk constraints.",
+            "For colour matching, compare manufacturer CRI at the selected mode and consider actual surface lighting. No automatic guarantee for photos, painting, fabric or screen colour."
+          ],
+          "reference": {
+            "label": "OttLite Direct product specifications",
+            "url": "https://ottlite.com/products/direct-led-desk-lamp"
           }
         }
       ],
@@ -20369,6 +20405,150 @@
           "source": "https://www.lovecrafts.com/en-gb/products/daylight-studios-dn1510-duolamp-with-clamp-dn1510",
           "sourceNote": "Manufacturer catalogue https://www.daylightshop.com/images/image/files/2020%20Arts%20and%20Graphics%20Catalogue.pdf N1510, UK DN1510 listing specifies suitable 230V supply; verify exact local kit.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Match model number, correct regional kit or power supply, installation requirements, local warranty and seller. No stock, price or independent performance guarantee."
+        },
+        {
+          "name": "BenQ ScreenBar Pro monitor light",
+          "bestFor": "Flat or curved ultrawide monitor with adequate mounting",
+          "pros": [
+            "Maker specifies 0.43–6.5cm monitor thickness and 1000–1800R curvature range",
+            "USB-C 5V up to 1.7A, adjustable colour and brightness, auto dimming and motion sensor"
+          ],
+          "cons": [
+            "Check top geometry and camera mounting rather than assuming universal fit",
+            "Manufacturer >1000 lux centre at 50cm is not measured in your setup"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://www.benq.com/en-us/lighting/monitor-light/screenbar-pro/spec.html",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://www.benq.eu/en-uk/lighting/monitor-light/screenbar-pro/spec.html.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "BenQ ScreenBar Pro monitor light US",
+          "uk_identifier": "BenQ ScreenBar Pro monitor light UK"
+        },
+        {
+          "name": "IKEA TERTIAL dark grey adjustable work lamp",
+          "bestFor": "Simple directed task lamp with replaceable bulb",
+          "pros": [
+            "Adjustable arm and shade, separate replaceable bulb",
+            "UK clamp range up to 60mm per maker; US and UK different bulb bases"
+          ],
+          "cons": [
+            "Bulb sold separately; US E26 versus UK E27 and maker wattage limits",
+            "US manufacturer page carries California chemical warning; check clamp and stable surface"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://www.ikea.com/us/en/p/tertial-work-lamp-dark-gray-20355434/",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://www.ikea.com/gb/en/p/tertial-work-lamp-dark-grey-40450802/.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "IKEA TERTIAL 20355434 work lamp US",
+          "uk_identifier": "IKEA TERTIAL 40450802 work lamp UK"
+        },
+        {
+          "name": "Daylight Electra Table Lamp",
+          "bestFor": "Clamped adjustable work light with colour settings",
+          "pros": [
+            "Manufacturer 95+ CRI, 2500 lux at 30cm",
+            "Three colour temperatures and touch controls"
+          ],
+          "cons": [
+            "Clamp requires suitable stable edge",
+            "Declared CRI is not a guarantee of colour matching at all settings"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://daylightcompany.com/en-us/products/electra-table-lamp",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://daylightcompany.com/products/electra-table-lamp.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "Daylight Electra Table Lamp US",
+          "uk_identifier": "Daylight Electra Table Lamp UK"
+        },
+        {
+          "name": "Daylight Luminos clamp task lamp",
+          "bestFor": "Large work surface with longer reach",
+          "pros": [
+            "Manufacturer 112cm reach and wide shade",
+            "95+ CRI and three selectable brightness levels"
+          ],
+          "cons": [
+            "Large arm and clamp need clear space and stable mounting",
+            "Do not compare lux with another lamp at unequal measurement distance"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://daylightcompany.com/en-us/products/luminos",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://daylightcompany.com/products/luminos.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "Daylight Luminos clamp task lamp US",
+          "uk_identifier": "Daylight Luminos clamp task lamp UK"
+        },
+        {
+          "name": "Daylight Magnificent Pro magnifying task lamp",
+          "bestFor": "Close-up craft tasks with separate magnification",
+          "pros": [
+            "1.75x 3-dioptre lens, three colour temperatures",
+            "Maker 5500/3500/1500 lux at 15cm in brightness settings"
+          ],
+          "cons": [
+            "Magnifier changes viewing distance and field of view",
+            "Check clearance and power; not medical or visual-correction advice"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://daylightcompany.com/en-us/products/magnificent-pro",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://daylightcompany.com/products/magnificent-pro.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "Daylight Magnificent Pro magnifying task lamp US",
+          "uk_identifier": "Daylight Magnificent Pro magnifying task lamp UK"
+        },
+        {
+          "name": "Daylight Lumi White current generation desk lamp",
+          "bestFor": "Long-reach wide workspace coverage",
+          "pros": [
+            "Current maker product lists 51cm shade and 100cm reach",
+            "4500 lux at 30cm and 95+ CRI; four-step or continuous dimmer"
+          ],
+          "cons": [
+            "Older Lumi version has different brightness and colour settings; check exact generation",
+            "Clamp fit and arm clearance are essential"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://daylightcompany.com/en-us/products/lumi-white",
+          "sourceNote": "Official US manufacturer product documentation; UK: https://daylightcompany.com/products/lumi-white.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "Daylight Lumi White current generation desk lamp US",
+          "uk_identifier": "Daylight Lumi White current generation desk lamp UK"
+        },
+        {
+          "name": "OttLite Direct LED Desk Lamp",
+          "bestFor": "US adjustable counterbalance arm with USB charging",
+          "pros": [
+            "Maker lists CRI 95 and three colour temperatures",
+            "USB 5V 2.1A charging output, adjustable shade and arm"
+          ],
+          "cons": [
+            "Charging output does not mean USB bus powered lamp",
+            "Check regional supply and space; no medical claim"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://ottlite.com/products/direct-led-desk-lamp",
+          "sourceNote": "Official US manufacturer product documentation.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "OttLite Direct LED Desk Lamp US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OttLite Slimline LED Desk Lamp",
+          "bestFor": "US sewing or craft workstation with adjustable height",
+          "pros": [
+            "Maker states CRI 95+, five brightness levels and two additional colour modes",
+            "Two adjustment points; stated height range 5–19 inches"
+          ],
+          "cons": [
+            "Check shade clearance from machinery and actual task location",
+            "CRI is not an independent colour-accuracy or health guarantee"
+          ],
+          "verdict": "Choose after measuring the mounting area and required lighting reach, with suitable regional power. No measured workspace lighting or eye-health claim.",
+          "source": "https://ottlite.com/products/slimline-led-desk-lamp",
+          "sourceNote": "Official US manufacturer product documentation.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
+          "us_identifier": "OttLite Slimline LED Desk Lamp US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -20387,6 +20567,10 @@
         {
           "question": "Do these lights treat eye strain or seasonal mood problems?",
           "answer": "No treatment claim is made. Use suitable balanced lighting and seek professional advice if you have persistent symptoms."
+        },
+        {
+          "question": "Does a curved ultrawide monitor need a special light bar?",
+          "answer": "Check the maker’s supported curvature, thickness, top geometry and clamp. A wider light bar may illuminate more desk area but cannot guarantee fit based on screen size alone."
         }
       ]
     },
