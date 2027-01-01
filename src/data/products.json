@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2495,
+    "productCount": 2502,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -77513,6 +77513,227 @@
         {
           "question": "Can I wash the bottle in a dishwasher?",
           "answer": "It depends on the model and component. Some plastics have manufacturer dishwasher instructions, while specified stainless bodies need hand washing. Remove the filter as instructed; smart caps and charging ports need separate care."
+        }
+      ]
+    },
+    {
+      "slug": "travel-wifi-routers-us-uk",
+      "title": "Travel Wi-Fi Routers US & UK: Hotel Ethernet, Wi-Fi and USB Tethering",
+      "category": "Laptop Docks & Connectivity",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare portable Wi-Fi 6 and Wi-Fi 7 travel routers for authorized hotel Ethernet/Wi-Fi or compatible phone tethering, wired ports, USB-C power and firmware.",
+      "seoTitle": "Best Travel Wi-Fi Routers US & UK | Hotel Internet & USB-C Power",
+      "seoDescription": "Compare TP-Link Roam and GL.iNet Beryl/Slate travel routers by authorized upstream connection, Wi-Fi 6/7, Ethernet ports, USB-C power and VPN compatibility.",
+      "introduction": "A travel router can share an existing authorised network among your own compatible devices, when the property or employer permits it. It is not automatically a cellular hotspot, internet subscription, or replacement for a whole-home mesh. Choose the actual upstream input, available Ethernet ports, power profile, firmware and client compatibility; do not assume it will bypass captive portals, guest restrictions or work policies.",
+      "buyingChecklist": [
+        "Check which upstream connection you can legitimately use: Ethernet, authorized Wi-Fi connection or compatible phone tethering subject to carrier terms.",
+        "Confirm exact power source and USB-C voltage/current or PD profiles; the connector alone does not mean every charger/power bank works.",
+        "Compare separate WAN and LAN link rates and number of wired devices; Wi-Fi classes are theoretical aggregate ratings.",
+        "Choose Wi-Fi 6 or dual-band Wi-Fi 7 based on actual client support, not the highest class alone; these dual-band models do not offer 6GHz.",
+        "Check firmware support, change default admin credentials, enable appropriate wireless security and use VPN only when authorised. No device assures anonymity or security."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Travel router versus mobile hotspot, repeater or home mesh",
+          "body": "TP-Link Roam and GL.iNet Beryl/Slate choices share an existing authorized source. A travel router is distinct from a self-contained SIM hotspot or home mesh; use an Ethernet connection, supported Wi-Fi mode or compatible tether only when the network operator permits it. Hotels may require sign-in and some captive portals or employer networks restrict shared routers.",
+          "points": [
+            "Check the actual connection available and whether additional devices are allowed. A supported hotspot or client mode is not proof that every portal works. Do not try to circumvent network restrictions.",
+            "If a SIM or mobile data connection is the goal, use a documented cellular hotspot or compatible phone/carrier tethering as appropriate, rather than assuming an internal cellular modem."
+          ],
+          "reference": {
+            "label": "TP-Link official travel mode documentation",
+            "url": "https://www.tp-link.com/uk/support/faq/2032/"
+          }
+        },
+        {
+          "heading": "Wi-Fi generation, wired port speeds and client count",
+          "body": "TP-Link TL-WR1502X is AX1500 with gigabit WAN/LAN; TL-WR3002X AX3000 and TL-WR3602BE BE3600 list 2.5GbE WAN plus gigabit LAN. GL.iNet Beryl 7 and Slate 7 list dual 2.5GbE ports. Slate AX has one gigabit WAN and two gigabit LAN ports. Compare actual upstream rate, client support and number of wired devices.",
+          "points": [
+            "Dual-band Wi-Fi 7 BE3600 in these exact models does not include 6GHz. The advertised aggregate PHY rates are not measured throughput or internet speed, and MLO needs compatible endpoints and configuration.",
+            "A faster wired WAN alone cannot improve slower guest internet, and a single gigabit LAN may be the wired client bottleneck. Choose for actual ports and workload."
+          ],
+          "reference": {
+            "label": "TP-Link TL-WR3602BE exact regional model",
+            "url": "https://www.tp-link.com/uk/home-networking/3g-usb-adapter/tl-wr3602be/"
+          }
+        },
+        {
+          "heading": "USB-C power supply and travel footprint",
+          "body": "WR1502X specifies USB-C 9V/12V PD/QC, WR3002X and WR3602BE 5V/3A; Beryl AX likewise 5V/3A, while Beryl 7 and Slate 7 specify 5V/3A, 9V/3A or 12V/2.5A PD. Slate AX states 5V/4A, which is different from ordinary 5V/3A. Check the exact supported external power and actual available cable/adapter.",
+          "points": [
+            "Beryl AX maker lists 196g and Beryl 7 205g; Slate AX 245g. The device body alone does not include all charger and cable weight. None of these is presented as a built-in battery router.",
+            "Use the correct manufacturer-approved compatible power arrangement and regional radio/plug package. For international use observe local network and regulatory requirements."
+          ],
+          "reference": {
+            "label": "GL.iNet Beryl 7 UK specifications",
+            "url": "https://www.gl-inet.com/en-gb/products/gl-mt3600be/"
+          }
+        },
+        {
+          "heading": "Supported VPN, firmware and practical network status",
+          "body": "Some models document WireGuard/OpenVPN modes or supported local network status screens, but their operation depends on firmware, authorised service, configuration and the upstream connection. A VPN does not guarantee anonymity, secure an endpoint, defeat hotel policy, or replace organisational security requirements.",
+          "points": [
+            "Use firmware updates from the manufacturer, a strong unique admin password and appropriate wireless security. Get employer/venue permission for any work-network setup.",
+            "Slate 7 integrates a touchscreen for checking supported status; Slate AX lists microSD storage. Verify exact firmware, storage support and hardware revision rather than assuming every model supports the same features."
+          ],
+          "reference": {
+            "label": "GL.iNet Slate 7 exact user guide",
+            "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "TP-Link TL-WR1502X Roam 6 AX1500 travel router",
+          "us_identifier": "TP-Link TL-WR1502X Roam 6 AX1500 travel router US",
+          "bestFor": "Compact Wi-Fi 6 travel router with gigabit links",
+          "pros": [
+            "2.4GHz/5GHz nominal 300+1201Mbps radio classes, 1GbE WAN plus 1GbE LAN",
+            "Supported router/hotspot/AP/client modes and compatible USB tether, USB-C 9/12V PD/QC"
+          ],
+          "cons": [
+            "No built-in battery or cellular radio claimed",
+            "Verify upstream permission, power-bank voltage and exact supported phone/firmware"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.tp-link.com/uk/home-networking/3g-usb-adapter/tl-wr1502x/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "TP-Link TL-WR1502X Roam 6 AX1500 travel router UK"
+        },
+        {
+          "name": "TP-Link TL-WR3002X Roam 6 AX3000 travel router",
+          "us_identifier": "TP-Link TL-WR3002X Roam 6 AX3000 travel router US",
+          "bestFor": "Wi-Fi 6 with faster wired WAN",
+          "pros": [
+            "Dual-band 574+2402 Mbps theoretical, 2.5GbE WAN plus 1GbE LAN",
+            "External USB-C 5V/3A, documented travel network modes"
+          ],
+          "cons": [
+            "Actual upstream and client limitations apply; verify v1 firmware features",
+            "No cellular internet without compatible external source"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/v1/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.tp-link.com/uk/home-networking/wifi-router/tl-wr3002x/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "TP-Link TL-WR3002X Roam 6 AX3000 travel router UK"
+        },
+        {
+          "name": "TP-Link TL-WR3602BE Roam 7 BE3600 travel router",
+          "us_identifier": "TP-Link TL-WR3602BE Roam 7 BE3600 travel router US",
+          "bestFor": "Dual-band Wi-Fi 7 with 2.5GbE WAN",
+          "pros": [
+            "2.4/5GHz, 688+2882Mbps theoretical, 2.5GbE WAN and 1GbE LAN",
+            "USB 3 for supported storage/phone modem, USB-C 5V/3A"
+          ],
+          "cons": [
+            "Dual band, no 6GHz radio; no internal battery claimed",
+            "Check exact region, compatible tether and authorized network conditions"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.tp-link.com/uk/home-networking/3g-usb-adapter/tl-wr3602be/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "TP-Link TL-WR3602BE Roam 7 BE3600 travel router UK"
+        },
+        {
+          "name": "GL.iNet Beryl AX GL-MT3000 travel router",
+          "us_identifier": "GL.iNet Beryl AX GL-MT3000 travel router US",
+          "bestFor": "Compact AX3000 with 2.5GbE WAN",
+          "pros": [
+            "Dual band 574+2402Mbps theoretical, 2.5GbE WAN and 1GbE LAN",
+            "USB3, USB-C 5V/3A, 120×83×34mm and declared 196g"
+          ],
+          "cons": [
+            "VPN modes depend on firmware and authorised service; no throughput guarantee",
+            "No internet service or cellular radio included by assumption"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.gl-inet.com/en-gb/products/gl-mt3000/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "GL.iNet Beryl AX GL-MT3000 travel router UK"
+        },
+        {
+          "name": "GL.iNet Beryl 7 GL-MT3600BE travel router",
+          "us_identifier": "GL.iNet Beryl 7 GL-MT3600BE travel router US",
+          "bestFor": "Compact dual 2.5GbE and dual-band Wi-Fi 7",
+          "pros": [
+            "Dual BE3600, two 2.5GbE ports, USB3, documented MLO",
+            "PD 5V/3A, 9V/3A, 12V/2.5A; 120×83×34mm, declared205g"
+          ],
+          "cons": [
+            "No 6GHz or guaranteed MLO throughput; source/client support matters",
+            "Confirm actual charger PD profile and travel region"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.gl-inet.com/en-gb/products/gl-mt3600be/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "GL.iNet Beryl 7 GL-MT3600BE travel router UK"
+        },
+        {
+          "name": "GL.iNet Slate 7 GL-BE3600 travel router",
+          "us_identifier": "GL.iNet Slate 7 GL-BE3600 travel router US",
+          "bestFor": "Wi-Fi 7 with integrated network status screen",
+          "pros": [
+            "Dual BE3600, dual 2.5GbE and USB3, onboard touchscreen",
+            "USB-C PD 5V/3A, 9V/3A, 12V/2.5A; 130×91×34mm"
+          ],
+          "cons": [
+            "Display helps inspect status but not network security assurance",
+            "No built-in cellular service claimed; check upstream authorization and firmware"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.gl-inet.com/en-gb/products/gl-be3600/; https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "GL.iNet Slate 7 GL-BE3600 travel router UK"
+        },
+        {
+          "name": "GL.iNet Slate AX GL-AXT1800 travel router",
+          "us_identifier": "GL.iNet Slate AX GL-AXT1800 travel router US",
+          "bestFor": "Two wired LAN clients and microSD slot",
+          "pros": [
+            "AX1800 600+1200 theoretical, GbE WAN and two GbE LAN, USB3",
+            "TF/microSD up to specified 512GB, 5V/4A USB-C, 125×82×36mm, 245g"
+          ],
+          "cons": [
+            "5V/4A is not ordinary 5V/3A; verify compatible supply",
+            "Storage capability and network permissions are model/firmware dependent"
+          ],
+          "verdict": "Confirm supported local firmware, exact upstream network/phone compatibility and power supply before buying. Use only networks and VPNs you are authorised to access. Radio class is a theoretical aggregate, not internet speed or a security guarantee.",
+          "source": "https://www.gl-inet.com/en-us/products/gl-axt1800/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.gl-inet.com/en-gb/products/gl-axt1800/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "GL.iNet Slate AX GL-AXT1800 travel router UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do travel routers provide internet by themselves?",
+          "answer": "Generally not these models. They share a supported existing Ethernet, Wi-Fi or compatible tethered connection when authorised. If you need independent mobile data, check a cellular hotspot or phone tethering and its carrier terms."
+        },
+        {
+          "question": "Can I use a travel router with any hotel Wi-Fi?",
+          "answer": "No. Hotel policies, sign-in, network settings and model compatibility differ. Use only permitted connections and follow the property’s instructions. A travel router is not a guarantee of connecting through every captive portal."
+        },
+        {
+          "question": "Is a Wi-Fi 7 travel router always faster than Wi-Fi 6?",
+          "answer": "No. Advertised radio class is a theoretical aggregate. Actual speed depends on upstream internet, client capability, radio interference, link mode and wired port limits. These listed dual-band Wi-Fi 7 routers do not have 6GHz."
+        },
+        {
+          "question": "Will any USB-C power bank run a travel router?",
+          "answer": "No. Match the exact voltage, current and supported PD profile from the model manual. For example Slate AX lists 5V/4A, while Beryl AX lists 5V/3A; the connector alone does not prove compatibility."
+        },
+        {
+          "question": "Does a travel router VPN guarantee online privacy?",
+          "answer": "No. Supported VPNs can provide a configured connection to an authorised service, but do not guarantee anonymity, endpoint protection or compliance with workplace policies. Keep firmware and account security current."
         }
       ]
     }
