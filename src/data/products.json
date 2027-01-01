@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4408,
+    "productCount": 4416,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -21130,12 +21130,12 @@
       "title": "US Instant-Read Meat Thermometers for Grilling and Roasts",
       "category": "Kitchen Thermometers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US food thermometers for burgers, deep roasts and evening grilling. See how probe length changes response time and where to place the tip.",
+      "summary": "Compare twelve US food thermometer and probe options, including instant spot checks, leave-in wired displays, separate air and food probes, high/low alarms and four-channel monitors. Choose the right probe and temperature limits for the cooking method.",
       "seoTitle": "US Instant-Read Meat Thermometers for Grilling and Roasts",
-      "seoDescription": "Compare four US food thermometers for burgers, deep roasts and evening grilling. See how probe length changes response time and where to place the tip.",
+      "seoDescription": "Compare 12 US food thermometers and replacement probes: instant-read, wired leave-in alarms, 1–4 channels, temperature ranges and probe compatibility.",
       "introduction": "For thin burger patties, the OXO thermocouple has a fine sensing tip and an adjustable angle. For a deep roast, consider the 8-inch ThermoPop 2. For repeated checks across a grill, compare the Thermapen NANO’s speed with the DASH’s lighted display and magnetic sheath.",
       "buyingChecklist": [
         "Choose a tip that can reach the center without passing through the food. Check how much of the stem must be inserted for an accurate reading.",
@@ -21166,6 +21166,32 @@
             "That 1°F endpoint describes response testing. For accuracy, look up the tolerance at your cooking temperature. A screen showing tenths can still have a larger error.",
             "For a record of the instrument as supplied, NANO and ThermoPop 2 include traceable calibration certificates. Keep the certificate and check the instrument as directed over time."
           ]
+        },
+        {
+          "heading": "One food probe, ambient probe or four channels?",
+          "body": "A spot-check thermometer is removed after measurement; the DOT offers one compatible wired probe, Square DOT monitors food and air, and Smoke X4 adds multiple channels and a separate receiver. An instrument reading range is not the maximum temperature of its case or cable.",
+          "points": [
+            "Documented base operating range differs by exact model; place displays outside cooking chambers and away from hot surfaces.",
+            "Use only food-rated compatible probes and avoid direct flame and high-heat broiling with standard cabled probes.",
+            "The 1470NRP is an accessory; match the exact supported Taylor model, not a similar old number."
+          ],
+          "reference": {
+            "label": "ThermoWorks Square DOT exact model",
+            "url": "https://www.thermoworks.com/products/square-dot"
+          }
+        },
+        {
+          "heading": "Food placement and the difference between alarm and safety",
+          "body": "FoodSafety.gov sets different minimum internal temperatures for specific foods; examples include whole beef, pork, lamb and veal steaks/roasts/chops at 145°F with a three-minute rest, and poultry at 165°F. An alarm is not a guarantee of correct probe placement or safe cooking.",
+          "points": [
+            "Use the correct guidance for the specific food, not a generic appliance preset.",
+            "Check the thickest relevant portion and avoid bone, fat and gristle when applicable; clean the probe after use.",
+            "Temperature measurement, rest time and hygienic food handling all matter."
+          ],
+          "reference": {
+            "label": "FoodSafety.gov minimum internal temperatures",
+            "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+          }
         }
       ],
       "products": [
@@ -21236,6 +21262,142 @@
           "sourceNote": "OXO lists ±0.9°F accuracy, the thin sensing tip and a −58 to 572°F measurement range.",
           "availabilityNote": "Look for the OXO thermocouple version. The digital instant-read model is a separate product.",
           "us_identifier": "OXO Good Grips Chef’s Precision Thermocouple Thermometer 11204300"
+        },
+        {
+          "name": "ThermoWorks Square DOT TX-1220-RD",
+          "bestFor": "Two channels for food and air",
+          "pros": [
+            "Two channels; rolling 15-minute ambient average; 2 AAA",
+            "Measurement -58 to 572°F; stated ±1.8°F only -4 to 248°F"
+          ],
+          "cons": [
+            "Base operating 32 to 122°F; keep outside cooking chamber",
+            "Cable/transition rating differs from probe and base"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/square-dot",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks Square DOT TX-1220-RD US"
+        },
+        {
+          "name": "ThermoWorks Smoke X4",
+          "bestFor": "Four channels with separate paired receiver",
+          "pros": [
+            "Four channels and dedicated US RF receiver; 2 AA each",
+            "Measurement -58 to 572°F; ±1.8°F only -4 to 248°F"
+          ],
+          "cons": [
+            "Base operating 14 to 122°F; keep away from hot surfaces",
+            "No guaranteed wireless range or probe placement"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/smoke-x",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks Smoke X4 US"
+        },
+        {
+          "name": "ThermoWorks ChefAlarm",
+          "bestFor": "Single-channel high/low alarm, timer and min/max",
+          "pros": [
+            "One channel, high/low alarm and timer",
+            "Measurement -58 to 572°F, 2 AAA"
+          ],
+          "cons": [
+            "Short-term cable rating is not base or probe rating",
+            "Do not use directly over high heat or flame"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/chefalarm",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks ChefAlarm US"
+        },
+        {
+          "name": "ThermoWorks DOT",
+          "bestFor": "Simple single-channel high-temperature alarm",
+          "pros": [
+            "Pro-Series 4.5 in straight probe; single-channel high alarm",
+            "Two AAA; no app required"
+          ],
+          "cons": [
+            "No separate ambient channel",
+            "Keep base outside cooking chamber; exact probe limits apply"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/dot",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks DOT US"
+        },
+        {
+          "name": "Taylor 1470N Digital Wired Probe Thermometer",
+          "bestFor": "Wired external display with alarm and timer",
+          "pros": [
+            "Six-inch leave-in probe with 4 ft silicone cord",
+            "32 to 392°F maker measurement; magnetic/stand display"
+          ],
+          "cons": [
+            "Readings do not establish safe placement",
+            "Keep electronics outside oven and use exact cord limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/collections/thermometers/products/digital-wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1470N Digital Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1471N Preset Wired Probe Thermometer",
+          "bestFor": "Preset or customizable target and timer",
+          "pros": [
+            "Six-inch probe and 4 ft silicone cord",
+            "Preset/custom target and up to 99 min 59 sec timer"
+          ],
+          "cons": [
+            "Presets do not establish food-safe conditions",
+            "Check precise temperature and cleaning instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/preset-wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1471N Preset Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1487 Wired Probe Thermometer",
+          "bestFor": "Compact wired display with temperature or timer alarm",
+          "pros": [
+            "Wired food probe",
+            "Preset time or internal temperature alarm and compact base"
+          ],
+          "cons": [
+            "Use oven mitts on a hot probe; do not immerse display",
+            "No claimed measurement accuracy or universal compatibility"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1487 Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1470NRP Replacement Cooking Probe",
+          "bestFor": "Exact compatible replacement food probe for designated models",
+          "pros": [
+            "Maker lists compatibility with 1470N, 3518N, 1478, 1471N, 808N, 3528 and 44517-13",
+            "Separate replacement probe"
+          ],
+          "cons": [
+            "Not compatible with older single-battery 1470 and 3518",
+            "Not a complete thermometer; verify model number"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/cooking-probe-1470nrp",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1470NRP Replacement Cooking Probe US"
         }
       ],
       "faqs": [
@@ -21246,6 +21408,14 @@
         {
           "question": "Does a model search guarantee an authorized seller?",
           "answer": "No. ThermoWorks sells directly. An Amazon search can return unrelated devices or third-party offers. Match the brand, model and stem length against the manufacturer page and check seller authorization separately."
+        },
+        {
+          "question": "Is the upper number on a cooking thermometer the temperature the entire unit can tolerate?",
+          "answer": "No. Instrument measurement range, probe rating, cable rating and base operating limit are separate. Use the exact instructions and keep electronic displays outside the cooking chamber."
+        },
+        {
+          "question": "Do I need an app for remote thermometer monitoring?",
+          "answer": "Not necessarily. The Smoke X4 uses a dedicated compatible receiver; DOT is a simple local single-channel model. Check the exact regional system, channel count and connection requirements."
         }
       ]
     },

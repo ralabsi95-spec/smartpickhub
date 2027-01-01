@@ -1,0 +1,3 @@
+# Cohort 619 — US food thermometers and probes
+
+Eight exact local manufacturer products/compatible accessory, instant vs leave-in, one/two/four channels, dedicated receiver, local alarm/preset/timer, instrument/cable/probe/base limits separated. USDA placement https://ask.fsis.usda.gov/article/How-to-use-a-food-thermometer and FoodSafety.gov https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures. No guarantee of safe food based on preset/alarm, direct flame or unsupported accuracy/range. Exact Taylor replacement compatibility and exclusion maintained. Existing guide and both-market CTA preserved.
