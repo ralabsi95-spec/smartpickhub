@@ -311,9 +311,10 @@ export const relatedGuideSlugs = {
   'home-ev-chargers-uk-buying-guide': ['home-ev-chargers-us', 'car-battery-chargers-uk-buying-guide', 'portable-power-stations-us-uk'],
   'bathroom-exhaust-fans-us': ['dehumidifiers-us', 'water-leak-sensors-us', 'bidet-toilet-seats-us', 'range-hoods-us', 'bathroom-exhaust-fans-uk-buying-guide', 'whole-house-erv-hrv-systems-us'],
   'bathroom-exhaust-fans-uk-buying-guide': ['dehumidifiers-uk-buying-guide', 'water-leak-sensors-uk-buying-guide', 'bidet-toilet-seats-uk-buying-guide', 'bathroom-exhaust-fans-us', 'central-mechanical-extract-ventilation-uk', 'whole-house-mvhr-systems-uk', 'single-room-heat-recovery-ventilation-uk'],
-  'central-mechanical-extract-ventilation-uk': ['bathroom-exhaust-fans-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'cooker-hoods-uk-buying-guide', 'whole-house-mvhr-systems-uk', 'positive-input-ventilation-piv-uk', 'single-room-heat-recovery-ventilation-uk'],
-  'whole-house-mvhr-systems-uk': ['central-mechanical-extract-ventilation-uk', 'bathroom-exhaust-fans-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'whole-house-erv-hrv-systems-us', 'positive-input-ventilation-piv-uk', 'single-room-heat-recovery-ventilation-uk'],
+  'central-mechanical-extract-ventilation-uk': ['bathroom-exhaust-fans-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'cooker-hoods-uk-buying-guide', 'whole-house-mvhr-systems-uk', 'positive-input-ventilation-piv-uk', 'single-room-heat-recovery-ventilation-uk', 'mvhr-replacement-filters-and-parts-uk'],
+  'whole-house-mvhr-systems-uk': ['central-mechanical-extract-ventilation-uk', 'bathroom-exhaust-fans-uk-buying-guide', 'dehumidifiers-uk-buying-guide', 'whole-house-erv-hrv-systems-us', 'positive-input-ventilation-piv-uk', 'single-room-heat-recovery-ventilation-uk', 'mvhr-replacement-filters-and-parts-uk'],
   'whole-house-erv-hrv-systems-us': ['whole-house-mvhr-systems-uk', 'bathroom-exhaust-fans-us', 'dehumidifiers-us'],
   'positive-input-ventilation-piv-uk': ['whole-house-mvhr-systems-uk', 'central-mechanical-extract-ventilation-uk', 'dehumidifiers-uk-buying-guide'],
-  'single-room-heat-recovery-ventilation-uk': ['whole-house-mvhr-systems-uk', 'bathroom-exhaust-fans-uk-buying-guide', 'central-mechanical-extract-ventilation-uk', 'cooker-hoods-uk-buying-guide'],
+  'single-room-heat-recovery-ventilation-uk': ['whole-house-mvhr-systems-uk', 'bathroom-exhaust-fans-uk-buying-guide', 'central-mechanical-extract-ventilation-uk', 'cooker-hoods-uk-buying-guide', 'mvhr-replacement-filters-and-parts-uk'],
+  'mvhr-replacement-filters-and-parts-uk': ['whole-house-mvhr-systems-uk', 'central-mechanical-extract-ventilation-uk', 'single-room-heat-recovery-ventilation-uk'],
 } as const;
