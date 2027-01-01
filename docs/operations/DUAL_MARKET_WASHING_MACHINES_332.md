@@ -1,0 +1,3 @@
+# Cohort 347 — existing UK/US washing machines
+
++7 exact products (4 UK,3 US), 7 exact regional additions and 117 UK candidate decisions upgraded using materially new evidence: 22 qualified/23 mapped/59 alias/13 held. All original row identities and prior status/reason/date maintained; no duplicate dispositions. Under50cm fully installed not evidenced, discontinued Beko 44cm not active pick, Haier 507mm vs cabinet452mm; Hoover 540/525mm, LG11kg/71dBA, Bosch9kg and compact US variants. Compared label kWh/100 Eco cycles, water, spin noise, load-specific quick wash and auto dosing; no price, medical or installed-size guarantee. Candidate351/2145,1292US/1285UK,351 covers,16763raw/5525 independent(919+2837+1769). No cost.
