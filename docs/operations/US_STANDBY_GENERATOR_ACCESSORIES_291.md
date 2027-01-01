@@ -1,0 +1,3 @@
+# Cohort 306 — US standby generator transfer equipment/accessories
+
+10 exact records Generac RXSW100A3/RXSC100A3/G0099550/G0099520/G0099510/G0099530, Kohler RXT-JFNC-200ASEQS5/RXT-JFNC-0100A-QS7, Generac G006482-0/G006485-0 maintenance kits exact listed older models only. 2026 ATS successor table, SPD scope only household loads, no drop-in/wiring/neutral/fuel/repair/service procedures. Licensed professional specification and CPSC no backfeed/CO site. 50 US-GN source 12qual/14alias to earlier qualified US-HG/24held; 10 exact expansions. Candidate332/1814,1153US/1031UK,332 covers,16370raw/4558 independent(919+2444+1195),7507 primary reviewed. No spend.
