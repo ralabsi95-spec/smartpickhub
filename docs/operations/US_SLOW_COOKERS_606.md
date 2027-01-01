@@ -1,0 +1,3 @@
+# Cohort 606 — US slow-cooker decision expansion
+
+Six manufacturer-documented additions to existing guide. Compare 3, 6, 7, 8, 10 US quarts, manual vs countdown vs probe, transport-only lid locks, removal/cleanup. No current availability, prices, cooking performance or unattended safety promise. USDA https://ask.fsis.usda.gov/article/What-setting-should-you-use-on-a-slow-cooker and https://ask.fsis.usda.gov/article/What-ingredients-can-you-cook-in-a-slow-cooker ; older exact CPSC recall https://www.cpsc.gov/Recalls/2003/cpsc-hamilton-beach-and-proctor-silex-announce-recall-of-slow-cookers ; no listed exact model matched. Correct US marketplace only and counterpart shopping retained. Direct buyer-first summary, original comparisons and no separate duplicate pages.
