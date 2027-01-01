@@ -1,0 +1,3 @@
+# Cohort 682 — GSC colour label printer decision and exact product additions
+
+Dec26-Jan1 GSC query colour label printer one impression position10, zero clicks; sample too small for rankings/CTR inference. Existing route only, direct answer and title clarifies product colour vs ordinary monochrome shipping. Eight extra records (four UK Epson D series, dual L502, US L801/RW12, dual C33S021501), no guessed printing yield, price, stock, waterproof/food-compliance or direct Amazon listing. Exact width/media/ink/driver/cutter/peeler and compatibility. Primary technical context https://www.zebra.com/us/en/resource-library/faq/difference-between-direct-thermal-and-thermal-transfer-printing.html and https://epson.com/colorworks-1-step-label-printing .

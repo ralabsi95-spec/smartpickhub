@@ -1,0 +1,3 @@
+# Cohort 685 — US top/bottom fridge-freezers
+
+Seven exact maker models, actual compartment allocation and cabinet/handle/hinge/door-open dimensions, approved garage ambient where stated, EnergyGuide only exact, no savings/temperature/food claims. Conflicting WRTX5118TZ size precision and WRTX3119SW width not asserted. Exclude discontinued GE GTS19KYNRFS and Danby DBMF100C1WDB, historical model-specific recall examples https://www.cpsc.gov/Recalls/2024/SMEG-USA-Recalls-Refrigerators-Due-to-Injury-Hazard and https://www.cpsc.gov/Recalls/2022/Electrolux-Recalls-Frigidaire-and-Electrolux-Refrigerators-Due-to-Choking-Hazard-from-Ice-Maker . No direct listing/stock/price, qualified installation as appropriate.
