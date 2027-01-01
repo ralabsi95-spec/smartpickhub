@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1475,
+    "productCount": 1483,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -52305,6 +52305,254 @@
         {
           "question": "Are UK and US washer parts interchangeable?",
           "answer": "Not by model width or brand alone. Product revisions and water fittings may differ, and an exact manufacturer part match is required. Use the separate UK guide for UK catalogue examples."
+        }
+      ]
+    },
+    {
+      "slug": "home-ev-chargers-us",
+      "title": "Home EV Chargers US: Level 2, J1772, NACS and Load Management",
+      "category": "Car Technology",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight US home EV charging options by AC connector, rated output, plug-in or hardwired installation, cable reach, load management, scheduling and exact certification.",
+      "seoTitle": "Best Level 2 Home EV Chargers US: J1772, NACS & Load Management",
+      "seoDescription": "Compare ChargePoint, Tesla, Emporia and Grizzl-E home EV chargers by connector, plug or hardwire, cable length, output, energy management and professional fit.",
+      "introduction": "A Level 2 home charging station is AC electric vehicle supply equipment, not a portable jump starter or ordinary battery charger. Start with your car’s exact AC inlet and onboard charging limit, daily driving and available overnight parking time. Then have a licensed electrical contractor assess the home supply and permitted installation. Rated amperage is a maximum capability, not the delivered rate at every vehicle or home. This guide compares manufacturer-documented US products, not installation design, actual charge time, code approval or tested safety results.",
+      "buyingChecklist": [
+        "Check exact vehicle model/year and native AC J1772 or NACS/J3400 connector; verify any adapter specifically approved by both manufacturer requirements.",
+        "Ask a licensed electrical contractor to assess panel/service capacity, existing household loads, dedicated supply, permitted outlet or hardwire, local code and permits.",
+        "Compare charger maximum output with the vehicle onboard AC charging limit and overnight need, not highest number alone.",
+        "Measure parking location, port reach, cable length, outdoor exposure and equipment/service accessibility.",
+        "Compare compatible dynamic load management or supported group charging, network/app requirements, current utility rebate lists and supported features.",
+        "Verify current exact safety certification, ENERGY STAR listing if relevant, genuine seller, model/serial recalls, all necessary hardware and total installed quote."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose the vehicle connector and actual onboard charging limit",
+          "body": "J1772/SAE Type 1 and NACS/SAE J3400 are different AC connector types. The exact vehicle model and inlet need checking, especially with changing model-year transitions. Tesla Universal Wall Connector provides a documented integrated J1772 adapter and native NACS, while standard NACS Wall Connector does not have that same integrated arrangement. AC charging output is also limited by the vehicle onboard charger. DOE explains that many drivers can meet daily demand using Level 1 overnight when an electrician confirms the existing supply is suitable; Level 2 is useful for other charging needs.",
+          "points": [
+            "Check the vehicle manual and maker-approved AC equipment/adapter, not the badge or DC fast-charging port alone.",
+            "Choose realistic overnight energy need and supported output; no universal charging speed or fit claim."
+          ],
+          "reference": {
+            "label": "US DOE Alternative Fuels Data Center home charging guidance",
+            "url": "https://afdc.energy.gov/fuels/electricity-charging-home"
+          }
+        },
+        {
+          "heading": "Hardwired vs plug-in: compare actual approved supply",
+          "body": "ChargePoint documents Home Flex plug-in variants for NEMA 14-50 and 6-50, up to 40 A (32 or 40 A supported options); its hardwired equipment is rated up to 50 A. Emporia documentation gives up to 40 A plug-in or 48 A hardwired for supported products. The existence of a matching outlet does not establish its continuous-load, grounding, protection or code suitability.",
+          "points": [
+            "Ask a licensed electrician for the actual load assessment, applicable local protection, dedicated supply and permitted installation; no circuit, breaker, conductor or conversion instructions are provided.",
+            "Do not change charger current settings beyond installer-approved commissioning, use an unapproved adapter, bypass protection or use ordinary extension cords."
+          ],
+          "reference": {
+            "label": "ChargePoint US Home Flex variant comparison",
+            "url": "https://www.chargepoint.com/home-charging/home-flex"
+          }
+        },
+        {
+          "heading": "Dynamic load management and two-car charging are different",
+          "body": "Emporia Pro is documented with Vue 3 monitoring and PowerSmart; its published guidance requires the compatible monitor and professional capacity determination. It adjusts charging around other household loads. Tesla Gen 3 group power management distributes available power among compatible units; its dynamic option uses supported metering. These are different equipment and installation choices, not proof that an upgrade will be avoided.",
+          "points": [
+            "For two vehicles, request a professionally assessed compatible system, not arbitrary shared circuits or generic energy monitor combinations.",
+            "Ask which hardware, compatible firmware/app, network and fallback behavior are required. The installer must determine the approved limits."
+          ],
+          "reference": {
+            "label": "Emporia PowerSmart compatible monitor and requirements",
+            "url": "https://help.emporiaenergy.com/en/articles/14832214-powersmart"
+          }
+        },
+        {
+          "heading": "Cable reach, outdoor conditions and connected features",
+          "body": "ChargePoint Home Flex lists 23 ft cable and latest Type 3R outdoor enclosure documentation; Grizzl-E Classic Connect and Ultimate list 25 ft cables, Type 4 enclosures and 2.4 GHz Wi-Fi. Tesla lists 24 ft. An enclosure rating does not approve every outdoor receptacle or placement. ChargePoint maker says existing schedules can continue during Wi-Fi loss and history synchronizes later; it still requires Wi-Fi for activation.",
+          "points": [
+            "Measure parking and charge-port location without assuming a cable can cross walkways, be stretched or extended; confirm access and outdoor rating with professional installer.",
+            "Check app, network band, service, scheduling and vehicle-charging settings so the system matches the practical need; no full offline control guarantee."
+          ],
+          "reference": {
+            "label": "Grizzl-E Classic Connect documented cable, enclosure and network",
+            "url": "https://grizzl-e.com/us/products/grizzl-e-classic-connect"
+          }
+        },
+        {
+          "heading": "Certified model, rebates and total installed cost",
+          "body": "DOE recommends safety-tested charging equipment and a qualified electrical contractor; ENERGY STAR Product Finder lists charging equipment by model or family. OSHA describes the NRTL program for workplace safety standards; use the relevant certifier directory to verify actual model and applicable listing rather than trusting a marketplace logo. ChargePoint documents CPH50 family and UL listing; Tesla has separate ENERGY STAR listings for standard and Universal Wall Connector families. Rebate programs can require exact models, utility and current eligibility.",
+          "points": [
+            "Verify the precise product model/revision, current certification scope, manufacturer documentation and current local utility terms before purchase.",
+            "Compare the complete installed quote, any capacity/permit costs, supported accessories, warranty and electricity plan. A rebate or lower charging rate is not guaranteed."
+          ],
+          "reference": {
+            "label": "ChargePoint CPH50 ENERGY STAR product finder",
+            "url": "https://www.energystar.gov/productfinder/product/certified-evse-ac-output/details/2341067"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ChargePoint Home Flex Hardwired Level 2 J1772 Charger",
+          "bestFor": "Native J1772 compatible vehicle and approved permanent installation",
+          "us_identifier": "ChargePoint Home Flex Hardwired Level 2 J1772 Charger CPH50-HARDWIRE-50-L23",
+          "pros": [
+            "Manufacturer documents up to 50 A rated output for hardwired option and 23 ft cable",
+            "Wi-Fi, app scheduling and energy session records"
+          ],
+          "cons": [
+            "Actual output limited by vehicle and professionally approved supply",
+            "Separate NACS version/conversion option; do not assume generic adapter fit"
+          ],
+          "verdict": "Compare when a licensed electrician confirms the hardwired model and vehicle fit.",
+          "source": "https://www.chargepoint.com/home-charging/home-flex-hardwired",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU CPH50-HARDWIRE-50-L23; maker-rated output and options only, not independent charging, safety or speed results. https://www.chargepoint.com/home-charging/accessories; https://www.energystar.gov/productfinder/product/certified-evse-ac-output/details/2341067",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "ChargePoint Home Flex NEMA 14-50 Plug-In J1772 Charger",
+          "bestFor": "An existing or professionally approved matching 14-50 charging receptacle",
+          "us_identifier": "ChargePoint Home Flex NEMA 14-50 Plug-In J1772 Charger CPH50-NEMA14-50-L23",
+          "pros": [
+            "Manufacturer plug-in version rated up to 40 A with 23 ft cable",
+            "Documented scheduling, energy monitoring and named model"
+          ],
+          "cons": [
+            "Not rated for the full hardwired 48/50 A output in plug-in arrangement",
+            "A matching receptacle shape is not proof of suitability for continuous EV load"
+          ],
+          "verdict": "Choose only if a licensed electrician approves actual receptacle, circuit and location.",
+          "source": "https://www.chargepoint.com/home-charging/home-flex-plug-in",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU CPH50-NEMA14-50-L23; maker-rated output and options only, not independent charging, safety or speed results. https://www.chargepoint.com/home-charging/accessories",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "ChargePoint Home Flex NEMA 6-50 Plug-In J1772 Charger",
+          "bestFor": "A professionally approved matching 6-50 receptacle",
+          "us_identifier": "ChargePoint Home Flex NEMA 6-50 Plug-In J1772 Charger CPH50-NEMA6-50-L23",
+          "pros": [
+            "Distinct manufacturer plug version, same family rated up to 40 A plug-in",
+            "23 ft cable and app scheduling"
+          ],
+          "cons": [
+            "Do not use as substitute for a different outlet type or via improvised adapter",
+            "Existing supply and protection must be confirmed professionally"
+          ],
+          "verdict": "Compare the specific plug type with the electrician-approved site, not assumed interchangeability.",
+          "source": "https://www.chargepoint.com/home-charging/home-flex-plug-in",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU CPH50-NEMA6-50-L23; maker-rated output and options only, not independent charging, safety or speed results. https://www.chargepoint.com/home-charging/accessories",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "Tesla Gen 3 NACS Wall Connector",
+          "bestFor": "A North American vehicle with compatible native NACS/J3400 AC inlet",
+          "us_identifier": "Tesla Gen 3 NACS Wall Connector 1457768 series",
+          "pros": [
+            "Manufacturer rated up to 48 A, 24 ft cable",
+            "Gen 3 group power management documented; ENERGY STAR family listing"
+          ],
+          "cons": [
+            "Native NACS is not a J1772 connector; only vehicle-approved adapter where applicable",
+            "Permanent installation and site power management must be professionally assessed"
+          ],
+          "verdict": "Compare native connector and installer-confirmed load needs.",
+          "source": "https://shop.tesla.com/product/wall-connector",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU 1457768 series; maker-rated output and options only, not independent charging, safety or speed results. https://www.energystar.gov/productfinder/product/certified-evse-ac-output/details/2668006; https://www.tesla.com/support/charging/wall-connector/power-management",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "Tesla Universal Wall Connector",
+          "bestFor": "Household comparing native NACS and J1772 AC vehicles",
+          "us_identifier": "Tesla Universal Wall Connector 1734412 series",
+          "pros": [
+            "Integrated J1772 adapter and NACS connector; manufacturer rated up to 48 A",
+            "24 ft cable, documented group power management and ENERGY STAR family listing"
+          ],
+          "cons": [
+            "Not a universal guarantee for every vehicle or DC fast-charging inlet",
+            "Professional power management and actual vehicle fit required"
+          ],
+          "verdict": "Consider when supported mixed-connector household compatibility is a priority.",
+          "source": "https://shop.tesla.com/product/universal-wall-connector",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU 1734412 series; maker-rated output and options only, not independent charging, safety or speed results. https://www.energystar.gov/productfinder/product/certified-evse-ac-output/details/3360869; https://www.tesla.com/support/charging/wall-connector/power-management",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "Emporia Pro J1772 EV Charger with Vue 3 and PowerSmart",
+          "bestFor": "A house needing an installer-assessed dynamic charging load-management option",
+          "us_identifier": "Emporia Pro J1772 EV Charger with Vue 3 and PowerSmart EMC2-B",
+          "pros": [
+            "Emporia Pro bundle includes Vue 3 monitor and PowerSmart; 25 ft cable",
+            "Maker-rated up to 40 A plug-in or 48 A hardwired for applicable versions"
+          ],
+          "cons": [
+            "PowerSmart needs the compatible monitor installed and configured by licensed electrician; not guaranteed to avoid upgrade",
+            "Model code identifies color/family; verify selected J1772 input and connector variant and exact listing"
+          ],
+          "verdict": "Compare installed system and monitoring requirements rather than charger alone.",
+          "source": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU EMC2-B; maker-rated output and options only, not independent charging, safety or speed results. https://help.emporiaenergy.com/en/articles/14832214-powersmart; https://help.emporiaenergy.com/en/articles/13893278-rebate-information",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "Grizzl-E Classic Connect J1772 NEMA 14-50 40A Charger",
+          "bestFor": "A compatible J1772 vehicle and professionally approved plug-in location",
+          "us_identifier": "Grizzl-E Classic Connect J1772 NEMA 14-50 40A Charger GRS-14-25J1772-B",
+          "pros": [
+            "Manufacturer exact SKU lists 40 A maximum, 25 ft cable and Wi-Fi 2.4 GHz",
+            "Manufacturer Type 4 enclosure rating and UL file number listed"
+          ],
+          "cons": [
+            "Output depends on vehicle/approved supply; outdoor enclosure not approval of every outlet or location",
+            "Check exact connector, SKU and independent listing before ordering"
+          ],
+          "verdict": "Compare when the specific plug-in variant and site fit have been assessed.",
+          "source": "https://grizzl-e.com/us/products/grizzl-e-classic-connect",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU GRS-14-25J1772-B; maker-rated output and options only, not independent charging, safety or speed results. ",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        },
+        {
+          "name": "Grizzl-E Ultimate 48A NACS Hardwired Charger",
+          "bestFor": "Native NACS vehicle and professionally approved hardwired installation",
+          "us_identifier": "Grizzl-E Ultimate 48A NACS Hardwired Charger GRS-HW-25NACS48-B",
+          "pros": [
+            "Exact manufacturer SKU, 48 A max rated output and 25 ft cable",
+            "Type 4 enclosure and manufacturer 2.4 GHz Wi-Fi documentation"
+          ],
+          "cons": [
+            "Hardwire-only model; no adapter or wiring conversion advice",
+            "Verify actual vehicle limit, installation and current exact certification"
+          ],
+          "verdict": "Select only if the specific connector and electrician-approved installed arrangement match.",
+          "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate-48",
+          "sourceNote": "Exact US manufacturer model, family or documented SKU GRS-HW-25NACS48-B; maker-rated output and options only, not independent charging, safety or speed results. ",
+          "availabilityNote": "Exact model Amazon US search, not verified listing. Check current exact connector, local device certification, genuine seller, vehicle compatibility, qualified installation quote and utility eligibility. No stock or price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a 48 A home charger always faster than a 40 A charger?",
+          "answer": "No. Actual charging is limited by the vehicle onboard charger, the approved home supply and charging equipment. Compare your vehicle and daily need with the installer rather than choosing maximum rated output alone."
+        },
+        {
+          "question": "Can I use a NEMA 14-50 or 6-50 outlet just because the plug fits?",
+          "answer": "No. A licensed electrician must assess the actual supply, receptacle rating and condition, protection, location, continued charging load and local requirements. Do not use improvised adapters or extensions."
+        },
+        {
+          "question": "Can a Tesla Universal Wall Connector charge J1772 and NACS vehicles?",
+          "answer": "Tesla documents native NACS and an integrated J1772 adapter for supported North American AC vehicles. Confirm the actual vehicle model and approved AC connection; this is not universal DC charging compatibility."
+        },
+        {
+          "question": "Does load management eliminate every panel upgrade?",
+          "answer": "No. Systems such as Emporia PowerSmart with Vue 3 or Tesla supported power management may manage charging around other loads, but a licensed electrician must assess available capacity, approved hardware and local requirements."
+        },
+        {
+          "question": "Does ChargePoint Home Flex need Wi-Fi to charge?",
+          "answer": "The maker requires Wi-Fi for activation and says existing schedules can continue during temporary Wi-Fi loss, syncing later. Check current exact-model behavior and account requirements."
+        },
+        {
+          "question": "How do I check if a home EV charger is eligible for a rebate?",
+          "answer": "Use the current local utility or authority approved equipment list, exact model and installation requirements. Eligibility and amounts vary; do not assume a rebate based on brand or ENERGY STAR alone."
         }
       ]
     }

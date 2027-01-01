@@ -34,7 +34,7 @@ export const relatedGuideSlugs = {
   'microwaves-uk-buying-guide': ['countertop-microwaves-us', 'rice-cookers-uk-buying-guide', 'mini-ovens-uk-buying-guide', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-dehydrators-uk-buying-guide', 'meal-prep-containers-uk-buying-guide', 'induction-hobs-uk-buying-guide'],
   'steam-irons-uk-buying-guide': ['overlockers-sergers-us-uk', 'steam-irons-us', 'garment-steamers-uk-buying-guide', 'sewing-machines-uk-buying-guide'],
   'home-office-ergonomics-us-uk': ['desk-monitor-risers-us-uk', 'standing-desks-us-uk', 'ergonomic-office-chairs-us-uk', 'laptop-stands-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'mechanical-keyboards-us-uk', 'desktop-kvm-switches-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'ups-battery-backup-uk-buying-guide', 'ups-battery-backup-us'],
-  'portable-power-stations-us-uk': ['emergency-weather-radios-us', 'emergency-radios-uk-buying-guide', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'power-station-expansion-batteries-us', 'power-station-expansion-batteries-uk-buying-guide'],
+  'portable-power-stations-us-uk': ['emergency-weather-radios-us', 'emergency-radios-uk-buying-guide', 'power-cut-torches-lanterns-uk-buying-guide', 'portable-power-travel-tech-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'power-station-expansion-batteries-us', 'power-station-expansion-batteries-uk-buying-guide', 'home-ev-chargers-us'],
   'portable-power-travel-tech-us-uk': ['car-phone-mounts-us-uk', 'portable-monitors-us-uk', 'portable-power-stations-us-uk', 'usb-c-gan-chargers-us-uk', 'portable-ssd-external-storage-us-uk', 'travel-backpacks-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk', 'e-readers-us-uk', 'power-station-expansion-batteries-us', 'power-station-expansion-batteries-uk-buying-guide'],
   'smart-home-security-cameras-us-uk': ['smart-home-alarm-systems-uk-buying-guide', 'smart-home-alarm-systems-us', 'smart-thermostats-uk-buying-guide', 'video-doorbells-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', 'garage-door-openers-us', 'smart-garage-door-controllers-us', 'solar-garden-lights-us'],
   'wifi-7-home-mesh-routers-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'smart-thermostats-us', 'wifi-range-extenders-us-uk', 'powerline-network-adapters-us-uk', 'smart-home-security-cameras-us-uk', 'home-nas-storage-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', '2-5gbe-network-switches-us-uk'],
@@ -114,7 +114,7 @@ export const relatedGuideSlugs = {
   'electric-kettles-uk-buying-guide': ['water-filter-jugs-uk-buying-guide', 'rice-cookers-uk-buying-guide', 'electric-kettles-us', 'coffee-grinders-uk-buying-guide', 'espresso-coffee-machines-us-uk'],
   'slow-cookers-us': ['slow-cookers-uk-buying-guide', 'food-thermometers-us'],
   'slow-cookers-uk-buying-guide': ['slow-cookers-us', 'food-thermometers-uk-buying-guide'],
-  'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us'],
+  'car-battery-chargers-us': ['car-battery-chargers-uk-buying-guide', 'portable-jump-starters-us-uk', 'tire-inflators-us', 'home-ev-chargers-us'],
   'portable-jump-starters-us-uk': ['car-battery-chargers-us', 'car-battery-chargers-uk-buying-guide', 'tyre-inflators-uk-buying-guide', 'tire-inflators-us'],
   'mini-ovens-uk-buying-guide': ['rice-cookers-uk-buying-guide', 'microwaves-uk-buying-guide', 'air-fryers-us-uk', 'pop-up-bread-toasters-uk-buying-guide', 'induction-hobs-uk-buying-guide', 'built-in-ovens-uk-buying-guide'],
   'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us', 'induction-cooktops-us'],
@@ -307,4 +307,5 @@ export const relatedGuideSlugs = {
   'washing-machine-replacement-parts-uk-buying-guide': ['washing-machines-uk-buying-guide', 'washer-dryer-stacking-kits-uk-buying-guide', 'washer-dryers-uk-buying-guide', 'washing-machine-replacement-parts-us'],
   'washer-dryer-stacking-kits-us': ['washer-dryer-stacking-kits-uk-buying-guide', 'washing-machines-us', 'clothes-dryers-us', 'washer-dryers-us', 'washing-machine-replacement-parts-us'],
   'washing-machine-replacement-parts-us': ['washing-machine-replacement-parts-uk-buying-guide', 'washing-machines-us', 'washer-dryer-stacking-kits-us', 'washer-dryers-us'],
+  'home-ev-chargers-us': ['car-battery-chargers-us', 'portable-power-stations-us-uk', 'portable-jump-starters-us-uk'],
 } as const;
