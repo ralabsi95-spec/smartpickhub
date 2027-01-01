@@ -1,0 +1,3 @@
+# UK garden sprayers (cohort 256)
+
+2027-01-01. Five model-specific sources. Size, carrying, manual/battery, filter/nozzle features and parts; no mixing/application instructions, dangerous chemicals, treatment results, range/runtime guarantees or pressure modifications. Safety labels https://www.hse.gov.uk/pesticides/using-pesticides/garden-home.htm; recall reference https://www.gov.uk/product-safety-alerts-reports-recalls. Legacy Gardena 11120-30, 884-20, 885-20 not selected. 30 primary {'held': 15, 'qualified': 12, 'alias': 3},5 exact model expansions. Candidate 292 guides/1401 records,939US/830UK,15872 raw/3437 independent;6087 primary reviewed. Pending exact deployment.
