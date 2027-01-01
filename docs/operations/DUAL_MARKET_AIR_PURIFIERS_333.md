@@ -1,0 +1,3 @@
+# Cohort 348 — existing UK/US home air purifier guide
+
++7 exact products (3 UK,4 US), 7 exact regional model extensions; revisit 89 previously routed candidates with materially new CADR and filter evidence: 33 qualified/28 mapped/28 alias/0 held. Same original identities, prior status/reason/date retained, duplicate US phrase rows mapped only. Philips AC0650/2200/3200, Coway250/250S/400 and Winix5500-2 manual. Room-volume and smoke sizing EPA, source removal and gas/CO limitations, optional electronic treatment/ozone distinction, no medical, sterilization or independent performance claim. Candidate351/2152,1296US/1288UK,351 covers,16770raw/5565 independent(919+2844+1802). No cost.
