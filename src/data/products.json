@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2186,
+    "productCount": 2192,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12272,10 +12272,10 @@
       "title": "Indoor Air Quality Monitors: CO2, Particles or Radon?",
       "category": "Home Monitoring",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK and US room monitors for ventilation, PM2.5, VOCs and radon. Check which readings and alerts work without a hub.",
+      "summary": "Compare 10 UK and US room monitors for ventilation, PM2.5, VOCs and radon. Check which readings and alerts work without a hub.",
       "seoTitle": "Indoor Air Quality Monitors: CO2, Particles or Radon?",
       "seoDescription": "Compare four UK and US room monitors for ventilation, PM2.5, VOCs and radon. Check which readings and alerts work without a hub.",
       "introduction": "For a home office that gets stuffy during calls, start with Aranet4 HOME. Choose SwitchBot if you want CO2 alerts in an existing SwitchBot setup. For cooking particles, add a PM2.5 sensor with IKEA ALPSTUGA or Airthings View Plus. Of these four, only View Plus lists radon.",
@@ -12325,6 +12325,42 @@
           "reference": {
             "label": "AirGradient ONE sensor list and local integration",
             "url": "https://www.airgradient.com/indoor/"
+          }
+        },
+        {
+          "heading": "Choose sensor coverage rather than an all-in-one label",
+          "body": "AirGradient ONE has direct NDIR CO2, particle readings and gas-sensor trends, with documented local integration. Qingping Air Monitor 2 measures PM2.5 and PM10, CO2 and eTVOC, alongside environmental readings. Qingping explicitly describes eTVOC as a relative trend because the base line changes. Airthings Wave Plus adds radon but does not measure PM2.5; Wave Enhance tracks CO2 and room conditions without that radon sensor. View Pollution measures particles rather than CO2/radon.",
+          "points": [
+            "For cooking or smoke trends compare measurements under similar placement and humidity, and refer to official local smoke advice. Consumer sensors do not identify all hazards, certify clean air or replace smoke and carbon-monoxide alarms.",
+            "For dampness, temperature and humidity show conditions at the device, not hidden moisture or mould. For radon use approved testing and remediation guidance for your jurisdiction."
+          ],
+          "reference": {
+            "label": "EPA limitations of low-cost monitors",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/low-cost-air-pollution-monitors-and-indoor-air-quality"
+          }
+        },
+        {
+          "heading": "Compare direct data export, network dependence and room coverage",
+          "body": "Temtop M2000C 2nd documents local USB CSV export and a buzzer. AirGradient ONE can integrate with a supported local Home Assistant setup and needs suitable continuous USB power. Qingping has an on-device display; remote readings depend on its Wi-Fi/app. Wave Plus and Wave Enhance sync through nearby Bluetooth or a compatible powered View hub.",
+          "points": [
+            "A separate sensor is required in each room for concurrent comparison. Compare power, sampling interval, accessible display, local history/export and account requirements. A hub alone cannot measure another room.",
+            "A buzzer for a selected air-quality reading is not an approved life-safety alarm. For CO2 use a stable indoor location and repeat occupied-room measurements; not every reading is a safety threshold."
+          ],
+          "reference": {
+            "label": "HSE CO2 monitoring guidance",
+            "url": "https://www.hse.gov.uk/ventilation/using-co2-monitors.htm"
+          }
+        },
+        {
+          "heading": "Radon and carbon dioxide require different decisions",
+          "body": "Wave Plus and View Plus include radon sensors; CO2-only devices cannot detect radon or carbon monoxide. Radon levels vary by time and location. For a house purchase or mitigation decision follow the relevant official test protocol and qualified testing guidance.",
+          "points": [
+            "Do not interpret a single reading or a brief room-to-room survey as a formal radon test. US EPA guidance distinguishes short and long-term testing; use the appropriate local procedure.",
+            "Maintain certified smoke and carbon-monoxide alarms independently. A CO2 monitor measures carbon dioxide, which is a different gas."
+          ],
+          "reference": {
+            "label": "EPA radon retesting guidance",
+            "url": "https://www.epa.gov/radon/how-often-should-i-testretest-my-home-radon"
           }
         }
       ],
@@ -12400,6 +12436,113 @@
           "source": "https://www.airthings.com/view-plus",
           "sourceNote": "Airthings lists seven sensors and separate power requirements for hub use on its UK and US pages.",
           "availabilityNote": "Match View Plus rather than View Radon or View Pollution. Check the local SmartLink version before adding devices."
+        },
+        {
+          "name": "AirGradient ONE I-9PSL indoor air quality monitor",
+          "bestFor": "Local multi-pollutant data and Home Assistant integration",
+          "pros": [
+            "PM2.5, direct NDIR CO2, TVOC and NOx sensor channels, temperature and humidity",
+            "Onboard display, documented open-source local integration and USB power"
+          ],
+          "cons": [
+            "Gas signal is not chemical identification, and no radon or certified CO alarm",
+            "Check specific sensor generation, supported firmware and power; not portable battery operation"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://www.airgradient.com/indoor/",
+          "sourceNote": "Official manufacturer documentation; UK market evidence: https://smartairfilters.co.uk/pages/airgradient-air-quality-monitors-uk.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "us_identifier": "AirGradient ONE I-9PSL indoor air quality monitor US",
+          "uk_identifier": "AirGradient ONE I-9PSL indoor air quality monitor UK"
+        },
+        {
+          "name": "Qingping Air Monitor 2 CGS2",
+          "bestFor": "US multi-metric display and optional Wi-Fi app",
+          "pros": [
+            "CO2, PM2.5/PM10, temperature, humidity, eTVOC trend and sound level",
+            "Onboard display and manufacturer-documented Wi-Fi remote app"
+          ],
+          "cons": [
+            "eTVOC is a relative trend with changing baseline, not an absolute VOC reading",
+            "Check current app, data/export and power requirements; no radon or CO safety alarm"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://shop.qingping.co/products/qingping-air-monitor",
+          "sourceNote": "Official manufacturer documentation.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "us_identifier": "Qingping Air Monitor 2 CGS2 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Airthings Wave Enhance",
+          "bestFor": "Battery environmental monitor for bedroom or office",
+          "pros": [
+            "CO2, temperature, humidity and ambient noise/light measurements",
+            "Local Bluetooth app; compatible plugged-in View hub for remote data"
+          ],
+          "cons": [
+            "No PM2.5 or radon claim; no direct built-in Wi-Fi claim",
+            "Environmental readings do not establish sleep or health outcomes"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://www.airthings.com/wave-enhance",
+          "sourceNote": "Official manufacturer documentation; UK market evidence: https://www.airthings.com/en-gb/wave-enhance-eu.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "us_identifier": "Airthings Wave Enhance US",
+          "uk_identifier": "Airthings Wave Enhance UK"
+        },
+        {
+          "name": "Airthings Wave Plus",
+          "bestFor": "Battery radon, CO2 and VOC trends",
+          "pros": [
+            "Radon, CO2, TVOC, temperature/humidity and pressure",
+            "Bluetooth sync while in range; compatible powered View hub for remote data"
+          ],
+          "cons": [
+            "No PM2.5 measurement; no instant radon assessment",
+            "Follow formal country-specific radon test guidance; not a CO alarm"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://www.airthings.com/wave-plus",
+          "sourceNote": "Official manufacturer documentation; UK market evidence: https://www.diy.com/departments/airthings-wave-plus-smart-air-quality-monitor/7090031109301_BQ.prd.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "us_identifier": "Airthings Wave Plus US",
+          "uk_identifier": "Airthings Wave Plus UK"
+        },
+        {
+          "name": "Airthings View Pollution",
+          "bestFor": "UK particle, humidity and temperature monitor",
+          "pros": [
+            "PM2.5 and local environmental readings",
+            "Manufacturer Wi-Fi and USB-powered hub capability"
+          ],
+          "cons": [
+            "Not the View Plus model: no claimed radon or CO2 measurement",
+            "Outdoor pollen information is not direct indoor allergen sensing; no medical claim"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://www.airthings.com/en-gb/view-pollution",
+          "sourceNote": "Official manufacturer documentation.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "uk_identifier": "Airthings View Pollution UK"
+        },
+        {
+          "name": "Temtop M2000C 2nd handheld air quality monitor",
+          "bestFor": "US portable PM and CO2 with direct USB CSV export",
+          "pros": [
+            "PM2.5/PM10, CO2, temperature/humidity; local alert",
+            "Manufacturer describes USB CSV data export and internal storage"
+          ],
+          "cons": [
+            "No HCHO or VOC claim for M2000C; distinguish M2000 2nd",
+            "Indicator is not a certified fire or CO alarm; no guaranteed accuracy under every condition"
+          ],
+          "verdict": "Choose for the actual measured pollutant, location and local/export workflow, not a guarantee of safe air. This is not a substitute for certified CO or smoke alarms.",
+          "source": "https://temtopus.com/collections/pm2-5-pm10-co2-monitor/products/temtop-handheld-air-quality-monitor-for-co2-pm2-5-pm10-with-audio-alarm-temp-humidity-insights-data-export-m2000c-2nd",
+          "sourceNote": "Official manufacturer documentation.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify model, power, app and regional bundle.",
+          "us_identifier": "Temtop M2000C 2nd handheld air quality monitor US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
