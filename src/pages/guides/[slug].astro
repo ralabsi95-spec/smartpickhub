@@ -6,6 +6,7 @@ import { relatedGuideSlugs } from '../../data/related-guides';
 import { getMarketShoppingChoices } from '../../data/market-shopping.mjs';
 import { categoryHref } from '../../data/guide-navigation.mjs';
 import { productSafetyHold } from '../../data/product-safety-holds.mjs';
+import { getDecisionBrief } from '../../data/decision-briefs.mjs';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
   us_identifier?: string;
@@ -57,6 +58,7 @@ const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
 const holds = products.map(productSafetyHold).filter(Boolean);
+const brief = getDecisionBrief(guide).filter(choice => !productSafetyHold({name:choice.model}));
 const markets = [
   products.some((product) => product.us_identifier) && 'US',
   products.some((product) => product.uk_identifier) && 'UK'
@@ -147,6 +149,14 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
           ))}
         </div>
       </section>
+      {brief.length > 0 && <section class="buyer-checklist decision-brief" aria-labelledby="decision-brief-title">
+        <h2 id="decision-brief-title">Choose by your main need</h2>
+        <p class="muted">A quick comparison of documented specifications, not a product-test ranking.</p>
+        <ul>{brief.map(choice => (
+          <li><strong>{choice.decision}:</strong> <a href={`#product-${choice.model.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{choice.model}</a> — {choice.detail} <a href={choice.source} rel="noopener noreferrer">Manufacturer specifications</a>.</li>
+        ))}</ul>
+        <p><a href="#quick-comparison">Compare all documented options</a></p>
+      </section>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
         <img src={coverImage} alt={'Original SmartPickHub editorial cover for ' + guide.title} width="720" height="1080" fetchpriority="high" decoding="async" />
