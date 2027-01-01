@@ -1,0 +1,3 @@
+# Portable power-bank decisions (596)
+
+Nine exact regional model choices, 27 new independently qualified model/buyer phrases plus 8 evidence-backed prior held reserve phrases; overlapping travel language aliased, original state preserved. 2026 UK CAA power bank max two/cabin-only/no onboard recharge/should not charge other devices and current US FAA guidance with primary sources; only documented Wh models used in conditional travel criteria. Current model-specific recall links, no affected products recommended or general safety/acceptance guarantee. No cost or runtime promises. Totals (427, 4260, 2743, 2584, 20577, 11268).
