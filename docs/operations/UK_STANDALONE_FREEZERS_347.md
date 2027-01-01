@@ -1,0 +1,3 @@
+# Cohort 362 — existing UK standalone freezers guide
+
++9 UK exact manufacturer records, 9 exact model expansions and 37 prior candidates 23 qualified/0 mapped/13 alias/1 held. Source identities/old state preserved including 13 prior held; exact model-specific ambient limits rather than climate class inference. Haier HCE420EK/HCE520EK, Beko CF4371W/FFEP5791W, Haier H4F306SDH1K/HAUN518EWK, Bosch GUN21VFE0G/GTV15NWEAG and Liebherr Fc1404. No outdoor exposure, verified stock, food safety outcome or energy guarantee. Candidate351/2258,1358US/1370UK,351 covers,16914raw/6102 independent(919+2988+2195). No cost.
