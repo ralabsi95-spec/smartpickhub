@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2023,
+    "productCount": 2031,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12467,10 +12467,10 @@
       "title": "Cordless Leaf Blowers for US Yards and UK Gardens",
       "category": "Cordless Leaf Blowers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four cordless blower options by regional model, air volume, nozzle speed, loaded weight and battery runtime on low, high and boost.",
+      "summary": "Compare cordless handheld and backpack leaf blowers for US and UK by airflow mode, force, loaded weight, battery sets, noise figures and approved accessories.",
       "seoTitle": "Cordless Leaf Blowers for US Yards and UK Gardens",
       "seoDescription": "Compare four cordless blower options by regional model, air volume, nozzle speed, loaded weight and battery runtime on low, high and boost.",
       "introduction": "For a few dry leaves around steps, start with a broom or a blower that gives you gentle control. For a long drive, compare the volume of air you can sustain across several passes. If you already own compatible batteries, check that route before committing to another charger.",
@@ -12532,6 +12532,42 @@
           "reference": {
             "label": "Makita UK DUB184 specifications",
             "url": "https://www.makitauk.com/data/sr/productinfo/generated/dub184_2.pdf#page=1"
+          }
+        },
+        {
+          "heading": "STIHL BGA 50 versus BGA 60, and Bosch 18V versus 36V",
+          "body": "STIHL UK lists BGA 50 round-nozzle force 11N and BGA 60 15N; both use AK battery system. Bosch UniversalLeafBlower 18V-130 lists up to 245km/h and two speeds; AdvancedLeafBlower 36V-750 lists up to 780m³/h and variable speed. These figures indicate different specifications, not matched debris clearing performance.",
+          "points": [
+            "The STIHL kit choices differ; BGA60 UK bare tool is part BA040115900, while BGA50 kit includes AK20 and AL101. https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372.",
+            "Bosch 18V and 36V systems differ; compare existing batteries, loaded weight, and verified exact pack. 36V spec https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070."
+          ],
+          "reference": {
+            "label": "STIHL BGA60 UK technical specifications",
+            "url": "https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802"
+          }
+        },
+        {
+          "heading": "Runtime, noise and boost: compare like conditions",
+          "body": "The EGO UK manual documents LB6150E approximately 100min low/10min boost with 2.5Ah and LB6700E approximately 200min low/15min boost with 5Ah. Since battery size and mode differ, these are not a direct endurance comparison. The same manual lists operator-ear sound-pressure values 88/91 dB(A) and separate measured sound-power levels 98/100 dB(A), with stated uncertainty.",
+          "points": [
+            "Do not compare LpA at operator ear with LwA sound power or infer neighbour exposure. Wear the specified hearing/eye protection and observe applicable local noise and dust rules.",
+            "Use the appropriate manufacturer-permitted mode; do not assume higher force always improves clearing of wet leaves, gravel, artificial surfaces or moss. Avoid scattering stones and hazardous dust."
+          ],
+          "reference": {
+            "label": "EGO UK exact 6150/6700 model manual",
+            "url": "https://egopowerplus.co.uk/sites/default/files/2026-03/OP_EGO_LB6150E%20LB6700E_EV01.31_260116.pdf"
+          }
+        },
+        {
+          "heading": "Handheld, backpack, vacuum or ground-use attachment?",
+          "body": "The EGO LB6000E backpack maker lists 1020m³/h on boost and 5.7kg without battery. The harness changes loaded weight distribution; fit and local conditions matter. A blower moves debris but does not collect it; for collecting and mulching see the existing leaf vacuum guides. Manufacturer-approved gutter attachment AGC1001 UK/AGC1000 US is an accessory, not a general solution.",
+          "points": [
+            "Check exact gutter attachment compatibility by blower model; never use a ladder, roof, tree or unstable position. Keep away from overhead power lines and falling debris; hire suitable assistance for unsafe access. https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit; https://egopowerplus.com/blower-gutter-attachment-agc1000/.",
+            "Avoid blowing hazardous materials, road traffic, loose gravel or dust towards people or wildlife. Confirm local noise limits; check regulator notices for tool and battery models. https://www.cpsc.gov/Recall-Products/Leaf-Blowers."
+          ],
+          "reference": {
+            "label": "STIHL leaf blower safety guidance",
+            "url": "https://www.stihlusa.com/en/guides-projects/maintenance-safety/leaf-blower-safety-tips"
           }
         }
       ],
@@ -12607,6 +12643,148 @@
           "source": "https://egopowerplus.com/blower-765cfm-lb7650/",
           "sourceNote": "EGO US quotes up to 200 mph with the tapered nozzle. Use the UK manual above for the LB7650E.",
           "availabilityNote": "Regional model search. Check the exact kit code and included battery and charger."
+        },
+        {
+          "name": "STIHL BGA 50 AK Cordless Blower",
+          "bestFor": "Smaller or medium routine yard cleanup with AK battery kit",
+          "pros": [
+            "Maker UK 11N stated round-nozzle force",
+            "Exact UK and US set references AK20 and AL101"
+          ],
+          "cons": [
+            "Check actual model/pack and region; authorized dealer may be needed",
+            "Runtime varies with speed, debris and pack; not guaranteed wet-leaf performance"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372",
+          "sourceNote": "Exact regional maker models https://prod.cs.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-cordless-blower-ak-system-205372 https://www.stihlusa.com/en/p/leaf-blowers-blowers-vacuum-shredders-bga-50-battery-powered-blower-1029003. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "STIHL BGA 50 AK20 AL101 UK blower kit",
+          "us_identifier": "STIHL BGA 50 AK20 AL101 US blower kit"
+        },
+        {
+          "name": "STIHL BGA 60 AK Cordless Blower",
+          "bestFor": "Higher stated force and adjustable controls for approved yard work",
+          "pros": [
+            "Maker UK 15N round-nozzle force, 36V rated AK system",
+            "Variable controls, boost function and adjustable tube"
+          ],
+          "cons": [
+            "UK bare-tool listing and US set differ; verify pack",
+            "Higher force does not establish matched cleanup time, noise or runtime"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802",
+          "sourceNote": "Exact regional maker models https://www.stihl.co.uk/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-145802 https://www.stihlusa.com/en/p/leaf-blowers-blowers-vacuum-shredders-bga-60-ak-system-1047002. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "STIHL BGA 60 BA040115900 UK bare blower",
+          "us_identifier": "STIHL BGA 60 US cordless blower"
+        },
+        {
+          "name": "Bosch UniversalLeafBlower 18V-130 06008A0670",
+          "bestFor": "Compact 18V option when lighter clearing and two speeds are sufficient",
+          "pros": [
+            "UK maker airspeed up to 245km/h",
+            "Exact kit 2.5Ah battery and charger, two-speed control"
+          ],
+          "cons": [
+            "Maximum speed is not air volume and not a matched performance ranking",
+            "Check quoted runtime conditions and specific load"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalleafblower-18v-130-06008a0670",
+          "sourceNote": "Exact regional maker models https://www.bosch-diy.com/gb/en/p/universalleafblower-18v-130-06008a0670 . Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "Bosch UniversalLeafBlower 18V-130 06008A0670 UK kit"
+        },
+        {
+          "name": "Bosch AdvancedLeafBlower 36V-750 06008C6070",
+          "bestFor": "Larger leaf loads needing variable speed and compatible 36V battery",
+          "pros": [
+            "Maker up to 780m³/h, variable control and brushless motor",
+            "Exact 2Ah kit, 36V platform distinct from 18V"
+          ],
+          "cons": [
+            "Not interchangeable with Bosch 18V battery system",
+            "No claim wet-leaf performance or runtime is guaranteed"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070",
+          "sourceNote": "Exact regional maker models https://www.bosch-diy.com/gb/en/p/advancedleafblower-36v-750-06008c6070 . Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "Bosch AdvancedLeafBlower 36V-750 06008C6070 UK kit"
+        },
+        {
+          "name": "EGO LB6150E UK / LB6151 US Cordless Blower",
+          "bestFor": "Intermediate handheld blower with documented boost and kit options",
+          "pros": [
+            "UK maker up to1045m³/h and 18.5N in boost; US maker 615CFM",
+            "Variable controls and compatible regional 56V battery platform"
+          ],
+          "cons": [
+            "Product pack differs by region; verify exact tool-only vs kit",
+            "UK manual boost approximately 10min with specified 2.5Ah not low speed runtime"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/lb6150e-handheld-leaf-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/lb6150e-handheld-leaf-blower https://egopowerplus.com/blower-615cfm-lb6151/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6150E UK 56V leaf blower",
+          "us_identifier": "EGO LB6151 US 615 CFM blower kit"
+        },
+        {
+          "name": "EGO LB6700E UK / LB6703 US Cordless Blower",
+          "bestFor": "Higher stated handheld air volume than LB6150 class",
+          "pros": [
+            "UK maker up to1138m³/h and 21N; US maker 670CFM",
+            "Variable speed and boost, documented battery-dependent figures"
+          ],
+          "cons": [
+            "UK manual runtime measured with different battery than LB6150E; not direct comparison",
+            "No verified sound or wet-leaf clearance advantage"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/lb6700e-handheld-leaf-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/lb6700e-handheld-leaf-blower https://egopowerplus.com/blower-670cfm-lb6700/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6700E UK 56V leaf blower",
+          "us_identifier": "EGO LB6703 US 670 CFM cordless blower"
+        },
+        {
+          "name": "EGO LB6000E UK / LB6000 US Backpack Blower",
+          "bestFor": "Backpack harness for longer ground-level garden clearing where fit suits user",
+          "pros": [
+            "UK maker 1020m³/h boost, 5.7kg bare with tube; US maker 600CFM",
+            "Backpack support and variable output"
+          ],
+          "cons": [
+            "Extra battery weight and harness fit; not a guarantee of comfort",
+            "Not compatible with all handheld accessories; no ladder or roof use"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/blowers/LB6000E-powerful-backpack-blower",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/blowers/LB6000E-powerful-backpack-blower https://egopowerplus.com/blower-600cfm/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO LB6000E UK backpack blower",
+          "us_identifier": "EGO LB6000 US 600 CFM backpack blower"
+        },
+        {
+          "name": "EGO AGC1001 UK / AGC1000 US Gutter Attachment",
+          "bestFor": "Manufacturer-approved ground-use accessory only for listed compatible blowers",
+          "pros": [
+            "UK AGC1001 maker names compatible LB5300E and LB5800E; US AGC1000 lists exact compatible handheld models",
+            "Separate exact accessory; do not assume backpack fit"
+          ],
+          "cons": [
+            "No ladder, roof or unstable surface use; falling debris risk",
+            "If unable to work safely from ground away from power lines, use qualified service"
+          ],
+          "verdict": "Compare actual task, airflow mode, loaded weight and safety manual. Use only approved battery and accessories; no performance, runtime or noise guarantee.",
+          "source": "https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit",
+          "sourceNote": "Exact regional maker models https://egopowerplus.co.uk/products/accessories/AGC1001-Gutter-cleaning-kit https://egopowerplus.com/blower-gutter-attachment-agc1000/. Conditioned manufacturer figures, not independent matched tests.",
+          "availabilityNote": "Exact Amazon regional model/part search only, not verified direct listing, current price or stock. Check authorized dealer, exact kit, region and recall status.",
+          "uk_identifier": "EGO AGC1001 UK gutter cleaning pack",
+          "us_identifier": "EGO AGC1000 US gutter attachment"
         }
       ],
       "faqs": [
@@ -12621,6 +12799,14 @@
         {
           "question": "Can I use a battery blower early in the morning?",
           "answer": "Check council or municipal rules, seasonal restrictions and property policies. Battery power alone does not establish permission. Keep debris on your property and away from roads, drains and neighbours."
+        },
+        {
+          "question": "Does a higher airspeed mean it moves more leaves?",
+          "answer": "Not necessarily. Air volume, force, nozzle and debris conditions also matter. Manufacturer ratings are not matched clearing tests."
+        },
+        {
+          "question": "Can I use the EGO handheld gutter accessory on a backpack blower?",
+          "answer": "Do not assume compatibility. Confirm the exact brand-approved model list, and use only from a safe ground-level position; employ qualified help if access is unsafe."
         }
       ]
     },
