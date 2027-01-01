@@ -113,6 +113,15 @@ export function selectEligibleUrls(pageUrls, manifest, expectedSha) {
   return pageUrls.filter(u=>requested.has(u));
 }
 
+export function selectTrustedArtifactNames(artifactRows, trustedRunIds) {
+  const trusted=new Set(trustedRunIds.map(id=>String(id).trim()).filter(id=>/^[1-9][0-9]*$/.test(id)));
+  const names=new Set();
+  for(const row of artifactRows){
+    const [id,name,...extra]=String(row).trim().split('\t');
+    if(!extra.length&&trusted.has(id)&&/^sp-indexnow-(?:confirmed|attempt)-[a-f0-9]{40}$/.test(name??''))names.add(name);
+  }
+  return [...names].sort();
+}
 export function chooseConfirmedBase(firstParentNewestFirst, artifactNames, expectedSha) {
   if (firstParentNewestFirst[0]!==expectedSha) throw Error('First-parent chain does not start at expected release');
   const confirmed=new Set(), attempted=new Set();
@@ -128,6 +137,12 @@ export function chooseConfirmedBase(firstParentNewestFirst, artifactNames, expec
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]){
+  if(process.argv[2]==='--filter-ledger'){
+    if(process.argv.length!==5)throw Error('Expected artifact rows and trusted workflow-run IDs paths');
+    const names=selectTrustedArtifactNames(fs.readFileSync(process.argv[3],'utf8').split('\n'),fs.readFileSync(process.argv[4],'utf8').split('\n'));
+    if(names.length)console.log(names.join('\n'));
+    process.exit(0);
+  }
   const sha=process.env.EXPECTED_DEPLOYMENT_SHA;
   const destination=process.env.INDEXNOW_DELTA_FILE;
   if(!/^[a-f0-9]{40}$/.test(sha??'')||!destination)throw Error('Exact EXPECTED_DEPLOYMENT_SHA and INDEXNOW_DELTA_FILE required');

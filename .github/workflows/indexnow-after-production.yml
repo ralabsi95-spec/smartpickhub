@@ -64,7 +64,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | .name' > /tmp/smartpickhub-indexnow-ledger.txt
+          # Trust only main workflow_run executions of this exact production workflow,
+          # including failed/cancelled runs that recorded a conservative attempt.
+          gh api --paginate "repos/$GH_REPO/actions/workflows/indexnow-after-production.yml/runs?event=workflow_run&branch=main&per_page=100" --jq '.workflow_runs[] | .id' > /tmp/smartpickhub-trusted-notify-runs.txt
+          gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | [.workflow_run.id // 0, .name] | @tsv' > /tmp/smartpickhub-artifact-candidates.tsv
+          node scripts/select-indexnow-delta.mjs --filter-ledger /tmp/smartpickhub-artifact-candidates.tsv /tmp/smartpickhub-trusted-notify-runs.txt > /tmp/smartpickhub-indexnow-ledger.txt
 
       - name: Identify material changed URLs from last confirmed ancestor
         run: node scripts/select-indexnow-delta.mjs

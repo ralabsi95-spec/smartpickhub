@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { planIndexNowDelta,selectEligibleUrls,chooseConfirmedBase } from './select-indexnow-delta.mjs';
+import { planIndexNowDelta,selectEligibleUrls,chooseConfirmedBase,selectTrustedArtifactNames } from './select-indexnow-delta.mjs';
 const g=(slug,verdict='Choose documented design')=>({slug,title:slug,summary:slug,category:'Home',publicationStatus:'published',editorialStatus:'Approved for publication',products:[{name:'One',verdict}]});
 const a=g('alpha'),b=g('beta'),sha='a'.repeat(40),base='b'.repeat(40),urls=['https://smartpickhub.net/','https://smartpickhub.net/guides/','https://smartpickhub.net/guides/alpha/','https://smartpickhub.net/guides/beta/'];
 test('changed card content notifies only changed guide; unchanged guide and homepage excluded',()=>{const v=planIndexNowDelta({guides:[a,b]},{guides:[g('alpha','Specific new buying decision'),b]},['src/data/products.json']);assert.deepEqual(v.paths,['/guides/alpha/']);assert.deepEqual(selectEligibleUrls(urls,{...v,expectedSha:sha,baseSha:base},sha),[urls[2]]);});
@@ -39,4 +39,10 @@ test('related map transformations outside map trigger conservative shared-guide 
  const after=prior+"\nrelatedGuideSlugs.alpha.push('extra');";
  const delta=planIndexNowDelta({guides:[a,b]},{guides:[a,b]},['src/data/related-guides.ts'],{relatedBefore:prior,relatedAfter:after});
  assert.deepEqual(delta.paths,['/guides/alpha/','/guides/beta/']);
+});
+
+test('untrusted fork/other-workflow artifact name cannot poison the release ledger',()=>{
+ const valid='a'.repeat(40), spoof='b'.repeat(40);
+ const names=selectTrustedArtifactNames(['91\tsp-indexnow-confirmed-'+valid,'8\tsp-indexnow-confirmed-'+spoof,'8\tsp-indexnow-attempt-'+valid,'91\tother-name'],['91']);
+ assert.deepEqual(names,['sp-indexnow-confirmed-'+valid]);
 });
