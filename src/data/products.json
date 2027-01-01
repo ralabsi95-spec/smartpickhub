@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2384,
+    "productCount": 2393,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -36535,10 +36535,10 @@
       "title": "Best Heat Pump Water Heaters US: 120V, 240V and Hybrid Tank Sizes",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven exact US integrated heat-pump water heaters by nominal tank volume, first-hour rating, certified model data, voltage architecture and qualified installation needs.",
+      "summary": "Compare US heat-pump water heaters by actual nominal and rated gallons, first-hour delivery, UEF, integrated or split system, electrical architecture, air and condensate requirements.",
       "seoTitle": "Best Heat Pump Water Heaters US | 120V, 240V & Capacity",
       "seoDescription": "Compare Rheem and A. O. Smith US heat pump water heaters: 50–80 gallon models, first-hour rating, UEF, voltage, controls and professional installation.",
       "introduction": "Heat pump water heaters move heat from surrounding air into a storage tank. They can reduce electricity use versus conventional electric resistance models under suitable conditions, but selection depends on household peak hot-water demand, electrical and plumbing suitability, air volume and room temperature. These comparisons use exact published model and certification data, not our physical tests or savings estimates. Arrange assessment by qualified professionals before buying.",
@@ -36589,6 +36589,30 @@
           "reference": {
             "label": "Department of Energy installation considerations",
             "url": "https://bsesc.energy.gov/energy-basics/hvac-heat-pump-water-heaters"
+          }
+        },
+        {
+          "heading": "Rated delivery, electrical architecture and real dimensions",
+          "body": "A.O. Smith HPTV-50 210 lists nominal 50/DOE46 gallons and 52 gallon first-hour rating; HPTV-66 210 lists nominal66/DOE68 and 76 gallon FHR. They are 120V/15A shared-circuit models, not proof an existing circuit is suitable. Bradford White RE2HP5010 and RE2HP6510 list 65 and 82 gallon FHR, respectively, at 240/208V. Compare peak-hour demand and matching test draw pattern, not occupant count alone.",
+          "points": [
+            "The Bradford 65 model is shorter than its 50 model (62 9/16 versus 64⅛ inches) but wider, and Ariston 40-T H56.5 inches differs from its 80-T H78.75 inches. Verify top/side connections, delivery route and all service/air clearance rather than assuming cabinet fit.",
+            "The GE PH65S10BPY01 certified record lists UEF4.3 and 87 gallon FHR; Ariston 80-T UEF4.10 and 88 FHR. UEF is standardized and draw-pattern dependent, not a household savings promise."
+          ],
+          "reference": {
+            "label": "A.O. Smith exact 120V model specification",
+            "url": "https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf"
+          }
+        },
+        {
+          "heading": "Integrated versus split, ambient limits, leak controls and qualified installation",
+          "body": "The ECO2 SANCO2 GS5-45HPC with tank ECO-83SSAQB pairs a separate outdoor compressor with 83 gallon tank; certified record lists UEF3.8 and first-hour rating121 gallons. Compressor operating cutoffs are not freeze protection or site suitability guarantees. Integrated Smith and Bradford units state down to 37°F; Ariston and GE specify 35–120°F heat pump ambient and resistance fallback; Stiebel Accelera 300E states 42–108°F.",
+          "points": [
+            "A.O. Smith HPTV models list leak detection/shutoff; Ariston includes sensor but automatic shutoff 4105032 is separate. GE, Bradford and Smith list supported demand-response interfaces; utility activation, app and program terms vary.",
+            "Evaluate actual air volume/ducting, service access, inlet/outlet connection requirements and safe condensate/defrost drainage. A qualified installer should assess manufacturer model limits and local requirements; no electrical or plumbing DIY instruction."
+          ],
+          "reference": {
+            "label": "ENERGY STAR heat pump water heater design considerations",
+            "url": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
           }
         }
       ],
@@ -36718,6 +36742,159 @@
           "source": "https://www.rheem.com/product/rheem-performance-platinum-proterra-hybrid-electric-heat-pump-with-leakguard-xe65t10hs45u0/",
           "sourceNote": "Official exact model; ENERGY STAR https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/2408576 lists 75-gallon FHR, 4.05 UEF, high-use category; manufacturer exact table 3.85.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm current exact EnergyGuide/certification, dealer and installation package, model/serial recalls, regional service, warranty, actual price and availability. No measured savings, rebate eligibility, safety or hot-water guarantee."
+        },
+        {
+          "name": "AO Smith Voltex HPTV-50 210 120V heat pump water heater",
+          "us_identifier": "AO Smith Voltex HPTV-50 210 120V heat pump water heater US",
+          "bestFor": "120V product selection with compact nominal 50 gallon tank",
+          "pros": [
+            "Nominal 50/DOE 46 gal, UEF 3.0, FHR 52 gal, H67.75×22in diameter",
+            "Manufacturer 120V/15A shared-circuit model, two 900W backup elements, top connections, leak detection/shutoff"
+          ],
+          "cons": [
+            "450 cu ft stated space requirement, HP down to 37°F; condensate and duct conditions matter",
+            "Qualified electrician must verify actual circuit suitability; no no-new-circuit guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.hotwater.com/products/HPTV-50-SG210.html",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "AO Smith Voltex HPTV-66 210 120V heat pump water heater",
+          "us_identifier": "AO Smith Voltex HPTV-66 210 120V heat pump water heater US",
+          "bestFor": "120V higher first-hour delivery comparison",
+          "pros": [
+            "Nominal 66/DOE 68 gal, UEF 3.2, FHR 76 gal, H61.5×26.5in diameter",
+            "120V/15A shared-circuit model; leak detection/shutoff, CTA-2045 AC and iCOMM"
+          ],
+          "cons": [
+            "Compare wider cabinet and 450 cu ft air requirement, condensate and recovery",
+            "Qualified installer/electrician verify supply and demand; no gas replacement guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.hotwater.com/products/decarbonization-heat-pump-voltex-120/hptv-66-210/100393165.html",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Bradford White AeroTherm G2 RE2HP5010 heat pump water heater",
+          "us_identifier": "Bradford White AeroTherm G2 RE2HP5010 heat pump water heater US",
+          "bestFor": "US nominal 50 gallon hybrid with control choices",
+          "pros": [
+            "50/45 gal, UEF 3.89 FHR 65, H64⅛×22in",
+            "240/208V, non-simultaneous resistance elements, HP 37–120°F; washable top filter, CTA-2045 AC port"
+          ],
+          "cons": [
+            "Exact model suffix and 10-year limited tank/components terms; not labor guarantee",
+            "Duct-ready but no kit inferred; installer confirms service/air clearance and condensate"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://docs.bradfordwhite.com/Spec_Sheets/1903_Current.pdf",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.bradfordwhite.com/heat-pump-water-heaters/.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Bradford White AeroTherm G2 RE2HP6510 heat pump water heater",
+          "us_identifier": "Bradford White AeroTherm G2 RE2HP6510 heat pump water heater US",
+          "bestFor": "US 65 gallon shorter than 50 model",
+          "pros": [
+            "65/65 gal, UEF 4.20 FHR 82, H62 9/16×26in",
+            "240/208V; documented hybrid, electric, vacation modes and Wave app"
+          ],
+          "cons": [
+            "Wider body; HP 37–120°F otherwise resistance fallback",
+            "No noise or cost ranking; service clearance and exact warranty scope"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://docs.bradfordwhite.com/Spec_Sheets/1903_Current.pdf",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.bradfordwhite.com/heat-pump-water-heaters/.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Ariston NUOS Multi-Fit ARIHPWH-40-T heat pump water heater",
+          "us_identifier": "Ariston NUOS Multi-Fit ARIHPWH-40-T heat pump water heater US",
+          "bestFor": "US short 40 gallon cabinet option",
+          "pros": [
+            "40/37 gal, UEF 3.55 FHR 65, H56.5×22.75in",
+            "240/208V 30A specification, top/side connections; HP 35–120°F"
+          ],
+          "cons": [
+            "Leak sensor included but shutoff accessory 4105032 separate; inlet duct kit optional",
+            "Qualified installer confirms air, condensate and circuit; no ceiling fit guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.ariston.com/en-us/products/heat-pumps/heat-pump-water-heater/nuos-multi-fit",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-spec-sheet.pdf; https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-user-manual.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Ariston NUOS Multi-Fit ARIHPWH-80-T heat pump water heater",
+          "us_identifier": "Ariston NUOS Multi-Fit ARIHPWH-80-T heat pump water heater US",
+          "bestFor": "US taller large tank comparison",
+          "pros": [
+            "80/74 gal, UEF 4.10 FHR 88, H78.75×24.5in",
+            "240/208V 30A spec, non-simultaneous 4500W backup, top/side connections"
+          ],
+          "cons": [
+            "HP 35–120°F before electric fallback; verify actual room",
+            "Optional inlet duct kit 4105013 and shutoff accessory separate; qualified condensate solution"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.ariston.com/en-us/products/heat-pumps/heat-pump-water-heater/nuos-multi-fit",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-spec-sheet.pdf; https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-user-manual.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "GE Profile GEOSPRING PH65S10BPY heat pump water heater",
+          "us_identifier": "GE Profile GEOSPRING PH65S10BPY heat pump water heater US",
+          "bestFor": "US exact 65 gallon connected model",
+          "pros": [
+            "65 gal UEF 4.3, FHR 87; certified suffix PH65S10BPY01",
+            "240V, FlexCAPACITY mixing valve, SmartHQ/CTA-2045A/B and time-of-use support"
+          ],
+          "cons": [
+            "Heat pump ambient 35–120°F otherwise resistance mode; installer verifies clearance",
+            "Utility controls and savings depend on participation; exact limited warranty"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.geappliances.com/appliance/GE-Profile-GEOSPRING-Smart-Hybrid-Heat-Pump-Water-Heater-65-gallon-240V-FlexCapacity-PH65S10BPY",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/4480874/export/pdf/download; https://products.geappliances.com/appliance/gea-support-search-content?contentId=17027.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Stiebel Eltron Accelera 300 E 233059 heat pump water heater",
+          "us_identifier": "Stiebel Eltron Accelera 300 E 233059 heat pump water heater US",
+          "bestFor": "US 79.8 gallon with documented circuit and range",
+          "pros": [
+            "79.8 gal, UEF 3.609, FHR 74.2; H75¼×27⅛in",
+            "220–240V/15A stated, 1500W booster and 650W compressor/fan rating"
+          ],
+          "cons": [
+            "42–108°F ambient specification, separate condensate connection",
+            "52dBA at 1m is manufacturer condition, not comparable universal quietness; qualified supply assessment"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-accelera.pdf",
+          "sourceNote": "Official US manufacturer exact specification.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "ECO2 SANCO2 GS5-45HPC ECO-83SSAQB split heat pump water heater system",
+          "us_identifier": "ECO2 SANCO2 GS5-45HPC ECO-83SSAQB split heat pump water heater system US",
+          "bestFor": "US outdoor compressor and separate 83 gallon tank",
+          "pros": [
+            "Exact paired system 83 gal, UEF 3.8 FHR 121; ENERGY STAR exact record",
+            "230V 7A maximum per certification; R744 outdoor compressor"
+          ],
+          "cons": [
+            "Compressor cutoffs −26/114°F do not ensure freeze protection",
+            "Qualified system designer must confirm pairing, outdoor clearance, condensate/defrost drainage and freeze protection"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://eco2waterheater.com/heat-pump-water-heaters/",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/3624317/export/pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
         }
       ],
       "faqs": [
