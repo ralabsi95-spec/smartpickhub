@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4269,
+    "productCount": 4278,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -24052,10 +24052,10 @@
       "title": "1–2 kWh Portable Power Stations for US and UK Buyers",
       "category": "Portable Power Stations",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four large battery stations for camping and plug-in backup. Estimate runtime, check solar limits and match US or UK outlets to your appliances.",
+      "summary": "Compare 13 US and UK battery stations by documented Wh, continuous AC output, local sockets, input options, weight and compatible loads.",
       "seoTitle": "1–2 kWh Portable Power Stations for US and UK Buyers",
       "seoDescription": "Compare four large battery stations for camping and plug-in backup. Estimate runtime, check solar limits and match US or UK outlets to your appliances.",
       "introduction": "Start with two lists. One shows which appliances must run together. The other shows how long each needs power. The first tells you how much inverter output to buy. The second tells you whether a roughly 1 kWh box will do or a heavier 2 kWh station earns its place.",
@@ -24117,6 +24117,45 @@
           "reference": {
             "label": "Jackery UK 1000 v2 comparison",
             "url": "https://uk.jackery.com/blogs/buying-guide/jackery-explorer-1000-v2-or-1000-plus"
+          }
+        },
+        {
+          "heading": "Under 300Wh and under 1kWh are stored energy, not AC watts",
+          "body": "RIVER3 base245Wh/300W and RIVER3 Plus286Wh/600W are different; Explorer240v2 UK256Wh/300W, BLUETTI Elite30 V2 288Wh/600W, C300 AC288Wh/300W. Mid-size alternatives include Explorer500v2 512Wh/500W and RIVER2 Pro768Wh/800W. Rated continuous output is a separate limit from stored energy; startup requirements and conversion losses matter.",
+          "points": [
+            "Do not infer runtime or working duration from Wh alone.",
+            "Compare exact AC output, expected appliance steady/startup draw and regional socket label with manufacturer instructions.",
+            "Do not backfeed household mains, improvise connections or use as assured critical medical or UPS backup."
+          ],
+          "reference": {
+            "label": "EcoFlow RIVER2 Pro UK specifications",
+            "url": "https://uk.ecoflow.com/products/river-2-pro-portable-power-station"
+          }
+        },
+        {
+          "heading": "Expansion, device weight and regional charging",
+          "body": "RIVER3 Plus can accept a specified expansion pack for greater Wh, while its600W inverter rating does not increase. Explorer500v2 has different regional 120V/230V outputs, 5.7kg and200W solar input; RIVER2 Pro is around8.2kg and has region-specific AC input. All these stations exceed160Wh and are not ordinary cabin or checked-baggage power banks.",
+          "points": [
+            "Check exact printed rating and current transport rules; do not treat a station as airline-compliant.",
+            "Check local socket and supplied charger, manufacturer-approved solar accessories and stated input limits.",
+            "Weight refers to actual base unit, not added cables or expansion; no portability or safe-backup assurance."
+          ],
+          "reference": {
+            "label": "US FAA lithium battery rules",
+            "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+          }
+        },
+        {
+          "heading": "Model-specific recall check",
+          "body": "The US CPSC identifies EcoFlow DELTA Max 2000 model EFD310 in a 2026 recall. Do not confuse that name with DELTA 2 Max; check the exact model and serial and follow official stop-use/remedy instructions if affected. No other model is guaranteed free of defects or future recalls.",
+          "points": [
+            "Check current manufacturer/regulator notices and printed model/serial.",
+            "Follow official remedy instructions; do not open or modify a recalled station.",
+            "Do not use damaged, swollen or improperly charged power equipment."
+          ],
+          "reference": {
+            "label": "CPSC EcoFlow DELTA Max 2000 recall",
+            "url": "https://www.cpsc.gov/Recalls/2026/EcoFlow-Technology-Recalls-Delta-Max-2000-Power-Stations-Due-to-Risk-of-Serious-Burn-Injury-and-Fire-Hazard"
           }
         }
       ],
@@ -24192,6 +24231,168 @@
           "uk_identifier": "EcoFlow DELTA 2 Max UK 230V",
           "us_identifier": "EcoFlow DELTA 2 Max US 120V",
           "availabilityNote": "Regional model search. Verify the output label, outlets and bundle contents."
+        },
+        {
+          "name": "EcoFlow RIVER 3 245Wh Portable Power Station",
+          "bestFor": "Compact under300Wh station base model",
+          "pros": [
+            "245Wh storage,300W AC continuous total",
+            "110W solar,300W AC charging; no extra battery on base"
+          ],
+          "cons": [
+            "Regional US120V class and UK230V version distinct; check exact nameplate",
+            "Do not mix with230Wh variant or infer output from charging input"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://manuals.ecoflow.com/redirect?to=%2Fus%2Fproduct%2Friver-3",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.ecoflow.com/products/river-3-portable-power-station?country=GB",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "EcoFlow RIVER 3 245Wh Portable Power Station US",
+          "uk_identifier": "EcoFlow RIVER 3 245Wh Portable Power Station UK"
+        },
+        {
+          "name": "EcoFlow RIVER 3 Plus 286Wh Portable Power Station",
+          "bestFor": "Under300Wh base with listed expansion options",
+          "pros": [
+            "286Wh base,600W AC continuous total; nominal4.7kg",
+            "220W solar/360W AC input; compatible one EB300 or EB600 expansion"
+          ],
+          "cons": [
+            "Expansion adds Wh, not inverter watts; verify exact regional socket/pack",
+            "Check actual compatible load before using; no UPS/medical claim"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://www.ecoflow.com/us/river-3-series-portable-power-station",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.ecoflow.com/products/river-3-plus-portable-power-station; manual https://manuals.ecoflow.com/uk/product/river-3-plus?lang=en_US",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "EcoFlow RIVER 3 Plus 286Wh Portable Power Station US",
+          "uk_identifier": "EcoFlow RIVER 3 Plus 286Wh Portable Power Station UK"
+        },
+        {
+          "name": "Jackery Explorer 240 v2 JE-240A Portable Power Station",
+          "bestFor": "Small UK AC station with USB-C input/output",
+          "pros": [
+            "256Wh,300W continuous; one230V50Hz AC socket,3.6kg",
+            "100W USB-C PD input/output and approved solar input up to100W"
+          ],
+          "cons": [
+            "US spec conflict not transplanted; UK nameplate only",
+            "No runtime/surge guarantee; check appliances and supplied accessories"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://uk.jackery.com/products/explorer-240-v2-portable-power-station?country=GB",
+          "sourceNote": "Exact manufacturer or regional product evidence. Support https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682974433179-Explorer-240-V2-Basic-Information",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Jackery Explorer 240 v2 JE-240A Portable Power Station UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Jackery Explorer 500 v2 JE-500A Portable Power Station",
+          "bestFor": "Mid-size 512Wh unit with two AC sockets",
+          "pros": [
+            "512Wh,500W total across two AC;5.7kg",
+            "US120V60Hz/UK230V50Hz regional versions, solar200W; USB-C100W+30W output"
+          ],
+          "cons": [
+            "USB-C ports are not charging input on this model; AC input separate",
+            "Check total load and regional nameplate; no runtime guarantee"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://faq.jackery.com/hc/en-us/articles/52303620087963-Explorer-500-V2-Basic-Information",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://helpcenter.eu.jackery.com/hc/en-gb/articles/52683025669403-Explorer-500-V2-Basic-Information",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Jackery Explorer 500 v2 JE-500A Portable Power Station US",
+          "uk_identifier": "Jackery Explorer 500 v2 JE-500A Portable Power Station UK"
+        },
+        {
+          "name": "BLUETTI Elite 30 V2 Portable Power Station",
+          "bestFor": "Compact 288Wh base and 600W rating",
+          "pros": [
+            "288Wh,600W total,4.3kg, non-expandable",
+            "380W AC charging,200W solar; USB-C100W+140W individually, US120V5A manual"
+          ],
+          "cons": [
+            "Use supplied local version; don’t infer UK voltage from US manual",
+            "Check actual port allocations and total continuous load; no medical/backup guarantee"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station?variant=47636267729115",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.bluettipower.co.uk/products/elite-30-v2-portable-power-station; US manual https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite-30-V2-User-Manual-US-EN-FR-1774505672699-1246.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BLUETTI Elite 30 V2 Portable Power Station US",
+          "uk_identifier": "BLUETTI Elite 30 V2 Portable Power Station UK"
+        },
+        {
+          "name": "EcoFlow RIVER 2 Pro EFR620 768Wh Portable Power Station",
+          "bestFor": "Under1kWh with 800W inverter",
+          "pros": [
+            "768Wh,800W total continuous; nominal18.2lb (~8.2kg)",
+            "US120V and940W AC input; UK230V and870W AC input,220W solar, USB-C100W in/out"
+          ],
+          "cons": [
+            "Exact EFR620 768Wh not base River2 or 716Wh variant",
+            "Check regional power label and model-compatible load; no runtime guarantee"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://us.ecoflow.com/products/river-2-pro-portable-power-station?variant=41809720344649",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.ecoflow.com/products/river-2-pro-portable-power-station",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "EcoFlow RIVER 2 Pro EFR620 768Wh Portable Power Station US",
+          "uk_identifier": "EcoFlow RIVER 2 Pro EFR620 768Wh Portable Power Station UK"
+        },
+        {
+          "name": "Anker SOLIX C300 AC A1722 Portable Power Station",
+          "bestFor": "Compact 288Wh AC version",
+          "pros": [
+            "288Wh,300W AC inverter; US120V60Hz maker manual",
+            "100W solar,140W two-way USB-C"
+          ],
+          "cons": [
+            "Not DC A1726 or newer C300X; check exact UK plug/nameplate",
+            "Total continuous load differs from energy and USB port, no safety/transport guarantee"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://www.ankersolix.com/products/c300",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.ankersolix.com/uk/camping-battery-portable-power-station-a1726-a1722-pps; US manual https://support.ankersolix.com/s/article/Anker-SOLIX-C300-Portable-Power-Station-User-Guide-A1722",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker SOLIX C300 AC A1722 Portable Power Station US",
+          "uk_identifier": "Anker SOLIX C300 AC A1722 Portable Power Station UK"
+        },
+        {
+          "name": "Anker SOLIX C800 A1753 768Wh Portable Power Station",
+          "bestFor": "Higher continuous rated output within 1kWh storage",
+          "pros": [
+            "768Wh,1200W total continuous UK230V50Hz,10.5kg",
+            "AC input750W/1100W mode,300W solar, USB-C100W+30W"
+          ],
+          "cons": [
+            "Check actual continuous appliance and startup load; input mode differs from inverter output",
+            "Not under10kg; no medically critical/UPS use claim"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://www.ankersolix.com/uk/c800-plus-c800-pps",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manual https://support.ankersolix.com/s/article/Anker-SOLIX-C800-Portable-Power-Station-USER-GUIDE",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Anker SOLIX C800 A1753 768Wh Portable Power Station UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Jackery Explorer 600 Plus JE-600C Portable Power Station",
+          "bestFor": "Under1kWh US station with 800W continuous",
+          "pros": [
+            "632.3Wh,800W continuous,120V60Hz",
+            "7.3kg,200W solar maker rating"
+          ],
+          "cons": [
+            "Confirm exact Plus not 600 v2; no transfer or runtime guarantee",
+            "Do not treat as battery for air travel, lifesaving equipment or mains backup wiring"
+          ],
+          "verdict": "Match compatible appliance nameplate and continuous/startup draw within exact regional output, manufacturer charging instructions and AC socket label. Never backfeed mains or improvise backup; no medical, UPS, emergency-power, travel or runtime guarantee.",
+          "source": "https://faq.jackery.com/hc/en-us/articles/52303574160155-Explorer-600-Plus-Basic-Information",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Jackery Explorer 600 Plus JE-600C Portable Power Station US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -24206,6 +24407,10 @@
         {
           "question": "When is a smaller power bank enough?",
           "answer": "If your list is entirely USB-powered and fits the output and energy limits of a bank, you can avoid carrying an AC inverter. For a low-power device, check the minimum load needed to keep the output awake."
+        },
+        {
+          "question": "Does an extra battery increase AC outlet power rating?",
+          "answer": "No unless the exact manufacturer explicitly states that. EcoFlow RIVER3 Plus expansion changes stored Wh, not the base600W inverter rating."
         }
       ]
     },
