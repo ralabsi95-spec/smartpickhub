@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4140,
+    "productCount": 4148,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1888,7 +1888,7 @@
       "title": "USB-C GaN Chargers: Multi-Port Laptop and Phone Charging for US & UK",
       "category": "USB-C Charging & Travel Tech",
       "publishedAt": "2026-11-16",
-      "summary": "A practical comparison of multi-port USB-C GaN wall chargers, focusing on power sharing, port mix, supported charging standards and regional plug versions.",
+      "summary": "Compare 12 USB-C GaN chargers: single or multiport, 30–200W headline ratings, actual sharing and PD/PPS/EPR compatibility, local plug types.",
       "introduction": "Choose a USB-C charger by checking the maximum output of the port you will use, how total power is shared when several devices are connected, and whether your laptop supports the charger's charging protocol. A 100W label does not mean every port supplies 100W simultaneously. Check the exact regional plug, cable rating and device requirements before buying.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1969,6 +1969,150 @@
           "source": "https://eu.ugreen.com/en-ch/pages/nexode",
           "sourceNote": "UGREEN's EU Nexode comparison identifies SKU 35539, 100–240V~ 50/60Hz 3A max input, 200W maximum combined output, three USB-C ports and one USB-A port. Individual port maxima are USB-C1 140W, USB-C2 100W, USB-C3 30W and USB-A 22.5W; these are port-specific ceilings, not additive simultaneous output. The charger's combined output remains capped at 200W, with power allocation depending on the ports in use. Official EU specifications: https://eu.ugreen.com/en-es/pages/nexode",
           "availabilityNote": "The EU specification lists universal 100–240V~ 50/60Hz input, but check the supplied mains lead/plug for the UK retailer and use an appropriate UK-rated lead where needed. Do not add the individual port maxima (140W + 100W + 30W + 22.5W) as simultaneous power: the unit is rated 200W maximum combined output. Port allocation changes with the connected devices and active ports. Official specification: https://eu.ugreen.com/en-es/pages/nexode"
+        },
+        {
+          "name": "Anker Nano 30W GaN Charger A2147",
+          "bestFor": "Single-port compact phone or tablet power",
+          "pros": [
+            "30W maximum USB-C, compact GaN design",
+            "US exact model A2147"
+          ],
+          "cons": [
+            "Check device PD profile/cable; not a 65W laptop supply",
+            "Use US plug only where suitable; no speed or safety guarantee"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2147",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker Nano 30W GaN Charger A2147 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Anker Nano 3 47W 523 Charger A2039",
+          "bestFor": "Two USB-C devices with documented allocation",
+          "pros": [
+            "45W single port maximum; 47W combined",
+            "27W+20W simultaneous maker allocation"
+          ],
+          "cons": [
+            "45W single does not mean47W per port",
+            "Confirm suitable power profile and cable; no device speed promise"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2039-nano-47w-charger?variant=43955147210902",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker Nano 3 47W 523 Charger A2039 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Anker 735 Nano II 65W GaN Charger A2667",
+          "bestFor": "Laptop and smaller-device multiport mix",
+          "pros": [
+            "Single supported USB-C up to65W, two USB-C and one USB-A",
+            "Manufacturer notes no Samsung 45W Super Fast Charging 2.0 support"
+          ],
+          "cons": [
+            "Check 3-port allocation table; total is shared",
+            "Separate regional plug variants; not the similarly named A2668"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2667",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/a2667?variant=47420397813935",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker 735 Nano II 65W GaN Charger A2667 US",
+          "uk_identifier": "Anker 735 Nano II 65W GaN Charger A2667 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011",
+          "bestFor": "Two phone/tablet charging ports",
+          "pros": [
+            "45W single, 25W+20W when both ports used",
+            "PD3.0 and PPS; exact regional plug versions"
+          ],
+          "cons": [
+            "Not two 45W ports simultaneously",
+            "Confirm device/cable supports profile and plug fits local mains"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/dual-usb-c-gan-wall-charger-with-pps-45w/P-WCH011.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-45w/P-WCH011.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011 US",
+          "uk_identifier": "Belkin BoostCharge Pro 45W Dual USB-C GaN WCH011 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013",
+          "bestFor": "Laptop plus phone allocation",
+          "pros": [
+            "65W single; top45W + bottom20W when both used",
+            "PD3.0/PPS, two USB-C ports"
+          ],
+          "cons": [
+            "45W while sharing may not meet higher laptop requirement",
+            "Confirm exact regional plug/approved cable"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013dqWH.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013myBK.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013 US",
+          "uk_identifier": "Belkin BoostCharge Pro 65W Dual USB-C GaN WCH013 UK"
+        },
+        {
+          "name": "Belkin UltraCharge Retractable 45W GaN WCH023",
+          "bestFor": "Integrated retractable cable plus USB-C socket",
+          "pros": [
+            "45W single, shared25W+20W per manufacturer support",
+            "Built-in retractable USB-C cable plus port, PD3.1/PPS"
+          ],
+          "cons": [
+            "Check cable wear and compatible power; do not assume two full-power outputs",
+            "Local foldable plug differs by version; use exact regional variant"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/p/retractable-gan-wall-charger-45w/WCH023dqWH.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/p/retractable-gan-wall-charger-45w/WCH023myWH.html; support https://www.belkin.com/support-article/?articleNum=337684",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin UltraCharge Retractable 45W GaN WCH023 US",
+          "uk_identifier": "Belkin UltraCharge Retractable 45W GaN WCH023 UK"
+        },
+        {
+          "name": "Anker 140W Four-Port PD 3.1 GaN Charger A2697",
+          "bestFor": "Higher single-port EPR power option",
+          "pros": [
+            "USB-C1/2 up to140W each when singly supported, USB-C3 up to40W",
+            "140W total, dual C1 or C2 + C3 allocation100W+40W; display"
+          ],
+          "cons": [
+            "140W needs compatible host/cable PD3.1 EPR, not universal",
+            "No two140W simultaneously; check exact package and regional plug"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.anker.com/products/a2697-anker-charger-140w-4-port?variant=44320558088342",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/a2697-anker-charger-140w-4-port?variant=55120801661302",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Anker 140W Four-Port PD 3.1 GaN Charger A2697 US",
+          "uk_identifier": "Anker 140W Four-Port PD 3.1 GaN Charger A2697 UK"
+        },
+        {
+          "name": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014",
+          "bestFor": "Four-device PD3.1/PPS shared output",
+          "pros": [
+            "140W total, three USB-C and one USB-A",
+            "Maker regional US foldable plug and non-US interchangeable tips; exact port allocation table"
+          ],
+          "cons": [
+            "140W is not per-port simultaneous; verify table and EPR device/cable",
+            "Use only supplied approved local plug, no interchangeable generic adapters"
+          ],
+          "verdict": "Choose approved exact local plug and input rating, compatible USB-PD/PPS device and power-rated cable, and check actual simultaneous port allocation. Use manufacturer instructions, no damaged plugs/cables; no safety, charging speed or compatibility guarantee.",
+          "source": "https://www.belkin.com/support-article/?articleNum=335765",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.belkin.com/uk/support-article?articleNum=335766; output https://www.belkin.com/uk/support-article/?articleNum=335917",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014 US",
+          "uk_identifier": "Belkin BoostCharge Pro 140W 4-Port GaN WCH014 UK"
         }
       ],
       "buyingChecklist": [
@@ -1979,8 +2123,8 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "USB-C GaN Chargers: US & UK Buying Guide",
-      "seoDescription": "Compare multi-port USB-C GaN chargers for laptops, phones and tablets. Check total wattage, power sharing, charging standards and regional plug versions.",
-      "updatedAt": "2026-12-30",
+      "seoDescription": "Compare 12 US and UK USB-C GaN chargers by actual port power, 30–200W total, single versus shared allocations, cable and PD/PPS/EPR compatibility.",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1995,6 +2139,38 @@
             "label": "Belkin WCH015 port specifications",
             "url": "https://www.belkin.com/support-article?articleNum=336311"
           }
+        },
+        {
+          "heading": "Phone or two devices: single-port output versus allocation",
+          "body": "Belkin WCH011 states45W single or25+20W dual; WCH013 states65W single or45+20W. Anker A2039 lists45W single or27+20W total47W. Compare your required port output with the allocation when all devices are connected.",
+          "points": [
+            "Check device-supported PD/PPS profile and rated cable.",
+            "Headline combined wattage is not output for each port.",
+            "Select exact local plug and do not use damaged connectors."
+          ],
+          "reference": {
+            "label": "Belkin WCH013 official UK model",
+            "url": "https://www.belkin.com/uk/p/dual-usb-c-gan-wall-charger-with-pps-65w/WCH013myBK.html"
+          }
+        },
+        {
+          "heading": "140W EPR and higher-output laptop power",
+          "body": "Anker A2697 and Belkin WCH014 document 140W total and compatible single-port output. EPR requires a compatible laptop, cable and charger; lower supported modes may apply. Adding a second device changes the available power.",
+          "points": [
+            "Review manufacturer port-allocation table, not just rated total.",
+            "USB-C connector alone does not establish power protocol or cable rating.",
+            "Check regional plug, input label, ventilation and exact instructions; no universal safety or charging-time promise."
+          ],
+          "reference": {
+            "label": "Belkin WCH014 exact output support",
+            "url": "https://www.belkin.com/uk/support-article/?articleNum=335917"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 140W charger deliver 140W to every USB-C laptop?",
+          "answer": "No. Host, cable and charger must all support the applicable PD/EPR profile; other connected ports share the total budget. Check the exact allocation and laptop requirement."
         }
       ]
     },
