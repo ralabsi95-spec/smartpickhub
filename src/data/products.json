@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2687,
+    "productCount": 2695,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -43797,10 +43797,10 @@
       "title": "US Sump Pit High-Water Alarms: Local vs Wi-Fi",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six high-liquid alarms designed for sump pits, including compact reed/probe sensors and mechanical floats.",
+      "summary": "Compare 14 US sump high-water alarms by float/contact/depth sensing, local siren, Wi-Fi, battery warning and dual level indications, not backup pumping.",
       "seoTitle": "Sump Pit High-Water Alarms US: Probe, Float and Wi-Fi",
       "seoDescription": "Compare Zoeller APak and Liberty ALM-P1 models for sump basin sensor fit, battery backup, local warnings and remote alerts.",
       "introduction": "An ordinary floor leak sensor detects water after it reaches the floor. A sump high-water alarm instead warns when the water level in the basin reaches the sensor. This is a separate decision from buying a pump: the alarm neither removes water nor guarantees that you can receive a remote message. Compare sensor fit, power backup, local sound and remote notifications and have the installer assess the basin.",
@@ -43837,6 +43837,42 @@
           "reference": {
             "label": "Liberty NightEye alarm",
             "url": "https://www.libertypumps.com/wholesale/product/alm-p1-eye/"
+          }
+        },
+        {
+          "heading": "Continuous water level versus a high-water float or contact sensor",
+          "body": "Level Sense Pro combines depth readings, high-water float, leak sensor, temperature and humidity. Sentry Float is a binary high-water system configured with a float. Moen S2000ESUSA uses a water-level sensor and remote leak disc for supported indoor plug-in sump pumps up to 1HP. Basement Watchdog BWD-HWA provides local contact sensing and a remote probe option.",
+          "points": [
+            "Match the actual basin and sensor type: a floor leak sensor alone may not detect rising water within the pit.",
+            "These are warning devices, not a pump, flood prevention or proof that water removal is functioning."
+          ],
+          "reference": {
+            "label": "Moen exact compatibility guidance",
+            "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Before_I_Buy/How_do_I_know_if_the_Monitor_is_compatible_with_my_existing_sump_pump_system%3F"
+          }
+        },
+        {
+          "heading": "Backup battery, local siren and Wi-Fi are different safeguards",
+          "body": "Level Sense Lookout supports a built-in battery and local alarm; Level Sense Pro has local backup and network alerts, while Sentry Float requires wall power. Moen states its 9V backup can continue local monitoring/siren, but most home networks need mains power and app communication may be unavailable.",
+          "points": [
+            "A local alarm may not be heard in all finished-basement or upstairs layouts. Compare stated sound rating with measurement conditions, not as a direct loudness ranking.",
+            "Confirm the battery condition and follow manufacturer test and replacement intervals; low-battery signals distinguish warning from pump backup."
+          ],
+          "reference": {
+            "label": "Moen outage and network guidance",
+            "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Internet_Connectivity/Did_your_device_get_disconnected%3F"
+          }
+        },
+        {
+          "heading": "Temperature, battery warnings and dual high-level indications",
+          "body": "Level Sense Pro lists temperature and humidity monitoring, not an independent flood or moisture-prevention guarantee. Moen publishes low-battery LED/beeper indications. SJE EZ DUO provides separate red and amber high-level alert inputs in the exact two-float configuration.",
+          "points": [
+            "Choose exact model voltage, sensor length and alarm enclosure; high- and low-level variants are not interchangeable.",
+            "For wired equipment consult manufacturer and qualified installers. Never handle wet electrical equipment or enter standing water around electrical hazards."
+          ],
+          "reference": {
+            "label": "Moen exact status LED and beeper information",
+            "url": "https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Tips/Moen_Sump_Pump_Monitor_Status_LED%2C_Beeper_and_Siren"
           }
         }
       ],
@@ -43942,6 +43978,142 @@
           "source": "https://www.libertypumps.com/wholesale/product/alm-p1-eye/",
           "sourceNote": "Liberty documents NightEye version, low-temperature warning and visual alarm.",
           "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Level Sense Pro WiFi sump pump high water alarm",
+          "us_identifier": "Level Sense Pro WiFi sump pump high water alarm US",
+          "bestFor": "Connected depth, float and temperature monitoring",
+          "pros": [
+            "Depth wire, high-water float, separate floor leak sensor, temperature and humidity monitoring",
+            "Built-in rechargeable battery and local alarm; app/email alerts depend on connection"
+          ],
+          "cons": [
+            "Manufacturer battery duration descriptions vary; no runtime guarantee",
+            "Optional SMS/voice service may require subscription; no pump backup"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.level-sense.com/products/level-sense-pro",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Level Sense Sentry Float WiFi sump alarm",
+          "us_identifier": "Level Sense Sentry Float WiFi sump alarm US",
+          "bestFor": "Binary high-water alert using selected float configuration",
+          "pros": [
+            "Select Sentry Float rather than Sentry Leak variant; high-water float input",
+            "2.4GHz Wi-Fi app/email and local alarm, second sensor input"
+          ],
+          "cons": [
+            "Wall power; no battery backup, remote alerts need service/network",
+            "Select exact float kit, not just floor leak sensor"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.level-sense.com/products/level-sense-sentry",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Level Sense Lookout 15ft float high-water alarm",
+          "us_identifier": "Level Sense Lookout 15ft float high-water alarm US",
+          "bestFor": "Standalone local high-level warning",
+          "pros": [
+            "Included 15ft float switch and rechargeable built-in backup battery",
+            "Local audible warning without Wi-Fi"
+          ],
+          "cons": [
+            "No assumed remote notification or battery runtime",
+            "Alarm detects designated float condition, not an independent backup pump"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.level-sense.com/products/level-sense-sump-pump-failure-alarm-with-rechargeable-battery-back-up",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Moen S2000ESUSA smart sump pump monitor",
+          "us_identifier": "Moen S2000ESUSA smart sump pump monitor US",
+          "bestFor": "US inline monitoring of supported plug-in sump system",
+          "pros": [
+            "10ft smart water-level sensor, 6ft remote leak sensing disc and humidity monitoring",
+            "Compatible accessible standard indoor stormwater sump pump up to 1HP; 9V backup local alarm"
+          ],
+          "cons": [
+            "Not compatible with sewage/outdoor/well pumps, or a substitute for backup pump",
+            "During power outage app may not communicate; low-battery signal documented"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.moen.com/products/s2000esusa",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.moen.com/shared/docs/product-specifications/s2000esusasp.pdf; https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Before_I_Buy/How_do_I_know_if_the_Monitor_is_compatible_with_my_existing_sump_pump_system%3F; https://solutions.moen.com/Smart_Sump_Pump_Monitor/Sump_Pump_Monitor%3A_Internet_Connectivity/Did_your_device_get_disconnected%3F.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog BWD-HWA remote sensor water alarm",
+          "us_identifier": "Basement Watchdog BWD-HWA remote sensor water alarm US",
+          "bestFor": "Local contact water alert with remote sensor placement",
+          "pros": [
+            "Manufacturer manual allows sensor extended toward sump pit, 6ft supplied wire",
+            "9V powered alarm; audible rating 110dB manufacturer, test conditions not comparable to other models"
+          ],
+          "cons": [
+            "Contact sensor only, no continuous depth or remote app",
+            "Keep controller dry; follow manual limits and battery changes"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://basementwatchdog.com/product/watchdog-water-alarm/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/08/High-Water-Alarm-BW-HWA-Product-Manual-05-29-15.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SJE Rhombus Tank Alert XT TAXT-01H 1004442 high level alarm",
+          "us_identifier": "SJE Rhombus Tank Alert XT TAXT-01H 1004442 high level alarm US",
+          "bestFor": "120V high-level float and indoor/outdoor enclosure",
+          "pros": [
+            "Exact 120VAC version with 15ft Sensor Float high-level configuration",
+            "Local audio/visual alarm; manufacturer lists sump basin among applications"
+          ],
+          "cons": [
+            "Do not substitute 240V version or low-level float",
+            "Qualified installation as required, no assumed battery backup"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.sjerhombus.com/products/tank-alert-xt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.sjerhombus.com/wp-content/uploads/2024/12/9500097K-SJER-TAXT-WEB-12-24.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SJE Rhombus Tank Alert EZ 1036589 TAEZ-01H",
+          "us_identifier": "SJE Rhombus Tank Alert EZ 1036589 TAEZ-01H US",
+          "bestFor": "High-level local alarm with test/silence controls",
+          "pros": [
+            "Exact 120VAC high-level 15ft SignalMaster configuration",
+            "Type 3R enclosure, maker rated 82dB at 10ft, light and test/silence"
+          ],
+          "cons": [
+            "Not submersible as a system; power and installation requirements matter",
+            "Optional parts and remote devices not assumed included"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.sjerhombus.com/products/tank-alert-ez/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.sjerhombus.com/wp-content/uploads/2018/12/9500184C-TAEZ.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SJE Rhombus Tank Alert EZ DUO 1052096 high-level alarm",
+          "us_identifier": "SJE Rhombus Tank Alert EZ DUO 1052096 high-level alarm US",
+          "bestFor": "Two separately indicated level sensors",
+          "pros": [
+            "120VAC dual high-level configuration with two 15ft SignalMaster floats",
+            "Separate red/amber indicators and 82dB at 10ft horn, test/silence"
+          ],
+          "cons": [
+            "Two alerts are not two independently powered alarms or backup pumps",
+            "No guaranteed detectability in all building layouts; qualified installation"
+          ],
+          "verdict": "Alarm only, not a pump or flood prevention guarantee. Check exact high-level sensor, basin fit, dry safe enclosure placement and power/network dependencies; follow manufacturer instructions and use qualified installation where needed. Do not handle wet electrical equipment or enter water around electrical hazards.",
+          "source": "https://www.sjerhombus.com/products/tank-alert-ez-duo/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.sjerhombus.com/wp-content/uploads/2022/07/9500038D-TAEZ-Features.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
