@@ -84,6 +84,35 @@ for (const [index, block] of itemBlocks.entries()) {
   }
 }
 
+// Existing Pinterest board feeds are intentionally curated, not a copy of the full catalogue.
+const boardNames = ['home-office', 'smart-home', 'kitchen-home-tech', 'travel-tech', 'computing-gaming'];
+const approvedSlugs = new Set(eligible.map(guide => guide.slug));
+const boardGuids = new Set();
+for (const board of boardNames) {
+  const file = path.join('dist', 'rss', board + '.xml');
+  let boardRss;
+  try { boardRss = await fs.readFile(file, 'utf8'); }
+  catch (error) { fail(`Board RSS missing: ${board} (${error.message})`); continue; }
+  if (!/^<\?xml[^>]+\?>\s*<rss version="2\.0"/i.test(boardRss)) fail(`Invalid board RSS: ${board}`);
+  const blocks = [...boardRss.matchAll(/<item>([\s\S]*?)<\/item>/gi)].map(match => match[1]);
+  if (!blocks.length) fail(`Empty board RSS: ${board}`);
+  for (const block of blocks) {
+    const link = block.match(/<link>([^<]+)<\/link>/i)?.[1];
+    const guid = block.match(/<guid isPermaLink="true">([^<]+)<\/guid>/i)?.[1];
+    const image = block.match(/<enclosure\s+[^>]*url="([^"]+)"/i)?.[1];
+    const media = block.match(/<media:content\s+[^>]*url="([^"]+)"/i)?.[1];
+    if (!link || link !== guid || !image || image !== media) { fail(`Invalid board item metadata: ${board}`); continue; }
+    if (boardGuids.has(guid)) fail(`Duplicate board RSS GUID: ${guid}`);
+    boardGuids.add(guid);
+    try {
+      const page = new URL(link);
+      const slug = page.pathname.match(/^\/guides\/([^/]+)\/$/)?.[1];
+      if (!slug || !approvedSlugs.has(slug) || page.origin !== site.origin) fail(`Unapproved or incorrect board guide: ${link}`);
+      if (image !== new URL(`/images/pinterest/${slug}.png`, site).href) fail(`Incorrect board cover: ${link}`);
+    } catch (error) { fail(`Invalid board URL: ${board} (${error.message})`); }
+  }
+}
+
 const snippets = JSON.parse(await fs.readFile('dist/social-snippets.json', 'utf8'));
 if (snippets.guideCount !== eligible.length || snippets.items.length !== eligible.length) fail('Social bundle does not match the explicitly approved guide count.');
 for (const item of snippets.items) {
@@ -96,4 +125,4 @@ if (errors.length) {
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
-console.log(`Distribution checks passed: RSS 2.0, ${eligible.length} approved guides, original vertical covers, and matching social snippets.`);
+console.log(`Distribution checks passed: RSS 2.0, ${eligible.length} approved guides, original vertical covers, ${boardGuids.size} unique approved board items, and matching social snippets.`);

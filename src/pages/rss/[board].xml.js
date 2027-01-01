@@ -4,7 +4,7 @@ const BOARDS = {
   'home-office': {
     title: 'SmartPickHub — Home Office & Ergonomics',
     description: 'Approved buying guides for home office equipment, displays, webcams and workplace productivity.',
-    slugs: ['home-office-ergonomics-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'home-printers-us-uk'],
+    slugs: ['home-office-ergonomics-us-uk', 'webcams-video-calls-streaming-us-uk', '4k-usb-c-monitors-home-office-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'home-printers-us-uk', 'monitor-arms-us-uk'],
   },
   'smart-home': {
     title: 'SmartPickHub — Smart Home & Security',
