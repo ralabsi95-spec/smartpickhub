@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3139,
+    "productCount": 3149,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -47758,7 +47758,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 15 US espresso preparation accessories by exact holder/lug compatibility, basket inner diameter, tamper spring options, distributor depth and dosing clearance.",
+      "summary": "Compare 34 US espresso preparation and care accessories by machine-specific basket and holder fit, tamping, timed weighing, magnetic funnel, grounds bin, cleaner, descaler and exact water filters.",
       "seoTitle": "Breville 54 vs 58 mm Espresso Prep Tools US Buying Guide",
       "seoDescription": "Compare seven Breville US dosing, tamping and bottomless portafilter accessories. Check model compatibility and basket fit before buying.",
       "introduction": "Do not buy a complete espresso accessory kit just because the accessories share a diameter. A bottomless portafilter serves a different purpose from a dosing funnel or a tamper. Start with the machine model on the rating label and the basket you already use. This guide uses Breville's US product documentation, not hands-on testing.",
@@ -47853,6 +47853,45 @@
           "reference": {
             "label": "Breville instructions",
             "url": "https://www.breville.com/content/dam/breville/us/en/assets/miscellaneous/instruction-manual/espresso/BES500-instruction-manual.pdf"
+          }
+        },
+        {
+          "heading": "Timed shot scale, dosing funnel and grounds disposal",
+          "body": "Acaia Lunar 2021 is105×105×15mm and has timer and flow modes. Check actual machine drip tray and cup clearance; do not infer a fit from 58mm portafilter size. The Normcore 58mm funnel uses magnets but needs a compatible rim and grinder clearance. Knock Box 10 is a separate countertop appliance accessory, not an installed drawer.",
+          "points": [
+            "Compare actual scale dimensions and use a stable surface.",
+            "Confirm basket and funnel fit independently of handle lug format.",
+            "Keep the grounds bin clean and away from hot equipment."
+          ],
+          "reference": {
+            "label": "Acaia Lunar official specifications",
+            "url": "https://help.acaia.co/hc/en-us/articles/4406955604372-Product-Specifications-for-Lunar-2021"
+          }
+        },
+        {
+          "heading": "Coffee-oil cleaning, mineral scale and water filter are different jobs",
+          "body": "Breville BEC25000US1 and Cafiza Powder address coffee oil residue, while manufacturer descaler BCC102NEU0ZNA1 addresses scale. ClaroSwiss BES008WHT0NUC1 and resin BWF100NA use different compatible models and batch requirements. No generic cleaner or filter is universal.",
+          "points": [
+            "Only backflush if manual expressly supports it; follow machine and cleaning label, never mix cleaners.",
+            "Verify exact part ID and machine batch before buying.",
+            "Filters are not protection from unsafe drinking water."
+          ],
+          "reference": {
+            "label": "Breville manufacturer cleaning range",
+            "url": "https://www.breville.com/en-us/shop/coffee-espresso/cleaningsupplies"
+          }
+        },
+        {
+          "heading": "Whole-bean storage and milk jug",
+          "body": "Fellow Manual Atmos 0.7L stores up to11oz whole beans for light/medium roasts per maker; ground particles may clog lid. Breville Pro Control Jug is420ml, not 12 or20oz. Some machine manuals stipulate the supplied pitcher; check the maker before substituting. Standalone electric frothers are a distinct purchase decision.",
+          "points": [
+            "Choose size for actual volume and compatible pitcher use.",
+            "Do not claim a fixed taste or freshness improvement.",
+            "Hot milk can scald; follow the machine manual."
+          ],
+          "reference": {
+            "label": "Fellow manual Atmos exact model",
+            "url": "https://fellowproducts.com/collections/accessories/products/atmos-vacuum-canister?variant=18635552161907"
           }
         }
       ],
@@ -48263,6 +48302,176 @@
           "verdict": "Choose the specified part and check the machine model.",
           "source": "https://www.breville.com/en-us/product/sp0001521?sku=SP0001521",
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.breville.com/content/dam/breville/us/en/assets/miscellaneous/instruction-manual/espresso/BES500-instruction-manual.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Normcore Magnetic Dosing Funnel V2 58mm",
+          "us_identifier": "Normcore Magnetic Dosing Funnel V2 58mm US",
+          "bestFor": "Magnetic funnel for matching 58mm basket",
+          "pros": [
+            "58mm design, anodized aluminium and eight magnets",
+            "18mm body height and grippable side"
+          ],
+          "cons": [
+            "Check basket rim material and grinder clearance; magnets do not guarantee fit",
+            "Remove before unsupported tamping or extraction"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.normcorewares.com/products/normcore-magnetic-dosing-funnel-v2?variant=45870949204216",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Acaia Lunar 2021 espresso scale",
+          "us_identifier": "Acaia Lunar 2021 espresso scale US",
+          "bestFor": "Compact timed weighing on suitable drip tray",
+          "pros": [
+            "105×105×15mm maker dimensions, 0.1g standard division",
+            "USB-C rechargeable, timer/auto-start modes"
+          ],
+          "cons": [
+            "Measure tray and cup clearance, check surface and conditions",
+            "Readability, accuracy and calibration are not interchangeable; no independent accuracy test"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://acaia.co/products/lunar_2021",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.acaia.co/hc/en-us/articles/4406955604372-Product-Specifications-for-Lunar-2021.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville Knock Box 10 BEA501BSS0ZNA1",
+          "us_identifier": "Breville Knock Box 10 BEA501BSS0ZNA1 US",
+          "bestFor": "Countertop puck disposal",
+          "pros": [
+            "Compact stainless steel/plastic body",
+            "Removable knock bar and accessible inner vessel"
+          ],
+          "cons": [
+            "Check stored and open workspace",
+            "Not a built-in drawer or universal drip-tray fit"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/bea501bss0zna1?sku=BEA501BSS0ZNA1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville Espresso Cleaning Tablets 8 BEC25000US1",
+          "us_identifier": "Breville Espresso Cleaning Tablets 8 BEC25000US1 US",
+          "bestFor": "Manufacturer coffee-oil cleaning tablets",
+          "pros": [
+            "Eight tablets; maker identifies for shower screen/basket coffee residue",
+            "Maker lists use in Breville espresso machines"
+          ],
+          "cons": [
+            "Do not use as descaler; follow specific machine cycle and rinse",
+            "No stock guarantee, check current regional seller"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/bec25000us1?sku=BEC25000US1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Urnex Cafiza Espresso Machine Cleaning Powder",
+          "us_identifier": "Urnex Cafiza Espresso Machine Cleaning Powder US",
+          "bestFor": "Coffee oil residue cleaning for compatible machines",
+          "pros": [
+            "Powder for compatible grouphead and accessory cleaning",
+            "Maker provides separate backflush and soaking procedures"
+          ],
+          "cons": [
+            "Backflush ONLY if exact machine manual expressly supports it; not descaler",
+            "Do not improvise concentrations; follow label and machine manual, rinse fully"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://urnex.com/cafiza-powder",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville ClaroSwiss Water Filter BES008WHT0NUC1",
+          "us_identifier": "Breville ClaroSwiss Water Filter BES008WHT0NUC1 US",
+          "bestFor": "Exact cartridge for listed compatible models",
+          "pros": [
+            "Maker lists Oracle Dual Boiler BES995, Oracle Jet BES985, Dual Boiler BES920 and other models",
+            "Cartridge specifically listed in US catalogue"
+          ],
+          "cons": [
+            "Check exact model/batch, not universal; not a water potability treatment",
+            "Filter replacement does not remove the need to follow descaling schedule"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/BES008WHT0NUC1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville Resin Water Filters BWF100NA six-pack",
+          "us_identifier": "Breville Resin Water Filters BWF100NA six-pack US",
+          "bestFor": "Alternative filter format for supported older machines",
+          "pros": [
+            "Six resin filters; compatibility depends on machine and batch",
+            "Manufacturer lists model-specific types separately"
+          ],
+          "cons": [
+            "Not interchangeable with ClaroSwiss by default",
+            "Do not use as drinking water safety treatment"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/BWF100NA",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville Machine Descaler BCC102NEU0ZNA1 twelve sachets",
+          "us_identifier": "Breville Machine Descaler BCC102NEU0ZNA1 twelve sachets US",
+          "bestFor": "Manufacturer mineral scale treatment where permitted",
+          "pros": [
+            "Twelve powder sachets; exact Breville product line",
+            "Different purpose from coffee-oil tablets"
+          ],
+          "cons": [
+            "Use only if exact machine manual supports this descaler and procedure",
+            "Never mix cleaners or improvise a cleaning cycle; rinse according to instructions"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/bcc102neu0zna1?sku=BCC102NEU0ZNA1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fellow Manual Atmos Clear Glass 0.7L coffee canister",
+          "us_identifier": "Fellow Manual Atmos Clear Glass 0.7L coffee canister US",
+          "bestFor": "Whole-bean storage with manual vacuum lid",
+          "pros": [
+            "0.7L and maker up to11oz whole beans for light/medium roast",
+            "Borosilicate glass, manual twist lid and release button"
+          ],
+          "cons": [
+            "Dark roast may fit less; no quantified freshness claim",
+            "Do not store ground coffee where particles clog valve; hand wash body, wipe lid"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://fellowproducts.com/collections/accessories/products/atmos-vacuum-canister?variant=18635552161907",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Breville Pro Control Jug BEA401PSS0ZNA1 420ml",
+          "us_identifier": "Breville Pro Control Jug BEA401PSS0ZNA1 420ml US",
+          "bestFor": "Separate milk pitcher with removable sleeve",
+          "pros": [
+            "420ml/14.2oz, handleless silicone sleeve",
+            "Angled opening and shaped pouring spout"
+          ],
+          "cons": [
+            "Check specific machine jug restrictions before use",
+            "Hot surfaces can scald; sleeve is not a burn guarantee"
+          ],
+          "verdict": "Confirm exact machine, part and model-specific instructions. Hot water and steam can scald; use cleaning chemicals only for approved machine functions, rinse per manual and keep away from children. No guaranteed result, stock or universal compatibility.",
+          "source": "https://www.breville.com/en-us/product/bea401pss0zna1?sku=BEA401PSS0ZNA1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
