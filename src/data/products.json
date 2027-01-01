@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3178,
+    "productCount": 3185,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -45902,10 +45902,10 @@
       "title": "Best Electric Tankless Water Heaters US: Whole-Home and Point-of-Use",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six exact US electric tankless options by nominal electrical input, temperature-rise capacity, whole-home versus point-of-use and professional service assessment.",
+      "summary": "Compare 13 exact US electric tankless heaters by point-of-use versus whole-house, nameplate capacity at 240V versus 208V, matched manufacturer temperature-rise curves and flow control. Professional assessment only.",
       "seoTitle": "Best Electric Tankless Water Heaters US | 18–36 kW & Fit",
       "seoDescription": "Compare EcoSmart ECO 18, 24, 27, 36 and Stiebel Eltron Tempra and DHC-E models: flow at temperature rise, service capacity and point-of-use.",
       "introduction": "Electric tankless units heat water on demand and can avoid storing a full hot tank, but the peak electrical load can be substantial. Choose the actual required flow at expected incoming-water temperature, then have a licensed electrician and plumber confirm whether the exact model can be installed. These are documented model comparisons, not installation instructions or independent performance tests.",
@@ -45956,6 +45956,45 @@
           "reference": {
             "label": "CPSC scald prevention guidance",
             "url": "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf"
+          }
+        },
+        {
+          "heading": "Whole-house versus single point of use",
+          "body": "Whole-house electric tankless families require qualified assessment of simultaneous demand and actual electric service. Chronomite SR-20L/120 is a dedicated point-of-use model with0.35GPM activation and33°F rise at0.5GPM in maker conditions, not a whole-house substitute. Temperature rise is an increase relative to incoming water, not a safe outlet setting.",
+          "points": [
+            "Have licensed electrician and plumber assess electrical load, water temperature, right model and scald prevention.",
+            "Do not use a panel label as proof of compatibility.",
+            "Nonthermostatic point-of-use models need particular professional review."
+          ],
+          "reference": {
+            "label": "Chronomite official model table",
+            "url": "https://www.chronomite.com/uploads/fileLibrary/3100-005-001%20Instant-Flow-SR-Low-Activation-IFSRLF.pdf?v=639061327805941414"
+          }
+        },
+        {
+          "heading": "18, 24, 27 and 36kW: compare actual supply and rise",
+          "body": "Eemax HA018240 lists18kW at240V/13.5kW at208V, HA024240 24/18 and HA036240 36/27. At 2GPM Eemax maker chart for HA018240 shows61°F rise at240V and46°F at208V, HA024240 82°F and62°F. Existing ECO27 is rated27kW at240V; 36kW model derated to27kW at208V is not a substitute.",
+          "points": [
+            "Do not compare different flow rates as identical performance.",
+            "Do not infer circuit, breaker or wiring from rated current.",
+            "Compare actual inlet temperature, required flow and professional service assessment."
+          ],
+          "reference": {
+            "label": "Eemax exact specification guide",
+            "url": "https://media.eemax.com/blobazrheem/wp-content/uploads/sites/46/2026/10/2026-Eemax-Specification-Guide_1007.pdf"
+          }
+        },
+        {
+          "heading": "Flow management and no guaranteed household output",
+          "body": "Tempra Plus models adjust flow when demand exceeds capacity. Maker240V curves at4GPM approximately32°F/40°F/60°F rise for Tempra20/24/36 Plus respectively; at208V roughly24°F/30°F/45°F. These graph readings are approximate rating conditions, not delivered temperature or shower counts.",
+          "points": [
+            "Check exact model and current specification.",
+            "Use qualified professionals; do not adjust service, circuit or plumbing yourself.",
+            "No guaranteed savings or output."
+          ],
+          "reference": {
+            "label": "Stiebel Eltron official rating charts",
+            "url": "https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf"
           }
         }
       ],
@@ -46067,6 +46106,125 @@
           "source": "https://stiebel-eltron-usa.com/products/dhc-e-point-use-tankless-electric-water-heaters",
           "sourceNote": "Official exact DHC-E 8/10 Classic regional model and technical sheet https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-dhc-e.pdf; no homeowner configuration instructions.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm exact electrical model, professional capacity and plumbing assessment, model/serial recall status, written warranty, current price/availability and installation costs. No measured flow, savings, circuit compatibility or safety guarantee."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA018240 18kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA018240 18kW electric tankless US",
+          "bestFor": "18kW at240V family choice",
+          "pros": [
+            "18kW/75A nameplate at240V; 13.5kW at208V",
+            "Maker61°F rise at2GPM on240V,46°F at2GPM on208V"
+          ],
+          "cons": [
+            "Temperature rise is not outlet temperature; actual load varies",
+            "Licensed electrician/plumber assess site; no circuit sizing"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/ha018240/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA024240 24kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA024240 24kW electric tankless US",
+          "bestFor": "24kW at240V family choice",
+          "pros": [
+            "24kW/100A rated at240V; 18kW at208V",
+            "Maker82°F rise at2GPM at240V,62°F rise at2GPM at208V"
+          ],
+          "cons": [
+            "Not same electrical load or output at208V",
+            "No multi-fixture guarantee and professional installation"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/ha024240/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA036240 36kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA036240 36kW electric tankless US",
+          "bestFor": "36kW at240V family choice",
+          "pros": [
+            "36kW/150A rated at240V;27kW at208V",
+            "Maker82°F rise at3GPM on240V,62°F at3GPM on208V"
+          ],
+          "cons": [
+            "Nameplate is not panel or breaker suitability",
+            "No guaranteed simultaneous showers; professional assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.eemax.com/blobazrheem/wp-content/uploads/sites/46/2026/10/2026-Eemax-Specification-Guide_1007.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 20 Plus 239221",
+          "us_identifier": "Stiebel Eltron Tempra 20 Plus 239221 US",
+          "bestFor": "19.2kW at240V flow-control option",
+          "pros": [
+            "19.2kW rated240V,14.4kW at208V;80A nominal240V",
+            "Plus flow control responds to demand beyond capacity"
+          ],
+          "cons": [
+            "Not an 18kW equivalent; no outlet flow guarantee",
+            "Professional load and plumbing assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-tempra-trend-plus.pdf and https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 24 Plus 239222",
+          "us_identifier": "Stiebel Eltron Tempra 24 Plus 239222 US",
+          "bestFor": "24kW at240V flow-control option",
+          "pros": [
+            "24kW rated240V,18kW at208V;100A nominal240V",
+            "Manufacturer Plus adjusts flow when demand exceeds capacity"
+          ],
+          "cons": [
+            "Not guarantee of simultaneous fixtures",
+            "Professional load, water and electrical site assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 36 Plus 239225",
+          "us_identifier": "Stiebel Eltron Tempra 36 Plus 239225 US",
+          "bestFor": "36kW at240V flow-control option",
+          "pros": [
+            "36kW rated240V,27kW at208V;150A nominal240V",
+            "Maker graph estimate60°F rise at4GPM on240V,45°F on208V"
+          ],
+          "cons": [
+            "Graph values approximate; no target outlet setting",
+            "Different voltage is not an installation choice without qualified review"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Chronomite Instant-Flow SR-20L/120 nonthermostatic point-of-use tankless",
+          "us_identifier": "Chronomite Instant-Flow SR-20L/120 nonthermostatic point-of-use tankless US",
+          "bestFor": "Single point-of-use low-flow model",
+          "pros": [
+            "120V,2.4kW/20A rated;0.35GPM activation",
+            "Maker33°F rise at0.5GPM under stated conditions"
+          ],
+          "cons": [
+            "Nonthermostatic; actual outlet temperature depends on inlet and flow",
+            "Not whole-house/shower option; professional assessment and scald protection"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.chronomite.com/products/point-of-use-non-thermostatic-tankless-water-heater/instant-flow-tankless-water-heater-sr",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.chronomite.com/uploads/fileLibrary/3100-005-001%20Instant-Flow-SR-Low-Activation-IFSRLF.pdf?v=639061327805941414.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
