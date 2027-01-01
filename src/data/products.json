@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2625,
+    "productCount": 2634,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -21965,7 +21965,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare documented destination and multi-country plug adapters by local model, USB-C output, supported earth and voltage compatibility.",
+      "summary": "Compare 18 regional destination and multi-country plug adapters by socket shape, documented earth requirements, USB-C PD sharing and mains-voltage compatibility.",
       "seoTitle": "Travel Plug Adapters US & UK: Universal, USB-C and Voltage",
       "seoDescription": "Compare UK/US destination and multi-country travel adapters, USB-C power and regional plugs. Check local voltage, grounding, rating and safety information.",
       "introduction": "A travel plug adapter changes the shape of a plug connection. It does not normally change mains voltage or frequency. Even a universal adapter does not fit every socket, and many compact universal models do not provide protective earth. Before purchase, check the exact device input label, destination electricity supply, socket, and the regional adapter manual. This comparison relies on manufacturer documentation and electrical safety guidance rather than our own electrical tests. Do not use an unsuitable or damaged adapter.",
@@ -22054,6 +22054,42 @@
           "reference": {
             "label": "SKROSS exact socket/input compatibility list",
             "url": "https://skross.com/en/product/pro-world-7a/"
+          }
+        },
+        {
+          "heading": "Choose the actual destination socket, not a continent name",
+          "body": "Ceptics CTU-9 targets E/F; AP-7 targets Type G and AP-16 Type I. CT-EU-SET includes separate E/F, G and C pieces. A multi-country adapter such as the WPS-2B uses interchangeable destination heads. Check actual socket type and local voltage at your destination.",
+          "points": [
+            "Type C does not provide a protective earth; do not use an unearthed adapter for equipment requiring an earth.",
+            "US and UK buyers must verify the input plug and exact product version. Never use a loose, damaged, or recalled adapter."
+          ],
+          "reference": {
+            "label": "Electrical Safety First travel adaptor guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/gadgets-entertainment/travel-adaptors/"
+          }
+        },
+        {
+          "heading": "USB-C PD wattage versus a multi-device power budget",
+          "body": "Epicka Pulse Duo and Air offer up to 65W USB-C PD, TA-105 Max up to 75W, and Ceptics UP-70KU up to 70W on a specified USB-C port. USB outputs share available power in multi-device operation. Device and cable must support the required PD profile; not all laptops charge adequately on these outputs.",
+          "points": [
+            "For phone and tablet charging verify the actual USB-A/C ports and cable. For a laptop check the required PD input and whether the other devices reduce available output.",
+            "Do not read USB charging wattage as the AC pass-through capacity. Avoid overloading and follow the exact model instructions."
+          ],
+          "reference": {
+            "label": "Epicka Pulse Duo 65W manual",
+            "url": "https://www.epickatech.com/blogs/user-manual/pulse-duo-65w-user-manual"
+          }
+        },
+        {
+          "heading": "Adapter versus voltage converter and earthing",
+          "body": "A plug adapter does not convert mains voltage or frequency. A device whose label explicitly includes the destination voltage and frequency may be compatible when the plug and earth requirements are also met. A single-voltage appliance must not be connected to an incompatible supply. A qualified source or manufacturer can advise on an appropriate converter or transformer for the specific appliance.",
+          "points": [
+            "Do not assume that a three-pin-looking universal socket passes earth; use correctly earthed equipment with a verified suitable adapter only.",
+            "Electrical Safety First advises UK buyers to look for compliance with BS 8546 where applicable, check for damage, and select correct socket, voltage and earth requirements."
+          ],
+          "reference": {
+            "label": "Electrical Safety First travel adaptor guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/gadgets-entertainment/travel-adaptors/"
           }
         }
       ],
@@ -22215,6 +22251,168 @@
           "source": "https://www.ceptics.com/products/australia-new-zealand-china-travel-plug-adapter-type-i-5-in-1-ultra-compact-ptu-16",
           "sourceNote": "Exact regional manufacturer model PTU-16, documented specifications rather than independent testing.",
           "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "Ceptics CTU-9 Type E/F European travel adapter",
+          "us_identifier": "Ceptics CTU-9 Type E/F European travel adapter US",
+          "bestFor": "Schuko destination adapter plus basic USB",
+          "pros": [
+            "Type E/F destination plug, grounded outlet documented by manufacturer",
+            "USB-A and USB-C up to 2.4A, not claimed 65W PD"
+          ],
+          "cons": [
+            "Not a voltage converter; Europe uses multiple socket types",
+            "Use only with compatible supply and required earthing"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/europe-schuko-travel-adapter-type-e-f-dual-usb-ctu-9",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics CT-EU-SET Type E/F G C European travel adapter set",
+          "us_identifier": "Ceptics CT-EU-SET Type E/F G C European travel adapter set US",
+          "bestFor": "Multiple European socket shapes",
+          "pros": [
+            "Three destination adapters for E/F, G and C; choose actual socket",
+            "Compact individual destination pieces"
+          ],
+          "cons": [
+            "Type C does not imply earth continuity; only use appropriate double-insulated equipment",
+            "No conversion of voltage or frequency"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/ceptics-3pcs-european-travel-adapter-set-type-e-f-g-c-ct-eu-set",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics AP-7 Type G UK travel adapter",
+          "us_identifier": "Ceptics AP-7 Type G UK travel adapter US",
+          "bestFor": "US-to-Type-G destination plus charging ports",
+          "pros": [
+            "Type G plug, two US outlets, one USB-A QC and one USB-C PD",
+            "Accepts documented US standard plug types"
+          ],
+          "cons": [
+            "Check correct local earthing and compliance; plug acceptance is not voltage compatibility",
+            "Total load must be within manufacturer rating"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/uk-england-travel-adapter-type-g-usb-a-usb-c-ports-2-usa-outlet-ap-7",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics AP-16 Type I Australia travel adapter",
+          "us_identifier": "Ceptics AP-16 Type I Australia travel adapter US",
+          "bestFor": "US-to-Type-I destination plus charging ports",
+          "pros": [
+            "Type I plug per manufacturer AS/NZS 3112 configuration",
+            "Two US outlets, one USB-A QC and one USB-C PD"
+          ],
+          "cons": [
+            "Type I fit must match actual country socket; no assumed earth continuity",
+            "Do not use single-voltage US appliances with incompatible supply"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/australia-china-travel-adapter-type-i-usb-a-usb-c-ports-2-usa-outlet-ap-16",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics WPS-2B World-Way 6 travel adapter kit",
+          "us_identifier": "Ceptics WPS-2B World-Way 6 travel adapter kit US",
+          "bestFor": "Interchangeable destination plug system",
+          "pros": [
+            "Six attachments A/B/C/E-F/G/I, two US sockets, USB ports and attached USB-C cable",
+            "Manufacturer describes grounded kit; verify earth for the chosen attachment"
+          ],
+          "cons": [
+            "Some attachments such as Type C lack earth; do not connect earthed equipment without verified continuity",
+            "Not universal across all countries or a voltage converter"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/ceptics-world-travel-adapter-kit-2-usb-2-us-outlets",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epicka Pulse Duo 65W GaN universal travel adapter",
+          "us_identifier": "Epicka Pulse Duo 65W GaN universal travel adapter US",
+          "bestFor": "65W USB-C PD for compatible devices",
+          "pros": [
+            "Two USB-C and two USB-A ports; PD3.0 up to 65W according to manufacturer",
+            "Supports specified A/C/G/I slide-out destination plug families"
+          ],
+          "cons": [
+            "Type D and M unsupported; check exact destination",
+            "Multiport power is shared; check earth and voltage on AC outlet"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.epickatech.com/products/pulse-65w-duo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.epickatech.com/blogs/user-manual/pulse-duo-65w-user-manual.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epicka TA-105 Max 75W GaN travel adapter",
+          "us_identifier": "Epicka TA-105 Max 75W GaN travel adapter US",
+          "bestFor": "Higher USB charging budget and multiple USB ports",
+          "pros": [
+            "Three USB-C/two USB-A ports with published up to 75W charging",
+            "Four destination plug families in one unit"
+          ],
+          "cons": [
+            "75W peak is not each port or a voltage conversion rating",
+            "Do not use on unsupported sockets or with incompatible single-voltage equipment"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.epickatech.com/products/ta-105-max-75w-fast-charging",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epicka Air 65W GaN travel adapter",
+          "us_identifier": "Epicka Air 65W GaN travel adapter US",
+          "bestFor": "Slim foldable plug and USB PD",
+          "pros": [
+            "A/C/G/I plugs, one AC outlet and four USB ports, up to 65W PD",
+            "Manufacturer states temporary travel use only"
+          ],
+          "cons": [
+            "Type D/M not supported; check exact country and plug",
+            "Not an earth continuity or voltage conversion guarantee; shared USB power"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.epickatech.com/products/air-series-universal-travel-adapter",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.epickatech.com/blogs/user-manual/air-65w-user-manual.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics UP-70KU 70W GaN universal travel adapter",
+          "us_identifier": "Ceptics UP-70KU 70W GaN universal travel adapter US",
+          "bestFor": "Multiple PD/USB ports with specified USB-C peak",
+          "pros": [
+            "Three USB-C and two USB-A, one USB-C PD/QC up to 70W",
+            "Designed for specified slide-out destination plug types"
+          ],
+          "cons": [
+            "Check exact supported sockets and AC earthing, and shared power allocation",
+            "70W USB power is not AC load or converter capacity"
+          ],
+          "verdict": "A plug adapter changes plug shape, not mains voltage or frequency. Check each appliance input label, destination socket and voltage, manufacturer power limit and earth connection; never defeat earth or use a single-voltage appliance on an incompatible supply. Follow exact instructions and use only compliant products from reputable sellers.",
+          "source": "https://www.ceptics.com/products/70w-international-travel-plug-adapter-2-usb-c-1-gan-3-0-usb-c-2-usb-ports-up-70ku",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
