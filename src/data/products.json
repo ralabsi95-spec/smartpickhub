@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1865,
+    "productCount": 1871,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -23252,7 +23252,7 @@
       "title": "Smart Home Alarm Systems UK: Starter Packs, Local Controls and Plans",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Four UK alarm kits compared by contact sensors, hub/keypad, external siren, app features and optional monitoring.",
@@ -23319,6 +23319,18 @@
           "reference": {
             "label": "SimpliSafe UK Starter package",
             "url": "https://simplisafe.co.uk/home-security-system-starter"
+          }
+        },
+        {
+          "heading": "Smart Alarm add-ons are not Yale Sync parts",
+          "body": "The newer Yale Smart Alarm UKCA declaration identifies distinct indoor and outdoor contacts (AL-DC-1A-W, AL-EDC-1A-G), indoor and outdoor motion variants, keypad and yellow outdoor siren. Choose by compatible hub, intended use and actual property. A detached garage or outbuilding needs a site-specific connection assessment; published maximum range is not guaranteed through walls. Pet-friendly sensitivity is not a promise of zero false alarms.",
+          "points": [
+            "Verify the exact kit version and add-on SKU, mounting permissions and supported batteries. An accessory alone is not a complete alarm.",
+            "Check current Ring UK subscription terms: Ring Alarm requires a compatible subscription for digital arming/disarming and certain in-app features per UK Pack M information. Local controls, monitoring and cellular backup are different functions, and service terms change. https://en-uk.ring.com/products/alarm-security-8-piece-kit-gen-2."
+          ],
+          "reference": {
+            "label": "Yale exact UK accessory declaration",
+            "url": "https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf"
           }
         }
       ],
@@ -23390,6 +23402,108 @@
           "source": "https://simplisafe.co.uk/home-security-system-starter",
           "sourceNote": "Official UK Starter, differs from US Foundation. No guaranteed response claim.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check generation, kit contents, regional hub and local power, seller and current price. Any optional subscriptions or professional monitoring are separate; verify eligibility, current terms and total costs before purchase. No guaranteed emergency response or stock claim."
+        },
+        {
+          "name": "Yale Smart Alarm Indoor Door Window Contact",
+          "bestFor": "Additional compatible indoor opening sensor",
+          "uk_identifier": "Yale Smart Alarm Indoor Door Window Contact AL-DC-1A-W",
+          "pros": [
+            "Exact UK SKU and contact function",
+            "Manufacturer documents compatible Smart Alarm range"
+          ],
+          "cons": [
+            "Not intended for exposed outdoor use",
+            "Hub and appropriate setup required; confirm battery and mounting"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-indoor-window-door-contact/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Door Window Contact",
+          "bestFor": "Outdoor gate or garage opening alert in compatible system",
+          "uk_identifier": "Yale Smart Alarm Outdoor Door Window Contact AL-EDC-1A-G",
+          "pros": [
+            "UK product describes outdoor use and opening/vibration alerts",
+            "Exact SKU in UK manufacturer declaration"
+          ],
+          "cons": [
+            "No guaranteed site range: walls, interference and hub location matter",
+            "Does not replace suitable locks or professional installation advice"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-window-door-contact/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Indoor Motion Sensor",
+          "bestFor": "Additional indoor detector for compatible system",
+          "uk_identifier": "Yale Smart Alarm Indoor Motion Sensor AL-PIR-1A-W",
+          "pros": [
+            "Manufacturer describes optional pet-friendly sensitivity",
+            "Exact current Smart Alarm accessory SKU"
+          ],
+          "cons": [
+            "No guaranteed detection or zero false alarms with pets",
+            "Not rated for outdoor exposure; verify actual supported system"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-indoor-motion-sensor/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Motion Sensor",
+          "bestFor": "Compatible supported outdoor detection accessory",
+          "uk_identifier": "Yale Smart Alarm Outdoor Motion Sensor AL-EPIR-1A-G",
+          "pros": [
+            "Exact model identified in UK product documentation",
+            "Manufacturer describes outdoor motion and sensitivity options"
+          ],
+          "cons": [
+            "Do not assume every outdoor location is suitable",
+            "Coverage and alerts depend on actual site and chosen system"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-motion-sensor/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Keypad",
+          "bestFor": "Dedicated physical control for compatible Yale Smart Alarm",
+          "uk_identifier": "Yale Smart Alarm Keypad AL-KP-1A-W",
+          "pros": [
+            "Exact Smart Alarm keypad SKU from UKCA declaration",
+            "Documented backlit keys and physical operation"
+          ],
+          "cons": [
+            "Not a Yale smart-lock keypad or Yale Sync keypad",
+            "Requires compatible alarm hub; confirm actual outage operating conditions"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-smart-alarm-keypad/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Siren Yellow",
+          "bestFor": "Compatible external audible and visual alarm accessory",
+          "uk_identifier": "Yale Smart Alarm Outdoor Siren Yellow AL-ESY-1A-Y",
+          "pros": [
+            "Exact UKCA SKU and official yellow product",
+            "Manufacturer describes 100dB siren and flashing LEDs"
+          ],
+          "cons": [
+            "No guaranteed neighbour or emergency response",
+            "Confirm property permission, suitable position and professional advice for any powered fitting"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-siren-yellow-smart-alarm-range/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
         }
       ],
       "faqs": [
