@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2286,
+    "productCount": 2294,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4377,7 +4377,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare six network-attached storage systems from Synology, QNAP and ASUSTOR by bay count, network ports, M.2 slots, expansion, backup and software support.",
+      "summary": "Compare 14 network-attached storage and expansion choices from Synology, QNAP, ASUSTOR and UGREEN by bay count, network ports, M.2 slots, expansion, backup and software support.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -4479,6 +4479,150 @@
           "source": "https://www.asustor.com/en/product/spec?p_id=81",
           "sourceNote": "Official US/global hardware https://www.asustor.com/en/product/spec?p_id=81 and UK datasheet https://www.asustor.com/en-gb/datasheet?p_id=81; 100–240V AC; regional cord and warranty vary.",
           "availabilityNote": "Exact model regional Amazon search, not a verified listing. Confirm diskless vs bundled, regional power cord, warranty, exact model memory, drive/SSD compatibility, supported software and current price/availability. No independent speed test or stock claim."
+        },
+        {
+          "name": "Synology DiskStation DS225+",
+          "us_identifier": "Synology DiskStation DS225+ US",
+          "uk_identifier": "Synology DiskStation DS225+ UK",
+          "bestFor": "Compact two-bay backup and shared storage",
+          "pros": [
+            "Two SATA bays, one 2.5GbE plus one 1GbE, 2GB DDR4 official 6GB maximum",
+            "Btrfs and compatible backup/snapshot features subject to DSM and volume support"
+          ],
+          "cons": [
+            "No M.2 slots or DX525 expansion support listed; budget for separate backups",
+            "Verify compatible drive list and current DSM/app lifecycle; no performance guarantee"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/compare/DS225%2B/DS425%2B/DS725%2B/DS925%2B",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DS225%2B.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "Synology DiskStation DS425+",
+          "us_identifier": "Synology DiskStation DS425+ US",
+          "uk_identifier": "Synology DiskStation DS425+ UK",
+          "bestFor": "Four-bay storage with cache option",
+          "pros": [
+            "Four SATA bays, one 2.5GbE plus one 1GbE, two M.2 2280 NVMe cache slots",
+            "Official 2GB base/6GB maximum memory and two USB 3.2 Gen1 ports"
+          ],
+          "cons": [
+            "M.2 slots are documented for cache rather than assuming NVMe storage pools",
+            "Does not list DX525 expansion; verify DSM version compatibility and manufacturer drive list"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/compare/DS225%2B/DS425%2B/DS725%2B/DS925%2B",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DS425%2B.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-264-8G",
+          "us_identifier": "QNAP TS-264-8G US",
+          "uk_identifier": "QNAP TS-264-8G UK",
+          "bestFor": "Two-bay diskless NAS with dual network and HDMI",
+          "pros": [
+            "Two SATA bays, two M.2 2280 slots, two 2.5GbE ports and PCIe expansion",
+            "8GB model and HDMI up to 4096×2160 at 60Hz, USB 3.2 Gen2"
+          ],
+          "cons": [
+            "Exact RAM revision and supported expansion card, cable and OS vary",
+            "Optional 10GbE not built in; HDMI resolution is not a guarantee of all media playback"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.qnap.com/en-us/product/ts-264/specs/hardware/TS-264-8G.pdf",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.qnap.com/en-uk/product/ts-264.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-664-8G",
+          "us_identifier": "QNAP TS-664-8G US",
+          "uk_identifier": "QNAP TS-664-8G UK",
+          "bestFor": "Six-bay diskless NAS for larger storage plans",
+          "pros": [
+            "Six SATA bays, two M.2 2280 slots, two 2.5GbE ports",
+            "PCIe Gen3 x2 expansion and two USB 3.2 Gen2 Type-A"
+          ],
+          "cons": [
+            "Actual usable capacity depends on array, supported drives and filesystem; no hot-swap for M.2",
+            "Do not assume both optional card and expansion unit can use same PCIe slot simultaneously"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.qnap.com/en-uk/product/ts-664/specs/hardware.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "ASUSTOR Nimbustor 4 Gen2 AS5404T",
+          "us_identifier": "ASUSTOR Nimbustor 4 Gen2 AS5404T US",
+          "uk_identifier": "ASUSTOR Nimbustor 4 Gen2 AS5404T UK",
+          "bestFor": "Four-bay NAS with NVMe and HDMI",
+          "pros": [
+            "Four SATA bays, four M.2 NVMe slots and dual 2.5GbE ports",
+            "HDMI 2.0b, 3 USB 3.2 Gen2 and 16GB manufacturer max supported RAM"
+          ],
+          "cons": [
+            "M.2 storage/cache support depends on actual ADM configuration and compatibility",
+            "Hardware decoding features not guaranteed for every codec/app"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=82",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.asustor.com/en-gb/datasheet?p_id=82.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "ASUSTOR Lockerstor 4 Gen3 AS6804T",
+          "us_identifier": "ASUSTOR Lockerstor 4 Gen3 AS6804T US",
+          "uk_identifier": "ASUSTOR Lockerstor 4 Gen3 AS6804T UK",
+          "bestFor": "Higher-bandwidth four-bay NAS with ECC memory",
+          "pros": [
+            "Four SATA bays and four M.2 NVMe slots; 16GB DDR5 ECC, maker max64GB",
+            "Dual 10GbE and dual 5GbE plus USB4 connectivity per model datasheet"
+          ],
+          "cons": [
+            "Check supported memory and network path; no throughput ranking from ports alone",
+            "Four HDD bays do not imply four-drive usable raw capacity after redundancy"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=86",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.asustor.com/en-gb/product?p_id=86.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "UGREEN NASync DXP4800 Pro",
+          "us_identifier": "UGREEN NASync DXP4800 Pro US",
+          "uk_identifier": "UGREEN NASync DXP4800 Pro UK",
+          "bestFor": "Four-bay NAS with integrated faster Ethernet",
+          "pros": [
+            "Four SATA bays and two M.2 slots, 10GbE plus separate 2.5GbE",
+            "Manufacturer Core i3-1315U and 8GB DDR5, compatible caching or storage options"
+          ],
+          "cons": [
+            "Diskless, check exact supported drive/RAM and current software lifecycle",
+            "Not discontinued DXP4800 Plus; no promised data protection or transfer rate"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://ai-uk.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "Synology DX525 five-bay expansion unit",
+          "us_identifier": "Synology DX525 five-bay expansion unit US",
+          "uk_identifier": "Synology DX525 five-bay expansion unit UK",
+          "bestFor": "Expansion for supported DiskStation models",
+          "pros": [
+            "Adds five SATA bays; official compatibility includes DS725+/DS925+/DS1525+",
+            "Dedicated manufacturer expansion interface and supported model list"
+          ],
+          "cons": [
+            "Not a standalone NAS or generic USB external drive; does not list DS225+/DS425+",
+            "Separate expansion volumes are recommended by maker for performance; expansion is not an offsite backup"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/DX525",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DX525.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
         }
       ],
       "buyingChecklist": [
@@ -4490,7 +4634,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
       "seoDescription": "Compare Synology, QNAP and ASUSTOR NAS options in US and UK: drive bays, 2.5GbE, optional 10GbE, NVMe, backup and compatibility.",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -4554,6 +4698,42 @@
           "reference": {
             "label": "QNAP TS-464-8G hardware specifications",
             "url": "https://www.qnap.com/en-us/product/ts-464/specs/hardware"
+          }
+        },
+        {
+          "heading": "Two bays, four bays or expansion: compatibility is not universal",
+          "body": "Synology DS225+ has two SATA drive bays and no M.2 slot listed; DS425+ has four SATA bays and two M.2 slots specified for cache. DS725+, DS925+ and DS1525+ support the separately sold DX525 expansion; DS225+ and DS425+ are not listed for that unit. QNAP TS-264-8G and TS-664-8G have different SATA bay counts, both with M.2 slots and PCIe expansion.",
+          "points": [
+            "For a diskless appliance include the cost and compatibility of drives, RAM and other required items. Compare manufacturer model-specific compatibility lists: Synology and https://www.qnap.com/compatibility/. Verify your backups before reorganizing storage or replacing drives.",
+            "M.2 cache is different from a separate NVMe volume. Before purchase verify support for storage pools, compatible SSDs, temperatures, RAM/DSM/ADM version and redundancy. Do not infer one model feature from its brand sibling."
+          ],
+          "reference": {
+            "label": "Synology exact expansion unit compatibility",
+            "url": "https://kb.synology.com/en-uk/DSM/tutorial/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units"
+          }
+        },
+        {
+          "heading": "Built-in versus optional faster network and HDMI",
+          "body": "UGREEN DXP4800 Pro offers one 10GbE and one 2.5GbE connection. ASUSTOR AS6804T provides dual 10GbE and dual 5GbE; AS5404T provides dual 2.5GbE. TS-264 and TS-664 have onboard dual 2.5GbE and an optional compatible PCIe network card. Some cards use a slot also needed by other expansions; the QNAP QXG-10G2TB documentation is legacy, so verify current compatibility and support rather than assuming it is a recommended new purchase.",
+          "points": [
+            "A 2.5GbE link is theoretically 312.5 MB/s and 10GbE 1250 MB/s before protocol overhead. Actual copies depend on drives, cache, CPU, files, clients and switches; link aggregation does not guarantee one file transfer doubles.",
+            "HDMI output and local hardware decoding do not guarantee application, codec, display or subscription compatibility. Choose the actual supported app and network path, not a claimed media performance figure."
+          ],
+          "reference": {
+            "label": "QNAP TS-264 exact optional expansion and network information",
+            "url": "https://www.qnap.com/en-uk/product/ts-264"
+          }
+        },
+        {
+          "heading": "Software lifecycle and recovery planning",
+          "body": "Check the manufacturer model status and release notes when buying; do not treat a broad brand update reputation as a model-specific support-until date. The system can store shared files and version history, but ransomware, equipment damage, mistaken deletion or a compromised account can affect multiple local copies. Maintain separate tested backup copies including an offline/offsite copy, update supported software, and limit access to authorized users.",
+          "points": [
+            "Do not expose a NAS administration interface directly to the public internet for convenience. Use supported secure access methods, unique credentials and available multifactor authentication.",
+            "Snapshots can help recover earlier states but are not equivalent to independent backups. Verify the actual restore process, retention and encryption key recovery before trusting a storage plan."
+          ],
+          "reference": {
+            "label": "Synology DS425+ documented backup choices",
+            "url": "https://www.synology.com/en-uk/products/DS425%2B"
           }
         }
       ],
