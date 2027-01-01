@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3386,
+    "productCount": 3396,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -11775,7 +11775,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare 24 UK portable air-conditioning and exact compatible accessory records by actual cooling output, separate split or exhaust configuration, model-specific window fit and maintenance.",
+      "summary": "Compare 34 UK portable air-conditioner models and compatible accessories by exact capacity rating, window and drain compatibility, control modes, manufacturer filter part and dimensions.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -11936,6 +11936,32 @@
           "reference": {
             "label": "Meaco cooling support and duct guidance",
             "url": "https://www.meaco.com/pages/help-centre-air-conditioners"
+          }
+        },
+        {
+          "heading": "Controls, restart and condensate behavior by exact mode",
+          "body": "electriQ EcoSilent12W/14W document Wi-Fi, timer, child lock, dry mode, restart to previous settings and self-evaporation. This does not make all modes tank-free or guarantee unattended operation after an outage. Pro Breeze OmniCool and PB-AC-05 both have0.6L tanks but different specified drain hose diameters.",
+          "points": [
+            "Check manual for mode-specific condensate handling, permissions and safe supervision.",
+            "Restart behavior does not establish network availability after outage.",
+            "Never compare sound or energy values without same metric and test condition."
+          ],
+          "reference": {
+            "label": "electriQ shared exact model manual",
+            "url": "https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf"
+          }
+        },
+        {
+          "heading": "Window kit, hose and filter compatibility",
+          "body": "Sliding/sash window bars differ from inward side-hinged AEG-supported kits; tilt-turn/casement fit is not universal. electriQ HEPAFIL and Carbon accessory listings specify EcoSilent12HPW-V2,14HPW-V2 and12WAP only. AEG filter4055349452 requires appliance PNC confirmation.",
+          "points": [
+            "Do not assume exhaust-hose extensions, casters or filters fit because brand matches.",
+            "Ask maker or qualified fitter about the exact allowed window opening.",
+            "No modifications to hose, electrical or refrigerant system; follow local requirements."
+          ],
+          "reference": {
+            "label": "electriQ exact HEPA filter compatibility",
+            "url": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory"
           }
         }
       ],
@@ -12357,6 +12383,176 @@
           ],
           "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
           "source": "https://www.meaco.com/products/meacocool-drainage-hose",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent12W Portable Air Conditioner",
+          "uk_identifier": "electriQ EcoSilent12W Portable Air Conditioner UK",
+          "bestFor": "12k BTU declared smart model",
+          "pros": [
+            "Cooling, fan/dry/sleep modes, Wi-Fi, timer and child lock",
+            "Documented restart restores prior settings; condensate self-evaporation per mode"
+          ],
+          "cons": [
+            "Sliding/sash kit is not tilt-turn or inward casement",
+            "Mesh filter; no standard HEPA or compressor sound claim"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilent12w/electriq-ecosilent12w-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent14W Portable Air Conditioner",
+          "uk_identifier": "electriQ EcoSilent14W Portable Air Conditioner UK",
+          "bestFor": "14k BTU declared smart unit",
+          "pros": [
+            "Wi-Fi, timer, child lock and cooling/dry/fan",
+            "Manual documents restart and mode-dependent condensate handling"
+          ],
+          "cons": [
+            "No guaranteed room area or lower consumption",
+            "Check exhaust/window and drainage per exact model"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilent14w/electriq-ecosilent14w-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ Compact COMPACT Portable Air Conditioner",
+          "uk_identifier": "electriQ Compact COMPACT Portable Air Conditioner UK",
+          "bestFor": "Compact 9k BTU declared unit",
+          "pros": [
+            "A label advertised,17–30°C setpoint; three fan speeds",
+            "Timer/child lock and self-evaporation feature"
+          ],
+          "cons": [
+            "Supplied sliding/sash kit not universally suitable",
+            "No guaranteed room cooling or lower hourly cost"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/compact/electriq-compact-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ P18CW Portable Air Conditioner",
+          "uk_identifier": "electriQ P18CW Portable Air Conditioner UK",
+          "bestFor": "18k BTU declared capacity comparison",
+          "pros": [
+            "Wi-Fi smart controls and normal cooling self-evaporation",
+            "Sliding kit per maker"
+          ],
+          "cons": [
+            "Higher headline capacity is not guaranteed large-room coverage",
+            "Confirm actual heat load, electrical rating and windows"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/p18cw/electriq-p18cw-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Breeze OmniCool PB-AC-14W-K-UK",
+          "uk_identifier": "Pro Breeze OmniCool PB-AC-14W-K-UK UK",
+          "bestFor": "12k BTU smart cooling and dry mode",
+          "pros": [
+            "A class advertised;44×35×74cm,28.5kg,220–240V",
+            "0.6L tank; drain hose16mm ID/21mm OD; two window kit styles"
+          ],
+          "cons": [
+            "Not universally suitable for every window shape",
+            "No matched input/noise or guaranteed condensate-free operation"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://probreeze.com/products/omnicool-12000-btu-quiet-smart-air-conditioner-with-dehumidification",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Breeze PB-AC-05 4 in 1 Smart Portable Air Conditioner",
+          "uk_identifier": "Pro Breeze PB-AC-05 4 in 1 Smart Portable Air Conditioner UK",
+          "bestFor": "Cooling/dry/fan/heat mode comparison",
+          "pros": [
+            "12k BTU advertised;36×43×73cm,29.5kg,220–240V",
+            "0.6L tank; drain hose9mm ID/11mm OD, Wi-Fi/timer"
+          ],
+          "cons": [
+            "Do not assume longer exhaust hose allowed",
+            "Heating and dry mode have separate requirements; check manual"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://probreeze.com/products/12000-btu-4-in-1-smart-portable-air-conditioner-heater",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilentLG-HEPAFIL exact replacement filter",
+          "uk_identifier": "electriQ EcoSilentLG-HEPAFIL exact replacement filter UK",
+          "bestFor": "Manufacturer-supported filter for listed models",
+          "pros": [
+            "Listed EcoSilent12HPW-V2, EcoSilent14HPW-V2 and EcoSilent12WAP",
+            "Exact article identifier, not general filter size"
+          ],
+          "cons": [
+            "Not established for EcoSilent12W/14W or P12HPW",
+            "No health, purification or filtration performance guarantee"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilentLG-Carbon exact replacement filter",
+          "uk_identifier": "electriQ EcoSilentLG-Carbon exact replacement filter UK",
+          "bestFor": "Exact compatible carbon filter accessory",
+          "pros": [
+            "Listed EcoSilent12HPW-V2, EcoSilent14HPW-V2 and EcoSilent12WAP",
+            "Manufacturer exact part identifier"
+          ],
+          "cons": [
+            "Not universal; do not confuse with HEPAFIL",
+            "No health or odour-removal outcome claim"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilentlg-carbon/electriq-ecosilentlgcarbon_-spare-parts-and-accessory",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG genuine air conditioner filter 4055349452",
+          "uk_identifier": "AEG genuine air conditioner filter 4055349452 UK",
+          "bestFor": "Replacement selection requiring exact PNC",
+          "pros": [
+            "Genuine manufacturer part4055349452",
+            "Manufacturer appliance PNC compatibility check required"
+          ],
+          "cons": [
+            "No exact PNC/model match established in this comparison",
+            "Check maker before ordering; not a universal fit"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/filters/air-conditioner-filter/p/4055349452",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACEM90K.1SILENT 0151457013",
+          "uk_identifier": "DeLonghi Pinguino PACEM90K.1SILENT 0151457013 UK",
+          "bestFor": "Declared conditions and label comparison",
+          "pros": [
+            "9800 BTU advertised at35°C/80% RH;1000W listed input, A class",
+            "220–240V, condensate recycle, three fans and timer"
+          ],
+          "cons": [
+            "Not matched conditions with other headline values or noise metrics",
+            "Do not infer operating cost or quietness from name"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacem90k.1silent-pinguino-portable-air-conditioner/PACEM90K.1SILENT.html?pid=0151457013",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
