@@ -1,0 +1,3 @@
+# Cohort 307 — US residential rooftop solar
+
+11 exact regional variants Qcells Q.TRON BLK M-G2+ 440 and AC 440, REC450AA/470AA Pure-RX, Silfab SIL-430 QD/440QD/440QD EPIC, Enphase IQ8M-72-2-US/IQ8A-72-2-US, SolarEdge SE7600H-US, Fronius Primo GEN24 6.0 208-240. DOE/CEC/NABCEP/CFPB, specific local approval and installer quote; no roof or electrical installation, wiring, inverter/battery programming or guaranteed output/savings/financial eligibility. 100 US-SPV source 45 qualified/47 aliases/8 held. 11 exact expansions. Candidate333/1825,1164US/1031UK,333 covers,16381raw/4614 independent(919+2455+1240),7607 primary reviewed. No cost.
