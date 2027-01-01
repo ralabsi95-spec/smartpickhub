@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2249,
+    "productCount": 2321,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4377,7 +4377,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare six network-attached storage systems from Synology, QNAP and ASUSTOR by bay count, network ports, M.2 slots, expansion, backup and software support.",
+      "summary": "Compare 14 network-attached storage and expansion choices from Synology, QNAP, ASUSTOR and UGREEN by bay count, network ports, M.2 slots, expansion, backup and software support.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -4479,6 +4479,150 @@
           "source": "https://www.asustor.com/en/product/spec?p_id=81",
           "sourceNote": "Official US/global hardware https://www.asustor.com/en/product/spec?p_id=81 and UK datasheet https://www.asustor.com/en-gb/datasheet?p_id=81; 100–240V AC; regional cord and warranty vary.",
           "availabilityNote": "Exact model regional Amazon search, not a verified listing. Confirm diskless vs bundled, regional power cord, warranty, exact model memory, drive/SSD compatibility, supported software and current price/availability. No independent speed test or stock claim."
+        },
+        {
+          "name": "Synology DiskStation DS225+",
+          "us_identifier": "Synology DiskStation DS225+ US",
+          "uk_identifier": "Synology DiskStation DS225+ UK",
+          "bestFor": "Compact two-bay backup and shared storage",
+          "pros": [
+            "Two SATA bays, one 2.5GbE plus one 1GbE, 2GB DDR4 official 6GB maximum",
+            "Btrfs and compatible backup/snapshot features subject to DSM and volume support"
+          ],
+          "cons": [
+            "No M.2 slots or DX525 expansion support listed; budget for separate backups",
+            "Verify compatible drive list and current DSM/app lifecycle; no performance guarantee"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/compare/DS225%2B/DS425%2B/DS725%2B/DS925%2B",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DS225%2B.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "Synology DiskStation DS425+",
+          "us_identifier": "Synology DiskStation DS425+ US",
+          "uk_identifier": "Synology DiskStation DS425+ UK",
+          "bestFor": "Four-bay storage with cache option",
+          "pros": [
+            "Four SATA bays, one 2.5GbE plus one 1GbE, two M.2 2280 NVMe cache slots",
+            "Official 2GB base/6GB maximum memory and two USB 3.2 Gen1 ports"
+          ],
+          "cons": [
+            "M.2 slots are documented for cache rather than assuming NVMe storage pools",
+            "Does not list DX525 expansion; verify DSM version compatibility and manufacturer drive list"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/compare/DS225%2B/DS425%2B/DS725%2B/DS925%2B",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DS425%2B.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-264-8G",
+          "us_identifier": "QNAP TS-264-8G US",
+          "uk_identifier": "QNAP TS-264-8G UK",
+          "bestFor": "Two-bay diskless NAS with dual network and HDMI",
+          "pros": [
+            "Two SATA bays, two M.2 2280 slots, two 2.5GbE ports and PCIe expansion",
+            "8GB model and HDMI up to 4096×2160 at 60Hz, USB 3.2 Gen2"
+          ],
+          "cons": [
+            "Exact RAM revision and supported expansion card, cable and OS vary",
+            "Optional 10GbE not built in; HDMI resolution is not a guarantee of all media playback"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.qnap.com/en-us/product/ts-264/specs/hardware/TS-264-8G.pdf",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.qnap.com/en-uk/product/ts-264.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-664-8G",
+          "us_identifier": "QNAP TS-664-8G US",
+          "uk_identifier": "QNAP TS-664-8G UK",
+          "bestFor": "Six-bay diskless NAS for larger storage plans",
+          "pros": [
+            "Six SATA bays, two M.2 2280 slots, two 2.5GbE ports",
+            "PCIe Gen3 x2 expansion and two USB 3.2 Gen2 Type-A"
+          ],
+          "cons": [
+            "Actual usable capacity depends on array, supported drives and filesystem; no hot-swap for M.2",
+            "Do not assume both optional card and expansion unit can use same PCIe slot simultaneously"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.qnap.com/en-us/product/ts-664/specs/hardware",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.qnap.com/en-uk/product/ts-664/specs/hardware.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "ASUSTOR Nimbustor 4 Gen2 AS5404T",
+          "us_identifier": "ASUSTOR Nimbustor 4 Gen2 AS5404T US",
+          "uk_identifier": "ASUSTOR Nimbustor 4 Gen2 AS5404T UK",
+          "bestFor": "Four-bay NAS with NVMe and HDMI",
+          "pros": [
+            "Four SATA bays, four M.2 NVMe slots and dual 2.5GbE ports",
+            "HDMI 2.0b, 3 USB 3.2 Gen2 and 16GB manufacturer max supported RAM"
+          ],
+          "cons": [
+            "M.2 storage/cache support depends on actual ADM configuration and compatibility",
+            "Hardware decoding features not guaranteed for every codec/app"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=82",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.asustor.com/en-gb/datasheet?p_id=82.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "ASUSTOR Lockerstor 4 Gen3 AS6804T",
+          "us_identifier": "ASUSTOR Lockerstor 4 Gen3 AS6804T US",
+          "uk_identifier": "ASUSTOR Lockerstor 4 Gen3 AS6804T UK",
+          "bestFor": "Higher-bandwidth four-bay NAS with ECC memory",
+          "pros": [
+            "Four SATA bays and four M.2 NVMe slots; 16GB DDR5 ECC, maker max64GB",
+            "Dual 10GbE and dual 5GbE plus USB4 connectivity per model datasheet"
+          ],
+          "cons": [
+            "Check supported memory and network path; no throughput ranking from ports alone",
+            "Four HDD bays do not imply four-drive usable raw capacity after redundancy"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=86",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.asustor.com/en-gb/product?p_id=86.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "UGREEN NASync DXP4800 Pro",
+          "us_identifier": "UGREEN NASync DXP4800 Pro US",
+          "uk_identifier": "UGREEN NASync DXP4800 Pro UK",
+          "bestFor": "Four-bay NAS with integrated faster Ethernet",
+          "pros": [
+            "Four SATA bays and two M.2 slots, 10GbE plus separate 2.5GbE",
+            "Manufacturer Core i3-1315U and 8GB DDR5, compatible caching or storage options"
+          ],
+          "cons": [
+            "Diskless, check exact supported drive/RAM and current software lifecycle",
+            "Not discontinued DXP4800 Plus; no promised data protection or transfer rate"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://ai-uk.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "Synology DX525 five-bay expansion unit",
+          "us_identifier": "Synology DX525 five-bay expansion unit US",
+          "uk_identifier": "Synology DX525 five-bay expansion unit UK",
+          "bestFor": "Expansion for supported DiskStation models",
+          "pros": [
+            "Adds five SATA bays; official compatibility includes DS725+/DS925+/DS1525+",
+            "Dedicated manufacturer expansion interface and supported model list"
+          ],
+          "cons": [
+            "Not a standalone NAS or generic USB external drive; does not list DS225+/DS425+",
+            "Separate expansion volumes are recommended by maker for performance; expansion is not an offsite backup"
+          ],
+          "verdict": "Choose according to data volume, supported drives, network path and actual recovery plan; verify lifecycle and compatible software. RAID/cache/snapshots do not replace separate verified backups.",
+          "source": "https://www.synology.com/en-us/products/DX525",
+          "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DX525.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
         }
       ],
       "buyingChecklist": [
@@ -4490,7 +4634,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
       "seoDescription": "Compare Synology, QNAP and ASUSTOR NAS options in US and UK: drive bays, 2.5GbE, optional 10GbE, NVMe, backup and compatibility.",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -4554,6 +4698,42 @@
           "reference": {
             "label": "QNAP TS-464-8G hardware specifications",
             "url": "https://www.qnap.com/en-us/product/ts-464/specs/hardware"
+          }
+        },
+        {
+          "heading": "Two bays, four bays or expansion: compatibility is not universal",
+          "body": "Synology DS225+ has two SATA drive bays and no M.2 slot listed; DS425+ has four SATA bays and two M.2 slots specified for cache. DS725+, DS925+ and DS1525+ support the separately sold DX525 expansion; DS225+ and DS425+ are not listed for that unit. QNAP TS-264-8G and TS-664-8G have different SATA bay counts, both with M.2 slots and PCIe expansion.",
+          "points": [
+            "For a diskless appliance include the cost and compatibility of drives, RAM and other required items. Compare manufacturer model-specific compatibility lists: Synology and https://www.qnap.com/compatibility/. Verify your backups before reorganizing storage or replacing drives.",
+            "M.2 cache is different from a separate NVMe volume. Before purchase verify support for storage pools, compatible SSDs, temperatures, RAM/DSM/ADM version and redundancy. Do not infer one model feature from its brand sibling."
+          ],
+          "reference": {
+            "label": "Synology exact expansion unit compatibility",
+            "url": "https://kb.synology.com/en-uk/DSM/tutorial/Which_Synology_DiskStation_RackStation_can_I_use_with_Synology_Expansion_Units"
+          }
+        },
+        {
+          "heading": "Built-in versus optional faster network and HDMI",
+          "body": "UGREEN DXP4800 Pro offers one 10GbE and one 2.5GbE connection. ASUSTOR AS6804T provides dual 10GbE and dual 5GbE; AS5404T provides dual 2.5GbE. TS-264 and TS-664 have onboard dual 2.5GbE and an optional compatible PCIe network card. Some cards use a slot also needed by other expansions; the QNAP QXG-10G2TB documentation is legacy, so verify current compatibility and support rather than assuming it is a recommended new purchase.",
+          "points": [
+            "A 2.5GbE link is theoretically 312.5 MB/s and 10GbE 1250 MB/s before protocol overhead. Actual copies depend on drives, cache, CPU, files, clients and switches; link aggregation does not guarantee one file transfer doubles.",
+            "HDMI output and local hardware decoding do not guarantee application, codec, display or subscription compatibility. Choose the actual supported app and network path, not a claimed media performance figure."
+          ],
+          "reference": {
+            "label": "QNAP TS-264 exact optional expansion and network information",
+            "url": "https://www.qnap.com/en-uk/product/ts-264"
+          }
+        },
+        {
+          "heading": "Software lifecycle and recovery planning",
+          "body": "Check the manufacturer model status and release notes when buying; do not treat a broad brand update reputation as a model-specific support-until date. The system can store shared files and version history, but ransomware, equipment damage, mistaken deletion or a compromised account can affect multiple local copies. Maintain separate tested backup copies including an offline/offsite copy, update supported software, and limit access to authorized users.",
+          "points": [
+            "Do not expose a NAS administration interface directly to the public internet for convenience. Use supported secure access methods, unique credentials and available multifactor authentication.",
+            "Snapshots can help recover earlier states but are not equivalent to independent backups. Verify the actual restore process, retention and encryption key recovery before trusting a storage plan."
+          ],
+          "reference": {
+            "label": "Synology DS425+ documented backup choices",
+            "url": "https://www.synology.com/en-uk/products/DS425%2B"
           }
         }
       ],
@@ -8515,6 +8695,159 @@
           "source": "https://www.meaco.com/products/aretecharcoal20l-25l",
           "sourceNote": "UK manufacturer accessory page documents Arete One or Two 18L 20L 25L compatibility. No hands-on testing.",
           "availabilityNote": "Exact Amazon UK accessory search only, not a verified direct listing or live stock."
+        },
+        {
+          "name": "EcoAir DC26 compressor dehumidifier",
+          "uk_identifier": "EcoAir DC26 compressor dehumidifier UK",
+          "bestFor": "Larger tank for warmer indoor rooms",
+          "pros": [
+            "26L/day maker rating at 30°C/80% RH; 6.5L tank and continuous drain option",
+            "15–35°C manufacturer product range, adjustable humidistat, timer, sleep, child lock"
+          ],
+          "cons": [
+            "335W listed separately from extraction condition; do not calculate unmatched litres/kWh",
+            "Manual defrost behaviour does not establish suitability below published range; no unattended-use assurance"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/dc26",
+          "sourceNote": "Official manufacturer UK exact model spec; manual: https://manuals.ecoair.org/488-20220119_DC18MK2-DC26_Manual.pdf.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir DC18 MK2 compressor dehumidifier",
+          "uk_identifier": "EcoAir DC18 MK2 compressor dehumidifier UK",
+          "bestFor": "Warmer space with large tank and timed modes",
+          "pros": [
+            "18L/day at 30°C/80% RH, 6.5L tank",
+            "Maker 15–35°C range, timer, child lock, sleep and auto restart"
+          ],
+          "cons": [
+            "Rated extraction is under warm/humid test rather than ordinary UK bedroom",
+            "Automatic restart and tank shutoff do not guarantee safe unattended operation"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/dc18-mk2",
+          "sourceNote": "Official manufacturer UK exact model spec; manual: https://manuals.ecoair.org/488-20220119_DC18MK2-DC26_Manual.pdf.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir DD128 desiccant dehumidifier",
+          "uk_identifier": "EcoAir DD128 desiccant dehumidifier UK",
+          "bestFor": "Cool indoor-room desiccant option with mode choice",
+          "pros": [
+            "8L/day at 20°C/60% RH, 2.2L tank",
+            "Maker 39/49dBA and 25W sampling/331W low/623W high, model-manual modes"
+          ],
+          "cons": [
+            "Do not compare low-mode input with full extraction rate without matched measurement",
+            "Check exact 1–40°C family range and actual environment; 8L is not measured at 1°C"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/dd128",
+          "sourceNote": "Official manufacturer UK exact model spec; manual: https://manuals.ecoair.org/379-20180927_DD128_Manual.pdf.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir DD1 Classic MK6 desiccant dehumidifier",
+          "uk_identifier": "EcoAir DD1 Classic MK6 desiccant dehumidifier UK",
+          "bestFor": "Compact desiccant with adjustable louvre",
+          "pros": [
+            "7.5L/day at 20°C/60% RH, 2L tank; maker 1–40°C range",
+            "Adjustable louvre and digital timer/mode controls"
+          ],
+          "cons": [
+            "Do not infer powered swing from manually directed louvre",
+            "Actual cold extraction varies; keep within exact manual placement restrictions"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/dd1-classic",
+          "sourceNote": "Official manufacturer UK exact model spec.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir DD3 Classic MK3 desiccant dehumidifier",
+          "uk_identifier": "EcoAir DD3 Classic MK3 desiccant dehumidifier UK",
+          "bestFor": "Cool room desiccant with larger tank",
+          "pros": [
+            "11L/day at 20°C/60% RH; 4.2L tank",
+            "Maker 1–40°C range, timer and automatic restart"
+          ],
+          "cons": [
+            "Distinct from DD3 Simple; do not transpose ratings/options",
+            "Noise 36–47dBA manufacturer figures vary by mode, not measured in your room"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/ecoair-dd3-classic-mk3",
+          "sourceNote": "Official manufacturer UK exact model spec.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir Summit S 12L compressor dehumidifier",
+          "uk_identifier": "EcoAir Summit S 12L compressor dehumidifier UK",
+          "bestFor": "Smaller warmer room with compact tank",
+          "pros": [
+            "Manual lists 12L/day and 190W at 30°C/80% RH",
+            "2L tank; exact Summit S model, separate lower-mode power figure"
+          ],
+          "cons": [
+            "Do not pair advertised 156W low-mode input with 12L/day unless tested in same condition",
+            "Actual noise, extraction and moisture load depend on settings and conditions"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/summit-s",
+          "sourceNote": "Official manufacturer UK exact model spec; manual: https://manuals.ecoair.org/429-20191001_Summit-S_Manual.pdf?7150=#page=10.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "MeacoDry Arete One 10L dehumidifier",
+          "uk_identifier": "MeacoDry Arete One 10L dehumidifier UK",
+          "bestFor": "Compact same-condition extraction comparison",
+          "pros": [
+            "Maker 4.34L/day and 151W at 20°C/60% RH; 7.25L/day and 157W at 20°C/80% RH",
+            "Laundry and night modes, compatible continuous drainage option"
+          ],
+          "cons": [
+            "10L nominal not 10L at all temperatures; verify hose supply and placement",
+            "Compare actual duty cycle and humidity; no universal bill or laundry time claim"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://www.meaco.com/products/meacodryarete1-10l",
+          "sourceNote": "Official manufacturer UK exact model spec.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "MeacoDry Arete One 20L dehumidifier",
+          "uk_identifier": "MeacoDry Arete One 20L dehumidifier UK",
+          "bestFor": "Larger compressor model with actual cooler-room data",
+          "pros": [
+            "Maker 8.5L/day and 216W at 20°C/60% RH; 3.4L/day and 180W at 10°C/60% RH",
+            "4.8L tank, two speeds, night/laundry modes; compatible gravity hose not included"
+          ],
+          "cons": [
+            "Low-temperature extraction drops considerably in maker tests",
+            "Gravity drain and pump accessory are distinct; confirm exact compatible model"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://www.meaco.com/products/meacodry-arete-one-20l-dehumidifier-and-air-purifier",
+          "sourceNote": "Official manufacturer UK exact model spec.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
+        },
+        {
+          "name": "EcoAir FDE-100023 carbon replacement filter DC18 MK2/DC26",
+          "uk_identifier": "EcoAir FDE-100023 carbon replacement filter DC18 MK2/DC26 UK",
+          "bestFor": "Exact carbon consumable for compatible EcoAir DC models",
+          "pros": [
+            "Manufacturer exact filter part FDE-100023 for specified DC18 MK2 and DC26",
+            "Distinct carbon filter from the separate dust-filter part"
+          ],
+          "cons": [
+            "Manual says carbon filter must not be washed; no HEPA or gas-removal claim",
+            "Do not substitute unrelated dehumidifier filter brands; verify exact model"
+          ],
+          "verdict": "Compare extraction and electrical input under matched temperature/humidity and operating mode; follow manual, exact room conditions and source moisture management. No humidity, drying, mould or health result guaranteed.",
+          "source": "https://ecoair.org/products/filter-carbon-dc18-mk2-dc26-fde-100023",
+          "sourceNote": "Official manufacturer UK exact model spec; manual: https://manuals.ecoair.org/488-20220119_DC18MK2-DC26_Manual.pdf.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified seller, stock or price. Confirm model and regional plug, room conditions, accessories and current product safety notices."
         }
       ],
       "updatedAt": "2027-01-01",
@@ -8679,6 +9012,30 @@
           "reference": {
             "label": "Meaco UK exact replacement HEPA filter",
             "url": "https://www.meaco.com/collections/filters/products/meacodryarete10l-12lhepafilter"
+          }
+        },
+        {
+          "heading": "Compare actual litres per day in matching real-room test conditions",
+          "body": "Meaco Arete One 10L lists 4.34L/day and 151W at 20°C/60% RH; One 20L lists 8.5L/day and 216W at the same conditions. At 10°C/60% RH the 20L maker figure is 3.4L/day and 180W. EcoAir DC18 MK2 and DC26 18/26L figures are at 30°C/80% RH and therefore are not comparable to the cooler-room Meaco figures. EcoAir DD1 Classic and DD3 Classic list 7.5/11L at 20°C/60% RH and the DD128 8L at those conditions; compare mode-specific power separately.",
+          "points": [
+            "Use a rating-based illustration: at 20°C/60% RH, 10L and 20L Arete One published matched figures imply about 0.84 and 0.61 kWh per litre respectively if running continuously at those stated conditions. Actual duty cycle and extracted litres depend on room temperature, humidity and mode; local electricity cost is actual kWh multiplied by tariff.",
+            "EcoAir Summit S manual pairs 12L/day and 190W at 30°C/80% RH; its separate advertised 156W low mode is not evidence of that same extraction rate. Never use a low-mode watt figure divided by maximum extraction to promise savings."
+          ],
+          "reference": {
+            "label": "Meaco Arete One 20L exact extraction and power table",
+            "url": "https://www.meaco.com/products/meacodry-arete-one-20l-dehumidifier-and-air-purifier"
+          }
+        },
+        {
+          "heading": "Different drain and control requirements",
+          "body": "DC18 MK2 and DC26 use 6.5L tanks with manufacturer continuous-drain options and documented timer/auto-start behaviour. Arete One 20L has a 4.8L tank and gravity hose option; compatible MeacoDry Arete pump is specifically listed for Arete One/Two 18/20/25L, not 6/10/12L. Maker describes a 3m hose with 9mm inner diameter for this pump. Confirm current exact pump lift limit, supply and manual; do not treat the pump hose as a generic gravity hose.",
+          "points": [
+            "A full-tank indicator and automatic stop, laundry mode, humidistat, timer and programmable Wi-Fi schedule are different features. Check model manual for audible indicator, timer range and whether laundry mode overrides the normal humidity setpoint. Do not infer an audible alarm from an indicator light or guarantee unattended operation.",
+            "EcoAir DC18 MK2/DC26 carbon filter FDE-100023 must not be washed per manual; the separate dust filter has its own maintenance instructions. Select exact part and follow current maker safety instructions. For recall checks use GOV.UK product safety alerts by exact model/serial, including https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-ebac-limited-air-dehumidifiers-2604-0023; presence or absence of a recall result does not establish absolute safety."
+          ],
+          "reference": {
+            "label": "Meaco exact compatible Arete pump",
+            "url": "https://www.meaco.com/products/meacodry-arete-one-pump"
           }
         }
       ],
@@ -16762,12 +17119,12 @@
       "title": "Portable Air Conditioners US: SACC, Dual-Hose, Window Fit and Room Cooling",
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US portable air conditioners from compact to larger DOE-rated options. Check actual SACC, hose layout, window fit, drainage, electrical rating and energy guidance.",
+      "summary": "Compare 12 US portable air conditioners and two exact OEM replacement hoses. Check DOE SACC, cooling or heating mode, hose layout, window fit, drainage and electrical rating.",
       "seoTitle": "Portable Air Conditioners US: SACC, Dual Hose and Window Fit",
-      "seoDescription": "Compare five US portable AC models from 5,300 to 12,000 DOE-rated BTU. Choose SACC, hose type, compatible window kit, drainage and power requirements.",
+      "seoDescription": "Compare US portable air conditioners from 5,300 to 12,000 DOE SACC BTU, including inverter and heat models. Choose window kit, hose revision and power.",
       "introduction": "A portable floor-standing air conditioner can be useful when a permitted outdoor exhaust route is available but a conventional window unit is impractical. It still needs a suitable window or other manufacturer-approved exterior exhaust opening and compatible power. In the US, compare the published DOE seasonally adjusted cooling capacity (SACC), rather than assuming the larger legacy ASHRAE BTU figure represents the same cooling. This is a comparison of US manufacturer specifications, not independent performance, noise or room-temperature testing.",
       "buyingChecklist": [
         "Measure the room and note exposure to sunlight, ceiling height and heat sources. Compare SACC and manufacturer room guidance rather than choosing by maximum legacy BTU alone.",
@@ -16842,6 +17199,42 @@
           "reference": {
             "label": "FTC consumer energy guidance",
             "url": "https://consumer.ftc.gov/articles/how-save-money-heating-and-cooling-your-home"
+          }
+        },
+        {
+          "heading": "Match minimum window opening, integrated hose and exact part revision",
+          "body": "Whynter ARC-122DS and ARC-122DHP list a 6.5-inch-wide panel spanning 20–56 inches, while ARC-1030WN and ARC-1230WN/ WNH list a 9.5-inch-wide panel spanning 28–82 inches. These are kit dimensions rather than a universal window fit. Compare the actual opening and orientation with the manual, including window track depth and safe egress.",
+          "points": [
+            "ARC-1030WN manufacturer lists its exact integrated hose extension up to 47 inches, ARC-WK-TYPENEX slide bars and ARC-FIL-3MTYPEM filter. Do not use a generic hose extension or adapt mismatched connectors.",
+            "OEM ARC-EH-TYPE-S is 5.0 inches, while ARC-EH-TYPE-101 is 5.9 inches; both have specific revision-dependent compatibility lists. LG LP1025WHSM replacement window kit is COV32525501. Confirm exact unit and part revision, not just the nominal diameter."
+          ],
+          "reference": {
+            "label": "Whynter ARC-1030WN model and exact replacement parts",
+            "url": "https://whynter.com/product/whynter-arc-1030wn-12000-btu-dual-hose-portable-ac/"
+          }
+        },
+        {
+          "heading": "Cooling-only versus heat-capable models, connected controls and drainage",
+          "body": "Whynter ARC-122DS/DHP both list 7,000 DOE SACC and 12,000 ASHRAE cooling, but DHP also lists a 10,000 ASHRAE heating mode. ARC-1230WN and WNH both list 12,000 SACC and 14,000 ASHRAE cooling, but only WNH has heat and manufacturer specifies heating when ambient temperature is above 41°F. Neither heating capacity nor operation should be extrapolated below its supported conditions.",
+          "points": [
+            "LG LP0626PGSF lists 6,000 SACC cooling and ThinQ; LP1025WHSM lists 10,200 SACC cooling plus heat and ThinQ. ARC-1230WN lists NetHome Plus app controls; verify network/app conditions.",
+            "Check the exact manual for dehumidifying and heating drain requirements, tank warnings, grounding and clearances. The ARC-122DS/DHP separate hose design and ARC-1030WN/1230WN/WNH integrated dual path are not interchangeable. No promise of drain-free operation."
+          ],
+          "reference": {
+            "label": "Whynter ARC-1230WNH model heat conditions",
+            "url": "https://whynter.com/product/whynter-arc-1230wnh-14000-btu-dual-hose-inverter-portable-ac-heater/"
+          }
+        },
+        {
+          "heading": "Check an exact used model for recalls and installation instructions",
+          "body": "The CPSC 2017 recall covers LG LP0711WNR and LP0813WNR, plus LP0814WNR with specified serial prefixes. Those are distinct from the two LG models compared here. Check the current CPSC recall listing for the exact model and serial; absence from this one notice does not establish safety.",
+          "points": [
+            "Do not buy or use a recalled unit contrary to the official remedy. Consult the exact manufacturer manual for an appropriate grounded outlet and verify an uncertain circuit with an electrician.",
+            "Manufacturer ratings and app controls are not proof of independent cooling performance. Keep intake/exhaust paths clear, and follow the manufacturer-specified permitted configuration."
+          ],
+          "reference": {
+            "label": "CPSC exact LG portable AC model recall",
+            "url": "https://www.cpsc.gov/Recalls/2017/LG-Electronics-Recalls-Portable-Air-Conditioners"
           }
         }
       ],
@@ -16930,6 +17323,159 @@
           "source": "https://www.midea.com/us/store/cooling-and-heating/portable-air-conditioners/midea-duo-14-000-btu-heats---cools-up-to-550-sq--ft--smart-inver.map14hs1tbl",
           "sourceNote": "Midea US MAP14HS1TBL product page documents 12,000 DOE, heat and dual-hose design; no unrelated window model or fixed energy claim.",
           "availabilityNote": "Exact US model search, not a verified Amazon listing. Confirm US electrical rating, current model/suffix, window kit contents, EnergyGuide, recall status, local warranty and seller. No price or stock assertion."
+        },
+        {
+          "name": "Whynter ARC-122DS dual hose portable air conditioner",
+          "us_identifier": "Whynter ARC-122DS dual hose portable air conditioner US",
+          "bestFor": "Compact 7,000 SACC cooling-only appliance",
+          "pros": [
+            "12,000 ASHRAE / 7,000 SACC, separate intake/exhaust hoses",
+            "115V 60Hz, maximum 1200W/10.5A per manual; listed kit 6.5 inch wide, 20–56 inch span"
+          ],
+          "cons": [
+            "No heating mode; humidity/drainage varies by mode",
+            "Verify production revision: hose diameters differ within model family"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-122ds-12000-btu-dual-hose-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/ARC-122DS-Manual-20240930.pdf#page=8.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-122DHP dual hose portable air conditioner with heat",
+          "us_identifier": "Whynter ARC-122DHP dual hose portable air conditioner with heat US",
+          "bestFor": "Separate hose option with heating mode",
+          "pros": [
+            "12,000 ASHRAE / 7,000 SACC cooling, stated 10,000 ASHRAE heating",
+            "115V 60Hz, listed 6.5 inch wide 20–56 inch kit; Auto Pump feature"
+          ],
+          "cons": [
+            "Heating and cooling rating bases differ; consult exact manual for conditions",
+            "Confirm drain mode, hose revision and window installation"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-122dhp-12000-btu-dual-hose-portable-ac-heater/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1230WN dual hose inverter portable air conditioner",
+          "us_identifier": "Whynter ARC-1230WN dual hose inverter portable air conditioner US",
+          "bestFor": "Higher DOE cooling capacity, integrated dual path",
+          "pros": [
+            "14,000 ASHRAE / 12,000 SACC, inverter hose-in-hose",
+            "115V 60Hz; NetHome Plus Wi-Fi, listed 9.5 inch wide 28–82 inch kit"
+          ],
+          "cons": [
+            "Cooling only; maker 600 sq ft guidance not a room outcome guarantee",
+            "Larger opening required; verify actual supported configuration"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1230wn-14000-btu-dual-hose-inverter-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1230WNH dual hose inverter portable air conditioner with heat",
+          "us_identifier": "Whynter ARC-1230WNH dual hose inverter portable air conditioner with heat US",
+          "bestFor": "Higher cooling capacity and additional heat mode",
+          "pros": [
+            "14,000 ASHRAE / 12,000 SACC cooling; inverter integrated dual path",
+            "115V 60Hz; listed 9.5 inch wide 28–82 inch kit"
+          ],
+          "cons": [
+            "Manufacturer specifies heating above 41°F ambient; not an all-weather heating replacement",
+            "Check mode-specific drainage and required ventilation"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1230wnh-14000-btu-dual-hose-inverter-portable-ac-heater/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1030WN NEX dual hose inverter portable air conditioner",
+          "us_identifier": "Whynter ARC-1030WN NEX dual hose inverter portable air conditioner US",
+          "bestFor": "Mid-capacity DOE 10,000 SACC inverter",
+          "pros": [
+            "12,000 ASHRAE / 10,000 SACC; integrated dual path, Wi-Fi, 115V 60Hz",
+            "Listed 9.5 inch wide 28–82 inch kit; manufacturer exact replacement slide bars ARC-WK-TYPENEX and filter ARC-FIL-3MTYPEM"
+          ],
+          "cons": [
+            "Cooling only; integrated hose extends up to 47 inches, not a universal extension",
+            "Check exact kit fit and maintenance instructions"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1030wn-12000-btu-dual-hose-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "LG LP0626PGSF portable air conditioner",
+          "us_identifier": "LG LP0626PGSF portable air conditioner US",
+          "bestFor": "Smaller US 6,000 SACC Wi-Fi option",
+          "pros": [
+            "6,000 SACC / 10,000 ASHRAE; 115V 60Hz",
+            "ThinQ Wi-Fi and window kit included"
+          ],
+          "cons": [
+            "Check exact kit dimensions before ordering; not assumed from other LG models",
+            "No independent capacity/room outcome claim"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://www.lg.com/us/air-conditioners/lg-lp0626pgsf-portable-air-conditioner",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "LG LP1025WHSM portable air conditioner with heat",
+          "us_identifier": "LG LP1025WHSM portable air conditioner with heat US",
+          "bestFor": "US 10,200 SACC cooling plus heat",
+          "pros": [
+            "10,200 SACC / 14,000 ASHRAE cooling; 115V 60Hz",
+            "ThinQ Wi-Fi and window kit; exact replacement kit COV32525501"
+          ],
+          "cons": [
+            "Confirm heating conditions and exact mode drainage",
+            "Do not infer fit from other LG models or kit families"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://www.lg.com/us/air-conditioners/lg-lp1025whsm-portable-air-conditioner",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://lgparts.com/products/cov32525501-room-air-conditioner-portable-ac-window-install-kit.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-EH-TYPE-S replacement exhaust hose 5 inch",
+          "us_identifier": "Whynter ARC-EH-TYPE-S replacement exhaust hose 5 inch US",
+          "bestFor": "Exact OEM hose replacement, not a cooling appliance",
+          "pros": [
+            "5.0 inch replacement exhaust hose",
+            "Manufacturer lists specific compatible production versions including ARC-122DS/DHP and ARC-14S"
+          ],
+          "cons": [
+            "Not universal; confirm version and connector before purchase",
+            "Do not extend or modify beyond exact manufacturer instruction"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-eh-type-s-replacement-exhaust-hose/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-EH-TYPE-101 replacement exhaust hose 5.9 inch",
+          "us_identifier": "Whynter ARC-EH-TYPE-101 replacement exhaust hose 5.9 inch US",
+          "bestFor": "Exact OEM alternative revision, not a cooling appliance",
+          "pros": [
+            "5.9 inch replacement exhaust hose",
+            "Manufacturer exact compatibility list distinguishes larger diameter"
+          ],
+          "cons": [
+            "Not an interchangeable substitute for the 5.0 inch part",
+            "Check original model revision, thread/connector and allowed length"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-eh-type-101-replacement-exhaust-hose/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
         }
       ],
       "faqs": [
@@ -20810,10 +21356,10 @@
       "title": "Monitor Arms US & UK: Single, Dual, Ultrawide and Freestanding",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
+      "summary": "Compare 14 monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
       "seoTitle": "Monitor Arms US & UK: VESA, Weight Capacity and Desk Mounts",
       "seoDescription": "Compare five single, dual and heavy-duty monitor mounts by load range, VESA fit, clamp or freestanding base, curved-screen geometry and desk safety.",
       "introduction": "A monitor arm can free working space and help adjust screen position, but it also transfers substantial loads to a mounting surface. Start with the monitor weight without its original stand, VESA pattern and mounting geometry. Then check the mount’s documented range, including minimum load for a counterbalanced arm, and the desk’s material, condition and load limits. This is a specification-led guide, not a load test or a guarantee of ergonomic outcomes.",
@@ -20877,6 +21423,30 @@
           "reference": {
             "label": "OSHA monitor workstation guidance",
             "url": "https://www.osha.gov/etools/computer-workstations/components/monitors"
+          }
+        },
+        {
+          "heading": "Check counterbalance range, screen geometry and desk loading",
+          "body": "Ergotron LX Pro 45-682 and tall-pole 45-695 state 1.8–10kg for the display. StarTech H1M1AG1 lists up to 20kg/49 inches, ARMPIVOTB2 lists up to 14kg, and ARMPIVOTE2 up to 8kg with its stated aspect-ratio conditions. A curved display may project further forward and exert a different moment. Even if its weight falls inside the rating, verify exact compatibility against manufacturer diagrams.",
+          "points": [
+            "Use the screen mass without its original stand but with any attached adapter/accessories. Check VESA hole pattern, depth, correct hardware, and actual desk material/load and compatible clamp/grommet thickness.",
+            "Do not improvise a mount or overload a desk. Check movement path, cable slack, wall clearance and standing-desk stability; use qualified mounting support if uncertain."
+          ],
+          "reference": {
+            "label": "StarTech heavy curved monitor specification",
+            "url": "https://www.startech.com/en-us/products/h1m1ag1-monitor-arm"
+          }
+        },
+        {
+          "heading": "Stacking height, side-by-side width and access",
+          "body": "LX Pro 45-690 stacking model lists 37cm max outside display height for stacking and 1.8–10kg individual range. The older LX 45-509 tall-pole kit provides a 23-inch pole and lists 53cm maximum outside display height for stacking. LX Pro 45-686 is the side-by-side T-bracket model with its own total and per-arm constraints. For compact side-by-side monitors, ARMBARDUOG lists 8kg per display and an actual portrait width limit.",
+          "points": [
+            "Measure screen outside width/height, bezel thickness, cable exits and clearance. Observe all individual and total load limits; two panels of the same diagonal can weigh or protrude very differently.",
+            "For long reach versus a wall-adjacent setup, compare actual extension, motion stop, wall clearance and cable routing; not every dual mount is independently articulating."
+          ],
+          "reference": {
+            "label": "Ergotron LX Pro stacking exact limits",
+            "url": "https://www.ergotron.com/en-us/products/product-details/45-690"
           }
         }
       ],
@@ -20969,6 +21539,168 @@
           "source": "https://duronic.com/collections/office/products/duronic-monitor-arm-stand-dm35d2-freestanding-double-pc-desk-mount-aluminium-for-two-13-27-led-lcd-computer-or-tv-screens-vesa-75-100-brackets-tilt-15-15-swivel-180-rotate-360",
           "sourceNote": "Duronic exact DM35D2 page lists freestanding model, screen sizes and per-display load.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Match model number, correct regional kit or power supply, installation requirements, local warranty and seller. No stock, price or independent performance guarantee."
+        },
+        {
+          "name": "Ergotron LX Pro 45-682-292 desk monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-682-292 desk monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-682-292 desk monitor arm UK",
+          "bestFor": "Single desk arm with wide adjustment",
+          "pros": [
+            "Manufacturer 1.8–10kg monitor weight range, 75x75/100x100 VESA",
+            "Standard 5-inch pole, extension and built-in rotation stop"
+          ],
+          "cons": [
+            "Check lower and upper counterbalance weight limits",
+            "Desk structure and clamp limits must be suitable; no guarantee for hollow/glass desktops"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-682",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-682.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-695-292 tall pole desk monitor arm UK",
+          "bestFor": "Higher single-monitor positioning",
+          "pros": [
+            "Manufacturer 1.8–10kg range and 75/100 VESA",
+            "Tall pole and documented adjustment/rotation control"
+          ],
+          "cons": [
+            "Check monitor height and wall/desk clearance",
+            "Height and reach do not establish suitability for every display"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-695",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-695.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-686-292 dual side-by-side monitor arm UK",
+          "bestFor": "Two monitors sharing side-by-side base",
+          "pros": [
+            "Two arms with 75/100 VESA; manufacturer total 3.6–18.1kg",
+            "Side-by-side T-bracket and separate extensions"
+          ],
+          "cons": [
+            "Check each screen weight, total limit and actual panel width; do not simply divide total load",
+            "Not the vertical stacking tall pole model"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-686",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-686.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX Pro 45-690-292 dual stacking monitor arm",
+          "us_identifier": "Ergotron LX Pro 45-690-292 dual stacking monitor arm US",
+          "uk_identifier": "Ergotron LX Pro 45-690-292 dual stacking monitor arm UK",
+          "bestFor": "Stackable monitors within size/height limits",
+          "pros": [
+            "Per-display manufacturer 1.8–10kg and 75/100 VESA",
+            "12-inch pole, two independent arms; stacking screen outside height max 37cm"
+          ],
+          "cons": [
+            "Screen height including bezels matters more than advertised diagonal",
+            "Check total load, desk and motion clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-690",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-690.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "Ergotron LX 45-509-224 dual stacking arm tall pole",
+          "us_identifier": "Ergotron LX 45-509-224 dual stacking arm tall pole US",
+          "uk_identifier": "Ergotron LX 45-509-224 dual stacking arm tall pole UK",
+          "bestFor": "Taller stack with separate monitor movement",
+          "pros": [
+            "23-inch pole kit, two arms; 75/100 VESA",
+            "Maker maximum outside display height 53cm for stacking and width 102cm for side-by-side"
+          ],
+          "cons": [
+            "Check exact per-display weight and total specification on selected model; not the LX Pro 45-690",
+            "Heavy base and tall load need adequate desk structure and clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-509",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.ergotron.com/en-gb/products/product-details/45-509.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech H1M1AG1 heavy-duty curved monitor arm",
+          "us_identifier": "StarTech H1M1AG1 heavy-duty curved monitor arm US",
+          "uk_identifier": "StarTech H1M1AG1 heavy-duty curved monitor arm UK",
+          "bestFor": "Large curved or ultrawide display within exact limits",
+          "pros": [
+            "Manufacturer up to 49 inches and 20kg, 75/100 VESA",
+            "Mechanical spring, max reach 62.1cm, adjustable articulation"
+          ],
+          "cons": [
+            "Weight and curved depth/centre of gravity affect fit; verify exact monitor",
+            "Use certified professional installation guidance where applicable; no desk suitability guarantee"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/h1m1ag1-monitor-arm",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/h1m1ag1-monitor-arm.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMPIVOTE2 gas-assisted monitor arm",
+          "us_identifier": "StarTech ARMPIVOTE2 gas-assisted monitor arm US",
+          "uk_identifier": "StarTech ARMPIVOTE2 gas-assisted monitor arm UK",
+          "bestFor": "Extended reach and height for compatible display",
+          "pros": [
+            "Manufacturer up to 8kg and VESA 75/100; 32-inch 16:9 or up to 49-inch 32:9 stated",
+            "Max VESA height 610mm; extension up to 590mm, clamp or grommet"
+          ],
+          "cons": [
+            "Check minimum/max desk thickness for each attachment and actual VESA screws",
+            "Do not equate diagonal with safe weight; cable slack for movement"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armpivote2",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armpivote2.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount",
+          "us_identifier": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount US",
+          "uk_identifier": "StarTech ARMPIVOTB2 heavy-duty monitor pole mount UK",
+          "bestFor": "Heavier screen with shorter reach",
+          "pros": [
+            "Manufacturer 14kg, 75/100 VESA; up to 30-inch 16:9 or 49-inch 32:9",
+            "8.3-inch reach, clamp or grommet and landscape/portrait"
+          ],
+          "cons": [
+            "Not a match for every curved monitor or non-VESA adapter",
+            "Verify panel thickness, weight and desk capacity"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armpivotb2",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armpivotb2.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMBARDUOG dual low-profile monitor mount",
+          "us_identifier": "StarTech ARMBARDUOG dual low-profile monitor mount US",
+          "uk_identifier": "StarTech ARMBARDUOG dual low-profile monitor mount UK",
+          "bestFor": "Two compatible displays side-by-side near a wall",
+          "pros": [
+            "Manufacturer each 13–27 inches and 8kg, 75/100 VESA",
+            "Desk clamp/grommet, low-profile base and 360-degree display rotation"
+          ],
+          "cons": [
+            "Fixed bar design not independent articulated sweep; check actual width and portrait limits",
+            "Manufacturer portrait max width 58.4cm for ultrawide, check clearance"
+          ],
+          "verdict": "Verify monitor weight without stand, VESA mount and recess, exact screen geometry, desk load and manufacturer fit limits; use appropriate professional mounting. No fit or structural safety guarantee.",
+          "source": "https://www.startech.com/en-us/products/armbarduog",
+          "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armbarduog.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
         }
       ],
       "faqs": [
@@ -31337,9 +32069,9 @@
       "title": "Best Robot Window Cleaners for Safely Accessible Glass (US & UK)",
       "category": "Smart Cleaning",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
-      "summary": "Compare four robotic window cleaners by supported pane dimensions, power and emergency backup, pad design and manufacturer safety-tether requirements. Accessible interior glass scope.",
+      "summary": "Compare 14 robotic window cleaner and compatible part options by supported pane dimensions, power and emergency backup, pad design and manufacturer safety-tether requirements. Accessible interior glass scope.",
       "editorialStatus": "Approved for publication",
       "seoTitle": "Best Robot Window Cleaners US & UK | Safe Glass Fit",
       "seoDescription": "Compare ECOVACS WINBOT mini 2, W2 OMNI, W2S PRO OMNI and HOBOT 2S. Check pane compatibility, approved tether, power and cleaning pads.",
@@ -31391,6 +32123,42 @@
           "reference": {
             "label": "HOBOT US model details and safety equipment",
             "url": "https://hobot.us/collections/frontpage/products/hobot-2s-window-cleaning-robot-with-dual-ultrasonic-water-spray"
+          }
+        },
+        {
+          "heading": "Compare minimum permitted pane and frame type on accessible interior glass",
+          "body": "Original WINBOT MINI specifies at least 22×25cm, while W1 PRO, W2, W2 PRO and W2S OMNI list 30×40cm. HOBOT-298 specifies over 40×40cm. These are minimums, not permission to use on any pane: exact manual thickness, surface, edge, frame and accessibility restrictions still apply. The MINIs are different generations and physical pad sizes may differ.",
+          "points": [
+            "For conservatories, patio doors and larger glass, consider only dry, flat, safely reachable vertical interior panels explicitly allowed by the manual. Exclude overhead, roofs, shower doors with incompatible seals, exterior upper windows and difficult-to-reach areas; use professional cleaners for unsafe surfaces.",
+            "Sensor detection thresholds are not the minimum safe frame geometry. Confirm the exact manual and stop if conditions are not eligible. Edge detection is not a guarantee of attachment or protection against falls."
+          ],
+          "reference": {
+            "label": "WINBOT MINI manufacturer manual",
+            "url": "https://site-static.ecovacs.com/upload/file/support/2025/02/20/030633_2852%24WINBOTMINI.pdf"
+          }
+        },
+        {
+          "heading": "Cleaning battery versus emergency power protection",
+          "body": "The W2 PRO OMNI and W2S OMNI include a station with manufacturer nominal battery cleaning time (around 110 minutes under stated conditions). Mains-only models such as W2 PRO and HOBOT-298 need operating power even if an emergency backup system is present. Backup protection is for interruption, not continued cleaning or guaranteed attachment. All models require original manufacturer safety precautions and approved tether.",
+          "points": [
+            "Do not interpret cable length or battery station as permission to reach outside, climb, leave the cleaner unattended or use it without tether. Follow exact manual for safe, accessible interior use.",
+            "App directions and physical remote are distinct controls. HOBOT-298 documents a separate remote; ECOVACS app control is not automatically physical remote compatibility. Verify the exact box contents and supported app."
+          ],
+          "reference": {
+            "label": "WINBOT W2 PRO OMNI manual",
+            "url": "https://site-static.ecovacs.com/upload/file/support/2025/02/27/015012_5742%24WINBOTW2PROOMNI-EMEA.pdf"
+          }
+        },
+        {
+          "heading": "Compatible pad and nozzle replacement",
+          "body": "Use the model-matched WINBOT MINI or W2 OMNI replacement pads, not a generic pad assumed to fit. HOBOT-298 has a documented exact model replacement spray nozzle. If the required part is not supported or cannot be verified, consult the maker instead of adapting a part, cable, rope or attachment.",
+          "points": [
+            "Check exact model-specific cleaning-liquid, pad condition and maintenance requirements; never use modified attachment or safety parts.",
+            "A square pad, automatic spray or brushing feature is not a guarantee of cleaning efficacy or complete corners. Avoid a model if the intended glass or placement falls outside the manual."
+          ],
+          "reference": {
+            "label": "ECOVACS original MINI replacement pad",
+            "url": "https://www.ecovacs.com/us/shop/accessories/winbot-mini-mopping-pad"
           }
         }
       ],
@@ -31469,6 +32237,185 @@
           "source": "https://hobot.us/collections/frontpage/products/hobot-2s-window-cleaning-robot-with-dual-ultrasonic-water-spray",
           "sourceNote": "Official HOBOT US model and normal-power explanation https://hobot.us/blogs/news/is-a-robot-window-cleaner-cordless; emergency battery is for power interruption, not routine operation.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Confirm complete approved safety tether/anchor and power kit, exact model, regional adapter, seller, current price, service and recall notices. No stock, adhesion, guaranteed safety or independent cleaning-performance claim.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ECOVACS WINBOT MINI original",
+          "bestFor": "Compact permitted interior panes",
+          "pros": [
+            "Manufacturer minimum 22×25cm and 3mm flat glass; 215×215×55mm unit",
+            "Automatic/manual ultrasonic spray, square pads and app control"
+          ],
+          "cons": [
+            "Manual stricter frame conditions than sensor detection: confirm full pane eligibility",
+            "Mains required; emergency backup hold is not cleaning time and never replaces tether"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-mini",
+          "sourceNote": "Official exact manufacturer model and regional page; UK source: https://www.ecovacs.com/uk/shop/winbot-window-cleaning-robot/winbot-mini; manual: https://site-static.ecovacs.com/upload/file/support/2025/02/20/030633_2852%24WINBOTMINI.pdf.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT MINI original US",
+          "uk_identifier": "ECOVACS WINBOT MINI original UK"
+        },
+        {
+          "name": "ECOVACS WINBOT W1 PRO",
+          "bestFor": "Accessible flat interior framed or frameless panes",
+          "pros": [
+            "Manufacturer minimum 30×40cm and 3mm glass, manual frame thickness conditions",
+            "Dual-direction auto spray and fast/deep/spot modes, model pads"
+          ],
+          "cons": [
+            "Use only permitted pane/frames per manual and original tether; no claim of corner reach or safe exterior use",
+            "Mains and emergency backup protection are separate; duration not a cleaning-time promise"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w1-pro",
+          "sourceNote": "Official exact manufacturer model and regional page; UK source: https://www.ecovacs.com/uk/shop/winbot-window-cleaning-robot/winbot-w1-pro; manual: https://site-static.ecovacs.com/upload/us/file/support/2025/03/24/023710_3811%24WINBOTW1PROInstructionManual.pdf.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT W1 PRO US",
+          "uk_identifier": "ECOVACS WINBOT W1 PRO UK"
+        },
+        {
+          "name": "ECOVACS WINBOT W2",
+          "bestFor": "UK mains-powered accessible vertical pane option",
+          "pros": [
+            "Minimum 30×40cm flat glass, 3mm thickness per manufacturer",
+            "Auto spray, app remote, supported modes and original tether"
+          ],
+          "cons": [
+            "Frame detectability is not allowed-frame thickness; follow stricter manual",
+            "Emergency backup holds attachment temporarily, not a powered cleaning substitute"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/uk/shop/winbot-window-cleaning-robot/winbot-w2",
+          "sourceNote": "Official exact manufacturer model and regional page.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "uk_identifier": "ECOVACS WINBOT W2 UK"
+        },
+        {
+          "name": "ECOVACS WINBOT W2 PRO",
+          "bestFor": "US mains-operated flat glass with model-specific accessories",
+          "pros": [
+            "Minimum 30×40cm and 3mm flat pane, manufacturer spray and mode options",
+            "6.7m power cable, 6m safety rope and 260×251mm model-specific pads"
+          ],
+          "cons": [
+            "Cable length is not permission for remote or high/exterior use",
+            "Use exact manual limits and remain present on safely accessible pane; backup is not a cleaning battery"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2-pro",
+          "sourceNote": "Official exact manufacturer model and regional page; manual: https://site-static.ecovacs.com/upload/file/support/2025/02/10/010803_1098%24W2PRO-EMEA.pdf.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT W2 PRO US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ECOVACS WINBOT W2 PRO OMNI",
+          "bestFor": "US battery station model for permitted interior panes",
+          "pros": [
+            "Minimum 30×40cm and 3mm glass; power station nominal 110-minute battery operation",
+            "Combined power/safety cable, separate tether requirements and model pads"
+          ],
+          "cons": [
+            "Rated cleaning battery time and separate emergency hold are not guaranteed actual run time",
+            "No cordless untethered, high or outdoor use; verify original tether and manual"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2-pro-omni",
+          "sourceNote": "Official exact manufacturer model and regional page; manual: https://site-static.ecovacs.com/upload/file/support/2025/02/27/015012_5742%24WINBOTW2PROOMNI-EMEA.pdf.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT W2 PRO OMNI US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ECOVACS WINBOT W2S OMNI",
+          "bestFor": "US/UK non-PRO station model with edge features",
+          "pros": [
+            "30×40cm minimum flat pane, 3mm glass; edge scrub pads and automatic/manual spray",
+            "Manufacturer 110-minute nominal station battery with mains option and tether requirements"
+          ],
+          "cons": [
+            "Distinct from W2S PRO OMNI; use exact pads and manual frame criteria",
+            "Backup protection not guarantee of attachment or actual cleaning time"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/winbot-window-cleaning-robot/winbot-w2s-omni",
+          "sourceNote": "Official exact manufacturer model and regional page; UK source: https://www.ecovacs.com/uk/shop/winbot-window-cleaning-robot/winbot-w2s-omni.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT W2S OMNI US",
+          "uk_identifier": "ECOVACS WINBOT W2S OMNI UK"
+        },
+        {
+          "name": "HOBOT-298 ultrasonic spray window cleaner",
+          "bestFor": "US remote-controlled accessible vertical pane option",
+          "pros": [
+            "Manufacturer minimum over 40×40cm glass and square pads; auto spray and remote control",
+            "AC-powered and original safety rope, emergency UPS distinct from ongoing cleaning"
+          ],
+          "cons": [
+            "No battery cleaning mode; source tank volumes conflict, so not compared",
+            "Follow exact manual and use only safely accessible surface; never rely on detection or backup alone"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://hobot.us/collections/frontpage/products/hobot-298-window-cleaning-robot-ultrasonic-spray",
+          "sourceNote": "Official exact manufacturer model and regional page; manual: https://mail.hobot.com.tw/app_document/HOBOT298UM_EN.pdf.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "HOBOT-298 ultrasonic spray window cleaner US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ECOVACS WINBOT MINI original replacement mopping pads",
+          "bestFor": "Original MINI-compatible pad set",
+          "pros": [
+            "Manufacturer specific WINBOT MINI replacement pad listing",
+            "Match exact original generation and use maker-approved pad care"
+          ],
+          "cons": [
+            "Do not assume compatible with MINI 2 or W2 family",
+            "Pad condition is important but does not establish adhesion or safe attachment"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/accessories/winbot-mini-mopping-pad",
+          "sourceNote": "Official exact manufacturer model and regional page; UK source: https://www.ecovacs.com/uk/shop/accessories/winbot-mini-mopping-pad.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT MINI original replacement mopping pads US",
+          "uk_identifier": "ECOVACS WINBOT MINI original replacement mopping pads UK"
+        },
+        {
+          "name": "ECOVACS WINBOT W2 OMNI replacement wiping pads",
+          "bestFor": "US exact W2 OMNI maintenance part",
+          "pros": [
+            "Official model-specific wiping pad listing",
+            "Check exact compatibility including OMNI generation"
+          ],
+          "cons": [
+            "Not generic W2 PRO or W2S pad compatibility",
+            "Replace/maintain only according to official manual; no performance guarantee"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://www.ecovacs.com/us/shop/accessories/wiping-pad-w2-omni",
+          "sourceNote": "Official exact manufacturer model and regional page.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "ECOVACS WINBOT W2 OMNI replacement wiping pads US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "HOBOT-298 replacement spray nozzle",
+          "bestFor": "US exact manufacturer nozzle part",
+          "pros": [
+            "Official HOBOT-298 part listing",
+            "Model-specific replacement part, not generic interchangeable spray nozzle"
+          ],
+          "cons": [
+            "Use manufacturer-supported servicing only; do not improvise parts or modify attachment system",
+            "Check exact model and support availability"
+          ],
+          "verdict": "Consider only safely reachable dry, flat vertical interior glass explicitly permitted in the exact manual. Use original tether and power as required; stay present and never lean out, climb or use on inaccessible exterior glass. Not a fall-prevention guarantee.",
+          "source": "https://hobot.us/products/spray-nozzle-for-hobot-298",
+          "sourceNote": "Official exact manufacturer model and regional page.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check glass/edge compatibility, original accessories, approved power and manufacturer instructions.",
+          "us_identifier": "HOBOT-298 replacement spray nozzle US",
           "marketOnly": "us"
         }
       ],
@@ -31894,10 +32841,10 @@
       "title": "Best Washer Dryers for UK Homes: Integrated, Freestanding and Heat Pump",
       "category": "Laundry",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six UK combined washer dryers by separate wash/dry capacities, fitting, full-cycle energy label, drying architecture and programme limits.",
+      "summary": "Compare 15 UK combined washer dryers by separate wash/dry capacities, fitting, full-cycle energy label, drying architecture and programme limits.",
       "seoTitle": "Best Washer Dryers UK | Wash vs Dry Capacity & Fit",
       "seoDescription": "Compare Bosch, Beko, LG and Samsung UK washer dryers. Understand 8/5, 9/6, 10.5/6 and heat-pump capacity, combined energy, installation and safety.",
       "introduction": "A washer dryer solves a different problem from a washing machine alone: it saves an appliance space but the rated drying capacity is typically lower than washing capacity. Choose integrated or freestanding based on real fitting needs and compare the combined wash-and-dry label, not the wash-only rating. The selected models have verified manufacturer specifications; no independent energy, wash, drying or reliability ranking is implied.",
@@ -31948,6 +32895,31 @@
           "reference": {
             "label": "Greater Manchester Fire and Rescue appliance safety",
             "url": "https://manchesterfire.gov.uk/your-safety/home-fire-safety/electrical-safety/maintain-appliances-and-recalls/"
+          }
+        },
+        {
+          "heading": "Integrated or freestanding: measure the maximum installed envelope",
+          "body": "Haier Series 8 HWDB100-B14858U1 lists 10/6kg integrated with H825×W597×D550mm and Haier BHA6S696M6DB9-80 lists 9/6kg with a published depth discrepancy (525 vs 528mm). Use exact installation drawings, not a single marketing depth. Beko BMM5DFO851W freestanding body depth is 520mm; Haier X9 full depth 598mm, while LG WHX9016TBC body depth 565mm becomes 620mm to door. A fitted worktop is not automatically an integrated appliance position.",
+          "points": [
+            "Measure clear width, depth including door/hoses, service access and door opening; use appropriate appliance installation and maker-required ventilation/drain clearance. Do not enclose a freestanding unit behind a decor door unless explicitly permitted.",
+            "For combined wash/dry, the dry rating is smaller: 10/6kg means a full 10kg washed load cannot be dried nonstop. AEG 9/5 and 9/6 variants are different drying capacities even with identical wash ratings."
+          ],
+          "reference": {
+            "label": "Haier integrated Series 8 exact specification",
+            "url": "https://www.haier-europe.com/en_GB/products/31801261-hwdb10b14858u1uk"
+          }
+        },
+        {
+          "heading": "Matched label programmes, heat pump and quick modes",
+          "body": "LG WHX9016TBC 11/6kg heat-pump combined machine lists A/A and 37/153 kWh per 100 cycles wash-only/combined. Beko BMM5DFO851W 8/5kg lists A/D 47/263 and Haier X9 10/6 lists A/D 31/308. These standard weighted label values refer to different rated loads and programmes; not a same-load efficiency test. On the actual tariff, divide kWh/100 by 100 and multiply by rate for a rating-based per-cycle estimate, not a promised bill.",
+          "points": [
+            "Haier X9 documents auto-dose; the integrated 10/6 Haier does not establish auto-dose. Check exact variants, app and programme limits. No clinical benefit claim from steam mode.",
+            "Beko 28-minute quick wash on BMM5DFO851W is specified up to 7kg; AEG 3kg quick wash 20min and 1kg combined 60min are specific smaller programmes. These are not the full Eco combined durations. AEG full-load water fiche figures differ from weighted label data; keep comparisons separate.",
+            "Heat-pump combo may be closed-loop ventless but still requires water supply/drain, correct installation and maintenance. Check the appliance model/serial on UK product safety notices: https://www.gov.uk/guidance/product-recalls-and-alerts. Do not conflate a recall of a separate standalone dryer with a washer-dryer."
+          ],
+          "reference": {
+            "label": "LG WHX9016TBC exact heat pump and label",
+            "url": "https://www.lg.com/uk/laundry/washer-dryers/whx9016tbc/"
           }
         }
       ],
@@ -32059,6 +33031,159 @@
           "source": "https://www.samsung.com/uk/washers-and-dryers/washer-dryer-combo/wd8000dk-combo-all-in-one-combo-super-speed-18kg-gray-wd18db8995bzt1/",
           "sourceNote": "Official UK exact WD18DB8995BZT1; manufacturer UK business page states 18/11 kg and heat pump.",
           "availabilityNote": "Exact UK model search on Amazon, not a verified direct listing. Check full model/serial, regional electrical and water requirements, actual fitting, seller, current price, delivery, warranty and recalls. No stock, measured drying, cost savings or safety guarantee."
+        },
+        {
+          "name": "Haier HWDB100-B14858U1 Series 8 integrated washer dryer",
+          "uk_identifier": "Haier HWDB100-B14858U1 Series 8 integrated washer dryer UK",
+          "bestFor": "UK integrated 10kg wash/6kg dry",
+          "pros": [
+            "10/6kg; maker A/D, 31/308 kWh per 100 wash-only/combined cycles",
+            "H825×W597×D550mm stated full, cabinet only 539mm; rated programmes 238/480min"
+          ],
+          "cons": [
+            "Integrated furniture panel and clear installation niche must match drawing",
+            "No auto-dose or heat pump claim; do not wash 10kg and dry entire load nonstop"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/31801261-hwdb10b14858u1uk",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "Haier BHA6S696M6DB9-80 integrated washer dryer",
+          "uk_identifier": "Haier BHA6S696M6DB9-80 integrated washer dryer UK",
+          "bestFor": "UK integrated 9kg wash/6kg dry",
+          "pros": [
+            "9/6kg; A/D 35/308 kWh per 100 wash-only/combined cycles",
+            "H820×W600×D525mm stated full, 228/510min programmes, steam feature"
+          ],
+          "cons": [
+            "Page cabinet depth 528mm differs from stated full depth; verify exact fitting drawing",
+            "No unverified rapid programme load or auto-dose claim"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/31801155-bha6s696m6db9-80",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "Haier HWD100-B14387PU1 X9 freestanding washer dryer",
+          "uk_identifier": "Haier HWD100-B14387PU1 X9 freestanding washer dryer UK",
+          "bestFor": "UK 10/6kg freestanding auto-dose option",
+          "pros": [
+            "10/6kg, A/D 31/308 kWh/100 cycles, manufacturer auto-dose and steam",
+            "H850×W595×D598mm full (cabinet only 544), 238/475min rated programmes"
+          ],
+          "cons": [
+            "Freestanding must not be treated as integrated behind furniture door",
+            "Confirm actual full depth and programme-specific load, no clinical steam claim"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/31021004-hwd100b14387puuk",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "Beko BMM5DFO851W freestanding condenser washer dryer",
+          "uk_identifier": "Beko BMM5DFO851W freestanding condenser washer dryer UK",
+          "bestFor": "UK compact 8/5kg with quick wash option",
+          "pros": [
+            "8/5kg, A/D 47/263 kWh per 100 wash/combined cycles",
+            "H847×W600×D520mm; 3h38m/7h standard programme, SteamCure"
+          ],
+          "cons": [
+            "28-minute quick wash applies up to 7kg, not full 8kg; 60min combined is maker-specific small shirt load",
+            "Condenser/drain and actual door/pipes require adequate clearance"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.beko.co.uk/appliances/laundry/washer-dryers/product/freestanding-8kg-wash-5kg-dry-capacity-washer-dryer-steamcure-bmm5dfo851-white",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "Beko BM3DT68342W freestanding condenser washer dryer",
+          "uk_identifier": "Beko BM3DT68342W freestanding condenser washer dryer UK",
+          "bestFor": "UK 8/5kg model with separate quick combined programme",
+          "pros": [
+            "8/5kg; A/D 47/264 kWh per 100 cycles",
+            "H849×W600×D570mm; standard 3h38m wash/8h45m combined"
+          ],
+          "cons": [
+            "28min wash and advertised under-3h 5kg wash/dry are distinct programmes, not rated Eco combined",
+            "Freestanding fit and water/drain requirements depend on actual installation"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.beko.co.uk/appliances/laundry/washer-dryers/product/freestanding-8kg-wash-5kg-dry-capacity-washer-dryer-energyspin-bm3dt68342-black-white",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "LG WHX9016TBC heat pump washer dryer",
+          "uk_identifier": "LG WHX9016TBC heat pump washer dryer UK",
+          "bestFor": "UK 11/6kg heat pump combination",
+          "pros": [
+            "11/6kg; A/A 37/153 kWh per 100 wash/combined programmes",
+            "H850×W600×D565mm body, 620mm to door; 240/630min declared programmes"
+          ],
+          "cons": [
+            "Closed-loop heat pump is ventless but still requires correct water/drain and installation; no auto-dose claim",
+            "Label water figures reflect different rated loads; do not compare as if same amount of laundry"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.lg.com/uk/laundry/washer-dryers/whx9016tbc/",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "AEG LWR8496O5B condenser washer dryer",
+          "uk_identifier": "AEG LWR8496O5B condenser washer dryer UK",
+          "bestFor": "UK 9/6kg programme-specific comparison",
+          "pros": [
+            "9/6kg; A/D 49/307 kWh per 100 cycles; max H847×W597×D660mm",
+            "Full-load fiche duration 3h48m/7h45m and 58/87L full-load water; 3kg quick wash or 1kg combined options"
+          ],
+          "cons": [
+            "Full-load water values not weighted label values; do not directly compare to others",
+            "Condenser drainage and actual door clearance remain essential"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.aeg.co.uk/laundry/laundry/washer-dryers/free-standing-washer-dryer/lwr8496o5b/",
+          "sourceNote": "Official manufacturer UK exact model and programme figures; declaration: https://www.aeg.co.uk/external/compliance-documents/GBEnergyLabel/914610802/Combined/latest/PDF/EN.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "AEG LWR7195M4B condenser washer dryer",
+          "uk_identifier": "AEG LWR7195M4B condenser washer dryer UK",
+          "bestFor": "UK 9kg wash/5kg dry smaller maximum body depth",
+          "pros": [
+            "9/5kg; A/D 49/265 kWh/100 cycles; max H847×W597×D599mm",
+            "Fiche full-load 63/78L and 3h48m/6h05m; ProSteam and distinct small-load programmes"
+          ],
+          "cons": [
+            "5kg drying capacity, not 9kg nonstop wash/dry",
+            "Full-load fiche water vs weighted label metrics differ; confirm installation"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.aeg.co.uk/laundry/laundry/washer-dryers/free-standing-washer-dryer/lwr7195m4b/",
+          "sourceNote": "Official manufacturer UK exact model and programme figures; declaration: https://www.aeg.co.uk/external/compliance-documents/GBEnergyLabel/914610322/Combined/latest/PDF/EN.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
+        },
+        {
+          "name": "LG FWY606NCLN1 washer dryer",
+          "uk_identifier": "LG FWY606NCLN1 washer dryer UK",
+          "bestFor": "UK 10/6kg freestanding option with quick wash feature",
+          "pros": [
+            "10/6kg; A/D 46/308 kWh per 100 cycles and 239/455min declared programmes",
+            "H850×W600×D565mm body, 620mm including door; manufacturer Quick 14 listed"
+          ],
+          "cons": [
+            "Quick programme load is not established here; do not promise full 10kg or full dry cycle in 14 minutes",
+            "Verify actual door/pipes fit and exact program/water use"
+          ],
+          "verdict": "Compare separate wash/dry capacities, standard programme label consumption and exact installation drawing. Follow appliance manual and qualified installation; no measured running cost, drying time or safety guarantee.",
+          "source": "https://www.lg.com/uk/laundry/washer-dryers/fwy606ncln1/",
+          "sourceNote": "Official manufacturer UK exact model and programme figures.",
+          "availabilityNote": "Exact UK Amazon model search only, not verified direct listing, stock or price. Confirm model, cabinet/door depth, programme and installation requirements."
         }
       ],
       "faqs": [
@@ -32085,10 +33210,10 @@
       "title": "Best Freestanding Fridge Freezers UK: Narrow, Tall and Energy Efficient",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four exact UK freestanding upright fridge freezers by usable compartment volumes, measured fit and declared annual energy.",
+      "summary": "Compare 13 exact UK freestanding upright fridge freezers by usable compartment volumes, measured fit and declared annual energy.",
       "seoTitle": "Best Fridge Freezers UK | Freestanding & Tall",
       "seoDescription": "Compare Beko, Bosch, Samsung and LG UK fridge freezers by fridge/freezer volume, depth, annual kWh, noise and real kitchen fit.",
       "introduction": "A freestanding fridge freezer needs more than a nominal width. Compare full external dimensions and actual chilled/frozen volume, then check the energy label and installation manual. This shortlist uses published UK model specifications, not independent cooling or reliability tests. For fitted furniture doors use our separate integrated guide.",
@@ -32138,6 +33263,30 @@
           "reference": {
             "label": "Food Standards Agency: chilling and freezing safely",
             "url": "https://www.food.gov.uk/print/pdf/node/195"
+          }
+        },
+        {
+          "heading": "Narrow and tall versus wide freestanding fridge-freezer fit",
+          "body": "Montpellier MFF155EW is H1520×W540×D595mm, MDAS170W W545mm, and MDALF20055W is a taller H2040×W545×D555mm with 185/117L. Bosch KGN39AIAT H2030×W600×D665 offers 260/103L. Larger two-door options include Beko CNG4793DVG W700×D745 and Samsung RB53DG706AS9EU W759×D711 including its door/handle. Do not treat these as matching a standard built-in kitchen niche or a guarantee of a specific household size.",
+          "points": [
+            "Measure floor space, delivery route, all protrusions, door swing and ventilation. Check if hinge reversal is manufacturer supported and any required service.",
+            "Nominal 60/40 furniture/marketing split does not establish actual litres: Montpellier MFF155EW 146/75L and Beko CFG4686VW 218/107L are model-specific. Compare gross vs usable volume definitions carefully, particularly Samsung gross figures."
+          ],
+          "reference": {
+            "label": "Montpellier MFF155EW manufacturer specification",
+            "url": "https://www.montpellier-appliances.com/product-details/montpellier-mff155ew-60-40-frost-free-fridge-freezer-in-white/"
+          }
+        },
+        {
+          "heading": "Fridge and freezer climate, defrost and labels",
+          "body": "Bosch KGN39AIAT lists A 104 kWh/year and 29dB; Hisense RB327N4AWD exact D 184 kWh/year and 36dB. Beko CFG4686VW label E 250 kWh/year and 39dB. These are manufacturer-standard declarations, not home measurements or a noise ranking. A door alarm is independent of energy class: Hisense does not list one while Bosch and Beko document relevant alarms.",
+          "points": [
+            "Compare annual label kWh using your actual electricity tariff as an illustrative annual bill; use the same labeling basis and actual appliance capacity. Ambient temperature, door use and setpoint change real consumption.",
+            "Low Frost does not always establish fully automatic No Frost; verify the manual. On Beko CFG4686VW the low ambient FreezerGuard feature applies to the freezer compartment only, not permission for the chilled compartment to protect food in an unheated garage. Follow exact appliance and official food-storage guidance."
+          ],
+          "reference": {
+            "label": "Bosch exact KGN39AIAT product specification",
+            "url": "https://www.bosch-home.co.uk/en/product/fridges-freezers/fridge-freezers/freestanding-fridge-freezers-with-freezer-at-bottom/KGN39AIAT"
           }
         }
       ],
@@ -32213,6 +33362,159 @@
           "source": "https://www.lg.com/uk/fridge-freezers/tall-fridge-freezers/gbp62pznbc/",
           "sourceNote": "Official LG UK exact model: 233 L refrigerator + 44 L chiller + 107 L freezer. Actual electricity use varies.",
           "availabilityNote": "Exact UK-model Amazon search, not a verified direct listing. Check model suffix, seller, actual dimensions, installation, warranty, current price and availability, plus current manufacturer and OPSS safety notices. No measured performance or stock claims."
+        },
+        {
+          "name": "Montpellier MDAS170W freestanding static fridge freezer",
+          "uk_identifier": "Montpellier MDAS170W freestanding static fridge freezer UK",
+          "bestFor": "UK narrow nominal 60/40 kitchen option",
+          "pros": [
+            "163L fridge/61L freezer; H1700×W545×D570mm",
+            "E 195 kWh/year, 39dBA label, reversible door"
+          ],
+          "cons": [
+            "Static/manual defrost, specified 16–38°C ambient",
+            "No frost-free or garage suitability claim"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.montpellier-appliances.com/product-details/montpellier-mdas170w-static-fridge-freezer-in-white/",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Montpellier MFF155EW freestanding frost-free fridge freezer",
+          "uk_identifier": "Montpellier MFF155EW freestanding frost-free fridge freezer UK",
+          "bestFor": "UK compact nominal 60/40 fridge freezer",
+          "pros": [
+            "146L fridge/75L freezer; H1520×W540×D595mm",
+            "E 219 kWh/year and 39dB, reversible door; automatically defrosting freezer"
+          ],
+          "cons": [
+            "Distinguish exact MFF155EW from older MFF155W",
+            "16–38°C ambient; do not assume cold garage use"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.montpellier-appliances.com/product-details/montpellier-mff155ew-60-40-frost-free-fridge-freezer-in-white/",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Montpellier MDALF20055W freestanding Low Frost fridge freezer",
+          "uk_identifier": "Montpellier MDALF20055W freestanding Low Frost fridge freezer UK",
+          "bestFor": "Tall narrow UK cabinet alternative",
+          "pros": [
+            "185L fridge/117L freezer; H2040×W545×D555mm",
+            "E 233 kWh/year and 39dB, reversible; 10–38°C stated ambient"
+          ],
+          "cons": [
+            "Marketed Low Frost, conflicting defrost table; check exact manual rather than assume full No Frost",
+            "Tall delivery clearance and door opening matter"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.montpellier-appliances.com/product-details/montpellier-mdalf20055w-low-frost-fridge-freezer-in-white/",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Montpellier MNF1860W freestanding No Frost fridge freezer",
+          "uk_identifier": "Montpellier MNF1860W freestanding No Frost fridge freezer UK",
+          "bestFor": "UK conventional 60/40 fridge-priority option",
+          "pros": [
+            "207L fridge/88L freezer; H1860×W595×D600mm",
+            "E 239 kWh/year, 41dB, reversible and No Frost"
+          ],
+          "cons": [
+            "Normal ambient 10–43°C; advertised Winter Safe feature must not be treated as fresh-fridge cold-room approval",
+            "Check manufacturer compartment-specific limits and ventilation"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.montpellier-appliances.com/product-details/montpellier-no-frost-fridge-freezer-white/",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Hisense RB327N4AWD freestanding fridge freezer",
+          "uk_identifier": "Hisense RB327N4AWD freestanding fridge freezer UK",
+          "bestFor": "Narrow 550mm UK Total No Frost option",
+          "pros": [
+            "171L fridge/85L freezer; H1824×W550×D557mm",
+            "Exact D 184 kWh/year, 36dB; reversible right hinge and Total No Frost"
+          ],
+          "cons": [
+            "No door-open alarm listed; 90-degree feature not a guarantee of clearance",
+            "Follow actual installation and climate-class conditions"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://uk.hisense.com/products/cooling/freestanding-refrigerators/combi-refrigerators/REFRIG-BCD-252WY-RB327N4AWD-HSN/p/000000000020012702",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Bosch KGN39AIAT freestanding fridge freezer",
+          "uk_identifier": "Bosch KGN39AIAT freestanding fridge freezer UK",
+          "bestFor": "UK taller energy-label A and alarm choice",
+          "pros": [
+            "260L fridge/103L freezer, H2030×W600×D665mm",
+            "A 104 kWh/year and 29dB declared; Total No Frost, reversible and door/temperature warning"
+          ],
+          "cons": [
+            "Deeper/taller than some kitchen spaces; confirm all clearances",
+            "Declared noise and annual energy not actual usage or measured performance"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/fridges-freezers/fridge-freezers/freestanding-fridge-freezers-with-freezer-at-bottom/KGN39AIAT",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Samsung RB53DG706AS9EU freestanding bottom-mount fridge freezer",
+          "uk_identifier": "Samsung RB53DG706AS9EU freestanding bottom-mount fridge freezer UK",
+          "bestFor": "Extra-wide conventional two-door UK layout",
+          "pros": [
+            "Manufacturer describes 370L fridge/168L freezer figures as gross; H2030×W759×D711mm incl door/handle",
+            "A 128 kWh/year and 34dBA, reversible, No Frost and door alarm"
+          ],
+          "cons": [
+            "Wide appliance/delivery package, check route and load, not an American-style side-by-side",
+            "Gross figures may not match other usable-volume methodologies; no promised smart energy savings"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.samsung.com/uk/refrigerators/bottom-mount-freezer/rb6000d-bottom-mount-freezer-smartthings-ai-energy-mode-and-metal-cooling-538l-refined-inox-rb53dg706as9eu/",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Beko CFG4686VW freestanding fridge freezer white",
+          "uk_identifier": "Beko CFG4686VW freestanding fridge freezer white UK",
+          "bestFor": "UK nominal 60/40 with larger freezer compartment",
+          "pros": [
+            "218L fridge/107L freezer, H1865×W595×D663mm",
+            "E 250 kWh/year, 39dB; reversible door and door-open alarm, frost-free freezer"
+          ],
+          "cons": [
+            "FreezerGuard down to −15°C is freezer only; not cold-room fresh-food suitability",
+            "Manual-fridge-defrost entry; not a universal Total No Frost claim"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/fridge-freezers/product/frost-free-combi-fridge-freezer-harvestfresh-cfg4686v-stainless-steel-effect-white",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures; additional label/model corroboration: https://storage.beko.co.uk/bekoupload/PDF/CFG4686VW_COMBINED.pdf#page=1; https://business.currys.co.uk/catalogue/domestic-appliances/refrigeration/free-standing-fridge-freezers/beko-pro-harvestfresh-cfg4686vw-60-40-fridge-freezer-white/B732274B.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
+        },
+        {
+          "name": "Beko CNG4793DVG freestanding fridge freezer graphite",
+          "uk_identifier": "Beko CNG4793DVG freestanding fridge freezer graphite UK",
+          "bestFor": "UK wider two-door high-volume model",
+          "pros": [
+            "340L fridge/150L freezer, H1920×W700×D745mm",
+            "E 295 kWh/year, 38dBA; Total No Frost, reversible and door alarm"
+          ],
+          "cons": [
+            "Use actual compartment volume instead of inconsistent nominal split labels",
+            "Wide/deeper body requires exact route, clearances and appliance space"
+          ],
+          "verdict": "Compare actual fridge/freezer compartment volumes, dimensions, door opening and ventilation requirements before buying. Manufacturer energy/noise figures are declared, not independently measured; no fit or food-safety outcome guarantee.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/fridge-freezers/product/freestanding-fridge-freezer-harvestfresh-cng4793dv-graphite",
+          "sourceNote": "Official exact UK manufacturer model and specified label figures; additional label/model corroboration: https://www.currys.co.uk/products/beko-harvestfresh-cng4793dvg-7030-fridge-freezer-graphite-10303867.html.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Confirm exact suffix, UK plug, delivery passage and manufacturer installation conditions."
         }
       ],
       "faqs": [
@@ -32748,10 +34050,10 @@
       "title": "Best Standalone Freezers UK: Chest, Upright, Garage and Under-Counter",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven standalone UK chest, upright, under-counter and integrated freezer-only models by volume, access, defrost and room conditions.",
+      "summary": "Compare 16 standalone UK chest, upright, under-counter and integrated freezer-only models by volume, access, defrost and room conditions.",
       "seoTitle": "Best Freezers UK | Chest, Upright & Garage Fit",
       "seoDescription": "Compare Beko, Bosch and Liebherr UK chest and upright freezers by capacity, low-temperature range, manual or frost-free defrost, energy and fit.",
       "introduction": "A separate freezer can be useful for batch cooking or additional storage without replacing the refrigerator. Chest designs favour deep storage and need overhead access; upright designs use shelves or drawers, and fitted under-counter models need the correct cabinetry. Choose the exact placement and ambient specification before choosing a size. These are manufacturer-specification comparisons, not independent freezing or energy tests.",
@@ -32802,6 +34104,42 @@
           "reference": {
             "label": "Food Standards Agency safe food storage",
             "url": "https://www.food.gov.uk/print/pdf/node/195"
+          }
+        },
+        {
+          "heading": "Chest storage versus upright drawer access: measure the usable space",
+          "body": "Haier HCE420EK and HCE520EK list 418L and 508L with widths of 1320 and 1545mm; Beko CF4371W lists 371L and 1300mm width. Chest units need actual floor and lid-opening space, clear passage, and an access plan for stacked packages. Beko FFEP5791W lists 404L and six drawers in a 1912×700×813mm upright. Haier H4F306SDH1K is 301L and four drawers. For batches, compare the actual pack shapes, freezer volume and drawer/basket access; not capacity alone.",
+          "points": [
+            "Check passage dimensions, lifting/handling needs and space for fully open lid or door. For a utility room, allow maker-required ventilation and unobstructed access; never block exit routes.",
+            "Compare the published annual kWh figures under label test conditions, not actual electricity bills or a claimed guarantee for any garage environment."
+          ],
+          "reference": {
+            "label": "Haier HCE520EK exact manufacturer dimensions",
+            "url": "https://www.haier-europe.com/en_GB/products/37001602-hce520ek"
+          }
+        },
+        {
+          "heading": "Garage and outbuilding suitability is not universal",
+          "body": "The exact Haier HCE420EK/HCE520EK and H4F306SDH1K manufacturer pages specify a low ambient indoor outbuilding feature down to −15°C. Beko CF4371W and FFEP5791W Freezer Guard specify −15°C to 43°C. Liebherr Fc1404 FrostProtect specifies low ambient operation to −15°C. These limits are model-specific and do not make appliances suitable for exposed, wet or outdoor locations.",
+          "points": [
+            "Bosch GTV15NWEAG/GUN21VFE0G and Haier HAUN518EWK do not document the same subzero garage feature; use exact model climate class and manual. An ordinary climate class is not evidence of subzero operation.",
+            "If choosing a frost-free upright for a low-temperature room, compare actual model ambient range and alarm features. SmartFrost/Low Frost does not necessarily mean automatic defrost; follow the manual."
+          ],
+          "reference": {
+            "label": "Beko FFEP5791W exact Freezer Guard specification",
+            "url": "https://www.beko.co.uk/appliances/refrigerators/freezers/product/tall-frost-free-freezer-easy-open-handle-ffep5791-stainless-steel-effect-white"
+          }
+        },
+        {
+          "heading": "Integrated freezer-only versus freestanding under-counter",
+          "body": "Bosch GUN21VFE0G built-under 85L specifies a clear niche H820×W600×D550mm and flat hinge; it has three drawers and NoFrost. HAUN518EWK is a taller 200L sliding-furniture model with nine drawers. GTV15NWEAG is a freestanding 83L and Fc1404 freestanding 107L; neither is a furniture-door built-in appliance.",
+          "points": [
+            "Check clear niche, ventilation and hinge/door panel drawing before buying an integrated model. Do not infer garage suitability for an integrated appliance from the manufacturer’s unrelated freestanding models.",
+            "Compare specified storage temperature and alarms; no alarm can substitute for appropriate food safety checks. Follow UK Food Standards Agency guidance and appliance manual."
+          ],
+          "reference": {
+            "label": "Bosch GUN21VFE0G official installation niche",
+            "url": "https://www.bosch-home.co.uk/en/product/cooling-and-freezing/freezers/built-in-upright-freezers/GUN21VFE0G"
           }
         }
       ],
@@ -32931,6 +34269,159 @@
           "source": "https://www.beko.co.uk/appliances/refrigerators/product/integrated-freezer-bsf4682",
           "sourceNote": "Official exact Beko integrated model BSF4682 manual defrost, E label.",
           "availabilityNote": "Exact UK model Amazon search, not a verified listing. Confirm exact model and serial, placement/manual, clearances, electrical and delivery requirements, seller, warranty, price, availability and recalls. No measured freezer, safety or stock guarantee."
+        },
+        {
+          "name": "Haier HCE420EK chest freezer",
+          "uk_identifier": "Haier HCE420EK chest freezer UK",
+          "bestFor": "Large chest batch storage in suitable indoor outbuilding",
+          "pros": [
+            "418L, H845×W1320×D750mm, E 260 kWh/year label",
+            "Manufacturer specifies low ambient indoor outbuilding operation down to −15°C, Low Frost/manual defrost"
+          ],
+          "cons": [
+            "Check dry enclosed room, maximum ambient and lid clearance",
+            "No alarm claim; Low Frost is not frost-free"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/37001601-hce420ek",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Haier HCE520EK chest freezer",
+          "uk_identifier": "Haier HCE520EK chest freezer UK",
+          "bestFor": "Extra-large chest capacity and wide footprint",
+          "pros": [
+            "508L, H845×W1545×D750mm, E 290 kWh/year label",
+            "Maker −15°C indoor outbuilding feature, Low Frost/manual defrost"
+          ],
+          "cons": [
+            "Check delivery passage width, floor space and lid lift",
+            "No alarm or measured energy guarantee"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/37001602-hce520ek",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Beko CF4371W chest freezer",
+          "uk_identifier": "Beko CF4371W chest freezer UK",
+          "bestFor": "Large garage-compatible chest subject to actual room limits",
+          "pros": [
+            "371L, H850×W1300×D705mm, E 254 kWh/year",
+            "Maker Freezer Guard −15°C to 43°C and high-temperature warning light"
+          ],
+          "cons": [
+            "No door-open alarm specified; maker defrost rows conflict, check exact manual for manual/automatic details",
+            "No assumption of suitability for wet/exposed outdoor location"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/freezers/product/freestanding-chest-freezer-cf4371-white",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Beko FFEP5791W frost-free upright freezer",
+          "uk_identifier": "Beko FFEP5791W frost-free upright freezer UK",
+          "bestFor": "Large upright with drawer access in appropriate garage",
+          "pros": [
+            "404L, H1912×W700×D813mm, D 233 kWh/year",
+            "Frost-free, six drawers, door-open alarm, high-temperature warning light; maker −15°C to 43°C Freezer Guard"
+          ],
+          "cons": [
+            "Tall, wide and deep: measure delivery passage and door clearance",
+            "Declared energy consumption is not actual cost; follow condition/ambient limits"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.beko.co.uk/appliances/refrigerators/freezers/product/tall-frost-free-freezer-easy-open-handle-ffep5791-stainless-steel-effect-white",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Haier H4F306SDH1K frost-free upright freezer",
+          "uk_identifier": "Haier H4F306SDH1K frost-free upright freezer UK",
+          "bestFor": "UK upright freezer convertible between fridge/freezer modes",
+          "pros": [
+            "301L, H1900×W600×D742mm, D 204 kWh/year freezer label",
+            "Frost-free, four drawers, door-open alarm and maker −15°C indoor outbuilding feature"
+          ],
+          "cons": [
+            "Whole compartment changes mode, not simultaneous fridge/freezer",
+            "Confirm actual mode, room ambient and allowed food-storage temperatures"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/37001712-h4f306sdh1k",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Haier HAUN518EWK integrated tall freezer",
+          "uk_identifier": "Haier HAUN518EWK integrated tall freezer UK",
+          "bestFor": "UK tall built-in drawer freezer",
+          "pros": [
+            "200L, H1769×W540×D545mm, E 231 kWh/year",
+            "Manufacturer sliding fitting, nine drawers and automatic defrost specified in technical table"
+          ],
+          "cons": [
+            "N/ST climate class: no unheated-garage claim; follow exact installation niche/ventilation diagram",
+            "Cooling description inconsistent; do not infer additional functions or alarm"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/37900589-haun518ewk",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Bosch GUN21VFE0G built-under upright freezer",
+          "uk_identifier": "Bosch GUN21VFE0G built-under upright freezer UK",
+          "bestFor": "UK compact integrated freezer with alarms",
+          "pros": [
+            "85L, H820×W598×D548mm, niche H820×W600×D550mm; E 189 kWh/year",
+            "NoFrost, three drawers, flat hinge, temperature-rise and door-open alarm"
+          ],
+          "cons": [
+            "Built-under cabinet fitting differs from freestanding appliance; no subzero ambient claim",
+            "Measure clear niche, furniture hinge and ventilation"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/cooling-and-freezing/freezers/built-in-upright-freezers/GUN21VFE0G",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Bosch GTV15NWEAG freestanding under-counter freezer",
+          "uk_identifier": "Bosch GTV15NWEAG freestanding under-counter freezer UK",
+          "bestFor": "UK compact freezer with drawer access",
+          "pros": [
+            "83L, H850×W560×D580mm, E 164 kWh/year",
+            "Three drawers; NoFrost not listed"
+          ],
+          "cons": [
+            "Manufacturer no subzero or malfunction warning signal claim",
+            "Freestanding model not integrated furniture-door appliance"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/refrigerators-freezers/freezers/freestanding-freezers/GTV15NWEAG",
+          "sourceNote": "Official UK manufacturer exact model and label information.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
+        },
+        {
+          "name": "Liebherr Fc 1404 Pure freestanding under-counter freezer",
+          "uk_identifier": "Liebherr Fc 1404 Pure freestanding under-counter freezer UK",
+          "bestFor": "Compact UK freezer for suitable low ambient indoor room",
+          "pros": [
+            "107L, H850×W550×D607mm, C 110 kWh/year label",
+            "FrostProtect manufacturer low ambient −15°C, SmartFrost and drawer/VarioSpace design"
+          ],
+          "cons": [
+            "SmartFrost reduces frost build-up, not automatic NoFrost; no alarm claim",
+            "Brochure identifies freestanding exact model; confirm cabinet clearance not integrated use"
+          ],
+          "verdict": "Compare measured opening and floor space, safe indoor ambient range, access and declared labels. Follow the exact installation manual and official food storage guidance; no measured energy or fit guarantee.",
+          "source": "https://www.liebherr.com/en-gb/p/fc-1404-3011733",
+          "sourceNote": "Official UK manufacturer exact model and label information; additional evidence: https://assets-cdn.liebherr.com/assets/api/5faf6ff2-f4ad-4e4f-9e84-e881c8bae6ef/Original/#page=7.",
+          "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Confirm actual appliance, climate suitability, dimensions, seller and passage/clearance before ordering."
         }
       ],
       "faqs": [

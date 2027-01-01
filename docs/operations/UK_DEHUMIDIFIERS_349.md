@@ -1,0 +1,3 @@
+# Cohort 364 — existing UK dehumidifier guide
+
++9 exact UK models/compatible filter, 9 exact expansion phrases and 52 prior candidates 9 qualified/40 mapped/3 held. New evidence only; existing 48 held rows retained. EcoAir DC18 MK2/DC26, DD128/DD1 Classic MK6/DD3 Classic MK3/Summit S, Meaco Arete One 10L/20L, EcoAir FDE-100023, plus compatible Arete pump cited, not added as catalogue while unavailable. Matched test conditions and electricity per litre, exact hose/filters and official recall check; no quietest, health, mould, unattended, stock or energy-savings guarantee. Candidate351/2276,1367US/1388UK,351 covers,16941raw/6170 independent(919+3015+2236). No cost.
