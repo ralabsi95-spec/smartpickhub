@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4290,
+    "productCount": 4296,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -73121,10 +73121,10 @@
       "title": "Pop-Up Bread Toasters US: Two Slice, Four Slice and Long Slot",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three regional upright toasters by bread fit, slice count, paired controls, cleaning and safety.",
+      "summary": "Compare nine US pop-up toasters by two or four slice capacity, long or wide slots, shade/progress controls and crumb-tray access.",
       "seoTitle": "Pop-Up Bread Toasters US: Two Slice, Four Slice and Long Slot",
       "seoDescription": "Compare US two-slot, four-slot and long-slot pop-up toasters. Check bread dimensions, browning controls, crumb tray and safe use.",
       "introduction": "This guide covers traditional upright electric bread toasters, not toaster ovens or sandwich presses. The decision is usually a choice between fitting long slices, saving worktop space and serving different browning preferences. All specifications are from regional manufacturers; no comparative browning-speed or durability tests have been conducted.",
@@ -73196,6 +73196,32 @@
             "label": "Official recall example",
             "url": "https://www.cpsc.gov/Recalls/2011/hamilton-beach-recalls-toasters-due-to-fire-hazard"
           }
+        },
+        {
+          "heading": "Slot length, width, and control type",
+          "body": "The BTA730XL uses long slots while BTA720XL has two extra-wide/deep slots. KitchenAid KMT4115SX lists four extra-wide sockets and manual high lift, while Cuisinart CPT-435P1 offers separate pair controls and LCD countdown. Check actual bread geometry and intended batch rather than marketing words.",
+          "points": [
+            "Measure bread and slot size; long and wide refer to different dimensions.",
+            "Check counter clearance and how crumbs are removed after appliance cools.",
+            "Do not force thick pieces or insert utensils."
+          ],
+          "reference": {
+            "label": "Breville BTA730XL exact model",
+            "url": "https://www.breville.com/en-us/product/bta730?sku=BTA730XL"
+          }
+        },
+        {
+          "heading": "Model suffix and safe care",
+          "body": "Cuisinart CPT-435P1 is the named updated model rather than its discontinued CPT-435 predecessor. CPSC historical Hamilton Beach recalls cover specific22600 and22602 models/series codes; do not infer that all other models are guaranteed safe.",
+          "points": [
+            "Check actual model and any current recall notice, stop use if affected.",
+            "Follow exact manual, switch off/unplug and cool before cleaning.",
+            "Never treat high lift, shade display or countdown as a guarantee against burns or overtoasting."
+          ],
+          "reference": {
+            "label": "CPSC Hamilton Beach model22600 recall",
+            "url": "https://www.cpsc.gov/Recalls/2011/hamilton-beach-recalls-toasters-due-to-fire-hazard"
+          }
         }
       ],
       "products": [
@@ -73243,6 +73269,108 @@
           "source": "https://hamiltonbeach.com/long-slot-toaster-22999",
           "sourceNote": "Regional manufacturer model page; capacity and functions are specifications, not an independent browning, speed or reliability test.",
           "availabilityNote": "Exact-model regional Amazon search only. Check model, electrical label, seller, condition and recall information; no direct listing or current stock verified."
+        },
+        {
+          "name": "Breville A Bit More BTA720XL 2 Slice Toaster",
+          "bestFor": "Two-slot progress indicator",
+          "pros": [
+            "Two extra-wide/deep slots, LED progress indication",
+            "Lift and Look, A Bit More, Bagel/Frozen controls and removable crumb tray"
+          ],
+          "cons": [
+            "Check actual bread dimensions, not just wide slot label",
+            "No even-browning or timing guarantee"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://www.breville.com/en-us/product/bta720",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Breville A Bit More BTA720XL 2 Slice Toaster US"
+        },
+        {
+          "name": "Breville A Bit More BTA730XL 4 Slice Long Slot Toaster",
+          "bestFor": "Two long slots for larger slices/4-slice capacity",
+          "pros": [
+            "Long-slot4 slice format and LED progress",
+            "Lift and Look, A Bit More, Bagel/Frozen; front crumb tray"
+          ],
+          "cons": [
+            "Long slot is different from width; check bread size and real layout",
+            "No uniform toast or runtime claims"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://www.breville.com/en-us/product/bta730?sku=BTA730XL",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Breville A Bit More BTA730XL 4 Slice Long Slot Toaster US"
+        },
+        {
+          "name": "KitchenAid KMT2109SX 2 Slice Toaster",
+          "bestFor": "Two-slot extra-wide control model",
+          "pros": [
+            "Extra-wide two slots; Bagel, Defrost, Reheat, Little Longer",
+            "Removable crumb tray and shade control"
+          ],
+          "cons": [
+            "No exact slot dimensions confirmed here; check actual bread",
+            "No heat or browning performance guarantee"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://www.kitchenaid.com/countertop-appliances/toasters/two-slice/p.2-slice-toaster.KMT2109SX.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "KitchenAid KMT2109SX 2 Slice Toaster US"
+        },
+        {
+          "name": "KitchenAid KMT4115SX 4 Slice High-Lift Toaster",
+          "bestFor": "Four extra-wide slots and manual high lift",
+          "pros": [
+            "Four slots, five shade settings",
+            "Manual high-lift lever, removable crumb tray"
+          ],
+          "cons": [
+            "High-lift is retrieval feature not permission to reach inside",
+            "Check exact US appliance and available counter clearance"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://www.kitchenaid.com/countertop-appliances/toasters/four-slice/p.4-slice-toaster-with-manual-high-lift-lever.KMT4115SX.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "KitchenAid KMT4115SX 4 Slice High-Lift Toaster US"
+        },
+        {
+          "name": "Cuisinart CPT-435P1 4 Slice Countdown Metal Toaster",
+          "bestFor": "Four slots with separate settings and LCD countdown",
+          "pros": [
+            "Separate controls, seven browning settings",
+            "LCD countdown, bagel/reheat/defrost; maker crumb tray support"
+          ],
+          "cons": [
+            "Exact CPT-435P1 differs from earlier discontinued CPT-435",
+            "Countdown not guaranteed timing or even browning"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://www.cuisinart.com/4-slice-countdown-metal-toaster/CPT-435P1.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Cuisinart CPT-435P1 4 Slice Countdown Metal Toaster US"
+        },
+        {
+          "name": "Hamilton Beach 22794G 2 Slice Stainless Steel Toaster",
+          "bestFor": "Two extra-wide slots with digital shade display",
+          "pros": [
+            "Two extra-wide slots, bagel setting",
+            "Digital selected shade display, slide-out crumb tray,7.6×6.3×11.1in maker HWD"
+          ],
+          "cons": [
+            "No inferred precise slot size or measured toast evenness",
+            "Model differs from recalled22600/22602; check exact model and current notices"
+          ],
+          "verdict": "Measure actual bread thickness/height and slot opening, choose correct US regional appliance, follow manual and unplug/cool before crumb tray cleaning. No toasting performance, energy or safety guarantee; never force oversize bread or insert utensils.",
+          "source": "https://hamiltonbeach.com/2-slice-stainless-steel-toaster-22794g",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 22794G 2 Slice Stainless Steel Toaster US"
         }
       ],
       "faqs": [
@@ -73257,6 +73385,10 @@
         {
           "question": "Can I make cheese on toast in a normal pop-up toaster?",
           "answer": "Do not turn a toaster sideways or add dripping toppings. Use an appliance specifically designed for that purpose."
+        },
+        {
+          "question": "Is a four-slice long-slot toaster the same as four separate slots?",
+          "answer": "No. Some use two long slots holding two typical slices each, while others have four individual openings. Measure your actual bread and compare the control layout."
         }
       ]
     },
