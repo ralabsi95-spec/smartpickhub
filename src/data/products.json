@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3356,
+    "productCount": 3434,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -6075,7 +6075,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 22 home and small-office NAS choices across SATA, M.2, hybrid bays, network connections, memory and backup or software compatibility.",
+      "summary": "Compare 31 US/UK home NAS enclosures, validated drives and exact supported accessories by bay format, networking, supported workflows, firmware and model-specific compatibility.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -6465,6 +6465,168 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ai-uk.ugreen.com/products/dxp6800-ultra.",
           "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
           "uk_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS UK"
+        },
+        {
+          "name": "QNAP HS-264-8G Fanless NAS",
+          "us_identifier": "QNAP HS-264-8G Fanless NAS US",
+          "bestFor": "Fanless 2-bay enclosure with dual network ports",
+          "pros": [
+            "N5105 and8GB fixed, two3.5/2.5in SATA bays",
+            "Dual2.5GbE and HDMI2.0; maker Plex app listed"
+          ],
+          "cons": [
+            "Fanless enclosure not silent drives; follow thermal limits",
+            "Maker energy test modes not general cost or comparative efficiency"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.qnap.com/en-us/product/hs-264",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/hs-264 ; https://www.qnap.com/en-uk/product/hs-264/specs/hardware.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "QNAP HS-264-8G Fanless NAS UK"
+        },
+        {
+          "name": "QNAP TS-410E-8G Fanless NAS",
+          "us_identifier": "QNAP TS-410E-8G Fanless NAS US",
+          "bestFor": "Four 2.5in SATA bays in fanless enclosure",
+          "pros": [
+            "J6412 and8GB fixed, four2.5in SATA bays, dual2.5GbE",
+            "HDMI1.4b,90W+ external adapter; manufacturer standby13.494W"
+          ],
+          "cons": [
+            "No3.5in HDD support; verify approved drives",
+            "Disk noise, power and heat vary; no software support-lifetime promise"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-410e",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.qnap.com/en-us/product/ts-410e/specs/hardware.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Synology DiskStation DS124 One Bay NAS",
+          "us_identifier": "Synology DiskStation DS124 One Bay NAS US",
+          "bestFor": "One-bay file and photo storage choice",
+          "pros": [
+            "One SATA bay with specified drive sizes,1GB fixed ARM,1GbE",
+            "Synology Photos/Drive and Hyper Backup listed"
+          ],
+          "cons": [
+            "Single bay does not provide local mirror redundancy",
+            "No Windows Active Backup for Business claim for this ARM model"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.synology.com/en-us/products/DS124",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-uk/products/DS124.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology DiskStation DS124 One Bay NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 2 Lite AS1102TL NAS",
+          "us_identifier": "ASUSTOR Drivestor 2 Lite AS1102TL NAS US",
+          "bestFor": "Two-bay tool-free basic network enclosure",
+          "pros": [
+            "RTD1619B,1GB fixed, two3.5in SATA,1GbE",
+            "Tool-free caddies; manufacturer11.7W operation"
+          ],
+          "cons": [
+            "Fan-cooled, not fanless",
+            "Power depends on drives, load and maker test condition"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=85",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/datasheet?p_id=85.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 2 Lite AS1102TL NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS",
+          "us_identifier": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS US",
+          "bestFor": "Two-bay 2.5GbE with supported hot-swap",
+          "pros": [
+            "Two2.5/3.5in SATA bays,2GB fixed,2.5GbE",
+            "Hot swap and tool-free HDD caddies;13.1W operation/4.5W hibernation maker"
+          ],
+          "cons": [
+            "Removing drives requires storage manager and manual checks, no data safety guarantee",
+            "Check actual drive form factor and compatible network"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=83",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=83.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS",
+          "us_identifier": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS US",
+          "bestFor": "Four-bay 2.5GbE enclosure",
+          "pros": [
+            "Four SATA bays,2GB fixed,2.5GbE",
+            "Hot swap/tool-free,25.1W operation/8.4W hibernation and90W adapter maker"
+          ],
+          "cons": [
+            "Raw disk capacity not usable pool capacity",
+            "Verify exact supported drives and independent backup"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=84",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=84.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS UK"
+        },
+        {
+          "name": "Synology HAT5310-18T Enterprise SATA NAS Drive",
+          "us_identifier": "Synology HAT5310-18T Enterprise SATA NAS Drive US",
+          "bestFor": "Exact 18TB raw per drive option",
+          "pros": [
+            "3.5in SATA, 18TB manufacturer model",
+            "DS925+ compatibility list verifies model and fw1401"
+          ],
+          "cons": [
+            "Check exact device, firmware and approved drive list",
+            "Not universal fit or guaranteed array capacity"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://global.download.synology.com/download/Document/Hardware/ProductSpec/Hard%20Drives/22-year/HAT5310-18T/enu/Product_Spec_HAT5310-18T_enu.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size ; https://www.synology.com/en-uk/products/DS925%2B.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology HAT5310-18T Enterprise SATA NAS Drive UK"
+        },
+        {
+          "name": "Synology HAT3320-20T Plus SATA NAS Drive",
+          "us_identifier": "Synology HAT3320-20T Plus SATA NAS Drive US",
+          "bestFor": "Exact 20TB raw per drive CMR option",
+          "pros": [
+            "20TB raw per disk, maker Plus CMR documented",
+            "DS925+ compatibility list exact HAT3320-20T fw1401"
+          ],
+          "cons": [
+            "Firmware and model list must match; no general all-SMR claim",
+            "Usable volume depends on redundancy/configuration"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.synology.com/en-us/products/drives/hdd/plus-hat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size ; https://www.synology.com/en-uk/products/DS925%2B.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology HAT3320-20T Plus SATA NAS Drive UK"
+        },
+        {
+          "name": "ASUSTOR AS-90W Replacement Adapter 92P01-W0901",
+          "us_identifier": "ASUSTOR AS-90W Replacement Adapter 92P01-W0901 US",
+          "bestFor": "Exact manufacturer replacement supply",
+          "pros": [
+            "Manufacturer listing includes AS3304T v2 and specified AS5404T/AS6804T/FS6806X",
+            "90W exact part number; confirm connector and delivered regional cord"
+          ],
+          "cons": [
+            "No substitution based only on nominal wattage",
+            "Do not assume UK cord/approval or universal voltage compatibility"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://shop.asustor.com/index.php?path=18_144&product_id=76&route=product%2Fproduct",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -6615,6 +6777,45 @@
           "reference": {
             "label": "UGREEN regional NAS software and access features",
             "url": "https://ai-uk.ugreen.com/pages/nasync-dh-vs-dxp"
+          }
+        },
+        {
+          "heading": "Fanless enclosure, physical bays and manufacturer power modes",
+          "body": "QNAP HS-264 is a fanless two-bay enclosure with SATA and dual2.5GbE; TS-410E is fanless but only accepts 2.5in SATA. Fanless enclosure does not silence a hard drive. Synology DS124 has one bay; ASUSTOR AS3302T v2 and AS3304T v2 have different bay counts and support tool-free/hot-swap per manufacturer. Power ratings are manufacturer modes, not matched running-cost estimates.",
+          "points": [
+            "Compare documented drive format and exact bay count, network switch and client.",
+            "Do not remove a drive without status verification and manufacturer procedure.",
+            "Use independent backups; RAID and snapshots are not a guarantee of recovery."
+          ],
+          "reference": {
+            "label": "QNAP HS-264 official technical details",
+            "url": "https://www.qnap.com/en-uk/product/hs-264/specs/hardware"
+          }
+        },
+        {
+          "heading": "Media and backup workflows are model-specific",
+          "body": "Plex hardware transcoding depends on exact supported hardware and codec, server configuration and optional Plex Pass feature (not included or assumed). Follow Plex compatibility list. Synology DSM supports specific Time Machine and photo backup workflows; Active Backup for Business Windows client requires an explicitly compatible NAS model. Do not assume the DS124 supports ABB or phone full-device recovery.",
+          "points": [
+            "Check supported models and current software/optional licence requirements, with no cost assumption.",
+            "iOS/Android photo backup is not whole-device backup.",
+            "Maintain and verify independent copies and restore workflows."
+          ],
+          "reference": {
+            "label": "Plex official NAS compatibility",
+            "url": "https://support.plex.tv/articles/201373803-nas-compatibility-list/"
+          }
+        },
+        {
+          "heading": "Large drives, recording technology and power supplies",
+          "body": "Synology DS925+ compatibility list verifies HAT5310-18T and HAT3320-20T with listed firmware; Plus HAT3320 is documented CMR. Raw18TB/20TB per drive is not usable RAID capacity. Rebuild planning depends on actual disks and workload, not a time promise. ASUSTOR exact90W PN92P01-W0901 is documented for specified models only.",
+          "points": [
+            "Check model/firmware and recording technology; do not assume universal compatibility.",
+            "No timed rebuild, successful recovery or security guarantee.",
+            "Check exact regional supply and connector with maker, not wattage alone."
+          ],
+          "reference": {
+            "label": "Synology DS925+ drive compatibility list",
+            "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size"
           }
         }
       ],
@@ -11775,7 +11976,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare 24 UK portable air-conditioning and exact compatible accessory records by actual cooling output, separate split or exhaust configuration, model-specific window fit and maintenance.",
+      "summary": "Compare 34 UK portable air-conditioner models and compatible accessories by exact capacity rating, window and drain compatibility, control modes, manufacturer filter part and dimensions.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -11936,6 +12137,32 @@
           "reference": {
             "label": "Meaco cooling support and duct guidance",
             "url": "https://www.meaco.com/pages/help-centre-air-conditioners"
+          }
+        },
+        {
+          "heading": "Controls, restart and condensate behavior by exact mode",
+          "body": "electriQ EcoSilent12W/14W document Wi-Fi, timer, child lock, dry mode, restart to previous settings and self-evaporation. This does not make all modes tank-free or guarantee unattended operation after an outage. Pro Breeze OmniCool and PB-AC-05 both have0.6L tanks but different specified drain hose diameters.",
+          "points": [
+            "Check manual for mode-specific condensate handling, permissions and safe supervision.",
+            "Restart behavior does not establish network availability after outage.",
+            "Never compare sound or energy values without same metric and test condition."
+          ],
+          "reference": {
+            "label": "electriQ shared exact model manual",
+            "url": "https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf"
+          }
+        },
+        {
+          "heading": "Window kit, hose and filter compatibility",
+          "body": "Sliding/sash window bars differ from inward side-hinged AEG-supported kits; tilt-turn/casement fit is not universal. electriQ HEPAFIL and Carbon accessory listings specify EcoSilent12HPW-V2,14HPW-V2 and12WAP only. AEG filter4055349452 requires appliance PNC confirmation.",
+          "points": [
+            "Do not assume exhaust-hose extensions, casters or filters fit because brand matches.",
+            "Ask maker or qualified fitter about the exact allowed window opening.",
+            "No modifications to hose, electrical or refrigerant system; follow local requirements."
+          ],
+          "reference": {
+            "label": "electriQ exact HEPA filter compatibility",
+            "url": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory"
           }
         }
       ],
@@ -12357,6 +12584,176 @@
           ],
           "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
           "source": "https://www.meaco.com/products/meacocool-drainage-hose",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent12W Portable Air Conditioner",
+          "uk_identifier": "electriQ EcoSilent12W Portable Air Conditioner UK",
+          "bestFor": "12k BTU declared smart model",
+          "pros": [
+            "Cooling, fan/dry/sleep modes, Wi-Fi, timer and child lock",
+            "Documented restart restores prior settings; condensate self-evaporation per mode"
+          ],
+          "cons": [
+            "Sliding/sash kit is not tilt-turn or inward casement",
+            "Mesh filter; no standard HEPA or compressor sound claim"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilent12w/electriq-ecosilent12w-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent14W Portable Air Conditioner",
+          "uk_identifier": "electriQ EcoSilent14W Portable Air Conditioner UK",
+          "bestFor": "14k BTU declared smart unit",
+          "pros": [
+            "Wi-Fi, timer, child lock and cooling/dry/fan",
+            "Manual documents restart and mode-dependent condensate handling"
+          ],
+          "cons": [
+            "No guaranteed room area or lower consumption",
+            "Check exhaust/window and drainage per exact model"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilent14w/electriq-ecosilent14w-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EcoSilent10W-V2%20EcoSilent12W%20EcoSilent14W%2020260409J.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ Compact COMPACT Portable Air Conditioner",
+          "uk_identifier": "electriQ Compact COMPACT Portable Air Conditioner UK",
+          "bestFor": "Compact 9k BTU declared unit",
+          "pros": [
+            "A label advertised,17–30°C setpoint; three fan speeds",
+            "Timer/child lock and self-evaporation feature"
+          ],
+          "cons": [
+            "Supplied sliding/sash kit not universally suitable",
+            "No guaranteed room cooling or lower hourly cost"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/compact/electriq-compact-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ P18CW Portable Air Conditioner",
+          "uk_identifier": "electriQ P18CW Portable Air Conditioner UK",
+          "bestFor": "18k BTU declared capacity comparison",
+          "pros": [
+            "Wi-Fi smart controls and normal cooling self-evaporation",
+            "Sliding kit per maker"
+          ],
+          "cons": [
+            "Higher headline capacity is not guaranteed large-room coverage",
+            "Confirm actual heat load, electrical rating and windows"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/p18cw/electriq-p18cw-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Breeze OmniCool PB-AC-14W-K-UK",
+          "uk_identifier": "Pro Breeze OmniCool PB-AC-14W-K-UK UK",
+          "bestFor": "12k BTU smart cooling and dry mode",
+          "pros": [
+            "A class advertised;44×35×74cm,28.5kg,220–240V",
+            "0.6L tank; drain hose16mm ID/21mm OD; two window kit styles"
+          ],
+          "cons": [
+            "Not universally suitable for every window shape",
+            "No matched input/noise or guaranteed condensate-free operation"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://probreeze.com/products/omnicool-12000-btu-quiet-smart-air-conditioner-with-dehumidification",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Breeze PB-AC-05 4 in 1 Smart Portable Air Conditioner",
+          "uk_identifier": "Pro Breeze PB-AC-05 4 in 1 Smart Portable Air Conditioner UK",
+          "bestFor": "Cooling/dry/fan/heat mode comparison",
+          "pros": [
+            "12k BTU advertised;36×43×73cm,29.5kg,220–240V",
+            "0.6L tank; drain hose9mm ID/11mm OD, Wi-Fi/timer"
+          ],
+          "cons": [
+            "Do not assume longer exhaust hose allowed",
+            "Heating and dry mode have separate requirements; check manual"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://probreeze.com/products/12000-btu-4-in-1-smart-portable-air-conditioner-heater",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilentLG-HEPAFIL exact replacement filter",
+          "uk_identifier": "electriQ EcoSilentLG-HEPAFIL exact replacement filter UK",
+          "bestFor": "Manufacturer-supported filter for listed models",
+          "pros": [
+            "Listed EcoSilent12HPW-V2, EcoSilent14HPW-V2 and EcoSilent12WAP",
+            "Exact article identifier, not general filter size"
+          ],
+          "cons": [
+            "Not established for EcoSilent12W/14W or P12HPW",
+            "No health, purification or filtration performance guarantee"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilentLG-Carbon exact replacement filter",
+          "uk_identifier": "electriQ EcoSilentLG-Carbon exact replacement filter UK",
+          "bestFor": "Exact compatible carbon filter accessory",
+          "pros": [
+            "Listed EcoSilent12HPW-V2, EcoSilent14HPW-V2 and EcoSilent12WAP",
+            "Manufacturer exact part identifier"
+          ],
+          "cons": [
+            "Not universal; do not confuse with HEPAFIL",
+            "No health or odour-removal outcome claim"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.electriq.co.uk/p/ecosilentlg-carbon/electriq-ecosilentlgcarbon_-spare-parts-and-accessory",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG genuine air conditioner filter 4055349452",
+          "uk_identifier": "AEG genuine air conditioner filter 4055349452 UK",
+          "bestFor": "Replacement selection requiring exact PNC",
+          "pros": [
+            "Genuine manufacturer part4055349452",
+            "Manufacturer appliance PNC compatibility check required"
+          ],
+          "cons": [
+            "No exact PNC/model match established in this comparison",
+            "Check maker before ordering; not a universal fit"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/filters/air-conditioner-filter/p/4055349452",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACEM90K.1SILENT 0151457013",
+          "uk_identifier": "DeLonghi Pinguino PACEM90K.1SILENT 0151457013 UK",
+          "bestFor": "Declared conditions and label comparison",
+          "pros": [
+            "9800 BTU advertised at35°C/80% RH;1000W listed input, A class",
+            "220–240V, condensate recycle, three fans and timer"
+          ],
+          "cons": [
+            "Not matched conditions with other headline values or noise metrics",
+            "Do not infer operating cost or quietness from name"
+          ],
+          "verdict": "Check exact room heat load, allowed window configuration and specified exhaust/drain kit with installer or maker. Local electrical rating and ventilation/clearances required. No guaranteed room coverage, energy saving, quietness, unattended safety or universal compatibility; follow manual and seek qualified service for repairs.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacem90k.1silent-pinguino-portable-air-conditioner/PACEM90K.1SILENT.html?pid=0151457013",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
@@ -27705,7 +28102,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 monitor mount models by weight range, VESA pattern, desk attachment, screen width and adjustment limits. Protect equipment and desk.",
+      "summary": "Compare 22 US/UK monitor arm records by exact display size, weight, VESA, geometry, clamp/grommet range, triple mounts and laptop or USB hub options.",
       "seoTitle": "Monitor Arms US & UK: VESA, Weight Capacity and Desk Mounts",
       "seoDescription": "Compare five single, dual and heavy-duty monitor mounts by load range, VESA fit, clamp or freestanding base, curved-screen geometry and desk safety.",
       "introduction": "A monitor arm can free working space and help adjust screen position, but it also transfers substantial loads to a mounting surface. Start with the monitor weight without its original stand, VESA pattern and mounting geometry. Then check the mount’s documented range, including minimum load for a counterbalanced arm, and the desk’s material, condition and load limits. This is a specification-led guide, not a load test or a guarantee of ergonomic outcomes.",
@@ -27793,6 +28190,32 @@
           "reference": {
             "label": "Ergotron LX Pro stacking exact limits",
             "url": "https://www.ergotron.com/en-us/products/product-details/45-690"
+          }
+        },
+        {
+          "heading": "Diagonal, screen depth and monitor geometry are distinct",
+          "body": "StarTech ARMTRIO specifies three 27in screens with 8kg per display; ARMPIVOTHDB supports different aspect sizes and max9kg. Ergotron HX Heavy Duty Pivot requires both specified weight and display depth; choose the exact compatible display variant. A 49in diagonal alone is not enough.",
+          "points": [
+            "Confirm exact VESA pattern, screen weight without stand and documented aspect/depth range.",
+            "Measure supported desk thickness and construction/total load; qualified fitter for wall mount.",
+            "Mechanical spring, gas cylinder and pole arrangements differ; no universal fit."
+          ],
+          "reference": {
+            "label": "Ergotron HX Heavy Duty Pivot exact spec",
+            "url": "https://www.ergotron.com/en-us/products/product-details/45-647"
+          }
+        },
+        {
+          "heading": "Laptop trays, thick desks and real hubs",
+          "body": "StarTech A2-LAPTOP-DESK-MOUNT has separate laptop tray and monitor support; ARMPIVOTV2 clamp specifies10–88mm while grommet10–75mm. AV:Link129.529UK documents a USB hub; passive passthrough is not the same feature, and do not infer charging watts.",
+          "points": [
+            "Check actual thickness, edge geometry and load rating separately.",
+            "Measure laptop dimensions, monitor mount and cable access.",
+            "Check actual ports, charging rating and regional exact part."
+          ],
+          "reference": {
+            "label": "StarTech pole mount product specification",
+            "url": "https://www.startech.com/en-us/products/armpivotv2"
           }
         }
       ],
@@ -28047,6 +28470,149 @@
           "source": "https://www.startech.com/en-us/products/armbarduog",
           "sourceNote": "Official manufacturer US model and UK product documentation: https://www.startech.com/en-gb/products/armbarduog.",
           "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, price or stock. Confirm model SKU, clamp/grommet hardware, required adapters, seller and compatible desk."
+        },
+        {
+          "name": "StarTech ARMTRIO Triple Monitor Desk Mount",
+          "us_identifier": "StarTech ARMTRIO Triple Monitor Desk Mount US",
+          "bestFor": "Three specified screens",
+          "pros": [
+            "Up to27in,8kg per display, VESA75/100",
+            "10–80mm clamp, articulated outer mounts"
+          ],
+          "cons": [
+            "Check total load and surface construction",
+            "Do not exceed screen or desk rating"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armtrio",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armtrio.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMTRIO Triple Monitor Desk Mount UK"
+        },
+        {
+          "name": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm",
+          "us_identifier": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm US",
+          "bestFor": "Specified wide or ultrawide screen",
+          "pros": [
+            "32in16:9 or43in32:9 max9kg; VESA75/100",
+            "10–80mm clamp/grommet"
+          ],
+          "cons": [
+            "Aspect ratio and size limits differ",
+            "Screen depth and construction must be checked"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivothdb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivothdb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOTHDB Gas Cylinder Monitor Arm UK"
+        },
+        {
+          "name": "StarTech ARMPIVWALL Gas Assisted Wall Mount",
+          "us_identifier": "StarTech ARMPIVWALL Gas Assisted Wall Mount US",
+          "bestFor": "Qualified wall installation",
+          "pros": [
+            "34in max9kg, VESA75/100",
+            "24.4in extension stated"
+          ],
+          "cons": [
+            "Qualified fitter confirms wall construction and load",
+            "Not for every wall or hollow partition"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivwall",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivwall.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVWALL Gas Assisted Wall Mount UK"
+        },
+        {
+          "name": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount",
+          "us_identifier": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount US",
+          "bestFor": "Separate laptop and monitor support",
+          "pros": [
+            "Maker supports32in monitor and separate padded adjustable laptop tray",
+            "Clamp/grommet selection"
+          ],
+          "cons": [
+            "Laptop tray and screen limits differ; check actual weight and dimensions",
+            "Desk construction and cable access must be verified"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/a2-laptop-desk-mount",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/a2-laptop-desk-mount.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech A2-LAPTOP-DESK-MOUNT Laptop Tray and Monitor Mount UK"
+        },
+        {
+          "name": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm",
+          "us_identifier": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm US",
+          "bestFor": "Specified 40in monitor mechanical spring",
+          "pros": [
+            "40in max8kg, VESA75/100",
+            "10–50mm clamp; mechanical spring"
+          ],
+          "cons": [
+            "Not gas cylinder; do not confuse ARMPIVOTE2",
+            "Check screen dimensions and desk compatibility"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivot2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivot2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOT2 Mechanical Spring Monitor Arm UK"
+        },
+        {
+          "name": "StarTech ARMPIVOTV2 Pole Monitor Mount",
+          "us_identifier": "StarTech ARMPIVOTV2 Pole Monitor Mount US",
+          "bestFor": "Simple pole for specified 34in ultrawide",
+          "pros": [
+            "32in16:9 or34in21:9 max8kg",
+            "Clamp10–88mm; grommet10–75mm, portrait width max71cm"
+          ],
+          "cons": [
+            "Not fully articulated spring arm",
+            "Maximum clamp thickness is not proof desk structure supports load"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.startech.com/en-us/products/armpivotv2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/armpivotv2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech ARMPIVOTV2 Pole Monitor Mount UK"
+        },
+        {
+          "name": "Ergotron HX Heavy Duty Pivot 45-647-224",
+          "us_identifier": "Ergotron HX Heavy Duty Pivot 45-647-224 US",
+          "bestFor": "Specific heavy deep ultrawide monitor",
+          "pros": [
+            "28–42lb /12.7–19.1kg and15.2–30.4cm depth required",
+            "Check exact49in Odyssey G9 variants and maker pivot compatibility"
+          ],
+          "cons": [
+            "Standard HX is not same model",
+            "Never infer fit from screen diagonal alone"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/45-647",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.ergotron.com/en-gb/products/product-details/45-647.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Ergotron HX Heavy Duty Pivot 45-647-224 UK"
+        },
+        {
+          "name": "AV:Link 129.529UK Dual Monitor Arm with USB Hub",
+          "uk_identifier": "AV:Link 129.529UK Dual Monitor Arm with USB Hub UK",
+          "bestFor": "Dual gas arms and documented USB hub",
+          "pros": [
+            "17–32in,2–9kg per display, VESA75/100, clamp max80mm",
+            "USB-A3.0 and USB-C3.0 hub, sync/charging described"
+          ],
+          "cons": [
+            "No supported charging wattage established",
+            "Check both monitor ratings and actual desk construction"
+          ],
+          "verdict": "Check exact monitor weight without stand, depth, VESA pattern and maker size/aspect limits; mounting surface thickness, construction, support and load rating all matter. Follow manufacturer instructions and qualified installation where needed. No universal fit, glass mounting, desk protection or health/ergonomic outcome claim.",
+          "source": "https://avsl.com/product/129.529UK-full-motion-gas-spring-desktop-monitor-arms-with-usb-hub",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -28076,7 +28642,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 23 US/UK task lighting and compatible mount records by replaceable bulb, clamp opening, weighted base, recharge/output charging, magnifier and manufacturer illuminance at specified distance.",
+      "summary": "Compare 25 US/UK desk lamps and monitor light bars by layout, clamp or exact screen support, controls, power and manufacturer illumination conditions.",
       "seoTitle": "Desk Lamps & Monitor Light Bars US & UK: LED, Dimming and Glare",
       "seoDescription": "Compare six LED desk lamps and monitor light bars. Check illumination coverage and distance, colour temperature, clamp fit, dimming, USB power and glare.",
       "introduction": "A useful task lamp illuminates your work without causing distracting reflections or placing a bright light directly in your line of sight. A monitor-mounted bar saves desk surface but must fit the screen’s shape and power needs; a desk lamp can illuminate paper away from the screen. Compare lux only at the stated distance and setting. This guide uses published specifications, not independent brightness, flicker, glare or health tests.",
@@ -28228,6 +28794,19 @@
           "reference": {
             "label": "Daylight Omega5 exact product",
             "url": "https://daylightcompany.com/en-us/products/omega-5"
+          }
+        },
+        {
+          "heading": "Monitor layout, lamp height and restart memory",
+          "body": "ScreenBar Max is a desk-clamp overhead lamp for compatible monitor layout, with maker specified top height and clamp thickness. iScreenBar mounts only to specified 24-inch iMac generations. Existing ScreenBar Halo2 manual separately documents restore-on power behavior when previously on, restoring brightness and color temperature; not a generic lightbar feature.",
+          "points": [
+            "Verify exact desk and monitor model, included adapter and maker clearance.",
+            "Do not treat power-loss memory as universal or guarantee of unattended operation.",
+            "Illumination area is maker test data, not health or eye comfort evidence."
+          ],
+          "reference": {
+            "label": "BenQ Halo2 exact manual",
+            "url": "https://esupportdownload.benq.com/esupport/E-READING%20LAMP/UserManual/ScreenBar%20Halo%202/ScreenBar%20Halo%202_UM_DE_EN_ES_FR_IT_JA_NL_SV_ZH-TW_250325163016.pdf#page=6"
           }
         }
       ],
@@ -28644,6 +29223,42 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/omega-5.",
           "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
           "uk_identifier": "Daylight Omega5 D25110 UK"
+        },
+        {
+          "name": "BenQ ScreenBar Max Dual Monitor Desk Lamp",
+          "us_identifier": "BenQ ScreenBar Max Dual Monitor Desk Lamp US",
+          "bestFor": "Wide overhead lamp for specified dual monitor desk",
+          "pros": [
+            "85×37.4×75.5cm, monitor top max71cm above desk and clamp max6cm",
+            "Maker dedicated100–240V adapter max36W; optional separate base"
+          ],
+          "cons": [
+            "Maker 500lx area is not an independent result",
+            "Measure actual desk and supported edge; no health claim"
+          ],
+          "verdict": "Check actual desk area, monitor layout, supported mounting edge or exact monitor compatibility, power rating and published illumination conditions. Follow exact manufacturer instructions. No eye-health, flicker, blue-light, visual-comfort or productivity guarantee.",
+          "source": "https://www.benq.com/en-us/lighting/dual-monitor-desk-lamp/screenbar-max/spec.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.benq.eu/en-uk/lighting/dual-monitor-desk-lamp/screenbar-max/spec.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "BenQ ScreenBar Max Dual Monitor Desk Lamp UK"
+        },
+        {
+          "name": "BenQ iScreenBar for Compatible 24-inch iMac",
+          "us_identifier": "BenQ iScreenBar for Compatible 24-inch iMac US",
+          "bestFor": "Model-specific magnetic display light",
+          "pros": [
+            "Specified iMac M1 2021/M3 2023/M4 2024 24in models",
+            "5V/2.1A USB-C, magnetic mounting"
+          ],
+          "cons": [
+            "Not generic Studio Display or other monitor compatibility",
+            "Check exact model and supported power"
+          ],
+          "verdict": "Check actual desk area, monitor layout, supported mounting edge or exact monitor compatibility, power rating and published illumination conditions. Follow exact manufacturer instructions. No eye-health, flicker, blue-light, visual-comfort or productivity guarantee.",
+          "source": "https://www.benq.com/en-us/lighting/monitor-light/iscreenbar/spec.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.benq.eu/en-uk/lighting/monitor-light/iscreenbar/spec.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "BenQ iScreenBar for Compatible 24-inch iMac UK"
         }
       ],
       "faqs": [
@@ -66163,10 +66778,10 @@
       "title": "Overlockers and Sergers US & UK: 3/4-Thread, Differential Feed and Air Threading",
       "category": "Sewing Machines",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five regional household overlockers/sergers by stitch types, differential feed, manual versus air threading, working space and accessories.",
+      "summary": "Compare 11 US/UK overlockers and sergers by 2/3/4-thread stitch support, manual or air looper threading, differential feed and workspace.",
       "seoTitle": "Overlockers & Sergers US & UK: Threading, Stitches and Knits",
       "seoDescription": "Compare Brother and Janome overlockers and sergers for household seam finishing, 3/4-thread options, differential feed and air threading. Check exact regional equipment.",
       "introduction": "An overlocker, also called a serger in the US, finishes fabric edges and can trim and stitch them in one pass. It complements rather than replaces a conventional household sewing machine. Choose by the documented stitch options, threading method, differential feed and the type of fabric you use. The five models below are separately sourced for the intended markets; no independent sewing, noise or speed tests were conducted.",
@@ -66225,6 +66840,19 @@
           "reference": {
             "label": "UK OPSS sewing machine safety report",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-household-sewing-machine-2601-0421"
+          }
+        },
+        {
+          "heading": "Manual versus air-loop threading and workspace",
+          "body": "Janome 9300DX and MOD-8933 use color-coded manual threading; AT2000D, bernette b64 and JUKI MO-1000 offer air looper threading. Air loopers do not mean every threading step is automatic. Weight, right-side workspace and overall shelf footprint are different values.",
+          "points": [
+            "Choose learning preferences and check actual dimensions and access.",
+            "Differential feed and knife functions differ; test scrap per manufacturer.",
+            "Do not promise quietness, heavy-fabric performance or speed."
+          ],
+          "reference": {
+            "label": "bernette b64 manual and model features",
+            "url": "https://www.bernette.com/en-US/models/bernette-64-airlock"
           }
         }
       ],
@@ -66316,6 +66944,114 @@
           "source": "https://sewingcraft.brother.eu/en/products/machines/overlocker-machines/overlocker-machines/airflow-3000",
           "sourceNote": "UK manufacturer exact Airflow 3000 and US exact AIRFLOW3000 https://www.brother-usa.com/p/sergers-coverstitch/AIRFLOW3000. Independent regional package confirmation required. No hands-on ease, speed, durability or performance test.",
           "availabilityNote": "Exact model regional Amazon search only; verify exact kit, local voltage, seller, service and current safety notices; no direct Amazon listing, stock or price claim."
+        },
+        {
+          "name": "Janome 9300DX Overlocker",
+          "uk_identifier": "Janome 9300DX Overlocker UK",
+          "bestFor": "Compact manual-threading 3/4 thread overlocker",
+          "pros": [
+            "Colour coded threading and differential feed,8kg stated",
+            "Stitch length1–4mm, seam2–5.7mm"
+          ],
+          "cons": [
+            "Manual threading; actual footprint must be checked",
+            "Dedicated overlocking, not coverstitch"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.janome.co.uk/model-9300dx",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Janome AT2000D Professional Overlocker",
+          "uk_identifier": "Janome AT2000D Professional Overlocker UK",
+          "bestFor": "Air looper threading",
+          "pros": [
+            "2/3/4-thread overlock, air looper threading",
+            "Seam2–5.7mm stated"
+          ],
+          "cons": [
+            "Dedicated overlock; not identical to coverstitch",
+            "Check local exact model and threading instructions"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.janome.co.uk/at2000d-professional",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Janome MOD-8933 Serger",
+          "us_identifier": "Janome MOD-8933 Serger US",
+          "bestFor": "Compact manual tension serger",
+          "pros": [
+            "14.3lb declared,3/4-thread, color-coded paths and manual tension",
+            "Cutting width3.1–7.3mm, stitch length1–4mm; max1300spm stated"
+          ],
+          "cons": [
+            "Weight not full shelf footprint; check dimensions",
+            "No thick-layer guarantee or measured sewing speed"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.janome.com/product/mod-8933/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "bernette b44 FUNLOCK Overlocker Serger",
+          "us_identifier": "bernette b44 FUNLOCK Overlocker Serger US",
+          "bestFor": "Basic 2/3/4-thread manual paths",
+          "pros": [
+            "Color-coded paths and differential feed",
+            "3–7mm width and max1300spm stated"
+          ],
+          "cons": [
+            "Dedicated overlock, not cover or chain stitch combo",
+            "Manual threading requires practice"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-44-funlock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://www.bernette.com/en-UK/models/bernette-44-funlock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "bernette b44 FUNLOCK Overlocker Serger UK"
+        },
+        {
+          "name": "bernette b64 AIRLOCK Overlocker Serger",
+          "us_identifier": "bernette b64 AIRLOCK Overlocker Serger US",
+          "bestFor": "Air looper and free arm",
+          "pros": [
+            "2/3/4-thread overlock, air looper and manual needle threader",
+            "Differential, free arm,130mm right workspace, max1300spm"
+          ],
+          "cons": [
+            "Right workspace is not external footprint",
+            "Air looper not automatic needle threading"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-64-airlock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://www.bernette.com/en-UK/models/bernette-64-airlock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "bernette b64 AIRLOCK Overlocker Serger UK"
+        },
+        {
+          "name": "JUKI MO-1000 Air Thread Serger Overlocker",
+          "us_identifier": "JUKI MO-1000 Air Thread Serger Overlocker US",
+          "bestFor": "Air upper/lower loopers and dedicated overlock",
+          "pros": [
+            "2/3/4-thread, differential feed and adjustable knife",
+            "Max1500spm stated; waste catcher and safety interlock"
+          ],
+          "cons": [
+            "No matched dB or heavy-layer guarantee",
+            "Not coverstitch, use only model-specific accessories"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.jukihome.com/products/mo-1000.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://jukiuk.com/shop/juki-overlockers/mo-1000-overlocker/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "JUKI MO-1000 Air Thread Serger Overlocker UK"
         }
       ],
       "faqs": [
@@ -87310,7 +88046,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare dedicated coverstitch machines with standard or top-cover decorative stitches, regional kits and needle/foot compatibility.",
+      "summary": "Compare nine US/UK dedicated coverstitch and combination machines by cover hem, chain or overlock mode, threading, differential feed and workspace.",
       "seoTitle": "Best Coverstitch Machines US & UK: Brother vs Janome",
       "seoDescription": "Compare Brother CV3440 and CV3550, Janome CoverPro 900CPX, 2000CPX and 3000 Professional by stitch types, work area and exact local compatibility.",
       "introduction": "A coverstitch machine is a dedicated garment-finishing machine for cover hems, chain stitch and selected decorative stitch formations. It is different from an overlocker that trims and finishes edges and from a conventional sewing machine that handles a broader range of seams, zippers and buttonholes. Choose by the stitch formation and workspace you actually need, not a claimed universal improvement to every fabric. These are manufacturer-specification comparisons rather than independent sewing tests.",
@@ -87369,6 +88105,19 @@
           "reference": {
             "label": "Janome US exact CoverPro 2000CPX",
             "url": "https://www.janome.com/product/coverpro-2000cpx/"
+          }
+        },
+        {
+          "heading": "Dedicated cover hems versus combinations",
+          "body": "The b42 and b62 are dedicated cover/chain machines, while b48 and b68 combine overlock, cover and chain modes. Cover mode does not trim fabric in the same way as overlock; switching modes has manual requirements. For knit or activewear hems compare cover width, differential feed and fabric chart, and test a sample.",
+          "points": [
+            "Overlocking, chain stitch and cover hems are distinct buyer decisions.",
+            "An air looper is not proof of completely automatic threading.",
+            "Do not infer universal needle/foot compatibility or seam strength."
+          ],
+          "reference": {
+            "label": "bernette combination and cover feature comparison",
+            "url": "https://www.bernette.com/assets/uploads/general/Downloads/Brochure/4-Series/EN/bernette_DINA5-Brosch_b40-Serie_EN.pdf#page=8"
           }
         }
       ],
@@ -87461,6 +88210,78 @@
           "sourceNote": "Exact regional manufacturer documentation https://www.janome.com/product/coverpro-900cpx/. No independently tested finish, material handling or noise.",
           "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check regional electrical supply, seller, exact accessories and recall status.",
           "us_identifier": "Janome CoverPro 900CPX coverstitch machine US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "bernette b48 FUNLOCK Overlock Coverstitch Combination",
+          "us_identifier": "bernette b48 FUNLOCK Overlock Coverstitch Combination US",
+          "bestFor": "Manual combination machine for seam finishing or cover hems",
+          "pros": [
+            "Overlock, cover and chain modes; differential feed",
+            "87mm right workspace,3–7mm overlock width, max1300spm stated"
+          ],
+          "cons": [
+            "Switch modes according to manual; not simultaneous trim/cover",
+            "Manual threading; workspace not overall size"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-48-funlock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://www.bernette.com/en-UK/models/bernette-48-funlock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "bernette b48 FUNLOCK Overlock Coverstitch Combination UK"
+        },
+        {
+          "name": "bernette b68 AIRLOCK Overlock Coverstitch Combination",
+          "us_identifier": "bernette b68 AIRLOCK Overlock Coverstitch Combination US",
+          "bestFor": "Air looper combination with free arm",
+          "pros": [
+            "Overlock, cover and chain selection; air looper threading",
+            "130mm right workspace, free arm, knee lifter,31 stitch options"
+          ],
+          "cons": [
+            "Coverstitch mode does not itself trim; follow exact changeover",
+            "No shortcut or universal ease guarantee"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-68-airlock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://www.bernette.com/en-UK/support/bernette-68-airlock ; https://www.bernette.com/assets/uploads/general/Downloads/User-Manual/b68-AIRLOCK/EN/5040068_00A_04_web_manual_b68_EN_2023-06.pdf.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "bernette b68 AIRLOCK Overlock Coverstitch Combination UK"
+        },
+        {
+          "name": "bernette b42 FUNLOCK Dedicated Coverstitch",
+          "us_identifier": "bernette b42 FUNLOCK Dedicated Coverstitch US",
+          "bestFor": "Dedicated garment hem and chain machine",
+          "pros": [
+            "Three needles/four thread, cover widths2.8/5.6mm or chain",
+            "Color coded manual threading, differential,87mm right workspace"
+          ],
+          "cons": [
+            "Not an overlocker or fabric trimming machine",
+            "Check fabric/needle chart and test scraps"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-42-funlock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/distributor: https://www.bernette.com/en-UK/models/bernette-42-funlock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "bernette b42 FUNLOCK Dedicated Coverstitch UK"
+        },
+        {
+          "name": "bernette b62 AIRLOCK Dedicated Coverstitch",
+          "us_identifier": "bernette b62 AIRLOCK Dedicated Coverstitch US",
+          "bestFor": "Dedicated cover and chain stitches with air looper",
+          "pros": [
+            "Air looper threading with extension table and knee lifter",
+            "Dedicated cover/chain stitch functions"
+          ],
+          "cons": [
+            "Not overlock trimming; US evidence only",
+            "Check exact model and manual settings"
+          ],
+          "verdict": "Choose exact regional model and local electrical rating. Compare stitch purpose, threading type, knife or cover mode, differential feed, actual footprint and supported fabric/needle instructions. Follow the manual for setup and unplug before maintenance; no seam, thick-layer, sound, production-speed or ease guarantee.",
+          "source": "https://www.bernette.com/en-US/models/bernette-62-airlock",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
         }
       ],
@@ -97888,6 +98709,968 @@
         {
           "question": "Can a garment bag guarantee no wrinkles?",
           "answer": "No. Folding, garment fabric, overpacking and handling affect results. Compare supports and avoid unnecessary compression."
+        }
+      ]
+    },
+    {
+      "slug": "sandwich-presses-panini-makers-us-uk",
+      "title": "Sandwich Presses & Panini Makers US & UK: Flat Plates, Toasties and Removable Plates",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten regional sandwich presses by flat versus ribbed plates, sealed pockets, floating hinge, removable plates, actual cooking area and storage.",
+      "seoTitle": "Best Sandwich Presses & Panini Makers US & UK: Flat, Pocket and Removable Plates",
+      "seoDescription": "Compare exact Hamilton Beach, Breville, Cuisinart, Salter and Tefal models for flat or ribbed plates, deep toasties, cleaning and cooking area.",
+      "introduction": "A sandwich press may be a flat or ribbed floating-plate appliance, a fixed cut-and-seal pocket maker, or an interchangeable-plate model. Your bread and filling shape, cleaning needs and available space are more useful starting points than claimed sandwich counts. Choose the actual local electrical model and follow its use and care instructions.",
+      "buyingChecklist": [
+        "Choose flat, ribbed, pocket or interchangeable plates for your cooking preference.",
+        "Compare usable plate dimensions and hinge clearance with typical bread; maker portion counts vary.",
+        "Check which plates, tray or accessories are removable and explicitly dishwasher-safe.",
+        "Check exact regional nameplate, counter and open-lid clearances, cord and storage.",
+        "Follow food-safe filling and use/care instructions; thermostat settings are not food-temperature evidence."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Flat, ribbed and sealed-pocket plates",
+          "body": "Hamilton Beach25460MN has ribbed plates; Breville BSG520XL US and VST025 UK use flat surfaces. VST101 and Salter EK6538 use distinct toastie pockets. A floating hinge accommodates varied thickness within manufacturer limits, while a pocket maker shapes the edges.",
+          "points": [
+            "Compare actual bread width and filling with the plate/pocket.",
+            "An adjustable position can be useful for open melts; check instructions.",
+            "Do not assume portions or browning results from plate dimensions."
+          ],
+          "reference": {
+            "label": "Breville US Panini Duo documentation",
+            "url": "https://www.breville.com/en-us/product/bsg520?sku=BSG520XL"
+          }
+        },
+        {
+          "heading": "Removable plates, trays and multifunction controls",
+          "body": "Cuisinart GR-4NNAS comes with removable reversible grill/griddle plates and opens flat. UK Breville VST098 lists three dishwasher-safe sets; Tefal SW343D40 includes panini and waffle plates, with optional XA8102F0 separately. A removable drip tray alone does not make plates dishwasher-safe.",
+          "points": [
+            "Confirm exact plate and accessory model before ordering.",
+            "Fixed nonstick plates need manual-specified care; let appliance cool and unplug.",
+            "US and UK appliance names and electrical specifications may differ."
+          ],
+          "reference": {
+            "label": "Tefal Snack Time manufacturer specification",
+            "url": "https://www.tefal.co.uk/Cooking-appliances/Grills/Manual-Grilling/Tefal-Snack-time-SW343D40-panini-and-waffle-maker--stainless-steel/p/1510002115"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Hamilton Beach 25460MN Panini Press",
+          "us_identifier": "Hamilton Beach 25460MN Panini Press US",
+          "bestFor": "Ribbed dedicated panini press",
+          "pros": [
+            "Floating upper plate, 10×8in nonstick cooking area",
+            "Power/preheat indicators; body4.8H×11.3W×11.4Din"
+          ],
+          "cons": [
+            "Wipe-clean plates; not documented removable",
+            "Sandwich count varies by actual bread size"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://hamiltonbeach.com/panini-press-and-gourmet-sandwich-maker-25460mn",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hamilton Beach 25410MN Panini Press Indoor Grill",
+          "us_identifier": "Hamilton Beach 25410MN Panini Press Indoor Grill US",
+          "bestFor": "Ribbed grill plate plus removable grease tray",
+          "pros": [
+            "95sq in plate area, ceramic nonstick surface",
+            "Removable dishwasher-safe drip tray; scraper, ready/power lights"
+          ],
+          "cons": [
+            "Do not assume plate removal",
+            "Body4.3H×13W×12.6Din; allow manual clearances"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://hamiltonbeach.com/panini-press-and-indoor-grill-stainless-steel-25410mn",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hamilton Beach 25430 Sandwich Maker",
+          "us_identifier": "Hamilton Beach 25430 Sandwich Maker US",
+          "bestFor": "Sealed-pocket sandwich format",
+          "pros": [
+            "Closed-pocket shape with handle lock",
+            "Upright storage design"
+          ],
+          "cons": [
+            "Fixed pockets constrain bread/fill thickness",
+            "Not floating open-grill panini plate"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://hamiltonbeach.com/sandwich-maker-25430",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville Panini Duo BSG520XL",
+          "us_identifier": "Breville Panini Duo BSG520XL US",
+          "bestFor": "Flat plates and variable height upper hinge",
+          "pros": [
+            "Flat top/bottom nonstick plate and floating hinge",
+            "Height positions for open melts, storage clip"
+          ],
+          "cons": [
+            "Fixed plates, follow wipe cleaning manual",
+            "US Breville model not direct UK equivalent"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.breville.com/en-us/product/bsg520?sku=BSG520XL",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.breville.com/content/dam/breville/us/assets/miscellaneous/instruction-manual/grills-sandwich-makers/BSG520-instruction-manual.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart Griddler GR-4NNAS",
+          "us_identifier": "Cuisinart Griddler GR-4NNAS US",
+          "bestFor": "Multifunction flat-open griddle or ribbed press",
+          "pros": [
+            "Removable reversible dishwasher-safe grill/griddle plates",
+            "Floating hinge, opens flat; detachable tray, dual dials"
+          ],
+          "cons": [
+            "Settings not verified plate or food temperatures",
+            "Body13.5×11.5×7.12in; confirm open footprint"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.cuisinart.com/griddler-indoor-grill-griddle-and-panini-press/GR-4NNAS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville VST025 Three Slice Sandwich Panini Maker",
+          "uk_identifier": "Breville VST025 Three Slice Sandwich Panini Maker UK",
+          "bestFor": "Flat sandwich press with high hinge",
+          "pros": [
+            "Flat fixed nonstick plates and high hinged lid",
+            "Ready/power lights; maker three-slice estimate"
+          ],
+          "cons": [
+            "Actual capacity varies with bread width",
+            "Fixed plates, not dishwasher removable"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.breville.co.uk/sandwich-makers/panini-presses/breville-3-slice-sandwich-maker-and-panini-maker/VST025-01.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Breville VST098 3-in-1 Ultimate Snack Maker",
+          "uk_identifier": "Breville VST098 3-in-1 Ultimate Snack Maker UK",
+          "bestFor": "Interchangeable toastie waffle and panini plates",
+          "pros": [
+            "Three removable dishwasher-safe sets",
+            "Two-slice maker estimate, height-adjustable lid and vertical storage"
+          ],
+          "cons": [
+            "Confirm actual bread size and exact accessory compatibility",
+            "Do not assume constant cooking temperature"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.breville.co.uk/3-in-1-ultimate-snack-maker",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Breville VST101 Stuff and Press Deep Fill Toastie Maker",
+          "uk_identifier": "Breville VST101 Stuff and Press Deep Fill Toastie Maker UK",
+          "bestFor": "Deep cut-and-seal triangle pockets",
+          "pros": [
+            "High hinge, deep pockets and removable dishwasher-safe plates",
+            "Automatic temperature design and upright storage"
+          ],
+          "cons": [
+            "Pocket shape limits large artisan bread",
+            "Automatic thermostat not guaranteed food doneness"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.breville.co.uk/stuff-n-press-deep-fill-toastie-maker",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Salter EK6538 Four Slice Sandwich Toaster",
+          "uk_identifier": "Salter EK6538 Four Slice Sandwich Toaster UK",
+          "bestFor": "Larger sealed-pocket toastie format",
+          "pros": [
+            "Maker four-slice specification,1600W stated",
+            "24.6W×13H×26.6Dcm, auto temperature and indicator"
+          ],
+          "cons": [
+            "Not dishwasher safe per manufacturer",
+            "Actual capacity and heat outcomes vary"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://salter.com/products/sandwich-4-slice-toaster.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Tefal Snack Time SW343D40 Panini and Waffle Maker",
+          "uk_identifier": "Tefal Snack Time SW343D40 Panini and Waffle Maker UK",
+          "bestFor": "Two removable sets with separate optional toastie plate",
+          "pros": [
+            "Dishwasher-safe panini and waffle plates,22.5×13cm stated",
+            "Ready indicator; optional XA8102F0 triangle plate separately listed"
+          ],
+          "cons": [
+            "Optional triangle plate not in standard set",
+            "Check exact accessory number and instructions"
+          ],
+          "verdict": "Select your exact regional appliance and nameplate, plate format, hinge, available counter space and cleaning instructions. Unplug and cool before cleaning per manual; follow food-safe filling guidance. No actual heating, browning, cook-time, unattended-safety or stock guarantee; no plug adapter substitution.",
+          "source": "https://www.tefal.co.uk/Cooking-appliances/Grills/Manual-Grilling/Tefal-Snack-time-SW343D40-panini-and-waffle-maker--stainless-steel/p/1510002115",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which is better: flat or ribbed sandwich plates?",
+          "answer": "Choose according to the surface and shape you prefer. Flat plates and ribbed plates differ in contact pattern; no guaranteed browning or cooking outcome is implied."
+        },
+        {
+          "question": "Are all panini maker plates dishwasher-safe?",
+          "answer": "No. Some have fixed plates and removable trays only. Look for explicit instructions for each removable component."
+        },
+        {
+          "question": "Can a US press be used in a UK socket with a plug adapter?",
+          "answer": "Do not assume compatibility. Select an appliance made for your local power supply and check the exact nameplate and manufacturer instructions."
+        }
+      ]
+    },
+    {
+      "slug": "manual-salad-spinners-us-uk",
+      "title": "Manual Salad Spinners US & UK: Basket Capacity, Pump, Cord and Storage",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten manual salad spinners by actual basket and bowl volume, pump versus cord or turn-handle controls, bowl material, lid cleaning and storage.",
+      "seoTitle": "Best Manual Salad Spinners US & UK: Pump, Cord, Small and Collapsible",
+      "seoDescription": "Compare exact OXO, Zyliss, IKEA, Prepworks and Cuisinart salad spinners for basket volume, brakes, washability and space-saving storage.",
+      "introduction": "A salad spinner is a manual kitchen tool for removing surface water from rinsed greens and herbs. Compare the actual basket capacity, control mechanism and how the lid cleans and stores. The serving bowl may be substantially larger than the basket, so use the latter to judge a batch. A spinner does not replace safe produce washing.",
+      "buyingChecklist": [
+        "Compare bowl volume against the actual perforated basket capacity, where both are stated.",
+        "Choose pump, retractable cord or turn-handle operation and check whether a brake is documented.",
+        "Measure shelf dimensions including lid/handle; check locking or collapsible storage.",
+        "Compare plastic, steel or glass bowl and follow material-specific care.",
+        "Verify dishwasher-safe parts and handwash-only lid instructions; no sterilization guarantee."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Basket volume and control design",
+          "body": "OXO Classic lists6.22qt bowl/4.95qt basket US; Little Salad and Herb lists3.03/2.44qt. Zyliss Easy Spin small and large use a retractable cord and stop button, while OXO uses a pump and brake; IKEA UPPFYLLD uses a turning handle. Actual batch size depends on the greens and basket, not the serving bowl.",
+          "points": [
+            "Choose capacity using actual basket volume where documented.",
+            "Do not infer a brake or dishwasher feature from appearance.",
+            "Compare lid and control height when measuring storage."
+          ],
+          "reference": {
+            "label": "OXO Classic manufacturer dimensions",
+            "url": "https://www.oxo.com/salad-spinner-white.html"
+          }
+        },
+        {
+          "heading": "Storage and cleaning are separate choices",
+          "body": "Zyliss Swift Dry steel locks the handle flat; Prepworks CSS-3 is collapsible, and OXO glass has a separable lid. Use stricter exact product instructions: Zyliss bowl and basket may be dishwasher-cleaned per care, with lid handwashed; IKEA UPPFYLLD is handwash only. Glass must be handled carefully.",
+          "points": [
+            "Do not put a lid in the dishwasher unless its exact product instructions permit.",
+            "A drain spout does not establish cleaning or drying performance.",
+            "Wash produce safely before use; no shelf-life or sanitation guarantees."
+          ],
+          "reference": {
+            "label": "Zyliss Swift Dry exact model",
+            "url": "https://us.zyliss.com/collections/salad-spinners-shakers/products/swift-dry-salad-spinner-stainless-steel"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "OXO Good Grips Classic White Salad Spinner",
+          "us_identifier": "OXO Good Grips Classic White Salad Spinner US",
+          "bestFor": "Push-pump larger plastic basket",
+          "pros": [
+            "US maker bowl6.22qt and basket4.95qt;10.5×10.5×6in",
+            "Pump and brake, separable lid, removable colander"
+          ],
+          "cons": [
+            "Basket capacity differs from surrounding bowl",
+            "Follow exact regional component cleaning instructions"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.oxo.com/salad-spinner-white.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/salad-spinner/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Good Grips Classic White Salad Spinner UK"
+        },
+        {
+          "name": "OXO Little Salad and Herb Spinner 1045409",
+          "us_identifier": "OXO Little Salad and Herb Spinner 1045409 US",
+          "bestFor": "Small herb and single-batch basket",
+          "pros": [
+            "US bowl3.03qt and basket2.44qt; UK20×20×17cm",
+            "Push pump, brake, detachable components; maker dishwasher-safe"
+          ],
+          "cons": [
+            "Less basket volume than full size",
+            "Maker dishwasher instructions apply to exact model"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.oxo.com/shop/kitchenware/tools-gadgets/garlic-herb-tools/little-salad-and-herb-spinner.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/all/little-salad-and-herb-spinner/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Little Salad and Herb Spinner 1045409 UK"
+        },
+        {
+          "name": "OXO Steel Salad Spinner 1071497",
+          "us_identifier": "OXO Steel Salad Spinner 1071497 US",
+          "bestFor": "Stainless bowl pump format",
+          "pros": [
+            "US bowl6.34qt/basket4.95qt;10.5×10.5×8in",
+            "Pump/brake, stainless bowl, lid separates/locks flat"
+          ],
+          "cons": [
+            "Basket not steel bowl volume; compare shelf height",
+            "Follow specific dishwasher instructions"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.oxo.com/steel-salad-spinner.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/all/steel-salad-spinner/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Steel Salad Spinner 1071497 UK"
+        },
+        {
+          "name": "OXO Good Grips Glass Salad Spinner",
+          "us_identifier": "OXO Good Grips Glass Salad Spinner US",
+          "bestFor": "Borosilicate bowl for serving",
+          "pros": [
+            "UK maker bowl5.9L/basket4.1L; US maker6.2/4.4qt",
+            "Push pump, brake, flush-lock lid and separable parts"
+          ],
+          "cons": [
+            "Glass requires careful handling; no impact-resistant claim",
+            "Regional declared capacities may be rounded differently"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.oxo.com/oxo-good-grips-glass-salad-spinner.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.oxouk.com/products/kitchenware/tools-and-gadgets/salad-spinner-shakers/glass-salad-spinner/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "OXO Good Grips Glass Salad Spinner UK"
+        },
+        {
+          "name": "Zyliss Easy Spin Small E940021",
+          "us_identifier": "Zyliss Easy Spin Small E940021 US",
+          "bestFor": "Compact retractable cord control",
+          "pros": [
+            "23×23×12cm; retractable cord, stop button",
+            "Folding handle, drain spout and removable basket"
+          ],
+          "cons": [
+            "Smaller basket; actual batch depends on produce",
+            "Bowl/basket dishwasher per strict care; handwash lid"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://us.zyliss.com/products/easy-spin-salad-spinner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://zyliss.co.uk/collections/salad-spinners-shakers/products/easy-spin-salad-spinner ; https://us.zyliss.com/pages/ab1200.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Zyliss Easy Spin Small E940021 UK"
+        },
+        {
+          "name": "Zyliss Easy Spin Large E940022",
+          "us_identifier": "Zyliss Easy Spin Large E940022 US",
+          "bestFor": "Larger retractable cord format",
+          "pros": [
+            "27×27×13cm; retractable cord, stop button",
+            "Folding handle, drain spout, removable basket"
+          ],
+          "cons": [
+            "Measure shelf width; maker serving estimates vary",
+            "Handwash lid; bowl/basket only as directed"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://us.zyliss.com/products/easy-spin-salad-spinner",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://zyliss.co.uk/collections/salad-spinners-shakers/products/easy-spin-salad-spinner ; https://us.zyliss.com/pages/ab1200.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Zyliss Easy Spin Large E940022 UK"
+        },
+        {
+          "name": "Zyliss Swift Dry Stainless Steel Large E940028",
+          "us_identifier": "Zyliss Swift Dry Stainless Steel Large E940028 US",
+          "bestFor": "Steel bowl with locking pump",
+          "pros": [
+            "27×27×14cm; pump and stop button",
+            "Stainless bowl and flat locking handle"
+          ],
+          "cons": [
+            "Handwash lid, dishwasher only bowl/basket per care",
+            "Measure actual shelf space"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://us.zyliss.com/collections/salad-spinners-shakers/products/swift-dry-salad-spinner-stainless-steel",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://zyliss.co.uk/collections/new-all/products/swift-dry-salad-spinner-stainless-steel ; https://us.zyliss.com/pages/ab1200.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Zyliss Swift Dry Stainless Steel Large E940028 UK"
+        },
+        {
+          "name": "IKEA UPPFYLLD Salad Spinner 00521948",
+          "us_identifier": "IKEA UPPFYLLD Salad Spinner 00521948 US",
+          "bestFor": "Simple turning handle and handwash bowl",
+          "pros": [
+            "23cm diameter ×16.5cm height, turn handle",
+            "Polypropylene/rubber, bowl doubles as serving vessel"
+          ],
+          "cons": [
+            "Strict handwash; no brake or numeric capacity claimed",
+            "Check care and do not use damaged parts"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.ikea.com/us/en/p/uppfylld-salad-spinner-white-00521948/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.ikea.com/gb/en/p/uppfylld-salad-spinner-white-00521948/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "IKEA UPPFYLLD Salad Spinner 00521948 UK"
+        },
+        {
+          "name": "Progressive Prepworks CSS-3 Collapsible 4 Quart Salad Spinner",
+          "us_identifier": "Progressive Prepworks CSS-3 Collapsible 4 Quart Salad Spinner US",
+          "bestFor": "Collapsible storage design",
+          "pros": [
+            "4qt maker capacity; maker states collapsed to one-third original size",
+            "Removable colander and nonskid base, UPC078915046109"
+          ],
+          "cons": [
+            "One-third reduction is stated, not independently measured",
+            "Handwashing recommended; no actual shelf dimension invented"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://shop.progressiveintl.com/4-quart-collapsible-salad-spinner/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart CTG-00-SAS1 Salad Spinner",
+          "us_identifier": "Cuisinart CTG-00-SAS1 Salad Spinner US",
+          "bestFor": "Turn knob with fill/drain lid",
+          "pros": [
+            "Turn knob, brake and fill/drain lid",
+            "8.3×8.2×8.2in; manufacturer dishwasher-safe"
+          ],
+          "cons": [
+            "Do not confuse with discontinued CTG-00-SAS",
+            "Confirm exact component care and actual basket volume"
+          ],
+          "verdict": "Compare actual basket and bowl capacity, controls, storage, and manufacturer cleaning instructions. This tool removes some surface water; it does not wash or sterilize food, prevent contamination or guarantee drying performance. Wash produce safely and follow applicable food-handling guidance.",
+          "source": "https://www.cuisinart.com/salad-spinner/CTG-00-SAS1.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between bowl and basket capacity?",
+          "answer": "The bowl surrounds the perforated basket and often has more volume. Compare the basket to judge the amount of greens that may fit."
+        },
+        {
+          "question": "Are all salad spinner lids dishwasher-safe?",
+          "answer": "No. Follow the exact model instructions for bowl, basket and lid separately; some explicitly require handwashing the lid."
+        },
+        {
+          "question": "Does spinning salad sanitize produce?",
+          "answer": "No. A spinner removes surface water mechanically and does not replace safe produce washing or food handling."
+        }
+      ]
+    },
+    {
+      "slug": "electric-citrus-juicers-us-uk",
+      "title": "Electric Citrus Juicers US & UK: Lever Presses, Pulp Control and Measured Jugs",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten electric citrus juicer models by pressure activation, lever, cone size, pulp settings, measured jug or direct spout and cleaning.",
+      "seoTitle": "Best Electric Citrus Juicers US & UK: Lever Press, Pulp Control & Jug",
+      "seoDescription": "Compare exact local Breville, Sage, Cuisinart, BLACK+DECKER, Hamilton Beach, Kenwood, Braun and Smeg citrus juicers.",
+      "introduction": "An electric citrus juicer is designed to squeeze cut citrus fruit, not whole-fruit blending or juicing every type of vegetable. The main choice is a pressure-activated reamer or an assisted lever, with a graduated jug or direct-to-glass flow. Look for adjustable pulp controls if that matters to your recipes. Compare only exact regional appliances and care instructions rather than wattage alone.",
+      "buyingChecklist": [
+        "Choose pressure-on-cone or assisted lever design, and check head clearance.",
+        "Compare single cone or separate small/large reamers, pulp control and strainer.",
+        "Choose measured jug or direct spout and check glass height/collecting capacity.",
+        "Verify named removable, dishwasher-safe parts and exact local power rating.",
+        "Observe safe food handling and instructions; do not infer yield or nutrition from wattage."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Lever press versus pressure-activated reamer",
+          "body": "US Breville 800CPXL and BCP600SILUSC use lever pressing, while UK Sage 800CPUK and BCP600SILUK are separate local variants. Cuisinart CCJ-500P1 uses auto-reversing pulp-control reamer; Braun CJ3000WH starts under pressure and has five pulp settings. A lever can change how you handle the fruit, not establish a measured juice yield.",
+          "points": [
+            "Check headroom with handle raised and correct regional model.",
+            "Pulp control enables preference, not a nutritional or health guarantee.",
+            "No assumed cross-voltage model substitution."
+          ],
+          "reference": {
+            "label": "Sage Citrus Press Pro exact regional specification",
+            "url": "https://www.sageappliances.com/en-gb/product/800cp?sku=800CPUK"
+          }
+        },
+        {
+          "heading": "Measured pitcher, cone sizes and removable parts",
+          "body": "BLACK+DECKER CJ625 and Hamilton Beach66342J use 34oz measured pitchers with two reamers. Kenwood JE290A specifies a 1L measured jug and metal filter. Smeg CJF11BLUK uses a direct spout and steel reamer. A measured jug helps portion juice for recipes; direct spout requires a separate suitable vessel.",
+          "points": [
+            "Pitcher size is not juice yield.",
+            "Verify removable and dishwasher-safe parts for the exact model, not the powered base.",
+            "Select on actual local model and the manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Kenwood JE290A maker specification",
+            "url": "https://www.kenwoodworld.com/en-gb/p/citrus-juicers-citrus-juicer-je290a/JE290A.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Breville Citrus Press Pro 800CPXL",
+          "us_identifier": "Breville Citrus Press Pro 800CPXL US",
+          "bestFor": "Power-assisted lever with metal cone",
+          "pros": [
+            "Maker power-assisted hinged lever and stainless steel juicing cone",
+            "Drip stop and removable fruit dome"
+          ],
+          "cons": [
+            "Direct glass serving rather than large pitcher",
+            "Confirm exact US parts; no yield or durability guarantee"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.breville.com/en-us/product/800cp?sku=800CPXL",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville Citrus Press BCP600SILUSC",
+          "us_identifier": "Breville Citrus Press BCP600SILUSC US",
+          "bestFor": "Lever with single cone and filter basket",
+          "pros": [
+            "Lever-assisted one-hand operation and stainless steel filter basket",
+            "Removable fruit dome and invertible spout"
+          ],
+          "cons": [
+            "Exact US model, not Sage UK equivalent",
+            "No guaranteed extraction from each fruit"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.breville.com/en-us/product/BCP600",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart CCJ-500P1 Pulp Control Citrus Juicer",
+          "us_identifier": "Cuisinart CCJ-500P1 Pulp Control Citrus Juicer US",
+          "bestFor": "Adjustable pulp via auto-reversing reamer",
+          "pros": [
+            "Multiple pulp settings and maker Final-Spin feature",
+            "Direct juice collection into separate vessel"
+          ],
+          "cons": [
+            "Do not confuse with discontinued CCJ-500 or CCJ-500CH",
+            "Pulp preference not a yield or nutrition measure"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.cuisinart.com/pulp-control-citrus-juicer/CCJ-500P1.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "BLACK+DECKER CJ625 Citrus Juicer",
+          "us_identifier": "BLACK+DECKER CJ625 Citrus Juicer US",
+          "bestFor": "Measured pitcher and two cones",
+          "pros": [
+            "34oz clear graduated container, small and large self-reversing cones",
+            "Adjustable pulp strainer"
+          ],
+          "cons": [
+            "Pitcher capacity not guaranteed fruit yield",
+            "Confirm exact included cones and care"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://blackanddeckerappliances.com/products/buy-citrus-juicer-juice-machine-cj625",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hamilton Beach 66342J Citrus Juicer with Gripper Lid",
+          "us_identifier": "Hamilton Beach 66342J Citrus Juicer with Gripper Lid US",
+          "bestFor": "Two reamers and covered measured pitcher",
+          "pros": [
+            "34oz pitcher, two reamers and silicone gripper lid",
+            "Pour spout/measurement marks and pulp strainer"
+          ],
+          "cons": [
+            "Not lever-arm design; check control preference",
+            "No storage-life or juice yield guarantee"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://hamiltonbeach.com/electric-citrus-juicer-with-gripper-lid-66342j",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sage Citrus Press Pro 800CPUK",
+          "uk_identifier": "Sage Citrus Press Pro 800CPUK UK",
+          "bestFor": "Metal cone and hinged lever",
+          "pros": [
+            "Power-assisted hinged lever and dual-switch design",
+            "Stainless steel cone, removable dishwasher-safe named components"
+          ],
+          "cons": [
+            "Dual switch does not substitute for safe use",
+            "Confirm UK model; no lifetime or extraction claim"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.sageappliances.com/en-gb/product/800cp?sku=800CPUK",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sage Citrus Press BCP600SILUK",
+          "uk_identifier": "Sage Citrus Press BCP600SILUK UK",
+          "bestFor": "Lever and removable dome direct pour",
+          "pros": [
+            "Finned cone, stainless filter and invertible spout",
+            "Maker dishwasher-safe cone, collector, filter and dome"
+          ],
+          "cons": [
+            "Separate glass, not fixed-volume pitcher",
+            "Verify local nameplate; do not assume Breville US electrical compatibility"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.sageappliances.com/en-gb/product/bcp600?sku=BCP600SILUK",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Kenwood JE290A Citrus Juicer",
+          "uk_identifier": "Kenwood JE290A Citrus Juicer UK",
+          "bestFor": "One-litre measured jug and bidirectional cone",
+          "pros": [
+            "40W declared;1L measured collecting jug with spout",
+            "Two-way rotation and stainless steel filter"
+          ],
+          "cons": [
+            "40W rating not measured extraction",
+            "Check actual pulp handling and cleaning instructions"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/citrus-juicers-citrus-juicer-je290a/JE290A.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Braun CitrusQuick 1 CJ3000WH Citrus Juicer",
+          "uk_identifier": "Braun CitrusQuick 1 CJ3000WH Citrus Juicer UK",
+          "bestFor": "Five pulp settings with pressure start",
+          "pros": [
+            "Five pulp settings; pressing starts and lifting stops motor",
+            "Left/right rotation; maker weight0.69kg"
+          ],
+          "cons": [
+            "Not a separate assisted lever",
+            "No quantitative yield or low-noise claim"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.braunhousehold.com/en-gb/p/citrus-juicers-citrusquick-1-citrus-juicer-cj3000-white/CJ3000WH.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Smeg CJF11BLUK Electric Citrus Juicer",
+          "uk_identifier": "Smeg CJF11BLUK Electric Citrus Juicer UK",
+          "bestFor": "Compact direct-to-glass stainless reamer",
+          "pros": [
+            "70W declared;281×166×166mm maker dimensions",
+            "Pressure activation, steel filter and spout"
+          ],
+          "cons": [
+            "Check current regional availability; no claim of in-stock item",
+            "Direct glass not measuring pitcher; use exact local model"
+          ],
+          "verdict": "Choose exact region-specific model and power rating, cone/lever and collecting vessel, pulp control and removable-part care. Follow appliance and produce-washing instructions. No guaranteed extraction, noise, nutrition, health or stock claim; not a juicer for non-citrus produce.",
+          "source": "https://www.smeguk.com/products/CJF11BLUK",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Should I buy a citrus press or blender?",
+          "answer": "A citrus press separates juice from cut citrus fruit; a blender processes ingredients differently. Choose the product for the foods and texture you actually want."
+        },
+        {
+          "question": "Does a higher wattage mean more juice?",
+          "answer": "No. Wattage is a declared electrical rating, not a measured extraction or yield. Compare mechanism, cone, strainer and cleaning."
+        },
+        {
+          "question": "Can I use the similarly named US and UK press interchangeably?",
+          "answer": "No. Select the exact local model, electrical rating and plug specified by its manufacturer."
+        }
+      ]
+    },
+    {
+      "slug": "home-embroidery-machines-us-uk",
+      "title": "Home Embroidery Machines US & UK: Dedicated, Combo, Hoop Size and Design Transfer",
+      "category": "Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine embroidery machines by dedicated versus combination sewing, actual embroidery field, included and optional hoops, design transfer and supported display editing.",
+      "seoTitle": "Best Home Embroidery Machines US & UK: 4x4, 5x7, Larger Hoops & Combo",
+      "seoDescription": "Compare Brother and Janome embroidery-only or combination machines by supported field sizes, wireless or USB design transfer and compatible hoops.",
+      "introduction": "An embroidery machine follows compatible digitised designs using a model-specific hoop and embroidery field. Some also function as conventional sewing machines; others are dedicated embroidery units. Field size, included hoops and transfer options are separate buying decisions. Neither a larger hoop nor additional needles guarantees business results or compatibility with every design or material.",
+      "buyingChecklist": [
+        "Choose embroidery-only versus combined ordinary sewing and embroidery.",
+        "Compare actual maximum field, supplied hoops and optional exact part numbers.",
+        "Check supported design formats, USB or wireless PC/app requirements and editing functions.",
+        "Measure workspace and confirm regional electrical rating, supplies and maintenance instructions.",
+        "For lettering or caps, verify compatible hoop/frame, design dimensions and license; no universal accessory claims."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Dedicated machines and combinations",
+          "body": "Brother PE545 and M340e are dedicated4×4-inch/100mm-class models; PE900 has a5×7-inch-class/180×130mm field. SE2000 US and F580 UK combine sewing and embroidery. Janome MC100E has a supplied140×140mm hoop; 550E LE supports a200×360mm field with multiple supplied hoops.",
+          "points": [
+            "Match actual design dimensions, not just the external hoop frame.",
+            "Combo machines serve separate sewing and embroidery functions.",
+            "Check exact region, included hoop and available operating space."
+          ],
+          "reference": {
+            "label": "Brother UK exact M340e brochure",
+            "url": "https://sewingcraft.brother.eu/-/media/product-downloads/bsme/uk/m380-m340e-leaflet-en.pdf"
+          }
+        },
+        {
+          "heading": "Design transfer, touchscreen and specialist cap frames",
+          "body": "Wireless features on certain Brother machines depend on supported PC software or apps; USB transfer and accepted file formats vary by model. Janome MC100E lists JEF/JEF+/JPX/DST and on-screen resize limits. PR680W six-needle and PR1X single-needle are specialist models; their optional cap frames are different exact accessories, not included.",
+          "points": [
+            "No generic wireless or app compatibility claim.",
+            "Check design license and compatible digitised file/format.",
+            "Compare included hoops separately from optional exact frames; no universal cap, label or patch fit."
+          ],
+          "reference": {
+            "label": "Brother PR680W official specifications",
+            "url": "https://www.brother-usa.com/-/media/files/had/civ/brthr-35604_pr680w_specsheet_4r.pdf"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Brother PE545 Embroidery Machine",
+          "us_identifier": "Brother PE545 Embroidery Machine US",
+          "bestFor": "Embroidery-only 4x4in field",
+          "pros": [
+            "Included100×100mm hoop and3.7in LCD touchscreen",
+            "Wireless LAN via supported PC Design Database Transfer"
+          ],
+          "cons": [
+            "Not general sewing machine",
+            "Check software/format and exact hoop before buying"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.brother-usa.com/p/embroidery/PE545",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother PE900 Embroidery Machine",
+          "us_identifier": "Brother PE900 Embroidery Machine US",
+          "bestFor": "Embroidery-only 5x7in field",
+          "pros": [
+            "180×130mm hoop supplied,193 designs,3.7in touchscreen",
+            "Resize/rotate/reposition/combine and wireless PC transfer"
+          ],
+          "cons": [
+            "Design editing has model-specific limits",
+            "Check content licences; not sewing combination"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.brother-usa.com/p/embroidery/PE900",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother SE2000 Sewing and Embroidery Machine",
+          "us_identifier": "Brother SE2000 Sewing and Embroidery Machine US",
+          "bestFor": "Combined sewing and 5x7in embroidery",
+          "pros": [
+            "241 sewing stitches,193 embroidery designs,13 embroidery fonts stated",
+            "3.7in LCD, wireless LAN PC/Artspira support,110–120V60Hz"
+          ],
+          "cons": [
+            "Optional magnetic hoop not standard included",
+            "Separate sewing/embroidery modes; not UK appliance"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.brother-usa.com/p/sewing-embroidery/SE2000",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother Innov-is M340e Embroidery Machine",
+          "uk_identifier": "Brother Innov-is M340e Embroidery Machine UK",
+          "bestFor": "Dedicated 100x100mm embroidery",
+          "pros": [
+            "3.7in colour touchscreen, supplied100×100mm field",
+            "135 designs and11 fonts; USB flash or supported Windows PC wireless"
+          ],
+          "cons": [
+            "Check exact transfer requirements",
+            "Dedicated embroidery rather than general sewing"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://sewingcraft.brother.eu/en/products/machines/embroidery-machines/embroidery-machines/m340e",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://sewingcraft.brother.eu/-/media/product-downloads/bsme/uk/m380-m340e-leaflet-en.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Brother Innov-is F580 Sewing and Embroidery Machine",
+          "uk_identifier": "Brother Innov-is F580 Sewing and Embroidery Machine UK",
+          "bestFor": "Combined 180x130mm embroidery and sewing",
+          "pros": [
+            "180×130mm field, colour touchscreen",
+            "USB flash and supported WLAN/Artspira workflows"
+          ],
+          "cons": [
+            "Verify software and accessory availability",
+            "Do not assume US combination variant electrical compatibility"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://sewingcraft.brother.eu/en/products/machines/combination-machines/combination-machines/innov-is-f580",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://sewingcraft.brother.eu/-/media/product-downloads/bsme/uk/f540e-and-f580-en-web.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Janome Memory Craft MC100E Embroidery Machine",
+          "uk_identifier": "Janome Memory Craft MC100E Embroidery Machine UK",
+          "bestFor": "Dedicated 140x140mm and optional smaller hoops",
+          "pros": [
+            "140×140mm supplied; optional100×100/100×40/50×50mm",
+            "274 designs, USB, colour LCD editing and resize80–120%, JEF/JEF+/JPX/DST listed"
+          ],
+          "cons": [
+            "Optional hoops are separate; confirm exact compatibility",
+            "Resize/format does not establish quality for every design"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.janome.co.uk/mc100e",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Janome Memory Craft 550E Limited Edition Embroidery Machine",
+          "us_identifier": "Janome Memory Craft 550E Limited Edition Embroidery Machine US",
+          "bestFor": "Larger dedicated embroidery field",
+          "pros": [
+            "200×360mm/7.9×14.2in supplied RE36b plus specified other hoops",
+            "Colour touchscreen editing, USB and UK listed JEF/JEF+/JPX, built-in fonts"
+          ],
+          "cons": [
+            "Large field requires actual surrounding space",
+            "No production-speed or every-file compatibility guarantee"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.janome.com/product/memory-craft-550e-limited-edition/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.janome.co.uk/mc-550e-limited-edition.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Janome Memory Craft 550E Limited Edition Embroidery Machine UK"
+        },
+        {
+          "name": "Brother PR680W Six Needle Embroidery Machine",
+          "us_identifier": "Brother PR680W Six Needle Embroidery Machine US",
+          "bestFor": "Specialist six-needle and multiple included hoop sizes",
+          "pros": [
+            "8×12in plus5×7/4×4/1.5×2 supplied;10.1in LCD",
+            "Wireless/USB cable support; optional separately listed PRCF5 cap frame"
+          ],
+          "cons": [
+            "Cap frame not supplied and not every cap fits",
+            "No business volume or profitability claim"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.brother-usa.com/p/embroidery/PR680W",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother-usa.com/-/media/files/had/civ/brthr-35604_pr680w_specsheet_4r.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother PR1X Single Needle Embroidery Machine",
+          "us_identifier": "Brother PR1X Single Needle Embroidery Machine US",
+          "bestFor": "Specialist single-needle larger field",
+          "pros": [
+            "12×8in and4×4in hoops supplied,7in LCD editing",
+            "USB cable support; optional compatible wide cap frame PRPCF1"
+          ],
+          "cons": [
+            "Cap frame optional; model-specific",
+            "Not multi-needle, no throughput prediction"
+          ],
+          "verdict": "Choose exact regional model and actual embroidery field and included hoops. Check embroidery-only versus combined sewing, supported file format/transfer, accessory model and space; follow manufacturer safety, threading and material instructions and respect design licences. No business throughput, universal cap fit, seam quality or profit guarantee.",
+          "source": "https://www.brother-usa.com/p/embroidery/PR1X",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.brother-usa.com/-/media/Files/HAD/CIV/BRTHR-38643_15_CIVSellSheet_FINAL.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a 4x4 hoop enough for every design?",
+          "answer": "No. Check the actual machine embroidery field and digitised design dimensions, including placement and material limits."
+        },
+        {
+          "question": "Do all embroidery machines also sew ordinary stitches?",
+          "answer": "No. Dedicated embroidery units and combined sewing/embroidery machines serve different functions. Compare exact mode and included accessories."
+        },
+        {
+          "question": "Does wireless transfer mean any phone design can be stitched?",
+          "answer": "No. Supported apps, operating systems, design formats and digitisation requirements vary; check manufacturer instructions."
         }
       ]
     }
