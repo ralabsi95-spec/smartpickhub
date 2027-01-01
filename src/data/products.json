@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1967,
+    "productCount": 1978,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -5787,7 +5787,9 @@
         "Check whether the charger has a dedicated AGM/Start-Stop mode, temperature compensation, reverse-polarity protection, short-circuit protection and automatic maintenance mode.",
         "Check plug type, mains input range, cable length, clamps and eyelet leads. UK and EU versions may have different plugs and product codes.",
         "Follow the charger, vehicle and battery manuals. Do not charge a damaged, leaking or frozen battery, and do not use a charger outdoors or in wet conditions unless its IP rating and manual permit it.",
-        "Do not treat a recondition/repair mode as a guaranteed battery fix. It cannot restore every aged, damaged or failed battery."
+        "Do not treat a recondition/repair mode as a guaranteed battery fix. It cannot restore every aged, damaged or failed battery.",
+        "Distinguish charging capacity from maintenance capacity and check the battery’s permitted current, especially for small batteries and leisure banks.",
+        "Match genuine leads, connectors and charger current rating. Do not improvise cable extensions, bypass safeguards or use recondition/force modes without specific approval from battery and vehicle manufacturers."
       ],
       "products": [
         {
@@ -5849,6 +5851,159 @@
           "source": "https://www.ringautomotive.com/en/product/RSC906",
           "sourceNote": "Ring's official RSC906 product page confirms 6V/12V operation, LiFePO4 and lead-acid family compatibility, 6A output, nine-stage charging, IP65 and included clamp/O-ring connection options. The current Ring Shop product page explicitly separates maximum battery size for charging (110Ah) from maximum battery size for maintenance (160Ah). The official RSC90x manual (revision 14.04.25) separately specifies RSC906 operating-mode capacity limits of up to 110Ah for 12V and 50Ah for 6V; its table does not state the 160Ah maintenance figure. Preserve the distinction: 160Ah is a manufacturer-listed maintenance limit, not a charging-capacity claim. Manual: https://shop.ringautomotive.com/media/catalog/product/file/900_Series_User_Guide.pdf",
           "availabilityNote": "Targeted marketplace check 22 December 2026: Amazon UK returned a RING SMARTCHARGE 6A car charger result whose snippet identifies RSC906 and describes the 6A product; this supports the UK search phrase, but the displayed title does not itself confirm every regional suffix or accessory bundle. Amazon US returned no exact RSC906 product result. Keep US identifier as a search phrase only; do not infer US availability or plug/voltage compatibility."
+        },
+        {
+          "name": "CTEK MXS 7.0 Battery Charger",
+          "bestFor": "Larger compatible 12V lead-acid batteries needing a 7A charger",
+          "pros": [
+            "Manufacturer 14–150Ah charging, maintenance up to 225Ah",
+            "AGM option; maker lists five-year limited warranty"
+          ],
+          "cons": [
+            "No lithium compatibility; check battery current restrictions",
+            "Reconditioning/supply modes not general-purpose or safe for all installed batteries"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-uk/products/mxs-7-0-uk",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK MXS 7.0 Battery Charger UK"
+        },
+        {
+          "name": "CTEK MXS 10 Battery Charger",
+          "bestFor": "Larger vehicle or leisure 12V lead-acid battery with rated acceptance",
+          "pros": [
+            "Manufacturer 20–200Ah charging, maintenance to 300Ah",
+            "10A maximum and temperature sensor; two-year warranty listed"
+          ],
+          "cons": [
+            "Not automatic compatibility with any leisure or motorhome battery",
+            "Do not use for lithium; verify correct modes and vehicle maker rules"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/products/mxs-10-uk",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK MXS 10 Battery Charger UK"
+        },
+        {
+          "name": "CTEK MXS 5.0 Test and Charge Battery Charger",
+          "bestFor": "Consumer comparing ordinary charger and built-in basic status indications",
+          "pros": [
+            "Maker charging range 1.2–110Ah and specified testing functions",
+            "Five-year manufacturer warranty and float/pulse maintenance"
+          ],
+          "cons": [
+            "Testing indication is not a definitive charging-system diagnosis",
+            "Do not use unsupported chemistry or repair modes; professional assessment for faults"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-uk/products/mxs-5-0-test-charge-uk",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK MXS 5.0 Test and Charge Battery Charger UK"
+        },
+        {
+          "name": "CTEK NXT 5 Battery Charger",
+          "bestFor": "Compatible 12V lead-acid or explicitly supported lithium battery with proper BMS",
+          "pros": [
+            "Manufacturer documents separate lead-acid/lithium support and temperature compensation",
+            "Maker lists five-year limited warranty"
+          ],
+          "cons": [
+            "12V label alone does not prove lithium compatibility; use battery-approved mode",
+            "Confirm actual regional stock and pack; no generic force or recondition recommendation"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-uk/products/nxt-5-uk",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK NXT 5 Battery Charger UK"
+        },
+        {
+          "name": "Ring SMARTCHARGE 1 RSC901 Battery Charger",
+          "bestFor": "Low-current compatible small battery or seasonal maintenance",
+          "pros": [
+            "Official 1A charger and maintainer, included O-ring and clamps",
+            "Manufacturer safety guide and chemistry-dependent modes"
+          ],
+          "cons": [
+            "Not the fastest choice for recharging large batteries",
+            "Only appropriate for specified battery ratings; no damaged or frozen battery charging"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://www.ringautomotive.com/en/product/RSC901",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "Ring SMARTCHARGE 1 RSC901 Battery Charger UK"
+        },
+        {
+          "name": "Ring SMARTCHARGE 8 RSC908 Battery Charger",
+          "bestFor": "Larger compatible starter/service batteries within exact model limits",
+          "pros": [
+            "Maker guide lists up to 8A for 12V and 4A for 24V",
+            "Rated capacity table and quick-release connector"
+          ],
+          "cons": [
+            "Check 12V/24V chemistry-specific limits independently; no lithium 24V assumption",
+            "IP rating does not permit unsafe outdoor mains or wet exposure"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://www.ringautomotive.com/en/product/RSC908",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "Ring SMARTCHARGE 8 RSC908 Battery Charger UK"
+        },
+        {
+          "name": "CTEK CONNECT EYELET M8 56-261",
+          "bestFor": "Manufacturer-compatible eyelet lead for approved vehicle fit",
+          "pros": [
+            "Official M8 eyelet and 0.4m cable",
+            "Specific CONNECT system rather than a generic connector"
+          ],
+          "cons": [
+            "Vehicle battery connection requirements and terminal size vary",
+            "Consult qualified installer if permanent connection needed; no improvised adapters"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-uk/products/connect-eyelet-m8",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK CONNECT EYELET M8 56-261 UK"
+        },
+        {
+          "name": "CTEK CONNECT CLAMP 56-262",
+          "bestFor": "Exact compatible replacement clamp accessory",
+          "pros": [
+            "Manufacturer exact part reference 56-262",
+            "CONNECT family quick attachment on compatible chargers"
+          ],
+          "cons": [
+            "Not suitable for every CTEK family or arbitrary current rating",
+            "Do not repair damaged cables or use on unsupported charger; confirm exact fit"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/products/connect-clamp",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK CONNECT CLAMP 56-262 UK"
+        },
+        {
+          "name": "CTEK CONNECT 2.5m Extension Cable 56-304",
+          "bestFor": "Genuine charger accessory extension for approved CONNECT chargers",
+          "pros": [
+            "Manufacturer 2.5m length and compatible up-to-10A CONNECT chargers",
+            "Explicit part number 56-304"
+          ],
+          "cons": [
+            "Not for higher-current NXT 15 or CS FREE; verify exact system",
+            "Not a substitute for safe mains cable and dry connection arrangement"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-uk/products/connect-2-5-m-extension-cable",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "uk_identifier": "CTEK CONNECT 2.5m Extension Cable 56-304 UK"
         }
       ],
       "decisionSections": [
@@ -5900,9 +6055,45 @@
             "Treat IP65 as a product enclosure rating, not permission to charge in rain, standing water or any condition prohibited by the manual.",
             "If the battery is damaged or the vehicle charging system may be faulty, stop and obtain qualified assistance rather than relying on a recondition mode."
           ]
+        },
+        {
+          "heading": "Choose 1A maintenance, 5A daily care or larger permitted charge current",
+          "body": "Ring RSC901 is a documented 1A maintainer; CTEK MXS 7.0 is specified for genuine 12V lead-acid batteries from 14–150Ah charging, maintenance up to 225Ah. MXS 10 is specified for 20–200Ah charging and maintenance up to 300Ah. Match battery manufacturer charging rating even when charger capacity range includes the battery.",
+          "points": [
+            "The Ring RSC908 manufacturer table lists 12V up to 8A/150Ah and 24V up to 4A/70Ah; verify chemistry-specific limits and vehicle instructions. https://shop.ringautomotive.com/media/catalog/product/file/UINS_RSC90x__ALL_1.pdf.",
+            "A larger amp rating does not by itself establish faster safe recharging. Do not select an oversized charger for a small battery."
+          ],
+          "reference": {
+            "label": "CTEK MXS 7.0 model specifications",
+            "url": "https://ctek.com/en-uk/products/mxs-7-0-uk"
+          }
+        },
+        {
+          "heading": "Temperature compensation, basic diagnostics and lithium compatibility",
+          "body": "CTEK MXS 5.0 Test and Charge includes manufacturer-described battery/status and alternator testing functions. MXS 10 adds an external temperature sensor. NXT 5 UK lists separate modes for compatible 12V lead-acid and lithium batteries and temperature compensation. These features do not establish that a failing battery or charging system can be repaired by a charger.",
+          "points": [
+            "Use only battery and vehicle-manufacturer approved chemistry, voltage, current and mode. A 12V lithium battery needs an explicitly supported chemistry and required BMS; this is not an EV traction battery charger.",
+            "Do not force-charge deeply discharged, frozen, damaged, swelling or leaking batteries and do not recondition without explicit compatibility approval. Seek qualified service for repeated failures."
+          ],
+          "reference": {
+            "label": "CTEK NXT 5 UK manufacturer specifications",
+            "url": "https://ctek.com/en-uk/products/nxt-5-uk"
+          }
+        },
+        {
+          "heading": "Eyelet, replacement clamps and extension compatibility",
+          "body": "CTEK CONNECT EYELET M8 is part 56-261, CONNECT CLAMP is 56-262 and the 2.5m extension cable 56-304 is specified for compatible chargers up to 10A. Similar-looking connectors or accessories from another family may carry different current ratings. CS FREE is an example whose maker states standard connectors are not suitable for its higher current.",
+          "points": [
+            "Confirm charger connector family and current, vehicle-approved connection and correct part number. For permanent leads or uncertainty, use qualified assistance. https://help.ctek.com/en/cs-free/Can-I-use-the-CS-FREE-with-my-other-CTEK-connectorsaccessories-17e2.",
+            "The extension is not a general-purpose mains extension or safe for a higher-current model. Do not modify cables, clamps, fuses or connection arrangements."
+          ],
+          "reference": {
+            "label": "CTEK CONNECT 2.5m exact spec",
+            "url": "https://ctek.com/en-uk/products/connect-2-5-m-extension-cable"
+          }
         }
       ],
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2027-01-01",
       "faqs": [
         {
           "question": "How do I choose a car battery charger?",
@@ -5911,6 +6102,14 @@
         {
           "question": "Which car battery charger has a good warranty?",
           "answer": "Among the listed UK options, CTEK documents a five-year limited warranty for the MXS 5.0 charger in its Power Kit (item 40-698), two years for accessories, and five years for the CT5 START/STOP UK (item 40-106). Confirm current terms and exact seller. These are lead-acid chargers; warranty length cannot override battery compatibility. Ring RSC906 has a different chemistry specification, and its comparable model-specific warranty duration is not verified here."
+        },
+        {
+          "question": "Can a 10A charger maintain a bigger battery than it charges?",
+          "answer": "Some manufacturer ratings specify different charging and maintenance capacities. Check the exact 12V mode, chemistry and current limits, not the higher maintenance number."
+        },
+        {
+          "question": "Can I use an ordinary CTEK extension with any charger?",
+          "answer": "No. Part 56-304 is specified for compatible CONNECT chargers up to 10A. Confirm the exact system and rating; never improvise connectors."
         }
       ]
     },
@@ -20663,7 +20862,7 @@
       "title": "12V car battery chargers and maintainers for US garages",
       "category": "Car Battery Chargers",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
@@ -20674,7 +20873,9 @@
         "Read the battery label for voltage, chemistry and amp-hours (Ah). Look up missing details by part number.",
         "Check the vehicle manual for charging restrictions and the battery maker’s permitted current.",
         "Order the US model with a matching 120 V outlet plug. Check the lead and connector in the exact package.",
-        "For immediate starting assistance, see the separate jump starter guide. These are plug-in chargers."
+        "For immediate starting assistance, see the separate jump starter guide. These are plug-in chargers.",
+        "Distinguish charging capacity from maintenance capacity and check the battery’s permitted current, especially for small batteries and leisure banks.",
+        "Match genuine leads, connectors and charger current rating. Do not improvise cable extensions, bypass safeguards or use recondition/force modes without specific approval from battery and vehicle manufacturers."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -20723,6 +20924,18 @@
           "reference": {
             "label": "CCOHS guidance on automotive lead-acid battery hazards",
             "url": "https://www.ccohs.ca/oshanswers/safety_haz/garages/batteries.html"
+          }
+        },
+        {
+          "heading": "Low-current maintainer or charger with basic status checks?",
+          "body": "NOCO GENIUS1 is specified as a 1A charger for supported batteries up to 30Ah charging capacity. CTEK MUS 4.3 Test and Charge specifies 1.2–110Ah lead-acid charging and basic battery/alternator indicators. Consider exact chemistry, voltage and allowed charge current before choosing; periodic status indicators do not diagnose a failed vehicle electrical system.",
+          "points": [
+            "A compatible maintainer can be used only under charger, battery and vehicle instructions. Do not use force-mode charging or recondition an uncertain or damaged battery.",
+            "Use ventilation and keep ignition sources away; avoid shorting terminals and do not improvise connectors. Seek qualified service for battery or charging faults. https://www.hse.gov.uk/pubns/indg139.pdf."
+          ],
+          "reference": {
+            "label": "NOCO GENIUS1 exact US specifications",
+            "url": "https://no.co/genius1/specs"
           }
         }
       ],
@@ -20794,6 +21007,40 @@
           "source": "https://no.co/genius10/specs",
           "sourceNote": "NOCO lists 10 A DC and 230 Ah as the charging ceiling.",
           "availabilityNote": "Model search only, not a verified direct listing. Check the code, supplied leads and local charging accessories with the seller."
+        },
+        {
+          "name": "NOCO GENIUS1 1A Battery Charger",
+          "bestFor": "Small battery charging and maintenance within manufacturer capacity range",
+          "pros": [
+            "Maker 1A, 6V/12V modes and charging capacity up to 30Ah",
+            "Temperature sensor and separate supported 12V lithium mode"
+          ],
+          "cons": [
+            "1A is slow for a larger battery; not a jump starter",
+            "Lithium requires specified chemistry/BMS; never override safety or charge damaged battery"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://no.co/genius1/specs",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "us_identifier": "NOCO GENIUS1 1A Battery Charger US"
+        },
+        {
+          "name": "CTEK MUS 4.3 Test and Charge Battery Charger",
+          "bestFor": "Compatible lead-acid battery charging with basic built-in status test",
+          "pros": [
+            "US manufacturer 4.3A unit and 1.2–110Ah range",
+            "Battery, starting power and alternator indication; five-year listed warranty"
+          ],
+          "cons": [
+            "Status indication does not replace professional diagnosis",
+            "US mains model and chemistry limitations; do not use reconditioning indiscriminately"
+          ],
+          "verdict": "Select only for vehicle and battery manufacturer-approved voltage, chemistry, Ah and permitted charge current. Use approved accessories, ventilation and exact instructions. Seek qualified service where uncertain; no repair or force charging.",
+          "source": "https://ctek.com/en-us/products/mus-4-3-test-charge",
+          "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
+          "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
+          "us_identifier": "CTEK MUS 4.3 Test and Charge Battery Charger US"
         }
       ],
       "faqs": [
@@ -20804,6 +21051,10 @@
         {
           "question": "Can I use a charger as a roadside booster?",
           "answer": "These chargers need mains power and supply charging current. For starting assistance away from a garage, check whether the vehicle permits a compatible jump pack."
+        },
+        {
+          "question": "Is a battery tester inside a charger the same as a professional diagnosis?",
+          "answer": "No. It can provide defined manufacturer status indications but does not establish why a vehicle is not charging or starting. Seek qualified assessment for repeat faults."
         }
       ]
     },
