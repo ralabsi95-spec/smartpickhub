@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2200,
+    "productCount": 2211,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12741,7 +12741,7 @@
       "title": "Home Weather Stations: Four Ecowitt Kits for UK and US Homes",
       "category": "Home Monitoring",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Choose a garden weather station by wind and rain sensor placement, console or gateway access, and the right 868 or 915 MHz radio version.",
@@ -12780,6 +12780,43 @@
           "reference": {
             "label": "Home Assistant Ecowitt gateway compatibility",
             "url": "https://www.home-assistant.io/integrations/ecowitt/"
+          }
+        },
+        {
+          "heading": "Choose cup and vane, ultrasonic wind, or a separate anemometer",
+          "body": "Ambient WS-2902D and Davis Vantage Vue use combined outdoor arrays; choose an unobstructed, serviceable location and accept the tradeoff between the best place for wind and rainfall. Ambient WS-5000 separates the ultrasonic wind array and rain gauge; Davis Pro2 6252 uses a separate anemometer. WS-4000 and Tempest use ultrasonic wind and haptic rain. These designs are not evidence that one gives more accurate readings in your garden.",
+          "points": [
+            "Compare actual sensor siting, wind obstructions and rainfall exposure, and follow the exact installation manual. Avoid hazardous roof access or improvised mounts.",
+            "An ultrasonic wind sensor does not prove that a separate rain gauge has no moving parts. Compare haptic versus physical rainfall measurement as distinct methods.",
+            "For rainfall, choose an unobstructed level location following local weather-service guidance: https://www.weather.gov/ilx/swop-rainfall. Home station readings do not replace official weather warnings."
+          ],
+          "reference": {
+            "label": "Ambient Weather station sensor comparison",
+            "url": "https://ambientweather.com/compare-weather-stations-compatible-sensors"
+          }
+        },
+        {
+          "heading": "Display, gateway and data access are separate choices",
+          "body": "Ecowitt GW3002 includes a GW3000 gateway and WS69 sensor but not a physical display; the maker documents Ethernet/Wi-Fi and microSD local network download. Compatible Ecowitt local push can integrate with Home Assistant. Davis WeatherLink Console displays local readings; optional WeatherLink online data functions may depend on plan. Ambient WS-2000/5000 have documented SD export. Tempest has a powered Wi-Fi hub and no bundled display; its maker documents local UDP/BLE but cloud forecasts need internet.",
+          "points": [
+            "Check which historical data remains available without a paid service. A browser dashboard or mobile app is not the same as an always-on physical console.",
+            "Bresser 7003300 lists upload to supported web weather networks, not a bundled standalone app. Check service account, privacy and connectivity before buying."
+          ],
+          "reference": {
+            "label": "Ecowitt local integration documentation",
+            "url": "https://www.home-assistant.io/integrations/ecowitt/"
+          }
+        },
+        {
+          "heading": "Radio region and replacement parts",
+          "body": "Ecowitt WS69 and GW3002 have separate 868 MHz UK and 915 MHz US variants. Confirm exact compatible gateway/console and revision before ordering a replacement outdoor array. Ambient WS-5000-ARRAY is a separate replacement for the specified compatible station configurations; the rain collector is not part of this item.",
+          "points": [
+            "Never mix regional radio variants or infer compatibility from a visually similar housing. Verify exact product identifiers and the manufacturer compatibility list.",
+            "A replacement sensor can preserve a working console, but check any additional compatible mounting parts, power and current availability."
+          ],
+          "reference": {
+            "label": "Ecowitt WS69 manufacturer replacement information",
+            "url": "https://shop.ecowitt.com/en-gb/collections/all-products/products/ws69"
           }
         }
       ],
@@ -12855,6 +12892,203 @@
           "source": "https://shop.ecowitt.com/products/hp2553h",
           "sourceNote": "Ecowitt specifies the split sensors, console and Weather Underground upload support.",
           "availabilityNote": "Match the receiver, outdoor sensor codes and regional radio frequency. A console or gateway sold alone is an incomplete kit."
+        },
+        {
+          "name": "Ecowitt GW3002 GW3000 + WS69 weather station",
+          "bestFor": "Display-free local network monitoring",
+          "pros": [
+            "GW3000 gateway with Ethernet/Wi-Fi and WS69 outdoor sensor",
+            "Manufacturer documents local network microSD data download and compatible expansion"
+          ],
+          "cons": [
+            "No indoor display bundled; separate appropriate network service",
+            "Choose correct 915 MHz US or 868 MHz UK version, same-family compatible sensor"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://shop.ecowitt.com/collections/weather-station/products/gw3002",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ecowitt GW3002 GW3000 WS69 915 MHz US",
+          "uk_identifier": "Ecowitt GW3002 GW3000 WS69 868 MHz UK"
+        },
+        {
+          "name": "Ambient Weather WS-2902D",
+          "bestFor": "US all-in-one outdoor sensor with colour display",
+          "pros": [
+            "Cup wind sensor, vane, rain collector and solar/UV readings",
+            "Local LCD and Ambient Weather Network remote service"
+          ],
+          "cons": [
+            "Combined array placement can compromise individual siting",
+            "Verify exact D revision and optional service requirements; no accuracy claim"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://ambientweather.com/ws-2902-smart-weather-station",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ambient Weather WS-2902D US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ambient Weather WS-2000",
+          "bestFor": "US expanded colour-display weather system",
+          "pros": [
+            "Colour tablet console, outdoor sensor array and separate WH32B indoor temperature/humidity/barometer",
+            "Optional compatible sensors; documented console SD data export"
+          ],
+          "cons": [
+            "Kit and supported sensor revisions must match",
+            "Wi-Fi upload and display are separate; no claim of universal automation"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://ambientweather.com/ws-2000-smart-weather-station",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ambient Weather WS-2000 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ambient Weather WS-5000",
+          "bestFor": "US ultrasonic wind plus separate rain collector",
+          "pros": [
+            "Ultrasonic wind array, separate rain gauge, indoor WH32B and TFT console",
+            "Manufacturer SD export guidance for console history"
+          ],
+          "cons": [
+            "Ultrasonic wind does not imply entire system has no moving parts",
+            "Separate rain siting and powered console; check compatible replacement arrays"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://ambientweather.com/ws-5000-ultrasonic-smart-weather-station",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ambient Weather WS-5000 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ambient Weather WS-4000",
+          "bestFor": "US solar ultrasonic and haptic rain with local console",
+          "pros": [
+            "Ultrasonic wind and haptic rain sensing, no moving outdoor sensing parts",
+            "Colour TFT and indoor thermo-hygro-barometer, compatible optional sensors"
+          ],
+          "cons": [
+            "Haptic and tipping-bucket rainfall use different methods; do not assume equal readings",
+            "Check exact sensor power, siting and network features"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://ambientweather.com/ws-4000-solar-powered-ultrasonic-wi-fi-weather-station",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ambient Weather WS-4000 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Davis Vantage Vue WeatherLink Console 6242",
+          "bestFor": "Local console with all-in-one outdoor sensor suite",
+          "pros": [
+            "Integrated outdoor sensor suite with solar power and backup battery",
+            "WeatherLink Console for local readings; optional online services"
+          ],
+          "cons": [
+            "One mounting point cannot optimize wind and rain siting simultaneously",
+            "Check exact regional kit; online history/export features and optional plan differ"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://www.davisinstruments.com/collections/best-sellers/products/vantage-vue-weather-station-with-weatherlink-console",
+          "sourceNote": "Manufacturer exact model evidence; UK market documentation: https://www.enviromonitors.co.uk/davis-vantage-vue-weather-station-with-weatherlink-console-6242uk.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Davis Vantage Vue WeatherLink Console 6242 US",
+          "uk_identifier": "Davis Vantage Vue WeatherLink Console 6242UK UK"
+        },
+        {
+          "name": "Davis Vantage Pro2 Standard Radiation Shield WeatherLink Console 6252",
+          "bestFor": "Separate wind and rain/temperature assembly",
+          "pros": [
+            "Separate wired-to-suite anemometer and rain/temp/humidity assembly",
+            "Local WeatherLink Console and compatible expansion"
+          ],
+          "cons": [
+            "More installation planning and cable constraints; do not improvise roof access",
+            "Some WeatherLink online data functions require optional plan; verify regional hardware"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://www.davisinstruments.com/products/wireless-vantage-pro2-weather-station-with-standard-radiation-shield-and-weatherlink-console",
+          "sourceNote": "Manufacturer exact model evidence; UK market documentation: https://weathershop.co.uk/collections/humidity/products/vantage-pro2-standard-radiation-shield-weatherlink-console-6252.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Davis Vantage Pro2 WeatherLink Console 6252 US",
+          "uk_identifier": "Davis Vantage Pro2 WeatherLink Console 6252UK UK"
+        },
+        {
+          "name": "Bresser 7003300 7-in-1 weather station",
+          "bestFor": "UK colour indoor console with expandable outdoor array",
+          "pros": [
+            "868 MHz UK model, 7.4-inch colour display and 7-in-1 outdoor sensor",
+            "Wi-Fi uploads to specified weather services and supports compatible additional sensors"
+          ],
+          "cons": [
+            "No standalone smartphone app claim (supported web services instead)",
+            "Confirm regional radio, optional sensors and actual outdoor mounting location"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://www.bresseruk.com/p/bresser-wi-fi-comfort-weather-station-with-7-in-1-professional-sensor-and-modern-colour-display-7003300",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "uk_identifier": "Bresser 7003300 7-in-1 weather station UK"
+        },
+        {
+          "name": "Tempest Weather System",
+          "bestFor": "Display-free outdoor ultrasonic wind and haptic rain readings",
+          "pros": [
+            "Solar-powered sensor, included Wi-Fi hub and mounting options",
+            "Manufacturer local UDP/BLE options with powered hub; standard consumer no subscription"
+          ],
+          "cons": [
+            "No physical indoor display bundled; network/forecast cloud functions need internet",
+            "Haptic rain readings depend on mounting and conditions; purchase correct market variant"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://shop.tempest.earth/products/tempest",
+          "sourceNote": "Manufacturer exact model evidence; UK market documentation: https://shop.tempest.earth/en-gb/collections/featured/products/tempest-uk.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Tempest Weather System US",
+          "uk_identifier": "Tempest Weather System UK"
+        },
+        {
+          "name": "Ecowitt WS69 replacement outdoor sensor array",
+          "bestFor": "Replacement compatible Ecowitt gateway/console array",
+          "pros": [
+            "Manufacturer offers regional 868/915 MHz versions",
+            "Replace exact supported sensor family rather than replacing a complete working station"
+          ],
+          "cons": [
+            "Compatibility depends on gateway/console and radio region",
+            "Not standalone display or entire station; verify current supply and commissioning requirements"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://shop.ecowitt.com/en-gb/collections/all-products/products/ws69",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ecowitt WS69 replacement outdoor sensor 915 MHz US",
+          "uk_identifier": "Ecowitt WS69 replacement outdoor sensor 868 MHz UK"
+        },
+        {
+          "name": "Ambient Weather WS-5000-ARRAY ultrasonic replacement array",
+          "bestFor": "US compatible wind/outdoor replacement array",
+          "pros": [
+            "Manufacturer exact replacement for specified WS-5000/WS-2000 configurations",
+            "Preserve existing compatible console and separate rain gauge"
+          ],
+          "cons": [
+            "Rain gauge not included; confirm supported model revision before ordering",
+            "Do not assume compatibility with WS-2902 or other brands"
+          ],
+          "verdict": "Compare actual sensor locations, regional radio compatibility, data and power arrangements. No measured weather accuracy or guaranteed forecasting claim.",
+          "source": "https://ambientweather.com/amwewsreulan.html",
+          "sourceNote": "Manufacturer exact model evidence.",
+          "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
+          "us_identifier": "Ambient Weather WS-5000-ARRAY ultrasonic replacement array US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
