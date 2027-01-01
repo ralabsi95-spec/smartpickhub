@@ -123,7 +123,7 @@ export const relatedGuideSlugs = {
   'usb-microphones-streaming-podcasting-us-uk': ['webcams-video-calls-streaming-us-uk'],
   'drawing-tablets-pen-displays-us-uk': ['tablets-for-work-study-us-uk'],
   'smart-plugs-energy-monitoring-us-uk': ['smart-table-lamps-us-uk', 'smart-bulbs-lighting-us-uk', 'smart-thermostats-us', 'smart-thermostats-uk-buying-guide', 'wifi-7-home-mesh-routers-us-uk', 'smart-led-light-strips-us', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us'],
-  'smart-bulbs-lighting-us-uk': ['smart-table-lamps-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'sunrise-alarm-clocks-us', 'solar-garden-lights-us', 'solar-garden-lights-uk-buying-guide', 'smart-led-light-strips-us', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us'],
+  'smart-bulbs-lighting-us-uk': ['smart-table-lamps-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'sunrise-alarm-clocks-us', 'solar-garden-lights-us', 'solar-garden-lights-uk-buying-guide', 'smart-led-light-strips-us', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us', 'smart-dimmer-switches-uk-buying-guide'],
   'standing-desks-us-uk': ['ergonomic-office-chairs-us-uk', 'home-office-ergonomics-us-uk', 'monitor-arms-us-uk', 'laptop-stands-us-uk'],
   'ergonomic-office-chairs-us-uk': ['standing-desks-us-uk', 'home-office-ergonomics-us-uk'],
   'cordless-impact-drivers-us-uk': ['cordless-drills-us-uk', 'random-orbit-sanders-us-uk'],
@@ -322,6 +322,7 @@ export const relatedGuideSlugs = {
   'wire-free-robot-lawn-mowers-us': ['robot-lawn-mowers-us', 'battery-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'wire-free-robot-lawn-mowers-uk-buying-guide'],
   'wire-free-robot-lawn-mowers-uk-buying-guide': ['wire-free-robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'battery-lawn-mowers-uk-buying-guide'],
   'smart-led-light-strips-us': ['smart-bulbs-lighting-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us'],
-  'smart-led-light-strips-uk-buying-guide': ['smart-led-light-strips-us', 'smart-bulbs-lighting-us-uk', 'smart-plugs-energy-monitoring-us-uk'],
-  'smart-dimmer-switches-us': ['smart-bulbs-lighting-us-uk', 'smart-led-light-strips-us', 'smart-plugs-energy-monitoring-us-uk'],
+  'smart-led-light-strips-uk-buying-guide': ['smart-led-light-strips-us', 'smart-bulbs-lighting-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'smart-dimmer-switches-uk-buying-guide'],
+  'smart-dimmer-switches-us': ['smart-bulbs-lighting-us-uk', 'smart-led-light-strips-us', 'smart-plugs-energy-monitoring-us-uk', 'smart-dimmer-switches-uk-buying-guide'],
+  'smart-dimmer-switches-uk-buying-guide': ['smart-dimmer-switches-us', 'smart-bulbs-lighting-us-uk', 'smart-led-light-strips-uk-buying-guide'],
 } as const;
