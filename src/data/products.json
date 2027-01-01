@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2838,
+    "productCount": 2846,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -34862,7 +34862,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 12 powered desktop audio systems by USB audio and power, analogue, Bluetooth, optical, compact soundbar, stereo and subwoofer options.",
+      "summary": "Compare 20 powered desktop audio choices by USB and analogue inputs, studio interfaces, Bluetooth, optical, supported console audio, compact soundbar and stereo/subwoofer placement.",
       "seoTitle": "Best Computer Speakers US & UK | 2.0, 2.1 & USB-C",
       "seoDescription": "Compare 12 PC speakers including Creative, Logitech and Edifier. Match USB audio and power, stereo or subwoofer, desk space and controls.",
       "introduction": "Start with the space beside the screen and the audio output your computer actually provides. A 2.0 stereo pair uses less room than a 2.1 package with a separate subwoofer; powered bookshelf speakers can offer different connections but occupy more desk space. These 12 models are specification-based choices, not listening-test rankings. This guide is separate from portable battery speakers and TV soundbars.",
@@ -34949,6 +34949,31 @@
           "reference": {
             "label": "Logitech Z533 specification",
             "url": "https://www.logitech.com/en-us/shop/p/z533-multimedia-speaker-system.980-001053"
+          }
+        },
+        {
+          "heading": "Match studio-monitor inputs and consumer sources",
+          "body": "MR3 and MR4 have balanced TRS inputs for suitable audio interfaces, while MR4 uses wired audio without a USB or Bluetooth claim. QR65 separates USB audio and charging; maximum output depends on the documented sharing rules.",
+          "points": [
+            "Check source output, connector and level.",
+            "Compare driver configuration and manufacturer RMS ratings only under comparable conditions; no listening test is implied."
+          ],
+          "reference": {
+            "label": "Edifier MR3 exact model",
+            "url": "https://www.edifier.com/us/p/studio-monitors/mr3"
+          }
+        },
+        {
+          "heading": "PC, console and under-monitor clearance",
+          "body": "Razer Nommo V2 and V2 X list USB support for PC and PlayStation 4/5. The Leviathan V2 X lists PC USB; do not assume the same console support. The 400 mm Razer bar and 510 × 102.7 × 82.6 mm Sound Blaster GS5 require measured monitor stand and cable clearance.",
+          "points": [
+            "Check exact host and port, adapters and manufacturer documentation rather than assuming every USB or Bluetooth connection handles audio.",
+            "Keep the Nommo V2 downward-firing subwoofer clear per instructions; it is not a downward-firing satellite speaker.",
+            "If power adapter replacement is necessary, use only a genuine manufacturer-listed exact regional part; do not substitute by connector shape."
+          ],
+          "reference": {
+            "label": "Creative GS5 setup support",
+            "url": "https://support.creative.com/kb/ShowArticle.aspx?sid=201107"
           }
         }
       ],
@@ -35173,6 +35198,150 @@
           "source": "https://us.edifier.com/products/r1700bts",
           "sourceNote": "Manufacturer US and UK product documentation: https://www.edifier.com/uk/p/bookshelf-speakers/r1700bts. Regional adapter and port compatibility matter; no listening or latency measurements.",
           "availabilityNote": "Exact regional Amazon model search; not verified direct listing, stock or price. Check model, voltage, cable/adapter bundle and seller."
+        },
+        {
+          "name": "Edifier MR3 desktop studio monitors",
+          "us_identifier": "Edifier MR3 desktop studio monitors US",
+          "bestFor": "Balanced wired inputs plus Bluetooth",
+          "pros": [
+            "3.5 in mid-low and 1 in tweeter, 18 W × 2 RMS listed",
+            "TRS, RCA, 3.5 mm and Bluetooth 5.4; placement controls"
+          ],
+          "cons": [
+            "Active unit 125.5 × 220 × 185 mm; check cable clearance",
+            "No independent acoustic or mixing accuracy test"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.edifier.com/us/p/studio-monitors/mr3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/studio-monitors/mr3.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier MR3 desktop studio monitors UK"
+        },
+        {
+          "name": "Edifier MR4 desktop studio monitors",
+          "us_identifier": "Edifier MR4 desktop studio monitors US",
+          "bestFor": "Wired desktop monitoring and listening",
+          "pros": [
+            "4 in woofer and 1 in tweeter",
+            "Balanced TRS, RCA, front AUX/headphone and monitor/music modes"
+          ],
+          "cons": [
+            "No USB audio or Bluetooth capability claimed",
+            "Check interface level and physical footprint"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.edifier.com/products/mr4",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/studio-monitors/mr4.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier MR4 desktop studio monitors UK"
+        },
+        {
+          "name": "Edifier QR65 desktop speakers",
+          "us_identifier": "Edifier QR65 desktop speakers US",
+          "bestFor": "USB audio and separate charging ports",
+          "pros": [
+            "USB-A audio, RCA, Bluetooth 5.3 and sub output",
+            "Separate GaN charging ports up to 65 W, shared limits per maker"
+          ],
+          "cons": [
+            "Charging capability is not USB audio compatibility",
+            "Active unit 141.5 × 213 × 216.8 mm; verify space"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.edifier.com/int/us/p/wireless-speakers/qr65",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/computer-speakers/qr65.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier QR65 desktop speakers UK"
+        },
+        {
+          "name": "Razer Nommo V2 X 2.0 desktop speakers",
+          "us_identifier": "Razer Nommo V2 X 2.0 desktop speakers US",
+          "bestFor": "PC and supported PlayStation USB stereo",
+          "pros": [
+            "3 in full-range drivers, 130 × 184 × 180 mm satellites",
+            "USB PC/PS4/PS5; Bluetooth mobile/Switch per maker"
+          ],
+          "cons": [
+            "Do not assume PlayStation Bluetooth audio",
+            "Clear rear bass ports and check optional app requirements"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-nommo-v2-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-nommo-v2-x.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Nommo V2 X 2.0 desktop speakers UK"
+        },
+        {
+          "name": "Razer Nommo V2 2.1 desktop speakers",
+          "us_identifier": "Razer Nommo V2 2.1 desktop speakers US",
+          "bestFor": "Stereo with separate wired subwoofer",
+          "pros": [
+            "Wired 5.5 in downward-firing subwoofer",
+            "Supported USB PC/PS4/PS5; optional control pod"
+          ],
+          "cons": [
+            "Allow floor and wire clearance",
+            "Subwoofer orientation is not an independent sound quality result"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-nommo-v2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-nommo-v2.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Nommo V2 2.1 desktop speakers UK"
+        },
+        {
+          "name": "Razer Leviathan V2 X PC soundbar",
+          "us_identifier": "Razer Leviathan V2 X PC soundbar US",
+          "bestFor": "Compact under-monitor desktop audio",
+          "pros": [
+            "400 mm length; two full-range drivers and passive radiators",
+            "USB-C power/data and Bluetooth mobile/Switch"
+          ],
+          "cons": [
+            "PC USB supported; no PS5 support assumed",
+            "Output depends on source power and space"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-leviathan-v2-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-leviathan-v2-x.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Leviathan V2 X PC soundbar UK"
+        },
+        {
+          "name": "Creative Pebble Nova desktop speakers",
+          "us_identifier": "Creative Pebble Nova desktop speakers US",
+          "bestFor": "Separate adapter and multiple supported inputs",
+          "pros": [
+            "Coaxial 3 in woofer and 1 in tweeter",
+            "Included 65 W PD adapter, USB-C audio, 3.5 mm AUX and Bluetooth"
+          ],
+          "cons": [
+            "Check exact host compatibility and regional power supply",
+            "Use only maker-confirmed genuine replacement adapter"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.creative.com/p/speakers/creative-pebble-nova",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.creative.com/p/speakers/creative-pebble-nova; Regional parts: https://us.creative.com/p/replacement-parts and https://uk.creative.com/p/replacement-parts.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Creative Pebble Nova desktop speakers UK"
+        },
+        {
+          "name": "Creative Sound Blaster GS5 MF8470 soundbar",
+          "us_identifier": "Creative Sound Blaster GS5 MF8470 soundbar US",
+          "bestFor": "Under-monitor wired and Bluetooth audio",
+          "pros": [
+            "510 × 102.7 × 82.6 mm; 2 × 15 W RMS maker rating",
+            "USB-C audio, optical, 3.5 mm, Bluetooth and headphone connection"
+          ],
+          "cons": [
+            "Check monitor stand depth and cable clearance",
+            "PS5 adapter not included per support; do not assume universal connection"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.creative.com/p/speakers/sound-blaster-gs5",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.creative.com/p/speakers/sound-blaster-gs5; https://support.creative.com/kb/ShowArticle.aspx?sid=201107.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Creative Sound Blaster GS5 MF8470 soundbar UK"
         }
       ],
       "faqs": [
