@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
+import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
 
 const root = 'dist';
 const errors = [];
@@ -243,10 +244,10 @@ for (const file of htmlFiles) {
     const ukLinks = amazonLinks.filter(link => link.market === 'uk');
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
-    const expectedUsLinks = guide.products.filter(product => product.us_identifier).length * 2;
+    const expectedUsLinks = guide.products.filter(product => !productSafetyHold(product) && product.us_identifier).length * 2;
     const productUsLinks = usLinks.filter(link => !link.quickMarket);
     if (productUsLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US product links (' + expectedUsLinks + '); found ' + productUsLinks.length);
-    const expectedUkLinks = guide.products.filter(product => product.uk_identifier).length * 2;
+    const expectedUkLinks = guide.products.filter(product => !productSafetyHold(product) && product.uk_identifier).length * 2;
     const productUkLinks = ukLinks.filter(link => !link.quickMarket);
     if (productUkLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK product links (' + expectedUkLinks + '); found ' + productUkLinks.length);
     const earlyStart = html.indexOf('id="quick-shopping"');
@@ -279,6 +280,17 @@ for (const file of htmlFiles) {
       if (!(link.url.pathname.startsWith('/s') && link.url.searchParams.has('k')) && !/^\/dp\/[A-Z0-9]{10}$/.test(link.url.pathname)) routeErrors.push('Amazon UK link is neither a search URL nor a verified ASIN URL');
     }
     for (const product of guide.products) {
+      const hold = productSafetyHold(product);
+      if (hold) {
+        const id = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
+        const start = html.indexOf(id);
+        const end = start >= 0 ? html.indexOf('</section>', start) : -1;
+        const heldSection = start >= 0 && end > start ? html.slice(start, end) : '';
+        if (!heldSection.includes('data-product-safety-hold') || !heldSection.includes(hold.source) || !html.includes('data-product-safety-notice')) routeErrors.push('missing visible official recall warning for ' + product.name);
+        if (amazonLinks.some(link => product[link.market + '_identifier'] && matchesIdentifier(link.url, product[link.market + '_identifier']))) routeErrors.push('held product must have no marketplace link: ' + product.name);
+        if (heldSection.includes('class="early-product-actions"') || heldSection.includes('class="affiliate-context"')) routeErrors.push('held product must not expose purchase buttons: ' + product.name);
+        continue;
+      }
       if (product.us_identifier && !productUsLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
       if (product.uk_identifier && !productUkLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
       const productSectionId = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
