@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1843,
+    "productCount": 1849,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -62345,6 +62345,211 @@
         {
           "question": "Is the UK Boiler Upgrade Scheme available everywhere?",
           "answer": "No. It applies to eligible England and Wales installations; check devolved arrangements for Scotland and Northern Ireland."
+        }
+      ]
+    },
+    {
+      "slug": "home-battery-storage-uk",
+      "title": "Home Battery Storage UK: Compare Solar Retrofit, Grid Charging and Backup",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare UK home energy storage by usable capacity, power, existing inverter compatibility, approved backup, tariff economics and certified installation.",
+      "seoTitle": "Best Home Battery Storage UK: Solar Retrofit and Backup Systems",
+      "seoDescription": "Compare UK home batteries from Tesla, Enphase and SolarEdge by usable energy, inverter fit, safe siting, backup capability and installers.",
+      "introduction": "A fixed home battery is not a portable power station or a DIY electrical project. Compare your actual electricity use, existing solar equipment, approved grid connection and backup needs with a qualified installer. Battery kWh are stored energy while kW or kVA describe output capability; neither alone promises that a battery will run an entire house. Obtain a complete installed quote and consider safety, service continuity and warranty.",
+      "buyingChecklist": [
+        "Use measured consumption and solar surplus rather than bedroom count to compare usable capacity, reserve and output.",
+        "Verify existing inverter, phase, current regional certification and approved DNO connection.",
+        "Compare AC-to-AC efficiency at comparable conditions, warranty retention, cycle/throughput terms and standby consumption evidence.",
+        "Have qualified professionals assess approved siting, protection, fire safety, backup scope and commissioning; never open or alter equipment.",
+        "Compare complete quotes, actual electricity and export tariff terms, aftercare, manufacturer solvency and safety alerts."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Usable energy, output and time",
+          "body": "Tesla Powerwall 3 documents 13.5kWh nominal AC battery energy; Enphase IQ Battery 5P lists 5kWh usable capacity per unit; SolarEdge Home Battery 400V lists 9.7kWh usable energy in regional data. These metrics are not identical to energy delivered in every situation.",
+          "points": [
+            "Separate nominal and usable energy, protective reserves, continuous output and short-duration peak rating. Compare matched efficiency and temperature conditions, not AC-to-AC against DC-only results.",
+            "Compare measured household load and solar surplus. Heat pump or EV use may rapidly consume stored energy; a larger battery is not automatically economical. Ask for site-specific modelling, not a universal runtime promise."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust energy storage",
+            "url": "https://energysavingtrust.org.uk/advice/storing-energy"
+          }
+        },
+        {
+          "heading": "Retrofit, AC/DC coupling and expansion",
+          "body": "AC-coupled systems may suit some existing PV installations; a DC-coupled battery requires an exact supported inverter and approved architecture. Tesla Powerwall 3 includes an integrated solar inverter; its separate expansion unit is not a standalone inverter. Enphase 5P and FlexPhase have distinct model codes; SolarEdge 400V and 48V are different ecosystems.",
+          "points": [
+            "Ask for written exact compatibility, revision, current certification, phase and expansion limits; do not connect arbitrary batteries or replace modules yourself.",
+            "The installer must handle local network requirements including applicable G98/G99 and export limitation assessment. Request appropriate connection documentation."
+          ],
+          "reference": {
+            "label": "Energy Networks Association connection process",
+            "url": "https://www.energynetworks.org/newsroom/online-platform-ena-connect-direct-reaches-nearly-100-000-applications"
+          }
+        },
+        {
+          "heading": "Approved backup is different from stored energy",
+          "body": "A grid-connected battery may not provide electricity during a power cut unless explicitly designed and approved for backup. The Enphase FlexPhase datasheet requires IQ System Controller 3 INT for backup; Tesla and SolarEdge likewise require compatible equipment and site design.",
+          "points": [
+            "Compare whole-home versus selected essential circuits, confirmed continuous/peak output, reserve and actual protected loads with the installer.",
+            "Do not rely on domestic battery backup for life-critical medical equipment; arrange a separate professionally advised continuity plan where needed."
+          ],
+          "reference": {
+            "label": "Enphase regional FlexPhase data",
+            "url": "https://enphase.com/en-gb/media/27600"
+          }
+        },
+        {
+          "heading": "Safe siting, recalls and warranty continuity",
+          "body": "Battery location, approved protection and ventilation, access, structural support and fire safety must be assessed by qualified professionals. The UK government describes PAS 63100 as a domestic battery fire-safety baseline. No chemical type, enclosure or laboratory result makes an installed battery risk-free.",
+          "points": [
+            "OPSS September 2026 alert concerns affected Tesla Powerwall 2 units, not a statement about Powerwall 3: https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-tesla-powerwall-2-2609-0219. OPSS has a separate LG RESU ESS affected-cell recall: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-resu-ess-home-batteries-lg-ess-battery-division-2103-0025. Use official serial/affected-unit guidance and qualified manufacturer remedy.",
+            "GivEnergy Ltd entered administration 9 April 2026; ESA advises existing owners to contact the seller/installer for support and never tamper with the battery. Do not assume its previous hardware warranty remains enforceable. https://esa-uk.org/givenergy-faqs/. Check actual warranty issuer, software access, aftercare and end-of-life responsibility for any proposed purchase."
+          ],
+          "reference": {
+            "label": "UK government domestic battery fire safety context",
+            "url": "https://www.gov.uk/government/calls-for-evidence/assessing-the-case-for-community-batteries/assessing-the-case-for-community-batteries-call-for-evidence-accessible-webpage"
+          }
+        },
+        {
+          "heading": "Tariff savings and complete installed quote",
+          "body": "Compare actual grid import time-of-use tariffs, solar self-consumption, export arrangements, degradation, standby losses and full installed cost. Eligibility and contract terms vary; do not assume a named tariff or automatic exporting of grid-charged electricity.",
+          "points": [
+            "Get equivalent itemised quotations, current MCS installer and product certification, written ongoing service conditions and warranty. https://www.mcscertified.com/wp-content/uploads/2026/09/MCS-Installer-Operating-Requirements_MCS2.0_2026.pdf.",
+            "Ofgem SEG applies to eligible Great Britain generators; verify supplier terms for PV and storage separately. https://www.ofgem.gov.uk/environmental-and-social-schemes/smart-export-guarantee-seg/generators. HMRC Notice 708/6 describes qualifying installed electrical battery storage and the temporary zero VAT treatment; ask the installer to verify the applicable supply/date and current rules: https://www.gov.uk/guidance/vat-on-energy-saving-materials-and-heating-equipment-notice-7086."
+          ],
+          "reference": {
+            "label": "Energy Saving Trust energy storage economics",
+            "url": "https://energysavingtrust.org.uk/advice/storing-energy"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Tesla Powerwall 3 Home Battery",
+          "bestFor": "A new professionally specified solar and storage or approved retrofit system",
+          "uk_identifier": "Tesla Powerwall 3 Home Battery Powerwall 3 13.5 kWh UK",
+          "pros": [
+            "UK datasheet identifies 13.5kWh nominal AC battery energy",
+            "Integrated solar inverter and compatible Tesla Gateway ecosystem"
+          ],
+          "cons": [
+            "Actual delivered energy and output vary with approved settings, load and temperature",
+            "Outage backup needs the approved architecture and qualified installation; Powerwall 2 is a different model subject to a UK alert"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.tesla.com/en_GB/powerwall",
+          "sourceNote": "Exact UK regional product or documented variant Powerwall 3 13.5 kWh UK; https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/Datasheet/en-uk/Powerwall-3-Datasheet-EN.pdf. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Tesla Powerwall 3 Expansion",
+          "bestFor": "Increasing energy capacity in an approved existing Powerwall 3 system",
+          "uk_identifier": "Tesla Powerwall 3 Expansion 1807000-xx-y 13.5kWh",
+          "pros": [
+            "UK maker documents exact expansion model family and 13.5kWh usable battery energy",
+            "Separate capacity module designed for compatible Powerwall 3"
+          ],
+          "cons": [
+            "Not a standalone home battery or additional inverter",
+            "Verify exact suffix and approved system expansion limits, no DIY fitting"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/BackupGateway/2/en-gb/GUID-4437D18F-8C6F-4782-B475-6AC3C9FF56B5.html",
+          "sourceNote": "Exact UK regional product or documented variant 1807000-xx-y 13.5kWh; https://www.tesla.com/en_GB/support/energy/powerwall/learn/what-expect-powerwall-3. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Enphase IQ Battery 5P",
+          "bestFor": "An assessed module-level AC-coupled storage system",
+          "uk_identifier": "Enphase IQ Battery 5P IQBATTERY-5P-1P-INT",
+          "pros": [
+            "UK launch documents 5kWh modular battery",
+            "International datasheet identifies exact single-phase model"
+          ],
+          "cons": [
+            "Check exact UK output rating and approved backup equipment, not international power headline",
+            "Limited usable energy per unit; actual runtime depends on load and reserve"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://investor.enphase.com/news-releases/news-release-details/enphase-energy-launches-new-home-energy-systems-united-kingdom",
+          "sourceNote": "Exact UK regional product or documented variant IQBATTERY-5P-1P-INT; https://enphase.com/en-gb/media/17081. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "Enphase IQ Battery 5P with FlexPhase",
+          "bestFor": "An assessed AC-coupled single or three-phase design",
+          "uk_identifier": "Enphase IQ Battery 5P with FlexPhase IQBATTERY-5P-3P-INT",
+          "pros": [
+            "Manufacturer EMEA datasheet identifies exact model and 5kWh usable capacity",
+            "UK warranty schedule identifies this exact order code"
+          ],
+          "cons": [
+            "Verify current regional availability and applicable phase/output limitations",
+            "Backup requires IQ System Controller 3 INT within the approved architecture"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://enphase.com/en-gb/media/27600",
+          "sourceNote": "Exact UK regional product or documented variant IQBATTERY-5P-3P-INT; https://enphase.com/en-gb/download/warranty-update-enphase-energy-limited-warranty-5p-battery-flexphase-uk-2025-09. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "SolarEdge Home Battery 400V",
+          "bestFor": "A compatible professionally assessed SolarEdge single-phase storage system",
+          "uk_identifier": "SolarEdge Home Battery 400V BAT-10K1P 9.7kWh",
+          "pros": [
+            "Regional datasheet identifies 9.7kWh usable energy under stated conditions",
+            "UK maker documents compatible inverter and monitoring ecosystem"
+          ],
+          "cons": [
+            "Not universal DC compatibility; exact inverter model and revision matter",
+            "Check warranty conditions, site temperature and approved backup equipment"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.solaredge.com/uk/products/residential/storage-and-backup/solaredge-home-battery-400v",
+          "sourceNote": "Exact UK regional product or documented variant BAT-10K1P 9.7kWh; https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-battery-400v-datasheet-eng.pdf. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        },
+        {
+          "name": "SolarEdge Home Battery 48V",
+          "bestFor": "Modular storage for a compatible SolarEdge three-phase design",
+          "uk_identifier": "SolarEdge Home Battery 48V BAT-05K48M0B-02",
+          "pros": [
+            "UK maker documents 48V product family and modular architecture",
+            "Regional sheet distinguishes 4.6/4.85kWh usable variants with conditions"
+          ],
+          "cons": [
+            "Confirm exact revision/capacity and inverter compatibility with UK installer",
+            "Do not combine variants arbitrarily or assume backup is included"
+          ],
+          "verdict": "Compare only as an itemised, professionally installed and approved system quote, using the actual household load and warranty terms.",
+          "source": "https://www.solaredge.com/uk/products/residential/storage-and-backup/solaredge-home-battery-48v",
+          "sourceNote": "Exact UK regional product or documented variant BAT-05K48M0B-02; https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-battery-48V-datasheet-eng-row.pdf; https://marketing.solaredge.com/en-gb/solaredge-home-battery-uk-information-22. Manufacturer figures, not independent runtime testing.",
+          "availabilityNote": "Exact Amazon UK model search only; not a verified live listing. Obtain a certified installer quotation and verify current model, certification, safety notices and compatible equipment. No DIY connection or repairs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use a home battery without solar panels?",
+          "answer": "Some certified systems support grid charging without PV. Compare current tariff terms, losses, installed cost and professional approval."
+        },
+        {
+          "question": "Does every battery work with any solar inverter?",
+          "answer": "No. The exact inverter model, firmware, battery architecture and approved compatibility must be assessed by qualified professionals."
+        },
+        {
+          "question": "Does a 13.5kWh battery automatically back up the house?",
+          "answer": "No. An approved backup system, protected loads, output capability, state of charge and reserve determine what it can support."
+        },
+        {
+          "question": "Is a retired GivEnergy warranty still valid?",
+          "answer": "Do not assume this. GivEnergy Ltd entered administration, and the Energy Storage Association advises contacting the installer or seller for support. Verify the party legally responsible for the actual warranty."
         }
       ]
     }
