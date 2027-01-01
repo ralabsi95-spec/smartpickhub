@@ -1,0 +1,3 @@
+# Cohort 620 — US shredders
+
+Seven locally documented exact models, P4/P5 maker ratings, auto vs manual capacity, running and cooldown (not all published), bin and exact media allowances. No legal/compliance/security guarantee or unsupported cut-size/throughput. No unattended use, hands/hair/children near feed, aerosol lubrication, disassembly, or metal cards. Check manuals. CPSC model-specific legacy General Binding 75X-2 https://www.cpsc.gov/Recalls/2001/CPSC-General-Binding-Corp-Announce-Recall-of-Paper-Shredders no apparent match; not blanket recall clearance. Original guide, both-market shopping, no unsupported listing claim.

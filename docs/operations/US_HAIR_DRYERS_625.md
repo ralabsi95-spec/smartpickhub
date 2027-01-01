@@ -1,0 +1,3 @@
+# Cohort 625 — US hair dryer comparison and one independent held kitchen fit decision
+
+Six exact local manufacturer models, compact/US mains vs documented dual voltage, heat/speed/attachments, actual named maintenance/controls, no health/speed/wattage ranking, no unsupported voltage, keep away from water and follow instructions. Conair 420 held (manual not current channel); exact D3190DCDN, V-1030, 052-series, XR-8801, HS01 recalled families excluded via https://www.cpsc.gov/Recall-Products/Hair-Dryers . Existing model list retained. Also one prior primary UK countertop dishwasher term qualified against #623 compact MCDW2WH vs eight-place CTTD8 local fit evidence; former state/source retained. No independent price/availability or Amazon listing claim.

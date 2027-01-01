@@ -1,0 +1,3 @@
+# Cohort 621 — UK paper shredders
+
+Seven verified local exact Leitz variants, DIN maker paper P4/P5/P6 classification, 80gsm sheet limits, duty cycle/cooldown only documented, bin size, auto vs manual feed. Exact UK 80121000/80141000 verified with UK suppliers; no substituted EU plug/voltage. Exact safety notice for legacy unrelated Rexel REX823 and RSX1035 https://www.bromley.gov.uk/leaflet/327618/22/680/d ; no blanket clearance. No legal, security, throughput or safety guarantees; manufacturer slots/media, no unattended operation or bypass/disassembly; keep hands/hair/children away. No new invented ratings, stock or ASIN.

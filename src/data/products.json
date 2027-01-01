@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4400,
+    "productCount": 4453,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20837,12 +20837,12 @@
       "title": "UK Food Thermometers for Roasts and Air Fryers",
       "category": "Kitchen Thermometers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK spot-check probes for deep joints, air fryer portions and jam making. Choose the right reach, display and cleaning routine.",
+      "summary": "Compare twelve UK food thermometer choices and compatible probes: spot checks, wired leave-in alarms, separate food/air sensors and multi-channel monitoring. Choose the suitable probe and placement; never use a display range as its heat tolerance.",
       "seoTitle": "UK Food Thermometers for Roasts and Air Fryers",
-      "seoDescription": "Compare four UK spot-check probes for deep joints, air fryer portions and jam making. Choose the right reach, display and cleaning routine.",
+      "seoDescription": "Compare 12 UK food thermometer and probe choices: spot-check vs leave-in, 1–4 channels, temperature alarms, probe compatibility and safe placement.",
       "introduction": "For a Sunday joint, the 180 mm Salter Heston probe makes it easier to judge how far you have reached. For checking several portions in an air fryer basket, choose the Thermapen NANO for a rotating display or the folding Salter for a button that freezes the reading.",
       "buyingChecklist": [
         "Decide whether you need a reading now or an alarm later. These handheld probes come out after each check. A roast that needs monitoring behind a closed door calls for an oven-rated leave-in system.",
@@ -20872,6 +20872,32 @@
             "Its display can show tenths, while the stated tolerance is ±0.4°C from −49.9 to 199.9°C and ±1°C outside that band within its range.",
             "If you keep a record of checks, look for the calibration certificate and its test points. Keep it with the instrument and follow the maker’s instructions for subsequent checks."
           ]
+        },
+        {
+          "heading": "Instant spot-check or a separate leave-in probe?",
+          "body": "A spot-check thermometer goes into the food while taking a reading and is removed; a model specifically supplied with a cabled leave-in probe can monitor compatible cooking. DOT and ChefAlarm have one food channel; Smoke and Signals provide extra ambient/food channels. The display unit stays outside the chamber and away from hot surfaces.",
+          "points": [
+            "Determine whether the probe is approved for continuous food monitoring and the expected cooking environment.",
+            "The instrument reading range, probe and cable limits, base operating temperature and stated accuracy range are separate.",
+            "Do not use standard wired probes directly over flame or high-heat broiling."
+          ],
+          "reference": {
+            "label": "ETI DOT manufacturer specifications",
+            "url": "https://thermapen.co.uk/products/dot-digital-bbq-oven-thermometer"
+          }
+        },
+        {
+          "heading": "Temperature display, alarm and actual measurement",
+          "body": "A 0.1°C display increment does not establish accuracy. Check the exact maker accuracy range, then read the food in the correct place according to food-safety guidance. The FSA describes a 70°C core temperature for two minutes or a stated time/temperature equivalent for relevant foods.",
+          "points": [
+            "Clean the probe after use as directed, avoiding cross-contamination.",
+            "Check the thickest part of the food with correct probe placement; a target alarm alone does not verify the entire food.",
+            "Choose only approved food-rated accessories; the ThermaQ instrument’s wide measurement range does not imply probes are included or rated for that range."
+          ],
+          "reference": {
+            "label": "Food Standards Agency cooking guidance",
+            "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food"
+          }
         }
       ],
       "products": [
@@ -20942,6 +20968,142 @@
           "sourceNote": "Salter UK identifies the Indoor & Outdoor Meat Thermometer by code 557 HBBKCR and lists the markings and case.",
           "availabilityNote": "Check the exact model and included accessories in the UK search results.",
           "uk_identifier": "Salter Heston Blumenthal 557 HBBKCR"
+        },
+        {
+          "name": "ETI DOT 810-030",
+          "bestFor": "One cabled probe with a temperature alarm",
+          "pros": [
+            "114 mm food probe; 1.2 m cable; maker measurement -50 to 300°C",
+            "Stated ±1°C only from -20 to 120°C; two AAA; IP65 display unit"
+          ],
+          "cons": [
+            "External electronics must remain outside cooking chamber",
+            "Check alarm, probe and cable limits separately"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/dot-digital-bbq-oven-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI DOT 810-030 UK"
+        },
+        {
+          "name": "ETI ChefAlarm 810-041",
+          "bestFor": "Single probe with high/low alarm and timer",
+          "pros": [
+            "Single cabled probe, high/low alarm, timer and min/max",
+            "Maker measurement -50 to 300°C; ±1°C only -20 to 120°C; 2 AAA"
+          ],
+          "cons": [
+            "No independent second food/air channel",
+            "Keep display outside heat and follow probe manual"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/chefalarm-cooking-timer-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI ChefAlarm 810-041 UK"
+        },
+        {
+          "name": "ETI Smoke 825-070",
+          "bestFor": "Two channels and a dedicated remote receiver",
+          "pros": [
+            "Two wired probes for food and ambient monitoring",
+            "Paired RF receiver; each unit takes two AA; IP66 maker listed"
+          ],
+          "cons": [
+            "Up to 300°C reading not the display-unit temperature limit",
+            "No guaranteed wireless range; ±1°C only -20 to 120°C"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/smoke-wireless-barbecue-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Smoke 825-070 UK"
+        },
+        {
+          "name": "ETI Signals 825-050",
+          "bestFor": "Four wired probes and local/app monitoring",
+          "pros": [
+            "Three food probes and one air probe; local screen, Wi-Fi/Bluetooth ETI app",
+            "-50 to 300°C measurement; stated ±1°C -20 to 120°C, USB-C cable and 12 V UK adapter"
+          ],
+          "cons": [
+            "App/network availability and actual connection vary",
+            "Base must stay outside heat; no assumed battery chemistry"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/signals-wifi-bluetooth-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Signals 825-050 UK"
+        },
+        {
+          "name": "ETI ThermaQ 2 231-052",
+          "bestFor": "Four-channel instrument with separately selected probes",
+          "pros": [
+            "Four type-K channels, no probes supplied",
+            "3 AAA, local alarms and IP65 listed"
+          ],
+          "cons": [
+            "Instrument range is not a food-probe rating",
+            "Select compatible food-rated probes separately"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/thermaq-2-four-channel-thermocouple-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI ThermaQ 2 231-052 UK"
+        },
+        {
+          "name": "Salter 515 BKCR Leave-In Digital Kitchen Thermometer",
+          "bestFor": "Dual sensor food and oven readout",
+          "pros": [
+            "Continuous food and oven measurement and target alarm",
+            "0.1°C display increment"
+          ],
+          "cons": [
+            "Display increment is not stated measurement accuracy",
+            "Follow specific model operating and placement instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://salter.com/leave-in-digital-kitchen-thermometer/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Salter 515 BKCR Leave-In Digital Kitchen Thermometer UK"
+        },
+        {
+          "name": "Salter SA00634FEU12 Precision Meat Thermometer",
+          "bestFor": "Long spot-check probe",
+          "pros": [
+            "180 mm long probe; maker measurement -45 to 200°C",
+            "0.1°C display increment; AAA; splash resistant"
+          ],
+          "cons": [
+            "Spot check, not a cabled leave-in device",
+            "Do not immerse electronics; increment is not accuracy"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://salter.com/products/precision-meat-thermometer.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Salter SA00634FEU12 Precision Meat Thermometer UK"
+        },
+        {
+          "name": "ETI Pro-Series 810-078 114 mm Penetration Probe",
+          "bestFor": "Compatible replacement food probe for designated ETI models",
+          "pros": [
+            "114 mm food probe and 1.2 m cable",
+            "Maker lists specified DOT/BlueDOT/ChefAlarm/Smoke/Signals compatibility"
+          ],
+          "cons": [
+            "Separate accessory, not a thermometer display",
+            "Cable maximum is not probe or base temperature rating; no general-purpose compatibility"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/penetration-probe-for-oven-or-barbecue",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Pro-Series 810-078 114 mm Penetration Probe UK"
         }
       ],
       "faqs": [
@@ -20952,6 +21114,14 @@
         {
           "question": "Will a food probe check my oven temperature?",
           "answer": "A penetration probe measures the food around its sensing area. To check the oven air, choose an oven thermometer designed to stay inside."
+        },
+        {
+          "question": "Can I leave every food thermometer in an oven?",
+          "answer": "No. Only use the exact probe and cable specifically approved for continuous cooking at the intended conditions. Keep the electronic display outside the cooking chamber and away from heat, and follow manufacturer guidance."
+        },
+        {
+          "question": "Does a temperature alarm mean the food is definitely safe?",
+          "answer": "No. Follow applicable Food Standards Agency guidance, measure the relevant internal temperature in the correct place for the required time, and clean equipment appropriately. A target alarm does not verify every part of the food."
         }
       ]
     },
@@ -20960,12 +21130,12 @@
       "title": "US Instant-Read Meat Thermometers for Grilling and Roasts",
       "category": "Kitchen Thermometers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US food thermometers for burgers, deep roasts and evening grilling. See how probe length changes response time and where to place the tip.",
+      "summary": "Compare twelve US food thermometer and probe options, including instant spot checks, leave-in wired displays, separate air and food probes, high/low alarms and four-channel monitors. Choose the right probe and temperature limits for the cooking method.",
       "seoTitle": "US Instant-Read Meat Thermometers for Grilling and Roasts",
-      "seoDescription": "Compare four US food thermometers for burgers, deep roasts and evening grilling. See how probe length changes response time and where to place the tip.",
+      "seoDescription": "Compare 12 US food thermometers and replacement probes: instant-read, wired leave-in alarms, 1–4 channels, temperature ranges and probe compatibility.",
       "introduction": "For thin burger patties, the OXO thermocouple has a fine sensing tip and an adjustable angle. For a deep roast, consider the 8-inch ThermoPop 2. For repeated checks across a grill, compare the Thermapen NANO’s speed with the DASH’s lighted display and magnetic sheath.",
       "buyingChecklist": [
         "Choose a tip that can reach the center without passing through the food. Check how much of the stem must be inserted for an accurate reading.",
@@ -20996,6 +21166,32 @@
             "That 1°F endpoint describes response testing. For accuracy, look up the tolerance at your cooking temperature. A screen showing tenths can still have a larger error.",
             "For a record of the instrument as supplied, NANO and ThermoPop 2 include traceable calibration certificates. Keep the certificate and check the instrument as directed over time."
           ]
+        },
+        {
+          "heading": "One food probe, ambient probe or four channels?",
+          "body": "A spot-check thermometer is removed after measurement; the DOT offers one compatible wired probe, Square DOT monitors food and air, and Smoke X4 adds multiple channels and a separate receiver. An instrument reading range is not the maximum temperature of its case or cable.",
+          "points": [
+            "Documented base operating range differs by exact model; place displays outside cooking chambers and away from hot surfaces.",
+            "Use only food-rated compatible probes and avoid direct flame and high-heat broiling with standard cabled probes.",
+            "The 1470NRP is an accessory; match the exact supported Taylor model, not a similar old number."
+          ],
+          "reference": {
+            "label": "ThermoWorks Square DOT exact model",
+            "url": "https://www.thermoworks.com/products/square-dot"
+          }
+        },
+        {
+          "heading": "Food placement and the difference between alarm and safety",
+          "body": "FoodSafety.gov sets different minimum internal temperatures for specific foods; examples include whole beef, pork, lamb and veal steaks/roasts/chops at 145°F with a three-minute rest, and poultry at 165°F. An alarm is not a guarantee of correct probe placement or safe cooking.",
+          "points": [
+            "Use the correct guidance for the specific food, not a generic appliance preset.",
+            "Check the thickest relevant portion and avoid bone, fat and gristle when applicable; clean the probe after use.",
+            "Temperature measurement, rest time and hygienic food handling all matter."
+          ],
+          "reference": {
+            "label": "FoodSafety.gov minimum internal temperatures",
+            "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+          }
         }
       ],
       "products": [
@@ -21066,6 +21262,142 @@
           "sourceNote": "OXO lists ±0.9°F accuracy, the thin sensing tip and a −58 to 572°F measurement range.",
           "availabilityNote": "Look for the OXO thermocouple version. The digital instant-read model is a separate product.",
           "us_identifier": "OXO Good Grips Chef’s Precision Thermocouple Thermometer 11204300"
+        },
+        {
+          "name": "ThermoWorks Square DOT TX-1220-RD",
+          "bestFor": "Two channels for food and air",
+          "pros": [
+            "Two channels; rolling 15-minute ambient average; 2 AAA",
+            "Measurement -58 to 572°F; stated ±1.8°F only -4 to 248°F"
+          ],
+          "cons": [
+            "Base operating 32 to 122°F; keep outside cooking chamber",
+            "Cable/transition rating differs from probe and base"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/square-dot",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks Square DOT TX-1220-RD US"
+        },
+        {
+          "name": "ThermoWorks Smoke X4",
+          "bestFor": "Four channels with separate paired receiver",
+          "pros": [
+            "Four channels and dedicated US RF receiver; 2 AA each",
+            "Measurement -58 to 572°F; ±1.8°F only -4 to 248°F"
+          ],
+          "cons": [
+            "Base operating 14 to 122°F; keep away from hot surfaces",
+            "No guaranteed wireless range or probe placement"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/smoke-x",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks Smoke X4 US"
+        },
+        {
+          "name": "ThermoWorks ChefAlarm",
+          "bestFor": "Single-channel high/low alarm, timer and min/max",
+          "pros": [
+            "One channel, high/low alarm and timer",
+            "Measurement -58 to 572°F, 2 AAA"
+          ],
+          "cons": [
+            "Short-term cable rating is not base or probe rating",
+            "Do not use directly over high heat or flame"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/chefalarm",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks ChefAlarm US"
+        },
+        {
+          "name": "ThermoWorks DOT",
+          "bestFor": "Simple single-channel high-temperature alarm",
+          "pros": [
+            "Pro-Series 4.5 in straight probe; single-channel high alarm",
+            "Two AAA; no app required"
+          ],
+          "cons": [
+            "No separate ambient channel",
+            "Keep base outside cooking chamber; exact probe limits apply"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.thermoworks.com/products/dot",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ThermoWorks DOT US"
+        },
+        {
+          "name": "Taylor 1470N Digital Wired Probe Thermometer",
+          "bestFor": "Wired external display with alarm and timer",
+          "pros": [
+            "Six-inch leave-in probe with 4 ft silicone cord",
+            "32 to 392°F maker measurement; magnetic/stand display"
+          ],
+          "cons": [
+            "Readings do not establish safe placement",
+            "Keep electronics outside oven and use exact cord limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/collections/thermometers/products/digital-wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1470N Digital Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1471N Preset Wired Probe Thermometer",
+          "bestFor": "Preset or customizable target and timer",
+          "pros": [
+            "Six-inch probe and 4 ft silicone cord",
+            "Preset/custom target and up to 99 min 59 sec timer"
+          ],
+          "cons": [
+            "Presets do not establish food-safe conditions",
+            "Check precise temperature and cleaning instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/preset-wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1471N Preset Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1487 Wired Probe Thermometer",
+          "bestFor": "Compact wired display with temperature or timer alarm",
+          "pros": [
+            "Wired food probe",
+            "Preset time or internal temperature alarm and compact base"
+          ],
+          "cons": [
+            "Use oven mitts on a hot probe; do not immerse display",
+            "No claimed measurement accuracy or universal compatibility"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/wired-probe-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1487 Wired Probe Thermometer US"
+        },
+        {
+          "name": "Taylor 1470NRP Replacement Cooking Probe",
+          "bestFor": "Exact compatible replacement food probe for designated models",
+          "pros": [
+            "Maker lists compatibility with 1470N, 3518N, 1478, 1471N, 808N, 3528 and 44517-13",
+            "Separate replacement probe"
+          ],
+          "cons": [
+            "Not compatible with older single-battery 1470 and 3518",
+            "Not a complete thermometer; verify model number"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.taylorusa.com/products/cooking-probe-1470nrp",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Taylor 1470NRP Replacement Cooking Probe US"
         }
       ],
       "faqs": [
@@ -21076,6 +21408,14 @@
         {
           "question": "Does a model search guarantee an authorized seller?",
           "answer": "No. ThermoWorks sells directly. An Amazon search can return unrelated devices or third-party offers. Match the brand, model and stem length against the manufacturer page and check seller authorization separately."
+        },
+        {
+          "question": "Is the upper number on a cooking thermometer the temperature the entire unit can tolerate?",
+          "answer": "No. Instrument measurement range, probe rating, cable rating and base operating limit are separate. Use the exact instructions and keep electronic displays outside the cooking chamber."
+        },
+        {
+          "question": "Do I need an app for remote thermometer monitoring?",
+          "answer": "Not necessarily. The Smoke X4 uses a dedicated compatible receiver; DOT is a simple local single-channel model. Check the exact regional system, channel count and connection requirements."
         }
       ]
     },
@@ -65148,12 +65488,12 @@
       "title": "Hair Dryers US: Compact, Diffuser and Styling Attachments",
       "category": "Personal Care",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four exact regional hair dryers by storage, power rating, temperature controls and styling attachments.",
+      "summary": "Compare ten US hair dryers by handle format, local electrical rating, heat and speed settings, cool shot, diffuser and concentrator bundle. A folding handle and a documented dual-voltage design are different specifications.",
       "seoTitle": "Hair Dryers US: Compact, Diffuser and Styling Attachments",
-      "seoDescription": "Compare four exact regional hair dryers by storage, power rating, temperature controls and styling attachments.",
+      "seoDescription": "Compare 10 US hair dryers: folding travel and full-size models, heat/speed settings, diffusers, removable filters and regional voltage requirements.",
       "introduction": "A compact handle can be useful for travel, but a dual-voltage label does not guarantee the dryer will be suitable for any destination. Compare the exact power label, included attachments and controls before choosing. No objective drying-speed or hair-health results are claimed.",
       "buyingChecklist": [
         "Choose a size and handle style suited to storage and normal use.",
@@ -65188,6 +65528,19 @@
           "reference": {
             "label": "CPSC Remington D3190DCDN recall",
             "url": "https://www.cpsc.gov/Recalls/2025/Empower-Brands-Recalls-Remington-Hair-Dryers-Due-to-Risk-of-Serious-Injury-or-Death-from-Electrocution-and-Shock-Hazards"
+          }
+        },
+        {
+          "heading": "Compact versus documented travel voltage",
+          "body": "Conair 753L is a compact US design but its family manual specifies 110–125 V, 60 Hz. Revlon RVDR5005 lists a folding handle and dual-voltage feature. Check the exact appliance rating, model and instructions for the location; a plug adapter does not convert voltage.",
+          "points": [
+            "Keep electrical appliances away from water and follow manufacturer use and unplugging instructions.",
+            "Do not infer dual-voltage capability from the word travel or compact alone.",
+            "Check exact CPSC recall model identifiers before purchase, especially for used dryers."
+          ],
+          "reference": {
+            "label": "Conair 753 family US instructions",
+            "url": "https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dwd5abb34a/Instructional%20Booklets/753.pdf"
           }
         }
       ],
@@ -65259,6 +65612,108 @@
           "source": "https://remingtonproducts.com/products/d31a10-remington-one-multistyle-hair-dryer",
           "sourceNote": "Manufacturer regional product specifications; not independently tested.",
           "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm exact model, reputable seller, regional plug/voltage, protective devices, recall status, attachments and availability."
+        },
+        {
+          "name": "Conair InfinitiPRO 753L Compact Dryer",
+          "bestFor": "Compact US dryer with two attachments",
+          "pros": [
+            "1875 W listed, three heat/two speed settings",
+            "Concentrator and diffuser"
+          ],
+          "cons": [
+            "Check 753 family label for exact US rating, 110–125 V 60 Hz",
+            "No assumption of dual-voltage or drying performance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.conair.com/frizz-free-compact-dryer/753L.html?lang=en_US",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact family manual https://www.conair.com/on/demandware.static/-/Library-Sites-usConairShared/default/dwd5abb34a/Instructional%20Booklets/753.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Conair InfinitiPRO 753L Compact Dryer US"
+        },
+        {
+          "name": "Conair 146NXL Turbo Dryer",
+          "bestFor": "Two-heat/two-speed model with diffuser",
+          "pros": [
+            "1875 W listed DC motor, two heat/two speed settings",
+            "Cool shot, diffuser and concentrator"
+          ],
+          "cons": [
+            "Check actual plug/label and use instructions",
+            "No measured output or time claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.conair.com/turbo-hair-dryer/146NXL.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Conair 146NXL Turbo Dryer US"
+        },
+        {
+          "name": "Conair 910P SmoothWrap",
+          "bestFor": "Six heat/speed combinations with two attachments",
+          "pros": [
+            "1875 W and six heat/speed combinations listed",
+            "Cool shot, diffuser and concentrator"
+          ],
+          "cons": [
+            "Do not infer hair-health or humidity performance",
+            "Check local electrical rating"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.conair.com/smoothwrap-hair-dryer/910P.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Conair 910P SmoothWrap US"
+        },
+        {
+          "name": "Remington AC9350US Gloss Dryer",
+          "bestFor": "Model with removable filter and dedicated cool shot",
+          "pros": [
+            "Advertised 1875 W at 125 V rating; six heat/speed combinations",
+            "True cool shot, removable filter and maker lists two attachments"
+          ],
+          "cons": [
+            "Confirm exact included attachments",
+            "Not an independently measured drying speed"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://remingtonproducts.com/products/gloss-hair-dryer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Remington AC9350US Gloss Dryer US"
+        },
+        {
+          "name": "Remington D20A10A Pro Wet2Style Dryer",
+          "bestFor": "Distinct four-attachment compact style set",
+          "pros": [
+            "Three heat/two speed controls",
+            "Diffuser, detangler, blowout boost and precision concentrator per maker"
+          ],
+          "cons": [
+            "Do not infer use in bathing or near water from the product name",
+            "Exact wattage not established on manufacturer specification"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://remingtonproducts.com/products/pro-wet2style-dryer-d20a10a",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Remington D20A10A Pro Wet2Style Dryer US"
+        },
+        {
+          "name": "Revlon RVDR5005 Fast Dry Travel Dryer",
+          "bestFor": "Folding handle and documented dual-voltage format",
+          "pros": [
+            "1875 W nominal, folding handle with two heat/two speed settings",
+            "Cool setting and concentrator; maker indicates dual voltage"
+          ],
+          "cons": [
+            "Rated power depends on supply and model configuration",
+            "Check exact instructions and local plug; adapter does not convert voltage"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.revlonhairtools.com/dryers/fast-dry-travel-hair-dryer/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US retailer reference https://www.target.com/p/-/A-14885667 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Revlon RVDR5005 Fast Dry Travel Dryer US"
         }
       ],
       "faqs": [
@@ -65273,6 +65728,10 @@
         {
           "question": "Is a protective plug a reason to use the dryer near water?",
           "answer": "No. Keep dryers and cords away from water and follow local electrical safety guidance."
+        },
+        {
+          "question": "Does a 1875 W hair dryer necessarily dry faster than another model?",
+          "answer": "No. Nominal input wattage does not establish airflow, drying time or heating performance under comparable tests. Choose the settings, attachment and size that fit your needs, and check the exact local electrical rating."
         }
       ]
     },
@@ -65281,12 +65740,12 @@
       "title": "Hair Dryers UK: Compact Handles, Nozzles and Heat Controls",
       "category": "Personal Care",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four exact regional hair dryers by storage, power rating, temperature controls and styling attachments.",
+      "summary": "Compare ten documented UK hair dryers by local electrical rating, folding versus fixed handle, concentrator or diffuser set, controls and cord length. Choose the format and attachments you need, not a claimed drying-speed result.",
       "seoTitle": "Hair Dryers UK: Compact Handles, Nozzles and Heat Controls",
-      "seoDescription": "Compare four exact regional hair dryers by storage, power rating, temperature controls and styling attachments.",
+      "seoDescription": "Compare 10 UK hair dryers: folding travel formats, concentrators and diffusers, heat and speed options, local electrical rating and cord length.",
       "introduction": "A folding dryer and a full-size model make different tradeoffs between storage, controls and attachments. Compare UK variants and verify the plug and rating. The choices below use manufacturer documentation, not claimed hands-on tests or guaranteed hair outcomes.",
       "buyingChecklist": [
         "Choose a size and handle style suited to storage and normal use.",
@@ -65321,6 +65780,19 @@
           "reference": {
             "label": "Electrical Safety First hair-dryer advice",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/beauty-hygiene/hair-dryers/"
+          }
+        },
+        {
+          "heading": "Folding travel dryer or full-size attachment set?",
+          "body": "The D630U documents folding construction and automatic multi-voltage on the manufacturer product page; check the exact nameplate and destination requirements before purchase. D581U has a slim concentrator, 5573U adds a large diffuser, and 6716DU has two nozzles and a diffuser. A higher wattage is not an independently measured improvement in drying time.",
+          "points": [
+            "Compare actual packed size, local plug/supply, attachment contents and controls.",
+            "A plug adapter does not convert voltage; never use incompatible electrical equipment.",
+            "Keep dryers away from water, follow the exact manufacturer use instructions and check the model against recall notices."
+          ],
+          "reference": {
+            "label": "BaByliss UK model D630U",
+            "url": "https://www.babyliss.com/uk-en/air-power-compact-D630U.html"
           }
         }
       ],
@@ -65392,6 +65864,108 @@
           "source": "https://www.philips.co.uk/c-p/BHD530_00/5000-series-hair-dryer",
           "sourceNote": "Manufacturer regional product specifications; not independently tested.",
           "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm exact model, reputable seller, regional plug/voltage, protective devices, recall status, attachments and availability."
+        },
+        {
+          "name": "BaByliss D630U Air Power Compact",
+          "bestFor": "Folding UK-format dryer with automatic multi-voltage documented",
+          "pros": [
+            "Foldable handle; maker-listed 310 g and removable rear filter",
+            "Three airflow/four temperatures including cold; concentrator and diffuser"
+          ],
+          "cons": [
+            "Exact rated voltage range must be checked on label/manual",
+            "An adapter does not convert supply voltage"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.babyliss.com/uk-en/air-power-compact-D630U.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Argos exact model 1200 W/EAN 3030053006305 https://www.argos.co.uk/product/9938575 ; no claim of use in every country.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "BaByliss D630U Air Power Compact UK"
+        },
+        {
+          "name": "BaByliss D581U Xanadu 2100W",
+          "bestFor": "Corded dryer with slim concentrator",
+          "pros": [
+            "2100 W listed, three heat/two air settings",
+            "Cool shot and slim concentrator"
+          ],
+          "cons": [
+            "Check locally fitted plug and label",
+            "No measured drying speed or hair effect"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.babyliss.com/uk-en/xanadu-lightweight-powerful-2100w-ionic-hair-dryer-D581U.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "BaByliss D581U Xanadu 2100W UK"
+        },
+        {
+          "name": "BaByliss 5573U Hydro-Fusion 2100W",
+          "bestFor": "Diffuser and concentrator included",
+          "pros": [
+            "2100 W listed, three heat/two speed options",
+            "Concentrator and large diffuser"
+          ],
+          "cons": [
+            "Attachment fit is model-specific",
+            "No measured frizz or hair-health claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.babyliss.com/uk-en/hydro-fusion-anti-frizz-2100-hair-dryer-5573U.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "BaByliss 5573U Hydro-Fusion 2100W UK"
+        },
+        {
+          "name": "BaByliss 6716DU 2300 Styler",
+          "bestFor": "Multiple nozzle choices and lockable cold shot",
+          "pros": [
+            "2300 W, three heat/two speed; lockable cold shot",
+            "Two concentrators, diffuser and 2.8 m cord listed"
+          ],
+          "cons": [
+            "Check storage and cord placement",
+            "Higher wattage is not measured drying time"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.babyliss.com/uk-en/2300-styler-dryer-6716DU.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "BaByliss 6716DU 2300 Styler UK"
+        },
+        {
+          "name": "Philips BHD351/10 3000 Series",
+          "bestFor": "UK 2100 W model with narrow nozzle and named attachment",
+          "pros": [
+            "2100 W at listed 220–240 V; six heat/speed combinations and cool setting",
+            "14 mm nozzle, ThermoProtect attachment and 1.8 m cord"
+          ],
+          "cons": [
+            "Not a measured heat protection result",
+            "Check local plug and exact supplied accessories"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.philips.co.uk/c-p/BHD351_10/3000-series-hair-dryer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips BHD351/10 3000 Series UK"
+        },
+        {
+          "name": "Philips BHD510/03 5000 Series",
+          "bestFor": "UK dryer with diffuser, slim nozzle and six controls",
+          "pros": [
+            "2300 W, 220–240 V; three heat/two speed settings with cool",
+            "Diffuser, slim nozzle and 1.8 m cord"
+          ],
+          "cons": [
+            "Choose attachment shape rather than assuming output quality",
+            "No guaranteed time or health benefit"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.philips.co.uk/c-p/BHD510_03/5000-series-hair-dryer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips BHD510/03 5000 Series UK"
         }
       ],
       "faqs": [
@@ -65406,6 +65980,10 @@
         {
           "question": "Is a protective plug a reason to use the dryer near water?",
           "answer": "No. Keep dryers and cords away from water and follow local electrical safety guidance."
+        },
+        {
+          "question": "Does every compact hair dryer support a different country’s voltage?",
+          "answer": "No. Compact size or a foreign plug adapter does not establish voltage compatibility. Even a model advertised as multi-voltage must match the exact label, instructions and destination supply."
         }
       ]
     },
@@ -73102,12 +73680,12 @@
       "title": "Paper Shredders US: Home and Small Office Comparison",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 6–12 sheet personal paper shredders by cut type, bin size and duty cycle, with regional model references.",
+      "summary": "Compare eleven US paper shredders by manufacturer-stated paper cut class, actual sheet limit, continuous run/cooldown, pullout bin and auto versus manual loading. Check exact paper/media restrictions instead of assuming a security outcome.",
       "seoTitle": "Paper Shredders US: Home and Small Office Comparison",
-      "seoDescription": "Compare 6–12 sheet personal paper shredders by cut type, bin size and duty cycle, with regional model references.",
+      "seoDescription": "Compare 11 US paper shredders: P-4/P-5 ratings, manual vs 110–200 sheet auto feed, run and cooldown limits, bin capacity and media compatibility.",
       "introduction": "A personal paper shredder can be considered for routine, authorised disposal of household or home-office paper. Compare actual workload, rated duty cycle and space, not simply a security label. This specification-led comparison is not a hands-on test or a guarantee of compliance, confidentiality or safety.",
       "buyingChecklist": [
         "Only dispose of your own records or records you are explicitly authorised to dispose of; first check whether they must be retained. Keep originals required for tax, legal, employment or other obligations.",
@@ -73164,6 +73742,32 @@
           "reference": {
             "label": "Official recall notice",
             "url": "https://www.cpsc.gov/Recalls/2001/CPSC-General-Binding-Corp-Announce-Recall-of-Paper-Shredders"
+          }
+        },
+        {
+          "heading": "Auto-feed tray capacity is not manual-pass capacity",
+          "body": "The AU125MA documents 120 sheets in the auto tray and 10 through the manual feed; the AU200MA has a 200-sheet tray and 10 manual. Both list different auto and manual runtime limits. Match paper weight and use the designated feed method, rather than treating a tray capacity as one pass.",
+          "points": [
+            "A longer listed runtime is not guaranteed throughput; cooldown and paper thickness affect actual operation.",
+            "Use the exact manual slot/media instructions; do not feed metal cards or materials not explicitly permitted.",
+            "Only use manufacturer-approved maintenance methods; disconnect from power before cleaning or emptying when instructed. Keep children, hands, hair and loose clothing away."
+          ],
+          "reference": {
+            "label": "Aurora AU125MA manufacturer specification and manual",
+            "url": "https://www.auroracorp.com/au125ma.html"
+          }
+        },
+        {
+          "heading": "Check maker-stated paper cut class separately from marketing label",
+          "body": "The AU1210MA is a P-4 microcut according to the manufacturer, while AU830MA, AU125MA and AU200MA are labelled P-5. A paper-cut rating alone is not a guarantee of compliance with your organisation’s document retention or destruction requirements.",
+          "points": [
+            "Compare exact class, paper size/weight, bin and duty cycle.",
+            "Follow organisational policies for sensitive material and any applicable professional requirements.",
+            "Check exact recall model/serial notice; do not attempt repair or bypass safety controls."
+          ],
+          "reference": {
+            "label": "Aurora AU1210MA model specification",
+            "url": "https://www.auroracorp.com/au1210ma.html"
           }
         }
       ],
@@ -73235,6 +73839,125 @@
           "sourceNote": "US manufacturer sales sheet; use US manual for material limits and electrical rating. Specifications checked 2026-12-31; no hands-on testing.",
           "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm regional code, correct factory plug and power rating, seller, service, and current recall status.",
           "us_identifier": "Fellowes Powershred LX85 4400401 12-Sheet Cross-Cut Shredder"
+        },
+        {
+          "name": "Aurora AU830MA Microcut",
+          "bestFor": "Compact P-5 paper cut with short duty cycle",
+          "pros": [
+            "P-5 as stated by maker; 8 sheets 20 lb bond; 4 gal pullout bin",
+            "20 min on/45 min off; plastic cards one at a time"
+          ],
+          "cons": [
+            "No CDs; exact clips and staples per manual",
+            "Heavier paper affects capacity"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au830ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 120V/60Hz; manual https://www.auroracorp.com/images/products/au830ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU830MA Microcut US"
+        },
+        {
+          "name": "Aurora AU1270XB Crosscut",
+          "bestFor": "12-sheet P-4 crosscut and compact pullout bin",
+          "pros": [
+            "Maker P-4; 12 sheets and 4 gal bin",
+            "20 min on/45 off; small clips, staples and plastic cards singly per maker"
+          ],
+          "cons": [
+            "No CD slot supported",
+            "Duty cycle matters for bulk lots"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au1270xb.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 120V/60Hz; manual https://www.auroracorp.com/images/products/au1270xb_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU1270XB Crosscut US"
+        },
+        {
+          "name": "Aurora AU1210MA Microcut",
+          "bestFor": "Longer-running manual feed with separate media slots",
+          "pros": [
+            "Maker P-4 microcut; 12 sheets; 5 gal bin",
+            "60 min on/50 off; CDs/cards individually via allowed slots"
+          ],
+          "cons": [
+            "Microcut label does not automatically mean P-5",
+            "Check exact media and paper limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au1210ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V/60Hz; manual https://www.auroracorp.com/images/products/au1210ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU1210MA Microcut US"
+        },
+        {
+          "name": "Aurora AU125MA Auto Feed Microcut",
+          "bestFor": "P-5 small autofeed with separate manual slot",
+          "pros": [
+            "120 letter-size 20 lb sheet auto tray; manual 10; 5 gal bin",
+            "60 min auto, 10 min manual, both 45 min off"
+          ],
+          "cons": [
+            "Plastic card manual slot only one at a time; no CDs",
+            "Auto tray count is not manual-pass capacity"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au125ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V; manual https://www.auroracorp.com/images/products/au125ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU125MA Auto Feed Microcut US"
+        },
+        {
+          "name": "Aurora AU200MA Auto Feed Microcut",
+          "bestFor": "Larger P-5 autofeed batch",
+          "pros": [
+            "200 letter-size sheets auto; 10 manual; 8.5 gal bin",
+            "60 min auto/10 manual/45 min off"
+          ],
+          "cons": [
+            "Cards one per manual pass; no CDs",
+            "Follow exact loading and cooling instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au200ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V; manual https://www.auroracorp.com/images/products/au200ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU200MA Auto Feed Microcut US"
+        },
+        {
+          "name": "Bonsaii C149-C Crosscut",
+          "bestFor": "Higher sheet count and longer listed run",
+          "pros": [
+            "Maker states P-4 crosscut, 18 sheets and 60 min runtime",
+            "6 gal pullout/casters; manufacturer lists CD and plastic card capability"
+          ],
+          "cons": [
+            "Cooldown and cut dimensions not independently confirmed",
+            "Check exact allowed media and limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://bonsaiishop.com/collections/top-products/products/bonsaii-evershred-c149-c-18-sheet-heavy-duty-cross-cut-paper-cd-credit-card-shredder-with-6-gallon-pullout-basket-and-4-casters-60-minutes-running-time-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bonsaii C149-C Crosscut US"
+        },
+        {
+          "name": "Bonsaii C233-B Auto Feed Microcut",
+          "bestFor": "P-4 auto-feed with shorter manual duty cycle",
+          "pros": [
+            "Maker P-4 microcut, 110 sheet auto load and separate manual feed",
+            "30 min auto/10 min manual runtime; 6.1 gal bin"
+          ],
+          "cons": [
+            "Manual sheet count and media restrictions must be checked in exact manual",
+            "No legal destruction assurance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://bonsaiishop.com/products/bonsaii-110-sheet-micro-cut-paper-shredder-auto-feed-heavy-duty-paper-shredder",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bonsaii C233-B Auto Feed Microcut US"
         }
       ],
       "faqs": [
@@ -73249,6 +73972,10 @@
         {
           "question": "Can I shred material other than paper?",
           "answer": "Only when the exact manufacturer manual explicitly permits it, using its limits. Never improvise or override the guards."
+        },
+        {
+          "question": "Does a 200-sheet auto-feed shredder accept 200 sheets through the manual slot?",
+          "answer": "No. AU200MA states 200 sheets in its auto tray and 10 in manual feed under its specified conditions. The modes also have different runtimes. Follow exact paper/media and loading instructions."
         }
       ]
     },
@@ -73257,12 +73984,12 @@
       "title": "Paper Shredders UK: Home Office Cross-Cut and Micro-Cut",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK paper shredders by cut, rated A4 capacity, cooling intervals and bin design.",
+      "summary": "Compare eleven UK paper shredders by stated DIN paper-cut class, actual 80gsm sheet limits, bin size, duty cycle and manual or auto-feed. Distinguish maker labels from regulatory or document-destruction guarantees.",
       "seoTitle": "Paper Shredders UK: Home Office Cross-Cut and Micro-Cut",
-      "seoDescription": "Compare four UK paper shredders by cut, rated A4 capacity, cooling intervals and bin design.",
+      "seoDescription": "Compare 11 UK paper shredders: manufacturer P-4/P-5/P-6 rating, 80gsm sheet limits, manual vs auto tray, cooling time and bin capacity.",
       "introduction": "A personal paper shredder can be considered for routine, authorised disposal of household or home-office paper. Compare actual workload, rated duty cycle and space, not simply a security label. This specification-led comparison is not a hands-on test or a guarantee of compliance, confidentiality or safety.",
       "buyingChecklist": [
         "Only dispose of your own records or records you are explicitly authorised to dispose of; first check whether they must be retained. Keep originals required for tax, legal, employment or other obligations.",
@@ -73319,6 +74046,32 @@
           "reference": {
             "label": "Official recall notice",
             "url": "https://www.bromley.gov.uk/leaflet/327618/22/680/d"
+          }
+        },
+        {
+          "heading": "Compare P-4, P-5 and P-6 against the actual sheet count",
+          "body": "A higher manufacturer-stated DIN paper-cut class can trade off against feed capacity. Leitz 80091000 lists 10 sheets at 80gsm and P-4; 80021000 lists P-5 at the same sheet weight and count; the Office Pro P6+ label corresponds to manufacturer DIN P-6, five sheets at 80gsm. Do not infer legal compliance from a marketing name or cut class.",
+          "points": [
+            "Use the exact sheet weight and loading method, not a higher sheet count quoted for 70gsm paper.",
+            "Compare duty cycle and cooldown from cold; never assume continuous running.",
+            "Follow exact allowed media, keep hands and loose items away, and disconnect before permitted maintenance."
+          ],
+          "reference": {
+            "label": "Leitz IQ Office Pro P6+ exact model",
+            "url": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p6%2B-30l---white_80101000/"
+          }
+        },
+        {
+          "heading": "Auto-feed tray and UK regional SKU",
+          "body": "For UK model 80121000 the tray is listed for 100 A4 80gsm sheets and manual feed for six; 80141000 has a 150-sheet tray and the same six-sheet manual limit. A similar EU product code is not proof of the correct UK supply. Check the actual regional label and all feed-slot restrictions.",
+          "points": [
+            "Use the exact UK SKU and manufacturer manual.",
+            "Verify cooldown and manual limits if the listing does not show them.",
+            "No unattended operation, metal cards or unapproved lubricant."
+          ],
+          "reference": {
+            "label": "Leitz UK automatic shredder range",
+            "url": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/"
           }
         }
       ],
@@ -73390,6 +74143,125 @@
           "sourceNote": "Manufacturer UK manual and UK promotional catalogue; UK 4400901 confirmed by Fellowes branded datasheet and UK retailer. Specifications checked 2026-12-31; no hands-on testing.",
           "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm regional code, correct factory plug and power rating, seller, service, and current recall status.",
           "uk_identifier": "Fellowes Powershred LX85 4400901 12-Sheet Cross-Cut Shredder"
+        },
+        {
+          "name": "Leitz IQ Home Office 80091000",
+          "bestFor": "Home-office P-4 crosscut with compact duty cycle",
+          "pros": [
+            "Maker DIN P-4, 10 sheets at 80gsm (11 at 70gsm)",
+            "23 L bin; 6 min from cold, 60 min listed cooldown"
+          ],
+          "cons": [
+            "Paper/staples/clips only as specified",
+            "Short duty cycle for larger stacks"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-home-office-cross-cut-paper-shredder-p4-23l---white-/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Home Office 80091000 UK"
+        },
+        {
+          "name": "Leitz IQ Office 80021000",
+          "bestFor": "P-5 microcut and longer listed duty cycle",
+          "pros": [
+            "DIN P-5, 10 sheets at 80gsm",
+            "23 L bin; 120 min from cold and 60 min cooldown"
+          ],
+          "cons": [
+            "Paper, staples and clips per manual only",
+            "No assumed CD or card handling"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-micro-cut-paper--shredder-security-p5-23l---white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office 80021000 UK"
+        },
+        {
+          "name": "Leitz IQ Office Pro 80051000",
+          "bestFor": "15-sheet P-5 manual feed with 30 L bin",
+          "pros": [
+            "DIN P-5, 15 sheets at 80gsm (17 at 70gsm)",
+            "30 L bin, castors and 240/60 min listed duty cycle"
+          ],
+          "cons": [
+            "Paper, staples and clips only per manual",
+            "No guarantee of throughput or compliance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p5-30l---white-/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office Pro 80051000 UK"
+        },
+        {
+          "name": "Leitz IQ OptiMax 83601000",
+          "bestFor": "P-5 manual feed with larger removable bin",
+          "pros": [
+            "DIN P-5, 10 sheets at 80gsm; 35 L rotating bin with lights",
+            "120/45 min duty cycle; 380W × 710H × 380D mm"
+          ],
+          "cons": [
+            "Do not infer card or CD use",
+            "Measure bin and clearance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-optimax-office-micro-cut-paper-shredder-security-p5-35l---white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ OptiMax 83601000 UK"
+        },
+        {
+          "name": "Leitz IQ Office Pro P6+ 80101000",
+          "bestFor": "Manufacturer P-6 paper class with lower sheet count",
+          "pros": [
+            "Maker DIN P-6 (marketing name P6+), 5 sheets at 80gsm",
+            "30 L and 240/60 min duty cycle, four wheels"
+          ],
+          "cons": [
+            "P-6 is not P-7 and does not prove regulatory compliance",
+            "Paper/clips/staples only as documented"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p6%2B-30l---white_80101000/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office Pro P6+ 80101000 UK"
+        },
+        {
+          "name": "Leitz IQ Autofeed Small Office 100 P5 80121000 UK",
+          "bestFor": "100-sheet auto tray and separate manual feed",
+          "pros": [
+            "Maker family DIN P-5; 100 auto/6 manual A4 80gsm",
+            "34 L pullout; listed 20 min runtime"
+          ],
+          "cons": [
+            "Cooldown not confirmed; verify exact manual",
+            "Separate slot instructions for allowed plastic cards, clips and staples; UK not EU SKU"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.lyreco.co.uk/en/product/13.083.229/leitz-iq-autofeed-small-office-100-automatic-paper-shredder-p5-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK regional code 80121000 verified; maker https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/ ; exact family https://www.leitz.com/en-lt/products/paper-shredders/leitz-auto-feed-paper-shredders/leitz-iq-autofeed-small-office-100-automatic-paper-shredder-p5/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Autofeed Small Office 100 P5 80121000 UK UK"
+        },
+        {
+          "name": "Leitz IQ Autofeed Office 150 P5 80141000 UK",
+          "bestFor": "150-sheet auto tray and larger bin",
+          "pros": [
+            "Maker family DIN P-5; 150 auto/6 manual A4 80gsm",
+            "44 L; listed 30 min runtime"
+          ],
+          "cons": [
+            "Cooldown not confirmed; check model manual",
+            "UK regional code differs from EU model; feed media only as permitted"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.lyreco.co.uk/en/product/13.083.231/leitz-iq-autofeed-office-150-automatic-paper-shredder-p5-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK code 80141000; maker https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/ ; family https://www.leitz.com/en-lt/products/paper-shredders/leitz-auto-feed-paper-shredders/leitz-iq-autofeed-office-150-automatic-paper-shredder-p5/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Autofeed Office 150 P5 80141000 UK UK"
         }
       ],
       "faqs": [
@@ -73404,6 +74276,10 @@
         {
           "question": "Can I shred material other than paper?",
           "answer": "Only when the exact manufacturer manual explicitly permits it, using its limits. Never improvise or override the guards."
+        },
+        {
+          "question": "Does the Leitz P6+ model have manufacturer P-7 rating?",
+          "answer": "No. The maker identifies model 80101000 as DIN P-6. Compare the explicit paper rating, actual 80gsm sheet limit and your organisation’s approved document-handling requirements."
         }
       ]
     },
@@ -75077,12 +75953,12 @@
       "title": "Countertop Dishwashers US: Tank Fill, Faucet Connection and Rack Fit",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compact freestanding worktop dishwashers by filling method, rack fit, drain requirements and drying.",
+      "summary": "Compare nine US countertop dishwashers by tank filling or compatible connected supply, place settings, external dimensions and drain/door clearance. A tank model still needs safe drainage; compare actual dish fit and the exact local appliance manual.",
       "seoTitle": "Countertop Dishwashers US: Tank Fill, Faucet Connection and Rack Fit",
-      "seoDescription": "Compare US worktop dishwashers by water tank or inlet, rack capacity, plate size, clearance and safe drainage.",
+      "seoDescription": "Compare 9 US countertop dishwashers: tank or connected water, 2–6 place settings, actual fit, drainage and door or refill clearance.",
       "introduction": "A tabletop unit can be an alternative to a built-in or floor-standing dishwasher where counter space is available. It still needs a suitable supply, a stable surface, ventilation and safe waste-water drainage. Compare the exact regional machine and connections; this is a specification-led comparison, not a washing or hygiene test.",
       "buyingChecklist": [
         "Measure counter depth, width, overhead clearance, door swing and actual plate diameter.",
@@ -75152,6 +76028,19 @@
             "label": "Regional product safety notices",
             "url": "https://www.cpsc.gov/Recalls/2021/Cove-Appliance-Recalls-Dishwashers-Due-to-Fire-Hazard"
           }
+        },
+        {
+          "heading": "Two- and three-place tank formats versus six-place connected models",
+          "body": "COMFEE CDC17P2AWW and Farberware FDW05ASBWHA document tank-fill options with two place settings; AIRMSEN TDQR09 lists three. COMFEE CDC22P2AWW and Danby DDW631SDB require a compatible connected water inlet and provide six place settings. A place-setting rating does not show your exact plate, cookware or racks will fit.",
+          "points": [
+            "Measure closed body, open-door, hose, refill and overhead clearance.",
+            "Follow manufacturer water-inlet, drainage, stable support and correct rated grounded supply requirements; a tank still requires a safe drainage route.",
+            "Do not assume tank litres are actual per-cycle water use or comparative efficiency."
+          ],
+          "reference": {
+            "label": "Danby DDW631SDB manufacturer product",
+            "url": "https://www.danby.com/en-us/shop/ddw631sdb/"
+          }
         }
       ],
       "products": [
@@ -75199,6 +76088,108 @@
           "source": "https://www.midea.com/us/store/dishwashers/counter-top/midea-22in-portable-countertop-dishwasher.mdc22p1aww",
           "sourceNote": "Exact regional manufacturer product information; no independent wash or drying tests.",
           "availabilityNote": "Amazon US exact-model search only. Check exact inlet/drain fittings, electrical label, service, current recall status, seller and availability; no direct listing verified."
+        },
+        {
+          "name": "COMFEE CDC17P2AWW Mini Countertop Dishwasher",
+          "bestFor": "Compact tank or compatible faucet model",
+          "pros": [
+            "6 L input tank or maker-compatible quick-connect",
+            "Two place settings; manufacturer lists 17.24 × 16.5 × 18.43 in"
+          ],
+          "cons": [
+            "Tank still needs drain routing and fill clearance",
+            "Verify exact dimensions and local electrical label"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://shop.feelcomfee.com/products/countertop-mini-dishwasher",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 120V model.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "COMFEE CDC17P2AWW Mini Countertop Dishwasher US"
+        },
+        {
+          "name": "COMFEE CDC22P2AWW Countertop Portable Dishwasher",
+          "bestFor": "Six-place faucet-connected format",
+          "pros": [
+            "Six place settings and 8 cycles",
+            "Maker lists 20.6 × 21.6 × 17.2 in; 120V US model"
+          ],
+          "cons": [
+            "No tank; compatible water inlet and safe drainage required",
+            "Confirm exact width/depth and open-door dimensions from manual"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://shop.feelcomfee.com/products/white-countertop-portable-dishwasher",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "COMFEE CDC22P2AWW Countertop Portable Dishwasher US"
+        },
+        {
+          "name": "Farberware FDW05ASBWHA Countertop Dishwasher",
+          "bestFor": "Compact two-place tank-fill or compatible connected supply",
+          "pros": [
+            "5 L tank or compatible faucet supply; two place settings and 5 programs",
+            "Manual 17.3H × 17.3W × 16.5D in; 120VAC 60Hz 750W"
+          ],
+          "cons": [
+            "Tank capacity is not measured wash water use",
+            "Follow inlet/drain and counter support/manual limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.homedepot.com/p/310333359",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker manual https://images.thdstatic.com/catalog/pdfImages/1b/1b4f83e3-6573-4888-875a-1452242f0c57.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Farberware FDW05ASBWHA Countertop Dishwasher US"
+        },
+        {
+          "name": "AIRMSEN TDQR03 US Portable Countertop",
+          "bestFor": "Five-litre tank compact model",
+          "pros": [
+            "Two place settings; 5 L tank or compatible faucet; six programs",
+            "Maker 16.86D × 16.75W × 18.05H in; hoses and pitcher included"
+          ],
+          "cons": [
+            "Check exact US model manual, local power and drainage",
+            "No universal faucet fit or plate-fit claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.airmsen.com/collections/portable-dishwashers/products/airmsen-tdqr03-portable-countertop-dishwasher-with-5l-built-in-water-tank",
+          "sourceNote": "Exact manufacturer or regional product evidence. Select US variant and manual, not EU/UK.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AIRMSEN TDQR03 US Portable Countertop US"
+        },
+        {
+          "name": "AIRMSEN TDQR09 US Portable Dishwasher",
+          "bestFor": "Three-place tank model with documented salt chamber",
+          "pros": [
+            "Three settings, 5 L input tank or compatible tap; 8 programs",
+            "16.73D × 16.85W × 18H in; integrated salt softener; hoses and pitcher"
+          ],
+          "cons": [
+            "Check model instructions, water suitability and refill clearance",
+            "Not UK TDQR09A; verify correct US unit"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.airmsen.com/products/airmsen-tdqr09-portable-dishwasher-with-built-in-water-tank",
+          "sourceNote": "Exact manufacturer or regional product evidence. US manual different from UK TDQR09A.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AIRMSEN TDQR09 US Portable Dishwasher US"
+        },
+        {
+          "name": "Danby DDW631SDB Countertop Dishwasher",
+          "bestFor": "Six-place connected-water alternative",
+          "pros": [
+            "Six place settings; 8 cycles and stainless interior",
+            "Quick-connect compatible North American faucet, silverware basket; approximately 21.65W × 20.65D × 17.25H in"
+          ],
+          "cons": [
+            "No tank; check appliance-specific compatible faucet",
+            "Listed sound value not a comparative noise result"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.danby.com/en-us/shop/ddw631sdb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer specification https://www.danby.com/en-us/shop/ddw631sdb/?o=pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Danby DDW631SDB Countertop Dishwasher US"
         }
       ],
       "faqs": [
@@ -75213,6 +76204,10 @@
         {
           "question": "Will a small dishwasher always use less water?",
           "answer": "Not necessarily. Compare test cycle usage and how many loads you need; capacity and programme differ."
+        },
+        {
+          "question": "Does a five-litre dishwasher tank mean the wash uses exactly five litres?",
+          "answer": "No. It is a specified input tank size, not necessarily a measured per-cycle consumption figure. Compare the same test cycle and conditions using model-specific published data, and follow the exact tank-fill and drain instructions."
         }
       ]
     },
@@ -75221,12 +76216,12 @@
       "title": "Tabletop Dishwashers UK: Tank Fill, Faucet Connection and Rack Fit",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compact freestanding worktop dishwashers by filling method, rack fit, drain requirements and drying.",
+      "summary": "Compare eight UK tabletop dishwashers: compact tank-fill designs, six-place connected models and an eight-place taller unit. Check actual body and open-door dimensions, water input method, drainage and required clearance.",
       "seoTitle": "Tabletop Dishwashers UK: Tank Fill, Faucet Connection and Rack Fit",
-      "seoDescription": "Compare UK worktop dishwashers by water tank or inlet, rack capacity, plate size, clearance and safe drainage.",
+      "seoDescription": "Compare 8 UK tabletop dishwashers: tank-fill or connected water, 2–8 place settings, body and open door fit, drain and UK supply.",
       "introduction": "A tabletop unit can be an alternative to a built-in or floor-standing dishwasher where counter space is available. It still needs a suitable supply, a stable surface, ventilation and safe waste-water drainage. Compare the exact regional machine and connections; this is a specification-led comparison, not a washing or hygiene test.",
       "buyingChecklist": [
         "Measure counter depth, width, overhead clearance, door swing and actual plate diameter.",
@@ -75296,6 +76291,19 @@
             "label": "Regional product safety notices",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls"
           }
+        },
+        {
+          "heading": "Compact tank-fill or taller eight-place dishwasher?",
+          "body": "Russell Hobbs RH2TTDW101W and Cookology MCDW2WH are compact two-place options. The RHTTDW6W is a six-place connected model; Cookology CTTD8SL is a taller eight-place appliance with two baskets, so it may need more upper clearance. Check the exact manual and your dish dimensions, rather than assuming place count guarantees fit.",
+          "points": [
+            "Measure body, open door, drain and hose routes, refill and surrounding clearance.",
+            "A manually filled tank still requires safe drainage and a correctly rated grounded supply.",
+            "Use compatible manufacturer installation arrangements, never assume faucet compatibility or modify electrical or plumbing systems."
+          ],
+          "reference": {
+            "label": "Cookology CTTD8 exact model family manual",
+            "url": "https://cookology.com/wp-content/uploads/2022/04/Cookology-CTTD8BK-CTTD8WH-CTTD8SL-Manual.pdf"
+          }
         }
       ],
       "products": [
@@ -75343,6 +76351,91 @@
           "source": "https://cookology.com/products/6-place-settings-table-top-dishwasher?variant=58884353524095",
           "sourceNote": "Exact regional manufacturer product information; no independent wash or drying tests.",
           "availabilityNote": "Amazon UK exact-model search only. Check exact inlet/drain fittings, electrical label, service, current recall status, seller and availability; no direct listing verified."
+        },
+        {
+          "name": "Russell Hobbs RHTTDW6W White",
+          "bestFor": "Six-place connected-water tabletop dishwasher",
+          "pros": [
+            "Six place settings, 43.8H × 55W × 50D cm; six programmes",
+            "Manual documents 220–240V 50Hz and separate compatible faucet/supply arrangements"
+          ],
+          "cons": [
+            "Requires proper cold water supply and drainage",
+            "Check door opening and plate dimensions; no tank claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.diy.com/departments/russell-hobbs-table-top-dishwasher-6-place-setting-white-rhttdw6w/5060440045677_BQ.prd",
+          "sourceNote": "Exact manufacturer or regional product evidence. Licensed manufacturer manual https://matchstick-men-group.s3-eu-west-1.amazonaws.com/dam/pim/RHTTDW6W/RHTTDW6W_instruction_manual.pdf#page=44 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Russell Hobbs RHTTDW6W White UK"
+        },
+        {
+          "name": "Russell Hobbs RH2TTDW101W White",
+          "bestFor": "Compact two-place manually filled or compatible supply model",
+          "pros": [
+            "Two place settings; 5 L manually filled tank or provided inlet option",
+            "43.5H × 42W × 43.5D cm and four programmes"
+          ],
+          "cons": [
+            "Exact clearance and safe drainage still required",
+            "Compatible tap adaptor separately available; follow manual"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.homebase.co.uk/en-uk/russell-hobbs-rh2ttdw101w-2-place-setting-white-table-top-dishwasher/p/0787700",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker licensed manual https://matchstick-men-group.s3-eu-west-1.amazonaws.com/dam/pim/RH2TTDW101B/RH2TTDW101B_instruction_manual.pdf ; model-family white/black manual exact label https://assets.wfcdn.com/dm/document/5c9c8ebe-ece7-402a-9110-a05498833fbd/55822-4203912-rh2ttdw101w_instruction_manual_v1.5.pdf#page=26 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Russell Hobbs RH2TTDW101W White UK"
+        },
+        {
+          "name": "Cookology CTTD8SL Silver",
+          "bestFor": "Eight-place connected model with taller two-basket layout",
+          "pros": [
+            "Eight place settings; 8 programmes, 550W × 524D × 595H mm",
+            "Two baskets and cutlery holder, fitted UK plug"
+          ],
+          "cons": [
+            "Not a tank-fill model; requires suitable water supply and drain",
+            "Check tall footprint and counter support"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://cookology.com/products/8-place-settings-table-top-dishwasher",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact CTTD8 family manual https://cookology.com/wp-content/uploads/2022/04/Cookology-CTTD8BK-CTTD8WH-CTTD8SL-Manual.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Cookology CTTD8SL Silver UK"
+        },
+        {
+          "name": "Cookology MCDW2WH Compact Tabletop Dishwasher",
+          "bestFor": "Top-fill compact two-place choice",
+          "pros": [
+            "Two place settings; 420W × 435H × 435D mm",
+            "Maker manual states 750 mm depth door open"
+          ],
+          "cons": [
+            "Check refill space and safe waste-water routing",
+            "Do not assume every cookware shape fits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://cookology.com/wp-content/uploads/2022/04/Cookology-MCDW2WH-Manual.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK product referenced in maker bundle https://cookology.com/product/bundles/kitchen-bundles/4-2l-black-digital-air-fryer-compact-2-place-white-tabletop-dishwasher/ ; compare individual appliance, not bundle.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Cookology MCDW2WH Compact Tabletop Dishwasher UK"
+        },
+        {
+          "name": "AIRMSEN TDQR03 UK Plug Option",
+          "bestFor": "Compact tank or compatible tap fill with local UK manual",
+          "pros": [
+            "Maker family 5 L tank or compatible connected tap, six programs",
+            "UK-specific supplied manual is identified"
+          ],
+          "cons": [
+            "Exact UK place-setting count and rating not transcribed from manual; verify label",
+            "Tank still needs drain and fill/open door clearance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.airmsen.com/collections/portable-dishwashers/products/airmsen-tdqr03-portable-countertop-dishwasher-with-5l-built-in-water-tank",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK instructions https://www.airmsen.com/cdn/shop/files/AIRMSEN_TDQR03_UK_PLUG_Manual.pdf?v=14208079563743615468 ; no imported US voltage/capacity claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "AIRMSEN TDQR03 UK Plug Option UK"
         }
       ],
       "faqs": [
@@ -75357,6 +76450,10 @@
         {
           "question": "Will a small dishwasher always use less water?",
           "answer": "Not necessarily. Compare test cycle usage and how many loads you need; capacity and programme differ."
+        },
+        {
+          "question": "Can every UK tabletop dishwasher fit under an overhead cabinet?",
+          "answer": "No. Taller two-basket models and top-fill tank models have different upper clearance and refill needs. Check the maker body, open door and ventilation/refill dimensions against the available worktop space."
         }
       ]
     },
