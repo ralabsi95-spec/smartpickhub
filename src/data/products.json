@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2527,
+    "productCount": 2535,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37572,10 +37572,10 @@
       "title": "Best Primary Sump Pumps US: Submersible, Pedestal and Basement Fit",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six manufacturer-documented US primary sump pumps by motor class, float, pit fit and flow at specified discharge lift.",
+      "summary": "Compare US primary sump pumps by declared flow at specified head, actual float and intake design, discharge size, materials and professional installation fit.",
       "seoTitle": "Best Sump Pumps US | Primary, Pedestal & Submersible",
       "seoDescription": "Compare Zoeller, Liberty, Wayne and Superior US sump pumps by horsepower, float, basin fit and published flow curves; plan qualified installation.",
       "introduction": "Selecting a primary sump pump for residential groundwater drainage is a system decision, not a contest for the highest horsepower. A contractor should assess the actual incoming flow, lift and piping losses, basin size and discharge route before choosing a replacement. The shortlist compares published exact US model specifications; these are not physical tests or promises that a basement will stay dry.",
@@ -37626,6 +37626,30 @@
           "reference": {
             "label": "CDC flooded-home electrical safety",
             "url": "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html"
+          }
+        },
+        {
+          "heading": "Compare curves at the same total dynamic head, not motor size alone",
+          "body": "Manufacturer tables at 10ft list Zoeller M63 34 GPM (2040 GPH), WAYNE CDU790 3060 GPH, CDU800SS 3840 GPH, Superior 92570 2520 GPH, 92341 1800 GPH, Basement Watchdog SIT-33D 3100 GPH, BWT075 3630 GPH and BWSS100 4440 GPH. They are declared figures under manufacturer conditions, not a guarantee of actual drainage.",
+          "points": [
+            "At 15ft compare those with stated data, e.g. M63 19 GPM (1140 GPH), Wayne CDU790 2220 GPH, CDU800SS 3060 GPH, Superior 92570 2040 and 92341 1500 GPH. Actual total dynamic head includes elevation and friction, to be assessed by a qualified installer.",
+            "Shut-off head is a zero-flow limit, not usable delivery. BWSS100 headline maximum values conflict, so compare its verified 10ft specification rather than unverified 0ft figures."
+          ],
+          "reference": {
+            "label": "Zoeller official model 63 performance table",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2024/07/fm2899.pdf"
+          }
+        },
+        {
+          "heading": "Float, intake and discharge compatibility before replacement",
+          "body": "WAYNE CDU790/CDU800SS list top suction and vertical float with maker minimum 11-inch basin; actual clearance and switch travel still must be assessed. Superior 92570 has a tethered switch, 92341 vertical piggyback, and Basement Watchdog SIT-33D has caged dual float with top discharge, not top suction. Dual floats are not independent outage backup.",
+          "points": [
+            "Compare documented 1½-inch or 2-inch discharge, actual curve, body geometry and manufacturer approved service parts. A Zoeller replacement must match the exact existing system requirements; no universal drop-in claim.",
+            "Cast iron, thermoplastic and stainless/cast combinations are material choices rather than guaranteed corrosion resistance or clog prevention. Qualified service for pump/float/electrical work; never enter a wet energized basement. Check exact model/serial recalls, e.g. older specific Zoeller plug recall https://www.cpsc.gov/Recalls/2007/zoeller-pump-co-recalls-septic-pumps-due-to-shock-hazard."
+          ],
+          "reference": {
+            "label": "WAYNE exact CDU800SS manufacturer specifications",
+            "url": "https://www.waynepumps.com/product/cdu800ss/"
           }
         }
       ],
@@ -37737,6 +37761,142 @@
           "source": "https://www.superiorpump.com/en/products/92333?hsLang=en",
           "sourceNote": "Official exact 92333 US product page; zero-flow maximum lift is not a useful-flow rating.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm model, voltage, float and pit fit, discharge requirements, professional sizing/installation, current price/availability, warranty and recalls. No measured flow, reliability, safety or flood-prevention guarantee."
+        },
+        {
+          "name": "Zoeller M63 63-0001 sump pump",
+          "us_identifier": "Zoeller M63 63-0001 sump pump US",
+          "bestFor": "US 0.30HP cast iron with specified vortex impeller",
+          "pros": [
+            "115V/60Hz, 1½-inch NPT, integral snap-action float",
+            "43/34/19 GPM at 5/10/15ft (2040 GPH at10ft); ½-inch specified spherical solids"
+          ],
+          "cons": [
+            "Shut-off head 19.25ft is zero-flow rating, not service flow",
+            "9ft cord and 5yr limited warranty; installer verify actual basin and electrical fit"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://zoellerpumps.com/product/model-63-sump-pump/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/wp-content/uploads/sites/3/2024/07/fm2899.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "WAYNE CDU790 1/3 HP primary sump pump",
+          "us_identifier": "WAYNE CDU790 1/3 HP primary sump pump US",
+          "bestFor": "US narrow specified vertical-float basin option",
+          "pros": [
+            "120V, coated steel/cast iron, top suction and vertical 9/4-inch on/off",
+            "4600/3060/2220 GPH at0/10/15ft; 1½-inch NPT"
+          ],
+          "cons": [
+            "Maker 11-inch minimum basin still requires actual geometry and float clearance",
+            "8ft cord, 3yr limited warranty; no flood guarantee"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://www.waynepumps.com/product/cdu790/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "WAYNE CDU800SS 1/2 HP primary sump pump",
+          "us_identifier": "WAYNE CDU800SS 1/2 HP primary sump pump US",
+          "bestFor": "US stainless/cast-iron vertical float",
+          "pros": [
+            "120V, top suction and specified 9/4-inch on/off, 1½-inch NPT",
+            "5100/3840/3060 GPH at0/10/15ft, 5yr limited warranty"
+          ],
+          "cons": [
+            "11-inch minimum basin manufacturer specification, not actual fit",
+            "8ft cord, verify installer conditions and exact model"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://www.waynepumps.com/product/cdu800ss/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Superior Pump 92570 1/2 HP sump pump",
+          "us_identifier": "Superior Pump 92570 1/2 HP sump pump US",
+          "bestFor": "US thermoplastic body with tethered float",
+          "pros": [
+            "120V 60Hz, 4.9A, fiberglass-reinforced thermoplastic and stainless vortex impeller",
+            "3300/2520/2040 GPH at0/10/15ft; 1½-inch NPT side discharge"
+          ],
+          "cons": [
+            "Tethered float requires swing clearance; on/off specified10/5in",
+            "3/8-inch solids capability and serviceable intake not clog-proof guarantee"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://www.superiorpump.com/en/products/92570?hsLang=en",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://admin.superiorpump.com/products/sump/92570.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Superior Pump 92341 1/3 HP cast iron sump pump",
+          "us_identifier": "Superior Pump 92341 1/3 HP cast iron sump pump US",
+          "bestFor": "US vertical float and serviceable screened intake",
+          "pros": [
+            "120V cast iron, 1½-inch NPT side, 10ft cord",
+            "Manufacturer performance table 2760/1800/1500 GPH at0/10/15ft"
+          ],
+          "cons": [
+            "Vertical piggyback float, not all basins compatible",
+            "3/8-inch solids and 3yr limited warranty are exact specifications, not clog-proof"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://www.superiorpump.com/en/products/92341?hsLang=en",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://admin.superiorpump.com/products/sump/92341.html.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog SIT-33D 1/3 HP top discharge sump pump",
+          "us_identifier": "Basement Watchdog SIT-33D 1/3 HP top discharge sump pump US",
+          "bestFor": "US caged dual float and top discharge",
+          "pros": [
+            "115V/60Hz cast iron, 1½-inch NPT top discharge, dual micro-reed float controller",
+            "3720 GPH at0ft, 3100 GPH at10ft, 22ft shut-off, removable strainer"
+          ],
+          "cons": [
+            "Body 6.25×6.25×11in not minimum basin fit; installer verifies clearance",
+            "Continuous-duty rating subject to immersion/manual; not permission to run dry"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://basementwatchdog.com/product/top-discharge-cast-iron-%E2%85%93-hp-sit-33d/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.basementwatchdog.com/assets/1/6/SIT-33-50D_Manual_Tri-Lingual_08-16-23_Web.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog BWT075 3/4 HP sump pump",
+          "us_identifier": "Basement Watchdog BWT075 3/4 HP sump pump US",
+          "bestFor": "US 2-inch discharge higher head curve",
+          "pros": [
+            "115V/60Hz cast iron/aluminum, 2-inch NPT, caged dual float",
+            "5300 GPH at0ft, 3630 at10ft, 36ft shut-off; 5yr limited"
+          ],
+          "cons": [
+            "Shut-off rating is zero flow; actual TDH and electrical requirements",
+            "Removable strainer not clog prevention"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://basementwatchdog.com/product/ac-sump-pump-bwt075-%C2%BE-hp/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basement Watchdog BWSS100 1 HP sump pump",
+          "us_identifier": "Basement Watchdog BWSS100 1 HP sump pump US",
+          "bestFor": "US larger motor 2-inch outlet",
+          "pros": [
+            "115V/60Hz cast iron/stainless, 2-inch NPT, dual float/controller",
+            "4440 GPH at10ft, 22ft shut-off; manufacturer 6.3A at10ft"
+          ],
+          "cons": [
+            "Published 0ft flow values conflict; do not use them or assume motor size determines head",
+            "3yr limited warranty, installer verify actual site and exact manual"
+          ],
+          "verdict": "Have a qualified installer determine total dynamic head, inflow, basin/float clearance, approved discharge and electrical requirements. Manufacturer performance at stated head is not an actual site or flood-prevention guarantee.",
+          "source": "https://basementwatchdog.com/product/ac-sump-pump-bwss100-1-hp/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://basementwatchdog.com/wp-content/uploads/2025/07/BWSS100-Manual-06-07-24.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
