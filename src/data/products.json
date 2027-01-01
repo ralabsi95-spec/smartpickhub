@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5034,
+    "productCount": 5035,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3415,7 +3415,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare ten US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
+      "summary": "Compare 11 US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3602,6 +3602,25 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://plugable.com/products/ud-3900.",
           "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
           "uk_identifier": "Plugable UD-3900 UK"
+        },
+        {
+          "name": "Lenovo ThinkPad Universal USB-C Dock 40AY0090UK / 40AY0090US",
+          "us_identifier": "Lenovo ThinkPad Universal USB-C Dock 40AY0090US",
+          "uk_identifier": "Lenovo ThinkPad Universal USB-C Dock 40AY0090UK",
+          "bestFor": "Conditional ThinkPad USB-C dock upgrade with serviceable power supply",
+          "pros": [
+            "Exact UK/US 40AY regional variants with 90W supplied adapter; Lenovo states up to 65W host charging under documented conditions.",
+            "Lenovo lists a separately purchased approved 135W slim-tip adapter for up to 100W host charging and exact supported host/display conditions.",
+            "Documented compatible service parts, mount and mirrored power-button features for supported models."
+          ],
+          "cons": [
+            "Not a guaranteed replacement for every older 40AS dock or every USB-C host; check host and display matrix.",
+            "Higher-power adapter is separate; mirrored power button and Wake-on-LAN depend on supported host."
+          ],
+          "verdict": "Choose the 40AY only after checking the exact laptop compatibility and display matrix; it offers a documented 90W power bundle and replaceable service parts, useful when replacing an older 40AS desk dock without assuming identical ports or power-button behavior.",
+          "source": "https://psref.lenovo.com/accessory/40AY0090UK",
+          "sourceNote": "Exact UK 40AY0090UK and US 40AY0090US PSREF: https://psref.lenovo.com/accessory/40AY0090US?tab=Specifications ; service parts https://smartsupport.lenovo.com/gb/en/solutions/pd500519.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, price or stock."
         }
       ],
       "buyingChecklist": [
@@ -3712,9 +3731,46 @@
             "label": "StarTech 227 USB4 exact model",
             "url": "https://www.startech.com/en-us/products/227n-usb4-dock"
           }
+        },
+        {
+          "heading": "Replace a Dell WD19 cable module or choose another dock?",
+          "body": "Dell documents an upgrade path from the specified WD19/WD19S dock families to the WD22TB4 cable module kit. Not every older dock or host qualifies: follow the exact upgrade guide and supported firmware. Where the kit lacks an adapter, the documented compatible 180W supply is required; the older 130W supply is not assumed sufficient. Lenovo’s older 40AS ThinkPad USB-C Dock Gen 2 and 40AY Universal USB-C dock are separate products: compare the exact regional PSREF and compatible host, display and power specifications rather than assuming identical functions.",
+          "points": [
+            "Check exact WD19 family and Dell accessory kit identity; UK Dell lists module 470-AFJD (manufacturer part 9H91N), not a confirmed US seller SKU.",
+            "40AY0090UK and 40AY0090US list 90W supply and conditional 65W host charging; up to 100W requires approved separately purchased 135W supply.",
+            "Check host DisplayPort Alt Mode/USB-C capability and manufacturer compatibility matrix; no universal replacement or dual-display assurance."
+          ],
+          "reference": {
+            "label": "Dell official WD19 cable-module upgrade guide",
+            "url": "https://www.dell.com/support/kbdoc/en-us/000127539/upgrading-the-wd19-dock-with-the-cable-module-customer-kit"
+          }
+        },
+        {
+          "heading": "Replaceable supply and vertical monitor mounting",
+          "body": "Lenovo’s 40AY service parts documentation identifies compatible power and cable parts. Use only the listed regional approved supply and cable instead of assuming a matching-looking adapter is compatible. Lenovo bracket 4XF0S99497 is a specified mounting kit for compatible ThinkVision monitor setups; the same kit also supports manufacturer-specified under-desk installations, but it is not a universal vertical/VESA or under-desk bracket.",
+          "points": [
+            "Check exact mains adapter and cable part numbers against model-specific regional service lists.",
+            "Verify the mount and monitor compatibility before purchase, including clearance and cable routing; distinguish behind-monitor mounting from under-desk installation."
+          ],
+          "reference": {
+            "label": "Lenovo exact 4XF0S99497 mounting-kit compatibility",
+            "url": "https://smartsupport.lenovo.com/gb/en/solutions/acc500083"
+          }
+        },
+        {
+          "heading": "Power-button and firmware utility compatibility",
+          "body": "The Dell WD19 manual limits dock power-button behavior to supported Dell systems; it does not promise that other hosts can be woken by the dock. Lenovo 40AY PSREF describes mirrored power button and Wake-on-LAN on supported Lenovo models only. Dell WD19S administration documentation describes supported Windows, Linux and Chrome firmware update workflows; verify exact hardware, operating system, approved utility and instructions before purchase.",
+          "points": [
+            "Do not treat a dock button as a universal laptop power or wake switch.",
+            "Check the maker’s exact firmware utility and supported host OS, not a general USB-C label."
+          ],
+          "reference": {
+            "label": "Dell WD19S official administrator guide",
+            "url": "https://downloads.dell.com/topicspdf/dell-wd19s-130w-dock_Administrator-Guide_en-us.pdf#page=5"
+          }
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "faqs": [
         {
           "question": "What is the difference between a Thunderbolt hub and a USB-C docking station?",
@@ -23772,7 +23828,7 @@
       "title": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare 16 UK point alarms, hub sensors, mains water monitoring and compatible valve controller records by actual pipe or valve type, local or remote alert and professional shutoff.",
@@ -23877,8 +23933,32 @@
             "Place point sensors in dry accessible approved areas and test per manufacturer."
           ],
           "reference": {
-            "label": "Aqara T1 FAQ",
-            "url": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq"
+            "label": "Meross exact MS405HMA UK power variant and listed integrations",
+            "url": "https://shop.meross.com/products/smart-water-leak-sensor-ms405?variant=50300973973720"
+          }
+        },
+        {
+          "heading": "Check Apple Home Thread versus Matter hub claims",
+          "body": "Eve Water Guard Thread generation is an Apple Home choice: check a compatible Thread border router and Apple Home hub requirements for remote alerts. Its product page describes a Matter upgrade as future; do not reinterpret the Thread name as current Matter water-leak support. Apple’s supported Matter accessory list does not explicitly establish leak sensing here. The Meross MS405HMA kit uses MSH450 hub; MS420 documentation instead requires MSH450P. These are not interchangeable merely because both use Matter terminology.",
+          "points": [
+            "Check current platform device type, supported automation/alerts, hub version and firmware for your exact model.",
+            "Meross lists Alexa, SmartThings and Google Home for the applicable MS405HMA setup. This is manufacturer-listed ecosystem compatibility, not a promise of identical features on every platform."
+          ],
+          "reference": {
+            "label": "Eve Water Guard regional product and Thread requirements",
+            "url": "https://www.evehome.com/en/eve-water-guard"
+          }
+        },
+        {
+          "heading": "Local Wi-Fi operation versus a paid service",
+          "body": "Shelly Flood Gen4 S4SN-0071A supports its local web interface and configurable cloud use; Shelly lists a free standard app and separate Premium plan. A local Wi-Fi decision is not a guarantee of all remote alerts, paid monitoring or service uptime. Verify network, power and the exact desired feature before selecting a sensor.",
+          "points": [
+            "No blanket subscription-free claim for every feature or brand.",
+            "Resideo WLD3CABLE-E is an exact UK L1-compatible 1.5 m replacement or extension sensing cable, not a universal remote end-point probe."
+          ],
+          "reference": {
+            "label": "Shelly official app and plan options",
+            "url": "https://www.shelly.com/pages/shelly-app"
           }
         }
       ],
@@ -24176,7 +24256,7 @@
       "title": "US Water Leak Detectors for Basements and Laundry Rooms",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare 21 US leak sensors, inline flow/shutoff systems and sensing accessories. Exact pipe/valve, local alert, connected notifications, compatible sensor pairing and professional installation requirements.",
@@ -24283,6 +24363,51 @@
           "reference": {
             "label": "Moen official battery backup recall",
             "url": "https://www.moen.com/pages/flo-lithium-ion-battery-backup-safety-recall"
+          }
+        },
+        {
+          "heading": "Choose the actual US smart-home platform and hub",
+          "body": "For a supported Apple Home Thread setup, Eve Water Guard Thread generation requires the appropriate Thread infrastructure; remote Apple Home access also depends on hub availability. The product page still describes a future Matter upgrade, so do not equate this HomeKit/Thread choice with Apple Matter leak sensing. Meross lists Alexa, SmartThings and Google Home for the MS405HMA with its specified MSH450 hub; MS420 documentation requires MSH450P instead. Actual supported alarm display and notifications vary with platform, hub and firmware.",
+          "points": [
+            "Check the exact model and desired platform function before ordering; a brand-level logo is not enough.",
+            "For Wi-Fi local use, Shelly Gen4 supports local web interface and configurable cloud use. Free standard app and optional paid Premium service are distinct; no guaranteed remote or professional monitoring."
+          ],
+          "reference": {
+            "label": "Meross MS405 exact kit and compatible ecosystem listing",
+            "url": "https://shop.meross.com/products/smart-water-leak-sensor-ms405?variant=50300973908184"
+          }
+        },
+        {
+          "heading": "Ring Alarm original sensor versus second generation",
+          "body": "Ring’s original Alarm Flood and Freeze Sensor uses Z-Wave with a compatible Ring Alarm Base Station. The second generation uses Amazon Sidewalk; it does not have identical Ring Alarm shutoff integrations. Distinguish the two generations and verify current features/plan terms; no availability or uptime claim.",
+          "points": [
+            "Verify original Ring generation/Base Station compatibility; do not assume current second generation integrates in the same way."
+          ],
+          "reference": {
+            "label": "Ring original Alarm Flood and Freeze Sensor documentation",
+            "url": "https://ring.com/support/articles/ndn0k/How-the-Ring-Alarm-Flood-and-Freeze-Sensor-Works"
+          }
+        },
+        {
+          "heading": "Check the exact US sensing-cable length limit",
+          "body": "Resideo documents up to 500 ft sensing cable using its compatible US WLD3CABLE configuration, including the exact CHW3610W8001/U model. This is a manufacturer limit rather than a detection guarantee.",
+          "points": [
+            "Distinguish maximum compatible sensing cable length from remote reliability; no installation or all-leak guarantee."
+          ],
+          "reference": {
+            "label": "Resideo exact CHW3610W8001/U manufacturer cable limit",
+            "url": "https://customer.resideo.com/en-US/Pages/Product.aspx?cat=HonECC%20Catalog&pid=CHW3610W8001%2FU"
+          }
+        },
+        {
+          "heading": "Inline monitor certification is not point detector certification",
+          "body": "Moen’s published 900-001 inline Monitor and Shutoff specification lists ANSI/CAN/IAPMO Z1349-2021; this is the maker’s stated model-specific listing, not an independently checked register or certification of ordinary point sensors such as 920-004.",
+          "points": [
+            "Verify the exact inline device and current certification with the relevant listing or installer, not the general detector category."
+          ],
+          "reference": {
+            "label": "Moen exact 900-001 manufacturer specification",
+            "url": "https://assets.moen.com/shared/docs/product-specifications/spc15904bsp.pdf"
           }
         }
       ],
@@ -50979,7 +51104,7 @@
       "title": "Best Portable Compressor Fridge Freezers for Cars and Camping (US & UK)",
       "category": "Travel Gear",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare 31 US/UK portable compressor fridge and compatible accessory records by declared capacity, actual dimensions, regional inputs, single-zone or documented modes, mounting and warranty terms.",
@@ -51133,6 +51258,40 @@
           "reference": {
             "label": "Engel MR040 exact manufacturer spec",
             "url": "https://engelcoolers.com/products/mr40-overland-fridge"
+          }
+        },
+        {
+          "heading": "Compare empty weight and capacity, not a “lightest” label",
+          "body": "Manufacturer UK net weight differs even across compact models: Dometic CFF 20 (21 L) lists 9.38 kg and CFX5 25 (25 L) lists 13.47 kg. In US listings, Igloo ICF18 (20 qt) states 23.1 lb; Dometic CFX2 28 (28 L) states 29.32 lb. These are exact model figures, not a market-wide weight ranking; capacities use different units.",
+          "points": [
+            "Compare unloaded weight, packed dimensions and carrying arrangement. Full-load weight will be higher; no safe lifting or vehicle mounting guarantee.",
+            "Check the exact regional model, load limits and securing guidance."
+          ],
+          "reference": {
+            "label": "Dometic CFF 20 UK exact capacity and net weight",
+            "url": "https://www.dometic.com/en-gb/product/dometic-cff-20-97000133104"
+          }
+        },
+        {
+          "heading": "Check the exact UK three-year warranty",
+          "body": "Dometic UK product pages for CFX5 25 (97000050759) and CFX5 35 (97000050760) list a three-year warranty; check exact model, terms, proof of purchase and local retailer.",
+          "points": [
+            "Check current applicable warranty terms before ordering; do not assume the same warranty for US versions."
+          ],
+          "reference": {
+            "label": "Dometic CFX5 35 UK manufacturer warranty and model specifications",
+            "url": "https://www.dometic.com/en-gb/product/dometic-cfx5-35-97000050760"
+          }
+        },
+        {
+          "heading": "Charge status on an optional battery display",
+          "body": "EcoFlow GLACIER Classic 35/45/55 displays battery charge bars and charging status when its compatible optional plug-in battery is connected; the manual also describes estimated remaining charge/discharge time. This is not an actual runtime test or a built-in battery.",
+          "points": [
+            "Optional battery display is a different decision from battery inclusion or voltage cutoff. Charging or runtime estimates depend on the exact pack and operating conditions."
+          ],
+          "reference": {
+            "label": "EcoFlow GLACIER Classic official display manual",
+            "url": "https://manuals.ecoflow.com/eu/product/glacier-classic?lang=en_US"
           }
         }
       ],
