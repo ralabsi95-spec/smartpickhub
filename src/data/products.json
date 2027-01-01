@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3208,
+    "productCount": 3282,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1591,7 +1591,7 @@
       "title": "Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK",
       "category": "Webcams & Video Conferencing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare seven regional webcams for ordinary video calls and creator recording, covering resolution, frame rate, privacy shutter, focus, mounting, software and USB requirements.",
+      "summary": "Compare 17 regional webcams and conference cameras for openly permitted video calls or creator capture: resolution/FPS, field of view, autofocus range, physical shutter, lighting, digital versus optical PTZ, USB and app limits.",
       "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests. Use only for your own video calls or recordings with the knowledge and permission of participants, not monitoring other people or private areas.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -1724,6 +1724,186 @@
           "source": "https://www.elgato.com/us/en/p/facecam-4k",
           "sourceNote": "Exact UK product https://www.elgato.com/uk/en/p/facecam-4k and maker technical specifications https://www.elgato.com/uk/en/explorer/products/camera/facecam-4k-tech-specs/. No claim of 4K60 uncompressed, 4K60 video call or low-light performance.",
           "availabilityNote": "US/UK exact regional model Amazon search only, not verified direct listing. Confirm hardware code, regional seller, software/OS/port support and cable package; no stock, price or measured performance claim."
+        },
+        {
+          "name": "Logitech C920s US960-001257 / UK960-001252",
+          "us_identifier": "Logitech C920s 960-001257 US",
+          "bestFor": "Basic calls with physical privacy shutter",
+          "pros": [
+            "1080p30/720p30,78° diagonal field and autofocus",
+            "Dual microphones and flip shutter; USB-A"
+          ],
+          "cons": [
+            "No 60fps or motorized PTZ",
+            "Verify actual monitor clip fit"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.logitech.com/en-us/shop/p/c920s-pro-hd-webcam.960-001257",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.logitech.com/en-gb/shop/p/c920s-pro-hd-webcam.960-001252.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech C920s 960-001252 UK"
+        },
+        {
+          "name": "Logitech C930e US960-000971 / UK960-000972",
+          "us_identifier": "Logitech C930e 960-000971 US",
+          "bestFor": "Wider group or whiteboard framing",
+          "pros": [
+            "1080p30/720p30,90° diagonal,4× digital zoom and AF",
+            "Two omni mics, attachable shutter, USB-A and tripod/clip"
+          ],
+          "cons": [
+            "Digital zoom not optical; no low-light measurement claim",
+            "Check frame, physical object distance and platform"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.logitech.com/en-us/business/shop/p/c930e-business-webcam.960-000971",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.logitech.com/en-gb/business/shop/p/c930e-business-webcam.960-000972.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech C930e 960-000972 UK"
+        },
+        {
+          "name": "Logitech MeetUp 2 conference camera",
+          "us_identifier": "Logitech MeetUp 2 US",
+          "bestFor": "Small meeting room BYOD camera with audio",
+          "pros": [
+            "4K camera,120° diagonal/113° horizontal, six mics and speaker",
+            "4× digital PTZ, manual privacy shutter, multiple mount types"
+          ],
+          "cons": [
+            "4K requires compatible USB3+ cable/platform; included cable USB2",
+            "Not motorized PTZ or standalone conferencing system"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.logitech.com/en-us/products/video-conferencing/conference-cameras/meetup2.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.logitech.com/en-gb/products/video-conferencing/conference-cameras/meetup2.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech MeetUp 2 UK"
+        },
+        {
+          "name": "Razer Kiyo RZ19-02320 ring light webcam",
+          "us_identifier": "Razer Kiyo RZ19-02320 US",
+          "bestFor": "Built-in adjustable ring light",
+          "pros": [
+            "1080p30 or720p60, adjustable5600K ring light",
+            "Autofocus/manual, built-in mic and 1/4-20 tripod mount"
+          ],
+          "cons": [
+            "No physical shutter claim or exact low-light quality test",
+            "Light may reflect on glasses; no reduction guarantee"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.razer.com/streaming-cameras/razer-kiyo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.razer.com/gb-en/streaming-cameras/razer-kiyo; documentation https://mysupport.razer.com/app/answers/detail/a_id/3558.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Razer Kiyo RZ19-02320 UK"
+        },
+        {
+          "name": "Elgato Facecam MK.2 1080p webcam",
+          "us_identifier": "Elgato Facecam MK.2 US",
+          "bestFor": "1080p60 creator capture and integration",
+          "pros": [
+            "1080p60, HDR up to1080p30,84° field",
+            "Fixed focus, physical shutter, no internal mic, USB3/C cable"
+          ],
+          "cons": [
+            "USB2 uses compressed MJPEG; separate mic required",
+            "Check exact app support and firmware, no quality guarantee"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.elgato.com/us/en/p/facecam-mk2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.elgato.com/uk/en/p/facecam-mk2.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Elgato Facecam MK.2 UK"
+        },
+        {
+          "name": "Logitech StreamCam Graphite 960-001281",
+          "us_identifier": "Logitech StreamCam 960-001281 US",
+          "bestFor": "Portrait or landscape capture",
+          "pros": [
+            "1080p60,78° FOV and autofocus",
+            "Mount orientation supports portrait/landscape, dual mics, USB-C"
+          ],
+          "cons": [
+            "Direct USB3.1 Gen1 recommended, not all adapters",
+            "No shutter claim; software support depends on version"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.logitech.com/en-us/shop/p/streamcam.960-001281",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.logitech.com/en-gb/shop/p/streamcam.960-001281.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Logitech StreamCam 960-001281 UK"
+        },
+        {
+          "name": "OBSBOT Meet 2 4K webcam",
+          "us_identifier": "OBSBOT Meet 2 US",
+          "bestFor": "Close object focus and portrait capture",
+          "pros": [
+            "4K30/1080p60, 1/2in CMOS, AF/MF10cm–infinity",
+            "4× digital, dual mic, portrait and detachable cover"
+          ],
+          "cons": [
+            "Minimum focus does not guarantee readable document or autofocus reliability",
+            "Global maker regional directory, check exact local availability"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.obsbot.com/obsbot-meet-2-4k-webcam/specs",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.obsbot.com/about/online-retailers.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "OBSBOT Meet 2 UK"
+        },
+        {
+          "name": "OBSBOT Tiny 2 Lite 4K webcam",
+          "us_identifier": "OBSBOT Tiny 2 Lite US",
+          "bestFor": "Motorized two-axis small-workspace camera",
+          "pros": [
+            "4K30/1080p60, 1/2in sensor and min focus10cm",
+            "Two-axis gimbal, 4× digital, optional Tiny Smart Remote2"
+          ],
+          "cons": [
+            "Sleep not a physical shutter; no speaker-tracking guarantee",
+            "Portrait/gesture/software limitations model-specific"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.obsbot.com/obsbot-tiny-2-lite-4k-webcam/specs",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.obsbot.com/about/online-retailers.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "OBSBOT Tiny 2 Lite UK"
+        },
+        {
+          "name": "OBSBOT Tiny 2 4K PTZ webcam",
+          "us_identifier": "OBSBOT Tiny 2 US",
+          "bestFor": "Motorized pan and whiteboard modes",
+          "pros": [
+            "1/1.5in CMOS,4K30/1080p60 and85.5° diagonal in4:3",
+            "AF/MF and 1–4× digital zoom, optional remote/whiteboard mode"
+          ],
+          "cons": [
+            "Not optical zoom; exact gesture/app/remote conditions",
+            "Use only openly with permission, no tracking accuracy claim"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://www.obsbot.com/service/products/obsbot-tiny-2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer or maker regional directory: https://www.obsbot.com/about/online-retailers.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "OBSBOT Tiny 2 UK"
+        },
+        {
+          "name": "AVer CAM520 Pro3 COM520PR3 conference camera",
+          "us_identifier": "AVer CAM520 Pro3 COM520PR3 conference camera US",
+          "bestFor": "Dedicated conference room optical PTZ",
+          "pros": [
+            "1080p60,80.5° diagonal and12× optical",
+            "USB3.1, separate12V2A supply and motorized pan/tilt"
+          ],
+          "cons": [
+            "Intended room installation rather than desk webcam; no bundled microphone claim",
+            "Qualified room assessment and participant permission"
+          ],
+          "verdict": "Use openly with permission; verify OS, app, USB, firmware, mount, lighting and local data policy. Capture resolution/FPS and delivered call resolution differ. Physical shutter differs from sleep. No guaranteed image quality, autofocus reliability, tracking, privacy or compatibility.",
+          "source": "https://averusa.com/products/conference-camera/cam520pro3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.averusa.com/business/downloads/cam520pro3-datasheet.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -1745,7 +1925,7 @@
           "answer": "A dedicated webcam can offer more flexible positioning, a wider field of view or better controls, but a recent phone or laptop camera may already be sufficient. Compare your lighting, mounting needs, software workflow and audio setup before buying another device."
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1794,6 +1974,45 @@
           "reference": {
             "label": "Original Brio 4K manufacturer datasheet",
             "url": "https://www.logitech.com/content/dam/logitech/en_gb/video-collaboration/pdf/brio-datasheet.pdf"
+          }
+        },
+        {
+          "heading": "Group angle, small meeting room and motorized PTZ",
+          "body": "C920s78° and C930e90° figures are diagonal. MeetUp2 reports120° diagonal/113° horizontal, microphones and speaker for a small room, and digital PTZ rather than a motorized camera. Tiny2/Tiny2 Lite are motorized with digital zoom. AVer CAM520 Pro3 has actual12× optical zoom, but is a room camera, not a desk webcam recommendation.",
+          "points": [
+            "Compare same field-of-view convention and actual room/camera distance.",
+            "Use openly with permission and check conferencing app/firmware and mount.",
+            "Do not equate subject auto-framing with verified speaker tracking."
+          ],
+          "reference": {
+            "label": "Logitech MeetUp2 official specs",
+            "url": "https://www.logitech.com/en-us/products/video-conferencing/conference-cameras/meetup2.html"
+          }
+        },
+        {
+          "heading": "Backlighting, ring light and close-focus documents",
+          "body": "Kiyo includes an adjustable5600K ring light; Facecam MK.2 has HDR at up to1080p30 vs60fps in other mode. OBSBOT Meet2 specifies AF/MF minimum focus10cm. Those are features, not independently tested quality or reliable document readability under all light.",
+          "points": [
+            "Avoid guaranteed low-light improvement or glasses-reflection claims.",
+            "Use physical privacy shutter when provided; sleep/detachable cover differ.",
+            "For whiteboards use documented model modes and suitable setup, not implied speaker tracking."
+          ],
+          "reference": {
+            "label": "Elgato Facecam MK2 exact specifications",
+            "url": "https://www.elgato.com/us/en/p/facecam-mk2"
+          }
+        },
+        {
+          "heading": "Streaming integrations, portrait and USB protocol",
+          "body": "Facecam MK.2 maker describes OBS/Stream Deck workflow; direct USB3 supports full capture mode, USB2 is compressed MJPEG. StreamCam supports portrait or landscape via mount and USB3.1 Gen1 host. MeetUp2 4K requires suitable USB3+ cable and platform; bundled USB2 cable does not guarantee it.",
+          "points": [
+            "Confirm current OS/app and USB mode before buying.",
+            "Resolution/FPS on product page is capture setting, not guaranteed conferencing stream delivery.",
+            "Use consent and approved data policies, especially meetings/classes."
+          ],
+          "reference": {
+            "label": "Logitech StreamCam exact model",
+            "url": "https://www.logitech.com/en-us/shop/p/streamcam.960-001281"
           }
         }
       ]
@@ -1961,7 +2180,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Choose a Thunderbolt hub for additional high-speed downstream ports, or a larger dock for a fixed desk with video, Ethernet and charging. Compare exact host, display and charging limits.",
+      "summary": "Compare ten US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2058,6 +2277,96 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US manufacturer: https://us.caldigit.com/products/thunderbolt-4-element-hub; UK manufacturer: https://uk.caldigit.com/products/thunderbolt-4-element-hub; official support: https://www.caldigit.com/element-hub-support/.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "uk_identifier": "CalDigit Thunderbolt 4 Element Hub UK"
+        },
+        {
+          "name": "StarTech 199N-USBC-DOCK US / 199UE-USBC-DOCK UK",
+          "us_identifier": "StarTech 199N-USBC-DOCK US",
+          "bestFor": "Windows native MST multiple displays",
+          "pros": [
+            "Driverless native DP Alt/MST, up to2×4K60+1×4K30 depending host",
+            "100W, USB-A5Gbps and USB-C10Gbps, GbE"
+          ],
+          "cons": [
+            "Windows-only native MST; not independent Mac displays",
+            "Check host display bandwidth and power support"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/199n-usbc-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/199ue-usbc-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 199UE-USBC-DOCK UK"
+        },
+        {
+          "name": "StarTech 116N-USBC-DOCK US / 116U-USBC-DOCK UK",
+          "us_identifier": "StarTech 116N-USBC-DOCK US",
+          "bestFor": "Driver-based DisplayLink plus native display option",
+          "pros": [
+            "Two4K60 DisplayLink outputs; third HDMI4K30 native DP1.2 Alt under appropriate host",
+            "100W, GbE/WoL; maker lists Windows11 ARM and selected Ubuntu LTS"
+          ],
+          "cons": [
+            "DisplayLink driver and supported OS needed; graphics/privacy/IT policy may matter",
+            "Third native video requires supporting host and not universal laptops"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/116n-usbc-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/116u-usbc-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 116U-USBC-DOCK UK"
+        },
+        {
+          "name": "StarTech DK30C2DPEPRN US / DK30C2DPEPRUE UK",
+          "us_identifier": "StarTech DK30C2DPEPRN US",
+          "bestFor": "High-power hybrid DisplayLink desk dock",
+          "pros": [
+            "Up to140W conditional, DisplayLink HDMI/DP plus native USB-C video,2.5GbE",
+            "Maker lists specific compatible mounts SSPMSUDWM/DOCK-NUC-VESA-MOUNT/SSPMSVESA"
+          ],
+          "cons": [
+            "USB-A adapter only supports two displays; different host limits",
+            "Optional mount and exact charger/cable; not universal"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dk30c2dpeprn",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dk30c2dpeprue.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DK30C2DPEPRUE UK"
+        },
+        {
+          "name": "StarTech 227N-USB4-DOCK US / 227UE-USB4-DOCK UK",
+          "us_identifier": "StarTech 227N-USB4-DOCK US",
+          "bestFor": "USB4 native dock, front data and network",
+          "pros": [
+            "USB4 40Gbps host full Alt Mode/PD; up to two native monitors if supported",
+            "2.5GbE/WoL/PXE, front USB-C data, Kensington K/Nano/Noble slots"
+          ],
+          "cons": [
+            "Conditional host up to140W, no independent universal display support",
+            "WoL/PXE depend on host/OS/BIOS and network power state"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/227n-usb4-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/227ue-usb4-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 227UE-USB4-DOCK UK"
+        },
+        {
+          "name": "Plugable UD-3900 USB DisplayLink dock",
+          "us_identifier": "Plugable UD-3900 US",
+          "bestFor": "Two HDMI displays without laptop charging",
+          "pros": [
+            "USB-A/C 5Gbps host, two HDMI up to1920×1200@60",
+            "DisplayLink Windows/macOS/ChromeOS under supported conditions; regional adapter"
+          ],
+          "cons": [
+            "No host charging; separate laptop power required",
+            "Not a switchable charging-disable feature; supported driver required"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://plugable.com/products/ud-3900",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://plugable.com/products/ud-3900.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Plugable UD-3900 UK"
         }
       ],
       "buyingChecklist": [
@@ -2141,6 +2450,32 @@
           "reference": {
             "label": "Kensington SD5780T compatibility and specifications",
             "url": "https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5780t-thunderbolt-4-dual-4k-docking-station-with-96w-pd-winmac/"
+          }
+        },
+        {
+          "heading": "Native MST, USB4 and driver-based DisplayLink are different",
+          "body": "199 series requires Windows native MST; 227 USB4 needs compatible native Alt Mode, USB4/PD and host-supported display count. 116 and DK30C2DPEPR use DisplayLink for certain outputs and native video for others. UD-3900 is driver-based, two HDMI1920×1200 and no laptop charging.",
+          "points": [
+            "MacBook native display count depends on actual model and mode; DisplayLink requires supported driver, permissions and OS.",
+            "116 has specific Windows ARM and Ubuntu LTS support; no blanket Linux/ARM assertion.",
+            "USB-A adapter may reduce display capability and does not carry native Alt Mode."
+          ],
+          "reference": {
+            "label": "StarTech 116 exact manufacturer model",
+            "url": "https://www.startech.com/en-us/products/116n-usbc-dock"
+          }
+        },
+        {
+          "heading": "Front USB-C, mounting, lock slots and 2.5Gb Ethernet",
+          "body": "227 series lists front USB-C data, multiple security slot formats and 2.5GbE; WoL/PXE depend on actual host/OS/BIOS/network state. DK30C2DPEPR explicitly lists specific compatible VESA/under-desk mount IDs, not general bracket interchangeability.",
+          "points": [
+            "Confirm port direction (data or power), exact mount and supplied regional adapter.",
+            "Match Ethernet switch, cable and host; link speed not guaranteed throughput.",
+            "No assumed proprietary power button, replacement power supply or firmware support."
+          ],
+          "reference": {
+            "label": "StarTech 227 USB4 exact model",
+            "url": "https://www.startech.com/en-us/products/227n-usb4-dock"
           }
         }
       ],
@@ -2621,7 +2956,7 @@
       "title": "Air Fryers for US & UK Kitchens: Single-Basket, Dual-Zone and Steam Models",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-11-16",
-      "summary": "Compare six regional single-drawer, side-by-side dual-zone and vertical stacked air fryers by usable cooking space, controls, cleaning, countertop fit and electrical specifications.",
+      "summary": "Compare 16 US and UK air fryer and exact accessory records by basket or oven format, single versus divided capacity, glass container, rotisserie, grill probe, cleaning and regional specifications.",
       "introduction": "Air fryers differ in basket layout, usable cooking space, controls and electrical requirements. A large headline capacity does not guarantee that a model will fit your counter or cook every food evenly. This guide compares six manufacturer-documented product families. US and UK variants are not interchangeable: check the exact model number, voltage, plug, capacity and included accessories on the local listing before ordering. These are research-led summaries, not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2737,6 +3072,186 @@
           "source": "https://www.sharkninja.com/ninja-air-fryer-pro-4-in-1/AF141.html",
           "sourceNote": "US manufacturer AF141; UK exact official support https://support.sharkninja.co.uk/product/ninja-air-fryer-pro-47l-af140uk/01tHs00000DAjV2IAL and Argos https://www.argos.co.uk/product/4014016. No independent crispness, noise, energy or durability results.",
           "availabilityNote": "Exact regional Amazon search only, not verified direct listing. Confirm exact model, regional rating, supplied accessories, required clearance, seller and current product safety notices; no price/stock claim."
+        },
+        {
+          "name": "Ninja Foodi FlexDrawer AF500UK 10.4L",
+          "uk_identifier": "Ninja Foodi FlexDrawer AF500UK 10.4L UK",
+          "bestFor": "Removable divider and one large cooking zone",
+          "pros": [
+            "10.4L total, removable divider and two crisper plates",
+            "Air fry, roast, bake, reheat, dehydrate and prove; drawer/divider/plates dishwasher-safe"
+          ],
+          "cons": [
+            "Not two full-size separate 10.4L baskets",
+            "2470W/220–240V exact manual; check clearance and suitable supply"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.co.uk/ninja-foodi-flexdrawer-air-fryer-10.4l/AF500UK.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.ninjakitchen.co.uk/hc/en-gb/article_attachments/13924773423772.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Ninja Foodi FlexBasket DZ071 7qt",
+          "us_identifier": "Ninja Foodi FlexBasket DZ071 7qt US",
+          "bestFor": "Removable divider and two half-zones",
+          "pros": [
+            "Two3.5qt or single7qt MegaZone",
+            "Six cooking functions; nonstick basket and crisper plates dishwasher-safe per maker"
+          ],
+          "cons": [
+            "Not same capacity/voltage as UK AF500UK",
+            "Check food dimensions and actual batch, no portion guarantee"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.com/ninja-foodi-flexbasket-air-fryer-with-7qt-megazone/DZ071.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Instant Pot Vortex Plus 140-3000-01 10qt Air Fryer Oven",
+          "us_identifier": "Instant Pot Vortex Plus 140-3000-01 10qt Air Fryer Oven US",
+          "bestFor": "Rack-based cooking and rotisserie",
+          "pros": [
+            "10qt, two perforated trays, rotisserie basket/spit/forks/lift tool",
+            "Air fry, roast, broil, bake, reheat, dehydrate and rotisserie"
+          ],
+          "cons": [
+            "Parts have different finishes; not all stainless or dishwasher-safe",
+            "Confirm rotisserie food weight/size in exact manual"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://instantpot.com/products/instant-pot-vortex-plus-10qt-air-fryer-oven",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Instant Vortex Plus 13L Air Fryer Oven",
+          "uk_identifier": "Instant Vortex Plus 13L Air Fryer Oven UK",
+          "bestFor": "Multi-tray oven and rotisserie",
+          "pros": [
+            "13L; trays and rotisserie spit, multiple cooking modes",
+            "Maker35×34.5×37.5cm D×W×H and listed dishwasher-safe trays/fork/holder"
+          ],
+          "cons": [
+            "No assumption equivalent to US10qt",
+            "Check clearance, compatible accessories and exact load"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://instantpot.co.uk/shop-all-products/instant-pot/vortex-plus-air-fryer-oven-13-l-instant/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Ninja CRISPi glass air fryer FN101ST / FN101UKGD",
+          "us_identifier": "Ninja CRISPi FN101ST 4qt US",
+          "bestFor": "Glass container cooking system",
+          "pros": [
+            "US maker4qt/6cup glass containers; UK3.8L/1.4L family",
+            "PowerPod, four functions and removable storage lids"
+          ],
+          "cons": [
+            "Hot glass requires maker handling; no blanket coating/health claims",
+            "1500W US vs1700W UK maker; not interchangeable voltage or portable power supply"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.com/ninja-crispi-4-in-1-portable-glass-air-fryer-cooking-system/FN101-MASTER.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.sharkninja.co.uk/ninja-crispi-4-in-1-portable-glass-air-fryer-ginger-snap-fn101ukgd/FN101UKGD.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Confirm local voltage, variant and accessories.",
+          "uk_identifier": "Ninja CRISPi FN101UKGD 3.8L UK"
+        },
+        {
+          "name": "Ninja Foodi Smart XL DG551 US / DG551UK grill and air fryer",
+          "us_identifier": "Ninja Foodi Smart XL DG551 US",
+          "bestFor": "Integrated cooking probe and grill plate",
+          "pros": [
+            "Manufacturer integrated probe and grill plate",
+            "Air fry/grill/bake/roast/dehydrate functions differ by region"
+          ],
+          "cons": [
+            "Probe feature does not guarantee safe doneness",
+            "Not standard drawer air fryer; use listed accessories only"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.com/ninja-foodi-smart-xl-6-in-1-indoor-grill-air-fryer-with-built-in-thermometer/DG551.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.sharkninja.co.uk/ninja-6-in-1-max-grill-air-fryer-dg551uk/DG551UK.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Confirm local voltage, variant and accessories.",
+          "uk_identifier": "Ninja MAX Grill and Air Fryer DG551UK UK"
+        },
+        {
+          "name": "Instant Pot Vortex Dual 11L PFAS-Free Air Fryer",
+          "uk_identifier": "Instant Pot Vortex Dual 11L PFAS-Free Air Fryer UK",
+          "bestFor": "Unequal two drawers and specified ceramic coating",
+          "pros": [
+            "7L and4L baskets; maker declares PFAS-free ceramic coating",
+            "Maker dishwasher-safe drawers/trays and sync functions"
+          ],
+          "cons": [
+            "Coating declaration for listed cooking parts only, no health or uncoated claim",
+            "Check actual portion and footprint; no energy savings guarantee"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://instantpot.co.uk/shop-all-products/instant-pot/instant-pot-vortex-dual-11l-pfas-free-air-fryer/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Instant Pot Vortex Plus 140-3088-01 6qt ClearCook single basket",
+          "us_identifier": "Instant Pot Vortex Plus 140-3088-01 6qt ClearCook single basket US",
+          "bestFor": "Single basket and viewing window",
+          "pros": [
+            "6qt; viewing window and six functions",
+            "Maker dishwasher-safe basket and tray, check exact wash method"
+          ],
+          "cons": [
+            "No rotisserie or dual zones; not guaranteed portions",
+            "Window does not establish cooking doneness"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://instantpot.com/collections/instant-air-fryers-and-cookware/products/instant-pot-vortex-plus-6qt-clearcook-air-fryer",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ninja AF500UK OEM replacement drawer 4902HG500EUK",
+          "uk_identifier": "Ninja AF500UK OEM replacement drawer 4902HG500EUK UK",
+          "bestFor": "Replacement exact model drawer",
+          "pros": [
+            "Maker compatible AF500UK and AF500EU",
+            "Divider and crisper plates not included"
+          ],
+          "cons": [
+            "No assumed other model fit or stock",
+            "Use only exact model and undamaged approved parts"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.co.uk/ninja-replacement-drawer-af500uk/4902HG500EUK.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Ninja DZ071 OEM crisper tray 131HG070 without side indents",
+          "us_identifier": "Ninja DZ071 OEM crisper tray 131HG070 without side indents US",
+          "bestFor": "Exact replacement tray variant",
+          "pros": [
+            "Maker lists DZ070/DZ071/DZ070C/DZ071C",
+            "Without side indents; exact fit verification needed"
+          ],
+          "cons": [
+            "Not replacement drawer/divider and no universal fit",
+            "Verify variant and current seller"
+          ],
+          "verdict": "Follow exact manual for local voltage, clearance, heat-resistant surfaces and approved accessories. Hot surfaces/glass can burn; never assume a preset guarantees safe food. Check doneness using appropriate thermometer and local official guidance. No price, energy, health or smell guarantee.",
+          "source": "https://www.sharkninja.com/ninja-foodi-flexbasket-air-fryer-with-7qt-megazone-crisper-tray-without-side-indents/131HG070.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -2748,7 +3263,7 @@
       "publicationStatus": "published",
       "seoTitle": "Air Fryers: Single Basket, Dual-Zone & Steam",
       "seoDescription": "Compare US and UK single-drawer and dual-zone air fryers, including vertical stacked designs, steam, viewing windows and usable capacity. Verify regional ratings and safety.",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -2799,6 +3314,45 @@
           "reference": {
             "label": "US CPSC COSORI product recall",
             "url": "https://www.cpsc.gov/Recalls/2023/Two-Million-COSORI-Air-Fryers-Recalled-by-Atekcity-Due-to-Fire-and-Burn-Hazards"
+          }
+        },
+        {
+          "heading": "Drawer capacity, family portions and batch cooking",
+          "body": "AF500UK offers a10.4L single zone or split drawer; DZ071 offers7qt single or two3.5qt. Instant Dual11L has unequal7L and4L drawers. These capacity labels do not guarantee a particular family serving, whole-chicken size or simultaneous results. Compare actual food dimensions, rack/basket surface and model limits.",
+          "points": [
+            "Use single large zone for suitable larger items or divided zones for different settings.",
+            "Never overfill or block airflow; verify food fit and manual limits.",
+            "Dishwasher-safe parts are model-specific; keep powered unit dry."
+          ],
+          "reference": {
+            "label": "Ninja AF500UK exact manual",
+            "url": "https://support.ninjakitchen.co.uk/hc/en-gb/article_attachments/13924773423772"
+          }
+        },
+        {
+          "heading": "Rotisserie, glass, grill plate and probe are separate choices",
+          "body": "Instant Vortex 10qt US and 13L UK are rack/rotisserie format, while Ninja CRISPi uses glass containers and a detachable PowerPod. DG551/DG551UK is a grill/air-fryer with integrated probe. Instant Dual11L lists ceramic PFAS-free coating on specified baskets/trays; this is not a universal material or health claim.",
+          "points": [
+            "Check rotisserie load, accessories and cleaning before buying.",
+            "Use thermometer and official food-safety guidance; do not rely only on presets or probe program.",
+            "Hot glass and trays can burn; use exact manual handling."
+          ],
+          "reference": {
+            "label": "Instant Vortex Plus 13L UK",
+            "url": "https://instantpot.co.uk/shop-all-products/instant-pot/vortex-plus-air-fryer-oven-13-l-instant/"
+          }
+        },
+        {
+          "heading": "Maintenance and approved parts instead of a replacement appliance",
+          "body": "AF500UK drawer4902HG500EUK excludes divider and plates. US DZ071 exact tray131HG070 has stated model compatibility; other variant may differ. Replace damaged accessories with approved compatible parts, no generic fit assumptions. Manufacturer 2-year guarantee on AF500UK requires registration and UK/ROI terms; compare current exact warranty rather than assuming every model has long cover.",
+          "points": [
+            "Check model, part number and supplied components separately.",
+            "Electrical appliance requires correct local voltage and suitable circuit.",
+            "No comparative noise, electricity savings or odor claims."
+          ],
+          "reference": {
+            "label": "Ninja AF500UK drawer exact spare",
+            "url": "https://www.sharkninja.co.uk/ninja-replacement-drawer-af500uk/4902HG500EUK.html"
           }
         }
       ],
@@ -3057,7 +3611,7 @@
       "title": "Robot Vacuum and Mop Combos: Navigation, Docking and Floor-Care Choices",
       "category": "Smart Cleaning",
       "publishedAt": "2026-11-16",
-      "summary": "Compare six eufy and Roborock robot vacuum and mop systems by dock functions, mop design, navigation, low furniture clearance and maintenance.",
+      "summary": "Compare 15 US/UK robot vacuum, mopping dock and exact accessory records by brush maintenance, flooring/mop lift, conditional thresholds, clearance, dock options and compatible consumables.",
       "introduction": "Robot vacuum and mop systems differ most in dock functions, mop design, obstacle avoidance and how they handle rugs and thresholds. Suction figures are manufacturer claims and are not directly comparable across brands. Measure the dock footprint, check replacement consumables and confirm local app and voice-assistant support. The eufy C20 and C28 add separately documented US and UK model identifiers; compare the exact local dock and not just the family name.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3172,6 +3726,168 @@
           "source": "https://uk.roborock.com/pages/roborock-qrevo-2-pro",
           "sourceNote": "Roborock's official UK Qrevo 2 Pro page advertises 25,000Pa; the official US page advertises 20,000Pa. Both describe automatic mop detachment for carpets and the multifunctional dock. This regional difference is preserved rather than normalised.",
           "availabilityNote": "Roborock publishes separate UK and US feature specifications for Qrevo 2 Pro. UK page: 25,000Pa; US page: 20,000Pa. Verify exact model/SKU and package on the target marketplace; never assume identical regional performance claims."
+        },
+        {
+          "name": "Roborock S8 MaxV Ultra standard tank dock robot vacuum",
+          "us_identifier": "Roborock S8 MaxV Ultra standard tank dock robot vacuum US",
+          "bestFor": "Dual rollers and manual refill tank system",
+          "pros": [
+            "Dual roller design,580ml detergent tank and maker RGB/structured light",
+            "Mop washing up to60°C under maker conditions, mop lift up to20mm above ground"
+          ],
+          "cons": [
+            "Lift is not carpet thickness/threshold guarantee",
+            "Not plumbed version; clean hair and dock per manual"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://us.roborock.com/products/roborock-s8-maxv-ultra/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Roborock S8 MaxV Ultra Refill and Drainage System",
+          "us_identifier": "Roborock S8 MaxV Ultra Refill and Drainage System US",
+          "bestFor": "Separate direct-water dock variant",
+          "pros": [
+            "Exact manufacturer plumbed refill/drain system; dual brush family",
+            "Dedicated regional dock, space and site requirements"
+          ],
+          "cons": [
+            "Not a conversion of standard dock; professional plumbing only",
+            "Check actual approved supply, drain and cabinet/site access"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://us.roborock.com/products/roborock-s8-maxv-ultra-with-refill-drainage-system",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Dreame X50 Ultra US / X50 Ultra Complete UK",
+          "us_identifier": "Dreame X50 Ultra US",
+          "bestFor": "Conditional two-stage thresholds and removable mops",
+          "pros": [
+            "3.2L dock bag and automatic detergent; maker wash up to80°C under stated conditions",
+            "Mop lift/detach; up to6cm only two-stage threshold with gap>4cm"
+          ],
+          "cons": [
+            "Not a 6cm single ridge or high pile guarantee",
+            "89mm body with retracted sensor, clearance and scratch caveat; UK accessories differ"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://www.dreametech.com/products/x50-ultra-robot-vacuum",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://dreamestore.co.uk/products/dreame-x50-ultra-complete-robot-vacuum-cleaner.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Dreame X50 Ultra Complete UK"
+        },
+        {
+          "name": "eufy Omni E25 US T2353111-F / UK T2353V11",
+          "us_identifier": "eufy E25 Omni T2353111-F US",
+          "bestFor": "Roller mop cleaning and carpet mode",
+          "pros": [
+            "Real-time roller wash, dock auto-empty/detergent and mop lift",
+            "US maker lists0.83in obstacle clearance and4.40in body height"
+          ],
+          "cons": [
+            "Maker no-go guidance for carpets>26mm and clearance<116mm; check local model",
+            "No cable avoidance or floor suitability guarantee"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://www.eufy.com/products/t2353111-f",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.eufy.com/products/t2353v11.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "eufy E25 Omni T2353V11 UK"
+        },
+        {
+          "name": "eufy Omni C30 T210SV11",
+          "uk_identifier": "eufy Omni C30 T210SV11 UK",
+          "bestFor": "Dual spinning mop pads and station",
+          "pros": [
+            "Laser carpet detection,12mm mop lift and2.5L dust bag",
+            "Auto wash/dry/refill dock"
+          ],
+          "cons": [
+            "No hot-water mop wash claim; not same C28",
+            "Check flooring and exact lift/threshold conditions"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://uk.eufy.com/products/t210sv11",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Roborock Qrevo S5V",
+          "uk_identifier": "Roborock Qrevo S5V UK",
+          "bestFor": "Dual brushes and room scheduling",
+          "pros": [
+            "Dual brushes, extendable mop and station washing/warm air drying",
+            "Manufacturer2cm threshold claim and up to4 floor maps, room/time/mode scheduling"
+          ],
+          "cons": [
+            "No guaranteeing navigation accuracy or sharp threshold fit",
+            "Check exact floor limits, consumables and setup"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://uk.roborock.com/products/roborock-qrevo-s5v-robot-vacuum-with-multifunctional-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://uk.roborock.com/pages/roborock-qrevo-s5v.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "eufy E25/E28 consumable kit T290QAR0",
+          "us_identifier": "eufy T290QAR0 consumable kit US",
+          "bestFor": "Exact E25/E28 maintenance package",
+          "pros": [
+            "2 pairs side brushes, filter, rolling brush,3 dock bags",
+            "2 roller mops and2 pairs dirty tank filters per maker"
+          ],
+          "cons": [
+            "Only exact listed E25/E28 compatibility; not universal",
+            "No performance or replacement interval guarantee"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://www.eufy.com/products/t290qar0",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.eufy.com/products/t290qar0.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "eufy T290QAR0 consumable kit UK"
+        },
+        {
+          "name": "Roborock Q Revo compatible 6-pack dock dust bags",
+          "us_identifier": "Roborock dust bags 6 pack Q Revo S8 MaxV US",
+          "bestFor": "OEM specified dock consumable",
+          "pros": [
+            "Six bags; manufacturer lists exact supported models including S8 MaxV Ultra and Qrevo Curv/Edge",
+            "Compare exact dock compatibility list before ordering"
+          ],
+          "cons": [
+            "Not all Roborock models supported",
+            "Dust bag is not sealed HEPA or allergy benefit guarantee"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://us.roborock.com/products/roborock-dust-bag-6pcs-for-q-revo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.roborock.com/products/roborock-dust-bag-6pcs-for-q-revo.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Roborock dust bags 6 pack Q Revo S8 MaxV UK"
+        },
+        {
+          "name": "eufy T29YQA20 3-pack dock dust bags",
+          "uk_identifier": "eufy T29YQA20 3-pack dock dust bags UK",
+          "bestFor": "Specified C30 and E25 family replacement",
+          "pros": [
+            "3 bags per package, maker lists E35/E25/E28/E20/C30 Edge/C30/C28",
+            "Exact compatibility by model"
+          ],
+          "cons": [
+            "Not listed C20; no assumed universal fit",
+            "No sealed filtration or allergy claim"
+          ],
+          "verdict": "Check exact flooring approval, threshold shape and height, furniture/dock clearance, regional dock/power and consumables. Remove cables and hazards/pet waste. No perfect avoidance, pickup, allergy, hygiene, high-pile, unattended use or performance promise; professional plumbing only.",
+          "source": "https://uk.eufy.com/products/t29yqa20",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -3236,6 +3952,45 @@
           "reference": {
             "label": "eufy C28 UK exact product",
             "url": "https://uk.eufy.com/products/t211a210"
+          }
+        },
+        {
+          "heading": "Brush design, hardwood, laminate, tile and rugs",
+          "body": "S8 MaxV and Qrevo S5V use dual brushes; E25 uses a separate roller-mop system; C30 uses spinning pads. Compare access for removing hair and maker cleaning steps rather than guaranteed pet pickup. Damp mopping only for floors whose manufacturer approves it. Clear pet waste, cords and hazards before use.",
+          "points": [
+            "Choose cleaning mode and mop lift/detach for actual floor and rug type.",
+            "Brush design is not tested long hair/pet performance guarantee.",
+            "No carpet or laminate compatibility based solely on material name."
+          ],
+          "reference": {
+            "label": "eufy E25 US manufacturer",
+            "url": "https://www.eufy.com/products/t2353111-f"
+          }
+        },
+        {
+          "heading": "Threshold conditions, furniture clearance and local dock",
+          "body": "X50 threshold up to6cm is two-stage with gap>4cm, not a single vertical ridge. Its body can retract sensor to89mm; measure actual clearance. E25 has specified no-go restrictions for thick carpets and low clearance. Qrevo S5V maker claims2cm under specified conditions. S8 MaxV US standard tank and separate direct-water dock are different procurement/install choices.",
+          "points": [
+            "Measure actual threshold profile, rug pile and under-furniture clearance.",
+            "Professional plumbing assessment for exact direct-water dock; do not modify standard dock.",
+            "Avoid guarantees for high-pile or cable avoidance."
+          ],
+          "reference": {
+            "label": "Dreame X50 exact US model",
+            "url": "https://www.dreametech.com/products/x50-ultra-robot-vacuum"
+          }
+        },
+        {
+          "heading": "Hot wash, lifting, detergent and parts",
+          "body": "Hot wash figures differ between S8 MaxV (up to60°C) and X50 (up to80°C) under maker conditions; C30 station has no verified hot water claim. Detergent, lift/detection, scheduling and no-go are separate features. OEM T290QAR0 explicitly fits E25/E28, UK T29YQA20 lists its own models, and Roborock bags have exact dock list.",
+          "points": [
+            "Use compatible bags/mops/filters and approved detergent only.",
+            "Heat claims are not sterilization, allergy or mould guarantees.",
+            "App schedules and maps are conditional and no unattended-safety guarantee."
+          ],
+          "reference": {
+            "label": "eufy exact consumable kit",
+            "url": "https://www.eufy.com/products/t290qar0"
           }
         }
       ],
@@ -26886,7 +27641,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 14 task-lighting models for documents, computer desks, adjustable brightness and colour temperature. Choose fit and power first; no medical claims.",
+      "summary": "Compare 23 US/UK task lighting and compatible mount records by replaceable bulb, clamp opening, weighted base, recharge/output charging, magnifier and manufacturer illuminance at specified distance.",
       "seoTitle": "Desk Lamps & Monitor Light Bars US & UK: LED, Dimming and Glare",
       "seoDescription": "Compare six LED desk lamps and monitor light bars. Check illumination coverage and distance, colour temperature, clamp fit, dimming, USB power and glare.",
       "introduction": "A useful task lamp illuminates your work without causing distracting reflections or placing a bright light directly in your line of sight. A monitor-mounted bar saves desk surface but must fit the screen’s shape and power needs; a desk lamp can illuminate paper away from the screen. Compare lux only at the stated distance and setting. This guide uses published specifications, not independent brightness, flicker, glare or health tests.",
@@ -26999,6 +27754,45 @@
           "reference": {
             "label": "OttLite Direct product specifications",
             "url": "https://ottlite.com/products/direct-led-desk-lamp"
+          }
+        },
+        {
+          "heading": "Thick desktop, edge geometry and standing desk movement",
+          "body": "Anglepoise Type Range clamp lists7–60mm horizontal edge and approved Type family; Daylight Slimline4 max55mm; Magnificent Pro on Clamp max60mm. These openings do not establish fit with shallow edge, desk frame or cable tray. Type75 base is cast iron, a material/weight decision not guaranteed stability.",
+          "points": [
+            "Check actual edge depth, thickness, underdesk obstruction and approved lamp accessory.",
+            "For moving desks leave suitable cable clearance over full movement.",
+            "Never force or improvise clamp fit."
+          ],
+          "reference": {
+            "label": "Anglepoise exact clamp compatibility",
+            "url": "https://www.anglepoise.com/product/type-range-desk-clamp-jet-black/"
+          }
+        },
+        {
+          "heading": "Replaceable bulb, charging input/output and portable battery",
+          "body": "Type75 uses replaceable local E26/E27 bulb within maker weight and wattage limits. Slimline4 provides USB-C5V2A device charging output; OttLite Switch USB-C is charging input, not output. Foldi Go and Twist2 Go are rechargeable; up-to runtime and full-brightness runtime cannot be compared without same conditions.",
+          "points": [
+            "Check actual connector role and supported adapter.",
+            "Choose removable bulb only with exact bulb compatibility, not a claimed replaceable LED module.",
+            "No vehicle electrical adaptation, low-blue-light or eye-fatigue claim."
+          ],
+          "reference": {
+            "label": "Daylight Slimline4 exact fact sheet",
+            "url": "https://daylightcompany.com/us/wp-content/uploads/2024/11/U35109-U35209-U35309-Slimline-4-Table-Fact-Sheet-US-1.pdf"
+          }
+        },
+        {
+          "heading": "Magnifying lamps and measured illumination",
+          "body": "MAG Lamp S and Magnificent Pro have3D/1.75× lens; Omega5 includes3D and5D lenses. These are options for general close inspection of de-energised projects, not soldering instructions. Omega5 maker5500lux at15cm is not comparable with Foldi/Twist or Slimline at30cm.",
+          "points": [
+            "Keep magnifying lens covered when appropriate and away from direct sunlight or heat.",
+            "Compare illumination at matching distance and mode; do not assume flicker or medical outcomes.",
+            "Use stable placement and qualified judgement for any powered equipment."
+          ],
+          "reference": {
+            "label": "Daylight Omega5 exact product",
+            "url": "https://daylightcompany.com/en-us/products/omega-5"
           }
         }
       ],
@@ -27253,6 +28047,168 @@
           "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock or price. Verify local power, exact version and mounting compatibility.",
           "us_identifier": "OttLite Slimline LED Desk Lamp US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Anglepoise Type75 Jet Black US32613 / UK32561",
+          "us_identifier": "Anglepoise Type75 32613 US",
+          "bestFor": "Replaceable bulb and weighted base",
+          "pros": [
+            "Cast iron base, approx71cm/28in reach",
+            "Separate regional E26/E27 bulb; maker matrix max10W LED,25–58g"
+          ],
+          "cons": [
+            "Not replaceable integrated LED module; check local bulb and balance",
+            "Weighted base does not guarantee stability on every surface"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://www.anglepoise.com/usa/product/type-75-desk-lamp-jet-black/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.anglepoise.com/product/type-75-desk-lamp-jet-black/; documentation https://support.anglepoise.com/hc/en-gb/articles/360022920113-What-bulbs-can-I-use-in-my-Anglepoise-product.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Anglepoise Type75 32561 UK"
+        },
+        {
+          "name": "Anglepoise Type Range Jet Black desk clamp",
+          "us_identifier": "Anglepoise Type Range Jet Black clamp US",
+          "bestFor": "Exact clamp accessory for Type lamps",
+          "pros": [
+            "Fits Type75, Type75 Mini and Type1228 per maker",
+            "7–60mm horizontal edge opening, 11cm high/6cm wide"
+          ],
+          "cons": [
+            "Not Original range or generic lamp fitting",
+            "Check actual flat edge, underdesk obstruction and clearance"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://www.anglepoise.com/usa/product/type-range-desk-clamp-jet-black-jet-black/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.anglepoise.com/product/type-range-desk-clamp-jet-black/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Anglepoise Type Range Jet Black clamp UK"
+        },
+        {
+          "name": "Daylight Slimline4 brushed steel U35109 / D35109",
+          "us_identifier": "Daylight Slimline4 U35109 US",
+          "bestFor": "Clamp-mounted wide desk light with USB-C output",
+          "pros": [
+            "55mm clamp opening,58cm wide, four brightness levels",
+            "Maker3200/2000/1500/750lux at30cm;6000K/95+CRI; USB-C5V2A device output"
+          ],
+          "cons": [
+            "USB-C output not high-power laptop charging",
+            "Illuminance values depend on distance and setting"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/slimline-4-table-lamp-brushed-steel",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/slimline-4-table-lamp-brushed-steel; documentation https://daylightcompany.com/us/wp-content/uploads/2024/11/U35109-U35209-U35309-Slimline-4-Table-Fact-Sheet-US-1.pdf.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Daylight Slimline4 D35109 UK"
+        },
+        {
+          "name": "Daylight Twist2 Go U35090 / D35090",
+          "us_identifier": "Daylight Twist2 Go U35090 US",
+          "bestFor": "Portable rechargeable folding lamp",
+          "pros": [
+            "Three settings 1500/1000/600lux at30cm,6000K/95+CRI",
+            "Maker up to8h, supplied USB adapter/cable"
+          ],
+          "cons": [
+            "Up to8h is not full-brightness runtime",
+            "Check charging and stable position, no health claim"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/twist-2-go",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/twist-2-go.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Daylight Twist2 Go D35090 UK"
+        },
+        {
+          "name": "Daylight Foldi Go U35050 / D35050",
+          "us_identifier": "Daylight Foldi Go U35050 US",
+          "bestFor": "Folding travel lamp with height and rotation",
+          "pros": [
+            "1300/1100/900/600lux at30cm and95+CRI",
+            "Maker states3h full brightness, travel case"
+          ],
+          "cons": [
+            "Runtime conditional and not every mode comparison",
+            "No vehicle wiring or universal charging claim"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/foldi-go",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/foldi-go.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Daylight Foldi Go D35050 UK"
+        },
+        {
+          "name": "OttLite Switch 3-in-1 rechargeable CSR0700C task lamp",
+          "us_identifier": "OttLite Switch 3-in-1 rechargeable CSR0700C task lamp US",
+          "bestFor": "Desk, clip or handheld lamp head",
+          "pros": [
+            "Three brightness levels, re-positionable head",
+            "USB-C charging input5V1A, integrated battery"
+          ],
+          "cons": [
+            "Input is not output charging port; adapter not supplied",
+            "Use only supported mounting/configuration"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://ottlite.com/products/switch-3-in-1-rechargeable-task-lamp",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://ottlite.com/cdn/shop/files/Instructions_-_CSR0700C_CSR07G5W-CA_CSR07G5W-SHPR_Switch_3-in-1_Rechargeable_Task_Lamp_SL9909.pdf?v=4195088583306509573.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Daylight MAG Lamp S UN1200 magnifying clamp lamp",
+          "us_identifier": "Daylight MAG Lamp S UN1200 magnifying clamp lamp US",
+          "bestFor": "General de-energised close inspection",
+          "pros": [
+            "13cm glass lens3D/1.75× and clamp arm",
+            "Two brightness levels"
+          ],
+          "cons": [
+            "No magnification guarantee for all eyesight or task",
+            "Keep lens away from direct sunlight and hot work"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/mag-lamp-s",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Daylight Magnificent Pro on Clamp U25095 / D25095",
+          "us_identifier": "Daylight Magnificent Pro on Clamp U25095 US",
+          "bestFor": "Magnifier with exact 60mm clamp",
+          "pros": [
+            "Max clamp60mm and13cm lens3D/1.75×",
+            "Three brightness levels,6000K/95+CRI,7W and lens cover"
+          ],
+          "cons": [
+            "Different from Magnificent Pro stand model",
+            "Check edge and safe placement; no eye health claim"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/magnificent-pro-on-clamp",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/magnificent-pro-on-clamp.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Daylight Magnificent Pro on Clamp D25095 UK"
+        },
+        {
+          "name": "Daylight Omega5 U25110 / D25110 magnifying lamp",
+          "us_identifier": "Daylight Omega5 U25110 US",
+          "bestFor": "Switchable magnification and light settings",
+          "pros": [
+            "12.7cm 3D1.75×/5D2.25× glass lenses included",
+            "Four brightness levels/three colour temperatures;5500lux at15cm"
+          ],
+          "cons": [
+            "Do not compare15cm lux with30cm measurements",
+            "General close inspection, no hot-work instructions or vision claim"
+          ],
+          "verdict": "Check exact local power, desk edge and mount clearance; position securely, keep cables clear of moving desk, and keep magnifying lenses away from direct sunlight. Compare illumination only at matching test distances/settings; no eye health, flicker, fatigue or stability guarantee.",
+          "source": "https://daylightcompany.com/en-us/products/omega-5",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://daylightcompany.com/products/omega-5.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Daylight Omega5 D25110 UK"
         }
       ],
       "faqs": [
@@ -63502,10 +64458,10 @@
       "title": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
       "category": "Computing & Accessories",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four compact USB-C multiport adapters with display output, Ethernet, data and pass-through charging. Distinguish USB-data hubs from video adapters and externally powered docks.",
+      "summary": "Compare eight portable USB-C multiport adapters by native host display support, direct plug and case fit, data/Ethernet, PD budget and video connector.",
       "seoTitle": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
       "seoDescription": "Compare portable USB-C multiport hubs by HDMI mode, USB data, 2.5Gb Ethernet, SD reader, host support and pass-through power. Check exact laptop capabilities.",
       "introduction": "A portable USB-C multiport hub with video output is distinct from a data-only hub or a larger externally powered Thunderbolt desk dock. The connector shape alone does not establish display capability, charging, data speed or external monitor count. Choose the device by the exact host port, operating system, required ports and power budget. These four market-documented adapters are compared by manufacturer specifications, not independent benchmarking.",
@@ -63565,6 +64521,19 @@
           "reference": {
             "label": "Anker A8383 port specifications",
             "url": "https://www.anker.com/products/a8383"
+          }
+        },
+        {
+          "heading": "Portable adapters: MacBook, tablet and video connector choice",
+          "body": "DKT30CMHSDPD uses single direct-plug host and lists supported MacBook generations including M4/M5; verify exact case and port. DKT30ICHPD has flush tablet connection and conditional DP1.4 Alt Mode 4K60. 177B offers a single native HDMI, while INC004 offers HDMI/DP/VGA choices without promising independent outputs.",
+          "points": [
+            "Check exact host Alt Mode, number of native displays and physical fit.",
+            "PD input is not all available at host; adapter uses power.",
+            "USB-C data-only hosts need a suitable data hub or separately documented graphics adapter."
+          ],
+          "reference": {
+            "label": "StarTech DKT30ICHPD exact model",
+            "url": "https://www.startech.com/en-us/products/dkt30ichpd"
           }
         }
       ],
@@ -63640,6 +64609,78 @@
           "source": "https://support.satechi.com/hc/en-us/articles/39078821977115-Quick-Start-Guide-USB4-Multiport-w2-5G-Ethernet-ST-U4MGEM",
           "sourceNote": "Official exact model quick-start; Micro Center US https://www.microcenter.com/product/666010/satechi-usb-4-multiport-with-25g-ethernet and MegaMac UK https://www.megamac.co.uk/collections/last-chance-sale/products/satechi-usb-4-multiport-adapter-with-2-5g-ethernet-st-u4mgem exact part code. No speed, stock or availability guarantee.",
           "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "StarTech DKT30CMHSDPD cableless MacBook USB-C adapter",
+          "us_identifier": "StarTech DKT30CMHSDPD US",
+          "bestFor": "Direct-plug travel adapter for listed MacBook generations",
+          "pros": [
+            "Retractable single-port host, 4K30 HDMI and 5Gbps data",
+            "SD/microSD, optional100W PD input/92W host peak"
+          ],
+          "cons": [
+            "Check port placement/case and exact generation listed",
+            "No native extra displays beyond host limits"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dkt30cmhsdpd",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dkt30cmhsdpd.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DKT30CMHSDPD UK"
+        },
+        {
+          "name": "StarTech DKT30ICHPD tablet USB-C adapter",
+          "us_identifier": "StarTech DKT30ICHPD US",
+          "bestFor": "Flush tablet adapter with external monitor selection",
+          "pros": [
+            "DP1.4 Alt Mode up to4K60 HDMI, 2 USB-A5Gbps",
+            "Shared PD/data USB-C,100W input/92W host peak"
+          ],
+          "cons": [
+            "Tablet must support protocol, display mode and fit with its case",
+            "Shared port and charger/cable limits; not universal iPad"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dkt30ichpd",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dkt30ichpd.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DKT30ICHPD UK"
+        },
+        {
+          "name": "StarTech 177B-USBC-MULTIPORT USB-C travel adapter",
+          "us_identifier": "StarTech 177B-USBC-MULTIPORT US",
+          "bestFor": "One external display with 2.5GbE and 10Gbps data",
+          "pros": [
+            "Single HDMI4K60, two USB-A10Gbps and2.5GbE",
+            "Shared USB-C port data or up to140W PD passthrough, SD UHS-I"
+          ],
+          "cons": [
+            "Requires host Alt Mode and PD; not two monitors",
+            "Confirm actual charger/cable and OS"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/177b-usbc-multiport",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/177b-usbc-multiport.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 177B-USBC-MULTIPORT UK"
+        },
+        {
+          "name": "Belkin INC004 USB-C 11-in-1 multiport dock",
+          "us_identifier": "Belkin INC004 US",
+          "bestFor": "Choice of video connector and removable storage",
+          "pros": [
+            "HDMI/DP/VGA options, USB data5Gbps and SD/microSD",
+            "100W input less 15W hub reservation per manufacturer"
+          ],
+          "cons": [
+            "Distinct connector options not guaranteed simultaneous independent Mac displays",
+            "Verify host Alt Mode and power budget"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.belkin.com/p/usb-c-11-in-1-multiport-dock/P-INC004.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.belkin.com/uk/p/usb-c-11-in-1-multiport-dock/P-INC004.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Belkin INC004 UK"
         }
       ],
       "faqs": [
@@ -94382,6 +95423,718 @@
         {
           "question": "Can a folding laundry basket store wet laundry for a long time?",
           "answer": "Transport suitability does not establish long-term wet storage performance. Follow care directions and dry the basket."
+        }
+      ]
+    },
+    {
+      "slug": "built-in-microwaves-us-uk",
+      "title": "Built-In Microwaves US & UK: Compact Ovens, Cabinet Trim and Microwave Drawers",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten exact US and UK built-in microwave, compact combination, drawer and model-specific trim-kit records by actual cabinet cutout, microwave versus convection, door clearance, ventilation and local installation.",
+      "seoTitle": "Best Built-In Microwaves US & UK: 45cm Compact, 27–30in Trim & Drawers",
+      "seoDescription": "Compare Bosch, NEFF, KitchenAid and Sharp built-in microwaves by body versus cutout, solo or combination, left-opening or drawer, exact trim and regional power requirements.",
+      "introduction": "A built-in microwave is a different purchase from a countertop microwave. Choose the approved installation type, precise cabinet opening and usable cooking space before ordering. A UK 45cm compact model generally describes height and is not the US 24/27/30-inch width class. The two markets have different supply and model requirements.",
+      "buyingChecklist": [
+        "Measure existing cabinet opening, not nominal width or body dimensions; have installer confirm ventilation and exact manual.",
+        "Choose solo microwave, combination convection oven, side/drop-down door or approved drawer.",
+        "Verify exact local voltage and trim kit required; professional electrical and cabinetry assessment.",
+        "Check dish clearance and door/drawer travel; use only microwave-safe or mode-approved accessories.",
+        "Never enclose an unapproved countertop microwave or improvise trim/installation."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "UK 38cm-class solo versus 45cm-high compact combination",
+          "body": "Bosch BFL523MS0B body382×594×317mm, specified cabinet height362–365mm and depth300mm; CMA583MS0B body454×594×570mm, cabinet height450–452mm and depth550mm. NEFF C24MR21N0B is60×45cm class,455×596×548mm body and distinct specified cabinet opening, with drop-down soft-close door. Nominal class is not cutout or exact electrical fit.",
+          "points": [
+            "45cm class concerns height, 60cm class concerns width; both require exact opening and ventilation.",
+            "Check actual door swing and hot-dish clearance.",
+            "Qualified installer assesses fixed connection and supply."
+          ],
+          "reference": {
+            "label": "Bosch exact UK compact model",
+            "url": "https://www.bosch-home.co.uk/en/product/cooking/ovens/built-in-compact-ovens/CMA583MS0B"
+          }
+        },
+        {
+          "heading": "US cabinet trim and drawer choices",
+          "body": "HMB30155UC 24in class requires HMT5055 (30in) or HMT5755 (27in) trim for built-in mounting. HMB50152UC is separately built-in model with specific standard/flush cutouts. KitchenAid KMBP100ESS combines convection/microwave; Sharp SMD2470ASY is exact 24in drawer format with top-loaded access for islands/under-counter as approved.",
+          "points": [
+            "Do not substitute generic trim kits.",
+            "Drawer placement and door formats have different access issues; confirm actual furniture and electrical conditions with installer.",
+            "No over-the-range exhaust function inferred."
+          ],
+          "reference": {
+            "label": "Bosch exact trim installation documentation",
+            "url": "https://media3.bosch-home.com/Documents/8001298246_B.pdf"
+          }
+        },
+        {
+          "heading": "Microwave mode, convection and cleaning",
+          "body": "Solo BFL523MS0B lists800W microwave maximum. CMA583MS0B combines up to900W microwave with hot air/grill, while C24MR21N0B has additional modes. KitchenAid 1200W figure refers to convection element, not microwave cooking output. Choose mode-specific cookware and accessories, and verify safe food temperature separately.",
+          "points": [
+            "Do not compare electrical input or convection wattage with microwave output.",
+            "Use only approved containers/accessories for the selected mode.",
+            "No claimed results for even heating, quietness, or energy savings."
+          ],
+          "reference": {
+            "label": "KitchenAid exact product",
+            "url": "https://www.kitchenaid.com/major-appliances/microwaves/built-in/p.KMBP100ESS.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch Series4 BFL523MS0B 20L built-in solo microwave",
+          "uk_identifier": "Bosch Series4 BFL523MS0B 20L built-in solo microwave UK",
+          "bestFor": "38cm-class shallow built-in solo",
+          "pros": [
+            "20L,800W max microwave,382×594×317mm HWD",
+            "Maker installation height362–365mm,width560–568mm,depth300mm; UK plug"
+          ],
+          "cons": [
+            "Not 45cm-high compact oven or convection",
+            "Exact installation/clearance assessment; body dimensions differ from opening"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/cooking/microwaves/built-in-microwaves/BFL523MS0B",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch Series4 CMA583MS0B 44L built-in combination microwave",
+          "uk_identifier": "Bosch Series4 CMA583MS0B 44L built-in combination microwave UK",
+          "bestFor": "45cm-class microwave and hot-air grill",
+          "pros": [
+            "44L,900W max microwave,454×594×570mm body",
+            "Hot air and grill, two grids and turntable; maker opening450–452H×560–568W×550Dmm"
+          ],
+          "cons": [
+            "Fixed electrical connection by electrician; not ordinary plug-in",
+            "No steam or air-fry function listed"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/cooking/ovens/built-in-compact-ovens/CMA583MS0B",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "NEFF N50 C1AMG84N1B built-in microwave oven with hot air",
+          "uk_identifier": "NEFF N50 C1AMG84N1B built-in microwave oven with hot air UK",
+          "bestFor": "45cm-class microwave and hot air",
+          "pros": [
+            "Maker900W max microwave, hot air and full-width grill",
+            "White LCD/knob controls, cavity220×420×420mm"
+          ],
+          "cons": [
+            "Verify actual cavity and cutout in exact manual",
+            "Qualified electrical/installation assessment"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.neff-home.com/uk/en/product/ovens-compact-ovens/ovens/single-microwave-oven/C1AMG84N1B",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "NEFF N70 C24MR21N0B 45L built-in compact oven with microwave",
+          "uk_identifier": "NEFF N70 C24MR21N0B 45L built-in compact oven with microwave UK",
+          "bestFor": "60×45cm class drop-down combination oven",
+          "pros": [
+            "45L,455×596×548mm body, manufacturer soft open/close drop-down door",
+            "Microwave, air fry, grill and conventional modes; opening450–455H×560–568W×550Dmm"
+          ],
+          "cons": [
+            "Requires electrician connection, exact local supply and safe ventilation",
+            "No blanket cabinet fit or steam mode claim"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.neff-home.com/uk/en/mkt-product/C24MR21N0B",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch 300 Series HMB30155UC 24in microwave",
+          "us_identifier": "Bosch 300 Series HMB30155UC 24in microwave US",
+          "bestFor": "Left-opening microwave with dedicated built-in trim",
+          "pros": [
+            "2.1cu ft,1000W microwave, left side-opening design",
+            "Built-in installation requires HMT5055 or HMT5755 trim kit per exact manual"
+          ],
+          "cons": [
+            "24in class not a complete built-in opening dimension",
+            "Trim sold separately; no fit guarantee"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.com/us/en/product/cooking-baking/microwaves/built-in-microwaves/HMB30155UC",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media3.bosch-home.com/Documents/8001298246_B.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bosch 500 Series HMB50152UC 30in built-in microwave",
+          "us_identifier": "Bosch 500 Series HMB50152UC 30in built-in microwave US",
+          "bestFor": "30in built-in flush or standard model",
+          "pros": [
+            "950W microwave; glass turntable",
+            "Manufacturer documents separate standard versus flush cutouts"
+          ],
+          "cons": [
+            "Compare exact manual and professional installation, not nominal 30in alone",
+            "Not same model or trim as HMB30155UC"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.com/us/en/product/cooking-baking/microwaves/built-in-microwaves/HMB50152UC",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media3.bosch-home.com/Documents/specsheet/en-US/HMB50152UC.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "KitchenAid KMBP100ESS 30in convection built-in microwave",
+          "us_identifier": "KitchenAid KMBP100ESS 30in convection built-in microwave US",
+          "bestFor": "Convection microwave in 30in class",
+          "pros": [
+            "1.4cu ft and 1200W convection element",
+            "Stainless steel cooking cavity and convection/grill functions per maker"
+          ],
+          "cons": [
+            "Convection input not microwave output; functions require supported accessories",
+            "Professional cutout, voltage and local installation review"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.kitchenaid.com/major-appliances/microwaves/built-in/p.KMBP100ESS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sharp SMD2470ASY 24in microwave drawer",
+          "us_identifier": "Sharp SMD2470ASY 24in microwave drawer US",
+          "bestFor": "Top-loaded under-counter or island format",
+          "pros": [
+            "1.2cu ft/950W, automatic opening drawer and concealed angled panel",
+            "Maker documents island/peninsula/under-counter design"
+          ],
+          "cons": [
+            "Opening height, cabinet and hot-liquid handling differ from swing door",
+            "Professional installation; not over-range ventilation"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://shop.sharpusa.com/24-in-1-2-cu-ft-950w-sharp-stainless-steel-microwave-drawer-smd2470as/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bosch HMT5055 30in trim kit 20007329",
+          "us_identifier": "Bosch HMT5055 30in trim kit 20007329 US",
+          "bestFor": "Exact HMB30155UC trim for 30in installation family",
+          "pros": [
+            "Manufacturer HMT5055 and manual show30in trim",
+            "Installation accessory only, no microwave included"
+          ],
+          "cons": [
+            "Only exact compatible microwave and approved opening",
+            "Professional installer checks trim, ventilation and cutout"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.com/us/en/product/cooking-baking/cooking-and-baking-accessories/HMT5055",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media3.bosch-home.com/Documents/8001298246_B.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bosch HMT5755 27in trim kit 20007330",
+          "us_identifier": "Bosch HMT5755 27in trim kit 20007330 US",
+          "bestFor": "Exact HMB30155UC trim for 27in installation family",
+          "pros": [
+            "Manufacturer HMT5755 and manual identify27in trim",
+            "Dedicated accessory not complete microwave"
+          ],
+          "cons": [
+            "Not 30in kit or generic microwave trim",
+            "Professional fit review only"
+          ],
+          "verdict": "Professional installer verifies exact local voltage, cabinet opening, ventilation, approved trim/door clearance and manual. Never enclose an ordinary countertop model unless expressly approved; no DIY wiring or internal appliance repair. Use microwave-safe containers and verify safe food temperature. No price/fit/stock or cooking guarantee.",
+          "source": "https://www.bosch-home.com/us/en/product/cooking-baking/cooking-and-baking-accessories/HMT5755",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media3.bosch-home.com/Documents/8001298246_B.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does 45cm built-in microwave mean it is 45cm wide?",
+          "answer": "Not necessarily. UK compact 60×45cm class normally uses nominal width by height. Check exact body and installation cutout."
+        },
+        {
+          "question": "Can I add a trim kit to any countertop microwave?",
+          "answer": "No. Only if the exact manufacturer expressly permits built-in mounting with that dedicated trim and conditions."
+        },
+        {
+          "question": "Is a microwave drawer the same as a swing-door built-in?",
+          "answer": "No. It is a separate format with specific approved installation and top loading clearance. Verify your site with a professional."
+        }
+      ]
+    },
+    {
+      "slug": "over-the-range-microwaves-us",
+      "title": "Over-the-Range Microwaves US: Ducted, Recirculating & Low-Profile Models",
+      "category": "Kitchen Appliances",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight US over-the-range microwave records by cavity, low-profile versus standard, hood fan rating conditions, ducted versus recirculating, charcoal/grease filters and qualified range-clearance assessment.",
+      "seoTitle": "Best Over-the-Range Microwaves US: Ducted Vent, Recirculating & Low Profile",
+      "seoDescription": "Compare Whirlpool, LG, Samsung, Frigidaire and KitchenAid OTR microwaves by cavity, fan CFM motor class, exhaust or recirculation, low-profile fit and approved filters.",
+      "introduction": "An over-the-range microwave integrates a microwave with a ventilation function above a cooktop. It is not a countertop or cabinet trim microwave. The US models here have local electrical and clearance requirements; UK purchasers should select locally approved built-in or countertop models and separate cooker hood where appropriate. Have a qualified installer determine whether exterior exhaust or approved recirculation is suitable.",
+      "buyingChecklist": [
+        "Check actual range and cabinet clearance, support, hood opening and door travel professionally.",
+        "Distinguish exterior exhaust from approved recirculation and check exact model configuration.",
+        "Compare fan rating at matching test pressure and configuration; motor class is not actual installed airflow.",
+        "Confirm removable grease filters and exact recirculating charcoal part; charcoal is not outdoor exhaust.",
+        "Select conventional, convection or low-profile format based on usable cavity and exact regional supply."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Ducted versus recirculating and filter choices",
+          "body": "Whirlpool WMH31017HS and WML55011HS list exterior/recirculation alternatives, and LG Studio MHES1738F documents different vent configurations. Recirculating charcoal filters return air to the room and do not exhaust moisture or combustion products outdoors. Grease filters and charcoal filters are different functions. The exact model manual and site determine permissible configuration.",
+          "points": [
+            "Use qualified installer for vent route, cooktop suitability, local requirements and makeup air.",
+            "Never assume every OTR supports all duct arrangements.",
+            "Verify exact replacement filter identifiers and separate cleaning conditions."
+          ],
+          "reference": {
+            "label": "Whirlpool exact ventilation specification",
+            "url": "https://www.whirlpool.com/content/dam/global/documents/202501/ventilation-spec-sheet-WMH31017H.pdf"
+          }
+        },
+        {
+          "heading": "CFM motor class versus airflow at installed pressure",
+          "body": "Whirlpool lists300 or400 CFM motor class by model; LG MVEL2033F and Samsung Bespoke list400CFM. KitchenAid chart explicitly distinguishes open-air blower ratings from measured flow under specified pressure and configurations. Duct bends, filters, pressure and makeup-air conditions influence real airflow.",
+          "points": [
+            "Compare manufacturer ventilation chart under same test condition.",
+            "No actual kitchen ventilation or smoke removal guarantee.",
+            "Recirculation and outside exhaust are not interchangeable effects."
+          ],
+          "reference": {
+            "label": "KitchenAid exact ventilation chart",
+            "url": "https://www.kitchenaid.com/content/dam/global/documents/202501/ventilation-spec-sheet-KMMF530P-730P.pdf"
+          }
+        },
+        {
+          "heading": "Low-profile or standard cavity and convection",
+          "body": "Whirlpool WML55011HS has1.1cu ft and lower10-5/16in body height, compared with standard WMH31017HS 1.7cu ft. LG and Samsung offer2.0/2.1cu ft; KitchenAid and LG convection choices add other cooking modes. Exact door, vessel height and range clearance remain essential.",
+          "points": [
+            "Check actual open dimensions and range requirements, not only nominal30in class.",
+            "Use approved cookware by mode and verify safe food temperature separately.",
+            "UK market: choose local cooker hood and approved microwave, not imported US voltage/model."
+          ],
+          "reference": {
+            "label": "Whirlpool low-profile model specification",
+            "url": "https://www.whirlpool.com/content/dam/global/documents/202003/specification-sheet-wml55011hspecsheetv01.pdf"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Whirlpool WMH31017HS over-the-range microwave",
+          "us_identifier": "Whirlpool WMH31017HS over-the-range microwave US",
+          "bestFor": "Standard conventional 30in-class OTR",
+          "pros": [
+            "1.7cu ft,300CFM motor class with two speeds",
+            "Exterior or recirculation, detachable grease and charcoal filter"
+          ],
+          "cons": [
+            "Motor class not installed airflow; exact vent configuration professional",
+            "Check actual dimensions 29-15/16W×17-1/8H×15-9/16D in"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.whirlpool.com/kitchen/cooking/microwaves/p.WMH31017HS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.whirlpool.com/content/dam/global/documents/202501/ventilation-spec-sheet-WMH31017H.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Whirlpool WML55011HS low-profile over-the-range microwave",
+          "us_identifier": "Whirlpool WML55011HS low-profile over-the-range microwave US",
+          "bestFor": "Shorter height OTR and 400CFM class",
+          "pros": [
+            "1.1cu ft/1000W microwave,400CFM motor class and three speeds",
+            "Exterior or recirculating; maker29-7/8W×10-5/16H×18D in"
+          ],
+          "cons": [
+            "Less cavity height than standard format; verify range clearance",
+            "Exact W11213913/W11322423 filters differ; verify manual"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.whirlpool.com/kitchen/cooking/microwaves/p.WML55011HS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.whirlpool.com/content/dam/global/documents/202003/specification-sheet-wml55011hspecsheetv01.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG MVEL2033F 2.0cu ft over-the-range microwave",
+          "us_identifier": "LG MVEL2033F 2.0cu ft over-the-range microwave US",
+          "bestFor": "Larger cavity and fan settings",
+          "pros": [
+            "2.0cu ft,400CFM four speeds",
+            "US120V60Hz and manufacturer grease/charcoal filter configuration"
+          ],
+          "cons": [
+            "Verify exact model roof/rear/recirculating arrangement with installer",
+            "Motor rating not installed flow"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.lg.com/us/cooking-appliances/lg-mvel2033f-over-the-range-microwave",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.us.lg.com/m/418e4408b47e8720/original/MVEL2033_-LG-Builder-Spec-Sheet.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG MHEC1737F convection over-the-range microwave",
+          "us_identifier": "LG MHEC1737F convection over-the-range microwave US",
+          "bestFor": "Convection and air-fry mode selection",
+          "pros": [
+            "1.7cu ft,300CFM listed, convection/air fry and steam setting",
+            "US120V60Hz, charcoal filter option per maker"
+          ],
+          "cons": [
+            "Exact vent mode and clearance in model manual; no built-in trim assumption",
+            "No steam/hygiene or energy guarantee"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.lg.com/us/cooking-appliances/lg-mhec1737f-over-the-range-microwave",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.us.lg.com/m/ecd44d176516cbc/original/MHEC1737_-LG-Builder-Spec-Sheet.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "LG STUDIO MHES1738F over-the-range convection microwave",
+          "us_identifier": "LG STUDIO MHES1738F over-the-range convection microwave US",
+          "bestFor": "Convection model with documented exhaust alternatives",
+          "pros": [
+            "1.7cu ft,300CFM and convection/air fry",
+            "Manufacturer external versus recirculation, charcoal filter specified"
+          ],
+          "cons": [
+            "Condition-specific air movement and exact installer assessment",
+            "No direct-outdoor equivalent from recirculation"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.lg.com/us/cooking-appliances/lg-mhes1738f-over-the-range-microwave",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Samsung Bespoke ME21DG6500SR/AA 2.1cu ft OTR microwave",
+          "us_identifier": "Samsung Bespoke ME21DG6500SR/AA 2.1cu ft OTR microwave US",
+          "bestFor": "Larger sensor microwave and fan delay options",
+          "pros": [
+            "2.1cu ft and1000W microwave,400CFM fan rating",
+            "Charcoal/mesh filters, on/off/delay, sensor and steam setting"
+          ],
+          "cons": [
+            "Exact installation manual for vent setup; do not infer from generic guide",
+            "Sensor setting not guaranteed food temperature"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.samsung.com/us/microwaves/over-the-range/bespoke-2-1-cu-ft-over-the-range-microwave-with-edge-to-edge-glass-display-in-fingerprint-resistant-stainless-steel-sku-me21dg6500sraa/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://image-us.samsung.com/SamsungUS/home/home-appliances/microwave/pdf/2_A_ME21D-6500_V5-1.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Frigidaire FMOS1846BS over-the-range microwave",
+          "us_identifier": "Frigidaire FMOS1846BS over-the-range microwave US",
+          "bestFor": "Standard 1.8cu ft and filter option",
+          "pros": [
+            "1.8cu ft and two fan speeds; exact model technical sheet105–300CFM",
+            "PureAir replacement FRPAMRAF and two grease filters"
+          ],
+          "cons": [
+            "Different operating conditions; motor/installed airflow not equivalent",
+            "Marketed zero-clearance door at90° still requires actual travel/handle assessment"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.frigidaire.com/en/p/kitchen/microwaves/over-the-range-microwave/FMOS1846BS",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.frigidaire.ca/Owner-Centre/Product-Support/FMOS1846BS.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "KitchenAid KMMF530PPS flush over-the-range microwave",
+          "us_identifier": "KitchenAid KMMF530PPS flush over-the-range microwave US",
+          "bestFor": "Flush OTR convection and air-fry design",
+          "pros": [
+            "400CFM motor class, three speeds, maker12-3/4in cutout class",
+            "Charcoal recirculating/dishwasher-safe grease filters, convection functions"
+          ],
+          "cons": [
+            "Not built-in cabinet trim microwave; exact clearance and range match required",
+            "Manufacturer chart distinguishes open air flow/pressure and vent modes"
+          ],
+          "verdict": "Qualified installer verifies exact range clearance, cabinet support, vent/discharge route, airflow/makeup air, local code and electrical supply. No DIY wiring/duct conversion; recirculation does not exhaust moisture or combustion products outside. Do not equate fan motor class with installed airflow. No stock, cooking, safety or ventilation guarantee.",
+          "source": "https://www.kitchenaid.com/major-appliances/microwaves/over-the-range/p.KMMF530PPS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.kitchenaid.com/content/dam/global/documents/202501/ventilation-spec-sheet-KMMF530P-730P.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 400 CFM motor class guarantee 400 CFM installed airflow?",
+          "answer": "No. Airflow depends on rating conditions, installation pressure, ducting, filters and makeup air. Compare matching manufacturer tests and use a qualified installer."
+        },
+        {
+          "question": "Does recirculation remove moisture and combustion products to outside?",
+          "answer": "No. Recirculation returns filtered air indoors, not outdoor exhaust. Have a qualified installer assess actual ventilation requirements."
+        },
+        {
+          "question": "Can I install a cabinet microwave over a range?",
+          "answer": "Only an exact appliance explicitly approved for that installation, with required clearances and ventilation. A cabinet or countertop microwave is not an OTR hood substitute."
+        }
+      ]
+    },
+    {
+      "slug": "digital-kitchen-timers-us-uk",
+      "title": "Digital Kitchen Timers US & UK: Multiple Channels, Loud Alerts & Magnetic Mounts",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine exact cooking timers by independent channels, countdown duration, alerts, keypad and display, magnetic/stand/clip use, battery and water-resistance limits. A timer is not a food thermometer or automatic appliance shutoff.",
+      "seoTitle": "Best Digital Kitchen Timers US & UK: Multi-Channel, Loud & Vibrating Alarms",
+      "seoDescription": "Compare ThermoWorks, ETI, OXO, Taylor and Salter kitchen timers for 1/3/4 channels, countdown range, keypad, volume/vibration, mount, battery and splash rating.",
+      "introduction": "A dedicated kitchen timer makes it easier to keep separate cooking reminders without relying on one appliance timer. Choose the number of simultaneous channels, maximum useful duration, input buttons and alert style. Timer reminders are not a measurement of food doneness and do not stop a stove or oven.",
+      "buyingChecklist": [
+        "Choose one, three or four independent channels for your actual tasks.",
+        "Match duration, keypad or increment buttons, and countup/down needs.",
+        "Compare alert style, volume and distance; measured dB needs a common test condition.",
+        "Check magnet, stand or clip placement away from heat, moisture and children.",
+        "Use an appropriate food thermometer and supervise cooking; a timer is not appliance control."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Single versus multiple independent cooking timers",
+          "body": "TimeStack offers four separate timers and distinct or recorded alerts; TimeStick Trio and OXO have three channels. Extra Big & Loud and Salter Loud are single timer choices with adjustable volume. Check duration and whether a numeric keypad is useful for long countdowns.",
+          "points": [
+            "Independent channels solve overlapping reminders, not cooking automation.",
+            "Check display angle and controls from actual position.",
+            "Choose volume only as needed for the room."
+          ],
+          "reference": {
+            "label": "ThermoWorks TimeStack official model",
+            "url": "https://www.thermoworks.com/products/timestack"
+          }
+        },
+        {
+          "heading": "Alert styles and sound ratings",
+          "body": "Taylor 5879 has independent light, sound and vibration settings. ThermoWorks states maximum ratings at300mm for TimeStack, Extra Big & Loud and TimeStick Trio. ETI Water-Resistant lists up to95dB without the same stated distance, so do not rank the values as matched measurements.",
+          "points": [
+            "Visual and vibration alerts require suitable location and attention.",
+            "No timer alarm is a safety guarantee; never leave hot cooking unattended.",
+            "Avoid unnecessary high-volume exposure near ears."
+          ],
+          "reference": {
+            "label": "Taylor exact timer",
+            "url": "https://www.taylorusa.com/products/timer-with-light-sound-vibration"
+          }
+        },
+        {
+          "heading": "Long duration, splash rating and placement",
+          "body": "Shorter 99m59s choices include Taylor and Salter Expert. Salter Loud and Heston allow longer timing, and Heston IPX5 case has check reminders rather than a temperature sensor. ThermoWorks IP65 rating is not immersion proof. Mount on stable, compatible cool surfaces, not on hot cookware.",
+          "points": [
+            "Secure coin cells/batteries away from children and follow disposal information.",
+            "Match alert repeat/timeout to your use; inspect exact manual.",
+            "Use a separate food thermometer for temperature and follow food-safety guidance."
+          ],
+          "reference": {
+            "label": "Salter Heston exact timer",
+            "url": "https://salter.com/heston-blumenthal-precision-indoor-outdoor-3-in-1-timer/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "ThermoWorks TimeStack TX-4400-RD kitchen timer",
+          "us_identifier": "ThermoWorks TimeStack TX-4400-RD kitchen timer US",
+          "bestFor": "Four independent countdowns and alert choices",
+          "pros": [
+            "Four independent channels, numeric keypad and separate starts",
+            "Maker max100dB at300mm, four steps/mute and 9V; IP65"
+          ],
+          "cons": [
+            "No direct comparison with alarms at unspecified distance",
+            "Not automatic oven shutoff; protect hearing and batteries"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://www.thermoworks.com/products/timestack",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "ThermoWorks Extra Big & Loud / ETI 806-160 Extra Big & Loud",
+          "us_identifier": "ThermoWorks Extra Big & Loud timer US",
+          "bestFor": "Single channel large display with keypad",
+          "pros": [
+            "Single channel and numeric keypad, IP65 and 9V per maker",
+            "US maker max110dB at300mm, four volume levels/mute per version"
+          ],
+          "cons": [
+            "US manual notes60-second alarm then countup, not indefinite loud alarm",
+            "Verify exact UK/US version and duration; use lower volume as needed"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://www.thermoworks.com/products/extra-big-loud-timer",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://thermometer.co.uk/products/extra-big-loud-timer; manual https://www.thermoworks.com/content/pdf/extra_big_loud_timer_v2_instruction_card_a.pdf.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "ETI 806-160 Extra Big & Loud timer UK"
+        },
+        {
+          "name": "ThermoWorks TimeStick Trio digital timer",
+          "us_identifier": "ThermoWorks TimeStick Trio digital timer US",
+          "bestFor": "Three independent timing channels with portable format",
+          "pros": [
+            "Three count up/down channels, backlight flash, keypad",
+            "Maker70dB at300mm, CR2032, IP65 and126×39×18.5mm"
+          ],
+          "cons": [
+            "Secure coin cell away from children",
+            "Repeat alarm behaviour per manual; splash rating not submersion"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://www.thermoworks.com/products/timestick-trio",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.thermoworks.com/content/pdf/timestick_trio_operating_instructions_a.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips Triple Task kitchen timer",
+          "us_identifier": "OXO Good Grips Triple Task kitchen timer US",
+          "bestFor": "Three channels and upward-angled display",
+          "pros": [
+            "Three timing channels, maker100h range, distinct beeps",
+            "Backlight, keypad and volume control"
+          ],
+          "cons": [
+            "Check exact current model battery and instructions",
+            "Not automatically monitoring appliance or food"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://www.oxo.com/triple-timer.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Taylor 5879 light sound vibration digital timer",
+          "us_identifier": "Taylor 5879 light sound vibration digital timer US",
+          "bestFor": "Selectable visual/audible/vibration reminders",
+          "pros": [
+            "Independent alert switches,99m59s countup/down",
+            "Clip, magnet and stand; current manual notes two AAA"
+          ],
+          "cons": [
+            "Verify battery for exact revision; no immersion",
+            "Vibration/visual alert requires proximity or line of sight"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://www.taylorusa.com/products/timer-with-light-sound-vibration",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Salter Expert Digital Timer SA00772BFEU7",
+          "uk_identifier": "Salter Expert Digital Timer SA00772BFEU7 UK",
+          "bestFor": "Compact short-duration countdown/countup",
+          "pros": [
+            "99m59s, LED and magnetic mount",
+            "3×8×8cm ABS body and audible alert"
+          ],
+          "cons": [
+            "No measured dB or waterproof claim",
+            "Magnet only on suitable cool surface"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://salter.com/products/expert-digital-timer.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Salter Loud Digital Kitchen Timer 355 BKXCDU",
+          "uk_identifier": "Salter Loud Digital Kitchen Timer 355 BKXCDU UK",
+          "bestFor": "Longer timing with selectable volume",
+          "pros": [
+            "19h59m59s, LCD count up/down and memory",
+            "Three volume settings, magnetic or freestanding"
+          ],
+          "cons": [
+            "No measured loudness comparison",
+            "Confirm audible alert settings and power before use"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://salter.com/loud-digital-kitchen-timer-black/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ETI Water-Resistant Countdown Timer 806-150",
+          "uk_identifier": "ETI Water-Resistant Countdown Timer 806-150 UK",
+          "bestFor": "Water-resistant countdown and memory",
+          "pros": [
+            "Maker adjustable up to95dB, distance not specified",
+            "Memory recall, LCD, magnet/stand and two AAA"
+          ],
+          "cons": [
+            "Cannot compare 95dB with 300mm tests; no immersion guarantee",
+            "Choose suitable cool surface; never rely on timer for automatic shutoff"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://thermometer.co.uk/products/water-resistant-countdown-timer-with-alarm",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Salter Heston Blumenthal 357 HBBKXR Precision 3-in-1 Kitchen Timer",
+          "uk_identifier": "Salter Heston Blumenthal 357 HBBKXR Precision 3-in-1 Kitchen Timer UK",
+          "bestFor": "Long countdown and check reminders",
+          "pros": [
+            "99h59m59s count up/down, IPX5 silicone case",
+            "Turn and temperature-check reminders, standing LCD 10.2×4.6×5.3cm"
+          ],
+          "cons": [
+            "Not a food thermometer; temperature reminder only",
+            "IPX5 not submersion or exposure to oven heat"
+          ],
+          "verdict": "Choose timer channels, alert modes, display, battery and mount. Keep away from heat, steam and direct liquid unless exact rating permits; use sound only as needed away from ears. Secure batteries away from children. Timer is not thermometer or automatic appliance shutoff; never leave hot appliance unattended.",
+          "source": "https://salter.com/heston-blumenthal-precision-indoor-outdoor-3-in-1-timer/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a kitchen timer measure safe food temperature?",
+          "answer": "No. It measures time or reminds you to check temperature. Use an appropriate food thermometer and official food-safety guidance."
+        },
+        {
+          "question": "Can I directly compare 110dB and 95dB timer ratings?",
+          "answer": "Only if measurement distance and other conditions match. Use lower volume where suitable."
+        },
+        {
+          "question": "Does IP65 mean a timer can be immersed?",
+          "answer": "No. Check the exact ingress rating and manufacturer instructions; do not assume immersion or heat resistance."
         }
       ]
     }
