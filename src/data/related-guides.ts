@@ -5,7 +5,7 @@
  */
 export const relatedGuideSlugs = {
   'portable-air-conditioners-us': ['smart-thermostats-us', 'tower-fans-us-uk', 'portable-air-conditioners-uk-buying-guide', 'dehumidifiers-us', 'indoor-hygrometers-us-uk'],
-  'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-garage-door-controllers-us'],
+  'video-doorbells-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'smart-garage-door-controllers-us', 'wireless-doorbell-chimes-us-uk'],
   'thermal-transfer-asset-label-printers-us-uk': ['colour-product-label-printers-us-uk', 'shipping-label-printers-uk-buying-guide', 'shipping-label-printers-us', 'home-organisation-label-makers-us-uk'],
   'colour-product-label-printers-us-uk': ['thermal-transfer-asset-label-printers-us-uk', 'shipping-label-printers-us', 'shipping-label-printers-uk-buying-guide', 'home-organisation-label-makers-us-uk'],
   'shipping-label-printers-uk-buying-guide': ['thermal-transfer-asset-label-printers-us-uk', 'colour-product-label-printers-us-uk', 'shipping-label-printers-us', 'home-printers-us-uk', 'home-organisation-label-makers-us-uk'],
@@ -88,8 +88,8 @@ export const relatedGuideSlugs = {
   'food-dehydrators-uk-buying-guide': ['air-fryers-us-uk', 'espresso-coffee-machines-us-uk', 'food-vacuum-sealers-us-uk', 'food-dehydrators-us', 'food-thermometers-uk-buying-guide'],
   'tower-fans-us-uk': ['portable-air-conditioners-us', 'portable-air-conditioners-uk-buying-guide', 'home-air-purifiers-us-uk', 'desk-air-circulator-fans-us', 'desk-air-circulator-fans-uk-buying-guide'],
   'thunderbolt-5-docking-stations-us-uk': ['portable-usb-c-multiport-hubs-us-uk', 'thunderbolt-usb-c-docking-stations-us-uk', 'portable-ssd-external-storage-us-uk', 'home-nas-storage-us-uk', '4k-usb-c-monitors-home-office-us-uk'],
-  'smart-door-locks-us': ['smart-home-alarm-systems-us', 'smart-door-locks-uk-buying-guide', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk', 'smart-lockers-electronic-locker-locks-us-uk'],
-  'smart-door-locks-uk-buying-guide': ['smart-home-alarm-systems-uk-buying-guide', 'smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk', 'smart-lockers-electronic-locker-locks-us-uk'],
+  'smart-door-locks-us': ['smart-home-alarm-systems-us', 'smart-door-locks-uk-buying-guide', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk', 'smart-lockers-electronic-locker-locks-us-uk', 'wireless-doorbell-chimes-us-uk'],
+  'smart-door-locks-uk-buying-guide': ['smart-home-alarm-systems-uk-buying-guide', 'smart-door-locks-us', 'video-doorbells-us-uk', 'smart-home-security-cameras-us-uk', 'smart-lockers-electronic-locker-locks-us-uk', 'wireless-doorbell-chimes-us-uk'],
   'wifi-range-extenders-us-uk': ['powerline-network-adapters-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-office-ergonomics-us-uk', 'video-baby-monitors-uk-buying-guide', 'travel-wifi-routers-us-uk'],
   'powerline-network-adapters-us-uk': ['wifi-range-extenders-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'home-nas-storage-us-uk', '2-5gbe-network-switches-us-uk'],
   'carry-on-luggage-us': ['bluetooth-item-finders-us-uk', 'packing-cubes-us-uk', 'cabin-luggage-uk-airline-size-buying-guide', 'luggage-scales-us', 'travel-organizers-us-uk', 'travel-neck-pillows-us-uk', 'travel-garment-bags-us-uk'],
@@ -431,4 +431,5 @@ export const relatedGuideSlugs = {
   'beverage-coolers-us-uk': ['fridge-freezers-uk-buying-guide', 'fridge-freezers-us', 'integrated-fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-us', 'integrated-larder-fridges-uk-buying-guide', 'portable-compressor-fridge-freezers-us-uk'],
   'desktop-document-holders-us-uk': ['home-office-ergonomics-us-uk', 'standing-desks-us-uk', 'standing-desk-converters-us-uk', 'under-desk-keyboard-trays-us-uk', 'mechanical-keyboards-us-uk'],
   'smart-lockers-electronic-locker-locks-us-uk': ['smart-door-locks-us', 'smart-door-locks-uk-buying-guide', 'home-organisation-label-makers-us-uk', 'modular-tool-storage-boxes-us-uk'],
+  'wireless-doorbell-chimes-us-uk': ['video-doorbells-us-uk', 'smart-door-locks-us', 'smart-door-locks-uk-buying-guide'],
 } as const;
