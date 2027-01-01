@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1590,
+    "productCount": 1598,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -35350,22 +35350,24 @@
     },
     {
       "slug": "automatic-pet-feeders-us",
-      "title": "Automatic Pet Feeders US: Tray, Hopper and App Control",
+      "title": "Automatic Pet Feeders US: Timed, Camera, Microchip and Wet Food",
       "category": "Pet Care",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare timed tray, local hopper and app-connected feeders by capacity, scheduling and routine maintenance.",
-      "seoTitle": "Automatic Pet Feeders US: Tray, Hopper and App Control",
-      "seoDescription": "Compare timed tray, local hopper and app-connected feeders by capacity, scheduling and routine maintenance.",
+      "summary": "Compare timed tray, dry hopper, dual-bowl camera, individually identified access and temperature-verified wet-food models for supervised feeding routines.",
+      "seoTitle": "Best Automatic Pet Feeders US: Camera, Microchip and Timed Meals",
+      "seoDescription": "Compare US PetSafe, PETLIBRO and SureFeed timed dry-food, camera, RFID and chilled wet-food feeders by portion, compatibility, power and food safety.",
       "introduction": "A timed feeder can support a regular feeding schedule. It does not replace a caregiver, and portion volume or a delivery notification does not confirm that a particular animal ate. Compare the exact food compatibility, local power and controls. For special diets, medications or individual feeding needs, ask your veterinarian.",
       "buyingChecklist": [
         "Choose a tray for individually pre-portioned meals or a hopper for compatible kibble.",
         "Verify permitted food size and type, measurement units and cleaning instructions.",
         "Check local power, backup batteries, and what happens if Wi-Fi drops.",
         "Observe actual dispensing and each animal eating before using a feeder in daily routines.",
-        "Arrange suitable in-person care and fresh water, never leave animals unattended relying on a feeder."
+        "Arrange suitable in-person care and fresh water, never leave animals unattended relying on a feeder.",
+        "Distinguish a timed dispenser from a microchip or RFID access-controlled bowl; check actual individual intake.",
+        "For perishable food verify measured temperature of 40°F or below and remove leftovers promptly; no raw food or multi-day storage claim."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -35393,6 +35395,66 @@
           "reference": {
             "label": "Cats Protection guidance for care while away",
             "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/going-on-holiday"
+          }
+        },
+        {
+          "heading": "Two bowls versus controlled access for multiple pets",
+          "body": "PLAF203 dual bowl divides dispensing between two bowls but cannot ensure a pet receives its own amount. SureFeed MPF001/iMPFWT are access-controlled bowls and not timed hoppers. PETLIBRO One PLAF301 uses its own collar tag, not an implanted microchip, and dispenses compatible dry kibble.",
+          "points": [
+            "Select a distinct access method and confirm tag/chip compatibility and pet acceptance. Observe each pet actually eating.",
+            "Connect needs its Hub for app access. A lid, scale or notification cannot guarantee individual intake; if a pet needs a particular diet consult a veterinarian."
+          ],
+          "reference": {
+            "label": "SureFeed US microchip feeder and compatibility",
+            "url": "https://www.surepetcare.com/en-us/pet-feeder/microchip-pet-feeder"
+          }
+        },
+        {
+          "heading": "Wet food needs actual refrigeration, not a cooling label",
+          "body": "FDA recommends immediately refrigerating unused canned and pouched pet food or discarding it, at 40°F or below. FreshFeed PFD00-18289 lists 40°F under specified conditions, six portions and stainless inserts. It is a candidate for a supervised routine only; verify actual food temperature independently before using it and remove leftovers promptly. Polar PLAF109 is not selected: its maker reports approximately 54°F at 77°F ambient in lab conditions, above the FDA refrigerator recommendation.",
+          "points": [
+            "Do not rely on an advertised freshness duration, a cold pack or a sealed access bowl as proof of refrigeration. If safe temperature cannot be maintained, use fresh in-person feeding and refrigerate or discard unused food promptly.",
+            "Do not recommend raw pet food; FDA identifies pathogen risks. No device substitutes for veterinary guidance, prompt cleaning, and a caregiver. Never count an outage or notification as a safe storage condition."
+          ],
+          "reference": {
+            "label": "FDA safe handling of pet food",
+            "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats"
+          }
+        },
+        {
+          "heading": "Portion size, kibble shape and slow-feeding settings",
+          "body": "The PLAF105 documentation specifies dry 2–15 mm kibble, not larger or irregular pieces. Its bowl scale observes weight, but dispensing is by approximate volume. Simply Feed PFD00-14574 documents slow-feed setting that spreads delivery over about 15 minutes, rather than guaranteeing a digestive benefit.",
+          "points": [
+            "Weigh actual dispensed food with the intended kibble and consult your veterinarian if special dietary portions are needed. Do not dispense medication in a feeder.",
+            "Compare the size of the permitted kibble with your measured food; choose a pre-portioned tray if a hopper is incompatible."
+          ],
+          "reference": {
+            "label": "PETLIBRO Granary 2 model specifications",
+            "url": "https://petlibro.com/products/granary-2-smart-feeder"
+          }
+        },
+        {
+          "heading": "Battery backup, offline schedules, app and camera privacy",
+          "body": "PLAF203 documents continued scheduled feeding in battery-only mode but disables Wi-Fi and video functions. PLAF105 claims up to 24 hours rechargeable backup under specified conditions; do not assume the router or internet stays powered. A mains-powered chilled unit cannot be relied on in an outage.",
+          "points": [
+            "Test local schedule, actual dispensing and warning behavior while present, and arrange an in-person caregiver. Never use an emergency battery as the only power source if the maker prohibits it.",
+            "Camera access needs appropriate credentials and data controls. PLAF203 offers video and two-way audio; optional cloud storage costs differ from the core feeder. Review current terms."
+          ],
+          "reference": {
+            "label": "PETLIBRO dual-bowl camera model and backup details",
+            "url": "https://petlibro.com/products/granary-camera-monitoring-feeder-double-food-tray?variant=41054841208879"
+          }
+        },
+        {
+          "heading": "Hygiene, stainless bowls and compatible maintenance parts",
+          "body": "Simply Feed manufacturer documents a dishwasher-safe bowl, bowl holder, lid and hopper, with conveyor hand-washed. SureFeed lists its stainless steel bowl set and separate Connect-only half bowls. Granary 2 desiccant packs are a different fit from older Granary series; its maker says two bags are used per replacement and no cross-series compatibility.",
+          "points": [
+            "Clean and dry food-contact parts after use, and never immerse electrical components. Keep desiccant intact, installed only in the intended holder, and out of pet reach.",
+            "Compare exact replacement pack and recurring upkeep before buying; no current stock or price is assumed. FDA advises keeping dry pet food in its original bag and washing bowls."
+          ],
+          "reference": {
+            "label": "PetSafe Simply Feed model and cleaning details",
+            "url": "https://www.petsafe.com/p/healthy-pet-simply-feed/PFD00-14574/"
           }
         }
       ],
@@ -35464,6 +35526,142 @@
           "us_identifier": "PetSafe FlexFeed Automatic Pet Feeder PFD00-18090",
           "sourceNote": "Exact regional manufacturer specification; conditional operation, not independently tested.",
           "availabilityNote": "Amazon US exact-model search, not a verified direct listing. Confirm exact regional power, package, parts, seller, safety notices and availability."
+        },
+        {
+          "name": "PetSafe FreshFeed Refrigerated Pet Feeder",
+          "bestFor": "Pre-portioned wet meals in a supervised, temperature-verified routine",
+          "us_identifier": "PetSafe FreshFeed Refrigerated Pet Feeder PFD00-18289",
+          "pros": [
+            "Manufacturer describes six-meal rotating tray, 4.5-cup total capacity and app scheduling",
+            "Maker specifies 40°F when used as directed; removable dishwasher-safe stainless steel inserts"
+          ],
+          "cons": [
+            "Requires mains power for cooling; cannot guarantee actual food temperature or safe storage time",
+            "Verify food stays at 40°F or below, promptly discard or refrigerate leftovers; not for raw-food storage"
+          ],
+          "verdict": "Consider only if actual temperature and hygienic routine can be verified; do not rely on it without a caregiver.",
+          "source": "https://www.petsafe.com/p/freshfeed-refrigerated-pet-feeder/PFD00-18289/",
+          "sourceNote": "Exact US manufacturer model or named accessory PFD00-18289. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "SureFeed Microchip Pet Feeder",
+          "bestFor": "Access-controlled individual bowl for one identified pet",
+          "us_identifier": "SureFeed Microchip Pet Feeder MPF001",
+          "pros": [
+            "Recognises compatible implanted microchip or supported SureFlap RFID collar tag",
+            "Separate bowl/lid rather than timed dispensing; maker lists replaceable bowls"
+          ],
+          "cons": [
+            "Not a timed kibble dispenser and not refrigerated; promptly remove unused wet food",
+            "Battery failure or an open lid can allow other pets access; no absolute food security"
+          ],
+          "verdict": "Compare for observed multi-pet feeding, not for unattended care or diets without veterinarian advice.",
+          "source": "https://www.surepetcare.com/en-us/pet-feeder/microchip-pet-feeder",
+          "sourceNote": "Exact US manufacturer model or named accessory MPF001. Documented features, not our own dispensing, intake, hygiene or performance tests. Model code in https://www.surepetcare.com/en-us/ecdoc",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "SureFeed Microchip Pet Feeder Connect",
+          "bestFor": "Individual bowl with supported app tracking and weighing",
+          "us_identifier": "SureFeed Microchip Pet Feeder Connect iMPFWT",
+          "pros": [
+            "Compatible microchip or supported RFID collar tag access",
+            "Connect app functionality requires Sure Petcare Hub; documented portion-guidance scale"
+          ],
+          "cons": [
+            "Hub is needed for connected features; confirm exact bundle",
+            "Not a timed hopper or refrigerator; device readings not medical data or guaranteed actual intake"
+          ],
+          "verdict": "Compare when individual access and app-supported observations are useful.",
+          "source": "https://www.surepetcare.com/en-us/pet-feeder/microchip-pet-feeder-connect",
+          "sourceNote": "Exact US manufacturer model or named accessory iMPFWT. Documented features, not our own dispensing, intake, hygiene or performance tests. Model code in https://www.surepetcare.com/en-us/ecdoc",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "PETLIBRO Granary 2 Smart Feeder",
+          "bestFor": "Dry kibble hopper with bowl weight observations and rechargeable backup",
+          "us_identifier": "PETLIBRO Granary 2 Smart Feeder PLAF105",
+          "pros": [
+            "5 L hopper, stainless steel bowl, 2–15 mm dry kibble compatible under manufacturer conditions",
+            "Manufacturer documents bowl weight measurement and up to 24-hour rechargeable backup"
+          ],
+          "cons": [
+            "Hopper dispenses approximate volume, not exact grams, despite bowl scale",
+            "No oversized/irregular kibble, medication or wet food; Wi-Fi and battery claims conditional"
+          ],
+          "verdict": "Compare if dry-food portion checks and power resilience matter; weigh actual dispensed food.",
+          "source": "https://petlibro.com/products/granary-2-smart-feeder",
+          "sourceNote": "Exact US manufacturer model or named accessory PLAF105. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "PETLIBRO Granary Smart Camera Feeder Dual Bowl",
+          "bestFor": "Two dry-food trays with remote camera view of feeding",
+          "us_identifier": "PETLIBRO Granary Smart Camera Feeder Dual Bowl PLAF203 dual bowl",
+          "pros": [
+            "Exact 5 L dual-bowl pack with 1080p camera, documented dry kibble 2–15 mm",
+            "Remote app and two-way audio; manufacturer describes local schedule in emergency battery mode"
+          ],
+          "cons": [
+            "Dual bowls do not mean independently metered amounts or individual pet access",
+            "Battery-only disables Wi-Fi/camera; review optional cloud costs, privacy and local conditions"
+          ],
+          "verdict": "Compare if visual check-ins help alongside in-person care, not as proof each pet ate.",
+          "source": "https://petlibro.com/products/granary-camera-monitoring-feeder-double-food-tray?variant=41054841208879",
+          "sourceNote": "Exact US manufacturer model or named accessory PLAF203 dual bowl. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "PETLIBRO One RFID Smart Feeder",
+          "bestFor": "Scheduled dry food plus designated collar-tag access",
+          "us_identifier": "PETLIBRO One RFID Smart Feeder PLAF301",
+          "pros": [
+            "RFID mat reads supplied collar tag, not implanted microchip",
+            "3 L scheduled feeder, included collar tag and app controls"
+          ],
+          "cons": [
+            "Not compatible with implanted microchip recognition; check tag fit and pet acceptance",
+            "Battery-only mode restricts app access; no automatic indication that intended animal ate everything"
+          ],
+          "verdict": "Compare if compatible collar-tag access suits the pet; never force a collar or rely on device alone.",
+          "source": "https://petlibro.com/products/one-rfid-pet-feeder?variant=44781681016879",
+          "sourceNote": "Exact US manufacturer model or named accessory PLAF301. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "PetSafe Automatic 2 Meal Pet Feeder",
+          "bestFor": "Simple separately pre-portioned dry or approved semi-moist meals",
+          "us_identifier": "PetSafe Automatic 2 Meal Pet Feeder PFD00-17004",
+          "pros": [
+            "Two compartments each hold up to 1.5 cups, local dial timers",
+            "Simple non-Wi-Fi operation; manufacturer specifies dry or semi-moist food"
+          ],
+          "cons": [
+            "No refrigeration or individual access control; not for perishable wet food",
+            "No remote schedule confirmation; observe timing and actual feeding"
+          ],
+          "verdict": "Compare if only one or two individually prepared meals are needed.",
+          "source": "https://www.petsafe.com/p/automatic-2-meal-pet-feeder/PFD00-17004/",
+          "sourceNote": "Exact US manufacturer model or named accessory PFD00-17004. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
+        },
+        {
+          "name": "SureFeed Stainless Steel Bowl Set",
+          "bestFor": "Replacement bowls for an existing compatible SureFeed device",
+          "us_identifier": "SureFeed Stainless Steel Bowl Set SureFeed Stainless Steel Bowl Set",
+          "pros": [
+            "Manufacturer lists the stainless steel set for its SureFeed products",
+            "Separate replaceable meal bowls, not an entire feeder"
+          ],
+          "cons": [
+            "Confirm precise bowl shape and model; Connect half bowls differ from full bowls",
+            "Not universally compatible with other feeder brands; wash and dry after each use"
+          ],
+          "verdict": "Compare only after checking the maker compatibility list.",
+          "source": "https://www.surepetcare.com/en-us/accessories",
+          "sourceNote": "Exact US manufacturer model or named accessory SureFeed Stainless Steel Bowl Set. Documented features, not our own dispensing, intake, hygiene or performance tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm pack, current price, stock, parts and food compatibility. Use only as a supplement to in-person care and actual food/water checks."
         }
       ],
       "faqs": [
@@ -35478,6 +35676,22 @@
         {
           "question": "Can I use wet or raw food in a dry feeder?",
           "answer": "Do not use food outside the specified instructions. These selections are for compatible food as stated by the manufacturer; fresh and wet foods have storage requirements. Ask your veterinarian about diet."
+        },
+        {
+          "question": "Do two bowls guarantee two cats get equal portions?",
+          "answer": "No. Dual bowls can split the dispensed meal but cannot identify which pet ate it. A verified access-controlled model may suit an individual pet, with supervised intake checks."
+        },
+        {
+          "question": "Will a refrigerated feeder safely store wet food?",
+          "answer": "Only rely on measured food temperature at 40°F or below, manufacturer directions and prompt removal of leftovers. A cooling label alone is insufficient. FDA recommends refrigerating unused wet food or discarding it promptly."
+        },
+        {
+          "question": "Can a microchip feeder dispense on a timer?",
+          "answer": "The listed SureFeed models control access to a prepared bowl, not timed hopper dispensing. The One RFID PLAF301 is a scheduled dry feeder with collar-tag recognition, not implanted microchip recognition."
+        },
+        {
+          "question": "Does the bowl scale dispense exactly by weight?",
+          "answer": "No. Granary 2 documentation says the bowl weighs food, but the hopper dispenses by approximate volume. Check actual output with the intended kibble."
         }
       ]
     },
