@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4423,
+    "productCount": 4430,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -73746,12 +73746,12 @@
       "title": "Paper Shredders UK: Home Office Cross-Cut and Micro-Cut",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK paper shredders by cut, rated A4 capacity, cooling intervals and bin design.",
+      "summary": "Compare eleven UK paper shredders by stated DIN paper-cut class, actual 80gsm sheet limits, bin size, duty cycle and manual or auto-feed. Distinguish maker labels from regulatory or document-destruction guarantees.",
       "seoTitle": "Paper Shredders UK: Home Office Cross-Cut and Micro-Cut",
-      "seoDescription": "Compare four UK paper shredders by cut, rated A4 capacity, cooling intervals and bin design.",
+      "seoDescription": "Compare 11 UK paper shredders: manufacturer P-4/P-5/P-6 rating, 80gsm sheet limits, manual vs auto tray, cooling time and bin capacity.",
       "introduction": "A personal paper shredder can be considered for routine, authorised disposal of household or home-office paper. Compare actual workload, rated duty cycle and space, not simply a security label. This specification-led comparison is not a hands-on test or a guarantee of compliance, confidentiality or safety.",
       "buyingChecklist": [
         "Only dispose of your own records or records you are explicitly authorised to dispose of; first check whether they must be retained. Keep originals required for tax, legal, employment or other obligations.",
@@ -73808,6 +73808,32 @@
           "reference": {
             "label": "Official recall notice",
             "url": "https://www.bromley.gov.uk/leaflet/327618/22/680/d"
+          }
+        },
+        {
+          "heading": "Compare P-4, P-5 and P-6 against the actual sheet count",
+          "body": "A higher manufacturer-stated DIN paper-cut class can trade off against feed capacity. Leitz 80091000 lists 10 sheets at 80gsm and P-4; 80021000 lists P-5 at the same sheet weight and count; the Office Pro P6+ label corresponds to manufacturer DIN P-6, five sheets at 80gsm. Do not infer legal compliance from a marketing name or cut class.",
+          "points": [
+            "Use the exact sheet weight and loading method, not a higher sheet count quoted for 70gsm paper.",
+            "Compare duty cycle and cooldown from cold; never assume continuous running.",
+            "Follow exact allowed media, keep hands and loose items away, and disconnect before permitted maintenance."
+          ],
+          "reference": {
+            "label": "Leitz IQ Office Pro P6+ exact model",
+            "url": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p6%2B-30l---white_80101000/"
+          }
+        },
+        {
+          "heading": "Auto-feed tray and UK regional SKU",
+          "body": "For UK model 80121000 the tray is listed for 100 A4 80gsm sheets and manual feed for six; 80141000 has a 150-sheet tray and the same six-sheet manual limit. A similar EU product code is not proof of the correct UK supply. Check the actual regional label and all feed-slot restrictions.",
+          "points": [
+            "Use the exact UK SKU and manufacturer manual.",
+            "Verify cooldown and manual limits if the listing does not show them.",
+            "No unattended operation, metal cards or unapproved lubricant."
+          ],
+          "reference": {
+            "label": "Leitz UK automatic shredder range",
+            "url": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/"
           }
         }
       ],
@@ -73879,6 +73905,125 @@
           "sourceNote": "Manufacturer UK manual and UK promotional catalogue; UK 4400901 confirmed by Fellowes branded datasheet and UK retailer. Specifications checked 2026-12-31; no hands-on testing.",
           "availabilityNote": "Amazon UK exact-model search, not a verified listing. Confirm regional code, correct factory plug and power rating, seller, service, and current recall status.",
           "uk_identifier": "Fellowes Powershred LX85 4400901 12-Sheet Cross-Cut Shredder"
+        },
+        {
+          "name": "Leitz IQ Home Office 80091000",
+          "bestFor": "Home-office P-4 crosscut with compact duty cycle",
+          "pros": [
+            "Maker DIN P-4, 10 sheets at 80gsm (11 at 70gsm)",
+            "23 L bin; 6 min from cold, 60 min listed cooldown"
+          ],
+          "cons": [
+            "Paper/staples/clips only as specified",
+            "Short duty cycle for larger stacks"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-home-office-cross-cut-paper-shredder-p4-23l---white-/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Home Office 80091000 UK"
+        },
+        {
+          "name": "Leitz IQ Office 80021000",
+          "bestFor": "P-5 microcut and longer listed duty cycle",
+          "pros": [
+            "DIN P-5, 10 sheets at 80gsm",
+            "23 L bin; 120 min from cold and 60 min cooldown"
+          ],
+          "cons": [
+            "Paper, staples and clips per manual only",
+            "No assumed CD or card handling"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-micro-cut-paper--shredder-security-p5-23l---white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office 80021000 UK"
+        },
+        {
+          "name": "Leitz IQ Office Pro 80051000",
+          "bestFor": "15-sheet P-5 manual feed with 30 L bin",
+          "pros": [
+            "DIN P-5, 15 sheets at 80gsm (17 at 70gsm)",
+            "30 L bin, castors and 240/60 min listed duty cycle"
+          ],
+          "cons": [
+            "Paper, staples and clips only per manual",
+            "No guarantee of throughput or compliance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p5-30l---white-/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office Pro 80051000 UK"
+        },
+        {
+          "name": "Leitz IQ OptiMax 83601000",
+          "bestFor": "P-5 manual feed with larger removable bin",
+          "pros": [
+            "DIN P-5, 10 sheets at 80gsm; 35 L rotating bin with lights",
+            "120/45 min duty cycle; 380W × 710H × 380D mm"
+          ],
+          "cons": [
+            "Do not infer card or CD use",
+            "Measure bin and clearance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-optimax-office-micro-cut-paper-shredder-security-p5-35l---white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ OptiMax 83601000 UK"
+        },
+        {
+          "name": "Leitz IQ Office Pro P6+ 80101000",
+          "bestFor": "Manufacturer P-6 paper class with lower sheet count",
+          "pros": [
+            "Maker DIN P-6 (marketing name P6+), 5 sheets at 80gsm",
+            "30 L and 240/60 min duty cycle, four wheels"
+          ],
+          "cons": [
+            "P-6 is not P-7 and does not prove regulatory compliance",
+            "Paper/clips/staples only as documented"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.leitz.com/en-gb/products/paper-shredders/leitz-manual-feed-paper-shredders/leitz-iq-office-pro-micro-cut-paper-shredder-p6%2B-30l---white_80101000/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Office Pro P6+ 80101000 UK"
+        },
+        {
+          "name": "Leitz IQ Autofeed Small Office 100 P5 80121000 UK",
+          "bestFor": "100-sheet auto tray and separate manual feed",
+          "pros": [
+            "Maker family DIN P-5; 100 auto/6 manual A4 80gsm",
+            "34 L pullout; listed 20 min runtime"
+          ],
+          "cons": [
+            "Cooldown not confirmed; verify exact manual",
+            "Separate slot instructions for allowed plastic cards, clips and staples; UK not EU SKU"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.lyreco.co.uk/en/product/13.083.229/leitz-iq-autofeed-small-office-100-automatic-paper-shredder-p5-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK regional code 80121000 verified; maker https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/ ; exact family https://www.leitz.com/en-lt/products/paper-shredders/leitz-auto-feed-paper-shredders/leitz-iq-autofeed-small-office-100-automatic-paper-shredder-p5/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Autofeed Small Office 100 P5 80121000 UK UK"
+        },
+        {
+          "name": "Leitz IQ Autofeed Office 150 P5 80141000 UK",
+          "bestFor": "150-sheet auto tray and larger bin",
+          "pros": [
+            "Maker family DIN P-5; 150 auto/6 manual A4 80gsm",
+            "44 L; listed 30 min runtime"
+          ],
+          "cons": [
+            "Cooldown not confirmed; check model manual",
+            "UK regional code differs from EU model; feed media only as permitted"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.lyreco.co.uk/en/product/13.083.231/leitz-iq-autofeed-office-150-automatic-paper-shredder-p5-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK code 80141000; maker https://www.leitz.com/en-gb/products/paper-shredders/leitz-auto-feed-paper-shredders/ ; family https://www.leitz.com/en-lt/products/paper-shredders/leitz-auto-feed-paper-shredders/leitz-iq-autofeed-office-150-automatic-paper-shredder-p5/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Leitz IQ Autofeed Office 150 P5 80141000 UK UK"
         }
       ],
       "faqs": [
@@ -73893,6 +74038,10 @@
         {
           "question": "Can I shred material other than paper?",
           "answer": "Only when the exact manufacturer manual explicitly permits it, using its limits. Never improvise or override the guards."
+        },
+        {
+          "question": "Does the Leitz P6+ model have manufacturer P-7 rating?",
+          "answer": "No. The maker identifies model 80101000 as DIN P-6. Compare the explicit paper rating, actual 80gsm sheet limit and your organisation’s approved document-handling requirements."
         }
       ]
     },
