@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2340,
+    "productCount": 2349,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -34988,10 +34988,10 @@
       "title": "Best UPS Battery Backups US: Home Office, Gaming PC and Internet",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five exact US 120 V UPS models by standby or line-interactive design, separate VA and W, NEMA sockets, waveform, and load-dependent runtime.",
+      "summary": "Compare US 120 V UPS options by standby or line-interactive design, actual VA and watts, NEMA outlet groups, waveform, battery revision, and same-load runtime.",
       "seoTitle": "Best UPS Battery Backup US | VA, Watts & Runtime",
       "seoDescription": "Compare APC and CyberPower USA 120V UPS models for desktop, networking and gaming. Learn VA/watts, standby vs line-interactive, sockets and runtime.",
       "introduction": "For a US workstation, internet equipment or home office, battery backup is mainly time for a compatible device to finish work or shut down when utility power fails. Size based on actual equipment requirements and decide which devices need power backup rather than just surge protection. This guide compares exact US 120 V models rather than transplanting UK specifications; published runtime figures are not our measurements.",
@@ -35042,6 +35042,30 @@
           "reference": {
             "label": "APC US laser printer connection guidance",
             "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        },
+        {
+          "heading": "Same-rated standby versus AVR, and matched watt runtime",
+          "body": "Eaton Tripp Lite AVR750U and INTERNET750U are both 750VA/450W with PWM sine battery output. The line-interactive AVR model lists 11min at 225W and 3min at 450W; the standby model lists 8.6min and 2min at those exact loads. These are standardized manufacturer estimates with batteries in specified conditions, not independent home testing or a promise.",
+          "points": [
+            "CyberPower CP1500AVRLCD3 is 1500VA/900W simulated sine and lists 12min at 450W and 3min at 900W. SMART1500LCDT 1500VA/900W PWM battery output lists 10min and 2.3min at the same load points. Check actual measured combined load and battery age.",
+            "CP1500PFCRM2U rack is 1500VA/1000W, pure sine, 8ms typical transfer; CP1500AVRLCD3 is 4ms typical. Check connected device requirements rather than assuming shorter transfer guarantees continuous operation."
+          ],
+          "reference": {
+            "label": "Eaton AVR750U exact manufacturer data sheet",
+            "url": "https://tripplite.eaton.com/shared/product-pages/en/AVR750U.pdf#page=3"
+          }
+        },
+        {
+          "heading": "Battery revision, actual outlet grouping and software",
+          "body": "CP1350PFCLCD uses RB1270X2C for specified CXY/CX5 serials and RB1270X2A for specified CQB/CR8 serials; confirm remaining serials with CyberPower. APC BR1000MS FAQ lists APCRBC160; SMT1000C lists RBC6. Verify the unit tag and service instructions rather than buying a battery by voltage alone.",
+          "points": [
+            "CP1350PFCLCD and CP1500AVRLCD3 have six battery and six surge-only NEMA 5-15R; BR1000MS has six battery and four surge-only. CP1500PFCRM2U has eight battery outlets. Check the physical outlet labels and compatible input rating.",
+            "USB data differs from charging ports. Verify exact operating system and supported UPS shutdown software; SmartConnect and optional network management do not imply free remote control or NAS shutdown compatibility."
+          ],
+          "reference": {
+            "label": "CyberPower CP1350PFCLCD exact revision information",
+            "url": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1350pfclcd/"
           }
         }
       ],
@@ -35135,6 +35159,159 @@
           "source": "https://www.se.com/us/en/product/BR1500MS2/apc-backups-pro-1500va-900w-tower-120v-10x-nema-515r-outlets-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
           "sourceNote": "Official Schneider US exact BR1500MS2 model and product data sheet https://iportal.se.com/Contents/docs/BR1500MS2_DATASHEET.PDF; no availability claim.",
           "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "CyberPower CP1350PFCLCD UPS",
+          "us_identifier": "CyberPower CP1350PFCLCD UPS US",
+          "bestFor": "US pure sine tower with replaceable battery",
+          "pros": [
+            "1350VA/880W 120VAC ±5% 60Hz, line-interactive AVR pure sine",
+            "5-15P input, six 5-15R battery and six surge-only; maker 8min at 440W and 2min at 880W"
+          ],
+          "cons": [
+            "Replacement depends on serial prefix: RB1270X2C CXY/CX5, RB1270X2A CQB/CR8; verify other serials",
+            "No runtime promise with different loads or battery age"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1350pfclcd/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "CyberPower CP1500AVRLCD3 UPS",
+          "us_identifier": "CyberPower CP1500AVRLCD3 UPS US",
+          "bestFor": "US 1500VA simulated sine alternative",
+          "pros": [
+            "1500VA/900W, 120V ±5%, line-interactive AVR, 5-15P/6+6 5-15R",
+            "Maker 12min at 450W and 3min at 900W, 4ms typical; USB/serial"
+          ],
+          "cons": [
+            "Simulated sine not equivalent to pure sine",
+            "RB1290X2E exact user-replaceable battery; confirm serial"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/intelligent-lcd/cp1500avrlcd3/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "CyberPower CP1500PFCRM2U rack UPS",
+          "us_identifier": "CyberPower CP1500PFCRM2U rack UPS US",
+          "bestFor": "US 2U pure sine rack option",
+          "pros": [
+            "1500VA/1000W, 120V ±5% 60Hz, 8×5-15R all backup",
+            "8ms transfer, maker 10.2min at 500W and 3.1min at 1000W; HID USB, optional RMCARD205"
+          ],
+          "cons": [
+            "RB1290X2D listed user-replaceable/hot-swap; follow exact manual",
+            "Do not transpose UK rack model voltages or IEC outlets"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1500pfcrm2u/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "APC BR1000MS Back-UPS Pro",
+          "us_identifier": "APC BR1000MS Back-UPS Pro US",
+          "bestFor": "US 600W sine tower",
+          "pros": [
+            "1000VA/600W, 120V 60Hz sine AVR, 5-15P and 10×5-15R (6 backup,4 surge)",
+            "8ms typical/10ms maximum transfer; USB data and separate charging"
+          ],
+          "cons": [
+            "Manufacturer current FAQ APCRBC160 replacement; check unit serial",
+            "No runtime value inferred from other models"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.se.com/us/en/product/BR1000MS/apc-backups-pro-1000va-600w-tower-120v-10x-nema-515r-outlets-sine-wave-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Official US regional exact model manufacturer specifications; supporting manufacturer document: https://www.se.com/us/en/faqs/FAQ000276876/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "APC SMT1000C Smart-UPS",
+          "us_identifier": "APC SMT1000C Smart-UPS US",
+          "bestFor": "US monitored pure sine 700W tower",
+          "pros": [
+            "1000VA/700W, 120V 5-15P/8×5-15R, pure sine AVR",
+            "SmartConnect and SmartSlot, USB/serial, maker graph 5min49s at 700W"
+          ],
+          "cons": [
+            "RBC6 user-replaceable; confirm exact unit manual",
+            "Remote monitoring features depend on network/service configuration"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.se.com/us/en/product/SMT1000C/apc-smartups-line-interactive-1000va-tower-120v-8x-nema-515r-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
+          "sourceNote": "Official US regional exact model manufacturer specifications; supporting manufacturer document: https://shop.se.com/pro/us/en/product/apc-smart-ups-line-interactive-1000va-tower-120v-8x-nema-5-15r-outlets-smartconnect-port-smartslot-avr-lcd/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton 5SC1000 UPS",
+          "us_identifier": "Eaton 5SC1000 UPS US",
+          "bestFor": "US line interactive 700W with pure sine",
+          "pros": [
+            "1000VA/700W, nominal selectable 100/110/120V as specified",
+            "5-15P and eight 5-15R, ABM battery management"
+          ],
+          "cons": [
+            "Confirm actual nominal setting and connected equipment",
+            "No guessed runtime or battery-replacement SKU"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.eaton.com/us/en-us/skuPage.5SC1000.html",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite SMART1500LCDT UPS",
+          "us_identifier": "Eaton Tripp Lite SMART1500LCDT UPS US",
+          "bestFor": "US 900W AVR PWM battery model",
+          "pros": [
+            "1500VA/900W 120V line interactive AVR, ten 5-15R and 5-15P",
+            "Maker 10min at 450W, 2.3min at 900W; RBC51×2"
+          ],
+          "cons": [
+            "PWM sine on battery, not pure sine",
+            "Check supported output group and exact manual"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/SMART1500LCDT.pdf",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite AVR750U UPS",
+          "us_identifier": "Eaton Tripp Lite AVR750U UPS US",
+          "bestFor": "US 450W line-interactive AVR option",
+          "pros": [
+            "750VA/450W, 120V ±10% battery output, 12×5-15R (6 backup,6 surge)",
+            "PWM sine, maker 11min at 225W and 3min at 450W; RBC51"
+          ],
+          "cons": [
+            "Not pure sine; confirm equipment and outlet tolerance",
+            "No guarantee of running modem or computer for a specified period"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/AVR750U.pdf#page=3",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite INTERNET750U UPS",
+          "us_identifier": "Eaton Tripp Lite INTERNET750U UPS US",
+          "bestFor": "US 450W standby comparison",
+          "pros": [
+            "750VA/450W, 120V ±10% PWM sine battery output, six backup and six surge-only",
+            "Maker 8.6min at 225W and 2min at 450W, RBC51"
+          ],
+          "cons": [
+            "Standby rather than AVR model; verify connected equipment",
+            "No extrapolation from manufacturer tested load points"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/INTERNET750U.pdf#page=3",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
         }
       ],
       "faqs": [
