@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4556,
+    "productCount": 4562,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -25892,12 +25892,12 @@
       "title": "Digital Calipers UK: Choose a Useful Measuring Tool for DIY and Workshop Tasks",
       "category": "DIY & Tools",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK digital calipers for ordinary measuring tasks, fractional readings, low-weight bodies and dust or splash resistance. Distinguish display increment from measurement tolerance.",
+      "summary": "Compare ten UK digital caliper and bench-measurement options by range, display increment, stated accuracy under its exact scope, jaw access, battery, and separate instruments. Choose for ordinary noncritical workshop checks, not a safety-critical inspection.",
       "seoTitle": "Digital Calipers UK: 150 mm, Accuracy and IP Ratings",
-      "seoDescription": "Compare four digital calipers for UK DIY and workshop use. Learn about metric and inch readings, jaw geometry, accuracy, ABS, and IP54 vs IP67.",
+      "seoDescription": "Compare 10 UK digital calipers and measuring kits: 150–300 mm range, display increment vs stated accuracy, jaw and battery options.",
       "introduction": "A digital caliper can help choose a replacement knob, compare timber or plastic parts, or measure the depth of a small recess. Most buyers should start with the measuring range, the jaw shape and the permitted error rather than choosing by the decimals on the display. This comparison uses official product specifications, not hands-on measurements. It is intended for ordinary non-critical dimensions, not safety-critical inspection.",
       "buyingChecklist": [
         "Choose a body and jaw geometry that can reach the surfaces you need without tilting the tool. Measure external width, internal opening and depth as separate tasks.",
@@ -25934,6 +25934,19 @@
             "Do not assume a water-resistance rating permits dishwasher use, strong solvents or dropping the tool.",
             "Determine whether you need an absolute encoder or simply a zero function for comparative measurements. Check the exact model; they are not interchangeable labels."
           ]
+        },
+        {
+          "heading": "Range and display increment are not the same as accuracy",
+          "body": "The S0707 lists a 150 mm range and ±0.1 mm maker accuracy below 100 mm. AK9622EV lists a 200 mm range and ±0.02 mm below 100 mm. The Draper 07088 states ±0.03 mm only for 50–200 mm. These different manufacturer claims cannot be ranked over unspecified conditions or extrapolated across all measurements.",
+          "points": [
+            "Select the required object size, jaw geometry and unit, then examine the manufacturer-stated accuracy range.",
+            "Do not treat additional displayed digits as proof of calibration or repeatability.",
+            "Use qualified and appropriately calibrated equipment for critical measurement or compliance inspection; these are consumer workshop choices."
+          ],
+          "reference": {
+            "label": "Draper Expert 07088 exact model",
+            "url": "https://www.drapertools.com/product/07088/draper-expert-digital-caliper-200mm/"
+          }
         }
       ],
       "products": [
@@ -26004,6 +26017,108 @@
           "source": "https://www.starrett.co.uk/products/precision-hand-tools/calipers/electronic-calipers/798a-6-150-caliper-wo-input/",
           "sourceNote": "Official UK product page identifies 798A-6/150, IP67, 150 mm and position-retaining display. Exact alternate output variant is separate.",
           "availabilityNote": "Exact model search for the named market only; seller, stock, price and calibration certificate are not independently verified."
+        },
+        {
+          "name": "Draper Expert 07088 Digital Caliper 200mm",
+          "bestFor": "Longer 200 mm working range for ordinary bench measurements",
+          "pros": [
+            "0–200 mm / 8 in; display increment 0.01 mm/0.0005 in",
+            "Thumb roller, locking screw, maker ±0.03 mm stated only at 50–200 mm"
+          ],
+          "cons": [
+            "Display increment is not independent calibration",
+            "Do not apply stated tolerance beyond specified interval"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.drapertools.com/product/07088/draper-expert-digital-caliper-200mm/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Draper Expert 07088 Digital Caliper 200mm UK"
+        },
+        {
+          "name": "Sealey AK9622EV Digital Vernier 0–200mm",
+          "bestFor": "200mm stainless digital gauge with zero control",
+          "pros": [
+            "0–200 mm range; 0.01 mm/0.0005 in display increments",
+            "LR44, position zero; maker ±0.02 mm below 100 mm only"
+          ],
+          "cons": [
+            "No calibration or tolerance assertion beyond stated range",
+            "Check actual jaw access"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.sealey.co.uk/digital-vernier-caliper-0-200mm-0-8-ak9622ev/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Instructions https://www.sealey.co.uk/content/pdfs/instructions/AK9622EV%20Instructions%2020250728%20%286%29_DFC1983019.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey AK9622EV Digital Vernier 0–200mm UK"
+        },
+        {
+          "name": "Sealey AK962EV Digital Vernier 0–150mm",
+          "bestFor": "Common 150mm stainless format",
+          "pros": [
+            "0–150 mm, metric/inch readings",
+            "Hardened stainless body, zero control and LR44"
+          ],
+          "cons": [
+            "No waterproof or independent accuracy rating asserted",
+            "Choose range for actual object"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.sealey.co.uk/digital-vernier-caliper-0-150mm-0-6-ak962ev/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey AK962EV Digital Vernier 0–150mm UK"
+        },
+        {
+          "name": "Sealey AK9623EV Digital Vernier 0–300mm",
+          "bestFor": "Longer beam and jaw range",
+          "pros": [
+            "0–300 mm range",
+            "Stainless construction and LR44 cell"
+          ],
+          "cons": [
+            "Larger storage/handling footprint",
+            "Do not equate range with accuracy or repeatability"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.sealey.co.uk/digital-vernier-caliper-0-300mm-0-12-ak9623ev/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey AK9623EV Digital Vernier 0–300mm UK"
+        },
+        {
+          "name": "Sealey Siegen S0707 0–150mm",
+          "bestFor": "General rough workshop dimension checking",
+          "pros": [
+            "0–150 mm measurement range",
+            "Maker states ±0.1 mm below 100 mm; verify required task accuracy"
+          ],
+          "cons": [
+            "Not a claimed fine tolerance inspection instrument",
+            "No independent calibration or full-range extrapolation"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.sealey.co.uk/siegen-digital-electronic-vernier-caliper-0-150mm-0-6-s0707/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey Siegen S0707 0–150mm UK"
+        },
+        {
+          "name": "Sealey AK9637D 2-Piece Digital Measuring Set",
+          "bestFor": "Ordinary bench kit with separate caliper and micrometer",
+          "pros": [
+            "Digital 150 mm caliper and separate 0–25 mm micrometer",
+            "Position zero feature"
+          ],
+          "cons": [
+            "Different instruments serve different measurement tasks",
+            "No unified accuracy specification or certification"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.sealey.co.uk/digital-measuring-set-2pc-ak9637d/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey AK9637D 2-Piece Digital Measuring Set UK"
         }
       ],
       "faqs": [
@@ -26018,6 +26133,10 @@
         {
           "question": "Does IP67 mean I can immerse my calipers during cleaning?",
           "answer": "Do not assume that. IP ratings apply under defined test conditions; follow the manufacturer instructions, including approved cleaning methods."
+        },
+        {
+          "question": "Does a 0.01 mm display increment guarantee 0.01 mm accuracy?",
+          "answer": "No. Check the manufacturer-stated accuracy and the interval for which it applies. Display resolution is different from actual calibrated accuracy and should not be relied on for critical acceptance requirements."
         }
       ]
     },
