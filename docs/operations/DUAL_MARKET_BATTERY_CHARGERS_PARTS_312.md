@@ -1,0 +1,3 @@
+# Cohort 327 — regional battery charger and genuine connector improvements
+
+Two existing routes +11 exact records (UK six chargers incl MXS 7/10, Test&Charge, NXT 5, Ring RSC901/908 and three exact CONNECT accessories; US NOCO GENIUS1 and MUS 4.3). 11 exact expansions; 30 canonical BC 11 qualified/9 mapped/8 alias/2 held. Separate charge vs maintenance capacity, connector current limit, voltage/chemistry/BMS, status indications not diagnosis, no force or improvised repair. Retains previous GSC-driven warranty section. Candidate342/1978,1214US/1165UK,342 covers,16565raw/5046 independent(919+2639+1488), canonical416 remaining. No cost.

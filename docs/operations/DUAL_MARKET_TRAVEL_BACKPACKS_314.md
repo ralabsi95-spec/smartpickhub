@@ -1,0 +1,3 @@
+# Cohort 329 — regional travel backpack improvement
+
+Two existing guides +12 exact market records (8 UK, 4 US): Metz 18/24 and 24/30, Osprey Daylite/ Fairview 40/Farpoint 55/Danner, Thule Aion/Subterra; US Fairview/Farpoint/Danner/Subterra. 12 exact expansions, 30 canonical TB 11 qualified/6 mapped/7 alias/6 held. Actual packed sizes, detachable item entitlement, harness and shoe compartment, UK Osprey 30-year vs US lifetime functional repair, water-resistant not waterproof, current airline and FAA rules. Candidate342/2001,1222US/1180UK,342 covers,16588raw/5089 independent(919+2662+1508), canonical356 remaining. No cost.
