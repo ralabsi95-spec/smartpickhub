@@ -120,7 +120,7 @@ export const relatedGuideSlugs = {
   'toaster-ovens-us': ['rice-cookers-us', 'air-fryers-us-uk', 'electric-kettles-us', 'pop-up-bread-toasters-us', 'induction-cooktops-us', 'waffle-makers-us-uk'],
   'rice-cookers-uk-buying-guide': ['mini-ovens-uk-buying-guide', 'electric-kettles-uk-buying-guide', 'microwaves-uk-buying-guide', 'electric-pressure-multicookers-us-uk'],
   'rice-cookers-us': ['toaster-ovens-us', 'electric-kettles-us', 'air-fryers-us-uk', 'electric-pressure-multicookers-us-uk'],
-  'usb-microphones-streaming-podcasting-us-uk': ['webcams-video-calls-streaming-us-uk', 'usb-audio-interfaces-us-uk', 'ring-lights-video-call-streaming-us-uk'],
+  'usb-microphones-streaming-podcasting-us-uk': ['webcams-video-calls-streaming-us-uk', 'usb-audio-interfaces-us-uk', 'ring-lights-video-call-streaming-us-uk', 'portable-digital-voice-recorders-us-uk'],
   'drawing-tablets-pen-displays-us-uk': ['tablets-for-work-study-us-uk', 'portable-photo-printers-us-uk'],
   'smart-plugs-energy-monitoring-us-uk': ['smart-table-lamps-us-uk', 'smart-bulbs-lighting-us-uk', 'smart-thermostats-us', 'smart-thermostats-uk-buying-guide', 'wifi-7-home-mesh-routers-us-uk', 'smart-led-light-strips-us', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us', 'smart-motion-presence-sensors-us-uk', 'whole-home-electricity-energy-monitors-us-uk'],
   'smart-bulbs-lighting-us-uk': ['smart-table-lamps-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'sunrise-alarm-clocks-us', 'solar-garden-lights-us', 'solar-garden-lights-uk-buying-guide', 'smart-led-light-strips-us', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us', 'smart-dimmer-switches-uk-buying-guide', 'smart-landscape-lighting-us', 'smart-landscape-lighting-uk-buying-guide', 'smart-motion-presence-sensors-us-uk'],
@@ -360,7 +360,7 @@ export const relatedGuideSlugs = {
   'filtered-water-bottles-us-uk': ['water-filter-pitchers-us', 'water-filter-jugs-uk-buying-guide', 'travel-backpacks-us', 'travel-backpacks-uk-buying-guide', 'insulated-travel-coffee-mugs-us-uk', 'sparkling-water-makers-us-uk'],
   'travel-wifi-routers-us-uk': ['wifi-range-extenders-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'portable-power-travel-tech-us-uk', 'travel-plug-adapters-us-uk', 'usb-c-gan-chargers-us-uk'],
   'cordless-grass-string-trimmers-us-uk': ['battery-lawn-mowers-us', 'battery-lawn-mowers-uk-buying-guide', 'hedge-trimmers-us-uk', 'cordless-leaf-blowers-us-uk'],
-  'usb-audio-interfaces-us-uk': ['usb-microphones-streaming-podcasting-us-uk', 'webcams-video-calls-streaming-us-uk', 'desktop-computer-speakers-us-uk', 'gaming-headsets-us-uk', 'portable-usb-c-multiport-hubs-us-uk', 'hdmi-video-capture-cards-us-uk'],
+  'usb-audio-interfaces-us-uk': ['usb-microphones-streaming-podcasting-us-uk', 'webcams-video-calls-streaming-us-uk', 'desktop-computer-speakers-us-uk', 'gaming-headsets-us-uk', 'portable-usb-c-multiport-hubs-us-uk', 'hdmi-video-capture-cards-us-uk', 'portable-digital-voice-recorders-us-uk'],
   'standing-desk-converters-us-uk': ['standing-desks-us-uk', 'home-office-ergonomics-us-uk', 'desk-monitor-risers-us-uk', 'laptop-stands-us-uk', 'monitor-arms-us-uk'],
   'hdmi-video-capture-cards-us-uk': ['webcams-video-calls-streaming-us-uk', 'gaming-monitors-us-uk', 'usb-audio-interfaces-us-uk', 'portable-ssd-external-storage-us-uk', 'gaming-headsets-us-uk', 'camera-travel-tripods-us-uk'],
   'precision-screwdriver-sets-us-uk': ['household-tool-kits-us', 'household-tool-kits-uk-buying-guide', 'socket-sets-us', 'socket-sets-uk-buying-guide', 'digital-calipers-us', 'digital-calipers-uk-buying-guide', 'modular-tool-storage-boxes-us-uk'],
@@ -390,4 +390,5 @@ export const relatedGuideSlugs = {
   'insulated-food-jars-us-uk': ['meal-prep-containers-us', 'meal-prep-containers-uk-buying-guide', 'insulated-travel-coffee-mugs-us-uk', 'food-thermometers-us', 'food-thermometers-uk-buying-guide'],
   'outdoor-hiking-camping-headlamps-us-uk': ['power-outage-flashlights-lanterns-us', 'power-cut-torches-lanterns-uk-buying-guide', 'compact-birdwatching-travel-binoculars-us-uk'],
   'standalone-milk-frothers-us-uk': ['espresso-coffee-machines-us-uk', 'manual-lever-espresso-makers-us', 'manual-lever-espresso-makers-uk-buying-guide', 'espresso-portafilters-and-prep-tools-us', 'espresso-portafilters-and-prep-tools-uk-buying-guide'],
+  'portable-digital-voice-recorders-us-uk': ['usb-microphones-streaming-podcasting-us-uk', 'usb-audio-interfaces-us-uk'],
 } as const;
