@@ -1,0 +1,3 @@
+# Cohort 358 — existing US whole-house water softener guide
+
++8 US appliances or salt consumables, 8 exact expansions and 57 prior candidates 30 qualified/18 mapped/6 alias/3 held. Stable source IDs and old states, UK cohort357 unchanged. Whirlpool WHES33/48/WHEC46, Rheem RHS32/RHW42, AO-WH-SOFT-400T and Morton exact pellet/crystal formats. Independently matched NSF listing model rows, matched dose and service flow distinction, CDC and state water guidance, qualified installer. No safety/health or stock claims; no guessed extreme hardness/high iron suitability. Candidate351/2227,1351US/1339UK,351 covers,16876raw/5998 independent(919+2950+2129). No cost.

@@ -1,0 +1,3 @@
+# Cohort 361 — existing UK integrated fridge freezer guide
+
++10 UK exact model records, 10 exact model phrase additions and 42 prior candidate decisions 12 qualified/15 mapped/9 alias/6 held. All source identities/prior state retained; other fridge-freezer routes unchanged. NEFF fixed/sliding/tall, AEG exact Low Frost and Frost Free, Hisense 60/40, Montpellier 50/50/70/30 and Samsung fixed. Nominal furniture split vs actual L, exact clear niche, model-specific ventilation, no fit, measured energy, stock or food-safe outcome claim. Candidate351/2249,1358US/1361UK,351 covers,16905raw/6070 independently qualified(919+2979+2172). No cost.

@@ -1,0 +1,3 @@
+# Cohort 356 — existing US/UK home weather station guide
+
++11 records (5 dual,5 US,1 UK), 16 exact regional model/part expansions and 44 prior candidate decisions 34 qualified/10 mapped. Prior state/source identities retained; IAQ decisions from cohort354 unchanged. Ecowitt GW3002 and WS69, Ambient WS2902D/2000/5000/4000 and WS5000 array, Davis Vantage Vue 6242 and Pro2 6252, Bresser 7003300 and Tempest. Local console/cloud/export, frequency, power and sensor placement; no independent accuracy or subscription assumptions. Candidate351/2211,1343US/1331UK,351 covers,16860raw/5919 independent(919+2934+2066). No cost.
