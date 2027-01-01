@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3149,
+    "productCount": 3208,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -28832,10 +28832,10 @@
       "title": "USB Data Hubs US & UK: USB-A, USB-C, Powered and Portable",
       "category": "Computer Accessories",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five USB expansion hubs by upstream host connector, downstream port mix, shared bandwidth and power supply. Distinct from display docking stations.",
+      "summary": "Compare 13 US/UK USB data expansion hubs by upstream data protocol, downstream connector mix, shared 5/10Gbps bandwidth, bus versus external peripheral power, with no assumed display or host charge.",
       "seoTitle": "USB Data Hubs US & UK: 5Gbps, 10Gbps and Powered USB Hubs",
       "seoDescription": "Compare five USB data hubs with USB-A/USB-C, bus or external power, shared speeds and charging limits. Check ports and device compatibility before buying.",
       "introduction": "A USB data hub adds peripheral data ports to a compatible host. It is not automatically a Thunderbolt dock, video adapter, laptop charger or KVM switch. A connector shape is not a speed or function guarantee. Choose the upstream host port, then the number and types of downstream ports and available power. We compare exact manufacturer specifications, not measured throughput, drive compatibility or electrical performance.",
@@ -28899,6 +28899,32 @@
           "reference": {
             "label": "Sabrent HB-UM43 model",
             "url": "https://sabrent.com/products/hb-um43"
+          }
+        },
+        {
+          "heading": "USB-C data-only laptop ports: what actually works",
+          "body": "A laptop USB-C port with actual USB data capability can use compatible USB data hubs even without DisplayPort Alt Mode. This is not a native display docking station: plain data hubs cannot create Alt Mode video or guarantee host charging. Verify actual laptop port protocol; some USB-C-shaped ports are limited to USB2 480Mbps, charging only or other functions.",
+          "points": [
+            "Choose port mix and expected data speed based on manufacturer host specs.",
+            "A separate documented graphics adapter is another category; plain data hubs do not provide screen output.",
+            "Connecting peripheral power is not the same as charging the laptop."
+          ],
+          "reference": {
+            "label": "Satechi ST-UC4PHM exact data-only guide",
+            "url": "https://support.satechi.com/hc/en-us/articles/39275082599579-Quick-Start-Guide-4-Port-USB-C-Hub-ST-UC4PHM"
+          }
+        },
+        {
+          "heading": "5Gbps versus 10Gbps; bus power or separate adapter",
+          "body": "StarTech HB31CM1A3CB and HB31C3A1CB share10Gbps with bus power; HB31C3A1CS and HB31C4AS have supplied adapters for peripherals. 5G4AC-USB-C-HUB has optional aux input; Plugable and Sabrent are bus-powered5Gbps options. Uplink rate is aggregate, not independently available to each port simultaneously.",
+          "points": [
+            "Match actual host speed and device protocol.",
+            "High-draw drives may need supported powered hub or direct connection.",
+            "Use exact adapter and safely eject storage; no performance guarantee."
+          ],
+          "reference": {
+            "label": "StarTech powered HB31C3A1CS exact model",
+            "url": "https://www.startech.com/en-us/products/hb31c3a1cs"
           }
         }
       ],
@@ -28992,6 +29018,150 @@
           "source": "https://www.startech.com/en-us/products/hb31c2a2cme",
           "sourceNote": "Official US and UK https://www.startech.com/en-gb/products/hb31c2a2cme exact model notes 36W adapter/30W shared charging, regional power cords; no wiring advice.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model, hardware variant, dimensions, regional power adapter (if applicable), device and port compatibility, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "StarTech HB31CM1A3CB 10Gbps data hub",
+          "us_identifier": "StarTech HB31CM1A3CB 10Gbps data hub US",
+          "bestFor": "Three USB-C and one USB-A downstream",
+          "pros": [
+            "USB-C upstream attached32cm cable",
+            "10Gbps shared, bus up to15W shared"
+          ],
+          "cons": [
+            "No host PD/video assumption",
+            "Power and speed shared across active devices"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31cm1a3cb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31cm1a3cb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31CM1A3CB 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C3A1CB 10Gbps data hub",
+          "us_identifier": "StarTech HB31C3A1CB 10Gbps data hub US",
+          "bestFor": "Three USB-A and one USB-C downstream",
+          "pros": [
+            "10Gbps shared, attached25cm USB-C lead",
+            "Bus power up to15W shared"
+          ],
+          "cons": [
+            "No native display expansion or assumed PD",
+            "Check host protocol and power available"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c3a1cb",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c3a1cb.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C3A1CB 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C3A1CS self-powered 10Gbps data hub",
+          "us_identifier": "StarTech HB31C3A1CS self-powered 10Gbps data hub US",
+          "bestFor": "Powered three A plus one C",
+          "pros": [
+            "Supplied universal24W adapter and removable1m cable",
+            "One designated BC1.2 peripheral-charge port, no host PD passthrough"
+          ],
+          "cons": [
+            "Powering peripherals is not charging laptop",
+            "Shared uplink bandwidth, confirm exact regional plug"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c3a1cs",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c3a1cs.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C3A1CS self-powered 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech HB31C4AS self-powered 10Gbps data hub",
+          "us_identifier": "StarTech HB31C4AS self-powered 10Gbps data hub US",
+          "bestFor": "Powered four USB-A ports",
+          "pros": [
+            "1m removable C host cable and supplied24W adapter with regional clips",
+            "Designated BC1.2 port, 7.5W with PC or12W without per maker"
+          ],
+          "cons": [
+            "Not an extra fifth port or host PD passthrough",
+            "No display connection; shared speed and power"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/hb31c4as",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/hb31c4as.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech HB31C4AS self-powered 10Gbps data hub UK"
+        },
+        {
+          "name": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub",
+          "us_identifier": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub US",
+          "bestFor": "Four A ports with optional auxiliary power",
+          "pros": [
+            "30cm attached C host;5Gbps shared",
+            "Optional15W USB-C 5V3A aux input, adapter separately purchased"
+          ],
+          "cons": [
+            "Aux input for peripherals not laptop charging",
+            "Per-port limit subject to total power budget"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://www.startech.com/en-us/products/5g4ac-usb-c-hub",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://www.startech.com/en-gb/products/5g4ac-usb-c-hub.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 5G4AC-USB-C-HUB four-port 5Gbps hub UK"
+        },
+        {
+          "name": "Plugable USBC-HUB4A 5Gbps four-port hub",
+          "us_identifier": "Plugable USBC-HUB4A 5Gbps four-port hub US",
+          "bestFor": "Simple bus-powered four USB-A",
+          "pros": [
+            "Attached USB-C upstream and four USB-A data5Gbps",
+            "Maker page includes US and UK regional seller links"
+          ],
+          "cons": [
+            "No phone or host charging; high-draw drive may need powered/direct link",
+            "No native display output"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://plugable.com/products/USBC-HUB4A",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://plugable.com/products/USBC-HUB4A.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Plugable USBC-HUB4A 5Gbps four-port hub UK"
+        },
+        {
+          "name": "Sabrent HB-MNCB four USB-A data hub",
+          "us_identifier": "Sabrent HB-MNCB four USB-A data hub US",
+          "bestFor": "Bus-powered USB-C expansion",
+          "pros": [
+            "Four USB-A USB3.0 data ports/5Gbps shared",
+            "Compact bus-powered connection"
+          ],
+          "cons": [
+            "No display or PD output documented",
+            "High draw devices need suitable host/powered solution"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://sabrent.com/products/hb-mncb",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Satechi ST-UC4PHM four-port USB-C data hub",
+          "us_identifier": "Satechi ST-UC4PHM four-port USB-C data hub US",
+          "bestFor": "Four C data-only ports",
+          "pros": [
+            "5Gbps shared and four USB-C data connections",
+            "Maker explicitly excludes charging and video"
+          ],
+          "cons": [
+            "Port shape does not imply DisplayPort Alt Mode or PD",
+            "Power for running accessories not charging; check device"
+          ],
+          "verdict": "Confirm actual laptop port data protocol, OS, shared bandwidth and power. Plain data hub cannot add native DisplayPort Alt Mode or assumed host charging. No guaranteed per-port simultaneous speed or drive compatibility; use exact power adapter and safely eject storage.",
+          "source": "https://support.satechi.com/hc/en-us/articles/39275082599579-Quick-Start-Guide-4-Port-USB-C-Hub-ST-UC4PHM",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/retailer: https://business.currys.co.uk/catalogue/computing/components-upgrades/usb-hubs/satechi-st-uc4phm-4-port-usb-type-c-hub/N527006W.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Satechi ST-UC4PHM four-port USB-C data hub UK"
         }
       ],
       "faqs": [
@@ -44974,10 +45144,10 @@
       "title": "Best Gas Storage Water Heaters US: Natural Gas, Propane and Vent Types",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight exact US gas storage water heaters by fuel, nominal and first-hour capacity, atmospheric/power/direct vent category and qualified site assessment.",
+      "summary": "Compare 17 exact US gas storage water heaters by certified fuel, nominal versus rated storage and first-hour rating, atmospheric/power/direct/power-direct vent and control/ignition choice; qualified site assessment mandatory.",
       "seoTitle": "Best Gas Tank Water Heaters US | Fuel, Vent Type & Capacity",
       "seoDescription": "Compare A. O. Smith and Rheem US gas storage water heaters: 40–100-class models, natural gas vs propane, vent design, first-hour output and professional fit.",
       "introduction": "Gas storage water heaters are combustion appliances, so fuel type and code-compliant venting are fundamental to selection. Never assume a replacement fits merely because the nominal tank matches. Have a licensed gas/plumbing professional assess gas supply, combustion air, certified vent system, location, local requirements and actual hot-water demand. This page compares published manufacturer specifications only; it is not an installation, repair or fuel-conversion guide.",
@@ -45028,6 +45198,44 @@
           "reference": {
             "label": "CPSC carbon monoxide safety guidance",
             "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet"
+          }
+        },
+        {
+          "heading": "40, 50, 75 and 100-class capacity is not actual delivery",
+          "body": "GCRL-40 lists40gal nominal/67gal first-hour and GPVNT-40 lists40gal nominal/91gal first-hour. GPDT-50 versions list50gal nominal/81gal first-hour. Rheem 75 atmospheric model lists135gal first-hour, while GCN-100 is marketed100-class but98gal nominal. These are declared ratings, not actual household output.",
+          "points": [
+            "Have qualified installer size the system to simultaneous hot-water loads and local conditions.",
+            "Compare same measure: nominal versus rated storage, first-hour versus recovery.",
+            "No guaranteed shower count or savings."
+          ],
+          "reference": {
+            "label": "A. O. Smith GCRL-40 exact product",
+            "url": "https://www.hotwater.com/products/atmospheric-vent-proline/gcrl-40-400/100327516.html"
+          }
+        },
+        {
+          "heading": "Atmospheric, power vent, direct vent and powered direct vent",
+          "body": "Atmospheric designs require suitable combustion air and venting. Rheem XG75T06PV76U0 uses a powered blower and indoor air; XG50T06DV36U0 uses outside combustion air and no electrical power per maker. AO Smith GPDT-50 series uses powered direct vent/two-pipe system. Do not choose solely by desired room or basement location.",
+          "points": [
+            "Have licensed professional verify gas type, combustion air, vent category, electric supply, clearances and local requirements.",
+            "Natural and propane models are not interchangeable.",
+            "CO hazard remains; install/maintain appropriate alarms and professional service."
+          ],
+          "reference": {
+            "label": "Consumer Product Safety Commission carbon monoxide guidance",
+            "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet"
+          }
+        },
+        {
+          "heading": "Ignition and gas controls are separate selection criteria",
+          "body": "GPDT-50 natural gas model literature describes hot-surface ignition; Rheem atmospheric control lists a self-diagnostic system. Electronic ignition and a diagnostic gas valve are different features, neither removes need for qualified installation and service.",
+          "points": [
+            "Verify exact model manual rather than assuming all controls are alike.",
+            "Do not attempt fuel conversions, service or internal adjustment yourself."
+          ],
+          "reference": {
+            "label": "A. O. Smith GPDT-50 natural gas model",
+            "url": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-300/100304638.html"
           }
         }
       ],
@@ -45175,6 +45383,159 @@
           "source": "https://www.hotwater.com/products/high-capacity-atmospheric-vent-proline/fcg-100-400/100280111.html",
           "sourceNote": "Official exact FCG-100 400 natural gas, not propane 401; actual nominal 98 gallons.",
           "availabilityNote": "Exact US model search on Amazon, not a verified listing. Confirm gas type, exact model/serial and certification, qualified local installer/vent and code requirements, warranty, current price/availability and safety notices. No installation, output, savings, or safety guarantee."
+        },
+        {
+          "name": "A. O. Smith ProLine GCRL-40 400 atmospheric short natural gas water heater",
+          "us_identifier": "A. O. Smith ProLine GCRL-40 400 atmospheric short natural gas water heater US",
+          "bestFor": "40-class short atmospheric alternative",
+          "pros": [
+            "40gal nominal, declared67gal first-hour rating",
+            "Natural gas, atmospheric vent and maker 40,000 BTU burner"
+          ],
+          "cons": [
+            "Short format does not guarantee site clearance",
+            "Professional vent, combustion air and gas assessment"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/atmospheric-vent-proline/gcrl-40-400/100327516.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPVNT-40 100 Ultra-Low NOx power vent natural gas water heater",
+          "us_identifier": "A. O. Smith ProLine XE GPVNT-40 100 Ultra-Low NOx power vent natural gas water heater US",
+          "bestFor": "40-class power vent and stated UEF",
+          "pros": [
+            "40gal nominal, declared91gal first-hour rating,0.73 UEF",
+            "Natural gas and power vent design"
+          ],
+          "cons": [
+            "Power, combustion air and vent requirements model-specific",
+            "Ultra-low NOx designation does not establish local approval or CO safety"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-vent-ultra-low-nox-proline-xe/gpvnt-40-100/100368223.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDT-50 301 LP power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDT-50 301 LP power direct vent US",
+          "bestFor": "50-class propane power direct vent",
+          "pros": [
+            "50gal nominal, declared81gal first-hour rating",
+            "LP45,000 BTU burner; two-pipe system per maker"
+          ],
+          "cons": [
+            "Do not substitute natural gas; professional assessment",
+            "Requires exact electrical and combustion/vent conditions"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-301/100304656.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDX-50L 301 LP power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDX-50L 301 LP power direct vent US",
+          "bestFor": "50-class higher declared first-hour propane option",
+          "pros": [
+            "50gal nominal and declared118gal first-hour rating",
+            "LP58,000 BTU burner and two-pipe design"
+          ],
+          "cons": [
+            "Not household hot-water duration guarantee",
+            "Professional sizing, power and approved venting required"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdx-50l-301/100304440.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDT-50 300 natural gas power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDT-50 300 natural gas power direct vent US",
+          "bestFor": "50-class natural gas power direct vent",
+          "pros": [
+            "50gal nominal, declared81gal first-hour rating",
+            "Natural gas45,000 BTU burner; hot-surface ignition described in maker model manual"
+          ],
+          "cons": [
+            "Not interchangeable with 301 propane",
+            "Separate outside combustion air and exhaust system assessed professionally"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-300/100304638.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance High Demand XG75T06PV76U0 natural gas power vent",
+          "us_identifier": "Rheem Performance High Demand XG75T06PV76U0 natural gas power vent US",
+          "bestFor": "75-class powered vent demand option",
+          "pros": [
+            "75gal capacity, natural gas model",
+            "Manufacturer describes blower exhaust and indoor combustion air"
+          ],
+          "cons": [
+            "Power-vent is not necessarily direct-vent",
+            "Site and capacity must be assessed professionally"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-high-demand-power-vent-xg75t06pv76u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance XG75T06EN76U1 High Demand Ultra Low NOx atmospheric",
+          "us_identifier": "Rheem Performance XG75T06EN76U1 High Demand Ultra Low NOx atmospheric US",
+          "bestFor": "75-class atmospheric alternative",
+          "pros": [
+            "75gal natural gas model; maker135gal first-hour rating for 75 model",
+            "Self-diagnostic control described"
+          ],
+          "cons": [
+            "Not powered direct vent; verify local emission and combustion requirements",
+            "Declared capacity is not guaranteed delivery"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-high-demand-ultra-low-nox-atmospheric-xg75t06en76u1/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine GCN-100 100 Ultra-Low NOx High Recovery natural gas",
+          "us_identifier": "A. O. Smith ProLine GCN-100 100 Ultra-Low NOx High Recovery natural gas US",
+          "bestFor": "100-class high-recovery atmospheric option",
+          "pros": [
+            "98gal nominal,75,100 BTU natural gas burner,0.58 UEF",
+            "Manufacturer lists high-recovery atmospheric vent design"
+          ],
+          "cons": [
+            "100 marketing class is not literal storage",
+            "Professional space, gas supply and combustion-air assessment"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/ultra-low-nox-high-recovery-proline/gcn-100-100/100113817.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance XG50T06DV36U0 direct vent natural gas water heater",
+          "us_identifier": "Rheem Performance XG50T06DV36U0 direct vent natural gas water heater US",
+          "bestFor": "50-class direct vent without powered blower",
+          "pros": [
+            "50gal capacity and natural gas",
+            "Manufacturer describes outside combustion air and no electrical power requirement"
+          ],
+          "cons": [
+            "Approved vent and termination are model/site-specific",
+            "Not substitute for power direct vent or generic room installation"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-direct-vent-xg50t06dv36u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -45711,10 +46072,10 @@
       "title": "Best Electric Tankless Water Heaters US: Whole-Home and Point-of-Use",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six exact US electric tankless options by nominal electrical input, temperature-rise capacity, whole-home versus point-of-use and professional service assessment.",
+      "summary": "Compare 13 exact US electric tankless heaters by point-of-use versus whole-house, nameplate capacity at 240V versus 208V, matched manufacturer temperature-rise curves and flow control. Professional assessment only.",
       "seoTitle": "Best Electric Tankless Water Heaters US | 18–36 kW & Fit",
       "seoDescription": "Compare EcoSmart ECO 18, 24, 27, 36 and Stiebel Eltron Tempra and DHC-E models: flow at temperature rise, service capacity and point-of-use.",
       "introduction": "Electric tankless units heat water on demand and can avoid storing a full hot tank, but the peak electrical load can be substantial. Choose the actual required flow at expected incoming-water temperature, then have a licensed electrician and plumber confirm whether the exact model can be installed. These are documented model comparisons, not installation instructions or independent performance tests.",
@@ -45765,6 +46126,45 @@
           "reference": {
             "label": "CPSC scald prevention guidance",
             "url": "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf"
+          }
+        },
+        {
+          "heading": "Whole-house versus single point of use",
+          "body": "Whole-house electric tankless families require qualified assessment of simultaneous demand and actual electric service. Chronomite SR-20L/120 is a dedicated point-of-use model with0.35GPM activation and33°F rise at0.5GPM in maker conditions, not a whole-house substitute. Temperature rise is an increase relative to incoming water, not a safe outlet setting.",
+          "points": [
+            "Have licensed electrician and plumber assess electrical load, water temperature, right model and scald prevention.",
+            "Do not use a panel label as proof of compatibility.",
+            "Nonthermostatic point-of-use models need particular professional review."
+          ],
+          "reference": {
+            "label": "Chronomite official model table",
+            "url": "https://www.chronomite.com/uploads/fileLibrary/3100-005-001%20Instant-Flow-SR-Low-Activation-IFSRLF.pdf?v=639061327805941414"
+          }
+        },
+        {
+          "heading": "18, 24, 27 and 36kW: compare actual supply and rise",
+          "body": "Eemax HA018240 lists18kW at240V/13.5kW at208V, HA024240 24/18 and HA036240 36/27. At 2GPM Eemax maker chart for HA018240 shows61°F rise at240V and46°F at208V, HA024240 82°F and62°F. Existing ECO27 is rated27kW at240V; 36kW model derated to27kW at208V is not a substitute.",
+          "points": [
+            "Do not compare different flow rates as identical performance.",
+            "Do not infer circuit, breaker or wiring from rated current.",
+            "Compare actual inlet temperature, required flow and professional service assessment."
+          ],
+          "reference": {
+            "label": "Eemax exact specification guide",
+            "url": "https://media.eemax.com/blobazrheem/wp-content/uploads/sites/46/2026/10/2026-Eemax-Specification-Guide_1007.pdf"
+          }
+        },
+        {
+          "heading": "Flow management and no guaranteed household output",
+          "body": "Tempra Plus models adjust flow when demand exceeds capacity. Maker240V curves at4GPM approximately32°F/40°F/60°F rise for Tempra20/24/36 Plus respectively; at208V roughly24°F/30°F/45°F. These graph readings are approximate rating conditions, not delivered temperature or shower counts.",
+          "points": [
+            "Check exact model and current specification.",
+            "Use qualified professionals; do not adjust service, circuit or plumbing yourself.",
+            "No guaranteed savings or output."
+          ],
+          "reference": {
+            "label": "Stiebel Eltron official rating charts",
+            "url": "https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf"
           }
         }
       ],
@@ -45876,6 +46276,125 @@
           "source": "https://stiebel-eltron-usa.com/products/dhc-e-point-use-tankless-electric-water-heaters",
           "sourceNote": "Official exact DHC-E 8/10 Classic regional model and technical sheet https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-dhc-e.pdf; no homeowner configuration instructions.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm exact electrical model, professional capacity and plumbing assessment, model/serial recall status, written warranty, current price/availability and installation costs. No measured flow, savings, circuit compatibility or safety guarantee."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA018240 18kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA018240 18kW electric tankless US",
+          "bestFor": "18kW at240V family choice",
+          "pros": [
+            "18kW/75A nameplate at240V; 13.5kW at208V",
+            "Maker61°F rise at2GPM on240V,46°F at2GPM on208V"
+          ],
+          "cons": [
+            "Temperature rise is not outlet temperature; actual load varies",
+            "Licensed electrician/plumber assess site; no circuit sizing"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/ha018240/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA024240 24kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA024240 24kW electric tankless US",
+          "bestFor": "24kW at240V family choice",
+          "pros": [
+            "24kW/100A rated at240V; 18kW at208V",
+            "Maker82°F rise at2GPM at240V,62°F rise at2GPM at208V"
+          ],
+          "cons": [
+            "Not same electrical load or output at208V",
+            "No multi-fixture guarantee and professional installation"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/ha024240/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Eemax HomeAdvantage II HA036240 36kW electric tankless",
+          "us_identifier": "Eemax HomeAdvantage II HA036240 36kW electric tankless US",
+          "bestFor": "36kW at240V family choice",
+          "pros": [
+            "36kW/150A rated at240V;27kW at208V",
+            "Maker82°F rise at3GPM on240V,62°F at3GPM on208V"
+          ],
+          "cons": [
+            "Nameplate is not panel or breaker suitability",
+            "No guaranteed simultaneous showers; professional assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.eemax.com/products/eemax-homeadvantage-ii/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.eemax.com/blobazrheem/wp-content/uploads/sites/46/2026/10/2026-Eemax-Specification-Guide_1007.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 20 Plus 239221",
+          "us_identifier": "Stiebel Eltron Tempra 20 Plus 239221 US",
+          "bestFor": "19.2kW at240V flow-control option",
+          "pros": [
+            "19.2kW rated240V,14.4kW at208V;80A nominal240V",
+            "Plus flow control responds to demand beyond capacity"
+          ],
+          "cons": [
+            "Not an 18kW equivalent; no outlet flow guarantee",
+            "Professional load and plumbing assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-tempra-trend-plus.pdf and https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 24 Plus 239222",
+          "us_identifier": "Stiebel Eltron Tempra 24 Plus 239222 US",
+          "bestFor": "24kW at240V flow-control option",
+          "pros": [
+            "24kW rated240V,18kW at208V;100A nominal240V",
+            "Manufacturer Plus adjusts flow when demand exceeds capacity"
+          ],
+          "cons": [
+            "Not guarantee of simultaneous fixtures",
+            "Professional load, water and electrical site assessment"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Stiebel Eltron Tempra 36 Plus 239225",
+          "us_identifier": "Stiebel Eltron Tempra 36 Plus 239225 US",
+          "bestFor": "36kW at240V flow-control option",
+          "pros": [
+            "36kW rated240V,27kW at208V;150A nominal240V",
+            "Maker graph estimate60°F rise at4GPM on240V,45°F on208V"
+          ],
+          "cons": [
+            "Graph values approximate; no target outlet setting",
+            "Different voltage is not an installation choice without qualified review"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.stiebel-eltron-usa.com/products/tempra-plus-whole-house-electric-tankless-water-heaters",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-tempra-trend-plus.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Chronomite Instant-Flow SR-20L/120 nonthermostatic point-of-use tankless",
+          "us_identifier": "Chronomite Instant-Flow SR-20L/120 nonthermostatic point-of-use tankless US",
+          "bestFor": "Single point-of-use low-flow model",
+          "pros": [
+            "120V,2.4kW/20A rated;0.35GPM activation",
+            "Maker33°F rise at0.5GPM under stated conditions"
+          ],
+          "cons": [
+            "Nonthermostatic; actual outlet temperature depends on inlet and flow",
+            "Not whole-house/shower option; professional assessment and scald protection"
+          ],
+          "verdict": "Licensed electrician and plumber must assess actual electrical service, load, source water, flow needs and installation conditions. Nameplate current is not circuit or breaker sizing. No DIY wiring/plumbing, outlet temperature recommendations, scald, capacity or savings guarantees.",
+          "source": "https://www.chronomite.com/products/point-of-use-non-thermostatic-tankless-water-heater/instant-flow-tankless-water-heater-sr",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.chronomite.com/uploads/fileLibrary/3100-005-001%20Instant-Flow-SR-Low-Activation-IFSRLF.pdf?v=639061327805941414.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -45898,10 +46417,10 @@
       "title": "Best Mini-Tank Water Heaters US: Point-of-Use Storage for Sinks",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine US mini-tank heaters by stored volume, rated input, cabinet space, recovery and professional fit.",
+      "summary": "Compare 16 exact US mini-tank point-of-use heaters by nominal/rated capacity, dimensions, connection size, corded versus hardwired supply and approved indoor sink site assessment.",
       "seoTitle": "Best Mini-Tank Water Heaters US | 2.5, 4 & 6 Gallon",
       "seoDescription": "Compare Bosch Tronic 3000T, EcoSmart MINI and Stiebel SHC mini-tanks for sink storage, recovery and professional fit.",
       "introduction": "A mini-tank can provide a small reserve of hot water near a fixture, but it is not an endless tankless supply or a whole-house heater. Choose according to draw pattern, available space, electrical and plumbing safety, and the exact current model. The options are compared from manufacturer specifications; we have not independently tested them.",
@@ -45951,6 +46470,45 @@
           "reference": {
             "label": "CPSC scald prevention",
             "url": "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf"
+          }
+        },
+        {
+          "heading": "1.5, 2.5, 4 and 6-class mini tanks: finite supply and clearance",
+          "body": "Rheem PROE series lists1.5/2.5/4/6gal classes and different physical dimensions. AO Smith EPU-2.5 lists2.6gal rated, EPU-4 3.8gal rated and EPU-6 5.9gal rated. These are storage figures, not continuous flow or hot-water delivery guarantees. The manufacturer describes point-of-use sink applications, not showers.",
+          "points": [
+            "Compare actual body dimensions and service/drain clearance rather than assuming cabinet fit.",
+            "Choose for intended low-demand sink with installer assessment.",
+            "Separate tankless category for sustained demand; no guarantee."
+          ],
+          "reference": {
+            "label": "AO Smith point-of-use guidance",
+            "url": "https://www.hotwater.com/info-center/electric-water-heaters/mini-tank-point-of-use.html"
+          }
+        },
+        {
+          "heading": "Corded versus hardwired and water connection size",
+          "body": "Rheem PROE1/2/4/6 listed120V/1440W grounded-plug designs, but PROE6 specifies3/4in connections vs1/2in on smaller units. AO Smith EPU-2.5/4 manual specifies cord; EPU-6 hardwired. Rated power does not prove existing circuit compatibility.",
+          "points": [
+            "Use qualified installer/electrician to confirm exact model and supply circuit.",
+            "Do not alter wiring or assume fittings interchangeable.",
+            "Compare purchasing route; contractor-only models not direct Amazon listings."
+          ],
+          "reference": {
+            "label": "AO Smith EPU exact manual",
+            "url": "https://assets.hotwater.com/damroot/Original/10001/100288209.pdf"
+          }
+        },
+        {
+          "heading": "Under-sink, kitchen, bathroom or garage location",
+          "body": "AO Smith manual describes indoor, frost-free, upright installation, clearances, adequately drained pan, support and protected garage placement. That is not blanket suitability for a detached garage or any cabinet. Hot water poses a scald hazard; manual requires point-of-use scald protection.",
+          "points": [
+            "Installer confirms load-bearing support, drainage, freeze protection, protection from vehicle damage and actual use.",
+            "No installation in unapproved outdoor/industrial or freezing settings.",
+            "Do not obstruct relief discharge or improvise pressure/temperature settings."
+          ],
+          "reference": {
+            "label": "Rheem exact mini-tank specification",
+            "url": "https://files.myrheem.com/webpartners/ProductDocuments/B6A8013B-BF42-4164-8958-C06DE09D1DB9.pdf"
           }
         }
       ],
@@ -46116,6 +46674,125 @@
           "source": "https://stiebel-eltron-usa.com/products/shc-mini-tank-electric-water-heaters",
           "sourceNote": "Exact technical sheet https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-shc.pdf",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm model, serial/recall status, manufacturer documentation, professional suitability, current price, availability and warranty with the seller. No installation, safety or savings guarantee."
+        },
+        {
+          "name": "Rheem Professional Classic PROE1 1 RH MT 1.5gal",
+          "us_identifier": "Rheem Professional Classic PROE1 1 RH MT 1.5gal US",
+          "bestFor": "Very small point-of-use tank",
+          "pros": [
+            "1.5gal class,15.39×9.71×9.63in HWD",
+            "120V/1440W/12A single phase, grounded plug per model"
+          ],
+          "cons": [
+            "Limited volume not shower or continuous output",
+            "Qualified installer checks actual clearance and support"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.rheem.com/product/rheem-professional-classic-series-minitank-electric-water-heaters-proe1-1-rh-mt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.myrheem.com/webpartners/ProductDocuments/B6A8013B-BF42-4164-8958-C06DE09D1DB9.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Professional Classic PROE2 1 RH MT 2.5gal",
+          "us_identifier": "Rheem Professional Classic PROE2 1 RH MT 2.5gal US",
+          "bestFor": "Compact point-of-use tank",
+          "pros": [
+            "2.5gal class,17×10.91×10.94in HWD",
+            "120V/1440W grounded plug, 1/2in NPT connections"
+          ],
+          "cons": [
+            "Check actual installed clearance and relief discharge",
+            "May resemble related EcoSmart models; not an independently tested design"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.rheem.com/product/rheem-professional-classic-series-minitank-electric-water-heaters-proe2-1-rh-mt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.myrheem.com/webpartners/ProductDocuments/B6A8013B-BF42-4164-8958-C06DE09D1DB9.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Professional Classic PROE4 1 RH MT 4gal",
+          "us_identifier": "Rheem Professional Classic PROE4 1 RH MT 4gal US",
+          "bestFor": "Intermediate point-of-use capacity",
+          "pros": [
+            "4gal class,18.24×12.28×12.65in HWD",
+            "120V/1440W grounded plug, 1/2in NPT connections"
+          ],
+          "cons": [
+            "Finite stored volume; no sustained multi-use guarantee",
+            "Professional electrical/plumbing fit assessment"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.rheem.com/product/rheem-professional-classic-series-minitank-electric-water-heaters-proe4-1-rh-mt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.myrheem.com/webpartners/ProductDocuments/B6A8013B-BF42-4164-8958-C06DE09D1DB9.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Professional Classic PROE6 1 RH MT 6gal",
+          "us_identifier": "Rheem Professional Classic PROE6 1 RH MT 6gal US",
+          "bestFor": "Larger point-of-use tank",
+          "pros": [
+            "6gal class,20.83×13.86×14.19in HWD",
+            "120V/1440W grounded plug and different 3/4in NPT connections"
+          ],
+          "cons": [
+            "Do not assume the smaller unit connection fits",
+            "No continuous shower, site or circuit suitability guarantee"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.rheem.com/product/rheem-professional-classic-series-minitank-electric-water-heaters-proe6-1-rh-mt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://files.myrheem.com/webpartners/ProductDocuments/B6A8013B-BF42-4164-8958-C06DE09D1DB9.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine EPU-2.5 100 100326824",
+          "us_identifier": "A. O. Smith ProLine EPU-2.5 100 100326824 US",
+          "bestFor": "2.5-class contractor-supplied option",
+          "pros": [
+            "2.5gal nominal/2.6gal rated,14.5in height and12in diameter",
+            "120V/1440W and supplied cord per manual"
+          ],
+          "cons": [
+            "Manufacturer sells through professional wholesalers/contractors; exact Amazon search not direct listing",
+            "Professional indoor support/drain and scald assessment"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.hotwater.com/products/specialty-point-of-use-proline/epu-2.5-100/100326824.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.hotwater.com/damroot/Original/10001/100288209.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine EPU-4 100",
+          "us_identifier": "A. O. Smith ProLine EPU-4 100 US",
+          "bestFor": "4-class contractor-supplied option",
+          "pros": [
+            "4gal nominal/3.8gal rated,19.25in height and12in diameter",
+            "120V/1440W, supplied cord per manual"
+          ],
+          "cons": [
+            "Installer verifies clearance, water connections and load",
+            "Professional wholesaler/contractor selection; no direct listing claim"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.hotwater.com/products/EPU-4-SG100.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.hotwater.com/damroot/Original/10001/100288209.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine EPU-6 100 100326828",
+          "us_identifier": "A. O. Smith ProLine EPU-6 100 100326828 US",
+          "bestFor": "Larger hardwired contractor-supplied option",
+          "pros": [
+            "6gal nominal/5.9gal rated,20in height and13.5in diameter",
+            "120V/1440W; hardwired rather than included cord per manual"
+          ],
+          "cons": [
+            "Hardwired only by qualified electrician/installer; no DIY",
+            "Professional wholesaler/contractor selection, check drain and support"
+          ],
+          "verdict": "Licensed professional installation and site assessment only, including electrical circuit, wall/cabinet support, clearance, drain and scald protection. No DIY wiring, plumbing, pressure/temperature adjustments or universal fitting. Indoor frost-free approved location only. No stock or performance guarantee.",
+          "source": "https://www.hotwater.com/products/specialty-point-of-use-proline/epu-6-100/100326828.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.hotwater.com/damroot/Original/10001/100288209.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -46142,10 +46819,10 @@
       "title": "Best Indirect Water Heaters US: Boiler-Connected Storage Tanks",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven boiler-connected indirect tanks by actual domestic storage, manufacturer rating conditions, materials and professional system fit.",
+      "summary": "Compare 13 exact US boiler-connected indirect tanks by actual domestic storage versus boiler-side water, stainless construction, manufacturer test conditions and qualified pairing.",
       "seoTitle": "Best Indirect Water Heaters US | Boiler-Connected Tanks",
       "seoDescription": "Compare Weil-McLain Aqua Plus Series 2 and HTP SuperStor Ultra Max indirect tanks: volume, conditional recovery and boiler compatibility.",
       "introduction": "An indirect tank stores domestic hot water and relies on a separate compatible heat source, usually a hydronic boiler. It is not a standalone gas or electric storage heater. Compare exact model storage and documented rating conditions, and have a licensed contractor assess the entire system. These options are manufacturer-documented comparisons, not installation recommendations or independent tests.",
@@ -46195,6 +46872,32 @@
           "reference": {
             "label": "CPSC hot-water scald guidance",
             "url": "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf"
+          }
+        },
+        {
+          "heading": "Boiler-connected versus direct-fired water heaters",
+          "body": "Indirect tanks use a boiler as heat source and must be paired with a suitable hydronic system. Domestic water storage is separate from boiler water: Aqua Plus105 lists110.9gal domestic and3.9gal boiler side; Lochinvar SIT030/040/050 list27/40/52gal. Model class names are not storage guarantees.",
+          "points": [
+            "Qualified professional evaluates the boiler and tank combination and heat demand.",
+            "Do not equate boiler-side and domestic capacity.",
+            "No universal boiler compatibility or installation steps."
+          ],
+          "reference": {
+            "label": "Weil McLain exact model table",
+            "url": "https://www.weil-mclain.com/products/aqua-plus-indirect-fired-water-heater-series-2/"
+          }
+        },
+        {
+          "heading": "Stainless steel construction and matched recovery conditions",
+          "body": "Lochinvar Squire and Aqua Plus specify316L stainless tanks and coils; HTP Ultra Max uses stainless tank and corrugated heat exchanger. Materials do not guarantee corrosion-free service. HTP submittal test conditions use77°F rise, 58°F cold inlet and180°F boiler water; Lochinvar AHRI table uses analogous specified conditions. Do not compare nonmatched recovery figures or treat them as household delivery.",
+          "points": [
+            "Check current documented warranty, chemistry and actual heat source.",
+            "Compare actual domestic volume and matched test conditions.",
+            "Scald risks and pressure/relief require professional installation; no DIY settings."
+          ],
+          "reference": {
+            "label": "HTP exact Ultra Max submittal",
+            "url": "https://htproducts.com/literature/lp-734.pdf"
           }
         }
       ],
@@ -46324,6 +47027,108 @@
           "source": "https://www.htproducts.com/superstor-ultramax.html",
           "sourceNote": "Exact Ultra Max N-suffix model, distinct from Ultra, EVO and Multi-Source. No boiler operating-setpoint recommendation.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm model, serial/recall status, manufacturer documentation, professional suitability, current price, availability and warranty with the seller. No installation, safety or savings guarantee."
+        },
+        {
+          "name": "Lochinvar Squire SIT030 indirect tank",
+          "us_identifier": "Lochinvar Squire SIT030 indirect tank US",
+          "bestFor": "Compact stainless indirect choice",
+          "pros": [
+            "27gal domestic capacity per submittal,39.5in H×20in diameter",
+            "316L stainless tank and coil, 1in domestic connection"
+          ],
+          "cons": [
+            "Do not infer 30gal actual from model",
+            "Professional boiler/system and space fit"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://assets.lochinvar.com/damroot/Original/10014/SIT-Sub-03.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.lochinvar.com/damroot/Original/10014/SIT-I-O_Rev%20W_100161693_2000017215%20%2860820%29.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Lochinvar Squire SIT040 indirect tank",
+          "us_identifier": "Lochinvar Squire SIT040 indirect tank US",
+          "bestFor": "40gal stainless indirect choice",
+          "pros": [
+            "40gal domestic,55.5in H×20in diameter",
+            "316L tank and coil per model specification"
+          ],
+          "cons": [
+            "Different height from SIT030, boiler rating conditions matter",
+            "Professional scald/relief and load assessment"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://assets.lochinvar.com/damroot/Original/10014/SIT-Sub-03.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.lochinvar.com/damroot/Original/10014/SIT-I-O_Rev%20W_100161693_2000017215%20%2860820%29.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Lochinvar Squire SIT050 indirect tank",
+          "us_identifier": "Lochinvar Squire SIT050 indirect tank US",
+          "bestFor": "Larger domestic storage choice",
+          "pros": [
+            "52gal domestic,48in H×24in diameter",
+            "316L stainless tank and heating coil"
+          ],
+          "cons": [
+            "Model 050 is not literal actual volume",
+            "Professional system compatibility and filled support"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://assets.lochinvar.com/damroot/Original/10014/SIT-Sub-03.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.lochinvar.com/damroot/Original/10014/SIT-I-O_Rev%20W_100161693_2000017215%20%2860820%29.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Weil-McLain Aqua Plus Series 2 105 indirect water heater",
+          "us_identifier": "Weil-McLain Aqua Plus Series 2 105 indirect water heater US",
+          "bestFor": "Large hydronic domestic storage choice",
+          "pros": [
+            "110.9gal domestic side/3.9gal boiler side per maker",
+            "316L tank and coil; separate 180/190/200°F boiler rating rows"
+          ],
+          "cons": [
+            "105 model number not actual domestic volume",
+            "Professional assessment; manufacturer test demand not guaranteed"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://www.weil-mclain.com/products/aqua-plus-indirect-fired-water-heater-series-2/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "HTP SuperStor Ultra Max MSSU-80N indirect water heater",
+          "us_identifier": "HTP SuperStor Ultra Max MSSU-80N indirect water heater US",
+          "bestFor": "Larger stainless coil-and-tank option",
+          "pros": [
+            "80-class,78gal capacity per manufacturer submittal",
+            "316L stainless tank and corrugated heat exchanger"
+          ],
+          "cons": [
+            "Submittal and current headline output figures vary; no numeric FHR claim",
+            "Professional heat source and site fit"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://htproducts.com/literature/lp-734.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "HTP SuperStor Ultra Max MSSU-119N indirect water heater",
+          "us_identifier": "HTP SuperStor Ultra Max MSSU-119N indirect water heater US",
+          "bestFor": "Higher storage class for professionally assessed load",
+          "pros": [
+            "119-class,115gal capacity in manufacturer submittal",
+            "316L tank and corrugated stainless heat exchanger"
+          ],
+          "cons": [
+            "Actual supply depends on heat source and draw, not class name",
+            "Professional load and filled support assessment"
+          ],
+          "verdict": "Qualified hydronic/plumbing professional evaluates approved boiler/tank pairing, actual capacity, water chemistry, load, space, relief and scald protection. No DIY installation, pressure or temperature settings; no guaranteed heat recovery, corrosion immunity, cost savings or stock.",
+          "source": "https://htproducts.com/literature/lp-734.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -48495,10 +49300,10 @@
       "title": "US Water-Powered Backup Sump Pumps: Municipal Supply Buying Guide",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six water-powered emergency backups by municipal water requirements, conditional flow ratings and alarm options.",
+      "summary": "Compare 12 US water-powered backup pump, package and independent alarm records by municipal supply, matched pressure/head conditions, local approved backflow protection, pit fit and local or remote alert limits.",
       "seoTitle": "Water-Powered Backup Sump Pumps US: City Water Buying Guide",
       "seoDescription": "Compare Liberty SumpJet, Zoeller 540 FLEX and Basepump models. Check city water supply, pump capacity, backflow requirements and alarms.",
       "introduction": "A water-powered emergency sump pump relies on the municipal drinking-water supply instead of a battery to move sump water. It is not a replacement for a primary pump. It can be useful during electrical outages where city water continues, but is unsuitable if a private well pump loses power. The correct choice requires a qualified plumber's assessment of water-service capacity, discharge, local code and potable-water backflow protection. No installation instructions or flood-prevention guarantee are offered.",
@@ -48535,6 +49340,45 @@
           "reference": {
             "label": "Basepump model table",
             "url": "https://basepump.com/basepump/"
+          }
+        },
+        {
+          "heading": "Measure pressure and flow at matching conditions",
+          "body": "Basepump publishes RB750 and HB1000 results at static supply pressure and10ft lift: at40PSI 700GPH and950GPH respectively, at60PSI750GPH and1000GPH. Zoeller 540 publishes40PSI at10ft total dynamic head12.7GPM,15ft7.4GPM and20ft2GPM. Liberty SJ10 inlet range20–100PSI and model chart has specific flowing pressure/head conditions. These are different test definitions, not a same-condition brand ranking.",
+          "points": [
+            "Qualified plumber verifies supply pressure at required flow and exact lift/head.",
+            "Static pressure with faucets/pump off is not same as flowing inlet pressure.",
+            "Do not select solely by nominal PSI or claim flood prevention."
+          ],
+          "reference": {
+            "label": "Basepump exact performance table",
+            "url": "https://basepump.com/basepump/"
+          }
+        },
+        {
+          "heading": "Municipal water, backflow and continuous availability",
+          "body": "Water-powered backup depends on municipal supply with adequate pressure/flow during outage. Basepump claims two gallons sump water per one gallon municipal water at90PSI static and10ft lift; do not extrapolate that ratio or claim it is lowest consumption. Included dual checks in kits do not establish utility approval. Midland and Grand Rapids examples require utility assessment and high-hazard approved protection in applicable cases.",
+          "points": [
+            "Licensed plumber and local utility determine exact approved backflow device and testing.",
+            "A vented dual check is not blanket code compliance; do not substitute or bypass protection.",
+            "Verify municipal supply availability and permitted discharge, including water use during extended outage."
+          ],
+          "reference": {
+            "label": "City of Midland official water-driven sump pump advisory",
+            "url": "https://cityofmidlandmi.gov/1605/Water-Driven-Sump-Pump-Advisory"
+          }
+        },
+        {
+          "heading": "Kit fit and separate alarms",
+          "body": "RB750-EZ and HB1000-PRO are kit configurations, not stronger pumps. The maker lists small-pit placement conditions; installer confirms actual fit, primary pump and float clearance. Basepump and Zoeller list independent alarm options. Local battery backup is not a promise of remote alerts during a network or power outage.",
+          "points": [
+            "Confirm exact sensor, controller distinction and power needs.",
+            "Wi-Fi alarms require network/internet/server; use independent local alert where appropriate.",
+            "No standalone alarm will prevent flooding; qualified risk and backup assessment."
+          ],
+          "reference": {
+            "label": "Zoeller 540 FLEX exact technical sheet",
+            "url": "https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/"
           }
         }
       ],
@@ -48640,6 +49484,108 @@
           "source": "https://basepump.com/basepump/",
           "sourceNote": "Basepump documents HB1000 and its conditional performance table.",
           "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "Basepump RB750-EZ water-powered backup kit",
+          "us_identifier": "Basepump RB750-EZ water-powered backup kit US",
+          "bestFor": "Same RB750 core with included kit accessories",
+          "pros": [
+            "RB750 ejector and kit of fittings, alarm and brass dual check",
+            "Separate vented-check RB750-EZ-V variant per manufacturer"
+          ],
+          "cons": [
+            "Kit is not a higher output pump; dual check may not satisfy utility requirements",
+            "Model-specific pressure/flow and fit assessment required"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/basepump-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump HB1000-PRO water-powered backup kit",
+          "us_identifier": "Basepump HB1000-PRO water-powered backup kit US",
+          "bestFor": "Same HB1000 core with more included kit accessories",
+          "pros": [
+            "HB1000 ejector, fittings, alarm and dual check package",
+            "Separate vented-check HB1000-PRO-V option"
+          ],
+          "cons": [
+            "Does not increase core output; local approved backflow may differ",
+            "Manufacturer small basin guidance must be validated for primary pump and float clearance"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/basepump-pro/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump BWA-SW sump and floor high water alarm",
+          "us_identifier": "Basepump BWA-SW sump and floor high water alarm US",
+          "bestFor": "Independent local sump/floor alert",
+          "pros": [
+            "Sump and floor sensor configuration per manufacturer",
+            "Separate audible warning rather than pump controller"
+          ],
+          "cons": [
+            "Confirm exact sensors and power condition",
+            "Alarm does not pump water or prevent flooding"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/buy-online/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Basepump BWA-WiFi Proteus high water alarm",
+          "us_identifier": "Basepump BWA-WiFi Proteus high water alarm US",
+          "bestFor": "Conditional remote level alert",
+          "pros": [
+            "Email/phone alerts via supported service",
+            "Separate alarm, not pump output or automatic controller"
+          ],
+          "cons": [
+            "Mains, Wi-Fi/internet and remote service required for remote alert",
+            "No remote alert guarantee in power outage"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://basepump.com/proteus-wi-fi-high-water-alarm/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller APAK 10-4011 indoor alarm with reed float",
+          "us_identifier": "Zoeller APAK 10-4011 indoor alarm with reed float US",
+          "bestFor": "Separate local alert option for 540 FLEX",
+          "pros": [
+            "Indoor115V, 2AA local backup; 15ft sensor and6ft cord",
+            "Manufacturer 540 FLEX technical sheet identifies alarm option"
+          ],
+          "cons": [
+            "Not a pump controller; check actual placement with installer",
+            "Indoor use only and local backup conditional"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://zoellerpumps.com/product/standard-apak-indoor-alarm/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Z Control APAK 10-4013 WiFi reed sensor alarm",
+          "us_identifier": "Zoeller Z Control APAK 10-4013 WiFi reed sensor alarm US",
+          "bestFor": "Connected alert with local battery backup",
+          "pros": [
+            "Indoor115V, 2AA local backup and reed sensor",
+            "540 FLEX documented alarm option; remote requires connectivity"
+          ],
+          "cons": [
+            "Remote alert not guaranteed on outage or network fail",
+            "Independent high water alarm, not pump control"
+          ],
+          "verdict": "Qualified plumber and local water utility approval only. Assess actual supply at required flow, approved backflow prevention, discharge and fit. Water-powered backup is not primary pump or flood guarantee; it requires municipal water availability. No DIY plumbing, potable certification, approval or stock claims.",
+          "source": "https://zoellerpumps.com/product/z-control-apak-indoor-alarm-with-reed-sensor/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/resource/technical-data-540-flex-system-fm3169/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -49001,10 +49947,10 @@
       "title": "US Replacement Sump Pump Backup Batteries: Exact System Fit",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented standby batteries for Basement Watchdog, Zoeller Aquanot and Liberty StormCell systems.",
+      "summary": "Compare 12 US sump-backup battery and OEM service records by exact approved chemistry and capacity, pump/controller revision, case, kit and replacement compatibility; qualified service only.",
       "seoTitle": "Replacement Sump Pump Backup Batteries US: AGM and Fit",
       "seoDescription": "Match five AGM or flooded maintenance-free batteries to exact sump backup controller, battery group, chemistry and case fit.",
       "introduction": "When a sump pump backup battery is due for replacement, the controller, supported battery chemistry and enclosure matter more than simply finding a 12 V battery. Start with the full pump/controller model and revision. Compare the manufacturer-designated replacements, then arrange qualified service for the actual battery change. This guide does not infer compatibility from voltage or provide wiring instructions.",
@@ -49040,6 +49986,45 @@
           ],
           "reference": {
             "label": "Watchdog AGM compatibility",
+            "url": "https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/"
+          }
+        },
+        {
+          "heading": "Deep-cycle AGM, approved battery family and nominal capacity",
+          "body": "WAYNE WSB1275 is maker12V75Ah AGM; Pro Series B12-100 is a 12V sealed AGM but capacity is not inferred from its name. Existing Zoeller 10-1450/10-0761 documented choices have specific capacities/chemistry. A label such as Group27 or 100Ah does not establish charger or pump compatibility.",
+          "points": [
+            "Use only exact maker approved battery family and qualified service.",
+            "Maintenance-free chemistry does not mean maintenance-free system or enclosure.",
+            "Never substitute automotive starter or lithium battery unless exact system explicitly approves; Liberty 441 manual excludes lithium."
+          ],
+          "reference": {
+            "label": "Liberty 441 exact manufacturer manual",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Install%20Manuals/English/4414000_EN.pdf"
+          }
+        },
+        {
+          "heading": "Replacement kit versus OEM case and controller",
+          "body": "Zoeller FM3315 and FM3120 parts lists identify revisions 507-G and508-C respectively. Case10-0764 is separately listed; controllers157387 and155368 are different parts. WAYNE lid60184-WYN1 is model-specific. Do not substitute or assemble controller/power components yourself.",
+          "points": [
+            "Confirm manufacturer serial, revision and approved battery with qualified service.",
+            "Case size alone does not establish battery acceptance.",
+            "No wiring, parallel-battery or charge modification advice."
+          ],
+          "reference": {
+            "label": "Zoeller 508-C parts list",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf"
+          }
+        },
+        {
+          "heading": "Basement Watchdog and Liberty charger compatibility",
+          "body": "Basement Watchdog FAQ describes BWD12-120C above serial190000 with exact chemistry selector condition. Liberty model441 lists approved StormCell choices and 441-10A manual restrictions. Match exact model and documentation before buying, never rely solely on battery size or advertised amp-hours.",
+          "points": [
+            "Do not change charge chemistry or connect extra batteries yourself.",
+            "Remote or local alarms and backups do not guarantee flood prevention.",
+            "Recycle replaced lead-acid batteries properly."
+          ],
+          "reference": {
+            "label": "Basement Watchdog exact compatibility FAQ",
             "url": "https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/"
           }
         }
@@ -49129,6 +50114,125 @@
           "source": "https://www.libertypumps.com/wholesale/product/12-volt-battery/",
           "sourceNote": "Liberty StormCell sheet identifies B12V31-AGM, 110 Ah, 200 RC minutes, 60 lb.",
           "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "WAYNE WSB1275 12V 75Ah AGM sump backup battery",
+          "us_identifier": "WAYNE WSB1275 12V 75Ah AGM sump backup battery US",
+          "bestFor": "Exact WAYNE approved battery selection",
+          "pros": [
+            "Maker12V75Ah maintenance-free; AGM in maker catalogue",
+            "ESP25n exact recommendation in manufacturer manual"
+          ],
+          "cons": [
+            "Not generic automotive starter or lithium substitute",
+            "Verify exact system and charger revision with qualified service"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.waynepumps.com/product/wsb1275/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.waynepumps.com/wp-content/uploads/woocommerce_uploads/2018/10/ESP25n_600005W-001-H_Web-nd8tky.pdf and https://www.waynepumps.com/wp-content/uploads/2018/03/WayneCatalog-Final-MM-Edits.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Series B12-100 sealed AGM standby battery",
+          "us_identifier": "Pro Series B12-100 sealed AGM standby battery US",
+          "bestFor": "Pro Series approved replacement option",
+          "pros": [
+            "12V DC sealed AGM; maker12×6.5×8in and58lb",
+            "Exact PS-BU100 compatible selection, limited warranty terms"
+          ],
+          "cons": [
+            "100Ah not inferred from product code",
+            "Check older model/serial and charger compatibility directly"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.stopflooding.com/product/maintenance-free-agm-standby-battery-b12-100/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stopflooding.com/product/ps-bu100-battery-backup-sump-pump/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller OEM 10-0764 battery box assembly",
+          "us_identifier": "Zoeller OEM 10-0764 battery box assembly US",
+          "bestFor": "Exact box and cover service part",
+          "pros": [
+            "Maker parts list: 507-G June2021-current and 508-C Aug2018-current",
+            "Group27/29/31 listed dimensional envelope13×7.5×9.5in for relevant systems"
+          ],
+          "cons": [
+            "Dimensions alone do not approve battery/charger",
+            "No universal venting/containment or other revision fit claim"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/resource/installation-instructions-aquanot-key-propak-157391-fm3315/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Aquanot Key 507-G controller 157387",
+          "us_identifier": "Zoeller Aquanot Key 507-G controller 157387 US",
+          "bestFor": "Exact Key replacement controller service",
+          "pros": [
+            "FM3315 list controller157387, 507-G June2021-current",
+            "1.6A controller charge rating; separate supply157388"
+          ],
+          "cons": [
+            "Not Fit or Spin controller; qualified service only",
+            "No wiring or charger modification"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/resource/installation-instructions-aquanot-key-propak-157391-fm3315/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Aquanot Fit 508-C controller 155368",
+          "us_identifier": "Zoeller Aquanot Fit 508-C controller 155368 US",
+          "bestFor": "Exact Fit replacement controller service",
+          "pros": [
+            "FM3120 lists controller155368, 508-C Aug2018-current",
+            "Revision-specific approved part"
+          ],
+          "cons": [
+            "Not interchangeable with Key or Spin",
+            "Qualified service only; confirm model/serial"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "WAYNE 60184-WYN1 ESP25n WSS30Vn lid assembly",
+          "us_identifier": "WAYNE 60184-WYN1 ESP25n WSS30Vn lid assembly US",
+          "bestFor": "Manufacturer lid service selection",
+          "pros": [
+            "OEM exact lid assembly for listed WAYNE n-series",
+            "Separate from battery purchase"
+          ],
+          "cons": [
+            "No universal box/ventilation compatibility",
+            "Qualified system service only"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.waynepumps.com/product/wayne-60184-wyn1-esp25-lid-assembly/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller OEM Dual Battery Kit 10-5184",
+          "us_identifier": "Zoeller OEM Dual Battery Kit 10-5184 US",
+          "bestFor": "Model-specific approved kit option",
+          "pros": [
+            "Maker identifies 10-1450 AGM and 10-0761 batteries with kit",
+            "Exact 507/508 compatibility subject to current documentation"
+          ],
+          "cons": [
+            "Not a wiring or installation recommendation; no runtime doubling claim",
+            "Do not mix battery age/chemistry; qualified service"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/product/aquanot-maintenance-free-battery/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -93038,6 +94142,246 @@
         {
           "question": "Does a higher oscillation angle guarantee faster cutting?",
           "answer": "No. Material, accessory, speed setting and load matter. Compare manufacturer specifications without assuming a real-world result."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-hampers-sorters-us-uk",
+      "title": "Laundry Hampers & Sorters US & UK: Two or Three Compartments, Baskets & Liners",
+      "category": "Laundry",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine laundry basket and sorter records by single/two/three compartments, individual bag capacity, actual footprint, folding or stacking, removable washable liners, rolling frame and transport needs.",
+      "seoTitle": "Best Laundry Hampers US & UK: Sorting Baskets, Foldable & Rolling Options",
+      "seoDescription": "Compare Joseph Joseph, Brabantia and Honey-Can-Do laundry baskets by bag capacity, compartments, open dimensions, cleaning, stack/fold or wheels and compatible replacement liners.",
+      "introduction": "A hamper collects or sorts laundry; a separate basket may carry it to the machine. Decide if you prefer one large compartment for bedding, two or three smaller sorting bags, a fold-away carry basket, or a rolling sorter. Compare the bag volume and actual available space, not the total litre count alone.",
+      "buyingChecklist": [
+        "Decide whether single, two or three compartments fit your sorting workflow.",
+        "Check actual footprint including lid, handle, stack and bag removal clearance.",
+        "Check care label: washable inner bags differ from wipe-only exteriors.",
+        "Choose folding carry basket, stable manufacturer-approved stack or flat-floor rolling frame.",
+        "Do not equate volume with safe weight or washing-machine load, overload or allow children to climb."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Same total volume, different sorting compartments",
+          "body": "Tota Twin90 has two45L bags; Tota2 Trio90 has three30L bags. Original Twin60 has two30L bags and Tota2 One60 one60L tote. That changes individual bag size and sorting, even when total capacity is the same. Tota2 dockable lid changes how you open it.",
+          "points": [
+            "Measure actual available width, depth, height and lid/handle clearance.",
+            "Pick the individual bag volume suitable to your items, not only total litres.",
+            "Avoid sitting or climbing on the frame; no unstated load guarantees."
+          ],
+          "reference": {
+            "label": "Joseph Joseph Tota2 Trio exact UK model",
+            "url": "https://www.josephjoseph.com/products/tota-2-trio-90l-laundry-separation-basket-pale-mushroom"
+          }
+        },
+        {
+          "heading": "Stackable, folding, rolling or lidded storage",
+          "body": "Brabantia 120428 stackable box has top/front access; 105685 is a separate fold-flat carry basket for dry or moist laundry. 304866 has a separate removable liner and quick-drop lid. Honey-Can-Do SRT-01235 has three removable bags and locking wheels for suitable flat surfaces.",
+          "points": [
+            "Use manufacturer-approved stable stacking and do not overfill.",
+            "Water-resistant carry coating does not guarantee prolonged damp storage or mould prevention.",
+            "Do not roll down steps or use as seating."
+          ],
+          "reference": {
+            "label": "Brabantia folding basket UK model",
+            "url": "https://www.brabantia.com/uk/foldable-laundry-basket-35-litre-grey/"
+          }
+        },
+        {
+          "heading": "Washable liners and exact replacement compatibility",
+          "body": "Joseph Joseph fabric outer requires wipe-only cleaning; removable tote care label applies and plastic trim may need removal before washing. Original Tota30L Ecru 50041 is specified for original Twin60 and Trio90, not automatically Tota2. Brabantia 304866 has a machine-washable removable cotton liner according to maker.",
+          "points": [
+            "Original versus updated generation matters when replacing a liner.",
+            "Check exact spare part ID rather than total hamper volume.",
+            "Dry and clean all parts according to their labels."
+          ],
+          "reference": {
+            "label": "Joseph Joseph original replacement bag UK",
+            "url": "https://www.josephjoseph.com/products/tota-30l-replacement-laundry-bag-ecru"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Joseph Joseph Tota Twin original 90L Grey laundry separation basket",
+          "us_identifier": "Joseph Joseph Tota Twin original 90L Grey laundry separation basket US",
+          "bestFor": "Two large sorting compartments",
+          "pros": [
+            "Two45L removable totes, lid and H71×W56×D39.5cm",
+            "Tote bags machine washable per label/remove plastic trim"
+          ],
+          "cons": [
+            "Exterior fabric wipe-clean only",
+            "No published load weight; plan lid and handle clearance"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://us.josephjoseph.com/products/tota-90l-laundry-separation-basket-gray",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/tota-90l-laundry-separation-basket-grey.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Joseph Joseph Tota Twin original 90L Grey laundry separation basket UK"
+        },
+        {
+          "name": "Joseph Joseph Tota 2 Trio 90L Pale Mushroom laundry basket",
+          "us_identifier": "Joseph Joseph Tota 2 Trio 90L Pale Mushroom laundry basket US",
+          "bestFor": "Three separately removable compartments",
+          "pros": [
+            "Three30L totes, updated dockable lid",
+            "H73.9×W60×D40.6cm; totes washable as directed"
+          ],
+          "cons": [
+            "Not same generation as original Tota3 compartment liner",
+            "More width, no load weight guarantee"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://us.josephjoseph.com/products/tota-2-trio-90l-laundry-separation-basket-pale-mushroom",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/tota-2-trio-90l-laundry-separation-basket-pale-mushroom.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Joseph Joseph Tota 2 Trio 90L Pale Mushroom laundry basket UK"
+        },
+        {
+          "name": "Joseph Joseph Tota Twin original 60L Grey laundry basket",
+          "us_identifier": "Joseph Joseph Tota Twin original 60L Grey laundry basket US",
+          "bestFor": "Two smaller sorting compartments",
+          "pros": [
+            "Two30L lift-out tote bags and lid",
+            "Original generation; wash bags per label and wipe fabric exterior"
+          ],
+          "cons": [
+            "Smaller each-bag capacity than twin90",
+            "No stated weight limit, check actual space"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://us.josephjoseph.com/products/tota-60l-laundry-separation-basket-gray",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/tota-60l-laundry-separation-basket-grey.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Joseph Joseph Tota Twin original 60L Grey laundry basket UK"
+        },
+        {
+          "name": "Joseph Joseph Tota 2 One 60L Pale Mushroom laundry basket",
+          "us_identifier": "Joseph Joseph Tota 2 One 60L Pale Mushroom laundry basket US",
+          "bestFor": "Single larger compartment and dockable lid",
+          "pros": [
+            "Single60L tote, H73.9×W48.1×D33.1cm",
+            "Removable washable tote, wipe-clean exterior and lid"
+          ],
+          "cons": [
+            "Does not sort two loads separately",
+            "Do not assume old original Tota spare bag fit"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://us.josephjoseph.com/products/tota-2-one-60l-laundry-basket-pale-mushroom",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/tota-2-one-60l-laundry-basket-pale-mushroom.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Joseph Joseph Tota 2 One 60L Pale Mushroom laundry basket UK"
+        },
+        {
+          "name": "Joseph Joseph Tota original 30L replacement laundry bag Ecru 50041",
+          "us_identifier": "Joseph Joseph Tota original 30L replacement laundry bag Ecru 50041 US",
+          "bestFor": "Exact replacement for original models",
+          "pros": [
+            "30L tote, maker original Twin60 and original Trio90 compatibility",
+            "Replacement rather than replacing whole hamper"
+          ],
+          "cons": [
+            "Not assumed Tota2, Tota One or 45L compatibility",
+            "Follow label and remove trim before washing"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://us.josephjoseph.com/products/tota-30l-replacement-laundry-bag-ecru",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.josephjoseph.com/products/tota-30l-replacement-laundry-bag-ecru.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Joseph Joseph Tota original 30L replacement laundry bag Ecru 50041 UK"
+        },
+        {
+          "name": "Brabantia 120428 grey stackable laundry box 35L",
+          "us_identifier": "Brabantia 120428 grey stackable laundry box 35L US",
+          "bestFor": "Stackable and fold-flat sorting unit",
+          "pros": [
+            "35L,44.5H×32W×37Dcm and 1.5kg empty",
+            "Top and front access, folds flat"
+          ],
+          "cons": [
+            "Verify stable manufacturer-approved stack and space",
+            "35L not a promised washing-machine or safe weight load"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://www.brabantia.com/us/stackable-laundry-box-9-2-gallon-35l-grey/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.brabantia.com/uk/stackable-laundry-box-35-litre-grey/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Brabantia 120428 grey stackable laundry box 35L UK"
+        },
+        {
+          "name": "Brabantia 105685 grey foldable laundry basket 35L",
+          "us_identifier": "Brabantia 105685 grey foldable laundry basket 35L US",
+          "bestFor": "Portable laundry transfer and compact storage",
+          "pros": [
+            "35L,26H×44W×37Dcm,0.7kg empty",
+            "Soft handles and water-resistant coating for dry/moist transport"
+          ],
+          "cons": [
+            "Transport only, no prolonged damp storage or mildew claim",
+            "Maker data sheet not washable; follow cleaning instructions"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://www.brabantia.com/us/foldable-laundry-basket-9-2-gallon-35l-gray-grey/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.brabantia.com/uk/foldable-laundry-basket-35-litre-grey/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Brabantia 105685 grey foldable laundry basket 35L UK"
+        },
+        {
+          "name": "Brabantia 304866 white laundry bin 35L plastic lid",
+          "us_identifier": "Brabantia 304866 white laundry bin 35L plastic lid US",
+          "bestFor": "Lidded narrow single basket with liner",
+          "pros": [
+            "35L and removable washable cotton liner",
+            "Quick-drop plastic lid and ventilated body"
+          ],
+          "cons": [
+            "No promised odour prevention or corrosion immunity",
+            "Check lid clearance and local care label"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://www.brabantia.com/us/laundry-bin-35-litre-plastic-lid-white-304866/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.brabantia.com/uk/laundry-bin-35-litre-plastic-lid-white-304866/.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Brabantia 304866 white laundry bin 35L plastic lid UK"
+        },
+        {
+          "name": "Honey-Can-Do SRT-01235 chrome triple rolling laundry sorter",
+          "us_identifier": "Honey-Can-Do SRT-01235 chrome triple rolling laundry sorter US",
+          "bestFor": "Three hanging bags and rolling frame",
+          "pros": [
+            "31×18×32in frame; removable washable cotton bags",
+            "Chrome steel frame and locking swivel casters"
+          ],
+          "cons": [
+            "No maker measured litres/load; hang bags dry per instructions",
+            "Use suitable flat floor only, no stairs or ride-on use"
+          ],
+          "verdict": "Compare usable capacity, actual open and stored dimensions, weight and cleaning. Litres do not determine safe load weight or washing-machine load. Do not overload, sit, climb or allow children to play inside; wheels only on suitable flat surfaces. No odour/mould, ergonomic or durability guarantee.",
+          "source": "https://honeycando.com/products/chrm-heavy-duty-triple-sorter",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a 90L two-compartment basket hold two 45L loads?",
+          "answer": "It has two nominal45L compartments, but litre capacity is not a washing-machine weight rating or safe carrying load."
+        },
+        {
+          "question": "Are all Tota 30L bags interchangeable?",
+          "answer": "No. Verify original or updated model and exact spare part compatibility before ordering."
+        },
+        {
+          "question": "Can a folding laundry basket store wet laundry for a long time?",
+          "answer": "Transport suitability does not establish long-term wet storage performance. Follow care directions and dry the basket."
         }
       ]
     }
