@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3886,
+    "productCount": 3896,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -71019,9 +71019,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 15 US/UK countertop ice-maker and filter records by ice format, conditional daily production and first cycle, fill/basket size, drainage and exact maintenance. One existing Opal lifecycle noted.",
+      "summary": "Compare 25 US/UK countertop ice makers and accessories by nominal output, bullet/nugget/cube style, manual or optional water feed, actual dimensions, lid clearance and maintenance.",
       "seoTitle": "Countertop Ice Makers US & UK: Bullet, Nugget and Clear Ice",
-      "seoDescription": "Compare regional countertop ice makers for bullet, nugget and clear ice. Check production versus bin capacity, reservoir size, cleaning, dimensions and safety.",
+      "seoDescription": "Compare bullet, nugget and clear-style ice makers by maker nominal daily rates, actual reservoirs, optional direct water feed, drain access and cleaning.",
       "introduction": "A countertop ice maker makes batches of ice but generally does not replace a freezer for long-term storage. In the US, compare the compact Newair bullet machine, GE Opal Ultra nugget model and Luma clear-cube design. In Britain, Daewoo and VonShef offer compact manual-fill units, while electriQ adds a crusher and dispenser. Compare the ice style, the capacity you can actually collect, and the maintenance you will undertake. No hands-on production, clarity, energy or noise tests were conducted.",
       "buyingChecklist": [
         "Choose the ice format you prefer: hollow bullet, compact nugget or maker-described clear cubes. Do not compare performance from format alone.",
@@ -71117,6 +71117,32 @@
           "reference": {
             "label": "GE existing model lifecycle",
             "url": "https://www.geappliances.com/appliance/GE-Profile-Opal-2-0-Ultra-Nugget-Ice-Maker-with-Side-Tank-and-Scale-Inhibiting-Filter-XPIO13SWSS"
+          }
+        },
+        {
+          "heading": "Water feed and drain hose are different decisions",
+          "body": "Whynter IMC-491DC offers manual filling or an optional manufacturer-supported direct feed, while IMC-490SS is manual only. IDC-221SC is an ice/water dispenser with optional line and maintenance drain. A direct line must comply with exact manual and qualified plumber requirements. GE Opal support documents maintenance drain hoses to empty water; this is not the same as needing permanent drainage.",
+          "points": [
+            "Distinguish feed, temporary maintenance drain and a permanent drain requirement.",
+            "Do not modify plumbing or use an unsupported direct feed.",
+            "Allow maker-specified ventilation, lid-open clearance and cleaning access."
+          ],
+          "reference": {
+            "label": "Whynter approved direct feed specification",
+            "url": "https://whynter.com/product/imc-491dc/"
+          }
+        },
+        {
+          "heading": "Daily output ratings, bins, lid clearance and actual home conditions",
+          "body": "Newair NIM045SS00 quotes nominal 45 lb/day cubed ice; external bottle holder is not an internal tank. Whynter IBX-388WS quotes 40 lb/day nugget ice, while UK Klarstein IceCraft quotes approx12 kg/day. Different conditions and ice formats make headline numbers unsuitable as actual performance guarantees. IMC-270MS manual lists19.5 in open-lid height.",
+          "points": [
+            "Check actual ambient/water limits and usable counter clearance.",
+            "Storage basket is not a freezer; ice can melt.",
+            "Follow exact cleaning/descaling guidance and no water safety, clarity or output guarantees."
+          ],
+          "reference": {
+            "label": "Whynter IMC-270MS manual",
+            "url": "https://whynter.com/product/imc-270ms/"
           }
         }
       ],
@@ -71387,6 +71413,186 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Whynter IMC-491DC Portable Ice Maker",
+          "bestFor": "Manual fill or approved optional direct water connection",
+          "pros": [
+            "5 L manual reservoir or optional direct line; nominal49 lb/24 h, 12 bullet pieces/10–15 min",
+            "2.7 lb bin, 14×17×16 in WDH, three sizes, side drain/self-clean"
+          ],
+          "cons": [
+            "Qualified plumber for approved direct line; no DIY instructions",
+            "Maintenance drain is not a fixed drainage requirement or sustained output guarantee"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://whynter.com/product/imc-491dc/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whynter IMC-491DC Portable Ice Maker US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Whynter IMC-490SS Portable Ice Maker",
+          "bestFor": "Manual-fill larger tank and bullet ice",
+          "pros": [
+            "5 L manual-fill tank, 2.7 lb bin, nominal49 lb/24 h and three sizes",
+            "14×17×16 in WDH, side drain and self-clean"
+          ],
+          "cons": [
+            "Manual fill only, no drain pump",
+            "Actual output varies; bin not a freezer"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://whynter.com/product/imc-490ss/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whynter IMC-490SS Portable Ice Maker US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Whynter IDC-221SC Ice Water Dispenser",
+          "bestFor": "Bullet ice with water dispensing, optional direct feed",
+          "pros": [
+            "Manual or approved line feed; two bullet sizes, nominal9 pieces/8–9 min",
+            "10×15.5×14.25 in WDH,1.32 lb bin, maintenance drain port"
+          ],
+          "cons": [
+            "Conflicting daily output/tank and refrigerant values omitted",
+            "Direct hookup requires licensed plumber and exact manual; no permanent drain claim"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://whynter.com/product/idc-221sc/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://www.whynter.com/wp-content/uploads/Whynter-IDC-221SC-User-Manual-2.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whynter IDC-221SC Ice Water Dispenser US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Whynter IMC-270MS Portable Ice Maker",
+          "bestFor": "Compact manual-fill bullet option with lid-open clearance",
+          "pros": [
+            "2.2 L tank, nominal27 lb/day, 6–9 min first batch,1.5 lb bin",
+            "9.5×14.1×12.9 in WDH; manual open-lid height19.5 in"
+          ],
+          "cons": [
+            "Counter space must include ventilation and lid clearance",
+            "No actual continuous production or noise measurement"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://whynter.com/product/imc-270ms/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://www.whynter.com/wp-content/uploads/IMC-270MS-User-manual-2021.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whynter IMC-270MS Portable Ice Maker US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Whynter IBX-388WS SonicSno Nugget Ice Maker",
+          "bestFor": "Nugget design with drawer storage",
+          "pros": [
+            "2.1 L tank, nominal40 lb/24 h and3 lb drawer",
+            "Maker 110–120 V 60 Hz; manual15×12×10.25 in WDH"
+          ],
+          "cons": [
+            "Maker online dimensions differ slightly; confirm physical latest revision",
+            "No measured texture, clarity, noise or daily output claims"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://beta.whynter.com/product/ibx-388ws/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://whynter.com/wp-content/uploads/2024/04/IBX-388BG-IBX-388WS-User-Manual.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whynter IBX-388WS SonicSno Nugget Ice Maker US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Newair NIM045SS00 Clear Ice Maker",
+          "bestFor": "Cubed ice design with external bottle-feed format",
+          "pros": [
+            "Nominal45 lb/24 h, external one-gallon bottle holder (not necessarily internal tank)",
+            "9.9×14.1×14.6 in WDH,120V/60Hz; selectable thickness and self-clean/timer"
+          ],
+          "cons": [
+            "No independently verified clarity or matched output conditions",
+            "Check exact bottle fitting, counter clearances and cleaning instructions"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://www.newair.com/products/newair-countertop-ice-maker-clear-ice-45-lbs-stainless-steel",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Newair NIM045SS00 Clear Ice Maker US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Klarstein ChillOut 10035320 Ice Maker",
+          "bestFor": "Manual fill 1.5 L bullet design",
+          "pros": [
+            "1.5 L tank, maker approx12 kg/24 h nominal,9 bullet pieces/8 min",
+            "220–240 V 50 Hz stated"
+          ],
+          "cons": [
+            "Conflicting basket capacity units omitted",
+            "Check exact UK plug, cleaning/descaling and water/ambient conditions"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://www.klarstein.co.uk/chillout-12kg-24h-1-5l-ice-maker-black-p-10035320.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Klarstein ChillOut 10035320 Ice Maker UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Klarstein IceCraft 10046190 Ice Maker",
+          "bestFor": "1.3 L bullet design with auto-clean",
+          "pros": [
+            "1.3 L manual tank; approx12 kg/day and nominal first batch6 min",
+            "Two sizes; 24×30.4×34.5 cm WHD, maker220–240V50/60Hz"
+          ],
+          "cons": [
+            "No measured first-batch or hygiene performance guarantee",
+            "Follow maker cleaning; verify actual local model and ventilation"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://www.klarstein.co.uk/icecraft-12kg-24h-1-3l-ice-maker-white-p-10046190.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Klarstein IceCraft 10046190 Ice Maker UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Klarstein Albaron 10040346 Ice Maker",
+          "bestFor": "Bullet ice with removable basket and two sizes",
+          "pros": [
+            "1.5 L manual tank and600 g removable basket; approx12 kg/day nominal",
+            "Maker first small7.5 min/large9 min;22.4×28.3×30.8 cm WHD"
+          ],
+          "cons": [
+            "Actual output/first-batch depends on conditions",
+            "No comparative noise, energy or hygiene claim"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://www.klarstein.co.uk/albaron-12kg-24h-1-5l-ice-maker-black-p-10040346.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Klarstein Albaron 10040346 Ice Maker UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Klarstein NeoChill 10048666 Ice and Water Dispenser",
+          "bestFor": "Bullet ice plus hot/cold water dispensing",
+          "pros": [
+            "3.5 L feed tank, 0.6 L cold tank; nominal12 kg/24 h ice",
+            "Drain valve;21×39.5×44 cm WDH"
+          ],
+          "cons": [
+            "Hot water may scald; follow exact maker instructions, keep children away",
+            "No child-safety, output, or food-safety guarantee"
+          ],
+          "verdict": "Check exact regional nameplate/plug, ventilation, ambient/water conditions, lid clearance and manufacturer cleaning/drain/descaling instructions. Nominal output is not actual household output; bin is not a freezer.",
+          "source": "https://www.klarstein.co.uk/neochill-3-5l-12kg-24h-ice-maker-and-water-dispenser-black-p-10048666.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Klarstein NeoChill 10048666 Ice and Water Dispenser UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -71405,6 +71611,14 @@
         {
           "question": "Can I use a household ice maker for a cafe?",
           "answer": "A household product is not automatically suitable for commercial food-service use. Check duty cycle, sanitation requirements, servicing and commercial approval with the supplier and relevant authorities."
+        },
+        {
+          "question": "Does a countertop ice maker with a drain hose need a permanent drain?",
+          "answer": "Not necessarily. Some maintenance hoses empty water for cleaning. Check exact model manual for whether a dedicated drain is required."
+        },
+        {
+          "question": "Can I connect every ice maker directly to a water line?",
+          "answer": "No. Only use an explicitly supported direct-feed model, exact manufacturer requirements and qualified plumbing installation."
         }
       ]
     },
