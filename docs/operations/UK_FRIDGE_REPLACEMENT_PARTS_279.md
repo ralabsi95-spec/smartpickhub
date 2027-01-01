@@ -1,0 +1,3 @@
+# Cohort 294 — UK fridge-freezer replacement parts
+
+10 exact manufacturer codes: Bosch 00200950/00248391 seals, 00665519 tray, 00701672/00743201 glass plates, 00481147 flat hinge pair, 12024176 sensor (qualified engineer-only diagnosis/fitting), 11034151/11032518 distinct filters, Samsung HAF-QIN/EXP. E-Nr/serial and exact parts diagram required; no blanket model fit, stock/price, safety claim. UK Food Standards Agency temperature guidance, OPSS alerts. UK-RF-226–250 25 primary dispositions: 5 qualified, 7 aliases, 13 held as irrelevant mixed attributes. 10 exact part expansions, raw 16,268; independent 4,228 (919 reserve+2,342 expansions+967 primary), 6,925 primary reviewed. Candidate 324 guides/1,718 records,1,077 US/1,011 UK,324 covers. No additional spend.

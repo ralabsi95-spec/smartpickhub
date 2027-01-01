@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1671,
+    "productCount": 1732,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12476,7 +12476,7 @@
       "title": "Portable Monitors for Laptops, Travel and Consoles: UK & US Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare compact 14-inch, touch, 15.6-inch OLED, a US 4K option and larger 17.3-inch portable screens. Match host power, ports, stand, resolution and operating system before ordering.",
@@ -12582,6 +12582,18 @@
           "reference": {
             "label": "Lenovo ThinkVision M14t Gen 2 support",
             "url": "https://support.lenovo.com/us/en/solutions/m14t_gen2"
+          }
+        },
+        {
+          "heading": "Portable gaming: verified input timing matters",
+          "body": "ViewSonic VX1754 is a US 17.3-inch FHD 144Hz model; its official guide lists 1080p timings including 120 and 144Hz. ARZOPA Z1FC is nominal 16.1-inch 1080p 144Hz, but the source device controls the actual output. ASUS MB17AHG is an existing 144Hz selection and should not be confused with actual console mode.",
+          "points": [
+            "For PS5 or Xbox, check the game and console selected resolution and 120Hz capability, the monitor’s supported HDMI timing and adequate external power. No 144Hz console assumption.",
+            "USB-C requires display output capability (such as DP Alt Mode) and adequate power; a charging-only cable is insufficient. Nintendo Switch may require its supported dock, and exact supported video modes vary."
+          ],
+          "reference": {
+            "label": "ViewSonic official VX1754 preset timings",
+            "url": "https://manuals.viewsonic.com/VX1754"
           }
         }
       ],
@@ -12729,6 +12741,42 @@
           "us_identifier": "ViewSonic VX1655-4K IPS portable monitor",
           "marketOnly": "us",
           "availabilityNote": "US exact-model search only; UK destination withheld. Confirm variant, cables, power supply, seller and return terms."
+        },
+        {
+          "name": "ViewSonic VX1754 Portable Gaming Monitor",
+          "bestFor": "17.3-inch FHD portable gaming with documented timings",
+          "us_identifier": "ViewSonic VX1754 Portable Gaming Monitor VX1754",
+          "marketOnly": "us",
+          "pros": [
+            "Maker US listing specifies 144Hz IPS, mini HDMI and two USB-C ports",
+            "User guide documents 1080p timings including 120 and 144Hz; FreeSync listed"
+          ],
+          "cons": [
+            "Host, port, cable, settings and game determine actual refresh; no guarantee of console VRR",
+            "Check separate external power if needed and exact included pack"
+          ],
+          "verdict": "Compare if larger portable display and documented input modes matter.",
+          "source": "https://www.viewsonic.com/us/products/monitors/gaming/portable-gaming-monitors/vx1754.html",
+          "sourceNote": "Exact regional manufacturer model VX1754, documented specifications rather than independent testing. https://manuals.viewsonic.com/VX1754",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "ARZOPA Z1FC Portable Gaming Monitor",
+          "bestFor": "16.1-inch FHD compact 144Hz rated portable monitor",
+          "us_identifier": "ARZOPA Z1FC Portable Gaming Monitor Z1FC",
+          "marketOnly": "us",
+          "pros": [
+            "US maker lists 1920x1080 IPS and 144Hz maximum panel rate",
+            "USB-C video and mini-HDMI options plus built-in stand"
+          ],
+          "cons": [
+            "Verify actual input timing/console game support and power requirements; no 144Hz console guarantee",
+            "Manufacturer colour-gamut claims vary; not independently tested"
+          ],
+          "verdict": "Compare for compact portable high-refresh use with a compatible host and adequate power.",
+          "source": "https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor?country=US",
+          "sourceNote": "Exact regional manufacturer model Z1FC, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
@@ -15855,7 +15903,7 @@
       "title": "Travel Plug Adapters US & UK: Destination Sockets, USB-C and Voltage Safety",
       "category": "Travel Gear",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare six documented destination and multi-country plug adapters by local model, USB-C output, supported earth and safe voltage compatibility.",
@@ -15935,6 +15983,18 @@
           "reference": {
             "label": "Electrical Safety First travel electrical guidance",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/"
+          }
+        },
+        {
+          "heading": "US departures to Type C, Type G or Type I sockets",
+          "body": "Do not confuse destination plug type with appliance input or voltage. Ceptics UP-12AE is a two-pole ungrounded Type C output, PTU-7 is a specific Type G model and PTU-16 is Type I. SKROSS PRO World documents Type G and Type I output, but its Type E/F outputs should not be described as Type C outputs. Verify the actual socket and exact adapter type.",
+          "points": [
+            "Use a grounded adapter ONLY when the destination and device support an approved protective earth; never assume a three-hole input means ground is preserved. Type C cannot supply protective earth.",
+            "An adapter never converts mains voltage or frequency. Read label, local supply, approved current limit and USB power sharing; do not use high-load appliances or stack adapters."
+          ],
+          "reference": {
+            "label": "SKROSS exact socket/input compatibility list",
+            "url": "https://skross.com/en/product/pro-world-7a/"
           }
         }
       ],
@@ -16042,6 +16102,60 @@
           "sourceNote": "Epicka US TA-105 Pro page and exact manual https://www.epickatech.com/pages/ta-105-pro-user-manual explicitly prohibit ground-required appliances and list single/combined port ratings; not TA-105 original.",
           "availabilityNote": "Exact US regional product search, not a verified direct Amazon listing. Buy only from a reputable seller with the correct model and local safety certification; verify voltage, frequency, earth continuity, allowed socket/plug, load and current recall status. No price, stock, universal compatibility or safety guarantee.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics Europe Type C Travel Adapter 12-Pack",
+          "bestFor": "US two-prong dual-voltage devices needing confirmed Type C outlets",
+          "us_identifier": "Ceptics Europe Type C Travel Adapter 12-Pack UP-12AE",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer explicitly lists ungrounded two-prong US input and Type C output",
+            "Physical plug adaptation for exact compatible outlets"
+          ],
+          "cons": [
+            "Type C is ungrounded: not for any appliance requiring protective earth",
+            "Does not convert voltage or frequency; verify device label and destination outlet"
+          ],
+          "verdict": "Choose only for compatible ungrounded equipment; never defeat protective earth.",
+          "source": "https://www.ceptics.com/products/up-12ae",
+          "sourceNote": "Exact regional manufacturer model UP-12AE, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "Ceptics UK Type G Ultra Compact Travel Adapter",
+          "bestFor": "US compatible dual-voltage devices for confirmed Type G destinations",
+          "us_identifier": "Ceptics UK Type G Ultra Compact Travel Adapter PTU-7",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer lists Type G plug and US A/B receptacle with USB-A and USB-C",
+            "Specific destination format rather than universal assumption"
+          ],
+          "cons": [
+            "Verify earth continuity and exact approved plug/fuse for any grounded appliance; no assumption based on hole count",
+            "Does not convert voltage; USB output rating is separate from AC rating"
+          ],
+          "verdict": "Compare if the actual destination has Type G and all electrical ratings match.",
+          "source": "https://www.ceptics.com/products/uk-england-travel-adapter-plug-type-g-5-in-1-ultra-compact-ptu-7",
+          "sourceNote": "Exact regional manufacturer model PTU-7, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "Ceptics Type I Ultra Compact Travel Adapter",
+          "bestFor": "US compatible dual-voltage devices for confirmed Type I destinations",
+          "us_identifier": "Ceptics Type I Ultra Compact Travel Adapter PTU-16",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer lists Type I output and two USB-C plus one USB-A ports",
+            "Maker describes grounded connection for supported US inputs"
+          ],
+          "cons": [
+            "Socket standards vary by country/building; verify exact destination and earth requirements",
+            "Does not change local voltage/frequency; USB and AC limits are separate"
+          ],
+          "verdict": "Compare if Type I physically and electrically matches the actual destination.",
+          "source": "https://www.ceptics.com/products/australia-new-zealand-china-travel-plug-adapter-type-i-5-in-1-ultra-compact-ptu-16",
+          "sourceNote": "Exact regional manufacturer model PTU-16, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
@@ -50726,10 +50840,10 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "summary": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
       "seoTitle": "Best Power Station Expansion Batteries US: Compatibility Guide",
-      "seoDescription": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
-      "introduction": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
+      "seoDescription": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "introduction": "Compare ten documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
       "buyingChecklist": [
         "Confirm the full host model, generation, regional version, manufacturer compatibility table and current safety notices.",
         "Choose the approved battery and cable kit listed for the exact host; never improvise, modify or substitute connection hardware.",
@@ -50741,10 +50855,11 @@
       "decisionSections": [
         {
           "heading": "EcoFlow DELTA compatibility: read the full name",
-          "body": "The DELTA 3 Series Smart Extra Battery adds 1,024Wh to documented DELTA 3 or DELTA 3 Plus hosts. DELTA 2 Max Smart Extra Battery adds 2,048Wh and the DELTA 2 Max station documents up to two compatible packs. EcoFlow’s compatibility chart also addresses DELTA 2. The older DELTA Max (2000) EFD310 is subject to a CPSC recall, so do not treat its name as interchangeable with DELTA 2 Max.",
+          "body": "The DELTA 3 Series Smart Extra Battery adds 1,024Wh to documented DELTA 3 or DELTA 3 Plus hosts. DELTA 2 Max Smart Extra Battery adds 2,048Wh and the DELTA 2 Max station documents up to two compatible packs. EcoFlow’s compatibility chart also addresses DELTA 2. The older DELTA Max (2000) EFD310 is subject to a CPSC recall, so do not treat its name as interchangeable with DELTA 2 Max. The original DELTA 2 manual specifies one compatible add-on; EFD330-EB adds nominal 1,024Wh. DELTA 2 Max EFD350-EB adds nominal 2,048Wh and the exact Max host supports up to two compatible packs. Original DELTA Pro EFD500-EB adds 3,600Wh and its own supported maximum-two pack arrangement, while DELTA Pro 3 EFD521-EB is 4,096Wh. Confirm exact host generation and approved pack rather than treating model families as mutually interchangeable.",
           "points": [
             "Confirm exact host name, generation and current manufacturer compatibility table before purchase.",
-            "An approved model and cable are required; do not substitute or construct a cable or battery."
+            "An approved model and cable are required; do not substitute or construct a cable or battery.",
+            "DELTA Pro Ultra is a separate inverter/battery ecosystem; fixed integration requires qualified electrical assessment. Do not treat its module as a universal portable add-on. See official DELTA Pro Ultra: https://us.ecoflow.com/products/delta-pro-ultra."
           ],
           "reference": {
             "label": "EcoFlow Smart Extra Battery compatibility table",
@@ -50765,10 +50880,11 @@
         },
         {
           "heading": "BLUETTI and Jackery: match host, kit and generation",
-          "body": "BLUETTI’s B300K and B500K add nominal 2,764.8Wh and 5,120Wh respectively, with model-specific host configurations. AC200L, AC300 and AC500 are documented options; B300K also lists AC200MAX and Apex 300. AC500 requires specific approved cable kit. Jackery’s newer Battery Pack 2000 Plus v2 explicitly excludes the older Explorer 2000 Plus; confirm the exact host, including any inconsistency about HomePower 1000 Plus v2. The original Explorer 2000 Plus has its own pack and the Explorer 2000 v2 is non-expandable.",
+          "body": "BLUETTI’s B300K and B500K add nominal 2,764.8Wh and 5,120Wh respectively, with model-specific host configurations. AC200L, AC300 and AC500 are documented options; B300K also lists AC200MAX and Apex 300. AC500 requires specific approved cable kit. Jackery’s newer Battery Pack 2000 Plus v2 explicitly excludes the older Explorer 2000 Plus; confirm the exact host, including any inconsistency about HomePower 1000 Plus v2. The original Explorer 2000 Plus has its own pack and the Explorer 2000 v2 is non-expandable. The AC200L manufacturer page documents model-dependent pack limits: up to two B210, one B230, or two B300/B300K. The US B300K flyer gives specific single-host pack limits (AC200L and AC200MAX up to two; AC300 up to four; AC500 and Apex 300 up to six), not blanket compatibility for every cable, mixed pack or installation. BLUETTI B210 is listed as discontinued in its US site map; its documented standalone limited DC functionality is relevant to existing owners, not a current-stock claim. Third-party modules are not supported merely by matching nominal voltage.",
           "points": [
             "Pay attention to the manufacturer-selected station and accessory bundle, not just battery Wh.",
-            "B300K includes a limited USB-A port but added storage does not make it a standalone AC power station."
+            "B300K includes a limited USB-A port but added storage does not make it a standalone AC power station.",
+            "Check the actual BLUETTI US AC200L product table: https://www.bluettipower.com/products/ac200l-portable-power-station?Product+Model=AC200L; verify B300K exact host-specific configuration: https://s4.bluettipower.com/b2b-optimization/B300K%20flyer%20en%20V2.0.pdf#page=2. Use only the verified manufacturer-approved accessory, never fabricate or modify one."
           ],
           "reference": {
             "label": "BLUETTI B300K exact host and accessory documentation",
@@ -50780,7 +50896,8 @@
           "body": "An extra battery adds nominal watt-hours but typically relies on the main inverter and charging system. A separate complete station may be worth comparing if independent AC outlets or redundancy are more important than integrated capacity. Compare real delivered pack cost plus approved accessories divided by added nominal kWh, total carry weight and charging requirements. No price or runtime is assumed.",
           "points": [
             "A capacity figure is not a usable AC energy test; account for inverter losses, rated output and appliance startup demands.",
-            "Check the exact warranty, storage temperature and charging instructions for each module; do not rely on a general cycle-life promise."
+            "Check the exact warranty, storage temperature and charging instructions for each module; do not rely on a general cycle-life promise.",
+            "Manufacturer-listed standalone limited USB/DC and charge functions differ by battery. BLUETTI B210 documented limited DC output does not make it a standalone AC power station; the maker lists it discontinued. Compare official supported modes and exact product generation instead of assuming every pack works alone."
           ],
           "reference": {
             "label": "Jackery newer Plus v2 battery information",
@@ -50902,6 +51019,74 @@
           "source": "https://www.jackery.com/products/jackery-battery-pack-homepower-2000-plus-v2",
           "sourceNote": "Exact US documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
           "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Smart Extra Battery",
+          "bestFor": "Existing compatible DELTA 2 host requiring an older exact 1,024Wh add-on",
+          "us_identifier": "EcoFlow DELTA 2 Smart Extra Battery EFD330-EB",
+          "pros": [
+            "EcoFlow compatibility page identifies 1,024Wh add-on for DELTA 2",
+            "Exact model EFD330-EB in DELTA 3 manual; DELTA 2 permits one supported pack"
+          ],
+          "cons": [
+            "Verify current model support and seller availability; older generation",
+            "Do not confuse with DELTA Max EFD310 recall or assume arbitrary DELTA pairing"
+          ],
+          "verdict": "Compare only after exact manufacturer compatibility and current safety confirmation.",
+          "source": "https://us.ecoflow.com/pages/smart-extra-batteries",
+          "sourceNote": "Exact US manufacturer model EFD330-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/delta-3-portable-power-station?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "EcoFlow DELTA Pro Smart Extra Battery",
+          "bestFor": "Original DELTA Pro owners adding documented storage",
+          "us_identifier": "EcoFlow DELTA Pro Smart Extra Battery EFD500-EB",
+          "pros": [
+            "Manufacturer lists 3,600Wh add-on and up to two supported batteries on original Pro",
+            "Exact model EFD500-EB distinguished from EFD521-EB"
+          ],
+          "cons": [
+            "Heavy pack and host-specific approved kit; no added AC output guarantee",
+            "Check current availability and safety notices, not interchangeable with all Pro systems"
+          ],
+          "verdict": "Compare for fully verified original Pro configuration only.",
+          "source": "https://us.ecoflow.com/products/delta-pro-smart-extra-battery?variant=40558805385289",
+          "sourceNote": "Exact US manufacturer model EFD500-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/alternator-charger-500w?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "EcoFlow DELTA Pro 3 Smart Extra Battery",
+          "bestFor": "Current compatible DELTA Pro 3 host needing 4,096Wh nominal extra storage",
+          "us_identifier": "EcoFlow DELTA Pro 3 Smart Extra Battery EFD521-EB",
+          "pros": [
+            "US maker documents 4,096Wh pack",
+            "Official documentation distinguishes EFD521-EB from EFD500-EB"
+          ],
+          "cons": [
+            "Confirm exact host and manufacturer-approved configuration; no arbitrary mixing",
+            "For household integration, qualified professional assessment only"
+          ],
+          "verdict": "Choose only for supported exact host and approved equipment.",
+          "source": "https://us.ecoflow.com/products/delta-pro-3-extra-battery",
+          "sourceNote": "Exact US manufacturer model EFD521-EB; additional supporting evidence: https://manuals.ecoflow.com/us/product/alternator-charger-500w?lang=en_US. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
+        },
+        {
+          "name": "Anker SOLIX BP2000 Expansion Battery Gen 2",
+          "bestFor": "C2000 Gen 2 owner seeking documented additional storage",
+          "us_identifier": "Anker SOLIX BP2000 Expansion Battery Gen 2 BP2000 Gen 2",
+          "pros": [
+            "US manufacturer lists total 4,096Wh for supported C2000 Gen 2 combination",
+            "Includes documented battery-to-host cable; exclusive Gen 2 host"
+          ],
+          "cons": [
+            "Explicitly not compatible with F2000 (older BP2000 different)",
+            "No assumption of higher inverter output or actual runtime"
+          ],
+          "verdict": "Choose only if exact host is C2000 Gen 2.",
+          "source": "https://us.ankersolix.com/products/c2000-gen2-expansion-battery",
+          "sourceNote": "Exact US manufacturer model BP2000 Gen 2; additional supporting evidence: https://us.ankersolix.com/products/c2000-gen2-expansion-battery. Nominal manufacturer specifications, not tested delivered energy or runtime.",
+          "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm supported exact host, approved kit, present seller availability, warranty and current safety alerts. Never modify battery or connectors."
         }
       ],
       "faqs": [
@@ -50935,10 +51120,10 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
+      "summary": "Compare ten documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
       "seoTitle": "Best Power Station Expansion Batteries UK: Exact Model Guide",
-      "seoDescription": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
-      "introduction": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
+      "seoDescription": "Compare ten documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
+      "introduction": "Compare ten documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
       "buyingChecklist": [
         "Confirm the full host model, generation, regional version, manufacturer compatibility table and current safety notices.",
         "Choose the approved battery and cable kit listed for the exact host; never improvise, modify or substitute connection hardware.",
@@ -50950,10 +51135,11 @@
       "decisionSections": [
         {
           "heading": "EcoFlow DELTA 3 and DELTA 3 Plus: identify the exact host",
-          "body": "EcoFlow UK identifies the DELTA 3 Series Smart Extra Battery as a 1,024Wh add-on for DELTA 3 and DELTA 3 Plus. The manufacturer manual lists specific compatible extra batteries; similar DELTA family names do not establish universal interchangeability.",
+          "body": "EcoFlow UK identifies the DELTA 3 Series Smart Extra Battery as a 1,024Wh add-on for DELTA 3 and DELTA 3 Plus. The manufacturer manual lists specific compatible extra batteries; similar DELTA family names do not establish universal interchangeability. The original DELTA 2 EFD330-EB is different from DELTA 2 Max EFD350-EB, whose UK page specifies an additional nominal 2,048Wh and up to two supported packs. The original DELTA Pro EFD500-EB UK product adds nominal 3,600Wh and supports up to two matching packs, whereas the Pro 3 EFD521-EB is its own generation. Confirm any manufacturer-listed cross-generation choice in the current manual for the exact host; do not assume unrestricted battery mixing.",
           "points": [
             "Confirm the complete model and generation, approved accessory and firmware before purchase.",
-            "Never improvise a battery or cable connection; use only manufacturer-approved combinations."
+            "Never improvise a battery or cable connection; use only manufacturer-approved combinations.",
+            "Original DELTA 2 manufacturer manual states at most one supported extra pack; exact local model and current UK support must be confirmed. DELTA 2 Max UK product: https://uk.ecoflow.com/collections/extra-batteries/products/delta-2-max-smart-extra-battery."
           ],
           "reference": {
             "label": "EcoFlow UK extra battery",
@@ -50974,10 +51160,11 @@
         },
         {
           "heading": "BLUETTI B300K/B500K and Jackery Plus generations",
-          "body": "BLUETTI B300K is listed for AC200L, AC200MAX, AC300 and AC500, with host-specific approved cable requirements. B500K adds 5,120Wh nominal and supports listed compatible hosts. Jackery UK distinguishes older Explorer 1000 Plus (original matching 1000 Plus pack) from current Explorer 1000 Plus v2 and 2000 Plus v2, which list Battery Pack 2000 Plus v2. Explorer 2000 v2 without Plus is non-expandable.",
+          "body": "BLUETTI B300K is listed for AC200L, AC200MAX, AC300 and AC500, with host-specific approved cable requirements. B500K adds 5,120Wh nominal and supports listed compatible hosts. Jackery UK distinguishes older Explorer 1000 Plus (original matching 1000 Plus pack) from current Explorer 1000 Plus v2 and 2000 Plus v2, which list Battery Pack 2000 Plus v2. Explorer 2000 v2 without Plus is non-expandable. The UK AC200L technical table specifies up to two B210, one B230 or two B300K supported modules, rather than a universal number. The UK B300K/B500K catalogue compares Apex 300 with up to six approved packs per unit. The manufacturer EU/UK B300K manual lists model-specific configurations; verify the actual current regional manual and approved kit. B210 has documented limited standalone DC ports and separately supported charging modes, not independent AC inverter output.",
           "points": [
             "Do not assume model name similarity means compatibility; check the exact model and approved manual.",
-            "Do not pair older packs with the new Plus v2 without explicit maker support. Confirm current dealer availability, especially pre-order or older models."
+            "Do not pair older packs with the new Plus v2 without explicit maker support. Confirm current dealer availability, especially pre-order or older models.",
+            "UK AC200L exact table https://www.bluettipower.co.uk/products/ac200l-charger-2; B210 UK existing-model information https://www.bluettipower.co.uk/products/b210-expansion-battery. Older B300 exact UK compatibility/availability needs separate confirmation. No unapproved third-party packs, cable fabrication or improvised connections."
           ],
           "reference": {
             "label": "Jackery UK Plus v2 pack availability and compatibility",
@@ -50989,7 +51176,8 @@
           "body": "Compare the added nominal kWh and actual cost including approved connector kit, carrying/storage needs, and recharge time. A separate complete station may be preferable for independently usable outlets or redundancy. An expansion pack usually relies on the main station inverter; models with limited DC/USB output are not standalone AC sources. Follow actual manufacturer temperature and storage requirements.",
           "points": [
             "Use charger and accessories approved for the exact model; no unsupported cycle-life, home backup or runtime guarantee.",
-            "Check current OPSS and maker safety notices. Never backfeed a household socket; obtain qualified electrical advice for installed backup. Do not rely on ordinary portable power stations for life support."
+            "Check current OPSS and maker safety notices. Never backfeed a household socket; obtain qualified electrical advice for installed backup. Do not rely on ordinary portable power stations for life support.",
+            "Check current UK OPSS exact product alerts: https://www.gov.uk/guidance/product-recalls-and-alerts. Do not infer UK recall status from a US-only notice or use a recalled/damaged item."
           ],
           "reference": {
             "label": "Scottish Fire and Rescue battery safety",
@@ -51099,6 +51287,74 @@
           "source": "https://uk.jackery.com/products/battery-pack-2000-plus-v2",
           "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
           "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Smart Extra Battery",
+          "bestFor": "Existing compatible DELTA 2 host requiring an exact original add-on",
+          "uk_identifier": "EcoFlow DELTA 2 Smart Extra Battery EFD330-EB",
+          "pros": [
+            "Manufacturer UK DELTA 2 bundle identifies matching smart battery",
+            "European DELTA 3 manual identifies exact EFD330-EB generation"
+          ],
+          "cons": [
+            "Older model; verify current authorised supply and exact host compatibility",
+            "The battery does not automatically increase AC inverter output"
+          ],
+          "verdict": "Compare only after manufacturer confirms exact UK host, pack and current support.",
+          "source": "https://uk.ecoflow.com/products/delta-2-portable-power-station?variant=46755673899347",
+          "sourceNote": "Exact UK manufacturer-listed pack EFD330-EB; supplemental manufacturer documentation: https://manuals.ecoflow.com/eu/product/delta-3-portable-power-station?lang=en_US. Nominal capacity, not independently measured delivered AC energy.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified listing. Check UK seller, host generation, exact approved cable and kit, regional warranty and current safety alerts; no current stock/price assertion."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Max Smart Extra Battery",
+          "bestFor": "Existing compatible DELTA 2 Max host requiring added storage",
+          "uk_identifier": "EcoFlow DELTA 2 Max Smart Extra Battery EFD350-EB",
+          "pros": [
+            "UK maker lists nominal 2,048Wh pack and up to two approved packs",
+            "Manufacturer includes model-specific approved battery cable in listed kit"
+          ],
+          "cons": [
+            "Not the original DELTA Max or DELTA 2 model by name alone",
+            "Verify current exact seller and support; capacity is not tested runtime"
+          ],
+          "verdict": "Compare only as the documented DELTA 2 Max configuration.",
+          "source": "https://uk.ecoflow.com/collections/extra-batteries/products/delta-2-max-smart-extra-battery",
+          "sourceNote": "Exact UK manufacturer-listed pack EFD350-EB; supplemental manufacturer documentation: https://manuals.ecoflow.com/eu/product/delta-3-portable-power-station?lang=en_US. Nominal capacity, not independently measured delivered AC energy.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified listing. Check UK seller, host generation, exact approved cable and kit, regional warranty and current safety alerts; no current stock/price assertion."
+        },
+        {
+          "name": "EcoFlow DELTA Pro Smart Extra Battery",
+          "bestFor": "Original DELTA Pro owner seeking additional storage",
+          "uk_identifier": "EcoFlow DELTA Pro Smart Extra Battery EFD500-EB",
+          "pros": [
+            "UK manufacturer states nominal 3,600Wh add-on and up to two matching packs",
+            "Original DELTA Pro generation distinct from Pro 3"
+          ],
+          "cons": [
+            "Do not infer compatibility with other generations just from connector shape",
+            "Fixed home backup requires qualified assessment; no output or runtime promise"
+          ],
+          "verdict": "Compare after verifying exact UK host and factory-supported kit.",
+          "source": "https://uk.ecoflow.com/products/delta-pro-smart-extra-battery",
+          "sourceNote": "Exact UK manufacturer-listed pack EFD500-EB; supplemental manufacturer documentation: https://manuals.ecoflow.com/eu/product/delta-pro-portable-power-station?lang=en_US. Nominal capacity, not independently measured delivered AC energy.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified listing. Check UK seller, host generation, exact approved cable and kit, regional warranty and current safety alerts; no current stock/price assertion."
+        },
+        {
+          "name": "EcoFlow DELTA Pro 3 Smart Extra Battery",
+          "bestFor": "A documented compatible DELTA Pro 3 host",
+          "uk_identifier": "EcoFlow DELTA Pro 3 Smart Extra Battery EFD521-EB",
+          "pros": [
+            "UK maker describes Pro 3 expansion and model-specific 4kWh-class pack",
+            "UK host page documents specific supported extra battery choices"
+          ],
+          "cons": [
+            "Avoid assumed cross-generation mixing; exact manufacturer approval required",
+            "Whole-home integration needs a qualified electrician; not a life-support backup"
+          ],
+          "verdict": "Select when the exact approved UK Pro 3 host and pack are confirmed.",
+          "source": "https://uk.ecoflow.com/collections/delta-pro-3-accessories/products/delta-pro-3-extra-battery",
+          "sourceNote": "Exact UK manufacturer-listed pack EFD521-EB; supplemental manufacturer documentation: https://uk.ecoflow.com/products/delta-pro-3-portable-power-station?variant=49296152756563. Nominal capacity, not independently measured delivered AC energy.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified listing. Check UK seller, host generation, exact approved cable and kit, regional warranty and current safety alerts; no current stock/price assertion."
         }
       ],
       "faqs": [
@@ -53602,6 +53858,18 @@
             "label": "Manrose SF100T dedicated kit details",
             "url": "https://www.manrose.co.uk/product/sf100t-in-line-100mm-duct-fan-kit-timer-100mm/"
           }
+        },
+        {
+          "heading": "Continuous general kitchen extraction is not a cooker hood",
+          "body": "Some dwellings use decentralised continuous extract in multiple wet rooms, including kitchens; the humidity and timer variant Quro LC QRHT-LC is listed for suitable general wet-room applications. QRST-LC has timer only and QRHTP-LC adds a pullcord. Do not assume that an ordinary intermittent bathroom fan or humidity sensor meets kitchen design duty.",
+          "points": [
+            "A qualified ventilation installer must assess the dwelling ventilation strategy, actual pressure/flow, associated make-up air and applicable local requirements. England’s current guidance includes separate editions with applicability dates; other nations differ.",
+            "A general dMEV unit does not replace a purpose-designed cooker hood for grease or direct cooking capture; check the appropriate system and exact manufacturer suitability. No compliance or installed performance guarantee."
+          ],
+          "reference": {
+            "label": "EnviroVent Quro exact specification and variants",
+            "url": "https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2"
+          }
         }
       ],
       "products": [
@@ -53757,6 +54025,57 @@
           "source": "https://www.manrose.co.uk/product/sf100t-in-line-100mm-duct-fan-kit-timer-100mm/",
           "sourceNote": "Exact UK product code SF100T and manufacturer-rated features, not independent SmartPickHub testing.",
           "availabilityNote": "Exact UK Amazon model search; not a verified direct listing. Confirm genuine UK model, current supply, required airflow, duct and electrical/location suitability with a qualified installer. No price, stock or compliance guarantee."
+        },
+        {
+          "name": "EnviroVent Quro LC Standard Timer Extract Fan",
+          "bestFor": "An assessed decentralised continuous wet-room extract with timer",
+          "uk_identifier": "EnviroVent Quro LC Standard Timer Extract Fan QRST-LC",
+          "pros": [
+            "Manufacturer specification guide lists exact standard timer model",
+            "100mm ducting family, rated trickle/boost operation"
+          ],
+          "cons": [
+            "Standard version does not include humidity sensing",
+            "Whole dwelling design and commissioned airflow needed; not grease-rated cooker hood"
+          ],
+          "verdict": "Compare for a professionally specified suitable wet room without humidity sensing requirement.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRST-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "EnviroVent Quro LC Humidity Timer Extract Fan",
+          "bestFor": "A professionally specified kitchen or wet-room continuous extract needing humidity sensing",
+          "uk_identifier": "EnviroVent Quro LC Humidity Timer Extract Fan QRHT-LC",
+          "pros": [
+            "Exact manufacturer QRHT-LC humidity and timer variant",
+            "Manufacturer describes dMEV family for kitchens, bathrooms and utility rooms"
+          ],
+          "cons": [
+            "Maximum rated airflow not installed duty; verify whole dwelling design and applicable rules",
+            "General ventilation not a direct cooking grease extractor; qualified installation required"
+          ],
+          "verdict": "Compare where a qualified ventilation assessment specifies continuous general kitchen/room extraction.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRHT-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "EnviroVent Quro LC Humidity Timer Pullcord Extract Fan",
+          "bestFor": "An assessed continuous wet-room fan where the exact additional manual control is appropriate",
+          "uk_identifier": "EnviroVent Quro LC Humidity Timer Pullcord Extract Fan QRHTP-LC",
+          "pros": [
+            "Specification guide QRHTP-LC timer, humidistat and pullcord",
+            "Exact model rather than assuming all Quro LC variants have same controls"
+          ],
+          "cons": [
+            "Location, manual control suitability and actual duty need professional assessment",
+            "No electrical installation instructions or compliance guarantee"
+          ],
+          "verdict": "Compare only for an approved model/location after a professional assessment.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRHTP-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
@@ -57807,6 +58126,1246 @@
         {
           "question": "Does every Leviton dimmer support Matter automatically?",
           "answer": "No. The D36HD/D2ELV are documented as ready, while listed second-generation models have a firmware path. Follow manufacturer support and check controller compatibility."
+        }
+      ]
+    },
+    {
+      "slug": "smart-dimmer-switches-uk-buying-guide",
+      "title": "Smart Dimmer Switches UK: No-Neutral, Zigbee, Matter and Load Fit",
+      "category": "Smart Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare regional UK dimmer products and companions by neutral requirement, one/two-gang fitting, dimming driver compatibility, Zigbee, Matter and supported hubs.",
+      "seoTitle": "Best Smart Dimmer Switches UK: No-Neutral, Zigbee and Matter",
+      "seoDescription": "Compare UK Candeo, Lightwave, Shelly and Aqara smart dimmers by neutral, load, form factor, companion fit, Zigbee, Matter and registered electrician assessment.",
+      "introduction": "Buy an in-wall smart dimmer only after a registered electrician confirms the actual circuit, approved load and fitting. UK and US products have different electrical and physical requirements. Electrical Safety First recommends a registered electrician for installation or repair. Do not open a switch box, assume wire role by colour, modify wiring or substitute earth for neutral. The products below are compared using documented regional manufacturer information, not independent electrical, flicker or safety tests.",
+      "buyingChecklist": [
+        "Ask a registered electrician to confirm neutral requirement, UK voltage, backbox/faceplate dimensions, actual fixture/driver and electrical load.",
+        "Check the exact leading/trailing type and minimum/maximum manufacturer load conditions. Do not choose by watts alone.",
+        "Identify one/two lighting channels versus multiple controls for the same circuit; use only exact approved companions.",
+        "Match platform, firmware, hub and Matter controller/Thread border router as required; do not assume generic interoperability.",
+        "Retain adequate conventional or emergency lighting and verify current model-specific recalls."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "No-neutral products are not wiring workarounds",
+          "body": "The Candeo RD1 family and Lightwave LP21MK2 are documented options for certain compatible cases without neutral, and Shelly Gen3 specifies a trailing-edge module with or without neutral. Aqara H2 EU lists options for neutral/no-neutral but its mechanical dimensions and UK installation must be confirmed. Only a registered electrician can determine whether an actual circuit is suitable.",
+          "points": [
+            "Do not substitute earth or infer conductor function from appearance. No-neutral does not mean it suits every circuit or lamp.",
+            "Lightwave manual lists differing minimum loads for with/without neutral; the electrician should verify precise load, approved components and circuit."
+          ],
+          "reference": {
+            "label": "Lightwave LP21 model-specific specifications",
+            "url": "https://support.lightwaverf.com/hubfs/New%20Installation%20Manuals%20%282026%29/Installation%20Manual%20Smart%20Dimmer%20%28L21L21WH%29.pdf?hsLang=en#page=4"
+          }
+        },
+        {
+          "heading": "UK physical fit, multiple gangs and two-way controls",
+          "body": "A two-gang plate controls two channels, not necessarily the same light from two different locations. Candeo RD1/RD1-Pro are designed to use named RD1C companion, explicitly not arbitrary third-party rotary dimmers or old C202 combinations. Aqara H2 EU uses a 55 mm frame system, which is not automatically compatible with UK wallboxes.",
+          "points": [
+            "Choose by the electrician’s confirmed fitting, actual channel count and supported companion configuration.",
+            "Never connect arbitrary primary dimmers together or adapt an unsupported component. Obtain the exact compatible pack and approved mounting."
+          ],
+          "reference": {
+            "label": "Candeo RD1-series companion compatibility support",
+            "url": "https://support.candeo.io/portal/en-gb/kb/articles/rd1-series-2-way-companion-dimmer-setup"
+          }
+        },
+        {
+          "heading": "Matter, Zigbee or proprietary hub",
+          "body": "Shelly Dimmer Gen3 manufacturer states Matter support from firmware 1.6.0 or later. Aqara H2 EU lists Thread/Matter and Zigbee options, with supported controller or hub requirements. Candeo RD1 is Zigbee; Lightwave uses its own Link Plus ecosystem. Matter compatibility is separate from electrical suitability.",
+          "points": [
+            "Check supported mode, exact firmware and controller. Do not assume cross-brand accessory pairing or feature parity across all platforms.",
+            "An approved smart bulb control mode can differ from load dimming; RD1-Pro has distinct supported modes. Do not put arbitrary smart bulbs on a load dimmer."
+          ],
+          "reference": {
+            "label": "Shelly manufacturer firmware and module details",
+            "url": "https://www.shelly.com/products/shelly-dimmer-gen3?country=GB"
+          }
+        },
+        {
+          "heading": "Load type and electrical safety",
+          "body": "LED lamps, their drivers and control types may differ. Verify maker limits under real conditions and compatible light type with a registered electrician. A lighting dimmer is not a general motor or appliance controller, and an approved hardware load rating is not a promise that it will dim every lamp without flicker.",
+          "points": [
+            "Do not modify mains wiring, use improvised components or try a bypass from an online guide. If circuit, load or product suitability is uncertain, stop and arrange professional review.",
+            "Consult local applicable requirements; Electrical Safety First describes differing rules for England/Wales, Scotland and Northern Ireland: https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/building-regulations/. Official product alerts: https://www.gov.uk/guidance/product-recalls-and-alerts."
+          ],
+          "reference": {
+            "label": "Electrical Safety First registered electrician guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/find-a-registered-electrician/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Candeo RD1 Zigbee Smart Rotary Dimmer",
+          "bestFor": "Compatible UK dimmable lighting with rotary controls and no-neutral provision",
+          "uk_identifier": "Candeo RD1 Zigbee Smart Rotary Dimmer C-ZB-RD1",
+          "pros": [
+            "Maker documents Zigbee 3.0, energy monitoring and leading/trailing type support",
+            "No neutral for many suitable installations; uses verified companion for two-way"
+          ],
+          "cons": [
+            "Not suitable for every circuit/load; fitting only by registered electrician",
+            "No ordinary third-party dimmer allowed as a companion"
+          ],
+          "verdict": "Compare where a registered electrician confirms fixture and exact RD1 compatibility.",
+          "source": "https://candeo.io/store/zigbee-smart-dimmer-switch-c-zb-rd1/",
+          "sourceNote": "Exact UK regional model/accessory C-ZB-RD1; documented manufacturer or regional distributor specification, not independent electrical testing. https://candeo.io/wp-content/uploads/2025/09/RD1-and-RD1-Pro-instructions.pdf",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Candeo RD1-Pro Zigbee 3-in-1 Smart Rotary Dimmer",
+          "bestFor": "Compatible smart lighting requiring a distinct supported control mode",
+          "uk_identifier": "Candeo RD1-Pro Zigbee 3-in-1 Smart Rotary Dimmer C-ZB-RD1P",
+          "pros": [
+            "Maker documents dimmer and decoupled smart-bulb control modes",
+            "Supports named RD1C companion with exact configuration"
+          ],
+          "cons": [
+            "Modes and actual circuits must be assessed by registered electrician; do not experiment",
+            "Smart bulb mode is not permission to use an arbitrary dimmer on a smart bulb"
+          ],
+          "verdict": "Compare if separate supported smart-bulb control is required.",
+          "source": "https://candeo.io/store/zigbee-dimmer-switch-rd1-pro/",
+          "sourceNote": "Exact UK regional model/accessory C-ZB-RD1P; documented manufacturer or regional distributor specification, not independent electrical testing. https://candeo.io/wp-content/uploads/2025/09/RD1-and-RD1-Pro-instructions.pdf",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Candeo RD1C Companion Rotary Dimmer",
+          "bestFor": "Existing compatible RD1 or RD1-Pro multi-location control",
+          "uk_identifier": "Candeo RD1C Companion Rotary Dimmer C-RD1C",
+          "pros": [
+            "Manufacturer lists exclusive compatibility with C-ZB-RD1/C-ZB-RD1P",
+            "Named physical companion, not a second independent Zigbee dimmer"
+          ],
+          "cons": [
+            "Not compatible with old C202 or arbitrary other dimmers",
+            "Mains-wired accessory; registered electrician installation only"
+          ],
+          "verdict": "Choose only when the precise RD1-series configuration is approved.",
+          "source": "https://candeo.io/store/companion-rotary-dimmer-c-rd1c/",
+          "sourceNote": "Exact UK regional model/accessory C-RD1C; documented manufacturer or regional distributor specification, not independent electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Candeo Zigbee Dimmer Switch Module",
+          "bestFor": "A suitable UK lighting circuit requiring a professional-fit module",
+          "uk_identifier": "Candeo Zigbee Dimmer Switch Module C-ZB-DM204",
+          "pros": [
+            "Manufacturer specifies support with or without neutral and compatible Zigbee hubs",
+            "Model listed for compatible LED and halogen loads; exact manufacturer limits apply"
+          ],
+          "cons": [
+            "Check backbox space, fixture, required phase and minimum load with registered electrician",
+            "Not a controller for arbitrary loads or motors"
+          ],
+          "verdict": "Compare only for an individually approved circuit and compatible hub.",
+          "source": "https://candeo.io/store/zigbee-dimmer-switch-module-c204/",
+          "sourceNote": "Exact UK regional model/accessory C-ZB-DM204; documented manufacturer or regional distributor specification, not independent electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Lightwave Smart Dimmer 1 Gang",
+          "bestFor": "One compatible UK lighting channel in Lightwave ecosystem",
+          "uk_identifier": "Lightwave Smart Dimmer 1 Gang LP21MK2",
+          "pros": [
+            "UK manufacturer identifies neutral optional on exact current model",
+            "Link Plus required for smart control; manual documents distinct minimum loads with/without neutral"
+          ],
+          "cons": [
+            "Verify compatible lamp, actual circuit and fitting; no assumption of universal dimming",
+            "Optional paid membership not needed for comparison; check base features"
+          ],
+          "verdict": "Compare if one compatible channel and Lightwave support fit.",
+          "source": "https://lightwaverf.com/collections/smart-dimmers/products/l21-smart-dimmer",
+          "sourceNote": "Exact UK regional model/accessory LP21MK2; documented manufacturer or regional distributor specification, not independent electrical testing. https://support.lightwaverf.com/hubfs/New%20Installation%20Manuals%20%282026%29/Installation%20Manual%20Smart%20Dimmer%20%28L21L21WH%29.pdf?hsLang=en#page=4",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Lightwave Smart Dimmer 2 Gang White",
+          "bestFor": "Two lighting channels where exact compatible fitting is approved",
+          "uk_identifier": "Lightwave Smart Dimmer 2 Gang White LP22MK2WH",
+          "pros": [
+            "Maker identifies exact UK two-gang model and Link Plus integration",
+            "Independent compatible channel controls in Lightwave ecosystem"
+          ],
+          "cons": [
+            "Two gangs are not equivalent to two locations controlling one light",
+            "Each channel load and wiring compatibility require registered electrician assessment"
+          ],
+          "verdict": "Compare if two independently controlled lighting circuits are needed.",
+          "source": "https://lightwaverf.com/collections/all/products/smart-dimmer-2-gang-white",
+          "sourceNote": "Exact UK regional model/accessory LP22MK2WH; documented manufacturer or regional distributor specification, not independent electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Lightwave Link Plus Hub",
+          "bestFor": "Compatible Lightwave system requiring remote/app and ecosystem controls",
+          "uk_identifier": "Lightwave Link Plus Hub L2 Smart Series",
+          "pros": [
+            "Current manufacturer-listed L2 hub for supported Lightwave devices",
+            "Compatible with listed Connect and Smart series devices"
+          ],
+          "cons": [
+            "Hub not a dimmer; verify generation and supported integrations",
+            "Do not assume cross-brand Zigbee, Matter or universal RF compatibility"
+          ],
+          "verdict": "Choose only for supported Lightwave devices needing a hub.",
+          "source": "https://lightwaverf.com/collections/smart-control/products/link-plus",
+          "sourceNote": "Exact UK regional model/accessory L2 Smart Series; documented manufacturer or regional distributor specification, not independent electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Shelly Dimmer Gen3",
+          "bestFor": "Compatible UK behind-switch module and supported Wi-Fi or Matter integration",
+          "uk_identifier": "Shelly Dimmer Gen3 S3DM-0A101WWL",
+          "pros": [
+            "UK delivery-region manufacturer lists exact model, trailing-edge dimming with/without neutral",
+            "Maker specifies Matter support from firmware 1.6.0 or later"
+          ],
+          "cons": [
+            "Minimum load and any approved accessory requirements need electrician assessment",
+            "Not interchangeable with separately named 0/1-10 V dimmer; confirm real driver and rating"
+          ],
+          "verdict": "Compare if exact supported dimming type and module fit are professionally confirmed.",
+          "source": "https://www.shelly.com/products/shelly-dimmer-gen3?country=GB",
+          "sourceNote": "Exact UK regional model/accessory S3DM-0A101WWL; documented manufacturer or regional distributor specification, not independent electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        },
+        {
+          "name": "Aqara Dimmer Switch H2 EU",
+          "bestFor": "Regional 220–240 V dimmer choice with compatible Matter over Thread or Zigbee",
+          "uk_identifier": "Aqara Dimmer Switch H2 EU KD-R01D",
+          "pros": [
+            "UK distributor lists 220–240 V, 50/60 Hz, rated dimmable LED/CFL up to 200 W",
+            "Maker documentation describes neutral/no-neutral options and compatible controller requirements"
+          ],
+          "cons": [
+            "55 mm EU frame and backbox depth must be checked specifically for UK fitting",
+            "Thread mode needs compatible Matter controller and border router; not an arbitrary smart-bulb dimmer"
+          ],
+          "verdict": "Compare only when a registered electrician confirms regional mechanical and load fit.",
+          "source": "https://www.aqara-shop.co.uk/product/aqara-dimmer-switch-h2/",
+          "sourceNote": "Exact UK regional model/accessory KD-R01D; documented manufacturer or regional distributor specification, not independent electrical testing. Exact UK distributor code https://www.easygatesdirect.co.uk/store/home-automation/aqara-home-automation/Aqara-Dimmer-Switch-H2",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Ask a registered electrician to confirm 230 V-compatible product, actual wiring/load, approved fitting and parts. No installation instructions or current stock/price claim."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does every no-neutral smart dimmer fit a UK wallbox?",
+          "answer": "No. A registered electrician must confirm the circuit, actual load, dimensions and exact manufacturer configuration. No-neutral is a model feature, not a wiring workaround."
+        },
+        {
+          "question": "Are a two-gang dimmer and a two-way dimmer the same?",
+          "answer": "No. Two gangs are two channels; two-way is control of the same light from different locations. Use the exact supported companion and fitting."
+        },
+        {
+          "question": "Can I use an arbitrary companion with the Candeo RD1?",
+          "answer": "No. The manufacturer specifies the C-RD1C for supported RD1/RD1-Pro arrangements, not another brand or old C202. Professional installation is required."
+        },
+        {
+          "question": "Does Matter guarantee compatibility with every dimmable LED?",
+          "answer": "No. Matter describes communication. Actual load, driver and dimmer type need separate professional verification."
+        },
+        {
+          "question": "Can I use the same US dimmer in the UK?",
+          "answer": "Do not assume compatibility. Electrical ratings, approvals and form factor may differ; choose a verified regional product with a registered electrician."
+        }
+      ]
+    },
+    {
+      "slug": "smart-landscape-lighting-us",
+      "title": "Smart Landscape Lighting US: Plug-In Spots, Path Lights and Outdoor Strips",
+      "category": "Smart Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare US Hue and Govee plug-in landscape lighting by light distribution, base kit vs extensions, app platform, cable geometry and safe component placement.",
+      "seoTitle": "Best Smart Landscape Lighting US: Hue, Govee and Plug-In Kits",
+      "seoDescription": "Compare US smart landscape lighting kits, spotlights, bollards and outdoor strips by fixture count, controller, power supply, weather ratings and path layout.",
+      "introduction": "Choose a smart landscape lighting system for the job the lights must perform. Spotlights highlight trees and walls; upright path fixtures illuminate an area; strips and ground lights trace an edge. A supplied low-voltage adapter is not automatically suitable outdoors merely because its lights are. This guide compares documented regional models, not hands-on light output, durability or weather testing. For fixed wiring or uncertain outlet suitability, use a qualified electrician. Solar lighting is a separate buying decision.",
+      "buyingChecklist": [
+        "Map actual accent positions and safe permanent path lighting separately; compare fixture count and beam placement.",
+        "Use a US-compatible complete kit; identify any separately required bridge or approved base supply.",
+        "Check each light, connector, control box and adapter rating and manufacturer placement rules. Never assume the highest IP rating covers the complete kit.",
+        "Check cable length, power location, compatible accessories and whether physical extension is explicitly supported.",
+        "Confirm manufacturer safety notices and current model-specific recall information before purchase; avoid improvised splicing or exposure to water."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Match the light pattern to the landscape",
+          "body": "Hue Lily and Govee Spotlights 2 are directional accent choices. Calla Large and Govee H7056 are path fixtures, while outdoor Flux strips and Ground Lights 2 are linear or low-level accents. Use adequate conventional lighting for stairs, access routes and safety-critical locations; decorative scenes and app control alone are not a safety guarantee.",
+          "points": [
+            "Look at position, spacing, shadows and glare rather than assuming a higher lumen figure compares directly across fixture types.",
+            "Use steady white light where clear visibility matters, with decorative color for optional effects."
+          ],
+          "reference": {
+            "label": "Govee H7056 exact pathway product",
+            "url": "https://us.govee.com/products/govee-outdoor-pathway-lights-2"
+          }
+        },
+        {
+          "heading": "Base kit and power location are buying decisions",
+          "body": "The Lily 3-pack includes the US supply; Calla Large is an extension requiring a compatible existing supply. Flux Outdoor comes with a low-voltage supply. Ground Lights 2 H7052/H7053 have an indoor-only adapter according to the US product specification table; H7053 has a central supply layout. Compare actual positions before buying.",
+          "points": [
+            "Use only explicitly compatible manufacturer components and respect system power and cable limits. Do not mix connectors, modify adapters or splice cables.",
+            "H7056 cannot be physically extended; its manufacturer requires the adapter to use the specified waterproof enclosure. Where outlet, routing or fixed wiring is uncertain, get a qualified electrician."
+          ],
+          "reference": {
+            "label": "Govee Ground Lights 2 US specifications",
+            "url": "https://us.govee.com/products/govee-outdoor-ground-lights-2"
+          }
+        },
+        {
+          "heading": "Control, ecosystem and weather claims",
+          "body": "Hue Lily and Calla require a compatible Hue Bridge. Govee Spotlights 2 and Pathway Lights 2 list Matter integration; this does not mean accessories from independent systems are electrically compatible. The controller, PSU and connectors may have lower weather protection than the lamps.",
+          "points": [
+            "Verify intended controller features, app reach, power and weather protection for every component; do not immerse or expose an indoor-only adapter outdoors.",
+            "Avoid pointing lights toward windows or wildlife habitats. Group lighting by use and choose appropriate schedules."
+          ],
+          "reference": {
+            "label": "Govee Spotlights 2 model page",
+            "url": "https://us.govee.com/products/govee-outdoor-spotlights-2"
+          }
+        },
+        {
+          "heading": "Check older Hue outdoor supplies before buying",
+          "body": "Signify documents a replacement program for affected 20 W and 40 W outdoor supplies sold from 2018 to 2021. Water leakage may create an electrical shock or fire risk. Check the exact affected part number and production code using official manufacturer instructions before buying older stock or continuing use.",
+          "points": [
+            "If affected or damaged, stop using the product and follow the manufacturer safety and replacement guidance. Do not handle an energized or wet supply.",
+            "Check current official US recall information: https://www.cpsc.gov/Recalls. No blanket claim that a product family is recall-free."
+          ],
+          "reference": {
+            "label": "Philips Hue outdoor PSU safety replacement program",
+            "url": "https://www.philips-hue.com/en-us/support/outdoor-power-supply"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Philips Hue Lily Outdoor Spot Light 3-Pack Base Kit",
+          "bestFor": "Accent lighting with included US low-voltage power supply and existing Hue Bridge",
+          "us_identifier": "Philips Hue Lily Outdoor Spot Light 3-Pack Base Kit 1746730V7",
+          "pros": [
+            "Three adjustable spotlights and included supply",
+            "Maker documents 100–127 V regional supply and Hue Bridge support"
+          ],
+          "cons": [
+            "Requires compatible Hue Bridge and approved outdoor power point",
+            "Check PSU safety replacement program and system expansion budget"
+          ],
+          "verdict": "Compare for a Hue household with three separate accent positions.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-lily-outdoor-spot-light-base-kit/1746730V7",
+          "sourceNote": "Exact US manufacturer-documented model 1746730V7; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Philips Hue Calla Large Outdoor Pedestal",
+          "bestFor": "Tall path accent for existing compatible Hue LowVolt system",
+          "us_identifier": "Philips Hue Calla Large Outdoor Pedestal 046677589387",
+          "pros": [
+            "Manufacturer lists larger pedestal with white/color LED and Hue Bridge",
+            "US regional page specifies 100–130 V system"
+          ],
+          "cons": [
+            "Extension light, not a standalone base kit; check compatible PSU",
+            "Not a substitute for required stair, emergency or security lighting"
+          ],
+          "verdict": "Compare only when the existing Hue supply, connectors and available power are approved.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-calla-large-outdoor-pedestal/046677589387",
+          "sourceNote": "Exact US manufacturer-documented model 046677589387; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Philips Hue Flux Outdoor Strip Light 16ft",
+          "bestFor": "Continuous edge lighting for a patio or landscape feature",
+          "us_identifier": "Philips Hue Flux Outdoor Strip Light 16ft 046677608088",
+          "pros": [
+            "Exact 16ft US outdoor strip with included low-voltage supply",
+            "Documented white/color control through Hue ecosystem"
+          ],
+          "cons": [
+            "Check actual continuous length and permitted mounting position",
+            "Do not assume indoor-strip extensions or connectors are compatible"
+          ],
+          "verdict": "Compare where a shorter linear accent fits without improvised joining.",
+          "source": "https://www.philips-hue.com/en-us/p/lightstrips-flux-outdoor-strip-light-16ft/046677608088",
+          "sourceNote": "Exact US manufacturer-documented model 046677608088; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Philips Hue Flux Outdoor Strip Light 33ft",
+          "bestFor": "Longer continuous outdoor linear accent",
+          "us_identifier": "Philips Hue Flux Outdoor Strip Light 33ft 046677608149",
+          "pros": [
+            "Maker lists 33ft strip with included low-voltage power supply",
+            "Designed for outdoor decorative white/color scenes"
+          ],
+          "cons": [
+            "Verify power supply location, cable reach and exact supported accessories",
+            "Not interchangeable with indoor Flux or neon models"
+          ],
+          "verdict": "Compare where the longer exact pack fits a single intended run.",
+          "source": "https://www.philips-hue.com/en-us/p/lightstrips-flux-outdoor-strip-light-33ft/046677608149",
+          "sourceNote": "Exact US manufacturer-documented model 046677608149; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Govee Outdoor Spotlights 2 2-Pack",
+          "bestFor": "Two focused landscape accents with Matter support",
+          "us_identifier": "Govee Outdoor Spotlights 2 2-Pack H7093",
+          "pros": [
+            "Maker lists two-light H7093 and RGBWIC control",
+            "Supported Govee app and Matter ecosystem"
+          ],
+          "cons": [
+            "Check controller and supply rating independently of lamp housing",
+            "Do not assume independent power or cross-kit connection"
+          ],
+          "verdict": "Compare for two planned accent points with safe accessible supply.",
+          "source": "https://us.govee.com/products/govee-outdoor-spotlights-2",
+          "sourceNote": "Exact US manufacturer-documented model H7093; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Govee Outdoor Spotlights 2 4-Pack",
+          "bestFor": "Four landscape accent positions in a single documented pack",
+          "us_identifier": "Govee Outdoor Spotlights 2 4-Pack H7094",
+          "pros": [
+            "US manufacturer lists four spotlights, stakes, control box and adapter",
+            "Maker lists Matter, Wi-Fi and Bluetooth; housing rating IP67"
+          ],
+          "cons": [
+            "Check every component rating and permitted placement; no immersion assumption",
+            "Actual lighting and app reach depend on site; not independently tested"
+          ],
+          "verdict": "Compare for a coordinated four-light pack rather than ad hoc splicing.",
+          "source": "https://us.govee.com/products/govee-outdoor-spotlights-2",
+          "sourceNote": "Exact US manufacturer-documented model H7094; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Govee Outdoor Pathway Lights 2 4-Pack",
+          "bestFor": "Four upright path fixtures with white and color control",
+          "us_identifier": "Govee Outdoor Pathway Lights 2 4-Pack H7056",
+          "pros": [
+            "Documented upper/lower lighting and 160 lm per lamp",
+            "Maker states Matter support and IP66 lamp construction"
+          ],
+          "cons": [
+            "Manufacturer states kit cannot be extended or spliced",
+            "Adapter must be used with manufacturer-specified waterproof enclosure"
+          ],
+          "verdict": "Compare only when four fixed fixtures and safe power placement meet the route.",
+          "source": "https://us.govee.com/products/govee-outdoor-pathway-lights-2",
+          "sourceNote": "Exact US manufacturer-documented model H7056; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Govee Outdoor Ground Lights 2 50ft",
+          "bestFor": "Low decorative path edges where indoor adapter location is feasible",
+          "us_identifier": "Govee Outdoor Ground Lights 2 50ft H7052",
+          "pros": [
+            "Maker specifies 50ft kit and IP67 ground lamps",
+            "App control and grouped scenes"
+          ],
+          "cons": [
+            "Manufacturer specification table restricts adapter to indoor use",
+            "Total length includes lead; outdoor lamp rating does not extend to supply"
+          ],
+          "verdict": "Compare only where a compliant indoor adapter and intended cable path can be arranged.",
+          "source": "https://us.govee.com/products/govee-outdoor-ground-lights-2",
+          "sourceNote": "Exact US manufacturer-documented model H7052; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        },
+        {
+          "name": "Govee Outdoor Ground Lights 2 100ft",
+          "bestFor": "Two 50ft ground-light runs with a central indoor adapter location",
+          "us_identifier": "Govee Outdoor Ground Lights 2 100ft H7053",
+          "pros": [
+            "Maker describes two 50ft runs around central adapter",
+            "IP67 ground light rating and app scenes"
+          ],
+          "cons": [
+            "Central adapter is indoor-use only according to manufacturer spec table",
+            "Do not splice or plan a cable across a walkway; not reliable safety lighting"
+          ],
+          "verdict": "Compare only when the central supply layout has a documented suitable indoor position.",
+          "source": "https://us.govee.com/products/govee-outdoor-ground-lights-2",
+          "sourceNote": "Exact US manufacturer-documented model H7053; ratings are manufacturer specifications, not independent tests.",
+          "availabilityNote": "Exact Amazon US model search; not a verified direct listing. Verify US power supply, complete kit, all component ratings, supported controller, safety alerts and current seller details."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are solar garden lights and plug-in smart lights the same choice?",
+          "answer": "No. Solar fixtures depend on available sunlight and battery capacity; these systems depend on a suitable US outlet and approved power supply. Choose based on the location and desired control."
+        },
+        {
+          "question": "Can I add more Hue fixtures to any starter kit?",
+          "answer": "Only compatible fixtures and approved accessories within the precise manufacturer power and cable limits. The Calla Large is an extension, not a standalone kit."
+        },
+        {
+          "question": "Can I join two Govee H7056 pathway kits physically?",
+          "answer": "No. The manufacturer states the H7056 cannot be extended or spliced. It supports app grouping of separate systems."
+        },
+        {
+          "question": "Does IP67 mean the adapter can stay outside?",
+          "answer": "No. Check each component separately. The Ground Lights 2 US specification table states the adapter is indoor-only."
+        },
+        {
+          "question": "Do landscape lights work as emergency lighting?",
+          "answer": "Do not rely on decorative smart lights for safety-critical illumination. Use adequate purpose-designed lighting and professional guidance."
+        }
+      ]
+    },
+    {
+      "slug": "smart-landscape-lighting-uk-buying-guide",
+      "title": "Smart Garden Lighting UK: Plug-In Spots, Bollards and Outdoor Strips",
+      "category": "Smart Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare exact UK Hue and Govee garden lighting kits, extension lights, power supplies and outdoor strips for patios, paths and accents, with component-level electrical safety.",
+      "seoTitle": "Best Smart Garden Lighting UK: Hue, Govee and LowVolt Kits",
+      "seoDescription": "Compare UK smart garden spotlights, bollards, Flux and OmniGlow strips and power supplies; check RCD protection, outdoor socket fit, controls and weather ratings.",
+      "introduction": "Garden lighting must match the space and the electrical arrangement, not merely a colour or IP label. This guide covers powered smart garden systems rather than self-contained solar lights. Electrical Safety First advises a registered electrician for mains-supplied outdoor lighting. Use only compatible, approved consumer kits with actual UK plug, RCD protection and socket suitability assessed. The models below are compared from regional documents, not hands-on illumination or durability testing.",
+      "buyingChecklist": [
+        "Separate path and step visibility from decorative accent lighting; consider glare and positions.",
+        "Match base kits, extension fixtures and approved supply capacity; the UK starter kit and extension are not interchangeable.",
+        "Confirm each component rating, UK plug and weather-protected socket fit with a registered electrician; no improvised adapters or cover modifications.",
+        "Match Hue Bridge or supported Matter control and actual signal reach; interoperability does not imply compatible electrical parts.",
+        "Check current OPSS safety alerts and manufacturer PSU replacement eligibility, particularly used or older inventory."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Spotlights, bollards and linear lights solve different jobs",
+          "body": "Lily and Lily XL provide directional accents. Calla pedestals create raised points near paths. Flux Outdoor and OmniGlow Outdoor are linear lighting alternatives; the manufacturer describes OmniGlow as diffused, while the product listings distinguish these from the indoor Flux range. Decorative lights alone are not a safety-critical access system.",
+          "points": [
+            "Choose a light distribution suitable for the location; avoid glare into neighbours’ windows and unnecessarily lighting wildlife habitats.",
+            "Keep adequate purpose-designed lighting for steps and paths; compare the actual visible effect rather than headline lumens alone."
+          ],
+          "reference": {
+            "label": "Philips Hue OmniGlow Outdoor product details",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-omniglow-outdoor-lightstrip-10m/8721103167125"
+          }
+        },
+        {
+          "heading": "UK supply and socket compatibility",
+          "body": "The Lily three-pack is a base kit with a supply; individual Lily and Calla models are extensions. The UK Hue 40W and 100W supplies are exact compatible accessories, with differing manufacturer capacity and cable conditions. A plug-in system does not remove the need for an appropriate electrical installation.",
+          "points": [
+            "Have a registered electrician confirm the protected UK outlet, plug body fit with its weather cover, approved capacity and intended location. Never modify protective equipment to make a plug fit.",
+            "Check individual source, controller, connector and fixture ratings. Govee H7093 UK description expressly restricts the adapter to indoor use; follow that restriction rather than assuming its fixture rating or less restrictive FAQ applies."
+          ],
+          "reference": {
+            "label": "Electrical Safety First outdoor lighting guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/lighting/outdoor-lighting/"
+          }
+        },
+        {
+          "heading": "Smart controls do not make hardware interchangeable",
+          "body": "Hue garden extensions are designed for their supported LowVolt system and Hue Bridge. Govee H7093 has documented Matter control. Smart home protocol compatibility is a separate issue from power supply, connectors and mounting.",
+          "points": [
+            "Use only manufacturer-approved configurations. Do not join or splice lights, use indoor-strip extensions outdoors or make wiring modifications.",
+            "Check actual app/hub requirements and schedule settings; retain useful local or conventional lighting where remote control is unavailable."
+          ],
+          "reference": {
+            "label": "Govee UK H7093 product description",
+            "url": "https://uk.govee.com/products/govee-outdoor-spotlights-2?variant=44666872201389"
+          }
+        },
+        {
+          "heading": "Older outdoor power supply replacement programme",
+          "body": "Philips Hue documents a safety programme for certain 20W and 40W outdoor supplies supplied from 2018 to 2021: water ingress may lead to shock or fire. Check exact regional part and production code against the official UK replacement page before buying used or older stock.",
+          "points": [
+            "If a supply is affected or damaged, stop using it and follow the official replacement advice; avoid touching wet or energised equipment.",
+            "Consult OPSS product alerts and recalls: https://www.gov.uk/guidance/product-recalls-and-alerts. This guide does not establish that any family is free of recalls."
+          ],
+          "reference": {
+            "label": "Philips Hue UK outdoor PSU replacement programme",
+            "url": "https://www.philips-hue.com/en-gb/support/outdoor-power-supply"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Philips Hue Lily Outdoor Spotlight 3-Pack Base Kit",
+          "bestFor": "Three directed garden accents for a compatible Hue Bridge",
+          "uk_identifier": "Philips Hue Lily Outdoor Spotlight 3-Pack Base Kit 1741830P7",
+          "pros": [
+            "Maker lists three spotlights with included LowVolt supply",
+            "Exact UK page specifies 220–240 V and adjustable light heads"
+          ],
+          "cons": [
+            "Hue Bridge required; verify plug fits the correctly protected socket without improvised adaptations",
+            "Check PSU replacement programme for affected older stock"
+          ],
+          "verdict": "Compare if three separate accent positions and compatible UK supply suit.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-outdoor-lily-spotlight-base-kit/1741830P7",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 1741830P7; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Lily Outdoor Spotlight Extension",
+          "bestFor": "A further standard-size accent on an existing compatible system",
+          "uk_identifier": "Philips Hue Lily Outdoor Spotlight Extension 1741530P7",
+          "pros": [
+            "UK maker distinguishes extension from base kit",
+            "Documented adjustable spotlight and Hue Bridge ecosystem"
+          ],
+          "cons": [
+            "No included PSU; check compatible supply and approved capacity",
+            "Cannot assume any other brand controller or connector fits"
+          ],
+          "verdict": "Choose only for an approved existing Hue LowVolt configuration.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-lily-outdoor-spot-light-extension/1741530P7",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 1741530P7; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Lily XL Outdoor Spotlight Extension",
+          "bestFor": "Larger focused accent where an existing approved supply can support it",
+          "uk_identifier": "Philips Hue Lily XL Outdoor Spotlight Extension 1746230P7",
+          "pros": [
+            "Maker describes larger spotlight and removable hood",
+            "Documented Hue Bridge and LowVolt extension design"
+          ],
+          "cons": [
+            "Different fixture size and load from standard Lily; not a base kit",
+            "Actual beam pattern and glare depend on placement; no independent comparison"
+          ],
+          "verdict": "Compare when the larger fixture and approved system capacity fit.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambience-lily-xl-outdoor-spot-light-extension/1746230P7",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 1746230P7; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Calla Outdoor Pedestal",
+          "bestFor": "Small path-edge pedestal for a compatible existing Hue system",
+          "uk_identifier": "Philips Hue Calla Outdoor Pedestal 1742030P7",
+          "pros": [
+            "UK manufacturer lists pedestal with colour and white illumination",
+            "Hue Bridge control in the LowVolt ecosystem"
+          ],
+          "cons": [
+            "Extension requires compatible power supply; confirm exact pack",
+            "Accent fixture not a guarantee of safe visibility on steps"
+          ],
+          "verdict": "Compare for a compact raised light position near a path.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-calla-outdoor-pedestal/1742030P7",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 1742030P7; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Calla Large Outdoor Pedestal",
+          "bestFor": "Raised path accent where more pedestal height is useful",
+          "uk_identifier": "Philips Hue Calla Large Outdoor Pedestal 1743730P7",
+          "pros": [
+            "Documented larger pedestal with integrated white and colour LED",
+            "UK manufacturer specifies Hue Bridge and extension system"
+          ],
+          "cons": [
+            "Requires approved compatible PSU and connector; not a starter kit",
+            "Consider glare and safe conventional path lighting separately"
+          ],
+          "verdict": "Compare if the larger physical profile is appropriate.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-calla-outdoor-pedestal/1743730P7",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 1743730P7; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Flux Outdoor Strip Light 5m",
+          "bestFor": "A shorter continuous outdoor linear accent",
+          "uk_identifier": "Philips Hue Flux Outdoor Strip Light 5m 8721103088994",
+          "pros": [
+            "Exact UK outdoor strip with supplied low-voltage power unit",
+            "Manufacturer lists white and colour scene control"
+          ],
+          "cons": [
+            "Confirm plug body fits protected UK socket while cover remains properly closed",
+            "Do not assume indoor Flux extensions are compatible outdoors"
+          ],
+          "verdict": "Compare if 5m is a suitable run and component positions fit.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-flux-outdoor-strip-light/8721103088994",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 8721103088994; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Flux Outdoor Strip Light 10m",
+          "bestFor": "Longer continuous outdoor linear accent",
+          "uk_identifier": "Philips Hue Flux Outdoor Strip Light 10m 8721103089236",
+          "pros": [
+            "Exact UK outdoor 10m kit; supplied LowVolt power supply",
+            "Supports Hue app and compatible smart control"
+          ],
+          "cons": [
+            "Verify actual cable/power location before choosing this size",
+            "Not interchangeable with the similarly named indoor 10m strip"
+          ],
+          "verdict": "Compare for a longer feature edge without joining unsupported pieces.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-flux-outdoor-strip-light-10-m/8721103089236",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 8721103089236; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue OmniGlow Outdoor Lightstrip 10m",
+          "bestFor": "Visible linear light where a diffused appearance is important",
+          "uk_identifier": "Philips Hue OmniGlow Outdoor Lightstrip 10m 8721103167125",
+          "pros": [
+            "Manufacturer describes continuous diffused appearance",
+            "UK 10m outdoor version and Hue app control"
+          ],
+          "cons": [
+            "Compare actual mounting and power equipment; different range from Flux",
+            "Do not infer extension, connector or power interchangeability"
+          ],
+          "verdict": "Compare if a directly visible linear light is preferable to a concealed accent.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-omniglow-outdoor-lightstrip-10m/8721103167125",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 8721103167125; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Outdoor Power Supply 40W",
+          "bestFor": "Approved compact supply for a compatible UK LowVolt system",
+          "uk_identifier": "Philips Hue Outdoor Power Supply 40W 8719514414099",
+          "pros": [
+            "Exact UK accessory with 40 W system rating",
+            "Maker lists compatible low-voltage outdoor Hue fixtures"
+          ],
+          "cons": [
+            "Check affected older PSU codes before purchase",
+            "Not for arbitrary garden lights; actual power and socket must be professionally approved"
+          ],
+          "verdict": "Choose only for documented compatible equipment and appropriate total load.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-outdoor-40w-power-supply/8719514414099",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 8719514414099; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Philips Hue Outdoor Power Supply 100W",
+          "bestFor": "Approved larger compatible UK system supply",
+          "uk_identifier": "Philips Hue Outdoor Power Supply 100W 8719514414273",
+          "pros": [
+            "Manufacturer lists UK plug, two output connectors and 100 W maximum",
+            "Designed for compatible Hue LowVolt outdoor fixtures"
+          ],
+          "cons": [
+            "Different physical size and model-specific cable/fixture limits",
+            "Do not infer compatibility with other brands or use improvised splits"
+          ],
+          "verdict": "Compare if the professionally assessed compatible layout requires larger capacity.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-outdoor-100w-power-supply/8719514414273",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory 8719514414273; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        },
+        {
+          "name": "Govee Outdoor Spotlights 2 2-Pack",
+          "bestFor": "Two accent points with documented Matter control and indoor supply",
+          "uk_identifier": "Govee Outdoor Spotlights 2 2-Pack H7093",
+          "pros": [
+            "UK manufacturer lists H7093 two-pack and Matter support",
+            "Separate app-controlled RGBWIC accents"
+          ],
+          "cons": [
+            "UK description restricts adapter to indoor use, despite other weather claims; follow stricter restriction",
+            "Check correct UK pack and exact current manufacturer instructions before purchase"
+          ],
+          "verdict": "Compare only with an appropriate indoor adapter position and approved routing.",
+          "source": "https://uk.govee.com/products/govee-outdoor-spotlights-2?variant=44666872201389",
+          "sourceNote": "Exact UK manufacturer-listed model/accessory H7093; documented specifications, no independent performance or weather testing.",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Confirm genuine UK mains plug and matching equipment, exact kit, component ratings, safety notices and seller details."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the UK Hue Lily extension the same as its base kit?",
+          "answer": "No. A base kit includes the supply; an extension requires an approved compatible existing supply and suitable available capacity."
+        },
+        {
+          "question": "Can an outdoor lighting plug prevent the socket cover closing?",
+          "answer": "Do not buy or use a configuration that compromises weather protection. A registered electrician should confirm actual plug and enclosure suitability."
+        },
+        {
+          "question": "Does the Govee H7093 adapter have the same outdoor rating as its lights?",
+          "answer": "Do not assume that. The UK product description says the adapter is for indoor use only; follow that restriction and the exact current manual."
+        },
+        {
+          "question": "Should I use a generic 24V supply for Hue outdoor lights?",
+          "answer": "No. Choose an explicitly compatible manufacturer supply and have the actual installation and system limits assessed."
+        },
+        {
+          "question": "Is an outdoor smart strip the same as the indoor Hue Flux strip?",
+          "answer": "No. Match the exact outdoor model, supply and compatible outdoor-rated accessories; never infer suitability from a similar name."
+        }
+      ]
+    },
+    {
+      "slug": "fridge-freezer-replacement-parts-uk-buying-guide",
+      "title": "Fridge Freezer Replacement Parts UK: Seals, Shelves, Hinges and Filters",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Choose exact UK refrigerator spares by model, E-Nr, serial, shelf location, hinge arrangement, filter type and professional repair diagnosis rather than generic dimensions.",
+      "seoTitle": "Fridge Freezer Parts UK: Door Seals, Shelves, Hinges & Filters",
+      "seoDescription": "Compare genuine UK Bosch and Samsung fridge freezer replacement parts by exact manufacturer compatibility, shelf position, filter code and professional diagnosis.",
+      "introduction": "The best replacement part is the one the appliance manufacturer identifies for the full model and production revision. A broken shelf or specified water filter is a different purchase from an electrical or cooling fault. This guide compares model-specific manufacturer-listed UK parts and explains how to identify the correct category before you order; no fit is guaranteed for an unspecified fridge. An appliance engineer should assess electrical, refrigeration and heavy-door faults.",
+      "buyingChecklist": [
+        "Record the model, serial and exact manufacturer reference such as Bosch E-Nr or Beko product number before shopping.",
+        "Match location and function as well as exact part number; check the official parts diagram or compatibility tool.",
+        "Distinguish flat and sliding integrated hinges; have an engineer assess heavy doors and alignment.",
+        "For dispenser filters, verify the exact cartridge and approved water supply; do not interchange similar-looking filters.",
+        "Use a qualified appliance engineer for sensor, electrical or refrigerant work; ensure food remains safely refrigerated during any fault."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Door seal, shelf and drawer location",
+          "body": "Bosch lists separate gasket codes 00200950 and 00248391; do not assume they are interchangeable. The 00665519 is a middle door tray, 00701672 is a refrigerator glass plate and 00743201 is a short freezer plate. A nominal dimension or colour cannot establish fit. Beko likewise uses product and serial information for the correct spare.",
+          "points": [
+            "Use the exact model and manufacturer parts drawing for location, revision and compatible trim. Do not improvise load-bearing shelf supports.",
+            "The appliance energy label does not identify a replacement seal or shelf. A new gasket cannot guarantee a specific kWh saving."
+          ],
+          "reference": {
+            "label": "Bosch fridge and freezer spare-parts finder",
+            "url": "https://www.bosch-home.co.uk/customer-service/spare-parts/fridges_and_fridge_freezers"
+          }
+        },
+        {
+          "heading": "Integrated door arrangements and replacement hinges",
+          "body": "The Bosch 00481147 is a two-piece flat hinge kit. Integrated appliances can have sliding or flat hinge arrangements. An appliance with reversible doors does not mean every hinge or seal can be fitted on either side. Incorrect fitting may cause door or cabinet damage.",
+          "points": [
+            "Get the manufacturer to confirm the exact E-Nr, hinge positions and part. Beko product-number catalogue: https://shop.beko.co.uk/spare-parts/fridge-freezer.",
+            "Use a qualified engineer for heavy doors, fittings and alignment; do not force or modify parts."
+          ],
+          "reference": {
+            "label": "Bosch exact flat hinge kit",
+            "url": "https://www.bosch-home.co.uk/en/product/00481147"
+          }
+        },
+        {
+          "heading": "Filter identity and water safety",
+          "body": "Bosch 11034151 UltraClarity and 11032518 UltraClarity Pro are distinct catalogue entries. Samsung identifies HAF-QIN/EXP and other filter types; the compatible cartridge depends on the full fridge model. Check the exact replacement schedule and compatibility in the manufacturer instructions.",
+          "points": [
+            "Avoid assuming all filters from a brand share the same connector. Verify the model and any officially documented replacement code; no current stock guarantee.",
+            "Use only with an appropriate approved drinking-water supply. Do not rely on a fridge filter to make unsafe water potable or infer unsupported contaminant performance."
+          ],
+          "reference": {
+            "label": "Samsung UK filter support",
+            "url": "https://www.samsung.com/uk/support/home-appliances/how-often-should-i-change-the-water-filter-in-my-samsung-refrigerator/"
+          }
+        },
+        {
+          "heading": "Temperature faults and food safety",
+          "body": "A listed sensor is not a diagnosis. Poor cooling could have several causes; an appliance engineer should identify the cause and exact replacement. The Food Standards Agency advises a fridge temperature from 0 to 5°C and freezer around −18°C. Do not rely solely on an indicated setting or a new replacement part when food safety is uncertain.",
+          "points": [
+            "Arrange professional repair for sensor, electrical, compressor or refrigerant issues. No electrical diagnosis, bypass or repair instructions are provided.",
+            "Keep food safely chilled and follow FSA guidance. Check relevant OPSS product notices by exact model: https://www.gov.uk/guidance/product-recalls-and-alerts."
+          ],
+          "reference": {
+            "label": "Food Standards Agency chilling guidance",
+            "url": "https://www.food.gov.uk/print/pdf/node/195"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Bosch Refrigerator Freezer Door Seal",
+          "bestFor": "An exact E-Nr-matched replacement door gasket",
+          "uk_identifier": "Bosch Refrigerator Freezer Door Seal 00200950",
+          "pros": [
+            "Bosch lists original refrigerator/freezer seal number",
+            "Manufacturer offers exact appliance compatibility lookup"
+          ],
+          "cons": [
+            "Do not infer fit by visual similarity or door width alone",
+            "A damaged door, hinge or appliance may require professional inspection"
+          ],
+          "verdict": "Choose only when the original model and precise part are confirmed.",
+          "source": "https://www.bosch-home.co.uk/en/product/00200950",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00200950. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Grey Refrigerator Door Seal",
+          "bestFor": "Compatible grey fridge door gasket replacement",
+          "uk_identifier": "Bosch Grey Refrigerator Door Seal 00248391",
+          "pros": [
+            "Maker identifies specific grey refrigerator seal",
+            "Exact part identifier available for comparison"
+          ],
+          "cons": [
+            "Not interchangeable with all fridge or freezer door seals",
+            "Confirm appliance revision and door position; no energy-saving promise"
+          ],
+          "verdict": "Compare against the manufacturer parts diagram before purchase.",
+          "source": "https://www.bosch-home.co.uk/en/product/00248391",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00248391. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Fridge Door Middle Shelf",
+          "bestFor": "Replacement of a compatible middle inner-door shelf",
+          "uk_identifier": "Bosch Fridge Door Middle Shelf 00665519",
+          "pros": [
+            "Manufacturer identifies original middle door tray",
+            "Exact part number supports model lookup"
+          ],
+          "cons": [
+            "A middle tray is not the main glass shelf or bottom bottle holder",
+            "Do not assume same width across models"
+          ],
+          "verdict": "Choose when the manufacturer identifies this exact location and part.",
+          "source": "https://www.bosch-home.co.uk/en/product/00665519",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00665519. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Refrigerator Glass Plate",
+          "bestFor": "A compatible main refrigerator glass shelf",
+          "uk_identifier": "Bosch Refrigerator Glass Plate 00701672",
+          "pros": [
+            "Original manufacturer-listed refrigerator glass plate",
+            "Model-number compatibility checker"
+          ],
+          "cons": [
+            "Does not include unspecified trims or clips",
+            "Do not fit cracked glass or substitute a makeshift shelf"
+          ],
+          "verdict": "Compare only after confirming intended shelf position and exact part.",
+          "source": "https://www.bosch-home.co.uk/en/product/00701672",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00701672. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Short Freezer Glass Plate",
+          "bestFor": "A compatible short freezer glass shelf",
+          "uk_identifier": "Bosch Short Freezer Glass Plate 00743201",
+          "pros": [
+            "Manufacturer lists freezer-specific short plate",
+            "Exact distinct spare-part code"
+          ],
+          "cons": [
+            "Not interchangeable with refrigerator shelves or long versions",
+            "Confirm precise appliance model and manufacturer fit"
+          ],
+          "verdict": "Choose for the exact matching freezer shelf location.",
+          "source": "https://www.bosch-home.co.uk/en/product/00743201",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00743201. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Fridge Freezer Flat Hinge 2pcs",
+          "bestFor": "Professionally assessed replacement of a compatible flat hinge pair",
+          "uk_identifier": "Bosch Fridge Freezer Flat Hinge 2pcs 00481147",
+          "pros": [
+            "Two-piece manufacturer spare pack",
+            "Maker identifies opposite top/bottom position hinges"
+          ],
+          "cons": [
+            "Flat hinge is not necessarily suitable for sliding-door integrated models",
+            "Heavy door handling and alignment require appropriate professional assessment"
+          ],
+          "verdict": "Compare only for confirmed model, mounting arrangement and required positions.",
+          "source": "https://www.bosch-home.co.uk/en/product/00481147",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 00481147. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch Refrigerator Temperature Sensor",
+          "bestFor": "A professionally diagnosed refrigerator sensor replacement",
+          "uk_identifier": "Bosch Refrigerator Temperature Sensor 12024176",
+          "pros": [
+            "Manufacturer explicitly identifies exact temperature sensor",
+            "Compatibility checked by E-Nr"
+          ],
+          "cons": [
+            "Temperature symptoms do not establish sensor failure",
+            "Electrical/refrigeration diagnosis and fitting by a qualified appliance engineer"
+          ],
+          "verdict": "Only buy if the engineer identifies the precise compatible part.",
+          "source": "https://www.bosch-home.co.uk/en/product/12024176",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 12024176. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch UltraClarity Fridge Water Filter",
+          "bestFor": "A compatible Bosch fridge dispenser filter",
+          "uk_identifier": "Bosch UltraClarity Fridge Water Filter 11034151",
+          "pros": [
+            "Exact manufacturer part and compatible-appliance lookup",
+            "Maker recommends replacement at six months for this filter"
+          ],
+          "cons": [
+            "Do not substitute UltraClarity Pro or other fittings without verification",
+            "Not a treatment for unsafe or untreated drinking water"
+          ],
+          "verdict": "Select only if the full appliance model specifies this cartridge.",
+          "source": "https://www.bosch-home.co.uk/en/product/11034151",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 11034151. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Bosch UltraClarity Pro Water Filter Cartridge",
+          "bestFor": "Compatible Pro cartridge where manufacturer specifies exact code",
+          "uk_identifier": "Bosch UltraClarity Pro Water Filter Cartridge 11032518",
+          "pros": [
+            "Manufacturer catalogue identifies UltraClarity Pro KSZ50UCP",
+            "Distinct from standard UltraClarity 11034151"
+          ],
+          "cons": [
+            "Similar name does not establish interchangeability",
+            "Check the precise filter model and approved water supply"
+          ],
+          "verdict": "Compare only if the manufacturer lists this specific Pro type.",
+          "source": "https://www.bosch-home.co.uk/en/product/cleaning-and-care/water-filters/for-fridge-freezers/11032518",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory 11032518. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        },
+        {
+          "name": "Samsung Genuine Water Filter HAF-QIN",
+          "bestFor": "Compatible Samsung refrigerator requiring HAF-QIN filter",
+          "uk_identifier": "Samsung Genuine Water Filter HAF-QIN HAF-QIN/EXP",
+          "pros": [
+            "Samsung UK identifies this exact cartridge and provides replacement guidance",
+            "Exact filter variant separate from HAF-CIN"
+          ],
+          "cons": [
+            "Not all Samsung models use this filter",
+            "Check current manufacturer replacement or successor and compatible model; no contaminant-removal claim"
+          ],
+          "verdict": "Select the exact cartridge only if Samsung confirms current compatibility.",
+          "source": "https://www.samsung.com/uk/home-appliance-accessories/accessory-filter-haf-qin-haf-qin-exp/",
+          "sourceNote": "Exact manufacturer-listed UK spare part/accessory HAF-QIN/EXP. Manufacturer model compatibility checker required; no claim of fit with arbitrary refrigerator or independent testing.",
+          "availabilityNote": "Exact Amazon UK part-number search, not verified direct listing. Check manufacturer model/serial/E-Nr compatibility and exact part revision before ordering; no current stock or price assertion."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I choose a replacement seal by dimensions alone?",
+          "answer": "No. Match full appliance model and revision, the correct door location and precise manufacturer part number."
+        },
+        {
+          "question": "Is a flat hinge compatible with all integrated fridge freezers?",
+          "answer": "No. Flat and sliding fittings are different arrangements. Ask a qualified appliance engineer and the manufacturer to confirm the correct part."
+        },
+        {
+          "question": "Can I use any Samsung or Bosch fridge water filter?",
+          "answer": "No. Verify the exact model-specific cartridge and compatible water supply; similar names do not prove fit."
+        },
+        {
+          "question": "Does a new temperature sensor fix a warm refrigerator?",
+          "answer": "Not necessarily. Poor cooling has multiple possible causes; a qualified appliance engineer should diagnose the fault and exact part before ordering."
+        },
+        {
+          "question": "Will a replacement seal guarantee lower annual energy use?",
+          "answer": "No specific energy saving can be guaranteed. Verify the correct gasket and appliance condition; the energy label does not identify spare-part compatibility."
+        }
+      ]
+    },
+    {
+      "slug": "countertop-reverse-osmosis-systems-us",
+      "title": "Countertop Reverse Osmosis Systems US: Tank-Fed, Carafe and Filter Choices",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare US countertop RO appliances by exact model, no-permanent-plumbing format, feed/waste handling, carafe size, replacement filter and verified certification scope.",
+      "seoTitle": "Best Countertop Reverse Osmosis US: AquaTru, Waterdrop & Bluevua",
+      "seoDescription": "Compare exact countertop RO models by refillable tanks, carafe size, filter costs, heating and certification scope. Choose using actual water-quality evidence.",
+      "introduction": "A countertop RO appliance can avoid permanent plumbing, but it is not a universal purifier. First review your public water report or arrange certified laboratory testing if required. CDC recommends choosing a treatment suited to the measured contaminant and following local health advice. Do not rely on this guide or a household filter to make unsafe or unknown water potable. We compare exact manufacturer documentation and practical ownership differences, not laboratory tests or medical outcomes.",
+      "buyingChecklist": [
+        "Confirm a suitable potable source and specific measured needs; observe any water advisory.",
+        "Match exact model, certification body and contaminant-reduction claim; a standard number or small pore size alone is insufficient.",
+        "Compare feed volume, wastewater handling, countertop space, carafe weight, power and replenishment workflow.",
+        "Match replacement cartridge identifiers, rated volume/time, cleaning and storage requirements; do not extend lifetime beyond the manufacturer limits.",
+        "Consider non-heated versus instant-hot models, scalding precautions and safe outlet suitability."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Countertop tanks versus a fixed undersink appliance",
+          "body": "A countertop machine takes suitable source water in a refillable reservoir, processes it and retains or discharges reject water according to the manufacturer design. It still needs countertop clearance, safe power, regular emptying and cleaning. A permanently plumbed under-sink system may suit larger demand, while a simple pitcher can be appropriate for documented taste/odour needs.",
+          "points": [
+            "For a rental, confirm whether the intended appliance needs a permanent modification; a countertop tank model and a faucet-mounted unit have different requirements.",
+            "Check actual carafe lift, water collection, feed/reject handling and peak household demand rather than trusting tank volume alone."
+          ],
+          "reference": {
+            "label": "Waterdrop K19 model comparison",
+            "url": "https://www.waterdropfilter.com/pages/countertop-ro-water-dispenser-instant-hot-k19"
+          }
+        },
+        {
+          "heading": "Separate certification scope from marketing",
+          "body": "NSF describes distinct standards: 42 aesthetic effects, 53 specific health-related reduction claims, 58 reverse osmosis, 401 certain emerging contaminants, and 372 materials lead content. AquaTru manufacturer data sheets cite IAPMO certification for named Classic and Carafe model families; verify the current exact model and required contaminant claim in the certifier listing before purchase.",
+          "points": [
+            "Bluevua lists NSF/ANSI 372 for materials; separate laboratory testing is not the same as certification for a particular contaminant-reduction claim.",
+            "Check current exact model and cartridge certification. Do not infer lead, arsenic, nitrate, PFAS or microbial removal from a general claim, TDS reading or pore size."
+          ],
+          "reference": {
+            "label": "NSF standards overview",
+            "url": "https://www.nsf.org/consumer-resources/articles/standards-water-treatment-systems"
+          }
+        },
+        {
+          "heading": "Filter spend, capacity and compatibility",
+          "body": "AquaTru Classic and Carafe have distinct filter sets; manufacturer sheets specify different volume intervals. Waterdrop WD-K19RF is listed for K19-S/H, not automatically other K19 variants. Bluevua lists exact ROPOT replacement components. Actual lifespan depends on source water and use.",
+          "points": [
+            "Compare complete approved filter costs at actual volume and required change interval, whichever comes first; check model-specific manuals and cleaning requirements.",
+            "RO efficiency must use comparable product-to-reject orientation and test conditions. For WaterSense use the official EPA exact product list: https://lookforwatersense.epa.gov/Products/Product-Search-Results-ReverseOsmosisSystems.html. Do not infer a label just from an advertised ratio."
+          ],
+          "reference": {
+            "label": "AquaTru official filter compatibility support",
+            "url": "https://support.aquatruwater.com/hc/en-us/articles/11077132606103-Do-all-AquaTru-Models-use-the-same-filters"
+          }
+        },
+        {
+          "heading": "Safe source-water use and advisories",
+          "body": "Do not use a home countertop appliance to override a boil-water, do-not-drink or do-not-use advisory. A laboratory measurement, public utility quality report and current health authority advice are more informative than taste or a TDS display. Follow local instructions and use safe alternative water when advised. Instant-hot models introduce a burn risk; follow manufacturer safeguards.",
+          "points": [
+            "Unknown or private well water may require testing and contaminant-specific professionally designed treatment; countertop RO is not a substitute for public health advice.",
+            "Check exact product safety notices, including any appliance heating or electrical alerts: https://www.cpsc.gov/Recalls. No product here is asserted to be recall-free."
+          ],
+          "reference": {
+            "label": "CDC guidance on selecting home water filters",
+            "url": "https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "AquaTru Classic Countertop Reverse Osmosis System",
+          "bestFor": "A documented countertop family with separate filter stages",
+          "us_identifier": "AquaTru Classic Countertop Reverse Osmosis System AT2000",
+          "pros": [
+            "Manufacturer performance sheet names AT2000 in the exact Classic family",
+            "Pre-filter, VOC filter and membrane have distinct replacement intervals"
+          ],
+          "cons": [
+            "Cold potable source-water only within manufacturer quality limits; no promise to treat unknown water",
+            "Verify present certification for exact model and cartridge, and space for feed/waste handling"
+          ],
+          "verdict": "Compare when current exact model performance sheet and filter availability fit.",
+          "source": "https://shop.aquatruwater.com/wp-content/uploads/2024/03/CounterTop_PerfDataSheet_07.23_HR_R1.pdf#page=1",
+          "sourceNote": "Exact US model AT2000; manufacturer specifications and data sheet, not independent testing by SmartPickHub.",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        },
+        {
+          "name": "AquaTru Carafe Countertop Reverse Osmosis System",
+          "bestFor": "Compact countertop design with distinct carafe filter family",
+          "us_identifier": "AquaTru Carafe Countertop Reverse Osmosis System AT100",
+          "pros": [
+            "Current manufacturer data sheet explicitly names AT100 family",
+            "Separate model-specific pre-filter/VOC and RO membrane replacement intervals"
+          ],
+          "cons": [
+            "Classic cartridges do not automatically fit Carafe; check correct model",
+            "Confirm source water and specific certified claims; no universal purification"
+          ],
+          "verdict": "Compare if smaller countertop format and approved replacement set meet need.",
+          "source": "https://shop.aquatruwater.com/wp-content/uploads/2025/01/AQT_PerfDataSheet_Carafe_10.24_R3_WEB-1-1.pdf#page=1",
+          "sourceNote": "Exact US model AT100; manufacturer specifications and data sheet, not independent testing by SmartPickHub. https://support.aquatruwater.com/hc/en-us/articles/11077132606103-Do-all-AquaTru-Models-use-the-same-filters",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        },
+        {
+          "name": "Waterdrop K19 Countertop RO System",
+          "bestFor": "A cold/ambient tank-fed countertop appliance without permanent plumbing",
+          "us_identifier": "Waterdrop K19 Countertop RO System WD-K19-S",
+          "pros": [
+            "Manufacturer specifies exact K19-S model and refillable tank",
+            "K19RF replacement filter and filter-life indicator identified"
+          ],
+          "cons": [
+            "Maker listing showed sold-out wording; confirm actual current supply",
+            "Do not assume any contaminant-specific certification from pore size or UV claims"
+          ],
+          "verdict": "Compare only if an exact supported unit and certified claims relevant to your water can be verified.",
+          "source": "https://www.waterdropfilter.com/a/s/products/countertop-ro-water-filter-system-wd-k19-s",
+          "sourceNote": "Exact US model WD-K19-S; manufacturer specifications and data sheet, not independent testing by SmartPickHub. https://www.waterdropfilter.com/pages/countertop-ro-water-dispenser-instant-hot-k19",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        },
+        {
+          "name": "Waterdrop K19 Instant Hot Countertop RO System",
+          "bestFor": "An intended point-of-use countertop model with water heating",
+          "us_identifier": "Waterdrop K19 Instant Hot Countertop RO System WD-K19-H",
+          "pros": [
+            "Exact US maker names K19-H and on-demand hot-water feature",
+            "Uses documented K19RF filter family"
+          ],
+          "cons": [
+            "Hot water introduces scalding risk; use safeguards and follow manufacturer instructions",
+            "Check suitable electrical outlet, exact source-water restrictions and certification claims"
+          ],
+          "verdict": "Compare only if heating is genuinely needed and household safety can be assured.",
+          "source": "https://www.waterdropfilter.com/products/countertop-ro-system-instant-hot-k19",
+          "sourceNote": "Exact US model WD-K19-H; manufacturer specifications and data sheet, not independent testing by SmartPickHub. https://www.waterdropfilter.com/pages/countertop-ro-water-dispenser-instant-hot-k19",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        },
+        {
+          "name": "Waterdrop K19 Countertop RO Replacement Filter",
+          "bestFor": "Matching existing K19-S or K19-H owners",
+          "us_identifier": "Waterdrop K19 Countertop RO Replacement Filter WD-K19RF",
+          "pros": [
+            "Named manufacturer replacement cartridge; maker lists K19-S and K19-H",
+            "Maker specifies time or volume limit; verify current model instructions"
+          ],
+          "cons": [
+            "Do not assume K19-SFK or N1 compatibility",
+            "Replacement does not prove certification or suitability for unsafe source water"
+          ],
+          "verdict": "Order only if exact model, approved cartridge and age/volume requirement match.",
+          "source": "https://www.waterdropfilter.com/products/replacement-for-k19-countertop-ro-system-wd-k19rf",
+          "sourceNote": "Exact US model WD-K19RF; manufacturer specifications and data sheet, not independent testing by SmartPickHub.",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        },
+        {
+          "name": "Bluevua ROPOT Countertop Reverse Osmosis System",
+          "bestFor": "Tank-fed countertop model with removable glass carafe",
+          "us_identifier": "Bluevua ROPOT Countertop Reverse Osmosis System RO100ROPOT",
+          "pros": [
+            "Manufacturer lists 60 oz borosilicate carafe",
+            "Exact RO100ROPOT designation supported by manufacturer spare-parts page"
+          ],
+          "cons": [
+            "Manufacturer cites NSF/ANSI 372 materials compliance; that is not independent specific contaminant reduction certification",
+            "Check separate reduction claims, actual exact configuration and replace filters as required"
+          ],
+          "verdict": "Compare for its removable carafe format only when required performance evidence is verified.",
+          "source": "https://bluevua.com/products/ropot-countertop-reverse-osmosis-water-system?collection=countertop-ro-system",
+          "sourceNote": "Exact US model RO100ROPOT; manufacturer specifications and data sheet, not independent testing by SmartPickHub. https://bluevua.com/products/bluevua-ro100ropot-ro1ooropotuv-pp-filter",
+          "availabilityNote": "Exact Amazon US model search, not a confirmed listing. Verify exact model, local current seller, replacement filter configuration and current contaminant-specific certification with certifier; no stock or safety guarantee."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a countertop RO machine need plumbing?",
+          "answer": "Tank-fed models can avoid permanent plumbing, but require suitable source water, power, feed and reject water handling and regular upkeep."
+        },
+        {
+          "question": "Does NSF/ANSI 372 certify lead removal?",
+          "answer": "No. It addresses lead content of materials. Look for exact model-specific reduction claims under an appropriate standard."
+        },
+        {
+          "question": "Can I swap AquaTru Classic and Carafe filter cartridges?",
+          "answer": "No assumption of interchangeability. Manufacturer support identifies a smaller Carafe filter family; order the exact approved cartridge."
+        },
+        {
+          "question": "Can a countertop RO machine make untreated well water safe?",
+          "answer": "Do not assume so. Arrange appropriate testing, consult local health authorities and use the treatment and safe-water instructions they recommend."
+        },
+        {
+          "question": "Does low TDS prove that filtered water is safe?",
+          "answer": "No. A TDS reading is not a comprehensive chemical or microbial safety test and does not establish specific contaminant reduction."
         }
       ]
     }
