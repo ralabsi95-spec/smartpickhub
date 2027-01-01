@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4132,
+    "productCount": 4140,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -64114,12 +64114,12 @@
       "title": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
       "category": "Consumer Electronics",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "summary": "Compare eleven UK beginner filament printers by nominal volume, physical workspace, factory enclosure, automatic levelling and exact colour package.",
       "seoTitle": "Beginner 3D Printers UK | Larger Parts or Four Colours?",
-      "seoDescription": "Compare the Neptune 4, Neptune 4 Plus and Centauri Carbon 2 Combo for hobby projects. Check usable workspace, file transfer and the CANVAS bundle.",
+      "seoDescription": "Compare 11 UK FDM 3D printers for ordinary hobby projects: build volume, open or enclosed frame, auto levelling, working space and colour bundle.",
       "introduction": "A tray with four colour-coded compartments offers two routes. Print separate inserts on a Neptune and assemble them, or use the Carbon 2 Combo to change colours during a print. If the tray has to span 280 mm in one piece, the Plus has the largest bed here.",
       "buyingChecklist": [
         "Measure the design in its intended orientation and leave room for supports or an extra border.",
@@ -64163,6 +64163,32 @@
           "reference": {
             "label": "ELEGOO Centauri Carbon 2 Combo specifications",
             "url": "https://uk.elegoo.com/products/centauri-carbon-2-combo"
+          }
+        },
+        {
+          "heading": "Physical setup and ventilation",
+          "body": "Ender-3 V3 Plus lists300×300×330mm nominal volume but requires its actual motion envelope. Adventurer 5M and 5M Pro share220mm cube volume, not the same frame. Kobra S1 has a250mm enclosed cube; factory enclosure is not a guarantee of clean air.",
+          "points": [
+            "Set up in an effectively ventilated, supervised workspace, not cramped sleeping space.",
+            "Measure bed motion, spool and cable clearance or enclosed door opening.",
+            "Follow exact model manual and keep children/pets away."
+          ],
+          "reference": {
+            "label": "NIOSH 3D printing safety",
+            "url": "https://www.cdc.gov/niosh/bulletin/2024/safe-3d-printing.html"
+          }
+        },
+        {
+          "heading": "Base printer versus colour bundles",
+          "body": "AD5X integrates four-colour IFS but 5M/5M Pro are distinct. SPARKX i7 Autofill CFS Mini is not multicolour, while compatible Color Combo CFS Lite is separately specified. K2 Combo includes CFS; Kobra S1 ACE Pro is separate from base.",
+          "points": [
+            "Verify kit name, approved material/spool and regional plug/voltage.",
+            "Check nominal volume against actual ordinary craft/object footprint.",
+            "Avoid performance comparisons based only on maximum quoted speed."
+          ],
+          "reference": {
+            "label": "Creality K2 Combo UK exact model",
+            "url": "https://store.creality.com/uk/products/creality-k2-combo-3d-printer"
           }
         }
       ],
@@ -64217,6 +64243,142 @@
           "source": "https://uk.elegoo.com/products/centauri-carbon-2-combo",
           "sourceNote": "ELEGOO regional specifications for ELEGOO Centauri Carbon 2 Combo, checked 2026-12-31.",
           "availabilityNote": "Amazon UK model search only. Check the revision, local power requirements and bundle against the seller’s photos and list."
+        },
+        {
+          "name": "Creality Ender-3 V3 SE FDM 3D Printer",
+          "bestFor": "Open frame for compact hobby footprint",
+          "pros": [
+            "220×220×250mm nominal build volume",
+            "CR Touch bed levelling/auto Z offset, direct drive, SD card; maker PLA/PETG/TPU"
+          ],
+          "cons": [
+            "Allow full bed movement, cable and spool clearance",
+            "Check exact supplied UK plug and manufacturer setup"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/ender-3-v3-se-3d-printer?country=GB&currency=GBP",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality Ender-3 V3 SE FDM 3D Printer UK"
+        },
+        {
+          "name": "Creality Ender-3 V3 Plus FDM 3D Printer",
+          "bestFor": "Larger nominal open-frame build size",
+          "pros": [
+            "300×300×330mm maker build volume",
+            "One-click auto levelling, USB/Wi-Fi, ordinary PLA/PETG maker listed"
+          ],
+          "cons": [
+            "Measure full operating envelope rather than build size alone",
+            "Supervised ventilated workspace, no speed/quality comparison"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/ender-3-v3-plus-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality Ender-3 V3 Plus FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge Adventurer 5M FDM 3D Printer",
+          "bestFor": "Open frame CoreXY ordinary craft option",
+          "pros": [
+            "220×220×220mm nominal volume, automatic levelling",
+            "Manufacturer lists PLA/PETG; regional rated hardware must be checked"
+          ],
+          "cons": [
+            "Factory standard is open; optional enclosure does not make it 5M Pro",
+            "No ABS-series claim for base; proper ventilation required"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/adventurer-5m-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge Adventurer 5M FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge Adventurer 5M Pro FDM 3D Printer",
+          "bestFor": "Factory enclosed filament model",
+          "pros": [
+            "220×220×220mm nominal size, automatic levelling, replaceable nozzle",
+            "Maker1.75mm FDM and PLA/PETG; included HEPA and carbon"
+          ],
+          "cons": [
+            "Filtration is not clean-air or unattended-use guarantee",
+            "Confirm actual supplied voltage, clearances and source control"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/adventurer-5m-pro-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge Adventurer 5M Pro FDM 3D Printer UK"
+        },
+        {
+          "name": "Flashforge AD5X FDM 3D Printer",
+          "bestFor": "Integrated four-colour IFS for ordinary craft items",
+          "pros": [
+            "220×220×220mm volume, one-click auto levelling",
+            "IFS4 colours, PLA/PETG, TPU95A single-colour only in maker guidance"
+          ],
+          "cons": [
+            "Base enclosure is optional; IFS not interchangeable with 5M/5M Pro",
+            "Check material and spool restrictions, exact kit and local power"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.flashforge.com/products/ad5x-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Flashforge AD5X FDM 3D Printer UK"
+        },
+        {
+          "name": "Creality SPARKX i7 FFF 3D Printer",
+          "bestFor": "Larger build format with separate bundle choices",
+          "pros": [
+            "260×260×255mm nominal build, auto levelling, USB/Wi-Fi",
+            "Body470×423×456mm, spool holder height680mm, maker PLA/PETG/TPU"
+          ],
+          "cons": [
+            "CFS Mini Autofill differs from multicolour CFS Lite Color Combo",
+            "Confirm exact bundle & spool/working clearance; no capacity claim for optional accessories"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/sparkx-i7-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality SPARKX i7 FFF 3D Printer UK"
+        },
+        {
+          "name": "Creality K2 Combo Enclosed FDM 3D Printer",
+          "bestFor": "Enclosed 260mm cube and bundled CFS",
+          "pros": [
+            "260×260×260mm nominal, automatic levelling, USB/2.4GHz Wi-Fi",
+            "Base404×436×545mm; Combo adds CFS, maker PLA/PETG"
+          ],
+          "cons": [
+            "K2 is not Pro or Plus; base no active chamber heating",
+            "Check actual spool/door/ventilation clearance and supplied regional kit"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://store.creality.com/uk/products/creality-k2-combo-3d-printer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Creality K2 Combo Enclosed FDM 3D Printer UK"
+        },
+        {
+          "name": "Anycubic Kobra S1 Enclosed CoreXY FDM Printer",
+          "bestFor": "Enclosed 250mm cube, separate ACE package",
+          "pros": [
+            "250×250×250mm, LeviQ3 levelling/Z offset",
+            "Maker PLA/PETG/TPU; USB print-only, slicer/app; ACE Pro separate"
+          ],
+          "cons": [
+            "TPU direct feed only per maker, not through ACE; exact package varies",
+            "Ventilation required; no unattended or performance claim"
+          ],
+          "verdict": "Ordinary household and craft items only. Verify exact UK model/plug, approved material and supplier instructions, full working envelope and ventilated supervised area; keep hot/moving parts away from children and pets. No performance or safety guarantee.",
+          "source": "https://uk.anycubic.com/collections/fdm-3d-printer/products/kobra-s1",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Anycubic Kobra S1 Enclosed CoreXY FDM Printer UK"
         }
       ],
       "faqs": [
@@ -64227,6 +64389,10 @@
         {
           "question": "Can an enclosed model go in any spare room?",
           "answer": "No. An enclosure helps manage the print environment. Consider emissions, ventilation, clearances and supervision before choosing a room. This guide covers adult-operated filament printers only."
+        },
+        {
+          "question": "Are all automatic levelling printers ready to print without supervision?",
+          "answer": "No. Follow manufacturer setup and first-layer checks, use appropriate ventilation and keep hot and moving components clear during supervised operation."
         }
       ]
     },
