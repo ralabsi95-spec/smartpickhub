@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1885,
+    "productCount": 1891,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -21828,7 +21828,7 @@
       "title": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare eight regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
@@ -21919,6 +21919,30 @@
           ],
           "reference": {
             "label": "Electrical Safety First extension lead guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
+          }
+        },
+        {
+          "heading": "UK energy plugs: choose exact model and integration",
+          "body": "Aqara Power Plug H2 UK SP-P07E and RGB SP-P07D document dual Zigbee/Thread operation; Meross MSS315 UK and US versions and Tapo P110/P110MA UK have different regional hardware and platform capabilities. Shelly Plus Plug UK documents Wi-Fi power measurement. Decide whether you need usage history, supported local control or simply scheduled low-risk lights.",
+          "points": [
+            "Check current controller and app exposure; the maker’s app may report data that another Matter app does not. A recorded kWh figure or tariff estimate is not guaranteed bill savings.",
+            "Meross has a specific recall for EU MSS315MAKIT batch numbers 51080b2302 and 5108032303, not a blanket claim about all market versions. Verify official recall applicability by exact batch: https://www.meross.com/en-gc/explore/recall-mss315/22."
+          ],
+          "reference": {
+            "label": "Aqara Power Plug H2 UK specification",
+            "url": "https://www.aqara.com/en/product/power-plug-h2-uk/"
+          }
+        },
+        {
+          "heading": "Do not select a smart plug by a high amp rating alone",
+          "body": "A smart plug adds another connection in the electrical path. The manufacturer’s rated maximum does not override its load-type restrictions or the appliance manual. This guide does not recommend remote or unattended operation of portable heaters, tumble dryers, cooking equipment or other heat-producing/high-inrush loads. Use suitable ordinary compatible lights and electronics instead.",
+          "points": [
+            "Electrical Safety First advises never leaving portable heaters unattended and avoiding extension leads; dryer guidance recommends a suitable wall outlet. https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/heating-cooling/portable-heaters/; https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-appliances/tumble-dryers/.",
+            "Check appliance and accessory manuals, exact regional product version and authorised safety guidance; do not stack adapters or assume auto-off provides fire protection. Ask a registered electrician about high-load or fixed equipment. TP-Link UK load guidelines: https://www.tp-link.com/uk/support/faq/3814/."
+          ],
+          "reference": {
+            "label": "Electrical Safety First extension safety",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
           }
         }
@@ -22065,6 +22089,109 @@
           "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p304m/",
           "sourceNote": "UK manufacturer lists 250 V rating, 13 A maximum load in total and UKCA/CE; confirm exact instructions and appliance limits. Do not treat the marketing watt rating at 250 V as an allowable load at every voltage. No independent safety, surge or meter test.",
           "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim."
+        },
+        {
+          "name": "Aqara Power Plug H2 UK",
+          "bestFor": "Compatible UK indoor table lamps and low-risk energy monitoring",
+          "uk_identifier": "Aqara Power Plug H2 UK SP-P07E",
+          "pros": [
+            "Manufacturer lists exact SP-P07E and dual Thread/Zigbee mode",
+            "Power monitoring and supported automation functions"
+          ],
+          "cons": [
+            "Matter feature exposure varies with controller and mode",
+            "13A label does not establish appliance-specific suitability; no unattended heater use"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.aqara.com/en/product/power-plug-h2-uk/",
+          "sourceNote": "Official UK product https://www.aqara.com/en/product/power-plug-h2-uk/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "Aqara Power Plug H2 UK RGB",
+          "bestFor": "Compatible UK indoor low-risk appliance with RGB status indication",
+          "uk_identifier": "Aqara Power Plug H2 UK RGB SP-P07D",
+          "pros": [
+            "Exact SP-P07D documented model and power monitoring",
+            "Supports compatible Thread Matter or Zigbee mode"
+          ],
+          "cons": [
+            "Check actual RGB variant and platform compatibility",
+            "Do not use as overload safety device or unattended heater switch"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.aqara.com/en/product/power-plug-h2-uk-rgb/",
+          "sourceNote": "Official UK product https://www.aqara.com/en/product/power-plug-h2-uk-rgb/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "Meross MSS315 Matter Smart Plug with Energy Monitor",
+          "bestFor": "Compatible regional indoor low-risk power and energy meter",
+          "uk_identifier": "Meross MSS315 UK Matter energy monitor 13A",
+          "pros": [
+            "UK and US manufacturer pages identify different market versions",
+            "Meross app documents historical energy monitoring"
+          ],
+          "cons": [
+            "EU MSS315MAKIT-specific recall exists; verify actual variant and batch before use",
+            "Matter third-party energy-reporting support differs; no high-load guarantee"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.meross.com/en-gc/smart-plug/matter-smart-plug/164",
+          "sourceNote": "Official UK product https://www.meross.com/en-gc/smart-plug/matter-smart-plug/164 and separate US specification https://www.meross.com/en-gc/smart_plug_and_switch/matter-smart-plug/175. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance.",
+          "us_identifier": "Meross MSS315 US Matter energy monitor"
+        },
+        {
+          "name": "Shelly Plus Plug UK",
+          "bestFor": "Compatible low-risk UK connected device and local-platform selection",
+          "uk_identifier": "Shelly Plus Plug UK power metering WiFi",
+          "pros": [
+            "Official UK product documents Wi-Fi and Bluetooth connectivity, power measurement",
+            "Manufacturer describes overheat protection; control ecosystem options"
+          ],
+          "cons": [
+            "Protection does not replace safe load selection; check model firmware/platform support",
+            "Indoor regional plug; no universal Home Assistant feature claim"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.shelly.com/products/shelly-plus-plug-uk?country=GB",
+          "sourceNote": "Official UK product https://www.shelly.com/products/shelly-plus-plug-uk?country=GB. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P110 UK Energy Monitoring Smart Plug",
+          "bestFor": "Simple Wi-Fi low-risk load monitoring without assuming Matter",
+          "uk_identifier": "TP-Link Tapo P110 UK v1.20 energy monitoring",
+          "pros": [
+            "Official UK product documents 2.4GHz Wi-Fi and energy monitoring",
+            "UK datasheet v1.20 lists model-specific ceiling and motor limitations"
+          ],
+          "cons": [
+            "Not P110M Matter variant; no guarantee of integration",
+            "Do not use with high-inrush or unattended heat-producing appliances"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110/",
+          "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P110MA UK Matter Energy Monitoring Smart Plug",
+          "bestFor": "Compatible UK Matter Wi-Fi smart plug choice",
+          "uk_identifier": "TP-Link Tapo P110MA UK v1 Matter energy monitoring",
+          "pros": [
+            "Exact UK v1 product and documented energy data",
+            "Current UK product security support documentation"
+          ],
+          "cons": [
+            "Distinct from P110 and P110M hardware; check specific app options",
+            "Metering does not make a high-load appliance suitable"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/",
+          "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
         }
       ],
       "faqs": [
