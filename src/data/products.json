@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2773,
+    "productCount": 2781,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20909,10 +20909,10 @@
       "title": "Smart Door Locks UK: Euro Cylinder, Multipoint and Nightlatch Compatibility",
       "category": "Smart Home Security",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven UK smart locks for compatible cylinders, multipoint handles and nightlatches, including authorised retrofit, replacement and separate keypad options.",
+      "summary": "Compare 15 UK smart locks and compatible keypad accessories by exact cylinder, multipoint handle or latch system, authorized access, local/remote ecosystem, battery and emergency egress.",
       "seoTitle": "Smart Door Locks UK: Euro Cylinder, Multipoint and Retrofit",
       "seoDescription": "Compare seven UK smart locks by door type, lift-to-lock requirements, key/keypad access, hub needs, battery and safe authorised entry.",
       "introduction": "UK doors often use different hardware from a US deadbolt. A Euro-profile cylinder, lift-to-lock multipoint system and timber-door nightlatch are different purchase decisions. Choose only a documented suitable product for your particular door; preserving appropriate hardware, insurer requirements and emergency exit comes before app convenience. This is a source-led consumer comparison for authorised households, not independent tests or lock-defeat advice.",
@@ -21002,6 +21002,42 @@
           "reference": {
             "label": "London Fire Brigade security door guidance",
             "url": "https://www.london-fire.gov.uk/media/7159/gn_11_lf_format.pdf#page=5"
+          }
+        },
+        {
+          "heading": "What kind of UK door hardware is compatible?",
+          "body": "Nuki Go and Aqara U200 Lite use specified supported retrofit cylinders; Yale L2 Lite UK explicitly excludes split spindle and automatic-engage multipoint locks. Ultion Nuki systems include their specific cylinder and handle/escutcheon solution rather than generic retrofit. A lift-to-lock door can still require manual handle action; no listed smart module guarantees engagement.",
+          "points": [
+            "Identify exact Euro, oval, rim or other lock and whether manufacturer permits the door hardware. Wood, composite or uPVC alone cannot establish fit.",
+            "Ask a qualified locksmith or relevant door specialist to verify authorized compatibility, especially for a fire-rated or shared entrance."
+          ],
+          "reference": {
+            "label": "Yale UK exact L2 Lite compatibility guidance",
+            "url": "https://yalehome.co.uk/support/support-for-linus-l2-lite/"
+          }
+        },
+        {
+          "heading": "Guest access, keys and local versus remote operation",
+          "body": "Nuki Go, Yale L2 Lite, SwitchBot Ultra and Ultion Nuki Go differ in power, local Bluetooth/Thread, native Wi-Fi activation and optional bridges. Yale Fingerprint and Nuki Keypad 2 NFC are separate accessories, not standalone locks. Remote access and mobile wallet support depend on exact platform, hub, device and service terms.",
+          "points": [
+            "Confirm who is authorized to administer the system and revoke temporary credentials appropriately.",
+            "Keep approved emergency exit and key options; verify actual cylinder/lock compatibility and local versus remote operation rather than relying on an app label."
+          ],
+          "reference": {
+            "label": "Nuki Smart Lock Go UK exact configuration",
+            "url": "https://nuki.io/en-gb/products/smart-lock-go?chooser=true&sku=221148"
+          }
+        },
+        {
+          "heading": "Rental, flat entrance and fire-door considerations",
+          "body": "For England, official fire-door guidance describes relevant responsibilities for flat entrance doors, including retaining fire-resisting door performance and agreement or knowledge of the Responsible Person when changes are made. Requirements differ by location and building. Obtain necessary landlord/owner permission and professional fire-door or locksmith assessment before alterations.",
+          "points": [
+            "Do not obstruct escape or change approved hardware without appropriate permission and competent fitting.",
+            "Matter or keyless access is not a security guarantee; auto-lock/unlock settings and compatible hardware must be verified with authorised occupants."
+          ],
+          "reference": {
+            "label": "England government official fire door guidance",
+            "url": "https://www.gov.uk/government/publications/fire-safety-england-regulations-2022-fire-door-guidance/fire-safety-england-regulations-2022-fire-door-guidance"
           }
         }
       ],
@@ -21124,6 +21160,142 @@
           "source": "https://nuki.io/en-gb/products/smart-lock-ultra",
           "sourceNote": "UK exact Universal Cylinder kit, distinct from Ultra Nordics and Pro 5th Gen. Manufacturer lists included cylinder https://nuki.io/en-gb/products/universal-cylinder-2nd-generation. No certification of installed assembly or independent security test.",
           "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
+        },
+        {
+          "name": "Nuki Smart Lock Go 221148 UK",
+          "uk_identifier": "Nuki Smart Lock Go 221148 UK UK",
+          "bestFor": "Interior retrofit with conditional remote access",
+          "pros": [
+            "Fits specified compatible Euro or UK oval/key/thumbturn types via maker checker",
+            "Battery power, local Bluetooth, native Wi-Fi remote activation has one-time charge; Matter/Thread requires compatible platform"
+          ],
+          "cons": [
+            "Approved compatible emergency-function cylinder and egress essential",
+            "Do not assume integrated keypad or universal material fit"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://nuki.io/en-gb/products/smart-lock-go?chooser=true&sku=221148",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://nuki.io/en/products/product-details/smart-lock-go-compatibility-guide.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Yale Linus Smart Lock L2 Lite UK",
+          "uk_identifier": "Yale Linus Smart Lock L2 Lite UK UK",
+          "bestFor": "Sheltered interior retrofit and optional remote bridge",
+          "pros": [
+            "Exact UK lift-to-lock compatibility; excludes split spindle and auto-engage multipoint configurations",
+            "Manual interior button, Bluetooth and Matter-over-Thread via suitable controller; optional ConnectX bridge"
+          ],
+          "cons": [
+            "No built-in Wi-Fi; keypad separate",
+            "Timed auto-lock not proof of physical door closure; professional cylinder assessment"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://yalehome.co.uk/yale-linus-l2-lite-smart-lock/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://yalehome.co.uk/support/support-for-linus-l2-lite/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aqara Smart Lock U200 Lite UK",
+          "uk_identifier": "Aqara Smart Lock U200 Lite UK UK",
+          "bestFor": "Retrofit compatible cylinder and rechargeable power",
+          "pros": [
+            "Approved Euro/selected Scandi emergency-function cylinders, some listed UK lift-lever configurations",
+            "Rechargeable removable battery, NFC cards/stickers and Bluetooth proximity"
+          ],
+          "cons": [
+            "No included keypad/fingerprint; not a rim-lock solution",
+            "Matter controller and Thread border router for supported ecosystem/remote controls"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://www.aqara.com/eu/product/smart-lock-u200-lite",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aqara.com/eu/news-eu-2/aqara-smart-lock-u200-lite-bringssmart-access-control-to-more-european-households/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "SwitchBot Lock Ultra UK",
+          "uk_identifier": "SwitchBot Lock Ultra UK UK",
+          "bestFor": "Retrofit with rechargeable and backup battery options",
+          "pros": [
+            "Indoor compatible mortise/adapter module, rechargeable main pack and separate backup",
+            "Manual interior thumbturn, Bluetooth; optional compatible keypad"
+          ],
+          "cons": [
+            "Hub needed for supported remote, voice and Matter functions",
+            "Do not assume UK multi-point handle lift or guaranteed runtime"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://uk.switch-bot.com/products/switchbot-lock-ultra",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ultion Nuki 2025 smart lock UK",
+          "uk_identifier": "Ultion Nuki 2025 smart lock UK UK",
+          "bestFor": "Specific cylinder/handle replacement system",
+          "pros": [
+            "Specific Ultion cylinder and compatible fitting configuration",
+            "Rechargeable battery, built-in Wi-Fi remote, physical key and manual interior dial"
+          ],
+          "cons": [
+            "Not generic retrofit to arbitrary cylinder; professional fit checker",
+            "Compatible lift-to-lock handle still manually operated; no automatic handle lift"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://www.ultion-lock.co.uk/product/ultion-nuki-2025/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ultion Nuki Go smart lock UK",
+          "uk_identifier": "Ultion Nuki Go smart lock UK UK",
+          "bestFor": "Specific cylinder system with optional keypad",
+          "pros": [
+            "Specific Ultion cylinder with optional handle; physical key and interior thumbturn",
+            "Optional keypad/time-limited guest access, separate door sensor; Matter ecosystem support"
+          ],
+          "cons": [
+            "Manufacturer native Wi-Fi remote activation fee; compatible Matter route requires ecosystem equipment",
+            "Check exact door approval, lock hardware and emergency egress"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://www.ultion-lock.co.uk/ultion-nuki/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Yale Smart Keypad 2 Fingerprint UK accessory",
+          "uk_identifier": "Yale Smart Keypad 2 Fingerprint UK accessory UK",
+          "bestFor": "PIN/fingerprint add-on for supported Yale locks",
+          "pros": [
+            "Compatible supported Yale configurations, up to ten fingerprints per manufacturer",
+            "PIN/fingerprint and guest-code features through compatible lock/app"
+          ],
+          "cons": [
+            "Accessory only, not a lock or universal cylinder replacement",
+            "Verify exact supported model and authorized guest permissions"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://yalehome.co.uk/yale-smart-keypad-2-fingerprint/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://yalehome.co.uk/linus-lite-matt-black-and-smart-fingerprint-keypad/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Nuki Keypad 2 NFC 221197 UK accessory",
+          "uk_identifier": "Nuki Keypad 2 NFC 221197 UK accessory UK",
+          "bestFor": "PIN/fingerprint/mobile wallet accessory",
+          "pros": [
+            "Compatible Matter-enabled Nuki Ultra/Pro/Go/4th-generation configurations per maker",
+            "Selected wallet/device and hub requirements"
+          ],
+          "cons": [
+            "Accessory only; not a complete lock",
+            "Do not assume every phone/wallet, platform or lock generation works"
+          ],
+          "verdict": "Use only on an authorized door with confirmed compatible lock type, cylinder/handle geometry and approved fire/egress hardware. Obtain owner/landlord and relevant door approval where needed. Qualified locksmith/fire-door specialist must verify fit and escape. No lock bypass, security or universal material fit claims.",
+          "source": "https://nuki.io/en-gb/products/keypad-2-nfc?chooser=true&sku=221197",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
