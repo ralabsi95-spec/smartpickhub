@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
+import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
 const all = JSON.parse(fs.readFileSync(new URL('../src/data/products.json', import.meta.url))).guides;
 const bySlug = slug => all.find(g => g.slug === slug);
 const get = slug => getMarketShoppingChoices(bySlug(slug), all);
@@ -52,3 +53,14 @@ const mockGuide = {slug:'unreleased-widget-us', products:[{name:'US widget',us_i
 const draft = {slug:'unreleased-widget-uk-buying-guide',publicationStatus:'draft',editorialStatus:'Needs review',products:[{name:'Draft Widget UK',uk_identifier:'Widget UK model'}]};
 assert.equal(getMarketShoppingChoices(mockGuide,[mockGuide,draft])[1].kind,'category');
 console.log('Market shopping choices passed for ' + all.length + ' catalogue guides, including mixed, paired, unmatched, legacy and unpublished cases.');
+
+const held = all.flatMap(g => g.products).find(p => p.name === 'Branch Ergonomic Chair standard US');
+assert.ok(held?.us_identifier, 'original affiliate identifier retained');
+assert.ok(productSafetyHold(held)?.source.includes('cpsc.gov'));
+assert.equal(productSafetyHold({name:'Branch Ergonomic Chair Pro'}), null, 'do not widen recall scope');
+const alternatives = getMarketShoppingChoices({slug:'mock-us-uk',products:[held,{name:'Documented US alternative',us_identifier:'safe alternative US'},{name:'UK alternative',uk_identifier:'UK alternative'}]}, []);
+assert.equal(alternatives[0].productName, 'Documented US alternative');
+for (const g of all) {
+  const selected = getMarketShoppingChoices(g, all);
+  assert.ok(selected.every(c => c.productName !== held.name), 'held product never selected in quick actions');
+}
