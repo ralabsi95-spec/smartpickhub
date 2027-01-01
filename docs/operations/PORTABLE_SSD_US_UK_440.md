@@ -1,0 +1,3 @@
+# PORTABLE SSD US UK 440 — portable-ssd-external-storage-us-uk
+
+8 exact additional records; 15 exact expansions; 15 prior candidate dispositions {'mapped': 1, 'qualified': 10, 'held': 4}. Cohort456 eight exact new records including UK retailer corroboration for EU OWC specs. Samsung T7 Touch legacy referenced, not a new affiliate record; no peak/sustained, data retention, waterproof, stock or price guarantee. Apple storage docs https://support.apple.com/en-gb/102116 and https://support.apple.com/en-gb/119914. Candidate377/3002,1895US/1792UK,377 covers,18100 raw/8133 independently qualified. No spend.
