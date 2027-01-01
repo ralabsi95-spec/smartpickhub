@@ -58,7 +58,8 @@ const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
 const holds = products.map(productSafetyHold).filter(Boolean);
-const brief = getDecisionBrief(guide).filter(choice => !productSafetyHold({name:choice.model}));
+type DecisionBriefChoice = { model: string; decision: string; detail: string; source: string };
+const brief = (getDecisionBrief(guide) as DecisionBriefChoice[]).filter(choice => !productSafetyHold({name:choice.model}));
 const markets = [
   products.some((product) => product.us_identifier) && 'US',
   products.some((product) => product.uk_identifier) && 'UK'
