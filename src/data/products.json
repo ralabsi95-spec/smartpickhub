@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2376,
+    "productCount": 2384,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17468,10 +17468,10 @@
       "title": "Video Doorbells UK & US: Battery, Wired, Local Storage and Subscription Choices",
       "category": "Smart Home & Security",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five video doorbells for ordinary front-door visitor communication. Choose battery versus wired power, indoor chime, local event storage, paid history and narrow privacy-conscious field of view.",
+      "summary": "Compare video doorbells for US and UK entrances, with distinct regional power and chime requirements, battery versus wired or Ethernet, local recording, event history and privacy.",
       "seoTitle": "Video Doorbells UK & US: Battery, Wired and Local Storage Compared",
       "seoDescription": "Compare eufy, Tapo, Ring, Google Nest and Reolink video doorbells. Check chimes, local vs cloud event history, resolution, Wi-Fi, power and privacy.",
       "introduction": "A video doorbell is different from a general outdoor security camera: it needs to work at the entrance where someone presses the button, notify you or ring indoors, and suit the view of your own doorstep. Before buying, check whether you can use battery power, compatible existing wiring or a manufacturer-supported adapter, and decide whether you need saved event clips or just live answering. A product’s advertised resolution and battery life cannot guarantee real-world video, detection or security. This comparison uses official model and feature documentation; no hands-on testing is claimed.",
@@ -17548,6 +17548,30 @@
           "reference": {
             "label": "UK ICO home CCTV guidance",
             "url": "https://ico.org.uk/for-the-public/home-cctv-systems/"
+          }
+        },
+        {
+          "heading": "Existing chime, power supply and continuous recording are separate decisions",
+          "body": "eufy C31 supports removable battery and a compatible wired supply; US documentation lists 16–24VAC 10–40VA, while the battery remains inserted. C30 is battery-only and does not ring an existing wired chime. UK D235 and US D225 have distinct product specifications; TP-Link specifies an existing traditional chime may work only in compatible hardwired mode with Always-On off, while continuous mode bypasses it.",
+          "points": [
+            "Reolink Battery Doorbell 2nd Gen has compatible existing mechanical chime in its specified battery mode, but different Wired Power Mode requirements. 24/7 recording is standalone only; Home Hub/NVR event recording is distinct. Confirm actual regional model and use qualified electrical help when supply is uncertain.",
+            "Reolink PoE black uses Ethernet rather than Wi-Fi, with supported PoE/power; the old mechanical chime is not compatible. Check permitted routing, network access and compatible indoor chime. Never improvise mains wiring."
+          ],
+          "reference": {
+            "label": "TP-Link regional existing chime and power compatibility",
+            "url": "https://www.tp-link.com/uk/support/faq/3972/"
+          }
+        },
+        {
+          "heading": "Local recording, event history and privacy-conscious view",
+          "body": "Tapo D210 v1 supports microSD up to 512GB or optional Tapo Care; eufy C30/C31 local microSD up to 128GB or compatible HomeBase. Reolink PoE black provides local microSD up to 256GB and supported network storage. Google US wired third-generation includes six hours of short event previews, not six hours of continuous recording; continuous history requires the specified paid plan.",
+          "points": [
+            "Aqara US G410 chime hub supports local microSD up to 512GB and radar presence feature, with an included wedge. Do not assume every platform offers the same live view, event recording, subscription or chime behavior.",
+            "Check privacy zones, audio settings and actual field of view; keep capture limited to your own entrance, avoid common/private neighbouring areas, and obtain any required permission. A local card does not mean all features keep data on-device."
+          ],
+          "reference": {
+            "label": "Google Nest wired third generation US specifications",
+            "url": "https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US"
           }
         }
       ],
@@ -17641,6 +17665,150 @@
           "source": "https://reolink.com/gb/product/reolink-video-doorbell-wifi/?attribute_pa_version=1-packwhite",
           "sourceNote": "Reolink UK and US official WiFi product/spec comparison distinguish white and black camera modes, WiFi and PoE and local card storage.",
           "availabilityNote": "Regional exact model search, not verified Amazon listing. Confirm generation, regional model number, power/chime support, local storage configuration, subscription terms and seller before purchasing."
+        },
+        {
+          "name": "eufy Video Doorbell C31",
+          "bestFor": "Battery removable with regional wired option",
+          "pros": [
+            "2K 2048×1536, removable 6500mAh battery",
+            "Local microSD up to 128GB or supported HomeBase; US wired 16–24VAC 10–40VA"
+          ],
+          "cons": [
+            "Battery remains installed; 24/7 mode requires supported wiring and bypasses old chime",
+            "MiniBase T8023 no 24/7; cloud features may send thumbnails; no color night vision"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://uk.eufy.com/products/t8223311",
+          "sourceNote": "Official regional maker evidence: https://uk.eufy.com/products/t8223311; https://www.eufy.com/us/products/t8223111",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "eufy C31 T8223311 video doorbell UK",
+          "us_identifier": "eufy C31 T8223111 video doorbell US"
+        },
+        {
+          "name": "eufy Video Doorbell C30",
+          "bestFor": "Battery-only doorbell for compatible wireless alert",
+          "pros": [
+            "2K with built-in 5000mAh battery; local microSD up to 128GB",
+            "Compatible HomeBase and specified chime/smart speaker configurations"
+          ],
+          "cons": [
+            "Not removable battery; cannot ring existing wired chime",
+            "Not all eufy chimes or HomeKit compatible; check exact setup"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://uk.eufy.com/products/t8224311",
+          "sourceNote": "Official regional maker evidence: https://uk.eufy.com/products/t8224311; https://www.eufy.com/products/t8224111",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "eufy C30 T8224311 video doorbell UK",
+          "us_identifier": "eufy C30 T8224111 video doorbell US"
+        },
+        {
+          "name": "TP-Link Tapo D210 v1 video doorbell",
+          "bestFor": "2.4GHz battery kit and local storage",
+          "pros": [
+            "2K 3MP 2304×1296, built-in 6400mAh battery",
+            "Indoor chime included per model pack, microSD up to 512GB or optional Tapo Care"
+          ],
+          "cons": [
+            "Confirm v1 not v2; network and storage configuration affects delivery",
+            "Person alert and spotlight location do not assure detection"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-d210/",
+          "sourceNote": "Official regional maker evidence: https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-d210/; https://www.tp-link.com/us/smart-home/smart-doorbell/tapo-d210/v1/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "TP Link Tapo D210 v1 video doorbell UK",
+          "us_identifier": "TP Link Tapo D210 v1 video doorbell US"
+        },
+        {
+          "name": "TP-Link Tapo D225 v1 video doorbell",
+          "bestFor": "US battery or wired continuous mode",
+          "pros": [
+            "2K QHD, 2.4GHz Wi-Fi; local microSD up to 512GB or optional cloud",
+            "US v1 data sheet documents 8–24VAC 10–40VA or supported 9–24VDC ≥10W"
+          ],
+          "cons": [
+            "Different from D235 UK; exact chime/Always-On mode requirements",
+            "Check exact version and appropriate qualified electrical installation"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-d225/v1/",
+          "sourceNote": "Official regional maker evidence: https://www.tp-link.com/us/home-networking/cloud-camera/tapo-d225/v1/; https://static.tp-link.com/upload/product-overview/2026/202605/20260507/Tapo%20D225%201.6_Datasheet.pdf#page=7",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "TP Link Tapo D225 v1 video doorbell US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Reolink Video Doorbell PoE black",
+          "bestFor": "Ethernet instead of weak Wi-Fi",
+          "pros": [
+            "5MP 2560×1920 4:3 black version; Ethernet, PoE or supported 12–24VAC/24VDC",
+            "Local microSD up to 256GB, compatible NVR/FTP/NAS; local event recording without internet"
+          ],
+          "cons": [
+            "No Wi-Fi; existing mechanical chime does not ring, compatible Reolink Chime needed",
+            "Black and white image shape/detection features differ; verify actual camera field"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://reolink.com/gb/product/reolink-video-doorbell-poe/",
+          "sourceNote": "Official regional maker evidence: https://reolink.com/gb/product/reolink-video-doorbell-poe/; https://reolink.com/us/product/reolink-video-doorbell-poe/?attribute_pa_version=1-packblack",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "Reolink Video Doorbell PoE black UK",
+          "us_identifier": "Reolink Video Doorbell PoE black US"
+        },
+        {
+          "name": "Reolink Battery Video Doorbell second generation",
+          "bestFor": "Battery event mode or supported wired continuous mode",
+          "pros": [
+            "2K 4MP 2048 square, 2.4/5GHz Wi-Fi, microSD up to 512GB",
+            "Battery event clips; compatible mechanical chime under specified transformer range"
+          ],
+          "cons": [
+            "Wired Power Mode continuous recording standalone only; Home Hub/NVR event only",
+            "Older chimes V1/V2 incompatible; verify 8–24VAC battery chime vs 16–24VAC/24VDC wired mode"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://business.reolink.com/gb/product/reolink-video-doorbell-2nd-gen/",
+          "sourceNote": "Official regional maker evidence: https://business.reolink.com/gb/product/reolink-video-doorbell-2nd-gen/; https://reolink.com/us/product/reolink-video-doorbell-2nd-gen/?attribute_pa_version=1-packblack; https://support.reolink.com/articles/60553722670617-FAQs-Reolink-Battery-Video-Doorbell-2nd-Gen/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "Reolink Battery Video Doorbell 2nd Gen UK",
+          "us_identifier": "Reolink Battery Video Doorbell 2nd Gen US"
+        },
+        {
+          "name": "Google Nest Doorbell wired third generation",
+          "bestFor": "US square 2K wired and paid continuous history",
+          "pros": [
+            "2048 square, 2.4/5GHz Wi-Fi, 16–24VAC 10–40VA 50/60Hz",
+            "Included chime connector for compatible wired chime; Google Home app"
+          ],
+          "cons": [
+            "Included six hours of 10s event previews, not continuous recording",
+            "Up to ten days continuous history only with eligible paid Advanced plan; US exact model only"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US",
+          "sourceNote": "Official regional maker evidence: https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "Google Nest Doorbell wired 3rd Gen US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Aqara Doorbell Camera Hub G410",
+          "bestFor": "US replaceable AA or supported wired camera with local hub",
+          "pros": [
+            "Six replaceable AA alkaline or supported 12–24VAC/DC; 2K",
+            "Separate chime hub with local microSD up to 512GB; radar presence feature and included wedge"
+          ],
+          "cons": [
+            "HomeKit Secure Video requires eligible iCloud+ for that feature; local storage separate",
+            "Verify exact regional kit and platform features; no identity or detection guarantee"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.aqara.com/us/product/doorbell-camera-hub-g410/",
+          "sourceNote": "Official regional maker evidence: https://www.aqara.com/us/product/doorbell-camera-hub-g410/; https://www.aqara.com/en/product/doorbell-camera-hub-g410-specs/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "Aqara Doorbell Camera Hub G410 US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
