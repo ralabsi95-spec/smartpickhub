@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2312,
+    "productCount": 2321,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17119,12 +17119,12 @@
       "title": "Portable Air Conditioners US: SACC, Dual-Hose, Window Fit and Room Cooling",
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US portable air conditioners from compact to larger DOE-rated options. Check actual SACC, hose layout, window fit, drainage, electrical rating and energy guidance.",
+      "summary": "Compare 12 US portable air conditioners and two exact OEM replacement hoses. Check DOE SACC, cooling or heating mode, hose layout, window fit, drainage and electrical rating.",
       "seoTitle": "Portable Air Conditioners US: SACC, Dual Hose and Window Fit",
-      "seoDescription": "Compare five US portable AC models from 5,300 to 12,000 DOE-rated BTU. Choose SACC, hose type, compatible window kit, drainage and power requirements.",
+      "seoDescription": "Compare US portable air conditioners from 5,300 to 12,000 DOE SACC BTU, including inverter and heat models. Choose window kit, hose revision and power.",
       "introduction": "A portable floor-standing air conditioner can be useful when a permitted outdoor exhaust route is available but a conventional window unit is impractical. It still needs a suitable window or other manufacturer-approved exterior exhaust opening and compatible power. In the US, compare the published DOE seasonally adjusted cooling capacity (SACC), rather than assuming the larger legacy ASHRAE BTU figure represents the same cooling. This is a comparison of US manufacturer specifications, not independent performance, noise or room-temperature testing.",
       "buyingChecklist": [
         "Measure the room and note exposure to sunlight, ceiling height and heat sources. Compare SACC and manufacturer room guidance rather than choosing by maximum legacy BTU alone.",
@@ -17199,6 +17199,42 @@
           "reference": {
             "label": "FTC consumer energy guidance",
             "url": "https://consumer.ftc.gov/articles/how-save-money-heating-and-cooling-your-home"
+          }
+        },
+        {
+          "heading": "Match minimum window opening, integrated hose and exact part revision",
+          "body": "Whynter ARC-122DS and ARC-122DHP list a 6.5-inch-wide panel spanning 20–56 inches, while ARC-1030WN and ARC-1230WN/ WNH list a 9.5-inch-wide panel spanning 28–82 inches. These are kit dimensions rather than a universal window fit. Compare the actual opening and orientation with the manual, including window track depth and safe egress.",
+          "points": [
+            "ARC-1030WN manufacturer lists its exact integrated hose extension up to 47 inches, ARC-WK-TYPENEX slide bars and ARC-FIL-3MTYPEM filter. Do not use a generic hose extension or adapt mismatched connectors.",
+            "OEM ARC-EH-TYPE-S is 5.0 inches, while ARC-EH-TYPE-101 is 5.9 inches; both have specific revision-dependent compatibility lists. LG LP1025WHSM replacement window kit is COV32525501. Confirm exact unit and part revision, not just the nominal diameter."
+          ],
+          "reference": {
+            "label": "Whynter ARC-1030WN model and exact replacement parts",
+            "url": "https://whynter.com/product/whynter-arc-1030wn-12000-btu-dual-hose-portable-ac/"
+          }
+        },
+        {
+          "heading": "Cooling-only versus heat-capable models, connected controls and drainage",
+          "body": "Whynter ARC-122DS/DHP both list 7,000 DOE SACC and 12,000 ASHRAE cooling, but DHP also lists a 10,000 ASHRAE heating mode. ARC-1230WN and WNH both list 12,000 SACC and 14,000 ASHRAE cooling, but only WNH has heat and manufacturer specifies heating when ambient temperature is above 41°F. Neither heating capacity nor operation should be extrapolated below its supported conditions.",
+          "points": [
+            "LG LP0626PGSF lists 6,000 SACC cooling and ThinQ; LP1025WHSM lists 10,200 SACC cooling plus heat and ThinQ. ARC-1230WN lists NetHome Plus app controls; verify network/app conditions.",
+            "Check the exact manual for dehumidifying and heating drain requirements, tank warnings, grounding and clearances. The ARC-122DS/DHP separate hose design and ARC-1030WN/1230WN/WNH integrated dual path are not interchangeable. No promise of drain-free operation."
+          ],
+          "reference": {
+            "label": "Whynter ARC-1230WNH model heat conditions",
+            "url": "https://whynter.com/product/whynter-arc-1230wnh-14000-btu-dual-hose-inverter-portable-ac-heater/"
+          }
+        },
+        {
+          "heading": "Check an exact used model for recalls and installation instructions",
+          "body": "The CPSC 2017 recall covers LG LP0711WNR and LP0813WNR, plus LP0814WNR with specified serial prefixes. Those are distinct from the two LG models compared here. Check the current CPSC recall listing for the exact model and serial; absence from this one notice does not establish safety.",
+          "points": [
+            "Do not buy or use a recalled unit contrary to the official remedy. Consult the exact manufacturer manual for an appropriate grounded outlet and verify an uncertain circuit with an electrician.",
+            "Manufacturer ratings and app controls are not proof of independent cooling performance. Keep intake/exhaust paths clear, and follow the manufacturer-specified permitted configuration."
+          ],
+          "reference": {
+            "label": "CPSC exact LG portable AC model recall",
+            "url": "https://www.cpsc.gov/Recalls/2017/LG-Electronics-Recalls-Portable-Air-Conditioners"
           }
         }
       ],
@@ -17287,6 +17323,159 @@
           "source": "https://www.midea.com/us/store/cooling-and-heating/portable-air-conditioners/midea-duo-14-000-btu-heats---cools-up-to-550-sq--ft--smart-inver.map14hs1tbl",
           "sourceNote": "Midea US MAP14HS1TBL product page documents 12,000 DOE, heat and dual-hose design; no unrelated window model or fixed energy claim.",
           "availabilityNote": "Exact US model search, not a verified Amazon listing. Confirm US electrical rating, current model/suffix, window kit contents, EnergyGuide, recall status, local warranty and seller. No price or stock assertion."
+        },
+        {
+          "name": "Whynter ARC-122DS dual hose portable air conditioner",
+          "us_identifier": "Whynter ARC-122DS dual hose portable air conditioner US",
+          "bestFor": "Compact 7,000 SACC cooling-only appliance",
+          "pros": [
+            "12,000 ASHRAE / 7,000 SACC, separate intake/exhaust hoses",
+            "115V 60Hz, maximum 1200W/10.5A per manual; listed kit 6.5 inch wide, 20–56 inch span"
+          ],
+          "cons": [
+            "No heating mode; humidity/drainage varies by mode",
+            "Verify production revision: hose diameters differ within model family"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-122ds-12000-btu-dual-hose-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/ARC-122DS-Manual-20240930.pdf#page=8.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-122DHP dual hose portable air conditioner with heat",
+          "us_identifier": "Whynter ARC-122DHP dual hose portable air conditioner with heat US",
+          "bestFor": "Separate hose option with heating mode",
+          "pros": [
+            "12,000 ASHRAE / 7,000 SACC cooling, stated 10,000 ASHRAE heating",
+            "115V 60Hz, listed 6.5 inch wide 20–56 inch kit; Auto Pump feature"
+          ],
+          "cons": [
+            "Heating and cooling rating bases differ; consult exact manual for conditions",
+            "Confirm drain mode, hose revision and window installation"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-122dhp-12000-btu-dual-hose-portable-ac-heater/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1230WN dual hose inverter portable air conditioner",
+          "us_identifier": "Whynter ARC-1230WN dual hose inverter portable air conditioner US",
+          "bestFor": "Higher DOE cooling capacity, integrated dual path",
+          "pros": [
+            "14,000 ASHRAE / 12,000 SACC, inverter hose-in-hose",
+            "115V 60Hz; NetHome Plus Wi-Fi, listed 9.5 inch wide 28–82 inch kit"
+          ],
+          "cons": [
+            "Cooling only; maker 600 sq ft guidance not a room outcome guarantee",
+            "Larger opening required; verify actual supported configuration"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1230wn-14000-btu-dual-hose-inverter-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1230WNH dual hose inverter portable air conditioner with heat",
+          "us_identifier": "Whynter ARC-1230WNH dual hose inverter portable air conditioner with heat US",
+          "bestFor": "Higher cooling capacity and additional heat mode",
+          "pros": [
+            "14,000 ASHRAE / 12,000 SACC cooling; inverter integrated dual path",
+            "115V 60Hz; listed 9.5 inch wide 28–82 inch kit"
+          ],
+          "cons": [
+            "Manufacturer specifies heating above 41°F ambient; not an all-weather heating replacement",
+            "Check mode-specific drainage and required ventilation"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1230wnh-14000-btu-dual-hose-inverter-portable-ac-heater/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-1030WN NEX dual hose inverter portable air conditioner",
+          "us_identifier": "Whynter ARC-1030WN NEX dual hose inverter portable air conditioner US",
+          "bestFor": "Mid-capacity DOE 10,000 SACC inverter",
+          "pros": [
+            "12,000 ASHRAE / 10,000 SACC; integrated dual path, Wi-Fi, 115V 60Hz",
+            "Listed 9.5 inch wide 28–82 inch kit; manufacturer exact replacement slide bars ARC-WK-TYPENEX and filter ARC-FIL-3MTYPEM"
+          ],
+          "cons": [
+            "Cooling only; integrated hose extends up to 47 inches, not a universal extension",
+            "Check exact kit fit and maintenance instructions"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-1030wn-12000-btu-dual-hose-portable-ac/",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://www.whynter.com/wp-content/uploads/User-Manual-ARC-1030WN-ARC-1230WN-ARC-1230WNH_2025.pdf#page=7.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "LG LP0626PGSF portable air conditioner",
+          "us_identifier": "LG LP0626PGSF portable air conditioner US",
+          "bestFor": "Smaller US 6,000 SACC Wi-Fi option",
+          "pros": [
+            "6,000 SACC / 10,000 ASHRAE; 115V 60Hz",
+            "ThinQ Wi-Fi and window kit included"
+          ],
+          "cons": [
+            "Check exact kit dimensions before ordering; not assumed from other LG models",
+            "No independent capacity/room outcome claim"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://www.lg.com/us/air-conditioners/lg-lp0626pgsf-portable-air-conditioner",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "LG LP1025WHSM portable air conditioner with heat",
+          "us_identifier": "LG LP1025WHSM portable air conditioner with heat US",
+          "bestFor": "US 10,200 SACC cooling plus heat",
+          "pros": [
+            "10,200 SACC / 14,000 ASHRAE cooling; 115V 60Hz",
+            "ThinQ Wi-Fi and window kit; exact replacement kit COV32525501"
+          ],
+          "cons": [
+            "Confirm heating conditions and exact mode drainage",
+            "Do not infer fit from other LG models or kit families"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://www.lg.com/us/air-conditioners/lg-lp1025whsm-portable-air-conditioner",
+          "sourceNote": "Official US manufacturer exact model specifications; supporting documentation: https://lgparts.com/products/cov32525501-room-air-conditioner-portable-ac-window-install-kit.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-EH-TYPE-S replacement exhaust hose 5 inch",
+          "us_identifier": "Whynter ARC-EH-TYPE-S replacement exhaust hose 5 inch US",
+          "bestFor": "Exact OEM hose replacement, not a cooling appliance",
+          "pros": [
+            "5.0 inch replacement exhaust hose",
+            "Manufacturer lists specific compatible production versions including ARC-122DS/DHP and ARC-14S"
+          ],
+          "cons": [
+            "Not universal; confirm version and connector before purchase",
+            "Do not extend or modify beyond exact manufacturer instruction"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-eh-type-s-replacement-exhaust-hose/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
+        },
+        {
+          "name": "Whynter ARC-EH-TYPE-101 replacement exhaust hose 5.9 inch",
+          "us_identifier": "Whynter ARC-EH-TYPE-101 replacement exhaust hose 5.9 inch US",
+          "bestFor": "Exact OEM alternative revision, not a cooling appliance",
+          "pros": [
+            "5.9 inch replacement exhaust hose",
+            "Manufacturer exact compatibility list distinguishes larger diameter"
+          ],
+          "cons": [
+            "Not an interchangeable substitute for the 5.0 inch part",
+            "Check original model revision, thread/connector and allowed length"
+          ],
+          "verdict": "Match the exact model, actual window opening, equipment rating and operating instructions before purchasing. No independent room-temperature, noise or energy-savings measurement.",
+          "source": "https://whynter.com/product/whynter-arc-eh-type-101-replacement-exhaust-hose/",
+          "sourceNote": "Official US manufacturer exact model specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing, stock or price. Confirm model revision, supported installation and current seller."
         }
       ],
       "faqs": [
