@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1856,
+    "productCount": 1860,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -14440,7 +14440,7 @@
       "title": "Thunderbolt 5 Docking Stations US & UK: 140W, Multi-Display and Fast Storage",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare five dedicated Thunderbolt 5 docks for demanding workstations, from extra downstream TB5 ports to HDMI outputs, 10GbE and media card readers.",
@@ -14534,6 +14534,18 @@
             "label": "OWC 11-port Thunderbolt 5 dock specifications",
             "url": "https://www.owc.com/solutions/thunderbolt-5-dock"
           }
+        },
+        {
+          "heading": "Direct display ports and a replacement Thunderbolt 5 cable",
+          "body": "The Belkin INC031 has HDMI 2.1 and DisplayPort 2.1 together with two downstream Thunderbolt 5 ports and 2.5GbE. Verify its host compatibility chart: Belkin excludes Thunderbolt 3 laptops and monitors. The separately documented UK and US packages have region-specific power cords. A compatible TB5 cable from Belkin or CalDigit may replace a short host cable; CalDigit lists distinct 1m passive and 2m active braided cables, both rated up to 240W PD and 80Gbps bidirectional.",
+          "points": [
+            "Bandwidth Boost up to 120Gbps is asymmetric, not 120Gbps in each direction. Laptop, dock, cable, display and negotiated USB Power Delivery all determine real results.",
+            "For more than one display, verify the exact host chipset, resolutions and refresh rates. Do not treat generic USB-C, Thunderbolt 3, 4 and 5 as interchangeable. Belkin FAQ: https://www.belkin.com/uk/support-article/?articleNum=337899."
+          ],
+          "reference": {
+            "label": "CalDigit UK 2m active Thunderbolt 5 cable",
+            "url": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided"
+          }
         }
       ],
       "products": [
@@ -14626,6 +14638,78 @@
           "source": "https://www.owc.com/solutions/thunderbolt-5-dock",
           "sourceNote": "Official OWC 11-port page; UK regional evidence https://www.megamac.co.uk/collections/owc-trending/products/owc-11-port-thunderbolt-5-dock-owctb5dock11p and https://flexxmemory.co.uk/products/owc-thunderbolt-5-dock-11-port-hub-with-140w-charging-8k-display-sd-4-0-2-5gb-ethernet. Regional suffix and kit must be checked.",
           "availabilityNote": "Exact-model regional Amazon searches, not verified direct listings. Confirm full model, local power supply and warranty, supplied cable, host compatibility, firmware and display table with seller. No live stock or price assertion."
+        },
+        {
+          "name": "Belkin Connect Thunderbolt 5 Dock INC031",
+          "bestFor": "A compatible laptop with direct HDMI and DisplayPort connectors and 2.5GbE",
+          "uk_identifier": "Belkin INC031kqSGY Thunderbolt 5 Dock 140W",
+          "us_identifier": "Belkin INC031ttSGY Thunderbolt 5 Dock 140W",
+          "pros": [
+            "14 ports; documented 140W host PD and 2.5GbE",
+            "HDMI 2.1, DisplayPort 2.1, SD/microSD and two downstream TB5 ports"
+          ],
+          "cons": [
+            "Belkin FAQ explicitly excludes TB3 laptops and monitors, despite cable backward compatibility",
+            "Actual display count depends on host graphics and supported OS; separate UK/US mains package"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://www.belkin.com/uk/p/thunderbolt-5-dock/INC031kqSGY.html",
+          "sourceNote": "Manufacturer UK exact model/length: https://www.belkin.com/uk/p/thunderbolt-5-dock/INC031kqSGY.html; separately documented US offer https://www.belkin.com/p/thunderbolt-5-dock/INC031ttSGY.html. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "Belkin Connect Thunderbolt 5 Cable 1m",
+          "bestFor": "Replacement 1m certified-class cable for compatible host and dock",
+          "uk_identifier": "Belkin INZ005hq1MBK Thunderbolt 5 1m 240W cable",
+          "us_identifier": "Belkin INZ005 Thunderbolt 5 1m 240W cable",
+          "pros": [
+            "80Gbps bidirectional and asymmetric Bandwidth Boost",
+            "Up to 240W PD; vendor documents backward-compatible ports"
+          ],
+          "cons": [
+            "Host and device limits still apply; cable alone cannot enable 140W or extra displays",
+            "One metre length only"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://www.belkin.com/uk/p/thunderbolt-5-cable/INZ005hq1MBK.html",
+          "sourceNote": "Manufacturer UK exact model/length: https://www.belkin.com/uk/p/thunderbolt-5-cable/INZ005hq1MBK.html; separately documented US offer https://www.belkin.com/p/thunderbolt-5-cable/P-INZ005.html. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "CalDigit Thunderbolt 5 Pro passive braided cable 1m",
+          "bestFor": "Compatible desk setup with shorter one-metre routing",
+          "uk_identifier": "CalDigit Thunderbolt 5 Pro cable 1.0m braided passive 240W",
+          "us_identifier": "CalDigit Thunderbolt 5 Pro cable 1.0m braided passive 240W",
+          "pros": [
+            "Maker UK and US identify passive 1m and up to 240W PD",
+            "Documented 80Gbps bidirectional performance"
+          ],
+          "cons": [
+            "Verify port protocol and actual charging requirements; no guaranteed SSD throughput",
+            "Not the longer active variant"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://uk.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-1-0m-braided",
+          "sourceNote": "Manufacturer UK exact model/length: https://uk.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-1-0m-braided; separately documented US offer https://us.caldigit.com/products/thunderbolt-5-pro-cable-1m. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "CalDigit Thunderbolt 5 Pro active braided cable 2m",
+          "bestFor": "Longer cable routing between a compatible laptop and desk dock",
+          "uk_identifier": "CalDigit Thunderbolt 5 Pro active 2.0m braided 240W cable",
+          "us_identifier": "CalDigit Thunderbolt 5 Pro active 2.0m braided 240W cable",
+          "pros": [
+            "Maker identifies active 2m version, 80Gbps bidirectional and up to 240W PD",
+            "Separate UK and US variant pages verify intended length"
+          ],
+          "cons": [
+            "Higher cable rating does not change host graphics or port limits",
+            "Do not confuse with passive 1m or an ordinary USB-C charging lead"
+          ],
+          "verdict": "Check the exact host port, display limits, cable rating and regional package; compare current model before ordering.",
+          "source": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided",
+          "sourceNote": "Manufacturer UK exact model/length: https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided; separately documented US offer https://us.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-2m-braided. No independent throughput tests.",
+          "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
         }
       ],
       "faqs": [
