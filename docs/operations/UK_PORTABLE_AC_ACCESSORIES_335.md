@@ -1,0 +1,3 @@
+# Cohort 350 — UK portable air conditioners and supported accessories
+
++7 UK catalogue records, 7 documented exact phrases; revisit 74 prior candidates with new model/part and fit evidence: 24 qualified/8 mapped/39 alias/3 held. Stable 200 source rows and prior status/reason/date retained. ElectriQ P12C/P12HPW/EcoPlus12HPW, Pro Breeze 400cm hinged seal, Meaco oval adapter/castors/CH remote. Part support not stock; maker page can indicate temporarily unavailable. No improvised fittings, refrigeration service or invented capacity/savings. Existing UK/US guides preserved, no redundant routes. Candidate351/2166,1303US/1302UK,351 covers,16791raw/5647 independent(919+2865+1863). No cost.

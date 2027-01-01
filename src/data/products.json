@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2159,
+    "productCount": 2166,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -8938,7 +8938,7 @@
       "title": "Portable Air Conditioners UK: BTU, Room Size and Inverter Models Compared",
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "summary": "Compare UK portable air conditioners by cooling capacity, room-size guidance, noise, energy use, heating modes, window kits and installation requirements.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
@@ -9016,7 +9016,7 @@
         },
         {
           "heading": "Understand single-hose, dual-hose and portable split designs",
-          "body": "The eight products in this shortlist are monoblock portable units that use a window exhaust route. Single-hose designs expel warm air through one duct; dual-hose designs use separate intake and exhaust paths and need a compatible two-port window kit. Portable split systems use separate indoor and outdoor units and are a different installation category. A conventional compressor portable air conditioner cannot cool a room effectively without rejecting heat through a manufacturer-approved outdoor exhaust route; a hose-free product may instead be an evaporative air cooler, which is not the same technology. The current shortlist does not establish a recommendation for dual-hose or portable split models.",
+          "body": "The compressor air conditioners in this shortlist are monoblock portable units that use a window exhaust route. Single-hose designs expel warm air through one duct; dual-hose designs use separate intake and exhaust paths and need a compatible two-port window kit. Portable split systems use separate indoor and outdoor units and are a different installation category. A conventional compressor portable air conditioner cannot cool a room effectively without rejecting heat through a manufacturer-approved outdoor exhaust route; a hose-free product may instead be an evaporative air cooler, which is not the same technology. The current shortlist does not establish a recommendation for dual-hose or portable split models.",
           "points": [
             "Check whether the exact model is single-hose, dual-hose, portable split or an evaporative cooler; do not infer from marketing wording.",
             "For dual-hose models, confirm both duct diameters, intake/exhaust routing and the matching window kit.",
@@ -9050,6 +9050,30 @@
           "reference": {
             "label": "Meaco UK model and year-specific window adapter",
             "url": "https://www.meaco.com/products/meacocool-mc-series-window-adaptor-oval-section"
+          }
+        },
+        {
+          "heading": "Worked UK window and room-size checks",
+          "body": "The existing MeacoCool Pro 10000 CH maker specifies 18–28m², a 15cm duct, a 1.8m hose and a standard panel combining to up to 170cm. Its flexible kit is listed up to 39cm width and 4m length. For a 20m² room the nominal recommendation is only a starting point: a sunny top floor or conservatory can need more cooling, while an open-plan space can exceed the practical capacity of a portable unit. Measure the actual window and route before ordering.",
+          "points": [
+            "For a hinged opening, Pro Breeze publishes a 400cm perimeter limit for its fabric seal; the electriQ P12C and P12HPW standard slider/sash kits need a suitable window type. For a tall patio door a 170cm panel may be too short; use a compatible maker-supported door solution or choose a different outlet. Do not block escape routes.",
+            "For 1.12kW rated cooling input, two hours at that input corresponds to 2.24kWh; multiply by your electricity tariff. This is a rating-based illustration, not measured daily energy or guaranteed savings."
+          ],
+          "reference": {
+            "label": "MeacoCool Pro 10000 CH exact specification",
+            "url": "https://www.meaco.com/products/meacocool-mc-10000-btu-portable-air-conditioner-heater-and-dehumidifier?country=GB"
+          }
+        },
+        {
+          "heading": "Order parts by exact model generation and compatibility",
+          "body": "Meaco lists distinct MC and Cirro parts. MC Pro 2020–24 oval window adapter needs the correct year and size; MC castors specify 7000–14000 2020–23 and MC Pro 7000–16000 2024. The MC CH remote covers specified 2020/2021 and 2024 heating/cooling models, not cooling-only units or Costco Meaco portable ACs. These are documented parts, not claims of current seller stock.",
+          "points": [
+            "Look at the model/serial label, year, existing part and manufacturer compatibility list before ordering. If a part is no longer available, ask the manufacturer for its supported replacement; do not substitute unverified fittings.",
+            "Check recalls by model at https://www.gov.uk/product-safety-alerts-reports-recalls. Follow the manual and qualified support for electrical or refrigerant/service problems. Do not alter the refrigerant circuit or use a damaged unit."
+          ],
+          "reference": {
+            "label": "Meaco compatible parts catalogue",
+            "url": "https://www.meaco.com/collections/meacocool-spares"
           }
         }
       ],
@@ -9201,6 +9225,125 @@
           "source": "https://probreeze.com/products/omnicool%E2%84%A2-16-000-btu-4-in-1-ultra-quiet-portable-air-conditioner-with-heating-dehumidification-functions-smart-wifi-app",
           "sourceNote": "Exact UK manufacturer SKU and technical specifications; stated room area and noise are manufacturer figures, not independently measured or guaranteed. Verify seasonal supply and exact model.",
           "availabilityNote": "UK exact model search, not verified direct Amazon listing. Confirm SKU, UK plug, exact current manual, window kit, price, availability and warranty. Seasonal preorder or delivery may vary; no stock or cost claim."
+        },
+        {
+          "name": "electriQ P12C 12000 BTU portable air conditioner",
+          "uk_identifier": "electriQ P12C 12000 BTU portable air conditioner UK",
+          "bestFor": "UK cooling, fan and dry modes",
+          "pros": [
+            "12,000 BTU/h manufacturer cooling rating; 24-hour timer",
+            "Sleep mode, remote and window kit"
+          ],
+          "cons": [
+            "Maker room area is not a guarantee; actual solar heat and ceiling height matter",
+            "Standard slider kit not designed for push-out casement alone"
+          ],
+          "verdict": "Check the window opening, power input and drainage requirements before ordering.",
+          "source": "https://www.electriq.co.uk/p/p12c/electriq-12000-btu-portable-air-conditioner-for-rooms-up-to-30-sqm",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "electriQ P12HPW 12000 BTU portable AC heat pump",
+          "uk_identifier": "electriQ P12HPW 12000 BTU portable AC heat pump UK",
+          "bestFor": "UK portable cooling and heating modes",
+          "pros": [
+            "12,000 BTU/h nominal cooling; heating, fan and dehumidifying modes",
+            "Manufacturer 24-hour timer and Wi-Fi control"
+          ],
+          "cons": [
+            "Vent to outdoors in cooling mode; confirm heating-mode drainage and venting manual",
+            "Included slider/sash kit may not suit hinged or tilt-turn windows"
+          ],
+          "verdict": "Compare if both heating and cooling are required, allowing for different mode requirements.",
+          "source": "https://www.electriq.co.uk/p/p12hpw/",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "electriQ EcoPlus12HPW 12000 BTU portable AC heater",
+          "uk_identifier": "electriQ EcoPlus12HPW 12000 BTU portable AC heater UK",
+          "bestFor": "UK smart cooling/heating control alternative",
+          "pros": [
+            "Manufacturer 12,000 BTU/h cooling, start/stop timer, app and Alexa/Google control",
+            "Window kit and remote; local touch controls"
+          ],
+          "cons": [
+            "No inverter claim; savings depend on actual operating input and room load",
+            "App features depend on supported connectivity; check actual compatible window kit"
+          ],
+          "verdict": "Compare total installation costs and labelled running input, not noise or energy marketing alone.",
+          "source": "https://www.electriq.co.uk/p/ecoplus12hpw/electriq-ecoplus12hpw-air-conditioner",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "Pro Breeze 400cm hinged window seal kit",
+          "uk_identifier": "Pro Breeze 400cm hinged window seal kit UK",
+          "bestFor": "Removable fabric seal for hinged windows",
+          "pros": [
+            "Manufacturer maximum hinged-window perimeter 400cm",
+            "Adjustable zipper accommodates exhaust duct opening"
+          ],
+          "cons": [
+            "Measure perimeter; not a rigid slider panel or universal fit guarantee",
+            "Preserve safe egress and ventilation; do not obstruct window safety hardware"
+          ],
+          "verdict": "Check window geometry, duct and seal fit before buying.",
+          "source": "https://probreeze.com/products/universal-window-seal-kit-for-portable-air-conditioners",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "MeacoCool MC Pro 7000-16000 BTU 2020-2024 oval window adaptor",
+          "uk_identifier": "MeacoCool MC Pro 7000-16000 BTU 2020-2024 oval window adaptor UK",
+          "bestFor": "Replacement window-end adapter for specified MC models",
+          "pros": [
+            "Manufacturer identifies MC 7000-16000 BTU from 2020 range and exact 2020-2024 product label",
+            "Select correct year and model size"
+          ],
+          "cons": [
+            "Not a universal 150mm adapter; do not infer compatibility for Cirro or earlier MC models",
+            "Confirm original duct-end shape with manufacturer if unsure"
+          ],
+          "verdict": "Use the genuine supported adapter rather than cutting or improvising a duct.",
+          "source": "https://www.meaco.com/products/meacocool-mc-series-window-adaptor-oval-section?om=12304",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "MeacoCool MC Series replacement castors set of four",
+          "uk_identifier": "MeacoCool MC Series replacement castors set of four UK",
+          "bestFor": "Exact service part for compatible MC models",
+          "pros": [
+            "Manufacturer lists MC 7000-14000 (2020-23), MC Pro 7000-16000 (2024)",
+            "Four replacement castors"
+          ],
+          "cons": [
+            "Manufacturer list does not establish later-model or Cirro fit",
+            "Original stock may be unavailable; use manufacturer support for safe replacement"
+          ],
+          "verdict": "Check exact model and production year; use service guidance, not improvised hardware.",
+          "source": "https://www.meaco.com/products/meacocool-mc-series-casters?om=12304",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "MeacoCool MC Series CH 7000-10000 BTU replacement remote",
+          "uk_identifier": "MeacoCool MC Series CH 7000-10000 BTU replacement remote UK",
+          "bestFor": "Replacement control for specific heating/cooling units",
+          "pros": [
+            "Maker lists 2020/2021 7000-10000 CH and 2024 MC Pro CH 7000-10000",
+            "Model-specific replacement controller"
+          ],
+          "cons": [
+            "Not for cooling-only models or Meaco portable units purchased from Costco per manufacturer",
+            "Check part availability directly and model/variant before buying"
+          ],
+          "verdict": "Choose based on exact CH model code and year, not generic appearance.",
+          "source": "https://www.meaco.com/products/meacocool-mc-series-cooling-heating-remote-control",
+          "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
         }
       ],
       "faqs": [
@@ -9215,6 +9358,14 @@
         {
           "question": "Can a portable AC cool an entire UK flat?",
           "answer": "These are intended for single rooms. For larger open-plan or high-heat-gain areas, check actual sizing and consider qualified advice. A proper outdoor exhaust route is required."
+        },
+        {
+          "question": "Will a 150mm hose adapter fit every portable air conditioner?",
+          "answer": "No. Matching nominal duct size does not establish connection shape, model generation or safe fit. Compare the specific machine-end and window-end parts against the manufacturer compatibility list."
+        },
+        {
+          "question": "Can a window kit be used in a rented flat?",
+          "answer": "A manufacturer-supported removable kit may work if it fits the actual opening and does not obstruct ventilation or emergency escape. Get permission before making permanent building changes."
         }
       ],
       "showDecisionSections": true
