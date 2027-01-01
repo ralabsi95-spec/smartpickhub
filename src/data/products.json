@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3936,
+    "productCount": 3945,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37928,9 +37928,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare regional smart bulb choices for E26, E27, B22 and GU10 fittings, with Wi-Fi, Matter and Hue options.",
+      "summary": "Compare 23 US/UK smart bulbs, hubs and regional options by base, voltage, lumen and beam specifications, recessed BR30/GU10 or flood PAR38 format, explicit fixture ratings and control protocol.",
       "seoTitle": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
-      "seoDescription": "Compare smart LED bulbs for US E26 and UK E27/B22/GU10 fittings. Choose lumens, tunable white or colour, connectivity and hub support.",
+      "seoDescription": "Compare US E26 BR30/PAR38 and UK GU10/B22/E27 smart bulbs, verified location ratings, lumen, controls, Hue bridge and Wi-Fi/Matter compatibility.",
       "introduction": "Start with the old bulb and fixture: a US E26 screw, UK E27 screw, B22 bayonet and GU10 spotlight are not interchangeable. Then decide whether you want simple adjustable white light, full colour, or an existing connected lighting system. Compare documented lumens at the stated conditions rather than the equivalent incandescent watt figure. These are manufacturer specifications, not independent color accuracy, dimming, lifetime or energy tests.",
       "buyingChecklist": [
         "Read the fixture fitting, rated voltage and maximum supported lamp type; do not force or adapt incompatible bases.",
@@ -38016,6 +38016,32 @@
           "reference": {
             "label": "Philips Hue Bridge buying guide",
             "url": "https://www.philips-hue.com/en-gb/explore-hue/blog/hue-bridge-buying-guide"
+          }
+        },
+        {
+          "heading": "Recessed BR30 and GU10 are not interchangeable",
+          "body": "US Hue BR30 E26 and Govee BR30 are different from UK Tapo L630 and Hue GU10 spotlight. Check exact socket, nameplate voltage, body length, fixture enclosure and maker-approved dimming. A recessed fixture may have heat or enclosure restrictions.",
+          "points": [
+            "Do not infer compatibility from recessed shape alone.",
+            "Mains dimmers and app/bridge dimming are distinct; follow exact manufacturer instructions.",
+            "No wiring/fixture modifications or cross-region voltage substitutions."
+          ],
+          "reference": {
+            "label": "Philips Hue US BR30 exact specification",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-br30---e26-smart-bulb/046677577957"
+          }
+        },
+        {
+          "heading": "Porch flood bulbs and explicit wet/enclosure rating",
+          "body": "Feit PAR38 RGBW CA AG exact datasheet lists wet and enclosed fixture suitability; LIFX LFXPAR381600RGBW PAR38 lists IP65 and manufacturer CRI90 for specified outdoor/open fixtures. IP65 is not a universal whole-fixture wet listing or waterproof guarantee. UK Hue GU10 exact model is IP20. Choose the exact approved bulb and compatible fixture.",
+          "points": [
+            "Match local voltage, fixture location/rating, dimensions and wattage.",
+            "Do not use an indoor-only/unknown-rated bulb where wet exposure is possible.",
+            "CRI and lumen numbers are manufacturer specifications, not independently measured quality."
+          ],
+          "reference": {
+            "label": "Feit exact wet/enclosed ratings",
+            "url": "https://appshopfy.feit.com/storage/files/pdfs/PAR38-RGBW-CA-AG_SpecSheet.pdf"
           }
         }
       ],
@@ -38264,6 +38290,168 @@
           "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
           "uk_identifier": "Aqara LED Bulb T2 GU10 RGB CCT UK",
           "us_identifier": "Aqara LED Bulb T2 GU10 RGB CCT US"
+        },
+        {
+          "name": "Philips Hue Color Ambiance BR30 E26 046677577957",
+          "bestFor": "Recessed-compatible form when exact fixture permits, color and tunable white",
+          "pros": [
+            "110–130V,12.5W,1200lm at4000K,2000–6500K, CRI≥80",
+            "Ø94×130mm; Bluetooth/Zigbee; Matter via compatible Hue Bridge, app/Hue dimming"
+          ],
+          "cons": [
+            "No outdoor rating established; verify fixture enclosure and heat restrictions",
+            "BR30/E26 not UK GU10 or B22; check exact depth and switch compatibility"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-br30---e26-smart-bulb/046677577957",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Color Ambiance BR30 E26 046677577957 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Philips Hue White Ambiance BR30 E26 046677577995",
+          "bestFor": "Tunable white rather than full color BR30",
+          "pros": [
+            "110–130V,11.5W,1100lm at4000K,2200–6500K,CRI≥80",
+            "Ø94×130mm; Bluetooth/Zigbee and app dimming"
+          ],
+          "cons": [
+            "Do not infer wet or enclosed rating",
+            "Confirm exact fixture and compatible bridge/controller requirements"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-br30---e26-smart-bulb/046677577995",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue White Ambiance BR30 E26 046677577995 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Philips Hue Essential BR30 E26 046677592622",
+          "bestFor": "Lower nominal 650lm BR30 color option",
+          "pros": [
+            "120V,7.2W,650lm; color and tunable white",
+            "Maker app dimming down to2%"
+          ],
+          "cons": [
+            "Check compatible control method, not conventional mains dimmer",
+            "No outdoor rating assumed"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-essential-br30-e26-smart-bulb-650-lm-72w/046677592622",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Essential BR30 E26 046677592622 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Govee B6013 BR30 E26 smart LED bulb",
+          "bestFor": "850lm Wi-Fi BR30 format",
+          "pros": [
+            "100–120V60Hz,850lm,9.5W,2700–6500K",
+            "2.4GHz Wi-Fi/Bluetooth, Matter per maker; app dimming"
+          ],
+          "cons": [
+            "Verify current model/firmware and controller support",
+            "No outdoor/enclosed fixture rating assumed"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://us.govee.com/products/color-changing-light-bulb",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Govee B6013 BR30 E26 smart LED bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Govee B6010 BR30 E26 smart LED bulb",
+          "bestFor": "1200lm BR30 smart bulb with distinct nominal rating",
+          "pros": [
+            "100–120V60Hz,1200lm,11.5W,2700–6500K",
+            "Wi-Fi/Bluetooth/Matter as specified"
+          ],
+          "cons": [
+            "Check exact fixture wattage/size and approved dimming",
+            "No comparative brightness or colour test claim"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://us.govee.com/products/govee-rgbww-smart-led-light-bulbs",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Govee B6010 BR30 E26 smart LED bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Feit PAR38 RGBW CA AG E26 Smart Bulb",
+          "bestFor": "Flood bulb with explicit wet and enclosed fixture ratings",
+          "pros": [
+            "120V E26,1000lm,11.1W,2700–6500K,Wi-Fi2.4GHz app dimming",
+            "Maker exact datasheet lists wet and enclosed fixture suitability"
+          ],
+          "cons": [
+            "Fixture itself must be suitable for location; check exact instruction",
+            "Do not infer waterproof or conventional dimmer compatibility"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.feit.com/products/11-1w-90w-equivalent-rgbw-par38-e26-base-dimmable-alexa-google-smart-light-bulb-par38-rgbw-ca-ag",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact datasheet https://appshopfy.feit.com/storage/files/pdfs/PAR38-RGBW-CA-AG_SpecSheet.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Feit PAR38 RGBW CA AG E26 Smart Bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "LIFX LFXPAR381600RGBW SuperColor PAR38 E26",
+          "bestFor": "Outdoor-rated open-fixture flood bulb with manufacturer CRI90",
+          "pros": [
+            "120V60Hz,17W,1600lm,1500–9000K white range,90 CRI and95° beam",
+            "Maker IP65,14–104°F, Matter via listed connectivity, app dimming"
+          ],
+          "cons": [
+            "Only use in specified open/ventilated compatible luminaire; no immersion/whole fixture rating claim",
+            "Current seller/availability unverified; CRI is maker rating not real-world colour comparison"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.lifx.com/products/supercolor-1600lm-par38",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer install guidance https://support.lifx.com/hc/en-us/articles/36795963929367-Installation-Best-Practices-All-LIFX-Products",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LIFX LFXPAR381600RGBW SuperColor PAR38 E26 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Tapo L630 GU10 Smart Spotlight",
+          "bestFor": "GU10 40-degree spotlight with app dimming",
+          "pros": [
+            "220–240V50/60Hz,350lm,2200–6500K,Ø50×55.2mm",
+            "40° beam, Wi-Fi and app/voice dimming; no hub"
+          ],
+          "cons": [
+            "App/voice only per maker; not universal wall-dimmer compatibility",
+            "Confirm correct UK GU10 socket and location/fixture rating"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-bulb/tapo-l630/?app=web",
+          "sourceNote": "Exact manufacturer or regional product evidence. Datasheet https://static.tp-link.com/upload/product-overview/2024/202411/20241125/Tapo%20L630%28EU%291.20%20datasheet.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tapo L630 GU10 Smart Spotlight UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Philips Hue White Color Ambiance GU10 8720169229754",
+          "bestFor": "Colour GU10 with explicit indoor IP20",
+          "pros": [
+            "220–240V,4.2W,400lm at4000K,2000–6500K,CRI>80;40° beam,50×57×50mm",
+            "IP20, Bluetooth/Zigbee; Matter via compatible Hue Bridge"
+          ],
+          "cons": [
+            "IP20 not wet/outdoor protection; verify compatible fixture",
+            "No ordinary wall-dimmer compatibility inferred"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-gu10---spots-connectes/8720169229754",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips Hue White Color Ambiance GU10 8720169229754 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -38282,6 +38470,14 @@
         {
           "question": "Does a bulb with Matter work with every app feature?",
           "answer": "No. The chosen Matter controller and model determine available features; manufacturer-specific effects may require the original app or bridge."
+        },
+        {
+          "question": "Can a BR30 bulb fit every recessed socket?",
+          "answer": "No. Check exact base, regional voltage, bulb body depth, enclosure and heat limitations. A UK GU10 socket is different from a US E26 BR30."
+        },
+        {
+          "question": "Is IP65 the same as a wet-rated enclosed fixture?",
+          "answer": "No. Verify the bulb and fixture’s precise approved installation/location conditions. Do not infer waterproof or enclosed compatibility from a general IP rating."
         }
       ]
     },
