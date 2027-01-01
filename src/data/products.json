@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3171,
+    "productCount": 3178,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -49491,10 +49491,10 @@
       "title": "US Replacement Sump Pump Backup Batteries: Exact System Fit",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented standby batteries for Basement Watchdog, Zoeller Aquanot and Liberty StormCell systems.",
+      "summary": "Compare 12 US sump-backup battery and OEM service records by exact approved chemistry and capacity, pump/controller revision, case, kit and replacement compatibility; qualified service only.",
       "seoTitle": "Replacement Sump Pump Backup Batteries US: AGM and Fit",
       "seoDescription": "Match five AGM or flooded maintenance-free batteries to exact sump backup controller, battery group, chemistry and case fit.",
       "introduction": "When a sump pump backup battery is due for replacement, the controller, supported battery chemistry and enclosure matter more than simply finding a 12 V battery. Start with the full pump/controller model and revision. Compare the manufacturer-designated replacements, then arrange qualified service for the actual battery change. This guide does not infer compatibility from voltage or provide wiring instructions.",
@@ -49530,6 +49530,45 @@
           ],
           "reference": {
             "label": "Watchdog AGM compatibility",
+            "url": "https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/"
+          }
+        },
+        {
+          "heading": "Deep-cycle AGM, approved battery family and nominal capacity",
+          "body": "WAYNE WSB1275 is maker12V75Ah AGM; Pro Series B12-100 is a 12V sealed AGM but capacity is not inferred from its name. Existing Zoeller 10-1450/10-0761 documented choices have specific capacities/chemistry. A label such as Group27 or 100Ah does not establish charger or pump compatibility.",
+          "points": [
+            "Use only exact maker approved battery family and qualified service.",
+            "Maintenance-free chemistry does not mean maintenance-free system or enclosure.",
+            "Never substitute automotive starter or lithium battery unless exact system explicitly approves; Liberty 441 manual excludes lithium."
+          ],
+          "reference": {
+            "label": "Liberty 441 exact manufacturer manual",
+            "url": "https://www.libertypumps.com/Portals/0/Files/Install%20Manuals/English/4414000_EN.pdf"
+          }
+        },
+        {
+          "heading": "Replacement kit versus OEM case and controller",
+          "body": "Zoeller FM3315 and FM3120 parts lists identify revisions 507-G and508-C respectively. Case10-0764 is separately listed; controllers157387 and155368 are different parts. WAYNE lid60184-WYN1 is model-specific. Do not substitute or assemble controller/power components yourself.",
+          "points": [
+            "Confirm manufacturer serial, revision and approved battery with qualified service.",
+            "Case size alone does not establish battery acceptance.",
+            "No wiring, parallel-battery or charge modification advice."
+          ],
+          "reference": {
+            "label": "Zoeller 508-C parts list",
+            "url": "https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf"
+          }
+        },
+        {
+          "heading": "Basement Watchdog and Liberty charger compatibility",
+          "body": "Basement Watchdog FAQ describes BWD12-120C above serial190000 with exact chemistry selector condition. Liberty model441 lists approved StormCell choices and 441-10A manual restrictions. Match exact model and documentation before buying, never rely solely on battery size or advertised amp-hours.",
+          "points": [
+            "Do not change charge chemistry or connect extra batteries yourself.",
+            "Remote or local alarms and backups do not guarantee flood prevention.",
+            "Recycle replaced lead-acid batteries properly."
+          ],
+          "reference": {
+            "label": "Basement Watchdog exact compatibility FAQ",
             "url": "https://basementwatchdog.com/faq/can-i-use-maintenance-free-battery-on-backup-systems/"
           }
         }
@@ -49619,6 +49658,125 @@
           "source": "https://www.libertypumps.com/wholesale/product/12-volt-battery/",
           "sourceNote": "Liberty StormCell sheet identifies B12V31-AGM, 110 Ah, 200 RC minutes, 60 lb.",
           "availabilityNote": "Amazon US model search, not a verified product listing. Confirm exact model, seller, package, warranty and suitability before ordering."
+        },
+        {
+          "name": "WAYNE WSB1275 12V 75Ah AGM sump backup battery",
+          "us_identifier": "WAYNE WSB1275 12V 75Ah AGM sump backup battery US",
+          "bestFor": "Exact WAYNE approved battery selection",
+          "pros": [
+            "Maker12V75Ah maintenance-free; AGM in maker catalogue",
+            "ESP25n exact recommendation in manufacturer manual"
+          ],
+          "cons": [
+            "Not generic automotive starter or lithium substitute",
+            "Verify exact system and charger revision with qualified service"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.waynepumps.com/product/wsb1275/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.waynepumps.com/wp-content/uploads/woocommerce_uploads/2018/10/ESP25n_600005W-001-H_Web-nd8tky.pdf and https://www.waynepumps.com/wp-content/uploads/2018/03/WayneCatalog-Final-MM-Edits.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pro Series B12-100 sealed AGM standby battery",
+          "us_identifier": "Pro Series B12-100 sealed AGM standby battery US",
+          "bestFor": "Pro Series approved replacement option",
+          "pros": [
+            "12V DC sealed AGM; maker12×6.5×8in and58lb",
+            "Exact PS-BU100 compatible selection, limited warranty terms"
+          ],
+          "cons": [
+            "100Ah not inferred from product code",
+            "Check older model/serial and charger compatibility directly"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.stopflooding.com/product/maintenance-free-agm-standby-battery-b12-100/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.stopflooding.com/product/ps-bu100-battery-backup-sump-pump/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller OEM 10-0764 battery box assembly",
+          "us_identifier": "Zoeller OEM 10-0764 battery box assembly US",
+          "bestFor": "Exact box and cover service part",
+          "pros": [
+            "Maker parts list: 507-G June2021-current and 508-C Aug2018-current",
+            "Group27/29/31 listed dimensional envelope13×7.5×9.5in for relevant systems"
+          ],
+          "cons": [
+            "Dimensions alone do not approve battery/charger",
+            "No universal venting/containment or other revision fit claim"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/resource/installation-instructions-aquanot-key-propak-157391-fm3315/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Aquanot Key 507-G controller 157387",
+          "us_identifier": "Zoeller Aquanot Key 507-G controller 157387 US",
+          "bestFor": "Exact Key replacement controller service",
+          "pros": [
+            "FM3315 list controller157387, 507-G June2021-current",
+            "1.6A controller charge rating; separate supply157388"
+          ],
+          "cons": [
+            "Not Fit or Spin controller; qualified service only",
+            "No wiring or charger modification"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/resource/installation-instructions-aquanot-key-propak-157391-fm3315/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller Aquanot Fit 508-C controller 155368",
+          "us_identifier": "Zoeller Aquanot Fit 508-C controller 155368 US",
+          "bestFor": "Exact Fit replacement controller service",
+          "pros": [
+            "FM3120 lists controller155368, 508-C Aug2018-current",
+            "Revision-specific approved part"
+          ],
+          "cons": [
+            "Not interchangeable with Key or Spin",
+            "Qualified service only; confirm model/serial"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/wp-content/uploads/sites/3/2026/03/Installation-Instructions-Aquanot-508-Fit-FM3120-155744-G.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "WAYNE 60184-WYN1 ESP25n WSS30Vn lid assembly",
+          "us_identifier": "WAYNE 60184-WYN1 ESP25n WSS30Vn lid assembly US",
+          "bestFor": "Manufacturer lid service selection",
+          "pros": [
+            "OEM exact lid assembly for listed WAYNE n-series",
+            "Separate from battery purchase"
+          ],
+          "cons": [
+            "No universal box/ventilation compatibility",
+            "Qualified system service only"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://www.waynepumps.com/product/wayne-60184-wyn1-esp25-lid-assembly/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Zoeller OEM Dual Battery Kit 10-5184",
+          "us_identifier": "Zoeller OEM Dual Battery Kit 10-5184 US",
+          "bestFor": "Model-specific approved kit option",
+          "pros": [
+            "Maker identifies 10-1450 AGM and 10-0761 batteries with kit",
+            "Exact 507/508 compatibility subject to current documentation"
+          ],
+          "cons": [
+            "Not a wiring or installation recommendation; no runtime doubling claim",
+            "Do not mix battery age/chemistry; qualified service"
+          ],
+          "verdict": "Match exact manufacturer pump/controller, model revision, approved battery chemistry, case and charge compatibility. Professional service only; no battery wiring, second-battery installation or charger substitution. Keep system dry and per manual, recycle lead-acid batteries. No flood or runtime guarantee.",
+          "source": "https://zoellerpumps.com/product/aquanot-maintenance-free-battery/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
