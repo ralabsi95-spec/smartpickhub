@@ -1,0 +1,3 @@
+# UK DEHUMIDIFIERS 509 — dehumidifiers-uk-buying-guide
+
+11 exact additional records; 11 exact expansions; 24 prior candidate dispositions {'mapped': 11, 'qualified': 13}. Cohort525 eleven exact UK choices; Pro Breeze manual no unattended/basement etc; no claims about mould, medical, cold outbuilding, site suitability or unmatched extraction. Recall source https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-ebac-limited-air-dehumidifiers-2604-0023 applies affected model/serial only; none of these new models identified as affected Ebac units. Candidate407/3631,2314US/2184UK,407 covers,19194 raw/9746 independently qualified. No spend.
