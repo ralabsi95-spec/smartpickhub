@@ -286,7 +286,7 @@ for (const file of htmlFiles) {
         const start = html.indexOf(id);
         const end = start >= 0 ? html.indexOf('</section>', start) : -1;
         const heldSection = start >= 0 && end > start ? html.slice(start, end) : '';
-        if (!heldSection.includes('data-product-safety-hold') || !heldSection.includes(hold.source) || !html.includes('data-product-safety-notice')) routeErrors.push('missing visible official recall warning for ' + product.name);
+        if (!heldSection.includes('data-product-safety-hold') || !heldSection.includes(hold.source) || !html.includes('data-product-safety-notice')) routeErrors.push('missing visible official purchase hold notice for ' + product.name);
         if (amazonLinks.some(link => product[link.market + '_identifier'] && matchesIdentifier(link.url, product[link.market + '_identifier']))) routeErrors.push('held product must have no marketplace link: ' + product.name);
         if (heldSection.includes('class="early-product-actions"') || heldSection.includes('class="affiliate-context"')) routeErrors.push('held product must not expose purchase buttons: ' + product.name);
         continue;

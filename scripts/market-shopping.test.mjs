@@ -72,3 +72,9 @@ for(const slug of decisionBriefSlugs){
   assert.ok(choices.length>=2 && choices.length<=3, slug);
   for(const choice of choices){assert.ok(guide.products.some(p=>p.name===choice.model&&p.source===choice.source),slug);assert.ok(choice.source.startsWith('https://'));assert.equal(productSafetyHold({name:choice.model}),null);}
 }
+
+for (const name of ['GE GFQ14ESSNWW 2.4 cu ft washer condenser dryer combo','Haier HLC1700AXS 2.0 cu ft washer condenser dryer']) {
+ const p = bySlug('washer-dryers-us').products.find(x=>x.name===name);
+ assert.ok(p?.us_identifier); assert.equal(productSafetyHold(p)?.kind,'availability');
+ assert.ok(get('washer-dryers-us').every(x=>x.productName!==name));
+}

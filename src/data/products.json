@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5017,
+    "productCount": 5034,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -87321,9 +87321,9 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three integrated smart table lamps by portability, wall-wash versus diffused light, direct controls, app and regional power compatibility.",
+      "summary": "Compare 8 regional smart table lamps by integrated light, ambient placement, physical or app controls, power supply and hub compatibility.",
       "seoTitle": "Smart Table Lamps US & UK: Portable and Colour Accent Lighting",
-      "seoDescription": "Compare Hue Go, Bloom and Govee Table Lamp 2 by portable battery, accent light design, touch controls and exact US/UK product variants.",
+      "seoDescription": "Compare integrated smart table lamps in the US & UK by gradient or accent light, physical/app controls, bridge or native Matter, local power and battery/adapter choices.",
       "introduction": "A smart table lamp includes the light source and housing rather than requiring a compatible replacement bulb. These models are accent lights for ordinary rooms, not emergency lighting, permanent ceiling fittings, therapeutic light equipment, or guaranteed reading or office lighting. Compare the shape and direction of light, physical switches and app requirements before purchase. The comparison uses manufacturer specifications for the named regional variants, not independent tests.",
       "buyingChecklist": [
         "Decide whether the lamp needs to move away from a socket or remain fixed at a table.",
@@ -87393,6 +87393,19 @@
             "label": "CPSC rechargeable portable lamp recall",
             "url": "https://www.cpsc.gov/Recalls/2025/Rechargeable-Portable-Lamps-with-Lithium-Ion-Batteries-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-BlockBlueLight"
           }
+        },
+        {
+          "heading": "Integrated ambient lamps versus app or bridge requirements",
+          "body": "Hue Iris is a single accent source and Signe uses a gradient column. Twilight has separate front and rear lighting. LIFX Luna has four physical controls and native documented Matter connectivity; Hue Matter support is through a compatible Hue Bridge. Govee H6020 adds a separate Bluetooth audio function.",
+          "points": [
+            "Check the exact bridge/controller and network requirements for each lighting feature; audio is not necessarily part of the lighting control platform.",
+            "Choose the correct local power adapter and package; Govee H6020 requires a suitable USB-C PD supply, not included in the documented UK package.",
+            "Do not infer performance at a reading surface from total lumens or health benefits from a scene name."
+          ],
+          "reference": {
+            "label": "LIFX Luna official specifications",
+            "url": "https://www.lifx.com/products/luna"
+          }
         }
       ],
       "products": [
@@ -87449,6 +87462,101 @@
           "source": "https://us.govee.com/products/led-table-lamp-2",
           "sourceNote": "Manufacturer exact H6022 US and UK https://uk.govee.com/products/led-table-lamp-2. UK maker store showed sold-out copy; named model evidenced by CPC/Farnell https://cpc.farnell.com/govee/h6022/govee-aura-smart-table-lamp/dp/LA11765; no claim of current availability. Avoid inferring H6020 equivalence.",
           "availabilityNote": "Exact regional Amazon model searches only, not verified direct listings. Confirm model, compatible regional adapter and plug, version, supported app, seller and current recall notices. No current price or stock claim."
+        },
+        {
+          "name": "Philips Hue Iris White 046677561796 US 8719514264465 UK",
+          "bestFor": "Single integrated accent wall-wash light",
+          "pros": [
+            "Manufacturer 2000–6500K and 570 lm at 4000K",
+            "Bluetooth local control and Zigbee Hue Bridge",
+            "IP20 indoor, integrated 8.1W light source"
+          ],
+          "cons": [
+            "Matter through compatible Hue Bridge, not native Matter connection",
+            "Verify regional adapter package; not a task-light or brightness guarantee"
+          ],
+          "verdict": "Choose the single integrated wall-wash light if compact accent lighting and Bluetooth or Hue Bridge controls suit; Matter relies on compatible bridge rather than native support.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-iris-table-lamp/046677561796",
+          "sourceNote": "Comparison basis: Manufacturer 2000–6500K and 570 lm at 4000K. UK region source: https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-iris-table-lamp/8719514264465",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Iris White 046677561796 US",
+          "uk_identifier": "Philips Hue Iris White 8719514264465 UK"
+        },
+        {
+          "name": "Philips Hue Signe Gradient Table Lamp Oak 046677578206 US 8719514433465 UK",
+          "bestFor": "Tall gradient column for multi-colour ambient lighting",
+          "pros": [
+            "Maker 553 × 111 × 111mm, 2000–6500K",
+            "1040 lm at 4000K, 730 lm at 2700K",
+            "Bluetooth/Zigbee controls with bridge Matter support"
+          ],
+          "cons": [
+            "No battery, no tilt; indoor IP20",
+            "US 100–130V Type A vs UK 220–240V regional package; do not exchange power supplies"
+          ],
+          "verdict": "Choose the narrow gradient column if multi-colour ambience is the desired effect; it is not an adjustable task light and US/UK mains variants are not interchangeable.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-signe-gradient-table-lamp/046677578206",
+          "sourceNote": "Comparison basis: Maker 553 × 111 × 111mm, 2000–6500K. UK region source: https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-signe-gradient-table-lamp/8719514433465",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Signe Gradient Table Lamp Oak 046677578206 US",
+          "uk_identifier": "Philips Hue Signe Gradient Table Lamp Oak 8719514433465 UK"
+        },
+        {
+          "name": "Philips Hue Twilight Black 046677585631 US 8720169263055 UK",
+          "bestFor": "Two separately directed light areas and accessible top buttons",
+          "pros": [
+            "Swivelling front light and rear gradient",
+            "Maker 330 × 159 × 164mm and 1380 lm at 4000K",
+            "Two top controls plus Bluetooth/Zigbee; bridge customization"
+          ],
+          "cons": [
+            "No medical or sleep improvement claim",
+            "Verify region-specific adapter and control capabilities; indoor IP20"
+          ],
+          "verdict": "Choose the separate swivelling front and rear gradient sources if two light zones and top controls suit bedside placement; no sleep or therapy outcome.",
+          "source": "https://www.philips-hue.com/en-us/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-black/046677585631",
+          "sourceNote": "Comparison basis: Swivelling front light and rear gradient. UK region source: https://www.philips-hue.com/en-gb/p/sleep-and-wake-up-light-twilight-sleep-and-wake-up-light-black/8720169263055",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Twilight Black 046677585631 US",
+          "uk_identifier": "Philips Hue Twilight Black 8720169263055 UK"
+        },
+        {
+          "name": "Govee Table Lamp 2 Pro H6020 x Sound by JBL",
+          "bestFor": "Integrated tabletop lighting with separate Bluetooth audio",
+          "pros": [
+            "Touch/app/voice lighting control and compatible Matter lighting",
+            "Adjustable color and white; 5200mAh battery per maker",
+            "USB-C PD adapter 15V at least 35W required"
+          ],
+          "cons": [
+            "Speaker not controlled through voice lighting functions",
+            "UK adapter not supplied; maker conditional runtime is not a general guarantee"
+          ],
+          "verdict": "Choose the combined tabletop lighting and Bluetooth speaker if separate audio control matters; the UK package requires separately supplied 15V ≥35W compatible USB-C PD.",
+          "source": "https://us.govee.com/products/govee-table-lamp-2-pro-x-sound-by-jbl",
+          "sourceNote": "Comparison basis: Touch/app/voice lighting control and compatible Matter lighting. UK region source: https://uk.govee.com/products/govee-table-lamp-2-pro-x-sound-by-jbl",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Govee Table Lamp 2 Pro H6020 x Sound by JBL US",
+          "uk_identifier": "Govee Table Lamp 2 Pro H6020 x Sound by JBL UK"
+        },
+        {
+          "name": "LIFX Luna LFXCAP8 RGBW WH 9347403005302",
+          "bestFor": "Shelf/table light with physical controls and native Matter support",
+          "pros": [
+            "Maker 1000 lm, 1500–9000K, 8.07 × 5.12 × 2.2 inches",
+            "Four programmable physical buttons; default on/off, brightness, effects",
+            "Matter Wi-Fi/Thread support; Thread requires compatible border router"
+          ],
+          "cons": [
+            "US Type A power supply; no verified UK model",
+            "Not a replaceable smart bulb or guaranteed desk illuminance"
+          ],
+          "verdict": "Choose the US shelf/table or wall lamp with four physical controls and compatible native Matter Wi-Fi/Thread setup; no UK version verified.",
+          "source": "https://www.lifx.com/products/luna",
+          "sourceNote": "Comparison basis: Maker 1000 lm, 1500–9000K, 8.07 × 5.12 × 2.2 inches. UK region source: https://www.lifx.com/products/luna",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LIFX Luna LFXCAP8 RGBW WH 9347403005302 US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -89726,15 +89834,15 @@
     },
     {
       "slug": "best-wet-dry-floor-cleaners-uk-buying-guide",
-      "title": "Wet-Dry Floor Cleaners UK: Corded vs Cordless Washers for Hard Floors",
+      "title": "UK Wet-Dry Floor Cleaners: Cordless, Corded and Separate Dry Attachments",
       "category": "Wet-Dry Floor Cleaners",
       "publishedAt": "2026-12-31",
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Four UK floor washers compared by local model, cable or battery, furniture reach, recovery tank, suitable floor types and cleanup after use.",
-      "seoTitle": "Wet-Dry Floor Cleaners UK: Kärcher vs Tineco vs Shark vs BISSELL",
-      "seoDescription": "Compare four UK hard-floor washers by cordless runtime, waste tank, low furniture clearance and corded operation. Check floor-care limits and exact models.",
+      "summary": "Compare 12 UK wet-dry floor cleaners by actual wet versus dry mode, permitted surfaces, tank capacities and maintenance.",
+      "seoTitle": "UK Wet-Dry Floor Cleaners | Tanks, Modes & Floor Fit",
+      "seoDescription": "Compare 12 UK wet-dry cleaners by distinct wet and dry modes, tanks, approved flooring, local power, detergent and dock maintenance.",
       "introduction": "For repeated wet cleaning of a sealed kitchen or hallway, compare the Kärcher FC 7 four-roller approach with the Tineco Stretch S6 if furniture clearance matters. The Shark WD210UK adds a mode for permitted thin area rugs, while the corded BISSELL HF2 avoids the need to stop for battery charging. Start with the floor care instructions, then measure your route from cupboard to sink. These are research-led comparisons of UK models, not independent cleaning tests.",
       "buyingChecklist": [
         "Confirm that both the actual floor finish and the appliance instructions allow wet cleaning; pay attention to joints, wax and unsealed timber.",
@@ -89791,6 +89899,19 @@
           "reference": {
             "label": "UK OPSS recall 2301-0147",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bissell-r-cordless-wet-dry-vacuum-floor-cleaners-2301-0147"
+          }
+        },
+        {
+          "heading": "Flat-mode tank limits and separate dry attachments",
+          "body": "Dreame H15 Mix lists 700mL dirty capacity upright and 450mL flat; T14 Pro lists 500mL upright and 350mL flat. Aqua Air uses separate specified wet and dry heads. Tineco S7 Stretch Ultra lists a Suction mode but maker guidance does not recommend dry vacuuming without water.",
+          "points": [
+            "Do not conflate a wet floor pickup mode with a dry vacuum. Check the exact head or mode and flooring permission.",
+            "Dock cleaning or drying does not eliminate dirty-tank, roller and filter maintenance. Never mix cleaning chemicals.",
+            "Use steam only when the flooring maker expressly allows it and the appliance instructions are followed."
+          ],
+          "reference": {
+            "label": "Dreame H15 Mix official UK specifications",
+            "url": "https://dreamestore.co.uk/products/h15-mix"
           }
         }
       ],
@@ -89866,6 +89987,149 @@
           "source": "https://www.bissell.co.uk/akeneo_cdn/BUN3847E/bis_user_guide",
           "sourceNote": "BISSELL UK manual for series 3847, with retailer confirmation of 3847E: https://markselectrical.co.uk/3847e_bissell-vacuum-mop-all-hard-floors-in-one-go. This is not the recalled cordless 2582E.",
           "availabilityNote": "UK model search, not an inspected Amazon listing. Confirm the exact model, compatible charger or plug, approved floor and solution, warranty and seller before ordering. No stock or price claim."
+        },
+        {
+          "name": "Kärcher FC 4-4 Battery Set 1.056-407.0",
+          "bestFor": "Removable battery packs and roller floor washing",
+          "pros": [
+            "Two removable 4V 2.5Ah Battery Power packs",
+            "Fresh tank 400mL, dirty tank 200mL",
+            "Dock/fast charger and two rollers; maker washable rollers to 60°C"
+          ],
+          "cons": [
+            "No suction-only mode asserted",
+            "Dirty tank needs emptying and rollers/filter maintenance"
+          ],
+          "verdict": "Choose the two removable 4V battery-pack workflow if 400mL fresh and 200mL recovery tanks suit; smaller waste volume means more emptying as needed.",
+          "source": "https://www.karcher.com/gb/en/home-and-garden/products/fc-4-4-battery-set-p10564070",
+          "sourceNote": "Comparison basis: Two removable 4V 2.5Ah Battery Power packs. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Kärcher FC 4-4 Battery Set 1.056-407.0 UK"
+        },
+        {
+          "name": "Tineco FLOOR ONE S7 STRETCH Ultra",
+          "bestFor": "Cordless floor washing with low furniture reach and dock roller drying",
+          "pros": [
+            "Clean 1 L, dirty 0.72 L",
+            "Maker 180-degree lay-flat and 13cm body",
+            "Auto/Max/Suction settings and FlashDry dock wash/dry"
+          ],
+          "cons": [
+            "Suction mode not a recommendation to use dry without water",
+            "Check actual furniture clearance and flooring permission"
+          ],
+          "verdict": "Choose the 13cm stated low reach and 1L clean/0.72L waste capacities if your approved floor and furniture clearance fit; Suction mode is not dry vacuum use without water.",
+          "source": "https://uk.tineco.com/products/floor-one-s7-stretch-ultra.html",
+          "sourceNote": "Comparison basis: Clean 1 L, dirty 0.72 L. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tineco FLOOR ONE S7 STRETCH Ultra UK"
+        },
+        {
+          "name": "Tineco FLOOR ONE S6 STRETCH Lite",
+          "bestFor": "Cordless non-carpeted floor washing with separate tanks",
+          "pros": [
+            "25.2V 4Ah battery per maker",
+            "Clean 0.85 L, dirty 0.72 L",
+            "Two self-clean cycles"
+          ],
+          "cons": [
+            "Maker says not a dry vacuum without water",
+            "Use designated solution only on flooring approved by floor maker"
+          ],
+          "verdict": "Choose the 0.85L fresh/0.72L dirty tank model for approved aqueous floor washing; maker says not to use as a dry vacuum without water.",
+          "source": "https://uk.tineco.com/support/detail/floor-one-s6-stretch-lite/",
+          "sourceNote": "Comparison basis: 25.2V 4Ah battery per maker. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tineco FLOOR ONE S6 STRETCH Lite UK"
+        },
+        {
+          "name": "Tineco FLOOR ONE S6 STRETCH STEAM",
+          "bestFor": "Corded floor washer with steam option only for surfaces explicitly permitting steam",
+          "pros": [
+            "8.3m cord; clean 1 L, dirty 0.72 L",
+            "180-degree lay-flat and dual-edge design"
+          ],
+          "cons": [
+            "Steam use requires explicit flooring-maker approval",
+            "Do not assume solution can be used in every mode; follow exact manual"
+          ],
+          "verdict": "Consider the 8.3m-cord steam option only where the flooring maker expressly approves that mode; do not infer detergent use in every mode.",
+          "source": "https://uk.tineco.com/products/floor-one-s6-stretch-steam.html",
+          "sourceNote": "Comparison basis: 8.3m cord; clean 1 L, dirty 0.72 L. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tineco FLOOR ONE S6 STRETCH STEAM UK"
+        },
+        {
+          "name": "Vax ONEPWR Glide 2 CLHF-G2KS 1-1-142469",
+          "bestFor": "Removable 18V battery hard-floor washing with automatic flushing dock",
+          "pros": [
+            "18V 4Ah removable pack and 1.5A slide charger",
+            "Separate clean and dirty tanks, mode and tank-full indicators",
+            "Automatic flushing dock and tray"
+          ],
+          "cons": [
+            "Maker single 0.75 L capacity is not identified as a particular tank in source",
+            "Dedicated Vax solution; sealed hard floors only with permission"
+          ],
+          "verdict": "Choose the removable ONEPWR battery and automatic dock flushing workflow if dedicated Vax solution and approved surface suit; tank allocation not established.",
+          "source": "https://www.vax.co.uk/onepwr-glide-2",
+          "sourceNote": "Comparison basis: 18V 4Ah removable pack and 1.5A slide charger. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Vax ONEPWR Glide 2 CLHF-G2KS 1-1-142469 UK"
+        },
+        {
+          "name": "Dreame H15 Mix wet dry floor cleaner",
+          "bestFor": "Convertible wet floor washer and separate dry-only attachment workflow",
+          "pros": [
+            "Clean 780mL and dirty 700mL upright, 450mL flat",
+            "Separate dry and spot attachments; 180-degree lay-flat",
+            "Automatic solution dispensing and dock wash/dry modes"
+          ],
+          "cons": [
+            "Reduced dirty tank capacity when flat",
+            "Dock heat does not mean steam from cleaning head"
+          ],
+          "verdict": "Choose separate dry-only attachments if you need both workflows; the dirty tank reduces from 700mL upright to 450mL flat, so check planned furniture clearance and emptying.",
+          "source": "https://dreamestore.co.uk/products/h15-mix",
+          "sourceNote": "Comparison basis: Clean 780mL and dirty 700mL upright, 450mL flat. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dreame H15 Mix wet dry floor cleaner UK"
+        },
+        {
+          "name": "Dreame T14 Pro wet dry floor cleaner",
+          "bestFor": "Automatic solution refill and dock maintenance without app",
+          "pros": [
+            "Clean 1000mL; dirty 500mL upright/350mL flat",
+            "260mm roller; six 4000mAh cells",
+            "Two-way roller dock wash and air drying; no app"
+          ],
+          "cons": [
+            "Flat-mode dirty tank capacity is smaller",
+            "Maker low reach is not guarantee of full-body clearance"
+          ],
+          "verdict": "Choose the 1L clean tank and roller dock if 500mL upright or 350mL flat waste capacity suits; no app, and low reach is not a blanket clearance guarantee.",
+          "source": "https://dreamestore.co.uk/products/t14-pro",
+          "sourceNote": "Comparison basis: Clean 1000mL; dirty 500mL upright/350mL flat. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dreame T14 Pro wet dry floor cleaner UK"
+        },
+        {
+          "name": "Dreame Aqua Air UK wet dry floor cleaner",
+          "bestFor": "Different included wet and dry heads for separate workflows",
+          "pros": [
+            "AquaCycle wet cleaning brush and Air TangleCut dry brush",
+            "Clean 400mL; used water 320mL",
+            "Folding rod, charge/storage/clean/dry dock"
+          ],
+          "cons": [
+            "Wet head is not a general-purpose dry vacuum head",
+            "Check each head and surface in manual; dock does not replace tank cleaning"
+          ],
+          "verdict": "Choose supplied distinct wet and dry heads if switching tasks matters; 400mL clean and 320mL used-water tanks are smaller capacities than selected dedicated floor washers.",
+          "source": "https://dreamestore.co.uk/products/aqua-air-uk",
+          "sourceNote": "Comparison basis: AquaCycle wet cleaning brush and Air TangleCut dry brush. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Dreame Aqua Air UK wet dry floor cleaner UK"
         }
       ],
       "faqs": [
@@ -89892,6 +90156,10 @@
         {
           "question": "Which Amazon market should I choose?",
           "answer": "Use the UK search buttons for these models, and the linked US wet-dry floor cleaner guide for US specifications. A model name alone cannot establish that a UK charger, electrical rating, warranty or accessory fits the US."
+        },
+        {
+          "question": "Does the dirty tank hold the same amount with the floor cleaner flat under furniture?",
+          "answer": "Not always. H15 Mix lists 700mL upright versus 450mL flat and T14 Pro 500mL upright versus 350mL flat. Check the actual model limits and clearance."
         }
       ]
     },
@@ -91086,10 +91354,10 @@
       "updatedAt": "2026-12-31",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US washer-dryer combos from GE, LG and Samsung by cabinet dimensions, published drum size, ventless drying, installation and load workflow.",
+      "summary": "Compare six documented single-drum choices and two manufacturer-discontinued legacy references by cabinet dimensions, volume and drying workflow.",
       "seoTitle": "All-in-One Washer Dryer Combos US: GE, LG, Samsung Ventless",
-      "seoDescription": "Compare compact 2.4 cu ft and full-size 4.8–5.3 cu ft US ventless washer-dryer combos. Check load, door clearance, hookups and filter maintenance.",
-      "introduction": "An all-in-one washer dryer washes and dries in one drum, so the convenience of not moving a wet load comes with a different laundry workflow from two separate appliances. Start with the delivery route and suitable water, drain and electrical connections, then compare the actual load guidance and required filter maintenance. The four US models here include full-size ventless heat-pump designs and a compact LG ventless combo. Figures refer to manufacturer-listed specifications, not independent measurements of cycle time, energy use or drying quality.",
+      "seoDescription": "Compare US washer-dryer combos by compact and full-size dimensions, ventless drying, power and clearance; includes clearly labeled discontinued fit references.",
+      "introduction": "An all-in-one washer dryer washes and dries in one drum, so the convenience of not moving a wet load comes with a different laundry workflow from two separate appliances. Start with the delivery route and suitable water, drain and electrical connections, then compare the actual load guidance and required filter maintenance. The several US models here include full-size ventless heat-pump designs and a compact LG ventless combo. Figures refer to manufacturer-listed specifications, not independent measurements of cycle time, energy use or drying quality.",
       "buyingChecklist": [
         "Measure doorway, hall, stairs, cabinetry and the full door swing and required plumbing/electrical clearances. Do not use cabinet dimensions alone.",
         "Compare rated drum volume with the maximum permissible load for the chosen wash-and-dry cycle; use the exact fabric and load instructions.",
@@ -91145,6 +91413,19 @@
           "reference": {
             "label": "CPSC Samsung top-load washing machine recall",
             "url": "https://www.cpsc.gov/Recalls/2023/Samsung-Recalls-Top-Load-Washing-Machines-Due-to-Fire-Hazard-Software-Repair-Available"
+          }
+        },
+        {
+          "heading": "Active buying comparisons versus older cabinet-fit references",
+          "body": "GE GFQ14ESSNWW (25.625-inch body depth) and Haier HLC1700AXS (23⅝-inch body depth) are explicitly discontinued on their manufacturer pages. Their dimensions are historical fit references, not new-unit recommendations. Danby DWM120WDB-3 lists 59.44 cm width and 59.54 cm depth; Whirlpool WFC682CLW is 27 inches wide.",
+          "points": [
+            "Compare depth including door open, hoses and manufacturer service clearance; do not plan from marketing width only.",
+            "Whirlpool dimensional guide specifies 120V AC only, minimum circuit 15A for WFC682CLW. Verify exact installation; do not assume a generic electric dryer circuit.",
+            "Check actual separate wash and dry capacity limits and care labels; no measured runtime or energy savings claim."
+          ],
+          "reference": {
+            "label": "Whirlpool model-specific planning dimensions",
+            "url": "https://www.whirlpool.com/content/dam/global/documents/202108/dimension-guide-w11466163-revb.pdf"
           }
         }
       ],
@@ -91216,6 +91497,78 @@
           "source": "https://www.lg.com/us/washers-dryers/lg-wm3555hwa-all-in-one-washer-dryer",
           "sourceNote": "Exact manufacturer US model WM3555HWA; published drum volume and features are not a tested wash-plus-dry load or time.",
           "availabilityNote": "Exact US model search, not an inspected Amazon listing. Confirm authorized seller, current model, delivery, approved installation, parts and local service support before ordering."
+        },
+        {
+          "name": "GE GFQ14ESSNWW 2.4 cu ft washer condenser dryer combo",
+          "bestFor": "Legacy comparison only — manufacturer discontinued",
+          "pros": [
+            "2.4 cu ft total maker capacity",
+            "33.25 H × 23.4375 W × 25.625 D inches",
+            "Automatic dry settings or manual dry selection"
+          ],
+          "cons": [
+            "Manufacturer capacity is not a guarantee of full wash-to-dry load",
+            "Check door swing, inlet, drain, electrical and installation manual"
+          ],
+          "verdict": "Legacy comparison only: maker confirms no longer manufactured. Its 25.625-inch cabinet depth and automatic/manual dry controls help compare an existing installation, not a current purchase recommendation.",
+          "source": "https://www.geappliances.com/appliance/GE-24-2-4-cu-ft-Capacity-Front-Load-Washer-Condenser-Dryer-Combo-GFQ14ESSNWW",
+          "sourceNote": "Comparison basis: 2.4 cu ft total maker capacity.  Manufacturer product page states no longer manufactured.",
+          "availabilityNote": "Manufacturer explicitly states model is no longer manufactured. Retained as historical cabinet-fit and existing-unit reference; no active purchase recommendation. Verify actual seller, warranty, service and recall before any independent purchase.",
+          "us_identifier": "GE GFQ14ESSNWW 2.4 cu ft washer condenser dryer combo US"
+        },
+        {
+          "name": "Whirlpool WFC682CLW 4.5 cu ft ventless washer dryer",
+          "bestFor": "Larger 27-inch-class one-drum ventless washer dryer",
+          "pros": [
+            "4.5 cu ft DOE US capacity and 27 inch width",
+            "Manufacturer dimensional guide specifies 120V AC only and minimum 15A circuit",
+            "Load & Go dispensing and wash-only, dry-only, combination options"
+          ],
+          "cons": [
+            "Confirm current installation instructions rather than assuming standard dryer supply",
+            "Do not equate capacity to dry load size or cycle time"
+          ],
+          "verdict": "Choose 27-inch-class, 4.5 cu ft if the exact 120V minimum-15A installation instructions and door-open depth 54⅞ inches fit; rating does not prove outlet suitability.",
+          "source": "https://www.whirlpool.com/laundry/laundry-sets/washer-dryer-combination/p.4.5-cu.-ft.-ventless-all-in-one-washer-dryer.wfc682clw.html",
+          "sourceNote": "Comparison basis: 4.5 cu ft DOE US capacity and 27 inch width.  Manufacturer planning dimensions https://www.whirlpool.com/content/dam/global/documents/202108/dimension-guide-w11466163-revb.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whirlpool WFC682CLW 4.5 cu ft ventless washer dryer US"
+        },
+        {
+          "name": "Danby DWM120WDB-3 2.7 cu ft ventless washer dryer",
+          "bestFor": "24-inch-class front-load combo with documented 120V supply",
+          "pros": [
+            "Maker lists 2.7 cu ft, 14 wash programs and two dry programs",
+            "Dimensions 59.44 × 59.54 × 84.84 cm W × D × H",
+            "My Cycle stores a chosen wash setting"
+          ],
+          "cons": [
+            "Check installation drawing, drainage and allowable dry load",
+            "A 120V rating does not establish outlet or circuit suitability"
+          ],
+          "verdict": "Consider the smaller 24-inch-class 2.7 cu ft format and two drying choices if the actual 120V supply, drain and opening meet exact instructions.",
+          "source": "https://www.danby.com/en-us/shop/dwm120wdb-3/",
+          "sourceNote": "Comparison basis: Maker lists 2.7 cu ft, 14 wash programs and two dry programs. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Danby DWM120WDB-3 2.7 cu ft ventless washer dryer US"
+        },
+        {
+          "name": "Haier HLC1700AXS 2.0 cu ft washer condenser dryer",
+          "bestFor": "Legacy comparison only — manufacturer discontinued",
+          "pros": [
+            "2.0 cu ft total maker capacity",
+            "33 3/8 H × 23 7/16 W × 23 5/8 D inches",
+            "Manufacturer lists ventless condenser dryer and 40.71875 inch depth with door open"
+          ],
+          "cons": [
+            "Check current availability, parts and installation dimensions",
+            "No blanket fit, dry load or cycle duration guarantee"
+          ],
+          "verdict": "Legacy comparison only: maker no longer manufactures this model. Its 23⅝-inch body depth and 40.71875-inch open-door depth are useful for existing cabinet comparisons, not an active buying recommendation.",
+          "source": "https://www.haierappliances.com/appliance/24-2-0-cu-ft-Front-Load-Washer-Dryer-Combo-HLC1700AXS",
+          "sourceNote": "Comparison basis: 2.0 cu ft total maker capacity.  Manufacturer product page states no longer manufactured.",
+          "availabilityNote": "Manufacturer explicitly states model is no longer manufactured. Retained as historical cabinet-fit and existing-unit reference; no active purchase recommendation. Verify actual seller, warranty, service and recall before any independent purchase.",
+          "us_identifier": "Haier HLC1700AXS 2.0 cu ft washer condenser dryer US"
         }
       ],
       "faqs": [
@@ -91234,6 +91587,10 @@
         {
           "question": "Is a compact ventless combo suitable for every apartment?",
           "answer": "No. Measure the entire delivery path and door swing, confirm utilities and required clearances, and obtain building or landlord permission where needed."
+        },
+        {
+          "question": "Is a compact 24-inch washer dryer always the same depth?",
+          "answer": "No. The manufacturer-discontinued GE GFQ14ESSNWW lists 25.625 inches of cabinet depth and the discontinued Haier HLC1700AXS 23⅝ inches; these are older installation references, not current shopping recommendations. Compare active documented models using current drawing and all clearances."
         }
       ]
     },

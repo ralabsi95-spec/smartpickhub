@@ -3,6 +3,8 @@
  * official recall. Release only when documented exact-unit eligibility is established.
  */
 const holds = new Map([
+  ['GE GFQ14ESSNWW 2.4 cu ft washer condenser dryer combo', {kind:'availability', source:'https://www.geappliances.com/appliance/GE-24-2-4-cu-ft-Capacity-Front-Load-Washer-Condenser-Dryer-Combo-GFQ14ESSNWW', label:'GE manufacturer legacy model notice', notice:'Manufacturer states this model is no longer being manufactured. Retained for existing appliance fit comparison; new purchase links paused, current seller and service not verified.'}],
+  ['Haier HLC1700AXS 2.0 cu ft washer condenser dryer', {kind:'availability', source:'https://www.haierappliances.com/appliance/24-2-0-cu-ft-Front-Load-Washer-Dryer-Combo-HLC1700AXS', label:'Haier manufacturer legacy model notice', notice:'Manufacturer states this model is no longer being manufactured. Retained for existing appliance fit comparison; new purchase links paused, current seller and service not verified.'}],
   ['Branch Ergonomic Chair standard US', {
     source: 'https://www.cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard',
     label: 'CPSC recall 26-735 (September 3, 2026)',
