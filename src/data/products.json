@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1871,
+    "productCount": 1877,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -63017,6 +63017,205 @@
         {
           "question": "Is a retired GivEnergy warranty still valid?",
           "answer": "Do not assume this. GivEnergy Ltd entered administration, and the Energy Storage Association advises contacting the installer or seller for support. Verify the party legally responsible for the actual warranty."
+        }
+      ]
+    },
+    {
+      "slug": "smart-motion-presence-sensors-us-uk",
+      "title": "Smart Motion and Presence Sensors US & UK: PIR vs mmWave for Lighting",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare motion and occupancy sensors for consensual household lighting, with regional compatibility, hub requirements, battery versus USB and daylight sensing.",
+      "seoTitle": "Best Smart Motion and Presence Sensors US & UK: PIR vs mmWave",
+      "seoDescription": "Compare Aqara FP2, FP1E, FP300, P2, Eve Motion and Tapo T100 for lighting automation with correct hubs, regional versions and privacy considerations.",
+      "introduction": "A motion detector and a presence sensor can support different household lighting routines. PIR detects changes from moving warm objects, while mmWave radar can report small movement or occupancy when a person is sitting still. Neither guarantees that a room is empty or occupied. This guide compares named consumer devices for transparent household lighting and comfort, not hidden monitoring, health diagnosis or security-critical systems.",
+      "buyingChecklist": [
+        "Choose passing movement detection or sustained occupancy for the room’s actual lighting need.",
+        "Verify Matter controller, Thread border router, Zigbee bridge or vendor hub as required.",
+        "Compare powered and battery operation, current regional variant and sensor feature exposure on the platform.",
+        "Keep ordinary manual light controls available and do not rely on sensors for emergency lighting or life-critical decisions.",
+        "Discuss occupancy data and automations with household members; limit logs/notifications to what is needed."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "PIR or mmWave presence sensing?",
+          "body": "For lights triggered by someone walking into a hallway, PIR may be enough. For a reading or work area where people remain still, a compatible mmWave product can reduce premature lights-off events. Aqara FP1E and FP2 document presence-sensing features; P2 and Eve Motion use movement-based automation. Combine reasonable user-configured lighting behavior with manual controls.",
+          "points": [
+            "Actual detection depends on room layout, environment and platform; no guaranteed accuracy or energy savings.",
+            "Do not use a consumer occupancy device as a medical, emergency or sole security system."
+          ],
+          "reference": {
+            "label": "Aqara FP1E manufacturer explanation",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp1e/"
+          }
+        },
+        {
+          "heading": "Pick the right platform and hub",
+          "body": "FP2 uses Wi-Fi with documented integration limitations; FP1E requires compatible Aqara Zigbee hub and may bridge to Matter. P2 and Eve Motion use Matter over Thread, requiring suitable Matter controller and Thread border router. FP300 supports Zigbee or Thread modes, but exposed features differ. Tapo T100 requires a compatible Tapo Sub-1G hub.",
+          "points": [
+            "Matter does not mean every product exposes every setting or all features to all other ecosystems. Check the exact platform feature list and supported firmware.",
+            "For Tapo T100, the manufacturer documents different UK/European and US frequency bands. Match the sensor’s region to its hub, not just its name. https://static.tp-link.com/upload/product-overview/2024/202407/20240729/Tapo%20T100%28EU%26US%291.20%261.26_Datasheet.pdf."
+          ],
+          "reference": {
+            "label": "Eve Motion compatible hub guidance",
+            "url": "https://www.evehome.com/en/eve-motion"
+          }
+        },
+        {
+          "heading": "Power source and ambient light",
+          "body": "Continuous USB-powered FP1E and FP2 suit locations with an approved power source. FP300 combines PIR and radar in a battery-powered device; its maker distinguishes battery-life estimates by selected protocol and use. P2 and Eve Motion support ambient light conditions in compatible rules.",
+          "points": [
+            "Compare battery type, access and replacement cost; treat quoted duration as a manufacturer estimate under particular conditions. Keep coin cells away from children and follow the device manual.",
+            "A sensor with a light reading may support daylight-aware lighting but does not measure electricity savings by itself."
+          ],
+          "reference": {
+            "label": "Aqara FP300 product documentation",
+            "url": "https://www.aqara.com/us/product/presence-multi-sensor-fp300/"
+          }
+        },
+        {
+          "heading": "Privacy and practical lighting choices",
+          "body": "Occupancy information can reveal routines even where no camera is involved. Agree with household members about where sensing is useful, who can access notifications, and whether cloud or local controls are enabled. Avoid creating or retaining unnecessary occupancy histories. Know how to use ordinary lighting if internet, hub or sensor fails.",
+          "points": [
+            "Check manufacturer security update and data-handling statements for the exact product and region.",
+            "Do not install devices for covert monitoring or rely on a sensor to protect an exit, stairway or emergency route. Seek qualified help for electrical work; prefer supported battery or low-voltage consumer accessories."
+          ],
+          "reference": {
+            "label": "Aqara security and compliance statements",
+            "url": "https://www.aqara.com/en/security-certifications/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Aqara Presence Sensor FP2",
+          "bestFor": "Room-zone lighting and presence automation where continuous power is acceptable",
+          "uk_identifier": "Aqara FP2 PS-S02D UK mmWave sensor",
+          "us_identifier": "Aqara Presence Sensor FP2 mmWave Wi-Fi US",
+          "pros": [
+            "Manufacturer documents mmWave/2.4GHz Wi-Fi and zone support",
+            "UK distributor specifies PS-S02D"
+          ],
+          "cons": [
+            "Requires continuous USB power and supported setup",
+            "Radar reports may be imperfect; no safety, healthcare or privacy guarantee"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/presence-sensor-fp2/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/presence-sensor-fp2/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-sensor-fp2/. Regional launch https://www.aqara.com/en/news/aqara-adds-presence-sensor-fp2-to-its-smart-sensor-portfolio/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Presence Sensor FP1E",
+          "bestFor": "Simpler single-room occupancy through compatible Aqara Zigbee hub",
+          "uk_identifier": "Aqara FP1E PS-S03D Zigbee UK",
+          "us_identifier": "Aqara Presence Sensor FP1E Zigbee US",
+          "pros": [
+            "mmWave stationary presence and Zigbee hub architecture",
+            "Matter-over-bridge on supported hub"
+          ],
+          "cons": [
+            "Needs USB power and compatible hub; not direct Thread Matter",
+            "No FP2-style zone positioning or guaranteed false-trigger elimination"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/en/product/presence-sensor-fp1e/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/en/product/presence-sensor-fp1e/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-sensor-fp1e/. Regional launch https://www.aqara.com/en/news/aqara-introduces-presence-sensor-fp1e-with-enhanced-ease-of-use/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Presence Multi-Sensor FP300",
+          "bestFor": "Battery-powered occupancy and ambient measurements",
+          "uk_identifier": "Aqara FP300 PS-S04D presence sensor UK",
+          "us_identifier": "Aqara FP300 PS-S04E presence sensor US",
+          "pros": [
+            "PIR and mmWave, light, temperature and humidity sensing",
+            "Supports Zigbee or Thread/Matter with different feature exposure"
+          ],
+          "cons": [
+            "Battery-life estimates vary by mode/use; do not promise years",
+            "UK and US package suffixes differ; confirm exact revision and hub"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/presence-multi-sensor-fp300/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/presence-multi-sensor-fp300/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-multi-sensor-fp300/.  Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Motion and Light Sensor P2",
+          "bestFor": "Passage lighting triggered by movement and ambient light",
+          "uk_identifier": "Aqara P2 ML-S03D motion and light sensor UK",
+          "us_identifier": "Aqara Motion and Light Sensor P2 Matter Thread US",
+          "pros": [
+            "PIR plus independent light sensor",
+            "Matter over Thread with compatible border router and controller"
+          ],
+          "cons": [
+            "Not a stationary mmWave occupancy sensor",
+            "Not every platform exposes every sensor option; confirm current support"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/motion-and-light-sensor-p2/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/motion-and-light-sensor-p2/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-motion-and-light-sensor-p2/. Regional launch https://www.aqara.com/us/news-us-2/aqara-expands-thread-product-portfolio-with-a-new-motion-sensor/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Eve Motion Matter over Thread",
+          "bestFor": "Motion and daylight-based scenes in compatible Matter ecosystem",
+          "uk_identifier": "Eve Motion Matter Thread motion sensor UK",
+          "us_identifier": "Eve Motion Matter Thread motion sensor US",
+          "pros": [
+            "Motion plus light sensor; manufacturer documents local features",
+            "Compatible Matter controller and Thread border router required"
+          ],
+          "cons": [
+            "Check Matter-capable generation instead of older Bluetooth packaging",
+            "PIR-style motion may not detect a still occupant; platform functions differ"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.evehome.com/en-us/eve-motion",
+          "sourceNote": "Manufacturer US/global product https://www.evehome.com/en-us/eve-motion and separately documented UK model/offer https://www.evehome.com/en/eve-motion. https://www.evehome.com/en/news/eve-welcomes-matter-with-free-firmware-updates-for-three-eve-products Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "TP-Link Tapo T100 Smart Motion Sensor",
+          "bestFor": "Existing Tapo owner needing simple compatible motion-triggered lighting",
+          "uk_identifier": "TP-Link Tapo T100 UK 868 MHz motion sensor",
+          "us_identifier": "TP-Link Tapo T100 V1.2 US 922 MHz motion sensor",
+          "pros": [
+            "Official UK and US pages document regional sensor support",
+            "Battery motion sensor with compatible local Tapo hub"
+          ],
+          "cons": [
+            "Sub-1G regional frequency differs, do not import mismatched hubs",
+            "Not mmWave; verify current hardware support, avoid discontinued US v1.6"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t100/",
+          "sourceNote": "Manufacturer US/global product https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t100/ and separately documented UK model/offer https://www.tp-link.com/uk/smart-home/smart-sensor/tapo-t100/. https://static.tp-link.com/upload/product-overview/2024/202407/20240729/Tapo%20T100%28EU%26US%291.20%261.26_Datasheet.pdf; US lifecycle list https://static.tp-link.com/upload/manual/2026/202601/20260115/US%20EOL%20List_Smart%20Home-V5.pdf Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will a PIR sensor detect someone who is sitting still?",
+          "answer": "It may not continuously detect a still person. Consider supported mmWave occupancy sensing and leave manual lighting control available."
+        },
+        {
+          "question": "Do Matter sensors work without a hub?",
+          "answer": "Matter-over-Thread devices require a compatible controller and Thread border router. Some Wi-Fi or bridged devices have different requirements."
+        },
+        {
+          "question": "Can a US Tapo T100 work with a UK hub?",
+          "answer": "Do not assume that. The manufacturer documents distinct regional Sub-1G frequency bands; verify both versions before buying."
+        },
+        {
+          "question": "Can I use occupancy sensing as a medical or emergency alarm?",
+          "answer": "No. These consumer devices are not a substitute for qualified safety or medical systems and may miss or falsely report occupancy."
         }
       ]
     }
