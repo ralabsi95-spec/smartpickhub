@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4241,
+    "productCount": 4251,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -38887,10 +38887,10 @@
       "title": "Streaming Sticks and 4K Players for UK and US TVs",
       "category": "Streaming Media Players",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare Roku HD and 4K sticks, Google TV Streamer and Apple TV 4K. Check HDMI, Ethernet, remote controls and regional apps before replacing a TV.",
+      "summary": "Compare 14 US and UK streaming media devices by HD/4K and supported HDR formats, app compatibility, generation, TV power, HDMI and Wi-Fi/Ethernet.",
       "seoTitle": "Streaming Sticks and 4K Players for UK and US TVs",
       "seoDescription": "Compare Roku HD and 4K sticks, Google TV Streamer and Apple TV 4K. Check HDMI, Ethernet, remote controls and regional apps before replacing a TV.",
       "introduction": "An older TV with a good picture and a slow app menu can be a sensible candidate for a streaming stick. Check your most-used service first. Then look behind the TV for an accessible HDMI input, power and space for a cable or player.",
@@ -38964,6 +38964,32 @@
           "reference": {
             "label": "Roku US Streaming Stick connections",
             "url": "https://www.roku.com/products/players/roku-streaming-stick"
+          }
+        },
+        {
+          "heading": "Check HDR format, app ecosystem and exact generation",
+          "body": "Fire TV Select2025 supports4K60 HDR10/HDR10+/HLG, Plus2025 and Max2nd Gen add Dolby Vision support. Fire TV Stick4K 3rd Gen2026 has Vega2.0 and requires supported Appstore apps; do not infer compatibility from older Fire TV devices. Actual service, title, regional entitlement and TV input must all support the format.",
+          "points": [
+            "Verify the exact app listing Works With and country/entitlement before buying.",
+            "No additional subscription is assumed or required by this product comparison.",
+            "Use legitimate content and preserve service access restrictions."
+          ],
+          "reference": {
+            "label": "Amazon Fire TV device specifications",
+            "url": "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player.html"
+          }
+        },
+        {
+          "heading": "Direct TV power or wired desktop box",
+          "body": "Fire TV Stick4K3rd Gen and Roku Streaming Stick Plus list compatible TV USB power. Roku Ultra4850 US, Fire TV Cube3rd Gen and SHIELD boxes use external or built-in approved mains and offer built-in Ethernet. SHIELD Pro has two USB-A ports; standard tubular model lists microSD instead.",
+          "points": [
+            "Verify TV USB port output against exact device requirement; older sticks may need wall power.",
+            "Check network router support and actual Ethernet/HDMI/HDCP/audio path.",
+            "No guaranteed playback resolution from device specification alone."
+          ],
+          "reference": {
+            "label": "Roku Streaming Stick Plus UK exact model",
+            "url": "https://www.roku.com/en-gb/products/players/roku-streaming-stick-plus"
           }
         }
       ],
@@ -39039,6 +39065,186 @@
           "source": "https://support.apple.com/en-us/149359",
           "sourceNote": "Apple US specifies the fourth-generation hardware. The Apple TV app alone does not identify this box.",
           "availabilityNote": "These are regional Amazon model searches, not verified direct listings. Check the edition and box contents in the result."
+        },
+        {
+          "name": "Amazon Fire TV Stick 4K Select 2025",
+          "bestFor": "Entry 4K HDR format and Wi-Fi5",
+          "pros": [
+            "4K60, HDR10/HDR10+/HLG maker listing",
+            "Dual-band Wi-Fi5, HDMI Dolby passthrough, supported Appstore apps"
+          ],
+          "cons": [
+            "No Dolby Vision claim; verify exact app Works With support",
+            "Use approved supplied power and HDMI/HDCP TV chain"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kselect",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.aboutamazon.co.uk/news/devices/new-fire-tv-devices-fire-tv-stick-uk; https://digprjsurvey.amazon.co.uk/csad/help/node/G201640900",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Stick 4K Select 2025 US",
+          "uk_identifier": "Amazon Fire TV Stick 4K Select 2025 UK"
+        },
+        {
+          "name": "Amazon Fire TV Stick 4K Plus 2025",
+          "bestFor": "4K Dolby Vision and Wi-Fi6 option",
+          "pros": [
+            "4K60, Dolby Vision/HDR10+/HLG; dual-band Wi-Fi6",
+            "Alexa Voice Remote with compatible TV power/volume"
+          ],
+          "cons": [
+            "No generic local USB media claim; check exact app and TV support",
+            "Use exact supplied charger/power; compatible HDMI and content required"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kplus",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://digprjsurvey.amazon.co.uk/csad/help/node/G201640900",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Stick 4K Plus 2025 US",
+          "uk_identifier": "Amazon Fire TV Stick 4K Plus 2025 UK"
+        },
+        {
+          "name": "Amazon Fire TV Stick 4K Max 2nd Gen 2023 16GB",
+          "bestFor": "Wi-Fi6E tri-band and higher storage",
+          "pros": [
+            "4K60 Dolby Vision/HDR10+/HLG and Atmos supported formats",
+            "16GB storage, Wi-Fi6E tri-band, enhanced voice remote"
+          ],
+          "cons": [
+            "Actual 6GHz network and country settings vary",
+            "Check TV, app and audio-chain support; use manufacturer-approved power"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://developer.amazon.com/docs/device-specs/device-specifications-fire-tv-streaming-media-player?v=ftvstick4kmax_gen2_16",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://digprjsurvey.amazon.co.uk/csad/help/node/G201640900",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Stick 4K Max 2nd Gen 2023 16GB US",
+          "uk_identifier": "Amazon Fire TV Stick 4K Max 2nd Gen 2023 16GB UK"
+        },
+        {
+          "name": "Amazon Fire TV Stick 4K 3rd Gen 2026",
+          "bestFor": "New 4K stick generation with supported TV USB power",
+          "pros": [
+            "4K60, HDR10/HDR10+/HLG, Wi-Fi6,8GB",
+            "Direct TV USB power with supplied cable where supported, customizable star remote, optional maker Ethernet adapter"
+          ],
+          "cons": [
+            "Vega2.0 not generic Android app compatibility; check Appstore Works With",
+            "TV power compatibility and HDR/content chain require verification"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://www.aboutamazon.com/news/devices/fire-tv-stick-4k-new-remote",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://digprjsurvey.amazon.co.uk/csad/help/node/G201640900",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Stick 4K 3rd Gen 2026 US",
+          "uk_identifier": "Amazon Fire TV Stick 4K 3rd Gen 2026 UK"
+        },
+        {
+          "name": "Amazon Fire TV Stick HD 2nd Gen 2026",
+          "bestFor": "Compact 1080p streaming for non-4K TV",
+          "pros": [
+            "1080p, HDR10+/HLG per US support, Wi-Fi6/BT5.3",
+            "Direct Power TV USB or compatible supplied USB-C wall power"
+          ],
+          "cons": [
+            "US launch source only; no UHD claim",
+            "Check exact Appstore apps, power capability and TV"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://www.aboutamazon.com/news/devices/fire-tv-stick-hd-slimmest-streaming-device?pubDate=20260415",
+          "sourceNote": "Exact manufacturer or regional product evidence. US support https://digprjsurvey.amazon.com/csad/help/node/G201640900",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Stick HD 2nd Gen 2026 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Amazon Fire TV Cube 3rd Gen",
+          "bestFor": "Box with wired Ethernet and HDMI input/output",
+          "pros": [
+            "4K, Dolby Vision/Atmos supported formats",
+            "Wi-Fi6E and built-in Ethernet; HDMI in/out and voice control, supplied mains adapter"
+          ],
+          "cons": [
+            "HDMI input does not establish every pass-through format; check TV/source/audio support",
+            "Apps and region/service entitlement vary"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://press.aboutamazon.com/2022/9/amazon-upgrades-fire-tv-with-third-generation-fire-tv-cube-and-new-alexa-voice-remote-pro",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://press.aboutamazon.com/uk/2022/9/amazon-upgrades-fire-tv-with-third-generation-fire-tv-cube-and-new-alexa-voice-remote-pro",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Amazon Fire TV Cube 3rd Gen US",
+          "uk_identifier": "Amazon Fire TV Cube 3rd Gen UK"
+        },
+        {
+          "name": "Roku Streaming Stick Plus 3830X",
+          "bestFor": "4K HDR stick with supported TV USB power",
+          "pros": [
+            "4K60 HDR10/HDR10+/HLG, dual-band Wi-Fi",
+            "HDMI and supported USB-C power from compatible TV; voice remote TV power/volume"
+          ],
+          "cons": [
+            "Check TV power port, HDCP and app availability; no Dolby Vision claim",
+            "Wired option only with maker-approved USB adapter where supported"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://www.roku.com/en-us/products/players/roku-streaming-stick-plus",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.roku.com/en-gb/products/players/roku-streaming-stick-plus; wired support https://support.roku.com/article/connect-to-a-wired-network-with-usb",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Roku Streaming Stick Plus 3830X US",
+          "uk_identifier": "Roku Streaming Stick Plus 3830X UK"
+        },
+        {
+          "name": "Roku Ultra 4850 4K Streaming Player",
+          "bestFor": "Wired Ethernet desktop box with rechargeable remote",
+          "pros": [
+            "4K Dolby Vision/HDR10+/Atmos formats with compatible chain",
+            "Wi-Fi6, built-in Ethernet, USB local playback, external power and HDMI cable; rechargeable Voice Remote Pro"
+          ],
+          "cons": [
+            "US model only; regional apps and content must match",
+            "No performance, service availability or format guarantee"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://www.roku.com/en-us/products/players/roku-ultra",
+          "sourceNote": "Exact manufacturer or regional product evidence. Model https://support.roku.com/en-us/article/learn-about-ultra",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Roku Ultra 4850 4K Streaming Player US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "NVIDIA SHIELD TV 2019 Streaming Player",
+          "bestFor": "Tubular box with microSD and Ethernet",
+          "pros": [
+            "4K60 HDR10/Dolby Vision HEVC, HDMI2.0b HDCP2.2",
+            "Gigabit Ethernet, Wi-Fi5,2GB RAM/8GB storage with microSD, built-in mains PSU, Android TV11 maker listed"
+          ],
+          "cons": [
+            "Current maker-listed older 2019 hardware; no newest or stock claim",
+            "No USB media ports stated; check supported apps and actual display/audio chain"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://www.nvidia.com/en-us/shield/shield-tv/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.nvidia.com/en-gb/shield/shield-tv/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "NVIDIA SHIELD TV 2019 Streaming Player US",
+          "uk_identifier": "NVIDIA SHIELD TV 2019 Streaming Player UK"
+        },
+        {
+          "name": "NVIDIA SHIELD TV Pro 2019 Streaming Player",
+          "bestFor": "Box with wired network and USB storage",
+          "pros": [
+            "4K60 HDR10/Dolby Vision, HDMI2.0b, gigabit Ethernet/Wi-Fi5",
+            "3GB RAM/16GB, two USB-A3.0, external40W adapter, Android TV11 maker listed"
+          ],
+          "cons": [
+            "Older maker-listed hardware, verify current app/support",
+            "Local media playback depends on compatible files and legitimate rights; no performance guarantee"
+          ],
+          "verdict": "Confirm exact TV HDMI/HDCP, power requirements, app/service entitlement and regional supported formats. Use legitimate apps/content only; no DRM or regional restriction bypass, subscription purchase or performance guarantee.",
+          "source": "https://gcp-cdnx.nvidia.com/en-us/shield/shield-tv-pro/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://gcp-cdnx.nvidia.com/en-gb/shield/shield-tv-pro/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "NVIDIA SHIELD TV Pro 2019 Streaming Player US",
+          "uk_identifier": "NVIDIA SHIELD TV Pro 2019 Streaming Player UK"
         }
       ],
       "faqs": [
@@ -39049,6 +39255,10 @@
         {
           "question": "Will a new player make buffering disappear?",
           "answer": "Compare another device on the same connection and try a different service. A new player can replace an outdated app interface. If every device struggles at the same time, investigate the network or the service first."
+        },
+        {
+          "question": "Can a 4K stick show every programme in 4K Dolby Vision?",
+          "answer": "No. Device, TV/input, compatible app, title, service entitlement and network must all support required format; HDR variants differ."
         }
       ]
     },
