@@ -1,0 +1,3 @@
+# Cohort 624 — UK hair dryers
+
+Six exact local product additions: labeled 1200–2300W where documented, folding/attachment/controls, exact Philips 220–240 V, D630U automatic multi-voltage with actual nameplate/destination caveat, no unsupported hair effect or drying speed. No assumed universal dual voltage; no wet-location use or plug conversion. Remington AC9096 held because exact maker page stock unavailable and accessory evidence not definitive; exact recalled Ambiano 2610-0111/Voduz JB3509A/L+W Bio Breeze excluded, check OPSS https://www.gov.uk/guidance/product-recalls-and-alerts . No Amazon listing, price or stock inferred. Existing region path intact.
