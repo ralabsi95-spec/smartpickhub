@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2349,
+    "productCount": 2359,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13892,10 +13892,10 @@
       "title": "US Water Leak Detectors for Basements and Laundry Rooms",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
+      "summary": "Compare US point alarms, sensing cables, connected hub kits and exact replacement cable for water heaters, laundry rooms and basements. Choose actual local/remote alert behavior and compatible shutoff separately.",
       "seoTitle": "US Water Leak Detectors for Basements and Laundry Rooms",
       "seoDescription": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
       "introduction": "For a water heater in a basement, first trace where a small leak would go. A floor drain might divert it before it reaches a wall sensor. A single low spot favors a contact alarm, a wide perimeter favors a sensing rope, and divided rooms favor individually named detectors.",
@@ -13937,6 +13937,30 @@
             "For freeze warnings, check the operating range at the detector, especially near a garage water heater. A cold-air alert cannot confirm that a pipe has frozen.",
             "Resideo documents pairing L1 with a separate L5 valve for automatic shutoff. Have a qualified plumber assess the main line and confirm the exact combination."
           ]
+        },
+        {
+          "heading": "Continuous cable, point contacts or a remote probe?",
+          "body": "Eve Water Guard and Shelly Flood Gen4 each list a 2m continuous sensing cable that can extend to 150m (approximately 492 feet); do not exceed that manufacturer maximum or assume a literal 500-foot run. Meross MS420 and GoveeLife H5830 list a 1.5m remote probe, not equivalent to a continuous sensing cable. Moen Flo 920-004 comes with a remote sensing disc and supports exact 920-006 six-foot cable sections, up to three.",
+          "points": [
+            "For a refrigerator line, ice maker, laundry or water softener, choose the actual lowest accessible area where water would reach contacts without routine splash. Follow exact placement instructions and avoid wet electrical hazards.",
+            "A sump level mode is a separate sensor mode, not a pump controller or flood protection guarantee. H5830 leak and water level modes are mutually exclusive. Use manufacturer-approved cable replacements and confirm mode and total supported length."
+          ],
+          "reference": {
+            "label": "Shelly exact model and cable specifications",
+            "url": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4"
+          }
+        },
+        {
+          "heading": "Know which alarms still work locally and which need a connection",
+          "body": "Shelly Flood Gen4 has a local buzzer in supported flood modes, but Economic or rain mode changes audible behavior; verify the actual selected mode. Eve is plug-powered with a local siren and Apple hub requirement for remote alerts. Aqara SJCGQ11LM relies on a compatible hub for its sound and notifications. Meross MS405HMA uses a bridge, not Thread; MS420 uses Bluetooth and a supported hub for smart functions.",
+          "points": [
+            "Ring second-generation uses Amazon Sidewalk coverage rather than an Alarm base station; the 85dB signal can be activated remotely, not an independently verified automatic local alarm. Govee H5059/H5830 require the selected gateway for remote notifications. Test actual supported notification path under dry safe conditions and manufacturer guidance.",
+            "Temperature warnings from Ring, Moen or MS420 reflect the sensor location, not pipe-freezing assurance. A configured Moen Flo pairing can trigger a separately installed compatible shutoff; a sensor alone does not stop water. Seek qualified plumbing help for valve selection/installation."
+          ],
+          "reference": {
+            "label": "Ring second-generation manufacturer support",
+            "url": "https://ring.com/support/products/alarm/flood-and-freeze-sensor-2nd-gen?hasLangChanged=true&page=1"
+          }
         }
       ],
       "products": [
@@ -14007,6 +14031,176 @@
           "sourceNote": "Resideo US lists both pack codes, the cable accessory and L5 pairing.",
           "us_identifier": "Resideo L1 CHW3610W8001/U",
           "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Eve Water Guard Thread generation",
+          "us_identifier": "Eve Water Guard Thread generation US",
+          "bestFor": "US long continuous sensing cable",
+          "pros": [
+            "2m full-length sensing cable extends to 150m, 100dB local siren and red LED",
+            "US supplied plug option, Bluetooth/Thread, Apple Home"
+          ],
+          "cons": [
+            "Plug-powered; no battery backup claim",
+            "Remote notifications require compatible Apple home hub; no confirmed automatic valve"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.evehome.com/en-us/eve-water-guard",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Shelly Flood Gen4 S4SN-0071A",
+          "us_identifier": "Shelly Flood Gen4 S4SN-0071A US",
+          "bestFor": "Direct Wi-Fi or selected alternate radio modes with cable",
+          "pros": [
+            "4 AA, 2m continuous sensing cable extends up to 150m; IP44 wall body",
+            "Wi-Fi 2.4GHz, BLE, Zigbee or Matter-over-WiFi supported by configured mode; local buzzer"
+          ],
+          "cons": [
+            "Economic and rain modes do not give ordinary audible flood warning",
+            "Radio modes are not simultaneous; verify integration and alert configuration"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.shelly.com/products/shelly-flood-gen4",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Aqara Water Leak Sensor SJCGQ11LM",
+          "us_identifier": "Aqara Water Leak Sensor SJCGQ11LM US",
+          "bestFor": "Zigbee point-contact sensor for supported Aqara hub",
+          "pros": [
+            "Replaceable CR2032, Zigbee, floor contacts",
+            "Supported Aqara hub required for smart alerts and hub alarm"
+          ],
+          "cons": [
+            "No built-in siren; do not assume standalone phone alerts",
+            "Exact separate actuator and valve compatibility required, not generic stopcock"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.aqara.com/us/product/water-sensor/specs/",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://eu.aqara.com/products/aqara-water-leak-sensor.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Meross MS405HMA water leak sensor kit",
+          "us_identifier": "Meross MS405HMA water leak sensor kit US",
+          "bestFor": "US hub-based audible point sensing",
+          "pros": [
+            "MS405 top/bottom contacts, 2 AAA, 433MHz sensor with MSH450 hub",
+            "IP66, manufacturer sound alerts; Matter through bridge rather than Thread"
+          ],
+          "cons": [
+            "Hub/Internet configuration affects remote delivery",
+            "Select exact US plug and confirm alarm settings"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://shop.meross.com/products/smart-water-leak-sensor-ms405",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://www.meross.com/en-gc/smart-sensor/smart%20water%20leak%20sensor%20MS405/203.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Meross MS420 water leak sensor kit",
+          "us_identifier": "Meross MS420 water leak sensor kit US",
+          "bestFor": "US adjustable probe, freeze and level modes",
+          "pros": [
+            "Bluetooth sensor with MSH450P hub for smart functions, CR123A",
+            "1.5m extension probe, adjustable buzzer, leak/drip/freeze/level modes, IP66"
+          ],
+          "cons": [
+            "Probe not full-length sensing rope; choose actual mode",
+            "Matter through hub; ambient temperature reading cannot assure pipe condition"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://shop.meross.com/products/matter-water-leak-sensor-ms420",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://www.meross.com/en-gc/smart-home-security/MS420/222.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Moen Flo Detector 920-004 smart water detector",
+          "us_identifier": "Moen Flo Detector 920-004 smart water detector US",
+          "bestFor": "US direct Wi-Fi and separate compatible shutoff pairing",
+          "pros": [
+            "2.4GHz Wi-Fi, CR123A, floor contacts or included remote sensing disc",
+            "Moisture/temp/humidity monitoring; configured app/text/phone/email notifications"
+          ],
+          "cons": [
+            "Optional exact 920-006 cable up to three 6ft sections; not generic accessories",
+            "Separately installed Flo shutoff may close only through supported configured pairing"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.moen.com/products/920-004",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://assets.moen.com/shared/docs/product-specifications/920-004sp.pdf; https://solutions.moen.com/Moen_Flo_Detector/Alerts%2C_Notifications%2C_and_Settings/Leak_Detected.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "GoveeLife H5059 H5044 smart water leak detector kit",
+          "us_identifier": "GoveeLife H5059 H5044 smart water leak detector kit US",
+          "bestFor": "US point sensor kit with gateway",
+          "pros": [
+            "H5044 2.4GHz Wi-Fi gateway and H5059 drip/flood sensing contacts",
+            "Adjustable local alarm stated up to 105dB; app/email notifications via gateway"
+          ],
+          "cons": [
+            "Gateway mandatory for smart functions; verify actual kit contents",
+            "Do not infer battery count, tested sound or alert delivery"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.govee.com/products/smart-water-leak-detector",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "GoveeLife H5830 H5044 water leak detector with sensor cable",
+          "us_identifier": "GoveeLife H5830 H5044 water leak detector with sensor cable US",
+          "bestFor": "US probe and selected level mode",
+          "pros": [
+            "915MHz sensor, 2 AAA, H5044 2.4GHz gateway; 1.5m probe",
+            "IP67 and maker 105dB specification; app/SMS/email features"
+          ],
+          "cons": [
+            "Leak and level modes mutually exclusive; not a pump controller",
+            "US radio version not UK import; no guaranteed notification"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.govee.com/products/goveelife-water-leak-detector-1s-with-sensor-cable",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Ring Flood and Freeze Sensor second generation",
+          "us_identifier": "Ring Flood and Freeze Sensor second generation US",
+          "bestFor": "US remote flood and low ambient temperature notifications",
+          "pros": [
+            "Amazon Sidewalk coverage, 2 AA, threshold below 40°F; IP66",
+            "No Alarm base station required for this generation; optional Chime Plus"
+          ],
+          "cons": [
+            "85dB alarm is remote-activated, not an autonomous local detection siren claim",
+            "Check Sidewalk coverage and operating range 32–120°F; no confirmed shutoff integration"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://ring.com/products/flood-and-freeze-sensor",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://ring.com/support/products/alarm/flood-and-freeze-sensor-2nd-gen?hasLangChanged=true&page=1.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Shelly Leak Sensor Cable extension for Flood Gen4",
+          "us_identifier": "Shelly Leak Sensor Cable extension for Flood Gen4 US",
+          "bestFor": "Exact manufacturer compatible sensing cable accessory",
+          "pros": [
+            "Official Shelly replacement/extension cable; supported Flood Gen4 continuous sensing",
+            "Maker total sensing run maximum 150m"
+          ],
+          "cons": [
+            "Not a stand-alone sensor; exact body compatibility required",
+            "Do not exceed manufacturer length or confuse point probe with full-length cable"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.shelly.com/products/leak-sensor-cable",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
         }
       ],
       "faqs": [
