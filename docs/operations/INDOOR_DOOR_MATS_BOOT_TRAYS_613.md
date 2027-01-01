@@ -1,0 +1,3 @@
+# Cohort 613 — indoor mats and boot trays
+
+New distinct entrance-care guide: eight region-specific exact products via manufacturer evidence (Turtle Mat, Hug Rug, Garland, WeatherTech, Gorilla Grip). Natural-fibre examples noted as care decision only, not IKEA/LLBean affiliate listings. Amazon retailer listing verification unavailable; honest tagged exact-model searches only, manufacturer sources provided; no claim of listing/price/stock. No slip, waterproof, containment, fit, protection or performance guarantees. Floor compatibility and safe obstruction-free placement. Existing original editorial cover workflow, both-market CTA and genuine reciprocal cleaning-guide links.
