@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2460,
+    "productCount": 2468,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -16661,7 +16661,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compact 14-inch, touch, 15.6-inch OLED, a US 4K option and larger 17.3-inch portable screens. Match host power, ports, stand, resolution and operating system before ordering.",
+      "summary": "Compare UK and US portable monitors by size, resolution, USB-C/HDMI, battery or wireless mode, stand and actual input timing.",
       "seoTitle": "Portable Monitors UK & US: USB-C, HDMI, Touch and 17-inch",
       "seoDescription": "Compare eight portable monitors for travel, remote work and consoles, including 4K (US), OLED and higher-resolution touch. Check video, power and host compatibility.",
       "introduction": "A portable monitor can give a travelling laptop a second screen without turning a hotel desk into a permanent workstation. Start by checking the laptop’s actual video output and available power, not just the shape of its sockets. Choose a compact display for a small table, a larger screen for spreadsheets or supported console play, and touch only if the host supports touch input. This is a research-based comparison of published manufacturer specifications, not hands-on tests.",
@@ -16776,6 +16776,30 @@
           "reference": {
             "label": "ViewSonic official VX1754 preset timings",
             "url": "https://manuals.viewsonic.com/VX1754"
+          }
+        },
+        {
+          "heading": "Battery versus USB-C power delivery and wireless extension",
+          "body": "ASUS Go MB16AWP has a 7800mAh battery and manufacturer maximum up to 3.5 hours in specified conditions; one USB-C is DC input, the other accepts supported display signal. ViewSonic VG1656N US integrates a battery and supplied Wi-Fi transmitter dongle, with exact US source specifying 60W power delivery. Wireless mirroring and extending are separate capabilities, and available battery time depends on mode/brightness.",
+          "points": [
+            "USB-C-only MB166C and AOC I1601FWUX require the host to supply DP Alt Mode video and sufficient power. Lenovo M14d supports power pass-through, but confirm the power available to the host rather than assuming charging stays at full laptop requirements.",
+            "HDMI connection on MB16AH, MB16QHG and MB249C transports video; supply separate supported power if needed. For PS5 or Switch docking check the exact output modes, cable and input timing. Do not infer support from panel refresh alone."
+          ],
+          "reference": {
+            "label": "ASUS Go MB16AWP exact UK manufacturer model",
+            "url": "https://www.asus.com/uk/displays-desktops/monitors/business/asus-zenscreen-go-mb16awp/"
+          }
+        },
+        {
+          "heading": "14-inch document space, 16-inch high refresh and 24-inch transportable displays",
+          "body": "Lenovo M14d 14-inch 2240×1400 at60Hz provides a different workspace aspect ratio from 15.6-inch 1920×1080. ASUS MB16QHG 16-inch 2560×1600 up to120Hz requires compatible source and timing. MB249C 23.8-inch 1920×1080 up to75Hz has a handle, stand and clamp kit, but is larger and heavier than a thin travel panel.",
+          "points": [
+            "Compare actual body and packed footprint, power adapter and stand clearance. Higher density may require OS display scaling. Check source operating-system external display limits and actual connection capability for MacBook or Windows.",
+            "Refresh, brightness and gamut are manufacturer ratings. No independent latency, calibration or color accuracy comparison. For gaming confirm source supported timings from exact manuals rather than assuming 120/144Hz from cable type."
+          ],
+          "reference": {
+            "label": "ASUS MB16QHG exact USA technology specifications",
+            "url": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-mb16qhg/techspec/"
           }
         }
       ],
@@ -16959,6 +16983,150 @@
           "source": "https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor?country=US",
           "sourceNote": "Exact regional manufacturer model Z1FC, documented specifications rather than independent testing.",
           "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "ASUS ZenScreen Go MB16AWP portable monitor",
+          "us_identifier": "ASUS ZenScreen Go MB16AWP portable monitor US",
+          "bestFor": "15.6-inch battery and wireless mirroring",
+          "pros": [
+            "1920×1080 IPS, 7800mAh built-in battery, maker up to 3.5h conditional",
+            "Wi-Fi Miracast/AirPlay, USB-C, mini HDMI and foldout adjustable stand"
+          ],
+          "cons": [
+            "Verify host casting and permitted network, actual battery duration varies",
+            "Two USB-C roles differ; one DC input, not two interchangeable video ports"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-go-mb16awp/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.asus.com/uk/displays-desktops/monitors/business/asus-zenscreen-go-mb16awp/; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "ASUS ZenScreen Go MB16AWP portable monitor UK"
+        },
+        {
+          "name": "ASUS ZenScreen MB16QHG portable monitor",
+          "us_identifier": "ASUS ZenScreen MB16QHG portable monitor US",
+          "bestFor": "16-inch high-resolution high-refresh USB-C or HDMI",
+          "pros": [
+            "2560×1600 IPS, 120Hz maximum, maker 500cd/m² typical",
+            "Two USB-C DP Alt Mode and HDMI, adjustable kickstand"
+          ],
+          "cons": [
+            "Maximum brightness requires adapter, check source timing",
+            "Tripod accessory not assumed included, no latency or HDR test claim"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-mb16qhg/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.asus.com/uk/displays-desktops/monitors/zenscreen/asus-zenscreen-mb16qhg/techspec/; https://dlcdnets.asus.com/pub/ASUS/LCD%20Monitors/MB16QHG/ASUS_MB16QHG_UM_English.pdf?model=MB16QHG#page=24.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "ASUS ZenScreen MB16QHG portable monitor UK"
+        },
+        {
+          "name": "ASUS ZenScreen MB249C portable monitor",
+          "us_identifier": "ASUS ZenScreen MB249C portable monitor US",
+          "bestFor": "Larger workspace transportable screen",
+          "pros": [
+            "23.8-inch 1920×1080 IPS, up to75Hz, 60W USB-C PD and HDMI",
+            "Carrying handle/kickstand, clamp and partition kit options"
+          ],
+          "cons": [
+            "2.8kg maker figure and larger footprint not ordinary slim carry-on monitor",
+            "Verify desk mounting limits and actual power/pack accessory"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-mb249c/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.asus.com/uk/displays-desktops/monitors/zenscreen/asus-zenscreen-mb249c/; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "ASUS ZenScreen MB249C portable monitor UK"
+        },
+        {
+          "name": "ASUS ZenScreen MB16AH portable monitor",
+          "us_identifier": "ASUS ZenScreen MB16AH portable monitor US",
+          "bestFor": "15.6-inch USB-C and micro HDMI",
+          "pros": [
+            "1920×1080 IPS, 60Hz, USB-C DP Alt Mode and micro HDMI",
+            "Manufacturer lists tripod mounting provision; 250cd/m² typical"
+          ],
+          "cons": [
+            "HDMI display signal does not provide monitor power",
+            "Check compatible micro-HDMI cable and stand, host supported timing"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/portable/zenscreen-mb16ah/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.asus.com/uk/displays-desktops/monitors/zenscreen/zenscreen-mb16ah/techspec/; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "ASUS ZenScreen MB16AH portable monitor UK"
+        },
+        {
+          "name": "ASUS ZenScreen MB166C portable monitor",
+          "us_identifier": "ASUS ZenScreen MB166C portable monitor US",
+          "bestFor": "15.6-inch USB-C only compact choice",
+          "pros": [
+            "1920×1080 IPS, 60Hz, USB-C combined power/video",
+            "250cd/m² typical; USB-C DP Alt Mode required"
+          ],
+          "cons": [
+            "No HDMI input listed; do not assume generic console compatibility",
+            "Host USB-C charging only cannot output picture"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-mb166c/techspec/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.asus.com/uk/displays-desktops/monitors/portable/asus-zenscreen-mb166c/; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "ASUS ZenScreen MB166C portable monitor UK"
+        },
+        {
+          "name": "Lenovo ThinkVision M14d portable monitor",
+          "us_identifier": "Lenovo ThinkVision M14d portable monitor US",
+          "bestFor": "Compact 14-inch higher vertical resolution",
+          "pros": [
+            "2240×1400 at60Hz 16:10, two USB-C and power pass-through",
+            "Lenovo manual lists 0–90° tilt and exact power requirements"
+          ],
+          "cons": [
+            "No generic single-cable fit unless host supports DP Alt Mode and power",
+            "Check actual source scaling and available PD, not guaranteed simultaneous laptop charging"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://support.lenovo.com/us/en/solutions/m14d",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.lenovo.com/gb/en/solutions/m14d; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Lenovo ThinkVision M14d portable monitor UK"
+        },
+        {
+          "name": "AOC I1601FWUX portable monitor",
+          "us_identifier": "AOC I1601FWUX portable monitor US",
+          "bestFor": "Compact USB-C 15.6-inch FHD IPS",
+          "pros": [
+            "1920×1080 IPS, USB-C powered; manufacturer dimensions 235.2H×376.2W×8.5D mm",
+            "One USB-C display and power workflow"
+          ],
+          "cons": [
+            "Requires exact host display capability and adequate power",
+            "Do not confuse with USB-A I1659FWUX or infer HDMI support"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.aoc.com/us/monitors/i1601fwux",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aoc.com/uk/monitors/i1601fwux; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "AOC I1601FWUX portable monitor UK"
+        },
+        {
+          "name": "ViewSonic VG1656N wireless battery portable monitor",
+          "us_identifier": "ViewSonic VG1656N wireless battery portable monitor US",
+          "bestFor": "US 16-inch wireless extended screen",
+          "pros": [
+            "1920×1200 IPS 60Hz with built-in battery and included Wi-Fi transmitter dongle",
+            "Dual USB-C DP Alt Mode, US maker specified 60W bidirectional charging"
+          ],
+          "cons": [
+            "Global/US descriptions differ on power and weight, use exact regional specification",
+            "Wireless extension depends on source, transmitter and connections; no guaranteed battery/runtime"
+          ],
+          "verdict": "Match exact host port display protocol, power and resolution/refresh timing, stand and travel dimensions. Manufacturer specifications do not establish measured latency or color performance.",
+          "source": "https://www.viewsonic.com/us/products/monitors/portable-monitors/vg1656n.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.viewsonic.com/global/products/sheet/VG1656N.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
