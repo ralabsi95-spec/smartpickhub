@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2321,
+    "productCount": 2393,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -10304,6 +10304,30 @@
             "label": "Kenwood official GB attachment compatibility",
             "url": "https://www.kenwoodworld.com/en-gb/e/kenwood-stand-mixer-attachment-compatibility-guide"
           }
+        },
+        {
+          "heading": "Small worktop versus larger recipe quantities",
+          "body": "Kenwood Go KZM35.000GY lists a 4L bowl and a 33.5×18×30cm body. Its model support specifies up to 700g flour or 1.5kg enriched brioche dough at speed 1–2 for 5–10 minutes; the general Go FAQ lists 1.6kg cake batter, 8 whites and 750ml cream. Do not extrapolate from maximum quantities to minimums or a longer duty cycle.",
+          "points": [
+            "Chef XL KVL4100W lists a 6.7L bowl and 2.42kg dough; compare the recipe type and instructed speed rather than the bowl volume. Bosch MUMS2VM40G lists 3.8L and max 2.0kg dough, with a 266×266×277mm body.",
+            "KitchenAid Classic 4.3L maker guidance lists one litre of cream or 2.5kg cake batter; Smeg SMF05WHUK lists 378mm closed height and 490mm when the head is raised. Check raised clearance, depth and room to access the bowl before buying."
+          ],
+          "reference": {
+            "label": "Kenwood UK exact Go support",
+            "url": "https://www.kenwoodworld.com/en-gb/s/KZM35.000GY"
+          }
+        },
+        {
+          "heading": "Buy an attachment for the correct drive, not the brand alone",
+          "body": "Kenwood KAX980ME pasta roller and KAX950ME mincer use the supported slow-speed outlet; the official guide distinguishes twist from older bar-fit models with KAT001ME where specified. Kenwood Go is a separate attachment platform; check exact compatibility. KitchenAid 5KSM2FPA is a hub-driven food processor; the manufacturer excludes the 5KSM7990X professional model.",
+          "points": [
+            "KitchenAid 5KSMICM is a freeze bowl rather than an ordinary powered hub tool. It makes up to 1.9L from at most 1.4L batter and needs at least 16 hours pre-freezing; its exclusions include the Mini and specified bowl-lift models. Check the exact current compatibility table and freezer space.",
+            "5KSM5THFBSS stainless flat beater is specified for medium 4.3, 4.7 and 4.8L tilt-head mixers and dishwasher-safe. Do not assume other whisk, paddle, splash guard or bowl parts share that compatibility or cleaning method."
+          ],
+          "reference": {
+            "label": "KitchenAid UK compatibility by exact product code",
+            "url": "https://www.kitchenaid.co.uk/faq/accessories-compatible-with-your-mixer"
+          }
         }
       ],
       "products": [
@@ -10445,6 +10469,176 @@
           "sourceNote": "Official exact regional manufacturer model; no matched hands-on performance, noise or durability comparison.",
           "availabilityNote": "Exact Amazon model search only, not verified listing, stock or price. Confirm electrical supply, full suffix, included accessories and seller.",
           "uk_identifier": "KitchenAid Artisan 5KSM70SHXBBM 6.6L stand mixer UK"
+        },
+        {
+          "name": "Kenwood Go KZM35.000GY stand mixer",
+          "uk_identifier": "Kenwood Go KZM35.000GY stand mixer UK",
+          "bestFor": "Compact cupboard-friendly mixer",
+          "pros": [
+            "4L stainless steel bowl; manufacturer size 33.5×18×30cm",
+            "Manufacturer FAQ lists up to 1.5kg enriched dough, 1.6kg cake mix and 8 whites"
+          ],
+          "cons": [
+            "For brioche exact support specifies 700g flour or 1.5kg enriched dough, speed 1–2 for 5–10 minutes",
+            "Go-specific attachments, not assumed Chef or kMix fit"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/kenwood-go-kenwood-go-stand-mixer-storm-blue-kzm35.000gy/KZM35.000GY.html",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kenwoodworld.com/en-gb/faqs/What-is-the-bowl-Capacity-of-my-Kenwood-GO-stand-mixer/a/584239; https://www.kenwoodworld.com/en-gb/s/KZM35.000GY.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "Kenwood Chef XL KVL4100W stand mixer",
+          "uk_identifier": "Kenwood Chef XL KVL4100W stand mixer UK",
+          "bestFor": "Larger conventional mixer without inferred built-in scale",
+          "pros": [
+            "6.7L bowl and 2.42kg stated dough capacity, 0.91kg pastry flour",
+            "Manufacturer lists 38.5×28×34.5cm; whisk, hook and K-beater included"
+          ],
+          "cons": [
+            "Verify recipe-specific mass, cupboard/head clearance and exact attachment socket",
+            "Do not equate bowl volume with permitted dough mass"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/kenwood-chef-kitchen-machine-e-mixer-chef-xl-kvl4100w/KVL4100W.html",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kenwoodworld.com/en-gb/e/kenwood-stand-mixer-attachment-compatibility-guide.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "Bosch MUMS2VM40G Series 2 stand mixer",
+          "uk_identifier": "Bosch MUMS2VM40G Series 2 stand mixer UK",
+          "bestFor": "Compact mixer with multi-purpose bundle",
+          "pros": [
+            "3.8L bowl, 900W, manufacturer lists 2.0kg maximum dough and body 266×266×277mm",
+            "Included shredder, mincer and blender plus mixing tools"
+          ],
+          "cons": [
+            "Confirm actual bread or enriched-dough manual limit and speed",
+            "Extra accessories need storage; exact attachment/part revision matters"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.bosch-home.co.uk/en/product/kitchen-machines/kitchen-machines/mum-serie-2-kitchen-machines/MUMS2VM40G",
+          "sourceNote": "Official UK manufacturer model or part specifications.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "KitchenAid Classic 5K45SSBBM 4.3L tilt-head stand mixer",
+          "uk_identifier": "KitchenAid Classic 5K45SSBBM 4.3L tilt-head stand mixer UK",
+          "bestFor": "Medium bowl with traditional hub",
+          "pros": [
+            "4.3L bowl, whisk, hook and paddle",
+            "Manufacturer guides up to 1L cream or 2.5kg cake batter"
+          ],
+          "cons": [
+            "Tilt-head raised height and hinge clearance matter",
+            "Check attachment chart for exact capacity and material; not all bowl sizes compatible"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kitchenaid.co.uk/mixers/medium/859711577290/mixer-tilt-head-4-3l-classic-5k45ss-matte-black",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kitchenaid.co.uk/faq/minimum-and-maximum-ingredients-for-the-mixer.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "Smeg SMF05WHUK 4.8L stand mixer",
+          "uk_identifier": "Smeg SMF05WHUK 4.8L stand mixer UK",
+          "bestFor": "UK 4.8L tilt-head with measured raised head clearance",
+          "pros": [
+            "4.8L stainless steel bowl and UK type G plug",
+            "Manufacturer lists 378mm closed and 490mm head raised, four mixing tools and pouring shield"
+          ],
+          "cons": [
+            "Allow actual 490mm vertical clearance plus safe working space",
+            "No inferred dough capacity or noise performance from wattage"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://shop.smeguk.com/collections/small-domestic-appliances/products/stand-mixer?variant=43387133624394",
+          "sourceNote": "Official UK manufacturer model or part specifications.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "Kenwood KAX980ME lasagne roller attachment",
+          "uk_identifier": "Kenwood KAX980ME lasagne roller attachment UK",
+          "bestFor": "Exact slow-speed pasta accessory",
+          "pros": [
+            "Manufacturer compatible twist-fit outlet on Chef/Chef XL and documented kMix",
+            "Roller attachment for sheets of pasta"
+          ],
+          "cons": [
+            "Older bar-fit models need exact KAT001ME adapter where specified",
+            "Go/Prospero not assumed compatible; confirm machine code"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/chef-attachments-lasagne-roller-attachment-kax980me/KAX980ME.html",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kenwoodworld.com/en-gb/e/kenwood-stand-mixer-attachment-compatibility-guide.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "Kenwood KAX950ME food mincer attachment",
+          "uk_identifier": "Kenwood KAX950ME food mincer attachment UK",
+          "bestFor": "Exact compatible Kenwood mincing accessory",
+          "pros": [
+            "3, 4.5 and 8mm screens",
+            "Manufacturer explicitly lists kMix and twist-fit Chef compatibility"
+          ],
+          "cons": [
+            "Older machines may need exact adapter; check outlet",
+            "Separate accessory, not a stand mixer; follow food-safe cleaning"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/food-preparation-attachments-food-mincer-attachment-kax950me/KAX950ME.html",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kenwoodworld.com/en-gb/e/kenwood-stand-mixer-attachment-compatibility-guide.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "KitchenAid 5KSM2FPA food processor attachment",
+          "uk_identifier": "KitchenAid 5KSM2FPA food processor attachment UK",
+          "bestFor": "Hub-powered slicing and dicing accessory",
+          "pros": [
+            "Manufacturer lists slicing, shredding, dicing and julienne",
+            "KitchenAid compatibility chart lists household mixers except 5KSM7990X professional"
+          ],
+          "cons": [
+            "Exact hub compatibility and clearance needed",
+            "Not a stand-alone food processor or mixer"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kitchenaid.co.uk/mixer-attachments/859711695790/food-processor-for-mixer-5ksm2fpa-silver",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kitchenaid.co.uk/faq/accessories-compatible-with-your-mixer.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "KitchenAid 5KSMICM ice cream maker attachment",
+          "uk_identifier": "KitchenAid 5KSMICM ice cream maker attachment UK",
+          "bestFor": "Freezer-bowl attachment for compatible mixers",
+          "pros": [
+            "Manufacturer lists 1.9L output from at most 1.4L batter, freeze at least 16 hours",
+            "Bowl dimensions 17.8×27.9×21.6cm"
+          ],
+          "cons": [
+            "Mini 5KSM3310X/3311X and specified bowl-lift models excluded; confirm exact model against current chart",
+            "Check freezer space and follow instruction temperature/time"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kitchenaid.co.uk/mixer-attachments/859711690400/ice-cream-maker-5ksmicm-white",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kitchenaid.co.uk/faq/accessories-compatible-with-your-mixer.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
+        },
+        {
+          "name": "KitchenAid 5KSM5THFBSS stainless steel flat beater",
+          "uk_identifier": "KitchenAid 5KSM5THFBSS stainless steel flat beater UK",
+          "bestFor": "Exact dishwasher-safe medium tilt-head replacement",
+          "pros": [
+            "UK maker lists 4.3, 4.7 and 4.8L tilt-head compatibility",
+            "Stainless steel paddle specified as dishwasher safe"
+          ],
+          "cons": [
+            "Not a universal bowl-lift or Mini fit",
+            "Check model and exact paddle clearance instructions"
+          ],
+          "verdict": "Confirm exact model/attachment match, recipe quantity, instructed speed and duty cycle before buying. Comparison is specification-based, not a hands-on performance claim.",
+          "source": "https://www.kitchenaid.co.uk/mixer-parts/859704001994/paddle-attachment-for-medium-tilt-head-mixers-stainless-steel-5ksm5thfbss-stainless-steel",
+          "sourceNote": "Official UK manufacturer model or part specifications; supporting manufacturer guidance: https://www.kitchenaid.co.uk/faq/accessories-compatible-with-your-mixer.",
+          "availabilityNote": "Exact UK model or part search, not a verified direct Amazon listing, stock or price. Confirm exact suffix and included accessories."
         }
       ],
       "faqs": [
@@ -13561,10 +13755,10 @@
       "title": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
+      "summary": "Compare UK water leak alarms for kitchens, utility rooms and other accessible leak-prone areas: point contacts, extendable sensing cable, remote probe, standalone and connected local alerts.",
       "seoTitle": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "seoDescription": "Compare four UK water alarms for a kitchen or utility room. Choose between audible contacts, direct Wi-Fi, a Tapo hub and an extendable sensing cable.",
       "introduction": "Open the cupboard beneath the sink and look for the first place water would collect. A small alarm there can be more useful than a long cable laid outside a raised cabinet lip. For a leak behind fitted appliances, decide whether you need to reach one hidden spot or sense water along a whole run.",
@@ -13606,6 +13800,30 @@
             "Condensation can bridge exposed contacts. Investigate moisture before drying and repositioning the unit according to its manual.",
             "IP67 on a detector does not extend to its hub. Keep powered equipment dry and accessible."
           ]
+        },
+        {
+          "heading": "Select actual sensing geometry and UK power",
+          "body": "Eve Water Guard uses a UK Type G plug and its 2m cable senses along its length, extendable to the manufacturer 150m maximum. Shelly Flood Gen4 uses four AA batteries and a 2m continuous cable, also rated up to 150m. Shelly Flood S Gen4 instead uses point contacts and CR123A. Meross MS420 includes a 1.5m remote probe rather than a continuous sensing rope.",
+          "points": [
+            "For appliances or a cupboard, position the detector where a leak will actually reach the sensing surfaces while avoiding routine splashes and accessible electrical hazards. No sensor assures every leak will be detected.",
+            "Check exact replacement cable and body compatibility; genuine Shelly extension is compatible with the selected Flood Gen4 and maximum total length. Use the exact radio and plug variant for SmartPickHub UK."
+          ],
+          "reference": {
+            "label": "Shelly Flood Gen4 manufacturer specifications",
+            "url": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4"
+          }
+        },
+        {
+          "heading": "Local siren, hub and notifications are independent choices",
+          "body": "The original Aqara SJCGQ11LM and later T1 WL-S02D require a compatible Aqara hub for sound/app alerts; T1 uses Zigbee 3.0 and supported Matter bridging. Neither is confirmed as a standalone sounder. Shelly Flood Gen4 and Flood S have flood-mode buzzers; Economic mode disables audible warning. Meross MS405HMA has a sub-G linked sensor and hub, while MS420 uses Bluetooth with supported MSH450P hub.",
+          "points": [
+            "Eve Water Guard uses Thread/Bluetooth and requires an appropriate Apple home hub for remote alerts; it is not assumed to be Matter-over-Thread. A holiday-home alert still depends on actual power, connectivity, configuration and a person able to respond.",
+            "The MS420 freeze function measures ambient conditions where the sensor is placed. Investigate condensation and conductive contact, and verify actual app/hub notification settings using manufacturer instructions without disabling protection. A sensor alone cannot stop water."
+          ],
+          "reference": {
+            "label": "Aqara T1 UK compatibility and support",
+            "url": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq"
+          }
         }
       ],
       "products": [
@@ -13676,6 +13894,142 @@
           "sourceNote": "The UK L Series brochure identifies the single pack and regional cable code.",
           "uk_identifier": "Resideo L1 RWLD3006-01",
           "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Eve Water Guard Thread generation",
+          "uk_identifier": "Eve Water Guard Thread generation UK",
+          "bestFor": "UK continuous cable coverage",
+          "pros": [
+            "2m full-length sensing cable extends up to 150m, local 100dB siren and red LED",
+            "Manufacturer UK Type G plug option, Bluetooth/Thread and Apple Home"
+          ],
+          "cons": [
+            "Plug-powered; no battery backup claim",
+            "Remote notifications require compatible Apple home hub; no confirmed compatible automatic valve"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.evehome.com/en/eve-water-guard",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Flood Gen4 S4SN-0071A",
+          "uk_identifier": "Shelly Flood Gen4 S4SN-0071A UK",
+          "bestFor": "UK cable sensor with selectable connection modes",
+          "pros": [
+            "4 AA, 2m continuous sensing cable extends to 150m, IP44 wall body",
+            "Wi-Fi 2.4GHz, BLE/Zigbee/Matter-over-WiFi in supported modes; built-in buzzer"
+          ],
+          "cons": [
+            "Economic/rain modes alter audible behaviour; radios not simultaneously enabled",
+            "Check exact network, app and automation compatibility"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Flood S Gen4 S4SN-0071Z",
+          "uk_identifier": "Shelly Flood S Gen4 S4SN-0071Z UK",
+          "bestFor": "UK compact battery point sensor",
+          "pros": [
+            "CR123A, direct 2.4GHz Wi-Fi, BLE/Zigbee/Matter-over-WiFi in supported modes",
+            "Built-in local buzzer in supported flood modes; UKCA/PSTI documentation"
+          ],
+          "cons": [
+            "Point contact sensor, not a long cable or freeze measurement",
+            "Economic mode disables sound; verify actual selected operating mode"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://kb.shelly.cloud/knowledge-base/shelly-flood-s-gen4",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.shelly.com/products/shelly-flood-s-gen4.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Aqara Water Leak Sensor SJCGQ11LM",
+          "uk_identifier": "Aqara Water Leak Sensor SJCGQ11LM UK",
+          "bestFor": "UK Zigbee point contacts and compatible hub",
+          "pros": [
+            "Replaceable CR2032, Zigbee, floor contact sensing",
+            "Compatible Aqara hub sounds and provides app notifications"
+          ],
+          "cons": [
+            "No built-in sounder; hub/network are required for remote alerts",
+            "Separate actuator requires exact supported valve and professional advice"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://eu.aqara.com/products/aqara-water-leak-sensor",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Aqara Water Leak Sensor T1 WL-S02D",
+          "uk_identifier": "Aqara Water Leak Sensor T1 WL-S02D UK",
+          "bestFor": "UK Zigbee 3.0 model, separate from original",
+          "pros": [
+            "CR2032 replaceable; UK model conformity explicitly identified",
+            "Aqara hub alarms/app alerts, Matter via supported bridge"
+          ],
+          "cons": [
+            "Not Matter-over-Thread, and no standalone sounder claim",
+            "Check hub firmware/platform and exact UK model"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-specs",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq; https://www.aqara.com/wp-content/uploads/2025/11/Water-Leak-Sensor-T1-UK-Declaration-of-Conformity-1.pdf.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Meross MS405HMA water leak sensor kit",
+          "uk_identifier": "Meross MS405HMA water leak sensor kit UK",
+          "bestFor": "UK hub-based point leak alerts",
+          "pros": [
+            "Top/bottom sensing contacts, 2 AAA, 433MHz MS405 with MSH450 hub",
+            "Both sensor and hub audible alerts as specified, IP66, Matter bridge"
+          ],
+          "cons": [
+            "Select UK plug bundle; hub and connection affect remote notifications",
+            "Maker stated alarm not independently measured"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://shop.meross.com/products/smart-water-leak-sensor-ms405",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.meross.com/en-gc/smart-sensor/smart%20water%20leak%20sensor%20MS405/203.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Meross MS420 water leak sensor kit",
+          "uk_identifier": "Meross MS420 water leak sensor kit UK",
+          "bestFor": "UK probe and freeze/level modes",
+          "pros": [
+            "CR123A Bluetooth sensor, MSH450P hub for smart features",
+            "1.5m remote probe, adjustable buzzer, leak/drip/freeze/level modes, IP66"
+          ],
+          "cons": [
+            "Remote probe not a continuous rope; use appropriate mode",
+            "Select UK plug, Matter via hub not Thread; ambient measurement not a pipe-freezing guarantee"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://shop.meross.com/products/matter-water-leak-sensor-ms420",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://www.meross.com/en-gc/smart-home-security/MS420/222.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Shelly Leak Sensor Cable extension for Flood Gen4",
+          "uk_identifier": "Shelly Leak Sensor Cable extension for Flood Gen4 UK",
+          "bestFor": "UK genuine compatible replacement cable",
+          "pros": [
+            "Official Shelly cable extension for supported Flood Gen4",
+            "Total continuous sensing length up to manufacturer 150m maximum"
+          ],
+          "cons": [
+            "Not standalone alarm; confirm exact body/model and approved cable",
+            "Do not exceed length or treat all cable probes as interchangeable"
+          ],
+          "verdict": "Check actual placement, local alarm behaviour, power, supported hub and remote notification path. A sensor does not prevent damage or replace maintenance or a professionally chosen shutoff.",
+          "source": "https://www.shelly.com/products/leak-sensor-cable",
+          "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
         }
       ],
       "faqs": [
@@ -13698,10 +14052,10 @@
       "title": "US Water Leak Detectors for Basements and Laundry Rooms",
       "category": "Water Leak Sensors",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
+      "summary": "Compare US point alarms, sensing cables, connected hub kits and exact replacement cable for water heaters, laundry rooms and basements. Choose actual local/remote alert behavior and compatible shutoff separately.",
       "seoTitle": "US Water Leak Detectors for Basements and Laundry Rooms",
       "seoDescription": "Compare four US leak alarms for water heaters, laundry rooms and basements. Check sensing ropes, app requirements, local alarms and separate shutoff valves.",
       "introduction": "For a water heater in a basement, first trace where a small leak would go. A floor drain might divert it before it reaches a wall sensor. A single low spot favors a contact alarm, a wide perimeter favors a sensing rope, and divided rooms favor individually named detectors.",
@@ -13743,6 +14097,30 @@
             "For freeze warnings, check the operating range at the detector, especially near a garage water heater. A cold-air alert cannot confirm that a pipe has frozen.",
             "Resideo documents pairing L1 with a separate L5 valve for automatic shutoff. Have a qualified plumber assess the main line and confirm the exact combination."
           ]
+        },
+        {
+          "heading": "Continuous cable, point contacts or a remote probe?",
+          "body": "Eve Water Guard and Shelly Flood Gen4 each list a 2m continuous sensing cable that can extend to 150m (approximately 492 feet); do not exceed that manufacturer maximum or assume a literal 500-foot run. Meross MS420 and GoveeLife H5830 list a 1.5m remote probe, not equivalent to a continuous sensing cable. Moen Flo 920-004 comes with a remote sensing disc and supports exact 920-006 six-foot cable sections, up to three.",
+          "points": [
+            "For a refrigerator line, ice maker, laundry or water softener, choose the actual lowest accessible area where water would reach contacts without routine splash. Follow exact placement instructions and avoid wet electrical hazards.",
+            "A sump level mode is a separate sensor mode, not a pump controller or flood protection guarantee. H5830 leak and water level modes are mutually exclusive. Use manufacturer-approved cable replacements and confirm mode and total supported length."
+          ],
+          "reference": {
+            "label": "Shelly exact model and cable specifications",
+            "url": "https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4"
+          }
+        },
+        {
+          "heading": "Know which alarms still work locally and which need a connection",
+          "body": "Shelly Flood Gen4 has a local buzzer in supported flood modes, but Economic or rain mode changes audible behavior; verify the actual selected mode. Eve is plug-powered with a local siren and Apple hub requirement for remote alerts. Aqara SJCGQ11LM relies on a compatible hub for its sound and notifications. Meross MS405HMA uses a bridge, not Thread; MS420 uses Bluetooth and a supported hub for smart functions.",
+          "points": [
+            "Ring second-generation uses Amazon Sidewalk coverage rather than an Alarm base station; the 85dB signal can be activated remotely, not an independently verified automatic local alarm. Govee H5059/H5830 require the selected gateway for remote notifications. Test actual supported notification path under dry safe conditions and manufacturer guidance.",
+            "Temperature warnings from Ring, Moen or MS420 reflect the sensor location, not pipe-freezing assurance. A configured Moen Flo pairing can trigger a separately installed compatible shutoff; a sensor alone does not stop water. Seek qualified plumbing help for valve selection/installation."
+          ],
+          "reference": {
+            "label": "Ring second-generation manufacturer support",
+            "url": "https://ring.com/support/products/alarm/flood-and-freeze-sensor-2nd-gen?hasLangChanged=true&page=1"
+          }
         }
       ],
       "products": [
@@ -13813,6 +14191,176 @@
           "sourceNote": "Resideo US lists both pack codes, the cable accessory and L5 pairing.",
           "us_identifier": "Resideo L1 CHW3610W8001/U",
           "availabilityNote": "Model search only. Check the exact edition and included accessories before ordering."
+        },
+        {
+          "name": "Eve Water Guard Thread generation",
+          "us_identifier": "Eve Water Guard Thread generation US",
+          "bestFor": "US long continuous sensing cable",
+          "pros": [
+            "2m full-length sensing cable extends to 150m, 100dB local siren and red LED",
+            "US supplied plug option, Bluetooth/Thread, Apple Home"
+          ],
+          "cons": [
+            "Plug-powered; no battery backup claim",
+            "Remote notifications require compatible Apple home hub; no confirmed automatic valve"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.evehome.com/en-us/eve-water-guard",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Shelly Flood Gen4 S4SN-0071A",
+          "us_identifier": "Shelly Flood Gen4 S4SN-0071A US",
+          "bestFor": "Direct Wi-Fi or selected alternate radio modes with cable",
+          "pros": [
+            "4 AA, 2m continuous sensing cable extends up to 150m; IP44 wall body",
+            "Wi-Fi 2.4GHz, BLE, Zigbee or Matter-over-WiFi supported by configured mode; local buzzer"
+          ],
+          "cons": [
+            "Economic and rain modes do not give ordinary audible flood warning",
+            "Radio modes are not simultaneous; verify integration and alert configuration"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.shelly.com/products/shelly-flood-gen4",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Aqara Water Leak Sensor SJCGQ11LM",
+          "us_identifier": "Aqara Water Leak Sensor SJCGQ11LM US",
+          "bestFor": "Zigbee point-contact sensor for supported Aqara hub",
+          "pros": [
+            "Replaceable CR2032, Zigbee, floor contacts",
+            "Supported Aqara hub required for smart alerts and hub alarm"
+          ],
+          "cons": [
+            "No built-in siren; do not assume standalone phone alerts",
+            "Exact separate actuator and valve compatibility required, not generic stopcock"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.aqara.com/us/product/water-sensor/specs/",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://eu.aqara.com/products/aqara-water-leak-sensor.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Meross MS405HMA water leak sensor kit",
+          "us_identifier": "Meross MS405HMA water leak sensor kit US",
+          "bestFor": "US hub-based audible point sensing",
+          "pros": [
+            "MS405 top/bottom contacts, 2 AAA, 433MHz sensor with MSH450 hub",
+            "IP66, manufacturer sound alerts; Matter through bridge rather than Thread"
+          ],
+          "cons": [
+            "Hub/Internet configuration affects remote delivery",
+            "Select exact US plug and confirm alarm settings"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://shop.meross.com/products/smart-water-leak-sensor-ms405",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://www.meross.com/en-gc/smart-sensor/smart%20water%20leak%20sensor%20MS405/203.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Meross MS420 water leak sensor kit",
+          "us_identifier": "Meross MS420 water leak sensor kit US",
+          "bestFor": "US adjustable probe, freeze and level modes",
+          "pros": [
+            "Bluetooth sensor with MSH450P hub for smart functions, CR123A",
+            "1.5m extension probe, adjustable buzzer, leak/drip/freeze/level modes, IP66"
+          ],
+          "cons": [
+            "Probe not full-length sensing rope; choose actual mode",
+            "Matter through hub; ambient temperature reading cannot assure pipe condition"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://shop.meross.com/products/matter-water-leak-sensor-ms420",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://www.meross.com/en-gc/smart-home-security/MS420/222.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Moen Flo Detector 920-004 smart water detector",
+          "us_identifier": "Moen Flo Detector 920-004 smart water detector US",
+          "bestFor": "US direct Wi-Fi and separate compatible shutoff pairing",
+          "pros": [
+            "2.4GHz Wi-Fi, CR123A, floor contacts or included remote sensing disc",
+            "Moisture/temp/humidity monitoring; configured app/text/phone/email notifications"
+          ],
+          "cons": [
+            "Optional exact 920-006 cable up to three 6ft sections; not generic accessories",
+            "Separately installed Flo shutoff may close only through supported configured pairing"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://www.moen.com/products/920-004",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://assets.moen.com/shared/docs/product-specifications/920-004sp.pdf; https://solutions.moen.com/Moen_Flo_Detector/Alerts%2C_Notifications%2C_and_Settings/Leak_Detected.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "GoveeLife H5059 H5044 smart water leak detector kit",
+          "us_identifier": "GoveeLife H5059 H5044 smart water leak detector kit US",
+          "bestFor": "US point sensor kit with gateway",
+          "pros": [
+            "H5044 2.4GHz Wi-Fi gateway and H5059 drip/flood sensing contacts",
+            "Adjustable local alarm stated up to 105dB; app/email notifications via gateway"
+          ],
+          "cons": [
+            "Gateway mandatory for smart functions; verify actual kit contents",
+            "Do not infer battery count, tested sound or alert delivery"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.govee.com/products/smart-water-leak-detector",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "GoveeLife H5830 H5044 water leak detector with sensor cable",
+          "us_identifier": "GoveeLife H5830 H5044 water leak detector with sensor cable US",
+          "bestFor": "US probe and selected level mode",
+          "pros": [
+            "915MHz sensor, 2 AAA, H5044 2.4GHz gateway; 1.5m probe",
+            "IP67 and maker 105dB specification; app/SMS/email features"
+          ],
+          "cons": [
+            "Leak and level modes mutually exclusive; not a pump controller",
+            "US radio version not UK import; no guaranteed notification"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.govee.com/products/goveelife-water-leak-detector-1s-with-sensor-cable",
+          "sourceNote": "Official manufacturer exact model features and compatibility.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Ring Flood and Freeze Sensor second generation",
+          "us_identifier": "Ring Flood and Freeze Sensor second generation US",
+          "bestFor": "US remote flood and low ambient temperature notifications",
+          "pros": [
+            "Amazon Sidewalk coverage, 2 AA, threshold below 40°F; IP66",
+            "No Alarm base station required for this generation; optional Chime Plus"
+          ],
+          "cons": [
+            "85dB alarm is remote-activated, not an autonomous local detection siren claim",
+            "Check Sidewalk coverage and operating range 32–120°F; no confirmed shutoff integration"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://ring.com/products/flood-and-freeze-sensor",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://ring.com/support/products/alarm/flood-and-freeze-sensor-2nd-gen?hasLangChanged=true&page=1.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Shelly Leak Sensor Cable extension for Flood Gen4",
+          "us_identifier": "Shelly Leak Sensor Cable extension for Flood Gen4 US",
+          "bestFor": "Exact manufacturer compatible sensing cable accessory",
+          "pros": [
+            "Official Shelly replacement/extension cable; supported Flood Gen4 continuous sensing",
+            "Maker total sensing run maximum 150m"
+          ],
+          "cons": [
+            "Not a stand-alone sensor; exact body compatibility required",
+            "Do not exceed manufacturer length or confuse point probe with full-length cable"
+          ],
+          "verdict": "Choose sensing geometry, local sound, power and notification path for the actual placement. A leak alarm does not prevent loss or replace maintenance or a professionally selected shutoff system.",
+          "source": "https://us.shelly.com/products/leak-sensor-cable",
+          "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
+          "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
         }
       ],
       "faqs": [
@@ -16920,10 +17468,10 @@
       "title": "Video Doorbells UK & US: Battery, Wired, Local Storage and Subscription Choices",
       "category": "Smart Home & Security",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five video doorbells for ordinary front-door visitor communication. Choose battery versus wired power, indoor chime, local event storage, paid history and narrow privacy-conscious field of view.",
+      "summary": "Compare video doorbells for US and UK entrances, with distinct regional power and chime requirements, battery versus wired or Ethernet, local recording, event history and privacy.",
       "seoTitle": "Video Doorbells UK & US: Battery, Wired and Local Storage Compared",
       "seoDescription": "Compare eufy, Tapo, Ring, Google Nest and Reolink video doorbells. Check chimes, local vs cloud event history, resolution, Wi-Fi, power and privacy.",
       "introduction": "A video doorbell is different from a general outdoor security camera: it needs to work at the entrance where someone presses the button, notify you or ring indoors, and suit the view of your own doorstep. Before buying, check whether you can use battery power, compatible existing wiring or a manufacturer-supported adapter, and decide whether you need saved event clips or just live answering. A product’s advertised resolution and battery life cannot guarantee real-world video, detection or security. This comparison uses official model and feature documentation; no hands-on testing is claimed.",
@@ -17000,6 +17548,30 @@
           "reference": {
             "label": "UK ICO home CCTV guidance",
             "url": "https://ico.org.uk/for-the-public/home-cctv-systems/"
+          }
+        },
+        {
+          "heading": "Existing chime, power supply and continuous recording are separate decisions",
+          "body": "eufy C31 supports removable battery and a compatible wired supply; US documentation lists 16–24VAC 10–40VA, while the battery remains inserted. C30 is battery-only and does not ring an existing wired chime. UK D235 and US D225 have distinct product specifications; TP-Link specifies an existing traditional chime may work only in compatible hardwired mode with Always-On off, while continuous mode bypasses it.",
+          "points": [
+            "Reolink Battery Doorbell 2nd Gen has compatible existing mechanical chime in its specified battery mode, but different Wired Power Mode requirements. 24/7 recording is standalone only; Home Hub/NVR event recording is distinct. Confirm actual regional model and use qualified electrical help when supply is uncertain.",
+            "Reolink PoE black uses Ethernet rather than Wi-Fi, with supported PoE/power; the old mechanical chime is not compatible. Check permitted routing, network access and compatible indoor chime. Never improvise mains wiring."
+          ],
+          "reference": {
+            "label": "TP-Link regional existing chime and power compatibility",
+            "url": "https://www.tp-link.com/uk/support/faq/3972/"
+          }
+        },
+        {
+          "heading": "Local recording, event history and privacy-conscious view",
+          "body": "Tapo D210 v1 supports microSD up to 512GB or optional Tapo Care; eufy C30/C31 local microSD up to 128GB or compatible HomeBase. Reolink PoE black provides local microSD up to 256GB and supported network storage. Google US wired third-generation includes six hours of short event previews, not six hours of continuous recording; continuous history requires the specified paid plan.",
+          "points": [
+            "Aqara US G410 chime hub supports local microSD up to 512GB and radar presence feature, with an included wedge. Do not assume every platform offers the same live view, event recording, subscription or chime behavior.",
+            "Check privacy zones, audio settings and actual field of view; keep capture limited to your own entrance, avoid common/private neighbouring areas, and obtain any required permission. A local card does not mean all features keep data on-device."
+          ],
+          "reference": {
+            "label": "Google Nest wired third generation US specifications",
+            "url": "https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US"
           }
         }
       ],
@@ -17093,6 +17665,150 @@
           "source": "https://reolink.com/gb/product/reolink-video-doorbell-wifi/?attribute_pa_version=1-packwhite",
           "sourceNote": "Reolink UK and US official WiFi product/spec comparison distinguish white and black camera modes, WiFi and PoE and local card storage.",
           "availabilityNote": "Regional exact model search, not verified Amazon listing. Confirm generation, regional model number, power/chime support, local storage configuration, subscription terms and seller before purchasing."
+        },
+        {
+          "name": "eufy Video Doorbell C31",
+          "bestFor": "Battery removable with regional wired option",
+          "pros": [
+            "2K 2048×1536, removable 6500mAh battery",
+            "Local microSD up to 128GB or supported HomeBase; US wired 16–24VAC 10–40VA"
+          ],
+          "cons": [
+            "Battery remains installed; 24/7 mode requires supported wiring and bypasses old chime",
+            "MiniBase T8023 no 24/7; cloud features may send thumbnails; no color night vision"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://uk.eufy.com/products/t8223311",
+          "sourceNote": "Official regional maker evidence: https://uk.eufy.com/products/t8223311; https://www.eufy.com/us/products/t8223111",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "eufy C31 T8223311 video doorbell UK",
+          "us_identifier": "eufy C31 T8223111 video doorbell US"
+        },
+        {
+          "name": "eufy Video Doorbell C30",
+          "bestFor": "Battery-only doorbell for compatible wireless alert",
+          "pros": [
+            "2K with built-in 5000mAh battery; local microSD up to 128GB",
+            "Compatible HomeBase and specified chime/smart speaker configurations"
+          ],
+          "cons": [
+            "Not removable battery; cannot ring existing wired chime",
+            "Not all eufy chimes or HomeKit compatible; check exact setup"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://uk.eufy.com/products/t8224311",
+          "sourceNote": "Official regional maker evidence: https://uk.eufy.com/products/t8224311; https://www.eufy.com/products/t8224111",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "eufy C30 T8224311 video doorbell UK",
+          "us_identifier": "eufy C30 T8224111 video doorbell US"
+        },
+        {
+          "name": "TP-Link Tapo D210 v1 video doorbell",
+          "bestFor": "2.4GHz battery kit and local storage",
+          "pros": [
+            "2K 3MP 2304×1296, built-in 6400mAh battery",
+            "Indoor chime included per model pack, microSD up to 512GB or optional Tapo Care"
+          ],
+          "cons": [
+            "Confirm v1 not v2; network and storage configuration affects delivery",
+            "Person alert and spotlight location do not assure detection"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-d210/",
+          "sourceNote": "Official regional maker evidence: https://www.tp-link.com/uk/home-networking/cloud-camera/tapo-d210/; https://www.tp-link.com/us/smart-home/smart-doorbell/tapo-d210/v1/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "TP Link Tapo D210 v1 video doorbell UK",
+          "us_identifier": "TP Link Tapo D210 v1 video doorbell US"
+        },
+        {
+          "name": "TP-Link Tapo D225 v1 video doorbell",
+          "bestFor": "US battery or wired continuous mode",
+          "pros": [
+            "2K QHD, 2.4GHz Wi-Fi; local microSD up to 512GB or optional cloud",
+            "US v1 data sheet documents 8–24VAC 10–40VA or supported 9–24VDC ≥10W"
+          ],
+          "cons": [
+            "Different from D235 UK; exact chime/Always-On mode requirements",
+            "Check exact version and appropriate qualified electrical installation"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.tp-link.com/us/home-networking/cloud-camera/tapo-d225/v1/",
+          "sourceNote": "Official regional maker evidence: https://www.tp-link.com/us/home-networking/cloud-camera/tapo-d225/v1/; https://static.tp-link.com/upload/product-overview/2026/202605/20260507/Tapo%20D225%201.6_Datasheet.pdf#page=7",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "TP Link Tapo D225 v1 video doorbell US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Reolink Video Doorbell PoE black",
+          "bestFor": "Ethernet instead of weak Wi-Fi",
+          "pros": [
+            "5MP 2560×1920 4:3 black version; Ethernet, PoE or supported 12–24VAC/24VDC",
+            "Local microSD up to 256GB, compatible NVR/FTP/NAS; local event recording without internet"
+          ],
+          "cons": [
+            "No Wi-Fi; existing mechanical chime does not ring, compatible Reolink Chime needed",
+            "Black and white image shape/detection features differ; verify actual camera field"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://reolink.com/gb/product/reolink-video-doorbell-poe/",
+          "sourceNote": "Official regional maker evidence: https://reolink.com/gb/product/reolink-video-doorbell-poe/; https://reolink.com/us/product/reolink-video-doorbell-poe/?attribute_pa_version=1-packblack",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "Reolink Video Doorbell PoE black UK",
+          "us_identifier": "Reolink Video Doorbell PoE black US"
+        },
+        {
+          "name": "Reolink Battery Video Doorbell second generation",
+          "bestFor": "Battery event mode or supported wired continuous mode",
+          "pros": [
+            "2K 4MP 2048 square, 2.4/5GHz Wi-Fi, microSD up to 512GB",
+            "Battery event clips; compatible mechanical chime under specified transformer range"
+          ],
+          "cons": [
+            "Wired Power Mode continuous recording standalone only; Home Hub/NVR event only",
+            "Older chimes V1/V2 incompatible; verify 8–24VAC battery chime vs 16–24VAC/24VDC wired mode"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://business.reolink.com/gb/product/reolink-video-doorbell-2nd-gen/",
+          "sourceNote": "Official regional maker evidence: https://business.reolink.com/gb/product/reolink-video-doorbell-2nd-gen/; https://reolink.com/us/product/reolink-video-doorbell-2nd-gen/?attribute_pa_version=1-packblack; https://support.reolink.com/articles/60553722670617-FAQs-Reolink-Battery-Video-Doorbell-2nd-Gen/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "uk_identifier": "Reolink Battery Video Doorbell 2nd Gen UK",
+          "us_identifier": "Reolink Battery Video Doorbell 2nd Gen US"
+        },
+        {
+          "name": "Google Nest Doorbell wired third generation",
+          "bestFor": "US square 2K wired and paid continuous history",
+          "pros": [
+            "2048 square, 2.4/5GHz Wi-Fi, 16–24VAC 10–40VA 50/60Hz",
+            "Included chime connector for compatible wired chime; Google Home app"
+          ],
+          "cons": [
+            "Included six hours of 10s event previews, not continuous recording",
+            "Up to ten days continuous history only with eligible paid Advanced plan; US exact model only"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US",
+          "sourceNote": "Official regional maker evidence: https://store.google.com/us/product/nest_doorbell_wired_3rd_gen_specs?hl=en-US",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "Google Nest Doorbell wired 3rd Gen US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Aqara Doorbell Camera Hub G410",
+          "bestFor": "US replaceable AA or supported wired camera with local hub",
+          "pros": [
+            "Six replaceable AA alkaline or supported 12–24VAC/DC; 2K",
+            "Separate chime hub with local microSD up to 512GB; radar presence feature and included wedge"
+          ],
+          "cons": [
+            "HomeKit Secure Video requires eligible iCloud+ for that feature; local storage separate",
+            "Verify exact regional kit and platform features; no identity or detection guarantee"
+          ],
+          "verdict": "Confirm regional model, permission, appropriate power/chime and local storage or subscription conditions. Limit camera view to your own entrance; no guarantee of detection or protection.",
+          "source": "https://www.aqara.com/us/product/doorbell-camera-hub-g410/",
+          "sourceNote": "Official regional maker evidence: https://www.aqara.com/us/product/doorbell-camera-hub-g410/; https://www.aqara.com/en/product/doorbell-camera-hub-g410-specs/",
+          "availabilityNote": "Exact regional model search, not verified Amazon listing, stock or price. Confirm precise regional kit, supply, chime and retention settings.",
+          "us_identifier": "Aqara Doorbell Camera Hub G410 US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -30707,10 +31423,10 @@
       "title": "Best Food Dehydrators for US Kitchens: Stackable vs Cabinet",
       "category": "Food Dehydrators",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US food dehydrators by tray material, batch capacity, stackable or cabinet design, temperature settings, timers and safe preservation requirements.",
+      "summary": "Compare US stackable and cabinet food dehydrators by usable tray area, actual tray material, airflow layout, temperature settings, timers and validated food preservation requirements.",
       "seoTitle": "Best Food Dehydrators US | Trays, Thermostat & Safety",
       "seoDescription": "Compare COSORI, NESCO and Excalibur food dehydrators. Choose tray material, capacity, controls and safe drying processes for your kitchen.",
       "introduction": "Compare the usable drying area and tray layout before selecting a dehydrator. A modular stackable model and a cabinet with sliding trays have different storage and cleaning routines. These US products are manufacturer-specification comparisons, not tests of drying evenness, noise, energy use or food safety. Correct food-specific preparation, drying and storage are essential; an appliance alone cannot guarantee preservation.",
@@ -30760,6 +31476,30 @@
           ],
           "reference": {
             "label": "USDA FSIS jerky temperature safety",
+            "url": "https://ask.fsis.usda.gov/article/Why-is-temperature-important-when-making-jerky"
+          }
+        },
+        {
+          "heading": "Stackable tray limits versus cabinet area and material",
+          "body": "NESCO FD-37 includes four 0.75 sq ft trays (3 sq ft nominal) with up to seven supported. FD-1040 includes four 1 sq ft trays and supports up to twenty. Compare the included rather than hypothetical expanded area, height, access and correct extra tray SKU. Hamilton Beach 32100 includes five drying trays and two different sheet types.",
+          "points": [
+            "Excalibur Select DH10SCSS13 and Performance DH10SSSS13 each list 16 sq ft and 10 trays, but Select uses chrome trays while Performance uses dishwasher-safe stainless steel and offers two programmed phases. LEM MightyBite 10-tray uses reinforced polypropylene, not stainless steel.",
+            "Food contact material, mesh spacing and cleaning instructions matter. NESCO FD-7SSD steel mesh trays are dishwasher-safe, but its plastic mesh/drip parts and housing have different instructions; consult the exact manual."
+          ],
+          "reference": {
+            "label": "NESCO FD-7SSD exact care instructions",
+            "url": "https://www.nesco.com/wp-content/uploads/2024/07/FD-7SSD-Series-CUG-2022.pdf#page=4"
+          }
+        },
+        {
+          "heading": "Temperature range and timer are controls, not a food safety guarantee",
+          "body": "Fixed-temperature FD-37 differs from FD-61 adjustable 95–160°F, Hamilton Beach 32100 adjustable 100–160°F, and Excalibur Performance 85–165°F. NESCO FD-16DZD supports individual time/temperature zones; Excalibur Performance supports two sequential phases. No timer or appliance dial proves that food reached a safe internal temperature.",
+          "points": [
+            "For meat jerky, USDA FSIS recommends heating meat to 160°F and poultry to 165°F before dehydration, using a food thermometer and a validated current method. Do not substitute a low-temperature drying setting or assume the appliance maximum establishes that internal temperature.",
+            "Use validated food-specific preparation, handling, drying and storage guidance. Check the actual manufacturer manual for required trays, ventilation and cleaning; timers do not guarantee finished dryness or shelf life."
+          ],
+          "reference": {
+            "label": "USDA FSIS jerky temperature guidance",
             "url": "https://ask.fsis.usda.gov/article/Why-is-temperature-important-when-making-jerky"
           }
         }
@@ -30836,6 +31576,159 @@
           "source": "https://excaliburdehydrator.com/collections/digital-dehydrators/products/excalibur-select-digital-dehydrator-6-tray",
           "sourceNote": "Official US Select six-tray model DH06SCSS13; not recalled Excalibur EZ DRY models. Check exact model/date and notices.",
           "availabilityNote": "Exact US model search on Amazon, not a verified direct listing. Confirm exact model and date/serial, US electrical supply, tray material, seller, current price, and manufacturer/regulator safety notices. No stock, performance or safe-storage duration claim."
+        },
+        {
+          "name": "NESCO FD-37 fixed temperature food dehydrator",
+          "us_identifier": "NESCO FD-37 fixed temperature food dehydrator US",
+          "bestFor": "Compact stackable fixed control",
+          "pros": [
+            "Four 13.5-inch trays, 0.75 sq ft each; expands to seven",
+            "Fixed 160°F manufacturer control and top powerhead"
+          ],
+          "cons": [
+            "No adjustable lower herb drying setting",
+            "Setting is not verified food internal temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-37-food-dehydrator-clear-cover/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-61 Snackmaster Encore food dehydrator",
+          "us_identifier": "NESCO FD-61 Snackmaster Encore food dehydrator US",
+          "bestFor": "Stackable variable temperature",
+          "pros": [
+            "95–160°F adjustable thermostat, 500W 120V",
+            "Four 13.5-inch trays, expands up to twelve"
+          ],
+          "cons": [
+            "Confirm exact bundle and supported accessory diameter",
+            "No digital timer claim or automatic safe preservation"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-61-snackmaster-encore-food-dehydrator/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-1040 Gardenmaster Digital Pro food dehydrator",
+          "us_identifier": "NESCO FD-1040 Gardenmaster Digital Pro food dehydrator US",
+          "bestFor": "Expandable larger harvest batches",
+          "pros": [
+            "Four 15.5-inch trays, 1 sq ft each, expands up to twenty",
+            "90–160°F digital range, 1000W"
+          ],
+          "cons": [
+            "Extra trays are separate purchase if not included",
+            "Actual drying time depends on loading and food; no energy savings promise"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-1040-gardenmaster-digital-pro-food-dehydrator/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-16DZD dual zone food dehydrator",
+          "us_identifier": "NESCO FD-16DZD dual zone food dehydrator US",
+          "bestFor": "Independent cabinet zones",
+          "pros": [
+            "16 steel mesh trays, independent zone controls, 95–160°F, 1–24h timer",
+            "Manual supports one or both zones with different settings"
+          ],
+          "cons": [
+            "Verify actual footprint and power 120V 1200W",
+            "Timer and separate zones do not eliminate food safety checks"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/16-tray-dual-zone-digital-dehydrator/",
+          "sourceNote": "Official US manufacturer product details; supporting documentation: https://www.nesco.com/wp-content/uploads/2025/08/FD-16DZD-Dehydrator_CUG-11-18-24.pdf#page=6.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-7SSD stainless steel digital food dehydrator",
+          "us_identifier": "NESCO FD-7SSD stainless steel digital food dehydrator US",
+          "bestFor": "Seven tray cabinet with documented washing",
+          "pros": [
+            "Seven steel mesh trays, >900 sq in; 90–160°F and 1–24h",
+            "Steel mesh trays dishwasher-safe per manual; plastic mesh sheet and drip/fruit sheet"
+          ],
+          "cons": [
+            "Different cleaning instructions for plastic pieces and housing",
+            "No independent uniformity or drying-time ranking"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/7-tray-stainless-steel-digital-dehydrator/",
+          "sourceNote": "Official US manufacturer product details; supporting documentation: https://www.nesco.com/wp-content/uploads/2024/07/FD-7SSD-Series-CUG-2022.pdf#page=4.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Hamilton Beach 32100 food dehydrator",
+          "us_identifier": "Hamilton Beach 32100 food dehydrator US",
+          "bestFor": "Five tray stack with digital control",
+          "pros": [
+            "100–160°F, 48h timer with automatic shutoff, five stackable trays",
+            "Fine-mesh herb sheet and solid fruit-roll sheet; 11×13×10.5 inch body H/W/D"
+          ],
+          "cons": [
+            "Cannot select below 100°F; verify actual recipe requirements",
+            "Auto shutoff is not a safe-dryness guarantee"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://hamiltonbeach.com/food-dehydrator-32100",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "LEM MightyBite 10 tray food dehydrator",
+          "us_identifier": "LEM MightyBite 10 tray food dehydrator US",
+          "bestFor": "Large removable polypropylene tray cabinet",
+          "pros": [
+            "12 sq ft, ten reinforced polypropylene trays; 95–167°F, timer 30min–24h",
+            "19.1×14.17×16.1 inch L/W/H; trays and drip pan dishwasher-safe"
+          ],
+          "cons": [
+            "Not stainless steel tray material",
+            "Do not infer equivalent older model bundle or safe food temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://lemproducts.com/products/mightybite-10-tray-dehydrator.html",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Excalibur DH10SCSS13 Select 10 tray digital food dehydrator",
+          "us_identifier": "Excalibur DH10SCSS13 Select 10 tray digital food dehydrator US",
+          "bestFor": "Large rear fan cabinet with chrome trays",
+          "pros": [
+            "16 sq ft, ten chrome trays, rear fan and horizontal air path",
+            "85–165°F digital setting range"
+          ],
+          "cons": [
+            "Chrome trays distinct from stainless housing and stainless tray model",
+            "No guarantee of evenness, shelf stability or internal temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://excaliburdehydrator.com/collections/digital-dehydrators/products/excalibur-select-digital-dehydrator-10-tray",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Excalibur DH10SSSS13 Performance 10 tray digital food dehydrator",
+          "us_identifier": "Excalibur DH10SSSS13 Performance 10 tray digital food dehydrator US",
+          "bestFor": "Large stainless tray two-phase cabinet",
+          "pros": [
+            "16 sq ft, 10 dishwasher-safe stainless steel trays; 85–165°F range",
+            "Two time/temperature phases within one run"
+          ],
+          "cons": [
+            "Confirm actual footprint and included accessories",
+            "Two programmed phases do not establish safe drying or permission for unattended use"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://excaliburdehydrator.com/collections/big-dehydrators/products/excalibur-performance-digital-dehydrator-10-tray",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
         }
       ],
       "faqs": [
@@ -34444,10 +35337,10 @@
       "title": "Best UPS Battery Backups UK: Home Office, PC and Networking",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five exact UK 230 V uninterruptible power supplies by VA/watts, waveform, sockets, load-dependent runtime and shutdown options.",
+      "summary": "Compare UK 230 V UPS options for measured computer and network loads: VA and watts, waveform, sockets, load-dependent runtime, battery service and shutdown.",
       "seoTitle": "Best UPS UK | Battery Backup, Watts & Runtime",
       "seoDescription": "Compare APC and CyberPower UK UPS models for desktop PCs, home office and networking. Check VA vs watts, UK/IEC outlets, pure sine and runtime.",
       "introduction": "A UPS provides time to keep compatible equipment running briefly or shut it down safely during a power interruption. The first decision is the actual electrical load, the second is the required runtime and socket compatibility. These are manufacturer-specification comparisons, not independent runtime or safety tests; a consumer UPS is not intended as a life-safety supply.",
@@ -34498,6 +35391,30 @@
           "reference": {
             "label": "APC laser-printer connection guidance",
             "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        },
+        {
+          "heading": "Compare low-load network runtime on the same watt basis",
+          "body": "The manufacturer lists CyberPower BR1000ELCD-UK at 60 minutes at 60W and 42 minutes at 90W, and BR1200ELCD-UK at 80 and 51 minutes at those identical load points. These are maker new-battery estimates, not promises for a fibre ONT, router, PoE switch, access point or cameras. Add measured wall load of the entire chain, including any powered devices, and choose a suitable reserve.",
+          "points": [
+            "At higher loads, CP1600EPFCLCD-UK is rated 1600VA/1000W and listed at 9.7min at 500W and 2.6min at 1000W; its 2U counterpart CP1600EIPFCRM2U is listed at 10.4 and 2.5min at the same load points. Confirm actual installed equipment needs and network continuity.",
+            "Transfer time is model-specific: BR1000ELCD-UK 4ms typical versus CP1600EIPFCRM2U 7ms typical; suitability depends on connected equipment tolerance. No assurance of uninterrupted external internet or security system function."
+          ],
+          "reference": {
+            "label": "CyberPower BR1000ELCD-UK exact low load runtime",
+            "url": "https://www.cyberpower.com/uk/en/product/sku/br1000elcd-uk"
+          }
+        },
+        {
+          "heading": "Choose UK wall sockets or IEC cables, waveform and battery service",
+          "body": "BR1000ELCD-UK and BR1200ELCD-UK provide three battery-backed UK sockets plus three surge-only. CP1600EPFCLCD-UK provides two UK and four C13 backed sockets. CP1600EIPFCRM2U and Eaton 5SC1000IBS serve IEC equipment; the Eaton includes a British Standard input cord. Check the actual supplied input lead and compatible output cables.",
+          "points": [
+            "Do not assume C13 outlets are UK wall sockets or every outlet is battery-backed. Compare pure sine where the connected device requires it rather than relying on wattage or VA alone.",
+            "Check exact battery service instructions: CP1600EPFCLCD-UK lists user-replaceable RBP0142, CP1600EIPFCRM2U RBP0166; BR1000ELCD-UK RBP0117 and BR1200ELCD-UK RBP0063 require qualified personnel. APC BR1200SI lists user-replaceable APCRBC161, while BX950MI RBC17 and BX1200MI APCRBC175 are not user replaceable. Follow manufacturer service limits; do not open restricted equipment."
+          ],
+          "reference": {
+            "label": "APC regional battery compatibility and service FAQ",
+            "url": "https://www.se.com/uk/en/faqs/FAQ000276881/"
           }
         }
       ],
@@ -34591,6 +35508,159 @@
           "source": "https://www.se.com/uk/en/product/SMT1500IC/apc-smartups-line-interactive-1500va-tower-230v-8x-iec-c13-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
           "sourceNote": "Official Schneider UK exact SMT1500IC; no claim of free cloud service or support for specific NAS models.",
           "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "CyberPower BR1000ELCD-UK UPS",
+          "uk_identifier": "CyberPower BR1000ELCD-UK UPS UK",
+          "bestFor": "UK socket split and light network load",
+          "pros": [
+            "1000VA/600W, 230V ±10%, simulated sine line-interactive AVR",
+            "3 UK battery+3 surge-only; maker 60min at 60W, 42min at 90W, 6min at 300W; HID USB"
+          ],
+          "cons": [
+            "1min at 600W listed; actual duration varies",
+            "RBP0117 battery qualified-personnel replacement only"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/br1000elcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower BR1200ELCD-UK UPS",
+          "uk_identifier": "CyberPower BR1200ELCD-UK UPS UK",
+          "bestFor": "Higher watt limit with UK socket split",
+          "pros": [
+            "1200VA/720W, 230V ±10%, simulated sine line-interactive AVR",
+            "3 UK backup+3 surge-only; maker 80min at 60W, 51min at 90W, 9min at 360W"
+          ],
+          "cons": [
+            "2min at 720W stated, not guaranteed",
+            "RBP0063×2 qualified-personnel replacement only"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/br1200elcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower CP1600EPFCLCD-UK UPS",
+          "uk_identifier": "CyberPower CP1600EPFCLCD-UK UPS UK",
+          "bestFor": "Pure sine mixed UK and IEC outlets",
+          "pros": [
+            "1600VA/1000W pure sine line-interactive AVR; 2 UK+4 C13 all backup, C14 input",
+            "230V ±5% under 60% load as specified; 9.7min at 500W, 2.6min at 1000W, 8ms normal transfer"
+          ],
+          "cons": [
+            "Voltage tolerance may exceed ±5% above stated load; confirm device tolerance",
+            "RBP0142 user-replaceable exact cartridge; HID USB, optional RMCARD205"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/cp1600epfclcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower CP1600EIPFCRM2U rack UPS",
+          "uk_identifier": "CyberPower CP1600EIPFCRM2U rack UPS UK",
+          "bestFor": "UK 2U shallow rack pure sine option",
+          "pros": [
+            "1600VA/1000W, eight C13 all backup (4 critical and 4 noncritical), 274mm depth",
+            "230V ±5% under 60% load; maker 10.4min at 500W, 2.5min at 1000W; 7ms typical transfer"
+          ],
+          "cons": [
+            "Confirm rack mounting, weight 12.56kg, load and outlet cables",
+            "RBP0166 user-replaceable/hot-swappable per manufacturer, optional network card; follow exact procedure"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/cp1600eipfcrm2u",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower VP1000EILCD UPS",
+          "uk_identifier": "CyberPower VP1000EILCD UPS UK",
+          "bestFor": "Six IEC backup outlets with AVR",
+          "pros": [
+            "1000VA/550W 230V ±10%, simulated sine line-interactive",
+            "C14 input and six C13 backup, 4ms typical; maker 9min at 275W and 1min at 550W"
+          ],
+          "cons": [
+            "No UK wall-style outputs, verify cables",
+            "Qualified-personnel battery replacement; exact cartridge not inferred"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/vp1000eilcd",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "Eaton 5SC1000IBS UPS",
+          "uk_identifier": "Eaton 5SC1000IBS UPS UK",
+          "bestFor": "UK included BS input cord and IEC equipment",
+          "pros": [
+            "1000VA/700W, 230V +6/-10%, pure sine line-interactive",
+            "C14 input with BS cord, eight C13, USB/serial"
+          ],
+          "cons": [
+            "Verify load-dependent graph for exact IBS suffix; no base model runtime transposition",
+            "Confirm USB/serial software and outlet cables"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.eaton.com/gb/en-gb/skuPage.5SC1000IBS.html",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BR1200SI Back-UPS Pro",
+          "uk_identifier": "APC BR1200SI Back-UPS Pro UK",
+          "bestFor": "IEC outlet grouping and sine wave",
+          "pros": [
+            "1200VA/720W, 230V ±8%, sine line-interactive AVR",
+            "Six C13 backup/two surge only, 14.2min at 360W and 4min at 720W stated, USB charging and separate data"
+          ],
+          "cons": [
+            "APCRBC161 exact user replacement; verify compatible regional cartridge",
+            "No UK wall output; load and equipment tolerance vary"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BR1200SI/apc-backups-pro-1200va-720w-tower-230v-8x-iec-c13-outlets-sine-wave-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://download.se.com/files?p_Doc_Ref=Back_UPS_Pro_230V_Brochure_EN&p_enDocType=Brochure#page=4; https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BX950MI Back-UPS",
+          "uk_identifier": "APC BX950MI Back-UPS UK",
+          "bestFor": "Compact IEC line-interactive AVR",
+          "pros": [
+            "950VA/520W current product rating, 230V, stepped approximation waveform",
+            "Six C13 backup; datasheet states 6min30 at 240W and 1min at 480W"
+          ],
+          "cons": [
+            "Datasheet tested watt values not current half/full-load figures; do not substitute",
+            "RBC17 not user replaceable in this model; use approved service"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BX950MI/apc-backups-950va-tower-230v-6-iec-c13-outlets-avr/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://download.se.com/files?p_Doc_Ref=BX950MI_DATASHEET&p_File_Name=BX950MI_DATASHEET_GB_en-GB.pdf&p_enDocType=Product+Data+Sheet#page=1; https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BX1200MI Back-UPS",
+          "uk_identifier": "APC BX1200MI Back-UPS UK",
+          "bestFor": "UK 650W IEC AVR option",
+          "pros": [
+            "1200VA/650W, 230V six C13 backup",
+            "Stepped approximation waveform, manufacturer 1min at 650W"
+          ],
+          "cons": [
+            "Not pure sine; confirm connected equipment requirements",
+            "APCRBC175 not user replaceable in this model"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BX1200MI/apc-backups-1200va-tower-230v-6-iec-c13-outlets-avr/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
         }
       ],
       "faqs": [
@@ -34617,10 +35687,10 @@
       "title": "Best UPS Battery Backups US: Home Office, Gaming PC and Internet",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five exact US 120 V UPS models by standby or line-interactive design, separate VA and W, NEMA sockets, waveform, and load-dependent runtime.",
+      "summary": "Compare US 120 V UPS options by standby or line-interactive design, actual VA and watts, NEMA outlet groups, waveform, battery revision, and same-load runtime.",
       "seoTitle": "Best UPS Battery Backup US | VA, Watts & Runtime",
       "seoDescription": "Compare APC and CyberPower USA 120V UPS models for desktop, networking and gaming. Learn VA/watts, standby vs line-interactive, sockets and runtime.",
       "introduction": "For a US workstation, internet equipment or home office, battery backup is mainly time for a compatible device to finish work or shut down when utility power fails. Size based on actual equipment requirements and decide which devices need power backup rather than just surge protection. This guide compares exact US 120 V models rather than transplanting UK specifications; published runtime figures are not our measurements.",
@@ -34671,6 +35741,30 @@
           "reference": {
             "label": "APC US laser printer connection guidance",
             "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        },
+        {
+          "heading": "Same-rated standby versus AVR, and matched watt runtime",
+          "body": "Eaton Tripp Lite AVR750U and INTERNET750U are both 750VA/450W with PWM sine battery output. The line-interactive AVR model lists 11min at 225W and 3min at 450W; the standby model lists 8.6min and 2min at those exact loads. These are standardized manufacturer estimates with batteries in specified conditions, not independent home testing or a promise.",
+          "points": [
+            "CyberPower CP1500AVRLCD3 is 1500VA/900W simulated sine and lists 12min at 450W and 3min at 900W. SMART1500LCDT 1500VA/900W PWM battery output lists 10min and 2.3min at the same load points. Check actual measured combined load and battery age.",
+            "CP1500PFCRM2U rack is 1500VA/1000W, pure sine, 8ms typical transfer; CP1500AVRLCD3 is 4ms typical. Check connected device requirements rather than assuming shorter transfer guarantees continuous operation."
+          ],
+          "reference": {
+            "label": "Eaton AVR750U exact manufacturer data sheet",
+            "url": "https://tripplite.eaton.com/shared/product-pages/en/AVR750U.pdf#page=3"
+          }
+        },
+        {
+          "heading": "Battery revision, actual outlet grouping and software",
+          "body": "CP1350PFCLCD uses RB1270X2C for specified CXY/CX5 serials and RB1270X2A for specified CQB/CR8 serials; confirm remaining serials with CyberPower. APC BR1000MS FAQ lists APCRBC160; SMT1000C lists RBC6. Verify the unit tag and service instructions rather than buying a battery by voltage alone.",
+          "points": [
+            "CP1350PFCLCD and CP1500AVRLCD3 have six battery and six surge-only NEMA 5-15R; BR1000MS has six battery and four surge-only. CP1500PFCRM2U has eight battery outlets. Check the physical outlet labels and compatible input rating.",
+            "USB data differs from charging ports. Verify exact operating system and supported UPS shutdown software; SmartConnect and optional network management do not imply free remote control or NAS shutdown compatibility."
+          ],
+          "reference": {
+            "label": "CyberPower CP1350PFCLCD exact revision information",
+            "url": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1350pfclcd/"
           }
         }
       ],
@@ -34764,6 +35858,159 @@
           "source": "https://www.se.com/us/en/product/BR1500MS2/apc-backups-pro-1500va-900w-tower-120v-10x-nema-515r-outlets-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
           "sourceNote": "Official Schneider US exact BR1500MS2 model and product data sheet https://iportal.se.com/Contents/docs/BR1500MS2_DATASHEET.PDF; no availability claim.",
           "availabilityNote": "Exact US model Amazon search, not a verified listing. Check voltage, connectors, actual expected load/runtime, device compatibility, warranty, current price and availability, and manufacturer/CPSC safety notices."
+        },
+        {
+          "name": "CyberPower CP1350PFCLCD UPS",
+          "us_identifier": "CyberPower CP1350PFCLCD UPS US",
+          "bestFor": "US pure sine tower with replaceable battery",
+          "pros": [
+            "1350VA/880W 120VAC ±5% 60Hz, line-interactive AVR pure sine",
+            "5-15P input, six 5-15R battery and six surge-only; maker 8min at 440W and 2min at 880W"
+          ],
+          "cons": [
+            "Replacement depends on serial prefix: RB1270X2C CXY/CX5, RB1270X2A CQB/CR8; verify other serials",
+            "No runtime promise with different loads or battery age"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1350pfclcd/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "CyberPower CP1500AVRLCD3 UPS",
+          "us_identifier": "CyberPower CP1500AVRLCD3 UPS US",
+          "bestFor": "US 1500VA simulated sine alternative",
+          "pros": [
+            "1500VA/900W, 120V ±5%, line-interactive AVR, 5-15P/6+6 5-15R",
+            "Maker 12min at 450W and 3min at 900W, 4ms typical; USB/serial"
+          ],
+          "cons": [
+            "Simulated sine not equivalent to pure sine",
+            "RB1290X2E exact user-replaceable battery; confirm serial"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/intelligent-lcd/cp1500avrlcd3/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "CyberPower CP1500PFCRM2U rack UPS",
+          "us_identifier": "CyberPower CP1500PFCRM2U rack UPS US",
+          "bestFor": "US 2U pure sine rack option",
+          "pros": [
+            "1500VA/1000W, 120V ±5% 60Hz, 8×5-15R all backup",
+            "8ms transfer, maker 10.2min at 500W and 3.1min at 1000W; HID USB, optional RMCARD205"
+          ],
+          "cons": [
+            "RB1290X2D listed user-replaceable/hot-swap; follow exact manual",
+            "Do not transpose UK rack model voltages or IEC outlets"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.cyberpowersystems.com/product/ups/pfc-sinewave/cp1500pfcrm2u/",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "APC BR1000MS Back-UPS Pro",
+          "us_identifier": "APC BR1000MS Back-UPS Pro US",
+          "bestFor": "US 600W sine tower",
+          "pros": [
+            "1000VA/600W, 120V 60Hz sine AVR, 5-15P and 10×5-15R (6 backup,4 surge)",
+            "8ms typical/10ms maximum transfer; USB data and separate charging"
+          ],
+          "cons": [
+            "Manufacturer current FAQ APCRBC160 replacement; check unit serial",
+            "No runtime value inferred from other models"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.se.com/us/en/product/BR1000MS/apc-backups-pro-1000va-600w-tower-120v-10x-nema-515r-outlets-sine-wave-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Official US regional exact model manufacturer specifications; supporting manufacturer document: https://www.se.com/us/en/faqs/FAQ000276876/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "APC SMT1000C Smart-UPS",
+          "us_identifier": "APC SMT1000C Smart-UPS US",
+          "bestFor": "US monitored pure sine 700W tower",
+          "pros": [
+            "1000VA/700W, 120V 5-15P/8×5-15R, pure sine AVR",
+            "SmartConnect and SmartSlot, USB/serial, maker graph 5min49s at 700W"
+          ],
+          "cons": [
+            "RBC6 user-replaceable; confirm exact unit manual",
+            "Remote monitoring features depend on network/service configuration"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.se.com/us/en/product/SMT1000C/apc-smartups-line-interactive-1000va-tower-120v-8x-nema-515r-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
+          "sourceNote": "Official US regional exact model manufacturer specifications; supporting manufacturer document: https://shop.se.com/pro/us/en/product/apc-smart-ups-line-interactive-1000va-tower-120v-8x-nema-5-15r-outlets-smartconnect-port-smartslot-avr-lcd/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton 5SC1000 UPS",
+          "us_identifier": "Eaton 5SC1000 UPS US",
+          "bestFor": "US line interactive 700W with pure sine",
+          "pros": [
+            "1000VA/700W, nominal selectable 100/110/120V as specified",
+            "5-15P and eight 5-15R, ABM battery management"
+          ],
+          "cons": [
+            "Confirm actual nominal setting and connected equipment",
+            "No guessed runtime or battery-replacement SKU"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://www.eaton.com/us/en-us/skuPage.5SC1000.html",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite SMART1500LCDT UPS",
+          "us_identifier": "Eaton Tripp Lite SMART1500LCDT UPS US",
+          "bestFor": "US 900W AVR PWM battery model",
+          "pros": [
+            "1500VA/900W 120V line interactive AVR, ten 5-15R and 5-15P",
+            "Maker 10min at 450W, 2.3min at 900W; RBC51×2"
+          ],
+          "cons": [
+            "PWM sine on battery, not pure sine",
+            "Check supported output group and exact manual"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/SMART1500LCDT.pdf",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite AVR750U UPS",
+          "us_identifier": "Eaton Tripp Lite AVR750U UPS US",
+          "bestFor": "US 450W line-interactive AVR option",
+          "pros": [
+            "750VA/450W, 120V ±10% battery output, 12×5-15R (6 backup,6 surge)",
+            "PWM sine, maker 11min at 225W and 3min at 450W; RBC51"
+          ],
+          "cons": [
+            "Not pure sine; confirm equipment and outlet tolerance",
+            "No guarantee of running modem or computer for a specified period"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/AVR750U.pdf#page=3",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
+        },
+        {
+          "name": "Eaton Tripp Lite INTERNET750U UPS",
+          "us_identifier": "Eaton Tripp Lite INTERNET750U UPS US",
+          "bestFor": "US 450W standby comparison",
+          "pros": [
+            "750VA/450W, 120V ±10% PWM sine battery output, six backup and six surge-only",
+            "Maker 8.6min at 225W and 2min at 450W, RBC51"
+          ],
+          "cons": [
+            "Standby rather than AVR model; verify connected equipment",
+            "No extrapolation from manufacturer tested load points"
+          ],
+          "verdict": "Check combined measured load, both VA and watt limits, suitable outlets and exact equipment compatibility. Manufacturer new-battery runtime estimates are not guarantees.",
+          "source": "https://tripplite.eaton.com/shared/product-pages/en/INTERNET750U.pdf#page=3",
+          "sourceNote": "Official US regional exact model manufacturer specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm regional model, suitable circuit and exact battery revision."
         }
       ],
       "faqs": [
@@ -35288,10 +36535,10 @@
       "title": "Best Heat Pump Water Heaters US: 120V, 240V and Hybrid Tank Sizes",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven exact US integrated heat-pump water heaters by nominal tank volume, first-hour rating, certified model data, voltage architecture and qualified installation needs.",
+      "summary": "Compare US heat-pump water heaters by actual nominal and rated gallons, first-hour delivery, UEF, integrated or split system, electrical architecture, air and condensate requirements.",
       "seoTitle": "Best Heat Pump Water Heaters US | 120V, 240V & Capacity",
       "seoDescription": "Compare Rheem and A. O. Smith US heat pump water heaters: 50–80 gallon models, first-hour rating, UEF, voltage, controls and professional installation.",
       "introduction": "Heat pump water heaters move heat from surrounding air into a storage tank. They can reduce electricity use versus conventional electric resistance models under suitable conditions, but selection depends on household peak hot-water demand, electrical and plumbing suitability, air volume and room temperature. These comparisons use exact published model and certification data, not our physical tests or savings estimates. Arrange assessment by qualified professionals before buying.",
@@ -35342,6 +36589,30 @@
           "reference": {
             "label": "Department of Energy installation considerations",
             "url": "https://bsesc.energy.gov/energy-basics/hvac-heat-pump-water-heaters"
+          }
+        },
+        {
+          "heading": "Rated delivery, electrical architecture and real dimensions",
+          "body": "A.O. Smith HPTV-50 210 lists nominal 50/DOE46 gallons and 52 gallon first-hour rating; HPTV-66 210 lists nominal66/DOE68 and 76 gallon FHR. They are 120V/15A shared-circuit models, not proof an existing circuit is suitable. Bradford White RE2HP5010 and RE2HP6510 list 65 and 82 gallon FHR, respectively, at 240/208V. Compare peak-hour demand and matching test draw pattern, not occupant count alone.",
+          "points": [
+            "The Bradford 65 model is shorter than its 50 model (62 9/16 versus 64⅛ inches) but wider, and Ariston 40-T H56.5 inches differs from its 80-T H78.75 inches. Verify top/side connections, delivery route and all service/air clearance rather than assuming cabinet fit.",
+            "The GE PH65S10BPY01 certified record lists UEF4.3 and 87 gallon FHR; Ariston 80-T UEF4.10 and 88 FHR. UEF is standardized and draw-pattern dependent, not a household savings promise."
+          ],
+          "reference": {
+            "label": "A.O. Smith exact 120V model specification",
+            "url": "https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf"
+          }
+        },
+        {
+          "heading": "Integrated versus split, ambient limits, leak controls and qualified installation",
+          "body": "The ECO2 SANCO2 GS5-45HPC with tank ECO-83SSAQB pairs a separate outdoor compressor with 83 gallon tank; certified record lists UEF3.8 and first-hour rating121 gallons. Compressor operating cutoffs are not freeze protection or site suitability guarantees. Integrated Smith and Bradford units state down to 37°F; Ariston and GE specify 35–120°F heat pump ambient and resistance fallback; Stiebel Accelera 300E states 42–108°F.",
+          "points": [
+            "A.O. Smith HPTV models list leak detection/shutoff; Ariston includes sensor but automatic shutoff 4105032 is separate. GE, Bradford and Smith list supported demand-response interfaces; utility activation, app and program terms vary.",
+            "Evaluate actual air volume/ducting, service access, inlet/outlet connection requirements and safe condensate/defrost drainage. A qualified installer should assess manufacturer model limits and local requirements; no electrical or plumbing DIY instruction."
+          ],
+          "reference": {
+            "label": "ENERGY STAR heat pump water heater design considerations",
+            "url": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
           }
         }
       ],
@@ -35471,6 +36742,159 @@
           "source": "https://www.rheem.com/product/rheem-performance-platinum-proterra-hybrid-electric-heat-pump-with-leakguard-xe65t10hs45u0/",
           "sourceNote": "Official exact model; ENERGY STAR https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/2408576 lists 75-gallon FHR, 4.05 UEF, high-use category; manufacturer exact table 3.85.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm current exact EnergyGuide/certification, dealer and installation package, model/serial recalls, regional service, warranty, actual price and availability. No measured savings, rebate eligibility, safety or hot-water guarantee."
+        },
+        {
+          "name": "AO Smith Voltex HPTV-50 210 120V heat pump water heater",
+          "us_identifier": "AO Smith Voltex HPTV-50 210 120V heat pump water heater US",
+          "bestFor": "120V product selection with compact nominal 50 gallon tank",
+          "pros": [
+            "Nominal 50/DOE 46 gal, UEF 3.0, FHR 52 gal, H67.75×22in diameter",
+            "Manufacturer 120V/15A shared-circuit model, two 900W backup elements, top connections, leak detection/shutoff"
+          ],
+          "cons": [
+            "450 cu ft stated space requirement, HP down to 37°F; condensate and duct conditions matter",
+            "Qualified electrician must verify actual circuit suitability; no no-new-circuit guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.hotwater.com/products/HPTV-50-SG210.html",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "AO Smith Voltex HPTV-66 210 120V heat pump water heater",
+          "us_identifier": "AO Smith Voltex HPTV-66 210 120V heat pump water heater US",
+          "bestFor": "120V higher first-hour delivery comparison",
+          "pros": [
+            "Nominal 66/DOE 68 gal, UEF 3.2, FHR 76 gal, H61.5×26.5in diameter",
+            "120V/15A shared-circuit model; leak detection/shutoff, CTA-2045 AC and iCOMM"
+          ],
+          "cons": [
+            "Compare wider cabinet and 450 cu ft air requirement, condensate and recovery",
+            "Qualified installer/electrician verify supply and demand; no gas replacement guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.hotwater.com/products/decarbonization-heat-pump-voltex-120/hptv-66-210/100393165.html",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://assets.hotwater.com/damroot/Original/10008/ARXSS00123.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Bradford White AeroTherm G2 RE2HP5010 heat pump water heater",
+          "us_identifier": "Bradford White AeroTherm G2 RE2HP5010 heat pump water heater US",
+          "bestFor": "US nominal 50 gallon hybrid with control choices",
+          "pros": [
+            "50/45 gal, UEF 3.89 FHR 65, H64⅛×22in",
+            "240/208V, non-simultaneous resistance elements, HP 37–120°F; washable top filter, CTA-2045 AC port"
+          ],
+          "cons": [
+            "Exact model suffix and 10-year limited tank/components terms; not labor guarantee",
+            "Duct-ready but no kit inferred; installer confirms service/air clearance and condensate"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://docs.bradfordwhite.com/Spec_Sheets/1903_Current.pdf",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.bradfordwhite.com/heat-pump-water-heaters/.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Bradford White AeroTherm G2 RE2HP6510 heat pump water heater",
+          "us_identifier": "Bradford White AeroTherm G2 RE2HP6510 heat pump water heater US",
+          "bestFor": "US 65 gallon shorter than 50 model",
+          "pros": [
+            "65/65 gal, UEF 4.20 FHR 82, H62 9/16×26in",
+            "240/208V; documented hybrid, electric, vacation modes and Wave app"
+          ],
+          "cons": [
+            "Wider body; HP 37–120°F otherwise resistance fallback",
+            "No noise or cost ranking; service clearance and exact warranty scope"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://docs.bradfordwhite.com/Spec_Sheets/1903_Current.pdf",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.bradfordwhite.com/heat-pump-water-heaters/.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Ariston NUOS Multi-Fit ARIHPWH-40-T heat pump water heater",
+          "us_identifier": "Ariston NUOS Multi-Fit ARIHPWH-40-T heat pump water heater US",
+          "bestFor": "US short 40 gallon cabinet option",
+          "pros": [
+            "40/37 gal, UEF 3.55 FHR 65, H56.5×22.75in",
+            "240/208V 30A specification, top/side connections; HP 35–120°F"
+          ],
+          "cons": [
+            "Leak sensor included but shutoff accessory 4105032 separate; inlet duct kit optional",
+            "Qualified installer confirms air, condensate and circuit; no ceiling fit guarantee"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.ariston.com/en-us/products/heat-pumps/heat-pump-water-heater/nuos-multi-fit",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-spec-sheet.pdf; https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-user-manual.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Ariston NUOS Multi-Fit ARIHPWH-80-T heat pump water heater",
+          "us_identifier": "Ariston NUOS Multi-Fit ARIHPWH-80-T heat pump water heater US",
+          "bestFor": "US taller large tank comparison",
+          "pros": [
+            "80/74 gal, UEF 4.10 FHR 88, H78.75×24.5in",
+            "240/208V 30A spec, non-simultaneous 4500W backup, top/side connections"
+          ],
+          "cons": [
+            "HP 35–120°F before electric fallback; verify actual room",
+            "Optional inlet duct kit 4105013 and shutoff accessory separate; qualified condensate solution"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.ariston.com/en-us/products/heat-pumps/heat-pump-water-heater/nuos-multi-fit",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-spec-sheet.pdf; https://www.ariston.com/content/dam/ariston/us/products/heat-pump-water-heater/heat-pump-water-heater/nuos-multi-fit/nuos-multi-fit-user-manual.pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "GE Profile GEOSPRING PH65S10BPY heat pump water heater",
+          "us_identifier": "GE Profile GEOSPRING PH65S10BPY heat pump water heater US",
+          "bestFor": "US exact 65 gallon connected model",
+          "pros": [
+            "65 gal UEF 4.3, FHR 87; certified suffix PH65S10BPY01",
+            "240V, FlexCAPACITY mixing valve, SmartHQ/CTA-2045A/B and time-of-use support"
+          ],
+          "cons": [
+            "Heat pump ambient 35–120°F otherwise resistance mode; installer verifies clearance",
+            "Utility controls and savings depend on participation; exact limited warranty"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.geappliances.com/appliance/GE-Profile-GEOSPRING-Smart-Hybrid-Heat-Pump-Water-Heater-65-gallon-240V-FlexCapacity-PH65S10BPY",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/4480874/export/pdf/download; https://products.geappliances.com/appliance/gea-support-search-content?contentId=17027.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "Stiebel Eltron Accelera 300 E 233059 heat pump water heater",
+          "us_identifier": "Stiebel Eltron Accelera 300 E 233059 heat pump water heater US",
+          "bestFor": "US 79.8 gallon with documented circuit and range",
+          "pros": [
+            "79.8 gal, UEF 3.609, FHR 74.2; H75¼×27⅛in",
+            "220–240V/15A stated, 1500W booster and 650W compressor/fan rating"
+          ],
+          "cons": [
+            "42–108°F ambient specification, separate condensate connection",
+            "52dBA at 1m is manufacturer condition, not comparable universal quietness; qualified supply assessment"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-accelera.pdf",
+          "sourceNote": "Official US manufacturer exact specification.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
+        },
+        {
+          "name": "ECO2 SANCO2 GS5-45HPC ECO-83SSAQB split heat pump water heater system",
+          "us_identifier": "ECO2 SANCO2 GS5-45HPC ECO-83SSAQB split heat pump water heater system US",
+          "bestFor": "US outdoor compressor and separate 83 gallon tank",
+          "pros": [
+            "Exact paired system 83 gal, UEF 3.8 FHR 121; ENERGY STAR exact record",
+            "230V 7A maximum per certification; R744 outdoor compressor"
+          ],
+          "cons": [
+            "Compressor cutoffs −26/114°F do not ensure freeze protection",
+            "Qualified system designer must confirm pairing, outdoor clearance, condensate/defrost drainage and freeze protection"
+          ],
+          "verdict": "Compare exact rated first-hour delivery, draw-pattern UEF, room/air requirements and service clearance with a qualified installer. Never infer guaranteed capacity, installation fit, running cost or rebate.",
+          "source": "https://eco2waterheater.com/heat-pump-water-heaters/",
+          "sourceNote": "Official US manufacturer exact specification; supporting model/independent record: https://www.energystar.gov/productfinder/product/certified-heat-pump-water-heaters/details/3624317/export/pdf.",
+          "availabilityNote": "Exact US model or system search, not a verified direct Amazon listing, stock or price. Verify exact current model suffix and obtain qualified installation assessment."
         }
       ],
       "faqs": [

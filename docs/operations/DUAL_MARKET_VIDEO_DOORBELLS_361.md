@@ -1,0 +1,3 @@
+# Cohort 376 — existing dual-market video doorbells guide
+
+8 exact models: 8 US and 5 UK destination records; UK-only D235 retained as comparison evidence, not affiliate product because current dual-market template only permits US-only exception, 13 exact expansions and54 primary candidates 10 qualified/41 mapped/3 held. eufy, Tapo, Reolink, Google US, Aqara US. Exact market power/chime, continuous versus event mode, local versus paid storage, privacy and permitted placement. No stock, price, detection or security guarantee. Candidate351/2384,1429US/1451UK,351 covers,17066raw/6477 independent(919+3140+2418). No cost.
