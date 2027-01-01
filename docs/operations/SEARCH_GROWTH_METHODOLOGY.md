@@ -56,3 +56,21 @@ Primary guidance (checked 1 January 2027):
 - OpenAI Search explanation: https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt
 
 Apply appropriate ideas selectively and continuously while shipping useful content, without paid tools or repeated approval for routine authorized work.
+
+## Additional owner-shared ideas — 1 January 2027, 13:49 UTC
+
+| Input | Decision for SmartPickHub |
+|---|---|
+| https://www.facebook.com/reel/1363023342324173 | Adopt a GSC query/page opportunity filter at average positions 11–20 (also consider 5–10 with impressions and CTR), sort by observed impressions, verify intent and the actual URL. Average position is not a fixed results page and impressions are not monthly total search volume. Research what the buyer still needs, not copied competitor sections. |
+| https://www.facebook.com/reel/1792859918474539 | Reject filler PDFs or forum attachments created to evade nofollow and manipulate authority. Google can index PDFs, but file eligibility does not imply link value or make a link scheme acceptable. Create only genuinely useful original printable buying checklists, independently valuable research/diagrams or journalist resources with relevant links; no mass PDF backlink campaign or exploitation of forum controls. |
+| https://www.facebook.com/reel/1618275392600462 | Adopt measured GA4 Path Exploration when authenticated data is available: home/category or organic landing guide → related comparison/guide → legitimate outbound Amazon click; also reverse-path from click event if genuinely tracked. Keep device/market and traffic segments, sampling/thresholds and consent limits in mind. Do not infer actual paths, conversions, or use test clicks to inflate metrics. GA4 access currently not verified, so do not make data-driven layout claims. |
+| https://www.facebook.com/reel/1170903302151679 | Aim for a shallow navigational path and natural contextual links; 6–12 homepage items and a 2-click target are design heuristics, not universal Google ranking rules; no unverified numerical link-equity claims or forced exact-match anchors. Existing homepage links to /guides/ and the library exposes every approved guide through crawlable HTML links, already providing a two-hop route. Add selective relevant links; no forced homepage redesign or full-site anchor stuffing. |
+
+**Applied case:** OpenSEO's free connected Search Console result for sc-domain:smartpickhub.net, final 2026-12-01–30, web, query+page, average 11–20: 11 disclosed rows, 12 impressions, 0 clicks. Wireless mouse comparison → gaming-mice-us-uk, 2 impressions at average 13; food dehydrator 3 rows at 11/11/19; tablets 3 at 14/11/11; electric shaver one at 11; 4K USB-C monitor two at 14/11; UK dehumidifier one at 15. These are small observations, not established volume or proof of title problems. Existing content already addresses most decisions and several guides have recent upgrades. Keep stable titles pending more evidence. Added one genuinely useful reciprocal related-guide relationship home-office-ergonomics → gaming mice (reverse already exists), and a direct answer distinguishing gaming vs office mouse decisions. Do not create a competing generic mouse route just to target the broad query. No claims of ranking/click improvement, no re-submission of queued unchanged pages.
+
+Additional primary guidance:
+- GSC metrics and interpretation: https://support.google.com/webmasters/answer/7042828 and https://support.google.com/webmasters/answer/17010961
+- GA4 Path Exploration: https://support.google.com/analytics/answer/9317498
+- Crawlable links: https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+- Site structure: https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure
+- Indexable file types: https://developers.google.com/search/docs/crawling-indexing/indexable-file-types (file indexing is not proof of link value; spam rules still apply).
