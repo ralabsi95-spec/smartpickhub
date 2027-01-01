@@ -1,0 +1,3 @@
+# Cohort 367 — existing UK freestanding fridge freezer guide
+
++9 exact UK freestanding models, 9 exact expansions and36 prior candidates 13 qualified/23 mapped. Preserve all original IDs and previous decisions; integrated cohort361 and other routes unchanged. Montpellier 4, Hisense RB327N4AWD, Bosch KGN39AIAT, Samsung RB53DG706AS9EU and Beko CFG4686VW/CNG4793DVG. Exact body/volume/energy/noise, manual or frost-free distinction, actual door alarms, freezer-only cold ambient limitation. No stock, price, fit or energy-savings guarantee. Candidate351/2303,1384US/1410UK,351 covers,16980raw/6288 independent(919+3054+2315). No cost.
