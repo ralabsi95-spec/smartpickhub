@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2510,
+    "productCount": 2519,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -77957,6 +77957,263 @@
         {
           "question": "What should I check when buying a bare cordless trimmer?",
           "answer": "Check exact compatible battery platform, battery capacity, charger and whether they are included. Compare loaded weight and actual operating guidance, not simply nominal voltage. A kit may be more appropriate if you do not own the matching battery and charger."
+        }
+      ]
+    },
+    {
+      "slug": "usb-audio-interfaces-us-uk",
+      "title": "USB Audio Interfaces US & UK: XLR, Recording and Streaming",
+      "category": "Consumer Electronics",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare standalone USB audio interfaces and live mixers by simultaneous XLR/line inputs, monitor and headphone routing, loopback, MIDI and host compatibility.",
+      "seoTitle": "Best USB Audio Interfaces US & UK: XLR, Guitar and Streaming",
+      "seoDescription": "Compare Scarlett, Audient, Yamaha, Roland and Volt by physical inputs, monitor/headphone channels, phantom power, loopback, MIDI and actual host drivers.",
+      "introduction": "A standalone USB audio interface converts microphone, instrument and line signals for a computer or supported device. A USB microphone already contains conversion hardware and is a different purchase. Choose by the number of simultaneous physical sources, route to speakers or headphones, live-mix features and exact operating-system/app support. Manufacturer numerical conversion claims are not independent recordings or measured performance.",
+      "buyingChecklist": [
+        "Count actual simultaneous microphones and line/instrument sources, not virtual loopback channels or marketing mixer totals.",
+        "Check compatible connector/input kind, supported microphone phantom power only where the microphone manufacturer permits it, and set monitoring levels safely.",
+        "Decide if individual recording tracks or a combined streaming mix, loopback or mix-minus routing are required.",
+        "Check actual independent headphone and main monitor outputs; dual headphone sockets may share one mix.",
+        "Verify OS/driver and application routing, exact USB data cable and bus/auxiliary power; check expansion and MIDI requirements separately."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "One mic plus guitar, two XLR channels or four physical inputs",
+          "body": "Focusrite Solo 4th Gen has one XLR mic preamp and a separate instrument input; 2i2 4th Gen has two physical inputs and two mic preamps, with front TRS selecting in place of the corresponding XLR input, not four simultaneous inputs. 4i4 adds two separate line inputs to its two mic preamps. Audient iD1 MK3 has one mic plus JFET instrument input.",
+          "points": [
+            "Count physical source connectors, supported input types and simultaneous channels. Do not assume that an interface with two sockets of different types supports them both on the same channel.",
+            "A condenser may need compatible 48V phantom power; check the exact microphone manual and interface. Start monitor/headphone levels low and follow manufacturer connection and gain guidance."
+          ],
+          "reference": {
+            "label": "Focusrite 2i2 4th Gen specifications",
+            "url": "https://userguides.focusrite.com/hc/en-gb/articles/19640392541202-Scarlett-2i2-4th-Gen-Specifications"
+          }
+        },
+        {
+          "heading": "Separate headphone cue mix, line outputs, MIDI and ADAT",
+          "body": "Focusrite 4i4 documents four line outputs, independent headphone mix and DIN MIDI I/O. Audient iD1 MK3 has two headphone connector sizes but not two independent mixes; iD2 Plus MK3 provides two independent headphone mixes and optical ADAT. Its 10-in/14-out headline includes expansion and virtual channels, not ten onboard mic preamps.",
+          "points": [
+            "Optical ADAT expansion capacity depends on sample rate and compatible additional equipment. MIDI carries control information rather than microphone audio.",
+            "Confirm the actual output routing, compatible monitor connection, headphone impedance and app support; a second jack is not necessarily a second independently adjustable program mix."
+          ],
+          "reference": {
+            "label": "Audient iD2 Plus exact technical specifications",
+            "url": "https://audient.com/products/audio-interfaces/id2-plus/tech-specs"
+          }
+        },
+        {
+          "heading": "Streaming mixers and loopback are not the same as multitrack recording",
+          "body": "Yamaha AG03MK2 has three mixer channels but its USB interface is 2-in/2-out; AG06MK2 has six mixer channels and two combo microphone inputs, but also 2-in/2-out USB. Roland BRIDGE CAST original offers separate personal and audience mixes. Scarlett and Audient models offer specified loopback functions, which route computer audio rather than adding physical mic preamps.",
+          "points": [
+            "Check the recording or streaming app’s supported input/output channels and mix-minus options. Record only with appropriate consent; check remote guest audio routing and app capabilities.",
+            "Auto Gain, Clip Safe and DSP can assist certain workflows; they do not prove that audio will be free of clipping or that a given setup will sound professional."
+          ],
+          "reference": {
+            "label": "Yamaha AG06MK2 US USB and mixer specifications",
+            "url": "https://usa.yamaha.com/audio/streaming-gaming/products/mixers/ag/ag06mk2/specs.html"
+          }
+        },
+        {
+          "heading": "USB-C shape, bus power and real-world recording settings",
+          "body": "Scarlett 4th Gen and Volt 2 Gen 2 use supported USB-C connections with USB2 data; the connector shape does not establish USB4. Verify OS and actual driver/app support, mobile adapter needs and auxiliary power where specified. 24-bit/192kHz and 32-bit conversion are documented maxima or converter specifications, not proof of audibly better recordings.",
+          "points": [
+            "Use the correct USB data cable, suitable power and exact input/routing mode. Latency depends on the host, buffer, sample rate, drivers and monitoring route; no zero-latency guarantee.",
+            "USB microphone, standalone interface, speakers and headset are separate purchasing choices. See related equipment guides instead of buying extra hardware a single-source USB setup does not require."
+          ],
+          "reference": {
+            "label": "Universal Audio Volt 2 Gen 2 exact hardware manual",
+            "url": "https://help.uaudio.com/hc/en-us/articles/54020443101716-Volt-2-Gen-2-Hardware-Manual"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Focusrite Scarlett Solo 4th Gen USB audio interface",
+          "us_identifier": "Focusrite Scarlett Solo 4th Gen USB audio interface US",
+          "bestFor": "One XLR and separate guitar input",
+          "pros": [
+            "2 simultaneous physical inputs/2 outputs; one XLR mic preamp and instrument input",
+            "24-bit/192kHz maximum, USB-C USB2, 57dB maker gain, virtual stereo loopback"
+          ],
+          "cons": [
+            "One headphone output, no DIN MIDI",
+            "Loopback channels are virtual, not extra physical mic inputs"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://us.focusrite.com/products/scarlett-solo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://focusrite.com/products/scarlett-solo; https://userguides.focusrite.com/hc/en-gb/articles/17505454908562-Scarlett-Solo-4th-Gen-Specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Focusrite Scarlett Solo 4th Gen USB audio interface UK"
+        },
+        {
+          "name": "Focusrite Scarlett 2i2 4th Gen USB audio interface",
+          "us_identifier": "Focusrite Scarlett 2i2 4th Gen USB audio interface US",
+          "bestFor": "Two physical mic channels",
+          "pros": [
+            "2 XLR preamps and 2 simultaneous inputs, 69dB maker gain, Auto Gain and Clip Safe",
+            "2 physical outs, stereo loopback, 24/192 max, USB2 Type-C plus auxiliary 5V input"
+          ],
+          "cons": [
+            "Front TRS switches the corresponding XLR off; not four simultaneous physical inputs",
+            "Protection features do not guarantee no clipping; check host power"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://us.focusrite.com/products/scarlett-2i2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://focusrite.com/products/scarlett-2i2; https://userguides.focusrite.com/hc/en-gb/articles/19640392541202-Scarlett-2i2-4th-Gen-Specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Focusrite Scarlett 2i2 4th Gen USB audio interface UK"
+        },
+        {
+          "name": "Focusrite Scarlett 4i4 4th Gen USB audio interface",
+          "us_identifier": "Focusrite Scarlett 4i4 4th Gen USB audio interface US",
+          "bestFor": "Four physical in/out and MIDI routing",
+          "pros": [
+            "2 mic preamps plus 2 separate line inputs, 4 line outputs and stereo loopback",
+            "Independent headphone mix, MIDI DIN in/out, USB2 Type-C, 24/192 max"
+          ],
+          "cons": [
+            "Only two physical mic preamps; MIDI not audio input",
+            "Confirm exact routing, driver and external power requirements"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://focusrite.com/products/scarlett-4i4",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://userguides.focusrite.com/hc/en-gb/articles/18676425481362-Scarlett-4i4-4th-Gen-hardware-features; https://us.focusrite.com/scarlett.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Focusrite Scarlett 4i4 4th Gen USB audio interface UK"
+        },
+        {
+          "name": "Audient iD1 MK3 USB audio interface",
+          "us_identifier": "Audient iD1 MK3 USB audio interface US",
+          "bestFor": "Compact one mic and simultaneous instrument",
+          "pros": [
+            "2-in/2-out, one mic preamp and separate JFET instrument input",
+            "Dual 3.5/6.3mm headphone sockets, onboard DSP and 32-bit conversion, USB-C bus powered"
+          ],
+          "cons": [
+            "Two headphone sockets not two independent mixes; RoomTune requires separately sold RM1",
+            "Check exact regional seller, host OS and current driver"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://audient.com/products/audio-interfaces/id1/overview/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://audient.com/where-to-buy/; https://audient.com/news/2026/11/12/id-desktop-launch/; https://audient.com/news/2026/02/23/us-demo-room/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Audient iD1 MK3 USB audio interface UK"
+        },
+        {
+          "name": "Audient iD2 Plus MK3 USB audio interface",
+          "us_identifier": "Audient iD2 Plus MK3 USB audio interface US",
+          "bestFor": "Expandable setup and two cue mixes",
+          "pros": [
+            "Two physical mic preamps, headline 10-in/14-out includes optical ADAT channels",
+            "Two balanced inserts, dual independent headphone mixes, loopback, USB-C bus or 15W supply"
+          ],
+          "cons": [
+            "Optical channel count depends on sample rate; not 10 built-in mic inputs",
+            "Confirm required expansion device, exact OS, power and firmware"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://audient.com/products/audio-interfaces/id2-plus/overview/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://audient.com/where-to-buy/; https://audient.com/products/audio-interfaces/id2-plus/tech-specs; https://audient.com/news/2026/11/12/id-desktop-launch/; https://audient.com/news/2026/02/23/us-demo-room/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Audient iD2 Plus MK3 USB audio interface UK"
+        },
+        {
+          "name": "Yamaha AG03MK2 streaming USB mixer audio interface",
+          "us_identifier": "Yamaha AG03MK2 streaming USB mixer audio interface US",
+          "bestFor": "One combo mic and live mix controls",
+          "pros": [
+            "Three physical mixer channels; one +48V combo mic/line, stereo line/Hi-Z and TRRS",
+            "2-in/2-out USB Audio Class 2.0, 24/192 max, DSP and mix-minus"
+          ],
+          "cons": [
+            "Headset mic cannot coexist with CH1 as specified; not three individual USB recording tracks",
+            "Check app, driver and appropriate external power"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://usa.yamaha.com/business/audio/products/mixers/ag/ag03mk2/specs.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://uk.yamaha.com/en/audio/streaming-gaming/products/mixers/ag/ag03mk2/specs.html; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Yamaha AG03MK2 streaming USB mixer audio interface UK"
+        },
+        {
+          "name": "Yamaha AG06MK2 streaming USB mixer audio interface",
+          "us_identifier": "Yamaha AG06MK2 streaming USB mixer audio interface US",
+          "bestFor": "Two mic inputs and stereo mixing",
+          "pros": [
+            "Six physical mixer channels including two phantom-capable combo mic inputs and stereo groups",
+            "2-in/2-out USB at 24/192 max, mix-minus/loopback and DSP options"
+          ],
+          "cons": [
+            "Not six separate USB tracks; verify routing before choosing",
+            "Mobile connection may require specified adapter and external power"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://usa.yamaha.com/audio/streaming-gaming/products/mixers/ag/ag06mk2/specs.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://uk.yamaha.com/en/audio/streaming-gaming/products/mixers/ag/ag06mk2/specs.html; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Yamaha AG06MK2 streaming USB mixer audio interface UK"
+        },
+        {
+          "name": "Roland BRIDGE CAST original gaming streaming audio mixer",
+          "us_identifier": "Roland BRIDGE CAST original gaming streaming audio mixer US",
+          "bestFor": "Separate creator and audience mixes",
+          "pros": [
+            "Dual-bus mixer, XLR +48V mic preamp and headset/CTIA, aux input",
+            "USB-C host modes, onboard voice DSP and personal versus audience mix"
+          ],
+          "cons": [
+            "Do not confuse with BRIDGE CAST X or One; exact driver/mode limits apply",
+            "Not a DAW multitrack guarantee; verify external 5V power where required"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://www.roland.com/Us/products/bridge_cast/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer/market evidence: https://www.roland.com/uk/products/bridge_cast/; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Roland BRIDGE CAST original gaming streaming audio mixer UK"
+        },
+        {
+          "name": "Universal Audio Volt 2 Gen 2 USB audio interface",
+          "us_identifier": "Universal Audio Volt 2 Gen 2 USB audio interface US",
+          "bestFor": "US two preamp interface with separate headphone mix",
+          "pros": [
+            "2-in/4-out headline includes headphones, two XLR/line/Hi-Z preamps, 60dB maker gain",
+            "32-bit conversion/192kHz max, independent phantom, loopback and USB2-C bus/external 5V"
+          ],
+          "cons": [
+            "Not original Volt 2 or Max; no MIDI; US model only documented here",
+            "Auto Gain/clip protection does not ensure undistorted audio"
+          ],
+          "verdict": "Choose by exact simultaneous physical and virtual channels, compatible mic/instrument, monitor/headphone routing, OS/driver and power. Manufacturer conversion specs and DSP do not establish actual latency, clipping protection or recording quality.",
+          "source": "https://www.uaudio.com/products/volt-2-gen-2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://help.uaudio.com/hc/en-us/articles/54020443101716-Volt-2-Gen-2-Hardware-Manual.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many XLR microphones can I record separately?",
+          "answer": "Count simultaneous physical mic preamps, not all sockets or virtual loopback. Scarlett Solo has one XLR mic preamp, Scarlett 2i2 has two, and 4i4 adds line inputs rather than four mic preamps. Check the exact model and recording app."
+        },
+        {
+          "question": "Does a six-channel streaming mixer record six USB tracks?",
+          "answer": "Not necessarily. Yamaha AG06MK2 has six physical mixer channels but uses a 2-in/2-out USB audio interface. Choose according to actual separate recording channel support, not the mixer channel count."
+        },
+        {
+          "question": "Is a USB microphone the same as a standalone interface?",
+          "answer": "A USB microphone already contains analog-to-digital conversion. An interface is a separate box for compatible XLR, instrument or line sources and monitoring/routing. A single USB mic may not require a standalone interface."
+        },
+        {
+          "question": "Do two headphone jacks provide two independent mixes?",
+          "answer": "No. Some interfaces offer two connector sizes sharing one signal, while others support two independent headphone mixes. Audient iD1 MK3 differs from iD2 Plus on this point; check the routing specifications."
+        },
+        {
+          "question": "Will a USB-C audio interface work on any computer or phone?",
+          "answer": "Check the exact interface, host OS, drivers, app channels, USB data cable and power requirements. A USB-C connector alone does not establish compatible routing or recording capability."
         }
       ]
     }
