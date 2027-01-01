@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1860,
+    "productCount": 1918,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1862,6 +1862,96 @@
           "verdict": "A highly portable option for users who want a small drive for travel. Confirm the host's USB speed and keep the sleeve fitted when relying on its stated environmental protection.",
           "source": "https://www.kingston.com/datasheets/SXS2000_en.pdf",
           "sourceNote": "Kingston's official XS2000 datasheet lists USB 3.2 Gen 2x2, up to 2,000MB/s, 28.9g weight, capacities to 4TB and IP55 with the rubber sleeve."
+        },
+        {
+          "name": "Samsung T7 Shield Portable SSD 4TB Black",
+          "bestFor": "4TB capacity and rugged travel storage on a 10Gbps USB host",
+          "uk_identifier": "Samsung T7 Shield 4TB MU-PE4T0S/EU",
+          "us_identifier": "Samsung T7 Shield 4TB MU-PE4T0S/AM",
+          "pros": [
+            "USB 3.2 Gen 2 and documented up to 1050/1000MB/s sequential read/write",
+            "4TB capacity and documented IP65 manufacturer test conditions"
+          ],
+          "cons": [
+            "Not a 20Gbps or USB4 drive; IP65 is not waterproof immersion",
+            "Verify exact regional support and keep separate backup"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.samsung.com/uk/memory-storage/portable-ssd/t7-shield-4tb-black-external-storage-nvme-1050-mbs-mu-pe4t0s-eu/",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.samsung.com/us/memory-storage/portable-ssd/portable-ssd-t7-shield-usb-3-2-4tb-black-sku-mu-pe4t0s-am/. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme PRO USB4 Portable SSD 2TB",
+          "bestFor": "A 40Gbps USB4 host for fast portable working storage",
+          "uk_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-2T00-G25",
+          "us_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-2T00-G25",
+          "pros": [
+            "Documented 2TB USB4 Gen 3x2, up to 3800/3700MB/s sequential maxima",
+            "Support for Thunderbolt 4 and older USB modes according to maker"
+          ],
+          "cons": [
+            "Different model from older SDSSDE81 20Gbps PRO; exact firmware/support matters",
+            "Actual sustained speed depends on workload, temperature and host"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme PRO USB4 Portable SSD 4TB",
+          "bestFor": "A 40Gbps USB4 host with larger project storage needs",
+          "uk_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-4T00-G25",
+          "us_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-4T00-G25",
+          "pros": [
+            "Documented 4TB variant in UK and US manufacturer model list",
+            "USB4 40Gbps drive class and stated 5-year limited warranty"
+          ],
+          "cons": [
+            "Capacity and headline speeds do not guarantee sustained writes",
+            "Verify exact model firmware/support and maintain independent copy"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd?sku=SDSSDE82-4T00-G25",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd?sku=SDSSDE82-4T00-G25. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme Portable SSD 8TB Black",
+          "bestFor": "Higher-capacity portable storage on 10Gbps class USB",
+          "uk_identifier": "SanDisk Extreme Portable SSD SDSSDE61-8T00-G25",
+          "us_identifier": "SanDisk Extreme Portable SSD SDSSDE61-8T00-G25",
+          "pros": [
+            "Manufacturer UK/US model list identifies 8TB variant",
+            "Documented 1050/1000MB/s class read/write and IP65 test conditions"
+          ],
+          "cons": [
+            "Not Extreme PRO USB4 and not an assurance of sustained speed",
+            "Historic firmware issues affected specific Extreme families: verify serial, firmware, current warranty and keep independent backup; never trust a single drive"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/portable-ssd-sandisk-extreme-usb-3-2?sku=SDSSDE61-8T00-G25",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/portable-ssd-sandisk-extreme-usb-3-2?sku=SDSSDE61-8T00-G25. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "Kingston IronKey Vault Privacy 80 encrypted SSD 1920GB",
+          "bestFor": "Portable hardware-encrypted storage with device touchscreen",
+          "uk_identifier": "Kingston IronKey IKVP80ES/1920G 1920GB encrypted SSD",
+          "us_identifier": "Kingston IronKey IKVP80ES/1920G 1920GB encrypted SSD",
+          "pros": [
+            "Exact 1920GB part number in manufacturer datasheet and UK/US family documentation",
+            "On-device touch-screen unlock and maker-documented XTS-AES 256-bit encryption"
+          ],
+          "cons": [
+            "Up to 250MB/s read/write is slower than high-speed editing SSDs",
+            "Not fingerprint authentication; keep a secure independent backup and recovery plan, check policy requirements"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.kingston.com/unitedkingdom/en/ssd/ironkey-vp80es-encrypted-external-ssd",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.kingston.com/en/ssd/ironkey-vp80es-encrypted-external-ssd. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
         }
       ],
       "buyingChecklist": [
@@ -1883,7 +1973,7 @@
         }
       ],
       "seoDescription": "Compare portable SSDs by capacity, USB or Thunderbolt interface, host compatibility, durability and security. Check real device support before choosing external storage.",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1944,6 +2034,30 @@
           "reference": {
             "label": "Micron announcement on Crucial consumer business",
             "url": "https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx"
+          }
+        },
+        {
+          "heading": "10Gbps, 20Gbps or USB4: match your actual host port",
+          "body": "Samsung T7 Shield 4TB is a 10Gbps USB 3.2 Gen 2 model; the earlier SanDisk Extreme PRO SDSSDE81 generation is a different 20Gbps model from the newer SDSSDE82 USB4 40Gbps generation. The maker lists SDSSDE82 in 2TB and 4TB, with sequential maxima up to 3800/3700MB/s. Actual performance depends on host, cable, thermals and sustained workload; a USB-C connector alone does not establish bandwidth.",
+          "points": [
+            "Check SSD capacity, protocol and actual port compatibility. 8TB SDSSDE61 is a separate 10Gbps-class Extreme Portable model, not USB4.",
+            "For video and photos, leave working free space and keep an independent copy. Verify exact model/serial, manufacturer support and firmware; no general family reliability claim."
+          ],
+          "reference": {
+            "label": "SanDisk USB4 exact technical sheet",
+            "url": "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/portable-drives/extreme-pro-usb-4-portable-ssd/data-sheet-sandisk-extreme-pro-usb-4-portable-ssd.pdf"
+          }
+        },
+        {
+          "heading": "Rugged, encrypted or faster editing drive?",
+          "body": "T7 Shield and Extreme Portable have documented IP65 test conditions; this is not immersion-proof or a guarantee against physical damage. Kingston IronKey Vault Privacy 80 uses on-device touchscreen authentication and manufacturer-described hardware encryption, with 1920GB variant and up to 250MB/s speeds. The capacity is 1920GB, not exactly 2TB. A password-protected drive, hardware encryption and fingerprint authentication are different features.",
+          "points": [
+            "Compare supported unlock method, host/operating system fit, security policy requirements and recovery procedures. A touchscreen is not a fingerprint sensor.",
+            "Verify mobile device and console storage support before purchase; USB connection alone does not establish support for running current-generation console games or recording camera footage."
+          ],
+          "reference": {
+            "label": "Kingston IronKey exact datasheet",
+            "url": "https://www.kingston.com/datasheets/ikvp80es_en.pdf"
           }
         }
       ]
@@ -21714,7 +21828,7 @@
       "title": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare eight regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread, and outdoor light control.",
@@ -21805,6 +21919,30 @@
           ],
           "reference": {
             "label": "Electrical Safety First extension lead guidance",
+            "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
+          }
+        },
+        {
+          "heading": "UK energy plugs: choose exact model and integration",
+          "body": "Aqara Power Plug H2 UK SP-P07E and RGB SP-P07D document dual Zigbee/Thread operation; Meross MSS315 UK and US versions and Tapo P110/P110MA UK have different regional hardware and platform capabilities. Shelly Plus Plug UK documents Wi-Fi power measurement. Decide whether you need usage history, supported local control or simply scheduled low-risk lights.",
+          "points": [
+            "Check current controller and app exposure; the maker’s app may report data that another Matter app does not. A recorded kWh figure or tariff estimate is not guaranteed bill savings.",
+            "Meross has a specific recall for EU MSS315MAKIT batch numbers 51080b2302 and 5108032303, not a blanket claim about all market versions. Verify official recall applicability by exact batch: https://www.meross.com/en-gc/explore/recall-mss315/22."
+          ],
+          "reference": {
+            "label": "Aqara Power Plug H2 UK specification",
+            "url": "https://www.aqara.com/en/product/power-plug-h2-uk/"
+          }
+        },
+        {
+          "heading": "Do not select a smart plug by a high amp rating alone",
+          "body": "A smart plug adds another connection in the electrical path. The manufacturer’s rated maximum does not override its load-type restrictions or the appliance manual. This guide does not recommend remote or unattended operation of portable heaters, tumble dryers, cooking equipment or other heat-producing/high-inrush loads. Use suitable ordinary compatible lights and electronics instead.",
+          "points": [
+            "Electrical Safety First advises never leaving portable heaters unattended and avoiding extension leads; dryer guidance recommends a suitable wall outlet. https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/heating-cooling/portable-heaters/; https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-appliances/tumble-dryers/.",
+            "Check appliance and accessory manuals, exact regional product version and authorised safety guidance; do not stack adapters or assume auto-off provides fire protection. Ask a registered electrician about high-load or fixed equipment. TP-Link UK load guidelines: https://www.tp-link.com/uk/support/faq/3814/."
+          ],
+          "reference": {
+            "label": "Electrical Safety First extension safety",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
           }
         }
@@ -21951,6 +22089,109 @@
           "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p304m/",
           "sourceNote": "UK manufacturer lists 250 V rating, 13 A maximum load in total and UKCA/CE; confirm exact instructions and appliance limits. Do not treat the marketing watt rating at 250 V as an allowable load at every voltage. No independent safety, surge or meter test.",
           "availabilityNote": "Exact regional Amazon search only, not a verified listing. Confirm hardware revision, plug, manufacturer instructions, appropriate certification, seller and safety notices. No price, stock or independent testing claim."
+        },
+        {
+          "name": "Aqara Power Plug H2 UK",
+          "bestFor": "Compatible UK indoor table lamps and low-risk energy monitoring",
+          "uk_identifier": "Aqara Power Plug H2 UK SP-P07E",
+          "pros": [
+            "Manufacturer lists exact SP-P07E and dual Thread/Zigbee mode",
+            "Power monitoring and supported automation functions"
+          ],
+          "cons": [
+            "Matter feature exposure varies with controller and mode",
+            "13A label does not establish appliance-specific suitability; no unattended heater use"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.aqara.com/en/product/power-plug-h2-uk/",
+          "sourceNote": "Official UK product https://www.aqara.com/en/product/power-plug-h2-uk/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "Aqara Power Plug H2 UK RGB",
+          "bestFor": "Compatible UK indoor low-risk appliance with RGB status indication",
+          "uk_identifier": "Aqara Power Plug H2 UK RGB SP-P07D",
+          "pros": [
+            "Exact SP-P07D documented model and power monitoring",
+            "Supports compatible Thread Matter or Zigbee mode"
+          ],
+          "cons": [
+            "Check actual RGB variant and platform compatibility",
+            "Do not use as overload safety device or unattended heater switch"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.aqara.com/en/product/power-plug-h2-uk-rgb/",
+          "sourceNote": "Official UK product https://www.aqara.com/en/product/power-plug-h2-uk-rgb/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "Meross MSS315 Matter Smart Plug with Energy Monitor",
+          "bestFor": "Compatible regional indoor low-risk power and energy meter",
+          "uk_identifier": "Meross MSS315 UK Matter energy monitor 13A",
+          "pros": [
+            "UK and US manufacturer pages identify different market versions",
+            "Meross app documents historical energy monitoring"
+          ],
+          "cons": [
+            "EU MSS315MAKIT-specific recall exists; verify actual variant and batch before use",
+            "Matter third-party energy-reporting support differs; no high-load guarantee"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.meross.com/en-gc/smart-plug/matter-smart-plug/164",
+          "sourceNote": "Official UK product https://www.meross.com/en-gc/smart-plug/matter-smart-plug/164 and separate US specification https://www.meross.com/en-gc/smart_plug_and_switch/matter-smart-plug/175. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance.",
+          "us_identifier": "Meross MSS315 US Matter energy monitor"
+        },
+        {
+          "name": "Shelly Plus Plug UK",
+          "bestFor": "Compatible low-risk UK connected device and local-platform selection",
+          "uk_identifier": "Shelly Plus Plug UK power metering WiFi",
+          "pros": [
+            "Official UK product documents Wi-Fi and Bluetooth connectivity, power measurement",
+            "Manufacturer describes overheat protection; control ecosystem options"
+          ],
+          "cons": [
+            "Protection does not replace safe load selection; check model firmware/platform support",
+            "Indoor regional plug; no universal Home Assistant feature claim"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.shelly.com/products/shelly-plus-plug-uk?country=GB",
+          "sourceNote": "Official UK product https://www.shelly.com/products/shelly-plus-plug-uk?country=GB. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P110 UK Energy Monitoring Smart Plug",
+          "bestFor": "Simple Wi-Fi low-risk load monitoring without assuming Matter",
+          "uk_identifier": "TP-Link Tapo P110 UK v1.20 energy monitoring",
+          "pros": [
+            "Official UK product documents 2.4GHz Wi-Fi and energy monitoring",
+            "UK datasheet v1.20 lists model-specific ceiling and motor limitations"
+          ],
+          "cons": [
+            "Not P110M Matter variant; no guarantee of integration",
+            "Do not use with high-inrush or unattended heat-producing appliances"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110/",
+          "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P110MA UK Matter Energy Monitoring Smart Plug",
+          "bestFor": "Compatible UK Matter Wi-Fi smart plug choice",
+          "uk_identifier": "TP-Link Tapo P110MA UK v1 Matter energy monitoring",
+          "pros": [
+            "Exact UK v1 product and documented energy data",
+            "Current UK product security support documentation"
+          ],
+          "cons": [
+            "Distinct from P110 and P110M hardware; check specific app options",
+            "Metering does not make a high-load appliance suitable"
+          ],
+          "verdict": "Use only with ordinary compatible low-risk devices after checking exact regional model, permitted load type and appliance instructions.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/",
+          "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/. Manufacturer-listed functions, no independent tests.",
+          "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
         }
       ],
       "faqs": [
@@ -21981,7 +22222,7 @@
       "title": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare six regional smart bulb choices for E26, E27, B22 and GU10 fittings, with Wi-Fi, Matter and Hue options.",
@@ -22048,6 +22289,30 @@
           "reference": {
             "label": "Philips Hue White Ambiance GU10 UK",
             "url": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-gu10-smart-spotlight/8720169229976"
+          }
+        },
+        {
+          "heading": "Match the bulb base and colour variant before choosing a hub",
+          "body": "UK E14 candle, B22 bayonet, E27 screw and GU10 spotlight are different fittings; US E26 is a distinct regional screw-fitting option. The Hue B39 E14 colour candle and White Ambiance two-pack serve different requirements. The Aqara T2 family offers separately documented E26, E27 and GU10 RGB CCT configurations. Always verify exact fixture, rated supply, clearance and compatible control hardware.",
+          "points": [
+            "Choose tunable white rather than full colour if that meets your need; model lines and pack counts differ.",
+            "Check lamp and fixture documentation. Do not modify fixed wiring or force a different socket. Seek a qualified electrician when necessary."
+          ],
+          "reference": {
+            "label": "UK Aqara T2 variants",
+            "url": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/"
+          }
+        },
+        {
+          "heading": "Hue Bridge, Bridge Pro or Matter over Thread?",
+          "body": "The standard Hue Bridge and Bridge Pro are dedicated Hue lighting hubs, not universal Zigbee controllers. Bridge Pro supports Ethernet or Wi-Fi and additional features with eligible equipment; consult current release notes before migrating. Aqara T2 supports Zigbee and Matter-over-Thread modes, with different features and controller requirements. A UK E27 starter kit with Bridge is not the same as a separately purchased Bridge Pro.",
+          "points": [
+            "Verify supported bulb and accessory generations, actual included hub, software support and feature availability; advanced sensing or integration may differ. https://www.philips-hue.com/en-gb/support/release-notes/bridge-pro.",
+            "Keep manual lighting available and plan ordinary consensual lighting automation; choose compatible controls without changing fixed wiring."
+          ],
+          "reference": {
+            "label": "Philips Hue Bridge buying guide",
+            "url": "https://www.philips-hue.com/en-gb/explore-hue/blog/hue-bridge-buying-guide"
           }
         }
       ],
@@ -22156,6 +22421,146 @@
           "source": "https://www.lifx.com/products/lifx-color-800-2pk",
           "sourceNote": "Official LIFX Color 800 two-pack page; check actual regional SKU and current connectivity.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue Bridge lighting hub",
+          "bestFor": "Existing or smaller compatible Hue lighting network",
+          "pros": [
+            "Dedicated Zigbee hub for compatible lights and accessories",
+            "Reported regional power supply and smart-home integration"
+          ],
+          "cons": [
+            "Not a universal hub for all Zigbee devices",
+            "Check actual capacity and migration needs rather than assume feature parity with Pro"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-bridge/8719514342583",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-bridge/8719514342583 https://www.philips-hue.com/en-us/p/hue-bridge-hue/046677458478. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue Bridge 8719514342583 UK",
+          "us_identifier": "Philips Hue Bridge 046677458478 US"
+        },
+        {
+          "name": "Philips Hue Bridge Pro lighting hub",
+          "bestFor": "Larger Hue setups with compatible advanced lighting features",
+          "pros": [
+            "Manufacturer documents Ethernet or Wi-Fi network connection",
+            "New-generation hub, compatible lighting features and migration support"
+          ],
+          "cons": [
+            "Check exact current release notes and eligible devices for advanced features",
+            "Do not assume multi-bridge migration, motion sensing or third-party integration is universal"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091 https://www.philips-hue.com/en-us/p/hue-bridge-pro/046677582111. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue Bridge Pro 8720169155091 UK",
+          "us_identifier": "Philips Hue Bridge Pro 046677582111 US"
+        },
+        {
+          "name": "Philips Hue White and Colour Ambiance B39 E14 candle bulb",
+          "bestFor": "Small E14 screw-fitting lamps requiring colour capability",
+          "pros": [
+            "Manufacturer lists E14 base and up to 500lm",
+            "Warm-to-cool whites and colour options in current generation"
+          ],
+          "cons": [
+            "Not a US E12 bulb or a B22 bayonet fitting",
+            "Ensure physical fit, correct fixture type and compatible controls"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-b39-candle-e14-led-smart-bulb/8721103099242",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-b39-candle-e14-led-smart-bulb/8721103099242 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue B39 E14 8721103099242 UK colour candle"
+        },
+        {
+          "name": "Philips Hue White Ambiance B39 E14 candle two-pack",
+          "bestFor": "Two compatible E14 lamps needing tunable white",
+          "pros": [
+            "UK product identifies two E14 candles and tunable whites",
+            "Up to 500lm per documented bulb class"
+          ],
+          "cons": [
+            "Does not provide full RGB colour; verify exact pack",
+            "Do not use as ordinary physical dimmer replacement without compatibility"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-b39-candle-e14-led-smart-bulb/8721103099488",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-ambiance-b39-candle-e14-led-smart-bulb/8721103099488 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue B39 E14 8721103099488 UK white 2 pack"
+        },
+        {
+          "name": "Philips Hue E27 colour starter kit with Bridge",
+          "bestFor": "Starting a compatible UK E27 Hue system",
+          "pros": [
+            "Official UK listing identifies two E27 colour bulbs and Bridge",
+            "Pack includes a dedicated hub, check exact contents"
+          ],
+          "cons": [
+            "Not Bridge Pro or US E26 starter pack",
+            "Need compatible fixtures and actual network control setup"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-kit-de-inicio--2-bombillas-inteligentes-e27--1100-/8719514291492",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-kit-de-inicio--2-bombillas-inteligentes-e27--1100-/8719514291492 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue 8719514291492 E27 two bulb starter kit UK"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT bulb E27",
+          "bestFor": "UK screw fitting with supported Thread or Zigbee choice",
+          "pros": [
+            "UK distributor documents E27 RGB CCT model",
+            "1100lm class, Matter over Thread or Zigbee with compatible Aqara hub"
+          ],
+          "cons": [
+            "E27 is not automatically interchangeable with US E26",
+            "Platform features differ by mode; verify voltage and existing dimmer compatibility"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/ . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Aqara LED Bulb T2 E27 RGB CCT UK"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT bulb E26",
+          "bestFor": "US E26 fixture with supported Thread or Zigbee choice",
+          "pros": [
+            "US manufacturer lists exact E26 RGB CCT family",
+            "Choose compatible control architecture"
+          ],
+          "cons": [
+            "Not UK E27/B22 product; check fixture and supply",
+            "Do not assume traditional dimmer compatibility or identical behaviour on every platform"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://us.aqara.com/products/led-bulb-t2-e26",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s):  https://us.aqara.com/products/led-bulb-t2-e26. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "us_identifier": "Aqara LED Bulb T2 E26 RGB CCT US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT GU10 spotlight",
+          "bestFor": "Compatible GU10 spotlight needing smart colour and white control",
+          "pros": [
+            "Both regional sources document exact GU10 RGB CCT family",
+            "Zigbee or Matter over Thread with suitable hub/controller"
+          ],
+          "cons": [
+            "Not E27/E26 or low-voltage MR16; verify actual lamp and electrical fixture",
+            "Limited brightness class compared with larger screw bulb; physical clearance matters"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/ https://us.aqara.com/products/led-bulb-t2-gu10. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Aqara LED Bulb T2 GU10 RGB CCT UK",
+          "us_identifier": "Aqara LED Bulb T2 GU10 RGB CCT US"
         }
       ],
       "faqs": [
@@ -23138,7 +23543,7 @@
       "title": "Smart Home Alarm Systems UK: Starter Packs, Local Controls and Plans",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Four UK alarm kits compared by contact sensors, hub/keypad, external siren, app features and optional monitoring.",
@@ -23205,6 +23610,18 @@
           "reference": {
             "label": "SimpliSafe UK Starter package",
             "url": "https://simplisafe.co.uk/home-security-system-starter"
+          }
+        },
+        {
+          "heading": "Smart Alarm add-ons are not Yale Sync parts",
+          "body": "The newer Yale Smart Alarm UKCA declaration identifies distinct indoor and outdoor contacts (AL-DC-1A-W, AL-EDC-1A-G), indoor and outdoor motion variants, keypad and yellow outdoor siren. Choose by compatible hub, intended use and actual property. A detached garage or outbuilding needs a site-specific connection assessment; published maximum range is not guaranteed through walls. Pet-friendly sensitivity is not a promise of zero false alarms.",
+          "points": [
+            "Verify the exact kit version and add-on SKU, mounting permissions and supported batteries. An accessory alone is not a complete alarm.",
+            "Check current Ring UK subscription terms: Ring Alarm requires a compatible subscription for digital arming/disarming and certain in-app features per UK Pack M information. Local controls, monitoring and cellular backup are different functions, and service terms change. https://en-uk.ring.com/products/alarm-security-8-piece-kit-gen-2."
+          ],
+          "reference": {
+            "label": "Yale exact UK accessory declaration",
+            "url": "https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf"
           }
         }
       ],
@@ -23276,6 +23693,108 @@
           "source": "https://simplisafe.co.uk/home-security-system-starter",
           "sourceNote": "Official UK Starter, differs from US Foundation. No guaranteed response claim.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check generation, kit contents, regional hub and local power, seller and current price. Any optional subscriptions or professional monitoring are separate; verify eligibility, current terms and total costs before purchase. No guaranteed emergency response or stock claim."
+        },
+        {
+          "name": "Yale Smart Alarm Indoor Door Window Contact",
+          "bestFor": "Additional compatible indoor opening sensor",
+          "uk_identifier": "Yale Smart Alarm Indoor Door Window Contact AL-DC-1A-W",
+          "pros": [
+            "Exact UK SKU and contact function",
+            "Manufacturer documents compatible Smart Alarm range"
+          ],
+          "cons": [
+            "Not intended for exposed outdoor use",
+            "Hub and appropriate setup required; confirm battery and mounting"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-indoor-window-door-contact/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Door Window Contact",
+          "bestFor": "Outdoor gate or garage opening alert in compatible system",
+          "uk_identifier": "Yale Smart Alarm Outdoor Door Window Contact AL-EDC-1A-G",
+          "pros": [
+            "UK product describes outdoor use and opening/vibration alerts",
+            "Exact SKU in UK manufacturer declaration"
+          ],
+          "cons": [
+            "No guaranteed site range: walls, interference and hub location matter",
+            "Does not replace suitable locks or professional installation advice"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-window-door-contact/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Indoor Motion Sensor",
+          "bestFor": "Additional indoor detector for compatible system",
+          "uk_identifier": "Yale Smart Alarm Indoor Motion Sensor AL-PIR-1A-W",
+          "pros": [
+            "Manufacturer describes optional pet-friendly sensitivity",
+            "Exact current Smart Alarm accessory SKU"
+          ],
+          "cons": [
+            "No guaranteed detection or zero false alarms with pets",
+            "Not rated for outdoor exposure; verify actual supported system"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-indoor-motion-sensor/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Motion Sensor",
+          "bestFor": "Compatible supported outdoor detection accessory",
+          "uk_identifier": "Yale Smart Alarm Outdoor Motion Sensor AL-EPIR-1A-G",
+          "pros": [
+            "Exact model identified in UK product documentation",
+            "Manufacturer describes outdoor motion and sensitivity options"
+          ],
+          "cons": [
+            "Do not assume every outdoor location is suitable",
+            "Coverage and alerts depend on actual site and chosen system"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-motion-sensor/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Keypad",
+          "bestFor": "Dedicated physical control for compatible Yale Smart Alarm",
+          "uk_identifier": "Yale Smart Alarm Keypad AL-KP-1A-W",
+          "pros": [
+            "Exact Smart Alarm keypad SKU from UKCA declaration",
+            "Documented backlit keys and physical operation"
+          ],
+          "cons": [
+            "Not a Yale smart-lock keypad or Yale Sync keypad",
+            "Requires compatible alarm hub; confirm actual outage operating conditions"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-smart-alarm-keypad/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
+        },
+        {
+          "name": "Yale Smart Alarm Outdoor Siren Yellow",
+          "bestFor": "Compatible external audible and visual alarm accessory",
+          "uk_identifier": "Yale Smart Alarm Outdoor Siren Yellow AL-ESY-1A-Y",
+          "pros": [
+            "Exact UKCA SKU and official yellow product",
+            "Manufacturer describes 100dB siren and flashing LEDs"
+          ],
+          "cons": [
+            "No guaranteed neighbour or emergency response",
+            "Confirm property permission, suitable position and professional advice for any powered fitting"
+          ],
+          "verdict": "Compare only as an accessory for the compatible Yale Smart Alarm hub, not a standalone alarm or a Yale Sync accessory.",
+          "source": "https://yalehome.co.uk/yale-outdoor-siren-yellow-smart-alarm-range/",
+          "sourceNote": "UK manufacturer product page and exact SKU in UKCA declaration: https://yalehome.co.uk/media/wysiwyg/UK/Policies/Yale_Smart_Alarm_Range_-_UKCA_Declaration_of_Conformity_EN_2.pdf. Manufacturer-stated features, not a tested security guarantee.",
+          "availabilityNote": "Exact Amazon UK accessory search only; verify model, supported hub, regional kit and current terms. No verified direct listing or stock."
         }
       ],
       "faqs": [
@@ -62789,6 +63308,947 @@
         {
           "question": "Is a retired GivEnergy warranty still valid?",
           "answer": "Do not assume this. GivEnergy Ltd entered administration, and the Energy Storage Association advises contacting the installer or seller for support. Verify the party legally responsible for the actual warranty."
+        }
+      ]
+    },
+    {
+      "slug": "smart-motion-presence-sensors-us-uk",
+      "title": "Smart Motion and Presence Sensors US & UK: PIR vs mmWave for Lighting",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare motion and occupancy sensors for consensual household lighting, with regional compatibility, hub requirements, battery versus USB and daylight sensing.",
+      "seoTitle": "Best Smart Motion and Presence Sensors US & UK: PIR vs mmWave",
+      "seoDescription": "Compare Aqara FP2, FP1E, FP300, P2, Eve Motion and Tapo T100 for lighting automation with correct hubs, regional versions and privacy considerations.",
+      "introduction": "A motion detector and a presence sensor can support different household lighting routines. PIR detects changes from moving warm objects, while mmWave radar can report small movement or occupancy when a person is sitting still. Neither guarantees that a room is empty or occupied. This guide compares named consumer devices for transparent household lighting and comfort, not hidden monitoring, health diagnosis or security-critical systems.",
+      "buyingChecklist": [
+        "Choose passing movement detection or sustained occupancy for the room’s actual lighting need.",
+        "Verify Matter controller, Thread border router, Zigbee bridge or vendor hub as required.",
+        "Compare powered and battery operation, current regional variant and sensor feature exposure on the platform.",
+        "Keep ordinary manual light controls available and do not rely on sensors for emergency lighting or life-critical decisions.",
+        "Discuss occupancy data and automations with household members; limit logs/notifications to what is needed."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "PIR or mmWave presence sensing?",
+          "body": "For lights triggered by someone walking into a hallway, PIR may be enough. For a reading or work area where people remain still, a compatible mmWave product can reduce premature lights-off events. Aqara FP1E and FP2 document presence-sensing features; P2 and Eve Motion use movement-based automation. Combine reasonable user-configured lighting behavior with manual controls.",
+          "points": [
+            "Actual detection depends on room layout, environment and platform; no guaranteed accuracy or energy savings.",
+            "Do not use a consumer occupancy device as a medical, emergency or sole security system."
+          ],
+          "reference": {
+            "label": "Aqara FP1E manufacturer explanation",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp1e/"
+          }
+        },
+        {
+          "heading": "Pick the right platform and hub",
+          "body": "FP2 uses Wi-Fi with documented integration limitations; FP1E requires compatible Aqara Zigbee hub and may bridge to Matter. P2 and Eve Motion use Matter over Thread, requiring suitable Matter controller and Thread border router. FP300 supports Zigbee or Thread modes, but exposed features differ. Tapo T100 requires a compatible Tapo Sub-1G hub.",
+          "points": [
+            "Matter does not mean every product exposes every setting or all features to all other ecosystems. Check the exact platform feature list and supported firmware.",
+            "For Tapo T100, the manufacturer documents different UK/European and US frequency bands. Match the sensor’s region to its hub, not just its name. https://static.tp-link.com/upload/product-overview/2024/202407/20240729/Tapo%20T100%28EU%26US%291.20%261.26_Datasheet.pdf."
+          ],
+          "reference": {
+            "label": "Eve Motion compatible hub guidance",
+            "url": "https://www.evehome.com/en/eve-motion"
+          }
+        },
+        {
+          "heading": "Power source and ambient light",
+          "body": "Continuous USB-powered FP1E and FP2 suit locations with an approved power source. FP300 combines PIR and radar in a battery-powered device; its maker distinguishes battery-life estimates by selected protocol and use. P2 and Eve Motion support ambient light conditions in compatible rules.",
+          "points": [
+            "Compare battery type, access and replacement cost; treat quoted duration as a manufacturer estimate under particular conditions. Keep coin cells away from children and follow the device manual.",
+            "A sensor with a light reading may support daylight-aware lighting but does not measure electricity savings by itself."
+          ],
+          "reference": {
+            "label": "Aqara FP300 product documentation",
+            "url": "https://www.aqara.com/us/product/presence-multi-sensor-fp300/"
+          }
+        },
+        {
+          "heading": "Privacy and practical lighting choices",
+          "body": "Occupancy information can reveal routines even where no camera is involved. Agree with household members about where sensing is useful, who can access notifications, and whether cloud or local controls are enabled. Avoid creating or retaining unnecessary occupancy histories. Know how to use ordinary lighting if internet, hub or sensor fails.",
+          "points": [
+            "Check manufacturer security update and data-handling statements for the exact product and region.",
+            "Do not install devices for covert monitoring or rely on a sensor to protect an exit, stairway or emergency route. Seek qualified help for electrical work; prefer supported battery or low-voltage consumer accessories."
+          ],
+          "reference": {
+            "label": "Aqara security and compliance statements",
+            "url": "https://www.aqara.com/en/security-certifications/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Aqara Presence Sensor FP2",
+          "bestFor": "Room-zone lighting and presence automation where continuous power is acceptable",
+          "uk_identifier": "Aqara FP2 PS-S02D UK mmWave sensor",
+          "us_identifier": "Aqara Presence Sensor FP2 mmWave Wi-Fi US",
+          "pros": [
+            "Manufacturer documents mmWave/2.4GHz Wi-Fi and zone support",
+            "UK distributor specifies PS-S02D"
+          ],
+          "cons": [
+            "Requires continuous USB power and supported setup",
+            "Radar reports may be imperfect; no safety, healthcare or privacy guarantee"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/presence-sensor-fp2/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/presence-sensor-fp2/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-sensor-fp2/. Regional launch https://www.aqara.com/en/news/aqara-adds-presence-sensor-fp2-to-its-smart-sensor-portfolio/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Presence Sensor FP1E",
+          "bestFor": "Simpler single-room occupancy through compatible Aqara Zigbee hub",
+          "uk_identifier": "Aqara FP1E PS-S03D Zigbee UK",
+          "us_identifier": "Aqara Presence Sensor FP1E Zigbee US",
+          "pros": [
+            "mmWave stationary presence and Zigbee hub architecture",
+            "Matter-over-bridge on supported hub"
+          ],
+          "cons": [
+            "Needs USB power and compatible hub; not direct Thread Matter",
+            "No FP2-style zone positioning or guaranteed false-trigger elimination"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/en/product/presence-sensor-fp1e/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/en/product/presence-sensor-fp1e/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-sensor-fp1e/. Regional launch https://www.aqara.com/en/news/aqara-introduces-presence-sensor-fp1e-with-enhanced-ease-of-use/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Presence Multi-Sensor FP300",
+          "bestFor": "Battery-powered occupancy and ambient measurements",
+          "uk_identifier": "Aqara FP300 PS-S04D presence sensor UK",
+          "us_identifier": "Aqara FP300 PS-S04E presence sensor US",
+          "pros": [
+            "PIR and mmWave, light, temperature and humidity sensing",
+            "Supports Zigbee or Thread/Matter with different feature exposure"
+          ],
+          "cons": [
+            "Battery-life estimates vary by mode/use; do not promise years",
+            "UK and US package suffixes differ; confirm exact revision and hub"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/presence-multi-sensor-fp300/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/presence-multi-sensor-fp300/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-presence-multi-sensor-fp300/.  Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Aqara Motion and Light Sensor P2",
+          "bestFor": "Passage lighting triggered by movement and ambient light",
+          "uk_identifier": "Aqara P2 ML-S03D motion and light sensor UK",
+          "us_identifier": "Aqara Motion and Light Sensor P2 Matter Thread US",
+          "pros": [
+            "PIR plus independent light sensor",
+            "Matter over Thread with compatible border router and controller"
+          ],
+          "cons": [
+            "Not a stationary mmWave occupancy sensor",
+            "Not every platform exposes every sensor option; confirm current support"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.aqara.com/us/product/motion-and-light-sensor-p2/",
+          "sourceNote": "Manufacturer US/global product https://www.aqara.com/us/product/motion-and-light-sensor-p2/ and separately documented UK model/offer https://www.aqara-shop.co.uk/product/aqara-motion-and-light-sensor-p2/. Regional launch https://www.aqara.com/us/news-us-2/aqara-expands-thread-product-portfolio-with-a-new-motion-sensor/ Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "Eve Motion Matter over Thread",
+          "bestFor": "Motion and daylight-based scenes in compatible Matter ecosystem",
+          "uk_identifier": "Eve Motion Matter Thread motion sensor UK",
+          "us_identifier": "Eve Motion Matter Thread motion sensor US",
+          "pros": [
+            "Motion plus light sensor; manufacturer documents local features",
+            "Compatible Matter controller and Thread border router required"
+          ],
+          "cons": [
+            "Check Matter-capable generation instead of older Bluetooth packaging",
+            "PIR-style motion may not detect a still occupant; platform functions differ"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.evehome.com/en-us/eve-motion",
+          "sourceNote": "Manufacturer US/global product https://www.evehome.com/en-us/eve-motion and separately documented UK model/offer https://www.evehome.com/en/eve-motion. https://www.evehome.com/en/news/eve-welcomes-matter-with-free-firmware-updates-for-three-eve-products Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        },
+        {
+          "name": "TP-Link Tapo T100 Smart Motion Sensor",
+          "bestFor": "Existing Tapo owner needing simple compatible motion-triggered lighting",
+          "uk_identifier": "TP-Link Tapo T100 UK 868 MHz motion sensor",
+          "us_identifier": "TP-Link Tapo T100 V1.2 US 922 MHz motion sensor",
+          "pros": [
+            "Official UK and US pages document regional sensor support",
+            "Battery motion sensor with compatible local Tapo hub"
+          ],
+          "cons": [
+            "Sub-1G regional frequency differs, do not import mismatched hubs",
+            "Not mmWave; verify current hardware support, avoid discontinued US v1.6"
+          ],
+          "verdict": "Verify exact regional version, hub and platform integration for an informed home automation choice.",
+          "source": "https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t100/",
+          "sourceNote": "Manufacturer US/global product https://www.tp-link.com/us/smart-home/smart-sensor/tapo-t100/ and separately documented UK model/offer https://www.tp-link.com/uk/smart-home/smart-sensor/tapo-t100/. https://static.tp-link.com/upload/product-overview/2024/202407/20240729/Tapo%20T100%28EU%26US%291.20%261.26_Datasheet.pdf; US lifecycle list https://static.tp-link.com/upload/manual/2026/202601/20260115/US%20EOL%20List_Smart%20Home-V5.pdf Manufacturer features, no independent tests or guarantee of detection.",
+          "availabilityNote": "Exact regional model Amazon searches only, not verified direct listing or stock. Verify generation, region, batteries, current software support and compatible hub."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will a PIR sensor detect someone who is sitting still?",
+          "answer": "It may not continuously detect a still person. Consider supported mmWave occupancy sensing and leave manual lighting control available."
+        },
+        {
+          "question": "Do Matter sensors work without a hub?",
+          "answer": "Matter-over-Thread devices require a compatible controller and Thread border router. Some Wi-Fi or bridged devices have different requirements."
+        },
+        {
+          "question": "Can a US Tapo T100 work with a UK hub?",
+          "answer": "Do not assume that. The manufacturer documents distinct regional Sub-1G frequency bands; verify both versions before buying."
+        },
+        {
+          "question": "Can I use occupancy sensing as a medical or emergency alarm?",
+          "answer": "No. These consumer devices are not a substitute for qualified safety or medical systems and may miss or falsely report occupancy."
+        }
+      ]
+    },
+    {
+      "slug": "whole-home-electricity-energy-monitors-us-uk",
+      "title": "Whole-Home Electricity Monitors US & UK: Smart Meter, Circuits and Solar",
+      "category": "Smart Home & Networking",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare professionally installed energy-monitoring systems and supplier meter alternatives for actual electricity use, circuit detail, solar import/export and local or cloud data.",
+      "seoTitle": "Best Whole-Home Energy Monitors US & UK: Monitor Electricity Safely",
+      "seoDescription": "Compare Shelly EM Gen3, Gen4, Pro 3EM v2 and Emporia Vue 3 by regional fit, measurement scope, cloud/local data and electrician quotes.",
+      "introduction": "If you want to know where electricity is going, start with your existing supplier or utility meter and consider the extra detail needed. A fixed circuit monitor is not an ordinary smart plug and should be installed only by a qualified professional. Personal energy data can reveal household routines; check access and retention. This guide compares documented monitoring choices, not wiring, installation or electrical diagnostics.",
+      "buyingChecklist": [
+        "Decide whether the supplier meter, existing app or plug-level monitoring of compatible low-risk devices already answers your question.",
+        "Ask a qualified electrician to assess supply type, equipment approval, measurement scope, space and safe complete installation.",
+        "Compare total-home versus additional circuit monitoring, actual historical retention and local/cloud support.",
+        "For solar, compare import/export and generation scope using professionally approved equipment and current utility data; do not assume a single meter sees all flows.",
+        "Compare complete installed quote, warranty, data privacy and ongoing access; measurements are not guaranteed bill savings."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Supplier meter versus additional home monitor",
+          "body": "In Great Britain, a smart meter sends readings to the supplier and an in-home display can show current usage and cost. The UK Glow Display and CAD is another consumer-access-device option for compatible enrolled meter customers; the manufacturer notes limitations including some communications hubs. Ask the supplier before buying a duplicate system. US utility dashboard options vary by provider.",
+          "points": [
+            "A power plug records one compatible device; it cannot measure a whole home. Do not place one between high-load, heat-producing or fixed equipment.",
+            "Do not open or alter a utility meter or consumer unit. Customer access devices need eligible meter/account consent and supported communications. Glow UK compatibility: https://shop.glowmarkt.com/products/display-and-cad-combined-for-smart-meter-customers."
+          ],
+          "reference": {
+            "label": "Ofgem smart-meter guidance",
+            "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/get-help-your-smart-meter"
+          }
+        },
+        {
+          "heading": "Single-phase and multi-channel monitoring",
+          "body": "Shelly EM Gen3 and Gen4 document two-channel single-phase measurement options. Shelly Pro 3EM v2 is a professional DIN rail product with multi-channel measurement. In the US, Emporia Vue 3 has separate packages with main monitoring and 8 or 16 circuit sensors. The exact supply and site assessment matters more than the number on the box.",
+          "points": [
+            "Ask the electrician to confirm the correct approved model, actual installation constraints, scope and measurement limits. No consumer panel or wiring work.",
+            "Do not infer whole-home coverage from an individual current-transformer rating or number of sensors. Ask the installer to document what is measured and what is omitted."
+          ],
+          "reference": {
+            "label": "Shelly Pro 3EM v2 specification",
+            "url": "https://www.shelly.com/products/shelly-pro-3em-v2"
+          }
+        },
+        {
+          "heading": "Cloud data, local retention and app choices",
+          "body": "Emporia describes app and cloud access with no supported local device access. Shelly documents local records and integrations that vary by generation. Gen4 supports newer connectivity options; check actual feature exposure and current regional support before purchasing.",
+          "points": [
+            "Compare retention, export, privacy and what happens during internet interruption; a vendor app statement is not a guarantee of every third-party feature.",
+            "On-device history, app data and supplier billing are not interchangeable. Use the supplier’s actual meter/tariff for billing disputes."
+          ],
+          "reference": {
+            "label": "Emporia Vue support and cloud scope",
+            "url": "https://help.emporiaenergy.com/en/articles/14809158-how-your-vue-works"
+          }
+        },
+        {
+          "heading": "Solar, import/export and professional scope",
+          "body": "A home with solar, battery storage or EV charging may have multiple electricity flows. Ask the qualified installer to identify the intended scope and whether the approved model can report production and consumption separately. A monitoring device does not itself make grid exporting, load automation or savings suitable or authorised.",
+          "points": [
+            "Compare actual readings over a relevant period against the utility’s own data, accounting for different intervals and coverage.",
+            "Do not alter protective, load-control or inverter settings. Use the manufacturer, supplier and electrician for any electrical change."
+          ],
+          "reference": {
+            "label": "UK government smart meter data guidance",
+            "url": "https://www.gov.uk/guidance/smart-meters-how-they-work"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Shelly EM Gen3 50A energy monitor",
+          "bestFor": "Professionally assessed limited single-phase metering channels",
+          "pros": [
+            "Documented two-channel measurement capability and included 50A clamp variant",
+            "Manufacturer describes on-device history and app integration"
+          ],
+          "cons": [
+            "Not a universal whole-house specification; electrician must assess actual installation and approvals",
+            "Hardware requires professional installation, data retention differs from newer variant"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-em-gen3",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-em-gen3; US product https://us.shelly.com/products/shelly-em-gen3-50a. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly EM Gen3 50A clamp UK energy monitor",
+          "us_identifier": "Shelly EM Gen3 50A clamp US energy monitor"
+        },
+        {
+          "name": "Shelly EM Gen4 energy monitor",
+          "bestFor": "Professionally assessed measurement with newer local integration choices",
+          "pros": [
+            "Manufacturer lists single-phase two-channel meter and newer Wi-Fi/Zigbee/Matter features",
+            "Documented 30-day local history at one-minute resolution under specified conditions"
+          ],
+          "cons": [
+            "Actual platform exposure and sensing fit depend on configuration and exact variant",
+            "Not a plug-in meter or rated permission for remote load switching"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-em-gen4",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-em-gen4; US product https://us.shelly.com/products/shelly-em-gen4. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly EM Gen4 50A smart energy meter UK",
+          "us_identifier": "Shelly EM Gen4 50A smart energy meter US"
+        },
+        {
+          "name": "Shelly Pro 3EM v2 120A energy monitor",
+          "bestFor": "Professionally specified multi-channel or three-phase monitoring",
+          "pros": [
+            "Separate v2 DIN rail variant and manufacturer 120A transformer family",
+            "Metering of consumption and production and documented network/local records"
+          ],
+          "cons": [
+            "Not the original discontinued European Pro 3EM offer; verify v2 and approved local installation",
+            "Three channels are not arbitrary panel/circuit compatibility; electrician only"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://www.shelly.com/products/shelly-pro-3em-v2",
+          "sourceNote": "Official manufacturer documentation https://www.shelly.com/products/shelly-pro-3em-v2; US product https://us.shelly.com/products/shelly-pro-3em-v2. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "uk_identifier": "Shelly Pro 3EM v2 120A DIN energy meter UK",
+          "us_identifier": "Shelly Pro 3EM-120 V2 DIN energy meter US"
+        },
+        {
+          "name": "Emporia Vue 3 Home Energy Monitor 8 circuit sensors",
+          "bestFor": "Qualified US residential whole-home and selected circuit monitoring",
+          "pros": [
+            "Manufacturer lists distinct main-plus-8-sensor package",
+            "Cloud/app viewing of energy by monitored circuits"
+          ],
+          "cons": [
+            "No supported local device access; internet dependency",
+            "Electrician must confirm panel, service, correct kit and local approval"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+          "sourceNote": "Official manufacturer documentation ; US product https://shop.emporiaenergy.com/products/emporia-vue-3. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "us_identifier": "Emporia Vue 3 Home Energy Monitor 8 sensors US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Emporia Vue 3 Home Energy Monitor 16 circuit sensors",
+          "bestFor": "Qualified US residential monitoring with more individual circuits",
+          "pros": [
+            "Manufacturer lists separate 16-sensor package and whole-home monitoring",
+            "Detailed circuit-level reporting through Emporia app"
+          ],
+          "cons": [
+            "Number of sensors is not universal panel fit or guaranteed accurate coverage",
+            "No local access; installation and current compatible service assessed professionally"
+          ],
+          "verdict": "Compare only in a qualified electrician’s professionally assessed monitoring quotation; no DIY panel, consumer unit, wiring, clamp placement or load-control work.",
+          "source": "https://shop.emporiaenergy.com/products/emporia-vue-3",
+          "sourceNote": "Official manufacturer documentation ; US product https://shop.emporiaenergy.com/products/emporia-vue-3. Manufacturer specifications only.",
+          "availabilityNote": "Exact Amazon regional model search, not verified direct listing, stock or price. Confirm regional certifications, exact variant and professional installation before purchase.",
+          "us_identifier": "Emporia Vue 3 Home Energy Monitor 16 sensors US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a clamp monitor if I already have a smart meter?",
+          "answer": "Not necessarily. Your existing meter or supplier app may already show total consumption. Consider extra circuit-level detail only when useful."
+        },
+        {
+          "question": "Can I fit current sensors inside my electrical panel myself?",
+          "answer": "No. Have a qualified electrician assess and install any fixed panel or consumer-unit monitoring equipment."
+        },
+        {
+          "question": "Can a home monitor guarantee lower bills?",
+          "answer": "No. Monitoring informs decisions. Actual savings depend on behaviour, tariffs, compatibility and installation costs."
+        },
+        {
+          "question": "Does a circuit monitor replace the billing meter?",
+          "answer": "No. Personal energy monitors are not automatically billing meters; refer to your supplier or utility for billing data."
+        }
+      ]
+    },
+    {
+      "slug": "audio-baby-monitors-us-uk",
+      "title": "Audio Baby Monitors US & UK: DECT, Two-Room and Travel Listening",
+      "category": "Family & Baby",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ordinary audio-only models by local connection, parent-unit count, sound indicators, power and safe placement in the US and UK.",
+      "seoTitle": "Best Audio Baby Monitors US & UK: DECT and Travel Models",
+      "seoDescription": "Compare VTech, Philips Avent and Motorola audio monitors for local listening, two parent units vs two baby units, travel and safe cord placement.",
+      "introduction": "An ordinary audio baby monitor helps an attentive caregiver hear sound from another room. It does not replace supervision, safer sleep or medical care, and cannot be relied upon to prevent sudden infant death syndrome (SIDS). Choose a local audio model based on the actual safe placement, range, power and number of rooms or caregivers. For visual information see the separate video monitor guides.",
+      "buyingChecklist": [
+        "Choose audio-only if seeing video is not needed; compare local connection, alerts, volume and range in your actual structure.",
+        "Distinguish two parent units from two baby units; confirm the exact regional pack.",
+        "Keep all monitor parts and cords out of reach and at least 1 metre (3 feet) from any infant sleep space; use no monitor or cords in/on the cot or crib.",
+        "Check approved adapter and rechargeable battery requirements, warnings, and current recall notices by exact model/batch.",
+        "Never rely on a consumer monitor as an apnea, medical, emergency or SIDS-prevention device."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Local audio versus a video monitor",
+          "body": "DECT or other local audio connections do not require an internet app for their basic listening function. VTech DM1111 and DM1211 UK, Philips Avent SCD503/26 and US DM111 represent ordinary audio-only options. No local wireless system should be presented as guaranteed free from interference or privacy threats.",
+          "points": [
+            "Check sound indicators, low-battery and out-of-range alerts with the actual layout and manufacturer guidance. An open-space range is not a promise through walls.",
+            "A monitor is an aid, not a replacement for attentive care or safer sleep. The Lullaby Trust notes no evidence that monitors prevent SIDS."
+          ],
+          "reference": {
+            "label": "Lullaby Trust baby monitors",
+            "url": "https://www.lullabytrust.org.uk/baby-safety/baby-product-information/baby-monitors/"
+          }
+        },
+        {
+          "heading": "One or two listening units versus two monitored rooms",
+          "body": "VTech DM221-2 includes two parent units, useful for two caregivers listening to one compatible baby unit. Motorola PIP15-2 MULTI is instead a two-baby-unit package with one parent unit. The manufacturer identifies local audio and multiple-room functions. Select actual kit contents, not just a suffix.",
+          "points": [
+            "Check how the monitor handles active rooms according to its manual. Do not assume two units make simultaneous monitoring foolproof.",
+            "Keep both monitored spaces safely arranged; no unit, battery charger or cord within a child’s reach."
+          ],
+          "reference": {
+            "label": "Motorola PIP15-2 exact product support",
+            "url": "https://motorolanursery.com/support/product-support/?productId=12654"
+          }
+        },
+        {
+          "heading": "Travel, power and sound indicators",
+          "body": "The UK VTech DM1211 documents an audio parent unit, talk-back and temperature display; portable parent units do not necessarily mean baby units operate on batteries. Motorola PIP12 Travel has portable units with approved rechargeable batteries; the actual runtime depends on settings and battery condition.",
+          "points": [
+            "Confirm exact approved regional adapters and travel needs; keep chargers, batteries, pouches and cords away from infants.",
+            "Use manufacturer warnings and manual to check connection and battery status; room temperature or sound alerts do not establish a baby’s health or safety."
+          ],
+          "reference": {
+            "label": "Motorola PIP12 manufacturer information",
+            "url": "https://www.motorolanursery.com/nursery-care-products/audio-baby-monitors/pip12-travel/"
+          }
+        },
+        {
+          "heading": "Safe placement and exact recalls",
+          "body": "CPSC warns that cords on audio and video monitors can strangle children when reachable. Keep all parts and cords at least three feet from the crib and out of reach; using the stricter one-metre distance is a practical minimum, not a substitute for following the exact manual. Check official recall notices and never use a recalled affected unit.",
+          "points": [
+            "UK OPSS Philips 2306-0004 and Babysense 2604-0191 concern specific video monitors, not proof about unrelated audio models. https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-philips-avent-digital-video-baby-monitor-2306-0004; https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-babysense-max-view-wireless-digital-video-baby-monitor-2604-0191.",
+            "Keep the sleep space clear and follow current safer sleep guidance. If a baby seems unwell, seek appropriate medical advice rather than relying on an audio device."
+          ],
+          "reference": {
+            "label": "CPSC baby monitor cord safety",
+            "url": "https://www.cpsc.gov/s3fs-public/5066.pdf"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "VTech Enhanced Range Digital Audio Baby Monitor DM1111",
+          "bestFor": "Simple local audio and visual sound-level indication",
+          "pros": [
+            "Manufacturer UK documents rechargeable portable parent unit",
+            "Visual sound indicators and documented out-of-range warning"
+          ],
+          "cons": [
+            "Audio only; no video",
+            "Baby unit and approved adapter needs safe separation; range may vary"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1111",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1111 . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "VTech DM1111 UK audio baby monitor"
+        },
+        {
+          "name": "VTech Enhanced Range Audio Baby Monitor DM1211",
+          "bestFor": "Local audio with display and talk-back",
+          "pros": [
+            "UK maker lists DECT, temperature display and two-way intercom",
+            "Rechargeable parent unit and documented range limits"
+          ],
+          "cons": [
+            "Room-temperature reading is not medical assessment",
+            "Walls and local interference reduce actual range; baby unit not assumed cordless"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1211",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1211 . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "VTech DM1211 UK DECT audio baby monitor"
+        },
+        {
+          "name": "VTech Digital Audio Monitor DM1212",
+          "bestFor": "Optional nursery night light and local audio",
+          "pros": [
+            "UK model documents two-way talk and light projection",
+            "Sound alerts and temperature display"
+          ],
+          "cons": [
+            "Audio only and not a medical device",
+            "Use approved batteries/adapter; nursery lighting is optional, not a sleep safety claim"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://en-uk.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1212",
+          "sourceNote": "Manufacturer regional product/support evidence https://en-uk.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/DM1212 . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "VTech DM1212 UK audio monitor night light projector"
+        },
+        {
+          "name": "VTech BM1000 Digital Audio Baby Monitor",
+          "bestFor": "Simple local sound with portable parent unit",
+          "pros": [
+            "UK manufacturer documents DECT and rechargeable parent batteries",
+            "Visual sound-level bars"
+          ],
+          "cons": [
+            "No camera or remote app",
+            "Verify exact current model and actual connectivity"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/BM1000",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.vtechphones.eu/en-UK/baby-care/audio-baby-monitor/BM1000 . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "VTech BM1000 UK DECT audio monitor"
+        },
+        {
+          "name": "Philips Avent Essential DECT Audio Baby Monitor",
+          "bestFor": "Basic DECT listening with nightlight",
+          "pros": [
+            "UK official exact SCD503/26 page",
+            "Manufacturer documents sound indicators and eco mode"
+          ],
+          "cons": [
+            "Not the similarly named video units subject to certain recalls",
+            "Basic audio, no medical or breathing claims"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.philips.co.uk/c-p/SCD503_26/audio-monitors-dect-baby-monitor",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.philips.co.uk/c-p/SCD503_26/audio-monitors-dect-baby-monitor . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "Philips Avent SCD503/26 DECT UK audio baby monitor"
+        },
+        {
+          "name": "Philips Avent Advanced DECT Audio Baby Monitor",
+          "bestFor": "Local audio with optional temperature and lullaby features",
+          "pros": [
+            "UK official SCD713/26 model/support",
+            "Manufacturer describes temperature sensor and nightlight/lullaby functions"
+          ],
+          "cons": [
+            "Do not assume every refurbished or international suffix is the same",
+            "Sensor informs about room conditions only; ordinary care remains essential"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.philips.co.uk/c-p/SCD713_26",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.philips.co.uk/c-p/SCD713_26 . No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "Philips Avent SCD713/26 DECT UK audio baby monitor"
+        },
+        {
+          "name": "VTech DM111 Digital Audio Baby Monitor",
+          "bestFor": "A simple local listening arrangement",
+          "pros": [
+            "US official support identifies exact DM111",
+            "Audible/visual alerts and product manual"
+          ],
+          "cons": [
+            "Range is not a guarantee; check exact parent-unit battery requirements",
+            "Audio only, not monitoring breathing or illness"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.com/support/technical-support/product/2537",
+          "sourceNote": "Manufacturer regional product/support evidence  https://www.vtechphones.com/support/technical-support/product/2537. No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "us_identifier": "VTech DM111 US DECT digital audio baby monitor",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VTech DM221-2 Two Parent Unit Audio Monitor",
+          "bestFor": "Two caregivers who need separate compatible listening units",
+          "pros": [
+            "US manufacturer explicitly identifies two parent units",
+            "Talk-back and vibrating sound alert documented"
+          ],
+          "cons": [
+            "Two parent units are not two baby-unit channels",
+            "Verify precise pack and approved adapter"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.com/support/technical-support/product/1705",
+          "sourceNote": "Manufacturer regional product/support evidence  https://www.vtechphones.com/support/technical-support/product/1705. No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "us_identifier": "VTech DM221-2 US DECT audio baby monitor two parent units",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VTech DM222 Glow-on-Ceiling Audio Baby Monitor",
+          "bestFor": "Local audio with optional nightlight feature",
+          "pros": [
+            "US manufacturer exact model and one parent unit",
+            "Documented glow-on-ceiling nightlight"
+          ],
+          "cons": [
+            "No camera or medical data",
+            "Optional nightlight is not evidence of improved sleep safety"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.vtechphones.com/support/technical-support/product/3379",
+          "sourceNote": "Manufacturer regional product/support evidence  https://www.vtechphones.com/support/technical-support/product/3379. No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "us_identifier": "VTech DM222 US digital audio baby monitor one parent unit",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Motorola PIP12 Travel Audio Baby Monitor",
+          "bestFor": "Local audio during travel where power and safe placement are suitable",
+          "pros": [
+            "Manufacturer describes travel pouch, audio-only and rechargeable portable units",
+            "UK conformity/support listing and separate US product"
+          ],
+          "cons": [
+            "Battery runtime depends on charging/use; no guaranteed coverage",
+            "Use region-approved power equipment; travel pouch stays away from sleep space"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://www.motorolanursery.com/nursery-care-products/audio-baby-monitors/pip12-travel/",
+          "sourceNote": "Manufacturer regional product/support evidence https://www.motorolanursery.com/nursery-care-products/audio-baby-monitors/pip12-travel/ https://shop.motorolanursery.com/products/pip12-travel-portable-audio-baby-monitor-with-travel-pouch. No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "Motorola PIP12 TRAVEL UK portable audio monitor",
+          "us_identifier": "Motorola PIP12 TRAVEL US audio baby monitor"
+        },
+        {
+          "name": "Motorola PIP15-2 MULTI Audio Baby Monitor",
+          "bestFor": "Ordinary audio listening across two rooms with one parent unit",
+          "pros": [
+            "Manufacturer documents two baby units, one parent unit and dual-room listening",
+            "UK declaration and US product explicitly identify MULTI package"
+          ],
+          "cons": [
+            "Not two video cameras; range claims vary across manufacturer pages",
+            "Keep each unit/cord away from children; no promise of simultaneous detection"
+          ],
+          "verdict": "Consider only as an ordinary audio listening aid for an attentive caregiver; verify safe placement, exact regional version, range, battery status and current recalls.",
+          "source": "https://motorolanursery.com/support/product-support/?productId=12654",
+          "sourceNote": "Manufacturer regional product/support evidence https://motorolanursery.com/support/product-support/?productId=12654 https://shop.motorolanursery.com/products/pip15-2-multi. No independent range, security, infant-safety or sleep outcome claims.",
+          "availabilityNote": "Exact Amazon market search only, not verified direct listing, price or stock. Confirm current product, included approved adapter/battery, region and recall applicability.",
+          "uk_identifier": "Motorola PIP15-2 MULTI UK dual room audio baby monitor",
+          "us_identifier": "Motorola PIP15-2 MULTI US dual room audio baby monitor"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does an audio monitor need Wi-Fi?",
+          "answer": "Many local audio models use dedicated wireless links instead of an internet app. Verify the exact regional model."
+        },
+        {
+          "question": "Do two parent units mean two baby rooms?",
+          "answer": "No. A dual parent-unit kit is different from a kit with two baby units; check the stated package."
+        },
+        {
+          "question": "How close can I put a monitor to the cot or crib?",
+          "answer": "Keep all monitor parts and cords at least one metre (three feet) away and completely out of reach, following the exact manufacturer guidance."
+        },
+        {
+          "question": "Can an audio monitor prevent SIDS?",
+          "answer": "No evidence shows that baby monitors prevent SIDS. Follow safer sleep recommendations and attentive caregiver supervision."
+        }
+      ]
+    },
+    {
+      "slug": "robot-mower-replacement-parts-accessories-uk",
+      "title": "Robot Lawn Mower Replacement Parts & Accessories UK: Blades, Wire and Storage",
+      "category": "Garden & Outdoor",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare exact UK manufacturer robotic mower blade, loop-wire, brush, shelter and winter storage accessories, with model fit and safe dealer support.",
+      "seoTitle": "Robot Mower Replacement Parts UK: Blades, Wire & Storage",
+      "seoDescription": "Compare genuine Husqvarna Automower UK accessories by exact article, mower generation, wired versus wire-free compatibility and safe servicing.",
+      "introduction": "A replacement blade, loop wire or storage bracket must match the mower model and its generation. The UK Husqvarna products below have documented manufacturer article numbers and compatibility tables. This guide covers buying and fit, not installation or repair instructions, and does not imply a generic spare is safe for any mower.",
+      "buyingChecklist": [
+        "Identify full mower product/article number and serial through the official label or documentation; ask authorised dealer if uncertain.",
+        "Check whether it is a wired loop system or wire-free navigation design. Compare exact kit contents rather than assuming lawn area determines wire length.",
+        "Choose exact approved replacement blades and brushes. Do not modify a mower or fit improvised battery, cutting or charging parts.",
+        "Match shelter and storage accessory to exact model and charging station; observe manufacturer storage and service requirements.",
+        "Keep children, pets and wildlife clear of operating mower; check before use, never run robotic mowers at night where wildlife could be present."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Boundary installation packages and replacement wire",
+          "body": "The UK Automower small, medium and large kits are distinct articles with 150m, 250m and 400m loop-wire packages respectively. The 50m and 150m standard wires are separate products. The physical layout and mower guidance determine the appropriate package; a larger kit does not expand a mower’s rated mowing area.",
+          "points": [
+            "Confirm exact mower and assessed loop system with your dealer; do not assume universal wire compatibility or use wire with a wire-free system that does not require it.",
+            "This guide does not give placement, repair, electrical or configuration procedures; use manufacturer/dealer professional guidance."
+          ],
+          "reference": {
+            "label": "Husqvarna UK installation kit variants",
+            "url": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/automower-installation-kit/"
+          }
+        },
+        {
+          "heading": "Blades and brushes are different replacement decisions",
+          "body": "The genuine Endurance six-blade pack is article 595084401. UK manufacturer compatibility tables list wheel brush kit 597704601 for specific 305/310 Mark II and other models, while refill 505132803 is a different accessory. Older versions may use other article codes.",
+          "points": [
+            "Confirm the exact mower article, original kit and serial. Sharp blades and moving parts can cause injury; use authorised service guidance and do not handle an operating mower.",
+            "Check model-specific recalls before buying or servicing; UK OPSS recall 2111-0087 concerns affected Husqvarna 435X/535 models and does not establish safety for other models. https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-husqvarna-robotic-lawnmower-2111-0087."
+          ],
+          "reference": {
+            "label": "Husqvarna UK wheel brush kit compatibility",
+            "url": "https://www.husqvarna.com/uk/wheel-kits-and-brushes/automower-wheel-brush-kit/?article=597704601"
+          }
+        },
+        {
+          "heading": "Shelter and winter storage",
+          "body": "The small Automower House 540193601 is a distinct shelter article. The 597703601 wall hanger is listed for models including 305, 310 Mark II and 415X; storage hook 536849302 is listed for specific NERA generation models. Confirm exact fit and suitable storage environment with the dealer.",
+          "points": [
+            "Never assume a wall hanger is compatible because the mower name is similar. Verify safe wall support, charging and storage instructions with the manufacturer.",
+            "Battery, charging and electrical repairs need qualified support; avoid generic replacement batteries and do not use recalled affected equipment."
+          ],
+          "reference": {
+            "label": "Husqvarna UK wall hanger",
+            "url": "https://www.husqvarna.com/uk/robotic-lawn-mower-care-and-storage/automower-wall-hanger/?article=597703601"
+          }
+        },
+        {
+          "heading": "Safety is independent of accessory compatibility",
+          "body": "A robotic mower’s sensors and approved parts do not guarantee protection from injury or wildlife harm. British Hedgehog Preservation Society recommends checking the lawn thoroughly and not running robotic mowers at night. Keep pets and people away and follow the specific manufacturer’s instructions.",
+          "points": [
+            "Do not bypass safeguards or alter blades, battery systems or charging equipment.",
+            "Use the mower’s actual product number to verify fit and service needs. https://www.husqvarna.com/uk/support/where-to-find-the-serial-number-and-product-number-on-your-automower-robotic-lawn-mower-ka-01076/."
+          ],
+          "reference": {
+            "label": "British Hedgehog Preservation Society lawn guidance",
+            "url": "https://www.britishhedgehogs.org.uk/a-guide-to-helping-hedgehogs"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Husqvarna Automower installation kit Small",
+          "bestFor": "Compatible boundary-wire mower requiring a professionally assessed smaller kit",
+          "uk_identifier": "Husqvarna Automower installation kit Small 967972101 UK",
+          "pros": [
+            "Official pack includes 150m loop wire and named staples/connectors",
+            "Exact UK model/pack identifier"
+          ],
+          "cons": [
+            "Wire length and site requirements differ; no guarantee by lawn area",
+            "Not a wire-free navigation or universal brand kit"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/automower-installation-kit/?article=967972101",
+          "sourceNote": "UK manufacturer exact article 967972101, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower installation kit Medium",
+          "bestFor": "Professionally assessed compatible larger loop-wire layout",
+          "uk_identifier": "Husqvarna Automower installation kit Medium 967972201 UK",
+          "pros": [
+            "Official medium kit includes 250m wire and specified accessory counts",
+            "Documented different complete package from small"
+          ],
+          "cons": [
+            "Verify model and assessed site requirements",
+            "No automatic compatibility with wire-free EPOS systems"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/automower-installation-kit/?article=967972201",
+          "sourceNote": "UK manufacturer exact article 967972201, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower installation kit Large",
+          "bestFor": "Compatible larger or complex boundary-wire layout when assessed by dealer",
+          "uk_identifier": "Husqvarna Automower installation kit Large 967972301 UK",
+          "pros": [
+            "Official large package includes 400m wire and distinct accessory quantities",
+            "Exact UK article identifier"
+          ],
+          "cons": [
+            "Larger package does not change mower-rated area or navigation limits",
+            "Confirm actual garden and model suitability with dealer"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/automower-installation-kit/?article=967972301",
+          "sourceNote": "UK manufacturer exact article 967972301, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower standard boundary wire 50m",
+          "bestFor": "Compatible existing boundary system requiring a documented shorter wire length",
+          "uk_identifier": "Husqvarna Automower standard boundary wire 50m 597237802 UK",
+          "pros": [
+            "UK manufacturer lists 50m standard loop-wire article",
+            "Documented 2.7mm product family"
+          ],
+          "cons": [
+            "Not automatically suited to other brands or every wire system",
+            "Dealer should verify exact requirements; no repair instructions"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/husqvarna-automower-boundary-wire/?article=597237802",
+          "sourceNote": "UK manufacturer exact article 597237802, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower standard boundary wire 150m",
+          "bestFor": "Compatible assessed system requiring longer documented wire package",
+          "uk_identifier": "Husqvarna Automower standard boundary wire 150m 597237801 UK",
+          "pros": [
+            "UK maker lists 150m variant",
+            "Distinct article and package length"
+          ],
+          "cons": [
+            "No lawn-area or wiring-guarantee claims",
+            "Verify exact loop system with dealer"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-installation/husqvarna-automower-boundary-wire/?article=597237801",
+          "sourceNote": "UK manufacturer exact article 597237801, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower Endurance blades six pack",
+          "bestFor": "Manufacturer-approved blade replacement where exact mower fit is verified",
+          "uk_identifier": "Husqvarna Automower Endurance blades six pack 595084401 UK",
+          "pros": [
+            "Official UK six-blade article and manufacturer support compatibility",
+            "Documented genuine part package"
+          ],
+          "cons": [
+            "Sharp blades remain a hazard even if mower is marketed as automatic",
+            "No generic substitutions or repair procedures; use authorised service guidance"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-blades/endurance-blades/?article=595084401",
+          "sourceNote": "UK manufacturer exact article 595084401, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower wheel brush kit",
+          "bestFor": "Compatible 305/310 Mark II/415X or specified NERA models according to exact list",
+          "uk_identifier": "Husqvarna Automower wheel brush kit 597704601 UK",
+          "pros": [
+            "UK model compatibility table identifies 597704601",
+            "Genuine brush kit distinct from replacement brush refills"
+          ],
+          "cons": [
+            "Earlier 310/315 generations may require different articles",
+            "Verify exact mower generation and dealer-supported service"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/wheel-kits-and-brushes/automower-wheel-brush-kit/?article=597704601",
+          "sourceNote": "UK manufacturer exact article 597704601, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower wheel brush refill kit",
+          "bestFor": "Compatible existing brush assembly and model fit",
+          "uk_identifier": "Husqvarna Automower wheel brush refill kit 505132803 UK",
+          "pros": [
+            "UK manufacturer lists exact refill article and named mower range",
+            "Refill distinct from complete kit"
+          ],
+          "cons": [
+            "Other generations use different refill part",
+            "Confirm original kit and exact model before purchase"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/wheel-kits-and-brushes/automower-wheel-brush-refill/?article=505132803",
+          "sourceNote": "UK manufacturer exact article 505132803, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower wall hanger",
+          "bestFor": "Compatible 305/310 Mark II/315 Mark II/405X/415X storage arrangement",
+          "uk_identifier": "Husqvarna Automower wall hanger 597703601 UK",
+          "pros": [
+            "Official UK compatibility table identifies these model generations",
+            "Manufacturer specifies separate wall hanger article"
+          ],
+          "cons": [
+            "Not a universal bracket or guarantee of safe wall suitability",
+            "Follow manufacturer and qualified mounting advice; store according to manual"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-care-and-storage/automower-wall-hanger/?article=597703601",
+          "sourceNote": "UK manufacturer exact article 597703601, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower storage hook NERA",
+          "bestFor": "Off-season storage for compatible 305E/310E/405XE/410XE NERA",
+          "uk_identifier": "Husqvarna Automower storage hook NERA 536849302 UK",
+          "pros": [
+            "Official compatibility table identifies named NERA models",
+            "Distinct product from older non-NERA wall hanger"
+          ],
+          "cons": [
+            "Not a charger cover or substitute for battery-storage guidance",
+            "Confirm actual model and suitable secure storage support"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-care-and-storage/automower-storage-hook/?article=536849302",
+          "sourceNote": "UK manufacturer exact article 536849302, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        },
+        {
+          "name": "Husqvarna Automower House Small",
+          "bestFor": "Compatible small mower/charging station shelter after exact fit check",
+          "uk_identifier": "Husqvarna Automower House Small 540193601 UK",
+          "pros": [
+            "UK official range lists Small article 540193601",
+            "Separate from Medium and Large house articles"
+          ],
+          "cons": [
+            "Do not assume all charging stations fit the same shell",
+            "A shelter is not a guarantee of weather or charging safety"
+          ],
+          "verdict": "Confirm exact mower article/serial and manufacturer accessory compatibility; consult authorised dealer for any installation, blade, mechanical or battery service.",
+          "source": "https://www.husqvarna.com/uk/robotic-lawn-mower-care-and-storage/automower-house/?article=540193601",
+          "sourceNote": "UK manufacturer exact article 540193601, not a universal compatible spare; no hands-on tests.",
+          "availabilityNote": "Exact Amazon UK accessory model search only; not a verified direct listing, stock or price. Confirm part number, mower generation, seller and current recall status."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use any replacement blade that looks the same?",
+          "answer": "No. Confirm the exact manufacturer-approved part and mower article number. Use authorised service guidance."
+        },
+        {
+          "question": "Does a larger boundary kit allow a mower to cut a larger lawn?",
+          "answer": "No. Wire package size does not change rated area or navigation limitations."
+        },
+        {
+          "question": "Can a wire-free mower use any boundary wire kit?",
+          "answer": "No. Check the exact model and approved navigation architecture; some do not use boundary wire."
+        },
+        {
+          "question": "Are robot lawn mowers safe to run at night?",
+          "answer": "Avoid running them at night where wildlife may be present. Check the lawn beforehand and keep children and animals away from operating mowers."
         }
       ]
     }
