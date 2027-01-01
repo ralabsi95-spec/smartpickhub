@@ -317,8 +317,8 @@ export const relatedGuideSlugs = {
   'positive-input-ventilation-piv-uk': ['whole-house-mvhr-systems-uk', 'central-mechanical-extract-ventilation-uk', 'dehumidifiers-uk-buying-guide'],
   'single-room-heat-recovery-ventilation-uk': ['whole-house-mvhr-systems-uk', 'bathroom-exhaust-fans-uk-buying-guide', 'central-mechanical-extract-ventilation-uk', 'cooker-hoods-uk-buying-guide', 'mvhr-replacement-filters-and-parts-uk'],
   'mvhr-replacement-filters-and-parts-uk': ['whole-house-mvhr-systems-uk', 'central-mechanical-extract-ventilation-uk', 'single-room-heat-recovery-ventilation-uk'],
-  'video-baby-monitors-us': ['smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'wifi-range-extenders-us-uk', 'video-baby-monitors-uk-buying-guide'],
-  'video-baby-monitors-uk-buying-guide': ['video-baby-monitors-us', 'smart-home-security-cameras-us-uk', 'wifi-range-extenders-us-uk'],
+  'video-baby-monitors-us': ['smart-home-security-cameras-us-uk', 'wifi-7-home-mesh-routers-us-uk', 'wifi-range-extenders-us-uk', 'video-baby-monitors-uk-buying-guide', 'audio-baby-monitors-us-uk'],
+  'video-baby-monitors-uk-buying-guide': ['video-baby-monitors-us', 'smart-home-security-cameras-us-uk', 'wifi-range-extenders-us-uk', 'audio-baby-monitors-us-uk'],
   'wire-free-robot-lawn-mowers-us': ['robot-lawn-mowers-us', 'battery-lawn-mowers-us', 'cordless-leaf-blowers-us-uk', 'wire-free-robot-lawn-mowers-uk-buying-guide'],
   'wire-free-robot-lawn-mowers-uk-buying-guide': ['wire-free-robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'battery-lawn-mowers-uk-buying-guide'],
   'smart-led-light-strips-us': ['smart-bulbs-lighting-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'desk-lamps-monitor-light-bars-us-uk', 'smart-led-light-strips-uk-buying-guide', 'smart-dimmer-switches-us', 'smart-landscape-lighting-us', 'smart-motion-presence-sensors-us-uk'],
@@ -342,4 +342,5 @@ export const relatedGuideSlugs = {
   'home-battery-storage-uk': ['residential-rooftop-solar-panels-uk', 'air-source-heat-pumps-uk', 'home-ev-chargers-uk-buying-guide', 'power-station-expansion-batteries-uk-buying-guide', 'whole-home-electricity-energy-monitors-us-uk'],
   'smart-motion-presence-sensors-us-uk': ['smart-bulbs-lighting-us-uk', 'smart-plugs-energy-monitoring-us-uk', 'smart-led-light-strips-uk-buying-guide', 'smart-led-light-strips-us'],
   'whole-home-electricity-energy-monitors-us-uk': ['smart-plugs-energy-monitoring-us-uk', 'residential-rooftop-solar-panels-us', 'residential-rooftop-solar-panels-uk', 'home-battery-storage-uk'],
+  'audio-baby-monitors-us-uk': ['video-baby-monitors-uk-buying-guide', 'video-baby-monitors-us'],
 } as const;
