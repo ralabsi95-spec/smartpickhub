@@ -137,7 +137,7 @@ export const relatedGuideSlugs = {
   'adjustable-dumbbells-uk-buying-guide': ['handheld-percussion-massagers-us-uk', "adjustable-dumbbells-us", "folding-treadmills-uk-buying-guide", "smartwatches-us-uk", 'exercise-bikes-uk-buying-guide'],
   'steam-mops-us': ["steam-mops-uk-buying-guide", "best-wet-dry-floor-cleaners-us", "cordless-vacuum-cleaners-us-uk", 'cordless-window-vacuums-us'],
   'steam-mops-uk-buying-guide': ["steam-mops-us", "best-wet-dry-floor-cleaners-us", "robot-window-cleaners-us-uk", 'cordless-window-vacuums-uk-buying-guide', 'best-wet-dry-floor-cleaners-uk-buying-guide'],
-  'stationary-exercise-bikes-us': ["exercise-bikes-uk-buying-guide", "folding-treadmills-us", "adjustable-dumbbells-us"],
+  'stationary-exercise-bikes-us': ["exercise-bikes-uk-buying-guide", "folding-treadmills-us", "adjustable-dumbbells-us", 'electric-bikes-us'],
   'exercise-bikes-uk-buying-guide': ["stationary-exercise-bikes-us", "folding-treadmills-uk-buying-guide", "adjustable-dumbbells-uk-buying-guide"],
   'cordless-window-vacuums-us': ['cordless-window-vacuums-uk-buying-guide', 'robot-window-cleaners-us-uk', 'steam-mops-us', 'best-wet-dry-floor-cleaners-us'],
   'cordless-window-vacuums-uk-buying-guide': ["robot-window-cleaners-us-uk", "steam-mops-uk-buying-guide", "dehumidifiers-uk-buying-guide", 'cordless-window-vacuums-us'],
@@ -330,4 +330,5 @@ export const relatedGuideSlugs = {
   'fridge-freezer-replacement-parts-uk-buying-guide': ['fridge-freezers-uk-buying-guide', 'integrated-fridge-freezers-uk-buying-guide', 'american-style-fridge-freezers-uk-buying-guide', 'standalone-freezers-uk-buying-guide'],
   'countertop-reverse-osmosis-systems-us': ['under-sink-reverse-osmosis-systems-us', 'under-sink-water-filters-us', 'water-filter-pitchers-us', 'countertop-reverse-osmosis-systems-uk-buying-guide'],
   'countertop-reverse-osmosis-systems-uk-buying-guide': ['countertop-reverse-osmosis-systems-us', 'under-sink-reverse-osmosis-systems-uk-buying-guide', 'under-sink-water-filters-uk-buying-guide', 'water-filter-jugs-uk-buying-guide'],
+  'electric-bikes-us': ['stationary-exercise-bikes-us'],
 } as const;
