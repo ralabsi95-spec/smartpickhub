@@ -1,0 +1,3 @@
+# Cohort 633 — US beard trimmers
+
+Seven regional exact local models, 0.5/0.4 unguarded or maker range vs guarded comb, documented trim settings, charge options, different disconnected wash/wet/dry instructions, no measured cutting or skin/runtime superiority. Panasonic ER-GB42-K exact manual resolves incompatible marketing text, Braun conflicting counts/runtimes omitted. CPSC recalled Wahl Total Care aerosol 03772 https://www.cpsc.gov/Recalls/2014/Wahl-Recalls-Total-Care-Aerosol-Cleaner not proposed. Legacy BT3210/41 excluded. No direct ASIN/stock/price. Existing guide and dual market navigation maintained.
