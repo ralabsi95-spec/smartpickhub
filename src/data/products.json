@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3917,
+    "productCount": 3925,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13748,7 +13748,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare 34 UK portable air-conditioner models and compatible accessories by exact capacity rating, window and drain compatibility, control modes, manufacturer filter part and dimensions.",
+      "summary": "Compare 42 documented UK portable AC models and compatible accessories by exact capacity rating conditions, cooling/heating choice, supplied window/exhaust dimensions, drainage and controls.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -13935,6 +13935,32 @@
           "reference": {
             "label": "electriQ exact HEPA filter compatibility",
             "url": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory"
+          }
+        },
+        {
+          "heading": "Cooling-only versus heating variant and supplied drain",
+          "body": "Meaco Cirro+ 16000 cooling-only is distinct from 16000CH heating and 14000CH heating variants. The maker manual describes automatic restoration of prior setting with 3-minute compressor restart delay, child lock, continuous central drainage in dry mode, lower drain in heat, and full-tank notice in cooling. Safety minimum floor area for R290 is not the same as suitable cooling room size.",
+          "points": [
+            "Follow exact manual mode, refrigeration safety and drainage instructions.",
+            "Do not assume continuous drain is unnecessary in every mode or humidity condition.",
+            "Confirm supplied hose/window kit fit and do not alter exhaust system."
+          ],
+          "reference": {
+            "label": "Meaco exact inverter manual",
+            "url": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766"
+          }
+        },
+        {
+          "heading": "Condensate recycling, ratings and hose dimensions",
+          "body": "DeLonghi PACAP130IGENTLEJET inverter lists condensate recycling and A+ label; PACAP120GENTLEJET is a distinct variant. PACEX100SILENT EX2 lists 130mm hose, unlike Meaco Cirro+ 150mm. DeLonghi describes distinct headline BTU and EN14511 conditions; compare like-for-like labels and manufacturer specifications rather than inferring a capacity conversion. EcoAir Apollo 10K and12K include supply drain hoses, not proof of spare hose compatibility.",
+          "points": [
+            "No comparative quietness, cooling room size or running-cost claim.",
+            "Recycling is not assurance no condensate drain is needed.",
+            "Check exact approved replacement hose and kit rather than modifying or substituting."
+          ],
+          "reference": {
+            "label": "DeLonghi inverter model and stated rating",
+            "url": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-inverter-portable-air-conditioner-pacap130igentlejet/PACAP130IGENTLEJET.html?pid=0151455007"
           }
         }
       ],
@@ -14528,6 +14554,142 @@
           "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacem90k.1silent-pinguino-portable-air-conditioner/PACEM90K.1SILENT.html?pid=0151457013",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Meaco Cirro Plus 16000 BTU cooling-only inverter portable air conditioner",
+          "bestFor": "Inverter cooling-only with documented supplied window kit",
+          "pros": [
+            "Maker 16000 BTU cooling, A label;1750 W input;720×430×360 mm HWD,27.1 kg",
+            "2m Ø150mm exhaust,65cm drain, rigid slider plates total170cm and flexible kit up to39cm width/4m length; child lock"
+          ],
+          "cons": [
+            "No heating; room suitability depends on actual conditions",
+            "Manual drain instructions vary by mode; safety minimum floor area is not capacity guidance"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-16000-btu-super-quiet-inverter-smart-portable-air-conditioner",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 16000 BTU cooling-only inverter portable air conditioner UK"
+        },
+        {
+          "name": "Meaco Cirro Plus 16000CH inverter portable air conditioner heater",
+          "bestFor": "Cooling and separate heat-pump rating",
+          "pros": [
+            "Maker16000 BTU cooling/13000 BTU heating;1750/1400 W input; A cooling label",
+            "720×430×360 mm HWD,27.3kg, supplied 2m Ø150mm exhaust and window kits"
+          ],
+          "cons": [
+            "Continuous lower drain in heat mode per manual; do not assume evaporates all condensate",
+            "Do not infer room capacity or actual kWh from headline"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-16000-btu-super-quiet-inverter-smart-portable-air-conditioner-heater",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 16000CH inverter portable air conditioner heater UK"
+        },
+        {
+          "name": "Meaco Cirro Plus 14000CH inverter portable air conditioner heater",
+          "bestFor": "Separate heating variant versus existing cooling-only model",
+          "pros": [
+            "14000 BTU cooling/12000 BTU heating;1550/1300 W input, A cooling label",
+            "720×430×360mm HWD,26.5kg; specified 2m Ø150mm exhaust and window kits"
+          ],
+          "cons": [
+            "Check manual mode-dependent drain arrangement",
+            "No actual heat/cooling, acoustic or electrical-cost guarantee"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-14000-btu-super-quiet-inverter-smart-portable-air-conditioner-heater",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 14000CH inverter portable air conditioner heater UK"
+        },
+        {
+          "name": "EcoAir Apollo 10K Cooling WiFi",
+          "bestFor": "Compact cooling-only connected model",
+          "pros": [
+            "Maker separately states2.85kW/10000BTU/h, A label,220–240V50Hz",
+            "Supplied1.5m exhaust and drain pipe, universal window cloth/connector; child lock/app/remote"
+          ],
+          "cons": [
+            "Do not treat separately documented capacity figures as exact unit conversion or assume room fit",
+            "Check actual kit/window compatibility; seller availability not asserted"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://ecoair.org/products/apollo-10k-cooling-wifi",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "EcoAir Apollo 10K Cooling WiFi UK"
+        },
+        {
+          "name": "EcoAir Apollo 12K Cooling Heating WiFi",
+          "bestFor": "Separate cooling/heating modes and documented supplied drain",
+          "pros": [
+            "Maker3.25kW/12000BTU/h cooling stated separately,1245W rated cool input; heat2600W/980W input",
+            "A cooling label,361×694.5×338mm WHD,26kg;16–32°C operating,1.5m hoses and window cloth/connector"
+          ],
+          "cons": [
+            "Confirm drain and mode instructions; full tank shutoff is not unattended operation guarantee",
+            "No assumption of compatible replacement hose part number"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://ecoair.org/products/apollo-12k-cooling-heating-wifi",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "EcoAir Apollo 12K Cooling Heating WiFi UK"
+        },
+        {
+          "name": "DeLonghi PACAP130IGENTLEJET 0151455007",
+          "bestFor": "Inverter GentleJet model with condensate recycling",
+          "pros": [
+            "Maker13000 BTU headline, A+,1035W input,220–240V50Hz",
+            "814×457×363mm maker order;1.25m vent, window bracket/extension; condensate recycling listed"
+          ],
+          "cons": [
+            "Headline BTU test conditions differ from EN14511 rating; no forced conversion",
+            "Recycling does not guarantee drainage never needed; follow manual"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-inverter-portable-air-conditioner-pacap130igentlejet/PACAP130IGENTLEJET.html?pid=0151455007",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACAP130IGENTLEJET 0151455007 UK"
+        },
+        {
+          "name": "DeLonghi PACAP120GENTLEJET GB0151455002",
+          "bestFor": "Distinct non-inverter GentleJet variant",
+          "pros": [
+            "Maker UK exact SKU and220–240V; EER3.3 stated",
+            "Condensate recycling listed"
+          ],
+          "cons": [
+            "Capacity and label not inferred from 120 series name; confirm exact fiche",
+            "Do not substitute inverter variant or assume same drainage behavior"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-portable-air-conditioner-pacap120gentlejet/PACAP120GENTLEJET.html?pid=GB0151455002",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACAP120GENTLEJET GB0151455002 UK"
+        },
+        {
+          "name": "DeLonghi PACEX100SILENT EX2 0151454016",
+          "bestFor": "A++ labelled model with different exhaust diameter",
+          "pros": [
+            "10000 BTU headline, A++,700W input,220–240V50Hz",
+            "30kg; maker440×387×806 mm,1.2m Ø130mm hose; condensate recycling listed"
+          ],
+          "cons": [
+            "Separate headline test conditions from labelled EN14511; no inferred efficiency comparison",
+            "Ø130mm differs from other models; verify exact approved replacement part and window kit"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacex100silent-ex2-pinguino-portable-air-conditioner/PACEX100SILENT%2BEX%3A2.html?pid=0151454016",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACEX100SILENT EX2 0151454016 UK"
         }
       ],
       "faqs": [
@@ -14550,6 +14712,14 @@
         {
           "question": "Can a window kit be used in a rented flat?",
           "answer": "A manufacturer-supported removable kit may work if it fits the actual opening and does not obstruct ventilation or emergency escape. Get permission before making permanent building changes."
+        },
+        {
+          "question": "Does self-evaporation mean a portable AC never needs draining?",
+          "answer": "No. Mode, humidity and exact model matter. Follow the manual and tank-full notification; dry or heating modes may require continuous drainage."
+        },
+        {
+          "question": "Is the refrigerant minimum room floor area the maximum cooling room size?",
+          "answer": "No. A refrigerant safety minimum is a separate condition from actual cooling capacity. Confirm manufacturer instructions and room conditions; do not infer a guaranteed room size."
         }
       ],
       "showDecisionSections": true
