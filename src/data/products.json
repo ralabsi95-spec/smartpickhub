@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3162,
+    "productCount": 3171,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -44974,10 +44974,10 @@
       "title": "Best Gas Storage Water Heaters US: Natural Gas, Propane and Vent Types",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight exact US gas storage water heaters by fuel, nominal and first-hour capacity, atmospheric/power/direct vent category and qualified site assessment.",
+      "summary": "Compare 17 exact US gas storage water heaters by certified fuel, nominal versus rated storage and first-hour rating, atmospheric/power/direct/power-direct vent and control/ignition choice; qualified site assessment mandatory.",
       "seoTitle": "Best Gas Tank Water Heaters US | Fuel, Vent Type & Capacity",
       "seoDescription": "Compare A. O. Smith and Rheem US gas storage water heaters: 40–100-class models, natural gas vs propane, vent design, first-hour output and professional fit.",
       "introduction": "Gas storage water heaters are combustion appliances, so fuel type and code-compliant venting are fundamental to selection. Never assume a replacement fits merely because the nominal tank matches. Have a licensed gas/plumbing professional assess gas supply, combustion air, certified vent system, location, local requirements and actual hot-water demand. This page compares published manufacturer specifications only; it is not an installation, repair or fuel-conversion guide.",
@@ -45028,6 +45028,44 @@
           "reference": {
             "label": "CPSC carbon monoxide safety guidance",
             "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet"
+          }
+        },
+        {
+          "heading": "40, 50, 75 and 100-class capacity is not actual delivery",
+          "body": "GCRL-40 lists40gal nominal/67gal first-hour and GPVNT-40 lists40gal nominal/91gal first-hour. GPDT-50 versions list50gal nominal/81gal first-hour. Rheem 75 atmospheric model lists135gal first-hour, while GCN-100 is marketed100-class but98gal nominal. These are declared ratings, not actual household output.",
+          "points": [
+            "Have qualified installer size the system to simultaneous hot-water loads and local conditions.",
+            "Compare same measure: nominal versus rated storage, first-hour versus recovery.",
+            "No guaranteed shower count or savings."
+          ],
+          "reference": {
+            "label": "A. O. Smith GCRL-40 exact product",
+            "url": "https://www.hotwater.com/products/atmospheric-vent-proline/gcrl-40-400/100327516.html"
+          }
+        },
+        {
+          "heading": "Atmospheric, power vent, direct vent and powered direct vent",
+          "body": "Atmospheric designs require suitable combustion air and venting. Rheem XG75T06PV76U0 uses a powered blower and indoor air; XG50T06DV36U0 uses outside combustion air and no electrical power per maker. AO Smith GPDT-50 series uses powered direct vent/two-pipe system. Do not choose solely by desired room or basement location.",
+          "points": [
+            "Have licensed professional verify gas type, combustion air, vent category, electric supply, clearances and local requirements.",
+            "Natural and propane models are not interchangeable.",
+            "CO hazard remains; install/maintain appropriate alarms and professional service."
+          ],
+          "reference": {
+            "label": "Consumer Product Safety Commission carbon monoxide guidance",
+            "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet"
+          }
+        },
+        {
+          "heading": "Ignition and gas controls are separate selection criteria",
+          "body": "GPDT-50 natural gas model literature describes hot-surface ignition; Rheem atmospheric control lists a self-diagnostic system. Electronic ignition and a diagnostic gas valve are different features, neither removes need for qualified installation and service.",
+          "points": [
+            "Verify exact model manual rather than assuming all controls are alike.",
+            "Do not attempt fuel conversions, service or internal adjustment yourself."
+          ],
+          "reference": {
+            "label": "A. O. Smith GPDT-50 natural gas model",
+            "url": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-300/100304638.html"
           }
         }
       ],
@@ -45175,6 +45213,159 @@
           "source": "https://www.hotwater.com/products/high-capacity-atmospheric-vent-proline/fcg-100-400/100280111.html",
           "sourceNote": "Official exact FCG-100 400 natural gas, not propane 401; actual nominal 98 gallons.",
           "availabilityNote": "Exact US model search on Amazon, not a verified listing. Confirm gas type, exact model/serial and certification, qualified local installer/vent and code requirements, warranty, current price/availability and safety notices. No installation, output, savings, or safety guarantee."
+        },
+        {
+          "name": "A. O. Smith ProLine GCRL-40 400 atmospheric short natural gas water heater",
+          "us_identifier": "A. O. Smith ProLine GCRL-40 400 atmospheric short natural gas water heater US",
+          "bestFor": "40-class short atmospheric alternative",
+          "pros": [
+            "40gal nominal, declared67gal first-hour rating",
+            "Natural gas, atmospheric vent and maker 40,000 BTU burner"
+          ],
+          "cons": [
+            "Short format does not guarantee site clearance",
+            "Professional vent, combustion air and gas assessment"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/atmospheric-vent-proline/gcrl-40-400/100327516.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPVNT-40 100 Ultra-Low NOx power vent natural gas water heater",
+          "us_identifier": "A. O. Smith ProLine XE GPVNT-40 100 Ultra-Low NOx power vent natural gas water heater US",
+          "bestFor": "40-class power vent and stated UEF",
+          "pros": [
+            "40gal nominal, declared91gal first-hour rating,0.73 UEF",
+            "Natural gas and power vent design"
+          ],
+          "cons": [
+            "Power, combustion air and vent requirements model-specific",
+            "Ultra-low NOx designation does not establish local approval or CO safety"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-vent-ultra-low-nox-proline-xe/gpvnt-40-100/100368223.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDT-50 301 LP power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDT-50 301 LP power direct vent US",
+          "bestFor": "50-class propane power direct vent",
+          "pros": [
+            "50gal nominal, declared81gal first-hour rating",
+            "LP45,000 BTU burner; two-pipe system per maker"
+          ],
+          "cons": [
+            "Do not substitute natural gas; professional assessment",
+            "Requires exact electrical and combustion/vent conditions"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-301/100304656.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDX-50L 301 LP power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDX-50L 301 LP power direct vent US",
+          "bestFor": "50-class higher declared first-hour propane option",
+          "pros": [
+            "50gal nominal and declared118gal first-hour rating",
+            "LP58,000 BTU burner and two-pipe design"
+          ],
+          "cons": [
+            "Not household hot-water duration guarantee",
+            "Professional sizing, power and approved venting required"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdx-50l-301/100304440.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine XE GPDT-50 300 natural gas power direct vent",
+          "us_identifier": "A. O. Smith ProLine XE GPDT-50 300 natural gas power direct vent US",
+          "bestFor": "50-class natural gas power direct vent",
+          "pros": [
+            "50gal nominal, declared81gal first-hour rating",
+            "Natural gas45,000 BTU burner; hot-surface ignition described in maker model manual"
+          ],
+          "cons": [
+            "Not interchangeable with 301 propane",
+            "Separate outside combustion air and exhaust system assessed professionally"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/power-direct-vent-proline-xe/gpdt-50-300/100304638.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance High Demand XG75T06PV76U0 natural gas power vent",
+          "us_identifier": "Rheem Performance High Demand XG75T06PV76U0 natural gas power vent US",
+          "bestFor": "75-class powered vent demand option",
+          "pros": [
+            "75gal capacity, natural gas model",
+            "Manufacturer describes blower exhaust and indoor combustion air"
+          ],
+          "cons": [
+            "Power-vent is not necessarily direct-vent",
+            "Site and capacity must be assessed professionally"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-high-demand-power-vent-xg75t06pv76u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance XG75T06EN76U1 High Demand Ultra Low NOx atmospheric",
+          "us_identifier": "Rheem Performance XG75T06EN76U1 High Demand Ultra Low NOx atmospheric US",
+          "bestFor": "75-class atmospheric alternative",
+          "pros": [
+            "75gal natural gas model; maker135gal first-hour rating for 75 model",
+            "Self-diagnostic control described"
+          ],
+          "cons": [
+            "Not powered direct vent; verify local emission and combustion requirements",
+            "Declared capacity is not guaranteed delivery"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-high-demand-ultra-low-nox-atmospheric-xg75t06en76u1/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "A. O. Smith ProLine GCN-100 100 Ultra-Low NOx High Recovery natural gas",
+          "us_identifier": "A. O. Smith ProLine GCN-100 100 Ultra-Low NOx High Recovery natural gas US",
+          "bestFor": "100-class high-recovery atmospheric option",
+          "pros": [
+            "98gal nominal,75,100 BTU natural gas burner,0.58 UEF",
+            "Manufacturer lists high-recovery atmospheric vent design"
+          ],
+          "cons": [
+            "100 marketing class is not literal storage",
+            "Professional space, gas supply and combustion-air assessment"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.hotwater.com/products/ultra-low-nox-high-recovery-proline/gcn-100-100/100113817.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Rheem Performance XG50T06DV36U0 direct vent natural gas water heater",
+          "us_identifier": "Rheem Performance XG50T06DV36U0 direct vent natural gas water heater US",
+          "bestFor": "50-class direct vent without powered blower",
+          "pros": [
+            "50gal capacity and natural gas",
+            "Manufacturer describes outside combustion air and no electrical power requirement"
+          ],
+          "cons": [
+            "Approved vent and termination are model/site-specific",
+            "Not substitute for power direct vent or generic room installation"
+          ],
+          "verdict": "Qualified licensed professional assessment and installation only. Verify exact fuel, approved venting, combustion air, local requirements, power and relief discharge; CO alarms and annual professional service. No fuel conversion, installation, troubleshooting or dimension-fit instructions; no safety, performance or savings guarantee.",
+          "source": "https://www.rheem.com/product/rheem-performance-series-direct-vent-xg50t06dv36u0/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
