@@ -1,0 +1,3 @@
+# UK washer stacking, pedestal and approved foot pad (cohort 266)
+
+2027-01-01. Seven exact UK manufacturer parts; no generic stacking, integrated or nominal-width fit assumptions, no drilling/lifting instructions. Manufacturer pair-specific Bosch WQG245R9GB standard 17007748; LG DK2W F4X1009NWK listed but RHX5010TWB not in reviewed list; Miele WTS510 explicitly not stacked. Manufacturer source model tables; UK recall search performed. Primary 15 {'qualified': 4, 'alias': 6, 'held': 5}, seven exact products plus two distinct new expansion decisions. Candidate 300 guides/1450 records,967US/853UK,15936 raw/3644 qualified;6412 primary reviewed. Pending exact deployment.
