@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1959,
+    "productCount": 1967,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -5935,7 +5935,9 @@
         "Review the included adapters for Presta bicycle valves, sports balls and inflatables. These adapters do not make a car inflator suitable for every high-volume airbed or inflatable.",
         "For rechargeable models, check USB-C charging input, recharge time, battery capacity, storage temperature and whether a vehicle 12V fallback cable is included.",
         "For 12V models, check the vehicle socket's fuse/current rating, inflator current draw, cable length and the manufacturer's instructions. Do not assume every accessory socket supports every compressor.",
-        "Never use a tyre inflator as a repair for a puncture or damaged tyre. Stop if the tyre is visibly damaged, loses pressure repeatedly or the compressor overheats; follow vehicle and inflator manuals."
+        "Never use a tyre inflator as a repair for a puncture or damaged tyre. Stop if the tyre is visibly damaged, loses pressure repeatedly or the compressor overheats; follow vehicle and inflator manuals.",
+        "Confirm exact vehicle-approved pressure at the intended load, socket current rating or compatible battery, hose reach and documented duty at the required pressure.",
+        "Use a reliable separate pressure gauge and safe location; never treat an inflator as a tyre repair."
       ],
       "products": [
         {
@@ -6017,9 +6019,111 @@
           "source": "https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html",
           "sourceNote": "Halfords' UK page identifies SKU 514374 and describes a 12V digital inflator with automatic cut-off, backlit pressure display, LED light, wind-up power cable, hose storage, deflation valve, carry handle and storage bag. Which?'s 2 December 2026 review lists the model as 12V DC corded, 23 × 20 × 9cm and 1.3kg, with screw-on valve connector and PSI/BAR/kg/cm² display. The retailer page does not provide a complete electrical specification or hose length in the material reviewed; the consulted sources did not establish a model-specific duty-cycle limit. Do not infer missing current draw, pressure range or run time. Sources: https://www.halfords.com/tools/garage-equipment/tyre-inflators-and-pressure-gauges/halfords-rapid-digital-tyre-inflator-514374.html ; https://www.which.co.uk/reviews/new-and-used-cars/article/best-tyre-inflators-asDyR0v04naE",
           "availabilityNote": "Reviewed 22 December 2026. Targeted Amazon UK search for Halfords SKU 514374 did not return a matching Halfords Rapid Digital Tyre Inflator listing. Results were unrelated or other-brand inflators; do not substitute them. Retain the existing Halfords retailer source and UK search phrase, and treat Amazon destination relevance as unconfirmed."
+        },
+        {
+          "name": "Ring RAC820 Heavy Duty Digital Tyre Inflator",
+          "bestFor": "12V vehicle with suitable socket rating for SUV or van top-ups",
+          "pros": [
+            "Maker 15A, 75 PSI maximum reading and auto-stop",
+            "3.5m power cable, 83cm air hose and LED"
+          ],
+          "cons": [
+            "Vehicle must support 15A accessory load according to manual",
+            "75 PSI reading is not guaranteed flow at pressure; check duty cycle"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://www.ringautomotive.com/en/product/RAC820",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Ring RAC820 Heavy Duty Digital Tyre Inflator UK"
+        },
+        {
+          "name": "Ring RAC830 Caravan Motorhome Digital Tyre Inflator",
+          "bestFor": "Larger vehicle requiring documented gauge range and reach",
+          "pros": [
+            "Manufacturer 100 PSI reading, 15A, 3.5m cable plus 85cm hose",
+            "Auto-stop and documented deflation valve"
+          ],
+          "cons": [
+            "Not universally suitable for all caravans/motorhomes; check actual cold load pressure and reach",
+            "15A draw requires rated vehicle socket; do not bypass fuse"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://ringautomotive.com/en/product/RAC830",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Ring RAC830 Caravan Motorhome Digital Tyre Inflator UK"
+        },
+        {
+          "name": "Ring RTC200 Analogue Tyre Inflator",
+          "bestFor": "Simple manual display for occasional routine checks",
+          "pros": [
+            "Manufacturer 10A, 3m fused 12V cable and analogue dial",
+            "Screw stem valve connector and three-piece adapter kit"
+          ],
+          "cons": [
+            "Manual stop rather than auto-stop; verify pressure independently",
+            "Check socket rating and duty limits; not for all high-load vehicles"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://www.ringautomotive.com/en/product/RTC200",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Ring RTC200 Analogue Tyre Inflator UK"
+        },
+        {
+          "name": "Bosch EasyPump 0603947000 Cordless Inflator",
+          "bestFor": "Compact rechargeable unit for routine car, motorcycle or bike top-ups",
+          "pros": [
+            "3.6V maker format, maximum specified 10.3bar and digital display",
+            "Integrated adapters and compact size"
+          ],
+          "cons": [
+            "High pressure limit is not sustained flow or vehicle suitability",
+            "Check runtime, valve type and prescribed storage conditions"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://www.bosch-diy.com/gb/en/p/easypump-0603947000",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Bosch EasyPump 0603947000 Cordless Inflator UK"
+        },
+        {
+          "name": "Bosch UniversalPump 18V 0603947100 Cordless Inflator",
+          "bestFor": "Owner with compatible 18V POWER FOR ALL battery",
+          "pros": [
+            "Maker 30L/min maximum output and 10.3bar maximum pressure",
+            "Illuminated analogue manometer and separate trigger"
+          ],
+          "cons": [
+            "Maximum flow not measured at target pressure; manual trigger control",
+            "Battery and charger are not included in this exact bare tool pack"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalpump-18v-0603947100",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Bosch UniversalPump 18V 0603947100 Cordless Inflator UK"
+        },
+        {
+          "name": "Makita DMP180RT1J 18V LXT Inflator Kit",
+          "bestFor": "Tool battery platform with charger and case in exact UK kit",
+          "pros": [
+            "Official UK spec sheet 8.3bar, 0.65m hose, auto stop and LED",
+            "Maker describes included case and charger"
+          ],
+          "cons": [
+            "Use compatible genuine LXT packs only; check exact kit contents",
+            "Maximum flow/pressure not a tyre suitability or runtime guarantee"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://www.makitauk.com/data/sr/productinfo/generated/dmp180rt1j_2.pdf",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "uk_identifier": "Makita DMP180RT1J 18V LXT Inflator Kit UK"
         }
       ],
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2027-01-01",
       "decisionSections": [
         {
           "heading": "Choose the power source around where and how you will use it",
@@ -6056,6 +6160,52 @@
             "Confirm a Schrader-compatible connection for car tyres and inspect the connector seal before inflation.",
             "Treat ball/bicycle adapters as specific accessories, not evidence that the compressor suits every inflatable."
           ]
+        },
+        {
+          "heading": "Socket current, pressure range and hose reach for larger vehicles",
+          "body": "Ring RAC820 and RAC830 are specified at 15A with 3.5m cables; the former lists a 75 PSI maximum reading and 83cm hose, the latter 100 PSI and 85cm hose. RTC200 has a specified 10A draw/3m cable and manual analogue display. Vehicle fit depends on permitted socket current and ability to reach each tyre, not only stated pressure.",
+          "points": [
+            "Check the vehicle and inflator manuals, load-specific cold pressures, power and duty limits; do not use a higher fuse or improvised power adapter.",
+            "Ring’s prior RAC900 direct-battery compressor was discontinued in September 2026; manufacturer points to RAC830 as an alternative, not a like-for-like power source or duty rating. https://www.ringautomotive.com/en/product/RAC900."
+          ],
+          "reference": {
+            "label": "Ring RAC830 official regional specifications",
+            "url": "https://ringautomotive.com/en/product/RAC830"
+          }
+        },
+        {
+          "heading": "Integrated rechargeable or removable tool battery?",
+          "body": "Bosch EasyPump uses a compact rechargeable format and hose/adapters. Bosch UniversalPump 18V uses the named compatible Power for All battery; its specification states up to 30 litres/minute and an analogue gauge. The Makita DMP180RT1J manufacturer UK sheet describes an LXT tool kit with automatic pre-set cut-off.",
+          "points": [
+            "Compare battery and charger inclusion, compatible manufacturer-approved pack and safe storage rules; do not fit generic batteries or modify a connector.",
+            "A pressure ceiling and maximum flow are distinct; no measured performance ranking. UniversalPump maker manual: https://www.bosch-diy.com/storage/en-gb/universalpump-18v-100053685-original-pdf-391936-en-gb.pdf."
+          ],
+          "reference": {
+            "label": "Bosch UniversalPump exact specification",
+            "url": "https://www.bosch-diy.com/gb/en/p/universalpump-18v-0603947100"
+          }
+        },
+        {
+          "heading": "Routine checks, tyre damage and roadside safety",
+          "body": "The Highway Code advises vehicle-specific inflation for the load carried and checking cold tyres before journeys. Inflators help routine maintenance at a safe location but cannot establish that a damaged, punctured or persistently pressure-losing tyre is safe.",
+          "points": [
+            "If tyre damage or rapid loss is suspected, seek qualified tyre or breakdown assistance. Do not work on a live traffic lane or unsafe roadside. Follow local breakdown guidance. https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287.",
+            "Check actual tyre valve and compatible accessories; replace a damaged hose or valve connector only with a manufacturer-approved specified part."
+          ],
+          "reference": {
+            "label": "UK Highway Code maintenance",
+            "url": "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can any 12V inflator work in my car socket?",
+          "answer": "No. Check the inflator current and the vehicle accessory socket rating in the manuals. Never bypass a fuse or use an improvised adapter."
+        },
+        {
+          "question": "Can a maximum 100 PSI reading guarantee motorhome fit?",
+          "answer": "No. Check the manufacturer’s cold load-specific pressures, duty and flow limitations, socket or power requirements and hose reach."
         }
       ]
     },
@@ -16552,7 +16702,9 @@
         "Compare hose and cable reach at all four wheels with the vehicle stationary in a safe place.",
         "Check continuous operating and cooldown limits, ambient temperature and battery storage restrictions.",
         "Confirm battery and charger inclusion for cordless tools; a tool-only kit requires compatible accessories.",
-        "Do not attempt to inflate visibly damaged tires or repair continuing pressure loss with a pump. Obtain roadside or tire professional help."
+        "Do not attempt to inflate visibly damaged tires or repair continuing pressure loss with a pump. Obtain roadside or tire professional help.",
+        "Confirm exact vehicle-approved pressure at the intended load, socket current rating or compatible battery, hose reach and documented duty at the required pressure.",
+        "Use a reliable separate pressure gauge and safe location; never treat an inflator as a tyre repair."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -16619,6 +16771,18 @@
           "reference": {
             "label": "NHTSA TireWise",
             "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+          }
+        },
+        {
+          "heading": "Makita 18V inflator models: compare actual required pressure and pack",
+          "body": "Makita US DMP180ZX lists 120 PSI and DMP181ZX lists 160 PSI maximum capability. These are tool-only LXT models with auto-stop; use an approved compatible battery and check exact operating instructions. A higher maximum does not establish faster or more accurate inflation at your target pressure.",
+          "points": [
+            "Confirm battery/charger contents, hose reach, duty limit and prescribed pressure range, especially for larger tyres.",
+            "NHTSA advises using cold vehicle manufacturer pressure rather than selecting a compressor maximum or tire sidewall value. An accurate separate gauge is important; unresolved damage or air loss needs qualified attention. https://www.nhtsa.gov/vehicle-safety/tires."
+          ],
+          "reference": {
+            "label": "Makita US DMP181ZX exact specifications",
+            "url": "https://makitatools.com/products/details/DMP181ZX"
           }
         }
       ],
@@ -16741,6 +16905,40 @@
           "source": "https://viaircorp.com/products/450p-rv-auto-portable",
           "sourceNote": "Exact US manufacturer model and comparative rated duty/airflow conditions; not independent fill-rate or pressure-accuracy testing.",
           "availabilityNote": "Exact Amazon US model search, not a verified listing. Confirm current model, bundle, seller, vehicle power compatibility, applicable safety notices and availability."
+        },
+        {
+          "name": "Makita DMP180ZX 18V LXT Cordless Inflator",
+          "bestFor": "18V LXT battery owner needing basic pressure presets",
+          "pros": [
+            "Maker 120 PSI maximum, auto-stop and 25.5in hose",
+            "Display and LED; tool-only SKU"
+          ],
+          "cons": [
+            "Battery/charger sold separately; confirm approved battery",
+            "Do not use max rating as vehicle target pressure"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://makitatools.com/products/details/DMP180ZX",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "us_identifier": "Makita DMP180ZX 18V LXT Cordless Inflator US"
+        },
+        {
+          "name": "Makita DMP181ZX 18V LXT High Pressure Inflator",
+          "bestFor": "Owner needing higher stated pressure capability than DMP180",
+          "pros": [
+            "Manufacturer specifies 160 PSI capability and preset cut-off",
+            "Backlit display, LED and air-release feature"
+          ],
+          "cons": [
+            "Maximum specification is not a measured delivery comparison",
+            "Tool-only pack; check duty cycle, exact vehicle needs and safe conditions"
+          ],
+          "verdict": "Confirm vehicle cold load-specific pressure, safe access, model duty and power limits and correct connector. Check with a reliable pressure gauge. Not a puncture repair or roadside safety substitute.",
+          "source": "https://makitatools.com/products/details/DMP181ZX",
+          "sourceNote": "Exact regional manufacturer model/specification. No independent accuracy, inflation-time or endurance comparison.",
+          "availabilityNote": "Exact Amazon regional model search, not a confirmed direct listing, price or stock. Check local pack, battery/charger inclusion and exact model.",
+          "us_identifier": "Makita DMP181ZX 18V LXT High Pressure Inflator US"
         }
       ],
       "faqs": [
@@ -16763,6 +16961,10 @@
         {
           "question": "Is a 150 PSI compressor suitable for every RV tire?",
           "answer": "No. Verify the vehicle recommended cold pressure, tire and load requirements, compressor compatibility, power arrangement and exact duty limits. Rated pressure does not establish safe tire pressure or actual inflation time."
+        },
+        {
+          "question": "Is a 160 PSI inflator always faster?",
+          "answer": "No. Maximum pressure is not delivered airflow at a particular pressure. Compare relevant duty and exact requirements rather than inferring measured performance."
         }
       ]
     },
