@@ -1,0 +1,58 @@
+# SmartPickHub — durable, buyer-first SEO / GEO / AEO growth methodology
+
+**Owner direction: 1 January 2027.** Applies to smartpickhub.net and every future worker, schedule, batch, and successor. Supplement and implement the [Permanent Production, Quality & Growth Policy](PRODUCTION_QUALITY_GROWTH_POLICY.md) and [Autonomous Execution Charter](AUTONOMOUS_EXECUTION_CHARTER.md), without relaxing publication gates or spending restrictions. Our advantage is better buyer decisions, not a loophole in a ranking system. Never claim a ranking, citation, click, order, or exemption from a search-engine action that has not been verified.
+
+## 1. Discover opportunities from evidence
+
+- Weekly or when meaningful fresh data arrives, use the exact smartpickhub.net Search Console property, Bing Webmaster, and accessible free data to prioritize actual market-specific queries and pages. Examine impressions, clicks, CTR and position together; small samples are opportunities to investigate, not established demand or proof of a title problem. Separate final and preliminary data and UK and US.
+- Use available free Ahrefs metrics, Google Trends and credible public results as supplementary clues. A zero/unknown traffic metric is not a made-up demand estimate. Record source/date, scope, market, evidence, and what is unknown. Do not buy credits or automatically scrape search engines contrary to their terms.
+- Decompose each purchase question into meaningful decisions: e.g. compatibility, practical uses, alternatives, cost of ownership, warranty, limitations and regional availability. Look at several independently sourced results to identify what buyers still cannot decide; do not copy headings, paragraphs, images, tables, or competitors' narrative.
+- The 20,000 target is deduplicated qualified buyer-intent stock, not 20,000 URLs. Reuse a suitable guide or section for semantically shared questions; create a new URL only where intent and useful independent content justify it. Keep documented UK/US differences factual instead of creating cosmetically localized doorway pages. Treat raw, accepted, mapped, covered, and published as separate figures.
+
+## 2. Make a guide worth citing and worth buying from
+
+- Put a short direct answer near the start. Orient a reader immediately to the decisive trade-off and the relevant market options. Preserve our approved first-screen Amazon UK/US choices and existing product-card buttons, affiliate disclosures, site identity, responsive design and accessibility.
+- Offer an original decision matrix or meaningful comparisons: who each exact model suits, facts from primary or reliable market sources, compatibility checks, explicit limitations, and alternatives. Explain why a specification matters rather than repeating a merchant listing. Include useful FAQ answers only where they solve a real buying concern.
+- Evidence must identify exact model/variant and regional specs; verify destination/tag and distinguish direct verified listings from exact-model searches. No guessed ASIN, falsely current price/stock, unsupported superiority, deceptive ratings, fake expert biographies, invented tests or personal experience. Use original or rights-cleared imagery without pretending an illustration is a photo of the exact product.
+- Cite appropriate sources near material claims. State research methodology and evidence limits naturally. Make key facts legible as text in ordinary HTML and use supported structured data matching visible information; never add fabricated reviews, offers or concealed machine-only content.
+- Write a concise unique title, accurate snippet, stable descriptive slug, meaningful headings, and references. Avoid keyword repetition and false urgency. No artificial minimum word count.
+
+## 3. Build topical relationships and legitimate discovery
+
+- Give each useful page a natural path through categories and closely relevant guides. When a new or materially improved guide resolves a question shared by related pages, add contextual links from those pages (especially indexed, genuinely relevant pages with observed visibility); two or three may be enough, never a quota or mass cross-linking scheme. Use readable anchors and preserve existing good paths.
+- Preserve canonical URLs, indexable production, protected previews, sitemap, accessible navigation, performance, and the approved release/rollback chain. Qualify commercial outbound links appropriately (Google prefers rel="sponsored" for affiliate links). Preserve tracking tags and transparent regional labels.
+- Submit guarded IndexNow only after exact production verification, and use correct sitemap discovery for Google. Selectively request recrawl via the authorized GSC UI for materially new/changed high-value pages, not every variant or repeated unchanged URL. Acceptance means a crawl request only, not indexing.
+- Earn attention through original useful resources, comparisons, diagrams and relevant communities/editorial mentions. Continue the established measured Pinterest RSS cap, respecting destination rules. No paid backlinks, PBNs, excessive link swaps, bulk directories, irrelevant SaaS directory submissions, hidden links, comment spam, automated outreach, or fabricated endorsements. Contact third parties only within actual owner authorization; no unauthorized submissions or public account changes.
+
+## 4. Optimize for AI discovery without manipulation
+
+- ChatGPT may reformulate a question into search queries; Google may search related subquestions in its generative features. Use this as a conceptual research method: one genuinely helpful, sourced page can answer a cluster of associated buyer questions. Do not extract private technical responses, create pages for every query variant, insert instructions aimed at models, cloak, or promise a special AI ranking trick.
+- Build useful neutral prompt spot checks with free public search or supported connected evidence, without paid APIs/credits. Record system, prompt, date, URL and actual cited/mentioned result when available. Do not imply these are real audience prompts, measured prompt volume, or universal results. No invented metrics, false citations, or artificial searches/clicks designed to influence rankings.
+- Never create an ineligible Google Business Profile. SmartPickHub is an online-only affiliate publishing website, not a physical customer-facing shop/service-area business. The owner-shared GBP Performance > Services technique is meant for genuinely eligible local businesses; translate its useful data-first principle into our existing GSC/Bing query and page reports instead. No fake location, fabricated service, or irrelevant keyword category plan.
+
+## 5. Release and measure, then learn
+
+For each batch record: (a) observed demand/context, buyer decision and market; (b) meaningful original value and source/model evidence; (c) existing-vs-new route and deduplication decision; (d) metadata and relevant links; (e) both-market affiliate destinations, early CTA, accessibility and QA; (f) exact branch/PR/CI/preview and verified live production + IndexNow; (g) subsequent organic impressions/clicks/CTR/position, verified indexed evidence, affiliate clicks/sales and AI citations where available. Do not confuse these measures. No metric targets justify weak publishing.
+
+When a result shows a possible CTR issue, first inspect the actual query and snippet, compare like-for-like periods/markets, and improve the page's title/description or content only when evidence supports it. Log dates and actual follow-up; avoid repeated edits before enough data accumulates. If metrics are too thin, prioritize evidence-backed buyer value instead of inventing a trend.
+
+**Stop condition for an individual release:** if it cannot demonstrate independent reader value, exact regional evidence, credible sources, no conflicting route, accurate metadata, accessibility/affiliate integrity or release gates, hold/update that item; continue unrelated safe production. If GSC or Bing reports a new manual action, security warning or substantive indexing loss, preserve evidence and identify the affected scope; halt only the suspect practice, investigate and remedy through the authorized pipeline and notify the owner if material. Do not delete data or conceal issues. No guarantee of indexing or immunity from algorithmic changes.
+
+## Authority and reviewed inputs
+
+Owner-supplied external case study (52-day website traffic) provides ideas, not our performance evidence. Reviewed public reels:
+- https://www.facebook.com/reel/1448210973678344 — useful question decomposition, direct summary, content, internal links; reject copying, overproduction of variations, or unsupported ranking certainty.
+- https://www.facebook.com/reel/1677699353988254 — use real query data; GBP technique not applicable to this online-only site.
+
+Primary guidance (checked 1 January 2027):
+- Google Search spam policies: https://developers.google.com/search/docs/essentials/spam-policies
+- Helpful, reliable, people-first content: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- High-quality reviews: https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews
+- AI search optimization: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- Outbound link qualification: https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+- Recrawl guidance: https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+- Business Profile eligibility: https://support.google.com/business/answer/13762416
+- Bing webmaster guidelines: https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
+- OpenAI Search explanation: https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt
+
+Apply appropriate ideas selectively and continuously while shipping useful content, without paid tools or repeated approval for routine authorized work.
