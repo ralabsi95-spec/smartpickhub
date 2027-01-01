@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1680,
+    "productCount": 1688,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12476,7 +12476,7 @@
       "title": "Portable Monitors for Laptops, Travel and Consoles: UK & US Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare compact 14-inch, touch, 15.6-inch OLED, a US 4K option and larger 17.3-inch portable screens. Match host power, ports, stand, resolution and operating system before ordering.",
@@ -12582,6 +12582,18 @@
           "reference": {
             "label": "Lenovo ThinkVision M14t Gen 2 support",
             "url": "https://support.lenovo.com/us/en/solutions/m14t_gen2"
+          }
+        },
+        {
+          "heading": "Portable gaming: verified input timing matters",
+          "body": "ViewSonic VX1754 is a US 17.3-inch FHD 144Hz model; its official guide lists 1080p timings including 120 and 144Hz. ARZOPA Z1FC is nominal 16.1-inch 1080p 144Hz, but the source device controls the actual output. ASUS MB17AHG is an existing 144Hz selection and should not be confused with actual console mode.",
+          "points": [
+            "For PS5 or Xbox, check the game and console selected resolution and 120Hz capability, the monitor’s supported HDMI timing and adequate external power. No 144Hz console assumption.",
+            "USB-C requires display output capability (such as DP Alt Mode) and adequate power; a charging-only cable is insufficient. Nintendo Switch may require its supported dock, and exact supported video modes vary."
+          ],
+          "reference": {
+            "label": "ViewSonic official VX1754 preset timings",
+            "url": "https://manuals.viewsonic.com/VX1754"
           }
         }
       ],
@@ -12729,6 +12741,42 @@
           "us_identifier": "ViewSonic VX1655-4K IPS portable monitor",
           "marketOnly": "us",
           "availabilityNote": "US exact-model search only; UK destination withheld. Confirm variant, cables, power supply, seller and return terms."
+        },
+        {
+          "name": "ViewSonic VX1754 Portable Gaming Monitor",
+          "bestFor": "17.3-inch FHD portable gaming with documented timings",
+          "us_identifier": "ViewSonic VX1754 Portable Gaming Monitor VX1754",
+          "marketOnly": "us",
+          "pros": [
+            "Maker US listing specifies 144Hz IPS, mini HDMI and two USB-C ports",
+            "User guide documents 1080p timings including 120 and 144Hz; FreeSync listed"
+          ],
+          "cons": [
+            "Host, port, cable, settings and game determine actual refresh; no guarantee of console VRR",
+            "Check separate external power if needed and exact included pack"
+          ],
+          "verdict": "Compare if larger portable display and documented input modes matter.",
+          "source": "https://www.viewsonic.com/us/products/monitors/gaming/portable-gaming-monitors/vx1754.html",
+          "sourceNote": "Exact regional manufacturer model VX1754, documented specifications rather than independent testing. https://manuals.viewsonic.com/VX1754",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "ARZOPA Z1FC Portable Gaming Monitor",
+          "bestFor": "16.1-inch FHD compact 144Hz rated portable monitor",
+          "us_identifier": "ARZOPA Z1FC Portable Gaming Monitor Z1FC",
+          "marketOnly": "us",
+          "pros": [
+            "US maker lists 1920x1080 IPS and 144Hz maximum panel rate",
+            "USB-C video and mini-HDMI options plus built-in stand"
+          ],
+          "cons": [
+            "Verify actual input timing/console game support and power requirements; no 144Hz console guarantee",
+            "Manufacturer colour-gamut claims vary; not independently tested"
+          ],
+          "verdict": "Compare for compact portable high-refresh use with a compatible host and adequate power.",
+          "source": "https://www.arzopa.com/products/z1fc-16-1-fhd-144hz-portable-monitor?country=US",
+          "sourceNote": "Exact regional manufacturer model Z1FC, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
@@ -15855,7 +15903,7 @@
       "title": "Travel Plug Adapters US & UK: Destination Sockets, USB-C and Voltage Safety",
       "category": "Travel Gear",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare six documented destination and multi-country plug adapters by local model, USB-C output, supported earth and safe voltage compatibility.",
@@ -15935,6 +15983,18 @@
           "reference": {
             "label": "Electrical Safety First travel electrical guidance",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/"
+          }
+        },
+        {
+          "heading": "US departures to Type C, Type G or Type I sockets",
+          "body": "Do not confuse destination plug type with appliance input or voltage. Ceptics UP-12AE is a two-pole ungrounded Type C output, PTU-7 is a specific Type G model and PTU-16 is Type I. SKROSS PRO World documents Type G and Type I output, but its Type E/F outputs should not be described as Type C outputs. Verify the actual socket and exact adapter type.",
+          "points": [
+            "Use a grounded adapter ONLY when the destination and device support an approved protective earth; never assume a three-hole input means ground is preserved. Type C cannot supply protective earth.",
+            "An adapter never converts mains voltage or frequency. Read label, local supply, approved current limit and USB power sharing; do not use high-load appliances or stack adapters."
+          ],
+          "reference": {
+            "label": "SKROSS exact socket/input compatibility list",
+            "url": "https://skross.com/en/product/pro-world-7a/"
           }
         }
       ],
@@ -16042,6 +16102,60 @@
           "sourceNote": "Epicka US TA-105 Pro page and exact manual https://www.epickatech.com/pages/ta-105-pro-user-manual explicitly prohibit ground-required appliances and list single/combined port ratings; not TA-105 original.",
           "availabilityNote": "Exact US regional product search, not a verified direct Amazon listing. Buy only from a reputable seller with the correct model and local safety certification; verify voltage, frequency, earth continuity, allowed socket/plug, load and current recall status. No price, stock, universal compatibility or safety guarantee.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Ceptics Europe Type C Travel Adapter 12-Pack",
+          "bestFor": "US two-prong dual-voltage devices needing confirmed Type C outlets",
+          "us_identifier": "Ceptics Europe Type C Travel Adapter 12-Pack UP-12AE",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer explicitly lists ungrounded two-prong US input and Type C output",
+            "Physical plug adaptation for exact compatible outlets"
+          ],
+          "cons": [
+            "Type C is ungrounded: not for any appliance requiring protective earth",
+            "Does not convert voltage or frequency; verify device label and destination outlet"
+          ],
+          "verdict": "Choose only for compatible ungrounded equipment; never defeat protective earth.",
+          "source": "https://www.ceptics.com/products/up-12ae",
+          "sourceNote": "Exact regional manufacturer model UP-12AE, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "Ceptics UK Type G Ultra Compact Travel Adapter",
+          "bestFor": "US compatible dual-voltage devices for confirmed Type G destinations",
+          "us_identifier": "Ceptics UK Type G Ultra Compact Travel Adapter PTU-7",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer lists Type G plug and US A/B receptacle with USB-A and USB-C",
+            "Specific destination format rather than universal assumption"
+          ],
+          "cons": [
+            "Verify earth continuity and exact approved plug/fuse for any grounded appliance; no assumption based on hole count",
+            "Does not convert voltage; USB output rating is separate from AC rating"
+          ],
+          "verdict": "Compare if the actual destination has Type G and all electrical ratings match.",
+          "source": "https://www.ceptics.com/products/uk-england-travel-adapter-plug-type-g-5-in-1-ultra-compact-ptu-7",
+          "sourceNote": "Exact regional manufacturer model PTU-7, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "Ceptics Type I Ultra Compact Travel Adapter",
+          "bestFor": "US compatible dual-voltage devices for confirmed Type I destinations",
+          "us_identifier": "Ceptics Type I Ultra Compact Travel Adapter PTU-16",
+          "marketOnly": "us",
+          "pros": [
+            "Manufacturer lists Type I output and two USB-C plus one USB-A ports",
+            "Maker describes grounded connection for supported US inputs"
+          ],
+          "cons": [
+            "Socket standards vary by country/building; verify exact destination and earth requirements",
+            "Does not change local voltage/frequency; USB and AC limits are separate"
+          ],
+          "verdict": "Compare if Type I physically and electrically matches the actual destination.",
+          "source": "https://www.ceptics.com/products/australia-new-zealand-china-travel-plug-adapter-type-i-5-in-1-ultra-compact-ptu-16",
+          "sourceNote": "Exact regional manufacturer model PTU-16, documented specifications rather than independent testing.",
+          "availabilityNote": "Exact Amazon US model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
@@ -53602,6 +53716,18 @@
             "label": "Manrose SF100T dedicated kit details",
             "url": "https://www.manrose.co.uk/product/sf100t-in-line-100mm-duct-fan-kit-timer-100mm/"
           }
+        },
+        {
+          "heading": "Continuous general kitchen extraction is not a cooker hood",
+          "body": "Some dwellings use decentralised continuous extract in multiple wet rooms, including kitchens; the humidity and timer variant Quro LC QRHT-LC is listed for suitable general wet-room applications. QRST-LC has timer only and QRHTP-LC adds a pullcord. Do not assume that an ordinary intermittent bathroom fan or humidity sensor meets kitchen design duty.",
+          "points": [
+            "A qualified ventilation installer must assess the dwelling ventilation strategy, actual pressure/flow, associated make-up air and applicable local requirements. England’s current guidance includes separate editions with applicability dates; other nations differ.",
+            "A general dMEV unit does not replace a purpose-designed cooker hood for grease or direct cooking capture; check the appropriate system and exact manufacturer suitability. No compliance or installed performance guarantee."
+          ],
+          "reference": {
+            "label": "EnviroVent Quro exact specification and variants",
+            "url": "https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2"
+          }
         }
       ],
       "products": [
@@ -53757,6 +53883,57 @@
           "source": "https://www.manrose.co.uk/product/sf100t-in-line-100mm-duct-fan-kit-timer-100mm/",
           "sourceNote": "Exact UK product code SF100T and manufacturer-rated features, not independent SmartPickHub testing.",
           "availabilityNote": "Exact UK Amazon model search; not a verified direct listing. Confirm genuine UK model, current supply, required airflow, duct and electrical/location suitability with a qualified installer. No price, stock or compliance guarantee."
+        },
+        {
+          "name": "EnviroVent Quro LC Standard Timer Extract Fan",
+          "bestFor": "An assessed decentralised continuous wet-room extract with timer",
+          "uk_identifier": "EnviroVent Quro LC Standard Timer Extract Fan QRST-LC",
+          "pros": [
+            "Manufacturer specification guide lists exact standard timer model",
+            "100mm ducting family, rated trickle/boost operation"
+          ],
+          "cons": [
+            "Standard version does not include humidity sensing",
+            "Whole dwelling design and commissioned airflow needed; not grease-rated cooker hood"
+          ],
+          "verdict": "Compare for a professionally specified suitable wet room without humidity sensing requirement.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRST-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "EnviroVent Quro LC Humidity Timer Extract Fan",
+          "bestFor": "A professionally specified kitchen or wet-room continuous extract needing humidity sensing",
+          "uk_identifier": "EnviroVent Quro LC Humidity Timer Extract Fan QRHT-LC",
+          "pros": [
+            "Exact manufacturer QRHT-LC humidity and timer variant",
+            "Manufacturer describes dMEV family for kitchens, bathrooms and utility rooms"
+          ],
+          "cons": [
+            "Maximum rated airflow not installed duty; verify whole dwelling design and applicable rules",
+            "General ventilation not a direct cooking grease extractor; qualified installation required"
+          ],
+          "verdict": "Compare where a qualified ventilation assessment specifies continuous general kitchen/room extraction.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRHT-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
+        },
+        {
+          "name": "EnviroVent Quro LC Humidity Timer Pullcord Extract Fan",
+          "bestFor": "An assessed continuous wet-room fan where the exact additional manual control is appropriate",
+          "uk_identifier": "EnviroVent Quro LC Humidity Timer Pullcord Extract Fan QRHTP-LC",
+          "pros": [
+            "Specification guide QRHTP-LC timer, humidistat and pullcord",
+            "Exact model rather than assuming all Quro LC variants have same controls"
+          ],
+          "cons": [
+            "Location, manual control suitability and actual duty need professional assessment",
+            "No electrical installation instructions or compliance guarantee"
+          ],
+          "verdict": "Compare only for an approved model/location after a professional assessment.",
+          "source": "https://www.envirovent.com/product-details/quro/",
+          "sourceNote": "Exact regional manufacturer model QRHTP-LC, documented specifications rather than independent testing. https://www.envirovent.com/media/lzub00da/env1415_quro_lc_spec_guide_v3_1.pdf#page=2",
+          "availabilityNote": "Exact Amazon UK model search, not a verified direct listing. Verify current supply, model, region and documented compatibility; no live price, stock or performance claims."
         }
       ],
       "faqs": [
