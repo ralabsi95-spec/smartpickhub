@@ -1,0 +1,3 @@
+# US washer replacement parts (cohort 270)
+
+2027-01-01. Eight exact local manufacturer parts, Whirlpool owner center WTW4957PW accessories, GE GFW148SSMWW drain extension, genuine LG model/serial lookup and parts. Distinguish inlet/drain/extension, gasket, filter and drawer; no guessed transit restraints, electrical/plumbing DIY or unsafe repair, no diagnosed cause or stock claims. CPSC recall search did not establish a specific WTW4957PW model notice; consumer review not treated as recall evidence; check maker/CPSC exact serial. UK reciprocal regional pairing. 8 exact model+6 distinct decision expansions, no additional primary. Candidate 303 guides/1475 records,981US/864UK,15974 raw/3690 independently qualified;6447 primary reviewed. Pending exact deployment.
