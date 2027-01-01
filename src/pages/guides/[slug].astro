@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import InstantFilmBudget from '../../components/InstantFilmBudget.astro';
 import data from '../../data/products.json';
 import { buildAffiliateUrl } from '../../config/affiliate';
 import { relatedGuideSlugs } from '../../data/related-guides';
@@ -53,6 +54,7 @@ type GuideWithDecisionSections = typeof data.guides[number] & {
 const { guide } = Astro.props;
 const contentGuide = guide as GuideWithDecisionSections;
 const a4Comparison = contentGuide.a4Comparison;
+const filmBudgetMarket = guide.slug === "instant-cameras-us" ? "US" : guide.slug === "instant-cameras-uk-buying-guide" ? "UK" : null;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
@@ -168,6 +170,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     <nav class="guide-contents" aria-label="On this page">
       <strong>On this page</strong>
       {(guide.airlineComparison?.length ?? 0) > 0 && <a href="#airline-size-guide">Airline size guide</a>}
+      {filmBudgetMarket && <a href="#instant-film-budget">Camera and film budget</a>}
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
       <a href="#product-reviews">Product details</a>
@@ -199,6 +202,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <p class="muted">Dimensions are height × width × depth. Airline policies and ticket entitlements can change; the booking confirmation and current airline policy take precedence.</p>
       </section>
     )}
+    {filmBudgetMarket && <InstantFilmBudget market={filmBudgetMarket} />}
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
       <h2 id="comparison-overview-title">Quick comparison</h2>
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>

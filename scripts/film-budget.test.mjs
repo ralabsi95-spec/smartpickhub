@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {filmBudget} from '../src/data/film-budget.mjs';
+const sample = {plannedExposures:25,includedExposures:0,packExposures:10,cameraPrice:'79.99',packPrice:'8.49'};
+test('whole packs, precise minor-unit totals, and leftovers',()=>{const r=filmBudget(sample);assert.equal(r.packsToBuy,3);assert.equal(r.extraFilmCost,2547);assert.equal(r.totalCost,10546);assert.equal(r.unusedExposures,5);});
+test('included bundle film offsets new whole packs',()=>{const r=filmBudget({...sample,includedExposures:9});assert.equal(r.packsToBuy,2);assert.equal(r.unusedExposures,4);assert.equal(r.extraFilmCost,1698);});
+test('included film sufficient results in zero extra film cost',()=>{const r=filmBudget({...sample,includedExposures:30});assert.equal(r.packsToBuy,0);assert.equal(r.totalCost,7999);assert.equal(r.unusedExposures,5);});
+test('exact multiples do not buy an extra pack',()=>assert.equal(filmBudget({...sample,plannedExposures:20}).packsToBuy,2));
+test('blank, negative, fractional counts and nondecimal money rejected',()=>{for(const overrides of [{cameraPrice:''},{packPrice:'-1'},{packPrice:'2.999'},{plannedExposures:'2.5'},{packExposures:0},{includedExposures:-1},{plannedExposures:10001},{packPrice:'Infinity'}]) assert.throws(()=>filmBudget({...sample,...overrides}));});
+test('zero quoted purchase price is distinct from a blank field',()=>assert.equal(filmBudget({...sample,cameraPrice:'0',packPrice:'0.00'}).totalCost,0));
+test('explicit spare sheets included without predicting print waste',()=>{const r=filmBudget({plannedExposures:45,spareExposures:5,includedExposures:10,packExposures:20,cameraPrice:'70',packPrice:'15'});assert.equal(r.packsToBuy,2);assert.equal(r.extraFilmCost,3000);assert.equal(r.totalCost,10000);assert.equal(r.unusedExposures,0);assert.equal(r.required,50);});
