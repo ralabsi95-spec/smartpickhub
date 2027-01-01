@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3917,
+    "productCount": 3990,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -13748,7 +13748,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare 34 UK portable air-conditioner models and compatible accessories by exact capacity rating, window and drain compatibility, control modes, manufacturer filter part and dimensions.",
+      "summary": "Compare 42 documented UK portable AC models and compatible accessories by exact capacity rating conditions, cooling/heating choice, supplied window/exhaust dimensions, drainage and controls.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -13935,6 +13935,32 @@
           "reference": {
             "label": "electriQ exact HEPA filter compatibility",
             "url": "https://www.electriq.co.uk/p/ecosilentlg-hepafil/electriq-ecosilentlghepafil-spare-parts-and-accessory"
+          }
+        },
+        {
+          "heading": "Cooling-only versus heating variant and supplied drain",
+          "body": "Meaco Cirro+ 16000 cooling-only is distinct from 16000CH heating and 14000CH heating variants. The maker manual describes automatic restoration of prior setting with 3-minute compressor restart delay, child lock, continuous central drainage in dry mode, lower drain in heat, and full-tank notice in cooling. Safety minimum floor area for R290 is not the same as suitable cooling room size.",
+          "points": [
+            "Follow exact manual mode, refrigeration safety and drainage instructions.",
+            "Do not assume continuous drain is unnecessary in every mode or humidity condition.",
+            "Confirm supplied hose/window kit fit and do not alter exhaust system."
+          ],
+          "reference": {
+            "label": "Meaco exact inverter manual",
+            "url": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766"
+          }
+        },
+        {
+          "heading": "Condensate recycling, ratings and hose dimensions",
+          "body": "DeLonghi PACAP130IGENTLEJET inverter lists condensate recycling and A+ label; PACAP120GENTLEJET is a distinct variant. PACEX100SILENT EX2 lists 130mm hose, unlike Meaco Cirro+ 150mm. DeLonghi describes distinct headline BTU and EN14511 conditions; compare like-for-like labels and manufacturer specifications rather than inferring a capacity conversion. EcoAir Apollo 10K and12K include supply drain hoses, not proof of spare hose compatibility.",
+          "points": [
+            "No comparative quietness, cooling room size or running-cost claim.",
+            "Recycling is not assurance no condensate drain is needed.",
+            "Check exact approved replacement hose and kit rather than modifying or substituting."
+          ],
+          "reference": {
+            "label": "DeLonghi inverter model and stated rating",
+            "url": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-inverter-portable-air-conditioner-pacap130igentlejet/PACAP130IGENTLEJET.html?pid=0151455007"
           }
         }
       ],
@@ -14528,6 +14554,142 @@
           "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacem90k.1silent-pinguino-portable-air-conditioner/PACEM90K.1SILENT.html?pid=0151457013",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Meaco Cirro Plus 16000 BTU cooling-only inverter portable air conditioner",
+          "bestFor": "Inverter cooling-only with documented supplied window kit",
+          "pros": [
+            "Maker 16000 BTU cooling, A label;1750 W input;720×430×360 mm HWD,27.1 kg",
+            "2m Ø150mm exhaust,65cm drain, rigid slider plates total170cm and flexible kit up to39cm width/4m length; child lock"
+          ],
+          "cons": [
+            "No heating; room suitability depends on actual conditions",
+            "Manual drain instructions vary by mode; safety minimum floor area is not capacity guidance"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-16000-btu-super-quiet-inverter-smart-portable-air-conditioner",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 16000 BTU cooling-only inverter portable air conditioner UK"
+        },
+        {
+          "name": "Meaco Cirro Plus 16000CH inverter portable air conditioner heater",
+          "bestFor": "Cooling and separate heat-pump rating",
+          "pros": [
+            "Maker16000 BTU cooling/13000 BTU heating;1750/1400 W input; A cooling label",
+            "720×430×360 mm HWD,27.3kg, supplied 2m Ø150mm exhaust and window kits"
+          ],
+          "cons": [
+            "Continuous lower drain in heat mode per manual; do not assume evaporates all condensate",
+            "Do not infer room capacity or actual kWh from headline"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-16000-btu-super-quiet-inverter-smart-portable-air-conditioner-heater",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 16000CH inverter portable air conditioner heater UK"
+        },
+        {
+          "name": "Meaco Cirro Plus 14000CH inverter portable air conditioner heater",
+          "bestFor": "Separate heating variant versus existing cooling-only model",
+          "pros": [
+            "14000 BTU cooling/12000 BTU heating;1550/1300 W input, A cooling label",
+            "720×430×360mm HWD,26.5kg; specified 2m Ø150mm exhaust and window kits"
+          ],
+          "cons": [
+            "Check manual mode-dependent drain arrangement",
+            "No actual heat/cooling, acoustic or electrical-cost guarantee"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.meaco.com/products/meaco-cirro-14000-btu-super-quiet-inverter-smart-portable-air-conditioner-heater",
+          "sourceNote": "Exact manufacturer or regional product evidence. https://cdn.shopify.com/s/files/1/0371/8378/3043/files/Cirro_Inverter_Super_Quiet_Manual_EN02.pdf?v=1794835766",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Meaco Cirro Plus 14000CH inverter portable air conditioner heater UK"
+        },
+        {
+          "name": "EcoAir Apollo 10K Cooling WiFi",
+          "bestFor": "Compact cooling-only connected model",
+          "pros": [
+            "Maker separately states2.85kW/10000BTU/h, A label,220–240V50Hz",
+            "Supplied1.5m exhaust and drain pipe, universal window cloth/connector; child lock/app/remote"
+          ],
+          "cons": [
+            "Do not treat separately documented capacity figures as exact unit conversion or assume room fit",
+            "Check actual kit/window compatibility; seller availability not asserted"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://ecoair.org/products/apollo-10k-cooling-wifi",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "EcoAir Apollo 10K Cooling WiFi UK"
+        },
+        {
+          "name": "EcoAir Apollo 12K Cooling Heating WiFi",
+          "bestFor": "Separate cooling/heating modes and documented supplied drain",
+          "pros": [
+            "Maker3.25kW/12000BTU/h cooling stated separately,1245W rated cool input; heat2600W/980W input",
+            "A cooling label,361×694.5×338mm WHD,26kg;16–32°C operating,1.5m hoses and window cloth/connector"
+          ],
+          "cons": [
+            "Confirm drain and mode instructions; full tank shutoff is not unattended operation guarantee",
+            "No assumption of compatible replacement hose part number"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://ecoair.org/products/apollo-12k-cooling-heating-wifi",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "EcoAir Apollo 12K Cooling Heating WiFi UK"
+        },
+        {
+          "name": "DeLonghi PACAP130IGENTLEJET 0151455007",
+          "bestFor": "Inverter GentleJet model with condensate recycling",
+          "pros": [
+            "Maker13000 BTU headline, A+,1035W input,220–240V50Hz",
+            "814×457×363mm maker order;1.25m vent, window bracket/extension; condensate recycling listed"
+          ],
+          "cons": [
+            "Headline BTU test conditions differ from EN14511 rating; no forced conversion",
+            "Recycling does not guarantee drainage never needed; follow manual"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-inverter-portable-air-conditioner-pacap130igentlejet/PACAP130IGENTLEJET.html?pid=0151455007",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACAP130IGENTLEJET 0151455007 UK"
+        },
+        {
+          "name": "DeLonghi PACAP120GENTLEJET GB0151455002",
+          "bestFor": "Distinct non-inverter GentleJet variant",
+          "pros": [
+            "Maker UK exact SKU and220–240V; EER3.3 stated",
+            "Condensate recycling listed"
+          ],
+          "cons": [
+            "Capacity and label not inferred from 120 series name; confirm exact fiche",
+            "Do not substitute inverter variant or assume same drainage behavior"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-gentlejet-portable-air-conditioner-pacap120gentlejet/PACAP120GENTLEJET.html?pid=GB0151455002",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACAP120GENTLEJET GB0151455002 UK"
+        },
+        {
+          "name": "DeLonghi PACEX100SILENT EX2 0151454016",
+          "bestFor": "A++ labelled model with different exhaust diameter",
+          "pros": [
+            "10000 BTU headline, A++,700W input,220–240V50Hz",
+            "30kg; maker440×387×806 mm,1.2m Ø130mm hose; condensate recycling listed"
+          ],
+          "cons": [
+            "Separate headline test conditions from labelled EN14511; no inferred efficiency comparison",
+            "Ø130mm differs from other models; verify exact approved replacement part and window kit"
+          ],
+          "verdict": "Verify UK nameplate, rated capacity/conditions, installation/window kit, ventilation, drainage, refrigerant safety and operating limits using the exact manual. No room-size, output, quietness or running-cost guarantee.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pacex100silent-ex2-pinguino-portable-air-conditioner/PACEX100SILENT%2BEX%3A2.html?pid=0151454016",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "DeLonghi PACEX100SILENT EX2 0151454016 UK"
         }
       ],
       "faqs": [
@@ -14550,6 +14712,14 @@
         {
           "question": "Can a window kit be used in a rented flat?",
           "answer": "A manufacturer-supported removable kit may work if it fits the actual opening and does not obstruct ventilation or emergency escape. Get permission before making permanent building changes."
+        },
+        {
+          "question": "Does self-evaporation mean a portable AC never needs draining?",
+          "answer": "No. Mode, humidity and exact model matter. Follow the manual and tank-full notification; dry or heating modes may require continuous drainage."
+        },
+        {
+          "question": "Is the refrigerant minimum room floor area the maximum cooling room size?",
+          "answer": "No. A refrigerant safety minimum is a separate condition from actual cooling capacity. Confirm manufacturer instructions and room conditions; do not infer a guaranteed room size."
         }
       ],
       "showDecisionSections": true
@@ -37364,9 +37534,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare regional smart plugs and power strips for compatible lighting, energy monitoring, Matter over Wi-Fi or Thread and outdoor light control.",
+      "summary": "Compare 18 documented smart plugs and power strips across US/UK by actual regional rating, compatible controller, local/app control, energy-monitoring support and separately or jointly controlled outlets.",
       "seoTitle": "Smart Plugs US & UK: Matter, Energy Monitoring and Outdoor Lights",
-      "seoDescription": "Choose regional smart plugs or power strips by socket, permitted load, energy history, Matter, Thread, Hue and outdoor lighting options.",
+      "seoDescription": "Compare US/UK smart plugs, energy monitoring, Zigbee/Wi-Fi, local control, individual versus grouped USB outlets, total load limits and exact regional fit.",
       "introduction": "A smart plug switches power to a compatible device; it does not make the appliance itself smarter. Choose the intended socket and electrical rating first, then decide whether energy history, remote control or a particular automation platform matters. This specification-based guide focuses on compatible lights and ordinary permitted low-risk loads. It is not a recommendation to remotely energize heaters, cooking appliances, medical equipment or EV chargers, and it does not claim measured energy savings or meter accuracy.",
       "buyingChecklist": [
         "Check the actual regional plug and voltage and the exact device load category, including inrush and motor limits. Never rely only on a general maximum wattage.",
@@ -37477,6 +37647,32 @@
           "reference": {
             "label": "Electrical Safety First extension safety",
             "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors/"
+          }
+        },
+        {
+          "heading": "Local LAN control, Zigbee metering and no-cloud assumptions",
+          "body": "Tapo P115 maker describes local LAN app control after setup if the internet fails. THIRDREALITY Gen2 uses Zigbee3.0 and needs a compatible hub, with documented energy-metering feature. This does not establish measurement accuracy, no cloud use at any stage or uninterrupted network control.",
+          "points": [
+            "Check actual hub/controller/app requirements and initial setup conditions.",
+            "Energy monitoring is not a guaranteed accurate meter for billing or energy savings.",
+            "Use only manufacturer-approved noncritical loads; no unattended heating or safety-critical control."
+          ],
+          "reference": {
+            "label": "THIRDREALITY manufacturer exact manual",
+            "url": "https://thirdreality.com/wp-content/uploads/2024/09/Smart-Plug-Gen2_UM_20240925.88.pdf"
+          }
+        },
+        {
+          "heading": "Individually controlled AC, always-on outlets and grouped USB",
+          "body": "Tapo P306 specifies three controlled AC, three always-on AC and three USB controlled together, total 15A/1875W rated maximum. Meross MSS425FHK US has four individual AC and four USB controlled as a group, with total strip rating. A surge feature or 15A figure is not a universal appliance or safety guarantee.",
+          "points": [
+            "Check actual aggregate and individual load limits, load class and connected appliance instructions.",
+            "Do not daisy-chain, modify equipment, automate unattended heaters or critical devices; consult electrician where needed.",
+            "Verify actual outlet clearance and manufacturer mounting instructions; no guaranteed adjacent outlet access."
+          ],
+          "reference": {
+            "label": "Tapo P306 exact total and control specs",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p306/v1/"
           }
         }
       ],
@@ -37725,6 +37921,78 @@
           "source": "https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/",
           "sourceNote": "Official UK product https://www.tp-link.com/uk/home-networking/smart-plug/tapo-p110ma/v1/. Manufacturer-listed functions, no independent tests.",
           "availabilityNote": "Exact Amazon market search only, no verified direct listing, price or stock. Verify correct region, exact hardware revision, current recall status and manufacturer load guidance."
+        },
+        {
+          "name": "TP-Link Tapo P115 US Mini Energy Monitoring Smart Plug",
+          "bestFor": "Mini energy monitor with documented local LAN control",
+          "pros": [
+            "100–125V50/60Hz,15A maker nameplate; 2.4GHz Wi-Fi and Bluetooth setup",
+            "Maker describes energy monitoring and LAN control using app while internet offline after setup"
+          ],
+          "cons": [
+            "Initial setup/account may need internet; not a completely no-cloud guarantee",
+            "15A rating does not establish permission for all appliances or load types; measurement tolerance not asserted"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/v1%20%284-pack%29/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer device-load guidance https://www.tp-link.com/us/support/faq/4821/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link Tapo P115 US Mini Energy Monitoring Smart Plug US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "THIRDREALITY 3RSP02028BZ Smart Plug Gen2 Power Metering",
+          "bestFor": "Zigbee energy monitoring with compatible hub",
+          "pros": [
+            "Zigbee3.0 energy monitoring,100–120VAC50/60Hz,15A maximum maker",
+            "Compatible hub required; maker lists local integrations with Home Assistant/Hubitat/SmartThings"
+          ],
+          "cons": [
+            "Verify supported hub/controller firmware, app requirements and exact load type",
+            "No stated energy measurement accuracy or energy saving guarantee"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.thirdreality.com/products/smart-plug-gen2-power-metering",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US manual https://thirdreality.com/wp-content/uploads/2024/09/Smart-Plug-Gen2_UM_20240925.88.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "THIRDREALITY 3RSP02028BZ Smart Plug Gen2 Power Metering US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Tapo P306 V1 US Smart WiFi Outlet Extender",
+          "bestFor": "Individual AC, always-on AC and grouped USB options",
+          "pros": [
+            "3 individually controllable AC,3 always-on AC,3 grouped-controllable USB (1 USB-C,2 USB-A)",
+            "100–125V50/60Hz,15A/1875W maximum total rating;2.4GHz Wi-Fi/BT setup; maker MOV surge protection"
+          ],
+          "cons": [
+            "Total not per outlet; confirm load-specific limitations and actual wall receptacle fit",
+            "Manufacturer surge feature is not a guarantee of protection; no daisy-chain or wiring modifications"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p306/v1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Tapo P306 V1 US Smart WiFi Outlet Extender US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Meross MSS425FHK US Smart Power Strip",
+          "bestFor": "HomeKit-compatible strip with individual AC and grouped USB",
+          "pros": [
+            "Four individual AC outlets and four grouped USB ports; maker 4.0A total USB",
+            "US 15A rated strip, 2.4GHz Wi-Fi, HomeKit; remote HomeKit may require compatible home hub"
+          ],
+          "cons": [
+            "15A is a total device ceiling, not permission to use all outlets at that load",
+            "Check exact controller, local outlet and device load limits; surge feature not protection guarantee"
+          ],
+          "verdict": "Use only the exact regional outlet and manufacturer-permitted connected load; check device manual, inrush and total limits. Never use with critical equipment, unattended heating or wet locations without explicit approval. Do not modify or daisy-chain electrical devices.",
+          "source": "https://shop.meross.com/products/meross-smart-power-strip-compatible-with-apple-homekit-siri-amazon-alexa-google-home-and-smartthings-4-ac-outlets-4-usb-ports-and-1-8m-extension-cord-voice-and-remote-control-us-version",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Meross MSS425FHK US Smart Power Strip US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -37747,6 +38015,14 @@
         {
           "question": "Does each smart strip outlet have the full total amp rating?",
           "answer": "No. The strip, wall outlet and wiring share an aggregate limit. Check both device manuals and the exact load category, never chain strips or use a strip for a space heater. A meter or automated switch does not prevent overload by itself."
+        },
+        {
+          "question": "Does a 15A smart plug work with any appliance rated 15A or less?",
+          "answer": "No. Check manufacturer-approved load classes, inrush, total rating and appliance instructions; avoid unattended heating and critical devices. Do not use a nameplate ceiling alone as a compatibility assurance."
+        },
+        {
+          "question": "Are all sockets on an outlet extender individually controlled?",
+          "answer": "No. Tapo P306 has three individually controlled AC outlets, three always-on AC and three grouped USB ports; Meross group differs. Check exact model."
         }
       ]
     },
@@ -37758,9 +38034,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare regional smart bulb choices for E26, E27, B22 and GU10 fittings, with Wi-Fi, Matter and Hue options.",
+      "summary": "Compare 23 US/UK smart bulbs, hubs and regional options by base, voltage, lumen and beam specifications, recessed BR30/GU10 or flood PAR38 format, explicit fixture ratings and control protocol.",
       "seoTitle": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
-      "seoDescription": "Compare smart LED bulbs for US E26 and UK E27/B22/GU10 fittings. Choose lumens, tunable white or colour, connectivity and hub support.",
+      "seoDescription": "Compare US E26 BR30/PAR38 and UK GU10/B22/E27 smart bulbs, verified location ratings, lumen, controls, Hue bridge and Wi-Fi/Matter compatibility.",
       "introduction": "Start with the old bulb and fixture: a US E26 screw, UK E27 screw, B22 bayonet and GU10 spotlight are not interchangeable. Then decide whether you want simple adjustable white light, full colour, or an existing connected lighting system. Compare documented lumens at the stated conditions rather than the equivalent incandescent watt figure. These are manufacturer specifications, not independent color accuracy, dimming, lifetime or energy tests.",
       "buyingChecklist": [
         "Read the fixture fitting, rated voltage and maximum supported lamp type; do not force or adapt incompatible bases.",
@@ -37846,6 +38122,32 @@
           "reference": {
             "label": "Philips Hue Bridge buying guide",
             "url": "https://www.philips-hue.com/en-gb/explore-hue/blog/hue-bridge-buying-guide"
+          }
+        },
+        {
+          "heading": "Recessed BR30 and GU10 are not interchangeable",
+          "body": "US Hue BR30 E26 and Govee BR30 are different from UK Tapo L630 and Hue GU10 spotlight. Check exact socket, nameplate voltage, body length, fixture enclosure and maker-approved dimming. A recessed fixture may have heat or enclosure restrictions.",
+          "points": [
+            "Do not infer compatibility from recessed shape alone.",
+            "Mains dimmers and app/bridge dimming are distinct; follow exact manufacturer instructions.",
+            "No wiring/fixture modifications or cross-region voltage substitutions."
+          ],
+          "reference": {
+            "label": "Philips Hue US BR30 exact specification",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-br30---e26-smart-bulb/046677577957"
+          }
+        },
+        {
+          "heading": "Porch flood bulbs and explicit wet/enclosure rating",
+          "body": "Feit PAR38 RGBW CA AG exact datasheet lists wet and enclosed fixture suitability; LIFX LFXPAR381600RGBW PAR38 lists IP65 and manufacturer CRI90 for specified outdoor/open fixtures. IP65 is not a universal whole-fixture wet listing or waterproof guarantee. UK Hue GU10 exact model is IP20. Choose the exact approved bulb and compatible fixture.",
+          "points": [
+            "Match local voltage, fixture location/rating, dimensions and wattage.",
+            "Do not use an indoor-only/unknown-rated bulb where wet exposure is possible.",
+            "CRI and lumen numbers are manufacturer specifications, not independently measured quality."
+          ],
+          "reference": {
+            "label": "Feit exact wet/enclosed ratings",
+            "url": "https://appshopfy.feit.com/storage/files/pdfs/PAR38-RGBW-CA-AG_SpecSheet.pdf"
           }
         }
       ],
@@ -38094,6 +38396,168 @@
           "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
           "uk_identifier": "Aqara LED Bulb T2 GU10 RGB CCT UK",
           "us_identifier": "Aqara LED Bulb T2 GU10 RGB CCT US"
+        },
+        {
+          "name": "Philips Hue Color Ambiance BR30 E26 046677577957",
+          "bestFor": "Recessed-compatible form when exact fixture permits, color and tunable white",
+          "pros": [
+            "110–130V,12.5W,1200lm at4000K,2000–6500K, CRI≥80",
+            "Ø94×130mm; Bluetooth/Zigbee; Matter via compatible Hue Bridge, app/Hue dimming"
+          ],
+          "cons": [
+            "No outdoor rating established; verify fixture enclosure and heat restrictions",
+            "BR30/E26 not UK GU10 or B22; check exact depth and switch compatibility"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-br30---e26-smart-bulb/046677577957",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Color Ambiance BR30 E26 046677577957 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Philips Hue White Ambiance BR30 E26 046677577995",
+          "bestFor": "Tunable white rather than full color BR30",
+          "pros": [
+            "110–130V,11.5W,1100lm at4000K,2200–6500K,CRI≥80",
+            "Ø94×130mm; Bluetooth/Zigbee and app dimming"
+          ],
+          "cons": [
+            "Do not infer wet or enclosed rating",
+            "Confirm exact fixture and compatible bridge/controller requirements"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-ambiance-br30---e26-smart-bulb/046677577995",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue White Ambiance BR30 E26 046677577995 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Philips Hue Essential BR30 E26 046677592622",
+          "bestFor": "Lower nominal 650lm BR30 color option",
+          "pros": [
+            "120V,7.2W,650lm; color and tunable white",
+            "Maker app dimming down to2%"
+          ],
+          "cons": [
+            "Check compatible control method, not conventional mains dimmer",
+            "No outdoor rating assumed"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-essential-br30-e26-smart-bulb-650-lm-72w/046677592622",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Philips Hue Essential BR30 E26 046677592622 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Govee B6013 BR30 E26 smart LED bulb",
+          "bestFor": "850lm Wi-Fi BR30 format",
+          "pros": [
+            "100–120V60Hz,850lm,9.5W,2700–6500K",
+            "2.4GHz Wi-Fi/Bluetooth, Matter per maker; app dimming"
+          ],
+          "cons": [
+            "Verify current model/firmware and controller support",
+            "No outdoor/enclosed fixture rating assumed"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://us.govee.com/products/color-changing-light-bulb",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Govee B6013 BR30 E26 smart LED bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Govee B6010 BR30 E26 smart LED bulb",
+          "bestFor": "1200lm BR30 smart bulb with distinct nominal rating",
+          "pros": [
+            "100–120V60Hz,1200lm,11.5W,2700–6500K",
+            "Wi-Fi/Bluetooth/Matter as specified"
+          ],
+          "cons": [
+            "Check exact fixture wattage/size and approved dimming",
+            "No comparative brightness or colour test claim"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://us.govee.com/products/govee-rgbww-smart-led-light-bulbs",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Govee B6010 BR30 E26 smart LED bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Feit PAR38 RGBW CA AG E26 Smart Bulb",
+          "bestFor": "Flood bulb with explicit wet and enclosed fixture ratings",
+          "pros": [
+            "120V E26,1000lm,11.1W,2700–6500K,Wi-Fi2.4GHz app dimming",
+            "Maker exact datasheet lists wet and enclosed fixture suitability"
+          ],
+          "cons": [
+            "Fixture itself must be suitable for location; check exact instruction",
+            "Do not infer waterproof or conventional dimmer compatibility"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.feit.com/products/11-1w-90w-equivalent-rgbw-par38-e26-base-dimmable-alexa-google-smart-light-bulb-par38-rgbw-ca-ag",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact datasheet https://appshopfy.feit.com/storage/files/pdfs/PAR38-RGBW-CA-AG_SpecSheet.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Feit PAR38 RGBW CA AG E26 Smart Bulb US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "LIFX LFXPAR381600RGBW SuperColor PAR38 E26",
+          "bestFor": "Outdoor-rated open-fixture flood bulb with manufacturer CRI90",
+          "pros": [
+            "120V60Hz,17W,1600lm,1500–9000K white range,90 CRI and95° beam",
+            "Maker IP65,14–104°F, Matter via listed connectivity, app dimming"
+          ],
+          "cons": [
+            "Only use in specified open/ventilated compatible luminaire; no immersion/whole fixture rating claim",
+            "Current seller/availability unverified; CRI is maker rating not real-world colour comparison"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.lifx.com/products/supercolor-1600lm-par38",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer install guidance https://support.lifx.com/hc/en-us/articles/36795963929367-Installation-Best-Practices-All-LIFX-Products",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LIFX LFXPAR381600RGBW SuperColor PAR38 E26 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Tapo L630 GU10 Smart Spotlight",
+          "bestFor": "GU10 40-degree spotlight with app dimming",
+          "pros": [
+            "220–240V50/60Hz,350lm,2200–6500K,Ø50×55.2mm",
+            "40° beam, Wi-Fi and app/voice dimming; no hub"
+          ],
+          "cons": [
+            "App/voice only per maker; not universal wall-dimmer compatibility",
+            "Confirm correct UK GU10 socket and location/fixture rating"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-bulb/tapo-l630/?app=web",
+          "sourceNote": "Exact manufacturer or regional product evidence. Datasheet https://static.tp-link.com/upload/product-overview/2024/202411/20241125/Tapo%20L630%28EU%291.20%20datasheet.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tapo L630 GU10 Smart Spotlight UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Philips Hue White Color Ambiance GU10 8720169229754",
+          "bestFor": "Colour GU10 with explicit indoor IP20",
+          "pros": [
+            "220–240V,4.2W,400lm at4000K,2000–6500K,CRI>80;40° beam,50×57×50mm",
+            "IP20, Bluetooth/Zigbee; Matter via compatible Hue Bridge"
+          ],
+          "cons": [
+            "IP20 not wet/outdoor protection; verify compatible fixture",
+            "No ordinary wall-dimmer compatibility inferred"
+          ],
+          "verdict": "Switch off power before replacing a bulb. Check exact regional voltage, socket/base, fixture size, open/enclosed and wet/damp rating, approved controller and manufacturer dimming instructions. No wiring modification, energy saving or safety guarantee.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-gu10---spots-connectes/8720169229754",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips Hue White Color Ambiance GU10 8720169229754 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -38112,6 +38576,14 @@
         {
           "question": "Does a bulb with Matter work with every app feature?",
           "answer": "No. The chosen Matter controller and model determine available features; manufacturer-specific effects may require the original app or bridge."
+        },
+        {
+          "question": "Can a BR30 bulb fit every recessed socket?",
+          "answer": "No. Check exact base, regional voltage, bulb body depth, enclosure and heat limitations. A UK GU10 socket is different from a US E26 BR30."
+        },
+        {
+          "question": "Is IP65 the same as a wet-rated enclosed fixture?",
+          "answer": "No. Verify the bulb and fixture’s precise approved installation/location conditions. Do not infer waterproof or enclosed compatibility from a general IP rating."
         }
       ]
     },
@@ -43186,9 +43658,9 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 20 powered desktop audio choices by USB and analogue inputs, studio interfaces, Bluetooth, optical, supported console audio, compact soundbar and stereo/subwoofer placement.",
+      "summary": "Compare 30 powered desktop speaker and soundbar choices by actual dimensions, USB/analogue audio, Bluetooth, supply type, separate subwoofer, wired reach and model-specific software.",
       "seoTitle": "Best Computer Speakers US & UK | 2.0, 2.1 & USB-C",
-      "seoDescription": "Compare 12 PC speakers including Creative, Logitech and Edifier. Match USB audio and power, stereo or subwoofer, desk space and controls.",
+      "seoDescription": "Compare compact desktop speakers, low-profile USB/analogue soundbars, Bluetooth, separate power/subwoofer, front headphone access and exact dimensions.",
       "introduction": "Start with the space beside the screen and the audio output your computer actually provides. A 2.0 stereo pair uses less room than a 2.1 package with a separate subwoofer; powered bookshelf speakers can offer different connections but occupy more desk space. These 12 models are specification-based choices, not listening-test rankings. This guide is separate from portable battery speakers and TV soundbars.",
       "buyingChecklist": [
         "Measure speaker footprint, cable reach, screen clearance and any subwoofer location; keep vents clear.",
@@ -43298,6 +43770,32 @@
           "reference": {
             "label": "Creative GS5 setup support",
             "url": "https://support.creative.com/kb/ShowArticle.aspx?sid=201107"
+          }
+        },
+        {
+          "heading": "Bar height, USB audio and power are separate choices",
+          "body": "Creative Stage Air V2 is 410×94×75mm with USB-C audio, analogue input, Bluetooth and battery; GS3 is 410×92.7×73.7mm with USB audio/power and AUX; Stage SE uses separate adapter and USB digital audio, not the same as SE mini. Check under-monitor height and plug clearance.",
+          "points": [
+            "Confirm USB audio support and required supply separately; a USB connector can be power-only on some devices.",
+            "Choose analogue input if needed by the exact source, not assumed headphone/USB interchange.",
+            "Compare maker rated watts only; no measured loudness or sound-quality result."
+          ],
+          "reference": {
+            "label": "Creative Stage Air V2 technical specs",
+            "url": "https://us.creative.com/p/speakers/creative-stage-air-v2"
+          }
+        },
+        {
+          "heading": "Stereo cable reach, front headphones and separate subwoofer",
+          "body": "Edifier G2000 lists180cm non-detachable interspeaker cable; R19BT has front headphone jack and USB power/audio. Logitech Z150 is analogue wired with separate power. G1500 MAX and Razer Leviathan V2 include separate subwoofers, so add floor or desk space. Virtual processing features can have OS limitations and do not establish physical surround.",
+          "points": [
+            "Measure footprint and actual cable routing.",
+            "Check front headphone/accessory compatibility, source mode and local adapter.",
+            "No latency, surround, gaming or perceived bass guarantee."
+          ],
+          "reference": {
+            "label": "Edifier G2000 maker specifications",
+            "url": "https://us.edifier.com/products/g2000"
           }
         }
       ],
@@ -43666,6 +44164,186 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.creative.com/p/speakers/sound-blaster-gs5; https://support.creative.com/kb/ShowArticle.aspx?sid=201107.",
           "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
           "uk_identifier": "Creative Sound Blaster GS5 MF8470 soundbar UK"
+        },
+        {
+          "name": "Creative Stage Air V2 Desktop Soundbar",
+          "bestFor": "Low-profile rechargeable bar with USB digital or analogue inputs",
+          "pros": [
+            "410×94×75mm LDH, rated2×5W RMS",
+            "USB-C digital audio,3.5mm analogue, Bluetooth5.3; rechargeable2200mAh"
+          ],
+          "cons": [
+            "Runtime depends on operating conditions; no runtime asserted",
+            "Check charging and actual monitor base/connector space"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://us.creative.com/p/speakers/creative-stage-air-v2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.creative.com/p/speakers/creative-stage-air-v2 Technical https://support.creative.com/kb/ShowArticle.aspx?sid=200692",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creative Stage Air V2 Desktop Soundbar US",
+          "uk_identifier": "Creative Stage Air V2 Desktop Soundbar UK"
+        },
+        {
+          "name": "Creative Sound Blaster GS3 MF8465 Desktop Soundbar",
+          "bestFor": "USB audio/power bar with front/headphone and analogue input choice",
+          "pros": [
+            "410×92.7×73.7mm,2×6W RMS rated",
+            "USB audio/power, AUX-in, headphone-out and Bluetooth5.4"
+          ],
+          "cons": [
+            "Check USB source supply requirements and actual desk space",
+            "No measured loudness, latency or surround results"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://us.creative.com/p/speakers/sound-blaster-gs3",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.creative.com/p/speakers/sound-blaster-gs3 Technical https://support.creative.com/kb/ShowArticle.aspx?sid=201020&type=search",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creative Sound Blaster GS3 MF8465 Desktop Soundbar US",
+          "uk_identifier": "Creative Sound Blaster GS3 MF8465 Desktop Soundbar UK"
+        },
+        {
+          "name": "Creative Stage SE Desktop Soundbar",
+          "bestFor": "Separately powered bar with digital or Bluetooth audio",
+          "pros": [
+            "410×108×68mm,2×12W RMS rated; separate power adapter",
+            "USB digital audio and Bluetooth5.3"
+          ],
+          "cons": [
+            "Not Stage SE mini; analogue input not established",
+            "Check local power supply, monitor clearance and current seller; no stock claim"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://us.creative.com/p/speakers/creative-stage-se",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.creative.com/p/speakers/creative-stage-se Technical https://support.creative.com/kb/ShowArticle.aspx?sid=200838",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Creative Stage SE Desktop Soundbar US",
+          "uk_identifier": "Creative Stage SE Desktop Soundbar UK"
+        },
+        {
+          "name": "Edifier R19BT Compact Computer Speakers",
+          "bestFor": "Stereo pair with front headphone access and USB",
+          "pros": [
+            "85×175×130mm WHD maker dimensions,2×2W RMS",
+            "USB power/audio, AUX, Bluetooth5.3 and front headphone jack"
+          ],
+          "cons": [
+            "Measure both speaker positions and cables, not just one unit",
+            "Check exact USB power source; no measured loudness promise"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.edifier.com/us/p/computer-speakers/r19bt",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.edifier.com/uk/p/computer-speakers/r19bt ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Edifier R19BT Compact Computer Speakers US",
+          "uk_identifier": "Edifier R19BT Compact Computer Speakers UK"
+        },
+        {
+          "name": "Edifier G1500 Compact Gaming Speakers",
+          "bestFor": "Compact stereo speakers with separate input/EQ modes",
+          "pros": [
+            "104×168×115mm maker dimensions,2×2.5W RMS",
+            "USB audio/AUX/Bluetooth5.3,1.5m listed cable and EQ modes"
+          ],
+          "cons": [
+            "Confirm exact cable and source placement, not a latency comparison",
+            "No measured gaming advantage, bass or sound superiority"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.edifier.com/us/p/gaming-speakers/g1500",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.edifier.com/uk/p/gaming-speakers/g1500 ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Edifier G1500 Compact Gaming Speakers US",
+          "uk_identifier": "Edifier G1500 Compact Gaming Speakers UK"
+        },
+        {
+          "name": "Edifier G2000 Desktop Speakers",
+          "bestFor": "Separately powered stereo with wired interspeaker lead",
+          "pros": [
+            "Rated2×8W, separate power supply",
+            "USB/AUX/Bluetooth and180cm non-detachable interspeaker cable"
+          ],
+          "cons": [
+            "Check exact adapter and fixed cable reach",
+            "No watt-to-room-loudness inference or measured audio quality"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://us.edifier.com/products/g2000",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.edifier.com/uk/p/gaming-speakers/g2000 US maker spec https://www.edifier.com/us/p/gaming-speakers/g2000",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Edifier G2000 Desktop Speakers US",
+          "uk_identifier": "Edifier G2000 Desktop Speakers UK"
+        },
+        {
+          "name": "Edifier G1500 MAX Desktop 2.1 Speaker System",
+          "bestFor": "Two satellites plus separate compact subwoofer",
+          "pros": [
+            "Rated2×7.5W plus15W sub RMS,4in sub and2.5in satellites",
+            "USB-A/USB-C audio, AUX, Bluetooth5.3; mains required per manual"
+          ],
+          "cons": [
+            "Check actual subwoofer position and wired reach; not a single bar",
+            "Frequency response discrepancies omitted; no actual bass or surround result"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.edifier.com/us/p/gaming-speakers/g1500-max",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.edifier.com/uk/p/gaming-speakers/g1500-max Manual https://new-edifier-us-oss.edifier.com/files/20240508/774cb66994f4e340c86a706b792f1d73.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Edifier G1500 MAX Desktop 2.1 Speaker System US",
+          "uk_identifier": "Edifier G1500 MAX Desktop 2.1 Speaker System UK"
+        },
+        {
+          "name": "Edifier G1500 BAR Desktop Soundbar",
+          "bestFor": "USB-powered compact bar with detachable microphone",
+          "pros": [
+            "2×2.5W RMS; USB-A audio/power and Bluetooth5.3",
+            "Detachable mic and3.5mm headphone jack, maker software virtual processing"
+          ],
+          "cons": [
+            "Virtual multichannel processing is not physical surround",
+            "Mac software unsupported per maker; check microphone mute function requirements"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.edifier.com/us/p/gaming-speakers/g1500-bar",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Edifier G1500 BAR Desktop Soundbar US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Logitech Z150 Compact Stereo Speakers",
+          "bestFor": "Wired analogue speakers with accessible headphone jack",
+          "pros": [
+            "3W RMS/6W peak; wired3.5mm input and front aux/headphone",
+            "US980-000802 and UK980-000816, separate mains supply"
+          ],
+          "cons": [
+            "No Bluetooth or USB audio claim",
+            "Check source jack and exact regional adapter; peak and RMS differ"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.logitech.com/en-us/shop/p/z150-compact-stereo-speakers.980-000802",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.logitech.com/en-gb/shop/p/z150-compact-stereo-speakers.980-000816 ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Logitech Z150 980-000802 US",
+          "uk_identifier": "Logitech Z150 980-000816 UK"
+        },
+        {
+          "name": "Razer Leviathan V2 Desktop Soundbar with Subwoofer",
+          "bestFor": "Separately powered bar and wired subwoofer",
+          "pros": [
+            "USB audio and Bluetooth5.2; separate wired subwoofer",
+            "Maker Windows/Synapse virtual THX features; model US RZ05-03920100-R3U1 / UK RZ05-03920100-R3G1"
+          ],
+          "cons": [
+            "Not the existing V2 X compact bar; verify software/OS compatibility",
+            "No measured latency, spatial effects or actual bass output asserted"
+          ],
+          "verdict": "Check actual desk/monitor clearance, connector and audio mode, source compatibility, exact local power supply and speaker placement. Manufacturer rated watts are not measured loudness, latency or sound-quality guarantees.",
+          "source": "https://www.razer.com/gaming-speakers/razer-leviathan-v2/RZ05-03920100-R3U1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.razer.com/gb-en/gaming-speakers/razer-leviathan-v2/RZ05-03920100-R3G1 ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Razer Leviathan V2 RZ05-03920100-R3U1 US",
+          "uk_identifier": "Razer Leviathan V2 RZ05-03920100-R3G1 UK"
         }
       ],
       "faqs": [
@@ -43692,6 +44370,14 @@
         {
           "question": "Can I use computer speakers for video calls?",
           "answer": "Yes if the playback connection is supported, but a separate compatible microphone or headset may be required. Check connector fit, app input/output settings and room echo."
+        },
+        {
+          "question": "Is a USB-powered speaker automatically USB digital audio compatible?",
+          "answer": "No. USB power and USB audio are separate features. Check the exact model input/output and power requirements."
+        },
+        {
+          "question": "Does twice the rated RMS wattage mean twice as loud?",
+          "answer": "No. Rated power is not a measured loudness comparison; speaker design, sensitivity, distance and conditions matter."
         }
       ]
     },
@@ -66569,12 +67255,12 @@
       "title": "Meal Prep Containers US: Glass Sets and Divided Lunch Boxes",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four regional glass and plastic food storage designs by usable portions, compartments, lid, heating and cold-storage limitations.",
+      "summary": "Compare 10 documented regional food storage and meal prep options by glass/steel/plastic material, fixed divider or independently lidded portions, actual volume and model-specific lid/heating limits.",
       "seoTitle": "Meal Prep Containers US: Glass Sets and Divided Lunch Boxes",
-      "seoDescription": "Compare four regional glass and plastic food storage designs by usable portions, compartments, lid, heating and cold-storage limitations.",
+      "seoDescription": "Compare regional glass, stainless steel and food storage containers by portions, fixed/removable dividers, separate sealed pods and exact microwave, oven and cold-storage limits.",
       "introduction": "Choose a container by how you plan to store, carry and reheat a portion. Sets often count lids in the headline number. A storage vessel does not keep perishable food at a safe temperature by itself, and even well-made glass can break. This comparison is based on regional manufacturer specifications, not a hands-on test.",
       "buyingChecklist": [
         "Count actual vessels and lid sizes; compare portion volume and base footprint.",
@@ -66644,6 +67330,45 @@
           "reference": {
             "label": "USDA reheating guidance",
             "url": "https://ask.fsis.usda.gov/article/How-do-I-reheat-leftovers-safely/"
+          }
+        },
+        {
+          "heading": "Individual closures versus an internal divider",
+          "body": "A fixed compartment or removable divider can separate foods physically without independently sealing liquids. Individual lidded pots or separate stacked containers are another option. Compare actual portion volumes and exact seal design; this guide has not conducted independent leak tests.",
+          "points": [
+            "Use separately lidded compatible small pots if the model documents that format.",
+            "Do not infer isolated fluid sealing from a fixed divider or perimeter seal.",
+            "Verify actual dimensions and complete lid/seal care."
+          ],
+          "reference": {
+            "label": "Manufacturer container dimensions and compartments",
+            "url": "https://bentgo.com/products/bentgo-glass-lunch-container"
+          }
+        },
+        {
+          "heading": "Glass, steel and lid heating limits",
+          "body": "Choose the exact container body and lid material, and follow maker instructions and appliance compatibility. Ordinary stainless steel is not for microwaves. Even glass may have lid/thermal-shock restrictions; follow exact freezer-to-oven instructions.",
+          "points": [
+            "Never microwave ordinary steel or a metal lid.",
+            "Check oven lid restrictions and avoid sudden temperature changes.",
+            "Clean removable seals and lids according to maker; no food storage duration or hygiene outcome claim."
+          ],
+          "reference": {
+            "label": "Exact manufacturer heating and care guidance",
+            "url": "https://ecolunchboxes.com/products/seal-cup-trio"
+          }
+        },
+        {
+          "heading": "Ordinary steel is not the special MicroSteel design",
+          "body": "Bentgo explicitly markets MicroSteel as a specific engineered body with model-specific microwave instructions, not a general permission to microwave metal. Use only if both the exact container instructions and microwave manufacturer expressly allow it; otherwise use a suitable nonmetal container. The ordinary Bentgo stainless box and ECOlunchbox products are not microwave-safe recommendations.",
+          "points": [
+            "Never put a metal lid in a microwave.",
+            "Do not assume all steel or any similar-looking item is compatible.",
+            "Check exact instructions and choose glass where unsure."
+          ],
+          "reference": {
+            "label": "Bentgo MicroSteel exact manufacturer conditions",
+            "url": "https://bentgo.com/products/bentgo-microsteel-lunch-box"
           }
         }
       ],
@@ -66715,6 +67440,108 @@
           "sourceNote": "Regional manufacturer model specification checked 2026-12-31; no hands-on test, leak test or storage-safety test.",
           "availabilityNote": "Amazon US exact-model search only; no verified direct listing. Confirm model, count, lid, local seller, instructions and current product safety notices.",
           "us_identifier": "OXO Good Grips 16-Piece Smart Seal Glass Everyday Container Set"
+        },
+        {
+          "name": "Bentgo Glass Lunch Container 5 Cup",
+          "bestFor": "Fixed divided glass for three sections",
+          "pros": [
+            "Borosilicate glass, maker three fixed sections3+1+1 cups,1175mL total",
+            "Perimeter and intercompartment silicone seal, locking clips; glass body microwave/oven/freezer and top-rack dishwasher per maker"
+          ],
+          "cons": [
+            "Lid not oven safe and handwash recommended; no lid microwave approval asserted",
+            "Avoid sudden temperature changes; seals are maker design, not independent spill guarantee"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://bentgo.com/products/bentgo-glass-lunch-container",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo Glass Lunch Container 5 Cup US"
+        },
+        {
+          "name": "Bentgo MicroSteel Lunch Box 5 Cup",
+          "bestFor": "Special manufacturer-engineered steel format with removable divider",
+          "pros": [
+            "5 cups/1180mL, removable divider and perimeter silicone seal/pressure valve",
+            "Maker states specific steel body microwave exception only under exact instructions; body oven to350°F, freezer, top rack"
+          ],
+          "cons": [
+            "Not leak-proof between compartments; ordinary steel must not go in microwave",
+            "Never microwave lid; use only if both exact container and appliance maker allow, otherwise do not microwave; handwash lid recommended"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://bentgo.com/products/bentgo-microsteel-lunch-box",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo MicroSteel Lunch Box 5 Cup US"
+        },
+        {
+          "name": "Bentgo Stainless Steel Lunch Box 4.3 Cup",
+          "bestFor": "Conventional divided steel cold-carry option",
+          "pros": [
+            "18/8 steel fixed three sections, outer clips and inner silicone seal; ABS/PP lid",
+            "4.3 cups,9.3×7.4×2 in; tray top-rack dishwasher, lid handwash"
+          ],
+          "cons": [
+            "No microwave, oven or freezer approval asserted; ordinary metal never microwave",
+            "Verify seal and food/handling limits; no tested leak performance"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://bentgo.com/products/bentgo-stainless-steel-lunch-box",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo Stainless Steel Lunch Box 4.3 Cup US"
+        },
+        {
+          "name": "ECOlunchbox Splash Box 24oz",
+          "bestFor": "Steel box with compatible independent sauce pod option",
+          "pros": [
+            "304/18-8 steel, tabbed silicone lid,24oz/3 cups",
+            "Two compatible Splash Pods nest inside; maker dishwasher/oven permission"
+          ],
+          "cons": [
+            "Never microwave ordinary steel; verify model-specific heating limits",
+            "No freezer permission or tested leak guarantee asserted"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://ecolunchboxes.com/products/splash-box",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ECOlunchbox Splash Box 24oz US"
+        },
+        {
+          "name": "ECOlunchbox Splash Pod 8oz",
+          "bestFor": "Separately lidded small sauce/snack companion",
+          "pros": [
+            "8oz/1 cup steel pod with individual silicone lid",
+            "Two pods fit Splash Box; maker dishwasher/oven permission"
+          ],
+          "cons": [
+            "Never microwave ordinary steel; check exact heating conditions",
+            "Not a substitute for independently verifying spill resistance of intended contents"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://ecolunchboxes.com/products/splash-pod",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ECOlunchbox Splash Pod 8oz US"
+        },
+        {
+          "name": "ECOlunchbox Blue Water Bento Seal Cup Trio",
+          "bestFor": "Three independently lidded nesting containers",
+          "pros": [
+            "Three steel cups with individual silicone lids; total5 cups",
+            "Lid diameters approx5.25/4/3.5 in, nesting format"
+          ],
+          "cons": [
+            "No microwave; exact lid oven/freezer approval must be checked",
+            "Different containers and care, no claim of leakproof performance"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://ecolunchboxes.com/products/seal-cup-trio",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ECOlunchbox Blue Water Bento Seal Cup Trio US"
         }
       ],
       "faqs": [
@@ -66729,6 +67556,10 @@
         {
           "question": "Do airtight containers extend safe refrigerator storage?",
           "answer": "No. Follow the appropriate food-specific cold-storage time and temperature guidance; freeze surplus portions if needed."
+        },
+        {
+          "question": "Does a divided lunch box stop liquids mixing?",
+          "answer": "Not necessarily. Some products use perimeter seals or physical dividers rather than independently sealed compartments. Check the exact maker design; no tested leakproof guarantee."
         }
       ]
     },
@@ -66737,12 +67568,12 @@
       "title": "Meal Prep Containers UK: Glass Freezer Dishes and Lunch Boxes",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four regional glass and plastic food storage designs by usable portions, compartments, lid, heating and cold-storage limitations.",
+      "summary": "Compare 8 documented regional food storage and meal prep options by glass/steel/plastic material, fixed divider or independently lidded portions, actual volume and model-specific lid/heating limits.",
       "seoTitle": "Meal Prep Containers UK: Glass Freezer Dishes and Lunch Boxes",
-      "seoDescription": "Compare four regional glass and plastic food storage designs by usable portions, compartments, lid, heating and cold-storage limitations.",
+      "seoDescription": "Compare regional glass, stainless steel and food storage containers by portions, fixed/removable dividers, separate sealed pods and exact microwave, oven and cold-storage limits.",
       "introduction": "Choose a container by how you plan to store, carry and reheat a portion. Sets often count lids in the headline number. A storage vessel does not keep perishable food at a safe temperature by itself, and even well-made glass can break. This comparison is based on regional manufacturer specifications, not a hands-on test.",
       "buyingChecklist": [
         "Count actual vessels and lid sizes; compare portion volume and base footprint.",
@@ -66812,6 +67643,32 @@
           "reference": {
             "label": "FSA reheating guidance",
             "url": "https://www.food.gov.uk/print/pdf/node/7611#page=4"
+          }
+        },
+        {
+          "heading": "Individual closures versus an internal divider",
+          "body": "A fixed compartment or removable divider can separate foods physically without independently sealing liquids. Individual lidded pots or separate stacked containers are another option. Compare actual portion volumes and exact seal design; this guide has not conducted independent leak tests.",
+          "points": [
+            "Use separately lidded compatible small pots if the model documents that format.",
+            "Do not infer isolated fluid sealing from a fixed divider or perimeter seal.",
+            "Verify actual dimensions and complete lid/seal care."
+          ],
+          "reference": {
+            "label": "Manufacturer container dimensions and compartments",
+            "url": "https://black-blum.com/products/stainless-steel-box?country=GB&currency=GBP&variant=41202451513426"
+          }
+        },
+        {
+          "heading": "Glass, steel and lid heating limits",
+          "body": "Choose the exact container body and lid material, and follow maker instructions and appliance compatibility. Ordinary stainless steel is not for microwaves. Even glass may have lid/thermal-shock restrictions; follow exact freezer-to-oven instructions.",
+          "points": [
+            "Never microwave ordinary steel or a metal lid.",
+            "Check oven lid restrictions and avoid sudden temperature changes.",
+            "Clean removable seals and lids according to maker; no food storage duration or hygiene outcome claim."
+          ],
+          "reference": {
+            "label": "Exact manufacturer heating and care guidance",
+            "url": "https://black-blum.com/products/glass-lunch-bowl"
           }
         }
       ],
@@ -66883,6 +67740,74 @@
           "sourceNote": "Regional manufacturer model specification checked 2026-12-31; no hands-on test, leak test or storage-safety test.",
           "availabilityNote": "Amazon UK exact-model search only; no verified direct listing. Confirm model, count, lid, local seller, instructions and current product safety notices.",
           "uk_identifier": "Pyrex Cook & Go 281PG00 0.8L Rectangular Glass Lunchbox"
+        },
+        {
+          "name": "Black and Blum Stainless Steel Lunch Box Large 1L",
+          "bestFor": "Cold-carry steel with removable divider",
+          "pros": [
+            "1L,20×14×6 cm, steel fork and adjustable divider",
+            "Perimeter silicone vacuum closure and strap, maker freezer permitted; body dishwasher"
+          ],
+          "cons": [
+            "Outer seal not proof of independently sealed compartments; ordinary metal never microwave",
+            "Maker oven permission for base/divider only, not lid; lid/strap handwash"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://black-blum.com/products/stainless-steel-box?country=GB&currency=GBP&variant=41202451513426",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black and Blum Stainless Steel Lunch Box Large 1L UK"
+        },
+        {
+          "name": "Black and Blum Stainless Steel Bento Box 2x500ml",
+          "bestFor": "Two independently lidded stacked steel containers",
+          "pros": [
+            "2×500mL,18.5×9.7×12 cm stack, concealed fork",
+            "Maker steel bowl/divider/seals dishwasher; bamboo components/lids handwash, freezer approved"
+          ],
+          "cons": [
+            "Ordinary stainless steel never microwave; no oven permission inferred",
+            "Separate lids not an independent leak test; verify exact use/cleaning"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://black-blum.com/products/bento-box?variant=4109029277737",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black and Blum Stainless Steel Bento Box 2x500ml UK"
+        },
+        {
+          "name": "Black and Blum Stack Nest Glass Mixed Set 4",
+          "bestFor": "Four individually lidded borosilicate nesting containers",
+          "pros": [
+            "380/600/900/1200mL, independently lidded, stacks and nests",
+            "Maker glass body oven/air fryer and microwave with lid unlocked under instructions, freezer permitted"
+          ],
+          "cons": [
+            "No lid in oven; defrost before oven and avoid sudden temperature changes",
+            "Confirm exact compatible size lids and care; no temperature retention guarantee"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://black-blum.com/products/stack-nest-glass-food-containers-mixed-set-of-4",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black and Blum Stack Nest Glass Mixed Set 4 UK"
+        },
+        {
+          "name": "Black and Blum Glass Lunch Bowl 750ml",
+          "bestFor": "Single-compartment glass with separate protective base",
+          "pros": [
+            "750mL,14×14×8 cm, borosilicate glass and wood-fibre base, stainless steel lid",
+            "Maker glass/base microwave excluding metal lid; glass only in oven"
+          ],
+          "cons": [
+            "Remove steel lid before microwave, no metal microwave recommendation",
+            "Cool naturally and avoid thermal shock; no tested leak or durability guarantee"
+          ],
+          "verdict": "Check exact container and lid instructions and appliance compatibility, avoid thermal shock, use the stated heating/care limits only. No tested leak, food-storage duration, temperature retention or health guarantee.",
+          "source": "https://black-blum.com/products/glass-lunch-bowl",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black and Blum Glass Lunch Bowl 750ml UK"
         }
       ],
       "faqs": [
@@ -66897,6 +67822,14 @@
         {
           "question": "Do airtight containers extend safe refrigerator storage?",
           "answer": "No. Follow the appropriate food-specific cold-storage time and temperature guidance; freeze surplus portions if needed."
+        },
+        {
+          "question": "Does a divided lunch box stop liquids mixing?",
+          "answer": "Not necessarily. Some products use perimeter seals or physical dividers rather than independently sealed compartments. Check the exact maker design; no tested leakproof guarantee."
+        },
+        {
+          "question": "Can the stainless lid of a glass lunch bowl go in the microwave?",
+          "answer": "No. Black+Blum Glass Lunch Bowl uses a stainless lid that must be removed for microwave heating. Only the exact glass component is permitted in an oven according to maker guidance."
         }
       ]
     },
@@ -110651,6 +111584,817 @@
         {
           "question": "Does a nominal 9 cm lens case have 9 cm usable internal space?",
           "answer": "Not always. Lowepro 9×16 lists internal8.5×8×16 cm. Check actual manufacturer dimensions and the equipment including accessories."
+        }
+      ]
+    },
+    {
+      "slug": "merv-13-hvac-furnace-filters-us",
+      "title": "Best MERV 13 HVAC and Furnace Filters US: 1-Inch, Deep Media and Exact Cabinet Fit",
+      "category": "Home Climate",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eleven US forced-air filter and cabinet-specific replacement options by nominal versus actual size, 1-inch versus deep media, MERV label and manufacturer-approved cabinet/airflow compatibility.",
+      "seoTitle": "Best MERV 13 HVAC and Furnace Filters US: 1-Inch, Deep Media and Exact Cabinet Fit",
+      "seoDescription": "Compare MERV 13 HVAC and furnace filters by actual size, 1-inch/deep media, exact cabinet and replacement kit fit; verify system airflow compatibility.",
+      "introduction": "A central forced-air HVAC filter is a different purchase from a portable room air cleaner. Begin with the actual existing filter frame, cabinet manufacturer/model and allowed filter efficiency/pressure drop. A nominal 20×25×1 filter is not necessarily that exact physical size. The US EPA advises considering MERV13 or the highest level the system fan and filter slot can accommodate; have a qualified HVAC professional confirm compatibility. Do not infer a universal upgrade or medical benefit.",
+      "buyingChecklist": [
+        "Identify the exact existing filter and cabinet, actual frame dimensions and manufacturer-supported part series.",
+        "Check actual width, length and depth, not only nominal size; do not crush, bend, force or bypass the filter.",
+        "Confirm allowed MERV rating and pressure-drop/airflow requirements at the actual system operating conditions with qualified HVAC support.",
+        "Distinguish one-inch slot filters, proprietary deep media cabinets and manufacturer-specific upgrade rails; do not modify equipment yourself.",
+        "Follow the exact manufacturer replacement and care schedule; a filter does not establish whole-room clinical or contaminant outcomes."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Nominal size versus actual frame dimensions",
+          "body": "Filterbuy 16×25×1 lists actual15.5×24.5×0.75 inches; the 20×25×1 option lists19.5×24.5×0.75. Resideo FC200E1037/U is a 20×25 deep media part with stated 4-3/8 inch depth. Nominal width/length and a generic 4-inch label are not enough.",
+          "points": [
+            "Use complete cabinet and existing filter measurements and exact part information.",
+            "Never force an ill-fitting filter or leave unapproved bypass gaps.",
+            "A one-inch return grille cannot be assumed to take deep-media filters."
+          ],
+          "reference": {
+            "label": "Filterbuy exact nominal/actual dimensions",
+            "url": "https://filterbuy.com/air-filters/16x25x1/merv-13/"
+          }
+        },
+        {
+          "heading": "MERV 13, system pressure drop and cabinet compatibility",
+          "body": "EPA guidance notes that filter efficiency choices must respect the system fan and slot. Resideo F100/F200 supported replacement filters and AprilAire proprietary cabinet kits have distinct fit requirements. Compare manufacturer documents and have a qualified HVAC professional determine allowable pressure drop and airflow; no universal higher-MERV recommendation.",
+          "points": [
+            "Filter effectiveness label differs from installed airflow and operating time.",
+            "Follow manufacturer replacement schedules and professional advice.",
+            "Do not alter cabinet, fan or wiring to force a filter fit."
+          ],
+          "reference": {
+            "label": "EPA guidance on central filters",
+            "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+          }
+        },
+        {
+          "heading": "AprilAire model-specific transitions, not generic interchange",
+          "body": "AprilAire identifies UK213, UK313 and UK413 as US product identifiers for replacement filters plus specific one-time upgrade rails replacing sunsetting models. Some older cabinets require different manufacturer kits. This guide identifies parts rather than providing installation or modification instructions.",
+          "points": [
+            "Check cabinet model and whether any previous manufacturer upgrade is present.",
+            "Ask qualified installer/manufacturer for exact eligible configuration.",
+            "MERV rating alone does not establish fit or system capacity."
+          ],
+          "reference": {
+            "label": "AprilAire UK413 exact compatibility caveats",
+            "url": "https://shop.aprilaire.com/products/aprilaire-uk413-upgrade-kit"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Filterbuy 16x25x1 MERV 13 Pleated HVAC Filter",
+          "bestFor": "Nominal one-inch rectangular filter",
+          "pros": [
+            "Nominal16×25×1 inch; maker actual15.5×24.5×0.75 inch",
+            "Pleated MERV13 rated media"
+          ],
+          "cons": [
+            "Nominal size differs from actual; verify cabinet fit",
+            "Check allowed airflow and MERV before upgrading"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://filterbuy.com/air-filters/16x25x1/merv-13/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Filterbuy 16x25x1 MERV 13 Pleated HVAC Filter US"
+        },
+        {
+          "name": "Filterbuy 20x25x1 MERV 13 Pleated HVAC Filter",
+          "bestFor": "Different one-inch slot footprint",
+          "pros": [
+            "Nominal20×25×1 inch; actual19.5×24.5×0.75 inch",
+            "Pleated MERV13 rated media"
+          ],
+          "cons": [
+            "Do not substitute based only on same thickness",
+            "Check actual dimensions and system limitations"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://filterbuy.com/air-filters/20x25x1/merv-13/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Filterbuy 20x25x1 MERV 13 Pleated HVAC Filter US"
+        },
+        {
+          "name": "Filterbuy 20x20x1 MERV 13 Pleated HVAC Filter",
+          "bestFor": "Square nominal one-inch filter",
+          "pros": [
+            "Nominal20×20×1 inch; actual19.5×19.5×0.75 inch",
+            "Pleated MERV13 rated media"
+          ],
+          "cons": [
+            "No universal return-grille compatibility",
+            "Verify airflow and acceptable filter pressure drop with exact system"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://filterbuy.com/air-filters/20x20x1/merv-13/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Filterbuy 20x20x1 MERV 13 Pleated HVAC Filter US"
+        },
+        {
+          "name": "Resideo FC200E1037 U MERV 13 Charged Media Filter",
+          "bestFor": "Deep media filter for compatible 20x25 cabinet",
+          "pros": [
+            "20×25×4-3/8 inch stated size; MERV13 model FC200E1037/U",
+            "Manufacturer lists compatible F100/F200 media air cleaners"
+          ],
+          "cons": [
+            "Not a one-inch filter and not every nominal 4-inch housing",
+            "Check actual cabinet model and fit; no assumed airflow or performance"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://www.resideo.com/us/en/pro/products/air/air-quality-solutions/filtration/air-cleaner-filters/20-in-x-25-in-merv-13-charged-media-filter-fc200e1037-u/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Technical source https://customer.resideo.com/en-US/Pages/Product.aspx?cat=HonECC+Catalog&pid=FC200E1037%2FU",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Resideo FC200E1037 U MERV 13 Charged Media Filter US"
+        },
+        {
+          "name": "Resideo FC200E1029 U MERV 13 Charged Media Filter",
+          "bestFor": "Deep media different footprint",
+          "pros": [
+            "16×25×4-3/8 inch maker size, MERV13",
+            "Exact FC200E1029/U part"
+          ],
+          "cons": [
+            "Check approved cabinet and model; not universally interchangeable",
+            "Do not squeeze into incompatible slot or assume fan compatibility"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://customer.resideo.com/en-US/Pages/Product.aspx?asc=1&cat=HonECC+Catalog&category=FC200E&catpath=1.2.9.2.4.1&pid=FC200E1029%2FU",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Resideo FC200E1029 U MERV 13 Charged Media Filter US"
+        },
+        {
+          "name": "Resideo FC200E1011 U MERV 13 Charged Media Filter",
+          "bestFor": "Square deep-media filter choice",
+          "pros": [
+            "20×20×4-3/8 inch stated size, MERV13",
+            "Exact FC200E1011/U part and manufacturer catalog"
+          ],
+          "cons": [
+            "Check full cabinet model and housing depth",
+            "Not a portable purifier filter; no air-quality outcome guarantee"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://customer.resideo.com/en-US/Pages/Product.aspx?asc=1&cat=HonECC+Catalog&category=FC200E&catpath=1.2.9.2.4.1&pid=FC200E1011%2FU&rank=1&v1=Sort.1.Product.Rank",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Resideo FC200E1011 U MERV 13 Charged Media Filter US"
+        },
+        {
+          "name": "AprilAire UK213 MERV 13 TriPure Filter Upgrade Rails Kit",
+          "bestFor": "Manufacturer-documented transition from sunsetting 213 model",
+          "pros": [
+            "Manufacturer lists nominal20×25×3 inch filter and one-time rails",
+            "Exact US product model UK213 replaces existing 213 in compatible cabinets"
+          ],
+          "cons": [
+            "UK is part number prefix, not UK-market appliance",
+            "Upgrade rail/cabinet eligibility must be confirmed by manufacturer or qualified HVAC professional; no modification procedure"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://shop.aprilaire.com/products/aprilaire-uk213-upgrade-kit",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AprilAire UK213 MERV 13 TriPure Filter Upgrade Rails Kit US"
+        },
+        {
+          "name": "AprilAire UK313 MERV 13 Filter Upgrade Rails Kit",
+          "bestFor": "Exact replacement path for compatible 313 cabinet",
+          "pros": [
+            "Manufacturer 3-inch MERV13 filter and one-time upgrade rails",
+            "US model UK313 replaces sunsetting 313"
+          ],
+          "cons": [
+            "Confirm precise cabinet and configured rail state before purchase",
+            "Not generic one-inch or four-inch media replacement"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://shop.aprilaire.com/products/aprilaire-uk313-upgrade-kit",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AprilAire UK313 MERV 13 Filter Upgrade Rails Kit US"
+        },
+        {
+          "name": "AprilAire UK413 MERV 13 Filter Upgrade Rails Kit",
+          "bestFor": "Separate manufacturer conversion path for compatible 413 cabinets",
+          "pros": [
+            "New 3-inch MERV13 filter with one-time rails, maker replaces sunsetting413",
+            "Certain compatible 4-inch and upgraded 6-inch cabinets documented"
+          ],
+          "cons": [
+            "Not an unmodified six-inch universal replacement; maker lists different kit for unconverted cabinets",
+            "Have professional confirm exact cabinet and manufacturer-authorized path"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://shop.aprilaire.com/products/aprilaire-uk413-upgrade-kit",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AprilAire UK413 MERV 13 Filter Upgrade Rails Kit US"
+        },
+        {
+          "name": "Filtrete MPR 1900 MERV 13 16x25x1 Air Filter",
+          "bestFor": "Manufacturer-listed nominal 1-inch MERV13 option",
+          "pros": [
+            "MPR1900 and MERV13 explicitly listed by 3M",
+            "16×25×1 inch nominal size in maker family"
+          ],
+          "cons": [
+            "Actual individual SKU dimensions and cabinet fit require confirmation",
+            "MPR proprietary rating is not a separate universal MERV conversion; check permitted pressure drop"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://www.3m.com/3M/en_US/p/d/b00039899/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Filtrete MPR 1900 MERV 13 16x25x1 Air Filter US"
+        },
+        {
+          "name": "Filtrete MPR 1900 MERV 13 20x25 4-inch Slim Air Filter",
+          "bestFor": "Maker-listed deep-media size family distinct from standard 1 inch",
+          "pros": [
+            "Manufacturer lists 4 slim and larger depth options, nominal20×25 variant",
+            "MPR1900 and MERV13 explicitly documented"
+          ],
+          "cons": [
+            "Exact thickness, cabinet and part revision must be checked; not interchangeable with Resideo 4-3/8 inch",
+            "No guaranteed pressure drop, filter lifetime or air quality effect"
+          ],
+          "verdict": "Confirm exact filter cabinet, actual dimensions, manufacturer-permitted MERV and pressure-drop/airflow compatibility with qualified HVAC professional. Do not bend, crush, alter, bypass or force a filter. No medical or room air-quality outcome guarantee.",
+          "source": "https://www.3m.com/3M/en_US/p/d/b5005572007/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Filtrete MPR 1900 MERV 13 20x25 4-inch Slim Air Filter US"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a MERV 13 filter compatible with every furnace or HVAC system?",
+          "answer": "No. EPA recommends considering MERV 13 or as high as the fan and filter slot can accommodate. Have the actual system manufacturer or qualified HVAC professional confirm size and pressure-drop/airflow limits."
+        },
+        {
+          "question": "Does a 20×25×1 filter actually measure exactly 20×25×1 inches?",
+          "answer": "Not always. Filterbuy lists its actual dimensions as 19.5×24.5×0.75 inches. Check your own model and current filter dimensions."
+        },
+        {
+          "question": "Can all nominal four-inch media filters fit the same cabinet?",
+          "answer": "No. Exact thickness and cabinet frame differ between manufacturers and model series. Confirm the exact compatible part."
+        },
+        {
+          "question": "Does the AprilAire UK model prefix mean it is for Britain?",
+          "answer": "No. UK213, UK313 and UK413 are specific AprilAire part/kit names in the US manufacturer catalogue. Confirm exact US system compatibility."
+        }
+      ]
+    },
+    {
+      "slug": "under-desk-cable-management-us-uk",
+      "title": "Best Under-Desk Cable Management US & UK: Clamp Trays, J Channels and Sleeves",
+      "category": "Home Office",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eleven under-desk cable organisers by clamp versus approved screw mounting, actual desk thickness, tray dimensions, rated load, open basket or mesh, and standing desk movement clearance.",
+      "seoTitle": "Best Under-Desk Cable Management US & UK: Clamp Trays, J Channels and Sleeves",
+      "seoDescription": "Choose under-desk cable trays, clamp baskets, mesh and cable spines by compatible desk thickness, tray size, load rating and movement/ventilation clearance.",
+      "introduction": "A cable tray is a physical organizer, not an electrical distribution or surge-protection device. Begin with your desk material, edge shape and underside braces, then measure the actual space, adapter size, cord routing and connector access. Compare no-drill clamps with manufacturer-approved mounted baskets. For adjustable desks allow complete movement and avoid pinch points; follow the desk and organizer manuals.",
+      "buyingChecklist": [
+        "Measure desk edge thickness, underside braces, clamp/fastener approval and full sit/stand movement range.",
+        "Choose clamp, approved mounted tray, open J-channel or separate vertical spine; match actual dimensions and access.",
+        "Check total tray load including power strips and adapters, and manufacturer-approved desk strength and attachment.",
+        "Keep adapter ventilation, access and undamaged cord slack; do not overload outlets, pinch cords, modify wiring or daisy-chain power strips.",
+        "Verify regional part code, supplied hardware and exact desk compatibility; no damage-free, trip-prevention or safety guarantee."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Clamp versus approved screw-on tray",
+          "body": "IKEA FORSASONG 005.731.88 lists 1.2–4 cm clamp thickness and 3 kg under specified conditions. StarTech CALB adjusts length to0.8/1/1.2m with up to50mm desk thickness; VIVO DESK-AC16F-C specifies0.4–2 inch. A screw-mounted organizer such as StarTech S1MB requires an appropriate wooden desktop with at least20mm thickness.",
+          "points": [
+            "Check actual edge shape, material, frame clearance and manufacturer instructions.",
+            "Do not drill into an unknown or unsupported surface, or install on glass unless expressly approved.",
+            "Use rated tray load and suitable desk attachment, not assumed universal fit."
+          ],
+          "reference": {
+            "label": "StarTech exact adjustable clamp model",
+            "url": "https://www.startech.com/en-us/products/calb-desk-cable-tray"
+          }
+        },
+        {
+          "heading": "Basket, mesh and J-channel dimensions",
+          "body": "StarTech UDCMTRAY is a 600×114×76mm open J-channel, S1MB is a wider open basket, and S2MB has two sections. VIVO AC16-2C provides deep trays, and Humanscale NeatTech has a small 38-inch option. The tray exterior may not equal usable clearance for connector plugs or power adapters.",
+          "points": [
+            "Measure actual plugs, cords and adapters including connector clearance.",
+            "Keep necessary ventilation and access; do not enclose hot devices against maker instructions.",
+            "Tray weight rating does not establish electrical or surge protection."
+          ],
+          "reference": {
+            "label": "StarTech J channel exact dimensions",
+            "url": "https://www.startech.com/en-us/products/udcmtray"
+          }
+        },
+        {
+          "heading": "Adjustable desk movement and separate vertical cable route",
+          "body": "StarTech CMVBMOD provides a modular vertical route; it is distinct from a horizontal basket. A standing desk changes floor-to-desktop cord length across its travel. Check that actual cords remain undamaged, accessible and free of sharp bends or pinching throughout the full range per desk manual.",
+          "points": [
+            "Use only suitable cables/approved length; never modify mains wiring or daisy-chain outlets.",
+            "Check clearance around knees, crossbars and monitor arms.",
+            "If equipment or installation requires qualified support, follow exact local safety guidance."
+          ],
+          "reference": {
+            "label": "StarTech cable spine specifications",
+            "url": "https://www.startech.com/en-us/products/cmvbmod"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "IKEA FORSASONG 005.731.88 white cable tray 38cm",
+          "bestFor": "Small clamp-on mesh tray for suitable desk edge",
+          "pros": [
+            "Maker UK width/length38 cm; max3kg; supported surface1.2–4cm thick",
+            "Clamp attachment and included touch-and-close fastenings"
+          ],
+          "cons": [
+            "Check actual edge clearance and finish; no damage-free guarantee",
+            "Not universal for desks with edge frames or monitor clamps"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.ikea.com/us/en/p/foersaesong-cable-management-tray-white-00573188/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.ikea.com/gb/en/p/foersaesong-cable-management-tray-white-00573188/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "IKEA FORSASONG 005.731.88 white cable tray 38cm US",
+          "uk_identifier": "IKEA FORSASONG 005.731.88 white cable tray 38cm UK"
+        },
+        {
+          "name": "IKEA SIGNUM 302.002.53 Horizontal Cable Trunking",
+          "bestFor": "Longer screw-mounted open horizontal organiser",
+          "pros": [
+            "70×16×5 cm maker dimensions",
+            "Open wire tray mounted beneath suitable tabletop"
+          ],
+          "cons": [
+            "Check maker approved desk material and fixing method",
+            "No guarantee for all desktop construction; do not drill unsupported or glass furniture"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.ikea.com/gb/en/p/signum-cable-trunking-horizontal-silver-colour-30200253/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IKEA SIGNUM 302.002.53 Horizontal Cable Trunking UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech CALB-DESK-CABLE-TRAY adjustable clamp cable tray",
+          "bestFor": "Length-adjustable clamp tray with multiple settings",
+          "pros": [
+            "0.8/1/1.2 m lengths,105mm width",
+            "Clamp for supported desks up to50mm thick; padded contact points"
+          ],
+          "cons": [
+            "Check actual top edge/profile, braces and load instructions",
+            "No assumed damage-free mounting or standing range clearance"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.startech.com/en-us/products/calb-desk-cable-tray",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/calb-desk-cable-tray",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech CALB-DESK-CABLE-TRAY adjustable clamp cable tray US",
+          "uk_identifier": "StarTech CALB-DESK-CABLE-TRAY adjustable clamp cable tray UK"
+        },
+        {
+          "name": "StarTech S1MB-DESK-CABLE-TRAY open wire basket",
+          "bestFor": "Screw-on open basket for compatible wooden desk",
+          "pros": [
+            "615×132.5×130mm stated dimensions",
+            "Maker up to5kg per tray; wood desk minimum20mm thickness"
+          ],
+          "cons": [
+            "Requires suitable furniture and approved mounting; no drilling guidance",
+            "Tray rating not guarantee of furniture strength, electrical or heat protection"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.startech.com/en-us/products/s1mb-desk-cable-tray",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/s1mb-desk-cable-tray",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech S1MB-DESK-CABLE-TRAY open wire basket US",
+          "uk_identifier": "StarTech S1MB-DESK-CABLE-TRAY open wire basket UK"
+        },
+        {
+          "name": "StarTech S2MB-DESK-CABLE-TRAY two pack slotted tray",
+          "bestFor": "Two separate screw-mounted slotted organiser sections",
+          "pros": [
+            "Two530mm trays, combined1060mm length; each110mm wide and130mm deep",
+            "Maker up to5kg each and powder-coated steel"
+          ],
+          "cons": [
+            "Two tray ratings do not approve a combined point load on desk",
+            "Verify actual desk material, approved mounting and cable clearance"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.startech.com/en-us/products/s2mb-desk-cable-tray",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/s2mb-desk-cable-tray",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech S2MB-DESK-CABLE-TRAY two pack slotted tray US",
+          "uk_identifier": "StarTech S2MB-DESK-CABLE-TRAY two pack slotted tray UK"
+        },
+        {
+          "name": "StarTech UDCMTRAY J Channel cable tray",
+          "bestFor": "Open low-profile J-channel route",
+          "pros": [
+            "23.6×4.5×3 in L/D/H, approx600×114×76mm",
+            "Open channel with pass-through access and screw-mount format"
+          ],
+          "cons": [
+            "Check adapter dimensions and accessible plug clearance",
+            "No guarantee of compatibility with every adjustable desk or surface"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.startech.com/en-us/products/udcmtray",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/udcmtray",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech UDCMTRAY J Channel cable tray US",
+          "uk_identifier": "StarTech UDCMTRAY J Channel cable tray UK"
+        },
+        {
+          "name": "StarTech CMVBMOD modular cable management spine",
+          "bestFor": "Separate vertical route between desk and floor",
+          "pros": [
+            "Maker1.3m height; modular linked segments and four cable channels",
+            "Plastic and steel, underside mounting plate"
+          ],
+          "cons": [
+            "Not an under-desk basket or floor electrical cable protector",
+            "Check full movement range, cord length and suitable mounting; no electrical wiring changes"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.startech.com/en-us/products/cmvbmod",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/cmvbmod",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech CMVBMOD modular cable management spine US",
+          "uk_identifier": "StarTech CMVBMOD modular cable management spine UK"
+        },
+        {
+          "name": "Humanscale NeatTech Small 38-inch Cable Management Basket",
+          "bestFor": "Mesh basket for suitable fixed or height-adjustable desk",
+          "pros": [
+            "Maker38 in/965mm long,4.5 in deep and4 in wide",
+            "Mesh/available textile options, cable ties, maker US support up to10lb/4.5kg"
+          ],
+          "cons": [
+            "Check exact regional configuration and mount; regional size text differs for other sizes",
+            "No assumed compatibility with every desktop or adapter temperature"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://www.humanscale.com/products/neattech-small-configurator.cfm",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://uk.humanscale.com/products/cable_management/neattech-system",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Humanscale NeatTech Small 38-inch Cable Management Basket US",
+          "uk_identifier": "Humanscale NeatTech Small 38-inch Cable Management Basket UK"
+        },
+        {
+          "name": "VIVO DESK-AC16F-C Clamp-on Fabric Cable Management Tray",
+          "bestFor": "Compact fabric clamp tray with adjustable drop",
+          "pros": [
+            "15.7×5.5×5 in; Oxford fabric, maker up to11lb",
+            "Clamps to suitable0.4–2 inch desk edge, two drop settings"
+          ],
+          "cons": [
+            "Keep device ventilation and actual clearance in view",
+            "No guarantee of material fire protection or damage-free use"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://vivo-us.com/collections/accessories-1/products/desk-ac16f-c",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-AC16F-C Clamp-on Fabric Cable Management Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-AC36MH Clamp-on Mesh Cable Management",
+          "bestFor": "Wider mesh net and broader clamp range",
+          "pros": [
+            "36.4×14.5 in maker product dimensions",
+            "Clamp-compatible desktop thickness0.6–2.8in; mesh net"
+          ],
+          "cons": [
+            "Net width does not establish fitted load or usable adapter depth; follow maker instructions",
+            "No sag, cooling or electrical safety guarantee"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://vivo-us.com/collections/cable-management/products/desk-ac36mh",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-AC36MH Clamp-on Mesh Cable Management US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO DESK-AC16-2C Extra Deep Cable Management Tray 2 Pack",
+          "bestFor": "Deep dual screw-on metal trays",
+          "pros": [
+            "17×6×5.8 in stated dimensions each",
+            "Manufacturer wood or particleboard/MDF installation scope"
+          ],
+          "cons": [
+            "Confirm desktop thickness and exact fasteners with maker; no generic drilling recommendation",
+            "No guarantee of safety for overloaded power strips or adapter temperatures"
+          ],
+          "verdict": "Confirm exact desk edge/thickness, approved mounting, tray load including adapters, full movement clearance and device ventilation. Keep cords undamaged, accessible and free from pinching; no wiring, daisy chaining or electrical safety guarantees.",
+          "source": "https://vivo-us.com/products/desk-ac16-2c?variant=49879685857556",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO DESK-AC16-2C Extra Deep Cable Management Tray 2 Pack US",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will any clamp-on cable tray fit a glass desk?",
+          "answer": "No. Check explicit maker material, clamp thickness, edge and load requirements for both desk and tray. Do not use a mount on unsupported glass or furniture."
+        },
+        {
+          "question": "Does an under-desk cable tray provide surge protection?",
+          "answer": "No. It is a physical organizer. Any electrical devices inside must separately meet manufacturer and local safety requirements, without overloading or daisy chaining."
+        },
+        {
+          "question": "Can I use a cable tray with a height-adjustable desk?",
+          "answer": "Only with compatible mounting and enough clearance for cords through the entire desk travel. Follow the desk/organizer instructions and avoid pinching or stretching."
+        },
+        {
+          "question": "Should I compare the length or the actual width of a tray for a power strip?",
+          "answer": "Compare all dimensions and connector clearance as well as the total rated tray load and ventilation required by connected equipment."
+        }
+      ]
+    },
+    {
+      "slug": "under-desk-keyboard-trays-us-uk",
+      "title": "Best Under-Desk Keyboard Trays US & UK: Clamp, Track, Corner and Adjustable Fit",
+      "category": "Home Office",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten keyboard/mouse under-desk trays by measured platform and clamp width, desk thickness, approved mounting, weight rating, drop/swing/track access and clearance.",
+      "seoTitle": "Best Under-Desk Keyboard Trays US & UK: Clamp, Track, Corner and Adjustable Fit",
+      "seoDescription": "Choose an under-desk keyboard tray by clamp or track mount, actual desktop thickness, platform width, weight limits, adjustable drop and corner compatibility.",
+      "introduction": "An under-desk keyboard tray is different from a desktop riser, wrist rest or cable tray. Select by actual keyboard and mouse footprint, total device weight, desk material and edge or underside clearance. Clamp-on and track mounts have distinct requirements; check complete movement, knees/chair space, cable slack and approved mounting. No medical, ergonomic health or injury-prevention claims are made.",
+      "buyingChecklist": [
+        "Measure actual keyboard and mouse including usable mouse space; compare platform size and outer clamp width.",
+        "Check desk thickness, edge profile, underside braces, surface material and maker-approved mounting and required clear space.",
+        "Choose clamp-on, adjustable split width, swinging platform, track mount or corner configuration according to actual setup.",
+        "Check total device weight versus stated rating; avoid leaning on tray or adding unsupported accessories.",
+        "Verify full movement and storage clearance including tall mouse, chair/knees, cables and monitor-arm mounts; follow manufacturer instructions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "No-drill clamp and thicker desktop ranges",
+          "body": "StarTech KEYBOARD-TRAY-CLAMP1 lists max58.4mm desktop, VIVO KB05HT and KBST1 list0.5–3.4in, and Mount-It MI-7180 states max1.77in flat edge and12in free underside. Clamps add to outer width, so measure actual open desktop edge.",
+          "points": [
+            "Check material, desk edge and structural limitations; never assume hollow or glass desks support a mount.",
+            "Do not exceed documented load or lean on tray.",
+            "Verify cable and knee clearance through movement."
+          ],
+          "reference": {
+            "label": "StarTech exact clamp model specs",
+            "url": "https://www.startech.com/en-us/products/keyboard-tray-clamp1"
+          }
+        },
+        {
+          "heading": "Under-desk track, height range and mounting constraints",
+          "body": "StarTech KBTRAYADJ and KBTRAYADJ2 are track designs with 670×255mm platform and2kg rating. KBTRAYADJ2 requires a750×147mm clear mounting surface and at least20mm desktop thickness; maker calls for certified professional mounting. Ergotron 97-582-009 requires approved screw attachment even in the front-clamp option; not entirely no-drill.",
+          "points": [
+            "Do not drill into unknown or unsupported furniture; seek professional mounting where required.",
+            "Check actual height, swivel, tilt and storage range, not just platform width.",
+            "Make sure devices and cables stay within maker load and movement conditions."
+          ],
+          "reference": {
+            "label": "StarTech exact track clearance",
+            "url": "https://www.startech.com/en-us/products/kbtrayadj2"
+          }
+        },
+        {
+          "heading": "Adjustable width, swing and corner desk fit",
+          "body": "VIVO KBST1 adjusts its split platform 22.5–30×11in; KB08V offers12 swing-height positions; KB03B-C uses a corner connector for compatible L-shaped desks. Layout features do not guarantee fit or comfort for individuals.",
+          "points": [
+            "Measure total extended clamp width and chair/knee clearance.",
+            "Check L-shaped geometry, corner plate compatibility and underside braces.",
+            "Measure keyboard, mouse height and cable slack before selecting."
+          ],
+          "reference": {
+            "label": "VIVO exact width-adjustable model",
+            "url": "https://vivo-us.com/products/mount-kbst1"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "StarTech KEYBOARD-TRAY-CLAMP1 Adjustable Under Desk Keyboard Holder",
+          "bestFor": "No-drill clamp tray with three height settings",
+          "pros": [
+            "Platform700×310mm, maker rated12kg load, max desktop thickness58.4mm",
+            "Three drop positions3.9/4.7/5.5in,216mm extension"
+          ],
+          "cons": [
+            "Confirm actual flat edge, frame/clamp clearance and approved material",
+            "Tray load does not establish desktop strength; do not lean on tray"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://www.startech.com/en-us/products/keyboard-tray-clamp1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/keyboard-tray-clamp1",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech KEYBOARD-TRAY-CLAMP1 Adjustable Under Desk Keyboard Holder US",
+          "uk_identifier": "StarTech KEYBOARD-TRAY-CLAMP1 Adjustable Under Desk Keyboard Holder UK"
+        },
+        {
+          "name": "StarTech KBTRAYADJ Under Desk Keyboard Tray",
+          "bestFor": "Track-mounted adjustable platform",
+          "pros": [
+            "670×255mm platform, maker2kg rating",
+            "170mm height adjustment, tilt±15°, swivel±20°"
+          ],
+          "cons": [
+            "Approved underdesk track needs desk material and unobstructed mounting space; review manual",
+            "No universal thickness assumption or health benefit"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://www.startech.com/en-us/products/kbtrayadj",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/kbtrayadj",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech KBTRAYADJ Under Desk Keyboard Tray US",
+          "uk_identifier": "StarTech KBTRAYADJ Under Desk Keyboard Tray UK"
+        },
+        {
+          "name": "StarTech KBTRAYADJ2 Under Desk Keyboard Tray",
+          "bestFor": "Track mount with larger height and swivel range",
+          "pros": [
+            "670×255mm,2kg load; requires750×147mm clear mounting surface and at least20mm desktop thickness",
+            "340mm height range, +15/−13° tilt, ±180° below desk swivel, spring assisted"
+          ],
+          "cons": [
+            "Manufacturer calls for certified professional mounting per local guidelines",
+            "Check actual movement and knee clearance; no generic drilling instruction"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://www.startech.com/en-us/products/kbtrayadj2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.startech.com/en-gb/products/kbtrayadj2",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech KBTRAYADJ2 Under Desk Keyboard Tray US",
+          "uk_identifier": "StarTech KBTRAYADJ2 Under Desk Keyboard Tray UK"
+        },
+        {
+          "name": "Ergotron Neo-Flex Underdesk Keyboard Arm 97-582-009",
+          "bestFor": "Approved front clamp plus screw or four-screw mount",
+          "pros": [
+            "683×226mm platform,1.4kg maker rating",
+            "19–38mm work surface; maker approved front-clamp-plus-single-screw or four-screw mounting"
+          ],
+          "cons": [
+            "Not fully no-drill; use only approved desk/material",
+            "Measure track movement and attached devices; no injury-reduction claim"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://www.ergotron.com/en-gb/products/product-details/97-582",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker PDF https://media.ergotron.com/reserved/resources/05-107-ea-orig.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ergotron Neo-Flex Underdesk Keyboard Arm 97-582-009 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "VIVO MOUNT-KB05HT Clamp On Keyboard Tray",
+          "bestFor": "Thicker desktop clamp range with fixed height/tilt settings",
+          "pros": [
+            "26.8×11in tray,34in including clamps",
+            "Manufacturer0.5–3.4in desk fit and11lb rated, swiveling C-clamps"
+          ],
+          "cons": [
+            "Clamps add to total width, verify edge and nearby mount clearance",
+            "Check exact load and storage movement; do not lean on platform"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://vivo-us.com/products/mount-kb05ht",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO MOUNT-KB05HT Clamp On Keyboard Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO MOUNT-KBST1 Width Adjustable Keyboard Tray",
+          "bestFor": "Split width-adjustable platform with drop adjustment",
+          "pros": [
+            "22.5–30×11in platform,28.5–36in including clamps",
+            "0.5–3.4in desktop range,11lb rating,2–6.8in drop"
+          ],
+          "cons": [
+            "Measure usable platform at chosen setting and total clamp width",
+            "Check clearance and desk material rather than assuming every desk fit"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://vivo-us.com/products/mount-kbst1",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO MOUNT-KBST1 Width Adjustable Keyboard Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO MOUNT-KB08V Swinging Keyboard Tray",
+          "bestFor": "Swing-height adjustable clamp platform",
+          "pros": [
+            "26.8×11in tray,32.5in with clamps;12 positions",
+            "Max1.75in desktop,11lb rated"
+          ],
+          "cons": [
+            "Knee space and mouse clearance vary through movement",
+            "Verify approved desk edge and total device weight"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://vivo-us.com/products/mount-kb08v",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO MOUNT-KB08V Swinging Keyboard Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VIVO MOUNT-KB03B-C Corner Keyboard Tray",
+          "bestFor": "L-shaped desk corner mounting configuration",
+          "pros": [
+            "Corner connector plate intended for compatible corner desks",
+            "25×10in platform, max1.4in desktop,4.4lb,5in height range"
+          ],
+          "cons": [
+            "Not universal for every L-shaped desk geometry",
+            "Measure exact layout, braces and approved mounting; no unsupported modification"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://vivo-us.com/collections/keyboard-tray-mounts/products/mount-kb03b-c",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VIVO MOUNT-KB03B-C Corner Keyboard Tray US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Mount-It MI-7180 Clamp-On Keyboard Tray 24x11",
+          "bestFor": "Smaller clamp tray with documented underside space",
+          "pros": [
+            "24×11in platform,11lb maker rating, flat desk edge max1.77in",
+            "Maker requires at least12in free underside for mounting"
+          ],
+          "cons": [
+            "Check physical clamp width and clearance; rounded marketing1.8in differs from exact 1.77in",
+            "No guarantee against surface damage or movement interference"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://www.mount-it.com/products/clamp-on-keyboard-tray-24-x-11",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Mount-It MI-7180 Clamp-On Keyboard Tray 24x11 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Duronic DKTPX1 Under Desk Keyboard Platform",
+          "bestFor": "UK 680mm clamp-on format",
+          "pros": [
+            "680×285mm platform, maker desk thickness5–57mm clamp range",
+            "Clamp-on keyboard and mouse platform"
+          ],
+          "cons": [
+            "Load rating not confirmed in reviewed specification; ask maker before loading",
+            "Check actual usable platform and brace clearance; no no-damage claim"
+          ],
+          "verdict": "Measure keyboard and mouse, tray plus clamps/track, underside and chair/knee clearance and cable slack. Use only manufacturer-approved desk construction and mounting, total load and movement range; no medical, strain-prevention or stability guarantee.",
+          "source": "https://duronic.com/products/duronic-keyboard-platform-dktpx1-under-desk-drawer-for-keyboard-and-mouse-clamp-on-keyboard-tray-easy-assembly",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic DKTPX1 Under Desk Keyboard Platform UK",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does a clamp-on keyboard tray fit every desk?",
+          "answer": "No. Check maker-approved material, edge shape and thickness, braces and total clamp width. A maximum thickness does not establish suitability for glass, hollow or framed desktops."
+        },
+        {
+          "question": "Will a full-size keyboard and mouse fit a 24-inch tray?",
+          "answer": "Measure their actual footprint and the usable mouse space at the selected placement. Compare platform width, not outer clamp width."
+        },
+        {
+          "question": "Can I install a track tray on any desktop?",
+          "answer": "No. Check the exact track clear area, minimum thickness, material and manufacturer-approved mounting. Some require professional installation."
+        },
+        {
+          "question": "Does an adjustable keyboard tray guarantee less wrist pain?",
+          "answer": "No. Adjustment is a physical positioning feature, not a medical outcome. Select based on actual space and personal comfort, and seek suitable professional guidance for symptoms."
         }
       ]
     }
