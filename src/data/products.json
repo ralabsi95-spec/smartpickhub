@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4260,
+    "productCount": 4264,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -74316,10 +74316,10 @@
       "title": "Emergency Radios UK: FM, DAB+, Batteries and Wind-Up Charging",
       "category": "Consumer Electronics",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three UK broadcast radios by supported FM or digital bands, replaceable batteries and alternative charging.",
+      "summary": "Compare seven UK broadcast radios by FM/DAB support, rechargeable or standard AA power, supplementary hand-crank/solar, torch and exact output limitations.",
       "seoTitle": "Emergency Radios UK: FM, DAB+, Batteries and Wind-Up Charging",
       "seoDescription": "Compare UK emergency radios for local FM, DAB+, replaceable AA or AAA cells, wind-up and USB-C power. Plan for power cuts without relying on one device.",
       "introduction": "Choose a radio that can receive the stations you actually use and can run without a mains socket. A simple dry-cell FM receiver is often enough; a wind-up receiver with extra features suits a different budget and maintenance plan. UK government preparedness guidance recommends an FM radio with battery or wind-up power. These are documented regional specifications, not our own reception, charging or endurance tests. A receiver does not send a call for help or guarantee emergency updates.",
@@ -74383,6 +74383,32 @@
             "label": "UK Be Ready power-cut advice",
             "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
           }
+        },
+        {
+          "heading": "Supplementary solar/crank versus replaceable AA",
+          "body": "Roberts SolarDAB99 and Sangean MMR-88 DAB USB-C have hand-crank and solar inputs alongside rechargeable cells. Roberts Revival Uno Solar explicitly uses solar assistance during operation, not charging an empty battery; SportsDAB55 uses regular AA. UK official readiness guidance recommends a battery or wind-up FM radio, not reliance on one device.",
+          "points": [
+            "Keep compatible spare cells or approved charger, and check actual receiver reception.",
+            "Solar assistance/hand-crank is not measured runtime or full-recharge evidence.",
+            "Do not infer USA NOAA band or automated warnings from UK DAB/FM."
+          ],
+          "reference": {
+            "label": "UK government power-cut guidance",
+            "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
+          }
+        },
+        {
+          "heading": "Torch, siren and phone-charge output have separate limits",
+          "body": "SolarDAB99 includes torch/reading light and siren, while MMR-88 USB-C revision has a flashlight and USB-A5V/0.3A output. An ordinary alarm clock or siren is not automated emergency alerting; a small USB output may not recharge current phones fully.",
+          "points": [
+            "Do not rely on radio as the only warning source, light or phone power.",
+            "Verify compatible power and weather rating; IP55 is not waterproof.",
+            "Use separate official warning channels and local emergency guidance."
+          ],
+          "reference": {
+            "label": "Sangean MMR-88 DAB USB-C manual",
+            "url": "https://web.sangean.com/files/0000868_MMR-88DAB_en_manual_eu_0.pdf"
+          }
         }
       ],
       "products": [
@@ -74436,6 +74462,74 @@
           "source": "https://www.sangean.com/uk/product/mmr-99-dab-ocean-blue",
           "sourceNote": "UK manufacturer and retailer model evidence https://www.hamradio.co.uk/receivers-and-scanners/sangean-receivers/blue-mmr-99-dab; no reception or endurance test.",
           "availabilityNote": "Amazon UK exact-model search only. Confirm the regional version, exact package, seller, battery and charging accessories, recall status, stock and return terms; direct listing and price are not verified."
+        },
+        {
+          "name": "Roberts SolarDAB 99 Multi-powered Portable Radio",
+          "bestFor": "UK FM/DAB with supplementary power and lights",
+          "pros": [
+            "DAB/DAB+/FM,40 presets (20 each), built-in rechargeable battery",
+            "USB-C, solar supplementary and hand-crank charging; torch/reading light/siren, IP55 rating"
+          ],
+          "cons": [
+            "Solar/crank do not guarantee sustained runtime; check actual reception",
+            "IP55 is limited rating, not unrestricted water exposure or reliable alert delivery"
+          ],
+          "verdict": "Check local FM/DAB services and actual reception, compatible power and backup cells, and official emergency advice. Do not rely on one radio or assume automatic alert delivery, runtime, charging reliability or safety.",
+          "source": "https://www.robertsradio.com/products/solardab99-multi-powered-portable-solardab99",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Roberts SolarDAB 99 Multi-powered Portable Radio UK"
+        },
+        {
+          "name": "Sangean MMR-88 DAB+ Yellow USB-C Revision",
+          "bestFor": "FM/DAB portable rechargeable model with compact USB output",
+          "pros": [
+            "850mAh supplied Li-ion, USB-C5V/0.5A input, crank and solar",
+            "Flashlight,40 presets, headphone socket, USB-A output5V/0.3A"
+          ],
+          "cons": [
+            "Exact USB-C revision; earlier microUSB model differs",
+            "0.3A output does not establish full phone recharge; no automated warnings guarantee"
+          ],
+          "verdict": "Check local FM/DAB services and actual reception, compatible power and backup cells, and official emergency advice. Do not rely on one radio or assume automatic alert delivery, runtime, charging reliability or safety.",
+          "source": "https://www.sangean.com/uk/product/mmr-88-dab-yellow",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://web.sangean.com/files/0000868_MMR-88DAB_en_manual_eu_0.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sangean MMR-88 DAB+ Yellow USB-C Revision UK"
+        },
+        {
+          "name": "Roberts Revival Uno Solar DAB Radio",
+          "bestFor": "Home radio with supplied rechargeable AA format",
+          "pros": [
+            "DAB/DAB+/FM,40 presets; supplied mains adapter and four rechargeable NiMH AA",
+            "Solar assistance reduces battery drain during operation, Bluetooth and alarm clock"
+          ],
+          "cons": [
+            "Maker explicitly solar cannot recharge empty cells or replace mains charging",
+            "Ordinary alarm clock is not an official emergency alert function"
+          ],
+          "verdict": "Check local FM/DAB services and actual reception, compatible power and backup cells, and official emergency advice. Do not rely on one radio or assume automatic alert delivery, runtime, charging reliability or safety.",
+          "source": "https://www.robertsradio.com/products/revival-uno-solar",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Roberts Revival Uno Solar DAB Radio UK"
+        },
+        {
+          "name": "Roberts SportsDAB 55 Personal Radio",
+          "bestFor": "Pocket personal radio with standard replaceable cells",
+          "pros": [
+            "DAB/FM, two AA cells not supplied, stereo earphones included",
+            "10 presets,6.32×10.12×1.99cm maker dimensions"
+          ],
+          "cons": [
+            "No torch or built-in speaker claim; earphone use",
+            "DAB and FM availability depend on location; no alert guarantee"
+          ],
+          "verdict": "Check local FM/DAB services and actual reception, compatible power and backup cells, and official emergency advice. Do not rely on one radio or assume automatic alert delivery, runtime, charging reliability or safety.",
+          "source": "https://www.robertsradio.com/products/sportsdab-55",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Roberts SportsDAB 55 Personal Radio UK"
         }
       ],
       "faqs": [
@@ -74450,6 +74544,10 @@
         {
           "question": "Can I use an emergency radio to call for help?",
           "answer": "These are broadcast receivers, not two-way emergency communications devices. A light, alarm or buzzer does not contact emergency services."
+        },
+        {
+          "question": "Does an emergency radio solar panel guarantee it can recharge a depleted battery?",
+          "answer": "No. Some devices support supplementary solar, while Roberts Revival Uno Solar specifically says its feature reduces drain during operation and cannot charge from empty. Follow exact instructions and retain other power and official information sources."
         }
       ]
     },
