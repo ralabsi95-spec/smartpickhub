@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import assert from 'node:assert/strict';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
@@ -25,6 +26,41 @@ const summaries = [];
 
 try {
   const page = await context.newPage();
+  // Exercise the library's actual client-side navigation on mobile before the route audit.
+  const discoveryPage = await context.newPage();
+  try {
+    await discoveryPage.setViewportSize({ width: 390, height: 844 });
+    await discoveryPage.goto(baseUrl + '/guides/#category=Travel%20Essentials', { waitUntil: 'domcontentloaded' });
+    await discoveryPage.waitForFunction(() => document.querySelector('#guide-category')?.value === 'Travel Essentials');
+    const all = discoveryPage.locator('[data-guide-card]');
+    const visible = discoveryPage.locator('[data-guide-card]:not([hidden])');
+    const total = await all.count();
+    const categoryCount = await visible.count();
+    assert.ok(categoryCount > 0 && categoryCount < total);
+    assert.ok(await visible.evaluateAll(cards => cards.every(card => card.dataset.category === 'Travel Essentials')));
+    await discoveryPage.locator('#guide-search').fill('coffee travel');
+    await discoveryPage.waitForFunction(() => [...document.querySelectorAll('[data-guide-card]:not([hidden])')].some(card => card.textContent.includes('Insulated Travel Coffee Mugs')));
+    await discoveryPage.locator('#guide-search').fill('');
+    await discoveryPage.locator('#guide-category').selectOption('');
+    await discoveryPage.waitForFunction(expected => document.querySelectorAll('[data-guide-card]:not([hidden])').length === expected, total);
+    await discoveryPage.locator('#guide-search').fill('Contigo 2173387');
+    await discoveryPage.waitForFunction(() => document.querySelectorAll('[data-guide-card]:not([hidden])').length === 1);
+    assert.match(await visible.first().innerText(), /Insulated Travel Coffee Mugs/);
+    await discoveryPage.locator('#guide-search').fill('');
+    await discoveryPage.goto(baseUrl + '/guides/#category=%');
+    await discoveryPage.waitForFunction(expected => document.querySelectorAll('[data-guide-card]:not([hidden])').length === expected, total);
+    await discoveryPage.goto(baseUrl + '/guides/insulated-travel-coffee-mugs-us-uk/');
+    assert.equal(await discoveryPage.locator('[data-market-shopping="us"]').count(), 1);
+    assert.equal(await discoveryPage.locator('[data-market-shopping="uk"]').count(), 1);
+    await discoveryPage.locator('.guide-category-link').click();
+    await discoveryPage.waitForFunction(() => document.querySelector('#guide-category')?.value === 'Travel Essentials');
+    assert.equal(await visible.count(), categoryCount);
+    console.log('Guide discovery mobile smoke passed: category links, product model search, malformed hash fallback and both early market choices.');
+  } catch (error) {
+    failures.push('Guide discovery functional smoke: ' + error.message);
+  } finally {
+    await discoveryPage.close();
+  }
   for (const route of pages) {
     const response = await page.goto(baseUrl + route, { waitUntil: 'networkidle' });
     if (!response || !response.ok()) {
