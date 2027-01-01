@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2834,
+    "productCount": 2895,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4441,7 +4441,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 14 network-attached storage and expansion choices from Synology, QNAP, ASUSTOR and UGREEN by bay count, network ports, M.2 slots, expansion, backup and software support.",
+      "summary": "Compare 22 home and small-office NAS choices across SATA, M.2, hybrid bays, network connections, memory and backup or software compatibility.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -4687,6 +4687,150 @@
           "source": "https://www.synology.com/en-us/products/DX525",
           "sourceNote": "Official exact US manufacturer model or hardware specification; UK documentation: https://www.synology.com/en-uk/products/DX525.",
           "availabilityNote": "Exact regional Amazon model search only, not verified direct listing, stock or price. Check diskless vs populated bundle, compatible drives/RAM and current firmware lifecycle."
+        },
+        {
+          "name": "QNAP TS-673A-8G six-bay NAS",
+          "us_identifier": "QNAP TS-673A-8G six-bay NAS US",
+          "bestFor": "Six SATA bays and choice of supported OS",
+          "pros": [
+            "Six 3.5 in SATA, two M.2 NVMe, two 2.5GbE",
+            "8 GB DDR4, expandable to 64 GB; optional compatible ECC and PCIe network expansion"
+          ],
+          "cons": [
+            "QuTS hero and QTS differ; maker recommends 16GB+ for QuTS hero",
+            "Check workload compatibility and memory module pairing"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-673a",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/ts-673a.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-673A-8G six-bay NAS UK"
+        },
+        {
+          "name": "QNAP TS-h973AX-8G hybrid NAS",
+          "us_identifier": "QNAP TS-h973AX-8G hybrid NAS US",
+          "bestFor": "Separate 3.5 and 2.5 in storage with 10GbE",
+          "pros": [
+            "Five 3.5 in and four 2.5 in bays; first two smaller bays accept supported U.2 NVMe or SATA",
+            "One 10GbE and two 2.5GbE, QuTS hero ZFS"
+          ],
+          "cons": [
+            "Not nine 3.5 in HDD bays",
+            "8GB variant does not imply standard ECC; verify supported modules"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-h973ax",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/ts-h973ax/specs/hardware.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-h973AX-8G hybrid NAS UK"
+        },
+        {
+          "name": "ASUSTOR Lockerstor 6 Gen3 AS6806T",
+          "us_identifier": "ASUSTOR Lockerstor 6 Gen3 AS6806T US",
+          "bestFor": "Six SATA and four M.2 hybrid storage",
+          "pros": [
+            "Six SATA, four M.2 NVMe, dual 10GbE and dual 5GbE",
+            "16GB DDR5 ECC, max64GB per maker"
+          ],
+          "cons": [
+            "ADM is not a ZFS claim; ECC disabled when mixed with non-ECC",
+            "Check switch, drives and network workloads"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=87",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=87.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Lockerstor 6 Gen3 AS6806T UK"
+        },
+        {
+          "name": "ASUSTOR Flashstor 6 Gen2 FS6806X",
+          "us_identifier": "ASUSTOR Flashstor 6 Gen2 FS6806X US",
+          "bestFor": "All-M.2 storage and built-in 10GbE",
+          "pros": [
+            "Six M.2 NVMe, Ryzen V3C14, 10GbE",
+            "8GB DDR5 and optional supported ECC"
+          ],
+          "cons": [
+            "No SATA drives; not fanless",
+            "Verify compatible SSD endurance, cooling and capacity"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product/spec?p_id=90",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product/FS68.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Flashstor 6 Gen2 FS6806X UK"
+        },
+        {
+          "name": "ASUSTOR Flashstor 6 FS6706T first generation",
+          "us_identifier": "ASUSTOR Flashstor 6 FS6706T first generation US",
+          "bestFor": "All-M.2 storage with dual 2.5GbE",
+          "pros": [
+            "Six M.2 PCIe 3 NVMe slots",
+            "Intel N5105, 4GB DDR4, two 2.5GbE"
+          ],
+          "cons": [
+            "Older distinct generation; no 10GbE claim",
+            "Not fanless; check app and SSD compatibility"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.asustor.com/en/product?p_id=79",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=79.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "ASUSTOR Flashstor 6 FS6706T first generation UK"
+        },
+        {
+          "name": "Synology DiskStation DS1825+ eight-bay NAS",
+          "us_identifier": "Synology DiskStation DS1825+ eight-bay NAS US",
+          "bestFor": "Expandable SATA storage and optional faster networking",
+          "pros": [
+            "Eight SATA bays; two built-in 2.5GbE",
+            "Optional supported 10/25GbE card; up to 18 bays with two DX525 expansion units"
+          ],
+          "cons": [
+            "Expansion units sold separately; drive compatibility model-specific",
+            "Three-year warranty; extension to five only where offered"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.synology.com/en-us/products/DS1825%2B",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-uk/products/DS1825%2B.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "Synology DiskStation DS1825+ eight-bay NAS UK"
+        },
+        {
+          "name": "QNAP TS-433-4G four-bay NAS",
+          "us_identifier": "QNAP TS-433-4G four-bay NAS US",
+          "bestFor": "Four SATA bays and ARM workloads",
+          "pros": [
+            "ARM Cortex A55, fixed 4GB",
+            "One 2.5GbE and one 1GbE; compatible ARM container images"
+          ],
+          "cons": [
+            "No RAM upgrade or app/transcoding guarantee",
+            "Check software platform and exact drive compatibility"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-433/specs/hardware/TS-433-4G.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ukstore.qnap.com/ts-433-4g.html.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "QNAP TS-433-4G four-bay NAS UK"
+        },
+        {
+          "name": "UGREEN NASync DXP6800 Ultra six-bay NAS",
+          "us_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS US",
+          "bestFor": "Six SATA two M.2 and dual 10GbE",
+          "pros": [
+            "Intel Core 5 120U, six SATA and two M.2, dual 10GbE/Thunderbolt 4",
+            "8GB DDR5 expandable to 96GB, supported RAID modes"
+          ],
+          "cons": [
+            "Raw maker capacity is not usable capacity",
+            "Verify supported disks, platform software and exact regional model"
+          ],
+          "verdict": "Compare exact drive compatibility, memory, network and software support for your workload. Use multiple independent backups, keep firmware current and avoid direct public NAS exposure. No measured throughput, noise, data preservation or security guarantee.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ai-uk.ugreen.com/products/dxp6800-ultra.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
+          "uk_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS UK"
         }
       ],
       "buyingChecklist": [
@@ -4798,6 +4942,45 @@
           "reference": {
             "label": "Synology DS425+ documented backup choices",
             "url": "https://www.synology.com/en-uk/products/DS425%2B"
+          }
+        },
+        {
+          "heading": "Hybrid SATA, all-NVMe and network links",
+          "body": "The TS-h973AX has five 3.5-inch bays and four smaller bays; this is not nine HDD bays. Flashstor models use M.2 only. Lockerstor 6 Gen3 and DXP6800 Ultra list dual 10GbE, but performance also depends on network clients, switch, disks and workload.",
+          "points": [
+            "Verify enclosure, protocol and drive compatibility for every bay.",
+            "For containers check actual CPU architecture, available memory and supported image; avoid an unconditional Plex transcoding promise.",
+            "Prefer exact regional disk lists and comparable workload evidence, not line-rate transfer guarantees."
+          ],
+          "reference": {
+            "label": "ASUSTOR Lockerstor 6 Gen3 specifications",
+            "url": "https://www.asustor.com/en/product/spec?p_id=87"
+          }
+        },
+        {
+          "heading": "ZFS, ECC and RAID capacity",
+          "body": "QNAP documents QTS/QuTS hero choice and optional compatible ECC on TS-673A. Lockerstor 6 Gen3 documents ECC but that does not establish ZFS support. With four equal compatible drives of capacity X, RAID5 theoretical raw usable data capacity is 3X and RAID6 2X before formatting or reservation. Check actual model and expansion support.",
+          "points": [
+            "RAID is not a backup; keep independent copies including an offsite or cloud copy and verify restores.",
+            "Mixed capacity or vendor RAID variants change usable capacity; no rebuild duration guarantee.",
+            "For UPS-controlled shutdown verify supported USB/SNMP communication, NAS model, UPS model and configuration."
+          ],
+          "reference": {
+            "label": "QNAP UPS compatibility guidance",
+            "url": "https://www.qnap.com/en-us/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips"
+          }
+        },
+        {
+          "heading": "Remote access and backup planning",
+          "body": "Prefer manufacturer-supported secure access or an appropriately managed VPN without directly exposing NAS administration to the public internet. Check service support and use MFA where available, current firmware and least privilege. A remote service or RAID feature is not a security or backup guarantee.",
+          "points": [
+            "Schedule and test independent backups including an offsite or cloud copy.",
+            "Check exact app platform and entitlement, including Plex hardware transcode support and subscription where required.",
+            "Review applicable warranty extension by territory rather than assuming five years standard."
+          ],
+          "reference": {
+            "label": "UGREEN regional NAS software and access features",
+            "url": "https://ai-uk.ugreen.com/pages/nasync-dh-vs-dxp"
           }
         }
       ],
@@ -25901,10 +26084,10 @@
       "title": "Electric Blankets UK: Heated Throws, Underblankets and Dual Controls",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six UK heated textile models by intended placement, mattress dimensions, single or dual controls, cleaning and documented safety features.",
+      "summary": "Compare eight UK electric blanket and accessory choices by mattress or awake throw use, exact sizes, independent controls, timer, cleaning and safe replacement.",
       "seoTitle": "Electric Blankets UK: Heated Throws, Underblankets and Safety",
       "seoDescription": "Compare six UK electric blankets and throws. Check mattress fit, controls, timers, detachable controllers, washing instructions and current product safety alerts.",
       "introduction": "Electric blankets can provide local warmth but also present fire and burn risks if damaged or misused. Choose the exact product type first. An underblanket is intended for a compatible mattress in the arrangement described by its manual; a heated throw is used over the body, not underneath it. Compare physical dimensions and regional electrical specifications rather than assuming all double or king sizes are identical. This guide compares published model characteristics, not independent electrical safety, heat distribution, durability or energy tests. We recommend switching off and unplugging before sleep rather than relying on a timer.",
@@ -25982,6 +26165,19 @@
           "reference": {
             "label": "UK OPSS recalls and safety alerts",
             "url": "https://www.gov.uk/guidance/product-recalls-and-alerts"
+          }
+        },
+        {
+          "heading": "Larger throw and controller-only replacements",
+          "body": "HD 150 XXL 43103 is a 200 × 150 cm overblanket, distinct from a fitted underblanket. Dreamland lists R15B3 as a replacement controller, not a blanket. Its exclusions include older models; do not use the part until customer service confirms exact compatibility and that no blanket or cord damage is present.",
+          "points": [
+            "Keep the controller exposed and the blanket flat; follow the maker instructions.",
+            "Never attempt electrical repair or choose a controller by connector appearance alone.",
+            "Turn off and unplug before sleep; automatic cutoff does not validate unattended use."
+          ],
+          "reference": {
+            "label": "Dreamland exact R15B3 replacement restrictions",
+            "url": "https://www.dreamlanduk.co.uk/products/dreamland-intelliheat-controller"
           }
         }
       ],
@@ -26087,6 +26283,40 @@
           "source": "https://www.dreamlanduk.co.uk/collections/all-products/products/relaxwell-luxury-heated-throw-grey",
           "sourceNote": "Official Dreamland grey throw product page; no assumption that controllers from another model fit.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct marketplace listing. Buy new from a reputable seller only after checking product and controller identifiers, manufacturing batch, applicable electrical safety documentation and current regulator safety alerts. Use only the exact regional supply and included approved controller. No price, stock or recall-free claim."
+        },
+        {
+          "name": "Beurer HD 150 XXL Cosy Taupe 43103",
+          "uk_identifier": "Beurer HD 150 XXL Cosy Taupe 43103 UK",
+          "bestFor": "Larger over-body throw for awake use",
+          "pros": [
+            "200 × 150 cm, six documented settings",
+            "Removable switch, 30°C care instructions and fixed three-hour auto-off"
+          ],
+          "cons": [
+            "Not an underblanket; keep the controller uncovered",
+            "Do not rely on shut-off for unattended use"
+          ],
+          "verdict": "For use only with the manufacturer-specified compatible bedding, controller and regional mains; do not use a damaged or recalled blanket. Switch off before sleeping; no unattended, burn-prevention or medical benefit claim.",
+          "source": "https://www.beurer.com/uk/p/43103/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Dreamland Intelliheat R15B3 replacement controller",
+          "uk_identifier": "Dreamland Intelliheat R15B3 replacement controller UK",
+          "bestFor": "Manufacturer-confirmed compatible replacement only",
+          "pros": [
+            "Controller only; six settings and 1/3/9-hour auto-off",
+            "Exact R15B3 model, with published exclusions"
+          ],
+          "cons": [
+            "Obtain Dreamland customer service confirmation before ordering",
+            "Never use a substitute, a damaged blanket or an unmatched controller"
+          ],
+          "verdict": "Only if Dreamland confirms the existing blanket is undamaged and the exact controller is appropriate; buy an authentic manufacturer part. Otherwise do not use.",
+          "source": "https://www.dreamlanduk.co.uk/products/dreamland-intelliheat-controller",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -26113,10 +26343,10 @@
       "title": "Heated Blankets US: Throws, Twin and Queen, Dual Controls",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US heated textile model choices by intended use, size, separate controls, watts and regional supply while prioritizing fire and burn precautions.",
+      "summary": "Compare seven US heated blanket and throw choices by textile size, one or two controls, documented energy rating, handling and intended awake use.",
       "seoTitle": "Heated Blankets US: Throws, Twin, Queen, Dual Control and Safety",
       "seoDescription": "Compare five US heated blankets and throws with exact model codes. Check 120V power, size, dual controls, shutoff, washing and current CPSC alerts.",
       "introduction": "Heated textile products can be helpful for localized warmth, but electrical defects and trapped heat can cause burns and fires. Choose a product intended for your use: a throw for awake lounging or a bed-size model used according to its instructions, never a substitute for a heated mattress pad. Compare exact US voltage, included controller, dimensions and documented certification. The following are model-specific candidates based on manufacturer specifications rather than independent testing. Switch off and unplug before sleep, and do not use a recalled, damaged or unsuitable item.",
@@ -26194,6 +26424,19 @@
           "reference": {
             "label": "Fairfax County Fire and Rescue electric blanket guidance",
             "url": "https://www.fairfaxcounty.gov/fire-ems/electric-blanket-safety"
+          }
+        },
+        {
+          "heading": "Compare US full, twin, queen and king by textile size",
+          "body": "PureRelief lists twin 62 × 84 in and full 72 × 84 in with one controller, queen 84 × 90 in and king 100 × 90 in with two. The listed ratings are 100, 115, 200 and 200 W respectively; actual energy varies by control setting and cycling. A wearable throw and heated mattress pad are different products.",
+          "points": [
+            "Measure textile coverage, compatible bedding and the correct US label before ordering.",
+            "Only use approved original controllers; contact the manufacturer if a controller fails.",
+            "Do not install or repair electrical components or assume an automatic timer permits use while asleep."
+          ],
+          "reference": {
+            "label": "Pure Enrichment exact model sizes and control",
+            "url": "https://pureenrichment.com/products/purerelief-deluxe-heated-blanket"
           }
         }
       ],
@@ -26282,6 +26525,40 @@
           "source": "https://sharperimage.com/collections/bestsellers/products/heated-wearable-blanket-by-sharper-image",
           "sourceNote": "Manufacturer product and official manual https://cdn4.sharperimage.com/si/pdf/manuals/205001.pdf specify three levels, 30-minute timer and not intended for children; exact model required.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct marketplace listing. Buy new from a reputable seller only after checking product and controller identifiers, manufacturing batch, applicable electrical safety documentation and current regulator safety alerts. Use only the exact regional supply and included approved controller. No price, stock or recall-free claim."
+        },
+        {
+          "name": "Pure Enrichment PureRelief Deluxe Full PEHBKT-G-F",
+          "us_identifier": "Pure Enrichment PureRelief Deluxe Full PEHBKT-G-F US",
+          "bestFor": "Full-size compatible bed, one controller",
+          "pros": [
+            "72 × 84 in; 120 V 60 Hz 115 W",
+            "One controller and ten selectable settings per maker"
+          ],
+          "cons": [
+            "Not a queen or king size; no independent zones",
+            "Check model-specific arrangement and switch off before sleep"
+          ],
+          "verdict": "For use only with the manufacturer-specified compatible bedding, controller and regional mains; do not use a damaged or recalled blanket. Switch off before sleeping; no unattended, burn-prevention or medical benefit claim.",
+          "source": "https://pureenrichment.com/products/purerelief-deluxe-heated-blanket",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pure Enrichment PureRelief Deluxe King PEHBKT-G-K",
+          "us_identifier": "Pure Enrichment PureRelief Deluxe King PEHBKT-G-K US",
+          "bestFor": "Larger compatible bed and independent controls",
+          "pros": [
+            "100 × 90 in; 120 V 60 Hz 200 W",
+            "Two controllers, separate zones per maker"
+          ],
+          "cons": [
+            "Check actual blanket fit and cord arrangement",
+            "No sleeping or unattended use assumption"
+          ],
+          "verdict": "For use only with the manufacturer-specified compatible bedding, controller and regional mains; do not use a damaged or recalled blanket. Switch off before sleeping; no unattended, burn-prevention or medical benefit claim.",
+          "source": "https://pureenrichment.com/products/purerelief-deluxe-heated-blanket",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -34404,7 +34681,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compressor coolers by single or dual zones, capacity, vehicle power, regional adapters and safe chilled-food handling.",
+      "summary": "Compare 21 US and UK portable compressor refrigerators by practical capacity, battery and vehicle supply, single or dual zones, external size and safe chilled-food handling.",
       "seoTitle": "Best Portable Compressor Fridge Freezers US & UK",
       "seoDescription": "Compare Dometic, EcoFlow, ICECO and Outwell portable compressor fridge freezers. Choose capacity, zones, AC/DC power, space and food-safety checks.",
       "introduction": "A portable compressor fridge can be set to a target temperature within its approved conditions, unlike a passive ice box or a thermoelectric cooler rated by the difference from ambient temperature. A temperature setting is not a verification that all food has stayed safely cold. Compare capacity, separate zones, actual vehicle fit and specified power supply, and use a thermometer to check food temperatures. This is a manufacturer-evidence comparison, not a runtime or cooling test. UK and US item numbers and supplied mains cables may differ.",
@@ -34491,6 +34768,44 @@
           "reference": {
             "label": "Outwell UK 45L manufacturer documentation",
             "url": "https://outwell.com/en-gb/ecommerce/accessories/arctic-frost-45"
+          }
+        },
+        {
+          "heading": "Capacity labels, cargo space and lid access",
+          "body": "The CFX5 45 lists 46 L IEC, while CFF 45 lists 44 L. CFF 20 is 21 L; Halfords lists its own-brand 32 L compressor coolbox (SKU 349739), external 66 × 34.6 × 42.1 cm with retracted handle, at its retailer website. The Anker EverFrost 2 40 and 58 L are sold as 42 and 61 qt in the US. Compare actual capacity rather than the model number.",
+          "points": [
+            "Measure cargo opening, actual depth, height with the lid open, cable path and required ventilation.",
+            "Do not assume a fit under a campervan bed or in a truck cab; confirm maker instructions and secure placement.",
+            "Halfords is a retailer-specific comparison, not presented as an Amazon listing."
+          ],
+          "reference": {
+            "label": "Halfords regional model evidence",
+            "url": "https://www.halfords.com/camping/coolboxes/halfords-compressor-coolbox-32l-349739.html"
+          }
+        },
+        {
+          "heading": "A removable battery, mains/vehicle supply or separate battery pack",
+          "body": "EverFrost 2 includes one removable 288 Wh LFP pack and has two compartments. An optional second pack is not included unless specified. BougeRV CRX3 may use a separate 240 Wh battery in specified bundles, not a guaranteed base-kit inclusion. Dometic and BougeRV list cutoff features on certain models.",
+          "points": [
+            "A voltage cutoff reduces load at a specified threshold but cannot guarantee the vehicle will start.",
+            "Check current battery recall notices before use; the original EverFrost battery recall is distinct from model 2, but no recall-free guarantee is made.",
+            "Follow exact manufacturer power and charging limits; no marine use, unsafe wiring, outdoor exposure or runtime claims."
+          ],
+          "reference": {
+            "label": "CPSC original EverFrost battery recall",
+            "url": "https://www.cpsc.gov/Recalls/2024/Anker-EverFrost-Lithium-Ion-Battery-Powered-Coolers-Recalled-Due-to-Battery-Fire-Hazard-Manufactured-by-Anker-Innovations"
+          }
+        },
+        {
+          "heading": "Food temperatures, drain and light",
+          "body": "The CRX3 30 qt lists an interior light and drain; the 23 qt has a bottom drain. Keep the cooler secure, dry and adequately ventilated. The selected air setpoint is not actual food core temperature. Follow US or UK food safety guidance and check actual temperature with a food thermometer.",
+          "points": [
+            "Do not infer rapid, quiet or efficient performance without comparable documented conditions.",
+            "Do not promise suitability for unattended catering or marine installations."
+          ],
+          "reference": {
+            "label": "BougeRV CRX3 30 qt exact product",
+            "url": "https://www.bougerv.com/products/30qt-portable-electric-cooler-for-car"
           }
         }
       ],
@@ -34731,6 +35046,150 @@
           "availabilityNote": "Exact regional Amazon model search only; direct listing, stock and price not verified. Confirm full local variant, approved power pack/cord, seller, ventilation and recall status.",
           "us_identifier": "ICECO VL75ProD 79.2QT dual zone refrigerator US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Dometic CFX5 45 US 97000050755 / UK 97000050761",
+          "us_identifier": "Dometic CFX5 45 97000050755 US",
+          "bestFor": "46 L single-zone cooler with app control",
+          "pros": [
+            "46 L IEC, 398 × 694 × 476 mm WDH, 20.9 kg",
+            "12/24 V DC or 100–240 V AC, Bluetooth and three-stage battery monitoring"
+          ],
+          "cons": [
+            "Model 45 does not mean exact 45 qt or 45 L",
+            "Follow stated 16–43°C ambient and ventilation; no vehicle start guarantee"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.dometic.com/en-us/product/cfx5-45-electric-cooler-97000050755",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.dometic.com/en-gb/product/dometic-cfx5-45-97000050761.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing or stock/price. Verify power, package and regional product code.",
+          "uk_identifier": "Dometic CFX5 45 97000050761 UK"
+        },
+        {
+          "name": "Dometic CFF 20 97000133104",
+          "uk_identifier": "Dometic CFF 20 97000133104 UK",
+          "bestFor": "Compact 21 L compressor coolbox",
+          "pros": [
+            "21 L total, –18 to +20°C setting",
+            "12/24 V DC and regional AC; carry handles"
+          ],
+          "cons": [
+            "Measure including handles and lid opening",
+            "Setting is not guaranteed food core temperature"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.dometic.com/en-gb/product/dometic-cff-20-97000133104",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.dometic.com/externalassets/dometic-cff-45_9600012982_96891.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Dometic CFF 45 97000150806",
+          "uk_identifier": "Dometic CFF 45 97000150806 UK",
+          "bestFor": "44 L compressor coolbox with double-hinged lid",
+          "pros": [
+            "44 L, double-hinged access, –18 to +20°C setting",
+            "12/24 V vehicle or regional AC; documented battery cutoff"
+          ],
+          "cons": [
+            "Check physical fit and cable clearances",
+            "Battery monitor cannot promise starting reserve"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.dometic.com/en-gb/product/dometic-cff-45-97000150806",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://media.dometic.com/externalassets/dometic-cff-45_9600012982_96891.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Anker SOLIX EverFrost 2 40L 42qt electric cooler",
+          "us_identifier": "Anker SOLIX EverFrost 2 40L 42qt US",
+          "bestFor": "40 L battery-powered compressor model",
+          "pros": [
+            "One 288 Wh removable LFP battery included per maker",
+            "Two battery compartments, extendable handle and wheels, app"
+          ],
+          "cons": [
+            "Second battery optional; solar only with installed battery",
+            "IPX3 splash limit, no immersion or runtime guarantee; do not confuse original EverFrost"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://us.ankersolix.com/products/everfrost-2-40l-electric-cooler",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.ankersolix.com/uk/products/everfrost-2-40l-electric-cooler?selected=everfrost-2-40l-electric-cooler; Prior-generation recall: https://www.cpsc.gov/Recalls/2024/Anker-EverFrost-Lithium-Ion-Battery-Powered-Coolers-Recalled-Due-to-Battery-Fire-Hazard-Manufactured-by-Anker-Innovations.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing or stock/price. Verify power, package and regional product code.",
+          "uk_identifier": "Anker SOLIX EverFrost 2 40L electric cooler UK"
+        },
+        {
+          "name": "Anker SOLIX EverFrost 2 58L 61qt dual-zone cooler",
+          "us_identifier": "Anker SOLIX EverFrost 2 58L 61qt dual zone US",
+          "bestFor": "58 L independently adjustable zones",
+          "pros": [
+            "One 288 Wh removable LFP battery; two compartments",
+            "Dual zone, 61 US qt listed; wheels and app"
+          ],
+          "cons": [
+            "Runtime varies; second battery not assumed included",
+            "IPX3 splash only; keep ventilation clear and verify battery model"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.ankersolix.com/products/everfrost-2-58l-electric-cooler",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.ankersolix.com/uk/everfrost-2-auto-electric-cooler-pps; Prior-generation recall: https://www.cpsc.gov/Recalls/2024/Anker-EverFrost-Lithium-Ion-Battery-Powered-Coolers-Recalled-Due-to-Battery-Fire-Hazard-Manufactured-by-Anker-Innovations.",
+          "availabilityNote": "Exact regional model search, not verified marketplace listing or stock/price. Verify power, package and regional product code.",
+          "uk_identifier": "Anker SOLIX EverFrost 2 58L dual zone UK"
+        },
+        {
+          "name": "BougeRV CRX3 23QT portable car fridge",
+          "us_identifier": "BougeRV CRX3 23QT portable car fridge US",
+          "bestFor": "Smaller vehicle compressor fridge",
+          "pros": [
+            "23 qt, 12/24 V DC or 100–240 V AC",
+            "Bottom drain and optional 240 Wh removable battery bundle"
+          ],
+          "cons": [
+            "Battery not included in base configuration",
+            "Check power/ventilation and actual space"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.bougerv.com/products/23qt-portable-car-fridge-freezer",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "BougeRV CRX3 30QT portable electric cooler",
+          "us_identifier": "BougeRV CRX3 30QT portable electric cooler US",
+          "bestFor": "30 qt model with internal light and drain",
+          "pros": [
+            "30 qt / 28 L; reversible lid and interior LED",
+            "Three-stage vehicle supply protection; optional battery bundle"
+          ],
+          "cons": [
+            "Verify actual battery package and lid clearance",
+            "Cutoff is not a guarantee of starting the vehicle"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.bougerv.com/products/30qt-portable-electric-cooler-for-car",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "BougeRV Rocky V3.0 55QT dual-zone metal fridge",
+          "us_identifier": "BougeRV Rocky V3.0 55QT dual-zone metal fridge US",
+          "bestFor": "52 L separate adjustable compartments",
+          "pros": [
+            "55 qt / 52 L, independent zone controls",
+            "Removable divider, reversible access, 12/24 V option"
+          ],
+          "cons": [
+            "Confirm battery or solar kit separately; not assumed included",
+            "Check model dimensions and ventilation, no off-road durability guarantee"
+          ],
+          "verdict": "Match actual external dimensions, lid opening, ventilation, regional supply and manual. A set temperature is not food temperature; check with a food thermometer and appropriate local food safety guidance. No vehicle start, battery runtime or recall-free guarantee.",
+          "source": "https://www.bougerv.com/products/rocky-dual-zone-metal-fridge",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -34768,7 +35227,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 12 powered desktop audio systems by USB audio and power, analogue, Bluetooth, optical, compact soundbar, stereo and subwoofer options.",
+      "summary": "Compare 20 powered desktop audio choices by USB and analogue inputs, studio interfaces, Bluetooth, optical, supported console audio, compact soundbar and stereo/subwoofer placement.",
       "seoTitle": "Best Computer Speakers US & UK | 2.0, 2.1 & USB-C",
       "seoDescription": "Compare 12 PC speakers including Creative, Logitech and Edifier. Match USB audio and power, stereo or subwoofer, desk space and controls.",
       "introduction": "Start with the space beside the screen and the audio output your computer actually provides. A 2.0 stereo pair uses less room than a 2.1 package with a separate subwoofer; powered bookshelf speakers can offer different connections but occupy more desk space. These 12 models are specification-based choices, not listening-test rankings. This guide is separate from portable battery speakers and TV soundbars.",
@@ -34855,6 +35314,31 @@
           "reference": {
             "label": "Logitech Z533 specification",
             "url": "https://www.logitech.com/en-us/shop/p/z533-multimedia-speaker-system.980-001053"
+          }
+        },
+        {
+          "heading": "Match studio-monitor inputs and consumer sources",
+          "body": "MR3 and MR4 have balanced TRS inputs for suitable audio interfaces, while MR4 uses wired audio without a USB or Bluetooth claim. QR65 separates USB audio and charging; maximum output depends on the documented sharing rules.",
+          "points": [
+            "Check source output, connector and level.",
+            "Compare driver configuration and manufacturer RMS ratings only under comparable conditions; no listening test is implied."
+          ],
+          "reference": {
+            "label": "Edifier MR3 exact model",
+            "url": "https://www.edifier.com/us/p/studio-monitors/mr3"
+          }
+        },
+        {
+          "heading": "PC, console and under-monitor clearance",
+          "body": "Razer Nommo V2 and V2 X list USB support for PC and PlayStation 4/5. The Leviathan V2 X lists PC USB; do not assume the same console support. The 400 mm Razer bar and 510 × 102.7 × 82.6 mm Sound Blaster GS5 require measured monitor stand and cable clearance.",
+          "points": [
+            "Check exact host and port, adapters and manufacturer documentation rather than assuming every USB or Bluetooth connection handles audio.",
+            "Keep the Nommo V2 downward-firing subwoofer clear per instructions; it is not a downward-firing satellite speaker.",
+            "If power adapter replacement is necessary, use only a genuine manufacturer-listed exact regional part; do not substitute by connector shape."
+          ],
+          "reference": {
+            "label": "Creative GS5 setup support",
+            "url": "https://support.creative.com/kb/ShowArticle.aspx?sid=201107"
           }
         }
       ],
@@ -35079,6 +35563,150 @@
           "source": "https://us.edifier.com/products/r1700bts",
           "sourceNote": "Manufacturer US and UK product documentation: https://www.edifier.com/uk/p/bookshelf-speakers/r1700bts. Regional adapter and port compatibility matter; no listening or latency measurements.",
           "availabilityNote": "Exact regional Amazon model search; not verified direct listing, stock or price. Check model, voltage, cable/adapter bundle and seller."
+        },
+        {
+          "name": "Edifier MR3 desktop studio monitors",
+          "us_identifier": "Edifier MR3 desktop studio monitors US",
+          "bestFor": "Balanced wired inputs plus Bluetooth",
+          "pros": [
+            "3.5 in mid-low and 1 in tweeter, 18 W × 2 RMS listed",
+            "TRS, RCA, 3.5 mm and Bluetooth 5.4; placement controls"
+          ],
+          "cons": [
+            "Active unit 125.5 × 220 × 185 mm; check cable clearance",
+            "No independent acoustic or mixing accuracy test"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.edifier.com/us/p/studio-monitors/mr3",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/studio-monitors/mr3.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier MR3 desktop studio monitors UK"
+        },
+        {
+          "name": "Edifier MR4 desktop studio monitors",
+          "us_identifier": "Edifier MR4 desktop studio monitors US",
+          "bestFor": "Wired desktop monitoring and listening",
+          "pros": [
+            "4 in woofer and 1 in tweeter",
+            "Balanced TRS, RCA, front AUX/headphone and monitor/music modes"
+          ],
+          "cons": [
+            "No USB audio or Bluetooth capability claimed",
+            "Check interface level and physical footprint"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.edifier.com/products/mr4",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/studio-monitors/mr4.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier MR4 desktop studio monitors UK"
+        },
+        {
+          "name": "Edifier QR65 desktop speakers",
+          "us_identifier": "Edifier QR65 desktop speakers US",
+          "bestFor": "USB audio and separate charging ports",
+          "pros": [
+            "USB-A audio, RCA, Bluetooth 5.3 and sub output",
+            "Separate GaN charging ports up to 65 W, shared limits per maker"
+          ],
+          "cons": [
+            "Charging capability is not USB audio compatibility",
+            "Active unit 141.5 × 213 × 216.8 mm; verify space"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.edifier.com/int/us/p/wireless-speakers/qr65",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.edifier.com/uk/p/computer-speakers/qr65.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Edifier QR65 desktop speakers UK"
+        },
+        {
+          "name": "Razer Nommo V2 X 2.0 desktop speakers",
+          "us_identifier": "Razer Nommo V2 X 2.0 desktop speakers US",
+          "bestFor": "PC and supported PlayStation USB stereo",
+          "pros": [
+            "3 in full-range drivers, 130 × 184 × 180 mm satellites",
+            "USB PC/PS4/PS5; Bluetooth mobile/Switch per maker"
+          ],
+          "cons": [
+            "Do not assume PlayStation Bluetooth audio",
+            "Clear rear bass ports and check optional app requirements"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-nommo-v2-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-nommo-v2-x.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Nommo V2 X 2.0 desktop speakers UK"
+        },
+        {
+          "name": "Razer Nommo V2 2.1 desktop speakers",
+          "us_identifier": "Razer Nommo V2 2.1 desktop speakers US",
+          "bestFor": "Stereo with separate wired subwoofer",
+          "pros": [
+            "Wired 5.5 in downward-firing subwoofer",
+            "Supported USB PC/PS4/PS5; optional control pod"
+          ],
+          "cons": [
+            "Allow floor and wire clearance",
+            "Subwoofer orientation is not an independent sound quality result"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-nommo-v2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-nommo-v2.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Nommo V2 2.1 desktop speakers UK"
+        },
+        {
+          "name": "Razer Leviathan V2 X PC soundbar",
+          "us_identifier": "Razer Leviathan V2 X PC soundbar US",
+          "bestFor": "Compact under-monitor desktop audio",
+          "pros": [
+            "400 mm length; two full-range drivers and passive radiators",
+            "USB-C power/data and Bluetooth mobile/Switch"
+          ],
+          "cons": [
+            "PC USB supported; no PS5 support assumed",
+            "Output depends on source power and space"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://www.razer.com/gaming-speakers/razer-leviathan-v2-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.razer.com/gb-en/gaming-speakers/razer-leviathan-v2-x.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Razer Leviathan V2 X PC soundbar UK"
+        },
+        {
+          "name": "Creative Pebble Nova desktop speakers",
+          "us_identifier": "Creative Pebble Nova desktop speakers US",
+          "bestFor": "Separate adapter and multiple supported inputs",
+          "pros": [
+            "Coaxial 3 in woofer and 1 in tweeter",
+            "Included 65 W PD adapter, USB-C audio, 3.5 mm AUX and Bluetooth"
+          ],
+          "cons": [
+            "Check exact host compatibility and regional power supply",
+            "Use only maker-confirmed genuine replacement adapter"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.creative.com/p/speakers/creative-pebble-nova",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.creative.com/p/speakers/creative-pebble-nova; Regional parts: https://us.creative.com/p/replacement-parts and https://uk.creative.com/p/replacement-parts.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Creative Pebble Nova desktop speakers UK"
+        },
+        {
+          "name": "Creative Sound Blaster GS5 MF8470 soundbar",
+          "us_identifier": "Creative Sound Blaster GS5 MF8470 soundbar US",
+          "bestFor": "Under-monitor wired and Bluetooth audio",
+          "pros": [
+            "510 × 102.7 × 82.6 mm; 2 × 15 W RMS maker rating",
+            "USB-C audio, optical, 3.5 mm, Bluetooth and headphone connection"
+          ],
+          "cons": [
+            "Check monitor stand depth and cable clearance",
+            "PS5 adapter not included per support; do not assume universal connection"
+          ],
+          "verdict": "Compare supported input and host, space and cord clearance; manufacturer specifications are not an independently measured sound quality comparison.",
+          "source": "https://us.creative.com/p/speakers/sound-blaster-gs5",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.creative.com/p/speakers/sound-blaster-gs5; https://support.creative.com/kb/ShowArticle.aspx?sid=201107.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Check included regional adapter, exact connectors and current seller.",
+          "uk_identifier": "Creative Sound Blaster GS5 MF8470 soundbar UK"
         }
       ],
       "faqs": [
@@ -85566,6 +86194,855 @@
         {
           "question": "Can a US electric kettle be used on UK mains?",
           "answer": "Do not assume compatibility. Buy the correct regional rated model and plug, and follow the manufacturer instructions."
+        }
+      ]
+    },
+    {
+      "slug": "under-desk-footrests-us-uk",
+      "title": "Under-Desk Footrests US & UK: Adjustable, Rocking and Wide Platforms",
+      "category": "Home Office Ergonomics",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight exact seated desk footrests by adjustable height, platform width, locking or rocking movement, footprint and portability.",
+      "seoTitle": "Best Under-Desk Footrests US & UK: Adjustable Height, Rocking & Tilt",
+      "seoDescription": "Compare Humanscale, Fellowes, Kensington and 3M desk footrests by platform size, adjustable height, rocking or locking tilt and under-desk clearance.",
+      "introduction": "A seated desk footrest is useful when the chair and desk arrangement leaves a floor-to-foot gap. Check actual space for legs, feet, chair castors and cables. A fixed rocker and adjustable tilt platform solve different layout problems; no independent health, comfort or traction performance is claimed.",
+      "buyingChecklist": [
+        "Measure the floor-to-foot gap after adjusting chair and desk, plus available knee and foot clearance.",
+        "Choose fixed-height rocking, adjustable sliding/locking platform or a separate tilt setting.",
+        "Compare usable width and base depth; leave space for chair movement.",
+        "Check exact regional product and cleaning instructions, assembly and flooring compatibility.",
+        "These are seated footrests; do not stand, climb or use them as a step."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "A fixed rocker or adjustable height?",
+          "body": "FR300 lists adjustable height with roller movement; FR500 has a curved rocking base and fixed height. Fellowes Office Suites and Kensington SoleMate products provide adjustable platform heights and tilt. Measure the actual gap and angle after chair setup.",
+          "points": [
+            "Check clearance at the highest and steepest usable position.",
+            "Do not infer circulatory or musculoskeletal benefit from movement features."
+          ],
+          "reference": {
+            "label": "Humanscale FR300",
+            "url": "https://www.humanscale.com/products/ergonomic-foot-rests/FR300-ergonomic-foot-rocker/featured-products"
+          }
+        },
+        {
+          "heading": "Width, locking control and portable placement",
+          "body": "The 3M FR530CB lists a 22-inch platform compared with the 18-inch FR330. Kensington Pro Elite has a fabric grip surface and locking pedal. Fellowes Breyta has stowable legs and a handle. Choose according to the available space and surface, not a promise of improved health or traction.",
+          "points": [
+            "Check clearance for chair castors and cables.",
+            "Follow the exact model assembly and care instructions; use only seated."
+          ],
+          "reference": {
+            "label": "Fellowes Breyta instructions",
+            "url": "https://assets.fellowes.com/manuals/100016562_100016563_Breyta_Foot_Rest_EN_RevA.pdf#page=2"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Humanscale FR300 ergonomic foot rocker",
+          "us_identifier": "Humanscale FR300 ergonomic foot rocker US",
+          "bestFor": "Adjustable platform height with roller movement",
+          "pros": [
+            "3.75–6.75 in height range",
+            "16 × 11.875 in footprint; hardwood/steel"
+          ],
+          "cons": [
+            "Check under-desk depth and chair movement",
+            "Not a fixed stationary foot platform"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.humanscale.com/products/ergonomic-foot-rests/FR300-ergonomic-foot-rocker/featured-products",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.humanscale.com/products/ergonomic-foot-rests/FR300-ergonomic-foot-rocker/featured-products.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Humanscale FR300 ergonomic foot rocker UK"
+        },
+        {
+          "name": "Humanscale FR500 ergonomic foot rocker",
+          "us_identifier": "Humanscale FR500 ergonomic foot rocker US",
+          "bestFor": "Fixed-height curved rocking base",
+          "pros": [
+            "16.75 × 12.25 × 4.5 in",
+            "Curved base with maker-listed rubber grips"
+          ],
+          "cons": [
+            "No adjusted height",
+            "Floor grip varies by surface; no measured traction"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.humanscale.com/products/ergonomic-foot-rests/FR500-ergonomic-foot-rocker/featured-products",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://uk.humanscale.com/products/ergonomic-foot-rests/FR500-ergonomic-foot-rocker/featured-products.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Humanscale FR500 ergonomic foot rocker UK"
+        },
+        {
+          "name": "Fellowes Office Suites 8035001 adjustable footrest",
+          "us_identifier": "Fellowes Office Suites 8035001 adjustable footrest US",
+          "bestFor": "Three selectable platform heights and tilt",
+          "pros": [
+            "Three heights 4-1/8, 4-7/8, 5-5/8 in",
+            "±30° tilt and 17-7/16 × 13 in platform"
+          ],
+          "cons": [
+            "Check desk clearance at selected tilt",
+            "Do not stand on platform"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.fellowes.com/us/en/catalog/details/US-8035001",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://cdn.fellowes.com/assets/repositories/templates/r01/fellowes.com/production/uk/en/catalog/workspace-ergonomics/collections/_includes/docs/breyta-2025/ErgoRangeBrochure.pdf#page=17; Manufacturer US ergonomic booklet https://apps.fellowes.com/promos/Resource-Center-Basics-Group/inner_links/office/materials/Fellowes%20Ergonomics%20Booklet.pdf#page=2.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Fellowes Office Suites 8035001 adjustable footrest UK"
+        },
+        {
+          "name": "Kensington SmartFit SoleMate Pro Elite ergonomic footrest",
+          "us_identifier": "Kensington SmartFit SoleMate Pro Elite ergonomic footrest US",
+          "bestFor": "Wide fabric grip platform with locking pedal",
+          "pros": [
+            "90–120 mm height range",
+            "0–18° angle and locking pedal"
+          ],
+          "cons": [
+            "Check actual product variant and footprint",
+            "Fabric care differs from wipe-clean plastics"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.kensington.com/p/products/ergonomic-desk-accessories/ergonomic-foot-back-solutions-for-back-support/smartfit-solemate-pro-elite-ergonomic-foot-rest/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.kensington.com/en-gb/p/products/ergonomics/foot-and-seat-rests/smartfit-solemate-pro-elite-ergonomic-foot-rest-3/.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Kensington SmartFit SoleMate Pro Elite ergonomic footrest UK"
+        },
+        {
+          "name": "Kensington SmartFit SoleMate Pro K50409EU ergonomic footrest",
+          "uk_identifier": "Kensington SmartFit SoleMate Pro K50409EU ergonomic footrest UK",
+          "bestFor": "Adjustable height and locking tilt platform",
+          "pros": [
+            "90–120 mm height; 0–18° angle",
+            "Locking pedal and maker-listed anti-slip base/top"
+          ],
+          "cons": [
+            "Check exact clearance and floor surface",
+            "Not a step or stool"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.kensington.com/en-gb/p/products/ergonomics/foot-and-seat-rests/smartfit-solemate-pro-ergonomic-foot-rest2-1/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Fellowes Breyta Foot Rest Black 100016562",
+          "uk_identifier": "Fellowes Breyta Foot Rest Black 100016562 UK",
+          "bestFor": "Portable three-height or rocking setup",
+          "pros": [
+            "Three height options and rocking configuration",
+            "9.8 × 49 × 36 cm HWD, carry handle and leg storage"
+          ],
+          "cons": [
+            "Verify assembly in exact instructions",
+            "Check floor and chair clearance"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.fellowes.com/uk/en/catalog/workspace-ergonomics/collections/pg/breyta-foot-rests",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.fellowes.com/manuals/100016562_100016563_Breyta_Foot_Rest_EN_RevA.pdf#page=2.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "3M FR330 adjustable footrest",
+          "us_identifier": "3M FR330 adjustable footrest US",
+          "bestFor": "Contoured plastic support with foot-controlled tilt",
+          "pros": [
+            "18 in contoured platform",
+            "Adjustable height and tilt"
+          ],
+          "cons": [
+            "Check actual desk depth and chair position",
+            "No measured grip or ergonomic health benefit"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.3m.com/3M/en_US/p/d/v000254657/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "3M FR530CB extra wide adjustable footrest",
+          "us_identifier": "3M FR530CB extra wide adjustable footrest US",
+          "bestFor": "Wider platform with independent adjustments",
+          "pros": [
+            "22 in platform, steel frame",
+            "Independent height and angle, foot-operated tilt"
+          ],
+          "cons": [
+            "Wide footprint may not fit narrower desks",
+            "Check floor and chair clearance"
+          ],
+          "verdict": "For seated support only. Measure actual chair, desk, floor gap and foot position. No pain relief, circulation, traction or medical claim.",
+          "source": "https://www.3m.com/3M/en_US/p/d/v101148039/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How high should an under-desk footrest be?",
+          "answer": "There is no universal value. After positioning your chair and desk, measure the floor-to-foot gap and available knee clearance; compare the exact adjustment range."
+        },
+        {
+          "question": "Should the footrest rock or lock?",
+          "answer": "A rocking base is designed for movement while seated; a locking tilt platform can hold a selected angle. Compare stability, clearance and the mechanism in the exact product instructions."
+        },
+        {
+          "question": "Can a desk footrest be used as a step?",
+          "answer": "No. These are for seated foot support only; follow the manufacturer instructions."
+        }
+      ]
+    },
+    {
+      "slug": "home-organisation-label-makers-us-uk",
+      "title": "Home Organisation Label Makers US & UK: Keyboard, Bluetooth and Tape Width",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight personal-use label makers by tape family and width, built-in keyboard or app, computer connectivity and regional supply.",
+      "seoTitle": "Best Home Label Makers US & UK: TZe, Btag, LetraTag and Bluetooth",
+      "seoDescription": "Compare Brother P-touch and DYMO LetraTag models for home storage, files and organisation by tape width, keyboard, Bluetooth and reusable workflows.",
+      "introduction": "Home organisation label makers print narrow personal labels for storage boxes, folders and external containers. Unlike shipping-label printers or industrial asset tags, these models are selected by cassette family, width, keyboard or mobile workflow and available compatible media. Compare exact tape instructions rather than claiming all labels adhere to every material.",
+      "buyingChecklist": [
+        "Choose an integrated keyboard for stand-alone labels, or a supported phone app or computer editor.",
+        "Compare maximum tape width and exact cassette family; TZe, Btag and LT are not interchangeable.",
+        "Check regional batteries, adapter and included tapes; compare replacement cassette length and margins using current prices.",
+        "For textiles use only maker-compatible media and follow instructions; keep ordinary labels outside food-contact surfaces.",
+        "Do not assume full-colour printing, washable adhesion or shipping-label compatibility."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Keyboard, Bluetooth or USB editor?",
+          "body": "PT-H110, PT-D210, PT-D410, PT-N20 and DYMO 100H have integrated keyboards. P300BT and 200B use their supported mobile apps; CUBE Plus also supports a computer over USB. D410 supports USB, not Bluetooth.",
+          "points": [
+            "Check operating system and supported app before buying.",
+            "Regional bundles and adapter contents can differ."
+          ],
+          "reference": {
+            "label": "Brother PT-D410 US",
+            "url": "https://www.brother-usa.com/p/office-home-label-makers/PTD410"
+          }
+        },
+        {
+          "heading": "Tape width, cassette families and replacement cost",
+          "body": "H110/P300BT use up to 12 mm TZe; D410 reaches 18 mm and CUBE Plus 24 mm. The N20 uses 12 mm Btag only, while LetraTag uses 12 mm LT cassettes. Tape thickness, width and family are distinct from the printed text height.",
+          "points": [
+            "Compare usable tape length, margins and actual current price without claiming a fixed cost.",
+            "Select manufacturer-approved tape for the target surface; no food-contact or adhesion guarantee."
+          ],
+          "reference": {
+            "label": "Brother PT-N20 UK",
+            "url": "https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptn20"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Brother PT-H110 handheld label maker",
+          "us_identifier": "Brother PT-H110 home label maker US",
+          "bestFor": "Handheld keyboard and compact label widths",
+          "pros": [
+            "Built-in keyboard and preview",
+            "TZe 3.5/6/9/12 mm; two-line support"
+          ],
+          "cons": [
+            "Verify included power and tape",
+            "Not a shipping label printer"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/label-makers/PTH110",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://store.brother.co.uk/devices/label-printer/p-touch/pt/pth110.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother PT-H110 home label maker UK"
+        },
+        {
+          "name": "Brother PT-D210 / UK PT-D210VP label maker",
+          "us_identifier": "Brother PT-D210 desktop label maker US",
+          "bestFor": "Stand-alone desktop keyboard label printing",
+          "pros": [
+            "TZe 3.5/6/9/12 mm; preview",
+            "US model lists up to 30 stored labels"
+          ],
+          "cons": [
+            "UK VP bundle contents differ",
+            "Not Btag or DYMO cassette compatible"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/PTD210",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.brother.co.uk/labelling-and-receipts/p-touch-durable-label-printers?page=3.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother PT-D210VP label maker UK"
+        },
+        {
+          "name": "Brother PT-D410 desktop label maker",
+          "us_identifier": "Brother PT-D410 label maker US",
+          "bestFor": "Wider tape and desktop editor",
+          "pros": [
+            "Up to 18 mm TZe; keyboard and two-line display",
+            "USB PC/Mac P-touch Editor support"
+          ],
+          "cons": [
+            "Not a Bluetooth model",
+            "Check OS and included regional supply"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/office-home-label-makers/PTD410",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptd410.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother PT-D410 label maker UK"
+        },
+        {
+          "name": "Brother P-touch CUBE PT-P300BT",
+          "us_identifier": "Brother P-touch CUBE PT-P300BT US",
+          "bestFor": "Phone-based compact labelling",
+          "pros": [
+            "Bluetooth Design&Print2, up to 12 mm TZe",
+            "No integrated keyboard"
+          ],
+          "cons": [
+            "Check app/device and regional power pack",
+            "Not the 24 mm CUBE Plus"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/label-makers/PTP300BT",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptouchcube.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother P-touch CUBE PT-P300BT UK"
+        },
+        {
+          "name": "Brother P-touch CUBE Plus PT-P710BT",
+          "us_identifier": "Brother P-touch CUBE Plus PT-P710BT US",
+          "bestFor": "Wider rechargeable phone or computer label maker",
+          "pros": [
+            "Up to 24 mm TZe, rechargeable via USB",
+            "Bluetooth mobile and USB PC/Mac supported"
+          ],
+          "cons": [
+            "Not CUBE XP 36 mm; no 36 mm claim",
+            "Confirm exact package and app/OS"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/office-home-label-makers/PTP710BT",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptouchcubeplus.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother P-touch CUBE Plus PT-P710BT UK"
+        },
+        {
+          "name": "Brother PT-N20 Btag label maker",
+          "us_identifier": "Brother PT-N20 Btag label maker US",
+          "bestFor": "Simple separate Btag tape system",
+          "pros": [
+            "12 mm Btag only; keyboard and 16-character display",
+            "Ten stored labels, manual cutter"
+          ],
+          "cons": [
+            "Not compatible with TZe tape",
+            "Check regional power and tape package"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.brother-usa.com/p/label-makers/PTN20",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptn20.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "Brother PT-N20 Btag label maker UK"
+        },
+        {
+          "name": "DYMO LetraTag 200B Bluetooth label maker",
+          "us_identifier": "DYMO LetraTag 200B Bluetooth label maker US",
+          "bestFor": "Phone-based LetraTag cassette system",
+          "pros": [
+            "Bluetooth mobile app, 12 mm LT paper/plastic/textile media",
+            "Two lines and four AA batteries required"
+          ],
+          "cons": [
+            "Not D1 or Brother tape compatible",
+            "Coloured media does not mean full-colour printing"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.dymo.com/label-makers-printers/letratag-label-makers/dymo-letratag-200b-bluetooth-label-maker/SP_2607111.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.dymo.co.uk/label-makers-printers/letratag-label-makers/dymo-letratag-200b-bluetooth-label-maker/SAP_2172855.html.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "DYMO LetraTag 200B 2172855 UK"
+        },
+        {
+          "name": "DYMO LetraTag 100H handheld label maker",
+          "us_identifier": "DYMO LetraTag 100H 2174561 US",
+          "bestFor": "Handheld keyboard without phone",
+          "pros": [
+            "12 mm LT tapes and built-in display",
+            "UK model lists two lines and nine stored labels"
+          ],
+          "cons": [
+            "Check UK/US pack contents",
+            "Not a business package colour label printer"
+          ],
+          "verdict": "Compare tape family, width, keyboard or app workflow, exact regional power package and maker-supported surfaces. No adhesion, food-contact or per-label cost guarantee.",
+          "source": "https://www.dymo.com/label-makers-printers/letratag-label-makers/dymo-letratag-100h-handheld-label-maker/SAP_2174561.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.dymo.co.uk/label-makers-printers/letratag-label-makers/dymo-letratag-100h/SAP_2174576.html.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, stock or price. Confirm tape and exact regional package.",
+          "uk_identifier": "DYMO LetraTag 100H 2174576 UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are Brother TZe, Btag and DYMO LetraTag tapes interchangeable?",
+          "answer": "No. Match the exact cassette family and supported width in the label maker instructions; even matching widths do not establish compatibility."
+        },
+        {
+          "question": "Do I need my phone to print labels?",
+          "answer": "Some models have a built-in keyboard, while P-touch CUBE and LetraTag 200B use supported phones or tablets. CUBE Plus also supports USB computer workflows."
+        },
+        {
+          "question": "Can these models print full-colour product or shipping labels?",
+          "answer": "They are narrow personal organisation label makers. Coloured tape does not mean full-colour output; use an appropriate separate shipping or product-label printer for those tasks."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-pouch-laminators-us-uk",
+      "title": "Pouch Laminators US & UK: Letter, A4 and A3 Formats",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight exact US and UK thermal pouch laminators by paper size, supported film thickness, warm-up, release controls and electrical rating.",
+      "seoTitle": "Best Pouch Laminators US & UK: Letter, A4/A3, Pouch Thickness & Controls",
+      "seoDescription": "Compare Scotch, Fellowes and Leitz pouch laminators for office, school or home copies by opening width, pouch thickness, warm-up and release mode.",
+      "introduction": "A useful pouch laminator fits the actual paper and pouch rather than just a generic page-size label. Compare aperture width, supported film thickness, warm-up and whether a release or automatic reverse is provided. These are documented choices; we have not performed laminating tests. Use only suitable copies where permitted, not irreplaceable official records.",
+      "buyingChecklist": [
+        "Measure the pouch width including margins; letter, A4 and A3 are not interchangeable names.",
+        "Match exact supported pouch thickness; 1 mil is 25.4 µm, and check whether the specification is per film.",
+        "Compare warm-up time and stated speed using similar pouch sizes and conditions.",
+        "Choose manual release or automatic reverse only according to instructions.",
+        "Use correct regional power, keep hot surfaces clear, switch off and allow cooling; check recall model numbers."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Letter versus A4 or A3 opening and film thickness",
+          "body": "Scotch TL906/TL901X list a 9-inch opening and 3/5 mil pouches. Fellowes Jupiter 125 LX supports up to 10 mil per manufacturer. UK Leitz lists 240 mm on Home Office A4 and 330 mm on A3 models with 75–125 µm specifications. One mil equals 25.4 µm; thickness conventions must match the pouch and machine.",
+          "points": [
+            "Measure the full pouch width, not the sheet only.",
+            "Do not force oversized or unsupported thick pouches.",
+            "Cold versus hot operation requires the appropriate maker-compatible pouch."
+          ],
+          "reference": {
+            "label": "Fellowes Jupiter LX model",
+            "url": "https://www.fellowes.com/us/en/catalog/business-products/laminating/details/office-laminators/US-5746301"
+          }
+        },
+        {
+          "heading": "Warm-up, release and safety",
+          "body": "Leitz Home A3 lists 3 min warm-up, Home Office models 2 min and Office A3 1 min. A release lever and automatic reverse are different; follow the applicable procedure. CPSC recall notices cover specified Scotch TL1302 variants including TL1302Z, which are excluded.",
+          "points": [
+            "Do not buy or use recalled model identifiers; follow the official remedy.",
+            "Keep hands clear of hot surfaces, switch off after use and allow cooling.",
+            "Do not laminate official originals or irreplaceable documents where this could invalidate or damage them."
+          ],
+          "reference": {
+            "label": "CPSC exact TL1302Z recall",
+            "url": "https://www.cpsc.gov/Recalls/2027/3M-Company-Recalls-ScotchTM-Thermal-Laminators-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Scotch PRO TL906 Thermal Laminator",
+          "us_identifier": "Scotch PRO TL906 Thermal Laminator US",
+          "bestFor": "9 in opening and automatic cutoff",
+          "pros": [
+            "9 in opening, 3/5 mil thermal pouches",
+            "Two rollers, two controls, 5–6 min nominal warmup and 1h auto-off"
+          ],
+          "cons": [
+            "US grounded 120V only; no adapters/converters",
+            "Avoid recalled TL1302 series; not a 12.5 in unit"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.scotchbrand.com/3M/en_US/p/d/b5005659008/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Scotch TL901X Thermal Laminator",
+          "us_identifier": "Scotch TL901X Thermal Laminator US",
+          "bestFor": "Basic letter-size pouch workflow",
+          "pros": [
+            "9 in opening, 3/5 mil pouches",
+            "Two rollers, two heat settings, manual release"
+          ],
+          "cons": [
+            "Verify TL901X exact packaging and US 120V",
+            "No universal jam-clear or damage guarantee"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.scotchbrand.com/3M/en_US/p/d/b5005659006/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Fellowes Saturn 125 SKU 5736601 pouch laminator",
+          "us_identifier": "Fellowes Saturn 125 SKU 5736601 pouch laminator US",
+          "bestFor": "Wider 12.5 in document opening",
+          "pros": [
+            "Compatible hot pouches up to 5 mil and cold settings",
+            "Manual release; check exact revision"
+          ],
+          "cons": [
+            "Older and newer specifications differ; no speed claim",
+            "Check exact pouch instructions"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.fellowes.com/us/en/catalog/business-products/laminating/details/small-office-laminators/US-5736601",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://apps.fellowes.com/promos/govt/inner_links/b_l_trimming/sell_sheets/2018%20Laminating-Binding%20Brochure.pdf#page=10.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Fellowes Jupiter 125 LX SKU 5746301 laminator",
+          "us_identifier": "Fellowes Jupiter 125 LX SKU 5746301 laminator US",
+          "bestFor": "Wider office and up-to-10 mil pouch choices",
+          "pros": [
+            "Hot/cold up to 10 mil; six rollers per maker range",
+            "Automatic reverse and pouch sensing; stated up to 55 in/min"
+          ],
+          "cons": [
+            "Maximum speed not an independently verified throughput",
+            "Not original Jupiter2; check exact revision"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.fellowes.com/us/en/catalog/business-products/laminating/details/office-laminators/US-5746301",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.fellowes.com/us/en/marketing/pg/jupiter-sample-program.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Leitz iLAM Home A3 74321001 laminator",
+          "uk_identifier": "Leitz iLAM Home A3 74321001 laminator UK",
+          "bestFor": "A3 opening for occasional wider documents",
+          "pros": [
+            "330 mm opening, 75–125 µm specified",
+            "3 min warm-up and manual release"
+          ],
+          "cons": [
+            "220–240 V UK regional model",
+            "Use supported pouches only; no unattended use"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.leitz.com/en-gb/products/laminating-machines--supplies/laminating-machines/leitz-ilam-home-a3-laminator/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Leitz iLAM Home Office A4 73681089 laminator",
+          "uk_identifier": "Leitz iLAM Home Office A4 73681089 laminator UK",
+          "bestFor": "A4 opening and compact office footprint",
+          "pros": [
+            "240 mm opening, 75–125 µm",
+            "2 min warm-up, 15 min automatic shut-off, manual release"
+          ],
+          "cons": [
+            "Not A3; exact 220–240 V label",
+            "Timer not permission for unattended use"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.leitz.com/en-gb/products/laminating-machines--supplies/laminating-machines/leitz-ilam-home-office-a4-laminator2/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Leitz iLAM Home Office A3 74401089 laminator",
+          "uk_identifier": "Leitz iLAM Home Office A3 74401089 laminator UK",
+          "bestFor": "A3 format home office with timer",
+          "pros": [
+            "330 mm width, 75–125 µm",
+            "2 min warmup; 480 × 95 × 131 mm listed"
+          ],
+          "cons": [
+            "Check table and rear exit clearance",
+            "15 min shut-off not unattended operation approval"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.leitz.com/en-gb/products/laminating-machines--supplies/laminating-machines/leitz-ilam-home-office-a3-laminator/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Leitz iLAM Office A3 72531084 laminator",
+          "uk_identifier": "Leitz iLAM Office A3 72531084 laminator UK",
+          "bestFor": "A3 office use and alignment control",
+          "pros": [
+            "330 mm opening, 75–125 µm",
+            "1 min warm-up, 500 mm/min listed, reverse button and alignment LEDs"
+          ],
+          "cons": [
+            "Do not compare throughput without same pouches and conditions",
+            "Verify UK 220–240 V supply"
+          ],
+          "verdict": "Compare actual pouch opening, compatible pouch thickness, workflow and regional electrical rating. Use manufacturer instructions, allow cooling and do not leave heating equipment unattended. No jam-free or damage-free guarantee.",
+          "source": "https://www.leitz.com/en-gb/products/laminating-machines--supplies/laminating-machines/leitz-ilam-office-a3-laminator/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a 9-inch US laminator take A3 paper?",
+          "answer": "No. Compare the complete pouch width with the machine opening; a 9-inch opening is much narrower than an A3 pouch."
+        },
+        {
+          "question": "What is 5 mil in microns?",
+          "answer": "Five mil is approximately 127 micrometres, but check the machine and pouch specifications including whether the rating is per film."
+        },
+        {
+          "question": "Does automatic shut-off mean it is safe to leave running?",
+          "answer": "No. Follow the model instructions, stay present while working, switch off and allow cooling after use."
+        }
+      ]
+    },
+    {
+      "slug": "waffle-makers-us-uk",
+      "title": "Waffle Makers US & UK: Mini, Belgian Flip and Removable Plates",
+      "category": "Kitchen Appliances",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare nine exact waffle makers by portion count, single or double flip, plate style, browning control, cleanup and regional power.",
+      "seoTitle": "Best Waffle Makers US & UK: Mini, Double Belgian & Removable Plates",
+      "seoDescription": "Compare Dash, Cuisinart, Breville, Sage and Salter waffle makers by single or double portions, adjustable browning, overflow moat and removable plates.",
+      "introduction": "Choose a waffle maker by how many portions you usually prepare, whether you prefer deep Belgian pockets or a smaller waffle, the room to open or flip the unit and how its plates can be cleaned. Manufacturer features do not establish measured heat uniformity, crispness or cooking time.",
+      "buyingChecklist": [
+        "Compare actual number and format of waffles per cycle, rather than size labels.",
+        "Choose fixed, flip or interchangeable plates according to your kitchen space and cleaning preferences.",
+        "Compare browning controls, indicator lights or sounds and manufacturer fill instructions.",
+        "Check exact US or UK mains rating and model; do not import mismatched electrical variants.",
+        "Use heat-safe handling, cool and unplug before cleaning, cook batter fully and check current recall model identifiers."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Single, double or waffle-and-pancake plates",
+          "body": "Dash DMW001 makes one 4-inch waffle. Cuisinart WAF-F30NAS makes a single Belgian waffle, while WAF-F40NAS makes two with a double-flip arrangement. WAF-300NAS provides interchangeable plates. In the UK WAF2U has removable waffle and pancake plates, while Salter EK5848 has fixed plates.",
+          "points": [
+            "Compare number of portions, opening clearance and plate configuration before buying.",
+            "A larger unit or higher listed wattage does not guarantee faster or more uniform cooking."
+          ],
+          "reference": {
+            "label": "Cuisinart US WAF-300NAS",
+            "url": "https://www.cuisinart.com/belgian-waffle-maker-with-pancake-plates/WAF-300NAS.html"
+          }
+        },
+        {
+          "heading": "Browning control, overflow and cleaning",
+          "body": "Breville BWM620XL US lists twelve browning settings, an add-time button and overflow moat. Sage SWM520 UK has a dial and moat; these features are distinct from guaranteed spill prevention. Cuisinart UK lists separate WAF2U replacement waffle and pancake plates 62705 and 62706.",
+          "points": [
+            "Follow fill quantity and heat/cooling instructions.",
+            "Never immerse electrical bodies or use unsupported replacement plates.",
+            "Excluded PowerXL recalled stuffed waffle makers ESWM02/ESWM03; check regulator notices and stop using any recalled unit."
+          ],
+          "reference": {
+            "label": "UK PowerXL recall",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-powerxl-stuffed-wafflizer-waffle-makers-2311-0246"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Dash DMW001 Mini Waffle Maker",
+          "us_identifier": "Dash DMW001 Mini Waffle Maker US",
+          "bestFor": "One compact 4-inch waffle",
+          "pros": [
+            "4 in waffle, compact 2.8 × 6.4 × 5.0 in",
+            "Simple plug-in operation, two nonstick plates"
+          ],
+          "cons": [
+            "No variable browning dial claim",
+            "Requires batches for multiple portions"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://bydash.com/products/mini-waffle-maker",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart WAF-F30NAS Round Flip Belgian Waffle Maker",
+          "us_identifier": "Cuisinart WAF-F30NAS Round Flip Belgian Waffle Maker US",
+          "bestFor": "Single deep Belgian waffle with flip",
+          "pros": [
+            "180° flip and browning dial",
+            "Ceramic nonstick surface, measuring cup"
+          ],
+          "cons": [
+            "Requires clearance to flip and open",
+            "Single waffle each cycle; no measured heat uniformity"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.cuisinart.com/round-flip-belgian-waffle-maker/WAF-F30NAS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart WAF-F40NAS Double Flip Belgian Waffle Maker",
+          "us_identifier": "Cuisinart WAF-F40NAS Double Flip Belgian Waffle Maker US",
+          "bestFor": "Two Belgian waffles simultaneously",
+          "pros": [
+            "Two portions, 1400W listed",
+            "Five shade settings and audible ready/done signals"
+          ],
+          "cons": [
+            "Larger counter and opening clearance",
+            "Do not assume faster matched cooking time"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.cuisinart.com/double-flip-belgian-waffle-maker/WAF-F40NAS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Cuisinart WAF-300NAS Belgian Waffle Maker with Pancake Plates",
+          "us_identifier": "Cuisinart WAF-300NAS Belgian Waffle Maker with Pancake Plates US",
+          "bestFor": "Interchangeable waffle and pancake formats",
+          "pros": [
+            "Four portions, interchangeable plates",
+            "Six browning settings, light and beep"
+          ],
+          "cons": [
+            "Check exact NAS model not older WAF-300",
+            "Cool and follow removal/cleaning instructions"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.cuisinart.com/belgian-waffle-maker-with-pancake-plates/WAF-300NAS.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville BWM620XL Smart Waffle Pro",
+          "us_identifier": "Breville BWM620XL Smart Waffle Pro US",
+          "bestFor": "Two portions with digital controls",
+          "pros": [
+            "LCD, twelve browning settings and waffle-style selection",
+            "Overflow moat and add-time button"
+          ],
+          "cons": [
+            "Not UK Sage electrical model",
+            "Moat does not guarantee no spills"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.breville.com/en-us/product/bwm620",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville DuraCeramic VST072 Waffle Maker",
+          "uk_identifier": "Breville DuraCeramic VST072 Waffle Maker UK",
+          "bestFor": "Deep-fill plates and upright storage",
+          "pros": [
+            "Deep-fill plates and rise clip",
+            "High hinge, ready indicator, upright storage"
+          ],
+          "cons": [
+            "Use correct fill quantity and cooling procedure",
+            "Not US Breville plug/model"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.breville.co.uk/duraceramic-waffle-maker",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sage No-Mess Waffle SWM520 BWM520 UK",
+          "uk_identifier": "Sage No-Mess Waffle SWM520 BWM520 UK UK",
+          "bestFor": "One round waffle with overflow moat",
+          "pros": [
+            "Browning dial and ready indicator",
+            "Documented overflow moat"
+          ],
+          "cons": [
+            "Not a universal spill prevention feature",
+            "Check exact UK rating and manual"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.sageappliances.com/en-gb/product/bwm520",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.sageappliances.com/uae/ib/SWM520_UK_UG2_B24_LR_ONLINE.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Cuisinart WAF2U 2-in-1 Waffle and Pancake Maker",
+          "uk_identifier": "Cuisinart WAF2U 2-in-1 Waffle and Pancake Maker UK",
+          "bestFor": "Removable waffle and pancake plates",
+          "pros": [
+            "Removable dishwasher-safe plates per instructions",
+            "Variable heat, floating hinge and ready indication"
+          ],
+          "cons": [
+            "Only remove after cooling and unplugging",
+            "Replacement plates 62705 and 62706 are different"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://www.cuisinart.co.uk/cuisinart-2-in-1-waffle-pancake-maker-WAF2U.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.cuisinart.co.uk/on/demandware.static/-/Sites-master-uk/en_GB/v1726402244044/information-booklets/WAF2U_IB.pdf; exact replacement plates https://www.cuisinart.co.uk/waffle-pancake-maker-replacement-waffle-plates-62705.html and https://www.cuisinart.co.uk/waffle-pancake-maker-replacement-pancake-plates-62706.html.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Salter EK5848 Waffle Maker",
+          "uk_identifier": "Salter EK5848 Waffle Maker UK",
+          "bestFor": "Two waffles and simple adjustable heat",
+          "pros": [
+            "1600W maker rating, two waffle portions",
+            "10 × 20.9 × 24 cm; adjustable temperature and ready light"
+          ],
+          "cons": [
+            "Fixed plates; wipe clean after cooling, do not put body in dishwasher",
+            "No measured speed or crispness claim"
+          ],
+          "verdict": "Compare portion count, plate design, controls, counter clearance and correct regional power. Follow the exact manual for heated surfaces, filling, cooling, and cleaning. No taste or independent heat-uniformity claims.",
+          "source": "https://salter.com/products/waffle-maker-machine.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Should I buy a single or double waffle maker?",
+          "answer": "Choose based on usual portion count and space. Double models can prepare two waffles in one cycle, but this does not establish a universal cooking speed."
+        },
+        {
+          "question": "Are waffle maker plates dishwasher safe?",
+          "answer": "Only if the exact model manual permits removing and dishwasher cleaning them. Fixed plates generally require wiping after cooling; never immerse the powered body."
+        },
+        {
+          "question": "Are a US Breville waffle maker and a UK Sage or Breville equivalent?",
+          "answer": "Do not assume identical electrical rating, plug or package. Check the exact regional model and manufacturer instructions."
         }
       ]
     }
