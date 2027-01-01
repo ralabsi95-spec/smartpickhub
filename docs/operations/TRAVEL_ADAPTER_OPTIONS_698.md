@@ -1,0 +1,2 @@
+# Cohort 698 — travel adapter regional options
+GSC preliminary 1 January showed 1 impression at position 11 for this existing guide, 0 clicks. Expand genuine destination/AC vs USB decisions without a competing route or rank claim. 7 exact regional models and 11 deduplicated independently qualified phrases; demand/KD unknown. Specific product evidence in catalogue and expansion CSV. No safety, charging time, stock, pricing or voltage conversion claim. Model-specific OPSS recall 931E and TG-TA2 excluded; no assertion of recall-free status.

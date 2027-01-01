@@ -1,0 +1,2 @@
+# Cohort 699 — first Google click; UK integrated fridge-freezer fit
+2027-01-01 preliminary GSC page 4 impressions / 1 click; site 21/1; clicked query not disclosed. No causal attribution. Existing guide enhanced with 5 distinct models and 10 independently qualified deduplicated phrases; actual measured demand unknown. Match niche, panels, hinges and ventilation before ordering. Product data sheets linked on records; no fit or utility bill guarantee.
