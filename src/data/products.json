@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4400,
+    "productCount": 4408,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20837,12 +20837,12 @@
       "title": "UK Food Thermometers for Roasts and Air Fryers",
       "category": "Kitchen Thermometers",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four UK spot-check probes for deep joints, air fryer portions and jam making. Choose the right reach, display and cleaning routine.",
+      "summary": "Compare twelve UK food thermometer choices and compatible probes: spot checks, wired leave-in alarms, separate food/air sensors and multi-channel monitoring. Choose the suitable probe and placement; never use a display range as its heat tolerance.",
       "seoTitle": "UK Food Thermometers for Roasts and Air Fryers",
-      "seoDescription": "Compare four UK spot-check probes for deep joints, air fryer portions and jam making. Choose the right reach, display and cleaning routine.",
+      "seoDescription": "Compare 12 UK food thermometer and probe choices: spot-check vs leave-in, 1–4 channels, temperature alarms, probe compatibility and safe placement.",
       "introduction": "For a Sunday joint, the 180 mm Salter Heston probe makes it easier to judge how far you have reached. For checking several portions in an air fryer basket, choose the Thermapen NANO for a rotating display or the folding Salter for a button that freezes the reading.",
       "buyingChecklist": [
         "Decide whether you need a reading now or an alarm later. These handheld probes come out after each check. A roast that needs monitoring behind a closed door calls for an oven-rated leave-in system.",
@@ -20872,6 +20872,32 @@
             "Its display can show tenths, while the stated tolerance is ±0.4°C from −49.9 to 199.9°C and ±1°C outside that band within its range.",
             "If you keep a record of checks, look for the calibration certificate and its test points. Keep it with the instrument and follow the maker’s instructions for subsequent checks."
           ]
+        },
+        {
+          "heading": "Instant spot-check or a separate leave-in probe?",
+          "body": "A spot-check thermometer goes into the food while taking a reading and is removed; a model specifically supplied with a cabled leave-in probe can monitor compatible cooking. DOT and ChefAlarm have one food channel; Smoke and Signals provide extra ambient/food channels. The display unit stays outside the chamber and away from hot surfaces.",
+          "points": [
+            "Determine whether the probe is approved for continuous food monitoring and the expected cooking environment.",
+            "The instrument reading range, probe and cable limits, base operating temperature and stated accuracy range are separate.",
+            "Do not use standard wired probes directly over flame or high-heat broiling."
+          ],
+          "reference": {
+            "label": "ETI DOT manufacturer specifications",
+            "url": "https://thermapen.co.uk/products/dot-digital-bbq-oven-thermometer"
+          }
+        },
+        {
+          "heading": "Temperature display, alarm and actual measurement",
+          "body": "A 0.1°C display increment does not establish accuracy. Check the exact maker accuracy range, then read the food in the correct place according to food-safety guidance. The FSA describes a 70°C core temperature for two minutes or a stated time/temperature equivalent for relevant foods.",
+          "points": [
+            "Clean the probe after use as directed, avoiding cross-contamination.",
+            "Check the thickest part of the food with correct probe placement; a target alarm alone does not verify the entire food.",
+            "Choose only approved food-rated accessories; the ThermaQ instrument’s wide measurement range does not imply probes are included or rated for that range."
+          ],
+          "reference": {
+            "label": "Food Standards Agency cooking guidance",
+            "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food"
+          }
         }
       ],
       "products": [
@@ -20942,6 +20968,142 @@
           "sourceNote": "Salter UK identifies the Indoor & Outdoor Meat Thermometer by code 557 HBBKCR and lists the markings and case.",
           "availabilityNote": "Check the exact model and included accessories in the UK search results.",
           "uk_identifier": "Salter Heston Blumenthal 557 HBBKCR"
+        },
+        {
+          "name": "ETI DOT 810-030",
+          "bestFor": "One cabled probe with a temperature alarm",
+          "pros": [
+            "114 mm food probe; 1.2 m cable; maker measurement -50 to 300°C",
+            "Stated ±1°C only from -20 to 120°C; two AAA; IP65 display unit"
+          ],
+          "cons": [
+            "External electronics must remain outside cooking chamber",
+            "Check alarm, probe and cable limits separately"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/dot-digital-bbq-oven-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI DOT 810-030 UK"
+        },
+        {
+          "name": "ETI ChefAlarm 810-041",
+          "bestFor": "Single probe with high/low alarm and timer",
+          "pros": [
+            "Single cabled probe, high/low alarm, timer and min/max",
+            "Maker measurement -50 to 300°C; ±1°C only -20 to 120°C; 2 AAA"
+          ],
+          "cons": [
+            "No independent second food/air channel",
+            "Keep display outside heat and follow probe manual"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/chefalarm-cooking-timer-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI ChefAlarm 810-041 UK"
+        },
+        {
+          "name": "ETI Smoke 825-070",
+          "bestFor": "Two channels and a dedicated remote receiver",
+          "pros": [
+            "Two wired probes for food and ambient monitoring",
+            "Paired RF receiver; each unit takes two AA; IP66 maker listed"
+          ],
+          "cons": [
+            "Up to 300°C reading not the display-unit temperature limit",
+            "No guaranteed wireless range; ±1°C only -20 to 120°C"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/smoke-wireless-barbecue-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Smoke 825-070 UK"
+        },
+        {
+          "name": "ETI Signals 825-050",
+          "bestFor": "Four wired probes and local/app monitoring",
+          "pros": [
+            "Three food probes and one air probe; local screen, Wi-Fi/Bluetooth ETI app",
+            "-50 to 300°C measurement; stated ±1°C -20 to 120°C, USB-C cable and 12 V UK adapter"
+          ],
+          "cons": [
+            "App/network availability and actual connection vary",
+            "Base must stay outside heat; no assumed battery chemistry"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/signals-wifi-bluetooth-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Signals 825-050 UK"
+        },
+        {
+          "name": "ETI ThermaQ 2 231-052",
+          "bestFor": "Four-channel instrument with separately selected probes",
+          "pros": [
+            "Four type-K channels, no probes supplied",
+            "3 AAA, local alarms and IP65 listed"
+          ],
+          "cons": [
+            "Instrument range is not a food-probe rating",
+            "Select compatible food-rated probes separately"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/thermaq-2-four-channel-thermocouple-thermometer",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI ThermaQ 2 231-052 UK"
+        },
+        {
+          "name": "Salter 515 BKCR Leave-In Digital Kitchen Thermometer",
+          "bestFor": "Dual sensor food and oven readout",
+          "pros": [
+            "Continuous food and oven measurement and target alarm",
+            "0.1°C display increment"
+          ],
+          "cons": [
+            "Display increment is not stated measurement accuracy",
+            "Follow specific model operating and placement instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://salter.com/leave-in-digital-kitchen-thermometer/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Salter 515 BKCR Leave-In Digital Kitchen Thermometer UK"
+        },
+        {
+          "name": "Salter SA00634FEU12 Precision Meat Thermometer",
+          "bestFor": "Long spot-check probe",
+          "pros": [
+            "180 mm long probe; maker measurement -45 to 200°C",
+            "0.1°C display increment; AAA; splash resistant"
+          ],
+          "cons": [
+            "Spot check, not a cabled leave-in device",
+            "Do not immerse electronics; increment is not accuracy"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://salter.com/products/precision-meat-thermometer.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Salter SA00634FEU12 Precision Meat Thermometer UK"
+        },
+        {
+          "name": "ETI Pro-Series 810-078 114 mm Penetration Probe",
+          "bestFor": "Compatible replacement food probe for designated ETI models",
+          "pros": [
+            "114 mm food probe and 1.2 m cable",
+            "Maker lists specified DOT/BlueDOT/ChefAlarm/Smoke/Signals compatibility"
+          ],
+          "cons": [
+            "Separate accessory, not a thermometer display",
+            "Cable maximum is not probe or base temperature rating; no general-purpose compatibility"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://thermapen.co.uk/products/penetration-probe-for-oven-or-barbecue",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ETI Pro-Series 810-078 114 mm Penetration Probe UK"
         }
       ],
       "faqs": [
@@ -20952,6 +21114,14 @@
         {
           "question": "Will a food probe check my oven temperature?",
           "answer": "A penetration probe measures the food around its sensing area. To check the oven air, choose an oven thermometer designed to stay inside."
+        },
+        {
+          "question": "Can I leave every food thermometer in an oven?",
+          "answer": "No. Only use the exact probe and cable specifically approved for continuous cooking at the intended conditions. Keep the electronic display outside the cooking chamber and away from heat, and follow manufacturer guidance."
+        },
+        {
+          "question": "Does a temperature alarm mean the food is definitely safe?",
+          "answer": "No. Follow applicable Food Standards Agency guidance, measure the relevant internal temperature in the correct place for the required time, and clean equipment appropriately. A target alarm does not verify every part of the food."
         }
       ]
     },

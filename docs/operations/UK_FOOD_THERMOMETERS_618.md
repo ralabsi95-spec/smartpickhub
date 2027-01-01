@@ -1,0 +1,3 @@
+# Cohort 618 — UK food thermometers and probes
+
+Eight exact options including one compatible replacement probe; multiple channels, wired leave-in versus spot check, display increment versus accuracy, instrument/probe/cable/base limits kept separate. Exact UK manufacturer sources; FSA food guidance https://www.food.gov.uk/safety-hygiene/cooking-your-food ; thermometer alarms never establish safe food. No direct heat or high-heat broiling of standard probes, no pressure-cooker or medical uses. Legacy Thermapen ONE explicitly excluded. No unsupported price/stock or Amazon direct listing claim. Existing guide and regional shopping maintained.
