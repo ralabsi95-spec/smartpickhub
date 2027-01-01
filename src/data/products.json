@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3318,
+    "productCount": 3329,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -16553,7 +16553,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK water leak alarms for kitchens, utility rooms and other accessible leak-prone areas: point contacts, extendable sensing cable, remote probe, standalone and connected local alerts.",
+      "summary": "Compare 16 UK point alarms, hub sensors, mains water monitoring and compatible valve controller records by actual pipe or valve type, local or remote alert and professional shutoff.",
       "seoTitle": "UK Water Leak Sensors for Sinks, Appliances and Cupboards",
       "seoDescription": "Compare UK point alarms, sensing cables and connected leak sensor kits. Check local sounds, battery, phone alerts, hub and exact cable compatibility.",
       "introduction": "Open the cupboard beneath the sink and look for the first place water would collect. A small alarm there can be more useful than a long cable laid outside a raised cabinet lip. For a leak behind fitted appliances, decide whether you need to reach one hidden spot or sense water along a whole run.",
@@ -16617,6 +16617,45 @@
           ],
           "reference": {
             "label": "Aqara T1 UK compatibility and support",
+            "url": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq"
+          }
+        },
+        {
+          "heading": "Local point sensing versus professional mains-flow shutoff",
+          "body": "Tapo T300 can use supported regional hub for multiple sensors; point sensors need correct placement. Waterguard Home and Solo monitor continuous flow on the mains, while Pipebudi uses acoustic flow and pipe temperature plus an installer-fitted valve. Aqara T1 actuates specific lever/butterfly valves with compatible hub/sensors; not a generic stopcock.",
+          "points": [
+            "Professional installer confirms actual pipe sizes, valve type, local permissions and fire safety.",
+            "Local alarm is not an internet alert.",
+            "No system detects all leaks or guarantees flood prevention."
+          ],
+          "reference": {
+            "label": "Waterguard Home technical information",
+            "url": "https://www.waterguard.co.uk/waterguard-home-technical-information/"
+          }
+        },
+        {
+          "heading": "Power backup and manual override are separate from connectivity",
+          "body": "Solo documents integrated backup battery and manual bypass; Pipebudi lists backup and supplied valve kit. Aqara T1 uses four AA, but the hub/router need power and approved configuration for remote service. Care plan terms and app support differ. Confirm exact model, actuator and emergency controls with installer.",
+          "points": [
+            "Do not install or bypass fire-sprinkler supply yourself.",
+            "Compare backup operation without assuming remote uptime.",
+            "Prefer exact compatibility documentation and qualified plumber selection."
+          ],
+          "reference": {
+            "label": "Waterguard Solo technical information",
+            "url": "https://www.waterguard.co.uk/waterguard-solo-technical-information/"
+          }
+        },
+        {
+          "heading": "Integrations: check actual hub and platform",
+          "body": "Aqara T1 requires compatible Zigbee hub and sensors; Shelly Gen4 states specific supported integrations. Home Assistant, Zigbee and other ecosystems do not make every product interoperable. Confirm actual device, platform feature, hub and firmware; no blanket Alexa/Google/Apple or no-subscription promise.",
+          "points": [
+            "Multiroom hub limits are model-specific.",
+            "Check battery conditions independently of valve controller; real life varies.",
+            "Place point sensors in dry accessible approved areas and test per manufacturer."
+          ],
+          "reference": {
+            "label": "Aqara T1 FAQ",
             "url": "https://www.aqara.com/en/water-leak-sensor-t1/water-leak-sensor-t1-faq"
           }
         }
@@ -16825,6 +16864,74 @@
           "source": "https://www.shelly.com/products/leak-sensor-cable",
           "sourceNote": "Official model manufacturer specifications and regional compatibility; supporting document: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
           "availabilityNote": "Exact UK model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm UK plug, product radio version, and included hub."
+        },
+        {
+          "name": "Waterguard Home main-line monitoring and isolation",
+          "uk_identifier": "Waterguard Home main-line monitoring and isolation UK",
+          "bestFor": "Professional whole-home continuous-flow monitoring",
+          "pros": [
+            "Maker15–28mm valve range, timed continuous flow monitoring",
+            "Two guard levels, automatic isolation and twin controls"
+          ],
+          "cons": [
+            "Installer verifies exact pipe/site and permissions; not generic stopcock adapter",
+            "No all-leak detection or app feature claim"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://www.waterguard.co.uk/products/domestic/home/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.waterguard.co.uk/waterguard-home-technical-information/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Waterguard Solo main-line monitoring and isolation",
+          "uk_identifier": "Waterguard Solo main-line monitoring and isolation UK",
+          "bestFor": "Professional shutoff with backup and manual control",
+          "pros": [
+            "15–28mm option,240V controller with integrated backup battery",
+            "Manual valve bypass and described domestic application"
+          ],
+          "cons": [
+            "Backup controller does not prove remote internet uptime",
+            "Professional assessment and authorised service only"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://www.waterguard.co.uk/products/domestic/solo/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.waterguard.co.uk/waterguard-solo-technical-information/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pipebudi Kit UK home water monitor and shutoff valve",
+          "uk_identifier": "Pipebudi Kit UK home water monitor and shutoff valve UK",
+          "bestFor": "Acoustic/temperature monitoring and installer-fitted valve",
+          "pros": [
+            "UK plug, backup battery and supplied22mm valve/15mm reducers",
+            "Maker describes acoustic flow and pipe temperature; care package first year"
+          ],
+          "cons": [
+            "Not guaranteed no subscription; check current terms and permission",
+            "Professional plumber fit and check exact pipe/fittings"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://pipebudi.com/shop/products/pipebudi-kit",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aqara Valve Controller T1 VC-X01D UK regional lever valve controller",
+          "uk_identifier": "Aqara Valve Controller T1 VC-X01D UK regional lever valve controller UK",
+          "bestFor": "Conditional existing lever/butterfly actuator",
+          "pros": [
+            "Maker specified DN15/DN20/DN25 lever/butterfly valve classes,4AA",
+            "Compatible Aqara hub/sensors permit specified automation, indoor only"
+          ],
+          "cons": [
+            "Not generic UK traditional stopcock or direct 22mm fit; check exact valve",
+            "Battery valve does not keep hub/router online"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://www.aqara.com/us/news-us-2/aqaras-new-valve-controller-t1-modernizes-home-water-management",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aqara.com/eu/product/valve-controller-t1-specs/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
@@ -16850,7 +16957,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare US point alarms, sensing cables, connected hub kits and exact replacement cable for water heaters, laundry rooms and basements. Choose actual local/remote alert behavior and compatible shutoff separately.",
+      "summary": "Compare 21 US leak sensors, inline flow/shutoff systems and sensing accessories. Exact pipe/valve, local alert, connected notifications, compatible sensor pairing and professional installation requirements.",
       "seoTitle": "US Water Leak Detectors for Basements and Laundry Rooms",
       "seoDescription": "Compare US water leak sensor kits, point contacts, sensing ropes and probes. Check local alarms, app/hub requirements, freeze alerts and compatible shutoff.",
       "introduction": "For a water heater in a basement, first trace where a small leak would go. A floor drain might divert it before it reaches a wall sensor. A single low spot favors a contact alarm, a wide perimeter favors a sensing rope, and divided rooms favor individually named detectors.",
@@ -16915,6 +17022,45 @@
           "reference": {
             "label": "Ring second-generation manufacturer support",
             "url": "https://ring.com/support/products/alarm/flood-and-freeze-sensor-2nd-gen?hasLangChanged=true&page=1"
+          }
+        },
+        {
+          "heading": "Inline monitors, valve actuators and point alarms",
+          "body": "Moen 900-001 and 900-006 are different regional pipe-size models. Phyn Protect uses specified connectors and professional assessment, with learning period before auto shutoff. Aqara T1 is a retrofit for specified lever/butterfly valve types. Phyn Sense local alarm and app notifications are separate from inline flow detection.",
+          "points": [
+            "Qualified installer verifies pipe/valve and protects fire-sprinkler service.",
+            "No blanket main-line sizing or DIY plumbing directions.",
+            "Remote alerts require power/connectivity; no guarantee of detecting every leak."
+          ],
+          "reference": {
+            "label": "Phyn Protect official model",
+            "url": "https://phyn.com/products/phyn-protect"
+          }
+        },
+        {
+          "heading": "Sensing cable versus end-point probe and supported shutoff pairings",
+          "body": "Phyn Sensor Cable detects along length; Extension Node detects at disc, with manufacturer limits on combined lengths. Phyn Sense can pair with compatible Phyn Protect; Moen920-004 with supported Flo app/valve. Aqara automation uses paired compatible devices, not universal brand interoperability.",
+          "points": [
+            "Check exact compatibility and sensor placement; no 500ft literal claim.",
+            "Local audible alarm differs from remote push notification.",
+            "Do not treat a point sensor as whole-house flow monitor."
+          ],
+          "reference": {
+            "label": "Phyn sensor compatibility",
+            "url": "https://phyn.com/pages/vault-insurance-sensors"
+          }
+        },
+        {
+          "heading": "Power failure and recalled battery backup",
+          "body": "Phyn documents retaining valve state during power loss and manual tool, while Aqara AA-powered actuator depends on hub/router for connected automation. Moen Flo lithium backup920-001 is under maker safety recall for fire hazard; do not use affected unit and follow official remedy. This refers to backup, not all Flo monitors.",
+          "points": [
+            "Never assume remote alert or automatic closure when power/network fails.",
+            "Follow manufacturer recall and qualified service; no blanket compatibility.",
+            "Professional installer confirms emergency manual access and permissions."
+          ],
+          "reference": {
+            "label": "Moen official battery backup recall",
+            "url": "https://www.moen.com/pages/flo-lithium-ion-battery-backup-safety-recall"
           }
         }
       ],
@@ -17156,6 +17302,125 @@
           "source": "https://us.shelly.com/products/leak-sensor-cable",
           "sourceNote": "Official manufacturer exact model features and compatibility; supporting documentation: https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4.",
           "availabilityNote": "Exact US model or compatible part search, not a verified direct Amazon listing, stock or price. Confirm exact US radio, power and bundle."
+        },
+        {
+          "name": "Aqara Valve Controller T1 VC-X01E US regional lever valve controller",
+          "us_identifier": "Aqara Valve Controller T1 VC-X01E US regional lever valve controller US",
+          "bestFor": "Retrofit compatible lever/butterfly valve actuator",
+          "pros": [
+            "Specified 1/2,3/4,1in lever/butterfly valve classes and4AA",
+            "Zigbee compatible Aqara hub/sensor automation"
+          ],
+          "cons": [
+            "Not every ball valve or manual stem; professional site assessment",
+            "Not waterproof, no app guarantee during outage"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://www.aqara.com/us/product/valve-controller-t1/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aqara.com/eu/product/valve-controller-t1-specs/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Moen Flo 900-001 3/4in Monitor and Shutoff",
+          "us_identifier": "Moen Flo 900-001 3/4in Monitor and Shutoff US",
+          "bestFor": "Inline flow/pressure monitor with qualified installation",
+          "pros": [
+            "Exact3/4in model, powered Wi-Fi app workflow",
+            "Maker describes flow and pressure monitoring; optional FloProtect terms"
+          ],
+          "cons": [
+            "No all-leak or universal pipe guarantee; professional install",
+            "Power/router dependence, no subscription-free claim"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://pro.moen.com/products/Moen-Flo/Moen-Flo-Monitor-and-Shutoff---0-75-/900-001",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Moen Flo 900-006 1in Monitor and Shutoff",
+          "us_identifier": "Moen Flo 900-006 1in Monitor and Shutoff US",
+          "bestFor": "Separate 1in monitored supply model",
+          "pros": [
+            "Exact1in maker model,2.4GHz Wi-Fi and AC",
+            "Manufacturer lists compatible smaller lines subject to appropriate installation"
+          ],
+          "cons": [
+            "Qualified plumber determines fittings and site; not simple swap",
+            "No remote notification or shutoff guarantee"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://www.moen.com/products/900-006",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://assets.moen.com/shared/docs/product-specifications/spc16022csp.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Phyn Protect formerly Plus V2 whole-house water monitor",
+          "us_identifier": "Phyn Protect formerly Plus V2 whole-house water monitor US",
+          "bestFor": "Professional inline monitoring and manual override",
+          "pros": [
+            "1in NPSM ends, supply line up to1¼in per maker",
+            "Learning period before auto shutoff; power loss retains existing valve state, manual tool"
+          ],
+          "cons": [
+            "Professional approved fittings; do not interfere with fire sprinklers",
+            "No guaranteed leak detection or response time"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://phyn.com/products/phyn-protect",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Phyn Sense smart water sensor",
+          "us_identifier": "Phyn Sense smart water sensor US",
+          "bestFor": "Point water alert and conditional paired automation",
+          "pros": [
+            "Two AA, local LED/audible and SMS/app under supported setup",
+            "Optional compatible Phyn Protect shutoff pairing"
+          ],
+          "cons": [
+            "Point contact only where sensing element sits",
+            "Connectivity and notification not guaranteed"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://phyn.com/products/smart-water-sensor",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://phyn.com/pages/vault-insurance-sensors.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Phyn four-foot Sensor Cable",
+          "us_identifier": "Phyn four-foot Sensor Cable US",
+          "bestFor": "Along-length sensing extension",
+          "pros": [
+            "4ft sensor cable, maker up to three cables/12ft on compatible Phyn sensor",
+            "Detects along cable length"
+          ],
+          "cons": [
+            "Not universal probe/extension; check exact configuration",
+            "Not 500ft coverage and no flood prevention"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://phyn.com/products/sensor-cable",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://phyn.com/pages/vault-insurance-sensors.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Phyn four-foot Extension Node",
+          "us_identifier": "Phyn four-foot Extension Node US",
+          "bestFor": "Remote point contact at cable end",
+          "pros": [
+            "4ft extension with sensing disc at end",
+            "Maker max two cables plus one node per compatible setup"
+          ],
+          "cons": [
+            "Different from sensing cable along length",
+            "Check exact model and supported total configuration"
+          ],
+          "verdict": "Professional assessment/installation for any shutoff or main-line device; verify exact valve type, pipe sizes, permissions and fire-sprinkler separation. Point contact sensors detect water only where placed. Local alarm and app alerts differ; connectivity/power dependent. No flood prevention, all-leak, remote uptime, potable compatibility or DIY guarantee.",
+          "source": "https://phyn.com/products/extension-node",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://phyn.com/pages/vault-insurance-sensors.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
