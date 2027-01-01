@@ -1,0 +1,3 @@
+# AIR FRYERS 505 — air-fryers-us-uk
+
+11 exact additional records; 12 exact expansions; 14 prior candidate dispositions {'mapped': 6, 'qualified': 8}. Cohort521 11 documented distinct products including one dual, no coating health, cooking outcome, electrical circuit suitability or odor elimination guarantee. Recall sources: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-tower-air-fryers-2503-0044 ; https://www.cpsc.gov/Recalls/2023/Two-Million-COSORI-Air-Fryers-Recalled-by-Atekcity-Due-to-Fire-and-Burn-Hazards (specific listed models only). Unsupported price, efficiency, odor, removable heating elements and RV/student situations remain held. Candidate407/3595,2308US/2151UK,407 covers,19141 raw/9658 independently qualified. No spend.
