@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4148,
+    "productCount": 4158,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -2816,7 +2816,7 @@
       "title": "4K USB-C Monitors for Home Offices and Creators: US & UK Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-11-16",
-      "summary": "Compare four 27-inch 4K monitor options for desk productivity and creative workflows, focusing on USB-C power delivery, colour coverage, connectivity and ergonomic adjustment.",
+      "summary": "Compare 14 documented 27–32-inch native 4K USB-C and Thunderbolt monitors by actual host charging, hub ports, refresh, Ethernet/KVM and stand fit.",
       "introduction": "A 4K monitor is not automatically the best choice for every desk. Compare USB-C power delivery against your laptop's requirements, the colour space needed for your work, refresh rate, stand adjustment and available video inputs. Check the exact regional model and included cables before ordering. These summaries use manufacturer specifications and are not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2895,6 +2895,186 @@
           "verdict": "A mainstream business-monitor option for a tidy USB-C desk setup. Compare it directly with the U2723QE and confirm the exact charging wattage for your region and laptop.",
           "source": "https://www.delltechnologies.com/asset/en-gb/products/electronics-and-accessories/technical-support/dell-27-4k-usb-c-hub-monitor-p2723qe-datasheet.pdf",
           "sourceNote": "Dell's official P2723QE datasheet lists 27-inch 4K 60Hz, IPS, USB-C hub, and height/tilt/swivel/pivot stand adjustment."
+        },
+        {
+          "name": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor",
+          "bestFor": "27in higher refresh hub with 140W host PD",
+          "pros": [
+            "Native3840×2160 up to120Hz; TB4 upstream140W EPR",
+            "2.5GbE, second-host USB-C data upstream for KVM, HDMI2.1 FRL, DP1.4, adjustable stand"
+          ],
+          "cons": [
+            "140W requires capable host/cable; second upstream data only",
+            "Check actual display bandwidth/DSC and OS support"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/apd/210-bqhr",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/u2725qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor US",
+          "uk_identifier": "Dell UltraSharp U2725QE 27-inch 4K Thunderbolt Hub Monitor UK"
+        },
+        {
+          "name": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor",
+          "bestFor": "Larger 4K and higher-host-power docking",
+          "pros": [
+            "31.5in3840×2160 up to120Hz, TB4 upstream140W EPR",
+            "2.5GbE, KVM second-host data, HDMI/DP; height/tilt/swivel/pivot"
+          ],
+          "cons": [
+            "Downstream15W port is not laptop charging; host/cable capability matters",
+            "Check desk width and exact GPU/display configuration"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-ultrasharp-32-4k-thunderbolt-hub-monitor-u3225qe/u3225qe_monitor/3pvpj",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-ultrasharp-32-4k-thunderbolt-hub-monitor-u3225qe/u3225qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor US",
+          "uk_identifier": "Dell UltraSharp U3225QE 31.5-inch 4K Thunderbolt Hub Monitor UK"
+        },
+        {
+          "name": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor",
+          "bestFor": "27in 90W USB-C hub format",
+          "pros": [
+            "3840×2160 up to100Hz, USB-C DP1.4 Alt Mode and5Gbps data,90W host PD",
+            "1GbE, HDMI2.1/DP1.4 and front15W USB-C, adjustable stand"
+          ],
+          "cons": [
+            "No KVM claim; front output separate from host PD",
+            "Check supported refresh, laptop power and cable"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe/p2725qe_monitor/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe-686cm-270/p2725qe_monitor/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor US",
+          "uk_identifier": "Dell Pro P2725QE 27-inch 4K USB-C Hub Monitor UK"
+        },
+        {
+          "name": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor",
+          "bestFor": "Larger 90W Ethernet hub choice",
+          "pros": [
+            "31.5in3840×2160 up to100Hz, USB-C DP1.4 Alt/90W and5Gbps data",
+            "1GbE, HDMI2.1/DP1.4, three USB-A downstream, separate15W USB-C"
+          ],
+          "cons": [
+            "No KVM claim; check host USB-C capability",
+            "Actual link speed varies with hardware/configuration"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-32-plus-4k-usbc-hub-monitor-p3225qe/p3225qe/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.dell.com/en-gb/shop/monitors/apd/dell-pro-32-plus-4k-usbc-hub-monitor-p3225qe/p3225qe/-",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor US",
+          "uk_identifier": "Dell Pro P3225QE 31.5-inch 4K USB-C Hub Monitor UK"
+        },
+        {
+          "name": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor",
+          "bestFor": "32in 96W USB-C and adjustable stand",
+          "pros": [
+            "Native UHD60Hz,96W host USB-C PD/DP Alt Mode",
+            "DP1.4 incl daisy-chain, two HDMI2.1 TMDS, USB hub, VESA100 and height130mm"
+          ],
+          "cons": [
+            "No Ethernet/KVM claim; chain support depends on OS and display host",
+            "No calibrated or measured image accuracy claim"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-pa329crv/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.asus.com/uk/displays-desktops/monitors/proart/proart-display-pa329crv/techspec/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor US",
+          "uk_identifier": "ASUS ProArt PA329CRV 31.5-inch 4K USB-C Monitor UK"
+        },
+        {
+          "name": "BenQ MA270U 27-inch 4K Monitor",
+          "bestFor": "27in 90W host charging with separate ports",
+          "pros": [
+            "Native UHD60Hz, USB-C90W host DP Alt/data",
+            "Two HDMI2.0, separate15W USB-C and USB-A hub; height115mm, pivot/tilt/swivel"
+          ],
+          "cons": [
+            "No Ethernet/KVM claim; verify laptop/OS features",
+            "No visual matching/colour accuracy guarantee"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.benq.com/en-us/monitor/ma-series-for-macbook/ma270u/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/monitor/ma-series-for-macbook/ma270u/spec.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ MA270U 27-inch 4K Monitor US",
+          "uk_identifier": "BenQ MA270U 27-inch 4K Monitor UK"
+        },
+        {
+          "name": "BenQ MA320U 31.5-inch 4K Monitor",
+          "bestFor": "32in 90W host and separate accessory charging",
+          "pros": [
+            "Native UHD60Hz,90W host DP Alt and data",
+            "Two HDMI2.0, two USB-A5Gbps/7.5W and one downstream USB-C5Gbps/15W; height115mm"
+          ],
+          "cons": [
+            "Actual USB data throughput depends on host",
+            "No Ethernet/KVM or image-quality claim"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.benq.com/en-us/monitor/ma-series-for-macbook/ma320u/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/monitor/ma-series-for-macbook/ma320u/spec.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ MA320U 31.5-inch 4K Monitor US",
+          "uk_identifier": "BenQ MA320U 31.5-inch 4K Monitor UK"
+        },
+        {
+          "name": "LG 32U850SA-W 31.5-inch 4K Smart Monitor",
+          "bestFor": "Smart apps, detachable camera and 90W host",
+          "pros": [
+            "Native UHD60Hz, top USB-C DP Alt/display/data/90W",
+            "Two HDMI, webOS, detachable camera/speakers, height110mm/pivot/tilt,VESA100"
+          ],
+          "cons": [
+            "Other USB-C downstream are not display input; UK cable may not be included",
+            "Apps/account/region vary; check compatible cable separately"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.lg.com/us/monitors/lg-32u850sa-w-4k-uhd-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.lg.com/uk/monitors/smart-monitors/32u850sa-w/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG 32U850SA-W 31.5-inch 4K Smart Monitor US",
+          "uk_identifier": "LG 32U850SA-W 31.5-inch 4K Smart Monitor UK"
+        },
+        {
+          "name": "LG 32U721SA-W 31.5-inch 4K Smart Monitor",
+          "bestFor": "65W USB-C for lower-power laptop setups",
+          "pros": [
+            "Native3840×2160, USB-C display/data/65W",
+            "Two HDMI2.0 and two USB, webOS smart apps"
+          ],
+          "cons": [
+            "65W may not meet higher power laptop requirements",
+            "No Ethernet/KVM claim; smart apps depend on region/account"
+          ],
+          "verdict": "Confirm host USB-C DP Alt/TB/USB4, actual PD requirement, full-feature cable, operating system/display bandwidth and stand/desk fit. No image quality, accuracy, charging or performance guarantee.",
+          "source": "https://www.lg.com/us/monitors/lg-32u721sa-w-smart-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.lg.com/uk/monitors/smart-monitors/32u721sa-w/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG 32U721SA-W 31.5-inch 4K Smart Monitor US",
+          "uk_identifier": "LG 32U721SA-W 31.5-inch 4K Smart Monitor UK"
+        },
+        {
+          "name": "Philips 27B1U7903/01 27-inch 4K Thunderbolt Monitor",
+          "bestFor": "UK Thunderbolt 4 docking with 90W host PD",
+          "pros": [
+            "Native3840×2160, TB4 with90W host power and1GbE",
+            "Second Thunderbolt port, exact UK /01 suffix"
+          ],
+          "cons": [
+            "Check host support, cable, display chaining and actual refresh",
+            "No universal chain, measured colour or quality claims"
+          ],
+          "verdict": "Check exact host, power and ports before purchase.",
+          "source": "https://www.philips.co.uk/c-p/27B1U7903_01/professional-monitor-4k-uhd-mini-led-thunderbolt-4-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact model",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Philips 27B1U7903/01 27-inch 4K Thunderbolt Monitor UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -2905,7 +3085,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "4K USB-C Monitors: US & UK Buying Guide",
-      "seoDescription": "Compare 27-inch 4K monitors for work and creative setups. Check USB-C power, colour coverage, ports and ergonomic adjustments.",
+      "seoDescription": "Compare 14 US and UK 4K USB-C monitors with 65–140W host power, hub/network ports, model-specific KVM and 27–32in desk fit.",
       "faqs": [
         {
           "question": "What should I check when choosing a 4K USB-C monitor?",
@@ -2914,6 +3094,10 @@
         {
           "question": "Does every USB-C 4K monitor charge a laptop?",
           "answer": "No. USB-C video support and USB Power Delivery are separate capabilities. Check the monitor's specified power output and compare it with your laptop's requirement; some monitors provide limited charging or no laptop charging at all."
+        },
+        {
+          "question": "Does a 15W downstream USB-C socket charge a laptop at 90W?",
+          "answer": "No. Host USB-C input power and accessory downstream output are distinct. Check the labeled host port, laptop and cable capability."
         }
       ],
       "showDecisionSections": true,
@@ -2965,9 +3149,35 @@
             "label": "Apple: supported external displays",
             "url": "https://support.apple.com/en-us/122212"
           }
+        },
+        {
+          "heading": "Host power and video connection are different from downstream charging",
+          "body": "Dell UltraSharp U2725QE/U3225QE offer TB4 140W EPR host PD, while Pro P2725QE/P3225QE use USB-C 90W and 1GbE. Other choices include ASUS PA329CRV 96W, BenQ MA series90W and LG 32U721SA-W65W. Downstream15W ports are not laptop inputs.",
+          "points": [
+            "Verify source supports display via USB-C DP Alt/TB and compatible power/cable; USB-C shape alone is insufficient.",
+            "EPR needs supported host and cable; charging depends on actual model and workload.",
+            "Check monitor refresh capability against laptop bandwidth, OS and cable."
+          ],
+          "reference": {
+            "label": "Dell U2725QE manufacturer",
+            "url": "https://www.dell.com/en-us/shop/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/apd/210-bqhr"
+          }
+        },
+        {
+          "heading": "Network, KVM and desk footprint",
+          "body": "Dell U2725QE/U3225QE list a dedicated second-host USB-C data upstream for KVM and2.5GbE. Pro P series list1GbE; no KVM claim. A smart monitor may provide regional apps but not replace every laptop dock.",
+          "points": [
+            "Measure screen width, stand depth, adjustment range and VESA mount.",
+            "Confirm exact KVM second-host video/data connections and OS support.",
+            "Compare documented port speed separately from measured throughput; no universal display chain guarantee."
+          ],
+          "reference": {
+            "label": "Dell P2725QE exact model",
+            "url": "https://www.dell.com/en-us/shop/monitors/apd/dell-pro-27-plus-4k-usbc-hub-monitor-p2725qe/p2725qe_monitor/-"
+          }
         }
       ],
-      "updatedAt": "2026-12-31"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "thunderbolt-usb-c-docking-stations-us-uk",
