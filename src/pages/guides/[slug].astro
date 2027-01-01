@@ -5,6 +5,7 @@ import { buildAffiliateUrl } from '../../config/affiliate';
 import { relatedGuideSlugs } from '../../data/related-guides';
 import { getMarketShoppingChoices } from '../../data/market-shopping.mjs';
 import { categoryHref } from '../../data/guide-navigation.mjs';
+import { productSafetyHold } from '../../data/product-safety-holds.mjs';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
   us_identifier?: string;
@@ -55,6 +56,7 @@ const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
+const holds = products.map(productSafetyHold).filter(Boolean);
 const markets = [
   products.some((product) => product.us_identifier) && 'US',
   products.some((product) => product.uk_identifier) && 'UK'
@@ -82,7 +84,7 @@ const itemList = {
     item: {
       '@type': 'Thing',
       name: product.name,
-      description: product.verdict ?? product.bestFor ?? undefined
+      description: productSafetyHold(product)?.notice ?? product.verdict ?? product.bestFor ?? undefined
     }
   }))
 };
@@ -126,6 +128,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <p class="guide-summary">{guide.summary}</p>
       <p class="guide-meta">By <a href="/about/" rel="author">SmartPickHub</a> · <a href="/how-we-research/">Research-led guide</a> · Updated <time datetime={contentGuide.updatedAt ?? guide.publishedAt}>{contentGuide.updatedAt ?? guide.publishedAt}</time>{contentGuide.updatedAt && contentGuide.updatedAt !== guide.publishedAt && <> · Published <time datetime={guide.publishedAt}>{guide.publishedAt}</time></>}{markets && ' · ' + markets + ' marketplace links'}</p>
       {guide.editorialStatus && guide.editorialStatus !== 'Approved for publication' && <p class="disclosure">{guide.editorialStatus}</p>}
+      {holds.map((hold) => hold && <p class="disclosure" data-product-safety-notice><strong>Product safety notice:</strong> {hold.notice} <a href={hold.source}>{hold.label}</a></p>)}
       <section class="market-shopping" id="quick-shopping" aria-labelledby="market-shopping-heading">
         <h2 id="market-shopping-heading">Quick shop by market</h2>
         <p class="market-shopping-intro">Choose your region. Paid Amazon links open model searches or clearly labelled category searches; confirm the local model, power requirements and seller before buying.</p>
@@ -196,8 +199,8 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
               <tr>
                 <th scope="row"><a href={`#product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{product.name}</a></th>
                 {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
-                <td>{product.bestFor}</td>
-                <td>{a4Comparison?.[product.uk_identifier ?? ''] ?? product.pros?.[0] ?? product.verdict}</td>
+                <td>{productSafetyHold(product) ? 'Purchase links paused: recall check' : product.bestFor}</td>
+                <td>{productSafetyHold(product)?.label ?? a4Comparison?.[product.uk_identifier ?? ''] ?? product.pros?.[0] ?? product.verdict}</td>
               </tr>
             ))}
           </tbody>
@@ -228,6 +231,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
             <span class="product-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{product.name}</h3>
           </div>
+          {productSafetyHold(product) ? <p class="disclosure" data-product-safety-hold><strong>Purchase links paused:</strong> {productSafetyHold(product)?.notice} <a href={productSafetyHold(product)?.source}>{productSafetyHold(product)?.label}</a></p> : <>
           {product.us_identifier || product.uk_identifier ? (
             <div class="early-product-actions">
               <p class="affiliate-link-label">Quick shopping options (Amazon links are paid):</p>
@@ -265,6 +269,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
             {!product.us_identifier && product.uk_identifier && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
             {!product.uk_identifier && product.us_identifier && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
           </div>
+          </>}
         </section>
       ))}
     </section>
