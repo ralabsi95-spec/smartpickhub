@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3020,
+    "productCount": 3029,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -10481,7 +10481,7 @@
       "category": "Portable Air Conditioners",
       "publishedAt": "2026-12-15",
       "updatedAt": "2027-01-01",
-      "summary": "Compare UK portable air conditioners by cooling capacity, room-size guidance, noise, energy use, heating modes, window kits and installation requirements.",
+      "summary": "Compare 24 UK portable air-conditioning and exact compatible accessory records by actual cooling output, separate split or exhaust configuration, model-specific window fit and maintenance.",
       "introduction": "Portable air conditioners can help cool a room without installing a fixed split system, but their real-world usefulness depends on room size, heat load, exhaust-hose installation, noise and electrical consumption. Compare the manufacturer's recommended room area and cooling capacity, then check the window kit and drainage arrangements before choosing. This is a specification-led guide, not a hands-on test; product availability and prices are not asserted.",
       "seoTitle": "Best Portable Air Conditioners UK: BTU & Room Size Guide",
       "seoDescription": "Compare portable air conditioners in the UK by BTU, room size, inverter technology, noise, power use, heating modes and window-kit fit.",
@@ -10616,6 +10616,32 @@
           "reference": {
             "label": "Meaco compatible parts catalogue",
             "url": "https://www.meaco.com/collections/meacocool-spares"
+          }
+        },
+        {
+          "heading": "Split portable cooling versus single exhaust and actual output",
+          "body": "Midea PortaSplit has a separate outdoor heat exchanger and interconnect, not a dual-hose monobloc. Use only an approved safe setup with structural suitability and permission; involve a qualified professional if uncertain. DeLonghi PACEL110ERFWIFI lists 2.9kW and 11000 BTU/h under specified methods, while the PACES72YOUNG is 8300 BTU. Do not treat either as exact 3.0kW or 8000 BTU.",
+          "points": [
+            "Cooling output and electrical input are distinct. Split SEER and monobloc EER are not directly comparable.",
+            "No guaranteed room size; actual load depends on windows, sunlight, building and occupancy.",
+            "Never exhaust a monobloc indoors; avoid unsecured external handling or modification."
+          ],
+          "reference": {
+            "label": "Midea PortaSplit UK safety instructions",
+            "url": "https://www.midea.com/content/dam/midea-aem/uk/air-treatment/porta-split-air-conditioner/Portasplit-User-Manual-ENG.pdf"
+          }
+        },
+        {
+          "heading": "Replacement duct, window kit and drain fit",
+          "body": "AEG AWKIT5 specifies 150mm round ducts and measured side-hinged openings; EWS01 is a distinct fabric seal with a model compatibility list. Meaco white 2m duct and MC drainage hose are exact accessories, not universal adapters or extensions. Compare model code, original connector, actual opening and manufacturer limits.",
+          "points": [
+            "Do not lengthen a hose or modify the cooling appliance.",
+            "Verify drainage mode and safe location in the exact manual; dry and cool modes may differ.",
+            "The DeLonghi remote sensor monitors near the user; washable mesh on electriQ is not particle-filter certification."
+          ],
+          "reference": {
+            "label": "Meaco cooling support and duct guidance",
+            "url": "https://www.meaco.com/pages/help-centre-air-conditioners"
           }
         }
       ],
@@ -10886,6 +10912,159 @@
           "source": "https://www.meaco.com/products/meacocool-mc-series-cooling-heating-remote-control",
           "sourceNote": "Official UK manufacturer model or accessory specification; no independent cooling, noise, fit or energy test.",
           "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. For spares use the original manufacturer if unavailable; match model, variant and year."
+        },
+        {
+          "name": "Midea PortaSplit UK portable split air conditioner",
+          "uk_identifier": "Midea PortaSplit UK portable split air conditioner UK",
+          "bestFor": "Portable split with separate outdoor heat exchanger",
+          "pros": [
+            "12,000 BTU /3.5kW listed cooling; inverter",
+            "A++ cooling/A+ heating, split SEER methodology"
+          ],
+          "cons": [
+            "Not a dual-hose or hose-free monobloc; requires separate outdoor unit and approved setup",
+            "Obtain owner permission and professional structural/safe accessible placement confirmation; no exterior high-level handling"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.midea.com/uk/air-treatment/porta-split-air-conditioner.portasplit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.midea.com/content/dam/midea-aem/uk/air-treatment/porta-split-air-conditioner/Portasplit-User-Manual-ENG.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACES72YOUNG 0151453007",
+          "uk_identifier": "DeLonghi Pinguino PACES72YOUNG 0151453007 UK",
+          "bestFor": "Compact nominal 8300 BTU class",
+          "pros": [
+            "8300 BTU manufacturer rating",
+            "Remote, three fan speeds and separate dry function"
+          ],
+          "cons": [
+            "Not exactly 8000 BTU or guaranteed room fit",
+            "Verify exhaust/window fit and model rating"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-compact-portable-air-conditioner-pac-es72-young/PACES72YOUNG.html?pid=0151453007",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "DeLonghi Pinguino PACEL110ERFWIFI 0151462012",
+          "uk_identifier": "DeLonghi Pinguino PACEL110ERFWIFI 0151462012 UK",
+          "bestFor": "Remote temperature sensor and connected controls",
+          "pros": [
+            "11,000 BTU/h /2.9kW maker values under respective protocols",
+            "Cool Surround remote sensor, app, fan and dry modes"
+          ],
+          "cons": [
+            "Not literally 3.0kW and not dual hose",
+            "No comparative noise or savings claim"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.delonghi.com/en-gb/p/portable-air-conditioners-pinguino-portable-air-conditioner-pacel110erfwifi/PACEL110ERFWIFI.html?pid=0151462012",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Meaco Cirro 12000 BTU smart portable air conditioner",
+          "uk_identifier": "Meaco Cirro 12000 BTU smart portable air conditioner UK",
+          "bestFor": "Connected 12000 BTU conventional portable unit",
+          "pros": [
+            "720×430×360mm HWD listed",
+            "Sash/flexible window kits, fan/dry/sleep features"
+          ],
+          "cons": [
+            "Distinct from Cirro+ 14000 inverter; no heating claim",
+            "Verify actual kit fit and outdoor exhaust"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/collections/air-conditioners/products/meaco-cirro-12000-btu-super-quiet-smart-portable-air-conditioner",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EcoSilent10W 10000 BTU portable air conditioner",
+          "uk_identifier": "electriQ EcoSilent10W 10000 BTU portable air conditioner UK",
+          "bestFor": "Single exhaust hose and washable mesh filter choice",
+          "pros": [
+            "10,000 BTU cooling class; 1.12kW cooling input listed",
+            "2m exhaust/fishtail adapter; Wi-Fi and three modes"
+          ],
+          "cons": [
+            "Electrical input is not cooling output",
+            "Washable mesh is not HEPA; no comparative quietness"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.electriq.co.uk/p/ecosilent10w/electriq-ecosilent10w",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG AWKIT5 9009236382 side-hinged rigid window kit",
+          "uk_identifier": "AEG AWKIT5 9009236382 side-hinged rigid window kit UK",
+          "bestFor": "Exact compatible AEG window kit with rigid panels",
+          "pros": [
+            "Round150mm exhaust for listed model families",
+            "Window height1000–1350mm, with extension1350–1700; width900–1260 per maker"
+          ],
+          "cons": [
+            "Model/window type and frame thickness must match actual fit",
+            "Not universal; measure and follow exact instructions"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.aeg.co.uk/vacuums-home-comfort/air-comfort/accessories/air-conditioning-filter/awkit5/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/accessories/window-kit-for-side-hinged-window/p/9009236382.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "AEG EWS01 9001690917 fabric window and door seal kit",
+          "uk_identifier": "AEG EWS01 9001690917 fabric window and door seal kit UK",
+          "bestFor": "Specified compatible AEG seal for listed openings",
+          "pros": [
+            "Fabric sections including 140×30, 80×30 and two triangular pieces",
+            "Maker lists specific AirFlower and ChillFlex family models"
+          ],
+          "cons": [
+            "No interchange with other diameter/model or all tilt-turn windows",
+            "Compatible door/window orientation must be confirmed"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://shop.aeg.co.uk/small-appliances/air-conditioners-purifiers/hoses/ews01-universal-window-and-door-seal-kit/p/9001690917",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MeacoCool white 2m replacement duct 34675073712287",
+          "uk_identifier": "MeacoCool white 2m replacement duct 34675073712287 UK",
+          "bestFor": "Exact manufacturer replacement duct",
+          "pros": [
+            "2m white duct, maker listed Cirro12000/Cirro+ and MC Pro from2020 models",
+            "Replacement rather than an extension"
+          ],
+          "cons": [
+            "No unverified diameter or universal fit",
+            "Do not extend duct or discharge into indoor corridor"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/products/meacocool-mc-series-duct",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "MeacoCool MC series drainage hose 44145027285226",
+          "uk_identifier": "MeacoCool MC series drainage hose 44145027285226 UK",
+          "bestFor": "Exact specified MC Series drain accessory",
+          "pros": [
+            "Manufacturer replacement drain hose",
+            "Use only on models and modes stated in manual"
+          ],
+          "cons": [
+            "Not assumed compatible with Cirro, Midea or other brands",
+            "Follow safe discharge and manual, no unattended operation guarantee"
+          ],
+          "verdict": "Confirm exact UK unit, appliance rating, manufacturer installation/clearances, exhaust or outdoor unit placement, permission and compatible fittings. Use safe professional assistance; do not modify refrigeration, electrics or exhaust length. No room-size, savings, quietness or health guarantees.",
+          "source": "https://www.meaco.com/products/meacocool-drainage-hose",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
