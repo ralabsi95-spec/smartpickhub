@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3425,
+    "productCount": 3434,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -6075,7 +6075,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 22 home and small-office NAS choices across SATA, M.2, hybrid bays, network connections, memory and backup or software compatibility.",
+      "summary": "Compare 31 US/UK home NAS enclosures, validated drives and exact supported accessories by bay format, networking, supported workflows, firmware and model-specific compatibility.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -6465,6 +6465,168 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://ai-uk.ugreen.com/products/dxp6800-ultra.",
           "availabilityNote": "Exact regional model search, not verified marketplace listing, stock or price. Confirm memory SKU, regional supply and drive inclusion.",
           "uk_identifier": "UGREEN NASync DXP6800 Ultra six-bay NAS UK"
+        },
+        {
+          "name": "QNAP HS-264-8G Fanless NAS",
+          "us_identifier": "QNAP HS-264-8G Fanless NAS US",
+          "bestFor": "Fanless 2-bay enclosure with dual network ports",
+          "pros": [
+            "N5105 and8GB fixed, two3.5/2.5in SATA bays",
+            "Dual2.5GbE and HDMI2.0; maker Plex app listed"
+          ],
+          "cons": [
+            "Fanless enclosure not silent drives; follow thermal limits",
+            "Maker energy test modes not general cost or comparative efficiency"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.qnap.com/en-us/product/hs-264",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.qnap.com/en-uk/product/hs-264 ; https://www.qnap.com/en-uk/product/hs-264/specs/hardware.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "QNAP HS-264-8G Fanless NAS UK"
+        },
+        {
+          "name": "QNAP TS-410E-8G Fanless NAS",
+          "us_identifier": "QNAP TS-410E-8G Fanless NAS US",
+          "bestFor": "Four 2.5in SATA bays in fanless enclosure",
+          "pros": [
+            "J6412 and8GB fixed, four2.5in SATA bays, dual2.5GbE",
+            "HDMI1.4b,90W+ external adapter; manufacturer standby13.494W"
+          ],
+          "cons": [
+            "No3.5in HDD support; verify approved drives",
+            "Disk noise, power and heat vary; no software support-lifetime promise"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.qnap.com/en-us/product/ts-410e",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.qnap.com/en-us/product/ts-410e/specs/hardware.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Synology DiskStation DS124 One Bay NAS",
+          "us_identifier": "Synology DiskStation DS124 One Bay NAS US",
+          "bestFor": "One-bay file and photo storage choice",
+          "pros": [
+            "One SATA bay with specified drive sizes,1GB fixed ARM,1GbE",
+            "Synology Photos/Drive and Hyper Backup listed"
+          ],
+          "cons": [
+            "Single bay does not provide local mirror redundancy",
+            "No Windows Active Backup for Business claim for this ARM model"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.synology.com/en-us/products/DS124",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-uk/products/DS124.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology DiskStation DS124 One Bay NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 2 Lite AS1102TL NAS",
+          "us_identifier": "ASUSTOR Drivestor 2 Lite AS1102TL NAS US",
+          "bestFor": "Two-bay tool-free basic network enclosure",
+          "pros": [
+            "RTD1619B,1GB fixed, two3.5in SATA,1GbE",
+            "Tool-free caddies; manufacturer11.7W operation"
+          ],
+          "cons": [
+            "Fan-cooled, not fanless",
+            "Power depends on drives, load and maker test condition"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=85",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/datasheet?p_id=85.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 2 Lite AS1102TL NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS",
+          "us_identifier": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS US",
+          "bestFor": "Two-bay 2.5GbE with supported hot-swap",
+          "pros": [
+            "Two2.5/3.5in SATA bays,2GB fixed,2.5GbE",
+            "Hot swap and tool-free HDD caddies;13.1W operation/4.5W hibernation maker"
+          ],
+          "cons": [
+            "Removing drives requires storage manager and manual checks, no data safety guarantee",
+            "Check actual drive form factor and compatible network"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=83",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=83.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 2 Pro Gen 2 AS3302T v2 NAS UK"
+        },
+        {
+          "name": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS",
+          "us_identifier": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS US",
+          "bestFor": "Four-bay 2.5GbE enclosure",
+          "pros": [
+            "Four SATA bays,2GB fixed,2.5GbE",
+            "Hot swap/tool-free,25.1W operation/8.4W hibernation and90W adapter maker"
+          ],
+          "cons": [
+            "Raw disk capacity not usable pool capacity",
+            "Verify exact supported drives and independent backup"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.asustor.com/product/spec?p_id=84",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.asustor.com/en-gb/product?p_id=84.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "ASUSTOR Drivestor 4 Pro Gen 2 AS3304T v2 NAS UK"
+        },
+        {
+          "name": "Synology HAT5310-18T Enterprise SATA NAS Drive",
+          "us_identifier": "Synology HAT5310-18T Enterprise SATA NAS Drive US",
+          "bestFor": "Exact 18TB raw per drive option",
+          "pros": [
+            "3.5in SATA, 18TB manufacturer model",
+            "DS925+ compatibility list verifies model and fw1401"
+          ],
+          "cons": [
+            "Check exact device, firmware and approved drive list",
+            "Not universal fit or guaranteed array capacity"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://global.download.synology.com/download/Document/Hardware/ProductSpec/Hard%20Drives/22-year/HAT5310-18T/enu/Product_Spec_HAT5310-18T_enu.pdf",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size ; https://www.synology.com/en-uk/products/DS925%2B.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology HAT5310-18T Enterprise SATA NAS Drive UK"
+        },
+        {
+          "name": "Synology HAT3320-20T Plus SATA NAS Drive",
+          "us_identifier": "Synology HAT3320-20T Plus SATA NAS Drive US",
+          "bestFor": "Exact 20TB raw per drive CMR option",
+          "pros": [
+            "20TB raw per disk, maker Plus CMR documented",
+            "DS925+ compatibility list exact HAT3320-20T fw1401"
+          ],
+          "cons": [
+            "Firmware and model list must match; no general all-SMR claim",
+            "Usable volume depends on redundancy/configuration"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://www.synology.com/en-us/products/drives/hdd/plus-hat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size ; https://www.synology.com/en-uk/products/DS925%2B.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, price or stock.",
+          "uk_identifier": "Synology HAT3320-20T Plus SATA NAS Drive UK"
+        },
+        {
+          "name": "ASUSTOR AS-90W Replacement Adapter 92P01-W0901",
+          "us_identifier": "ASUSTOR AS-90W Replacement Adapter 92P01-W0901 US",
+          "bestFor": "Exact manufacturer replacement supply",
+          "pros": [
+            "Manufacturer listing includes AS3304T v2 and specified AS5404T/AS6804T/FS6806X",
+            "90W exact part number; confirm connector and delivered regional cord"
+          ],
+          "cons": [
+            "No substitution based only on nominal wattage",
+            "Do not assume UK cord/approval or universal voltage compatibility"
+          ],
+          "verdict": "Check exact storage-bay form factor, network, firmware, software and compatibility list, local power supply and independent backup/restore validation. Drive capacity is raw per disk; usable volume varies. No recovery, security, data protection, uptime, power saving, noise or transcoding guarantee.",
+          "source": "https://shop.asustor.com/index.php?path=18_144&product_id=76&route=product%2Fproduct",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -6615,6 +6777,45 @@
           "reference": {
             "label": "UGREEN regional NAS software and access features",
             "url": "https://ai-uk.ugreen.com/pages/nasync-dh-vs-dxp"
+          }
+        },
+        {
+          "heading": "Fanless enclosure, physical bays and manufacturer power modes",
+          "body": "QNAP HS-264 is a fanless two-bay enclosure with SATA and dual2.5GbE; TS-410E is fanless but only accepts 2.5in SATA. Fanless enclosure does not silence a hard drive. Synology DS124 has one bay; ASUSTOR AS3302T v2 and AS3304T v2 have different bay counts and support tool-free/hot-swap per manufacturer. Power ratings are manufacturer modes, not matched running-cost estimates.",
+          "points": [
+            "Compare documented drive format and exact bay count, network switch and client.",
+            "Do not remove a drive without status verification and manufacturer procedure.",
+            "Use independent backups; RAID and snapshots are not a guarantee of recovery."
+          ],
+          "reference": {
+            "label": "QNAP HS-264 official technical details",
+            "url": "https://www.qnap.com/en-uk/product/hs-264/specs/hardware"
+          }
+        },
+        {
+          "heading": "Media and backup workflows are model-specific",
+          "body": "Plex hardware transcoding depends on exact supported hardware and codec, server configuration and optional Plex Pass feature (not included or assumed). Follow Plex compatibility list. Synology DSM supports specific Time Machine and photo backup workflows; Active Backup for Business Windows client requires an explicitly compatible NAS model. Do not assume the DS124 supports ABB or phone full-device recovery.",
+          "points": [
+            "Check supported models and current software/optional licence requirements, with no cost assumption.",
+            "iOS/Android photo backup is not whole-device backup.",
+            "Maintain and verify independent copies and restore workflows."
+          ],
+          "reference": {
+            "label": "Plex official NAS compatibility",
+            "url": "https://support.plex.tv/articles/201373803-nas-compatibility-list/"
+          }
+        },
+        {
+          "heading": "Large drives, recording technology and power supplies",
+          "body": "Synology DS925+ compatibility list verifies HAT5310-18T and HAT3320-20T with listed firmware; Plus HAT3320 is documented CMR. Raw18TB/20TB per drive is not usable RAID capacity. Rebuild planning depends on actual disks and workload, not a time promise. ASUSTOR exact90W PN92P01-W0901 is documented for specified models only.",
+          "points": [
+            "Check model/firmware and recording technology; do not assume universal compatibility.",
+            "No timed rebuild, successful recovery or security guarantee.",
+            "Check exact regional supply and connector with maker, not wattage alone."
+          ],
+          "reference": {
+            "label": "Synology DS925+ drive compatibility list",
+            "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size"
           }
         }
       ],
