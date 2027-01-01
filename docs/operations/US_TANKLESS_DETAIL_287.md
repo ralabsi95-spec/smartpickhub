@@ -1,0 +1,3 @@
+# Cohort 302 — US gas tankless guide expanded
+
+7 exact models/accessory Rinnai RX160iN/RXP160iN, Navien NPE-180S2/NPE-210A2, Noritz EZ98DV/ EZ111DV exact GQ codes, NM-1P residential neutralizer media only for professionally verified GXXX002585. Matched temperature rise and actual winter demand, integrated pump vs standard, warranty/licensed installation, CPSC 2019 and 2012 exact Navien recalls, no DIY fuel, wiring, vent, settings, diagnostics, plumbing or drainage. 50 source US-TW primary 18qualified/3alias/29held, +7 exact expansions. Candidate328/1773,1112US/1031UK,328 covers,16329raw/4440 independent(919+2403+1118),7215 primary reviewed. No added expense.

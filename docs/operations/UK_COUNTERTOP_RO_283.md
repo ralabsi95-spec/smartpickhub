@@ -1,0 +1,3 @@
+# Cohort 298 — UK countertop RO
+
+6 exact UK model/package records: Waterdrop WD-C1SL and WD-K19-HG with C1RFG / WD-K19RFG, AquaTru named UK Classic Regular and Carafe Complete Set. K19-HG UK maker cites IAPMO scope; C1SL comparison not certified, no inferred certification/unsafe water/pH health claims. DWI advice for public England/Wales tap water, local water report, private-source qualified advice, OPSS exact safety notices, hot water scald safeguards. Regional UK countertop distinct from plumbed RO and pitcher; reciprocal US route. 12 exact unique expansions (6 model/package +6 buyer choices), no primary. Candidate326/1738,1087US/1021UK,326 covers,16294raw/4330 independent(919+2368+1043),7075 primary reviewed. No cost, stock or performance assertion.

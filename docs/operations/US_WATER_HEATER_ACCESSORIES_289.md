@@ -1,0 +1,3 @@
+# Cohort 304 — US water heater replacement accessories
+
+12 exact manufacturer accessory records Watts PLT-5 0067370/PLT-12, LF WDS-E220 3/4 0121580/LF WDS-SI 3/4 0121579; Navien GXXX002585/GXXX002212/GXXX001323, 30022965A, PBCM-AS-002/PBCM-AS-001, 30022717B, 30028683A. No pressure sizing or controls/wiring/fuel/vent/repair instruction; licensed qualified installer, exact appliance/serial, CPSC recalls and scald protection. NM-1P already in tankless guide not duplicated. 72 residual primary US-BATCH10 9 qualified/7 alias including prior US-TW recirculation decisions/56 held unsupported or site-specific. +12 exact expansions. Candidate330/1792,1131US/1031UK,330 covers,16348raw/4485 independent(919+2422+1144),7337 primary reviewed. No cost.

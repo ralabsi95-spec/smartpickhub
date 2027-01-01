@@ -1,0 +1,3 @@
+# Cohort 301 — US electric storage heater guide
+
+7 exact US models EETU-40 100/EETU-50 100/EELBU-50 100/PETU-55 100/HESFA-50 100/EMHS-40W 100/HNS-40 110. FHR vs nominal and matched labels, grid CTA-2045 utility eligibility not guarantee, 120V manufactured-home exact model not ordinary household plug, 80-gallon heat pump alternative, professional electrical/plumbing/pressure/anti-scald fit only. 2016 exact Rheem Performance Platinum recall, current model/serial checking; no repair, wiring, pressure or unsafe DIY. 50 source US-EWT primary 23qualified/7alias/20held (site-specific parts/maintenance or installation). +7 exact expansions. Candidate328/1766,1105US/1031UK,328 covers,16322raw/4415 independent(919+2396+1100),7165 primary reviewed. No paid spend.
