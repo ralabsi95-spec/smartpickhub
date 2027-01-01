@@ -88,7 +88,7 @@ for (const guide of guides) {
   if (!guide.slug || !guide.title || !guide.summary) throw new Error('Guide is missing slug, title or summary.');
   const palette = palettes[hash(guide.category ?? guide.slug) % palettes.length];
   const destination = path.join(outputDirectory, guide.slug + '.png');
-  await sharp(Buffer.from(makeSvg(guide, palette))).png({ compressionLevel: 9, adaptiveFiltering: true }).toFile(destination);
+  await sharp(Buffer.from(makeSvg(guide, palette))).png({ compressionLevel: 6, adaptiveFiltering: true }).toFile(destination);
   const metadata = await sharp(destination).metadata();
   if (metadata.width !== width || metadata.height !== height || metadata.format !== 'png') throw new Error('Invalid image: ' + destination);
   const webpDestination = path.join(webpDirectory, guide.slug + '.webp');

@@ -2,6 +2,8 @@ import { pathToFileURL } from 'node:url';
 import { randomUUID } from 'node:crypto';
 
 const PROJECTS = ['smartpickhub', 'smartpickhub-preview'];
+const MAX_ATTEMPTS = 13;
+const RETRY_DELAY_MS = 15000;
 // Cloudflare dashboard displayed this shortened alias on BOTH approved projects for
 // editorial/portable-monitors-ready, while the original long alias returned 404.
 // Keep the explicit observed exception, not a caller-supplied hostname or guessed alias.
@@ -25,9 +27,9 @@ export function previewUrls(branch, sha) {
   return PROJECTS.map(project => ({ project, url: new URL('https://' + alias + '.' + project + '.pages.dev/deployment.json') }));
 }
 
-export async function verifyPreviews({ branch, sha, fetcher = fetch, delay = ms => new Promise(resolve => setTimeout(resolve, ms)), attempts = 4 }) {
+export async function verifyPreviews({ branch, sha, fetcher = fetch, delay = ms => new Promise(resolve => setTimeout(resolve, ms)), attempts = MAX_ATTEMPTS }) {
   const targets = previewUrls(branch, sha);
-  if (!Number.isInteger(attempts) || attempts < 1 || attempts > 4) throw new Error('Invalid retry bound.');
+  if (!Number.isInteger(attempts) || attempts < 1 || attempts > MAX_ATTEMPTS) throw new Error('Invalid retry bound.');
   let observations = [];
   for (let attempt = 1; attempt <= attempts; attempt++) {
     observations = await Promise.all(targets.map(async ({ project, url }) => {
@@ -35,7 +37,7 @@ export async function verifyPreviews({ branch, sha, fetcher = fetch, delay = ms 
       requested.searchParams.set('_verify', randomUUID());
       try {
         const res = await fetcher(requested, { redirect: 'error', cache: 'no-store', headers: { 'Cache-Control': 'no-cache' }, signal: AbortSignal.timeout(10000) });
-        if (res.status !== 200) return { project, url: url.href, matched: false, reason: 'HTTP ' + res.status };
+        if (res.status !== 200) return { project, url: url.href, matched: false, status: res.status, reason: 'HTTP ' + res.status };
         const marker = await res.json();
         const matched = marker?.commit === sha && marker?.branch === branch;
         return { project, url: url.href, matched, commit: /^[a-f0-9]{40}$/.test(marker?.commit ?? '') ? marker.commit : 'unknown',
@@ -46,7 +48,9 @@ export async function verifyPreviews({ branch, sha, fetcher = fetch, delay = ms 
       }
     }));
     if (observations.every(result => result.matched)) return { verified: true, branch, sha, observations };
-    if (attempt < attempts) await delay(10000);
+    // Access denial and rate limits are explicit terminal failures, not preview-build delay.
+    if (observations.some(result => result.status === 403 || result.status === 429)) break;
+    if (attempt < attempts) await delay(RETRY_DELAY_MS);
   }
   return { verified: false, branch, sha, observations };
 }
