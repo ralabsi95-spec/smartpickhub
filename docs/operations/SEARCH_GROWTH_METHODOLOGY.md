@@ -105,3 +105,5 @@ Owner clip https://www.facebook.com/reel/1649525077175291 shows Search Console e
 ## 2027-01-01 evidence-led growth experiment
 
 See [Search growth experiment](SEARCH_GROWTH_EXPERIMENT_2027-01-01.md) for latest AI performance evidence, community research constraints, pilot decision summaries and measured evaluation.
+## Strengthened editorial release gate — owner concern, 1 January 2027
+Apply [the domain-quality safeguard](DOMAIN_QUALITY_SAFEGUARD_2027-01-01.md) before merging every batch. Technical validation alone is not editorial approval. Do not expand the number of routes solely to meet an inventory or production quota.
