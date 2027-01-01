@@ -1,0 +1,3 @@
+# Cohort 305 — US permanent standby generators
+
+12 exact US model packages Generac G0071710/7172/G0072240/7228/G0070430/G0072090/G0072910; Kohler 14RCA/20RCA/26RCA/30RCLA; Briggs PowerProtect+040807. Separate NG/LP ratings, essential circuits vs switch package, professional load and safe outdoor site, CPSC CO alarms/no backfeed and distinct 2026 portable-recall notice; no DIY wires/fuel, medical life-support reliance, sizing formulas or claims price/runtime. 120 US-BATCH09 source 39qualified/38alias/43held, +12 exact expansions. Candidate331/1804,1143US/1031UK,331 covers,16360raw/4536 independent(919+2434+1183),7457 primary reviewed. No spend.
