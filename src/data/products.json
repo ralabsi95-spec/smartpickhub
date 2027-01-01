@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2331,
+    "productCount": 2340,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -34638,10 +34638,10 @@
       "title": "Best UPS Battery Backups UK: Home Office, PC and Networking",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five exact UK 230 V uninterruptible power supplies by VA/watts, waveform, sockets, load-dependent runtime and shutdown options.",
+      "summary": "Compare UK 230 V UPS options for measured computer and network loads: VA and watts, waveform, sockets, load-dependent runtime, battery service and shutdown.",
       "seoTitle": "Best UPS UK | Battery Backup, Watts & Runtime",
       "seoDescription": "Compare APC and CyberPower UK UPS models for desktop PCs, home office and networking. Check VA vs watts, UK/IEC outlets, pure sine and runtime.",
       "introduction": "A UPS provides time to keep compatible equipment running briefly or shut it down safely during a power interruption. The first decision is the actual electrical load, the second is the required runtime and socket compatibility. These are manufacturer-specification comparisons, not independent runtime or safety tests; a consumer UPS is not intended as a life-safety supply.",
@@ -34692,6 +34692,30 @@
           "reference": {
             "label": "APC laser-printer connection guidance",
             "url": "https://www.se.com/us/en/faqs/FA158812/"
+          }
+        },
+        {
+          "heading": "Compare low-load network runtime on the same watt basis",
+          "body": "The manufacturer lists CyberPower BR1000ELCD-UK at 60 minutes at 60W and 42 minutes at 90W, and BR1200ELCD-UK at 80 and 51 minutes at those identical load points. These are maker new-battery estimates, not promises for a fibre ONT, router, PoE switch, access point or cameras. Add measured wall load of the entire chain, including any powered devices, and choose a suitable reserve.",
+          "points": [
+            "At higher loads, CP1600EPFCLCD-UK is rated 1600VA/1000W and listed at 9.7min at 500W and 2.6min at 1000W; its 2U counterpart CP1600EIPFCRM2U is listed at 10.4 and 2.5min at the same load points. Confirm actual installed equipment needs and network continuity.",
+            "Transfer time is model-specific: BR1000ELCD-UK 4ms typical versus CP1600EIPFCRM2U 7ms typical; suitability depends on connected equipment tolerance. No assurance of uninterrupted external internet or security system function."
+          ],
+          "reference": {
+            "label": "CyberPower BR1000ELCD-UK exact low load runtime",
+            "url": "https://www.cyberpower.com/uk/en/product/sku/br1000elcd-uk"
+          }
+        },
+        {
+          "heading": "Choose UK wall sockets or IEC cables, waveform and battery service",
+          "body": "BR1000ELCD-UK and BR1200ELCD-UK provide three battery-backed UK sockets plus three surge-only. CP1600EPFCLCD-UK provides two UK and four C13 backed sockets. CP1600EIPFCRM2U and Eaton 5SC1000IBS serve IEC equipment; the Eaton includes a British Standard input cord. Check the actual supplied input lead and compatible output cables.",
+          "points": [
+            "Do not assume C13 outlets are UK wall sockets or every outlet is battery-backed. Compare pure sine where the connected device requires it rather than relying on wattage or VA alone.",
+            "Check exact battery service instructions: CP1600EPFCLCD-UK lists user-replaceable RBP0142, CP1600EIPFCRM2U RBP0166; BR1000ELCD-UK RBP0117 and BR1200ELCD-UK RBP0063 require qualified personnel. APC BR1200SI lists user-replaceable APCRBC161, while BX950MI RBC17 and BX1200MI APCRBC175 are not user replaceable. Follow manufacturer service limits; do not open restricted equipment."
+          ],
+          "reference": {
+            "label": "APC regional battery compatibility and service FAQ",
+            "url": "https://www.se.com/uk/en/faqs/FAQ000276881/"
           }
         }
       ],
@@ -34785,6 +34809,159 @@
           "source": "https://www.se.com/uk/en/product/SMT1500IC/apc-smartups-line-interactive-1500va-tower-230v-8x-iec-c13-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
           "sourceNote": "Official Schneider UK exact SMT1500IC; no claim of free cloud service or support for specific NAS models.",
           "availabilityNote": "Exact UK model Amazon search, not a verified direct listing. Check current seller, voltage, socket type, equipment manufacturer compatibility, load/runtime curve, warranty, battery replacement, current price/stock and recalls."
+        },
+        {
+          "name": "CyberPower BR1000ELCD-UK UPS",
+          "uk_identifier": "CyberPower BR1000ELCD-UK UPS UK",
+          "bestFor": "UK socket split and light network load",
+          "pros": [
+            "1000VA/600W, 230V ±10%, simulated sine line-interactive AVR",
+            "3 UK battery+3 surge-only; maker 60min at 60W, 42min at 90W, 6min at 300W; HID USB"
+          ],
+          "cons": [
+            "1min at 600W listed; actual duration varies",
+            "RBP0117 battery qualified-personnel replacement only"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/br1000elcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower BR1200ELCD-UK UPS",
+          "uk_identifier": "CyberPower BR1200ELCD-UK UPS UK",
+          "bestFor": "Higher watt limit with UK socket split",
+          "pros": [
+            "1200VA/720W, 230V ±10%, simulated sine line-interactive AVR",
+            "3 UK backup+3 surge-only; maker 80min at 60W, 51min at 90W, 9min at 360W"
+          ],
+          "cons": [
+            "2min at 720W stated, not guaranteed",
+            "RBP0063×2 qualified-personnel replacement only"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/br1200elcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower CP1600EPFCLCD-UK UPS",
+          "uk_identifier": "CyberPower CP1600EPFCLCD-UK UPS UK",
+          "bestFor": "Pure sine mixed UK and IEC outlets",
+          "pros": [
+            "1600VA/1000W pure sine line-interactive AVR; 2 UK+4 C13 all backup, C14 input",
+            "230V ±5% under 60% load as specified; 9.7min at 500W, 2.6min at 1000W, 8ms normal transfer"
+          ],
+          "cons": [
+            "Voltage tolerance may exceed ±5% above stated load; confirm device tolerance",
+            "RBP0142 user-replaceable exact cartridge; HID USB, optional RMCARD205"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/cp1600epfclcd-uk",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower CP1600EIPFCRM2U rack UPS",
+          "uk_identifier": "CyberPower CP1600EIPFCRM2U rack UPS UK",
+          "bestFor": "UK 2U shallow rack pure sine option",
+          "pros": [
+            "1600VA/1000W, eight C13 all backup (4 critical and 4 noncritical), 274mm depth",
+            "230V ±5% under 60% load; maker 10.4min at 500W, 2.5min at 1000W; 7ms typical transfer"
+          ],
+          "cons": [
+            "Confirm rack mounting, weight 12.56kg, load and outlet cables",
+            "RBP0166 user-replaceable/hot-swappable per manufacturer, optional network card; follow exact procedure"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/cp1600eipfcrm2u",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "CyberPower VP1000EILCD UPS",
+          "uk_identifier": "CyberPower VP1000EILCD UPS UK",
+          "bestFor": "Six IEC backup outlets with AVR",
+          "pros": [
+            "1000VA/550W 230V ±10%, simulated sine line-interactive",
+            "C14 input and six C13 backup, 4ms typical; maker 9min at 275W and 1min at 550W"
+          ],
+          "cons": [
+            "No UK wall-style outputs, verify cables",
+            "Qualified-personnel battery replacement; exact cartridge not inferred"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.cyberpower.com/uk/en/product/sku/vp1000eilcd",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "Eaton 5SC1000IBS UPS",
+          "uk_identifier": "Eaton 5SC1000IBS UPS UK",
+          "bestFor": "UK included BS input cord and IEC equipment",
+          "pros": [
+            "1000VA/700W, 230V +6/-10%, pure sine line-interactive",
+            "C14 input with BS cord, eight C13, USB/serial"
+          ],
+          "cons": [
+            "Verify load-dependent graph for exact IBS suffix; no base model runtime transposition",
+            "Confirm USB/serial software and outlet cables"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.eaton.com/gb/en-gb/skuPage.5SC1000IBS.html",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BR1200SI Back-UPS Pro",
+          "uk_identifier": "APC BR1200SI Back-UPS Pro UK",
+          "bestFor": "IEC outlet grouping and sine wave",
+          "pros": [
+            "1200VA/720W, 230V ±8%, sine line-interactive AVR",
+            "Six C13 backup/two surge only, 14.2min at 360W and 4min at 720W stated, USB charging and separate data"
+          ],
+          "cons": [
+            "APCRBC161 exact user replacement; verify compatible regional cartridge",
+            "No UK wall output; load and equipment tolerance vary"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BR1200SI/apc-backups-pro-1200va-720w-tower-230v-8x-iec-c13-outlets-sine-wave-avr-usb-type-a-%2B-c-ports-lcd-user-replaceable-battery/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://download.se.com/files?p_Doc_Ref=Back_UPS_Pro_230V_Brochure_EN&p_enDocType=Brochure#page=4; https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BX950MI Back-UPS",
+          "uk_identifier": "APC BX950MI Back-UPS UK",
+          "bestFor": "Compact IEC line-interactive AVR",
+          "pros": [
+            "950VA/520W current product rating, 230V, stepped approximation waveform",
+            "Six C13 backup; datasheet states 6min30 at 240W and 1min at 480W"
+          ],
+          "cons": [
+            "Datasheet tested watt values not current half/full-load figures; do not substitute",
+            "RBC17 not user replaceable in this model; use approved service"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BX950MI/apc-backups-950va-tower-230v-6-iec-c13-outlets-avr/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://download.se.com/files?p_Doc_Ref=BX950MI_DATASHEET&p_File_Name=BX950MI_DATASHEET_GB_en-GB.pdf&p_enDocType=Product+Data+Sheet#page=1; https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC BX1200MI Back-UPS",
+          "uk_identifier": "APC BX1200MI Back-UPS UK",
+          "bestFor": "UK 650W IEC AVR option",
+          "pros": [
+            "1200VA/650W, 230V six C13 backup",
+            "Stepped approximation waveform, manufacturer 1min at 650W"
+          ],
+          "cons": [
+            "Not pure sine; confirm connected equipment requirements",
+            "APCRBC175 not user replaceable in this model"
+          ],
+          "verdict": "Check measured combined load against both VA and watt limits, exact sockets, runtime curve, power compatibility and shutdown documentation. Manufacturer new-battery runtime estimates are not actual guarantees.",
+          "source": "https://www.se.com/uk/en/product/BX1200MI/apc-backups-1200va-tower-230v-6-iec-c13-outlets-avr/",
+          "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://www.se.com/uk/en/faqs/FAQ000276881/.",
+          "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
         }
       ],
       "faqs": [
