@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2755,
+    "productCount": 2764,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -25947,10 +25947,10 @@
       "title": "Smart Thermostats UK: Combi Boilers, Hot Water and Room Zoning",
       "category": "Smart Home",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK smart heating-control kits and three radiator-valve add-ons by boiler type, cylinder control, supported receiver, room zoning, battery and hub requirements.",
+      "summary": "Compare 17 UK smart heating-control configurations and radiator add-ons by combi or system boiler, receiver, separate hot water, OpenTherm, actual zones and ecosystem compatibility.",
       "seoTitle": "Smart Thermostats UK: Combi Boilers, Hot Water and OpenTherm",
       "seoDescription": "Compare UK smart thermostat kits and radiator-valve add-ons for compatible combi and system boilers. Check OpenTherm, cylinder control, hub and room zoning.",
       "introduction": "Smart heating controls are not interchangeable boiler accessories. A combi boiler supplying hot water on demand differs from a boiler with a separate cylinder and from a heat pump or electric heating system. The exact appliance, controls, wiring, zoning and communication protocol determine compatibility, not the brand alone. Compare these manufacturer-documented UK kits and three radiator valve add-ons; this is a buying guide, not wiring or installation instruction. Have a qualified heating engineer/electrician verify the system before changing controls; gas appliance work requires a competent Gas Safe registered engineer.",
@@ -26052,6 +26052,54 @@
           "reference": {
             "label": "Wiser second-generation radiator thermostat specifications",
             "url": "https://wiser.draytoncontrols.co.uk/products/wiser-radiator-thermostat-2nd-generation"
+          }
+        },
+        {
+          "heading": "Combi heating-only versus cylinder hot water",
+          "body": "Hive OTR1 is an eligible single-zone compatible OpenTherm combi receiver; Hive SLR2b is the dual-channel conventional/cylinder configuration. tado wired X and Resideo T6/T6R heating-only kits are not independent stored-cylinder programmers. Ideal Halo Combi 222142 and Heat/System 222143 are distinct model-specific solutions.",
+          "points": [
+            "Check boiler model, existing controls, receiver and whether domestic hot water is instantaneous or stored.",
+            "OpenTherm support alone does not guarantee independent cylinder scheduling or temperature regulation."
+          ],
+          "reference": {
+            "label": "Hive official OpenTherm receiver guidance",
+            "url": "https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=250115083012820"
+          }
+        },
+        {
+          "heading": "S-plan, Y-plan and actual heating zones",
+          "body": "Existing T6R-HW and Wiser two/three-channel kits support specific compatible heating and cylinder layouts. Wiser Gen2 three-channel kit provides two heating circuits plus applicable separate hot-water control, while the two-channel configuration is not automatically two heating circuits. Confirm actual system topology with a qualified installer.",
+          "points": [
+            "Do not use a generic channel-count label to decide compatibility with valves and cylinder controls.",
+            "For a home without an existing room thermostat, have a heating professional assess the boiler/control system and the appropriate supported wireless kit. No wiring changes are described here."
+          ],
+          "reference": {
+            "label": "Drayton official boiler system and kit selection",
+            "url": "https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained"
+          }
+        },
+        {
+          "heading": "tado X versus V3+, and smart thermostat ecosystems",
+          "body": "tado X and V3+ devices cannot be combined in one tado home; a compatible non-OpenTherm boiler supported by older V3+ may not be supported by X. Hive valves, Wiser radiator controls and evohome room/zoning components have their exact ecosystems. Evohome cylinder control requires documented compatible additional components; check current product lifecycle.",
+          "points": [
+            "A shared radio term or app does not automatically make different-generation receivers or valves interchangeable.",
+            "Ideal Halo is model-specific, and even an OpenTherm boiler requires manufacturer compatibility assessment."
+          ],
+          "reference": {
+            "label": "tado official X and V3+ compatibility",
+            "url": "https://support.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines"
+          }
+        },
+        {
+          "heading": "What hot water control actually means",
+          "body": "tado distinguishes supported OpenTherm domestic-hot-water target controls from UK stored-cylinder time scheduling. Hive dual-channel supports schedule/boost, not universal cylinder temperature adjustment. Ideal Halo Heat/System offers scheduling only for its compatible equipment. Select by actual hot-water system rather than the presence of the words OpenTherm or smart.",
+          "points": [
+            "Consult a qualified professional about safe hot water control and boiler/receiver/zone selection.",
+            "No energy-savings guarantee or universal protocol compatibility; verify actual current app and hub requirements."
+          ],
+          "reference": {
+            "label": "tado official X hot water capabilities",
+            "url": "https://help.tado.com/en/articles/9701263-can-i-control-hot-water-with-my-smart-thermostat-x"
           }
         }
       ],
@@ -26191,6 +26239,159 @@
           "source": "https://www.hivehome.com/shop/smart-heating/hive-radiator-valve",
           "sourceNote": "Manufacturer exact UK smart radiator valve add-on and FAQ distinguishing individual radiator regulation from Heat On Demand with compatible Hive Active Heating. No installation instructions or savings guarantee.",
           "availabilityNote": "UK exact-model Amazon search, not a verified direct listing. Confirm existing heating system, supported valve body, hub generation, kit contents and local seller with qualified installer; no stock, price or installation guarantee."
+        },
+        {
+          "name": "tado Wired Smart Thermostat X 2nd gen Starter Kit UK",
+          "uk_identifier": "tado Wired Smart Thermostat X 2nd gen Starter Kit UK UK",
+          "bestFor": "Replacement of compatible existing wired room thermostat",
+          "pros": [
+            "Relay or OpenTherm for compatible appliance only",
+            "Requires Bridge X or compatible Thread border router; X ecosystem separate from V3+"
+          ],
+          "cons": [
+            "No independent stored-cylinder programmer in wired kit",
+            "Do not assume proprietary V3+ boiler compatibility transfers to X"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://shop.tado.com/en-gb/products/wired-smart-thermostat-x-2nd-gen-starter-kit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.tado.com/en/articles/9263876-is-tado-x-compatible-with-other-tado-product-lines.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Hive Thermostat full display OTR1 single channel combi kit UK",
+          "uk_identifier": "Hive Thermostat full display OTR1 single channel combi kit UK UK",
+          "bestFor": "Single-zone compatible combi heating",
+          "pros": [
+            "Full display thermostat, OTR1 receiver and hub; eligible single-zone OpenTherm combi only",
+            "Hive app via hub, local Zigbee and compatible Hive radiator valves"
+          ],
+          "cons": [
+            "No stored-cylinder control, multi-zone uses supported relay configuration",
+            "Confirm exact receiver variant and boiler compatibility professionally"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-thermostat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://support.hivehome.com/portal/app/portlets/results/viewsolution.jsp?solutionid=250115083012820.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Hive Thermostat full display SLR2b dual channel kit UK",
+          "uk_identifier": "Hive Thermostat full display SLR2b dual channel kit UK UK",
+          "bestFor": "Conventional boiler and stored hot water",
+          "pros": [
+            "Full display and exact dual-channel SLR2b receiver/hub configuration",
+            "Separate heating and hot-water schedule/boost for compatible cylinder system"
+          ],
+          "cons": [
+            "Does not adjust cylinder hot-water temperature or imply OpenTherm",
+            "Extra heating zone requires actual compatible system topology"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.hivehome.com/shop/smart-heating/hive-thermostat",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.hivehome.com/compliance.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Drayton Wiser Gen2 3 Channel smart room and radiator thermostat kit UK",
+          "uk_identifier": "Drayton Wiser Gen2 3 Channel smart room and radiator thermostat kit UK UK",
+          "bestFor": "Two heating circuits plus separate cylinder option",
+          "pros": [
+            "3-channel HubR, one room stat, temperature/humidity sensor and two smart radiator stats",
+            "Documented two heating circuits plus optional separate cylinder control"
+          ],
+          "cons": [
+            "Two-channel Wiser kit has different heating plus DHW topology",
+            "Confirm actual fully pumped system and supported zones with installer"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://wiser.draytoncontrols.co.uk/products/2nd-generation-3-channel-smart-room-thermostat-and-smart-radiator-thermostat-kit",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://wiser.draytoncontrols.co.uk/blogs/news/which-wiser-kit-do-i-need-the-most-common-domestic-boiler-systems-explained.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T6 Wired Y6H910WF1011 UK",
+          "uk_identifier": "Honeywell Home Resideo T6 Wired Y6H910WF1011 UK UK",
+          "bestFor": "Wall-mounted one-channel heating controller",
+          "pros": [
+            "Exact UK wired T6 kit and receiver, compatible relay/OpenTherm heating",
+            "Wall thermostat control and app features per maker"
+          ],
+          "cons": [
+            "Not independent stored hot water control",
+            "Not same as T6R-HW model or universal boiler fit"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/y6h910wf1011-wall-mounted-t6-wired-smart-thermostat-kit-uk-am-pm-y6h910wf1011/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home Resideo T6R Y6H910RW4022 UK heating only",
+          "uk_identifier": "Honeywell Home Resideo T6R Y6H910RW4022 UK heating only UK",
+          "bestFor": "Table stand wireless heating kit",
+          "pros": [
+            "Exact RF receiver/thermostat kit, Wi-Fi app; compatible relay/OpenTherm",
+            "Original catalogue identifies heating-only variant"
+          ],
+          "cons": [
+            "Distinct from separate T6R-HW, generic page wording not proof of cylinder control",
+            "Check exact UK receiver and appliance with professional"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/emea/en/products/comfort/thermostats/smart-thermostats/y6h910rw4022-table-stand-t6-wireless-smart-thermostat-kit-uk-am-pm-y6h910rw4022/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://homecomfort.resideo.com/sites/Romania/ro-RO/Pages/Product.aspx?cat=HW-TOEM&catpath=&pid=Y6H910RW4022%28HW%29.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Honeywell Home evohome ATP951M3118 controller OpenTherm bridge UK",
+          "uk_identifier": "Honeywell Home evohome ATP951M3118 controller OpenTherm bridge UK UK",
+          "bestFor": "Multi-zone ecosystem with exact bridge",
+          "pros": [
+            "Controller plus OpenTherm bridge, up to 12 supported zones",
+            "Optional compatible HR92UK/HR91 controls; 2.4GHz Wi-Fi"
+          ],
+          "cons": [
+            "Separate supported stored-water sensor components required for cylinder; one kit now listed spare-only",
+            "No universal boiler compatibility or new spare availability assumption"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://www.resideo.com/gb/en/products/comfort/thermostats/smart-thermostats/atp951m3118-evohome-thermostat-pack-controller-and-openthermr-bridge-atp951m3118/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://evohome.resideo.com/gb/en/; https://www.resideo.com/gb/en/products/comfort/zoning-underfloor-heating/thermostats/atf500dhw-evohome-stored-domestic-hot-water-kit-spare-only-atf500dhw/.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ideal Halo Heat System WiFi 222143 UK",
+          "uk_identifier": "Ideal Halo Heat System WiFi 222143 UK UK",
+          "bestFor": "Ideal-specific heat/system boiler and cylinder controls",
+          "pros": [
+            "Compatible listed Ideal heat/system boiler models; OpenTherm boiler communications",
+            "Smart Wiring Centre, heating/hot-water scheduling, Zigbee and optional compatible second-zone setup"
+          ],
+          "cons": [
+            "Not generic OpenTherm controller for any boiler",
+            "Professional verification of boiler generation, cylinder/zone configuration"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://idealheating.com/products/halo-heat-system-wi-fi",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://idealheating.com/_gatsby/file/54db4e1446d94ceb4b2cf730a27130c2/Halo%20Heat%20%26%20System%20Wi-Fi%20Spec%20Sheet.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Ideal Halo Combi WiFi 222142 UK",
+          "uk_identifier": "Ideal Halo Combi WiFi 222142 UK UK",
+          "bestFor": "Model-specific Ideal combi heating only",
+          "pros": [
+            "Compatible listed Ideal Logic/Vogue combi generations, Smart Interface and app",
+            "Heating-only controls for supported combi version"
+          ],
+          "cons": [
+            "Older generations may require a different bracket or professional assessment",
+            "Not stored-cylinder control or universal combi system"
+          ],
+          "verdict": "Select the exact UK boiler, receiver, cylinder, protocol and heating zones with a qualified heating/electrical professional. Check the maker compatibility information, including existing controls and regional kit. Do not attempt wiring changes. No universal fit, fuel saving, regulation compliance or heating performance assurance.",
+          "source": "https://idealheating.com/products/halo-combi-wi-fi",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://idealheating.com/_gatsby/file/cf547effa1decfa09e9c13b404d45cbc/D.O.C-Halo-Combi.pdf.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
