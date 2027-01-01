@@ -23,6 +23,7 @@ const alternateSubjects = [
   ['emergency-radios-uk-buying-guide', 'emergency-weather-radios-us'],
   ['power-cut-torches-lanterns-uk-buying-guide', 'power-outage-flashlights-lanterns-us'],
   ['unheated-clothes-airers-uk-buying-guide', 'clothes-drying-racks-us'],
+  ['whole-house-mvhr-systems-uk', 'whole-house-erv-hrv-systems-us'],
 ];
 const explicit = new Map(alternateSubjects.flatMap(([a,b]) => [[a,b],[b,a]]));
 
