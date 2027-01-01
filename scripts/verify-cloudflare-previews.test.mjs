@@ -25,7 +25,7 @@ test('stale marker later converges',async()=>{
 test('one stale alias never counts as verified',async()=>{
   let calls=0;
   const result=await verifyPreviews({branch,sha,delay:noop,fetcher:async url=>{calls++;return marker(url.hostname.includes('smartpickhub-preview')?stale:sha)}});
-  assert.equal(result.verified,false); assert.equal(calls,8);
+  assert.equal(result.verified,false); assert.equal(calls,26);
 });
 test('wrong branch and unavailable marker fail closed',async()=>{
   const result=await verifyPreviews({branch,sha,delay:noop,attempts:1,fetcher:async url=>url.hostname.includes('smartpickhub-preview')?new Response('Denied',{status:403}):marker(sha,'other')});
@@ -59,4 +59,57 @@ test('PR 220 observed alias verifies exact original branch and both full hashes'
   assert.equal(wrongBranch.verified,false);
   const wrongSha=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async url=>marker(url.hostname.includes('smartpickhub-preview')?stale:sha,full)});
   assert.equal(wrongSha.verified,false);
+});
+
+
+test('both exact markers can converge after more than four pending polls',async()=>{
+  let calls=0; const delays=[];
+  const result=await verifyPreviews({branch,sha,delay:async ms=>delays.push(ms),fetcher:async url=>{
+    const poll=Math.floor(calls++/2)+1;
+    if(poll<=5) return url.hostname.includes('smartpickhub-preview')?new Response('Pending',{status:404}):marker(stale);
+    return marker();
+  }});
+  assert.equal(result.verified,true);
+  assert.equal(calls,12);
+  assert.deepEqual(delays,Array(5).fill(15000));
+  assert.equal(result.observations.filter(o=>o.matched).length,2);
+});
+
+test('403 or 429 stops polling after the current pair even when the other marker matches',async()=>{
+  for(const status of [403,429]){
+    let calls=0; const delays=[];
+    const result=await verifyPreviews({branch,sha,delay:async ms=>delays.push(ms),fetcher:async url=>{
+      calls++;
+      return url.hostname.includes('smartpickhub-preview')?new Response('Denied',{status}):marker();
+    }});
+    assert.equal(result.verified,false);
+    assert.equal(calls,2);
+    assert.deepEqual(delays,[]);
+    assert.equal(result.observations.find(o=>o.project==='smartpickhub-preview').status,status);
+  }
+});
+
+test('rate limit following a pending poll terminates without waiting or continuing',async()=>{
+  let calls=0; const delays=[];
+  const result=await verifyPreviews({branch,sha,delay:async ms=>delays.push(ms),fetcher:async url=>{
+    const poll=Math.floor(calls++/2)+1;
+    if(poll===1) return new Response('Pending',{status:404});
+    return url.hostname.includes('smartpickhub-preview')?new Response('Rate limit',{status:429}):marker();
+  }});
+  assert.equal(result.verified,false);
+  assert.equal(calls,4);
+  assert.deepEqual(delays,[15000]);
+});
+
+test('default retry limit permits at most 13 pairs and 12 delays; rejects overrides outside bounds',async()=>{
+  let calls=0;const delays=[];
+  const fetcher=async()=>{calls++; return new Response('Pending',{status:404});};
+  const result=await verifyPreviews({branch,sha,delay:async ms=>delays.push(ms),fetcher});
+  assert.equal(result.verified,false);
+  assert.equal(calls,26);
+  assert.deepEqual(delays,Array(12).fill(15000));
+  for(const attempts of [0,-1,14,13.5,Infinity]){
+    await assert.rejects(verifyPreviews({branch,sha,attempts,delay:noop,fetcher}),/Invalid retry bound/);
+  }
+  assert.equal(calls,26);
 });
