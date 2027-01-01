@@ -1,0 +1,3 @@
+# Cohort 365 — existing dual-market robot window cleaner guide
+
++10 exact model/part records (4 dual, 5 US,1 UK), 14 exact market model additions and46 prior candidates 30 qualified/8 mapped/4 alias/4 held. Original source rows/old fields and previous unsafe held candidate rows preserved. WINBOT MINI original/W1 PRO/W2/W2 PRO/W2 PRO OMNI/W2S OMNI, HOBOT-298 and exact genuine pads/nozzle. Accessible dry flat vertical interior use only, tether and manufacturer manual, no high/exterior or unsafe reach, no efficiency/safety guarantee. Candidate351/2286,1376US/1393UK,351 covers,16955raw/6214 independent(919+3029+2266). No cost.
