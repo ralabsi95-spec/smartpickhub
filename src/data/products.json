@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1766,
+    "productCount": 1773,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -28790,12 +28790,12 @@
       "title": "Best Gas Tankless Water Heaters US: Condensing, Non-Condensing and Recirculation",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven exact US gas tankless model candidates by vent/site category, factory fuel, declared temperature-rise flow, and recirculation.",
+      "summary": "Compare exact US gas tankless models and one approved service accessory by site/fuel category, matched temperature-rise flow, recirculation and professional ownership requirements.",
       "seoTitle": "Best Gas Tankless Water Heaters US | GPM & Condensing",
-      "seoDescription": "Compare Rinnai, Navien and Noritz gas tankless models for US homes by fuel, installation category, real temperature-rise flow, UEF and recirculation.",
+      "seoDescription": "Compare exact US gas tankless models and one approved service accessory by site/fuel category, matched temperature-rise flow, recirculation and professional ownership requirements.",
       "introduction": "Gas tankless heaters differ from storage tanks because their available flow changes with incoming water temperature and the temperature rise needed. The intended gas fuel, approved combustion/vent configuration, expected simultaneous use and professional site assessment determine the correct product. This guide is manufacturer-specification shopping guidance only, not a gas conversion, vent design or installation tutorial.",
       "buyingChecklist": [
         "Ask a qualified installer to assess simultaneous fixture demand and temperature rise from the actual incoming water, comparing exact model curves.",
@@ -28803,7 +28803,8 @@
         "Compare condensing versus non-condensing by the manufacturer’s model-specific UEF and required installation, not promotional savings.",
         "Compare built-in recirculation and external compatibility only against the exact professionally assessed plumbing system.",
         "Verify exact model certifications, service/maintenance and freeze conditions; never modify gas, vent, wiring or temperature/pressure safety devices.",
-        "Keep CO alarms maintained and check current exact model/serial recalls, retailer/dealer terms and written warranty."
+        "Keep CO alarms maintained and check current exact model/serial recalls, retailer/dealer terms and written warranty.",
+        "Ask a licensed professional to confirm actual winter demand, approved fuel, site, vent and recirculation arrangement, condensate service and warranty/registration requirements."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -28844,6 +28845,42 @@
           "reference": {
             "label": "CPSC carbon monoxide fact sheet",
             "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet"
+          }
+        },
+        {
+          "heading": "Minimum flow and colder incoming water",
+          "body": "DOE Building Science Education advises matching practical peak simultaneous flow and temperature rise based on the local winter inlet conditions. NPE-180S2 lists 8.4 GPM at 35°F rise, 6.5 at 45°F and 4.3 at 67°F; NPE-240A2 is a separate model with different figures. A maximum GPM claim is not equivalent to reliable output at a high rise or low-flow fixture.",
+          "points": [
+            "Have the licensed professional assess actual minimum activation and operating flow, local inlet conditions and simultaneous fixture use. A nominal minimum flow may differ from stable output and equipment settings.",
+            "Gas supply capacity, vent system, altitude, site and electrical supply must be assessed for the exact approved model and applicable local requirements. Do not size, convert or modify fuel, vent, electrical or plumbing equipment yourself."
+          ],
+          "reference": {
+            "label": "DOE gas tankless sizing overview",
+            "url": "https://bsesc.energy.gov/energy-basics/tankless-whs-gas-fired"
+          }
+        },
+        {
+          "heading": "Integrated recirculation, condensate and professional service",
+          "body": "The Navien NPE-210A2 maker documents integrated ComfortFlow recirculation and buffer, whereas NPE-180S2 is a standard S2 option. Rinnai RXP160iN is the pump-equipped counterpart of RX160iN. These designs differ in approved plumbing configurations, controls, maintenance and energy use. The Navien accessories catalogue lists exact NM-1P for residential neutralizer tank GXXX002585.",
+          "points": [
+            "Dedicated return, crossover, external pumps, neutralizer media and drainage require an approved professional configuration. Do not infer compatibility from a fitting or generic accessory.",
+            "Ask the qualified provider about water hardness, required maintenance schedule, documented parts and freeze/outage protection limitations. No service procedure, settings, gas conversion or drainage instructions are provided."
+          ],
+          "reference": {
+            "label": "Navien exact NPE-210A2 accessories",
+            "url": "https://www.navieninc.com/products/npe-210a2/accessories"
+          }
+        },
+        {
+          "heading": "Fuel conversion recalls, warranty and registration",
+          "body": "CPSC 2019 recall applies to specified earlier NPE-180A, NPE-180S and NCB-180E units converted to propane, not every Navien model; the 2012 Navien recall concerns specific earlier units with detached vent collars. Do not attempt a fuel conversion or recall remedy yourself. Navien NPE-210A2 written warranty excludes improper/nonlicensed installation and certain improper site and maintenance conditions.",
+          "points": [
+            "Check exact model/serial and current CPSC manufacturer recall notice; stop using affected equipment and get the official licensed remedy. https://www.cpsc.gov/Recalls/2012/Navien-Recalls-Tankless-Water-Heaters-Due-to-Risk-of-Carbon-Monoxide-Poisoning",
+            "Confirm registration, proof of licensed installation, model-specific warranty coverage and any service requirements before purchase, not a headline heat-exchanger warranty alone."
+          ],
+          "reference": {
+            "label": "CPSC specific Navien 2019 recall",
+            "url": "https://www.cpsc.gov/Recalls/2019/Navien-Recalls-Tankless-Water-Heaters-and-Boilers-Due-to-Risk-of-Carbon-Monoxide-Poisoning"
           }
         }
       ],
@@ -28973,6 +29010,125 @@
           "source": "https://noritz.com/products/gq-c2857ws-ff-us-nrc98dv",
           "sourceNote": "Official exact NRC98DV family model GQ-C2857WS-FF-US, legacy NG spec at https://support-legacy.noritz.com/product-nrc98-dv-ng.html records 4.2 GPM at 80°F rise; verify exact current variant.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Confirm factory fuel, regional certification, exact flow curves, professional installation, site/vent, written warranty, price/availability, and safety notices by exact model/serial."
+        },
+        {
+          "name": "Rinnai SENSEI RX160iN Condensing Tankless Water Heater",
+          "bestFor": "A professionally sized condensing model in a lower maximum-flow class",
+          "us_identifier": "Rinnai SENSEI RX160iN Condensing Tankless Water Heater RX160iN",
+          "pros": [
+            "Exact manufacturer RX series model",
+            "Maker lists maximum rated 9 GPM class under specific conditions"
+          ],
+          "cons": [
+            "Installed flow depends on temperature rise and total demand",
+            "Fuel, vent, site, supply and safety protection only by licensed installer"
+          ],
+          "verdict": "Compare exact approved model if matched-temperature performance meets assessed demand.",
+          "source": "https://www.rinnai.us/residential/product-detail/rx160in",
+          "sourceNote": "Exact US manufacturer-listed model/accessory RX160iN; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Rinnai SENSEI RXP160iN Condensing Tankless Water Heater With Pump",
+          "bestFor": "A licensed installer’s compact condensing/recirculation choice",
+          "us_identifier": "Rinnai SENSEI RXP160iN Condensing Tankless Water Heater With Pump RXP160iN",
+          "pros": [
+            "Exact RXP series residential with pump",
+            "Manufacturer maximum 9 GPM, model-specific approved site/accessory documentation"
+          ],
+          "cons": [
+            "Dedicated return or approved alternative depends on professional plumbing design",
+            "Recirculation cost/response time not guaranteed; verify fuel and site suitability"
+          ],
+          "verdict": "Compare if professionally designed recirculation makes this exact model worthwhile.",
+          "source": "https://www.rinnai.us/residential/product-detail/rxp160in",
+          "sourceNote": "Exact US manufacturer-listed model/accessory RXP160iN; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Navien NPE-180S2 Condensing Tankless Water Heater",
+          "bestFor": "A standard-series condensing unit without the A2 built-in circulation design",
+          "us_identifier": "Navien NPE-180S2 Condensing Tankless Water Heater NPE-180S2",
+          "pros": [
+            "Manufacturer rated 8.4 GPM at 35°F rise, 6.5 at 45°F, 4.3 at 67°F",
+            "Distinct S2 model from older recalled NPE-180S"
+          ],
+          "cons": [
+            "Not an A2 built-in pump/buffer system; confirm actual plumbing design",
+            "Exact fuel, vent and demand assessment required; no generic output guarantee"
+          ],
+          "verdict": "Compare under matched rise after licensed installer confirms exact regional model.",
+          "source": "https://www.navieninc.com/products/npe-180s2",
+          "sourceNote": "Exact US manufacturer-listed model/accessory NPE-180S2; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Navien NPE-210A2 Advanced Condensing Tankless Water Heater",
+          "bestFor": "A professionally designed tankless system requiring integrated circulation and buffer",
+          "us_identifier": "Navien NPE-210A2 Advanced Condensing Tankless Water Heater NPE-210A2",
+          "pros": [
+            "Manufacturer identifies ComfortFlow buffer tank and recirculation pump",
+            "Exact model warranty and compatible accessory list provided"
+          ],
+          "cons": [
+            "Increased recirculation energy and installation-dependent warranty; verify actual duty",
+            "No assurance arbitrary plumbing or return arrangement is supported"
+          ],
+          "verdict": "Compare with licensed installer if integrated features fit assessed system.",
+          "source": "https://www.navieninc.com/products/npe-210a2",
+          "sourceNote": "Exact US manufacturer-listed model/accessory NPE-210A2; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Noritz EZ98DV EZ Series PRO Condensing Tankless Water Heater",
+          "bestFor": "A professionally selected mid-capacity tank-to-tankless replacement option",
+          "us_identifier": "Noritz EZ Series PRO Condensing Tankless Water Heater EZ98DV GQ-C2861WX-FF-1 US",
+          "pros": [
+            "US manufacturer lists 0.4–9.8 GPM capacity range",
+            "Top connection platform documented for exact replacement model"
+          ],
+          "cons": [
+            "Flow range is not installed delivery at every rise",
+            "Do not assume exact vent/fuel or location suitability; licensed installer required"
+          ],
+          "verdict": "Compare at matching demand and approved site design.",
+          "source": "https://noritz.com/products/gq-c2861wx-ff-1-us-ez98dv",
+          "sourceNote": "Exact US manufacturer-listed model/accessory EZ98DV GQ-C2861WX-FF-1 US; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Noritz EZ111DV EZ Series PRO Condensing Tankless Water Heater",
+          "bestFor": "A licensed-installer selected higher-capacity tankless replacement",
+          "us_identifier": "Noritz EZ Series PRO Condensing Tankless Water Heater EZ111DV GQ-C3261WX-FF-1 US",
+          "pros": [
+            "US manufacturer lists 0.4–11.1 GPM stated capacity range",
+            "Exact US model distinguishes capacity from EZ98DV"
+          ],
+          "cons": [
+            "Larger maximum does not guarantee winter output or concurrent fixtures",
+            "Verify appliance category, actual fuel/site and licensed professional installation"
+          ],
+          "verdict": "Compare only if actual rise and professional system assessment justify capacity.",
+          "source": "https://www.noritz.com/products/gq-c3261wx-ff-1-us-ez111dv",
+          "sourceNote": "Exact US manufacturer-listed model/accessory EZ111DV GQ-C3261WX-FF-1 US; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
+        },
+        {
+          "name": "Navien Residential Neutralizer Replacement Media",
+          "bestFor": "Licensed professional servicing of the exact matching residential neutralizer tank with pump",
+          "us_identifier": "Navien Residential Neutralizer Replacement Media NM-1P",
+          "pros": [
+            "Manufacturer accessory page specifies NM-1P for tank GXXX002585",
+            "Exact replacement media rather than generic unverified consumable"
+          ],
+          "cons": [
+            "Not universal neutralizer media; verify appliance and tank model with professional",
+            "Professional condensate system assessment and service only; no installation procedure"
+          ],
+          "verdict": "Select only when an approved service professional specifies the precise accessory.",
+          "source": "https://www.navieninc.com/products/npe-210a2/accessories",
+          "sourceNote": "Exact US manufacturer-listed model/accessory NM-1P; manufacturer ratings under declared conditions, no independent installed performance or combustion test.",
+          "availabilityNote": "Exact Amazon US model/part search, not a verified direct listing. Confirm authorized local dealer and licensed professional, precise fuel/site-specific approval, applicable codes, current warranty and model/serial recalls."
         }
       ],
       "faqs": [
