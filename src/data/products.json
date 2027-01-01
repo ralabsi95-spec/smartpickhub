@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4105,
+    "productCount": 4113,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -7189,7 +7189,7 @@
       "title": "Portable Projectors: Brightness, Battery and Streaming Features",
       "category": "Home Entertainment",
       "publishedAt": "2026-11-16",
-      "summary": "Compare portable projectors by native resolution, brightness claims, battery operation, smart TV platform and connectivity.",
+      "summary": "Compare 12 portable projectors by native resolution, documented ANSI or ISO brightness, built-in battery versus external power, throw and regional streaming inputs.",
       "introduction": "Projector brightness claims use different measurement standards, so do not compare ANSI lumens and ISO lumens as if identical. Consider ambient light, screen size, throw distance, autofocus, keystone correction, battery runtime and whether streaming apps are licensed on the device.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -7261,6 +7261,150 @@
           "verdict": "A mains-powered Full HD option for brighter rooms than small battery projectors can typically handle. Epson UK currently lists the CO-FH02; check the retailer's bundle and warranty.",
           "source": "https://www.epson.co.uk/en_GB/products/projector/home-cinema/co-fh02/p/35475",
           "sourceNote": "Epson UK's CO-FH02 product page identifies UK SKU V11HA85040 and lists Full HD 1080p, 3,000-lumen brightness, 3LCD technology and Android TV. The UK product page currently shows the model as in stock; live retailer stock can change. It is mains-powered, not a battery projector."
+        },
+        {
+          "name": "BenQ GV50 Portable Laser Projector",
+          "bestFor": "Native 1080p laser with internal battery",
+          "pros": [
+            "1920×1080 native DLP laser,500 ANSI lumens maker rating,1.2 throw ratio",
+            "Built-in Li-ion; Google TV, HDMI2.0b, USB-C DP Alt mode/PD;2.1kg"
+          ],
+          "cons": [
+            "Check power requirements and restrictions for charging while operating; maker specifies >65W for that use",
+            "No brightness or runtime guarantee; use correct regional adapter, stable surface and ventilation"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.benq.com/en-us/projector/portable/gv50/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/projector/portable/gv50.html; power https://www.benq.eu/en-uk/support/downloads-faq/faq/product/application/projector-faq-kn-00215.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ GV50 Portable Laser Projector US",
+          "uk_identifier": "BenQ GV50 Portable Laser Projector UK"
+        },
+        {
+          "name": "BenQ GV32 Portable LED Projector",
+          "bestFor": "Mains or compatible external power, not built-in battery",
+          "pros": [
+            "Native1080p LED,500 ANSI lumens,1.2 throw",
+            "Google TV, HDMI2.0b, USB-C DP Alt/PD20V 3–5A"
+          ],
+          "cons": [
+            "No internal battery; verify approved compatible external power and its capacity",
+            "Brightness/runtime depend on mode, room, image size and supply; no outdoor exposure guarantee"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.benq.com/en-us/projector/portable/gv32/spec.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/projector/portable/gv32/spec.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "BenQ GV32 Portable LED Projector US",
+          "uk_identifier": "BenQ GV32 Portable LED Projector UK"
+        },
+        {
+          "name": "Nebula Capsule 3 D2425 Portable Projector",
+          "bestFor": "Compact 1080p LED with battery",
+          "pros": [
+            "Native1080p LED,200 ANSI lumens,1.2 throw,40–120in maker size range",
+            "Built-in up to2.5h Eco, PD20V2.25A, HDMI2.1/ARC,0.85kg"
+          ],
+          "cons": [
+            "Check actual mode and brightness; do not rely on up-to runtime for whole film",
+            "Current app/OS revision can differ; verify exact region and Netflix support before buying"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.soundcore.com/products/capsule-3-projectors-d2425",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/capsule-3-projectors-d2425",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nebula Capsule 3 D2425 Portable Projector US",
+          "uk_identifier": "Nebula Capsule 3 D2425 Portable Projector UK"
+        },
+        {
+          "name": "Nebula Capsule 3 Laser D2426 Portable Projector",
+          "bestFor": "Compact 1080p laser battery option",
+          "pros": [
+            "Native1080p DLP laser,300 ANSI lumens,1.2 throw,40–120in stated range",
+            "Built-in up to2.5h Eco, PD20V2.25A, HDMI2.1/ARC,0.9kg"
+          ],
+          "cons": [
+            "Verify exact OS/revision and licensed app in region; not identical to LED Capsule3",
+            "Runtime varies with mode and content; no daylight visibility or brightness ranking"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.soundcore.com/products/d2426-capsule-3-laser",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/d2426-capsule-3-laser",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nebula Capsule 3 Laser D2426 Portable Projector US",
+          "uk_identifier": "Nebula Capsule 3 Laser D2426 Portable Projector UK"
+        },
+        {
+          "name": "Nebula Mars 3 Air D2325 Portable Projector",
+          "bestFor": "1080p LED with built-in battery and larger image range",
+          "pros": [
+            "Native1080p RGB LED,400 ANSI lumens,1.2 throw; manual30–150in from0.8–4m",
+            "Built-in up to2.5h video,19V4.74A supply, HDMI, Google TV;1.693kg"
+          ],
+          "cons": [
+            "Check runtime mode and local app service; no guaranteed full film",
+            "Measure actual wall, lens distance and airflow, keep equipment dry"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.soundcore.com/products/mars-3-air-projectors-d2325",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.anker.com/uk/products/mars-3-air-projectors-d2325; manual https://service.soundcore.com/article-description/Nebula-Mars-3-Air-USER-GUIDE--D2325",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nebula Mars 3 Air D2325 Portable Projector US",
+          "uk_identifier": "Nebula Mars 3 Air D2325 Portable Projector UK"
+        },
+        {
+          "name": "Nebula Mars 3 D2333 Portable Projector",
+          "bestFor": "Higher documented battery capacity in larger transport format",
+          "pros": [
+            "Native1080p LED,1000 ANSI lumens maker rating,1.2 throw",
+            "185Wh built-in battery, up to5h Eco video; IPX3 splash rating,40W speaker"
+          ],
+          "cons": [
+            "IPX3 limited splash not waterproof, do not expose to rain or assume outdoor safety",
+            "Battery capacity and Eco runtime not a guaranteed film duration or airline battery eligibility"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.soundcore.com/products/d2333-mars-3",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker collection https://us.seenebula.com/collections/all; listing may redirect, verify current exact seller",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nebula Mars 3 D2333 Portable Projector US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Nebula Capsule Air D4112 Portable Projector",
+          "bestFor": "Small 720p battery-powered option",
+          "pros": [
+            "Native720p,150 ANSI lumens manufacturer rating",
+            "Built-in up to2h, optional powerbank tripod; Google TV licensed Netflix maker listing"
+          ],
+          "cons": [
+            "Precise throw not verified; check manual and lens distance",
+            "Check region/app requirements and actual runtime; no outdoor or daylight promise"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.anker.com/uk/products/d4112-capsule-air-portable-projector",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Nebula Capsule Air D4112 Portable Projector UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ViewSonic M1X Portable LED Projector",
+          "bestFor": "WVGA native compact option with battery",
+          "pros": [
+            "Native854×480 WVGA, accepts1080p input;150 ANSI lumens,1.2 throw",
+            "Manual distance0.64–2.66m, USB-C video with compatible source, HDMI1.4, built-in battery"
+          ],
+          "cons": [
+            "1080p input does not make native image1080p; battery mode claims vary; check exact manual",
+            "Optional compatible ≥45W PD power bank, no guaranteed runtime or brightness"
+          ],
+          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "source": "https://www.viewsonic.com/us/products/projectors/portable-projectors/m1x.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://manuals.viewsonic.com/M1X_Full_Guide",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ViewSonic M1X Portable LED Projector US",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -7271,7 +7415,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Projectors: Buying Guide",
-      "seoDescription": "Compare portable projectors by native resolution, brightness, battery, streaming platform and connectivity. Check actual input and power requirements.",
+      "seoDescription": "Compare 12 US and UK portable projectors by native resolution, ANSI/ISO brightness, internal battery or power bank, throw distance, HDMI and streaming support.",
       "decisionSections": [
         {
           "heading": "Bedroom placement and image size",
@@ -7299,6 +7443,45 @@
             "Confirm the projector's plug and charging compatibility in the intended market.",
             "Check the app on the exact device generation, not just another projector in the same brand."
           ]
+        },
+        {
+          "heading": "Native image resolution, brightness and projection distance",
+          "body": "BenQ GV50/GV32 specify native1080p and500 ANSI lumens. Nebula Capsule3 LED and Laser state200 and300 ANSI respectively, whereas XGIMI MoGo4 uses ISO reporting; no conversion or ranking across methods. ViewSonic M1X accepts1080p input but its native image is854×480. For a1.2 throw ratio calculate approximate lens distance as image width×1.2 before correction.",
+          "points": [
+            "Compare native resolution separately from supported input.",
+            "Use same measurement standard and mode when comparing output; no direct ANSI/ISO conversion.",
+            "Measure actual screen width, placement and ventilation; no guaranteed daylight result."
+          ],
+          "reference": {
+            "label": "BenQ GV50 manufacturer specifications",
+            "url": "https://www.benq.com/en-us/projector/portable/gv50/spec.html"
+          }
+        },
+        {
+          "heading": "Internal battery versus power-bank operation",
+          "body": "GV50 includes a battery; GV32 does not, although it supports specified USB-C PD power. Nebula Capsule3 and Laser quote up to2.5h Eco; Mars3 Air quotes up to2.5h video, and Capsule Air up to2h. These are manufacturer figures under stated modes, not guarantees.",
+          "points": [
+            "Check required PD voltage/current and approved power source; USB-C connector alone does not establish video or power capability.",
+            "Confirm actual battery mode, brightness limits and local plug; keep ventilation clear and avoid wet use.",
+            "Confirm HDMI/USB-C DP Alt Mode and app availability for exact regional revision."
+          ],
+          "reference": {
+            "label": "BenQ GV32 manufacturer specifications",
+            "url": "https://www.benq.com/en-us/projector/portable/gv32/spec.html"
+          }
+        },
+        {
+          "heading": "Recall check: BenQ GV31 is excluded",
+          "body": "The official UK product safety alert and US CPSC recall identify BenQ GV31 portable projectors due to fire and burn hazards. Do not purchase or use an affected GV31; follow the manufacturer and regulator recall instructions. This alert identifies the GV31 specifically, not an assumption about other BenQ model names.",
+          "points": [
+            "Check the exact model on the unit or packaging before purchase.",
+            "If you already own a GV31, follow the official recall process rather than attempting a repair.",
+            "US recall: https://www.cpsc.gov/Recalls/2026/BenQ-America-Recalls-GV31-Portable-Projectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards."
+          ],
+          "reference": {
+            "label": "UK OPSS GV31 recall",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-benq-gv31-portable-mini-projector-2605-0190"
+          }
         }
       ],
       "faqs": [
@@ -7313,9 +7496,17 @@
         {
           "question": "Which portable projectors support Netflix without a streaming stick?",
           "answer": "The MoGo 4's UK and US manufacturer pages specify licensed Netflix on Google TV. Confirm the exact model, region and current service requirements. Other devices may need an HDMI streamer."
+        },
+        {
+          "question": "Does a USB-C projector have a built-in battery?",
+          "answer": "Not necessarily. GV32 supports specified power input but has no internal battery, while GV50 has one. Check exact connector function, approved power and operating-mode conditions."
+        },
+        {
+          "question": "Does accepted 1080p input establish native 1080p resolution?",
+          "answer": "No. M1X accepts a 1080p signal but has native WVGA854×480; check the native display specification."
         }
       ],
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true
     },
     {
