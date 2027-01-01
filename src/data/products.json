@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1877,
+    "productCount": 1885,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -22095,7 +22095,7 @@
       "title": "Smart Light Bulbs US & UK: Fittings, Brightness, Colour and Hubs",
       "category": "Smart Home & Networking",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare six regional smart bulb choices for E26, E27, B22 and GU10 fittings, with Wi-Fi, Matter and Hue options.",
@@ -22162,6 +22162,30 @@
           "reference": {
             "label": "Philips Hue White Ambiance GU10 UK",
             "url": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-gu10-smart-spotlight/8720169229976"
+          }
+        },
+        {
+          "heading": "Match the bulb base and colour variant before choosing a hub",
+          "body": "UK E14 candle, B22 bayonet, E27 screw and GU10 spotlight are different fittings; US E26 is a distinct regional screw-fitting option. The Hue B39 E14 colour candle and White Ambiance two-pack serve different requirements. The Aqara T2 family offers separately documented E26, E27 and GU10 RGB CCT configurations. Always verify exact fixture, rated supply, clearance and compatible control hardware.",
+          "points": [
+            "Choose tunable white rather than full colour if that meets your need; model lines and pack counts differ.",
+            "Check lamp and fixture documentation. Do not modify fixed wiring or force a different socket. Seek a qualified electrician when necessary."
+          ],
+          "reference": {
+            "label": "UK Aqara T2 variants",
+            "url": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/"
+          }
+        },
+        {
+          "heading": "Hue Bridge, Bridge Pro or Matter over Thread?",
+          "body": "The standard Hue Bridge and Bridge Pro are dedicated Hue lighting hubs, not universal Zigbee controllers. Bridge Pro supports Ethernet or Wi-Fi and additional features with eligible equipment; consult current release notes before migrating. Aqara T2 supports Zigbee and Matter-over-Thread modes, with different features and controller requirements. A UK E27 starter kit with Bridge is not the same as a separately purchased Bridge Pro.",
+          "points": [
+            "Verify supported bulb and accessory generations, actual included hub, software support and feature availability; advanced sensing or integration may differ. https://www.philips-hue.com/en-gb/support/release-notes/bridge-pro.",
+            "Keep manual lighting available and plan ordinary consensual lighting automation; choose compatible controls without changing fixed wiring."
+          ],
+          "reference": {
+            "label": "Philips Hue Bridge buying guide",
+            "url": "https://www.philips-hue.com/en-gb/explore-hue/blog/hue-bridge-buying-guide"
           }
         }
       ],
@@ -22270,6 +22294,146 @@
           "source": "https://www.lifx.com/products/lifx-color-800-2pk",
           "sourceNote": "Official LIFX Color 800 two-pack page; check actual regional SKU and current connectivity.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check model revision, local electrical rating, fitting or plug, supported platform, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Philips Hue Bridge lighting hub",
+          "bestFor": "Existing or smaller compatible Hue lighting network",
+          "pros": [
+            "Dedicated Zigbee hub for compatible lights and accessories",
+            "Reported regional power supply and smart-home integration"
+          ],
+          "cons": [
+            "Not a universal hub for all Zigbee devices",
+            "Check actual capacity and migration needs rather than assume feature parity with Pro"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-bridge/8719514342583",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-bridge/8719514342583 https://www.philips-hue.com/en-us/p/hue-bridge-hue/046677458478. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue Bridge 8719514342583 UK",
+          "us_identifier": "Philips Hue Bridge 046677458478 US"
+        },
+        {
+          "name": "Philips Hue Bridge Pro lighting hub",
+          "bestFor": "Larger Hue setups with compatible advanced lighting features",
+          "pros": [
+            "Manufacturer documents Ethernet or Wi-Fi network connection",
+            "New-generation hub, compatible lighting features and migration support"
+          ],
+          "cons": [
+            "Check exact current release notes and eligible devices for advanced features",
+            "Do not assume multi-bridge migration, motion sensing or third-party integration is universal"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-bridge-pro/8720169155091 https://www.philips-hue.com/en-us/p/hue-bridge-pro/046677582111. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue Bridge Pro 8720169155091 UK",
+          "us_identifier": "Philips Hue Bridge Pro 046677582111 US"
+        },
+        {
+          "name": "Philips Hue White and Colour Ambiance B39 E14 candle bulb",
+          "bestFor": "Small E14 screw-fitting lamps requiring colour capability",
+          "pros": [
+            "Manufacturer lists E14 base and up to 500lm",
+            "Warm-to-cool whites and colour options in current generation"
+          ],
+          "cons": [
+            "Not a US E12 bulb or a B22 bayonet fitting",
+            "Ensure physical fit, correct fixture type and compatible controls"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-b39-candle-e14-led-smart-bulb/8721103099242",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-b39-candle-e14-led-smart-bulb/8721103099242 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue B39 E14 8721103099242 UK colour candle"
+        },
+        {
+          "name": "Philips Hue White Ambiance B39 E14 candle two-pack",
+          "bestFor": "Two compatible E14 lamps needing tunable white",
+          "pros": [
+            "UK product identifies two E14 candles and tunable whites",
+            "Up to 500lm per documented bulb class"
+          ],
+          "cons": [
+            "Does not provide full RGB colour; verify exact pack",
+            "Do not use as ordinary physical dimmer replacement without compatibility"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-ambiance-b39-candle-e14-led-smart-bulb/8721103099488",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-ambiance-b39-candle-e14-led-smart-bulb/8721103099488 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue B39 E14 8721103099488 UK white 2 pack"
+        },
+        {
+          "name": "Philips Hue E27 colour starter kit with Bridge",
+          "bestFor": "Starting a compatible UK E27 Hue system",
+          "pros": [
+            "Official UK listing identifies two E27 colour bulbs and Bridge",
+            "Pack includes a dedicated hub, check exact contents"
+          ],
+          "cons": [
+            "Not Bridge Pro or US E26 starter pack",
+            "Need compatible fixtures and actual network control setup"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-kit-de-inicio--2-bombillas-inteligentes-e27--1100-/8719514291492",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.philips-hue.com/en-gb/p/hue-white-and-color-ambiance-kit-de-inicio--2-bombillas-inteligentes-e27--1100-/8719514291492 . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Philips Hue 8719514291492 E27 two bulb starter kit UK"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT bulb E27",
+          "bestFor": "UK screw fitting with supported Thread or Zigbee choice",
+          "pros": [
+            "UK distributor documents E27 RGB CCT model",
+            "1100lm class, Matter over Thread or Zigbee with compatible Aqara hub"
+          ],
+          "cons": [
+            "E27 is not automatically interchangeable with US E26",
+            "Platform features differ by mode; verify voltage and existing dimmer compatibility"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/ . Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Aqara LED Bulb T2 E27 RGB CCT UK"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT bulb E26",
+          "bestFor": "US E26 fixture with supported Thread or Zigbee choice",
+          "pros": [
+            "US manufacturer lists exact E26 RGB CCT family",
+            "Choose compatible control architecture"
+          ],
+          "cons": [
+            "Not UK E27/B22 product; check fixture and supply",
+            "Do not assume traditional dimmer compatibility or identical behaviour on every platform"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://us.aqara.com/products/led-bulb-t2-e26",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s):  https://us.aqara.com/products/led-bulb-t2-e26. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "us_identifier": "Aqara LED Bulb T2 E26 RGB CCT US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Aqara T2 LED RGB CCT GU10 spotlight",
+          "bestFor": "Compatible GU10 spotlight needing smart colour and white control",
+          "pros": [
+            "Both regional sources document exact GU10 RGB CCT family",
+            "Zigbee or Matter over Thread with suitable hub/controller"
+          ],
+          "cons": [
+            "Not E27/E26 or low-voltage MR16; verify actual lamp and electrical fixture",
+            "Limited brightness class compared with larger screw bulb; physical clearance matters"
+          ],
+          "verdict": "Check the exact regional socket or hub, power supply, package and compatible platform before purchase.",
+          "source": "https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/",
+          "sourceNote": "Manufacturer or UK distributor documented variant(s): https://www.aqara-shop.co.uk/product/aqara-led-bulb-t2/ https://us.aqara.com/products/led-bulb-t2-gu10. Manufacturer specifications; no independent tests.",
+          "availabilityNote": "Exact Amazon search for documented market only; not verified direct listing or stock. Confirm exact fitting, voltage, generation, package and support.",
+          "uk_identifier": "Aqara LED Bulb T2 GU10 RGB CCT UK",
+          "us_identifier": "Aqara LED Bulb T2 GU10 RGB CCT US"
         }
       ],
       "faqs": [
