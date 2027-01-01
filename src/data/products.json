@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2552,
+    "productCount": 2561,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -78942,6 +78942,251 @@
         {
           "question": "Does a taller standing desk converter reduce back pain?",
           "answer": "There is no pain-relief guarantee. Adjustable setups allow different working positions, but fit and comfort vary. Follow appropriate ergonomic/workplace guidance and seek a qualified professional for persistent symptoms."
+        }
+      ]
+    },
+    {
+      "slug": "hdmi-video-capture-cards-us-uk",
+      "title": "HDMI Capture Cards US & UK: Game Recording and Camera Streaming",
+      "category": "Consumer Electronics",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare HDMI capture cards for authorised game or camera feeds by actual recording mode, display passthrough, USB/PCIe interface, host and software requirements.",
+      "seoTitle": "Best HDMI Capture Cards US & UK: 1080p60, 4K and HDMI 2.1",
+      "seoDescription": "Compare Elgato and AVerMedia external USB and internal PCIe capture cards by recording vs passthrough, HDR/VRR, UVC camera use and host mode limits.",
+      "introduction": "An HDMI capture device converts an authorised unprotected HDMI feed from your own compatible game console or camera for recording or streaming. A display passthrough output may let a monitor show a higher resolution or refresh rate than the device records. This guide compares manufacturer-supported input, recording and passthrough modes, not independent lag or video-quality measurements. Capture only material you have permission to record; do not bypass copy protection.",
+      "buyingChecklist": [
+        "Choose the actual required recording resolution and frame rate separately from the display passthrough target. Check the exact HDMI timing and codec matrix.",
+        "Confirm host USB 5 or 10Gbps data link or available PCIe slot and lane width, OS and driver/application. A USB-C shape alone does not establish speed.",
+        "Verify source and display support for HDR, VRR and DSC; HDR passthrough does not automatically mean HDR recording.",
+        "For camera-to-computer use, confirm clean authorized HDMI output and UVC/host support. A single camera adapter may have no passthrough output.",
+        "Check analogue audio input, compatible recording software, storage and consent for any participant recording. No device guarantees zero latency or universal source compatibility."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Capture resolution and display passthrough are two different specifications",
+          "body": "Elgato Neo records 1080p60 SDR but supports 4K60 HDR passthrough. Elgato 4K S supports specified 4K60 capture and passthrough, but its HDR10 recording is limited to the documented Windows/OBS 1080p60 mode. AVerMedia GC553Pro supports specified 4K60 capture/passthrough. Match the exact manufacturer mode table before comparing headline maxima.",
+          "points": [
+            "If you play in HDR or VRR, verify actual source/display/capture device modes independently. A card can pass a display mode that cannot be recorded with the same dynamic range or frames.",
+            "A 4K144 announcement does not guarantee identical capture in every app. GC553G2 documents specific Windows MJPEG/Streaming Center modes and a different macOS maximum. Check firmware, signal and host before purchasing."
+          ],
+          "reference": {
+            "label": "Elgato Neo exact capture and passthrough table",
+            "url": "https://help.elgato.com/hc/en-us/articles/26438781217933-Elgato-Game-Capture-Neo-Supported-passthrough-and-capture-resolution"
+          }
+        },
+        {
+          "heading": "External USB or internal PCIe for your host",
+          "body": "Elgato 4K X and AVerMedia GC553G2 use HDMI2.1 and 10Gbps USB-C, whereas Neo, 4K S and GC553Pro use supported 5Gbps interfaces. The internal Elgato 4K Pro and AVerMedia GC575 require supported Windows PC slots and actual lane bandwidth, unlike external USB devices.",
+          "points": [
+            "Elgato 4K Pro lists up to 8K60/4K240 passthrough and supported 4K60 HDR10 recording, not 8K recording. GC575 lists HDMI2.1 4K144 passthrough and specific software-dependent higher capture modes; standard US listing 4K60.",
+            "Check actual USB port generation, cable, chipset and recording format. Some high-refresh display DSC modes are not compatible; inspect exact format tables rather than inferring from HDMI version."
+          ],
+          "reference": {
+            "label": "Elgato PCIe 4K Pro exact specification",
+            "url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+          }
+        },
+        {
+          "heading": "Camera UVC capture and supported streaming audio",
+          "body": "Elgato Cam Link 4K and AVerMedia BU113G2 are HDMI camera capture adapters without display passthrough. Cam Link 4K older hardware supports 4K30/1080p60; maker describes 4K60 under specified latest hardware and camera format conditions. Verify actual revision; generic product name does not establish 4K60.",
+          "points": [
+            "Check your camera’s authorized clean HDMI output, supported mode, safe power arrangements and host UVC/application compatibility. Do not assume every camera, mobile device or cable is supported.",
+            "If sharing or recording voices, ensure permission and app routing. Analogue input and supported multichannel options differ by model/firmware. No advice or support for recording protected streams or defeating copy protection."
+          ],
+          "reference": {
+            "label": "Elgato Cam Link exact hardware specification",
+            "url": "https://help.elgato.com/hc/en-us/articles/360027963272-Cam-Link-4K-Technical-Specifications"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Elgato Game Capture Neo HDMI capture card",
+          "us_identifier": "Elgato Game Capture Neo HDMI capture card US",
+          "bestFor": "Lower recording resolution with 4K HDR play-through",
+          "pros": [
+            "HDMI 2.0, USB-C 5Gbps, 1080p60 SDR capture",
+            "Up to 4K60 HDR passthrough supported"
+          ],
+          "cons": [
+            "Does not record 4K; no DSC support",
+            "HDMI cable not included; iPad audio limitations per exact matrix"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://www.elgato.com/us/en/p/game-capture-neo",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/game-capture-neo; https://help.elgato.com/hc/en-us/articles/26438781217933-Elgato-Game-Capture-Neo-Supported-passthrough-and-capture-resolution.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Elgato Game Capture Neo HDMI capture card UK"
+        },
+        {
+          "name": "Elgato Game Capture 4K S HDMI capture card",
+          "us_identifier": "Elgato Game Capture 4K S HDMI capture card US",
+          "bestFor": "External 4K60 capture over 5Gbps USB",
+          "pros": [
+            "HDMI2.0, USB-C 5Gbps, supported 4K60 capture/passthrough and 1080p240 modes",
+            "VRR and analogue audio input as specified"
+          ],
+          "cons": [
+            "HDR10 capture only specific Windows/OBS up to1080p60 mode, not 4K60 HDR recording",
+            "Check exact mode matrix and recording host/codec"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://www.elgato.com/us/en/p/game-capture-4k-s",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/game-capture-4k-s; https://www.elgato.com/uk/en/explorer/products/capture/4k-s-supported-resolutions-and-frame-rates/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Elgato Game Capture 4K S HDMI capture card UK"
+        },
+        {
+          "name": "Elgato Game Capture 4K X HDMI capture card",
+          "us_identifier": "Elgato Game Capture 4K X HDMI capture card US",
+          "bestFor": "External HDMI2.1 higher-refresh source",
+          "pros": [
+            "HDMI2.1 and 10Gbps USB-C; up to 4K144 capture under specified conditions",
+            "Supported VRR/HDR modes and 3.5mm audio input"
+          ],
+          "cons": [
+            "High-refresh/codec support depends on source and host; Mac/iPad SDR tone-mapping is not HDR capture",
+            "Do not assume all 4K144 input modes are available"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://www.elgato.com/us/en/p/game-capture-4k-x",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/game-capture-4k-x?afsrc=1&irgwc=1; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Elgato Game Capture 4K X HDMI capture card UK"
+        },
+        {
+          "name": "Elgato Game Capture 4K Pro PCIe capture card",
+          "us_identifier": "Elgato Game Capture 4K Pro PCIe capture card US",
+          "bestFor": "Internal Windows PC with high-refresh pass-through",
+          "pros": [
+            "PCIe x4, HDMI2.1, up to8K60 or 4K240 passthrough",
+            "Supported 4K60 HDR10 recording"
+          ],
+          "cons": [
+            "No DSC or PS5 Pro 8K support per maker",
+            "Verify physical slot/electrical lanes and application; not an external USB card"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://www.elgato.com/us/en/p/game-capture-4k-pro",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/game-capture-4k-pro; https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Elgato Game Capture 4K Pro PCIe capture card UK"
+        },
+        {
+          "name": "Elgato Cam Link 4K HDMI camera capture adapter",
+          "us_identifier": "Elgato Cam Link 4K HDMI camera capture adapter US",
+          "bestFor": "Camera UVC input without display passthrough",
+          "pros": [
+            "USB-A 5Gbps, UVC for compatible unprotected HDMI camera output",
+            "Older hardware 4K30/1080p60; maker latest revision supports 4K60 using specified camera/format conditions"
+          ],
+          "cons": [
+            "Verify exact hardware revision and camera clean HDMI output",
+            "No display passthrough; no generic 4K60 claim for older unit"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://www.elgato.com/us/en/p/cam-link-4k",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.elgato.com/uk/en/p/cam-link-4k; https://help.elgato.com/hc/en-us/articles/360027963272-Cam-Link-4K-Technical-Specifications.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Elgato Cam Link 4K HDMI camera capture adapter UK"
+        },
+        {
+          "name": "AVerMedia Live Gamer ULTRA S GC553Pro HDMI capture card",
+          "us_identifier": "AVerMedia Live Gamer ULTRA S GC553Pro HDMI capture card US",
+          "bestFor": "HDMI2.0 external 4K60 USB capture",
+          "pros": [
+            "USB-C Gen1 5Gbps, 4K60 capture/passthrough, 1080p240 supported capture",
+            "HDR/VRR and optional 5.1 modes subject to exact OS/firmware/software"
+          ],
+          "cons": [
+            "Check manufacturer format matrix, codec and host",
+            "No guarantee of 4K HDR recording in every app"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://shop-us.avermedia.com/collections/game-streaming/products/gc553pro-4k-capture-card-live-gamer-ultras-black",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.avermedia.com/uk/product-detail/capture-card-GC553Pro; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "AVerMedia Live Gamer ULTRA S GC553Pro HDMI capture card UK"
+        },
+        {
+          "name": "AVerMedia Live Gamer ULTRA 2.1 GC553G2 HDMI capture card",
+          "us_identifier": "AVerMedia Live Gamer ULTRA 2.1 GC553G2 HDMI capture card US",
+          "bestFor": "External HDMI2.1 10Gbps capture",
+          "pros": [
+            "USB-C 10Gbps, HDMI2.1; specified high-refresh HDR/VRR passthrough up to4K144",
+            "Manufacturer current Windows 2160p144 capture only specified MJPEG/Streaming Center; macOS max2160p60"
+          ],
+          "cons": [
+            "DSC display handling can constrain passthrough; check firmware and exact format",
+            "Headset/gamepad audio requires consent and compatible input; no universal high refresh guarantee"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://shop-us.avermedia.com/products/avermedia-live-gamer-ultra2-1-gc553g2",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://mkt.avermedia.com/event/best-game-capture-card/uk/; https://www.avermedia.com/product-detail/GC553G2; https://storage.avermedia.com/web_release_www/user_manual/GC553G2%20User%20Manual%202024.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "AVerMedia Live Gamer ULTRA 2.1 GC553G2 HDMI capture card UK"
+        },
+        {
+          "name": "AVerMedia Live Gamer 4K 2.1 GC575 PCIe capture card",
+          "us_identifier": "AVerMedia Live Gamer 4K 2.1 GC575 PCIe capture card US",
+          "bestFor": "Internal Windows HDMI2.1 capture",
+          "pros": [
+            "PCIe Gen3 x4 and HDMI2.1, up to4K144 passthrough",
+            "US manufacturer standard 4K60 capture; newer 4K144 only specified Streaming Center and matching host/signal"
+          ],
+          "cons": [
+            "Not generic 4K144 in all apps; check actual slot lanes and firmware",
+            "No claim of zero-lag or universal HDR recording"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://shop-us.avermedia.com/collections/recording-streaming/products/avermedia-live-gamer-4k-2-1-gc575",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.avermedia.com/GB/product-detail/GC575; https://storage.avermedia.com/web_release_www/datasheet/GC575_Live%20Gamer%204K%202.1_Datasheet_EN_v1_20240103.pdf.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "AVerMedia Live Gamer 4K 2.1 GC575 PCIe capture card UK"
+        },
+        {
+          "name": "AVerMedia CamStream 4K BU113G2 HDMI camera capture card",
+          "us_identifier": "AVerMedia CamStream 4K BU113G2 HDMI camera capture card US",
+          "bestFor": "Camera capture without display output",
+          "pros": [
+            "HDMI2.0 in, USB-C 5Gbps output, specified up to4K60/1080p240 modes",
+            "UVC on supported host, exact Android OTG/host conditions apply"
+          ],
+          "cons": [
+            "Different from old BU113, no display passthrough",
+            "Verify authorized clean HDMI output, compatible format and camera power"
+          ],
+          "verdict": "Choose for your own authorised unprotected HDMI source. Match the exact input, passthrough and capture mode, firmware, cable, host data interface, software and recording destination. No measured lag, image quality or recording performance guarantee.",
+          "source": "https://shop-us.avermedia.com/collections/all-products/products/bu113g2-camstream-4k-capture-card-for-dslr-black",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.avermedia.com/uk/product-detail/capture-card-BU113G2; .",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "AVerMedia CamStream 4K BU113G2 HDMI camera capture card UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I record 4K if a capture card passes through 4K?",
+          "answer": "Not automatically. Passthrough is the display output; recording resolution is a separate limit. For example Elgato Neo can pass 4K60 HDR but records 1080p60 SDR. Check the exact device recording mode table."
+        },
+        {
+          "question": "Do I need a 10Gbps USB-C port for a capture card?",
+          "answer": "Check your exact model. Some 4K cards use 5Gbps; higher modes on other devices require 10Gbps and a compatible cable/host. USB-C is the connector shape, not a guaranteed data rate."
+        },
+        {
+          "question": "Does an HDMI 2.1 capture card guarantee every high-refresh display mode works?",
+          "answer": "No. Source timing, HDR, VRR, DSC, cable and firmware can affect compatibility. Check the exact supported recording and passthrough modes for your display and host."
+        },
+        {
+          "question": "Can a camera capture adapter connect to a monitor directly?",
+          "answer": "Not these camera adapters: Cam Link 4K and CamStream BU113G2 feed a supported host by USB and do not provide a display passthrough port. Check your camera clean HDMI mode and host UVC/software support."
+        },
+        {
+          "question": "Can I use a capture card to record protected video?",
+          "answer": "Use capture cards only for material you own or are authorised to record and supported unprotected signals. Do not defeat HDCP or other copy protection; observe platform terms and applicable recording permissions."
         }
       ]
     }
