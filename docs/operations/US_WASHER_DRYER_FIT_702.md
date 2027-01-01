@@ -1,0 +1,2 @@
+# Cohort 702 — US single-drum washer-dryer fit
+4 added exact maker-supported models and 8 deduplicated decision phrases. No demand/KD estimate. Distinguish cabinet width/depth, stated volume vs dry load, documented supply (WFC682CLW exact planning sheet), door clearance and ventless installation. CPSC checked by exact model; exclude unrelated recalled gas/stacked products; no recall-free assertion or installation guarantee.

@@ -1,0 +1,2 @@
+# Cohort 704 — UK wet dry floor cleaners
+8 exact models and 14 deduplicated independent decisions. Maker source and documented tank volumes, water/steam permitted only where flooring maker approves; separate dry attachments, no efficacy or runtime claims. UK OPSS BISSELL 2582E excluded https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bissell-r-cordless-wet-dry-vacuum-floor-cleaners-2301-0147 . No recall-free guarantee or invented demand.
