@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4310,
+    "productCount": 4320,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -30699,12 +30699,12 @@
       "title": "Wi-Fi Range Extenders US & UK: Wi-Fi 6, Wi-Fi 7 and Ethernet Backhaul",
       "category": "Home Networking",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Four documented indoor range extenders, comparing coverage extension, radio generation, wired access point mode and router compatibility.",
+      "summary": "A wired access point makes sense if Ethernet already reaches the room; otherwise use an extender only where it can still receive usable router signal. Compare 14 US and UK indoor options by radio bands, port rate, exact revision and router compatibility; a mesh system may suit several weak rooms.",
       "seoTitle": "Wi-Fi Range Extenders US & UK: Wi-Fi 6, Wi-Fi 7 and AP Mode",
-      "seoDescription": "Compare AX1500, AX1800, AX3000 and tri-band Wi-Fi 7 extenders by router fit, placement, wired ports and roaming.",
+      "seoDescription": "Compare 14 indoor US and UK Wi-Fi extenders: Wi-Fi 5, 6 and 7, dual-band vs 6 GHz, AP mode, 1GbE vs 2.5GbE and exact router compatibility.",
       "introduction": "A Wi-Fi extender can help one hard-to-reach room without replacing the main router. It must have a usable upstream connection to relay network traffic. The device is not a faster internet subscription; a wireless repeater, wired access point, coordinated mesh and powerline kit solve different problems. This comparison uses published model specifications, not our own performance or coverage measurements.",
       "buyingChecklist": [
         "Identify one problem area and whether a stable router signal is available in a suitable intermediate indoor location.",
@@ -30766,6 +30766,32 @@
           "reference": {
             "label": "Netgear EAX15 product specifications",
             "url": "https://www.netgear.com/home/wifi/range-extenders/eax15/"
+          }
+        },
+        {
+          "heading": "Is Wi-Fi 7 worth it without a 6 GHz router?",
+          "body": "Wi-Fi 7 does not mean that every device includes 6 GHz. The dual-band RE405BE, RE235BE V2 and EXS27 can be candidates for 2.4 and 5 GHz networks, while the tri-band RE655BE is the model here with documented 6 GHz. Compare the radios, port rate and existing router rather than buying a generation badge.",
+          "points": [
+            "A wired AP has a different upstream path from a wireless repeater.",
+            "Match 6 GHz, channel widths, MLO and mesh support to the exact router and region.",
+            "Confirm RE235BE V2 rather than treating a similarly named V1 or RE225BE as equivalent."
+          ],
+          "reference": {
+            "label": "TP-Link RE405BE regional model specifications",
+            "url": "https://www.tp-link.com/us/home-networking/range-extender/re405be/"
+          }
+        },
+        {
+          "heading": "Which Ethernet port and housing fit the location?",
+          "body": "The AC1200 RE315 has a 100 Mbps port; a Gigabit model can offer a higher local wired link rate, and several Wi-Fi 7 models have 2.5GbE. A desktop RE900XD has more wired ports than a wall-plug unit. None of these port or radio labels guarantees internet speed.",
+          "points": [
+            "Do not infer wired AP mode from the presence of an Ethernet port.",
+            "Allow room for the plug, ventilation and neighbouring outlets; match the local socket.",
+            "Check support for the exact hardware revision and avoid versions with impending support end."
+          ],
+          "reference": {
+            "label": "TP-Link RE900XD specifications",
+            "url": "https://www.tp-link.com/us/home-networking/range-extender/re900xd/"
           }
         }
       ],
@@ -30841,6 +30867,186 @@
           "sourceNote": "US manufacturer EAX15 product page specifies AX1800 and 10/100/1000 Ethernet. No UK destination claimed.",
           "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions.",
           "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link RE315 AC1200",
+          "bestFor": "Budget Wi-Fi 5 extender or 100 Mbps wired access point",
+          "pros": [
+            "2.4 GHz 300 and 5 GHz 867 Mbps advertised PHY rates",
+            "Documented AP mode and 10/100 Mbps Ethernet"
+          ],
+          "cons": [
+            "100 Mbps port can constrain wired throughput",
+            "Mesh support varies by local hardware and firmware"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re315/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Local hardware revision and compatible router must be checked. UK exact regional product: https://www.tp-link.com/uk/home-networking/range-extender/re315/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE315 AC1200 US",
+          "uk_identifier": "TP-Link RE315 AC1200 UK"
+        },
+        {
+          "name": "TP-Link RE550 AC1900",
+          "bestFor": "US Wi-Fi 5 Gigabit extender with greater advertised aggregate radio rate",
+          "pros": [
+            "600 plus 1300 Mbps advertised radio rates",
+            "Gigabit Ethernet and AP mode"
+          ],
+          "cons": [
+            "US only; UK V1 has an announced support end",
+            "No Wi-Fi 6 or 6 GHz"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re550/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Verify US revision; do not substitute UK V1 or assume support for every revision.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE550 AC1900 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TP-Link RE700X AX3000",
+          "bestFor": "Wall-plug dual-band Wi-Fi 6 with Gigabit wired AP",
+          "pros": [
+            "574 plus 2402 Mbps advertised PHY rates",
+            "Gigabit Ethernet and documented AP mode"
+          ],
+          "cons": [
+            "No 6 GHz",
+            "OneMesh or EasyMesh compatibility depends on regional model and revision"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re700x/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US OneMesh and UK EasyMesh marketing are not universal compatibility guarantees. UK exact regional product: https://www.tp-link.com/uk/home-networking/range-extender/re700x/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE700X AX3000 US",
+          "uk_identifier": "TP-Link RE700X AX3000 UK"
+        },
+        {
+          "name": "TP-Link RE405BE BE6500",
+          "bestFor": "Dual-band Wi-Fi 7 with 2.5GbE rather than tri-band 6 GHz",
+          "pros": [
+            "688 plus 5764 Mbps advertised PHY rates",
+            "2.5GbE and AP mode; documented supported mesh functions"
+          ],
+          "cons": [
+            "No 6 GHz radio",
+            "MLO requires supported devices and settings"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re405be/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Dual-band model; verify exact local version before buying. UK exact regional product: https://www.tp-link.com/uk/home-networking/range-extender/re405be/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE405BE BE6500 US",
+          "uk_identifier": "TP-Link RE405BE BE6500 UK"
+        },
+        {
+          "name": "TP-Link RE235BE V2 BE3600",
+          "bestFor": "Compact dual-band Wi-Fi 7 with explicitly V2 hardware",
+          "pros": [
+            "688 plus 2882 Mbps advertised PHY rates",
+            "V2 datasheet documents 2.5GbE and AP mode"
+          ],
+          "cons": [
+            "No 6 GHz",
+            "V1 is not interchangeable with this recommendation"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re235be/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact V2 datasheet https://static.tp-link.com/upload/product-overview/2026/202606/20260623/RE235BE%28US_EU_UK_AU%292.0%20Datasheet.pdf ; UK V1 support end announced; confirm V2 label. UK exact regional product: https://www.tp-link.com/uk/home-networking/range-extender/re235be/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE235BE V2 BE3600 US",
+          "uk_identifier": "TP-Link RE235BE V2 BE3600 UK"
+        },
+        {
+          "name": "TP-Link RE900XD AX6000",
+          "bestFor": "Desktop extender with more than one wired port",
+          "pros": [
+            "Dual-band Wi-Fi 6 1148 plus 4804 Mbps advertised PHY rates",
+            "One 2.5GbE and two Gigabit Ethernet ports; AP mode"
+          ],
+          "cons": [
+            "Larger desktop unit",
+            "Compatible mesh and upstream capacity must be checked"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/us/home-networking/range-extender/re900xd/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Use exact compatible regional firmware. UK exact regional product: https://www.tp-link.com/uk/home-networking/range-extender/re900xd/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "TP-Link RE900XD AX6000 US",
+          "uk_identifier": "TP-Link RE900XD AX6000 UK"
+        },
+        {
+          "name": "ASUS RP-AX58 AX3000",
+          "bestFor": "Compatible AiMesh node or wired access point",
+          "pros": [
+            "Dual-band Wi-Fi 6; advertised 574 plus 2402 Mbps",
+            "Gigabit Ethernet; extender, AP and AiMesh node modes"
+          ],
+          "cons": [
+            "AiMesh node is not an AiMesh controller",
+            "No 6 GHz"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.asus.com/us/networking-iot-servers/range-extenders/all-series/rp-ax58/techspec/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK regional https://www.asus.com/uk/networking-iot-servers/range-extenders/all-series/rp-ax58/techspec/ ; check exact firmware and router.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ASUS RP-AX58 AX3000 US",
+          "uk_identifier": "ASUS RP-AX58 AX3000 UK"
+        },
+        {
+          "name": "NETGEAR EAX17 AX3000",
+          "bestFor": "Dual-band Wi-Fi 6 extender with wired device port",
+          "pros": [
+            "Dual-band AX3000 wall-plug extender",
+            "Gigabit Ethernet; documented Smart Roaming and One WiFi Name features"
+          ],
+          "cons": [
+            "No guaranteed seamless roaming",
+            "Do not infer AP mode or cross-brand coordinated mesh"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.netgear.com/home/wifi/range-extenders/eax17/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact https://www.netgear.com/uk/home/wifi/range-extenders/eax17/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "NETGEAR EAX17 AX3000 US",
+          "uk_identifier": "NETGEAR EAX17 AX3000 UK"
+        },
+        {
+          "name": "NETGEAR EXS27 BE5000",
+          "bestFor": "Dual-band Wi-Fi 7 and 2.5GbE AP or extender",
+          "pros": [
+            "Advertised combined BE5000 class; no 6 GHz",
+            "2.5GbE and AP mode documented in user manual"
+          ],
+          "cons": [
+            "No 6 GHz",
+            "Compatible router and client capabilities limit possible benefits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.netgear.com/home/wifi/range-extenders/exs27/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.netgear.com/uk/home/wifi/range-extenders/exs27/ ; official AP mode https://www.downloads.netgear.com/files/GDC/EXS27/EXS27_UM.pdf#page=56 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "NETGEAR EXS27 BE5000 US",
+          "uk_identifier": "NETGEAR EXS27 BE5000 UK"
+        },
+        {
+          "name": "TP-Link RE225BE BE3600",
+          "bestFor": "UK dual-band Wi-Fi 7 with Gigabit rather than 2.5GbE",
+          "pros": [
+            "688 plus 2882 Mbps advertised PHY rates",
+            "Gigabit Ethernet"
+          ],
+          "cons": [
+            "No 6 GHz",
+            "Gigabit port is not 2.5GbE"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.tp-link.com/uk/home-networking/range-extender/re225be/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK regional exact product only; check firmware and plug.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "TP-Link RE225BE BE3600 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -30863,6 +31069,14 @@
         {
           "question": "Can I put an indoor extender outdoors?",
           "answer": "No. Select an appropriately rated outdoor product and manufacturer-supported placement; the models in this guide are indoor."
+        },
+        {
+          "question": "Does every Wi-Fi 7 extender include 6 GHz?",
+          "answer": "No. RE405BE, RE235BE V2, RE225BE and EXS27 are dual-band products. The RE655BE has a documented 6 GHz radio. Compare exact regional specifications and router support."
+        },
+        {
+          "question": "Which extender should I choose if I already have an Ethernet cable?",
+          "answer": "Choose a model with documented AP mode and a suitable port rate. For example RE315 has 100 Mbps Ethernet, while RE700X has Gigabit and RE235BE V2 has 2.5GbE. The fastest port is not automatically the best choice if the upstream connection or switch is slower."
         }
       ]
     },
