@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2764,
+    "productCount": 2773,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -20488,10 +20488,10 @@
       "title": "Smart Door Locks US: Deadbolt Replacement, Retrofit and Keypad Entry",
       "category": "Smart Home Security",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six US residential smart locks by deadbolt compatibility, physical key options, separate or integrated keypad, and supported household connectivity.",
+      "summary": "Compare 15 US residential smart locks, compatible retrofit and complete deadbolt or lever-latch choices by exact hardware, access method, batteries, hub and permissions.",
       "seoTitle": "Smart Door Locks US: Deadbolt, Retrofit and Keypad Guide",
       "seoDescription": "Compare six documented US smart lock models. Check door fit, keypad, Apple Home Key, Wi-Fi, Matter, battery and safe authorised access.",
       "introduction": "A US smart lock should match the existing residential door and the way the household uses authorised entry. Many products in this guide replace a compatible single-cylinder deadbolt, while an interior retrofit can retain existing exterior hardware. A connected lock cannot make an unsuitable door, damaged frame or insecure account safe. This is a manufacturer-specification comparison, not independent testing or instructions to defeat a lock.",
@@ -20581,6 +20581,42 @@
           "reference": {
             "label": "Aqara official regional compatibility guide",
             "url": "https://www.aqara.com/en/product/smart-lock-u200/smart-lock-u200-faq/"
+          }
+        },
+        {
+          "heading": "Deadbolt replacement versus retrofit versus lever latch",
+          "body": "Schlage Encode and eufy C220 are complete deadbolt replacement designs; Level Bolt and Lockly Flex Touch Pro retain compatible existing external hardware. Aqara U300 is a lever latch replacement, not a substitute for a required deadbolt. Check exact manufacturer doorset requirements and whether the lock is permitted on that door.",
+          "points": [
+            "Compare the actual thickness, backset, latch or deadbolt and handing with the manufacturer fit guide or a qualified locksmith.",
+            "Do not change doors or fire/egress hardware without appropriate owner permission and professional assessment."
+          ],
+          "reference": {
+            "label": "Level Bolt exact manufacturer compatibility",
+            "url": "https://level.co/level-bolt/"
+          }
+        },
+        {
+          "heading": "Local access, remote control and smart-home systems",
+          "body": "Schlage Encode and eufy C220 use documented built-in Wi-Fi; Aqara U50 uses Zigbee/Bluetooth and a compatible hub for bridged Matter. U400/U300 and Level Matter models use Thread with the required controller/border router. Lockly includes a compatible Secure Link remote-access hub but later Matter capabilities depend on exact version. Apple, Google and Alexa support varies by device and ecosystem.",
+          "points": [
+            "Confirm local vs remote access and compatible phone or controller; do not grant guest codes without authorization and revoke when no longer needed.",
+            "Rechargeable, disposable and physical backup access are distinct. Use the actual model instructions and keep approved safe emergency exit."
+          ],
+          "reference": {
+            "label": "Aqara U400 exact Matter and model options",
+            "url": "https://www.aqara.com/us/product/smart-lock-u400/"
+          }
+        },
+        {
+          "heading": "Door fit, access settings and certification limits",
+          "body": "Maker door-thickness ranges differ across models; Level Lock Matter lists 1.75–2in, and Lockly Flex Touch Pro 35–50mm. Confirm the actual hardware and door approval rather than relying on material or style. Configurable auto-lock does not guarantee door closure or engagement. Manufacturer BHMA labels differ by exact model and test status; do not infer a retrofit has the same certification as a complete lock.",
+          "points": [
+            "Choose fingerprint/keypad or physical key based on authorized household needs and verify the model supports the intended access method.",
+            "Security and privacy remain dependent on the actual doorset, fitting, account, access settings and maintenance; no lock is guaranteed secure."
+          ],
+          "reference": {
+            "label": "Level Lock Matter exact fit and certification description",
+            "url": "https://level.co/products/level-lock/matter/"
           }
         }
       ],
@@ -20686,6 +20722,159 @@
           "source": "https://us.aqara.com/products/smart-lock-u200",
           "sourceNote": "US exact manufacturer store and EL-D02D specifications https://www.aqara.com/us/product/smart-lock-u200-specs/. No independent security or availability test; no lock-defeat or installation instructions.",
           "availabilityNote": "Exact regional model Amazon search only, not a verified direct listing. Confirm regional door type, package and authorized seller, approved installation, insurance/lease/fire-door requirements, current support and safety notices. No price, stock or security guarantee."
+        },
+        {
+          "name": "Schlage Encode BE489WB Camelot smart WiFi deadbolt",
+          "us_identifier": "Schlage Encode BE489WB Camelot smart WiFi deadbolt US",
+          "bestFor": "Complete deadbolt keypad and direct WiFi",
+          "pros": [
+            "Fits specified single-cylinder deadbolt dimensions, 4 AA batteries and physical key",
+            "Built-in Wi-Fi Schlage Home, up to 100 access codes and configurable auto-lock"
+          ],
+          "cons": [
+            "Different from Encode Plus BE499WB; no assumed Apple Home Key",
+            "Confirm exact door hardware and installation permission"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://www.schlage.com/en/home/products/BE489WBCAMFFF.html",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "eufy Smart Lock C220 T8506111 US",
+          "us_identifier": "eufy Smart Lock C220 T8506111 US US",
+          "bestFor": "Complete deadbolt with fingerprint and keypad",
+          "pros": [
+            "35–55mm door thickness and specified bore/backset options, 8 AA",
+            "Built-in 2.4GHz Wi-Fi, fingerprint, keypad and key; Alexa/Google supported"
+          ],
+          "cons": [
+            "No assumed Matter/HomeKit/HomeBase feature",
+            "Maker grade does not guarantee resistance; exact permitted installation"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://www.eufy.com/products/t8506111",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aqara Smart Lock U50 US",
+          "us_identifier": "Aqara Smart Lock U50 US US",
+          "bestFor": "Keypad or compatible Apple home key deadbolt",
+          "pros": [
+            "Complete deadbolt, keyed and keypad access, 4 AA; Zigbee/Bluetooth",
+            "Aqara hub required for supported Matter bridge/remote use"
+          ],
+          "cons": [
+            "No fingerprint on U50; not native Thread",
+            "Confirm exact approved wooden door fit and supported Apple device"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://www.aqara.com/us/product/smart-lock-u50-specs/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aqara.com/us/news-us-2/aqara-introduces-entry-level-smart-deadbolt-lock/. Wooden-door fit: https://partnerships.aqara.com/products/smart-lock-u50.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aqara Smart Lock U400 DL-D06E US",
+          "us_identifier": "Aqara Smart Lock U400 DL-D06E US US",
+          "bestFor": "Rechargeable deadbolt with supported device-based access",
+          "pros": [
+            "Single-cylinder replacement, rechargeable battery, fingerprint/keypad/key",
+            "Matter-over-Thread with controller and border router; compatible Apple UWB access option"
+          ],
+          "cons": [
+            "Do not assume M100 included with every variant; device and ecosystem requirements matter",
+            "No guarantee approach/auto-unlock behavior or security"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://www.aqara.com/us/product/smart-lock-u400/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://us.aqara.com/products/smart-lock-u400?type=card.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Aqara Smart Lock U300 US lever latch",
+          "us_identifier": "Aqara Smart Lock U300 US lever latch US",
+          "bestFor": "Compatible lever latch replacement rather than deadbolt",
+          "pros": [
+            "Single-bore lever latch, 4 AA, keys and fingerprint/keypad",
+            "Matter-over-Thread and compatible Apple home key support"
+          ],
+          "cons": [
+            "Not a replacement for a required deadbolt or certified fire-door hardware",
+            "Verify actual latch and permission with professional"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://us.aqara.com/products/smart-lock-u300",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.aqara.com/us/product/smart-lock-u300-specs/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Level Bolt Matter retrofit smart lock US",
+          "us_identifier": "Level Bolt Matter retrofit smart lock US US",
+          "bestFor": "Interior retrofit retaining compatible external hardware",
+          "pros": [
+            "Retains existing exterior and key with approved single-cylinder hardware fit",
+            "CR2 lithium, Matter-over-Thread controller/border router and Bluetooth"
+          ],
+          "cons": [
+            "Exact thickness compatibility requires maker confirmation; no integrated keypad",
+            "Maker tested Bolt with existing hardware, not blanket hardware certification"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://level.co/level-bolt/",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www-dr.level.co/products/level-bolt/matter/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Level Lock Matter complete deadbolt US",
+          "us_identifier": "Level Lock Matter complete deadbolt US US",
+          "bestFor": "Complete hidden-style deadbolt replacement",
+          "pros": [
+            "Maker specifies 1.75–2in door range, CR2 and two keys",
+            "Matter-over-Thread with appropriate controller/border router; optional compatible keypad"
+          ],
+          "cons": [
+            "Different from Bolt retrofit; verify exact door measurements",
+            "Manufacturer BHMA label not guaranteed security or universal approval"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://level.co/products/level-lock/matter/",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Lockly Flex Touch Pro PGD7AW retrofit smart lock US",
+          "us_identifier": "Lockly Flex Touch Pro PGD7AW retrofit smart lock US US",
+          "bestFor": "Compatible retrofit and separate WiFi hub",
+          "pros": [
+            "Existing approved single-cylinder lock/key retained, stated door thickness35–50mm",
+            "Fingerprint, Secure Link Wi-Fi hub included for compatible remote access; exact technical specs list 8 AA"
+          ],
+          "cons": [
+            "No physical PIN keypad assumed; optional app guest access may have limits",
+            "Matter or Siri availability depends on specific version and compatible hub; do not assume included hub supports it"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://lockly.com/products/flex-touch-pro-retrofit-smart-lock",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "eufy Smart Lock E330 T8531 US",
+          "us_identifier": "eufy Smart Lock E330 T8531 US US",
+          "bestFor": "Complete deadbolt with integrated camera and bell",
+          "pros": [
+            "Rechargeable battery, manufacturer 2K camera and doorbell combination",
+            "Fingerprint, code and physical key, compatible Alexa/Google"
+          ],
+          "cons": [
+            "Check exact authorized camera placement, privacy rules and doorset compatibility",
+            "Internet and account requirements vary; no guarantee of continuous recording or access"
+          ],
+          "verdict": "Choose hardware only for a door you are authorized to manage; verify exact latch/deadbolt geometry, backset, thickness, handing and existing fire/egress requirements with the manufacturer or qualified locksmith. Keep emergency exit and approved access options clear. No guarantee of security or availability.",
+          "source": "https://www.eufy.com/products/t85311y1",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         }
       ],
       "faqs": [
