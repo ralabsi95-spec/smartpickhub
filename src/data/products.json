@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1925,
+    "productCount": 1936,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37731,7 +37731,7 @@
       "title": "Countertop Blenders US: Single-Serve Cups and Family Pitchers",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare mains-powered personal and full-size countertop blenders by usable capacity, controls, parts and safe use.",
@@ -37743,7 +37743,9 @@
         "Compare actual maximum fill line, not advertised container size.",
         "Check controls, compatible replacement cups, blade and lid parts.",
         "Confirm the required local mains rating and exact kit.",
-        "Read model instructions and check recalls before buying or using."
+        "Read model instructions and check recalls before buying or using.",
+        "For thick mixtures, check documented suitable ingredients and the exact compatible tamper or manual controls; wattage alone is not a performance comparison.",
+        "Check spare vessel, blade and lid by exact model; compare replacement cost before replacing an entire functional appliance."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -37784,6 +37786,30 @@
           "reference": {
             "label": "US CPSC 600/900 series recall",
             "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards"
+          }
+        },
+        {
+          "heading": "Glass jar, classic pitcher or thick-mixture controls?",
+          "body": "Hamilton Beach 58148J documents a 40oz glass jar. Vitamix E310 lists a 48oz container and a model-specific mini-tamper; 5200 lists a classic 64oz container and variable-speed controls. Compare the type of ingredients, marked capacity, height and exact approved accessories instead of treating wattage as a performance test.",
+          "points": [
+            "For nut butter or thick frozen mixtures, verify the manufacturer’s recipes and permitted tamper for the exact vessel. Never use a spoon or improvised tamping object.",
+            "The 5200 is about 20.5 inches tall assembled; confirm cabinet clearance. Both are household devices, not a commercial use guarantee."
+          ],
+          "reference": {
+            "label": "Vitamix exact 5200 specifications",
+            "url": "https://www.vitamix.com/us/en_us/products/5200-standard-getting-started"
+          }
+        },
+        {
+          "heading": "Check the accessory generation and recall before buying",
+          "body": "US CPSC expanded the recall of Vitamix Ascent and Venturist 8oz and 20oz containers and blade bases, including previously repaired affected units. The E310 and 5200 full-size vessels compared here are different, but this does not establish that any product is risk-free. The affected BlendJet 2 portable blender US recall states the original remedy is no longer available.",
+          "points": [
+            "Follow official CPSC instructions for affected products and never use a damaged, cracked or mismatched blade or container. https://www.cpsc.gov/Recalls/2024/BlendJet-Recalls-4-8-Million-BlendJet-2-Portable-Blenders-Due-to-Fire-and-Laceration-Hazards.",
+            "Vitamix explicitly distinguishes vented full-size vessels from small cups that cannot blend hot ingredients. https://www.vitamix.com/us/en_us/owners-resources/product-support/faqs."
+          ],
+          "reference": {
+            "label": "CPSC expanded Vitamix accessory recall",
+            "url": "https://www.cpsc.gov/Recalls/2024/Vitamix-Reannounces-and-Expands-Recall-of-Ascent-Series-and-Venturist-Series-8-ounce-and-20-ounce-Blending-Containers-and-Blade-Bases-Due-to-Laceration-Hazard-Offers-New-Repair-Kit-Due-to-Additional-Injuries"
           }
         }
       ],
@@ -37855,6 +37881,57 @@
           "us_identifier": "nutribullet SmartSense 1400W 5-Speed Blender Combo",
           "sourceNote": "Exact regional manufacturer specification or instruction manual; not independently tested.",
           "availabilityNote": "Amazon US exact model or named package search, not a verified direct listing. Confirm included parts, local electrical rating, recall status, seller and availability."
+        },
+        {
+          "name": "Vitamix Explorian E310 Blender",
+          "bestFor": "48-ounce family batches with tactile speed and pulse controls",
+          "pros": [
+            "Official 48oz container and ten variable speeds",
+            "Mini-tamper listed for the exact kit"
+          ],
+          "cons": [
+            "Check household use only and approved exact accessories",
+            "No universal tamper or hot blend permission for personal cups"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.vitamix.com/default/shop/e310",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "us_identifier": "Vitamix Explorian E310 Blender US"
+        },
+        {
+          "name": "Vitamix 5200 Standard Blender",
+          "bestFor": "Larger household pitcher with manual texture controls",
+          "pros": [
+            "Maker lists classic 64oz container and variable dial",
+            "Manufacturer documents thicker mixtures and exact classic tamper"
+          ],
+          "cons": [
+            "20.5-inch assembled height per maker; check cupboard clearance",
+            "Use only exact approved container, lid and tamper; no commercial rating"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.vitamix.com/us/en_us/products/5200-standard-getting-started",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "us_identifier": "Vitamix 5200 Standard Blender US"
+        },
+        {
+          "name": "Hamilton Beach Power Elite 58148J Glass Jar Blender",
+          "bestFor": "Glass 40oz family jar with simple controls",
+          "pros": [
+            "Manufacturer documents 40oz glass jar and 700W peak power",
+            "Jar, lid and blades listed dishwasher safe"
+          ],
+          "cons": [
+            "Peak watts are not measured blend quality",
+            "Confirm exact model fill and temperature limitations; glass can break"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://hamiltonbeach.com/power-elite-blender-with-40-oz.-glass-jar-black-58148j",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "us_identifier": "Hamilton Beach Power Elite 58148J Glass Jar Blender US"
         }
       ],
       "faqs": [
@@ -37869,6 +37946,10 @@
         {
           "question": "Does a travel cup mean the blender itself is battery powered?",
           "answer": "No. The models compared here are mains-powered; a travel lid allows you to carry a prepared drink. A cordless portable blender is a separate purchase decision."
+        },
+        {
+          "question": "Does a larger pitcher make better smoothies?",
+          "answer": "Not necessarily. Compare actual serving size, approved vessel and ingredient suitability rather than assuming wattage or size measures performance."
         }
       ]
     },
@@ -37877,7 +37958,7 @@
       "title": "Countertop Blenders UK: Personal Cups, Jugs and Combos",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Find a countertop smoothie maker or blender jug by cup size, kitchen space, controls and compatible parts.",
@@ -37889,7 +37970,9 @@
         "Compare actual maximum fill line, not advertised container size.",
         "Check controls, compatible replacement cups, blade and lid parts.",
         "Confirm the required local mains rating and exact kit.",
-        "Read model instructions and check recalls before buying or using."
+        "Read model instructions and check recalls before buying or using.",
+        "For thick mixtures, check documented suitable ingredients and the exact compatible tamper or manual controls; wattage alone is not a performance comparison.",
+        "Check spare vessel, blade and lid by exact model; compare replacement cost before replacing an entire functional appliance."
       ],
       "showDecisionSections": true,
       "decisionSections": [
@@ -37930,6 +38013,42 @@
           "reference": {
             "label": "US CPSC 600/900 series recall",
             "url": "https://www.cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards"
+          }
+        },
+        {
+          "heading": "Glass jug versus personal cup: working capacity and controls",
+          "body": "Kenwood BLP41.A0CT is listed as 2L nominal but 1.5L working capacity. Tefal BL435840 is another glass jug option with 1.25L working volume and two speeds plus pulse. The PerfectMix Plus BL871D40 adds presets; check actual fill marks because the maker’s capacity wording varies by page.",
+          "points": [
+            "Choose a glass jug for the material preference and compare lifting weight, worktop clearance, cleaning and permitted temperatures; do not infer durability or blending performance from material alone.",
+            "Compare documented ice programmes, compatible ingredients and controls rather than advertised wattage; larger jugs are not necessarily ideal for a single small portion."
+          ],
+          "reference": {
+            "label": "Tefal Blendforce II exact regional manual",
+            "url": "https://www.tefal.co.uk/instructions-for-use/csp/7211003362"
+          }
+        },
+        {
+          "heading": "Hot soup makers are not sealed personal blenders",
+          "body": "The Tefal Perfectmix Cook BL83SD65 is specifically documented as a heating blender for hot and cold recipes. Its manufacturer prohibits dishwasher cleaning of the heating jug, blade unit and motor unit. Ordinary personal cups are not suitable for hot, warm or carbonated ingredients.",
+          "points": [
+            "Choose a heating function only if you actually want cooking programmes rather than blending pre-cooled ingredients. Follow the exact temperature, fill and cycle limitations.",
+            "OPSS lists recalls for affected BlendJet 2 and Nutribullet GO NBG-100 rechargeable models: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-blendjet-2-portable-blender-2312-0143 and https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nutribullet-go-nbg-100-rechargeable-blender-2503-0160. Check exact product and recall guidance; no generic cordless recommendation."
+          ],
+          "reference": {
+            "label": "Tefal Perfectmix Cook manual",
+            "url": "https://www.tefal.co.uk/instructions-for-use/csp/7211004954"
+          }
+        },
+        {
+          "heading": "Replace the jug, blade or bottle before replacing the machine?",
+          "body": "For a working BL83SD65, Tefal lists model-specific replacement jug 7235009189 and blade unit 7235009195. Breville VBL247 bottle is listed for the VBL246 and named compatible later models. Do not substitute blades or vessels based on appearance.",
+          "points": [
+            "Compare total cost and confirm the base remains sound, part is exact and no recall affects it. Seek manufacturer support for damage or uncertainty.",
+            "Genuine BL83SD65 blade: https://www.tefal.co.uk/accessories-store/Blade-unit-for-Perfectmix-Cook/a/7235009195; Breville bottle: https://www.breville.co.uk/food-prep-and-cooking/blend-active/breville-vbl247-blend-active-bottle--600ml-/VBL247.html. Sharp blades can injure; do not attempt unauthorised repair or bypass safeguards."
+          ],
+          "reference": {
+            "label": "Tefal exact BL83SD65 spare jug",
+            "url": "https://www.tefal.co.uk/accessories-store/Blender-jug-for-Perfectmix-Cook/a/7235009189"
           }
         }
       ],
@@ -38001,6 +38120,142 @@
           "uk_identifier": "Ninja 2-in-1 Blender with Auto-iQ BN750UK",
           "sourceNote": "Exact regional manufacturer specification or instruction manual; not independently tested.",
           "availabilityNote": "Amazon UK exact model or named package search, not a verified direct listing. Confirm included parts, local electrical rating, recall status, seller and availability."
+        },
+        {
+          "name": "Kenwood Blend-X Fresh BLP41.A0CT Blender",
+          "bestFor": "Family cold-blending jug with straightforward controls",
+          "pros": [
+            "Maker states 650W, 2L nominal vessel and 1.5L working volume",
+            "Dedicated ice crush function and removable blade unit"
+          ],
+          "cons": [
+            "Nominal jug volume exceeds working capacity",
+            "Confirm permitted contents and cleaning in exact user manual; no sealed hot blending"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.kenwoodworld.com/en-gb/p/blenders-blend-x-fresh-blender-blp41.a0ct/BLP41.A0CT.html?pid=0W22310082",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Kenwood Blend-X Fresh BLP41.A0CT Blender UK"
+        },
+        {
+          "name": "Tefal PerfectMix Plus BL871D40 Blender",
+          "bestFor": "Glass jug with automated smoothie and ice programmes",
+          "pros": [
+            "Maker lists thermoresistant glass jar and 1200W motor",
+            "Three presets and dishwasher-safe glass jar per manufacturer"
+          ],
+          "cons": [
+            "Maker pages give different useful capacity wording; check exact marked fill limit",
+            "Do not assume all components or hot ingredients can be used in every mode"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.tefal.co.uk/instructions-for-use/csp/7211004857",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Tefal PerfectMix Plus BL871D40 Blender UK"
+        },
+        {
+          "name": "Tefal Blendforce II Glass BL435840 Blender",
+          "bestFor": "Smaller glass jug with two speeds and pulse",
+          "pros": [
+            "Maker states 800W and 1.25L working capacity",
+            "Glass jug without blades, lid and dosing cup listed dishwasher safe"
+          ],
+          "cons": [
+            "Glass jar is heavier than many plastic cups",
+            "Specific manual governs temperature and fill limits; not sealed hot blending"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.tefal.co.uk/instructions-for-use/csp/7211003362",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Tefal Blendforce II Glass BL435840 Blender UK"
+        },
+        {
+          "name": "Tefal Perfectmix Cook BL83SD65 Heating Blender",
+          "bestFor": "Households comparing a dedicated heating-blender function with a conventional jug",
+          "pros": [
+            "Manufacturer documents cooked soups and hot/cold recipe programmes",
+            "Specific replacement jug and blade listed"
+          ],
+          "cons": [
+            "Heating jug and blade must not be put in dishwasher",
+            "Heated appliances require exact safe-use instructions, not universal hot blending"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.tefal.co.uk/instructions-for-use/csp/7211004954",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Tefal Perfectmix Cook BL83SD65 Heating Blender UK"
+        },
+        {
+          "name": "Breville Blend Active VBL246 Personal Blender",
+          "bestFor": "Individual cold shakes in drinking bottle",
+          "pros": [
+            "Manufacturer documents 600ml blend bottle and separate lid",
+            "Compatible VBL247 replacement bottle listed for this model"
+          ],
+          "cons": [
+            "No heated or carbonated blends in sealed bottle",
+            "Limited portion and check correct bottle generation"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.breville.co.uk/food-prep-and-cooking/blend-active/blend-active/VBL246-01-MASTER.html",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Breville Blend Active VBL246 Personal Blender UK"
+        },
+        {
+          "name": "Tefal Perfectmix Cook 7235009189 Replacement Blender Jug",
+          "bestFor": "Restoring an existing exact BL83SD65 rather than buying another base",
+          "pros": [
+            "Official spare part page explicitly lists BL83SD65",
+            "2L graduated glass replacement with handle"
+          ],
+          "cons": [
+            "Not a universal glass jug or compatibility with BL871D40",
+            "Consult manufacturer for fit and condition; never improvise a substitute"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.tefal.co.uk/accessories-store/Blender-jug-for-Perfectmix-Cook/a/7235009189",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Tefal Perfectmix Cook 7235009189 Replacement Blender Jug UK"
+        },
+        {
+          "name": "Tefal Perfectmix Cook 7235009195 Replacement Blade Unit",
+          "bestFor": "Genuine replacement for exact BL83SD65",
+          "pros": [
+            "Official compatibility list explicitly names BL83SD65",
+            "Separate genuine blade unit rather than unspecified third-party blade"
+          ],
+          "cons": [
+            "Sharp blade hazard; consult manufacturer instructions and service",
+            "Not compatible with all visually similar Tefal jugs"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.tefal.co.uk/accessories-store/Blade-unit-for-Perfectmix-Cook/a/7235009195",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Tefal Perfectmix Cook 7235009195 Replacement Blade Unit UK"
+        },
+        {
+          "name": "Breville Blend Active VBL247 Replacement 600ml Bottle",
+          "bestFor": "Additional bottle for listed exact Blend Active models",
+          "pros": [
+            "Maker lists VBL246/248/249/251/252/253 compatibility",
+            "600ml bottle and travel lid documented"
+          ],
+          "cons": [
+            "Not universal or for older models without confirmation",
+            "Not a hot or carbonated blending vessel"
+          ],
+          "verdict": "Confirm exact model, vessel, regional power and instructions, and check current recalls. No hands-on performance comparisons.",
+          "source": "https://www.breville.co.uk/food-prep-and-cooking/blend-active/breville-vbl247-blend-active-bottle--600ml-/VBL247.html",
+          "sourceNote": "Exact regional manufacturer product or spare part specification; no tested blending, noise or durability claims.",
+          "availabilityNote": "Exact Amazon regional model or part search only, not verified stock, price, direct listing or universal compatibility.",
+          "uk_identifier": "Breville Blend Active VBL247 Replacement 600ml Bottle UK"
         }
       ],
       "faqs": [
@@ -38015,6 +38270,14 @@
         {
           "question": "Does a travel cup mean the blender itself is battery powered?",
           "answer": "No. The models compared here are mains-powered; a travel lid allows you to carry a prepared drink. A cordless portable blender is a separate purchase decision."
+        },
+        {
+          "question": "Can a personal blender make hot soup?",
+          "answer": "No hot, warm or carbonated ingredients in sealed personal cups. Choose a model expressly designed for heated recipes and follow its exact instructions."
+        },
+        {
+          "question": "Can I replace a blender jug rather than buy a new blender?",
+          "answer": "Yes when the base is sound and the manufacturer identifies an exact compatible genuine part. Confirm model and recall applicability before buying."
         }
       ]
     },
