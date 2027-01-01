@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4982,
+    "productCount": 4995,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -28517,12 +28517,12 @@
       "title": "Desktop KVM Switches UK & US: Share Monitors, Keyboard and Mouse Between Computers",
       "category": "Computer Accessories",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five desktop KVM switches for two, three or four computers; HDMI, DisplayPort and USB-C, one or two monitors, USB sharing, hotkeys and high-refresh compatibility.",
+      "summary": "Compare 11 US/UK desktop KVM switches by actual hosts and monitor outputs, HDMI or DP, native dual outputs versus MST, USB and required adapter.",
       "seoTitle": "KVM Switches UK & US: Dual Monitors, HDMI, USB-C and 4K",
-      "seoDescription": "Compare five exact KVM models for two to four computers. Match host video outputs, display count, USB devices, 4K/144Hz specifications and switching controls.",
+      "seoDescription": "Compare desktop KVM switches US & UK: HDMI/DisplayPort, dual screens, native host outputs or MST, USB keyboard/mouse and adapter requirements.",
       "introduction": "A keyboard-video-mouse switch lets several computers take turns using the same desk peripherals. It differs from a dock, which adds connections to one computer, and from an HDMI-only switch, which normally leaves keyboard and mouse connections separate. Count the hosts, screens and usable video outputs before comparing spec sheets; a higher video rating does not automatically make a KVM compatible with the rest of your desk. This is a manufacturer-specification comparison rather than an independently tested ranking.",
       "buyingChecklist": [
         "Count independent computers and monitors. A dual-monitor switch normally needs two compatible video connections from each host; check its required input configuration.",
@@ -28597,6 +28597,19 @@
           "reference": {
             "label": "ATEN CS1822 UK video and USB connections",
             "url": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1822/"
+          }
+        },
+        {
+          "heading": "Two native video outputs are not the same as MST from one source",
+          "body": "StarTech C2-DH46 uses two HDMI host outputs; P2ADDH462 needs HDMI plus DP. ATEN CS1924M uses a single DP source and MST, with manual optimum two independently extended 4K30 screens versus single4K60. Check the actual graphics and OS capability, and do not apply one headline specification to every display.",
+          "points": [
+            "Compare each host connection and required USB lead.",
+            "Check independent versus mirrored output and exact resolution/refresh mode.",
+            "Ordinary desktop use only; no security, switching-latency or compatibility guarantee."
+          ],
+          "reference": {
+            "label": "ATEN CS1924M maker manual",
+            "url": "https://assets.aten.com/product/manual/cs1922m-cs1924m_um_w_2021-10-08.pdf#page=28"
           }
         }
       ],
@@ -28690,6 +28703,114 @@
           "source": "https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1844/",
           "sourceNote": "ATEN UK/US exact CS1844 documentation gives four hosts, two HDMI screens, 4K 60 Hz and hub specifications.",
           "availabilityNote": "Regional exact model search only. Confirm seller, exact code, bundle, cables, local power supply and warranty; no live offer or price verified."
+        },
+        {
+          "name": "StarTech C2-DH46-UA2-CBL-KVM",
+          "bestFor": "Two hosts with integrated dual HDMI cabling",
+          "pros": [
+            "Two HDMI displays at stated UHD4K60; per host two HDMI and one USB-A2.0",
+            "Integrated1.5m host leads, bus-powered, wired selector"
+          ],
+          "cons": [
+            "Requires both actual HDMI video outputs per host",
+            "No security or throughput promise"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/c2-dh46-ua2-cbl-kvm",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/c2-dh46-ua2-cbl-kvm ; ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech C2-DH46-UA2-CBL-KVM US",
+          "uk_identifier": "StarTech C2-DH46-UA2-CBL-KVM UK"
+        },
+        {
+          "name": "StarTech P2ADDH462-KVM-SWITCH",
+          "bestFor": "Two hosts with mixed HDMI and DP displays",
+          "pros": [
+            "One HDMI and one DisplayPort monitor both up to stated UHD4K60",
+            "Per host HDMI+DP+USB Type-B data, external adapter; HID/peripheral ports"
+          ],
+          "cons": [
+            "Host cables separate; host must provide actual outputs",
+            "No guarantee of computer/display compatibility"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/p2addh462-kvm-switch",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/p2addh462-kvm-switch ; ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech P2ADDH462-KVM-SWITCH US",
+          "uk_identifier": "StarTech P2ADDH462-KVM-SWITCH UK"
+        },
+        {
+          "name": "ATEN CS742H dual HDMI KVM",
+          "bestFor": "Two PCs and two HDMI display outputs",
+          "pros": [
+            "Maker up to4096×2160@60; per PC two HDMI and USB A-B2.0",
+            "USB2 hub, specified cables, adapter and selector included"
+          ],
+          "cons": [
+            "Check both actual host outputs, display mode and cable fit",
+            "No measured switching latency or protection guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.aten.com/us/en/products/kvm/desktop-kvm-switches/cs742h/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs742h/ ; ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ATEN CS742H dual HDMI KVM US",
+          "uk_identifier": "ATEN CS742H dual HDMI KVM UK"
+        },
+        {
+          "name": "ATEN CS1944DP four-port dual DisplayPort KVM",
+          "bestFor": "Four desktop hosts with dual DP",
+          "pros": [
+            "Four PCs, two DisplayPort monitors; maker maximum4096×2160 or3840×2160@60",
+            "Two DP1.2 leads and one USB3 A-B per PC; two USB hub ports"
+          ],
+          "cons": [
+            "Do not infer simultaneous MST performance; display switching can reposition windows",
+            "External adapter and native host outputs needed"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.aten.com/us/en/products/kvm/desktop-kvm-switches/cs1944dp/?p=1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1944dp/ ; ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ATEN CS1944DP four-port dual DisplayPort KVM US",
+          "uk_identifier": "ATEN CS1944DP four-port dual DisplayPort KVM UK"
+        },
+        {
+          "name": "ATEN CM1942 display matrix KVM",
+          "bestFor": "Two-host matrix with separate display modes",
+          "pros": [
+            "Each PC two DP1.2+USB3 A-B, two HDMI monitor outputs; maker max4096×2160@60",
+            "Single-PC mode both displays selected host; dual-PC mode each host separately displayed"
+          ],
+          "cons": [
+            "Check actual source and monitor conditions",
+            "No network isolation or critical-system use claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.aten.com/us/en/products/kvm/desktop-kvm-switches/cm1942/?p=1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cm1942/ ; ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ATEN CM1942 display matrix KVM US",
+          "uk_identifier": "ATEN CM1942 display matrix KVM UK"
+        },
+        {
+          "name": "ATEN CS1924M MST KVM",
+          "bestFor": "Single DP source per host and mixed display outputs",
+          "pros": [
+            "Four PCs each one DP1.2 and USB3 A-B; built-in MST to HDMI+DP",
+            "Manual optimum independent two-monitor4K30, single-display4K60; mirror mode separate"
+          ],
+          "cons": [
+            "Actual host MST/OS support required; no generic macOS dual-extension claim",
+            "Do not assume two extended 4K60 displays"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.aten.com/us/en/products/kvm/desktop-kvm-switches/cs1924m/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.aten.com/gb/en/products/kvm/desktop-kvm-switches/cs1924m/ ; Manual https://assets.aten.com/product/manual/cs1922m-cs1924m_um_w_2021-10-08.pdf#page=28",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ATEN CS1924M MST KVM US",
+          "uk_identifier": "ATEN CS1924M MST KVM UK"
         }
       ],
       "faqs": [
@@ -28712,6 +28833,10 @@
         {
           "question": "Is a powered USB hub the same as a KVM switch?",
           "answer": "No. A USB hub expands available USB ports for a host; a KVM selects between supported computers and shares video and peripherals. If you do not need to switch video, compare a dedicated USB switching device instead."
+        },
+        {
+          "question": "Does a dual-monitor 4K KVM always support two independent 4K60 displays?",
+          "answer": "No. The supported mode depends on exact host output, KVM, cables, operating system and displays. ATEN CS1924M, for example, lists optimum independent dual MST4K30 and single4K60. Check the exact configuration."
         }
       ]
     },
@@ -86382,12 +86507,12 @@
       "title": "Desk Monitor Risers US & UK: Compare Platform, Height and Storage",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five desktop monitor risers by platform support, height increments, storage and regional model code. Keep your existing monitor base.",
+      "summary": "Compare 12 US/UK monitor risers by actual platform and footprint, fixed or adjustable height, drawer/under-space, supported mass and freestanding versus clamp.",
       "seoTitle": "Desk Monitor Risers US & UK: Height, Load and Storage",
-      "seoDescription": "Compare five desktop monitor risers by platform support, rated load, height and storage, with US and UK model differences.",
+      "seoDescription": "Compare monitor risers by actual monitor foot size, platform and load, fixed or adjustable height, corner fit, drawer and clamp shelf clearance.",
       "introduction": "A monitor riser is a shelf on which the existing screen base sits, rather than a replacement VESA arm. It is useful where an extra few centimetres of height or storage beneath the screen is needed without clamping to a desk. Check first whether your existing monitor can already reach a suitable height; not every workstation needs a riser. Start with the full base footprint, load and desk depth, then compare the adjustments. Manufacturer specifications and official workstation guidance underpin this guide; no physical load testing or clinical claims.",
       "buyingChecklist": [
         "Check screen weight including its existing stand and all other supported items; stay below every documented limit.",
@@ -86461,6 +86586,19 @@
           "reference": {
             "label": "HSE display-screen setup",
             "url": "https://www.hse.gov.uk/msd/dse/good-posture.htm"
+          }
+        },
+        {
+          "heading": "Platform size, overall footprint and clamp shelf are different",
+          "body": "StarTech MONSTND lists 406×267 mm usable surface and a different overall footprint. 1MFSW is wider but shallower. MNRISERCLMP is a desk-edge shelf with a specified clamp range, not a VESA mount. Measure the actual monitor foot and total supported weight including accessories.",
+          "points": [
+            "Compare the usable platform with the full device base, not just screen diagonal.",
+            "Check available keyboard and drawer access underneath.",
+            "Use only manufacturer-permitted clamp surfaces, assembly and rated load; no posture or stability guarantee."
+          ],
+          "reference": {
+            "label": "StarTech US fixed riser",
+            "url": "https://www.startech.com/en-us/products/1mfsw-monitor-riser"
           }
         }
       ],
@@ -86552,6 +86690,132 @@
           "sourceNote": "UK manufacturer page and exact K52797WW Printerbase/Paperstone listings. US manufacturer shop unavailable, UK destination only; no inferred US availability.",
           "availabilityNote": "Amazon exact-model search, not a verified individual listing. Match the regional item code, stand limits, condition, seller, instructions and return policy; no stock or price guarantee.",
           "uk_identifier": "Kensington SmartFit K52797WW Extra Wide Monitor Stand"
+        },
+        {
+          "name": "StarTech MONSTND steel monitor riser",
+          "bestFor": "Three height freestanding platform",
+          "pros": [
+            "406×267mm usable platform; footprint15.9×12in",
+            "125/150/175mm settings, maker10kg max and ≤32in"
+          ],
+          "cons": [
+            "Measure actual monitor foot and loaded mass",
+            "No posture or stability guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/monstnd",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/monstnd",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech MONSTND steel monitor riser US",
+          "uk_identifier": "StarTech MONSTND steel monitor riser UK"
+        },
+        {
+          "name": "StarTech 1MFSW-MONITOR-RISER monitor riser",
+          "bestFor": "Fixed low riser with wide platform",
+          "pros": [
+            "534×186mm usable, overall544.6×220mm footprint",
+            "90.5mm height,15kg maker max, keyboard space"
+          ],
+          "cons": [
+            "Check device foot depth and actual under-space",
+            "Not a VESA monitor arm"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/1mfsw-monitor-riser",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/display-mounting-ergonomics/1mfsw-monitor-riser",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech 1MFSW-MONITOR-RISER monitor riser US",
+          "uk_identifier": "StarTech 1MFSW-MONITOR-RISER monitor riser UK"
+        },
+        {
+          "name": "StarTech MNRISERCLMP clamp-on monitor shelf",
+          "bestFor": "Desk-edge shelf without platform feet",
+          "pros": [
+            "650×260mm platform,145mm product height, maker20kg and one screen≤34in",
+            "Desk edge ≤33mm thick"
+          ],
+          "cons": [
+            "Verify desktop material and clamping permission",
+            "Not a VESA arm; no holding/stability guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/mnriserclmp",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/mnriserclmp",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech MNRISERCLMP clamp-on monitor shelf US",
+          "uk_identifier": "StarTech MNRISERCLMP clamp-on monitor shelf UK"
+        },
+        {
+          "name": "StarTech MONSTADJD adjustable riser with drawer",
+          "bestFor": "Drawer and stackable height choices",
+          "pros": [
+            "435×330mm footprint, three settings up to168mm",
+            "Maker10kg max,≤32in; drawer and cable management"
+          ],
+          "cons": [
+            "Check actual monitor stand base and under-space",
+            "No posture or durability claim"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/monstadjd",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/monstadjd",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech MONSTADJD adjustable riser with drawer US",
+          "uk_identifier": "StarTech MONSTADJD adjustable riser with drawer UK"
+        },
+        {
+          "name": "StarTech MONSTADJDL wide riser with drawer",
+          "bestFor": "Wider drawer format",
+          "pros": [
+            "500×330mm footprint, three settings up to168mm",
+            "Maker10kg max,≤32in; drawer and under-space"
+          ],
+          "cons": [
+            "Different footprint not more supported weight",
+            "Check mouse/keyboard clearance and actual monitor feet"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/products/monstadjdl",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/monstadjdl",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech MONSTADJDL wide riser with drawer US",
+          "uk_identifier": "StarTech MONSTADJDL wide riser with drawer UK"
+        },
+        {
+          "name": "StarTech MONSTNDCORNR corner monitor riser",
+          "bestFor": "Corner-shaped platform and drawer",
+          "pros": [
+            "550×270mm footprint,70 or100mm height",
+            "Maker15kg max and≤32in, drawer"
+          ],
+          "cons": [
+            "Check actual corner shape and monitor stand contact",
+            "No stability or space saving guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.startech.com/en-us/display-mounting-ergonomics/monstndcornr",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK https://www.startech.com/en-gb/products/monstndcornr",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech MONSTNDCORNR corner monitor riser US",
+          "uk_identifier": "StarTech MONSTNDCORNR corner monitor riser UK"
+        },
+        {
+          "name": "3M MS85B adjustable monitor stand",
+          "bestFor": "Compact adjustable platform with storage",
+          "pros": [
+            "1.7–5.5in stated heights, steps1.25in",
+            "Maker max20lb and accessory storage"
+          ],
+          "cons": [
+            "Platform size not asserted; check actual monitor base",
+            "Distinct from MS80B; no posture or support guarantee"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.3m.com/3M/en_US/p/d/v000248697/",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "3M MS85B adjustable monitor stand US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -86570,6 +86834,10 @@
         {
           "question": "Can I change height with the screen on the riser?",
           "answer": "Remove the monitor and accessories before adjusting discrete riser parts, following the exact manufacturer instructions."
+        },
+        {
+          "question": "Is a clamp-on monitor shelf the same as a VESA monitor arm?",
+          "answer": "No. A riser shelf supports the monitor using its existing foot, whereas a VESA arm attaches to a compatible mounting interface. Check the actual base, clamp edge and total supported weight."
         }
       ]
     },
