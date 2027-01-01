@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2594,
+    "productCount": 2600,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -19193,7 +19193,7 @@
       "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare Thunderbolt 5 docks for workstations by downstream ports, HDMI or DisplayPort, Ethernet, media readers, host requirements and charging.",
+      "summary": "Compare 15 Thunderbolt 5 dock and cable options by host compatibility, actual downstream ports, display limits, charging, Ethernet and internal NVMe expansion.",
       "seoTitle": "Thunderbolt 5 Docks US & UK: 140W, 10GbE and Multi-Display",
       "seoDescription": "Compare CalDigit TS5 and TS5 Plus, Kensington SD5000T5 and SD5010T5 and OWC 11-port docks by host, display modes, charging, Ethernet and storage.",
       "introduction": "A Thunderbolt 5 dock is worthwhile when your laptop and peripherals can actually use the added bandwidth, charging or display modes. Unlike a general USB-C or Thunderbolt 4 dock, this guide focuses on dedicated Thunderbolt 5 workstations, with five additional models not listed in our general dock comparison. This is a documentation-based comparison, not an independent speed or stability test. Verify the exact laptop, OS, monitors and regional dock kit before buying.",
@@ -19295,6 +19295,42 @@
           "reference": {
             "label": "CalDigit UK 2m active Thunderbolt 5 cable",
             "url": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided"
+          }
+        },
+        {
+          "heading": "Host, display and cable compatibility before port count",
+          "body": "Anker A83B5 offers either direct HDMI 2.1 or DP 2.1, not both simultaneously, alongside downstream TB5. CalDigit TS5 Plus and Razer Chroma publish triple-display options only on supported hosts. Check the actual computer and GPU display support; an older Mac or Thunderbolt 4/USB4 host can impose fewer displays.",
+          "points": [
+            "Compare actual display resolution and refresh rate, adapters, and the host OS compatibility matrix.",
+            "Thunderbolt 5 provides up to 80Gbps bidirectional; Bandwidth Boost may provide up to 120Gbps in one direction for display workloads. Not a guaranteed file-transfer rate."
+          ],
+          "reference": {
+            "label": "CalDigit TS5 Plus official host matrix",
+            "url": "https://www.caldigit.com/thunderbolt-5-dock-ts5-plus/"
+          }
+        },
+        {
+          "heading": "140W PD, 10GbE, 2.5GbE and compact desk options",
+          "body": "CalDigit TS5 Plus specifies 10GbE while Anker A83B5, UGREEN 2131 and Sonnet Echo 13 specify 2.5GbE. Network link speed requires compatible switch/NAS/cabling. Anker and UGREEN 2131 can offer up to 140W on supported PD hosts; Maxidok 10-in-1 lists 100W with a 140W mains adapter.",
+          "points": [
+            "Check the actual upstream charging limit rather than the power-brick wattage, and downstream pooled power.",
+            "For a smaller desk, compare actual dimensions and ports against the devices you use; no need to buy a higher generation if a TB4 dock meets your requirements."
+          ],
+          "reference": {
+            "label": "Anker A83B5 exact UK specifications",
+            "url": "https://www.anker.com/uk/products/a83b5-anker-prime-thunderbolt5-docking-station-14-in-1-140w-8k"
+          }
+        },
+        {
+          "heading": "Built-in NVMe bay is different from a preinstalled SSD",
+          "body": "Sonnet Echo 13 ECHO-DK13-0TB5 ships without storage. UGREEN Maxidok 17-in-1 and Razer Chroma also offer internal M.2 expansion. Choose compatible capacity, form factor and drive revision from the manufacturer list.",
+          "points": [
+            "Check the actual model suffix and whether the seller includes storage.",
+            "SSD performance depends on host, drive, file and bandwidth allocation; use independent backups for important data."
+          ],
+          "reference": {
+            "label": "Sonnet exact 0TB model tech specs",
+            "url": "https://www.sonnettech.com/product/echo13-thunderbolt5-ssd-dock/techspecs.html"
           }
         }
       ],
@@ -19460,6 +19496,114 @@
           "source": "https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided",
           "sourceNote": "Manufacturer UK exact model/length: https://uk.caldigit.com/products/active-thunderbolt-5-usb-c-pro-cable-2-0m-6-56-ft-braided; separately documented US offer https://us.caldigit.com/products/thunderbolt-5-usb-c-pro-cable-2m-braided. No independent throughput tests.",
           "availabilityNote": "Exact Amazon searches for each documented market variant, not verified listing or live stock."
+        },
+        {
+          "name": "Anker Prime A83B5 14-in-1 Thunderbolt 5 docking station",
+          "us_identifier": "Anker Prime A83B5 14-in-1 Thunderbolt 5 docking station US",
+          "bestFor": "Dual-market 140W charging and direct display connection",
+          "pros": [
+            "Two downstream TB5, 2.5GbE, three USB-A and two USB-C, SD and microSD",
+            "Up to 140W PD 3.1 host charging; HDMI 2.1 or DP 2.1 (choose one direct port at a time)"
+          ],
+          "cons": [
+            "Display count/resolution depends on host; USB-C DP Alt Mode Windows limited by manufacturer",
+            "Front USB-C charging share is 45W, not per port"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://www.anker.com/products/a83b5-anker-prime-thunderbolt5-docking-station-14-in-1-140w-8k",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.anker.com/uk/products/a83b5-anker-prime-thunderbolt5-docking-station-14-in-1-140w-8k.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Anker Prime A83B5 14-in-1 Thunderbolt 5 docking station UK"
+        },
+        {
+          "name": "UGREEN Revodok Max 2131 Thunderbolt 5 13-in-1 dock",
+          "us_identifier": "UGREEN Revodok Max 2131 Thunderbolt 5 13-in-1 dock US",
+          "bestFor": "Four TB5 ports including host and 2.5GbE",
+          "pros": [
+            "Up to 140W host PD with supplied 180W GaN power adapter",
+            "Four USB-A, SD/microSD and audio, 2.5GbE on compatible network"
+          ],
+          "cons": [
+            "Actual charging depends on host PD capability",
+            "Display count and adapters depend on exact host, not advertised port count"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://us.ugreen.com/products/revodok-max-2131-docking-station-thunderbolt5-13in1-8k",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://uk.ugreen.com/products/revodok-max-2131-13-in-1-thunderbolt-5-docking-station.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "UGREEN Revodok Max 2131 Thunderbolt 5 13-in-1 dock UK"
+        },
+        {
+          "name": "UGREEN Revodok Maxidok 17-in-1 Thunderbolt 5 docking station",
+          "us_identifier": "UGREEN Revodok Maxidok 17-in-1 Thunderbolt 5 docking station US",
+          "bestFor": "Desktop dock with NVMe expansion",
+          "pros": [
+            "Compatible internal M.2 NVMe PCIe Gen4 x4 expansion up to 8TB, 2.5GbE",
+            "Up to 140W host PD 3.1, 240W adapter and front USB-C shared up to 60W"
+          ],
+          "cons": [
+            "SSD not assumed included; verify compatibility and exact configuration",
+            "80Gbps bidirectional; 120Gbps only display-intensive bandwidth boost"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://us.ugreen.com/products/revodok-maxidok-17-in-1-thunderbolt%E2%84%A2-5-docking-station-ugreen",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://uk.ugreen.com/products/revodok-maxidok-17-in-1-thunderbolt-5-docking-station-8tb-dual-6k-8k-display.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "UGREEN Revodok Maxidok 17-in-1 Thunderbolt 5 docking station UK"
+        },
+        {
+          "name": "Razer Thunderbolt 5 Dock Chroma RC21-02290100",
+          "us_identifier": "Razer Thunderbolt 5 Dock Chroma RC21-02290100 US",
+          "bestFor": "Gaming desk with internal SSD expansion",
+          "pros": [
+            "Open M.2 2280 slot up to 8TB; UHS-II SD, Gigabit Ethernet and USB-A",
+            "Manufacturer triple 4K at 144Hz support conditional on compatible host/display"
+          ],
+          "cons": [
+            "Verify the regional RC21-02290100-R3U1 or R3W1 listing and exact storage",
+            "Do not infer TB5 speed or triple display support on TB4/USB-C hosts"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://www.razer.com/gaming-pc-accessories/razer-thunderbolt-5-dock/RC21-02290100-R3U1",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://www.razer.com/gb-en/gaming-pc-accessories/Razer-Thunderbolt-5-Dock/RC21-02290100-R3W1; https://www.razer.com/gb-en/gaming-pc-accessories/razer-thunderbolt-5-dock.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Razer Thunderbolt 5 Dock Chroma RC21-02290100 UK"
+        },
+        {
+          "name": "Sonnet Echo 13 ECHO-DK13-0TB5 Thunderbolt 5 SSD dock",
+          "us_identifier": "Sonnet Echo 13 ECHO-DK13-0TB5 Thunderbolt 5 SSD dock US",
+          "bestFor": "Dock without installed SSD for user-selected compatible storage",
+          "pros": [
+            "Unpopulated NVMe slot, 2.5GbE, four TB5 ports including host; UHS-II SD/microSD",
+            "Up to 140W host charging on compatible computer and 180W adapter; USB-A 10Gbps ports"
+          ],
+          "cons": [
+            "SSD sold separately on 0TB variant; verify serial revision and SSD list",
+            "Display connectivity may need separate adapter and depends on host"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://www.sonnettech.com/product/echo13-thunderbolt5-ssd-dock/techspecs.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK source: https://rentaraid.co.uk/buy/sonnet-echo-13-thunderbolt-5-ssd-dock/.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "uk_identifier": "Sonnet Echo 13 ECHO-DK13-0TB5 Thunderbolt 5 SSD dock UK"
+        },
+        {
+          "name": "UGREEN Revodok Maxidok 10-in-1 Thunderbolt 5 docking station",
+          "uk_identifier": "UGREEN Revodok Maxidok 10-in-1 Thunderbolt 5 docking station UK",
+          "bestFor": "Compact 100W dock with Gigabit Ethernet",
+          "pros": [
+            "Up to 100W host charging with 140W mains adapter",
+            "DisplayPort 2.1, three 10Gbps USB-A, SD/microSD, Gigabit Ethernet"
+          ],
+          "cons": [
+            "100W maximum differs from 140W host PD models",
+            "Confirm supported display configurations, cable and host"
+          ],
+          "verdict": "Check the exact host Thunderbolt generation, operating system, GPU/display limits and PD charging support, monitor and cable capabilities, dock power adapter and current regional listing. Bandwidth Boost is conditional, not 120Gbps bidirectional file transfer.",
+          "source": "https://uk.ugreen.com/products/revodok-maxidok-10-in-1-thunderbolt-5-docking-station-gigabit-ethernet-dual-6k-8k-display",
+          "sourceNote": "Official manufacturer exact regional model evidence.",
+          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
