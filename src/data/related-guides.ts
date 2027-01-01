@@ -46,7 +46,7 @@ export const relatedGuideSlugs = {
   'food-thermometers-us': ['countertop-microwaves-us', 'slow-cookers-us', 'food-thermometers-uk-buying-guide', 'air-fryers-us-uk', 'food-vacuum-sealers-us-uk', 'portable-compressor-fridge-freezers-us-uk', 'food-dehydrators-us', 'fridge-freezers-us', 'standalone-freezers-us'],
   'air-fryers-us-uk': ['rice-cookers-us', 'toaster-ovens-us', 'mini-ovens-uk-buying-guide', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'espresso-coffee-machines-us-uk', 'food-dehydrators-uk-buying-guide'],
   'cordless-vacuum-cleaners-us-uk': ['robot-vacuum-mops-us-uk', 'home-air-purifiers-us-uk', 'portable-carpet-spot-cleaners-us', 'portable-carpet-spot-cleaners-uk-buying-guide', 'upright-carpet-cleaners-uk-buying-guide'],
-  'cordless-leaf-blowers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', 'cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'wire-free-robot-lawn-mowers-us'],
+  'cordless-leaf-blowers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', 'cordless-drills-us-uk', 'electric-pressure-washers-us-uk', 'robot-lawn-mowers-us', 'robot-lawn-mowers-uk-buying-guide', 'leaf-vacuums-mulchers-us', 'leaf-vacuums-mulchers-uk-buying-guide', 'wire-free-robot-lawn-mowers-us', 'cordless-portable-pressure-cleaners-us-uk'],
   'cordless-drills-us-uk': ['household-tool-kits-uk-buying-guide', 'household-tool-kits-us', 'random-orbit-sanders-us-uk', 'cordless-impact-drivers-us-uk', 'digital-calipers-uk-buying-guide', 'digital-calipers-us', 'cordless-leaf-blowers-us-uk', 'electric-pressure-washers-us-uk', 'laser-distance-measures-us', 'laser-distance-measures-uk-buying-guide', 'stud-finders-us', 'wall-scanners-uk-buying-guide'],
   'robot-vacuum-mops-us-uk': ['cordless-vacuum-cleaners-us-uk', 'home-air-purifiers-us-uk', 'smart-home-security-cameras-us-uk', 'robot-window-cleaners-us-uk'],
   'noise-cancelling-headphones-us-uk': ['gaming-headsets-us-uk', 'wireless-earbuds-us-uk', 'portable-bluetooth-speakers-us-uk', 'webcams-video-calls-streaming-us-uk', 'gaming-mice-us-uk'],
@@ -147,7 +147,7 @@ export const relatedGuideSlugs = {
   'food-vacuum-sealers-us-uk': ["food-dehydrators-uk-buying-guide", "food-thermometers-uk-buying-guide", "food-thermometers-us", 'food-dehydrators-us', 'meal-prep-containers-us', 'meal-prep-containers-uk-buying-guide'],
   'portable-compressor-fridge-freezers-us-uk': ['countertop-ice-makers-us-uk', "portable-power-stations-us-uk", "portable-power-travel-tech-us-uk", "food-thermometers-us", "food-thermometers-uk-buying-guide", "ice-coolers-us", "passive-cool-boxes-uk-buying-guide"],
   'desktop-computer-speakers-us-uk': ["portable-bluetooth-speakers-us-uk", "tv-soundbars-us-uk", "gaming-headsets-us-uk", "4k-usb-c-monitors-home-office-us-uk", 'ups-battery-backup-uk-buying-guide'],
-  'electric-pressure-washers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', "cordless-leaf-blowers-us-uk", "cordless-drills-us-uk", "random-orbit-sanders-us-uk", 'robot-window-cleaners-us-uk'],
+  'electric-pressure-washers-us-uk': ['cordless-outdoor-power-cleaners-us-uk', "cordless-leaf-blowers-us-uk", "cordless-drills-us-uk", "random-orbit-sanders-us-uk", 'robot-window-cleaners-us-uk', 'cordless-portable-pressure-cleaners-us-uk'],
   'food-dehydrators-us': ["food-dehydrators-uk-buying-guide", "food-vacuum-sealers-us-uk", "food-thermometers-us"],
   'stand-mixers-us': ["stand-mixers-uk-buying-guide", "immersion-blenders-us", "kitchen-scales-us", 'electric-hand-mixers-us', 'food-processors-us-uk'],
   'dishwashers-us': ['dishwashers-uk-buying-guide', 'water-leak-sensors-us', 'whole-house-water-softeners-us', 'countertop-dishwashers-us'],
@@ -347,4 +347,5 @@ export const relatedGuideSlugs = {
   'pet-gps-trackers-us-uk': ['automatic-pet-feeders-uk-buying-guide', 'pet-water-fountains-uk-buying-guide', 'automatic-pet-feeders-us', 'pet-water-fountains-us'],
   'food-processors-us-uk': ['countertop-blenders-us', 'countertop-blenders-uk-buying-guide', 'stand-mixers-us', 'stand-mixers-uk-buying-guide'],
   'travel-organizers-us-uk': ['packing-cubes-us-uk', 'travel-backpacks-us', 'travel-backpacks-uk-buying-guide', 'carry-on-luggage-us', 'cabin-luggage-uk-airline-size-buying-guide'],
+  'cordless-portable-pressure-cleaners-us-uk': ['electric-pressure-washers-us-uk', 'cordless-leaf-blowers-us-uk'],
 } as const;
