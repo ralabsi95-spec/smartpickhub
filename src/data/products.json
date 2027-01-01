@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4416,
+    "productCount": 4423,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -73442,12 +73442,12 @@
       "title": "Paper Shredders US: Home and Small Office Comparison",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 6–12 sheet personal paper shredders by cut type, bin size and duty cycle, with regional model references.",
+      "summary": "Compare eleven US paper shredders by manufacturer-stated paper cut class, actual sheet limit, continuous run/cooldown, pullout bin and auto versus manual loading. Check exact paper/media restrictions instead of assuming a security outcome.",
       "seoTitle": "Paper Shredders US: Home and Small Office Comparison",
-      "seoDescription": "Compare 6–12 sheet personal paper shredders by cut type, bin size and duty cycle, with regional model references.",
+      "seoDescription": "Compare 11 US paper shredders: P-4/P-5 ratings, manual vs 110–200 sheet auto feed, run and cooldown limits, bin capacity and media compatibility.",
       "introduction": "A personal paper shredder can be considered for routine, authorised disposal of household or home-office paper. Compare actual workload, rated duty cycle and space, not simply a security label. This specification-led comparison is not a hands-on test or a guarantee of compliance, confidentiality or safety.",
       "buyingChecklist": [
         "Only dispose of your own records or records you are explicitly authorised to dispose of; first check whether they must be retained. Keep originals required for tax, legal, employment or other obligations.",
@@ -73504,6 +73504,32 @@
           "reference": {
             "label": "Official recall notice",
             "url": "https://www.cpsc.gov/Recalls/2001/CPSC-General-Binding-Corp-Announce-Recall-of-Paper-Shredders"
+          }
+        },
+        {
+          "heading": "Auto-feed tray capacity is not manual-pass capacity",
+          "body": "The AU125MA documents 120 sheets in the auto tray and 10 through the manual feed; the AU200MA has a 200-sheet tray and 10 manual. Both list different auto and manual runtime limits. Match paper weight and use the designated feed method, rather than treating a tray capacity as one pass.",
+          "points": [
+            "A longer listed runtime is not guaranteed throughput; cooldown and paper thickness affect actual operation.",
+            "Use the exact manual slot/media instructions; do not feed metal cards or materials not explicitly permitted.",
+            "Only use manufacturer-approved maintenance methods; disconnect from power before cleaning or emptying when instructed. Keep children, hands, hair and loose clothing away."
+          ],
+          "reference": {
+            "label": "Aurora AU125MA manufacturer specification and manual",
+            "url": "https://www.auroracorp.com/au125ma.html"
+          }
+        },
+        {
+          "heading": "Check maker-stated paper cut class separately from marketing label",
+          "body": "The AU1210MA is a P-4 microcut according to the manufacturer, while AU830MA, AU125MA and AU200MA are labelled P-5. A paper-cut rating alone is not a guarantee of compliance with your organisation’s document retention or destruction requirements.",
+          "points": [
+            "Compare exact class, paper size/weight, bin and duty cycle.",
+            "Follow organisational policies for sensitive material and any applicable professional requirements.",
+            "Check exact recall model/serial notice; do not attempt repair or bypass safety controls."
+          ],
+          "reference": {
+            "label": "Aurora AU1210MA model specification",
+            "url": "https://www.auroracorp.com/au1210ma.html"
           }
         }
       ],
@@ -73575,6 +73601,125 @@
           "sourceNote": "US manufacturer sales sheet; use US manual for material limits and electrical rating. Specifications checked 2026-12-31; no hands-on testing.",
           "availabilityNote": "Amazon US exact-model search, not a verified listing. Confirm regional code, correct factory plug and power rating, seller, service, and current recall status.",
           "us_identifier": "Fellowes Powershred LX85 4400401 12-Sheet Cross-Cut Shredder"
+        },
+        {
+          "name": "Aurora AU830MA Microcut",
+          "bestFor": "Compact P-5 paper cut with short duty cycle",
+          "pros": [
+            "P-5 as stated by maker; 8 sheets 20 lb bond; 4 gal pullout bin",
+            "20 min on/45 min off; plastic cards one at a time"
+          ],
+          "cons": [
+            "No CDs; exact clips and staples per manual",
+            "Heavier paper affects capacity"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au830ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 120V/60Hz; manual https://www.auroracorp.com/images/products/au830ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU830MA Microcut US"
+        },
+        {
+          "name": "Aurora AU1270XB Crosscut",
+          "bestFor": "12-sheet P-4 crosscut and compact pullout bin",
+          "pros": [
+            "Maker P-4; 12 sheets and 4 gal bin",
+            "20 min on/45 off; small clips, staples and plastic cards singly per maker"
+          ],
+          "cons": [
+            "No CD slot supported",
+            "Duty cycle matters for bulk lots"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au1270xb.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 120V/60Hz; manual https://www.auroracorp.com/images/products/au1270xb_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU1270XB Crosscut US"
+        },
+        {
+          "name": "Aurora AU1210MA Microcut",
+          "bestFor": "Longer-running manual feed with separate media slots",
+          "pros": [
+            "Maker P-4 microcut; 12 sheets; 5 gal bin",
+            "60 min on/50 off; CDs/cards individually via allowed slots"
+          ],
+          "cons": [
+            "Microcut label does not automatically mean P-5",
+            "Check exact media and paper limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au1210ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V/60Hz; manual https://www.auroracorp.com/images/products/au1210ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU1210MA Microcut US"
+        },
+        {
+          "name": "Aurora AU125MA Auto Feed Microcut",
+          "bestFor": "P-5 small autofeed with separate manual slot",
+          "pros": [
+            "120 letter-size 20 lb sheet auto tray; manual 10; 5 gal bin",
+            "60 min auto, 10 min manual, both 45 min off"
+          ],
+          "cons": [
+            "Plastic card manual slot only one at a time; no CDs",
+            "Auto tray count is not manual-pass capacity"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au125ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V; manual https://www.auroracorp.com/images/products/au125ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU125MA Auto Feed Microcut US"
+        },
+        {
+          "name": "Aurora AU200MA Auto Feed Microcut",
+          "bestFor": "Larger P-5 autofeed batch",
+          "pros": [
+            "200 letter-size sheets auto; 10 manual; 8.5 gal bin",
+            "60 min auto/10 manual/45 min off"
+          ],
+          "cons": [
+            "Cards one per manual pass; no CDs",
+            "Follow exact loading and cooling instructions"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://www.auroracorp.com/au200ma.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. 120V; manual https://www.auroracorp.com/images/products/au200ma_sheet.pdf .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Aurora AU200MA Auto Feed Microcut US"
+        },
+        {
+          "name": "Bonsaii C149-C Crosscut",
+          "bestFor": "Higher sheet count and longer listed run",
+          "pros": [
+            "Maker states P-4 crosscut, 18 sheets and 60 min runtime",
+            "6 gal pullout/casters; manufacturer lists CD and plastic card capability"
+          ],
+          "cons": [
+            "Cooldown and cut dimensions not independently confirmed",
+            "Check exact allowed media and limits"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://bonsaiishop.com/collections/top-products/products/bonsaii-evershred-c149-c-18-sheet-heavy-duty-cross-cut-paper-cd-credit-card-shredder-with-6-gallon-pullout-basket-and-4-casters-60-minutes-running-time-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bonsaii C149-C Crosscut US"
+        },
+        {
+          "name": "Bonsaii C233-B Auto Feed Microcut",
+          "bestFor": "P-4 auto-feed with shorter manual duty cycle",
+          "pros": [
+            "Maker P-4 microcut, 110 sheet auto load and separate manual feed",
+            "30 min auto/10 min manual runtime; 6.1 gal bin"
+          ],
+          "cons": [
+            "Manual sheet count and media restrictions must be checked in exact manual",
+            "No legal destruction assurance"
+          ],
+          "verdict": "Confirm the exact model, specifications, regional compatibility and current seller before buying.",
+          "source": "https://bonsaiishop.com/products/bonsaii-110-sheet-micro-cut-paper-shredder-auto-feed-heavy-duty-paper-shredder",
+          "sourceNote": "Exact manufacturer or regional product evidence. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bonsaii C233-B Auto Feed Microcut US"
         }
       ],
       "faqs": [
@@ -73589,6 +73734,10 @@
         {
           "question": "Can I shred material other than paper?",
           "answer": "Only when the exact manufacturer manual explicitly permits it, using its limits. Never improvise or override the guards."
+        },
+        {
+          "question": "Does a 200-sheet auto-feed shredder accept 200 sheets through the manual slot?",
+          "answer": "No. AU200MA states 200 sheets in its auto tray and 10 in manual feed under its specified conditions. The modes also have different runtimes. Follow exact paper/media and loading instructions."
         }
       ]
     },
