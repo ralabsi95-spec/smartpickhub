@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1646,
+    "productCount": 1658,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -57184,6 +57184,301 @@
         {
           "question": "Do two 16.4-foot strips operate like one long strip?",
           "answer": "Not automatically. Tapo L930-10 is a two-run kit with synchronized lengths and distinct model restrictions. Check the exact supplied controller and supported arrangement."
+        }
+      ]
+    },
+    {
+      "slug": "smart-led-light-strips-uk-buying-guide",
+      "title": "Smart LED Light Strips UK: RGBIC, White Light, Cuttable and Motion",
+      "category": "Smart Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare UK Govee, Tapo and Hue strip kits and compatible parts by white LEDs, colour zones, measured length, trim/extension compatibility, motion and safe mains equipment.",
+      "seoTitle": "Best Smart LED Light Strips UK: RGBIC, RGBW and Cuttable Kits",
+      "seoDescription": "Compare UK smart LED strips for dry rooms, kitchen cupboards and hallways by white light, addressable colour, exact cut/extension limits, motion and approved UK power.",
+      "introduction": "The right strip light depends on whether you want decorative colour or supplementary white lighting, the exact measured length and a compatible, approved UK power kit. Do not assume a US plug, controller or catalogue revision is suitable in Britain. Keep indoor strips, controllers and power equipment dry, clear of hot surfaces and inaccessible to children. A motion-triggered decorative strip is not a replacement for adequate ordinary or emergency lighting. We compare documented maker specifications, not independent lighting or electrical tests.",
+      "buyingChecklist": [
+        "Measure actual runs and room/fixture clearances; check cut marks and compatible extension separately.",
+        "Compare individually controlled colour sections, dedicated white LEDs and rated usable output for the environment.",
+        "Use only an approved UK mains plug and manufacturer-compatible supplied adaptor; do not change fixed wiring.",
+        "Keep controllers and indoor kits away from moisture, heat and unsafe mounting locations.",
+        "Check app, compatible bridge or motion requirements, actual pack and current recall status."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Colour zones and separate white LEDs",
+          "body": "Tapo L920-5 has addressable colour zones but no separate white LED; L930-5 adds white LEDs. Govee H61F5 UK specification gives 2700–6500 K white tuning, not an assumed US range. Hue Solo has uniform colour and separate white capability, whereas Flux offers a gradient.",
+          "points": [
+            "For kitchen cupboards choose appropriate supplementary white lighting and preserve ordinary useful lighting. Do not use an indoor strip near water or cooking heat.",
+            "Manufacturer lumen and colour claims are not our measured performance; compare like-for-like lengths, mode and actual location."
+          ],
+          "reference": {
+            "label": "UK Tapo strip FAQ, LED and output specification",
+            "url": "https://www.tp-link.com/uk/support/faq/3370/"
+          }
+        },
+        {
+          "heading": "Shortening is not extending: verify the exact kit",
+          "body": "Govee H61F5 accepts marked trimming and has a named A61F1 extension; the removed strip is not reusable. Hue Solo is cuttable but not extendable. Hue Flux supports named compatible extensions: 8721103103338 adds illuminated length; 8721103043795 is a cable and adds no light. Tapo L930-10 has two controlled pieces, not one freely extendable ten-metre strip.",
+          "points": [
+            "Disconnect power and follow the specific maker instructions; no generic controller, incompatible electrical supply, splice or mains alteration.",
+            "Choose the whole required kit and check manufacturer limits and both illuminated and unlit cable lengths; do not confuse accessories with powered base kits."
+          ],
+          "reference": {
+            "label": "UK Tapo model-specific connection restrictions",
+            "url": "https://www.tp-link.com/uk/support/faq/3476/"
+          }
+        },
+        {
+          "heading": "Motion lighting in a hallway or staircase",
+          "body": "The Tapo L901-6 is documented in its UK support as a dual-motion-sensor kit, while the Hue 8719514342125 sensor needs a Hue Bridge and compatible lights. A lighting automation may fail to trigger, lose connectivity or be turned off.",
+          "points": [
+            "Keep normal and emergency lighting requirements intact, especially stairs. Treat an app-controlled strip only as supplementary convenience lighting.",
+            "Verify exact sensor/battery fit and avoid small batteries within children’s reach. No motion, accessibility or visibility guarantee."
+          ],
+          "reference": {
+            "label": "UK Hue indoor motion sensor requirements",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-motion-sensor/8719514342125"
+          }
+        },
+        {
+          "heading": "The UK plug and controller matter as much as the light",
+          "body": "Check the precise UK manufacturer model, supplied power adaptor, load limits and installation instructions. OPSS identified a 5m RGB strip presenting a serious fire risk associated with unsuitable plug pins and additional coin-battery labelling problems. JSY-1230 strip was separately recalled for electric-shock risk. Neither is included.",
+          "points": [
+            "Retain adequate ventilation and use the maker approved adaptor; avoid damage or unauthorized replacements. Ask a qualified electrician about fixed mains installation.",
+            "Verify current exact serial/model recall status and follow the official remedy. JSY-1230 notice: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-jsy-1230-led-light-strip-2201-0470"
+          ],
+          "reference": {
+            "label": "OPSS UK 5m LED strip safety report",
+            "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-5m-rgb-led-strip-light-2604-0108"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Govee LED Strip Light 2 Pro",
+          "bestFor": "A segmented colour and tunable white supplementary indoor run",
+          "uk_identifier": "Govee LED Strip Light 2 Pro H61F5 5m",
+          "pros": [
+            "UK maker gives 5-in-1 RGBWWIC and 2700–6500 K tunable white",
+            "Manufacturer-approved marked trimming and named extension option"
+          ],
+          "cons": [
+            "Removed part cannot be reused; do not assume US colour range or regional plug matches",
+            "Check total supported length, supply and controller; no measured output guarantee"
+          ],
+          "verdict": "Compare specifically with the UK variant if white LEDs and colour gradients are useful.",
+          "source": "https://uk.govee.com/products/govee-strip-light-2-pro",
+          "sourceNote": "Exact UK manufacturer model or named accessory H61F5 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Govee Strip Light 2 Pro Extension",
+          "bestFor": "Existing compatible Govee 2 Pro kit requiring an approved extra length",
+          "uk_identifier": "Govee Strip Light 2 Pro Extension A61F1 1m",
+          "pros": [
+            "UK maker identifies A61F1 one-metre extension",
+            "Specific accessory, not a replacement generic controller"
+          ],
+          "cons": [
+            "No independent mains supply; verify exact base model and length limit",
+            "Not for RGBIC strips generally; no reusing cut-off pieces"
+          ],
+          "verdict": "Choose only after exact H61F5-compatible kit confirmation.",
+          "source": "https://uk.govee.com/products/govee-strip-light-2-pro",
+          "sourceNote": "Exact UK manufacturer model or named accessory A61F1 1m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Govee RGBIC LED Strip Lights with Covers",
+          "bestFor": "Covered indirect colour accent lighting",
+          "uk_identifier": "Govee RGBIC LED Strip Lights with Covers H61B5 5m",
+          "pros": [
+            "UK manufacturer lists H61B5, 60 LEDs/m with diffusion covers",
+            "Marked cutting and compatible connection within maker limits"
+          ],
+          "cons": [
+            "Covers do not make all installation environments suitable; indoor room fit only",
+            "Other RGBIC strips may not support any cutting; confirm approved parts"
+          ],
+          "verdict": "Compare if a covered diffuse indoor strip meets your length and fit needs.",
+          "source": "https://uk.govee.com/products/govee-rgbic-led-strip-lights-with-covers",
+          "sourceNote": "Exact UK manufacturer model or named accessory H61B5 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "TP-Link Tapo RGBIC Smart Wi-Fi Light Strip",
+          "bestFor": "Segmented decorative colour without separate white LEDs",
+          "uk_identifier": "TP-Link Tapo RGBIC Smart Wi-Fi Light Strip L920-5 5m",
+          "pros": [
+            "50 colour zones, direct Wi-Fi app control",
+            "UK specification lists 220–240 V input for adaptor"
+          ],
+          "cons": [
+            "Does not have separate white LED; not a task-light substitute",
+            "Keep strip, controller and adaptor dry and indoors"
+          ],
+          "verdict": "Compare if colour accent is the main purpose.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-bulb/tapo-l920-5/",
+          "sourceNote": "Exact UK manufacturer model or named accessory L920-5 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "TP-Link Tapo RGBW Smart Wi-Fi Light Strip",
+          "bestFor": "Separate white LEDs and colour sections for indoor accent",
+          "uk_identifier": "TP-Link Tapo RGBW Smart Wi-Fi Light Strip L930-5 5m",
+          "pros": [
+            "UK maker describes extra white LEDs, 50 colour zones and Apple HomeKit",
+            "5m model and app scheduling"
+          ],
+          "cons": [
+            "Do not assume high enough output for work surfaces; retain ordinary task lighting",
+            "Verify actual kit, power supply and version; indoors only"
+          ],
+          "verdict": "Compare where supplementary white illumination is a priority.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-bulb/tapo-l930-5/",
+          "sourceNote": "Exact UK manufacturer model or named accessory L930-5 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "TP-Link Tapo RGBW Smart Wi-Fi Light Strip Twin Kit",
+          "bestFor": "Two coordinated runs sharing the supplied controller",
+          "uk_identifier": "TP-Link Tapo RGBW Smart Wi-Fi Light Strip Twin Kit L930-10 2 x 5m",
+          "pros": [
+            "UK maker lists two pieces controlled simultaneously",
+            "Dedicated white LEDs and colour modes"
+          ],
+          "cons": [
+            "Not a continuous independent ten-metre strip; verify exact pack restrictions",
+            "No mixing controllers or extending unsupported 5m strips"
+          ],
+          "verdict": "Compare when two coordinated runs fit the intended geometry.",
+          "source": "https://www.tp-link.com/uk/home-networking/smart-bulb/tapo-l930-10/",
+          "sourceNote": "Exact UK manufacturer model or named accessory L930-10 2 x 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "TP-Link Tapo Dual Motion Sensor Smart Wi-Fi Strip",
+          "bestFor": "Supplementary hallway motion lighting",
+          "uk_identifier": "TP-Link Tapo Dual Motion Sensor Smart Wi-Fi Strip L901-6",
+          "pros": [
+            "UK support identifies L901-6 dual-motion sensor kit",
+            "Model-specific support and controlled motion feature"
+          ],
+          "cons": [
+            "Verify current UK offer and supplied sensors/power; no detection guarantee",
+            "Not sole stair, emergency or hallway safety lighting"
+          ],
+          "verdict": "Compare only for supplemental path accent where normal light remains available.",
+          "source": "https://www.tp-link.com/uk/support/download/tapo-l901-6/",
+          "sourceNote": "Exact UK manufacturer model or named accessory L901-6; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Philips Hue Solo Lightstrip",
+          "bestFor": "One dry indoor run needing uniform colour and white light",
+          "uk_identifier": "Philips Hue Solo Lightstrip 8720169326798 5m",
+          "pros": [
+            "UK maker lists RGBWW LEDs, 1700 lumen rated output and cuttable design",
+            "Bluetooth/local app support with optional Hue system features"
+          ],
+          "cons": [
+            "Non-extendable; no gradient capability assumed",
+            "Check actual bridge requirement for intended automation and exact placement"
+          ],
+          "verdict": "Compare if fixed total length and a single colour zone suffice.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-hue-solo-lightstrip/8720169326798",
+          "sourceNote": "Exact UK manufacturer model or named accessory 8720169326798 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Philips Hue Flux Strip Light",
+          "bestFor": "Indoor gradient with compatible named extension system",
+          "uk_identifier": "Philips Hue Flux Strip Light 8721103088031 5m",
+          "pros": [
+            "UK maker lists gradient colour blending and true white light",
+            "Documented supported cut/extend capability"
+          ],
+          "cons": [
+            "Requires correct base kit, connector and manufacturer length/power constraints",
+            "Not the same system as Solo; indoor dry environment"
+          ],
+          "verdict": "Compare if compatible expansion is likely later.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-philip-hue-flux-strip-light/8721103088031",
+          "sourceNote": "Exact UK manufacturer model or named accessory 8721103088031 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Philips Hue Flux Strip Light Extension",
+          "bestFor": "An existing compatible Flux base requiring more illuminated length",
+          "uk_identifier": "Philips Hue Flux Strip Light Extension 8721103103338 2m",
+          "pros": [
+            "Maker specifies 2m extension for Flux and Flux ultra-bright",
+            "Exact UK accessory code"
+          ],
+          "cons": [
+            "Not a standalone light or extension for Solo; needs supported base",
+            "Do not exceed maker total limits or fit generic connectors"
+          ],
+          "verdict": "Choose only for an exact compatible system.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-hue-flux-strip-light-extension-2-m/8721103103338",
+          "sourceNote": "Exact UK manufacturer model or named accessory 8721103103338 2m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Philips Hue Flux Strip Extension Cable",
+          "bestFor": "An existing compatible Flux installation needing a non-lighting cable extension",
+          "uk_identifier": "Philips Hue Flux Strip Extension Cable 8721103043795 5m",
+          "pros": [
+            "5m UK manufacturer extension cable for Flux or Flux ultra-bright",
+            "Separate cable accessory, not illuminated strip"
+          ],
+          "cons": [
+            "Does not add lit length; check exact supported model, placement and clearance",
+            "Not an electrical mains extension or generic power adaptor"
+          ],
+          "verdict": "Choose only to complement the exact compatible kit.",
+          "source": "https://www.philips-hue.com/en-gb/p/lightstrips-hue-flux-strip-light-extension-cable-5-m/8721103043795",
+          "sourceNote": "Exact UK manufacturer model or named accessory 8721103043795 5m; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        },
+        {
+          "name": "Philips Hue Indoor Motion Sensor",
+          "bestFor": "Optional motion-triggered control for compatible Hue lighting",
+          "uk_identifier": "Philips Hue Indoor Motion Sensor 8719514342125",
+          "pros": [
+            "UK maker lists battery-powered interior motion sensor",
+            "Hue Bridge required for its supported setup"
+          ],
+          "cons": [
+            "Not a standalone lamp or emergency lighting; no motion guarantee",
+            "Keep batteries secured and verify compatible platform"
+          ],
+          "verdict": "Choose only for an existing or planned compatible Hue setup.",
+          "source": "https://www.philips-hue.com/en-gb/p/hue-motion-sensor/8719514342125",
+          "sourceNote": "Exact UK manufacturer model or named accessory 8719514342125; documented features only, not independent lighting, color or electrical testing.",
+          "availabilityNote": "Exact Amazon UK model/accessory search, not verified direct listing. Verify current UK kit, approved mains plug and supply, dry indoor placement, compatibility and current price. No mains rewiring or unsafe modification."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use any US LED strip kit in the UK?",
+          "answer": "No. Verify the exact UK mains plug and manufacturer-approved adaptor, as regional catalogue variants may differ. Do not improvise supply or mains connections."
+        },
+        {
+          "question": "Is RGBIC the same as separate white LEDs?",
+          "answer": "No. RGBIC describes segment colour control. The L930 adds separate white LEDs whereas L920 does not. For useful supplementary white light check the exact model."
+        },
+        {
+          "question": "Can I extend a Hue Solo with a Flux accessory?",
+          "answer": "No. Solo is non-extendable; the Flux extension is for compatible Flux bases. A Flux cable merely adds unlit distance."
+        },
+        {
+          "question": "Will a motion strip make a staircase safe?",
+          "answer": "No. It may provide supplementary light but can fail to detect movement. Retain proper ordinary lighting and follow installation guidance."
         }
       ]
     }
