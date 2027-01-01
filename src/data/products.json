@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2219,
+    "productCount": 2227,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -30418,7 +30418,7 @@
       "title": "Best Water Softeners for Hard Water: US Whole-Home Buying Guide",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare US-market ion-exchange water softeners by measured hardness, capacity, service flow, regeneration, salt and qualified installation requirements.",
@@ -30471,6 +30471,42 @@
           ],
           "reference": {
             "label": "Official CDC home water treatment guidance",
+            "url": "https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html"
+          }
+        },
+        {
+          "heading": "Compare working capacity at the actual salt dose, not the headline",
+          "body": "Whirlpool WHES33 states 33,000 grains at 14.1 lb salt but 13,000 at 2.6 lb. WHES48 states 48,000 at 18.1 lb but 14,200 at 2.8 lb. A.O. Smith AO-WH-SOFT-400T manual lists 21,600 at 5 lb and 33,600 at 9 lb. These different dose/capacity combinations are why the headline grain number is not the everyday working capacity. Ask the installer to match actual hardness, measured use and regeneration needs.",
+          "points": [
+            "Compare service flow at specified pressure drop. WHES48 manufacturer 11.9 gpm at 15 psi is different from its intermittent 19.3 gpm. WHES33 lists 8 gpm at 9.4 psi; different test pressure losses limit comparisons.",
+            "For a well, test source-water chemistry and contaminants, including iron as appropriate. Water softening alone does not make a private well safe. Have the exact manual and professional assessment define necessary pretreatment and installation."
+          ],
+          "reference": {
+            "label": "A.O. Smith exact model manual and operating conditions",
+            "url": "https://www.aosmithatlowes.com/media/1154/ao-wh-soft-400t_ownersmanual.pdf#page=11"
+          }
+        },
+        {
+          "heading": "Exact certification, connected alerts and recurring salt cost",
+          "body": "The NSF/ANSI 44 directory has model entries for Whirlpool WHES33, WHES48 and WHEC46, and Rheem RHS32 and RHW42. A model-specific listing is distinct from a brand-level claim; check the exact current directory entry and the scope of certification. It is not a certificate for removing all contaminants. WHEC46 and RHW42 support app status and salt alerts, not guaranteed leak prevention.",
+          "points": [
+            "Compare regeneration water and salt only at matched dose, hardness and workload. Estimate annual salt use from actual cycles × dose, multiplied by current compatible salt price per pound, rather than a universal savings figure.",
+            "Confirm model-approved pellet or solar crystal salt. Morton Clean & Protect 40 lb pellets and Pure & Natural 40 lb crystals have different formats; follow the exact Whirlpool/Rheem or other device manual and required salt quality. For privacy, subscription and alert reliability, check the actual app and network requirements."
+          ],
+          "reference": {
+            "label": "NSF exact Whirlpool listing search",
+            "url": "https://info.nsf.org/Certified/DWTU/Listings.asp?Standard=044&TradeName=whirlpool&hdModlStd=ModlStd"
+          }
+        },
+        {
+          "heading": "Source water, drinking outlet and qualified service",
+          "body": "CDC notes water softeners do not remove bacteria, viruses or parasites. Minnesota water guidance describes hardness setting, added sodium and possible fouling by some iron/manganese forms. Keep drinking-water concerns separate from hardness reduction, ask qualified local professionals about source-water tests and appropriate treatment, and follow applicable plumbing codes and installation limits.",
+          "points": [
+            "For formal product certification review exact manufacturer SKU, NSF listing and supported claims: https://info.nsf.org/Certified/DWTU/Listings.asp?Standard=044&TradeName=Rheem and https://info.nsf.org/Certified/DWTU/Listings.asp?PlantCountry=&PlantRegion=&PlantState=&ProductType=&Standard=044&TradeName=&hdModlStd=ModlStd&submit3=Search.",
+            "Use qualified professionals for plumbing and required pretreatment. Do not infer a safe treatment, pressure or maintenance schedule from a product headline or home size."
+          ],
+          "reference": {
+            "label": "CDC home water treatment system limitations",
             "url": "https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html"
           }
         }
@@ -30565,6 +30601,142 @@
           "source": "https://aquasureusa.com/products/aquasure-harmony-series-whole-house-water-softening-system-48-000-grains",
           "sourceNote": "Official US AS-HS48D model page; no claim of specific contaminant removal or safe well-water treatment.",
           "availabilityNote": "Exact US model search on Amazon, not a verified direct listing. Some units are supplied through manufacturer/installer channels. Confirm actual model, regional compliance, installation, salt and service requirements, local seller, total quote and current price. No stock, water-safety or household savings guarantee."
+        },
+        {
+          "name": "Whirlpool WHES33 33000 grain water softener",
+          "us_identifier": "Whirlpool WHES33 33000 grain water softener US",
+          "bestFor": "US demand-regeneration cabinet with published dose data",
+          "pros": [
+            "Maximum 33,000 grains at 14.1 lb salt; 13,000 grains at 2.6 lb",
+            "Manufacturer 8 gpm rated service flow at 9.4 psi pressure drop"
+          ],
+          "cons": [
+            "Maximum grain rating requires much higher dose; compare working capacity",
+            "Check actual peak demand, pressure and source-water chemistry before purchase"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://whirlpoolwatersolutions.com/products/33000-grain-softener/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Whirlpool WHES48 48000 grain water softener",
+          "us_identifier": "Whirlpool WHES48 48000 grain water softener US",
+          "bestFor": "US higher capacity demand-based cabinet",
+          "pros": [
+            "48,000 grains at 18.1 lb salt; 14,200 grains at 2.8 lb",
+            "Manufacturer rated 11.9 gpm at 15 psi pressure drop; separate intermittent 19.3 gpm figure"
+          ],
+          "cons": [
+            "Intermittent flow is not rated service flow",
+            "Compare at matched salt setting and hardness, with qualified installer"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://whirlpoolwatersolutions.com/products/48000-grain-softener/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Whirlpool WHEC46 WiFi 46000 grain water softener",
+          "us_identifier": "Whirlpool WHEC46 WiFi 46000 grain water softener US",
+          "bestFor": "US connected salt/flow monitoring",
+          "pros": [
+            "Manufacturer 46,000-grain maximum rating, 1.25-inch connection and demand regeneration",
+            "iQua2 app status and alerts; optional separately sold WHECSV, not included"
+          ],
+          "cons": [
+            "Check actual app/account and accessory compatibility; no leak-prevention guarantee",
+            "Manufacturer dimensions differ between references; confirm exact unit and space"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://whirlpoolwatersolutions.com/products/wifi-water-softener-for-on-demand-control/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Rheem PREFERRED RHS32 whole-house water softener",
+          "us_identifier": "Rheem PREFERRED RHS32 whole-house water softener US",
+          "bestFor": "US smaller demand-regeneration model",
+          "pros": [
+            "Manufacturer rated max 33,000 grains at 14.1 lb salt despite 32k marketing label",
+            "Rated 7.9 gpm at 14.9 psi pressure drop and 20–125 psi listed supply limit"
+          ],
+          "cons": [
+            "Exact RHS32 not generic RH family; compare rated performance and salt dose",
+            "Requires professional sizing, compliant installation and actual water chemistry assessment"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://www.rheemwatertreatment.com/product/preferred/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Rheem PREFERRED Platinum RHW42 WiFi water softener",
+          "us_identifier": "Rheem PREFERRED Platinum RHW42 WiFi water softener US",
+          "bestFor": "US connected demand-regeneration model",
+          "pros": [
+            "Maker 42,400 grains at 16.3 lb and 9.9 gpm rated at 12 psi pressure drop",
+            "iQua remote status and salt/water alerts"
+          ],
+          "cons": [
+            "RHW42 distinct from the existing Preferred Plus model; confirm exact SKU",
+            "App does not guarantee continuous monitoring or leakage protection"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://www.rheemwatertreatment.com/product/preferred-platinum/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "A.O. Smith AO-WH-SOFT-400T water softener",
+          "us_identifier": "A.O. Smith AO-WH-SOFT-400T water softener US",
+          "bestFor": "US cabinet with published service and capacity figures",
+          "pros": [
+            "Exact manual rated 8 gpm at 15 psi drop; 21,600 grains at 5 lb/33,600 at 9 lb",
+            "Manufacturer cabinet bypass and salt alert, 20–120 psi supply range"
+          ],
+          "cons": [
+            "Headline 40k not directly comparable to matched salt dose; verify exact manual conditions",
+            "Feed water chemistry and pH/chlorine constraints require qualified evaluation"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://www.aosmithatlowes.com/products/water-softeners/ao-wh-soft-400t?bvstate=pg%3A4%2Fct%3Ar",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Morton Clean and Protect water softener salt pellets 40 lb",
+          "us_identifier": "Morton Clean and Protect water softener salt pellets 40 lb US",
+          "bestFor": "US pellet regeneration consumable",
+          "pros": [
+            "Manufacturer exact 40 lb pellet format for compatible softeners",
+            "Compare local cost per unit weight and exact device manual"
+          ],
+          "cons": [
+            "Some models or systems require different salt types; may not substitute for approved crystals or blocks",
+            "Never assume salt makes unsafe source water potable"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://www.mortonsalt.com/shop/water-softening-salt/morton-clean-and-protect-pellets/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
+        },
+        {
+          "name": "Morton Pure and Natural water softener salt crystals 40 lb",
+          "us_identifier": "Morton Pure and Natural water softener salt crystals 40 lb US",
+          "bestFor": "US compatible solar crystal consumable",
+          "pros": [
+            "Manufacturer exact 40 lb solar crystal format",
+            "Compare approved salt form and local refill size"
+          ],
+          "cons": [
+            "Follow exact softener manual and impurity requirements",
+            "Not a general substitute for other salts or a stand-alone water treatment"
+          ],
+          "verdict": "Compare measured hardness and actual service flow, dose and maintenance under stated conditions; use a qualified installer. Not a drinking-water safety system.",
+          "source": "https://www.mortonsalt.com/shop/water-softening-salt/morton-pure-and-natural-crystals/",
+          "sourceNote": "Official exact US manufacturer model or consumable specifications; ratings are declared, not independent performance tests.",
+          "availabilityNote": "Exact US Amazon model search only, not verified direct listing, stock or price. Verify exact SKU, qualified sizing, compatibility and current support."
         }
       ],
       "faqs": [
