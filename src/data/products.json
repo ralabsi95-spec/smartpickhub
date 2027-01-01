@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2138,
+    "productCount": 2145,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -29479,6 +29479,54 @@
             "label": "Beko BWC7121W UK product fiche",
             "url": "https://storage.beko.co.uk/bekoupload/PDF/BWC7121W.pdf"
           }
+        },
+        {
+          "heading": "Under 55cm nominal depth versus real installed depth",
+          "body": "Haier HW90-B14367BTU1 lists 507mm appliance depth and roughly452mm cabinet excluding door/pipes. Hoover H3WPS686TAMB6-80 lists 540mm total product depth. Hoover HBWS 484DMBW5-80 is an integrated 525mm appliance, while existing Bosch WIW28502GB lists 544mm and 596mm width. These numbers are different scopes; a 50cm or 55cm cupboard is not guaranteed to fit.",
+          "points": [
+            "Measure the actual opening and manufacturer-required installed space including pipes, ventilation, door swing and cabinet front. A 60cm-width washer is not a guaranteed fit in a 60cm gap.",
+            "Previously compact Beko WTK62054 44cm model is explicitly discontinued; not an active recommendation. A verified currently suitable under-50cm installed option has not been established. https://www.beko.co.uk/appliances/laundry/washing-machines/product/6kg-1200rpm-washing-machine-wtk62054-white."
+          ],
+          "reference": {
+            "label": "Haier UK exact appliance dimensions",
+            "url": "https://www.haier-europe.com/en_GB/products/31021594-hw90b14367btu1uk"
+          }
+        },
+        {
+          "heading": "8kg, 9kg, 10kg and 11kg and bulky loads",
+          "body": "Hoover has documented 8kg integrated and freestanding formats, Bosch WGG24400GB 9kg, existing Beko and Bosch 10kg formats, and LG F4Y711WBTA1 11kg. Choose rated dry cotton capacity and actual wash routine rather than assuming a number of people guarantees a particular drum size.",
+          "points": [
+            "For king-size bedding, verify the item label and the exact machine bulky/duvet programme limits; no size guarantee. A nominal 11kg cotton rating is not a universal bedding limit.",
+            "For a small household, consider whether smaller frequent loads or fewer full loads better fit the location and approved programme limits."
+          ],
+          "reference": {
+            "label": "LG UK 11kg model",
+            "url": "https://www.lg.com/uk/laundry/washing-machines/f4y711wbta1/"
+          }
+        },
+        {
+          "heading": "A label, lower kWh, water and spin sound are distinct",
+          "body": "Manufacturer Eco 40–60 figures: Haier 9kg lists 37kWh/100 cycles and 42L, Hoover 8kg freestanding 43kWh/100 and 44L at 78dBA spin, Hoover 8kg integrated 47kWh/100 and 44L at 75dBA spin, LG 11kg 48kWh/100 and 54L at 71dBA spin. Each lists class A. Existing Bosch WIW28502GB integrated is class C and rated66dBA spin, so there is a tradeoff rather than one universal winner.",
+          "points": [
+            "Compare like-for-like Eco labels; higher or lower per-cycle metrics and rated capacity are separate. Do not extrapolate to your bill, every programme or actual noise in your room.",
+            "For the 72dBA threshold, use the declared spin sound-power figure not a perceived or washing-noise claim. Bosch WGG24400GB and LG 11kg document 71dBA; installation and load affect real sound."
+          ],
+          "reference": {
+            "label": "Hoover UK integrated model official label data",
+            "url": "https://www.hoover-home.com/en_GB/products/31801228-hbws-484dmbw5-80"
+          }
+        },
+        {
+          "heading": "Auto dosing, Wi-Fi, quick wash and steam",
+          "body": "LG 11kg ezDispense documents automatic detergent dosing, steam and connected functions; its 39-minute TurboWash condition refers to a 5kg load. Hoover 8kg H-Wash 350 lists Wi-Fi, steam and a dispenser suggestion function, not the same as automatic dispensing. Bosch WGG24400GB has Super Quick programmes and steam assistance. These are model-specific choices separate from Eco-cycle rating.",
+          "points": [
+            "Compare the maximum approved quick-cycle load and care labels; shorter programmes do not automatically use less water or energy than Eco 40–60.",
+            "Choose whether connected functions and auto dosing suit your routine and privacy preferences. Do not treat steam programmes as medical disinfection guarantees. Ensure a qualified installation and check local recall information."
+          ],
+          "reference": {
+            "label": "LG UK exact ezDispense model",
+            "url": "https://www.lg.com/uk/laundry/washing-machines/f4y711wbta1/"
+          }
         }
       ],
       "products": [
@@ -29663,6 +29711,74 @@
           "source": "https://www.beko.co.uk/appliances/laundry/washing-machines/product/a-10kg-1400rpm-washing-machine-wtl104121-white",
           "sourceNote": "Official UK WTL104121 W model family; 2 kg quick programme, 59 kWh/100 cycles declared. Manufacturer catalogue marks this model discontinued (checked 1 January 2027).",
           "availabilityNote": "Legacy record; exact search retained, but manufacturer marks this model discontinued. This is not an active new-purchase recommendation. Check current manufacturer-supported alternatives; no stock or price claim."
+        },
+        {
+          "name": "Hoover H-Wash 350 H3WPS686TAMB6-80 8kg",
+          "bestFor": "Shallower 540mm nominal freestanding depth with 8kg class",
+          "pros": [
+            "Maker states 600x540x850mm; Class A, 43kWh/100 Eco cycles and 44L",
+            "1600rpm rated spin, hOn connectivity, steam programme"
+          ],
+          "cons": [
+            "78dB Eco spin noise rating; not below72dB",
+            "Confirm exact installation clearance, not 54cm gap guarantee"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.hoover-home.com/en_GB/products/31020103-h3wps686tamb6-80",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "uk_identifier": "Hoover H-Wash 350 H3WPS686TAMB6-80 8kg washing machine UK"
+        },
+        {
+          "name": "Hoover H-Wash 300 Pro HBWS 484DMBW5-80 8kg Integrated",
+          "bestFor": "8kg integrated cabinet format and 525mm listed depth",
+          "pros": [
+            "Class A, 47kWh/100 Eco cycles, 44L and 75dB spin noise",
+            "600x525x820mm listed dimensions and steam programme"
+          ],
+          "cons": [
+            "Not a below72dB model; no Wi-Fi listed",
+            "Cabinet door and pipe/installation clearances must be verified"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.hoover-home.com/en_GB/products/31801228-hbws-484dmbw5-80",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "uk_identifier": "Hoover H-Wash 300 Pro HBWS 484DMBW5-80 8kg Integrated washing machine UK"
+        },
+        {
+          "name": "LG F4Y711WBTA1 11kg ezDispense",
+          "bestFor": "11kg load and auto dosing choice",
+          "pros": [
+            "Official fiche class A, 48kWh/100 Eco cycles, 54L, 71dBA spin",
+            "11kg capacity, dimensions 600x850x565mm and documented auto dosing"
+          ],
+          "cons": [
+            "Manufacturer nominal depth may not include complete pipe and door clearance",
+            "5kg 39-minute TurboWash claim is not full 11kg Eco label duration"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.lg.com/uk/laundry/washing-machines/f4y711wbta1/",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "uk_identifier": "LG F4Y711WBTA1 11kg ezDispense washing machine UK"
+        },
+        {
+          "name": "Bosch Series 6 WGG24400GB 9kg",
+          "bestFor": "9kg A-label and lower stated spin noise",
+          "pros": [
+            "Class A, rated 9kg and 1400rpm marketed maximum",
+            "71dBA documented spin rating, quick and steam-assisted functions"
+          ],
+          "cons": [
+            "Compare exact fiche for energy and water instead of assuming every model equal",
+            "Confirm actual depth and programme load; no measured in-room noise"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.bosch-home.co.uk/en/product/laundry/washing-machines/front-load-washing-machines/WGG24400GB",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "uk_identifier": "Bosch Series 6 WGG24400GB 9kg washing machine UK"
         }
       ],
       "faqs": [
@@ -44550,7 +44666,7 @@
       "title": "Washing Machines US: Front Load, Agitator and Impeller Top Load",
       "category": "Laundry",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare five US standalone washers by installation fit, loading method, capacity, controls, test-based efficiency and total installed cost.",
@@ -44627,6 +44743,18 @@
           "reference": {
             "label": "CPSC recall and safety guidance",
             "url": "https://www.cpsc.gov/Recalls/2012/lg-recalls-top-loading-washing-machines-due-to-risk-of-injury"
+          }
+        },
+        {
+          "heading": "US compact 24-inch-class options",
+          "body": "LG WM1455HWA, GE GFW148SSMWW and Bosch WGB24600UC have nominal 2.4cu ft tubs and compact widths. GE lists 25.625in depth and 42.8125in with door open; LG identifies 24-inch width. Check exact approved installation/stacking and electrical supply, especially compact units that differ in voltage requirements.",
+          "points": [
+            "US ENERGY STAR and IMEF/IWF metrics use different standardized methods from UK Eco kWh per 100 cycles. Do not convert tub volume directly to kilogram capacity. https://www.energystar.gov/products/clothes_washers/key_product_criteria.",
+            "Compare usable door-opening space, installation, drainage and approved paired dryer/stacking kit. No guaranteed installed fit, cleaning or savings."
+          ],
+          "reference": {
+            "label": "GE US compact washer manufacturer specifications",
+            "url": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-24-2-4-Cu-Ft-Front-Load-Washer-with-Steam-GFW148SSMWW"
           }
         }
       ],
@@ -44705,6 +44833,57 @@
           "source": "https://www.lg.com/us/washers-dryers/lg-wt8400cw-top-load-washer",
           "sourceNote": "Manufacturer model specifications; no hands-on testing.",
           "availabilityNote": "Exact US model Amazon search, not a verified direct listing. Compare delivery route, authorized installation, old-appliance removal, return policy, exact model/serial, condition and current recalls separately."
+        },
+        {
+          "name": "LG WM1455HWA 2.4 cu ft Compact Front Load Washer",
+          "bestFor": "24-inch compact front load footprint",
+          "pros": [
+            "2.4cu ft and 24-inch width; manufacturer lists ENERGY STAR",
+            "Wi-Fi and model-specific stackable pair options"
+          ],
+          "cons": [
+            "US tub volume not UK dry clothing kg",
+            "Check actual door depth, approved stacking hardware, voltage and supply"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.lg.com/us/washers-dryers/lg-wm1455hwa-front-load-washer",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "us_identifier": "LG WM1455HWA 2.4 cu ft Compact Front Load Washer washing machine US"
+        },
+        {
+          "name": "GE GFW148SSMWW 2.4 cu ft Compact Front Load Washer",
+          "bestFor": "23.44-inch wide compact US front load model",
+          "pros": [
+            "2.4cu ft; listed 33.25H x23.4375W x25.625D inches",
+            "Manufacturer ENERGY STAR label and steam option"
+          ],
+          "cons": [
+            "Depth with door open listed 42.8125in, not exterior depth",
+            "Exact installation supply and pairing differ by model; no unapproved adapter"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.geappliances.com/appliance/GE-ENERGY-STAR-24-2-4-Cu-Ft-Front-Load-Washer-with-Steam-GFW148SSMWW",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "us_identifier": "GE GFW148SSMWW 2.4 cu ft Compact Front Load Washer washing machine US"
+        },
+        {
+          "name": "Bosch 500 Series WGB24600UC 2.4 cu ft Compact Washer",
+          "bestFor": "US compact washer with max1600rpm and Home Connect",
+          "pros": [
+            "2.4cu ft tub and 1600rpm rated maximum",
+            "Manufacturer Home Connect, SuperQuick and load-sensing options"
+          ],
+          "cons": [
+            "Check exact local electrical requirement and approved installation",
+            "US energy metrics and nominal tub volume not interchangeable with UK labels"
+          ],
+          "verdict": "Measure real installed space, clearance, door swing and local supply/drainage; confirm approved installation with a qualified installer. Compare official label metrics and programme-specific capacity, not guaranteed savings or noise.",
+          "source": "https://www.bosch-home.com/us/en/product/washers-and-dryers/compact-washers/compact-washers/WGB24600UC",
+          "sourceNote": "Exact regional manufacturer model; no independent cleaning, dry time, noise or reliability tests.",
+          "availabilityNote": "Exact Amazon regional model search only, not verified direct listing, price or stock. Confirm model suffix, warranty, delivery and installation with seller.",
+          "us_identifier": "Bosch 500 Series WGB24600UC 2.4 cu ft Compact Washer washing machine US"
         }
       ],
       "faqs": [
