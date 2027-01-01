@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2367,
+    "productCount": 2376,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -31255,10 +31255,10 @@
       "title": "Best Food Dehydrators for US Kitchens: Stackable vs Cabinet",
       "category": "Food Dehydrators",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US food dehydrators by tray material, batch capacity, stackable or cabinet design, temperature settings, timers and safe preservation requirements.",
+      "summary": "Compare US stackable and cabinet food dehydrators by usable tray area, actual tray material, airflow layout, temperature settings, timers and validated food preservation requirements.",
       "seoTitle": "Best Food Dehydrators US | Trays, Thermostat & Safety",
       "seoDescription": "Compare COSORI, NESCO and Excalibur food dehydrators. Choose tray material, capacity, controls and safe drying processes for your kitchen.",
       "introduction": "Compare the usable drying area and tray layout before selecting a dehydrator. A modular stackable model and a cabinet with sliding trays have different storage and cleaning routines. These US products are manufacturer-specification comparisons, not tests of drying evenness, noise, energy use or food safety. Correct food-specific preparation, drying and storage are essential; an appliance alone cannot guarantee preservation.",
@@ -31308,6 +31308,30 @@
           ],
           "reference": {
             "label": "USDA FSIS jerky temperature safety",
+            "url": "https://ask.fsis.usda.gov/article/Why-is-temperature-important-when-making-jerky"
+          }
+        },
+        {
+          "heading": "Stackable tray limits versus cabinet area and material",
+          "body": "NESCO FD-37 includes four 0.75 sq ft trays (3 sq ft nominal) with up to seven supported. FD-1040 includes four 1 sq ft trays and supports up to twenty. Compare the included rather than hypothetical expanded area, height, access and correct extra tray SKU. Hamilton Beach 32100 includes five drying trays and two different sheet types.",
+          "points": [
+            "Excalibur Select DH10SCSS13 and Performance DH10SSSS13 each list 16 sq ft and 10 trays, but Select uses chrome trays while Performance uses dishwasher-safe stainless steel and offers two programmed phases. LEM MightyBite 10-tray uses reinforced polypropylene, not stainless steel.",
+            "Food contact material, mesh spacing and cleaning instructions matter. NESCO FD-7SSD steel mesh trays are dishwasher-safe, but its plastic mesh/drip parts and housing have different instructions; consult the exact manual."
+          ],
+          "reference": {
+            "label": "NESCO FD-7SSD exact care instructions",
+            "url": "https://www.nesco.com/wp-content/uploads/2024/07/FD-7SSD-Series-CUG-2022.pdf#page=4"
+          }
+        },
+        {
+          "heading": "Temperature range and timer are controls, not a food safety guarantee",
+          "body": "Fixed-temperature FD-37 differs from FD-61 adjustable 95–160°F, Hamilton Beach 32100 adjustable 100–160°F, and Excalibur Performance 85–165°F. NESCO FD-16DZD supports individual time/temperature zones; Excalibur Performance supports two sequential phases. No timer or appliance dial proves that food reached a safe internal temperature.",
+          "points": [
+            "For meat jerky, USDA FSIS recommends heating meat to 160°F and poultry to 165°F before dehydration, using a food thermometer and a validated current method. Do not substitute a low-temperature drying setting or assume the appliance maximum establishes that internal temperature.",
+            "Use validated food-specific preparation, handling, drying and storage guidance. Check the actual manufacturer manual for required trays, ventilation and cleaning; timers do not guarantee finished dryness or shelf life."
+          ],
+          "reference": {
+            "label": "USDA FSIS jerky temperature guidance",
             "url": "https://ask.fsis.usda.gov/article/Why-is-temperature-important-when-making-jerky"
           }
         }
@@ -31384,6 +31408,159 @@
           "source": "https://excaliburdehydrator.com/collections/digital-dehydrators/products/excalibur-select-digital-dehydrator-6-tray",
           "sourceNote": "Official US Select six-tray model DH06SCSS13; not recalled Excalibur EZ DRY models. Check exact model/date and notices.",
           "availabilityNote": "Exact US model search on Amazon, not a verified direct listing. Confirm exact model and date/serial, US electrical supply, tray material, seller, current price, and manufacturer/regulator safety notices. No stock, performance or safe-storage duration claim."
+        },
+        {
+          "name": "NESCO FD-37 fixed temperature food dehydrator",
+          "us_identifier": "NESCO FD-37 fixed temperature food dehydrator US",
+          "bestFor": "Compact stackable fixed control",
+          "pros": [
+            "Four 13.5-inch trays, 0.75 sq ft each; expands to seven",
+            "Fixed 160°F manufacturer control and top powerhead"
+          ],
+          "cons": [
+            "No adjustable lower herb drying setting",
+            "Setting is not verified food internal temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-37-food-dehydrator-clear-cover/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-61 Snackmaster Encore food dehydrator",
+          "us_identifier": "NESCO FD-61 Snackmaster Encore food dehydrator US",
+          "bestFor": "Stackable variable temperature",
+          "pros": [
+            "95–160°F adjustable thermostat, 500W 120V",
+            "Four 13.5-inch trays, expands up to twelve"
+          ],
+          "cons": [
+            "Confirm exact bundle and supported accessory diameter",
+            "No digital timer claim or automatic safe preservation"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-61-snackmaster-encore-food-dehydrator/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-1040 Gardenmaster Digital Pro food dehydrator",
+          "us_identifier": "NESCO FD-1040 Gardenmaster Digital Pro food dehydrator US",
+          "bestFor": "Expandable larger harvest batches",
+          "pros": [
+            "Four 15.5-inch trays, 1 sq ft each, expands up to twenty",
+            "90–160°F digital range, 1000W"
+          ],
+          "cons": [
+            "Extra trays are separate purchase if not included",
+            "Actual drying time depends on loading and food; no energy savings promise"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/fd-1040-gardenmaster-digital-pro-food-dehydrator/",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-16DZD dual zone food dehydrator",
+          "us_identifier": "NESCO FD-16DZD dual zone food dehydrator US",
+          "bestFor": "Independent cabinet zones",
+          "pros": [
+            "16 steel mesh trays, independent zone controls, 95–160°F, 1–24h timer",
+            "Manual supports one or both zones with different settings"
+          ],
+          "cons": [
+            "Verify actual footprint and power 120V 1200W",
+            "Timer and separate zones do not eliminate food safety checks"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/16-tray-dual-zone-digital-dehydrator/",
+          "sourceNote": "Official US manufacturer product details; supporting documentation: https://www.nesco.com/wp-content/uploads/2025/08/FD-16DZD-Dehydrator_CUG-11-18-24.pdf#page=6.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "NESCO FD-7SSD stainless steel digital food dehydrator",
+          "us_identifier": "NESCO FD-7SSD stainless steel digital food dehydrator US",
+          "bestFor": "Seven tray cabinet with documented washing",
+          "pros": [
+            "Seven steel mesh trays, >900 sq in; 90–160°F and 1–24h",
+            "Steel mesh trays dishwasher-safe per manual; plastic mesh sheet and drip/fruit sheet"
+          ],
+          "cons": [
+            "Different cleaning instructions for plastic pieces and housing",
+            "No independent uniformity or drying-time ranking"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://www.nesco.com/product/7-tray-stainless-steel-digital-dehydrator/",
+          "sourceNote": "Official US manufacturer product details; supporting documentation: https://www.nesco.com/wp-content/uploads/2024/07/FD-7SSD-Series-CUG-2022.pdf#page=4.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Hamilton Beach 32100 food dehydrator",
+          "us_identifier": "Hamilton Beach 32100 food dehydrator US",
+          "bestFor": "Five tray stack with digital control",
+          "pros": [
+            "100–160°F, 48h timer with automatic shutoff, five stackable trays",
+            "Fine-mesh herb sheet and solid fruit-roll sheet; 11×13×10.5 inch body H/W/D"
+          ],
+          "cons": [
+            "Cannot select below 100°F; verify actual recipe requirements",
+            "Auto shutoff is not a safe-dryness guarantee"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://hamiltonbeach.com/food-dehydrator-32100",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "LEM MightyBite 10 tray food dehydrator",
+          "us_identifier": "LEM MightyBite 10 tray food dehydrator US",
+          "bestFor": "Large removable polypropylene tray cabinet",
+          "pros": [
+            "12 sq ft, ten reinforced polypropylene trays; 95–167°F, timer 30min–24h",
+            "19.1×14.17×16.1 inch L/W/H; trays and drip pan dishwasher-safe"
+          ],
+          "cons": [
+            "Not stainless steel tray material",
+            "Do not infer equivalent older model bundle or safe food temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://lemproducts.com/products/mightybite-10-tray-dehydrator.html",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Excalibur DH10SCSS13 Select 10 tray digital food dehydrator",
+          "us_identifier": "Excalibur DH10SCSS13 Select 10 tray digital food dehydrator US",
+          "bestFor": "Large rear fan cabinet with chrome trays",
+          "pros": [
+            "16 sq ft, ten chrome trays, rear fan and horizontal air path",
+            "85–165°F digital setting range"
+          ],
+          "cons": [
+            "Chrome trays distinct from stainless housing and stainless tray model",
+            "No guarantee of evenness, shelf stability or internal temperature"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://excaliburdehydrator.com/collections/digital-dehydrators/products/excalibur-select-digital-dehydrator-10-tray",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
+        },
+        {
+          "name": "Excalibur DH10SSSS13 Performance 10 tray digital food dehydrator",
+          "us_identifier": "Excalibur DH10SSSS13 Performance 10 tray digital food dehydrator US",
+          "bestFor": "Large stainless tray two-phase cabinet",
+          "pros": [
+            "16 sq ft, 10 dishwasher-safe stainless steel trays; 85–165°F range",
+            "Two time/temperature phases within one run"
+          ],
+          "cons": [
+            "Confirm actual footprint and included accessories",
+            "Two programmed phases do not establish safe drying or permission for unattended use"
+          ],
+          "verdict": "Choose actual usable tray area and supported temperature/time settings. Food safety depends on validated preparation and actual food temperature, not the dial or timer alone.",
+          "source": "https://excaliburdehydrator.com/collections/big-dehydrators/products/excalibur-performance-digital-dehydrator-10-tray",
+          "sourceNote": "Official US manufacturer product details.",
+          "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm included trays, model and compatible electrical supply."
         }
       ],
       "faqs": [
