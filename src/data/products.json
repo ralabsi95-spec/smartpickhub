@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 3208,
+    "productCount": 3217,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1961,7 +1961,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Choose a Thunderbolt hub for additional high-speed downstream ports, or a larger dock for a fixed desk with video, Ethernet and charging. Compare exact host, display and charging limits.",
+      "summary": "Compare ten US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2058,6 +2058,96 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: US manufacturer: https://us.caldigit.com/products/thunderbolt-4-element-hub; UK manufacturer: https://uk.caldigit.com/products/thunderbolt-4-element-hub; official support: https://www.caldigit.com/element-hub-support/.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "uk_identifier": "CalDigit Thunderbolt 4 Element Hub UK"
+        },
+        {
+          "name": "StarTech 199N-USBC-DOCK US / 199UE-USBC-DOCK UK",
+          "us_identifier": "StarTech 199N-USBC-DOCK US",
+          "bestFor": "Windows native MST multiple displays",
+          "pros": [
+            "Driverless native DP Alt/MST, up to2×4K60+1×4K30 depending host",
+            "100W, USB-A5Gbps and USB-C10Gbps, GbE"
+          ],
+          "cons": [
+            "Windows-only native MST; not independent Mac displays",
+            "Check host display bandwidth and power support"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/199n-usbc-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/199ue-usbc-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 199UE-USBC-DOCK UK"
+        },
+        {
+          "name": "StarTech 116N-USBC-DOCK US / 116U-USBC-DOCK UK",
+          "us_identifier": "StarTech 116N-USBC-DOCK US",
+          "bestFor": "Driver-based DisplayLink plus native display option",
+          "pros": [
+            "Two4K60 DisplayLink outputs; third HDMI4K30 native DP1.2 Alt under appropriate host",
+            "100W, GbE/WoL; maker lists Windows11 ARM and selected Ubuntu LTS"
+          ],
+          "cons": [
+            "DisplayLink driver and supported OS needed; graphics/privacy/IT policy may matter",
+            "Third native video requires supporting host and not universal laptops"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/116n-usbc-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/116u-usbc-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 116U-USBC-DOCK UK"
+        },
+        {
+          "name": "StarTech DK30C2DPEPRN US / DK30C2DPEPRUE UK",
+          "us_identifier": "StarTech DK30C2DPEPRN US",
+          "bestFor": "High-power hybrid DisplayLink desk dock",
+          "pros": [
+            "Up to140W conditional, DisplayLink HDMI/DP plus native USB-C video,2.5GbE",
+            "Maker lists specific compatible mounts SSPMSUDWM/DOCK-NUC-VESA-MOUNT/SSPMSVESA"
+          ],
+          "cons": [
+            "USB-A adapter only supports two displays; different host limits",
+            "Optional mount and exact charger/cable; not universal"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dk30c2dpeprn",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dk30c2dpeprue.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DK30C2DPEPRUE UK"
+        },
+        {
+          "name": "StarTech 227N-USB4-DOCK US / 227UE-USB4-DOCK UK",
+          "us_identifier": "StarTech 227N-USB4-DOCK US",
+          "bestFor": "USB4 native dock, front data and network",
+          "pros": [
+            "USB4 40Gbps host full Alt Mode/PD; up to two native monitors if supported",
+            "2.5GbE/WoL/PXE, front USB-C data, Kensington K/Nano/Noble slots"
+          ],
+          "cons": [
+            "Conditional host up to140W, no independent universal display support",
+            "WoL/PXE depend on host/OS/BIOS and network power state"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/227n-usb4-dock",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/227ue-usb4-dock.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 227UE-USB4-DOCK UK"
+        },
+        {
+          "name": "Plugable UD-3900 USB DisplayLink dock",
+          "us_identifier": "Plugable UD-3900 US",
+          "bestFor": "Two HDMI displays without laptop charging",
+          "pros": [
+            "USB-A/C 5Gbps host, two HDMI up to1920×1200@60",
+            "DisplayLink Windows/macOS/ChromeOS under supported conditions; regional adapter"
+          ],
+          "cons": [
+            "No host charging; separate laptop power required",
+            "Not a switchable charging-disable feature; supported driver required"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://plugable.com/products/ud-3900",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://plugable.com/products/ud-3900.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Plugable UD-3900 UK"
         }
       ],
       "buyingChecklist": [
@@ -2141,6 +2231,32 @@
           "reference": {
             "label": "Kensington SD5780T compatibility and specifications",
             "url": "https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5780t-thunderbolt-4-dual-4k-docking-station-with-96w-pd-winmac/"
+          }
+        },
+        {
+          "heading": "Native MST, USB4 and driver-based DisplayLink are different",
+          "body": "199 series requires Windows native MST; 227 USB4 needs compatible native Alt Mode, USB4/PD and host-supported display count. 116 and DK30C2DPEPR use DisplayLink for certain outputs and native video for others. UD-3900 is driver-based, two HDMI1920×1200 and no laptop charging.",
+          "points": [
+            "MacBook native display count depends on actual model and mode; DisplayLink requires supported driver, permissions and OS.",
+            "116 has specific Windows ARM and Ubuntu LTS support; no blanket Linux/ARM assertion.",
+            "USB-A adapter may reduce display capability and does not carry native Alt Mode."
+          ],
+          "reference": {
+            "label": "StarTech 116 exact manufacturer model",
+            "url": "https://www.startech.com/en-us/products/116n-usbc-dock"
+          }
+        },
+        {
+          "heading": "Front USB-C, mounting, lock slots and 2.5Gb Ethernet",
+          "body": "227 series lists front USB-C data, multiple security slot formats and 2.5GbE; WoL/PXE depend on actual host/OS/BIOS/network state. DK30C2DPEPR explicitly lists specific compatible VESA/under-desk mount IDs, not general bracket interchangeability.",
+          "points": [
+            "Confirm port direction (data or power), exact mount and supplied regional adapter.",
+            "Match Ethernet switch, cable and host; link speed not guaranteed throughput.",
+            "No assumed proprietary power button, replacement power supply or firmware support."
+          ],
+          "reference": {
+            "label": "StarTech 227 USB4 exact model",
+            "url": "https://www.startech.com/en-us/products/227n-usb4-dock"
           }
         }
       ],
@@ -63502,10 +63618,10 @@
       "title": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
       "category": "Computing & Accessories",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four compact USB-C multiport adapters with display output, Ethernet, data and pass-through charging. Distinguish USB-data hubs from video adapters and externally powered docks.",
+      "summary": "Compare eight portable USB-C multiport adapters by native host display support, direct plug and case fit, data/Ethernet, PD budget and video connector.",
       "seoTitle": "Portable USB-C Multiport Hubs US & UK: HDMI, Card Readers and Ethernet",
       "seoDescription": "Compare portable USB-C multiport hubs by HDMI mode, USB data, 2.5Gb Ethernet, SD reader, host support and pass-through power. Check exact laptop capabilities.",
       "introduction": "A portable USB-C multiport hub with video output is distinct from a data-only hub or a larger externally powered Thunderbolt desk dock. The connector shape alone does not establish display capability, charging, data speed or external monitor count. Choose the device by the exact host port, operating system, required ports and power budget. These four market-documented adapters are compared by manufacturer specifications, not independent benchmarking.",
@@ -63565,6 +63681,19 @@
           "reference": {
             "label": "Anker A8383 port specifications",
             "url": "https://www.anker.com/products/a8383"
+          }
+        },
+        {
+          "heading": "Portable adapters: MacBook, tablet and video connector choice",
+          "body": "DKT30CMHSDPD uses single direct-plug host and lists supported MacBook generations including M4/M5; verify exact case and port. DKT30ICHPD has flush tablet connection and conditional DP1.4 Alt Mode 4K60. 177B offers a single native HDMI, while INC004 offers HDMI/DP/VGA choices without promising independent outputs.",
+          "points": [
+            "Check exact host Alt Mode, number of native displays and physical fit.",
+            "PD input is not all available at host; adapter uses power.",
+            "USB-C data-only hosts need a suitable data hub or separately documented graphics adapter."
+          ],
+          "reference": {
+            "label": "StarTech DKT30ICHPD exact model",
+            "url": "https://www.startech.com/en-us/products/dkt30ichpd"
           }
         }
       ],
@@ -63640,6 +63769,78 @@
           "source": "https://support.satechi.com/hc/en-us/articles/39078821977115-Quick-Start-Guide-USB4-Multiport-w2-5G-Ethernet-ST-U4MGEM",
           "sourceNote": "Official exact model quick-start; Micro Center US https://www.microcenter.com/product/666010/satechi-usb-4-multiport-with-25g-ethernet and MegaMac UK https://www.megamac.co.uk/collections/last-chance-sale/products/satechi-usb-4-multiport-adapter-with-2-5g-ethernet-st-u4mgem exact part code. No speed, stock or availability guarantee.",
           "availabilityNote": "US and UK exact-model Amazon search only, not a verified direct listing. Confirm exact hardware revision, host compatibility, regional seller, supplied or compatible approved charger and support; no stock, price or measured speed claim."
+        },
+        {
+          "name": "StarTech DKT30CMHSDPD cableless MacBook USB-C adapter",
+          "us_identifier": "StarTech DKT30CMHSDPD US",
+          "bestFor": "Direct-plug travel adapter for listed MacBook generations",
+          "pros": [
+            "Retractable single-port host, 4K30 HDMI and 5Gbps data",
+            "SD/microSD, optional100W PD input/92W host peak"
+          ],
+          "cons": [
+            "Check port placement/case and exact generation listed",
+            "No native extra displays beyond host limits"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dkt30cmhsdpd",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dkt30cmhsdpd.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DKT30CMHSDPD UK"
+        },
+        {
+          "name": "StarTech DKT30ICHPD tablet USB-C adapter",
+          "us_identifier": "StarTech DKT30ICHPD US",
+          "bestFor": "Flush tablet adapter with external monitor selection",
+          "pros": [
+            "DP1.4 Alt Mode up to4K60 HDMI, 2 USB-A5Gbps",
+            "Shared PD/data USB-C,100W input/92W host peak"
+          ],
+          "cons": [
+            "Tablet must support protocol, display mode and fit with its case",
+            "Shared port and charger/cable limits; not universal iPad"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/dkt30ichpd",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/dkt30ichpd.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech DKT30ICHPD UK"
+        },
+        {
+          "name": "StarTech 177B-USBC-MULTIPORT USB-C travel adapter",
+          "us_identifier": "StarTech 177B-USBC-MULTIPORT US",
+          "bestFor": "One external display with 2.5GbE and 10Gbps data",
+          "pros": [
+            "Single HDMI4K60, two USB-A10Gbps and2.5GbE",
+            "Shared USB-C port data or up to140W PD passthrough, SD UHS-I"
+          ],
+          "cons": [
+            "Requires host Alt Mode and PD; not two monitors",
+            "Confirm actual charger/cable and OS"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.startech.com/en-us/products/177b-usbc-multiport",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.startech.com/en-gb/products/177b-usbc-multiport.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "StarTech 177B-USBC-MULTIPORT UK"
+        },
+        {
+          "name": "Belkin INC004 USB-C 11-in-1 multiport dock",
+          "us_identifier": "Belkin INC004 US",
+          "bestFor": "Choice of video connector and removable storage",
+          "pros": [
+            "HDMI/DP/VGA options, USB data5Gbps and SD/microSD",
+            "100W input less 15W hub reservation per manufacturer"
+          ],
+          "cons": [
+            "Distinct connector options not guaranteed simultaneous independent Mac displays",
+            "Verify host Alt Mode and power budget"
+          ],
+          "verdict": "Match exact host port data, native display and PD support, OS/driver, cable, regional supply and monitor mode. Shared bandwidth and charging are conditional; no guaranteed universal laptop, monitor, charging or wake compatibility.",
+          "source": "https://www.belkin.com/p/usb-c-11-in-1-multiport-dock/P-INC004.html",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.belkin.com/uk/p/usb-c-11-in-1-multiport-dock/P-INC004.html.",
+          "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price.",
+          "uk_identifier": "Belkin INC004 UK"
         }
       ],
       "faqs": [
