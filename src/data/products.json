@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1607,
+    "productCount": 1619,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -37637,7 +37637,7 @@
       "title": "Robot Lawn Mowers US: 1/8 to 1/2 Acre Wired Models",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare four residential boundary-wire robot mowers by actual grass acreage, local kit and service requirements.",
@@ -37699,6 +37699,18 @@
           "reference": {
             "label": "CPSC Husqvarna AWD recall",
             "url": "https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert"
+          }
+        },
+        {
+          "heading": "Considering a mower without perimeter cable?",
+          "body": "The four selections above require a perimeter wire. If you prefer virtual boundaries, compare the separate SmartPickHub US wire-free guide by vision, RTK or LiDAR, coverage and site conditions; do not assume GPS theft tracking means RTK navigation.",
+          "points": [
+            "Wired and wire-free designs each have installation limits. A mapped boundary does not substitute for safe physical separation.",
+            "See the related wire-free comparison."
+          ],
+          "reference": {
+            "label": "Husqvarna virtual boundary requirements",
+            "url": "https://www.husqvarna.com/us/learn-and-discover/epos/"
           }
         }
       ],
@@ -56163,6 +56175,330 @@
         {
           "question": "Can I reuse a US camera or charger in the UK?",
           "answer": "Do not assume compatibility. Verify exact camera pairing, approved UK mains adaptor and model-specific power requirements with the manufacturer."
+        }
+      ]
+    },
+    {
+      "slug": "wire-free-robot-lawn-mowers-us",
+      "title": "Wire-Free Robot Lawn Mowers US: Vision, RTK and LiDAR",
+      "category": "Home & DIY Tools",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare ten documented wire-free US robot mowers and two exact accessories by navigation method, useable area, terrain, boundary, grass, power and care.",
+      "seoTitle": "Best Wire-Free Robot Lawn Mowers US: RTK, Vision, LiDAR and AWD",
+      "seoDescription": "Compare Navimow, eufy, Husqvarna and Mammotion wire-free US robot mowers by navigation, actual grass area, slopes, boundaries, camera limits and accessories.",
+      "introduction": "A wire-free robot mower uses a mapped virtual boundary rather than an installed perimeter cable. It still has powered cutting equipment, and installation still needs safe physical boundaries, suitable conditions and the specific manufacturer instructions. Operate only during daylight in a clear area with no people, children, pets or wildlife, and never rely on sensors to make a shared area safe. This guide compares US manufacturer specifications, not independent mowing, navigation, traction or injury-prevention tests. For a perimeter cable installation, use our separate wired guide.",
+      "buyingChecklist": [
+        "Measure actual grass area, not lot size; compare mode-specific coverage and cut height, width and terrain limits.",
+        "Check RTK correction availability, local reference equipment, cloud service, sky view and network coverage, or clear visual edge and lighting conditions.",
+        "Check boundary slope separately from slope inside the work area, narrow passage, separate zones and approved dock position.",
+        "Keep people, children, pets and wildlife away; inspect clear lawn in daylight, avoid rain and never run at night or bypass protections.",
+        "Confirm exact regional kit, replacement blades, shelter, local service, account privacy and fees; no assumed cross-model accessories.",
+        "Look up current model and serial recall status before purchase and follow official remedies."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Wire-free versus perimeter cable, and what RTK means",
+          "body": "A perimeter cable defines a known installed boundary. RTK (real-time kinematic correction) improves satellite position estimates using a compatible reference or correction network. Navimow i105N/i110N use vision-assisted positioning; EPOS models have virtual mapping with supported correction equipment or connectivity. Vision-only eufy models instead interpret grass and other surfaces; Mammotion 1500 identifies LiDAR + vision and omits RTK hardware.",
+          "points": [
+            "Verify the site: tree canopy, buildings, lighting, network coverage and boundary type. No positioning method guarantees safe navigation in every yard.",
+            "Check local coverage/service terms before purchase; a reference station and charging station are different components. Keep all installation work within maker guidance."
+          ],
+          "reference": {
+            "label": "Husqvarna US EPOS requirements",
+            "url": "https://www.husqvarna.com/us/learn-and-discover/epos/"
+          }
+        },
+        {
+          "heading": "Capacity, slope and cut width are not interchangeable",
+          "body": "Measure actual grass. One quarter acre is about 10,890 sq ft. Husqvarna 410 iQ specifies 0.5 acre systematic versus 0.25 irregular; 420 iQ 1 versus 0.5 acre. 435 iQ AWD lists 1.3 versus 0.9 acres. The 410/420 list 45% internal slope but 15% at the boundary; 435 iQ AWD lists 70% and 50%. Percentage is rise divided by horizontal run; 45% is about 24 degrees.",
+          "points": [
+            "Do not extrapolate a headline slope to wet grass, steep edges, ponds or drops. Have an appropriate site assessment; use model-specific instructions. Manufacturer eufy support lists inconsistent angle/percentage values, so verify the actual version rather than treating them as equivalent.",
+            "eufy E15/E18/Gen2 share an 8-inch manufacturer cut width despite different area ratings; actual throughput depends on charging, layout and grass."
+          ],
+          "reference": {
+            "label": "Husqvarna 410 iQ exact capacity and boundary limits",
+            "url": "https://www.husqvarna.com/us/robotic-lawn-mowers/automower-410-iq/?article=970727401"
+          }
+        },
+        {
+          "heading": "Passage, multiple zones and edge conditions",
+          "body": "A large total area can contain tight corridors or disconnected grass sections. Check mower dimensions, maker limits, safe physical barriers, transport path and required charging access; the app can define mowing zones and stay-out regions but cannot make hazardous passages safe. Vision-based edge mowing leaves limitations near raised walls or steps.",
+          "points": [
+            "Do not route across traffic, public walkways, steps or hazardous edges. Choose a different method or manually maintained area if safe operation is uncertain.",
+            "Compare the exact lawn grass and cutting-height needs, including dense or overlong grass. eufy support recommends separate trimming in some edge conditions; no perfect edge-to-edge claim."
+          ],
+          "reference": {
+            "label": "eufy edge limitations",
+            "url": "https://service.eufy.com/article-description/What-should-I-do-if-my-Robot-Lawn-Mower-E15-E18-or-E15Gen2-misses-cutting-the-edges-of-the-lawn"
+          }
+        },
+        {
+          "heading": "App scheduling, rain, GPS anti-theft and privacy",
+          "body": "A GPS location feature does not automatically mean the mower uses RTK for navigation. Husqvarna 420 iQ lists GPS tracking, geofence and alarm; eufy E15/E18 describe return when rain is detected. These are convenience features, not preventive guarantees. Weather resistance is not permission to mow in hazardous conditions.",
+          "points": [
+            "Schedule daylight only with the lawn cleared and supervised. No schedule should run while people or animals are present.",
+            "Review current connectivity, app support, account and camera permissions and theft features. Never treat GPS tracking as security or guaranteed recovery."
+          ],
+          "reference": {
+            "label": "Husqvarna 420 iQ documented features",
+            "url": "https://www.husqvarna.com/us/robotic-lawn-mowers/automower-420-iq/?article=970727501"
+          }
+        },
+        {
+          "heading": "Safety and recall checks",
+          "body": "Robot mowers have sharp moving parts. Manufacturer instructions require keeping children and pets away and clearing debris before work. No sensor, obstacle avoidance feature or vision mode makes running near people, pets or wildlife acceptable. CPSC recalled earlier Husqvarna 435X AWD and 535 AWD, which are not listed here; the 435 iQ AWD is a different article. STIHL docking station recall is distinct.",
+          "points": [
+            "Stop and follow official instructions if a model/serial is affected; check current CPSC and manufacturer notices. No guarantee of recall-free status.",
+            "Keep hands away from moving or powered equipment; follow approved service and replacement directions. Never defeat lift, tilt or other protective features."
+          ],
+          "reference": {
+            "label": "Navimow manufacturer user manual and safety warnings",
+            "url": "https://api5-h5-app-fra.ninebot.com/navimow/pdf/Navimow_i-series_User_Manual_EN.pdf"
+          }
+        },
+        {
+          "heading": "Complete local kit, consumables and shelter",
+          "body": "A charging station, RTK reference station and garage are distinct. Verify exact pack: Husqvarna 410 iQ lists an included EPOS reference unit; Mammotion 1500/1500H omit local RTK equipment. Segway Garage S is a named compatible shelter for i1/i2 AWD, while replacement Blade Assembly Plus is a named original accessory for listed series.",
+          "points": [
+            "Compare current total cost including approved chargers/reference, shelter, blades, connectivity and service. We did not verify current offer price, fulfillment or direct ASIN.",
+            "For recall detail: https://www.cpsc.gov/Recalls/2022/Husqvarna-Recalls-All-Wheel-Drive-Robotic-Lawnmowers-Due-to-Fire-Hazard-Recall-Alert; STIHL docking station recall: https://www.cpsc.gov/Recalls/2023/STIHL-Incorporated-Recalls-Docking-Stations-Sold-with-STIHL-iMOW-Robotic-Lawn-Mowers-Due-to-Fire-Hazard; CPSC lawn and garden safety: https://www.cpsc.gov/content/lawn-and-garden-safety-tips-cpsc-urges-care-with-springtime-chores."
+          ],
+          "reference": {
+            "label": "Segway Navimow Garage S fit list",
+            "url": "https://navimow.segway.com/products/garage-s-for-navimow-i-series/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Segway Navimow i105 Robotic Lawn Mower",
+          "bestFor": "Small nominal 1/8-acre lawn where navigation coverage is suitable",
+          "us_identifier": "Segway Navimow i105 Robotic Lawn Mower i105N",
+          "pros": [
+            "US N model in manufacturer manual, visual-assisted positioning and RTK",
+            "App mapping and documented compact lawn rating"
+          ],
+          "cons": [
+            "Check satellite/antenna or network RTK availability and account terms at the site",
+            "Not intended for all slopes, edge geometry or grass; no obstacle safety guarantee"
+          ],
+          "verdict": "Compare when the actual lawn is compact and legitimate correction coverage can be assessed.",
+          "source": "https://navimow.segway.com/collections/robot-lawn-mower/products/navimow-i105",
+          "sourceNote": "Exact US model/accessory i105N; manufacturer specifications, not independent field or safety tests. https://api5-h5-app-fra.ninebot.com/navimow/pdf/Navimow_i-series_User_Manual_EN.pdf",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Segway Navimow i110 Robotic Lawn Mower",
+          "bestFor": "Nominal 1/4-acre lawn needing larger i-series capacity",
+          "us_identifier": "Segway Navimow i110 Robotic Lawn Mower i110N",
+          "pros": [
+            "US N model documented at 1/4 acre versus i105N 1/8 acre",
+            "Manufacturer comparison states local/remote app options and larger battery"
+          ],
+          "cons": [
+            "RTK coverage and precise regional pack must be verified",
+            "Do not rely on nominal acreage for an obstacle-dense or wet lawn"
+          ],
+          "verdict": "Compare with i105N if measured grass area is larger; check local installation conditions.",
+          "source": "https://navimow.segway.com/collections/robot-lawn-mower/products/navimow-i105",
+          "sourceNote": "Exact US model/accessory i110N; manufacturer specifications, not independent field or safety tests. https://api5-h5-app-fra.ninebot.com/navimow/pdf/Navimow_i-series_User_Manual_EN.pdf",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "eufy E15 Vision Robot Lawn Mower",
+          "bestFor": "Nominal 800 m² (about 0.2 acre) vision-only navigation",
+          "us_identifier": "eufy E15 Vision Robot Lawn Mower T28801A1",
+          "pros": [
+            "Maker documents optical navigation without perimeter wire or RTK station",
+            "8-inch cut width and 1–3-inch cut height as documented in model comparison"
+          ],
+          "cons": [
+            "Requires identifiable lawn edges, suitable light and grass type; no universal edge coverage",
+            "Obstacle recognition is not safety protection for children or pets"
+          ],
+          "verdict": "Compare when a clear grass boundary suits vision navigation.",
+          "source": "https://www.eufy.com/products/t28801a1",
+          "sourceNote": "Exact US model/accessory T28801A1; manufacturer specifications, not independent field or safety tests. https://service.eufy.com/article-description/The-Differences-Between-the-E15-E18-and-E15Gen2-Robot-Lawn-Mowers",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "eufy E15 Gen 2 Robot Lawn Mower",
+          "bestFor": "Nominal 1000 m² (about 0.25 acre) vision model with supported integration",
+          "us_identifier": "eufy E15 Gen 2 Robot Lawn Mower T280L1A1",
+          "pros": [
+            "Manufacturer documents no perimeter wire or RTK station; wider rated area than original E15",
+            "Model comparison distinguishes optional compatible security integration"
+          ],
+          "cons": [
+            "Do not rely on camera pause/resume or automatic detection for safety",
+            "Check separate camera/service terms, exact pack and local edge/lighting conditions"
+          ],
+          "verdict": "Compare the Gen 2 specifically rather than assuming original E15 specifications.",
+          "source": "https://us.eufy.com/products/t280l1a1",
+          "sourceNote": "Exact US model/accessory T280L1A1; manufacturer specifications, not independent field or safety tests. https://service.eufy.com/article-description/The-Differences-Between-the-E15-E18-and-E15Gen2-Robot-Lawn-Mowers",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "eufy E18 Vision Robot Lawn Mower",
+          "bestFor": "Nominal 1200 m² (about 0.3 acre) vision-only lawn",
+          "us_identifier": "eufy E18 Vision Robot Lawn Mower T28011A1",
+          "pros": [
+            "Larger rated area than E15 with the same documented 8-inch cut width",
+            "Maker describes automatic rain/low-light return and GPS tracking"
+          ],
+          "cons": [
+            "Cut width alone does not predict time or upkeep; some raised edges require separate trimming",
+            "No rain or detection safety guarantee; verify local grass and lighting conditions"
+          ],
+          "verdict": "Compare if a larger compatible lawn has clear visual boundaries.",
+          "source": "https://www.eufy.com/products/t28011a1",
+          "sourceNote": "Exact US model/accessory T28011A1; manufacturer specifications, not independent field or safety tests. https://service.eufy.com/article-description/The-Differences-Between-the-E15-E18-and-E15Gen2-Robot-Lawn-Mowers",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Husqvarna Automower 410 iQ",
+          "bestFor": "Virtual-boundary 0.5-acre systematic or 0.25-acre irregular-mode rating",
+          "us_identifier": "Husqvarna Automower 410 iQ 970727401",
+          "pros": [
+            "EPOS reference station included in exact US pack",
+            "Manufacturer specifies up to 45% internal slope and 15% at boundary; 1–4-inch cut height"
+          ],
+          "cons": [
+            "Coverage depends on mode, site and positioning; lower boundary slope limit is material",
+            "Check local correction service, connectivity, physical restrictions and exact support"
+          ],
+          "verdict": "Compare if a documented virtual boundary and matched mowing mode fit the property.",
+          "source": "https://www.husqvarna.com/us/robotic-lawn-mowers/automower-410-iq/?article=970727401",
+          "sourceNote": "Exact US model/accessory 970727401; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Husqvarna Automower 420 iQ",
+          "bestFor": "Virtual-boundary 1-acre systematic or 0.5-acre irregular-mode rating",
+          "us_identifier": "Husqvarna Automower 420 iQ 970727501",
+          "pros": [
+            "US exact article, 9.4-inch cutting width, 1–4-inch cutting height",
+            "EPOS virtual or physical boundary options and manufacturer 45%/15% internal/boundary limits"
+          ],
+          "cons": [
+            "Acreage estimate depends on systematic versus irregular pattern",
+            "Confirm included installation hardware from exact article because the generic product text references a different model"
+          ],
+          "verdict": "Compare by actual lawn geometry and mowing mode, not headline acreage alone.",
+          "source": "https://www.husqvarna.com/us/robotic-lawn-mowers/automower-420-iq/?article=970727501",
+          "sourceNote": "Exact US model/accessory 970727501; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Husqvarna Automower 435 iQ AWD",
+          "bestFor": "Larger or uneven eligible lawns needing AWD and virtual boundaries",
+          "us_identifier": "Husqvarna Automower 435 iQ AWD 970745205",
+          "pros": [
+            "Manufacturer documents 1.3-acre systematic or 0.9-acre irregular-mode rating",
+            "Internal slope limit 70%, boundary limit 50%; articulated AWD"
+          ],
+          "cons": [
+            "Do not treat slope ratings as permission to mow wet grass, near drops, or an unsuitable boundary",
+            "Distinct from recalled 435X AWD; verify exact article/serial and current official notices"
+          ],
+          "verdict": "Compare only after a safe manufacturer-approved site assessment.",
+          "source": "https://www.husqvarna.com/us/robotic-lawn-mowers/automower-435-iq-awd/?article=970745205",
+          "sourceNote": "Exact US model/accessory 970745205; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Mammotion LUBA 3 AWD 1500 Standard",
+          "bestFor": "Nominal 0.37-acre LiDAR plus vision model for appropriate terrain",
+          "us_identifier": "Mammotion LUBA 3 AWD 1500 Standard LUBA 3 AWD 1500",
+          "pros": [
+            "Standard version listed 1.0–2.7-inch cut height; AWD",
+            "Maker specifies 1500 variant LiDAR + vision and no local RTK equipment included"
+          ],
+          "cons": [
+            "Do not assume larger LUBA 3 variants share navigation pack or correction features",
+            "Check actual slope limits, safe boundary, service and supported grass height; no overnight operation"
+          ],
+          "verdict": "Compare exact standard 1500 rather than high-cut or larger variants.",
+          "source": "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower",
+          "sourceNote": "Exact US model/accessory LUBA 3 AWD 1500; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Mammotion LUBA 3 AWD 3000 Standard",
+          "bestFor": "Nominal 0.75-acre AWD with multi-sensor navigation",
+          "us_identifier": "Mammotion LUBA 3 AWD 3000 Standard LUBA 3 AWD 3000",
+          "pros": [
+            "Standard 3000 version documented 0.75-acre rating and 1.0–2.7-inch cut height",
+            "Manufacturer describes LiDAR, network RTK and dual-camera vision for larger series"
+          ],
+          "cons": [
+            "Correction/network availability and exact included RTK pack must be checked",
+            "Manufacturer slope claims are conditional, not permission for hazardous areas or night work"
+          ],
+          "verdict": "Compare if the property suits the exact standard model and installation can be safely verified.",
+          "source": "https://us.mammotion.com/products/luba-3-awd-robot-lawn-mower?variant=50985073410346",
+          "sourceNote": "Exact US model/accessory LUBA 3 AWD 3000; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Segway Navimow Garage S",
+          "bestFor": "Shelter for a maker-listed i-series charging station",
+          "us_identifier": "Segway Navimow Garage S Garage S i1 i2 AWD",
+          "pros": [
+            "Exact US manufacturer Garage S lists i1 and i2 AWD compatibility",
+            "Named shelter protects compatible dock from weather exposure"
+          ],
+          "cons": [
+            "Not universal across X or other series; no safety or charging guarantee",
+            "Must not obstruct ventilation, access, manual clearances or charging station"
+          ],
+          "verdict": "Choose only for the manufacturer-confirmed existing mower and dock.",
+          "source": "https://navimow.segway.com/products/garage-s-for-navimow-i-series/",
+          "sourceNote": "Exact US model/accessory Garage S i1 i2 AWD; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        },
+        {
+          "name": "Segway Navimow Blade Assembly Plus",
+          "bestFor": "Manufacturer-approved replacement blades for supported models",
+          "us_identifier": "Segway Navimow Blade Assembly Plus Blade Assembly Plus",
+          "pros": [
+            "US accessory page lists i1, i2 and other compatible series",
+            "Named genuine accessory rather than generic cutting attachment"
+          ],
+          "cons": [
+            "Verify precise version and pack; follow manufacturer replacement/service guidance only",
+            "Do not use altered blades or bypass protections; power down and keep children away"
+          ],
+          "verdict": "Choose only a verified compatible original blade assembly.",
+          "source": "https://navimow.segway.com/products/blade-assembly-plus?_pos=1&_sid=082258086&_ss=r",
+          "sourceNote": "Exact US model/accessory Blade Assembly Plus; manufacturer specifications, not independent field or safety tests.",
+          "availabilityNote": "Exact US Amazon model or accessory search, not verified direct listing. Confirm current local pack, approved charging equipment, service and recall status. Keep people, children, pets and wildlife out of the work area; never defeat protections or operate at night."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a GPS robot mower always RTK?",
+          "answer": "No. GPS can be used for location tracking or navigation. RTK requires a compatible correction source, which may be a local reference station or available network. Vision-only models use a different method."
+        },
+        {
+          "question": "Can I use a robot mower around pets and children?",
+          "answer": "No. Keep people, children, pets and wildlife away, clear the site and operate in daylight. Object detection does not make an occupied area safe."
+        },
+        {
+          "question": "Does a 1-acre mower cover every 1-acre property?",
+          "answer": "No. Measure actual grass and check mowing mode, slopes, passages and charging. For example 420 iQ is nominally 1 acre systematic but 0.5 acre irregular."
+        },
+        {
+          "question": "Is the slope rating the same at the boundary?",
+          "answer": "No. Some models have materially lower boundary limits. Check exact regional manual and actual terrain; never use a headline maximum as permission to work near unsafe edges."
+        },
+        {
+          "question": "Can any blade or garage fit a wire-free mower?",
+          "answer": "No. Verify exact maker, model and compatible accessory. Garage S is listed for certain Navimow series, not every robot mower. Use original approved cutting components."
         }
       ]
     }
