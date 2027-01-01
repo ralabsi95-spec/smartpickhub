@@ -7,7 +7,9 @@ const PROJECTS = ['smartpickhub', 'smartpickhub-preview'];
 // Keep the explicit observed exception, not a caller-supplied hostname or guessed alias.
 // Keep new editorial branch aliases at most 27 characters to avoid this edge case.
 const OBSERVED_ALIASES = new Map([
-  ['editorial/portable-monitors-ready', 'editorial-portable-monitors']
+  ['editorial/portable-monitors-ready', 'editorial-portable-monitors'],
+  // Exact alias shown by both Cloudflare Pages PR #220 bot deployments.
+  ['editorial/office-tools-discovery', 'editorial-office-tools-disco']
 ]);
 
 export function previewUrls(branch, sha) {

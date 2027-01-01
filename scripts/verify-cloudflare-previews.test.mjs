@@ -47,3 +47,16 @@ test('observed long-branch alias uses fixed approved hosts and still requires fu
   const staleMarker=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async()=>marker(stale,full)});
   assert.equal(staleMarker.verified,false);
 });
+
+
+test('PR 220 observed alias verifies exact original branch and both full hashes', async()=>{
+  const full='editorial/office-tools-discovery';
+  const urls=previewUrls(full,sha).map(x=>x.url.href);
+  assert.deepEqual(urls,['https://editorial-office-tools-disco.smartpickhub.pages.dev/deployment.json','https://editorial-office-tools-disco.smartpickhub-preview.pages.dev/deployment.json']);
+  const good=await verifyPreviews({branch:full,sha,delay:noop,fetcher:async()=>marker(sha,full)});
+  assert.equal(good.verified,true);
+  const wrongBranch=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async()=>marker(sha,'editorial-office-tools-disco')});
+  assert.equal(wrongBranch.verified,false);
+  const wrongSha=await verifyPreviews({branch:full,sha,delay:noop,attempts:1,fetcher:async url=>marker(url.hostname.includes('smartpickhub-preview')?stale:sha,full)});
+  assert.equal(wrongSha.verified,false);
+});
