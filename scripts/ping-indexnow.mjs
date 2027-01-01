@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
+import { selectEligibleUrls } from './select-indexnow-delta.mjs';
 
 const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.net';
 const apiKey = process.env.INDEXNOW_KEY ?? 'smartpickhub-20261119-7f3c9a2d4b6e8a1c';
@@ -148,6 +149,16 @@ for (let attempt = 1; attempt <= attempts; attempt++) {
     console.log(`IndexNow waiting for production ${reason}`);
     await new Promise(resolve => setTimeout(resolve, 10_000));
   }
+}
+
+// Verify the complete live release, then notify only actual material changes.
+let delta;
+try {
+  delta = JSON.parse(await fs.readFile(process.env.INDEXNOW_DELTA_FILE ?? '', 'utf8'));
+  pageUrls = selectEligibleUrls(pageUrls, delta, expectedDeploymentSha);
+  if (!pageUrls.length) skip('verified production, no material changed eligible URLs in the release delta.');
+} catch (error) {
+  throw new Error('Missing or invalid release delta: ' + error.message);
 }
 
 // Never replay a POST, including redirects or an ambiguous transport failure.

@@ -58,8 +58,15 @@ jobs:
           echo "Cloudflare did not serve the tested commit within 10 minutes."
           exit 1
 
+      - name: Identify material changed URLs from exact tested release and its first parent
+        run: node scripts/select-indexnow-delta.mjs
+        env:
+          EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
+          INDEXNOW_DELTA_FILE: /tmp/smartpickhub-indexnow-delta.json
+
       - name: Notify IndexNow after live robots, sitemap and key checks
         run: npm run indexnow
         env:
           PUBLIC_SITE_URL: https://smartpickhub.net
           EXPECTED_DEPLOYMENT_SHA: ${{ github.event.workflow_run.head_sha }}
+          INDEXNOW_DELTA_FILE: /tmp/smartpickhub-indexnow-delta.json

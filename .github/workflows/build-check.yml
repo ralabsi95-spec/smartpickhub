@@ -47,12 +47,19 @@ jobs:
       - name: Test product intake dry-run end-to-end in isolated workspace
         run: npm run import:integration-test
       - name: Test production and preview verification without external submissions
-        run: node --test scripts/ping-indexnow.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs
+        run: node --test scripts/ping-indexnow.test.mjs scripts/select-indexnow-delta.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs
       - name: Test editorial delta safeguard
         run: node --test scripts/editorial-quality-preflight.test.mjs
       - name: Review objective defects in new or changed model cards
         if: github.event_name == 'pull_request' || github.event_name == 'push'
         run: node scripts/editorial-quality-preflight.mjs --base-ref "$EDITORIAL_BASE"
+        env:
+          EDITORIAL_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      - name: Test keyword evidence guard
+        run: python3 scripts/keyword-evidence-preflight.py --self-test
+      - name: Verify URL evidence for newly accepted or changed keyword rows
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: python3 scripts/keyword-evidence-preflight.py --base-ref "$EDITORIAL_BASE"
         env:
           EDITORIAL_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
       - name: Validate catalogue and affiliate destinations
