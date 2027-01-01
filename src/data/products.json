@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1860,
+    "productCount": 1865,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -1862,6 +1862,96 @@
           "verdict": "A highly portable option for users who want a small drive for travel. Confirm the host's USB speed and keep the sleeve fitted when relying on its stated environmental protection.",
           "source": "https://www.kingston.com/datasheets/SXS2000_en.pdf",
           "sourceNote": "Kingston's official XS2000 datasheet lists USB 3.2 Gen 2x2, up to 2,000MB/s, 28.9g weight, capacities to 4TB and IP55 with the rubber sleeve."
+        },
+        {
+          "name": "Samsung T7 Shield Portable SSD 4TB Black",
+          "bestFor": "4TB capacity and rugged travel storage on a 10Gbps USB host",
+          "uk_identifier": "Samsung T7 Shield 4TB MU-PE4T0S/EU",
+          "us_identifier": "Samsung T7 Shield 4TB MU-PE4T0S/AM",
+          "pros": [
+            "USB 3.2 Gen 2 and documented up to 1050/1000MB/s sequential read/write",
+            "4TB capacity and documented IP65 manufacturer test conditions"
+          ],
+          "cons": [
+            "Not a 20Gbps or USB4 drive; IP65 is not waterproof immersion",
+            "Verify exact regional support and keep separate backup"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.samsung.com/uk/memory-storage/portable-ssd/t7-shield-4tb-black-external-storage-nvme-1050-mbs-mu-pe4t0s-eu/",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.samsung.com/us/memory-storage/portable-ssd/portable-ssd-t7-shield-usb-3-2-4tb-black-sku-mu-pe4t0s-am/. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme PRO USB4 Portable SSD 2TB",
+          "bestFor": "A 40Gbps USB4 host for fast portable working storage",
+          "uk_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-2T00-G25",
+          "us_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-2T00-G25",
+          "pros": [
+            "Documented 2TB USB4 Gen 3x2, up to 3800/3700MB/s sequential maxima",
+            "Support for Thunderbolt 4 and older USB modes according to maker"
+          ],
+          "cons": [
+            "Different model from older SDSSDE81 20Gbps PRO; exact firmware/support matters",
+            "Actual sustained speed depends on workload, temperature and host"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme PRO USB4 Portable SSD 4TB",
+          "bestFor": "A 40Gbps USB4 host with larger project storage needs",
+          "uk_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-4T00-G25",
+          "us_identifier": "SanDisk Extreme PRO USB4 SDSSDE82-4T00-G25",
+          "pros": [
+            "Documented 4TB variant in UK and US manufacturer model list",
+            "USB4 40Gbps drive class and stated 5-year limited warranty"
+          ],
+          "cons": [
+            "Capacity and headline speeds do not guarantee sustained writes",
+            "Verify exact model firmware/support and maintain independent copy"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd?sku=SDSSDE82-4T00-G25",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/sandisk-extreme-pro-usb-4-portable-ssd?sku=SDSSDE82-4T00-G25. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "SanDisk Extreme Portable SSD 8TB Black",
+          "bestFor": "Higher-capacity portable storage on 10Gbps class USB",
+          "uk_identifier": "SanDisk Extreme Portable SSD SDSSDE61-8T00-G25",
+          "us_identifier": "SanDisk Extreme Portable SSD SDSSDE61-8T00-G25",
+          "pros": [
+            "Manufacturer UK/US model list identifies 8TB variant",
+            "Documented 1050/1000MB/s class read/write and IP65 test conditions"
+          ],
+          "cons": [
+            "Not Extreme PRO USB4 and not an assurance of sustained speed",
+            "Historic firmware issues affected specific Extreme families: verify serial, firmware, current warranty and keep independent backup; never trust a single drive"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.sandisk.com/en-gb/products/ssd/external-ssd/portable-ssd-sandisk-extreme-usb-3-2?sku=SDSSDE61-8T00-G25",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.sandisk.com/products/ssd/external-ssd/portable-ssd-sandisk-extreme-usb-3-2?sku=SDSSDE61-8T00-G25. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
+        },
+        {
+          "name": "Kingston IronKey Vault Privacy 80 encrypted SSD 1920GB",
+          "bestFor": "Portable hardware-encrypted storage with device touchscreen",
+          "uk_identifier": "Kingston IronKey IKVP80ES/1920G 1920GB encrypted SSD",
+          "us_identifier": "Kingston IronKey IKVP80ES/1920G 1920GB encrypted SSD",
+          "pros": [
+            "Exact 1920GB part number in manufacturer datasheet and UK/US family documentation",
+            "On-device touch-screen unlock and maker-documented XTS-AES 256-bit encryption"
+          ],
+          "cons": [
+            "Up to 250MB/s read/write is slower than high-speed editing SSDs",
+            "Not fingerprint authentication; keep a secure independent backup and recovery plan, check policy requirements"
+          ],
+          "verdict": "Match the exact capacity, interface, host and backup workflow; use a second independent copy for important data.",
+          "source": "https://www.kingston.com/unitedkingdom/en/ssd/ironkey-vp80es-encrypted-external-ssd",
+          "sourceNote": "UK manufacturer model and separately documented US manufacturer model: https://www.kingston.com/en/ssd/ironkey-vp80es-encrypted-external-ssd. Manufacturer sequential maxima under stated test conditions, no hands-on claims.",
+          "availabilityNote": "Exact model Amazon search for each marketplace, not verified direct listing, stock or price. Check exact capacity, regional warranty and manufacturer support."
         }
       ],
       "buyingChecklist": [
@@ -1883,7 +1973,7 @@
         }
       ],
       "seoDescription": "Compare portable SSDs by capacity, USB or Thunderbolt interface, host compatibility, durability and security. Check real device support before choosing external storage.",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -1944,6 +2034,30 @@
           "reference": {
             "label": "Micron announcement on Crucial consumer business",
             "url": "https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx"
+          }
+        },
+        {
+          "heading": "10Gbps, 20Gbps or USB4: match your actual host port",
+          "body": "Samsung T7 Shield 4TB is a 10Gbps USB 3.2 Gen 2 model; the earlier SanDisk Extreme PRO SDSSDE81 generation is a different 20Gbps model from the newer SDSSDE82 USB4 40Gbps generation. The maker lists SDSSDE82 in 2TB and 4TB, with sequential maxima up to 3800/3700MB/s. Actual performance depends on host, cable, thermals and sustained workload; a USB-C connector alone does not establish bandwidth.",
+          "points": [
+            "Check SSD capacity, protocol and actual port compatibility. 8TB SDSSDE61 is a separate 10Gbps-class Extreme Portable model, not USB4.",
+            "For video and photos, leave working free space and keep an independent copy. Verify exact model/serial, manufacturer support and firmware; no general family reliability claim."
+          ],
+          "reference": {
+            "label": "SanDisk USB4 exact technical sheet",
+            "url": "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/portable-drives/extreme-pro-usb-4-portable-ssd/data-sheet-sandisk-extreme-pro-usb-4-portable-ssd.pdf"
+          }
+        },
+        {
+          "heading": "Rugged, encrypted or faster editing drive?",
+          "body": "T7 Shield and Extreme Portable have documented IP65 test conditions; this is not immersion-proof or a guarantee against physical damage. Kingston IronKey Vault Privacy 80 uses on-device touchscreen authentication and manufacturer-described hardware encryption, with 1920GB variant and up to 250MB/s speeds. The capacity is 1920GB, not exactly 2TB. A password-protected drive, hardware encryption and fingerprint authentication are different features.",
+          "points": [
+            "Compare supported unlock method, host/operating system fit, security policy requirements and recovery procedures. A touchscreen is not a fingerprint sensor.",
+            "Verify mobile device and console storage support before purchase; USB connection alone does not establish support for running current-generation console games or recording camera footage."
+          ],
+          "reference": {
+            "label": "Kingston IronKey exact datasheet",
+            "url": "https://www.kingston.com/datasheets/ikvp80es_en.pdf"
           }
         }
       ]
