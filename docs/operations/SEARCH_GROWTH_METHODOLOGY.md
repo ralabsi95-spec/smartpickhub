@@ -102,5 +102,8 @@ Owner clip https://www.facebook.com/reel/1202038619358211 suggests refresh, sear
 
 Owner clip https://www.facebook.com/reel/1649525077175291 shows Search Console experimental AI-powered report configuration. Official https://developers.google.com/search/blog/2025/12/ai-powered-configuration and https://support.google.com/webmasters/answer/17011165 explain natural language config of filters/metrics, not new metrics or ranking boost. SmartPickHub already uses free direct GSC/OpenSEO query/page filters; keep the actual filters and sample sizes explicit, commercial buyer intent rather than local services. Do not double count missing/anonymized data. No new paid feature, no setting changes.
 
+## 2027-01-01 evidence-led growth experiment
+
+See [Search growth experiment](SEARCH_GROWTH_EXPERIMENT_2027-01-01.md) for latest AI performance evidence, community research constraints, pilot decision summaries and measured evaluation.
 ## Strengthened editorial release gate — owner concern, 1 January 2027
 Apply [the domain-quality safeguard](DOMAIN_QUALITY_SAFEGUARD_2027-01-01.md) before merging every batch. Technical validation alone is not editorial approval. Do not expand the number of routes solely to meet an inventory or production quota.

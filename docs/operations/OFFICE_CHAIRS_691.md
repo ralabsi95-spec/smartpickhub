@@ -1,0 +1,3 @@
+# Cohort 691 — Office chair adjustment decisions and recall context
+
+Seven new documented regional models (three dual, four UK). 1 prior held UK phrase now supported by actual independent lumbar height vs depth; tension and pressure are deliberately distinguished and replaceable lumbar, quiet casters, price and fire certification remain held. Branch standard CPSC recall exact purchase hold handled by central safety policy already on earlier staged branch heads; no data/affiliate ID deletion or blanket recall of Pro. Existing Mirra2 optional configuration. No health, fit or safety guarantee, direct listing/stock/price not asserted.

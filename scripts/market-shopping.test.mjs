@@ -64,3 +64,11 @@ for (const g of all) {
   const selected = getMarketShoppingChoices(g, all);
   assert.ok(selected.every(c => c.productName !== held.name), 'held product never selected in quick actions');
 }
+
+import { getDecisionBrief, decisionBriefSlugs } from '../src/data/decision-briefs.mjs';
+for(const slug of decisionBriefSlugs){
+  const guide=bySlug(slug);assert.ok(guide, slug);
+  const choices=getDecisionBrief(guide);
+  assert.ok(choices.length>=2 && choices.length<=3, slug);
+  for(const choice of choices){assert.ok(guide.products.some(p=>p.name===choice.model&&p.source===choice.source),slug);assert.ok(choice.source.startsWith('https://'));assert.equal(productSafetyHold({name:choice.model}),null);}
+}
