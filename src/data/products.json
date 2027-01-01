@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2393,
+    "productCount": 2398,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -38690,7 +38690,7 @@
       "title": "Best Smart Garage Door Controllers US: Retrofit Compatibility and App Choices",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "editorialStatus": "Approved for publication",
       "publicationStatus": "published",
       "summary": "Compare six US retrofit controllers by exact opener compatibility, sensor arrangement, single or multi-door support and smart platform needs.",
@@ -38744,6 +38744,18 @@
           "reference": {
             "label": "CPSC safety guidance",
             "url": "https://www.cpsc.gov/s3fs-public/garage.pdf"
+          }
+        },
+        {
+          "heading": "Exact opener protocol and genuine position-sensor accessories",
+          "body": "Konnected blaQ GDOV2-Q is supported on listed Security+1.0/2.0 serial-bus models, while GDO White v2 is for listed standard dry-contact openers. Neither supports the white learn-button Security+3.0 family as a generic retrofit. Confirm make, model, protocol and serial revision against manufacturer guidance with a qualified garage-door professional.",
+          "points": [
+            "Meross MSG100 replacement cable is a door-position sensor, not an entrapment-protection beam; MSG200 additional kit supports an additional compatible door only within specified controller limits. Tailwind iQ3 2.0 is single-door; its separate 2.1 documented product supports up to three compatible dry-contact doors (one supported digital opener per controller); 2.1 preorder status does not establish current stock.",
+            "Keep functioning manufacturer safety sensors and warnings; never bypass them or automate operation of an unsafe door. Verify permitted software integrations, local network needs and authorized app access. Any malfunction should be referred to qualified service."
+          ],
+          "reference": {
+            "label": "Konnected exact opener compatibility guidance",
+            "url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with"
           }
         }
       ],
@@ -38855,6 +38867,91 @@
           "source": "https://gotailwind.com/products/tailwind-iq3-2-0-2nd-generation-smart-garage-door-controller",
           "sourceNote": "Exact 2.0 product, not pre-order 2.1; confirm SmartFit currently supported exact model. No automation setup or wiring instructions.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing. Confirm seller, exact model, current price and availability, warranty, installer suitability, safety compliance and recall status. No universal compatibility, security or safety guarantee."
+        },
+        {
+          "name": "Konnected GDO blaQ GDOV2-Q smart garage door controller",
+          "us_identifier": "Konnected GDO blaQ GDOV2-Q smart garage door controller US",
+          "bestFor": "Compatible supported Security+ 1.0/2.0 serial-bus opener",
+          "pros": [
+            "Manufacturer exact compatibility list, 2.4GHz Wi-Fi, opener-reported position and obstruction status",
+            "Supported local Home Assistant integration; manufacturer documented audible/visual warning"
+          ],
+          "cons": [
+            "Not compatible with Security+3.0 white learn button; not universal",
+            "Not for one-piece/swinging doors; professional verification; no safety compliance guarantee"
+          ],
+          "verdict": "Choose only for exact manufacturer-supported opener and residential sectional door, with functioning entrapment protection and professional compatibility assessment. Do not bypass existing safety equipment.",
+          "source": "https://konnected.io/products/smart-garage-door-opener-blaq-myq-alternative",
+          "sourceNote": "Official US manufacturer exact product and compatibility; supporting documentation: https://support.konnected.io/konnected-smart-garage-door-opener-blaq-technical-specs; https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with.",
+          "availabilityNote": "Exact US model or compatible accessory search, not verified direct Amazon listing, price or stock. Verify exact model, revision, installer suitability and current feature terms."
+        },
+        {
+          "name": "Konnected GDO White v2 GDOv2-S smart garage door controller",
+          "us_identifier": "Konnected GDO White v2 GDOv2-S smart garage door controller US",
+          "bestFor": "Compatible standard dry-contact sectional opener",
+          "pros": [
+            "Built-in optical position sensor and supported optional wired contact sensor",
+            "2.4GHz Wi-Fi, documented local Home Assistant option and audible/visual warning"
+          ],
+          "cons": [
+            "Not a serial Security+2/3 opener replacement; model/serial exceptions apply",
+            "Position sensor is not an obstruction beam; no one-piece/swinging door use"
+          ],
+          "verdict": "Choose only for exact manufacturer-supported opener and residential sectional door, with functioning entrapment protection and professional compatibility assessment. Do not bypass existing safety equipment.",
+          "source": "https://konnected.io/products/smart-garage-door-opener",
+          "sourceNote": "Official US manufacturer exact product and compatibility; supporting documentation: https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with.",
+          "availabilityNote": "Exact US model or compatible accessory search, not verified direct Amazon listing, price or stock. Verify exact model, revision, installer suitability and current feature terms."
+        },
+        {
+          "name": "Meross MSG100 replacement door-position sensor cable",
+          "us_identifier": "Meross MSG100 replacement door-position sensor cable US",
+          "bestFor": "Exact MSG100 sensor replacement accessory",
+          "pros": [
+            "Manufacturer genuine model-specific wired position sensor cable",
+            "Separate status sensor accessory; avoids inferring third-party fit"
+          ],
+          "cons": [
+            "Not a standalone controller or replacement for safety photo-eye",
+            "Verify connector/model and qualified installation; no universal fit"
+          ],
+          "verdict": "Choose only for exact manufacturer-supported opener and residential sectional door, with functioning entrapment protection and professional compatibility assessment. Do not bypass existing safety equipment.",
+          "source": "https://shop.meross.com/collections/accessories/products/msg100-sensor-cable",
+          "sourceNote": "Official US manufacturer exact product and compatibility.",
+          "availabilityNote": "Exact US model or compatible accessory search, not verified direct Amazon listing, price or stock. Verify exact model, revision, installer suitability and current feature terms."
+        },
+        {
+          "name": "Meross MSG200 additional door kit",
+          "us_identifier": "Meross MSG200 additional door kit US",
+          "bestFor": "Exact supported third door accessory",
+          "pros": [
+            "Manufacturer part for MSG200/MSG200HK platform",
+            "For a third separately compatible door on supported controller"
+          ],
+          "cons": [
+            "Not standalone; each opener must be compatible and safely functioning",
+            "Confirm regional kit and software behavior"
+          ],
+          "verdict": "Choose only for exact manufacturer-supported opener and residential sectional door, with functioning entrapment protection and professional compatibility assessment. Do not bypass existing safety equipment.",
+          "source": "https://shop.meross.com/products/msg200-additional-kit",
+          "sourceNote": "Official US manufacturer exact product and compatibility.",
+          "availabilityNote": "Exact US model or compatible accessory search, not verified direct Amazon listing, price or stock. Verify exact model, revision, installer suitability and current feature terms."
+        },
+        {
+          "name": "Meross RGR910 two-channel remote accessory",
+          "us_identifier": "Meross RGR910 two-channel remote accessory US",
+          "bestFor": "Exact approved compatible remote replacement",
+          "pros": [
+            "Manufacturer specifies particular opener protocol/learn-button categories",
+            "Two-channel accessory, not a Wi-Fi controller"
+          ],
+          "cons": [
+            "White Security+3.0 not supported; listed excluded brands and exact model verification required",
+            "Do not use unapproved pairing or control access; no universal fit"
+          ],
+          "verdict": "Choose only for exact manufacturer-supported opener and residential sectional door, with functioning entrapment protection and professional compatibility assessment. Do not bypass existing safety equipment.",
+          "source": "https://shop.meross.com/products/accessory-rgr910",
+          "sourceNote": "Official US manufacturer exact product and compatibility.",
+          "availabilityNote": "Exact US model or compatible accessory search, not verified direct Amazon listing, price or stock. Verify exact model, revision, installer suitability and current feature terms."
         }
       ],
       "faqs": [
