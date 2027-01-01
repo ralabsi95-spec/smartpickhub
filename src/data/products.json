@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 2174,
+    "productCount": 2180,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -27395,13 +27395,13 @@
       "title": "Best Document Scanners for Home Offices and Small Business (US & UK)",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven document scanners by feeder capacity, duplex speed, connectivity, OCR, paper handling and local or cloud workflows. US and UK models are clearly distinguished.",
+      "summary": "Compare 13 document scanners by feeder capacity, duplex speed, connectivity, OCR, paper handling and local or cloud workflows. US and UK models are clearly distinguished.",
       "seoTitle": "Best Document Scanners US & UK | Duplex, OCR & ADF",
       "seoDescription": "Compare Brother, ScanSnap, Epson and Canon document scanners. Choose compact or high-capacity ADF, USB and Wi-Fi, OCR and secure workflows.",
-      "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These seven models use manufacturer-rated test conditions, not observed throughput or OCR accuracy. We separate region-specific Epson and Canon models rather than assuming different versions match.",
+      "introduction": "A scan finishes when the file is searchable, correctly named and saved in the right place—not when the paper exits the machine. Choose the feeder size and software workflow first. These 13 models use manufacturer-rated test conditions, not observed throughput or OCR accuracy. We separate region-specific Epson and Canon models rather than assuming different versions match.",
       "buyingChecklist": [
         "Decide how many loose sheets you scan per session. Compare automatic document feeder (ADF) capacity by paper weight and document type.",
         "Compare duplex ability and rated ppm/ipm at the manufacturer’s stated resolution and interface. Real job duration includes preparation, OCR and saving.",
@@ -27449,6 +27449,30 @@
           "reference": {
             "label": "Epson UK ES-580W specifications",
             "url": "https://www.epson.co.uk/en_GB/products/scanners/consumer/workforce-es-580w-a4-auto-duplex-scanner-with-wi-fi-and-easy-to-use-touchscreen/p/30514"
+          }
+        },
+        {
+          "heading": "Single-sheet mobile versus compact duplex feeder",
+          "body": "Epson ES-50 is USB-powered single-sheet feed, while ES-60W has rechargeable battery and Wi-Fi with single-sheet feeding. Both suit small numbers of individual receipts or pages; neither has an unattended multi-sheet stack feeder. Brother ADS-1300 and US ADS-1350W have a 20-sheet ADF and up to 30ppm manufacturer rating. ADS-1300 uses compatible laptop USB-C power.",
+          "points": [
+            "A portable scanner without battery can be a good choice when a laptop is present; for a battery model verify charge, supported mobile app and local file destination.",
+            "For two-sided forms check physical duplex capture rather than assuming OCR or automatic feeding captures both sides. Do not feed stapled, fragile, bound or otherwise unsupported materials."
+          ],
+          "reference": {
+            "label": "Brother ADS-1300 exact UK specification",
+            "url": "https://store.brother.co.uk/devices/scanners/ads/ads1300"
+          }
+        },
+        {
+          "heading": "Compare 100-sheet feeder and real office workflow",
+          "body": "Brother ADS-4900W specifies up to 60ppm/120ipm and 100-sheet ADF; Epson ES-550W UK and ES-590W UK specify 45ppm/90ipm at A4 300dpi with 100-sheet ADF. US ES-590W has its own documented specification. Manufacturer scan speed is not end-to-end performance: allow for document preparation, rescan, OCR, naming and storage.",
+          "points": [
+            "For a 100-sheet feeder, check supported paper weight, length and media type; the limit may be lower with thicker stock. Compare genuine replacement parts and roller maintenance using the exact model.",
+            "Check Windows or Mac driver, current OS, OCR language, output format and app/licence before buying. Keep local-only or approved network destinations available for sensitive documents; avoid unauthorized cloud upload and unneeded saved credentials."
+          ],
+          "reference": {
+            "label": "Brother ADS-4900W specification",
+            "url": "https://www.brother-usa.com/p/desktop-scanners/ADS4900W"
           }
         }
       ],
@@ -27549,7 +27573,7 @@
         },
         {
           "name": "Epson WorkForce ES-590W",
-          "bestFor": "US 100-sheet wireless duplex workflow",
+          "bestFor": "US/UK 100-sheet wireless duplex workflow",
           "pros": [
             "100-sheet feeder and 45 ppm/90 ipm stated under USB test conditions",
             "Wi-Fi, touchscreen and direct USB storage option",
@@ -27561,10 +27585,10 @@
           ],
           "verdict": "Compare with iX2500 on paper handling, local destinations and software, not rated speed alone.",
           "source": "https://epson.com/For-Home/Scanners/Document-Scanners/WorkForce-ES-590W-Wireless-Desktop-Color-Duplex-Document-Scanner/p/B11B288202",
-          "sourceNote": "Official US model B11B288202; do not assume same UK model.",
+          "sourceNote": "Official US model B11B288202; UK exact model documented at https://www.epson.co.uk/en_GB/products/scanners/consumer/workforce-es-590w-a4-auto-duplex-scanner/p/56112. Confirm market-specific bundle, software and regional model code.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional bundle, operating system, power supply, software licensing, seller, warranty and current price. No stock or independent performance claim.",
-          "marketOnly": "us",
-          "us_identifier": "Epson WorkForce ES-590W B11B288202 document scanner US"
+          "us_identifier": "Epson WorkForce ES-590W B11B288202 document scanner US",
+          "uk_identifier": "Epson WorkForce ES-590W A4 auto duplex scanner UK"
         },
         {
           "name": "Canon imageFORMULA R40II",
@@ -27584,6 +27608,113 @@
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional bundle, operating system, power supply, software licensing, seller, warranty and current price. No stock or independent performance claim.",
           "marketOnly": "us",
           "us_identifier": "Canon imageFORMULA R40II office document scanner US"
+        },
+        {
+          "name": "Brother ADS-1300",
+          "bestFor": "USB-powered compact duplex document stacks",
+          "pros": [
+            "Manufacturer 20-sheet ADF and up to 30ppm/60ipm under stated conditions",
+            "USB-C connection; UK maker specifies 288 × 85 × 101mm"
+          ],
+          "cons": [
+            "Host USB power capability and supported driver matter",
+            "20 sheets require refilling larger jobs; not a rechargeable battery scanner"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://www.brother-usa.com/p/desktop-scanners/ADS1300",
+          "sourceNote": "Official manufacturer regional product specifications; UK: https://store.brother.co.uk/devices/scanners/ads/ads1300.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "us_identifier": "Brother ADS-1300 document scanner US",
+          "uk_identifier": "Brother ADS-1300 document scanner UK"
+        },
+        {
+          "name": "Brother ADS-1350W",
+          "bestFor": "US compact Wi-Fi duplex document stacks",
+          "pros": [
+            "20-sheet ADF, up to 30ppm rated",
+            "Wi-Fi and USB with supported mobile/desktop software"
+          ],
+          "cons": [
+            "Wi-Fi does not guarantee direct cloud or battery operation",
+            "Check exact regional model, app, compatible USB power and file target"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://www.brother-usa.com/p/desktop-scanners/ADS1350W",
+          "sourceNote": "Official manufacturer regional product specifications.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "us_identifier": "Brother ADS-1350W document scanner US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brother ADS-4900W",
+          "bestFor": "High-volume office duplex with 100-sheet feeder",
+          "pros": [
+            "100-sheet ADF; maker up to 60ppm/120ipm at specified conditions",
+            "Touchscreen, Ethernet and Wi-Fi; USB connection"
+          ],
+          "cons": [
+            "Larger footprint and mains adapter; OCR and filing can slow end-to-end workflow",
+            "Review compatible security configuration, current drivers and roller replacement schedule"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://www.brother-usa.com/p/desktop-scanners/ADS4900W",
+          "sourceNote": "Official manufacturer regional product specifications; UK: https://store.brother.co.uk/devices/scanners/ads/ads4900w.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "us_identifier": "Brother ADS-4900W document scanner US",
+          "uk_identifier": "Brother ADS-4900W document scanner UK"
+        },
+        {
+          "name": "Epson WorkForce ES-50",
+          "bestFor": "USB mobile single-sheet documents",
+          "pros": [
+            "USB power and single-sheet feed; manufacturer 5.5 seconds per sheet at stated conditions",
+            "ScanSmart with supported computer"
+          ],
+          "cons": [
+            "No multi-sheet ADF; do not count manual feed as batch unattended",
+            "No battery operation; check supported OS and USB cable"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://epson.com/For-Home/Scanners/Document-Scanners/WorkForce-ES-50-Portable-Document-Scanner/p/B11B252201",
+          "sourceNote": "Official manufacturer regional product specifications; UK: https://www.epson.co.uk/en_GB/products/scanners/consumer/epson-workforce-es-50/p/26593.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "us_identifier": "Epson WorkForce ES-50 document scanner US",
+          "uk_identifier": "Epson WorkForce ES-50 document scanner UK"
+        },
+        {
+          "name": "Epson WorkForce ES-60W",
+          "bestFor": "Battery or USB mobile single-sheet documents",
+          "pros": [
+            "Integrated battery and Wi-Fi; maker states 4 seconds per sheet under specified 200/300dpi conditions",
+            "Single-sheet feed; supports compatible mobile/desktop scan workflows"
+          ],
+          "cons": [
+            "No automatic stack feeder; verify actual battery runtime and app",
+            "Cloud destination may require software/account; no duplex batch claim"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://epson.com/For-Home/Scanners/Document-Scanners/WorkForce-ES-60W-Wireless-Portable-Document-Scanner/p/B11B253201",
+          "sourceNote": "Official manufacturer regional product specifications; UK: https://www.epson.co.uk/en_GB/products/scanners/consumer/epson-workforce-es-60w/p/45909.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "us_identifier": "Epson WorkForce ES-60W document scanner US",
+          "uk_identifier": "Epson WorkForce ES-60W document scanner UK"
+        },
+        {
+          "name": "Epson WorkForce ES-550W",
+          "bestFor": "UK 100-sheet desktop duplex with wireless option",
+          "pros": [
+            "100-sheet ADF; manufacturer 45ppm/90ipm under A4 300dpi conditions",
+            "USB and Wi-Fi with ScanSmart OCR options"
+          ],
+          "cons": [
+            "OCR/cloud use depends on software and operating system",
+            "No assumption of same direct-to-storage workflow as ES-590W"
+          ],
+          "verdict": "Select feeder, exact operating system/software and privacy-aware output path for your workload. No independent throughput or OCR accuracy claim.",
+          "source": "https://www.epson.co.uk/en_GB/products/scanners/consumer/workforce-es-550w/p/56109",
+          "sourceNote": "Official manufacturer regional product specifications.",
+          "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check regional operating system, power, seller, software licences and current price.",
+          "uk_identifier": "Epson WorkForce ES-550W document scanner UK"
         }
       ],
       "faqs": [
@@ -27602,6 +27733,10 @@
         {
           "question": "Will OCR always read invoices correctly?",
           "answer": "No. OCR accuracy depends on the document, language, resolution and software. Review extracted data and preserve required originals."
+        },
+        {
+          "question": "Can I batch scan receipts on a portable single-sheet scanner?",
+          "answer": "Single-sheet units require the next sheet to be fed individually; supported software may combine pages into a single document. Choose an automatic document feeder if you regularly scan stacks of compatible sheets."
         }
       ]
     },
