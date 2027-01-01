@@ -1,0 +1,3 @@
+# UK portable power expansion batteries (cohort 260)
+
+2027-01-01. Six exact model/host documentation records; separate from complete power station guide. Nominal capacity, weight, compatible kit and local model/warranty, no unverified cross-generation claim, DIY, backfeed, life-support or performance guarantee. Recall https://www.gov.uk/product-safety-alerts-reports-recalls. UK BP2000 Gen2 vs BP3000, Jackery E1000Plus v2/E2000Plus v2 distinct older Plus/non-Plus. Older 1000 Plus guidance https://uk.jackery.com/blogs/buying-guide/jackery-explorer-1000-v2-or-1000-plus. 30 primary {'qualified': 20, 'alias': 4, 'held': 6}, 6 exact model expansions. Candidate 295 guides/1420 records,952US/838UK,15893 raw/3540 independent;6247 primary reviewed. Pending exact deployment.

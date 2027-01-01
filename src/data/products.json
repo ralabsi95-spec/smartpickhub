@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 1406,
+    "productCount": 1426,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -716,7 +716,7 @@
       "title": "Wi-Fi 7 Home Routers & Mesh Systems: Options for US and UK Homes",
       "category": "Home Networking",
       "publishedAt": "2026-11-16",
-      "summary": "Compare four Wi-Fi 7 router and mesh-system families by wireless standard, wired ports, coverage design and regional compatibility.",
+      "summary": "Compare nine documented Wi-Fi 7 router, mesh and outdoor-extension options by wired ports, radio bands, mesh ecosystem, regional compatibility and network layout.",
       "introduction": "Wi-Fi 7 equipment is not automatically faster in every home. Real results depend on the broadband plan, client devices, radio conditions, building materials and whether a mesh system uses wireless or wired backhaul. Compare the exact hardware kit and regional version before buying; the models below are research-led options, not hands-on test winners.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -846,6 +846,42 @@
           "source": "https://www.tp-link.com/us/document/113752/",
           "sourceNote": "US manufacturer specification: https://www.tp-link.com/us/document/113752/; UK manufacturer specification: https://www.tp-link.com/uk/document/122351/. Verify exact hardware revision and included local adapter. No independent throughput or coverage test.",
           "availabilityNote": "Regional exact-model Amazon search only. Check actual hardware version, node count, local power, firmware support, seller and stock. No verified direct listing."
+        },
+        {
+          "name": "Amazon eero 7 Dual-Band Wi-Fi 7 Router",
+          "bestFor": "Existing eero users and smaller multi-gig home networks where dual-band is sufficient",
+          "us_identifier": "Amazon eero 7 dual band Wi-Fi 7 router US",
+          "uk_identifier": "Amazon eero 7 dual band Wi-Fi 7 router UK",
+          "pros": [
+            "Two auto-sensing 2.5GbE ports; dual-band Wi-Fi 7 and support for MLO",
+            "Manufacturer documents compatibility with earlier eero generations"
+          ],
+          "cons": [
+            "No 6 GHz band; requires eero app for setup and management",
+            "Mixed-generation nodes may reduce performance; optional subscription features differ"
+          ],
+          "verdict": "Compare this with tri-band eero Pro 7 when port speed, 6 GHz and client requirements justify the difference.",
+          "source": "https://www.eero.com/shop/eero-7",
+          "sourceNote": "US maker https://www.eero.com/shop/eero-7; UK maker https://eero.com/en-GB/shop/eero-7/buy; support https://www.eero.com/support/articles/eero-7. Manufacturer port and compatibility statements, not measured throughput or coverage.",
+          "availabilityNote": "Exact regional Amazon model search; verify actual pack, local adapter, subscription needs, seller and current availability."
+        },
+        {
+          "name": "TP-Link Deco BE25-Outdoor Wi-Fi 7 Mesh Unit",
+          "bestFor": "An existing Deco network needing a purpose-designed outdoor-rated node",
+          "us_identifier": "TP-Link Deco BE25-Outdoor BE5000 Wi-Fi 7 mesh US",
+          "uk_identifier": "TP-Link Deco BE25-Outdoor BE3600 Wi-Fi 7 mesh UK",
+          "pros": [
+            "Both regional manufacturer pages document IP65 rating and dual-band Wi-Fi 7",
+            "2.5GbE ports, PoE/AC power options and Deco ecosystem compatibility documented"
+          ],
+          "cons": [
+            "US BE5000 and UK BE3600 nominal radio specifications differ; confirm exact version",
+            "No 6 GHz; outdoor rating does not guarantee detached-building connectivity, power or installation suitability"
+          ],
+          "verdict": "Compare for an outdoor extension only if the backhaul, region-specific model, mounting and suitable power are confirmed.",
+          "source": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/",
+          "sourceNote": "US manufacturer https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/; UK manufacturer https://www.tp-link.com/uk/home-networking/deco/deco-be25-outdoor/. IP rating and ports only; no independent coverage, weather or throughput test.",
+          "availabilityNote": "Exact regional Amazon searches, no direct listing confirmation. Check local SKU, ratings, approved supply and installation, firmware, seller and current availability."
         }
       ],
       "buyingChecklist": [
@@ -872,6 +908,18 @@
         {
           "question": "Does every Wi-Fi 7 router have 6GHz?",
           "answer": "No. ASUS RT-BE88U is dual-band Wi-Fi 7. Verify supported bands and regional hardware, and check that client devices support the features you want."
+        },
+        {
+          "question": "Can I use a Wi-Fi 7 mesh with an Xfinity or AT&T gateway?",
+          "answer": "Xfinity documents bridge mode, while AT&T BGW210/BGW320 documents IP passthrough. A supported mesh access-point mode may instead retain the existing gateway. Confirm the exact ISP service and gateway, firewall protection and feature tradeoffs before buying or changing settings."
+        },
+        {
+          "question": "Can I add Wi-Fi 7 nodes to my older mesh system?",
+          "answer": "Within the same ecosystem, TP-Link Deco, ASUS AiMesh and eero document certain mixed-model options, but available features and backhaul performance differ. Wi-Fi 7 client MLO is distinct from MLO backhaul; check exact model and firmware."
+        },
+        {
+          "question": "Can I extend a Wi-Fi 7 mesh outdoors?",
+          "answer": "Use a model explicitly rated for outdoor installation, such as the region-specific Deco BE25-Outdoor. Its IP rating is not a coverage guarantee; check suitable power, mounting, backlink and network ecosystem. Do not place indoor-only devices outdoors."
         }
       ],
       "seoDescription": "Compare Wi-Fi 7 routers and mesh systems for UK and US homes. Check node coverage, wired backhaul, Ethernet ports, broadband fit and device compatibility.",
@@ -940,10 +988,58 @@
             "label": "CISA home network and videoconferencing guidance",
             "url": "https://www.cisa.gov/sites/default/files/publications/CISA_Video_Conferencing_Tips_S508C.pdf#page=2"
           }
+        },
+        {
+          "heading": "US internet gateways: bridge mode, IP passthrough or access point?",
+          "body": "For an Xfinity gateway, Xfinity documents bridge mode to leave modem functionality and use a separate router; it can change gateway-managed features. AT&T identifies IP passthrough on BGW210/BGW320 and warns the downstream device needs appropriate firewall protection. These are different ISP arrangements, not proof that every plan or gateway works with a particular mesh. An access-point mode such as Deco’s leaves the existing router in charge; TP-Link documents that AP mode removes certain gateway features including IPTV/VLAN and DHCP management.",
+          "points": [
+            "Check the ISP gateway model, service plan, voice/TV requirements, authentication and allowed topology before buying or changing settings.",
+            "Do not bypass ISP equipment or disable security protections merely to use mesh. Confirm the downstream firewall and firmware support with the ISP and router maker."
+          ],
+          "reference": {
+            "label": "TP-Link router versus AP mode",
+            "url": "https://www.tp-link.com/us/support/faq/2399/"
+          }
+        },
+        {
+          "heading": "Mixing old and new nodes: what is actually compatible?",
+          "body": "TP-Link documents that Deco models can share a mesh but the main unit determines available features and slower nodes can constrain performance. ASUS describes mixed-generation AiMesh compatibility and specific limits for MLO backhaul between Wi-Fi 7 nodes; verify exact hardware and firmware. eero 7 and Pro 7 support older eero generations but mixed nodes can reduce performance; eero setup and management require the mobile app.",
+          "points": [
+            "Do not conflate client MLO with node-to-node MLO. ASUS current Wi-Fi 7 support describes same-model MLO backhaul and a first-hop restriction; check exact firmware before purchase.",
+            "Consider an ordinary dual-band eero 7 versus a tri-band eero Pro 7 if the added ports or 6 GHz band are actually useful. No guarantee of fast backhaul through walls."
+          ],
+          "reference": {
+            "label": "ASUS Wi-Fi 7 AiMesh compatibility",
+            "url": "https://www.asus.com/us/support/faq/1035087/"
+          }
+        },
+        {
+          "heading": "Outdoor mesh and Ethernet constraints",
+          "body": "Deco BE25-Outdoor has region-specific specifications (BE5000 US; BE3600 UK). Both manufacturer pages describe IP65 and PoE/AC options; neither uses 6 GHz. This is an outdoor-rated node, not an assurance of detached garage coverage. For wired backhaul TP-Link documents mode-specific topology and notes switches must forward required discovery traffic; any 1GbE link limits that path even if the other ports have higher ratings.",
+          "points": [
+            "Check the exact regional version, appropriate outdoor installation, power, cable route and the actual uplink before choosing. Do not use indoor-only hardware outside.",
+            "Deco BE85 US sheets list PPPoE and 10GbE plus 2.5GbE ports; IPTV/VLAN features depend on router versus AP mode. eero Pro 7 has two 5GbE ports; port labels do not prove Internet throughput."
+          ],
+          "reference": {
+            "label": "TP-Link outdoor model specifications (US)",
+            "url": "https://www.tp-link.com/us/deco-mesh-wifi/product-family/deco-be25-outdoor/"
+          }
+        },
+        {
+          "heading": "Older smart home devices and network management",
+          "body": "Legacy smart-home clients may be limited to 2.4 GHz or older encryption modes; ASUS documents that some clients can be incompatible with newer Wi-Fi 7 security features and TP-Link documents a dedicated IoT network on compatible Deco models. Choose a system with supported secure compatibility features rather than disabling encryption. eero setup and network management require its mobile app, and advanced parental-control or security options may be subscription-based.",
+          "points": [
+            "Check actual device capability, router firmware and feature mode; a separate network name does not by itself guarantee isolation.",
+            "Confirm what is included versus paid and whether the product meets your local management needs."
+          ],
+          "reference": {
+            "label": "TP-Link smart home compatibility guidance",
+            "url": "https://www.tp-link.com/us/support/faq/4420/"
+          }
         }
       ],
       "showDecisionSections": true,
-      "updatedAt": "2026-12-31"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "usb-c-gan-chargers-us-uk",
@@ -49990,6 +50086,609 @@
         {
           "question": "Can a watering can be a better choice?",
           "answer": "Yes, for simple water-only plant care a watering can may avoid unnecessary pressure equipment and charging. A sprayer is worthwhile only if its documented features suit the task."
+        }
+      ]
+    },
+    {
+      "slug": "power-station-expansion-batteries-us",
+      "title": "Power Station Expansion Batteries US: Model-by-Model Compatibility",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "seoTitle": "Best Power Station Expansion Batteries US: Compatibility Guide",
+      "seoDescription": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs.",
+      "introduction": "Compare six documented US expansion packs by exact host generation, additional nominal capacity, compatible accessory kit, storage and ownership costs. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
+      "buyingChecklist": [
+        "Confirm the full host model, generation, regional version, manufacturer compatibility table and current safety notices.",
+        "Choose the approved battery and cable kit listed for the exact host; never improvise, modify or substitute connection hardware.",
+        "Compare added nominal kWh, host rated output, actual carried weight and recharging requirements.",
+        "Compare actual local seller cost including required approved accessories, warranty and storage requirements.",
+        "Use the product only within manufacturer limits; obtain professional assessment for installed backup and never backfeed a household circuit."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "EcoFlow DELTA compatibility: read the full name",
+          "body": "The DELTA 3 Series Smart Extra Battery adds 1,024Wh to documented DELTA 3 or DELTA 3 Plus hosts. DELTA 2 Max Smart Extra Battery adds 2,048Wh and the DELTA 2 Max station documents up to two compatible packs. EcoFlow’s compatibility chart also addresses DELTA 2. The older DELTA Max (2000) EFD310 is subject to a CPSC recall, so do not treat its name as interchangeable with DELTA 2 Max.",
+          "points": [
+            "Confirm exact host name, generation and current manufacturer compatibility table before purchase.",
+            "An approved model and cable are required; do not substitute or construct a cable or battery."
+          ],
+          "reference": {
+            "label": "EcoFlow Smart Extra Battery compatibility table",
+            "url": "https://us.ecoflow.com/pages/smart-extra-batteries"
+          }
+        },
+        {
+          "heading": "Anker SOLIX: similar battery names differ by generation",
+          "body": "Anker lists BP1000 for original C1000 and BP1000X for documented C1000X pairing. The newer C1000 Gen 2 does not have expansion capability. Anker US distinguishes original BP2000 for F2000, BP2600 for F2600, and newer BP2000 Gen 2 for C2000 Gen 2; the latter explicitly excludes F2000. The BP2600 manual also identifies an F2000 firmware requirement. Do not infer other cross-generation pairings.",
+          "points": [
+            "Compare model number, exact approved battery and manufacturer firmware requirements; confirm with Anker support rather than experimenting.",
+            "Anker regional warranty policy clarifies that warranty service is not globally transferable. Check local seller and terms."
+          ],
+          "reference": {
+            "label": "Anker US BP2000 Gen 2 model and exclusion",
+            "url": "https://us.ankersolix.com/products/c2000-gen2-expansion-battery"
+          }
+        },
+        {
+          "heading": "BLUETTI and Jackery: match host, kit and generation",
+          "body": "BLUETTI’s B300K and B500K add nominal 2,764.8Wh and 5,120Wh respectively, with model-specific host configurations. AC200L, AC300 and AC500 are documented options; B300K also lists AC200MAX and Apex 300. AC500 requires specific approved cable kit. Jackery’s newer Battery Pack 2000 Plus v2 explicitly excludes the older Explorer 2000 Plus; confirm the exact host, including any inconsistency about HomePower 1000 Plus v2. The original Explorer 2000 Plus has its own pack and the Explorer 2000 v2 is non-expandable.",
+          "points": [
+            "Pay attention to the manufacturer-selected station and accessory bundle, not just battery Wh.",
+            "B300K includes a limited USB-A port but added storage does not make it a standalone AC power station."
+          ],
+          "reference": {
+            "label": "BLUETTI B300K exact host and accessory documentation",
+            "url": "https://www.bluettipower.com/products/apex-300-b300k-expansion-battery"
+          }
+        },
+        {
+          "heading": "Expansion battery versus a second power station",
+          "body": "An extra battery adds nominal watt-hours but typically relies on the main inverter and charging system. A separate complete station may be worth comparing if independent AC outlets or redundancy are more important than integrated capacity. Compare real delivered pack cost plus approved accessories divided by added nominal kWh, total carry weight and charging requirements. No price or runtime is assumed.",
+          "points": [
+            "A capacity figure is not a usable AC energy test; account for inverter losses, rated output and appliance startup demands.",
+            "Check the exact warranty, storage temperature and charging instructions for each module; do not rely on a general cycle-life promise."
+          ],
+          "reference": {
+            "label": "Jackery newer Plus v2 battery information",
+            "url": "https://www.jackery.com/products/jackery-battery-pack-homepower-2000-plus-v2"
+          }
+        },
+        {
+          "heading": "Recall and electrical safety",
+          "body": "CPSC recall 26-010 concerns EcoFlow DELTA Max (2000) model EFD310; follow the official stop-use and remedy instructions if affected. Check current model and serial notices for both battery and host. Never backfeed a household outlet or improvise a cable, adapter or battery connection. An installed backup system needs qualified electrical assessment; ordinary power stations are not life-support backups.",
+          "points": [
+            "Follow the manufacturer’s placement, charging, temperature and storage limits, use approved accessories and stop using damaged or recalled equipment.",
+            "Verify local product versions, authorised dealer support and actual complete installed cost."
+          ],
+          "reference": {
+            "label": "CPSC DELTA Max 2000 model recall",
+            "url": "https://www.cpsc.gov/Recalls/2026/EcoFlow-Technology-Recalls-Delta-Max-2000-Power-Stations-Due-to-Risk-of-Serious-Burn-Injury-and-Fire-Hazard"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "EcoFlow DELTA 3 Series Smart Extra Battery",
+          "bestFor": "Existing DELTA 3 or DELTA 3 Plus owners",
+          "us_identifier": "EcoFlow DELTA 3 Series Smart Extra Battery EF-DL-E10-4",
+          "pros": [
+            "1,024Wh additional nominal LFP capacity",
+            "Exact US manual identifies DELTA 3 and DELTA 3 Plus"
+          ],
+          "cons": [
+            "Does not replace the host’s AC inverter; check exact generation",
+            "Manufacturer purchase page showed pre-order/sold-out messaging; confirm retailer availability"
+          ],
+          "verdict": "Compare for the documented DELTA 3 host, not by series name alone.",
+          "source": "https://us.ecoflow.com/products/delta-3-series-smart-extra-battery",
+          "sourceNote": "Exact US documentation; https://manuals.ecoflow.com/redirect?to=%2Fus%2Fproduct%2Fdelta-3-extra-battery Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "EcoFlow DELTA 2 Max Smart Extra Battery",
+          "bestFor": "Existing DELTA 2 Max owners assessing additional energy",
+          "us_identifier": "EcoFlow DELTA 2 Max Smart Extra Battery EFD350-EB",
+          "pros": [
+            "2,048Wh nominal extra storage; maker documents up to two compatible extras on DELTA 2 Max",
+            "Host-matched model and manufacturer compatibility guide"
+          ],
+          "cons": [
+            "Extra battery adds weight and extends recharge needs",
+            "Older DELTA Max EFD310 is recalled; do not confuse with DELTA 2 Max. Confirm current notice and availability."
+          ],
+          "verdict": "Compare when the actual host and revision are verified and not affected by an unresolved recall.",
+          "source": "https://us.ecoflow.com/products/delta-2-max-smart-extra-battery-flash-sales",
+          "sourceNote": "Exact US documentation; https://us.ecoflow.com/pages/smart-extra-batteries Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "Anker SOLIX BP1000X Expansion Battery",
+          "bestFor": "Existing C1000X owner seeking a host-specific pack",
+          "us_identifier": "Anker SOLIX BP1000X Expansion Battery A1761111-85",
+          "pros": [
+            "1,056Wh nominal battery documented by US retailer; official BP1000/BP1000X manual",
+            "Exact C1000X pairing in retailer listing"
+          ],
+          "cons": [
+            "Do not assume C1000 Gen 2 or unrelated Anker hosts support expansion",
+            "Check exact model and approved regional cable; no independent runtime test"
+          ],
+          "verdict": "Confirm C1000X generation and seller before purchasing.",
+          "source": "https://service.anker.com/article-description/Anker-SOLIX-BP1000-BP1000X-Expansion-Battery-USER-GUIDE",
+          "sourceNote": "Exact US documentation; https://www.bhphotovideo.com/c/product/1846369-REG/anker_a1761111_85_solix_bp1000_1056wh_expansion.html Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "BLUETTI B300K Expansion Battery",
+          "bestFor": "Existing supported BLUETTI power station requiring more stored energy",
+          "us_identifier": "BLUETTI B300K Expansion Battery B300K",
+          "pros": [
+            "2,764.8Wh nominal, LFP; model-specific support includes AC200L, AC200MAX, AC300, AC500 and Apex 300",
+            "Maker lists limited USB-A output, not standalone AC"
+          ],
+          "cons": [
+            "Host-specific approved cable and variant differ; AC500 needs a different approved cable",
+            "29.5 kg maker figure, confirm actual transport/storage and availability"
+          ],
+          "verdict": "Choose only after verifying exact host, cable variant and installation requirements.",
+          "source": "https://www.bluettipower.com/products/apex-300-b300k-expansion-battery",
+          "sourceNote": "Exact US documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "BLUETTI B500K Expansion Battery",
+          "bestFor": "A compatible system needing a larger expansion module",
+          "us_identifier": "BLUETTI B500K Expansion Battery B500K",
+          "pros": [
+            "5,120Wh nominal storage; maker lists AC200L, AC300 and AC500 among compatible hosts",
+            "Manufacturer offers host-specific cable configurations"
+          ],
+          "cons": [
+            "Not a replacement for separate AC inverter; system components required for stated DC use",
+            "Higher transport/storage burden; no whole-home capacity or output guarantee"
+          ],
+          "verdict": "Compare nominal added capacity and complete host-specific kit instead of model name alone.",
+          "source": "https://www.bluettipower.com/products/b500k-expansion-battery",
+          "sourceNote": "Exact US documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "Jackery Battery Pack 2000 Plus v2",
+          "bestFor": "A documented newer HomePower 2000 Plus v2 system",
+          "us_identifier": "Jackery Battery Pack 2000 Plus v2 Battery Pack 2000 Plus v2",
+          "pros": [
+            "Manufacturer documents 2,048Wh-class expansion and newer Plus v2 compatibility",
+            "Explicitly not compatible with older Explorer 2000 Plus"
+          ],
+          "cons": [
+            "US manufacturer page’s description and FAQ are inconsistent for the HomePower 1000 Plus v2; confirm with maker before pairing",
+            "Do not rely on similar Explorer 2000 names; confirm current supply"
+          ],
+          "verdict": "Only recommend for confirmed HomePower 2000 Plus v2 pairing.",
+          "source": "https://www.jackery.com/products/jackery-battery-pack-homepower-2000-plus-v2",
+          "sourceNote": "Exact US documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact US Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does adding a battery increase the power station’s AC output?",
+          "answer": "Not automatically. Extra stored energy is different from host rated AC inverter output. Check the exact manufacturer configuration and appliance demand; no runtime or AC power guarantee."
+        },
+        {
+          "question": "Are different expansion battery brands or generations interchangeable?",
+          "answer": "No. Only use the manufacturer-approved exact host, module and cable combination. Similar names, capacity or connectors do not prove compatibility."
+        },
+        {
+          "question": "Is an expansion battery better than a second portable power station?",
+          "answer": "It depends on whether integrated capacity or separate independent outlets and redundancy matter more, plus actual kit cost, weight and recharge time."
+        },
+        {
+          "question": "Can an add-on battery power appliances on its own?",
+          "answer": "Usually it relies on the compatible host for AC output. Some modules document limited USB or specific ecosystem DC capability, not a standalone AC inverter. Check the exact manual."
+        },
+        {
+          "question": "Can I connect a portable power station to my household supply?",
+          "answer": "Never backfeed a household outlet or improvise wiring. Consult qualified electrical professionals for an appropriately approved installed backup system. Do not use these products for life-support applications."
+        }
+      ]
+    },
+    {
+      "slug": "power-station-expansion-batteries-uk-buying-guide",
+      "title": "Power Station Expansion Batteries UK: Exact Compatibility and Added Capacity",
+      "category": "Portable Power",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
+      "seoTitle": "Best Power Station Expansion Batteries UK: Exact Model Guide",
+      "seoDescription": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost.",
+      "introduction": "Compare six documented UK expansion battery models by host compatibility, nominal added capacity, complete kit, weight and total ownership cost. These are add-on batteries, not generic interchangeable battery banks or replacement AC outlets. Verify exact host and factory-approved kit before purchase. Manufacturer documentation, not hands-on tests, supports this comparison.",
+      "buyingChecklist": [
+        "Confirm the full host model, generation, regional version, manufacturer compatibility table and current safety notices.",
+        "Choose the approved battery and cable kit listed for the exact host; never improvise, modify or substitute connection hardware.",
+        "Compare added nominal kWh, host rated output, actual carried weight and recharging requirements.",
+        "Compare actual local seller cost including required approved accessories, warranty and storage requirements.",
+        "Use the product only within manufacturer limits; obtain professional assessment for installed backup and never backfeed a household circuit."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "EcoFlow DELTA 3 and DELTA 3 Plus: identify the exact host",
+          "body": "EcoFlow UK identifies the DELTA 3 Series Smart Extra Battery as a 1,024Wh add-on for DELTA 3 and DELTA 3 Plus. The manufacturer manual lists specific compatible extra batteries; similar DELTA family names do not establish universal interchangeability.",
+          "points": [
+            "Confirm the complete model and generation, approved accessory and firmware before purchase.",
+            "Never improvise a battery or cable connection; use only manufacturer-approved combinations."
+          ],
+          "reference": {
+            "label": "EcoFlow UK extra battery",
+            "url": "https://uk.ecoflow.com/collections/delta-series-portable-power-stations/products/delta-3-series-smart-extra-battery"
+          }
+        },
+        {
+          "heading": "Anker BP2000 Gen 2 versus BP3000",
+          "body": "Anker UK lists BP2000 Gen 2 for C2000 Gen 2, adding 2,048Wh, while BP3000 adds 3,072Wh to the F3000. The F3000 maker lists up to three matching expansions; not all station generations support expansion. An identical watt-hour rating or similar product name is not compatibility evidence.",
+          "points": [
+            "Compare the exact host and included cable; verify current region-specific warranty conditions.",
+            "Extra capacity may mean more weight and recharge time, not necessarily more available AC watts."
+          ],
+          "reference": {
+            "label": "Anker UK BP2000 Gen 2 model",
+            "url": "https://www.ankersolix.com/uk/products/c2000-gen2-expansion-battery"
+          }
+        },
+        {
+          "heading": "BLUETTI B300K/B500K and Jackery Plus generations",
+          "body": "BLUETTI B300K is listed for AC200L, AC200MAX, AC300 and AC500, with host-specific approved cable requirements. B500K adds 5,120Wh nominal and supports listed compatible hosts. Jackery UK distinguishes older Explorer 1000 Plus (original matching 1000 Plus pack) from current Explorer 1000 Plus v2 and 2000 Plus v2, which list Battery Pack 2000 Plus v2. Explorer 2000 v2 without Plus is non-expandable.",
+          "points": [
+            "Do not assume model name similarity means compatibility; check the exact model and approved manual.",
+            "Do not pair older packs with the new Plus v2 without explicit maker support. Confirm current dealer availability, especially pre-order or older models."
+          ],
+          "reference": {
+            "label": "Jackery UK Plus v2 pack availability and compatibility",
+            "url": "https://uk.jackery.com/products/battery-pack-2000-plus-v2"
+          }
+        },
+        {
+          "heading": "Capacity, cost and safe storage",
+          "body": "Compare the added nominal kWh and actual cost including approved connector kit, carrying/storage needs, and recharge time. A separate complete station may be preferable for independently usable outlets or redundancy. An expansion pack usually relies on the main station inverter; models with limited DC/USB output are not standalone AC sources. Follow actual manufacturer temperature and storage requirements.",
+          "points": [
+            "Use charger and accessories approved for the exact model; no unsupported cycle-life, home backup or runtime guarantee.",
+            "Check current OPSS and maker safety notices. Never backfeed a household socket; obtain qualified electrical advice for installed backup. Do not rely on ordinary portable power stations for life support."
+          ],
+          "reference": {
+            "label": "Scottish Fire and Rescue battery safety",
+            "url": "https://firescotland.gov.uk/at-home/lithium-ion-batteries/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "EcoFlow DELTA 3 Series Smart Extra Battery",
+          "bestFor": "A verified DELTA 3 or DELTA 3 Plus UK owner",
+          "uk_identifier": "EcoFlow DELTA 3 Series Smart Extra Battery EF-DL-E10-4",
+          "pros": [
+            "1,024Wh nominal additional energy, LFP",
+            "UK maker identifies exact DELTA 3 and DELTA 3 Plus hosts"
+          ],
+          "cons": [
+            "Do not assume other DELTA generations use the same kit",
+            "Additional capacity does not increase host output automatically; verify exact local kit"
+          ],
+          "verdict": "Compare only after confirming host model and approved accessory.",
+          "source": "https://uk.ecoflow.com/collections/delta-series-portable-power-stations/products/delta-3-series-smart-extra-battery",
+          "sourceNote": "Exact UK documentation; https://manuals.ecoflow.com/eu/product/delta-3-plus Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "Anker SOLIX BP2000 Expansion Battery Gen 2",
+          "bestFor": "C2000 Gen 2 owners, not older F2000",
+          "uk_identifier": "Anker SOLIX BP2000 Expansion Battery Gen 2 BP2000 Gen 2",
+          "pros": [
+            "2,048Wh nominal add-on; C2000 Gen 2 documents total 4,096Wh",
+            "Maker lists battery-to-host cable and 5-year warranty terms"
+          ],
+          "cons": [
+            "Not interchangeable with original BP2000; exact Gen2 name critical",
+            "No independent capacity, performance or charging test"
+          ],
+          "verdict": "Confirm C2000 Gen 2 host and local kit before buying.",
+          "source": "https://www.ankersolix.com/uk/products/c2000-gen2-expansion-battery",
+          "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "Anker SOLIX BP3000 Expansion Battery",
+          "bestFor": "F3000 owners requiring additional nominal capacity",
+          "uk_identifier": "Anker SOLIX BP3000 Expansion Battery BP3000",
+          "pros": [
+            "3,072Wh nominal LFP add-on for F3000",
+            "UK F3000 listing documents up to three matching expansion batteries"
+          ],
+          "cons": [
+            "Larger system weight and recharge demands; no whole-home output guarantee",
+            "Confirm approved model and qualified assessment for permanent installation"
+          ],
+          "verdict": "Compare the added kWh against total system cost and actual need.",
+          "source": "https://www.ankersolix.com/uk/products/bp3000-expansion-battery-for-f3000",
+          "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "BLUETTI B300K Expansion Battery",
+          "bestFor": "Compatible smaller BLUETTI modular systems",
+          "uk_identifier": "BLUETTI B300K Expansion Battery B300K",
+          "pros": [
+            "2,764.8Wh nominal battery storage; UK maker lists AC200L, AC200MAX, AC300 and AC500",
+            "Exact host-specific approved cable selection matters"
+          ],
+          "cons": [
+            "AC500 cable differs; confirm the exact kit and local manual",
+            "No standalone AC inverter; added carry weight and space"
+          ],
+          "verdict": "Compare after choosing the actual verified host and kit.",
+          "source": "https://www.bluettipower.co.uk/products/b300k-expansion-battery",
+          "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "BLUETTI B500K Expansion Battery",
+          "bestFor": "Compatible BLUETTI owner needing more stored energy",
+          "uk_identifier": "BLUETTI B500K Expansion Battery B500K",
+          "pros": [
+            "5,120Wh nominal battery; UK maker lists supported host generations",
+            "Host-specific cable variants and accessories offered"
+          ],
+          "cons": [
+            "High capacity does not guarantee output, transport or whole-home coverage",
+            "Requires approved ecosystem components for specified power modes"
+          ],
+          "verdict": "Compare if the exact host and safe location support the larger module.",
+          "source": "https://www.bluettipower.co.uk/products/b500k-expansion-battery",
+          "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        },
+        {
+          "name": "Jackery Battery Pack 2000 Plus v2",
+          "bestFor": "Newer UK Explorer Plus v2 owners",
+          "uk_identifier": "Jackery Battery Pack 2000 Plus v2 Battery Pack 2000 Plus v2",
+          "pros": [
+            "2,048Wh nominal module; UK manufacturer lists Explorer 1000 Plus v2 and 2000 Plus v2",
+            "Exact UK Plus v2 generation identified"
+          ],
+          "cons": [
+            "Old Explorer 1000 Plus, 2000 Plus and non-Plus v2 are different products",
+            "Manufacturer showed pre-order information; verify actual current seller availability"
+          ],
+          "verdict": "Choose only with matching newer Plus v2 host confirmed.",
+          "source": "https://uk.jackery.com/products/battery-pack-2000-plus-v2",
+          "sourceNote": "Exact UK documentation;  Manufacturer nominal capacity, not tested usable energy or runtime.",
+          "availabilityNote": "Exact UK Amazon model search, not a verified listing. Confirm matching station generation, approved manufacturer cable/kit, local seller, warranty, current stock or pre-order status and current safety notices."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does adding a battery increase the power station’s AC output?",
+          "answer": "Not automatically. Extra stored energy is different from host rated AC inverter output. Check the exact manufacturer configuration and appliance demand; no runtime or AC power guarantee."
+        },
+        {
+          "question": "Are different expansion battery brands or generations interchangeable?",
+          "answer": "No. Only use the manufacturer-approved exact host, module and cable combination. Similar names, capacity or connectors do not prove compatibility."
+        },
+        {
+          "question": "Is an expansion battery better than a second portable power station?",
+          "answer": "It depends on whether integrated capacity or separate independent outlets and redundancy matter more, plus actual kit cost, weight and recharge time."
+        },
+        {
+          "question": "Can an add-on battery power appliances on its own?",
+          "answer": "Usually it relies on the compatible host for AC output. Some modules document limited USB or specific ecosystem DC capability, not a standalone AC inverter. Check the exact manual."
+        },
+        {
+          "question": "Can I connect a portable power station to my household supply?",
+          "answer": "Never backfeed a household outlet or improvise wiring. Consult qualified electrical professionals for an appropriately approved installed backup system. Do not use these products for life-support applications."
+        }
+      ]
+    },
+    {
+      "slug": "bidet-toilet-seats-us",
+      "title": "Bidet Toilet Seats US: Round, Elongated, Electric or Manual",
+      "category": "Kitchen & Home",
+      "publishedAt": "2027-01-01",
+      "updatedAt": "2027-01-01",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six US bidet seats and attachments by actual toilet fit, round/elongated geometry, water and power requirements, controls and service parts.",
+      "seoTitle": "Best Bidet Toilet Seats US: Round, Elongated and Electric",
+      "seoDescription": "Compare TOTO, KOHLER and Brondell bidet seats by Bowl shape, mounting clearance, electric vs manual, potable supply and model-specific fit.",
+      "introduction": "A bidet seat must fit the actual toilet and available water and electrical services. Round-front and elongated bowls, curved one-piece tanks, skirted trapways and under-seat attachments create different fit decisions. This guide compares manufacturer-documented models, not health benefits or hands-on wash results. Have a qualified plumber and electrician confirm the exact arrangement and applicable requirements before buying.",
+      "buyingChecklist": [
+        "Record the actual toilet model, bowl length, mounting-hole spacing and tank clearance; consult maker fit chart.",
+        "Check access to the approved potable-water connection, permitted supply pressure, fittings and local plumbing/backflow requirements with a plumber.",
+        "Decide whether electric functions are worthwhile and have a qualified electrician assess the receptacle and GFCI location.",
+        "Compare complete seat or attachment, compatible model-specific parts, approved installation costs and current warranty.",
+        "Check current CPSC and manufacturer model/serial safety notices."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Round or elongated, mounting holes and rear clearance",
+          "body": "TOTO describes common bowl measurements from the mounting holes to the front as 16.5 inches round or 18.5 inches elongated. Its C5 fit guidance calls for approximately 5.5 inches between mounting-hole centers, at least 2 inches rear clearance for elongated and 2.5 inches for round C5. Brondell’s general Swash guide documents a wider 5.25–8 inch bolt range, with model-specific exceptions; curved tanks can interfere. These are manufacturer fit-guide examples, not universal measurements.",
+          "points": [
+            "Record the exact toilet model number and measure against the selected seat’s drawing; do not infer fit from brand or bowl name alone.",
+            "A one-piece, French-curve or low-clearance toilet may not accept a full seat; use manufacturer charts and professional fit assessment."
+          ],
+          "reference": {
+            "label": "TOTO non-TOTO toilet fit guide",
+            "url": "https://www.totousa.com/tips/will-a-washlet-fit-a-non-toto-toilet"
+          }
+        },
+        {
+          "heading": "Skirted, wall-hung and concealed connections",
+          "body": "Brondell’s compatibility guide provides examples of skirted or wall-hung toilets that may require specific alternative hardware or a professionally provided accessible water connection. The SS-150 attachment is not an entire replacement seat; the manufacturer has separate under-seat attachment dimensions. Check its actual mounting and seat stability.",
+          "points": [
+            "Do not assume a skirted, French-curve or in-wall tank fixture is compatible with every model.",
+            "Ask a qualified plumber about the approved local fittings, accessible potable supply, backflow protection and manufacturer-supported hardware. No plumbing modification instructions are provided."
+          ],
+          "reference": {
+            "label": "Brondell fit and measurement guide",
+            "url": "https://help.brondell.com/hc/en-us/articles/34579633981709-Fit-Measurement-Guide-Toilet-Compatibility"
+          }
+        },
+        {
+          "heading": "Manual versus electric: approved outlet and water supply",
+          "body": "KOHLER M250/M300 and Brondell SS-150 use manual water controls without an electric outlet. TOTO SW3083 and SW3084 are US electric models documented at 120 V/60 Hz with 3.93 ft cords. TOTO fit guidance calls for a GFCI outlet within 3 ft of the toilet; its specifications require potable water and list minimum 7.25 PSI dynamic and maximum 108.75 PSI static. Those are model-specific, not a universal supply specification.",
+          "points": [
+            "Have a qualified electrician assess actual circuit, GFCI outlet and placement; do not use improvised extension cords or unsafe electrical arrangements.",
+            "Have a plumber check actual water supply and pressure, local rules and backflow requirements; never infer compatibility from a connector size alone."
+          ],
+          "reference": {
+            "label": "TOTO C5 round model specification",
+            "url": "https://www.totousa.com/filemanager_uploads/product_assets/SpecSheet/SS-02090_C5_SW3083.pdf"
+          }
+        },
+        {
+          "heading": "Replacement parts, access and installed cost",
+          "body": "Brondell S1400 spec sheet lists separate round/elongated dimensions and a 20.87-inch bidet hose. TOTO publishes SW3083 parts identification, including model-specific baseplate and flexible hose. Consider total installed cost separate from appliance price; only buy manufacturer-confirmed parts for the exact model and approved installation.",
+          "points": [
+            "Check current warranty, approved service and replacement part availability; no guarantee of interchangeability.",
+            "Observe user manual and safety notices; no medical or hygiene-outcome claim."
+          ],
+          "reference": {
+            "label": "TOTO model-specific SW3083 parts identification",
+            "url": "https://www.totousa.com/filemanager_uploads/product_assets/PartsManual/PD-01461_SW3083.pdf"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "TOTO WASHLET C5 Round Bidet Seat",
+          "bestFor": "Round-front toilet with verified clearance and suitable electrical supply",
+          "us_identifier": "TOTO WASHLET C5 Round Bidet Seat SW3083",
+          "pros": [
+            "Documented round-front model, adjustable warm-water controls and remote",
+            "Maker specifies 120V/60Hz and 3.93 ft cord"
+          ],
+          "cons": [
+            "Round shape alone does not guarantee fit; C5 has specific rear clearance",
+            "Needs suitable potable supply and GFCI receptacle assessed by qualified professionals"
+          ],
+          "verdict": "Compare only against exact toilet drawing and approved installation conditions.",
+          "source": "https://www.totousa.com/filemanager_uploads/product_assets/SpecSheet/SS-02090_C5_SW3083.pdf",
+          "sourceNote": "Exact US manufacturer model SW3083; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. ",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        },
+        {
+          "name": "TOTO WASHLET C5 Elongated Bidet Seat",
+          "bestFor": "Elongated toilet with verified clearance and suitable electrical supply",
+          "us_identifier": "TOTO WASHLET C5 Elongated Bidet Seat SW3084",
+          "pros": [
+            "Elongated variant with warm-water settings, remote and warm-air drying",
+            "Documented 120V/60Hz supply, model-specific pressure and fit dimensions"
+          ],
+          "cons": [
+            "Not interchangeable with round model; some curved tanks prevent fit",
+            "Requires potable supply and compliant electrical/plumbing setup"
+          ],
+          "verdict": "Consider after exact shape and installation fit are confirmed.",
+          "source": "https://www.totousa.com/filemanager_uploads/product_assets/SpecSheet/SS-01893_SW3084.pdf",
+          "sourceNote": "Exact US manufacturer model SW3084; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. ",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        },
+        {
+          "name": "KOHLER PureWash M250 Round Manual Bidet Toilet Seat",
+          "bestFor": "Round-front seat where a non-electric design is preferred",
+          "us_identifier": "KOHLER PureWash M250 Round Manual Bidet Toilet Seat K-76923-0",
+          "pros": [
+            "Side handle for adjustable wash, quiet-close round-front seat",
+            "Manual operation does not require an outlet"
+          ],
+          "cons": [
+            "No electric warm-water, heated seat or dryer features claimed",
+            "Confirm actual toilet compatibility and approved water supply fittings"
+          ],
+          "verdict": "Compare if manual operation and confirmed round fit match the need.",
+          "source": "https://www.kohler.com/en/products/toilet-seats-bidet-seats/shop-toilet-seats-bidet-seats/puretide-quiet-close-round-front-manual-bidet-toilet-seat-76923",
+          "sourceNote": "Exact US manufacturer model K-76923-0; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. ",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        },
+        {
+          "name": "KOHLER PureWash M300 Elongated Manual Bidet Toilet Seat",
+          "bestFor": "Elongated toilet without a suitable electrical outlet",
+          "us_identifier": "KOHLER PureWash M300 Elongated Manual Bidet Toilet Seat K-98804-0",
+          "pros": [
+            "Manual ambient-water dual-function wand, elongated seat",
+            "No electrical power needed"
+          ],
+          "cons": [
+            "Ambient water rather than heated water",
+            "Exact bowl shape, potable connection and local plumbing requirements still matter"
+          ],
+          "verdict": "Compare for an elongated manual seat when the plumbing arrangement is approved.",
+          "source": "https://www.kohler.com/en/products/toilet-seats-bidet-seats/shop-toilet-seats-bidet-seats/purewash-elongated-manual-bidet-toilet-seat-98804?skuId=98804-0",
+          "sourceNote": "Exact US manufacturer model K-98804-0; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. ",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        },
+        {
+          "name": "Brondell Swash 1400 Elongated Bidet Toilet Seat White",
+          "bestFor": "A buyer with verified elongated clearance who wants remote and warm-water controls",
+          "us_identifier": "Brondell Swash 1400 Elongated Bidet Toilet Seat White S1400-EW",
+          "pros": [
+            "Elongated version 20.43 × 15.2 × 5.75 inches documented",
+            "Remote, customizable spray settings and adjustable features"
+          ],
+          "cons": [
+            "Does not establish fit for every one-piece or skirted toilet",
+            "Confirm 120V supply, GFCI, exact water connection and suitable installation"
+          ],
+          "verdict": "Choose only if the full sizing and supply requirements are independently confirmed.",
+          "source": "https://www.brondell.com/swash-1400-bidet-toilet-seat/",
+          "sourceNote": "Exact US manufacturer model S1400-EW; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. https://www.brondell.com/content/Brondell_Flush_Swash%20S1400%20Luxury%20Bidet%20Toilet%20Seat%20with%20Remote%20Control_Spec%20Sheet%20Rebrand_040423.pdf",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        },
+        {
+          "name": "Brondell SimpleSpa Thinline Essential Bidet Attachment",
+          "bestFor": "Existing compatible toilet seat retained with a manual non-electric add-on",
+          "us_identifier": "Brondell SimpleSpa Thinline Essential Bidet Attachment SS-150",
+          "pros": [
+            "Attachment rather than full replacement seat; slim frame",
+            "Manual adjustable control, no outlet needed"
+          ],
+          "cons": [
+            "Changes the seat interface; check actual bolt position, tank clearance and seat stability",
+            "No heated electric functions; confirm approved plumbing compatibility"
+          ],
+          "verdict": "Consider when retaining the current seat is important and fit is verified.",
+          "source": "https://www.brondell.com/simplespa-thinline-essential-bidet-attachment/",
+          "sourceNote": "Exact US manufacturer model SS-150; fit and features from maker documentation, no independent cleaning, medical or comfort outcomes. https://help.brondell.com/hc/en-us/articles/34579633981709-Fit-Measurement-Guide-Toilet-Compatibility",
+          "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm complete local model, bowl fit, manufacturer accessories, qualified plumbing/electrical assessment, seller and stock."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How can I check whether a bidet seat fits my toilet?",
+          "answer": "Record the actual toilet model and measure bowl length, bolt centers and clearance behind the mounting holes. Compare the precise selected seat’s drawings and maker compatibility guide. Curved, compact, skirted or wall-hung toilets need special attention and professional assessment."
+        },
+        {
+          "question": "Can a non-electric bidet seat be used without an outlet?",
+          "answer": "Manual models do not require an outlet for their documented manual functions, but have water supply, fitting, local code and approved installation requirements. Confirm with a qualified plumber."
+        },
+        {
+          "question": "Can I plug an electric bidet into an extension cord?",
+          "answer": "Do not use improvised electrical arrangements. Confirm the model’s exact rated supply, cord and GFCI receptacle placement with a qualified electrician before purchasing."
+        },
+        {
+          "question": "Can round and elongated bidet seats be interchanged?",
+          "answer": "Usually not by assumption; compare exact bowl, rear clearance and attachment hardware. The TOTO C5 SW3083 is round and SW3084 elongated, separate models."
+        },
+        {
+          "question": "Are bidet attachments and bidet toilet seats the same?",
+          "answer": "No. An attachment sits beneath a compatible existing seat, while the replacement seat includes the seating assembly. Check the full fixture and mounting stability, not just product label."
         }
       ]
     }
