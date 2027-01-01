@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 4264,
+    "productCount": 4269,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -74870,10 +74870,10 @@
       "title": "Emergency Weather Radios US: NOAA Alerts, SAME and Backup Power",
       "category": "Consumer Electronics",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare a desktop SAME alert receiver and two portable NOAA weather-band radios by reception, alert features and backup power.",
+      "summary": "Compare eight US NOAA weather-band and SAME radios by actual alert function, portable versus desktop, AA or rechargeable power, charging conflicts, flashlight and backup.",
       "seoTitle": "Emergency Weather Radios US: NOAA Alerts, SAME and Backup Power",
       "seoDescription": "Compare US NOAA weather radios: desktop SAME alerts, portable AM/FM receivers, hand crank, USB and battery backup. Check local coverage and official advice.",
       "introduction": "A US weather radio for household preparedness should be able to receive local NOAA Weather Radio broadcasts. A receiver designed to wake you with area-specific alerts serves a different role from a portable radio with weather-band listening and a hand crank. FEMA’s emergency supplies checklist includes a battery-powered or hand-crank radio with NOAA tone alert reception. This guide uses manufacturer documentation, not our own receiver, alert, battery or storm tests. No device guarantees receiving a warning or staying safe in an emergency.",
@@ -74937,6 +74937,32 @@
             "label": "NOAA station coverage and status",
             "url": "https://www.weather.gov/nwr/coverage/station_search.php"
           }
+        },
+        {
+          "heading": "Portable radio versus desktop SAME",
+          "body": "Midland ER10VP uses3 AA alkaline cells and supports7 NOAA weather channels with enabled alert mode. WR400 uses120V AC and four AA backup, with SAME county selection up to25 areas. Sangean MMR-88 FCC receives NOAA but do not infer SAME from band reception.",
+          "points": [
+            "Check exact NOAA transmitter coverage and configuration with official station search.",
+            "Weather reception, alert mode and SAME county filtering are different features.",
+            "Keep other official warnings available; no radio guarantees reception or safety."
+          ],
+          "reference": {
+            "label": "NOAA weather radio coverage",
+            "url": "https://www.weather.gov/nwr/coverage/station_search.php"
+          }
+        },
+        {
+          "heading": "Phone charging may disable radio alerts",
+          "body": "Exact Midland ER40 and ER210 manuals warn the radio turns off during external-device USB charging; ER210 also notes recent phones may demand more than available. The MMR-88 FCC USB output is5V/0.3A, not proof of a full emergency phone recharge.",
+          "points": [
+            "Do not rely on combination unit alone; keep independent phone power and backup information.",
+            "Crank and solar are supplementary inputs, not guaranteed recharge/radio runtime.",
+            "Confirm exact model/revision and supplied rechargeable cells."
+          ],
+          "reference": {
+            "label": "Midland ER40 owner manual",
+            "url": "https://support.midlandusa.com/hc/en-us/articles/33017774953111-Midland-ER40-NOAA-Weather-Radio-Owner-s-Manual"
+          }
         }
       ],
       "products": [
@@ -74990,6 +75016,91 @@
           "source": "https://us.sangean.com/product/mmr-99-fcc-forest-green",
           "sourceNote": "US regional FCC model page; not the international or DAB version and no guarantee of local reception.",
           "availabilityNote": "Amazon US exact-model search only, not a verified direct listing. Confirm exact regional version, battery type, package, seller, current recalls and return terms. No stock or price claim."
+        },
+        {
+          "name": "Midland ER10VP Compact Emergency Weather Radio",
+          "bestFor": "Portable replaceable alkaline battery receiver",
+          "pros": [
+            "3 AA alkaline, AM/FM and7 NOAA weather channels/alert mode",
+            "LED flashlight/SOS strobe and headphone socket"
+          ],
+          "cons": [
+            "No crank or solar; enable exact alert mode and check local signal",
+            "Do not rely on one device; no guaranteed warnings"
+          ],
+          "verdict": "Check actual local NOAA transmitter reception and alert mode/settings, model power availability and official warnings; keep other information channels. No coverage, runtime, alert or safety guarantee.",
+          "source": "https://midlandusa.com/products/er10vp-eready-compact-emergency-alert-am-fm-weather-radio",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://support.midlandusa.com/hc/en-us/articles/31432756398615-Midland-ER10-NOAA-Weather-Radio-Owner-s-Manual",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Midland ER10VP Compact Emergency Weather Radio US"
+        },
+        {
+          "name": "Midland ER40 Portable Emergency Weather Alert Crank Radio",
+          "bestFor": "Rechargeable weather radio with supplementary inputs",
+          "pros": [
+            "AM/FM plus7 NOAA when configured, rechargeable Midland Li-ion",
+            "MicroUSB/crank/solar, USB output, low/high/SOS torch"
+          ],
+          "cons": [
+            "Manual says radio turns OFF and cannot receive alerts while charging external device",
+            "No AA backup or guaranteed runtime; check exact battery revision"
+          ],
+          "verdict": "Check actual local NOAA transmitter reception and alert mode/settings, model power availability and official warnings; keep other information channels. No coverage, runtime, alert or safety guarantee.",
+          "source": "https://midlandusa.com/products/er40-portable-emergency-weather-alert-crank-radio",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://support.midlandusa.com/hc/en-us/articles/33017774953111-Midland-ER40-NOAA-Weather-Radio-Owner-s-Manual",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Midland ER40 Portable Emergency Weather Alert Crank Radio US"
+        },
+        {
+          "name": "Midland ER210 Portable Emergency Crank Weather Radio",
+          "bestFor": "Compact rechargeable broadcast/weather-band option",
+          "pros": [
+            "AM/FM and7 NOAA weather channels/alert mode",
+            "MicroUSB/crank/solar, rechargeable proprietary Li-ion, SOS LED torch and USB output"
+          ],
+          "cons": [
+            "USB output turns off radio and may be insufficient for recent phones",
+            "Model battery capacity listings conflict; omit, no runtime or coverage promise"
+          ],
+          "verdict": "Check actual local NOAA transmitter reception and alert mode/settings, model power availability and official warnings; keep other information channels. No coverage, runtime, alert or safety guarantee.",
+          "source": "https://midlandusa.com/products/er210-portable-emergency-crank-weather-radio",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://support.midlandusa.com/hc/en-us/articles/33019123031319-Midland-ER210-NOAA-Weather-Radio-Owner-s-Manual",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Midland ER210 Portable Emergency Crank Weather Radio US"
+        },
+        {
+          "name": "Sangean MMR-88 FCC Yellow Weather Radio",
+          "bestFor": "US FCC weather-band and small output format",
+          "pros": [
+            "AM/FM and7 NOAA bands,19 presets; supplied850mAh rechargeable Li-ion",
+            "MicroUSB/crank/solar, flashlight/buzzer, USB output5V/0.3A"
+          ],
+          "cons": [
+            "Not UK DAB USB-C variant; do not infer SAME or automatic alerts from weather-band reception",
+            "0.3A output not full phone recharge guarantee"
+          ],
+          "verdict": "Check actual local NOAA transmitter reception and alert mode/settings, model power availability and official warnings; keep other information channels. No coverage, runtime, alert or safety guarantee.",
+          "source": "https://us.sangean.com/product/mmr-88-fcc-yellow",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://web.sangean.com/files/0000144_MMR-88_manual_0.pdf",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sangean MMR-88 FCC Yellow Weather Radio US"
+        },
+        {
+          "name": "Midland WR400 Deluxe NOAA Weather Alert Radio",
+          "bestFor": "Desktop SAME county alert receiver",
+          "pros": [
+            "120V AC adapter and four AA backup; NOAA SAME up to25 areas",
+            "AM/FM, adjustable siren/display indicators, USB output on mains per manual"
+          ],
+          "cons": [
+            "Check actual transmitter, alert configuration and backup, not all locations supported",
+            "Desktop plug and USB output not continuous backup guarantee"
+          ],
+          "verdict": "Check actual local NOAA transmitter reception and alert mode/settings, model power availability and official warnings; keep other information channels. No coverage, runtime, alert or safety guarantee.",
+          "source": "https://midlandusa.com/products/wr400-deluxe-noaa-weather-alert-radio",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manual https://support.midlandusa.com/hc/en-us/articles/33029505535255-Midland-WR400-NOAA-Weather-Radio-Owner-s-Manual",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Midland WR400 Deluxe NOAA Weather Alert Radio US"
         }
       ],
       "faqs": [
@@ -75004,6 +75115,10 @@
         {
           "question": "Can I charge my phone and still receive alerts?",
           "answer": "Check the exact model. ER310 documentation says external-device charging suspends radio operation. A separate phone power source avoids using the same battery for both tasks."
+        },
+        {
+          "question": "Will a crank radio still receive alerts while charging my phone?",
+          "answer": "Not every one. Midland ER40 and ER210 manuals state the radio turns off while supplying external-device USB power. Check exact device and retain separate warning sources."
         }
       ]
     },
