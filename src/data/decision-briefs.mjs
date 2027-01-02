@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "adjustable-wrenches-spanners-us-uk": [
+    {"model": "Crescent AC3PC 3-piece adjustable wrench set", "decision": "US smaller three-tool package", "detail": "Compare exact package contents and intended fastener geometry; not a torque rating."},
+    {"model": "CHANNELLOCK 812PW reversible jaw adjustable wrench", "decision": "US reversible jaw design", "detail": "Compare maker nominal jaw capacity and documented orientations, no pressure or torque guarantee."},
+    {"model": "Bahco ERGO 9031-T slim jaw adjustable spanner", "decision": "UK thin jaw profile", "detail": "Manufacturer lists exact thin-jaw size and compatible spare; no universal access or repair claim."},
+  ],
+  "folding-luggage-racks-us-uk": [
+    {"model": "Winsome Scarlett Folding Luggage Rack 94420 (US)", "decision": "US simple fold-away luggage rack", "detail": "Confirm actual folded footprint and rated marking; source load ratings conflict, do not treat as seat or step."},
+    {"model": "Winsome Raya Luggage Rack with Shelf 29322 (US)", "decision": "US lower shelf layout", "detail": "Separate shelf from top straps; compare documented dimensions, no load or stability promise."},
+    {"model": "Corby of Windsor Ashton Luggage Rack without Back LGR0002 Black (UK)", "decision": "UK backless layout", "detail": "Compare rear bar versus backless design and actual placement; no wall-protection or universal fit claim."},
+  ],
+  "shower-bathroom-caddies-us-uk": [
+    {"model": "simplehuman BT1098 Medium Adjustable Shower Caddy", "decision": "US adjustable caddy with documented mounting", "detail": "Compare mounting interface and actual available space using the exact model instructions; no installation or load guarantee."},
+    {"model": "Croydex QM260441 Shower Riser Rail Hook Over Caddy", "decision": "UK riser rail hook-over layout", "detail": "Confirm rail configuration, clearance and maker guidance; not a universal fit."},
+    {"model": "Joseph Joseph EasyStore Bathroom Storage Caddy 70513", "decision": "Countertop-only bathroom organization", "detail": "Compare the separate freestanding layout and actual counter space; no assumed suitability inside wet showers."},
+  ],
+  "manual-garden-secateurs-us-uk": [
+    {"model": "FELCO 6 Medium Bypass Pruner (US)", "decision": "US medium right-hand bypass geometry", "detail": "Maker specifies 0.79 inch nominal cut; do not substitute a retailer rounded 1 inch figure or assume actual cutting result."},
+    {"model": "FELCO 9 Left-Hand Bypass Pruner (US)", "decision": "US left-hand geometry", "detail": "Compare the exact model handedness and nominal maker limits, not universal grip or performance."},
+    {"model": "GARDENA SmartCut Comfort 8798-20 (UK)", "decision": "UK optional three-step ratchet", "detail": "Manufacturer documents selectable ratchet operation; no force or cutting-outcome guarantee."},
+  ],
   "manual-can-openers-us-uk": [
     {"model": "OXO Good Grips Soft-Handled Can Opener 28081 (US)", "decision": "US conventional rim opener", "detail": "Compare the documented grip mechanism and exact can rim; no force or ease guarantee."},
     {"model": "OXO Good Grips Smooth Edge 1049953 (US)", "decision": "US side-edge opening system", "detail": "Manufacturer-described cutting method differs from a conventional cut; no injury-free promise."},
