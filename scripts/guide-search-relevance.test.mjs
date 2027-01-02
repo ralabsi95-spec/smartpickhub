@@ -107,3 +107,8 @@ test('new storage-media routes are distinct from reader and case guides',()=>{
 test('keycap sets are discoverable as a separate accessory choice',()=>{
  assert.equal(order('mechanical keyboard keycap set')[0],'mechanical-keyboard-keycap-sets-us-uk');
 });
+
+test('replacement headphone cable intent reaches separate buyer guide',()=>{
+ assert.equal(order('headphone replacement cable')[0],'headphone-replacement-cables-us-uk');
+ assert.equal(order('headphone dac')[0],'headphone-dac-amplifiers-us-uk');
+});
