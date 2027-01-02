@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7492,
+    "productCount": 7538,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -186549,9 +186549,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight US and UK manual combination squares and multi-head sets by rule length, printed scales, head configuration and approximate layout references.",
+      "summary": "Compare 16 documented US and UK manual combination squares and multi-head sets by nominal rule length, printed scales, head construction, package contents and approximate layout references.",
       "seoTitle": "Manual Combination Squares US & UK: 4–16 Inch, 150–400 mm and Head Sets",
-      "seoDescription": "Compare eight regional manual combination square options by compact or long rule, inch/metric markings, sliding head, centre and protractor set.",
+      "seoDescription": "Compare US and UK combination squares by rule length, inch or metric markings, head materials, vial, twin-tool pack and multi-head sets.",
       "introduction": "A manual combination square pairs a sliding reference head with a marked straight rule. For ordinary hobby woodcraft and decorative objects, compare this layout format with a measuring tape or caliper: the tape measures a span, whereas the square has reference faces for common angles and repeated offsets. These eight exact documented regional choices are not hands-on accuracy tests. The guide is restricted to ordinary noncritical measurements on stable, accessible objects. It does not cover structural inspection, machine alignment, pressure equipment or other safety-critical applications.",
       "buyingChecklist": [
         "Choose a nominal rule length that accommodates ordinary craft piece dimensions and the space for the head.",
@@ -186596,6 +186596,32 @@
           "reference": {
             "label": "Starrett exact 435-12-16R set",
             "url": "https://www.starrett.com/products/precision-measuring-tools/precision-hand-tools/squares/combination-squares/435-12-16R"
+          }
+        },
+        {
+          "heading": "US short, medium and long rule options",
+          "body": "Swanson TC130 adds a 6-inch rule and a block vial to the short-tool choices; the existing 4-inch Starrett is documented without a vial. Johnson 415EM supplies a 12-inch dual-scale rule and moulded stock; Johnson 420EM-S is a 16-inch zinc-head model. Starrett 11H-24-4R provides a longer 24-inch fractional blade.",
+          "points": [
+            "Check the available work and storage area before selecting blade length.",
+            "Nominal length is not proof of usable head travel.",
+            "Read model-specific marks and suffixes; the etched 420EM-S differs from stamped 420EM."
+          ],
+          "reference": {
+            "label": "Johnson exact etched 16-inch model",
+            "url": "https://www.johnsonlevel.com/P/593/HeavyDutyProfessionalInch"
+          }
+        },
+        {
+          "heading": "UK twin pack or one multi-angle set",
+          "body": "Faithfull FAICS300TP supplies two complete squares with 150mm and 300mm nominal rules. Stanley 2-46-222 is one 300mm dual-scale tool, with a vial described for all-round visibility. Moore and Wright CSM300 includes one metric rule plus three interchangeable heads, and the fixed square-head reference angles include 15, 30, 45, 60, 75 and 90 degrees.",
+          "points": [
+            "Two independent tools are different from one rule with several heads.",
+            "The RS PRO 274-1088 metric-only four-piece set has a fitted case and manufacturer-stated 0.5 and 1mm divisions on both rule faces.",
+            "A marked scale or visible vial does not establish measurement tolerance."
+          ],
+          "reference": {
+            "label": "Moore and Wright CSM300 exact maker",
+            "url": "https://www.bowersgroup.co.uk/products/moore-wright-traditional-precision-combination-set-csm300-metric"
           }
         }
       ],
@@ -186743,6 +186769,150 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://www.dwtoolshop.com/products/draper-34704-combination-square-with-centre-head-and-protractor",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Draper 34704 300mm combination square with centre head and protractor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Swanson TC130 6-inch Pocket Combination Square",
+          "bestFor": "Compact six-inch combination square with block vial",
+          "pros": [
+            "6-inch etched stainless rule; maker specifies 1/8 and 1/16 inch marks",
+            "Zinc head, acrylic block vial and brass hardware."
+          ],
+          "cons": [
+            "No separate centre or protractor head",
+            "Do not infer tolerance from the printed divisions"
+          ],
+          "verdict": "Compare the longer nominal rule and included vial with the compact 4-inch Starrett.",
+          "source": "https://swansontoolco.com/shop/c/squares",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.aih.com/Brands/SWANSONreg/Catalog/Testing-And-Measuring/SWN001307. Exact model or package reviewed 2027-01-02; no current stock guarantee. Seller lists additional mm/1/32 marks not explicit in maker details; omitted. Exact maker catalogue TC130 and regional Home Depot https://www.homedepot.com/p/300224941 corroborate. One indexed Acme listing discontinued, not used as ordering proof.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Swanson TC130 6-inch Pocket Combination Square US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Johnson 415EM 12-inch Structo-Cast Inch Metric Combination Square",
+          "bestFor": "Twelve-inch dual-scale rule with moulded head instead of cast metal",
+          "pros": [
+            "Stamped stainless rule marks 1/8, 1/16, 1/32 inch and mm",
+            "Structo-Cast moulded stock"
+          ],
+          "cons": [
+            "Head construction differs from zinc or iron models",
+            "No additional protractor or centre head supplied"
+          ],
+          "verdict": "Choose the exact labelled dual-scale model and moulded head; no superiority claim.",
+          "source": "https://www.johnsonlevel.com/P/1536/415EM",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://hausoftools.com/products/johnson-415em-12-structo-cast-inch-metric-combination-square. Exact model or package reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Johnson 415EM 12-inch Structo-Cast Inch Metric Combination Square US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Johnson 420EM-S 16-inch Etched Inch Metric Combination Square",
+          "bestFor": "Sixteen-inch etched dual-scale rule with zinc head",
+          "pros": [
+            "Marks in 1/8, 1/16 and 1/32 inch and mm",
+            "Cast zinc head with vial and screw-in scriber"
+          ],
+          "cons": [
+            "Different from stamped 420EM without S suffix",
+            "Nominal rule length not available head travel"
+          ],
+          "verdict": "Choose the S suffix when etched markings and the specified divisions matter.",
+          "source": "https://www.johnsonlevel.com/P/593/HeavyDutyProfessionalInch",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://hausoftools.com/collections/johnson/products/johnson-420em-s-16-heavy-duty-professional-inch-metric-metal-combination-square. Exact model or package reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Johnson 420EM-S 16-inch Etched Inch Metric Combination Square US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Starrett 11H-24-4R 24-inch Combination Square",
+          "bestFor": "Longer 24-inch regular-finish fractional rule and cast-iron square head",
+          "pros": [
+            "4R fractional divisions: eighths, sixteenths, thirty-seconds, sixty-fourths",
+            "Maker describes 11H cast iron head with vial and scriber"
+          ],
+          "cons": [
+            "No metric scale or additional heads in this configuration",
+            "Not the C11H chrome-blade model; nominal blade length not usable travel"
+          ],
+          "verdict": "Compare nominal 24-inch blade and fractional marks with the existing 16-inch choice.",
+          "source": "https://www.starrett.com/products/precision-measuring-tools/precision-hand-tools/squares/frequently-asked-questions-on-the-starrett-combination-square",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.am-ind.com/product/5626014. Exact model or package reviewed 2027-01-02; no current stock guarantee. Exact maker FAQ identifies 11H-24-4R; direct detail path did not render specifications. Corroborating US Grainger https://www.grainger.com/product/STARRETT-Combination-Square-11H-24-26Y952 and independent A&M listing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Starrett 11H-24-4R 24-inch Combination Square US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Faithfull FAICS300TP 150mm and 300mm Combination Square Twin Pack",
+          "bestFor": "Two independent dual-unit squares in one exact package",
+          "pros": [
+            "150mm and 300mm complete squares",
+            "Engraved stainless rules, sliding stocks, vials and scribers"
+          ],
+          "cons": [
+            "Not one tool with two interchangeable blades",
+            "No protractor or centre head included"
+          ],
+          "verdict": "Choose two independent setups over one tool with extra interchangeable heads.",
+          "source": "https://www.faithfulltools.com/p/FAICS150/Stainless-Steel-Combination-Squares",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.jamangietrading.co.uk/faithfull-combination-square-150mm-300mm-twin-pack-faics300tp. Exact model or package reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Faithfull FAICS300TP 150mm and 300mm Combination Square Twin Pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Stanley 2-46-222 300mm Combination Square",
+          "bestFor": "One 300mm dual-unit metal-body model with synthetic heel",
+          "pros": [
+            "Metric and imperial rule marks; manufacturer describes 360-degree vial visibility",
+            "Metal body, synthetic heel and scriber fitting"
+          ],
+          "cons": [
+            "One square only; no centre or protractor head included",
+            "Vial visibility is not a calibration specification"
+          ],
+          "verdict": "Compare the visible vial construction and single-tool package.",
+          "source": "https://www.stanleytools.co.uk/en-gb/product/2-46-222/300mm-combination-square",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://thornsdiy.com/collections/stanley-tools/products/stanley-combination-metal-square-300mm-12in. Exact model or package reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Stanley 2-46-222 300mm Combination Square UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Moore and Wright CSM300 Metric Combination Set",
+          "bestFor": "300mm metric set with a multi-angle square head, protractor and centre head",
+          "pros": [
+            "Maker lists fixed head references 15, 30, 45, 60, 75 and 90 degrees",
+            "Rule graduated both faces; three separate heads"
+          ],
+          "cons": [
+            "Metric version rather than CSME12",
+            "No measured tolerance, calibration or suitability inferred from manufacturer angle labels"
+          ],
+          "verdict": "Choose the supplied multi-angle square head if those labelled references matter.",
+          "source": "https://www.bowersgroup.co.uk/products/moore-wright-traditional-precision-combination-set-csm300-metric",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://sitexdirect.com/product/csm300-precision-combination-set-300mm/. Exact model or package reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Moore and Wright CSM300 Metric Combination Set UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "RS PRO 274-1088 Metric 300mm Four-Piece Combination Square Set",
+          "bestFor": "Four-part metric-only kit in a fitted case",
+          "pros": [
+            "300mm rule with 0.5 and 1mm divisions on each face",
+            "Square, protractor and centre heads; 45 and 90 degree square head references"
+          ],
+          "cons": [
+            "Metric only, not 274-1087 dual-scale variant",
+            "Do not infer calibration or accuracy from the graduated rule or protractor"
+          ],
+          "verdict": "Choose fitted case and documented metric-only scale for the required project.",
+          "source": "https://uk.rs-online.com/web/p/combination-squares/2741088",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://uk.rs-online.com/web/p/combination-squares/2741088. Exact model or package reviewed 2027-01-02; no current stock guarantee. Brand-owner RS UK direct sale, exact stock code, 4-piece supply and Add to Basket.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "RS PRO 274-1088 Metric 300mm Four-Piece Combination Square Set UK",
           "marketOnly": "uk"
         }
       ],
@@ -188445,9 +188615,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight manual office paper stamps by date-only or preset status format, numeric band count, integrated or separate ink pad and exact regional model.",
+      "summary": "Compare 16 manual office paper stamps for dates, preset status, separate or integrated ink, text labels, number bands and manually selected time formats.",
       "seoTitle": "Manual Office Date, Word & Number Stamps US & UK",
-      "seoDescription": "Compare eight manual office stamps: compact and metal-frame daters, separate-pad date stamps, selectable status words and six- or thirteen-band numberers.",
+      "seoDescription": "Compare 16 manual office date and number stamps for US and UK buyers, including date-only, dual-date, text plate, number bands and separate ink pads.",
       "introduction": "Choose a manual office stamp based on what ordinary paper notes need to show: a date, a fixed or selectable short status word, or a manually entered project reference. A self-inking model includes an ink pad mechanism, while a traditional model requires a separate pad. This guide compares documented complete stock models, not personalized artwork, official seals, authentication devices or label printers. A manual mark records what someone set, not independent proof of any transaction or event.",
       "buyingChecklist": [
         "Decide whether the paper note needs the date alone, a short stock status phrase and date, a phrase only or numeric bands.",
@@ -188509,6 +188679,33 @@
           "reference": {
             "label": "Trodat Printy 4.0 manufacturer range update",
             "url": "https://www.trodat.net/us/en/news/4820-4822-4846-are-joining-the-trodat-printy-40-generation"
+          }
+        },
+        {
+          "heading": "Choose one date, two dates or a surrounding label",
+          "body": "Printy 4810 is a compact date-only design; Professional 5460 has a wider area for short internal filing labels. COLOP S120/DD prints two separately selected dates, not an automatically calculated period. The US VersaDater 51112 is standalone and does not accept an impression frame, whereas 66211 has a removable stock RECEIVED frame.",
+          "points": [
+            "Check date order and actual first and final years on the exact ordered band before purchase.",
+            "A nominal span is not a guarantee of the years shipped or ink lifespan.",
+            "Use only accurate dates and genuinely applicable labels on your own authorized records.",
+            "On 51112 alternate status words replace the year field, not alongside it."
+          ],
+          "reference": {
+            "label": "COLOP double date specifications",
+            "url": "https://www.colop.com/us/traditional-stamps/printer-line/mini-line-s200/mini-dater-s-120dd-double-dater"
+          }
+        },
+        {
+          "heading": "Number bands and a manual time dial are separate choices",
+          "body": "COLOP S226/P has six adjustable digits with an additional text plate, while 1548 provides eight number bands for an external ink pad. Trodat 2910/U12 has a manually selected hour and date, not a clock.",
+          "points": [
+            "Match the number of digits to the ordinary internal file reference.",
+            "No automatic increment or verified date/time recording is implied.",
+            "Choose an ink system appropriate to the exact model and ordinary paper; no mark durability or document-authenticity result is claimed."
+          ],
+          "reference": {
+            "label": "Trodat exact eight-band 1548 manufacturer specification",
+            "url": "https://www.trodat.net/int/en/shop/product/Products-International/Handstamps/Classic/1548"
           }
         }
       ],
@@ -188656,6 +188853,151 @@
           "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, current seller, price or stock. Verify the supplied language, date format, year bands and package before purchase.",
           "us_identifier": "Trodat Printy 48313 thirteen-band self-inking numbering stamp US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Trodat Printy 4810 Mini Self-Inking Date Stamp",
+          "bestFor": "Compact date-only impression for routine paper filing",
+          "pros": [
+            "Maker 3.8mm date character height; 21 × 3.8mm maximum text plate",
+            "Date-only format, built-in replaceable cartridge"
+          ],
+          "cons": [
+            "No fixed status wording or numeric item bands",
+            "Regional date order and actual first/last year must be checked with seller before purchase"
+          ],
+          "verdict": "Choose when only a compact manually selected date is needed, not a preset phrase.",
+          "source": "https://www.trodat.net/uk/en/products/b2c/c1/at-home/c2/original-trodat-printy-1/c3/date-stamp--numberer-1/p/4810",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker US https://www.trodat.net/us/en/products/b2c/c1/at-home/c2/original-trodat-printy-2/c3/date-stamp--numberer-1/p/4810 ; exact US Stamp Connection current date-format selection and cart https://www.stamp-connection.com/products/Trodat-Printy-4810-Date-Stamp ; exact UK 70169 Custom Stamps Online current basket https://www.customstampsonline.com/product/trodat-dater-4810-self-inking-stamp specifies day/month word/year. Seller 20×3.8mm actual impression vs maker 21×3.8 max; year band seller varies 10/11+/12, omit range. GetSet seller pad typo 6/4911 not relied on.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Trodat Printy 4810 Mini Self-Inking Date Stamp US",
+          "uk_identifier": "Trodat Printy 4810 Mini Self-Inking Date Stamp UK"
+        },
+        {
+          "name": "Trodat Professional 5460 4.0 Date Stamp with Six Text Lines",
+          "bestFor": "Date surrounded by short authorized internal department or filing labels",
+          "pros": [
+            "Maker 4mm date, four bands and up to six text lines",
+            "Manufacturer maximum imprint 55 × 32mm, integrated replaceable cartridge"
+          ],
+          "cons": [
+            "Custom text ordered separately as part of the configured product; not fixed stock wording",
+            "Actual printed area and year range vary by configured band; no ink or traceability promise"
+          ],
+          "verdict": "Choose if the actual date needs a surrounding internal label, not if only one date line is enough.",
+          "source": "https://www.trodat.net/us/en/shop/product/Products-Trodat-US/Trodat-Professional/5460",
+          "sourceNote": "Exact manufacturer or regional product evidence. US official material 132493 ENGL.A, maker max imprint 55×32mm vs plate 56×33mm, 12 years specified in this exact component; Simply Stamps US exact custom order https://www.simplystamps.com/trodat-professional-5460-dater lists 10-year band and month-first, so no year count promised for retail. UK maker https://www.trodat.net/uk/en/products/b2c/c1/at-work/c2/trodat-professional/c3/date-stamp/p/5460 and exact UK Stampit current customizable cart https://www.stampit.co.uk/professional-5460-date-stamp-self-inking-55-x-32mm .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Trodat Professional 5460 4.0 Date Stamp with Six Text Lines US",
+          "uk_identifier": "Trodat Professional 5460 4.0 Date Stamp with Six Text Lines UK"
+        },
+        {
+          "name": "Xstamper VersaDater Small 51112 Black Pre-Inked Line Dater",
+          "bestFor": "Compact pre-inked black date line without an impression frame",
+          "pros": [
+            "Exact SKU 51112, nominal impression 1/8 × 7/8 inch",
+            "Maker describes month/day/year and nominal eight-year date band"
+          ],
+          "cons": [
+            "Manufacturer specifically excludes impression-frame compatibility",
+            "Verify first and final printed years; not a self-inking flip-pad stamp",
+            "Alternate status words replace the year field, not alongside it. Use only truthful authorized marks."
+          ],
+          "verdict": "Choose the standalone pre-inked line dater when a larger separate message frame is not required.",
+          "source": "https://www.xstamper.com/products/51112-xstamper-versadater-small-type-black-line-dater",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer old official page exact; current US Shoplet exact model, active cart https://www.shoplet.com/Xstamper-VersaDater-Pre-Inked-Stamp/XST51112/spdv . Seller also confirms eight-year band; year field includes alternative words, avoid implying simultaneous year and status. Exact backup maker https://products.xstamper.com/products/small-versadater-line-dater-%282%29_0/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Xstamper VersaDater Small 51112 Black Pre-Inked Line Dater US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Xstamper VersaDater 66211 Received Pre-Inked Dater with Frame",
+          "bestFor": "Removable stock internal receipt label plus adjustable date",
+          "pros": [
+            "Exact 66211; manufacturer nominal 1-5/16 × 2-1/8-inch impression",
+            "Eight-year nominal date band; detachable RECEIVED frame distinguishes it from 51112"
+          ],
+          "cons": [
+            "Only mark genuine receipt of your own authorized paperwork",
+            "Separate small 51112 line stamp does not accept the frame; verify actual year endpoints"
+          ],
+          "verdict": "Choose the modular package when the genuine internal receipt status and date need to be on the same mark.",
+          "source": "https://shachihatausa.com/products/66211-xstamper-versadater-received-date-stamp-1",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official Shachihata current template shows both Add and Sold Out, not availability proof. Exact US OnTimeSupplies order https://www.ontimesupplies.com/xst66211-versadater-message-dater-213-x-131-received-blue-red.html current regional seller SKU66211/GTIN00032507662115; legacy maker https://www.xstamper.com/products/66211-xstamper-versadater-received-date-stamp confirms removable stock frame.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Xstamper VersaDater 66211 Received Pre-Inked Dater with Frame US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "COLOP Printer S226/P Six-Digit Numberer 170912 with Text Plate",
+          "bestFor": "Six manually selected digits and a short authorized internal label",
+          "pros": [
+            "Exact S226/P SKU170912; six bands each containing 0–9",
+            "Maker lists 4mm digits and three lines of text, nominal 1¾ × 7/8-inch imprint"
+          ],
+          "cons": [
+            "Not an automatic sequential counter; numbers set by hand",
+            "Retail customization area differs from maker nominal; confirm exact text proof and physical dimensions"
+          ],
+          "verdict": "Choose this component rather than a plain six-band numberer if you need a simple internal file-series label alongside the digits.",
+          "source": "https://www.colop.com/us/traditional-stamps/printer-line/mini-line-s200/printer-s-226p-numberer",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Hitt Marking current exact SI-226/P customization order https://www.hittmarking.com/products/s-226-p-2000-plus-6-band-numberer-with-die-plate lists 1×1 13/16-inch impression vs maker 1¾×7/8-inch nominal, no guarantee; exact manufacturer six bands and three lines.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "COLOP Printer S226/P Six-Digit Numberer 170912 with Text Plate US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Trodat Classic 2910/U12 12-Hour Time and Date Hand Stamp",
+          "bestFor": "Manually selected date and 12-hour dial for ordinary internal paper logs",
+          "pros": [
+            "Exact 2910/U12 maker catalogue, maximum circular text plate 50mm with 4mm date",
+            "12-hour dial and separate external ink pad, not automatic clock"
+          ],
+          "cons": [
+            "No independent time verification or timestamp security",
+            "Separate pad and configured text plate; check actual date-band endpoint and use only truthful authorized records"
+          ],
+          "verdict": "Choose for an ordinary paper log that needs a manually selected date and approximate displayed hour, not an electronic clock or independently verified timestamp.",
+          "source": "https://infoportal.trodat.net/int/_storage/asset/859561/storage/master/download/190054_CA_Trodat_2023_GB_master.pdf#page=34",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Crown Stamp customization TR2910U12 current https://www.crownmarking.com/products/2910-time-and-date-stamp , 2-inch circle and 5/32-inch date, separate pad sold separately. Manufacturer printed 12-hour dial distinct from 24-hour model.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Trodat Classic 2910/U12 12-Hour Time and Date Hand Stamp US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "COLOP S120/DD Mini Double Dater 131983",
+          "bestFor": "Two manually selected dates side by side on ordinary paperwork",
+          "pros": [
+            "Maker two day/month/year dates, each 4mm; nominal imprint 4 × 46mm",
+            "UK regional 131983 with integrated replaceable pad; E/12 in UK maker catalogue"
+          ],
+          "cons": [
+            "Not a calendar device or automatically linked date range",
+            "Year counts vary across sellers; confirm actual both date bands before order"
+          ],
+          "verdict": "Choose if a single mark needs two truthful date fields, such as the start and end of an internal file period.",
+          "source": "https://www.colop.com/us/traditional-stamps/printer-line/mini-line-s200/mini-dater-s-120dd-double-dater",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer catalogue https://www.colop.com/books/catalogues/167954_FLIP-CAT_GB_2024.pdf#page=20 confirms dual date and E/12. Exact UK Get Set Stamps SKU131983 current cart https://www.getsetstamps.co.uk/mini-dater-s120-double-dater ; global site SKU122269 (market variant) not counted separately. Seller 12 years vs other 10, omit year span.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "COLOP S120/DD Mini Double Dater 131983 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Trodat Classic 1548 Eight-Band Numberer 86110",
+          "bestFor": "Eight manually selected digits rather than six or thirteen with a separate pad",
+          "pros": [
+            "Exact 1548 material 86110, eight bands, 4mm character height",
+            "UK seller specifies each numeric band includes 0–9; separate traditional ink pad required"
+          ],
+          "cons": [
+            "Not an automatic incrementing numberer",
+            "No universal ink suitability or mark permanence guarantee"
+          ],
+          "verdict": "Choose this when an ordinary internal filing code has eight manually chosen digits and an external pad is preferred.",
+          "source": "https://www.trodat.net/int/en/shop/product/Products-International/Handstamps/Classic/1548",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Stampit current cart title and order86110 https://www.stampit.co.uk/trodat-classic-line-15158-numberer-8-bands-4mm (URL suffix wrong, actual page exact SKU and title 1548); UK Chrisbeon exact numeric band description https://www.chrisbeonshop.co.uk/trodat-classic-line-1548-numberer-stamp quote-only not used for offer. Maker lists 36mm max imprint width, avoid conflicting sellers widths.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Trodat Classic 1548 Eight-Band Numberer 86110 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -189899,10 +190241,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Seven original camera body cap choices for defined Canon EF/RF, Nikon F/Z, Sony E and Fujifilm X/G mounts, with original codes and regional sellers.",
+      "summary": "Thirteen original camera body caps for defined Canon EF/RF/EF-M, Nikon F/Z, Sony E, Fujifilm X/G, OM SYSTEM Micro Four Thirds and named Leica and Sigma camera families.",
       "seoTitle": "Camera Body Caps US & UK: Match the Camera Mount and Code",
-      "seoDescription": "Compare seven original body caps for Canon EOS DSLR and R, Nikon F and Z, Sony E and Fujifilm X and G. Match the exact camera mount before ordering.",
-      "introduction": "A camera body cap covers the mount opening of an interchangeable-lens camera when a lens is not attached. It is distinct from the cap on the front or rear of the lens itself. This guide is for replacement body caps only; the separate lens cap comparison addresses detached lenses. We compare seven original parts for manufacturer-documented mounts and named camera examples. No physical fit, dust exclusion, weather seal, impact or sensor protection testing is claimed.",
+      "seoDescription": "Compare 13 original camera body caps for Canon, Nikon, Sony, Fujifilm, OM SYSTEM, Leica and Sigma. Match the exact camera, mount and part code.",
+      "introduction": "A camera body cap covers the mount opening of an interchangeable-lens camera when a lens is not attached. It is distinct from the cap on the front or rear of the lens itself. This guide is for replacement body caps only; the separate lens cap comparison addresses detached lenses. We compare thirteen original parts for manufacturer-documented mounts and named camera examples. No physical fit, dust exclusion, weather seal, impact or sensor protection testing is claimed.",
       "buyingChecklist": [
         "Identify the camera body rather than the attached lens; read the exact model label and mount specification.",
         "Confirm the camera-specific original body cap part code in the maker documentation.",
@@ -189972,6 +190314,54 @@
           "reference": {
             "label": "Sony body and rear cap distinction",
             "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-6000-series/ilce-6700/articles/00020800"
+          }
+        },
+        {
+          "heading": "Canon EOS M is separate from EOS R and DSLR",
+          "body": "The original Canon R-F-4 code 6786B001 is listed for selected EOS M cameras including M50 Mark II and M200. It is not a substitute for the R-F-3 EOS DSLR or R-F-5 EOS R part.",
+          "points": [
+            "Check the actual camera model, not just the EOS brand or similar RF cap name.",
+            "The EF-M body cap and detached EF-M lens rear cap are different parts."
+          ],
+          "reference": {
+            "label": "Canon R-F-4 original compatibility",
+            "url": "https://www.canon.co.uk/store/canon-r-f-4-camera-body-cover-cap/6786B001/"
+          }
+        },
+        {
+          "heading": "OM SYSTEM and Olympus Micro Four Thirds",
+          "body": "BC-2 (V335510BW000) is the original OM SYSTEM camera body cap listed for Micro Four Thirds bodies. Regional package barcodes can differ, and older Four Thirds is a distinct mount.",
+          "points": [
+            "Look up your exact camera model rather than assuming every Olympus body uses BC-2.",
+            "No compatibility for other brands is inferred."
+          ],
+          "reference": {
+            "label": "OM SYSTEM original BC-2 model",
+            "url": "https://explore.omsystem.com/us/en/body-cap-bc-2-om"
+          }
+        },
+        {
+          "heading": "Leica M versus SL/CL/TL",
+          "body": "The original 14397 is Leica M camera cover; 16060 is the separate camera cover listed for Leica SL2, CL and TL. Select by the camera maker documentation, not just the similar cap shape.",
+          "points": [
+            "Neither is a detached rear lens cap.",
+            "Do not infer compatibility with every L-mount camera or unlisted SL variant."
+          ],
+          "reference": {
+            "label": "Leica 16060 official part",
+            "url": "https://leica-camera.com/en-GB/photography/accessories/caps/camera-body-cap"
+          }
+        },
+        {
+          "heading": "Sigma fp and BF use differently documented original parts",
+          "body": "The Sigma fp and fp L accessory lists identify LCT II-TL. The Sigma BF has a dedicated supplied metal body cap, with black replacement BCM-01MB-TL. These are separate manufacturer-listed accessories.",
+          "points": [
+            "LCT-TL II is an alternate retailer spelling of LCT II-TL; do not count it twice.",
+            "Confirm exact BF code rather than relying on shared L-mount branding."
+          ],
+          "reference": {
+            "label": "Sigma BF official accessory list",
+            "url": "https://www.sigma-global.com/en/cameras/bf/"
           }
         }
       ],
@@ -190101,6 +190491,120 @@
           "availabilityNote": "Exact tagged Amazon searches in both markets, not confirmed direct listings, stock, price or current sellers. Verify original OEM code.",
           "us_identifier": "Fujifilm BCP-002 GFX G mount camera body cap US",
           "uk_identifier": "Fujifilm BCP-002 GFX G mount camera body cap UK"
+        },
+        {
+          "name": "Canon R-F-4 body cap 6786B001",
+          "bestFor": "Original replacement for the documented EOS M mirrorless bodies",
+          "pros": [
+            "Distinct Canon original 6786B001",
+            "Canon lists EOS M50 Mark II, M200, M6 Mark II, M5 and M50",
+            "EF-M camera-body accessory rather than a detached lens cap"
+          ],
+          "cons": [
+            "Not Canon R-F-5 EOS R or R-F-3 EOS DSLR",
+            "Manufacturer web store currently shows unavailable; verify dealer inventory"
+          ],
+          "verdict": "Choose R-F-4 if your exact EOS M camera appears on the maker compatibility list; confirm regional stock before ordering.",
+          "source": "https://www.canon.co.uk/store/canon-r-f-4-camera-body-cover-cap/6786B001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon US maker https://www.usa.canon.com/shop/p/camera-cover-r-f-4 unavailable. US Unique Photo exact 6786B001 In Stock https://www.uniquephoto.com/product/canon-r-f-4-camera-cover-body-cap-for-eos-bodies-extension-tube-fronts-6786b001 and B&H In Stock https://www.bhphotovideo.com/c/product/883407-REG/Canon_6786b001_R_F_4_Camera_Cover_Body.html/compatibility ; UK Bristol Cameras exact 6786B001AA available from stock https://www.bristolcameras.co.uk/product/canon-eos-m-body-cap-r-f-4/ . Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon R-F-4 6786B001 EOS M EF-M replacement body cap US",
+          "uk_identifier": "Canon R-F-4 6786B001 EOS M EF-M replacement body cap UK"
+        },
+        {
+          "name": "OM SYSTEM BC-2 body cap V335510BW000",
+          "bestFor": "Replacement for the named OM SYSTEM/Olympus Micro Four Thirds cameras",
+          "pros": [
+            "Manufacturer US exact model V335510BW000",
+            "Micro Four Thirds camera-body accessory",
+            "UK Campkins lists the identical manufacturer code"
+          ],
+          "cons": [
+            "Older Four Thirds is a different mount; do not assume compatibility",
+            "Check exact body and regional package label, as brand and barcode packaging differ"
+          ],
+          "verdict": "Select the genuine BC-2 only for a camera documented for that part; check the mount rather than brand name.",
+          "source": "https://explore.omsystem.com/us/en/body-cap-bc-2-om",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker in stock and Add to cart; B&H exact in stock https://www.bhphotovideo.com/c/product/1744230-REG/om_system_v335510bw000_bc_2_body_cap.html ; UK Campkins exact V335510BW000 UK stock/warranty and barcode 4545350054403 https://www.campkinscameras.com/olympus-bc-2-body-cap/ ; UK Castle Cameras genuine OM SYSTEM BC-2 in stock https://www.castlecameras.co.uk/om-system-bc-2-body-cap-micro-four-thirds/p16064 . US manufacturer UPC050332193895, not claimed as global barcode. Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer. Named official camera box contents OM-1 Mark II https://explore.omsystem.com/c/en/om-1-mark-ii and UK OM-1 https://explore.omsystem.com/gb/en/om-1-reconditioned.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OM SYSTEM BC-2 V335510BW000 Micro Four Thirds replacement body cap US",
+          "uk_identifier": "OM SYSTEM BC-2 V335510BW000 Micro Four Thirds replacement body cap UK"
+        },
+        {
+          "name": "Leica M camera body cap 14397",
+          "bestFor": "Genuine replacement for the Leica M camera body",
+          "pros": [
+            "Original Leica 14397 camera cover",
+            "Manufacturer lists Leica M compatibility",
+            "Different part from Leica SL camera cover 16060"
+          ],
+          "cons": [
+            "Not a Leica M rear lens cap",
+            "Not a substitute based only on the Leica brand; verify exact camera and part"
+          ],
+          "verdict": "Match Leica M camera cover 14397 rather than a rear lens accessory or the separate SL body cover.",
+          "source": "https://leica-camera.com/en-GB/photography/accessories/caps/camera-body-cap-m",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://leica-camera.com/en-US/photography/accessories/caps/camera-body-cap-m ; US District Camera exact MPN 14397/UPC4022243143975 in stock https://www.districtcamera.com/products/leica-body-cap-for-leica-m-cameras ; UK Leica official order page available for delivery and cart. Manchester page has contradictory rear-lens copy, not used. Exact UK Wex special-order listing https://www.wexphotovideo.com/leica-body-cap-m-1775602/ and official Leica UK listing; no shelf stock promise. Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Leica original M body cap 14397 replacement US",
+          "uk_identifier": "Leica original M body cap 14397 replacement UK"
+        },
+        {
+          "name": "Leica SL camera body cover 16060",
+          "bestFor": "Original cover maker-listed for SL2, CL and TL, with original SL dealer documentation",
+          "pros": [
+            "Leica model 16060",
+            "Maker names Leica SL2, CL and TL",
+            "Original Leica SL Typ601 supported by Leica Store Miami listing"
+          ],
+          "cons": [
+            "Do not infer compatibility with all L-mount cameras or newer SL variants",
+            "Distinct from Leica M body cap and rear lens caps"
+          ],
+          "verdict": "Check your specific Leica camera body in the manufacturer or exact model documentation; a shared mount alone does not establish fit.",
+          "source": "https://leica-camera.com/en-GB/photography/accessories/caps/camera-body-cap",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://leica-camera.com/en-US/photography/accessories/caps/camera-body-cap ; US B&H exact 16060 current order https://www.bhphotovideo.com/c/product/1192097-REG/leica_16060_sl_camera_cover.html ; Leica Store Miami exact in stock https://leicastoremiami.com/products/leica-camera-cover-sl ; UK Red Dot Cameras indexed exact L16060 Low Stock/Add to cart https://www.reddotcameras.co.uk/sl-accessories/9155-leica-sl-camera-cover.html . Clifton awaiting stock not relied on. Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Leica SL SL2 CL TL original body cap 16060 US",
+          "uk_identifier": "Leica SL SL2 CL TL original body cap 16060 UK"
+        },
+        {
+          "name": "Sigma LCT II-TL camera body cap",
+          "bestFor": "Original dedicated Sigma fp/fp L cap",
+          "pros": [
+            "Official fp and fp L accessory lists identify LCT II-TL",
+            "Regional dealer alternate spelling LCT-TL II points to same item UPC085126937324",
+            "Camera-body part also named Converter Cap by retailers"
+          ],
+          "cons": [
+            "Not the metal BF body cap",
+            "No cross-brand or general L-mount compatibility asserted"
+          ],
+          "verdict": "Choose for the maker-documented fp family; check the identical accessory code when named Converter Cap.",
+          "source": "https://www.sigma-global.com/en/cameras/fpl/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker fp https://www.sigma-global.com/en/cameras/fp/ ; Sigma UK camera pages list accessory https://sigmauk.com/fp-l-mirrorless-camera and https://sigmauk.com/sigma-fp-digital-camera ; Sigma France exact EAN0085126937324 and A00209 https://www.sigma-photo.fr/accessoires-pour-boitiers-fp/443-bouchon-lct-ii-tl-pour-sigma-fp-et-fp-l-0085126937324.html ; US B&H exact in stock https://www.bhphotovideo.com/c/product/1510942-REG/sigma_lct_tl_ii_lct_ii_tl_converter_cap.html ; UK Campkins exact in stock https://www.campkinscameras.com/sigma-lct-ii-tl-converter-cap/ . Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer. Exact UK maker direct product https://sigmauk.com/converter-cap-lct-ii-tl (generic preorder/cart text not shelf availability).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sigma LCT II-TL original replacement body cap fp fp L US",
+          "uk_identifier": "Sigma LCT II-TL original replacement body cap fp fp L UK"
+        },
+        {
+          "name": "Sigma BCM-01MB-TL black metal BF camera body cap",
+          "bestFor": "Dedicated original black metal replacement for Sigma BF",
+          "pros": [
+            "Sigma identifies original metal cap included with BF",
+            "Black model BCM-01MB-TL (A00214)",
+            "Distinct from fp-series LCT II-TL original accessory"
+          ],
+          "cons": [
+            "Only black BF version compared; silver is not a second buying decision here",
+            "Do not infer compatibility with other L-mount models"
+          ],
+          "verdict": "Choose the manufacturer-specified BF replacement if that is your camera; do not generalize from shared lens-mount naming.",
+          "source": "https://www.sigma-italia.it/en/products/metal-body-cap",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official global camera accessory list https://www.sigma-global.com/en/cameras/bf/ and UK https://sigmauk.com/bf-camera document dedicated supplied metal cap. US B&H exact in stock category https://www.bhphotovideo.com/c/buy/Body-Caps-Plastic-Covers/ci/416/cp/13706%2B989%2B19423%2B16033%2B416/pn/8 ; US Adorama exact https://www.adorama.com/sigma-metal-body-cap-bf-camera/p/sgbcm01mbtl?emailprice=t ; UK Park Cameras exact black current stock/Add Basket https://www.parkcameras.com/shop/sigma-metal-body-cap-bcm-01mb-tl-for-bf-black_g101306d and category https://www.parkcameras.com/accessories/sigma/ . Reviewed 2027-01-02; tagged model search only, no confirmed Amazon offer. Exact UK maker direct https://sigmauk.com/metal-body-cap-black; generic preorder text not stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sigma BCM-01MB-TL black metal body cap BF replacement US",
+          "uk_identifier": "Sigma BCM-01MB-TL black metal body cap BF replacement UK"
         }
       ],
       "faqs": [
@@ -190109,8 +190613,8 @@
           "answer": "No. The body cap covers the camera mount opening, while the rear lens cap is for the detached lens. Choose the original part for that item."
         },
         {
-          "question": "What is the difference between Canon R-F-3 and R-F-5?",
-          "answer": "R-F-3 is the original body cover for compatible EOS DSLRs such as EOS 90D; R-F-5 is for compatible EOS R bodies including R6 Mark II. Check the exact camera."
+          "question": "Which Canon body cap is R-F-3, R-F-4 or R-F-5?",
+          "answer": "R-F-3 is documented for compatible EOS DSLRs such as 90D, R-F-4 for selected EOS M models such as M50 Mark II, and R-F-5 for compatible EOS R bodies including R6 Mark II. Confirm exact camera."
         },
         {
           "question": "Which Nikon body cap fits the D850?",
@@ -192033,9 +192537,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight manual soil sieves and compost sifters by opening size, fixed or adjustable screen design, frame width, and handheld or rotary arrangement.",
+      "summary": "Compare 16 manual soil sieves and compost sifters by aperture, fixed or removable screen, included screen grades, frame material, dimensions and handheld or rotary arrangement.",
       "seoTitle": "Manual Garden Soil Sieves US & UK: Mesh, Frames and Rotary Choices",
-      "seoDescription": "Compare US and UK manual garden soil sieves by mesh opening, frame size and adjustable or rotary design. Check exact screens, package and support needs.",
+      "seoDescription": "Compare 16 manual garden soil sieves and compost sifters for the US and UK by documented aperture, mesh geometry, fixed or interchangeable screens and frame size.",
       "introduction": "A garden soil sieve or riddle separates loose material by passing it through openings; it is distinct from a scoop that transfers material, a fork that loosens it or a kitchen strainer. Compare actual mesh geometry, frame dimensions and supplied screens before choosing a tool. This source-based guide does not test particle-size distributions, throughput, plant results or ergonomic performance. Screening does not establish that soil or compost is safe or finished.",
       "buyingChecklist": [
         "Compare opening size and shape together; square and diamond mesh dimensions are not interchangeable.",
@@ -192083,6 +192587,19 @@
           "reference": {
             "label": "Earthkeeping Green exact rolling drum",
             "url": "https://rollingsifter.company.site/Rolling-Garden-Sifter-1-2-inch-screen-FREE-SHIPPING-p267425538"
+          }
+        },
+        {
+          "heading": "Fixed grades, removable screen and multi-grade sets are different purchases",
+          "body": "The Vego MGSSSK screen is removable but the single kit specifies just 5 × 5 mm. Kaneshin No.145L includes 2, 4.5 and 7 mm screens, whereas Woodside 98861 includes five plates from 4 to 12 mm. The two Bulldog Premier codes are separate fixed grades, stated as 6 and 9 mm. Spear & Jackson RIDDLE has a fixed 10 mm square base plate. US Riverstone uses a nominal 1/4 inch round screen; Raw Rutes Cedar uses a fixed 3/8 inch stainless grate.",
+          "points": [
+            "Compare actual opening geometry and stated aperture, then external frame dimensions; nominal inch labels and rounded metric labels are not exact conversions.",
+            "A removable screen does not establish that another aperture is available; a multi-grade package does not establish multiple simultaneous stages.",
+            "No screen establishes that compost is finished, particles are safe, or gardening outcomes are guaranteed."
+          ],
+          "reference": {
+            "label": "Kaneshin exact No.145L supplied aperture sizes",
+            "url": "https://bonsai-tool.net/?pid=165930075"
           }
         }
       ],
@@ -192238,6 +192755,150 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Earthkeeping Green Rolling Garden Sifter 00860312001818 US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Vego Garden MGSSSK Modular Garden Sifter 5 mm removable screen",
+          "bestFor": "Square removable screen with a documented opening size",
+          "pros": [
+            "Maker lists 5 x 5 mm screen, 14.5 x 14.5 x 3.3 inch overall",
+            "Two-piece removable screen, stated 304 stainless-steel hardware and plastic handles"
+          ],
+          "cons": [
+            "No alternate aperture supplied in the single kit",
+            "Do not assume a removable screen means other grades are available"
+          ],
+          "verdict": "Choose if a square format and detachable screen are priorities, not multiple aperture sizes.",
+          "source": "https://www.vegogarden.com/collections/gardening-supplies/products/modular-garden-sifter",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker SKU MGSSSK UPC810092603832, collection https://www.vegogarden.com/collections/accessories available true observed current.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vego Garden MGSSSK Modular Garden Sifter 5 mm removable screen US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Riverstone RSI-Sifter 16 inch round 1/4 inch compost sifter",
+          "bestFor": "Round fixed mesh in a 16 inch metal frame",
+          "pros": [
+            "Maker lists nominal 1/4 inch openings and 16 inch diameter",
+            "Galvanized steel frame, stainless steel mesh; retailer lists 3 inch height"
+          ],
+          "cons": [
+            "No interchangeable screen specified",
+            "Maker direct shop sold out; confirm independent seller order before purchase"
+          ],
+          "verdict": "Choose for a fixed round screen rather than a removable frame with multiple grades.",
+          "source": "https://riverstonedirectsales.com/products/sifter",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker direct sold out; US Green Living Supply https://greenlivingsupply.com/products/maze-16-inch-round-steel-compost-sifter exact SKU RSI-Sifter available true; US Home Depot https://www.homedepot.com/p/318018128 exact MPN and nominal 1/4 inch.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Riverstone RSI-Sifter 16 inch round 1/4 inch compost sifter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kaneshin No.145L 37 cm three-screen soil sieve set",
+          "bestFor": "Three interchangeable apertures including 2 mm",
+          "pros": [
+            "Maker No.145L lists 2, 4.5 and 7 mm screens in a 37 cm frame",
+            "Maker and regional retailer identify stainless frame and galvanized iron screen; maker notes chrome-plated iron reinforcing wire."
+          ],
+          "cons": [
+            "Only frame is stainless; screen galvanized iron and reinforcing wire chrome-plated iron.",
+            "Do not extrapolate screen size to finished substrate or plant results"
+          ],
+          "verdict": "Choose where three documented smaller aperture options are required in a single outer frame.",
+          "source": "https://bonsai-tool.net/?pid=165930075",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Gardenheir https://gardenheir.com/products/kaneshin-metal-soil-sieve-set exact maker name plus 37cm and 2/4.5/7mm pack match, current direct order listing; manufacturer Japanese model page confirms apertures. Seller SKU not published. Manufacturer English listings https://bonsai-tool.com/index_en_USD_78.html; model match based on brand, 37cm and exact three apertures, seller does not publish MPN.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kaneshin No.145L 37 cm three-screen soil sieve set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Raw Rutes Cedar Garden Sifter 15 x 17 inch 3/8 inch grate",
+          "bestFor": "Cedar frame instead of the existing one-piece stainless version",
+          "pros": [
+            "Maker direct Cedar Garden Sifter lists 3/8 inch grate gaps",
+            "Dimensions 15 x 17 x 3.5 inch; cedar frame with stainless steel grate"
+          ],
+          "cons": [
+            "Fixed grate, not a multi-screen set",
+            "Different material and size from existing 21 x 13 inch stainless model; no life or throughput claims"
+          ],
+          "verdict": "Choose when a wooden frame and a specified fixed grate are preferable to an all-metal frame.",
+          "source": "https://www.rawrutes.com/products/cedar-garden-sifter",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer Lancaster NY store USD product Add to Cart, distinct exact model page and dimensions; direct source also current US seller.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Raw Rutes Cedar Garden Sifter 15 x 17 inch 3/8 inch grate US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bulldog Premier 8184170000 6 mm garden riddle",
+          "bestFor": "Smaller nominal mesh in the same round steel frame family",
+          "pros": [
+            "Rollins exact code 8184170000, nominal 6mm / 1/4 inch grid",
+            "All steel construction; local seller lists nominal 360 mm diameter and 75 mm depth"
+          ],
+          "cons": [
+            "Manufacturer distributor describes 14.5 inch diameter; retailer 360mm/14.25 inch, check measurements before ordering",
+            "Fixed screen, no performance or dimensional fit promise"
+          ],
+          "verdict": "Choose 6 mm rather than the separately sold nominal 9 mm model.",
+          "source": "https://www.rollins.co.uk/by-brand/bulldog/gardening/premier/other-tools/bulldog-premier-riddle-6mm-14-mesh/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Waterperry https://www.waterperrygardens.co.uk/shop/bulldog-garden-sieve-1-4-mesh-M69199 exact code current retail order offer; UK TW Wholesale https://twwholesale.co.uk/products/bulldog-1-4-garden-soil-stone-metal-sift-riddle-with-75mm-deep-steel-sieve exact code Add to cart.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bulldog Premier 8184170000 6 mm garden riddle UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bulldog Premier 8186170000 9 mm garden riddle",
+          "bestFor": "Larger nominal mesh in same round frame family",
+          "pros": [
+            "Rollins exact code 8186170000, nominal 9mm / 3/8 inch mesh",
+            "All steel construction; retailer nominal 360 mm diameter and 75 mm depth"
+          ],
+          "cons": [
+            "Manufacturer distributor describes 14.5 inch diameter; retailer 360mm/14.25 inch, check measurements before ordering",
+            "Not an interchangeable 6 mm screen; separate product"
+          ],
+          "verdict": "Choose the separately sold nominal 9 mm grid where that opening size is specified.",
+          "source": "https://www.rollins.co.uk/by-brand/bulldog/gardening/premier/other-tools/bulldog-premier-riddle-9mm-38-mesh/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK APS Garden Machinery https://apsgardenmachinery.com/product/bulldog-premier-garden-riddle-3-8/ exact 8186170000 orderable; UK ToolChimp https://bulldoghandtools.co.uk/bulldog-hand-tools/bulldog-premier-range/bulldog-garden-riddle-9mm-mesh-pitch exact active offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bulldog Premier 8186170000 9 mm garden riddle UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Spear & Jackson RIDDLE 330 mm 10 mm square plate",
+          "bestFor": "Fixed square plate holes in a round frame",
+          "pros": [
+            "Manufacturer RIDDLE part number, 330 mm nominal diameter",
+            "10 mm square base plate holes, chrome-plated steel"
+          ],
+          "cons": [
+            "Fixed single grade, no interchangeable plates documented",
+            "No guarantee of particle size or retention; use manufacturer nominal diameter, not assumptions from package dimensions"
+          ],
+          "verdict": "Choose when square plate-hole geometry matters more than interchangeable mesh.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools-outdoor-living/growing-maintenance/grow-your-own/garden-riddle",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Tooled-Up https://www.tooled-up.com/spear-and-jackson-traditional-garden-riddle-sieve/prod/342934/ exact product and specifications current offer; UK W Hurst https://hurst-iw.co.uk/products/spear-jackson-steel-frame-garden-riddle Add to cart, seller lists approximate 31.5 cm, check nominal diameter if critical.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Spear & Jackson RIDDLE 330 mm 10 mm square plate UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Woodside 98861 five-filter garden soil sieve 30 cm",
+          "bestFor": "Five interchangeable grade options in one compact round frame",
+          "pros": [
+            "Brand supplier Outdoor Value SKU 98861, nominal 30cm diameter and 7.5cm deep",
+            "Five plates nominal 4, 6, 8, 10 and 12 mm, stainless steel construction per seller"
+          ],
+          "cons": [
+            "Not five simultaneous sieve stages",
+            "No particle-size, throughput or gardening-result guarantee"
+          ],
+          "verdict": "Choose a frame supplied with five plates instead of purchasing a separate fixed grade.",
+          "source": "https://outdoorvalue.co.uk/products/woodside-garden-soil-sieve-riddle-5-filter-mesh-compost-potting-sifter-large-30cm-4-12mm",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Outdoor Value branded direct offer stock and Add to Basket; B&Q https://www.diy.com/departments/garden-soil-sieve-riddle-5-filter-mesh-compost-potting-sifter-large-30cm-4-12mm/5056574903945_BQ.prd exact matching EAN and five-grade pack.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Woodside 98861 five-filter garden soil sieve 30 cm UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -193124,9 +193785,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight paper scoring boards and folding accessories by board format, measurement markings, package contents and decorative paper template type.",
+      "summary": "Compare 16 documented paper scoring-board, folding-tool and accessory choices in the US and UK, including compact imperial or metric scales, full-size boards, named host accessories and a distinct mat bundle.",
       "seoTitle": "Manual Paper Scoring Boards US & UK: Mini, Full Size and Folding Tools",
-      "seoDescription": "Compare eight US/UK paper scoring boards and folding accessories by working area, metric/imperial markings, board format, tool and envelope or gift-box templates.",
+      "seoDescription": "Compare 16 US and UK paper scoring board and accessory choices by nominal grid, working area, fold tool, triangle ruler, box guide, trimming features and package contents.",
       "introduction": "Paper scoring boards provide patterned grooves and marked guides for ordinary decorative cards, envelopes and folded paper crafts. A separate folding tool or template is not itself a board. Unlike paper trimmers, binding machines and drawing templates, these products are selected for their fold-marking layout. A stated board or package dimension is not automatically a usable scoring area. This guide describes source-listed formats for noncritical decorative hobby paper, not measured accuracy, cutting practice, engineering, structural work or official documents.",
       "buyingChecklist": [
         "Choose a general board, separate hand tool or named owner template.",
@@ -193172,6 +193833,32 @@
           "reference": {
             "label": "Scor-Envi manufacturer",
             "url": "https://scor-pal.com/store/scorpal-c-158/scorenvi-template-p-318.html"
+          }
+        },
+        {
+          "heading": "Match the marked scale and carrying format to your paper projects",
+          "body": "The US Scor-Buddy 106 has 1/8-inch grooves; model 105 has centimetre grooves and named card-fold marks. Altenew ALT6680 adds a tool-storage drawer and printed A2 reference stars, while Spellbinders T-070 has a stated 12 × 12 in scoring area and included triangle ruler.",
+          "points": [
+            "Compare the stated working area and outside board size separately.",
+            "Scor-Buddy maker pages and sellers use different dimensional labels; verify actual scoring area of the supplied revision.",
+            "Guide marks and supplied tools do not prove measurement accuracy or any finished craft result."
+          ],
+          "reference": {
+            "label": "Scor-Buddy metric manufacturer specifications",
+            "url": "https://scor-pal.com/store/scorbuddy-c-111/scorbuddy-centimeters-p-328.html"
+          }
+        },
+        {
+          "heading": "Check separate boards, named host accessories and full packages",
+          "body": "In the UK, Crafter’s Companion BOX is the named double-sided board documented for the Ultimate Pro and has different guide edges for box base and lid. Sizzix 665797 combines scoring with cutting and a removable punch, whereas Vaessen 2137-050 is a centimetre-marked scoring board with a triangle and bone folder. ADSBUND09 adds the separate PCT10 mat to the existing Hunkydory board.",
+          "points": [
+            "Check whether a host, blade, separate mat or folder is actually included rather than assuming it from a photo.",
+            "Blade-equipped boards are different from folding-only tools; follow the exact manufacturer instructions and do not infer injury prevention.",
+            "The same board in a bundle is a different purchase package, not a new underlying model."
+          ],
+          "reference": {
+            "label": "Hunkydory exact package contents",
+            "url": "https://www.hunkydorycrafts.co.uk/adsbund09-the-adorable-scoreboard-and-cutting-mat-multibuy.html"
           }
         }
       ],
@@ -193318,6 +194005,150 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker exact ADSCORE03; Dragons Paper Craft exact named Mini 8 × 8 double-sided product with UK order controls. Independent regional evidence: https://www.dragonspapercraft.co.uk/product-page/hunkydory-adorable-scoreboard-mini",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Hunkydory ADSCORE03 reversible metric imperial mini scoreboard UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Scor-Pal Scor-Buddy Eighths 106 Inches Mini Scoring Board",
+          "bestFor": "Compact imperial board with 1/8-inch marks and carry tote",
+          "pros": [
+            "Maker 106 Inches updated March 2018 with grooves at 1/8-inch intervals.",
+            "Maker standalone page describes approximately 7 × 6.75 in scoring surface, left fence and included Scor-Tool plus tote."
+          ],
+          "cons": [
+            "Earlier Scor-Buddy layouts differ; check current 106 revision.",
+            "Maker bundle description and sellers quote larger 9 × 7.5 figures; do not infer the scoring width from exterior measurements."
+          ],
+          "verdict": "Compact imperial board with 1/8-inch marks and carry tote. Earlier Scor-Buddy layouts differ; check current 106 revision.",
+          "source": "https://scor-pal.com/store/scorbuddy-c-111/scorbuddy-eighths-p-325.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Maker direct USD category https://scor-pal.com/store/scorbuddy-c-111/ Buy Now and US shipping https://scor-pal.com/store/shippinginfo.html; US Country Craft Creations https://www.countrycraftcreations.com/products/scor-buddy-eighths order listing, maker 106 exact. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Scor-Pal Scor-Buddy Eighths 106 Inches Mini Scoring Board US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Scor-Pal Scor-Buddy 105 Centimeters Mini Scoring Board",
+          "bestFor": "Compact centimetre-marked board with named card-fold grooves",
+          "pros": [
+            "Maker model 105 Centimeters, approximate board measures 25 × 19 cm with grooves every 1 cm.",
+            "Gate Fold, A5, A6 and A7 specialty marks, included Scor-Tool and tote."
+          ],
+          "cons": [
+            "Separate metric model, not the imperial 106.",
+            "25 × 19 cm is described as board dimensions; no exact scoring area, paper fit or measured accuracy promised."
+          ],
+          "verdict": "Compact centimetre-marked board with named card-fold grooves. Separate metric model, not the imperial 106.",
+          "source": "https://scor-pal.com/store/scorbuddy-c-111/scorbuddy-centimeters-p-328.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact maker direct USD shop and https://scor-pal.com/store/scorbuddy-c-111/ Buy Now with US delivery described https://scor-pal.com/store/shippinginfo.html; no independent local stock assertion. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Scor-Pal Scor-Buddy 105 Centimeters Mini Scoring Board US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Altenew ALT6680 Crafter’s Essential Scoring Board",
+          "bestFor": "Compact board with drawer for stylus-folder and A2 reference markers",
+          "pros": [
+            "Maker lists 7 × 9 in board dimensions, guide labels every 1/8 in.",
+            "Star marks at 4¼ and 5½ in; combined stylus/folder included with storage drawer."
+          ],
+          "cons": [
+            "Board size differs from retailer-reported working surface; do not assume usable area is 7 × 9 in.",
+            "Marks are nominal and no finished card alignment or fold guarantee."
+          ],
+          "verdict": "Compact board with drawer for stylus-folder and A2 reference markers. Board size differs from retailer-reported working surface; do not assume usable area is 7 × 9 in.",
+          "source": "https://altenew.com/products/crafters-essential-scoring-board",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: US manufacturer direct SKU ALT6680 barcode 765453012894 available/Add to bag; exact US Scrapbook.com https://www.scrapbook.com/store/altn-alt6680.html listing names smaller 6½ × 8⅜ in working surface. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Altenew ALT6680 Crafter’s Essential Scoring Board US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Spellbinders T-070 12 × 12 Scoring Board",
+          "bestFor": "Full-size imperial scoring surface with stored triangle ruler and folder",
+          "pros": [
+            "Maker T-070 UPC 810146546832, stated 12 × 12 in scoring surface with 1/8-inch guides.",
+            "Score-and-fold tool and triangular ruler included; storage on board back."
+          ],
+          "cons": [
+            "Not the T-096 special edition or a blade-equipped trimmer.",
+            "Maker approximate outer figure 15.9 × 14 × 1.8 in is not the scoring surface."
+          ],
+          "verdict": "Full-size imperial scoring surface with stored triangle ruler and folder. Not the T-096 special edition or a blade-equipped trimmer.",
+          "source": "https://spellbinderswholesale.com/products/12-x-12-scoring-board",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: US manufacturer retail https://spellbinders.com/products/12-x-12-scoring-board?variant=45780294795499 order listing, exact US Scrapbook.com https://www.scrapbook.com/store/spe-t-070.html Add to Cart and Cobblestone Creek https://www.cobblestonecreekstudios.com/product-page/12-x-12-spellbinders-scoring-board exact UPC order. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Spellbinders T-070 12 × 12 Scoring Board US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Crafter’s Companion BOX Boxer Board Scoreboard",
+          "bestFor": "Named double-sided box-format board with distinct base and lid guide edges",
+          "pros": [
+            "Maker instruction sheet identifies BOX with imperial scale to 8 in at 1/8-inch intervals and metric to 20 cm at 0.5 cm intervals.",
+            "Model designed for the Ultimate Pro with separate box base/lid guide edges."
+          ],
+          "cons": [
+            "Sold as one board; Ultimate Pro host and scoring tool not confirmed included.",
+            "Different edge markings do not guarantee lid fit; follow exact host documentation."
+          ],
+          "verdict": "Named double-sided box-format board with distinct base and lid guide edges. Sold as one board; Ultimate Pro host and scoring tool not confirmed included.",
+          "source": "https://cdn.shopify.com/s/files/1/0672/5615/6478/files/trade_the_boxer.pdf?v=1740750339",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Manufacturer instructions linked from https://www.crafterscompanion.co.uk/pages/scoreboards ; UK Craft Market exact SKU BOX https://craftmarket.co.uk/the-boxer-board-scoreboard-1 In Stock/Add to Basket. Maker own product sold out, no direct stock claim. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Crafter’s Companion BOX Boxer Board Scoreboard UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sizzix 665797 Making Tool Scoring Board and Trimmer",
+          "bestFor": "Dual-format reversible scoring board with integrated trimmer and separate punch",
+          "pros": [
+            "Maker states scoring/trimming up to 12 × 12 in / nominal 30 × 30 cm, reversible measuring system.",
+            "Included Fold & Form tool, two blades, removable corner/hole/envelope punch, instructions; replacement blades named 666378."
+          ],
+          "cons": [
+            "Contains cutting blades; not a scoring-only board. Use only as manufacturer intended, no safety claim.",
+            "Nominal imperial and metric markings are not an accuracy or size equality guarantee."
+          ],
+          "verdict": "Dual-format reversible scoring board with integrated trimmer and separate punch. Contains cutting blades; not a scoring-only board. Use only as manufacturer intended, no safety claim.",
+          "source": "https://www.sizzix.co.uk/collections/essentials/products/sizzix-making-tool-scoring-board-trimmer",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact UK manufacturer direct SKU 665797 In Stock/Add to cart; UK Craft Corner https://www.thecraftcorner.co.uk/Sizzix-Making-Tool-Scoring-Board--Trimmer exact item 665797 in-stock listing. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sizzix 665797 Making Tool Scoring Board and Trimmer UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Hunkydory ADSBUND09 Adorable Scoreboard and Cutting Mat Multibuy",
+          "bestFor": "Existing ADSCORE01 board plus separate matching PCT10 mat package",
+          "pros": [
+            "Maker identifies package ADSBUND09 including board, scoring tool and 12 × 12 in double-sided mat.",
+            "Board scoring area 12 × 12 in, 1/8-inch and 0.5 cm grid markings; mat listed 3 mm thick."
+          ],
+          "cons": [
+            "Not a new board design; this is an additional separately named purchase package.",
+            "Mat inclusion is not a cutting-performance or injury-prevention guarantee; do not assume blade supplied."
+          ],
+          "verdict": "Existing ADSCORE01 board plus separate matching PCT10 mat package. Not a new board design; this is an additional separately named purchase package.",
+          "source": "https://www.hunkydorycrafts.co.uk/adsbund09-the-adorable-scoreboard-and-cutting-mat-multibuy.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact manufacturer UK direct package SKU ADSBUND09, In stock/Add to Basket and UK shipping terms. Component codes ADSCORE01 and PCT10 in maker title; no independent local seller needed for this maker bundle. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hunkydory ADSBUND09 Adorable Scoreboard and Cutting Mat Multibuy UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Vaessen Creative Score Easy 2137-050 Mint CM Scoring Board",
+          "bestFor": "Centimetre-marked full-size board with open edges and removable triangle",
+          "pros": [
+            "Maker exact variant 2137-050 barcode 8716052225774, 30.5 × 30.5 cm nominal working surface, outer 33.8 × 35.55 × 2.3 cm.",
+            "Two open edges, triangular ruler and bone folder included; rear storage."
+          ],
+          "cons": [
+            "Choose the actual centimetre mint SKU rather than inch-marked 2137-143 or other colours.",
+            "Open edges and markings are not proof of measured accuracy or compatibility with arbitrary sheet size."
+          ],
+          "verdict": "Centimetre-marked full-size board with open edges and removable triangle. Choose the actual centimetre mint SKU rather than inch-marked 2137-143 or other colours.",
+          "source": "https://www.vaessen-creative.com/en/p/vaessen-creative-score-easy-scoring-board-12x12-mint-cm-2137-050",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact UK easyShop marketplace https://www.easyshop.com/gb/p/vaessen-creative-2137-050-easy-scoring-board-cm-in-mint-green-with-bone-folder-and-guide-for-card-making-and-paper-crafts-305-x-305-cm~p239827731/ In stock/Add to Basket, seller Paws & Pupps; exact UK order/delivery evidence, seller location not asserted. Maker family dropdown 3335-5001 not exact variant article code. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Vaessen Creative Score Easy 2137-050 Mint CM Scoring Board UK",
           "marketOnly": "uk"
         }
       ],
@@ -194388,9 +195219,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight synthetic artist watercolour brush sets by exact included shapes, numbered sizes, handle format and documented travel case.",
+      "summary": "Compare 16 synthetic artist watercolour brush sets by exact shapes, numbered sizes, fibre series, handle format and documented boxes or travel cases.",
       "seoTitle": "Artist Watercolour Brush Sets US & UK: Round, Wash and Travel Sets",
-      "seoDescription": "Compare eight US/UK watercolour brush sets by exact brush shapes, size assortments, angle or wash brushes, short handles and travel case format.",
+      "seoDescription": "Compare exact US and UK synthetic artist watercolour brush sets by round, wash, dagger and mixed shapes, size assortment, fibre series and case format.",
       "introduction": "Watercolour brush sets can contain several sizes of one shape or a mix of rounds, angle shaders, wash brushes, liners and mottlers. Buying the exact assortment matters more than a generic set name: two five-packs may have different contents. This guide compares passive synthetic artist brushes for ordinary painting on paper. It does not compare paint formulations, airbrush machinery, cosmetic brushes, tools for structural coating or claimed painting outcomes. Numbered brush sizes are not standardized across brands.",
       "buyingChecklist": [
         "Check the exact set code and list of included brush shapes before buying.",
@@ -194436,6 +195267,32 @@
           "reference": {
             "label": "da Vinci exact maker set",
             "url": "https://www.davinci-defet.com/en/article/VA-5382-1593_0"
+          }
+        },
+        {
+          "heading": "US studio sets: contrast exact brush assortment, not brand claims",
+          "body": "Princeton Neptune 4750SET300 has two rounds, an aquarelle and an oval wash, whereas 4750BSET swaps the second round and oval wash format for a quill and mottler alongside aquarelle and round. Heritage 4050SET200 contains three rounds and a wash in a synthetic sable-style series. FLORALSET1 combines three series, including angle shader and Petals shapes.",
+          "points": [
+            "Compare numbered brush sizes only within the relevant series; makers do not standardise them.",
+            "The floral package contains five distinct supplied brushes, not a promise of floral painting skill.",
+            "Check actual product contents; synthetic squirrel and synthetic sable describe fibre styles, not natural animal hair."
+          ],
+          "reference": {
+            "label": "Princeton maker set contents",
+            "url": "https://princetonbrush.com/princeton-pro-sets"
+          }
+        },
+        {
+          "heading": "UK travel rounds, mixed travel shapes and a studio gift box",
+          "body": "Escoda 1252 contains rounds 2, 6 and 10; 1242 lists six size numbers including 4, 8 and 12; overlap of labels does not establish identical constituent SKU. The 1272 Black assortment contains a round, dagger and bright. The da Vinci 4250 has three short-handled wash and dagger brushes in a magnetic gift box, not a travel handle set.",
+          "points": [
+            "An expanded package is one distinct saleable set; do not count overlapping brushes again as new individual models.",
+            "Travel handle format and case contents differ; confirm dimensions and supplied package.",
+            "Fibre and shape choices do not guarantee a colour release, brushstroke, durability or painting result."
+          ],
+          "reference": {
+            "label": "Escoda maker 1242 package",
+            "url": "https://escoda.com/es/producto/1242/"
           }
         }
       ],
@@ -194583,6 +195440,150 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "da Vinci CASANEO 5382 1593 three travel round brush case set US",
           "uk_identifier": "da Vinci CASANEO 5382 1593 three travel round brush case set UK"
+        },
+        {
+          "name": "Princeton Neptune 4750SET300 professional four-brush set",
+          "bestFor": "Synthetic squirrel assortment with two rounds, aquarelle and oval wash",
+          "pros": [
+            "Maker lists aquarelle 3/4 in, rounds 4 and 12, oval wash 1/2 in.",
+            "Synthetic squirrel-style fibres; all short handles according to US seller."
+          ],
+          "cons": [
+            "Does not include the quill or mottler of the 4750BSET.",
+            "Some unrelated reseller listings give different round numbers; confirm exact set contents."
+          ],
+          "verdict": "Synthetic squirrel assortment with two rounds, aquarelle and oval wash. Does not include the quill or mottler of the 4750BSET.",
+          "source": "https://princetonbrush.com/neptune-series-4750-princeton-brush-company-brush-4750",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Brush Guys exact in stock and contents match, Blick exact matching contents Add Cart https://www.dickblick.com/items/princeton-neptune-synthetic-squirrel-brushes-set-of-4/. Seller: https://www.thebrushguys.com/shop/special-princeton-neptune-professional-set/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Princeton Neptune 4750SET300 professional four-brush set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Princeton Neptune 4750BSET professional box set",
+          "bestFor": "Synthetic squirrel assortment including quill and mottler",
+          "pros": [
+            "Maker lists quill 6, aquarelle 1/2 in, round 8 and mottler 1 in.",
+            "Boxed four brushes, synthetic squirrel-style fibre series."
+          ],
+          "cons": [
+            "Not the 4750SET300 assortment; no travel handle claimed.",
+            "No assumption of equivalent brush size to another series."
+          ],
+          "verdict": "Synthetic squirrel assortment including quill and mottler. Not the 4750SET300 assortment; no travel handle claimed.",
+          "source": "https://princetonbrush.com/brushes/princeton-4750bset",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Brush Guys exact 4750BSET in-stock, manufacturer current Neptune series confirms contents https://princetonbrush.com/neptune-series-4750-princeton-brush-company-brush-4750. Seller: https://www.thebrushguys.com/shop/special-princeton-neptune-box-set/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Princeton Neptune 4750BSET professional box set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Princeton Heritage 4050SET200 four-brush set",
+          "bestFor": "Synthetic sable-style round range plus one wide wash brush",
+          "pros": [
+            "Maker lists round 3/0, round 3, round 10, wash 3/4 in.",
+            "Golden taklon synthetic fibre blend; short handles per seller."
+          ],
+          "cons": [
+            "No angle or quill in named pack.",
+            "Synthetic sable designation is not actual sable hair."
+          ],
+          "verdict": "Synthetic sable-style round range plus one wide wash brush. No angle or quill in named pack.",
+          "source": "https://princetonbrush.com/heritage-series-4050-princeton-brush-company-brush-4050",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Blick exact contents and in stock; retailer URL legacy 4000 but active title 4050, matching four sizes; alternate exact model https://www.artsupplywarehouse.com/products/princeton-heritage-synthetic-sable-brush-series-4050-4-set%7CPRB4050SET200.html. Seller: https://www.dickblick.com/items/princeton-pro-series-4000-heritage-synthetic-sable-brushes-set-of-4/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Princeton Heritage 4050SET200 four-brush set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Princeton FLORALSET1 five-brush synthetic watercolour floral set",
+          "bestFor": "Mixed-series package with round, angled and Petals shapes",
+          "pros": [
+            "Maker lists Heritage rounds 2 and 6, Neptune round 8.",
+            "Also Velvetouch angle shader 3/8 in and Petals 8; five synthetic brushes."
+          ],
+          "cons": [
+            "No user painting result or artist-level skill implied.",
+            "Not a four-piece set; retailer code PFLORALSET1 is same five-brush package."
+          ],
+          "verdict": "Mixed-series package with round, angled and Petals shapes. No user painting result or artist-level skill implied.",
+          "source": "https://princetonbrush.com/brushes/princeton-floralset1",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker Pro Sets FLORALSET1 contents https://princetonbrush.com/princeton-pro-sets and exact US Sam Flax product stock; Michaels exact PFLORALSET1 https://www.michaels.com/product/princeton-watercolor-floral-brush-set-set-of-5-169829951608324101 Add Cart. Seller: https://samflaxatlanta.com/watercolor-floral-professional-5-brush-set/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Princeton FLORALSET1 five-brush synthetic watercolour floral set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Escoda Versatil 1252 three-round travel set",
+          "bestFor": "Three synthetic Kolinsky-style pointed travel rounds with case",
+          "pros": [
+            "Maker lists round pointed sizes 2, 6 and 10.",
+            "Three travel brushes and black synthetic case."
+          ],
+          "cons": [
+            "Not six brushes; no natural Kolinsky hair claimed.",
+            "No compatibility or protection guarantee for other brush sizes."
+          ],
+          "verdict": "Three synthetic Kolinsky-style pointed travel rounds with case. Not six brushes; no natural Kolinsky hair claimed.",
+          "source": "https://escoda.com/es/producto/1252/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Jackson exact set and stock, maker catalogue https://escoda.com/wp-content/uploads/pdf/escoda-catalog-esp.pdf#page=19. Seller: https://www.jacksonsart.com/escoda-watercolour-travel-brush-versatil-series-1252-set-of-3",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Escoda Versatil 1252 three-round travel set UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Escoda Versatil 1242 six-round travel set",
+          "bestFor": "Six synthetic Kolinsky-style pointed travel rounds in one package",
+          "pros": [
+            "Maker lists rounds 2, 4, 6, 8, 10, 12.",
+            "Black synthetic case and six travel format brushes."
+          ],
+          "cons": [
+            "Three overlapping size numbers with 1252; this is an expanded package, not six new brush models.",
+            "Check exact contents, case and numbered sizes rather than expected paint outcomes."
+          ],
+          "verdict": "Six synthetic Kolinsky-style pointed travel rounds in one package. Three overlapping size numbers with 1252; this is an expanded package, not six new brush models.",
+          "source": "https://escoda.com/es/producto/1242/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact listing Add Basket and In Stock; recent range index also Add Basket https://www.jacksonsart.com/brands/escoda/escoda-versatil. Maker catalogue uses 1548 while newer product page uses 1545 base series; omit constituent series SKU, set number and shapes confirmed. Seller: https://www.jacksonsart.com/escoda-watercolour-travel-brush-versatil-series-1242-set-of-6",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Escoda Versatil 1242 six-round travel set UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Escoda 1272 Black three-brush mixed synthetic travel set",
+          "bestFor": "Travel package mixing one round, one dagger and one bright",
+          "pros": [
+            "Maker lists Versatil round 16, Perla dagger 1/4 in, Perla bright 12.",
+            "Synthetic fibres and travel format; case included."
+          ],
+          "cons": [
+            "Not a colour-only variant of a three-round pack; distinct three shapes.",
+            "Case material descriptions differ between listings; no material or protection claim beyond inclusion."
+          ],
+          "verdict": "Travel package mixing one round, one dagger and one bright. Not a colour-only variant of a three-round pack; distinct three shapes.",
+          "source": "https://escoda.com/producte/1272/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact 1272 contents catalogue https://escoda.com/wp-content/uploads/pdf/escoda-catalog-esp.pdf#page=20; UK Jackson indexed exact stock, current range active https://www.jacksonsart.com/brands/escoda/escoda-watercolour-travel-brush-sets. Seller: https://www.jacksonsart.com/escoda-synthetic-watercolour-travel-brush-series-1272-black-set-of-3 Exact maker states 1/4in dagger; regional Jackson listing has apparent 1/14in typo, verify actual package.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Escoda 1272 Black three-brush mixed synthetic travel set UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "da Vinci CASANEO 4250 three-brush magnetic gift-box set",
+          "bestFor": "Fixed short-handle mixed wash and dagger shapes in a magnetic gift box",
+          "pros": [
+            "Maker lists round wash Series 498 size 2 and pointed oval wash Series 898 size 12.",
+            "Series 5597 size 10 slanted dagger; short handles and synthetic fibres."
+          ],
+          "cons": [
+            "Not the existing 5382-1593 travel pack; case is gift carton, not collapsible handles.",
+            "Numbered sizes differ by series; compare maker measurements."
+          ],
+          "verdict": "Fixed short-handle mixed wash and dagger shapes in a magnetic gift box. Not the existing 5382-1593 travel pack; case is gift carton, not collapsible handles.",
+          "source": "https://www.davinci-defet.com/en/article/VA-4250_0",
+          "sourceNote": "Exact manufacturer or regional product evidence. GreatArt exact UK product page, Jackson partner UK exact SKU in stock https://www.craftyarts.co.uk/da-vinci-watercolour-gift-set-casaneo-synthetic-series-4250-set-of-3. Exact 898 shape https://www.davinci-defet.com/en/article/VA-898_12 and 5597 https://www.davinci-defet.com/en/article/VA-5597_10. Seller: https://www.greatart.co.uk/da-vinci-casaneo-watercolour-brush-set-series-4250.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "da Vinci CASANEO 4250 three-brush magnetic gift-box set UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
