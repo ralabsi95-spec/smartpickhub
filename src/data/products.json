@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7303,
+    "productCount": 7351,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -155335,12 +155335,12 @@
       "title": "Monitor Color Calibrators US & UK: Colorimeters, HDR Measurement and Printer Profiling",
       "category": "Electronics",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight display calibration and color profiling tools by declared sensor range, supported panel technology, software features, multiple displays, ICC workflow and printer profiling.",
+      "summary": "Compare display calibration tools, spectrophotometers, photo/video and print-workflow kits, and a USB adapter by declared measurement ranges, supported software and package contents.",
       "seoTitle": "Best Monitor Color Calibrators US & UK: Calibrite, Spyder, HDR & Profiling",
-      "seoDescription": "Compare exact Calibrite Display and Datacolor Spyder calibration tools for sensor luminance range, supported panel types, software, displays and printer profiles.",
+      "seoDescription": "Compare monitor color calibrators from Calibrite, Datacolor, EIZO and X-Rite, including exact photo/video and print kits, sensor limits and accessories.",
       "introduction": "A monitor calibration device measures emitted light and works with compatible software to build a profile or adjust a supported monitor. A colorimeter designed for screens is distinct from a spectrophotometer that also measures printed targets. Choose by actual panel technology, supported OS and luminance, profile settings and whether you need printer or hardware-level calibration.",
       "buyingChecklist": [
         "Check exact screen technology and peak luminance against maker measurement range.",
@@ -155375,6 +155375,32 @@
           "reference": {
             "label": "Datacolor official software-tier comparison",
             "url": "https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs"
+          }
+        },
+        {
+          "heading": "Choose the package by the missing workflow tool, not another sensor count",
+          "body": "Three Calibrite packages combine already-covered sensors with distinct capture targets: Creator Kit adds Passport Video 2 to Display 123; Photo Kit adds Passport Photo 2 to Display Pro HL; Video Photo Kit adds Passport Video 2 to Display Plus HL. These are package choices, not new sensor generations.",
+          "points": [
+            "If you already own the sensor, compare obtaining the relevant reference target separately.",
+            "Photo 2 provides still-image capture references; Video 2 has dedicated video targets and a classic photo chart.",
+            "No chart guarantees image accuracy, and the included colorimeter still has its original limitations."
+          ],
+          "reference": {
+            "label": "Calibrite official package lineup",
+            "url": "https://calibrite.com/us/kits/"
+          }
+        },
+        {
+          "heading": "Printer profiling, display-only and monitor-specific tools",
+          "body": "Datacolor Photo/Video kit contains SpyderPro and camera reference charts, whereas Print Studio contains SpyderPro and separate SpyderPrint measurement hardware. X-Rite i1Basic Pro 3 Plus includes display/projector profiling and print QA but full printer profiling requires i1Publish. EIZO EX5 is dedicated to named EIZO software and supported ColorEdge models.",
+          "points": [
+            "Check whether the box contains a print measurement device, reference cards, both, or just an adapter.",
+            "The Spyder USB-C adapter is an accessory for existing USB-A equipment; it is not a calibration sensor.",
+            "EX5 excludes ambient light measurement and grey balance adjustment; confirm exact current EIZO software and operating system."
+          ],
+          "reference": {
+            "label": "Datacolor current package lineup",
+            "url": "https://www.datacolor.com/spyder/products/kits/"
           }
         }
       ],
@@ -155522,6 +155548,150 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK and software: https://www.wexphotovideo.com/datacolor-spyderpro-3196670/ ; https://spyder-support.datacolor.com/hc/en-us/articles/15888461682332-SpyderPro-Spyder-and-SpyderExpress-what-are-the-differences-Which-Datacolor-Spyder-is-right-for-your-calibration-needs.",
           "availabilityNote": "Exact regional model search, not verified direct Amazon listing, stock or price. Check current software requirements.",
           "uk_identifier": "Datacolor SpyderPro 2024 with Supported Current Software UK"
+        },
+        {
+          "name": "Calibrite Creator Kit CC123-PPV2 (Display 123 and Passport Video 2)",
+          "bestFor": "Starter display sensor plus photo/video reference targets in one package",
+          "pros": [
+            "Includes Display 123 and ColorChecker Passport Video 2",
+            "Four camera reference targets; choose Native or Photo brightness in Display 123 software"
+          ],
+          "cons": [
+            "Display 123 remains limited to its own supported display and software options",
+            "Target cards do not measure a display or profile a printer"
+          ],
+          "verdict": "Starter display sensor plus photo/video reference targets in one package. Display 123 remains limited to its own supported display and software options.",
+          "source": "https://calibrite.com/us/product/creator-kit/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Creator kit includes same Display 123 sensor as standalone, but distinct package with Passport Video 2; UK CVP calls kit CALB801. Manufacturer package SKU evidence: https://shop.calibrite.com/calibrite-creator-kit-display-123-and-passport-video-2/ US seller: https://www.bhphotovideo.com/c/product/1860644-REG/calibrite_cc123_ppv2_creator_kit.html/overview UK seller: https://www.cameraworld.co.uk/calibrite-creator-kit.html Additional exact UK Flash Centre https://theflashcentre.com/products/calibrite-creator-kit.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Calibrite Creator Kit CC123-PPV2 (Display 123 and Passport Video 2) US",
+          "uk_identifier": "Calibrite Creator Kit CC123-PPV2 (Display 123 and Passport Video 2) UK"
+        },
+        {
+          "name": "Calibrite Photo Kit CCHL-PP2 (Display Pro HL and Passport Photo 2)",
+          "bestFor": "Still-image capture references and configurable display profiling in one package",
+          "pros": [
+            "Display Pro HL colorimeter, documented 3000-nit measurement maximum",
+            "Passport Photo 2 includes 24-patch Classic and 18% grey references"
+          ],
+          "cons": [
+            "No printed-target measurement device included",
+            "Confirm actual display and software support; no brightness or color outcome promise"
+          ],
+          "verdict": "Still-image capture references and configurable display profiling in one package. No printed-target measurement device included.",
+          "source": "https://calibrite.com/us/product/photo-kit/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US manufacturer shop awaiting its own restock; authorized B&H in stock and UK Carmarthen in stock, SKU 850028833476. Manufacturer package SKU evidence: https://shop.calibrite.com/calibrite-photo-kit-display-pro-hl-and-passport-photo-2/ US seller: https://www.bhphotovideo.com/c/product/1860645-REG/calibrite_cchl_pp2_creator_kit.html/overview UK seller: https://carmarthencameras.com/products/calibrite-photo-kit",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Calibrite Photo Kit CCHL-PP2 (Display Pro HL and Passport Photo 2) US",
+          "uk_identifier": "Calibrite Photo Kit CCHL-PP2 (Display Pro HL and Passport Photo 2) UK"
+        },
+        {
+          "name": "Calibrite Video Photo Kit CCPLHL-PPV2 (Display Plus HL and Passport Video 2)",
+          "bestFor": "Higher declared measurement range plus video reference charts",
+          "pros": [
+            "Display Plus HL has documented 10000-nit measurement maximum",
+            "Passport Video 2 includes two video targets, white-balance target and 24-patch Classic"
+          ],
+          "cons": [
+            "Not a video signal generator or printer spectrophotometer",
+            "Check exact supported display and software; maximum rating does not establish achieved accuracy"
+          ],
+          "verdict": "Higher declared measurement range plus video reference charts. Not a video signal generator or printer spectrophotometer.",
+          "source": "https://calibrite.com/us/product/video-kit/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker https://calibrite.com/product/video-kit/?noredirect=en-GB; UK retailer codes CALB803. Manufacturer package SKU evidence: https://shop.calibrite.com/calibrite-video-photo-kit-display-plus-hl-and-passport-video-2/ US seller: https://www.bhphotovideo.com/c/product/1860646-REG/calibrite_ccplhl_ppv2_video_photo_kit.html/specs UK seller: https://carmarthencameras.com/products/calibrite-video-photo-kit",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Calibrite Video Photo Kit CCPLHL-PPV2 (Display Plus HL and Passport Video 2) US",
+          "uk_identifier": "Calibrite Video Photo Kit CCPLHL-PPV2 (Display Plus HL and Passport Video 2) UK"
+        },
+        {
+          "name": "Datacolor Spyder Photo/Video Kit SPKPV125",
+          "bestFor": "Separate interchangeable photo/video chart cards alongside display sensor and cube",
+          "pros": [
+            "Includes SpyderPro, Spyder Cube, Spyder Checkr Video and Photo Card Set",
+            "Protective metal case; software activation and USB connection required"
+          ],
+          "cons": [
+            "Contains same SpyderPro device as standalone, not a newer sensor",
+            "No SpyderPrint in this kit; do not assume printer target measurement"
+          ],
+          "verdict": "Separate interchangeable photo/video chart cards alongside display sensor and cube. Contains same SpyderPro device as standalone, not a newer sensor.",
+          "source": "https://www.datacolor.com/spyder/products/spyder-photo-video-kit/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker code SPKPV125 and US retailer SPK-PV125 are identical kit; UK Wex exact contents, limited stock. US seller: https://www.bhphotovideo.com/c/product/1848611-REG/datacolor_spk_pv125_spyder_photo_video_kit.html/reviews UK seller: https://www.wexphotovideo.com/datacolor-spyder-photovideo-kit-3196671/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Datacolor Spyder Photo/Video Kit SPKPV125 US",
+          "uk_identifier": "Datacolor Spyder Photo/Video Kit SPKPV125 UK"
+        },
+        {
+          "name": "Datacolor Spyder Print Studio SPKPR124",
+          "bestFor": "Separate display and RGB print-profile measuring tools in a studio kit",
+          "pros": [
+            "Contains SpyderPro, Spyder Cube and SpyderPrint with base, USB and guide",
+            "Separate printed-target workflow for printer, paper and ink combinations"
+          ],
+          "cons": [
+            "Check both pieces of software, their OS/activation requirements and printer/RIP profile support",
+            "Not the photo/video chart kit, and no print-match guarantee"
+          ],
+          "verdict": "Separate display and RGB print-profile measuring tools in a studio kit. Check both pieces of software, their OS/activation requirements and printer/RIP profile support.",
+          "source": "https://www.datacolor.com/spyder/products/spyder-print-studio/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker code SPKPR124; US retail SPK-PR124. UK Wex special order; UK scope held pending stronger established seller stock evidence. US seller: https://www.bhphotovideo.com/c/product/1848610-REG/datacolor_spk_pr124_spyder_print_studio.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Datacolor Spyder Print Studio SPKPR124 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "EIZO EX5 ColorEdge External Calibration Sensor",
+          "bestFor": "Dedicated external sensor for manufacturer-listed ColorEdge displays",
+          "pros": [
+            "Manufacturer lists CS2400R, CS2400S, CS2731, CS2740 among supported models",
+            "Maker specifies ColorNavigator 7 v7.2.1+ or Quick Color Match v2.2.11+"
+          ],
+          "cons": [
+            "Exclusive to named EIZO software, not Calibrite software",
+            "No ambient light measurement or gray balance adjustment; confirm current OS support"
+          ],
+          "verdict": "Dedicated external sensor for manufacturer-listed ColorEdge displays. Exclusive to named EIZO software, not Calibrite software.",
+          "source": "https://www.eizo.com/products/accessories/ex5/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK retailer exact EX5 in stock and UK business/direct customer delivery. Maker notes it differs in packaging and included items from Display 123. US seller: https://www.bhphotovideo.com/c/product/1879046-REG/eizo_ex5_sensor_external_calibration_sensor_for.html/overview UK seller: https://www.networkdistri.co.uk/product/ex5-x288 UK exact EAN 4995047066712, active order controls; seller holiday dispatch early January, no current warehouse stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "EIZO EX5 ColorEdge External Calibration Sensor US",
+          "uk_identifier": "EIZO EX5 ColorEdge External Calibration Sensor UK"
+        },
+        {
+          "name": "Datacolor Spyder USB-C Adapter SUSBC100",
+          "bestFor": "Connecting existing USB-A calibration devices such as SpyderX or SpyderPrint to a USB-C port",
+          "pros": [
+            "Female USB-A to male USB-C cable adapter",
+            "Separate accessory, not a measurement sensor"
+          ],
+          "cons": [
+            "Check exact device and port; this does not enable unsupported displays or software",
+            "Do not buy as substitute for the calibration sensor; newer devices may already include required connector"
+          ],
+          "verdict": "Connecting existing USB-A calibration devices such as SpyderX or SpyderPrint to a USB-C port. Check exact device and port; this does not enable unsupported displays or software.",
+          "source": "https://www.datacolor.com/spyder/product-data/spyder-usb-c/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact SUSBC100 shown by both retailers and manufacturer fact sheet https://m.media-amazon.com/images/I/71U6KC46vDL.pdf#page=1. Wex current in stock. US seller: https://www.bhphotovideo.com/c/product/1676180-REG/datacolor_susbc100_spyder_usb_c_cable.html UK seller: https://www.wexphotovideo.com/datacolor-spyder-usb-c-1779464/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Datacolor Spyder USB-C Adapter SUSBC100 US",
+          "uk_identifier": "Datacolor Spyder USB-C Adapter SUSBC100 UK"
+        },
+        {
+          "name": "X-Rite i1Basic Pro 3 Plus EO3PLBAS Spectrophotometer",
+          "bestFor": "Spectral display and projector profiling with print QA rather than full printer profiling",
+          "pros": [
+            "Manufacturer 8 mm aperture; up to 5000-nit measurement rating",
+            "i1Profiler display/projector workflow and print quality assurance"
+          ],
+          "cons": [
+            "Complete printer profiling and transmissive profiling require separate i1Publish upgrade per maker",
+            "Do not confuse with EO3BAS or i1Publish; no color accuracy or printer profile outcome guarantee"
+          ],
+          "verdict": "Spectral display and projector profiling with print QA rather than full printer profiling. Complete printer profiling and transmissive profiling require separate i1Publish upgrade per maker.",
+          "source": "https://www.xrite.com/categories/calibration-profiling/i1basic-pro-3-plus",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact EO3PLBAS in stock at authorized B&H. Maker explicitly says i1Publish software upgrade for full printer and transmissive profiling; retailer copy is inconsistent on included printer profiles. US seller: https://www.bhphotovideo.com/c/product/1505370-REG/x_rite_eo3plbas_i1basic_pro_3_plus.html Maker explicit license comparison https://www.xrite.com/-/media/xrite/files/literature/l7/l7-700_l7-799/l7-760-i1-brochure/l7-760_i1_brochure_en.pdf#page=7; full printer/transmissive profiling needs supported licensed workflow.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "X-Rite i1Basic Pro 3 Plus EO3PLBAS Spectrophotometer US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -162021,13 +162191,13 @@
       "title": "Dry Food Pantry Storage Containers US & UK: Size, Lids and Shelf Fit",
       "category": "Kitchen & Home",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight pantry containers or sets by actual size, closure, access, glass versus plastic, shelf clearance and cleaning.",
+      "summary": "Compare 16 regional pantry containers or sets by actual nominal volume, material, pouring or scooping access, closure, shelf clearance and care.",
       "seoTitle": "Dry Food Pantry Storage Containers US & UK: Size, Lids and Shelf Fit",
-      "seoDescription": "Compare OXO POP, Rubbermaid Brilliance, Joseph Joseph, Kilner and Sistema pantry containers. Choose dry-food size, lid, glass or plastic and shelf fit.",
-      "introduction": "A pantry jar is a reusable container for ordinary shelf-stable dry ingredients, not a food preservation appliance. Compare actual shelf dimensions and the amount you use, then choose a closure and cleaning routine. A low, wide opening for a scoop may suit you better than a tall jar; no closure guarantees shelf life, moisture protection or pest control.",
+      "seoDescription": "Compare 16 US and UK dry pantry containers by capacity, lid and spout design, scoop or leveller accessories, external dimensions, glass, metal or plastic.",
+      "introduction": "A pantry container is for ordinary shelf-stable dry ingredients, not preservation. Compare usable shelf dimensions and lid clearance with the actual amount of ingredient, then choose pouring access, a separate scoop, a leveller or a removable lid. Nominal volume is not a promise of package-weight or shelf fit. Transparent plastic, glass and opaque metal have different handling and care requirements; no closure guarantees airtightness, storage life or pest control. Follow the ingredient label and exact container care instructions.",
       "buyingChecklist": [
         "Measure shelf depth, usable height and clearance to open or remove the lid.",
         "Choose between a wide opening for a scoop, a push button, latches or glass clip lid.",
@@ -162075,6 +162245,78 @@
           "reference": {
             "label": "Kilner UK 2 L square jar",
             "url": "https://www.kilnerjar.co.uk/0025513-clip-top-square-jar-2-litre/"
+          }
+        },
+        {
+          "heading": "Progressive PKS-101 vs PKS-501 pantry containers",
+          "body": "Flour leveller and scoop-style access versus sugar pour spout. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://shop.progressiveintl.com/flour-prokeeper/"
+          }
+        },
+        {
+          "heading": "Progressive PKS-501 vs PKS-121 dry food containers",
+          "body": "Same nominal 2.5 qt with pour spout versus marked separate scoop. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://shop.progressiveintl.com/sugar-prokeeper/"
+          }
+        },
+        {
+          "heading": "OXO POP 11114000 vs Big Square Mini 11233700",
+          "body": "Tall dispensing-format access versus low removable-lid square container. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://www.oxo.com/more-oxo/most-loved/pop-medium-cereal-dispenser-3-4-qt.html"
+          }
+        },
+        {
+          "heading": "LocknLock HPL951 vs Sistema KLIP IT PLUS CH244 cereal container",
+          "body": "Different nominal capacities, heights and flip-up versus clip-lid design. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://www.locknlock.com/kor/image/common/file/catalog/2204_container_PC.pdf#page=8"
+          }
+        },
+        {
+          "heading": "Kilner 0025.743 vs 0025.513 pantry jar",
+          "body": "4 L round push-top versus 2 L square clip-top glass jar. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://www.kilnerjar.co.uk/products/push-top-jars/0025743-universal-push-top-storage-jar-4-litre/"
+          }
+        },
+        {
+          "heading": "Typhoon 1401.745 vs Kilner 0025.743 dry pantry jar",
+          "body": "Tall narrow opaque coated-steel bamboo-lid 2.5 L versus wider clear glass push-top 4 L. Compare the actual container and required lid clearance.",
+          "points": [
+            "Nominal volume does not guarantee a bag or shelf fit.",
+            "Follow the ingredient label and maker care instructions; no closure, food safety or preservation guarantee."
+          ],
+          "reference": {
+            "label": "Manufacturer first model details",
+            "url": "https://www.typhoonhousewares.com/1401745-living-cream-pasta-storage/"
           }
         }
       ],
@@ -162221,6 +162463,150 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Sistema BAKE IT 685 mL UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Progressive ProKeeper Plus PKS-101 4 qt Flour Container",
+          "bestFor": "Removable levelling bar and cup markings in a wider dry-food container",
+          "pros": [
+            "Nominal 4 US qt (retailer); maker marks up to 16 cups.",
+            "Plastic body, silicone lid seal and magnetic removable leveller."
+          ],
+          "cons": [
+            "No given bag weight is a fit guarantee; compare actual ingredient volume and fill line.",
+            "The leveller and lid require space above the jar; follow exact cleaning instructions."
+          ],
+          "verdict": "Choose this package for a scoop-level comparison rather than a pour-spout lid; no claim of measurement accuracy or storage life.",
+          "source": "https://shop.progressiveintl.com/flour-prokeeper/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.everythingkitchens.com/progressive-flour-prokeeper-plus.html (US exact PKS-101 Add to Cart).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Progressive ProKeeper Plus PKS-101 4 qt Flour Container US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Progressive ProKeeper Plus PKS-501 2.5 qt Sugar Container",
+          "bestFor": "Dedicated snap-back pour spout and side markings",
+          "pros": [
+            "Nominal 2.5 US qt (exact US retailer), plastic body with silicone seal.",
+            "Maker specifies a snap-back pouring spout and side measurement markings."
+          ],
+          "cons": [
+            "No weight-to-volume or spill prevention guarantee.",
+            "The spout and lid need opening clearance and documented cleaning."
+          ],
+          "verdict": "Choose the pouring-access design if preferable to removing the full lid or using a separate scoop.",
+          "source": "https://shop.progressiveintl.com/sugar-prokeeper/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.everythingkitchens.com/progressive-sugar-prokeeper-plus.html (US exact PKS-501 Add to Cart).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Progressive ProKeeper Plus PKS-501 2.5 qt Sugar Container US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Progressive ProKeeper Plus PKS-121 2.5 qt Grain Container",
+          "bestFor": "Ten-cup dry container with marked included scoop",
+          "pros": [
+            "Nominal ten US cups; 2.5 US qt exact US retailer.",
+            "Plastic body and silicone seal; half-cup scoop with quarter-cup marking."
+          ],
+          "cons": [
+            "Do not use markings as verified measurement accuracy or guaranteed bag capacity.",
+            "Any printed cooking reference is not a substitute for the ingredient label."
+          ],
+          "verdict": "Choose the separate scoop package rather than the similar nominal-volume sugar pourer if scoop access is the priority.",
+          "source": "https://shop.progressiveintl.com/grain-prokeeper/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.everythingkitchens.com/progressive-grain-prokeeper-plus.html (US exact PKS-121 Add to Cart).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Progressive ProKeeper Plus PKS-121 2.5 qt Grain Container US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO POP Medium Cereal Dispenser 11114000 3.4 qt",
+          "bestFor": "Contoured plastic container with pop-open pour access",
+          "pros": [
+            "Maker lists 3.4 US qt and 4.3 × 10.2 × 10.5 inches.",
+            "Plastic and silicone construction with separately opening pour spout."
+          ],
+          "cons": [
+            "External dimensions are not guarantees of shelf or ingredient package fit.",
+            "No spill-free, airtight, shelf-life or pest-prevention claim."
+          ],
+          "verdict": "Choose this pour-spout design rather than the low Big Square Mini if the available shelf and access geometry suit it.",
+          "source": "https://www.oxo.com/more-oxo/most-loved/pop-medium-cereal-dispenser-3-4-qt.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.everythingkitchens.com/oxo-gg-pop-medium-cereal-dispenser-3-4-qt.html (US order listing; exact model corroborated by https://www.myhomco.com/dispenser-cereal-pop-med-3-4qt--2).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO POP Medium Cereal Dispenser 11114000 3.4 qt US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kilner Universal Push Top 0025.743 4 L Glass Jar",
+          "bestFor": "Large round glass jar with removable push-top lid",
+          "pros": [
+            "4 L nominal volume; maker external dimensions 195 × 195 × 242 mm.",
+            "Soda-lime glass jar and glass push-top lid with silicone gasket."
+          ],
+          "cons": [
+            "Glass can break; maker says do not pour boiling water directly into jar.",
+            "Measure external footprint and above-lid lifting clearance; dry-food use only here."
+          ],
+          "verdict": "Choose the round wide-footprint 4 L glass jar if you prefer its push-top format to the smaller square clip-top jar.",
+          "source": "https://www.kilnerjar.co.uk/products/push-top-jars/0025743-universal-push-top-storage-jar-4-litre/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.hartsofstur.com/kilner-4-0l-universal-push-top-jar-0025-743.html (UK exact 0025.743 in stock).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Kilner Universal Push Top 0025.743 4 L Glass Jar UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "LocknLock HPL951 3.9 L Cereal Dispenser",
+          "bestFor": "Flip-up pour lid with four clip closure and narrow footprint",
+          "pros": [
+            "3.9 L nominal; 245 × 111 × 247 mm documented in maker catalogue.",
+            "Polypropylene body and lid with silicone seal; flip-up pouring access."
+          ],
+          "cons": [
+            "Measure actual cupboard and lid-opening clearance.",
+            "No airtight, moisture, leakproof or pest-prevention outcome guaranteed."
+          ],
+          "verdict": "Choose the narrow 111 mm listed width and flip-up pouring access if appropriate for your shelf and hand clearance.",
+          "source": "https://www.locknlock.com/kor/image/common/file/catalog/2204_container_PC.pdf#page=8",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.hartsofstur.com/lock-lock-3-9-litre-cereal-dispenser-hpl951.html (UK exact HPL951 in stock); maker family material https://www.locknlock.com/buyer/product/94. Current exact alternative https://www.sophiecharles.co.uk/lock-lock-cereal-dispencer-size/?aditem=4957 confirms 245×111×247 and order listing; maker catalogue 3.9ml typo not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LocknLock HPL951 3.9 L Cereal Dispenser UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sistema KLIP IT PLUS 4.2 L Cereal Container CH244",
+          "bestFor": "Taller clip-lid cereal container with 4.2 L nominal capacity",
+          "pros": [
+            "Maker lists 226 × 121 × 274 mm and 4.2 L nominal volume.",
+            "Polypropylene container, easy-locking clips and flexible lid seal."
+          ],
+          "cons": [
+            "Compare its 274 mm height with shorter dry-food containers; shelf fit is not guaranteed.",
+            "Follow exact top-rack care guidance; no storage-life or closure performance guarantee."
+          ],
+          "verdict": "Choose the taller 4.2 L rectangular clip format if nominal volume is a useful distinction from a flip-up 3.9 L model.",
+          "source": "https://www.sistemaplastics.com/uk/4-2l-cereal",
+          "sourceNote": "Maker exact product dimensions and family; Chefstuff exact retailer code CH244 and GTIN9414202884503 backordered, corroboration only. Current UK exact order offer https://www.advantage-catering-equipment.co.uk/collections/sistema-storage-boxes-and-tubs/products/sistema-klip-it-plus-4-2l-cereal-container with 274H×121W×226D. CH244 retailer code, not asserted manufacturer SKU.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sistema KLIP IT PLUS 4.2 L Cereal Container CH244 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Typhoon Living Cream 1401.745 2.5 L Pasta Storage Canister",
+          "bestFor": "Tall narrower coated-steel canister with bamboo lid",
+          "pros": [
+            "2.5 L nominal; maker dimensions 110 × 110 × 270 mm.",
+            "Coated steel body, bamboo lid; maker says handwash only."
+          ],
+          "cons": [
+            "Opaque body does not show ingredient level.",
+            "No claim that a particular length or bag of pasta fits; allow room to lift lid."
+          ],
+          "verdict": "Choose the narrow tall metal-and-bamboo format instead of transparent plastic or glass if its external dimensions and care suit your needs.",
+          "source": "https://www.typhoonhousewares.com/1401745-living-cream-pasta-storage/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.woburn-china.com/typhoon/typhoon-living-cream-pasta-storage (UK exact 1401.745 in stock); https://bhl.co.uk/products/typhoon-living-pasta-storage-cream-cream-sx368887 (UK exact alternative). Woburn individual SKU template has conflicting stock placeholder; exact category current listing https://www.woburn-china.com/typhoon corroborates orderability; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Typhoon Living Cream 1401.745 2.5 L Pasta Storage Canister UK",
           "marketOnly": "uk"
         }
       ],
@@ -166189,9 +166575,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven warming or cooling devices and one compatible shelf by dough or starter use, adjustable settings, actual container dimensions, storage and correct regional power.",
+      "summary": "Compare 16 documented US and UK choices: 10 powered proofer or starter-warmer designs, one additional mat-and-container package, and five compatible non-powered accessories.",
       "seoTitle": "Bread Dough Proofers & Sourdough Starter Warmers | US & UK",
-      "seoDescription": "Compare foldable and rigid proofing chambers, USB starter warmers, bowl and pad options, supported container sizes and exact US/UK power before buying.",
+      "seoDescription": "Compare 16 US and UK dough proofers, starter warmers, warming mats, exact kits and compatible accessories by controls, package, dimensions and regional power.",
       "introduction": "A bread maker mixes and bakes; a dedicated proofing device creates conditions for dough or a starter before separate baking. Start by choosing what you need to hold: a small starter jar, a covered bulk dough bowl, or several shaped loaves. Warming-only tools can be simpler, while adjustable warm/cool enclosures address a different decision. Manufacturer-set temperatures are not promises about actual dough temperature, rise time or bread quality. This research-led buying guide compares exact documented models, not hands-on tests. Use your recipe and the exact maker manual, and select the correct US or UK supply.",
       "buyingChecklist": [
         "Decide whether you need a starter jar enclosure, a full bulk dough chamber or a supported flat pad for your covered bowl.",
@@ -166260,6 +166646,32 @@
           "reference": {
             "label": "Brod & Taylor exact US and international Folding Proofer models",
             "url": "https://brodandtaylor.com/products/folding-proofer-slow-cooker"
+          }
+        },
+        {
+          "heading": "Separate adjustable warming mats from a dedicated chamber",
+          "body": "The US Cozy Bread JCHM102001 has a stated 70–120°F controller range, while Breadtopia’s collapsible box and rack has a 70–113°F controller range. Challenger CBW030 is mat and controller only; CBW031 adds the shallow lidded proofing box to that same mat. Neither a larger setpoint range nor a higher reading proves actual dough temperature, finished fermentation, or food safety.",
+          "points": [
+            "Compare the stated control range, intended device surface, listed electrical label and actual container clearance.",
+            "Distinguish the full named box/rack kit from a mat-only package and the same mat with an added shallow container.",
+            "Use the exact manufacturer instructions on a suitable indoor surface, keep electrical parts dry, and never improvise an enclosure, cord or heating setup."
+          ],
+          "reference": {
+            "label": "Challenger manufacturer kit components",
+            "url": "https://challengerbreadware.com/product/proofing-kit/"
+          }
+        },
+        {
+          "heading": "Match named accessories to your existing warmer",
+          "body": "For UK shoppers, Brod & Taylor FP-161 is a storage case for the folded Folding Proofer. FP-800-2 is the matched 6 L container pair for proofing. Sourhouse’s three cooling pucks are passive accessories and its pint starter jar uses a flat base, silicone lid and marking band for the named Goldie setup. These four additions do not contain powered proofers.",
+          "points": [
+            "Record container dimensions including lids and all available expansion space; do not infer fit from a named nominal capacity.",
+            "Passive pucks do not replace refrigeration. Follow the maker instructions and only use intact units for their intended purpose.",
+            "Use the exact lid design and allow expansion and gases to escape during active fermentation; no food safety or proof completion guarantee."
+          ],
+          "reference": {
+            "label": "Brod & Taylor UK matched container set",
+            "url": "https://uk.brodandtaylor.com/collections/all/products/proofing-container-2"
           }
         }
       ],
@@ -166429,6 +166841,150 @@
           "availabilityNote": "Exact named local product or accessory search, not a verified direct Amazon offer, current stock or price. Confirm regional power, bundle, seller and return policy.",
           "uk_identifier": "Brod Taylor Folding Proofer accessory shelf folding legs",
           "us_identifier": "Brod Taylor Folding Proofer accessory shelf folding legs"
+        },
+        {
+          "name": "Cozy Bread Original Proofing Mat JCHM102001",
+          "bestFor": "Flat adjustable warming mat for a separate covered container",
+          "pros": [
+            "Maker lists mat 10 × 20.75 inches and 70–120°F controller range.",
+            "Maker specifies 120VAC; no additional enclosure is included with the stand-alone mat."
+          ],
+          "cons": [
+            "Controller setting is not measured dough or starter temperature. Room and container affect actual temperature.",
+            "US power rating only; Walmart listing gives broader voltage wording, so use exact maker label and do not assume UK compatibility."
+          ],
+          "verdict": "Choose this documented format when flat adjustable warming mat for a separate covered container is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://cozybread.com/products/original-proofing-mat",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Maker SKU JCHM102001 UPC196852022151; mixed Sold out/Add cart template. Exact US Walmart branded mat https://www.walmart.com/ip/2974563023 (same 10 × 20.75 in; active Add to cart, seller Jack General, third-party marketplace) and current category https://www.walmart.com/browse/0?facet=brand%3ACozy+Bread. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Cozy Bread Original Proofing Mat JCHM102001 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breadtopia Proofing Box and Rack",
+          "bestFor": "Collapsible heated chamber package with separate matching rack",
+          "pros": [
+            "Brand-owned listing specifies 70–113°F controller range, built-in timer and 15.4 × 11.4 × 9 inch listed box dimensions.",
+            "Heat-reflective inner lining and matching rack are included in the named bundle."
+          ],
+          "cons": [
+            "Listed dimensions are not verified usable internal clearance; rack reduces available vertical space.",
+            "No verified voltage label or measured temperature accuracy on indexed product page; verify regional label and maker instructions before buying or use."
+          ],
+          "verdict": "Choose this documented format when collapsible heated chamber package with separate matching rack is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://breadtopia.com/store/breadtopia-proofing-box-and-rack/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact own-brand US package indexed both box and rack In stock/Add to cart; https://breadtopia.com/product-category/bread-baking-supplies/bread-proofers/ current category. Direct open was inaccessible; no numeric package SKU exposed, exact named package used instead. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Breadtopia Proofing Box and Rack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Challenger Breadware Fermentation Mat CBW030",
+          "bestFor": "Standalone warming mat and temperature controller",
+          "pros": [
+            "Maker lists 10 × 20.5 inch mat, 120VAC 60Hz 20W.",
+            "Package is the mat and controller only; intended for indoor use."
+          ],
+          "cons": [
+            "Maker product page does not give a numerical controller range; no inferred or measured temperature accuracy.",
+            "No container or enclosure included. Do not immerse; follow exact care instructions."
+          ],
+          "verdict": "Choose this documented format when standalone warming mat and temperature controller is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://challengerbreadware.com/product/fermentation-mat/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact manufacturer-operated US shop SKU CBW030 in stock and Add to cart; exclusively USA/Canada. No independent retail offer claimed. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Challenger Breadware Fermentation Mat CBW030 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Challenger Breadware Proofing Kit CBW031",
+          "bestFor": "Exact mat-and-lidded-container package rather than stand-alone mat",
+          "pros": [
+            "Maker package includes the Fermentation Mat/controller and polypropylene Proofing Box.",
+            "Box external dimensions 12.5 × 12.5 × 3.77 inches, internal 10.56 × 10.56 × 2.75 inches."
+          ],
+          "cons": [
+            "Same powered mat as CBW030, not a different heating technology; kit adds a shallow container.",
+            "No numerical temperature range supplied by maker; use exact indoor instructions, do not immerse mat, and do not seal fermenting dough under pressure."
+          ],
+          "verdict": "Choose this documented format when exact mat-and-lidded-container package rather than stand-alone mat is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://challengerbreadware.com/product/proofing-kit/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact manufacturer-operated US shop SKU CBW031 In stock/Add to cart; explicitly US/Canada. No separate stock claim for other markets. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Challenger Breadware Proofing Kit CBW031 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Brod & Taylor FP-161 Folding Proofer carrying case",
+          "bestFor": "Fitted transport and storage case for the folded proofer",
+          "pros": [
+            "Maker specifies nylon case, padded base, carrying handle, external zipped pocket and inner pocket.",
+            "Designed for Folding Proofer and Slow Cooker, compatible shelf and detached cord."
+          ],
+          "cons": [
+            "Accessory only; no appliance, heating function or independently verified case interior dimensions included.",
+            "Store the device only once unplugged, cooled and dry; follow exact maker storage instructions."
+          ],
+          "verdict": "Choose this documented format when fitted transport and storage case for the folded proofer is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://uk.brodandtaylor.com/products/carrying-case-for-folding-proofer",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Maker UK exact Add to cart; https://www.currys.co.uk/products/brod-and-taylor-fp161-folding-proofer-carrying-case-black-10294031.html (exact FP-161 current third-party delivery, current category Add basket; seller-listed outer values 53.3 H × 485 W × 434 D mm not verified internal dimensions); https://www.bakerybits.co.uk/brod-taylor-folding-proofer-carrying-case (exact FP-205 case in stock indexed); https://www.juicers.co.uk/brod-taylor-folding-proofer-slow-cooker-carrying-case/ confirms MPN FP-161 but no active stock shown. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brod & Taylor FP-161 Folding Proofer carrying case UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Brod & Taylor FP-800-2 set of two 6 L proofing containers",
+          "bestFor": "Matched pair of measuring containers for Folding Proofer",
+          "pros": [
+            "Maker specifies two 6 L polypropylene containers, side volume markings and supplied lids.",
+            "Each outer size 32.5 × 26.5 × 10 cm; maker describes use stacked in Folding Proofer."
+          ],
+          "cons": [
+            "Containers are not powered proofers and no actual temperature or dough-ready result is assured.",
+            "Check chamber and rack clearance and room for expansion; follow container and proofer directions and never use sealed pressure storage for active fermentation."
+          ],
+          "verdict": "Choose this documented format when matched pair of measuring containers for folding proofer is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://uk.brodandtaylor.com/collections/all/products/proofing-container-2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact maker UK selected Set of 2 direct Add to cart; exact package part number FP-800-2 verified https://pleasanthillgrain.com/brod-taylor-proofing-box-6l-set-of-2 (US identity corroboration only). No external UK two-pack stock claim; local Madalga single separately sold and not substituted. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brod & Taylor FP-800-2 set of two 6 L proofing containers UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sourhouse Goldie Cooling Puck 3-pack",
+          "bestFor": "Three reusable passive cooling accessories for an existing Goldie",
+          "pros": [
+            "Maker lists three pucks, HDPE, silicone and super absorbent polymer; each 85 mm diameter × 23.5 mm high.",
+            "Maker design is for use with a compatible Goldie jar setup; no electrical power."
+          ],
+          "cons": [
+            "UK seller rounds puck height to 25 mm; measure actual clearance.",
+            "Passive cooling accessories are not refrigeration and cannot guarantee starter temperature or duration. Use intact pucks per maker instructions; keep filling away from food."
+          ],
+          "verdict": "Choose this documented format when three reusable passive cooling accessories for an existing goldie is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://sourhouse.co/products/sourhouse-cooling-puck-3-pack",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact 3-pack maker listing; UK Sous Chef https://www.souschef.co.uk/products/sourhouse-cooling-puck (retailer SKU FG0003 In Stock/Add to basket; current January 2027 category https://www.souschef.co.uk/collections/sale?page=10). No claimed maker SKU. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sourhouse Goldie Cooling Puck 3-pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sourhouse Goldie Starter Jar Pint black lid",
+          "bestFor": "Compatible flat-bottom borosilicate jar with silicone lid and markings",
+          "pros": [
+            "Maker specifies pint size, 88 mm diameter × 119 mm tall; black jar has gold marking band.",
+            "50 mL and 100 mL marks and lid designed to let gases escape."
+          ],
+          "cons": [
+            "Maker maximum capacity is labelled 500 mL, while local seller lists 560 mL; no usable-fill amount inferred.",
+            "Separate non-powered accessory; Goldie and puck not included. Check actual clearance and do not seal active starter under pressure."
+          ],
+          "verdict": "Choose this documented format when compatible flat-bottom borosilicate jar with silicone lid and markings is the buyer decision; verify exact package and dimensions before ordering.",
+          "source": "https://sourhouse.co/products/global-sourhouse-starter-jars-pint-or-quart",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence 2027-01-02: Exact UK Sous Chef https://www.souschef.co.uk/products/sourhouse-starter-jar-pint (retailer FG0002A In Stock/Add basket, gold band/88×119 mm; listing 560mL); https://www.boroughkitchen.com/products/sourhouse-starter-jar?variant=55665538630018 (exact black/pint currently indexed InStock; images and variant metadata confirm pint, not quart). Maker black/pint variant named, no guessed manufacturer SKU. No confirmed Amazon listing, stock or price.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sourhouse Goldie Starter Jar Pint black lid UK",
+          "marketOnly": "uk"
         }
       ]
     },
@@ -166937,9 +167493,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six local electric blade-grinder families and two exact spare cups, including removable bowls, dry spice and seed choices, and a documented UK wet/dry option.",
+      "summary": "Compare 14 US and UK electric grinder entries and two exact spare cups, including dry-only and wet/dry models, bowl selection, dedicated assemblies, controls and declared liquid limits.",
       "seoTitle": "Electric Spice & Nut Grinders US & UK: Dry vs Wet & Bowls",
-      "seoDescription": "Compare six spice grinder families and two exact spare parts in the US and UK. Check dry ingredients, wet/dry cups, cleaning and local model codes.",
+      "seoDescription": "Compare 14 electric spice grinder entries and two spare cups: US and UK dry/wet models, designated bowls, controls and maker liquid limits.",
       "introduction": "A small culinary blade grinder is a different purchase from a burr coffee grinder or a full-size food processor. Start with the ingredients you will grind, how much you need in one batch and whether you want the bowl to lift out for cleaning. For dry spices and seeds, compare the exact manufacturer ingredient list; for pastes or other wet preparations, buy only a machine whose instructions expressly allow your intended recipe. UK and US electrical variants are different local choices. This comparison uses manufacturer and exact model documentation, not hands-on grind, texture, noise or durability testing.",
       "buyingChecklist": [
         "List your intended dry spices, seeds or nuts and rule out machines whose instructions do not permit them. Do not assume a coffee-grinder capacity applies to culinary ingredients.",
@@ -166996,6 +167552,32 @@
           "reference": {
             "label": "Cuisinart UK SG21U replacement bowl 62473",
             "url": "https://www.cuisinart.co.uk/spice-grinder-replacement-grinder-bowl-62473.html"
+          }
+        },
+        {
+          "heading": "Compare dry bowl, liquid limit and separate assemblies",
+          "body": "US KitchenAid BCG211OB includes a dedicated coffee bowl, two spice bowls and a shaker lid. Waring WSG30 has three matching dry bowls, WSG60 has two nominal 3-cup bowls but a 1.5-cup maker liquid-processing limit, and WCG75 distinguishes two clear 3/4-quart assemblies with different blade hubs for spice grinding and chopping.",
+          "points": [
+            "The named applications come from the manufacturers, not measured performance.",
+            "A nominal container capacity is not a batch guideline for every spice, nut or moist ingredient.",
+            "Read the model-specific ingredient and care limits; the 120V Waring models are listed separately from UK electrical models."
+          ],
+          "reference": {
+            "label": "Waring WSG60 exact maker wet/dry specification",
+            "url": "https://www.waring.com/3-cup-spice-grinder/WSG60.html"
+          }
+        },
+        {
+          "heading": "Compare UK cup designation and control type",
+          "body": "Duronic CG421 has wet and dry cups and a press-lid control, CG550 has a single dry cup and button-driven digital timer, and CG655 has designated wet and dry cups and a rotary dial with pulse option. Geepas GCG41016UK is a removable single-jar wet/dry design; the UK seller states 800 ml nominal volume.",
+          "points": [
+            "Do not infer that the dry-only CG550 supports wet ingredients because other Duronic models do.",
+            "Match the control format and exact cup package rather than interpreting timed settings as measured particle size.",
+            "Follow model instructions for intended ingredients, quantities and care."
+          ],
+          "reference": {
+            "label": "Duronic CG655 manufacturer cup and control specification",
+            "url": "https://duronic.com/collections/coffee-grinders/products/duronic-cg655-electric-coffee-grinder-with-wet-dry-cups-220ml-silver-metal-spice-mill-adjustable-coarseness-push-pulse-silicone-seal-for-coffee-beans-spices-nuts-flaxseeds-150w"
           }
         }
       ],
@@ -167139,6 +167721,158 @@
           "availabilityNote": "Exact regional Amazon search only; listing, price and stock are not verified. Confirm the full identifier and compatibility before buying.",
           "us_identifier": "Cuisinart SG-10NCUP storage cup US",
           "marketOnly": "us"
+        },
+        {
+          "name": "KitchenAid BCG211OB coffee and spice grinder",
+          "bestFor": "Separate coffee bowl and two spice bowls with shaker lid",
+          "pros": [
+            "One 4 oz coffee bowl and two spice bowls",
+            "Maker permits whole peppercorns and cumin in spice bowls",
+            "Includes two storage lids and a shaker lid"
+          ],
+          "cons": [
+            "Coffee bowl markings relate to coffee, not spice batch weight",
+            "No wet processing capability established"
+          ],
+          "verdict": "Choose for a coffee bowl plus two dedicated spice bowls and a shaker lid; check exact ingredient and cleaning guidance.",
+          "source": "https://www.kitchenaid.com/countertop-appliances/coffee-products/coffee-grinders/p.coffee-and-spice-grinder.BCG211OB.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller evidence: https://www.ajmadison.com/cgi-bin/ajmadison/BCG211OB.html (exact model and Add to Cart, UPC 883049284606). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "KitchenAid BCG211OB coffee and spice grinder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Waring WSG30 1.5-cup commercial spice grinder",
+          "bestFor": "Three removable matching bowls for dry ingredients",
+          "pros": [
+            "Three removable stainless bowls with storage lids",
+            "Maker lists cinnamon sticks, nutmeg and peppercorns",
+            "Maker advertises 1.5-cup dry capacity; its specification table lists 1 cup."
+          ],
+          "cons": [
+            "Commercial format; not a wet grinder",
+            "Capacity figures conflict; follow manual ingredient-specific maxima, not nominal cup size."
+          ],
+          "verdict": "Compare its three dry bowls with two-bowl wet/dry machines; follow the specific ingredient quantities.",
+          "source": "https://www.waring.com/1.5-cup-spice-grinder/WSG30.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller evidence: https://www.webstaurantstore.com/waring-wsg30-commercial-spice-grinder-120v/929WSG30.html (Add to Cart; 120V, UPC10040072010795). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Waring WSG30 1.5-cup commercial spice grinder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Waring WSG60 3-cup commercial wet dry grinder",
+          "bestFor": "Larger wet/dry bowl with separate stated liquid limit",
+          "pros": [
+            "Two removable stainless bowls with storage lids",
+            "Maker lists peppercorns, nuts, garlic and herbs",
+            "3-cup nominal bowl, maker states up to 1.5 cups for liquid processing"
+          ],
+          "cons": [
+            "The 3-cup nominal capacity is not the liquid limit",
+            "Commercial appliance; do not infer unrestricted recipes or continuous-duty use"
+          ],
+          "verdict": "Choose only for recipes allowed by its instructions; distinguish nominal bowl size and the lower liquid limit.",
+          "source": "https://www.waring.com/3-cup-spice-grinder/WSG60.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller evidence: https://www.webstaurantstore.com/waring-wsg60-3-cup-commercial-spice-grinder-120v/929WSG60.html (Add to Cart; exact 120V model and UPC040072026140). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Waring WSG60 3-cup commercial wet dry grinder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Waring WCG75 Pro Prep chopper grinder",
+          "bestFor": "Separate transparent grind and chop assemblies with different blade counts",
+          "pros": [
+            "Two 3/4-quart clear bowls, one dedicated to grinding and one to chopping",
+            "Grinding assembly has a three-blade hub; chopping assembly has a two-blade hub",
+            "Maker lists peppercorns, nuts and mustard seed for grinding; garlic and leafy herbs for chopping"
+          ],
+          "cons": [
+            "Commercial chopper-grinder, not identical to a dedicated dry spice mill",
+            "Follow instructions for each assembly; no unrestricted liquid capability established"
+          ],
+          "verdict": "Compare distinct chopping and grinding assemblies, not just bowl quantity.",
+          "source": "https://www.waring.com/pro-prep-chopper-grinder/WCG75.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller evidence: https://www.katom.com/141-WCG75.html (exact 120V model, current regional offer). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Waring WCG75 Pro Prep chopper grinder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Duronic CG421 electric coffee spice grinder",
+          "bestFor": "Press-lid controls with designated wet and dry 220 ml cups",
+          "pros": [
+            "Two removable stainless cups; nominal 220 ml each",
+            "Press-down lid control",
+            "Maker describes separate cups for dry spices and suitable moist ingredients"
+          ],
+          "cons": [
+            "75g coffee capacity is not a permitted weight for every ingredient",
+            "No dishwasher or arbitrary liquid approval inferred"
+          ],
+          "verdict": "Choose its push-lid control and two designated cups if supported ingredients match; use the maker limits.",
+          "source": "https://duronic.com/collections/coffee-grinders/products/duronic-2-in-1-coffee-spice-grinder-cg421-wet-dry-electric-grinding-mill-75g-220ml-200w-for-beans-herbs-spices-nuts-seeds-pulses-and-fruit-mini-chopper-comes-with-2x-cups",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller evidence: https://www.comet.co.uk/p/duronic-cg421-2-in-1-coffee-and-spice-grinder-wet-and-dry-electric-grinding-mill-75g-220ml-200w-mini-chopper-comes-with-2x-grind-cups~p67755215/ (Add to basket); https://www.diy.com/departments/duronic-cg421-2-in-1-coffee-spice-grinder-wet-dry-electric-grinding-mill-2x-75g-220ml-cups-200w-stainless-steel/5056311902644_BQ.prd (GTIN5056311902644). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic CG421 electric coffee spice grinder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Duronic CG550 electric coffee spice grinder",
+          "bestFor": "Dry-only cup and digital timer buttons",
+          "pros": [
+            "220 ml nominal dry cup",
+            "LED timer adjustable in single-second increments up to 30 seconds",
+            "Maker lists peppercorns, cumin, coriander seeds and dried chillies"
+          ],
+          "cons": [
+            "This exact model includes the dry cup only",
+            "Timer setting does not establish grind fineness or permissible continuous runtime"
+          ],
+          "verdict": "Choose for the dry cup and digital time setting, not a promised texture.",
+          "source": "https://duronic.com/products/duronic-cg550-electric-coffee-spice-grinder-220ml-cup-adjustable-timer-fast-blade-grinder-push-button-control-ideal-for-coffee-beans-dry-spices-seeds-nuts-with-silicone-lined-lid-150w-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller evidence: https://www.diy.com/departments/duronic-cg550-electric-coffee-and-spice-grinder-220ml-150w-black/5056311906802_BQ.prd (Add to basket, exact CG550 GTIN5056311906802). Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic CG550 electric coffee spice grinder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Duronic CG655 wet dry coffee spice grinder",
+          "bestFor": "Two designated cups with rotary dial and manual pulse control",
+          "pros": [
+            "220 ml nominal cup size",
+            "Dual-blade dry cup and four-blade wet cup",
+            "Rotary setting knob plus manual pulse; maker lists dry whole spices and wet herbs for their respective cups"
+          ],
+          "cons": [
+            "Not the dry-only CG650",
+            "Control setting is not an independently measured particle size or food result"
+          ],
+          "verdict": "For buyers wanting dial controls with both wet and dry cups, choose the complete exact model and consult its instructions.",
+          "source": "https://duronic.com/collections/coffee-grinders/products/duronic-cg655-electric-coffee-grinder-with-wet-dry-cups-220ml-silver-metal-spice-mill-adjustable-coarseness-push-pulse-silicone-seal-for-coffee-beans-spices-nuts-flaxseeds-150w",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller evidence: Same manufacturer URL is the direct UK GBP storefront, exact CG655 product Add to cart observed; manufacturer delivery policy https://duronic.com/pages/delivery-information confirms UK dispatch and UK plugs; no independent retailer order was established. Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Duronic CG655 wet dry coffee spice grinder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Geepas GCG41016UK electric wet dry spice grinder",
+          "bestFor": "Single removable jar described for wet and dry ingredients",
+          "pros": [
+            "Removable stainless-steel jar with transparent lid",
+            "Exact UK seller lists 800 ml nominal jar volume",
+            "Maker lists dried spices and suitable wet ingredients including herbs, garlic and ginger"
+          ],
+          "cons": [
+            "Nominal jar volume does not establish permitted recipe load",
+            "No arbitrary liquid or grind result guarantee"
+          ],
+          "verdict": "A single-jar wet/dry option distinct from packages with designated cups; verify exact recipe and batch limit.",
+          "source": "https://geepas.co.uk/products/450w-electric-wet-dry-grinder-with-stainless-steel-jar-blades-for-coffee",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller evidence: https://www.wilko.com/en-uk/geepas-gcg41016uk-stainless-steel-jar-electric-wet-dry-food-processor-450w/p/0791013 (exact UK model, local delivery order); direct maker exact SKU GCG41016UK and Add to basket. Reviewed 2027-01-02. No current Amazon listing or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Geepas GCG41016UK electric wet dry spice grinder UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -178538,9 +179272,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight exact kitchen drainage and sifting choices by opening style, capacity, bowl support and storage format.",
+      "summary": "Compare 16 documented US and UK kitchen colanders and strainers by perforations or mesh, bowl size, handles and storage format.",
       "seoTitle": "Kitchen Colanders & Strainers US & UK: Mesh, Size and Storage",
-      "seoDescription": "Eight documented regional choices: compare 5-quart colanders, fine mesh strainers, nesting and folding handles, plus a drum sieve.",
+      "seoDescription": "Compare 16 US and UK colanders and strainers by rigid or folding design, mesh, dimensions, scoop or bowl shape and storage.",
       "introduction": "A perforated colander holds a batch of produce or pasta while liquid drains; a fine-mesh strainer or sieve is shaped for smaller particles and different prep tasks. The useful distinction is the dimensions, surface geometry and support, not an assumed universal result. These eight products are compared from manufacturer and regional seller evidence, without hands-on tests, price comparisons, mesh aperture measurements or food safety claims. Check the exact version and follow product care instructions. Hot liquids can scald; use an appropriate stable surface and never put a product on hot cookware unless the maker permits it.",
       "buyingChecklist": [
         "Choose perforations versus fine mesh according to the actual ingredient and preparation task.",
@@ -178597,6 +179331,32 @@
           "reference": {
             "label": "Manufacturer model specifications",
             "url": "https://uk.lifetimebrandseurope.com/kitchencraft-stainless-steel-drum-sieve/"
+          }
+        },
+        {
+          "heading": "Compare rigid bowls and folding colanders by their actual size",
+          "body": "US OXO 11330800 and 11331000 are separate 3-quart rigid stainless steel and plastic bowls; the 11208200 folds and has a long handle. UK Judge MJ11 lists 28cm width, 33cm overall length and twin handles, while Scoville 4329 is a folding 25cm model with 2.3L nominal capacity.",
+          "points": [
+            "Measure the external width and length, not just nominal bowl diameter.",
+            "Capacity measures container volume rather than tested throughput.",
+            "Elongated holes, perforated metal and flexible silicone have different construction; no drainage rate is inferred."
+          ],
+          "reference": {
+            "label": "OXO 3-quart stainless steel colander specification",
+            "url": "https://www.oxo.com/oxo-gg-stainless-steel-3-qt-colander.html"
+          }
+        },
+        {
+          "heading": "Choose a mesh basket, scoop or full bowl",
+          "body": "US OXO 38891 is a six-inch fine-mesh basket between the existing three- and eight-inch tools. UK Judge TC212 has a 20cm mesh basket with long handle and ring, unlike the existing KitchenCraft flat drum sieve. Joseph Joseph 10066 uses a perforated nylon scoop with hooks.",
+          "points": [
+            "An exact mesh aperture is not specified on these sources.",
+            "A resting loop or hook does not guarantee compatibility with all bowls or cookware.",
+            "Use the exact maker care instructions; no heat, food safety or drainage claims."
+          ],
+          "reference": {
+            "label": "Judge TC212 manufacturer specification",
+            "url": "https://judge.co.uk/judge-kitchen-20cm-strainer-sieve.html"
           }
         }
       ],
@@ -178744,6 +179504,150 @@
           "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
           "marketOnly": "uk",
           "uk_identifier": "KitchenCraft KCSIEVE200 stainless steel drum sieve UK"
+        },
+        {
+          "name": "OXO Good Grips 11330800 3-quart stainless steel colander",
+          "bestFor": "Rigid perforated stainless steel bowl in the smaller named OXO capacity",
+          "pros": [
+            "US maker lists a 3-quart bowl, three base feet and raised side handles.",
+            "External dimensions listed as 9.65 × 11.032 × 5.4 inches."
+          ],
+          "cons": [
+            "The 5-quart 11330900 is a separate larger bowl; the 3-quart size is not a mesh sieve.",
+            "UK product documentation differs on number of feet; this record uses US source only."
+          ],
+          "verdict": "Compare the two OXO capacities and external dimensions before choosing.",
+          "source": "https://www.oxo.com/oxo-gg-stainless-steel-3-qt-colander.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://www.bakedeco.com/product/oxo-stainless-steel-colander-3-qt-69047?categoryId=287 (exact 11330800 orderable); US OXO direct. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 11330800 3-quart stainless steel colander US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips 11331000 3-quart plastic colander",
+          "bestFor": "Rigid plastic bowl with elongated perforations and contoured feet",
+          "pros": [
+            "US maker lists nominal 3-quart capacity and elongated openings.",
+            "Side handles and contoured feet; exact US retailer lists 9.05 × 11.03 × 5.35 inches."
+          ],
+          "cons": [
+            "Not the stainless 11330800 model; the maker URL and body disagree on metric conversion, so use US quart capacity.",
+            "No numeric opening size or retention performance is documented."
+          ],
+          "verdict": "Choose if a rigid plastic bowl and elongated openings are preferable to metal perforations.",
+          "source": "https://www.oxo.com/oxo-good-grips-3-qt-2-7l-plastic-colander.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://nationalhardwaregroup.com/products/oxo-good-grips-plastic-colander-3-qt (exact MPN 11331000 stocked listing); US OXO direct. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise. Exact US dimension corroboration https://goodsstores.com/products/good-grips-plastic-colander-11331000.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 11331000 3-quart plastic colander US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips 11208200 3.5-quart collapsible colander",
+          "bestFor": "Folding silicone basket with long handle and nominal 3.5-quart capacity",
+          "pros": [
+            "Maker documents a collapsible silicone and nylon design with a long handle.",
+            "Nominal 3.5-quart volume, perforated bowl and folding storage format."
+          ],
+          "cons": [
+            "No maker dimensions for the folded profile on the cited US page.",
+            "Not a wire mesh sieve or rigid footed bowl; no heat tolerance or drainage speed promise."
+          ],
+          "verdict": "Choose for folding storage geometry instead of a rigid bowl.",
+          "source": "https://www.oxo.com/collapsible-colander-3-5-qt.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://thecooksnookmcpherson.com/products/oxo-3-5qt-collapsible-colander (exact 11208200 Add to cart); US OXO direct. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 11208200 3.5-quart collapsible colander US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips 38891 6-inch double rod strainer",
+          "bestFor": "Intermediate diameter wire mesh strainer with long handle and bowl rest",
+          "pros": [
+            "Stainless steel fine mesh and double-rod support; maker shows a small resting loop.",
+            "Maker dimensions 14 × 6 × 2 inches; the nominal six-inch bowl is a distinct intermediate size."
+          ],
+          "cons": [
+            "No stated mesh aperture or filtration rating.",
+            "Different dimensions from the 3-inch and 8-inch tools; check bowl rim and clearance yourself."
+          ],
+          "verdict": "Choose the middle diameter where a mesh basket and bowl-rest design matter.",
+          "source": "https://www.oxo.com/6-in-strainer.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller: https://www.webstaurantstore.com/oxo-38891-good-grips-6-x-2-fine-stainless-steel-mesh-strainer-with-black-handle/29738891.html (exact 38891 quick-shipping offer); https://www.crateandbarrel.com/oxo-good-grips-6-strainer/s646206 (exact number Add to Cart); US OXO direct. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 38891 6-inch double rod strainer US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Joseph Joseph Scoop Plus 10066 black colander",
+          "bestFor": "Perforated nylon scoop with a long handle and pan-rest hooks",
+          "pros": [
+            "Maker dimensions H7.5 × W34 × D13 cm and black model 10066.",
+            "Scoop shape with integrated resting hooks, rather than a freestanding bowl."
+          ],
+          "cons": [
+            "No universal rim compatibility; maker instructs removing cookware from heat before resting utensil.",
+            "Black model is one choice; equivalent colour SKUs are not separate buying decisions."
+          ],
+          "verdict": "Choose a handled scoop rather than a whole-bowl colander if that format fits your workflow.",
+          "source": "https://www.josephjoseph.com/products/scoop-plus-colander-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://wardenbros.com/products/joseph-joseph-scoop-plus-colander-black (exact JJ10066 in stock); https://aolcookshop.co.uk/products/joseph-joseph-scoop-plus-large-black (MPN 10066 available true). Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Joseph Joseph Scoop Plus 10066 black colander UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Judge MJ11 satin stainless steel 28cm colander",
+          "bestFor": "Wide footed rigid bowl with twin side handles",
+          "pros": [
+            "Maker lists 28cm nominal width and 15.5 × 28 × 33cm external H/W/L.",
+            "Classic footed stainless steel form with twin side handles."
+          ],
+          "cons": [
+            "The external length exceeds nominal bowl width, so measure storage space.",
+            "No numeric hole size or capacity is provided; do not infer yield."
+          ],
+          "verdict": "Choose if a documented 28cm bowl and twin handles suit available space.",
+          "source": "https://judge.co.uk/judge-kitchen-28cm-colander-satin.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://www.hartsofstur.com/judge-satin-stainless-steel-side-handle-28cm-colander-mj11.html (exact MJ11 in stock); maker UK direct. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Judge MJ11 satin stainless steel 28cm colander UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Judge TC212 20cm stainless steel mesh strainer",
+          "bestFor": "Long-handled finely woven mesh basket with resting ring",
+          "pros": [
+            "Maker model TC212 has 18/10 stainless steel and 20cm nominal diameter.",
+            "Resting ring and long handle; external dimensions 44.5 × 20 × 8cm (L/W/H) corroborated by seller."
+          ],
+          "cons": [
+            "Fine mesh is a construction description rather than a specified aperture or performance rating.",
+            "Different mesh construction from the KitchenCraft drum sieve; the long handle needs additional storage clearance."
+          ],
+          "verdict": "Choose if the 20cm handled mesh basket and ring support matter more than a flat drum sieve.",
+          "source": "https://judge.co.uk/judge-kitchen-20cm-strainer-sieve.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://www.buysbest.co.uk/product/judge-20cm-fine-mesh-baking-sieve-strainer-18-10-stainless-steel-silver/ (exact TC212 in-stock listing); maker UK direct; Harts and Barnitts out of stock not counted. Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Judge TC212 20cm stainless steel mesh strainer UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Scoville 4329 25cm collapsible colander",
+          "bestFor": "Collapsible 2.3-litre silicone colander in the maker 25cm size",
+          "pros": [
+            "Maker SKU 4329 lists 2.3L nominal volume and 25cm product size.",
+            "Folding silicone design; maker lists dishwasher safe but advises hand washing."
+          ],
+          "cons": [
+            "No exact collapsed thickness or numeric opening size stated by maker.",
+            "Argos external W/D differ from nominal 25cm bowl size; measure actual space, not assumed fit."
+          ],
+          "verdict": "Choose for a folding rather than rigid bowl and compare its nominal volume.",
+          "source": "https://www.scoville.me/product/collapsible-colander/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK seller: https://www.scoville.me/product-category/mixing-bowls/ (maker UK direct Add to basket); https://www.argos.co.uk/product/8530709 (same named size/capacity; local delivery availability depends on postcode). Maker/retail evidence reviewed 2027-01-02; no confirmed Amazon listing or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Scoville 4329 25cm collapsible colander UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -179028,9 +179932,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight documented US and UK manual planting tools and kits by blade profile, depth markings, material, length and potting-tool format.",
+      "summary": "Compare 16 documented US and UK manual planting tools and kits by blade profile, depth markings, material, overall length and potting-tool format.",
       "seoTitle": "Garden Hand Trowels & Transplanting Tools US & UK",
-      "seoDescription": "Eight documented trowels, transplanting tools and kits: compare head shape, width, graduated blades, materials and overall tool length.",
+      "seoDescription": "Compare 16 US and UK garden trowels, transplanters and tool sets by head material, profile, depth markings, handle format and documented dimensions.",
       "introduction": "Manual garden trowels move small quantities of soil, while narrow transplanting blades and potting-specific tools offer different profiles for planting and working around containers. Eight exact regional products and packages are compared from manufacturer documents and independent seller identities, not hands-on tests or availability checks. This guide is for planting tools, not pruning, powered digging or construction. Compare actual tool dimensions and intended use, and follow maker safety and care instructions. No strength, durability, medical or plant-survival guarantees.",
       "buyingChecklist": [
         "Compare the head width and profile against the available gardening space.",
@@ -179087,6 +179991,19 @@
           "reference": {
             "label": "Spear & Jackson MINI3PS specification",
             "url": "https://www.spear-and-jackson.com/products/garden-tools/select-stainless-garden-sets/sets/mini-3-piece-stainless-hand-tool-set"
+          }
+        },
+        {
+          "heading": "Compare blade geometry and handle format by exact model",
+          "body": "The US Corona CT 3010I has a one-piece aluminium alloy construction, while FELCO 401 has a forged boron-steel head and wooden drop grip. Radius 10111 combines blade markings with a curved grip; Radius 16011 has a notched, serrated carbon steel blade. UK Wilkinson Sword 1111209WR has a narrow epoxy-coated carbon steel head, 1111125W a stainless head with markings, and 1111213W a longer handle. GARDENA 8950-20 specifies 8 cm working width and coated steel.",
+          "points": [
+            "Measure the available container or bed space and compare actual blade width and overall tool length; markings only indicate distance.",
+            "Use pointed and serrated tools as instructed, store appropriately and heed the manufacturer warnings. No comfort, injury prevention, durability or planting outcome is established by these specifications.",
+            "Check the exact selected regional model, package and seller before buying."
+          ],
+          "reference": {
+            "label": "GARDENA UK exact 8950-20 reference",
+            "url": "https://www.gardena.com/uk/products/soil-ground/garden-tools/classic-hand-trowel/967095601.html"
           }
         }
       ],
@@ -179233,6 +180150,150 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker part MINI3PS; exact UK Robert Dyas https://www.robertdyas.co.uk/spear-jackson-gift-set-of-stainless-3-piece-mini-garden-hand-tools and MyToolShed https://www.mytoolshed.co.uk/spear-and-jackson-select-3-piece-stainless-steel-mini-garden-tool-set/prod/435732/.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Spear & Jackson Mini 3 Piece Stainless Hand Tool Set MINI3PS UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Corona CT 3010I Comfort hand trowel",
+          "bestFor": "One-piece polished aluminium alloy body with cushioned grip",
+          "pros": [
+            "One-piece aluminium alloy construction",
+            "Retailers list 3 in blade width but overall length 12–12.5 in; confirm exact length."
+          ],
+          "cons": [
+            "Different metal and handle construction from stainless CT 3314",
+            "Maker includes California Proposition 65 warning; follow the label"
+          ],
+          "verdict": "Choose for the documented one-piece alloy body and cushioned handle.",
+          "source": "https://coronatools.com/products/ct-3010i",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker SKU CT 3010I active Add to Cart; maker dispatch resumes January 4. US Outdoor Supply Hardware https://www.outdoorsupplyhardware.com/p/9a8af1f8-a309-48d1-bfa2-b950e9184603/1151347 exact model lists dimensions and pickup; Grainger https://www.grainger.com/product/CORONA-Garden-Trowel-44WC18 active Add to Cart. Exact Gemplers https://gemplers.com/products/corona-trowel and SiteOne https://www.siteone.com/en/ct3010i-corona-red-comfort-trowel/p/72500 list 12in OAL versus OSH 12.5in.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Corona CT 3010I Comfort hand trowel US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Radius Garden 10111 red aluminium transplanter",
+          "bestFor": "Marked narrow die-cast aluminium blade with curved grip",
+          "pros": [
+            "Maker lists die-cast aluminium head, depth marks and thermoplastic grip",
+            "Curved handle profile differs from straight-handled hand trowels"
+          ],
+          "cons": [
+            "Markings do not prescribe planting depth; follow plant instructions",
+            "Maker Proposition 65 notice; no hand or wrist benefit claimed"
+          ],
+          "verdict": "Choose if a narrow marked head and curved grip are wanted; check exact measurements if space is constrained.",
+          "source": "https://radiusgarden.com/products/radius-red-transplanter",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact red 10111 maker result and direct US Add to cart today; Walmart https://www.walmart.com/ip/410424295 exact 10111 listing offers seller choices. Exact red page does not publish dimensions so generic 101 dimensions omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Radius Garden 10111 red aluminium transplanter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Radius Garden Root Slayer 16011 garden trowel",
+          "bestFor": "Serrated carbon-steel trowel with notched tip",
+          "pros": [
+            "Maker lists coated carbon steel, thermoplastic grip with polypropylene core",
+            "6.75 in blade length, 3.5 in width, 12.75 in overall length"
+          ],
+          "cons": [
+            "Serrated edges need careful handling and storage; not an all-purpose prying tool",
+            "Maker Proposition 65 notice; no holster assumed for 16011"
+          ],
+          "verdict": "Choose for documented notched and serrated blade geometry where appropriate, rather than assuming cutting performance.",
+          "source": "https://radiusgarden.com/products/root-slayer-trowel",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Zoro https://www.zoro.com/root-slayer-trowel-16011/i/G721878244/ Mfr 16011 active Add to Cart; Tractor Supply https://www.tractorsupply.com/tsc/product/radius-garden-root-cutting-trowel-with-twine-cutter-16011-1533718 lists exact 16011 online only; seller copy conflicts internally on metal, so use maker carbon steel spec. Maker has selectable holster variant 17011, not counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Radius Garden Root Slayer 16011 garden trowel US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "FELCO 401 forged boron steel garden trowel",
+          "bestFor": "Forged boron-steel pointed blade and ash drop-grip handle",
+          "pros": [
+            "Maker lists forged boron steel head with sharpened edge",
+            "Ash wood handle and leather strap; maker overall 12.99 in"
+          ],
+          "cons": [
+            "Sharpened edges need careful handling; do not use for prying",
+            "California Proposition 65 warning on US maker page; no durability or injury claim"
+          ],
+          "verdict": "Choose for the specified forged steel and wooden drop-grip handle instead of a moulded alloy option.",
+          "source": "https://america.felco.com/products/felco-401",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact FELCO North America direct Add to cart; Garden Answer https://www.gardenanswer.com/products/felco-401-gardening-trowel active Add to cart, matching 401; local Home Depot https://www.homedepot.com/p/342402792 exact F401.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "FELCO 401 forged boron steel garden trowel US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Wilkinson Sword 1111209WR carbon steel transplanting trowel",
+          "bestFor": "Slim green epoxy-coated carbon steel head and ash handle",
+          "pros": [
+            "Maker lists narrow carbon steel head, green epoxy coating and contoured ash handle",
+            "UK seller lists 35 cm length and 60 mm width"
+          ],
+          "cons": [
+            "Seller mentions depth markings but current maker text does not specify them; verify before relying",
+            "No resistance-to-rust or transplanting outcome guarantee"
+          ],
+          "verdict": "Choose for a narrow coated-steel planting head with ash handle, if dimensions suit your workspace.",
+          "source": "https://www.wilkinsonsword-tools.co.uk/products/wilkinson-sword-carbon-steel-transplanting-trowel",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker 1111209WR in stock/Add to cart today; Homefix https://homefixdiy.com/product/wilkinson-sword-carbon-steel-transplanting-trowel/ exact code, Add To Cart and stated dimensions; BHL https://bhl.co.uk/products/wilkinson-sword-transplanting-trowel-sx366714 active exact MPN.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Wilkinson Sword 1111209WR carbon steel transplanting trowel UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wilkinson Sword 1111125W stainless steel hand transplanter",
+          "bestFor": "Slim stainless steel blade with depth gauge",
+          "pros": [
+            "Maker lists mirror-polished stainless steel and ash handle",
+            "Depth scale on blade; local seller lists 150 mm blade length"
+          ],
+          "cons": [
+            "Markings not a universal depth prescription; follow plant guidance",
+            "No measured strength or corrosion comparison with carbon steel"
+          ],
+          "verdict": "Choose for stainless construction and explicit blade markings rather than generic depth advice.",
+          "source": "https://www.wilkinsonsword-tools.co.uk/products/wilkinson-sword-stainless-steel-hand-transplanter",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker 1111125W active Add to cart; Green Reaper https://www.thegreenreaper.co.uk/products/wilkinson-sword-stainless-steel-hand-transplanter exact code and 150 mm blade length; local Squire’s https://www.squiresgardencentres.co.uk/shop/products/gardening/gardening-tools/wilkinson-sword-hand-transplanter.html delivery available.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Wilkinson Sword 1111125W stainless steel hand transplanter UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wilkinson Sword 1111213W stainless steel long-handled trowel",
+          "bestFor": "Extended ash handle with stainless head",
+          "pros": [
+            "Maker lists polished stainless steel head, extended ash handle and leather strap",
+            "UK retailer lists 49 cm overall length; 90 mm head and 150 mm blade listed by separate retailer"
+          ],
+          "cons": [
+            "Check handle and head clearance for the intended container or bed",
+            "Longer handle does not establish comfort, reach suitability or injury prevention"
+          ],
+          "verdict": "Choose if the documented extended handle and wider head are appropriate to the physical workspace.",
+          "source": "https://www.wilkinsonsword-tools.co.uk/products/wilkinson-sword-stainless-steel-long-handled-trowel",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker 1111213W in stock/Add to cart today; Trago https://www.trago.co.uk/wilkinson-sword-long-handled-trowel.html exact model and 49 cm length, age-restricted Click & Collect; Handy Household https://www.handyhousehold.co.uk/shop/gardening/garden-tools/spades-and-shovels/ws-s-steel-long-handled-trowel/ exact model and blade 150mm, head 90mm. Exact UK Gates https://www.gatesgardencentre.co.uk/products/wilkinson-sword-stainless-steel-long-handled-trowel independently corroborates 490mm OAL, 150mm blade, 90mm head.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Wilkinson Sword 1111213W stainless steel long-handled trowel UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GARDENA Classic 8950-20 8 cm hand trowel",
+          "bestFor": "8 cm working width, Duroplast-coated steel and angled handle end",
+          "pros": [
+            "UK maker reference 8950-20 and EAN 4078500023603",
+            "Maker states 8 cm working width and coated steel"
+          ],
+          "cons": [
+            "Do not confuse 8950-20 with narrower 8951-20 or other Gardena handle systems",
+            "No slip prevention, fit or corrosion guarantee"
+          ],
+          "verdict": "Choose if specified 8 cm width and fixed coated-steel format suit the intended space.",
+          "source": "https://www.gardena.com/uk/products/soil-ground/garden-tools/classic-hand-trowel/967095601.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker 8950-20; Rapid Electronics https://www.rapidonline.com/gardena-08950-20-classic-trowel-8cm-ergonomic-handle-quality-steel-03-5643 exact model Add to Basket, seller copy calls stainless but maker says coated steel, so no stainless claim. B&Q https://www.diy.com/departments/gardena-hand-trowel-gda-8950-20/4078500023603_BQ.prd same EAN. Additional UK GS Workwear exact active order https://www.gsworkwear.com/products/gardena-hand-trowel.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GARDENA Classic 8950-20 8 cm hand trowel UK",
           "marketOnly": "uk"
         }
       ],
