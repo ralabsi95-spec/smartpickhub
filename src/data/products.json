@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6653,
+    "productCount": 6705,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -44301,12 +44301,12 @@
       "title": "Car Phone Mounts US & UK: Vent, Dashboard and Qi2 Charging",
       "category": "Car Technology",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare mechanical holders and magnetic Qi2 chargers, with separate US and UK model searches, vehicle fit and distraction-aware placement.",
+      "summary": "Compare 14 documented US and UK car phone mounts by exact phone/case, vent or surface requirements, mechanical or magnetic attachment and charging setup.",
       "seoTitle": "Car Phone Mounts US & UK: Vent, Dash and Qi2 Buying Guide",
-      "seoDescription": "Compare car phone holders, mechanical cradles and Qi2 wireless chargers. Check vent fit, phone case, mounting location and regional driving rules.",
+      "seoDescription": "Compare 14 car phone mount records by vent, suction, adhesive, CD slot or cup-holder base, case compatibility and separately supported charging.",
       "introduction": "A mount can make a navigation display easier to position, but no mount makes phone use while driving inherently safe. Set the route before moving, avoid handling the phone while driving, and pull over safely if something needs adjustment. Compare the actual dashboard surface, vent shape, screen clearance, phone case and power requirements. These recommendations compare documented product features and not crash safety, retention strength or independent charging measurements.",
       "buyingChecklist": [
         "Select a position that leaves the view of the road, controls and airbag deployment areas clear. Check the vehicle handbook and local laws.",
@@ -44368,6 +44368,30 @@
           "reference": {
             "label": "UK government current driving-device guidance",
             "url": "https://www.gov.uk/using-mobile-phones-when-driving-the-law"
+          }
+        },
+        {
+          "heading": "Compare the mounting base before the phone attachment",
+          "body": "UK Quad Lock QLM-VNT uses a compatible vent hook; QLM-CAR-6 uses suction and QLM-DCM an adhesive console base, each with its own documented surface requirements. US iOttie EOTNCG104 instead uses an available compatible CD slot, while Nite Ize SUCH-01-R8 occupies a suitable cup holder. These are mounting-base choices, not claims of safe placement.",
+          "points": [
+            "Park before setup or touching the phone or holder; never interact with it while driving. Do not obstruct the view, controls or airbags. Follow the vehicle handbook and applicable rules.",
+            "Check phone size including case, actual vent geometry, CD slot or cup holder, and the exact permitted surface. Neither fit nor safe placement is guaranteed."
+          ],
+          "reference": {
+            "label": "Quad Lock exact vent suitability information",
+            "url": "https://support.quadlockcase.com/hc/en-us/articles/5319837788175-Quad-Lock-Vent-Mount-Suitability-and-Installation-Guide"
+          }
+        },
+        {
+          "heading": "Mechanical grip, magnetic retention and Qi2 are separate decisions",
+          "body": "US Nite Ize SUCH-01-R8 uses a measured mechanical cradle; STOMSCK-01-R8 is a separate MagSafe-compatible magnetic cup-holder option that does not include a charger. Peak Design M-CM-AC-BK-1 is a noncharging vent version while iOttie VLXWCG212 documents Qi2 up to a nominal 15W and requires compatible phone/case and power.",
+          "points": [
+            "Verify exact case/phone compatibility and maker-required accessories; magnetic attachment does not imply charging. Check magnet warning in maker instructions.",
+            "Do not infer maximum charging speed, secure retention or safety from a stated rating."
+          ],
+          "reference": {
+            "label": "iOttie exact Velox Mini Qi2 instructions",
+            "url": "https://www.iottie.com/wp-content/uploads/2025/02/vlxwcg212_velox-mini_qi2-wireless-mini-air-vent_with-gc2.pdf#page=5"
           }
         }
       ],
@@ -44477,6 +44501,153 @@
           "source": "https://www.belkin.com/p/magnetic-wireless-charging-car-dash-mount/WIC011ttBK.html",
           "sourceNote": "Official US WIC011ttBK model page; confirm included power supply and variant.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Confirm model variant, kit contents, seller, current price and applicable compatibility before buying. No live availability or independent performance claim."
+        },
+        {
+          "name": "Quad Lock QLM-VNT car vent mount",
+          "bestFor": "Mechanical vent hook for compatible case ecosystem",
+          "pros": [
+            "Maker hook extends 10–32mm blade width; adjustable pivot",
+            "Compatible Quad Lock case/universal adapter required"
+          ],
+          "cons": [
+            "Not 360-degree gimbal vents; maker minimum 8mm gaps and 10–32mm hook extension; check actual vent.",
+            "MAG/charging heads require their own compatible case; check actual vent geometry",
+            "Optional charging heads bought before July 2022 not compatible; MAG heads need exact MAG case/adapter."
+          ],
+          "verdict": "Compare QLM-VNT for a documented vent blade and existing mechanical case ecosystem; not all vents are compatible.",
+          "source": "https://www.thule.com/en-gb/phone-cases-and-mounts/mounts/quad-lock-vent-car-mount-_-qlm-vnt",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK independent https://www.fowlers.co.uk/products/quad-lock-vent-car-mount-2328; exact maker suitability https://support.quadlockcase.com/hc/en-us/articles/5319837788175-Quad-Lock-Vent-Mount-Suitability-and-Installation-Guide",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Quad Lock QLM-VNT car vent mount UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Quad Lock QLM-CAR-6 window dash mount V6",
+          "bestFor": "Lever suction base rather than vent hook",
+          "pros": [
+            "Lever suction base and adjustable arm",
+            "Uses compatible Quad Lock case or universal adapter"
+          ],
+          "cons": [
+            "Requires appropriate permitted surface; maker optional 3M adhesive dash pad, verify actual package, not guaranteed included.",
+            "Check actual placement and clearance, no suction or visibility guarantee"
+          ],
+          "verdict": "Compare V6 suction rather than the vent hook only where the exact vehicle, case and permitted surface allow correct placement.",
+          "source": "https://www.thule.com/en-gb/products/-_-qlm-car-6",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK independent https://www.urbanrider.co.uk/quad-lock-window-dash-car-mount-v6.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Quad Lock QLM-CAR-6 window dash mount V6 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Quad Lock QLM-DCM dash console mount",
+          "bestFor": "Low-profile adhesive console mount rather than suction",
+          "pros": [
+            "Flexible adhesive base; pivot ball",
+            "Compatible Quad Lock case or Universal Adapter required"
+          ],
+          "cons": [
+            "Single-use adhesive, suitable smooth nonporous nontextured surface; not leather/rubber/soft-touch/PP/PE; fresh adhesive for repositioning.",
+            "Pre-July 2022 charging heads not compatible; check exact trim/head and maker instructions",
+            "MAG heads need exact MAG case/adapter; confirm exact maker setup."
+          ],
+          "verdict": "Compare QLM-DCM for an adhesive console position rather than vent or suction, after checking trim and exact compatible case/head; no damage-free promise.",
+          "source": "https://www.thule.com/en-gb/products/-_-qlm-dcm",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.thule.com/en-us/products/-_-qlm-dcm; UK independent https://www.fowlers.co.uk/products/quad-lock-dash-console-car-mount-8370; US independent https://www.quadratec.com/products/quad-lock-adhesive-dash-console-mount-qlm-dcm; detailed maker https://www.quadlockcase.co.uk/collections/shop-mounts/products/adhesive-dash-console-car-mount",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Quad Lock QLM-DCM dash console mount UK",
+          "us_identifier": "Quad Lock QLM-DCM dash console mount US"
+        },
+        {
+          "name": "Peak Design M-CM-AC-BK-1 car vent mount",
+          "bestFor": "Non-charging exact vent mount for compatible case/phone",
+          "pros": [
+            "Dual-contact vent mount and adjustable head",
+            "Compatible Peak Design case/Universal Adapter or compatible MagSafe phone/case"
+          ],
+          "cons": [
+            "Requires suitable straight fixed horizontal or vertical vent blades",
+            "Exact version is non-charging; check vent dimensions/case"
+          ],
+          "verdict": "Choose the exact noncharging M-CM-AC-BK-1 if the documented fixed vent and phone/case agree; do not infer wireless charging.",
+          "source": "https://www.peakdesign.com/products/car-vent-mount?Charging+Type=Non-Charging",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent exact noncharging https://www.bhphotovideo.com/c/product/1661867-REG/peak_design_m_cm_ac_bk_1_smartphone_car_vent_mount.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Peak Design M-CM-AC-BK-1 car vent mount US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "iOttie VLXWCG212 Velox Mini Qi2 vent mount",
+          "bestFor": "Qi2 vent charging when phone/case and power are compatible",
+          "pros": [
+            "Maker Qi2 5/7.5/up to 15W depending compatible device and power, not measured.",
+            "Flat vent blade mount as maker documents"
+          ],
+          "cons": [
+            "Exact manual specifies Qi2 smartphones including MagSafe iPhone 13+; confirm supported case and power; no iPhone 12 claim.",
+            "Flat blade only; no charging speed guarantee"
+          ],
+          "verdict": "Compare VLXWCG212 versus a noncharging vent holder only if Qi2 phone/case, power and the actual vent are compatible.",
+          "source": "https://www.iottie.com/product/velox-mini-qi2-wireless-air-vent-mount/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker manual https://www.iottie.com/wp-content/uploads/2025/02/vlxwcg212_velox-mini_qi2-wireless-mini-air-vent_with-gc2.pdf#page=5; US independent https://www.bhphotovideo.com/c/product/1950952-REG/iottie_vlxwcg212_velox_mini_qi2_wireless.html/specs Manual p4 https://www.iottie.com/wp-content/uploads/2025/02/vlxwcg212_velox-mini_qi2-wireless-mini-air-vent_with-gc2.pdf#page=4.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "iOttie VLXWCG212 Velox Mini Qi2 vent mount US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "iOttie EOTNCG104 Easy One Touch 6 CD slot mount",
+          "bestFor": "Mechanical CD-slot base rather than vent or suction",
+          "pros": [
+            "Self-centering cradle; adjustable foot and cable organizer",
+            "Exact CD slot mount version",
+            "Exact maker maximum 3.5in phone width; measure including case."
+          ],
+          "cons": [
+            "Needs empty available compatible CD slot (remove discs per maker) and unobstructed controls.",
+            "No integrated charging; check exact vehicle layout"
+          ],
+          "verdict": "Choose EOTNCG104 instead of consuming a cup holder or vent only if the empty CD slot and controls are compatible with permitted placement.",
+          "source": "https://www.iottie.com/product/easy-one-touch-6-cd-slot-mount/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker manual https://www.iottie.com/wp-content/uploads/2023/06/eotncg104_eot6_cd_user-manual.pdf#page=4; US independent https://www.bhphotovideo.com/c/product/1950947-REG/iottie_eotncg104_easy_one_touch_6.html/specs",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "iOttie EOTNCG104 Easy One Touch 6 CD slot mount US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Nite Ize SUCH-01-R8 Squeeze cup holder mount",
+          "bestFor": "Mechanical grip and cup base without magnetic case",
+          "pros": [
+            "Maker nominal phone width 2.3–3.6in including case",
+            "Expandable cup base and flexible arm"
+          ],
+          "cons": [
+            "Occupies cup holder; check actual phone and cup dimensions",
+            "No integrated charging or universal fit guarantee"
+          ],
+          "verdict": "Compare SUCH-01-R8 for a mechanical grip rather than magnetic case provided the actual phone/case and cup dimensions agree.",
+          "source": "https://niteize.com/squeeze-universal-cup-holder-mount",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent exact Home Depot category https://www.homedepot.com/b/Garage-Automotive-Interior-Car-Accessories-Car-Cell-Phone-Accessories/Nite-Ize/N-5yc1vZclarZ6en (model SUCH-01-R8, product ID330627331) Exact direct independent US model https://www.runnings.com/nite-ize-squeezetm-universal-cup-holder-mount-black-84592039.html corroborates manufacturer SKU; no stock assurance.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nite Ize SUCH-01-R8 Squeeze cup holder mount US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Nite Ize STOMSCK-01-R8 Steelie Orbiter Plus cup holder kit",
+          "bestFor": "MagSafe-compatible cup base, separate optional charger",
+          "pros": [
+            "MagSafe-compatible magnetic socket and bendable cup-holder arm",
+            "Optional metal ring supports separately supplied Apple MagSafe charger; ring attaches to charger back not phone"
+          ],
+          "cons": [
+            "Requires supported MagSafe iPhone/case and suitable cup holder",
+            "Charger not included; follow maker magnet warning, keep away from sensitive items and children, read exact owner instructions."
+          ],
+          "verdict": "Compare Steelie magnetic cup-holder kit with Squeeze mechanical cradle; separate charger and compatible phone/case/cup base required.",
+          "source": "https://niteize.com/steelie-orbiter-plus-cup-holder-kit",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact instructions https://niteize.com/media/wysiwyg/Instructions/STOMSCK-01-R8-instructions.pdf#page=1; US independent https://www.acehardware.com/departments/automotive-rv-and-marine/automotive-accessories/interior-automotive-accessories/3017512 and https://www.acmetools.com/nite-ize-steelie-orbiter-plus-cup-holder-kit-stomsck-01-r8/S0000000011555.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nite Ize STOMSCK-01-R8 Steelie Orbiter Plus cup holder kit US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -154820,12 +154991,12 @@
       "title": "Rechargeable Clip-on Book Lights US & UK: Clip, Colour and Charging",
       "category": "Home Office & Productivity",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven documented rechargeable clip lights for reading by clip shape, head adjustment, colour/brightness settings and charging connector.",
+      "summary": "Compare 16 documented rechargeable book and reading/task clip lights by attachment shape, head adjustment, manufacturer-listed brightness choices and charging connector.",
       "seoTitle": "Rechargeable Clip-on Book Lights US & UK: Clip, Colour and Charging",
-      "seoDescription": "Compare rechargeable book lights from Mighty Bright, Daylight and Glocusent. Check clip fit, warm/neutral settings, flexible head and USB charging.",
+      "seoDescription": "Compare rechargeable clip-on book lights for US and UK shoppers by single or twin heads, flexible clips, brightness settings and documented USB charging details.",
       "introduction": "A book light clips onto a suitable book or other permitted support, rather than lighting an entire desk. Compare how the clip and head fit the physical book, how the light settings are changed and how the battery is charged. Manufacturer runtime can vary significantly by setting; no eye-health or sleep claim is made.",
       "buyingChecklist": [
         "Measure actual book-cover thickness and check whether the clip fits without damage.",
@@ -154874,6 +155045,32 @@
           "reference": {
             "label": "Glocusent A24 UK manufacturer manual",
             "url": "https://superlites.co.uk/product/a24-rotatable-book-light/?attachment_id=40982&download_file=yskqsw9qrmfdk#page=2"
+          }
+        },
+        {
+          "heading": "Choose charging connector and clip construction",
+          "body": "Compact Energizer uses USB-C with a supplied cable; Kikkerland BL13-BK and WITHit Charge expose integrated USB plugs. The Inkerie INK51 uses a separate cable. Thinking Gifts Flexilight Classic Rechargeable uses a flexible bookmark-like body rather than a conventional sprung clamp.",
+          "points": [
+            "Check connector shape and charging-port clearance on the actual product.",
+            "The Energizer compact rechargeable model lists surfaces up to 0.5 inch thick; this does not establish a clip limit for other models.",
+            "Compare the actual book edge or cover against the clip shape; there is no universal fit promise."
+          ],
+          "reference": {
+            "label": "Energizer compact rechargeable model",
+            "url": "https://energizer.com/product/lighting/novelty-lights/rechargeable-book-light/"
+          }
+        },
+        {
+          "heading": "One head, two heads or different brightness settings",
+          "body": "The larger Energizer ENBKFNLP is for thicker supports like a desk rather than a small book edge. The St Helens GH418 has two flexible heads, while Legami Super Night Dream lists a rotating warm-white head with three levels. Mini Night Dream has two cool-white brightness levels. These are different control layouts, not measured rankings.",
+          "points": [
+            "Count independently documented levels and colour choices; do not assume each light offers both.",
+            "Check head movement and clip dimensions before adding a new light to a book.",
+            "Do not assume LED count, lumen figures or battery ratings predict page brightness in your reading position."
+          ],
+          "reference": {
+            "label": "St Helens catalogue GH418",
+            "url": "https://static.electrovision.co.uk/downloads/publications/gh26up/gh26up.pdf#page=144"
           }
         }
       ],
@@ -155003,6 +155200,177 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Glocusent A24 Rotatable 22 LED book light UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Energizer rechargeable book light 13 lumen USB-C",
+          "bestFor": "Small warm-white clip light with a documented clip limit",
+          "pros": [
+            "Maker lists 13 lumens in On mode under ANSI FL1 test",
+            "Flexible collapsible neck, USB-C rechargeable with supplied cord",
+            "Manufacturer clip surface thickness up to 0.5 inch"
+          ],
+          "cons": [
+            "One documented On setting; do not assume selectable colours or dimming",
+            "Measure attachment thickness; no page-coverage or runtime promise"
+          ],
+          "verdict": "Choose this compact light if a single warm-white setting and published clip opening meet your needs.",
+          "source": "https://energizer.com/product/lighting/novelty-lights/rechargeable-book-light/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Walmart exact rechargeable warm white product, not separate CR2032 Energizer light or larger black 250-lumen desk clip. Independent US retail listing: https://www.walmart.com/ip/17665119471",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Energizer rechargeable book light 13 lumen USB-C US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kikkerland BL13-BK rechargeable clip book light",
+          "bestFor": "Two-level gooseneck light with concealed USB charging tip",
+          "pros": [
+            "COB LED head and two brightness levels",
+            "Pull neck from clamp to reveal built-in USB tip",
+            "Maker dimensions 2.1 × 22 × 2.8 cm"
+          ],
+          "cons": [
+            "Requires suitable clearance at USB charging port",
+            "No clip opening or runtime independently measured"
+          ],
+          "verdict": "Choose this built-in-USB design if you prefer not to carry a separate charging cable.",
+          "source": "https://kikkerland.com/products/rechargable-booklight-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact retailer MPN BL13-BK and UPC 612615101326. UK BL13-BK-EU not credited as exact UK seller discontinued. Independent US retail listing: https://www.lightbulbs.com/products/kikkerland-10132",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kikkerland BL13-BK rechargeable clip book light US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kikkerland Inkerie INK51 rechargeable LED book light",
+          "bestFor": "Long-neck adjustable clip with separate charging cable",
+          "pros": [
+            "Several light settings listed by manufacturer",
+            "Maker dimensions 10.5 × 2.75 × 1.5 inches",
+            "30 cm cable included; exact retailer identifies USB-C"
+          ],
+          "cons": [
+            "Manufacturer does not enumerate brightness level count",
+            "Larger than a bookmark light; check book attachment"
+          ],
+          "verdict": "Choose this separate-cable gooseneck design if you prefer the larger listed body and adjustable settings.",
+          "source": "https://kikkerlandeu.com/products/inkerie-rechargeable-led-book-light",
+          "sourceNote": "Exact manufacturer or regional product evidence. US manufacturer https://kikkerland.com/products/inkerie-rechargeable-led-book-light; precise INK51 in EU maker, US retailer. Extra US seller https://www.theblueberet.com/collections/gift-guide-tweens/products/inkerie-rechargeable-led-book-light exact SKU and UPC 612615130425. UK retailer Kinder sold out. Independent US retail listing: https://www.fatquartershop.com/inkerie-book-light-kikkerland",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kikkerland Inkerie INK51 rechargeable LED book light US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "WITHit Charge Rechargeable LED Booklight Modern Flowers",
+          "bestFor": "Single LED flexible-neck clip with integrated USB plug",
+          "pros": [
+            "Maker identifies Modern Flowers pattern in Charge rechargeable series",
+            "Retailer lists one LED and integrated USB plug",
+            "Retailer dimensions 9 × 1.5 × 1 inch"
+          ],
+          "cons": [
+            "No documented selectable brightness levels; do not assume dimming",
+            "Check USB access and page attachment"
+          ],
+          "verdict": "Choose the Charge model only if an integrated plug and single LED head meet your needs.",
+          "source": "https://www.withitgear.com/products/charge-rechargeable-led-booklight",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact retailer pattern and current in-stock listing; maker variant page currently sold out direct. Pattern is not separately counted as different hardware. Independent US retail listing: https://www.barnesandnoble.com/w/withit-charge-light-modern-flowers-withit/1146434871",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "WITHit Charge Rechargeable LED Booklight Modern Flowers US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Thinking Gifts Flexilight Classic Rechargeable White Flowers FLRWF",
+          "bestFor": "Flexible bookmark-shaped two-level rechargeable light",
+          "pros": [
+            "Maker documents adjustable dimmer and flexible neck",
+            "20 lumen warm light, two LEDs listed in maker range",
+            "Target exact two brightness settings and bookmark body"
+          ],
+          "cons": [
+            "Not same as non-rechargeable Flexilight Classic",
+            "No universal fit or light coverage; charging runtime not assumed"
+          ],
+          "verdict": "Choose the bookmark-like body if you want a slim clip rather than the conventional sprung gooseneck clamp.",
+          "source": "https://www.thinkinggifts.com/products/flexilight-classic-rechargeable?option_values=6678cbcbbd9f8ec158df32ea",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer range https://www.thinkinggifts.com/categories/gifts-for-her-flexilight-rechargeable; retailer UPC 5060058360858, manufacturer catalogue FLRWF. One format; no decorative variants credited. Independent US retail listing: https://www.target.com/p/-/A-86719911",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Thinking Gifts Flexilight Classic Rechargeable White Flowers FLRWF US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "St Helens Home and Garden GH418 twin LED rechargeable book light",
+          "bestFor": "Two independently adjustable flexible heads",
+          "pros": [
+            "Maker catalogue exact GH418 twin LED flexible heads",
+            "Maker 310 × 45 × 45 mm",
+            "USB charging lead supplied"
+          ],
+          "cons": [
+            "Specific connector and independent brightness control not established",
+            "Check the clip opening; not a universal fit guarantee"
+          ],
+          "verdict": "Choose the independently adjustable twin-head format if you need two separately directed light heads.",
+          "source": "https://static.electrovision.co.uk/downloads/publications/gh26up/gh26up.pdf#page=144",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer catalogue printed page 144 (PDF p144 GH418); separate GH416 is AA battery-powered; GH417 battery/USB-powered rather than rechargeable. WME exact model. Independent UK retail listing: https://wmestore.co.uk/products/st-helens-home-and-garden-usb-rechargeable-book-light-gh418 WME generic unavailable panel conflicts with exact Add control; current exact collection corroborates https://wmestore.co.uk/collections/battery-portable-lights; no stock assurance.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "St Helens Home and Garden GH418 twin LED rechargeable book light UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Legami Super Night Dream VSND0002 rechargeable LED reading light",
+          "bestFor": "Rotating head with three warm-white brightness levels",
+          "pros": [
+            "Manufacturer lists 3 brightness settings and 360 degree head rotation",
+            "Warm white LED and included USB charging cable",
+            "Clip included"
+          ],
+          "cons": [
+            "USB connector type not documented; verify included cable",
+            "No universal clip fit or illumination range claim"
+          ],
+          "verdict": "Choose this rotating head if you want the documented three warm-white brightness settings.",
+          "source": "https://www.legami.com/en-gb/rechargeable-led-reading-light-super-night-dream-VSND0002.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Ryman exact Super Night Dream name and EAN 8052694002022; Rarewaves exact barcode but sold out, so not counted as current supplier. Ryman lists delivery/collection but checkout stock not tested. Independent UK retail listing: https://www.ryman.co.uk/rechargeable-led-reading-light UK Ryman exact code 3087000026 barcode8052694002022 also active category Add control https://www.ryman.co.uk/shop/legami-everyday-accessories?p=1; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Legami Super Night Dream VSND0002 rechargeable LED reading light UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Legami Mini Night Dream VLEDMR0001 rechargeable LED reading light",
+          "bestFor": "Smaller clip light with two cool-white settings",
+          "pros": [
+            "USB rechargeable compact clip model",
+            "Two light bulbs and two brightness levels",
+            "Cool-white output specified by maker"
+          ],
+          "cons": [
+            "Not the warm-white Super Night Dream with three levels",
+            "Actual clip opening and USB connector type not confirmed"
+          ],
+          "verdict": "Choose Mini Night Dream for its small format and two cool-white settings rather than as a warm-white three-level replacement.",
+          "source": "https://www.legami.com/en-gb/mini-night-dream-led-reading-light-VLEDMR0001.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Colemans exact LEGLEDMR0001, barcode 8053610784312, Add to basket. Ryman exact https://www.ryman.co.uk/legami-mini-night-dream-led-reading-light-1. Independent UK retail listing: https://www.colemangroup.co.uk/product/legami-sos-mini-night-dream-led-reading-light/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Legami Mini Night Dream VLEDMR0001 rechargeable LED reading light UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Energizer ENBKFNLP multipurpose rechargeable clip reading light",
+          "bestFor": "Larger desk-edge clip for a fixed reading position rather than a book-cover clip",
+          "pros": [
+            "Large clip and flexible gooseneck documented",
+            "Warm and white light modes with dimming",
+            "Rechargeable design with USB cable included"
+          ],
+          "cons": [
+            "Designed for thicker surfaces such as desks; not necessarily appropriate for a thin book",
+            "Supplier title and manufacturer output figures conflict; do not infer a brightness ranking"
+          ],
+          "verdict": "Choose this larger reading/task light only if you have an appropriate desk edge, not for clipping a paperback.",
+          "source": "https://energizer.com/canada-french/product/eclairage/mains-libres/lampe-a-pince-em-energizer-em-sub-reg-sub/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer original catalogue exact ENBKFNLP package https://www.donwin.com/assets/catalogues/Energizer/ENERGIZER%20LIGHTING%20-%20HIGH%20RES.pdf#page=37. US Walmart large adjustable clip https://www.walmart.com/ip/2342986005; exact model at CommercialBulbs. No lumen claim because seller title 14 versus maker maximum 250 without matched modes. Independent US retail listing: https://www.cbulbs.com/item/0005621/energizer-enbkfnlp-clip-light-led-rechargeable-14-lumen-flashlight",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Energizer ENBKFNLP multipurpose rechargeable clip reading light US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -163610,9 +163978,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven portable camping tables by surface, open height, folded storage dimensions and material care.",
+      "summary": "Compare fifteen portable camping tables by surface material, shape, height settings, folded storage dimensions and care.",
       "seoTitle": "Folding Camping Tables US & UK: Height, Top and Pack Size",
-      "seoDescription": "Compare seven camping tables: mesh and hard tops, fold-flat and roll-up designs, height ranges and care requirements.",
+      "seoDescription": "Compare 15 US and UK folding camping tables: mesh, aluminium, laminate, bamboo and rigid inserts, height settings and pack size.",
       "introduction": "Portable campsite tables are designed for ordinary meals, games and setting down belongings, rather than serving as seats, steps or workbenches. Match the height to actual seating, measure open and packed space, and check the maker’s care and setup requirements. These are published specifications, not independent load, stability or weather testing. Set up only on a suitable flat firm surface as instructed, keep clear of hinges, follow the exact model load limit, and do not sit or stand on a table. A general camping table is not assumed suitable for a lit stove, hot grill or other hot equipment.",
       "buyingChecklist": [
         "Compare open tabletop area and height with actual seating and knee clearance.",
@@ -163669,6 +164037,54 @@
           "reference": {
             "label": "Outwell Custer M manufacturer",
             "url": "https://www.outwell.com/en-gb/ecommerce/camping-furniture/custer-m"
+          }
+        },
+        {
+          "heading": "US dining table: flat panel format or bundled frame?",
+          "body": "GCI Slim-Fold 15426-GCIO001 is 54.3 × 24.2 in with a 26.8 in height, folds to 24.2 × 3.5 × 27.2 in and is listed at 14.5 lb. Helinox Table Four Black has a 48 × 27.5 in tabletop at 27.5 in high and packs to 28.5 × 8.5 × 7.5 in with a listed packed weight of 10 lb 6 oz. The first is aluminum and folds flat; the second has polycarbonate inserts and a collapsible frame.",
+          "points": [
+            "Measure the complete packed shape; neither format establishes vehicle or seating fit.",
+            "Use the exact load label and manufacturer instructions on firm, flat ground."
+          ],
+          "reference": {
+            "label": "GCI exact Slim-Fold manufacturer",
+            "url": "https://gcioutdoor.com/collections/camp-gear/products/slim-fold-table"
+          }
+        },
+        {
+          "heading": "US low picnic heights and packed shape",
+          "body": "NEMO Moonlander offers 4 and 16 in heights (retailer specification) and packs to 14.5 × 9.5 × 1.5 in. Snow Peak Low M LV-071TR is a fixed low round bamboo surface around 8.2 in high and folds into a 25.5 × 12.7 × 1.9 in panel according to its product page. The Snow Peak exact manual specifies temporary use, no heavy or hot objects and no prolonged wet exposure.",
+          "points": [
+            "Compare the ground-level layout versus a side-table height; no chair or storage fit is guaranteed.",
+            "Neither is a seat or step. Keep clear of folding hinges and follow the instructions."
+          ],
+          "reference": {
+            "label": "Snow Peak exact model manual",
+            "url": "https://cdn.shopify.com/s/files/1/0330/3299/4860/files/LV-071TR_manual_8638555a-96a6-4859-8f9b-31c1ee78af3e.pdf?v=1646169501"
+          }
+        },
+        {
+          "heading": "UK three presets, telescopic range or circular tabletop?",
+          "body": "Dometic GO Compact 9600050819 offers three distinct settings, with 65 × 100 cm bamboo surface and maker-listed maximum-height figure of 69.5 cm. Outwell Custer Round 531168 has a 90 cm circular surface and a listed 48.5–70 cm adjustment range. Existing Custer M is the rectangular bamboo alternative. Dometic carry case is sold separately while the Custer Round includes a carry bag.",
+          "points": [
+            "Compare tabletop shape, seating clearance, transport weight and actual height options.",
+            "Dry bamboo after wet contact as applicable and check model-specific care."
+          ],
+          "reference": {
+            "label": "Dometic exact GO Compact specifications",
+            "url": "https://www.dometic.com/en-gb/product/dometic-go-compact-camp-table-9600050819"
+          }
+        },
+        {
+          "heading": "UK narrow bundle or shallow storage panel?",
+          "body": "Robens 550022 is 40.5 × 56 × 39.5 cm open with a 56 × 14.5 × 5.5 cm bundle and 1.25 kg maker weight. Easy Camp Alder 540032 has a laminated MDF top with steel frame; its open size is 60 × 80 × 50–68 cm and packed panel is 80 × 60 × 5 cm. Alder manufacturer specifies spill and shower resistance only.",
+          "points": [
+            "Robens maker maximum load label is 20 kg; Alder 30 kg. These are not comparative stability tests; follow exact label and intended use.",
+            "Neither adjustment nor feet makes an unsuitable surface safe. Set up only on suitable firm flat ground as instructed."
+          ],
+          "reference": {
+            "label": "Robens exact aluminium table specifications",
+            "url": "https://www.robens.de/en-gb/shop/furniture/outdoor-furniture/tables/adventure-aluminium-table-s"
           }
         }
       ],
@@ -163798,6 +164214,150 @@
           "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify model and instructions. Maker page showed preorder when reviewed; confirm exact regional seller and timing.",
           "marketOnly": "uk",
           "uk_identifier": "Outwell Custer M 531166 bamboo telescopic camping table UK"
+        },
+        {
+          "name": "GCI Outdoor Slim-Fold Table 15426-GCIO001 (US)",
+          "bestFor": "Long rectangular dining format with fold-flat carry profile",
+          "pros": [
+            "Maker open 24.2 × 54.3 × 26.8 in (L×W×H); folded 24.2 × 3.5 × 27.2 in.",
+            "Aluminum top; maker 14.5 lb and 120 lb maximum label."
+          ],
+          "cons": [
+            "Not the Compact Camp Table or Slim-Fold XL.",
+            "Check setup instructions and load distribution; not a seat or stove stand."
+          ],
+          "verdict": "Choose the longer rectangle for ordinary meals and games rather than the smaller Compact Camp Table 20 if open and stored measurements suit the available space.",
+          "source": "https://gcioutdoor.com/collections/camp-gear/products/slim-fold-table",
+          "sourceNote": "Exact maker and independent regional retailer: https://jackssurfboards.com/collections/tables/products/slim-fold-table. Maker exact SKU 15426-GCIO001, Jack’s exact SKU and matching current dimension table. No availability guarantee; some older weight descriptions differ.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "GCI Outdoor Slim-Fold Table 15426-GCIO001 US"
+        },
+        {
+          "name": "Helinox Table Four (US)",
+          "bestFor": "Dining-height folding polycarbonate tabletop with collapsible pole frame",
+          "pros": [
+            "Maker Black variant lists 48 × 27.5 in surface and 27.5 in height.",
+            "Maker 28.5 × 8.5 × 7.5 in packed, 10 lb 6 oz packed; 110 lb assembled capacity label."
+          ],
+          "cons": [
+            "Quest lists older/different packed depth and surface dimensions; confirm revision.",
+            "Follow maker load distribution and flat firm surface requirements."
+          ],
+          "verdict": "Choose the group-sized Table Four if you need larger tabletop and dining-height geometry than the existing Table One Hard Top, with a bundled case rather than a flat panel.",
+          "source": "https://helinox.com/products/table-four?variant=44491129880750",
+          "sourceNote": "Exact maker and independent regional retailer: https://www.questoutdoors.com/collections/camp-hike-camp-furniture/products/helinox-table-four. Maker Black variant exact; Quest exact Table Four active listing but dimensions differ; maker figures only for selected variant, verify before buying. No color-only extra credit. Exact product guide https://guides.helinox.com/en/product/table-four confirms even load distribution and only flat solid surfaces.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "Helinox Table Four collapsible dining camping table US"
+        },
+        {
+          "name": "NEMO Moonlander Dual-Height Camp Table (US)",
+          "bestFor": "Low picnic platform or elevated side table in flat folding case",
+          "pros": [
+            "Maker open 19 × 15 × 16 in and packed 14.5 × 9.5 × 1.5 in; minimum weight 4 lb 13 oz.",
+            "Two discrete configurations, retailer lists 4 and 16 in height; heat-stabilized nylon surface."
+          ],
+          "cons": [
+            "Low picnic configuration is not a seat or lap tray.",
+            "Minimum weight is not necessarily complete packed weight; no load or heat-use guarantee."
+          ],
+          "verdict": "Choose Moonlander if you want distinct picnic and side-table height settings in one compact folded rectangle; compare exact chair height and available space.",
+          "source": "https://www.nemoequipment.com/products/moonlander-portable-camp-table",
+          "sourceNote": "Exact maker and independent regional retailer: https://www.rei.com/product/242351/nemo-moonlander-dual-height-table. Maker indexed exact specs and direct feature description, REI exact current listing and both height definitions. Exact Enwild US independent https://www.enwild.com/nemo-moonlander-table-2025.html corroborates 4/16in documented heights and packed dimensions; no stock promise.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "NEMO Moonlander dual height camping table US"
+        },
+        {
+          "name": "Snow Peak Renewed Single Action Table Low M LV-071TR (US)",
+          "bestFor": "Very low round bamboo folding table",
+          "pros": [
+            "Maker product page 25.5 in diameter, 8.2 in height, 8.3 lb; stowed 25.5 × 12.7 × 1.9 in.",
+            "Laminated bamboo and aluminum alloy legs; included carrying case."
+          ],
+          "cons": [
+            "Exact manual prohibits heavy objects, hot objects, nearby heat, use as a seat, and prolonged wet exposure.",
+            "Maker storefront SKU text LV-071T differs from linked exact LV-071TR manual; check packaging."
+          ],
+          "verdict": "Choose this very low circular bamboo surface for ordinary ground-level picnic items rather than a chair-height table, and follow its temporary-use limits.",
+          "source": "https://www.snowpeak.com/products/single-action-table-low-m-lv-071tr",
+          "sourceNote": "Exact maker and independent regional retailer: https://www.thewarmingstore.com/products/snow-peak-low-single-action-round-table-medium. Exact maker linked LV-071TR manual https://cdn.shopify.com/s/files/1/0330/3299/4860/files/LV-071TR_manual_8638555a-96a6-4859-8f9b-31c1ee78af3e.pdf?v=1646169501 identifies metric open diameter 650 × H210 mm, packed 650 × 325 × 49 mm, 3.8kg. Exact US The Warming Store SKU LV-071TR. Storefront omits R from SKU field; manual and seller corroborate exact model.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "Snow Peak LV-071TR Single Action Table Low M US"
+        },
+        {
+          "name": "Dometic GO Compact Camp Table CMPT4 9600050819 (UK)",
+          "bestFor": "Three discrete height settings and solid bamboo folding top",
+          "pros": [
+            "Maker 650 × 1000 × 695 mm (W×D×H at listed height), 9.36 kg net.",
+            "Solid bamboo top, aluminium legs, three height settings; carry case sold separately."
+          ],
+          "cons": [
+            "Parcel dimensions on maker page are not folded product dimensions.",
+            "No automatic fit or waterproof claim; compare actual height settings and intended use."
+          ],
+          "verdict": "Choose GO Compact when a three-setting bamboo tabletop with legs at the corners is the preferred arrangement, and account for its actual weight and separately sold case.",
+          "source": "https://www.dometic.com/en-gb/product/dometic-go-compact-camp-table-9600050819",
+          "sourceNote": "Exact maker and independent regional retailer: https://ukcampingandleisure.co.uk/products/dometic-go-compact-camp-table-bamboo-table. Maker SKU 9600050819 and retailer SKU 9600050819-KAM, exact UK selected listing.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Dometic GO Compact Camp Table 9600050819 UK"
+        },
+        {
+          "name": "Robens Adventure Aluminium Table S 550022 (UK)",
+          "bestFor": "Small all-aluminium side table with narrow packed bundle",
+          "pros": [
+            "Maker 40.5 × 56 × 39.5 cm (W×L×H); 56 × 14.5 × 5.5 cm packed.",
+            "Maker 1250 g, 20 kg maximum load label; carry bag."
+          ],
+          "cons": [
+            "Separate fabric Adventure Table has different measurements; choose 550022.",
+            "Do not infer suitability for hot appliances or unlimited weather exposure."
+          ],
+          "verdict": "Choose the small aluminium version when a narrow storage bundle matters more than a flat square laminate table; compare actual chair and floor dimensions.",
+          "source": "https://www.robens.de/en-gb/shop/furniture/outdoor-furniture/tables/adventure-aluminium-table-s",
+          "sourceNote": "Exact maker and independent regional retailer: https://www.campingandcaravandirect.co.uk/products/robens-small-adventure-aluminium-table. Maker exact 550022 EAN 5709388130303; Camping & Caravan Direct exact current 550022 and matching dimensions.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Robens Adventure Aluminium Table S 550022 UK"
+        },
+        {
+          "name": "Easy Camp Alder Table 540032 (UK)",
+          "bestFor": "Steel frame and folding laminated MDF tabletop with height range",
+          "pros": [
+            "Maker 60 × 80 × 50–68 cm (W×L×H); packed 80 × 60 × 5 cm.",
+            "Maker weight 6.57 kg and maximum load label 30 kg."
+          ],
+          "cons": [
+            "Maker specifies spill and shower resistance only.",
+            "Current exact SK Camping matches maker 6.57kg; other retailer figures may differ, check exact revision."
+          ],
+          "verdict": "Choose Alder if its shallow packed panel and laminated surface with height adjustment suit the campsite; preserve the specific moisture limits when comparing with bamboo or aluminium.",
+          "source": "https://www.easycamp.com/en-gb/webshop/all-products/alder-table",
+          "sourceNote": "Exact maker and independent regional retailer: https://www.skcamping.com/products/easy-camp-alder-table. Maker 540032/EAN 5709388147455; SK Camping exact 540032 current listing matches maker 6.57kg; alternate retailer figures may differ; exact alternate https://www.campingandcaravandirect.co.uk/products/easy-camp-alder-adjustable-table. Maker ordering states vary.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Easy Camp Alder Table 540032 folding camping table UK"
+        },
+        {
+          "name": "Outwell Custer Round 531168 (UK)",
+          "bestFor": "Circular bamboo surface with telescopic height range",
+          "pros": [
+            "Maker 90 × 90 × 48.5–70 cm (W×L×H); packed label 24 × 80/90 × 10 cm.",
+            "Maker lists 7.3 kg; current maker maximum load label 30 kg."
+          ],
+          "cons": [
+            "Retailer load and weight differ; do not use higher retailer rating; confirm exact manufacturer label.",
+            "Dry after liquid exposure, avoid prolonged wet weather and store dry."
+          ],
+          "verdict": "Choose Custer Round when the circular arrangement matters compared with the existing rectangular Custer M, while weighing exact seating clearance, transport and bamboo care.",
+          "source": "https://www.outwell.com/en-gb/ecommerce/camping-furniture/custer-round",
+          "sourceNote": "Exact maker and independent regional retailer: https://camperessentials.co.uk/product/outwell-custer-round-bamboo-table/. Maker and seller 531168/EAN 5709388110336. Seller cites 80kg/7.6kg versus current maker 30kg/7.3kg; exact label must be checked and no higher rating implied. Independent alternate https://camping-intl.com/products/accessories/furniture/tables/outwell-custer-round-table/.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Outwell Custer Round 531168 bamboo camping table UK"
         }
       ],
       "faqs": [
@@ -168667,10 +169227,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven genuine lens hoods in US and UK markets by exact supported lens, original manufacturer code, mounting style, and lens cap or storage considerations.",
+      "summary": "Compare 18 genuine US and UK camera lens hood choices by exact supported lens generation, maker code, attachment style and cap or filter considerations.",
       "seoTitle": "Camera Lens Hood Buying Guide US & UK: Exact Lens Fit",
-      "seoDescription": "Find the original hood for selected Canon, Nikon, Sony and Fujifilm lenses. Compare screw-on and bayonet choices, exact lens codes and accessory fit.",
-      "introduction": "A lens hood projects forward around a lens opening and is intended to shade the front from some off-axis light. The original hood identifier depends on the lens rather than the camera body alone. We compare seven manufacturer-documented replacement or optional hoods for defined still-camera lenses across the US and UK, not filters, pouches or lens cleaning kits. We have not tested optical results or accessory protection; a hood is not a promise against flare, ghosting, rain or damage.",
+      "seoDescription": "Compare 18 exact camera lens hood choices in the US and UK by lens model, generation, bayonet or screw mount, and filter support.",
+      "introduction": "A lens hood projects forward around a lens opening and is intended to shade the front from some off-axis light. The correct accessory depends on the exact lens, not just camera body, focal length, mount or front diameter. Compare 18 manufacturer-documented hood choices, including Canon, Nikon, Sony, Fujifilm, OM SYSTEM and Sigma. This is research from maker and local seller documentation, not hands-on optical testing; a hood is not a filter, weather seal or guarantee against flare, ghosting or damage.",
       "buyingChecklist": [
         "Read the full lens designation including focal range, aperture and mount or generation suffix.",
         "Find the original hood code on the manufacturer accessory list or lens manual.",
@@ -168740,6 +169300,45 @@
           "reference": {
             "label": "Nikon maker mounting and storage notes",
             "url": "https://onlinemanual.nikonimglib.com/z50/en/90_technical_notes_13.html"
+          }
+        },
+        {
+          "heading": "Check the complete zoom label, not just the focal length",
+          "body": "Canon EW-83N is listed for RF 24-105mm F4 L IS USM. The EW-53 is a different hood, with the Canon UK maker listing both the RF-S 18-45mm F4.5-6.3 IS STM and EF-M 15-45mm F3.5-6.3 IS STM. Nikon HB-98 is for Z 24-50mm F4-6.3, while the HB-101 is for Z DX 18-140mm VR. Sigma LH582-02 is for the DC DN Contemporary model, not simply every 18-50mm lens.",
+          "points": [
+            "Read the exact focal range, aperture and generation suffix on the lens.",
+            "Do not treat an accessory fit across two listed lenses as evidence that the lens mounts themselves interchange.",
+            "Find the exact manufacturer hood part and check the original lens package."
+          ],
+          "reference": {
+            "label": "Canon EW-53 official compatibility",
+            "url": "https://www.canon.co.uk/store/canon-lens-hood-ew-53/0579C001/"
+          }
+        },
+        {
+          "heading": "Filter-thread hood or filter-access window?",
+          "body": "The Nikon HB-97 is a specific hood for Z 14-24mm F2.8 S which the maker lists as supporting 112mm screw-on filters through the hood. Sony ALC-SH168 is a distinct hood for SEL2470GM2, with a filter adjustment window documented by its US specialist retailer. These solve different physical purchasing choices: a filter thread on a hood versus access to a filter adjustment through a hood.",
+          "points": [
+            "Do not assign the 112mm filter requirement to other Nikon lenses.",
+            "A filter-access window does not establish filter size compatibility.",
+            "Check hood, filter and lens manual for your exact configuration; no filter included unless the offer explicitly lists one."
+          ],
+          "reference": {
+            "label": "Nikon HB-97 official compatibility",
+            "url": "https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-hood-hb-97-JMB01901"
+          }
+        },
+        {
+          "heading": "Separate generation and hood-cap decisions",
+          "body": "Sony ALC-SH167 is specified on the FE 70-200mm F2.8 GM OSS II documentation. The OM SYSTEM LH-66D manufacturer lists two specific generations of the 12-40mm F2.8 PRO, while Fujifilm LH-XF16 metal and LH-XF27 are for different named lenses. The LH-XF27 hood is not the separate hood cap LHCP-27.",
+          "points": [
+            "Compare exact lens-generation designations rather than generic words like GM or PRO.",
+            "An optional metal hood and the standard hood may be distinct packages.",
+            "No hood here is evidence of universally improved optics or guaranteed protection."
+          ],
+          "reference": {
+            "label": "OM SYSTEM LH-66D manufacturer compatibility",
+            "url": "https://explore.omsystem.com/gb/en/lh-66d-lens-hood"
           }
         }
       ],
@@ -168869,6 +169468,204 @@
           "availabilityNote": "Exact tagged Amazon searches in both markets, not confirmed direct listings, current sellers, stock or prices. Verify genuine OEM code; a similarly named compatible third-party product is not the original.",
           "us_identifier": "Fujifilm LH-XF35-2 XF23mmF2 XF35mmF2 R WR lens hood US",
           "uk_identifier": "Fujifilm LH-XF35-2 XF23mmF2 XF35mmF2 R WR lens hood UK"
+        },
+        {
+          "name": "Canon EW-83N lens hood 2964C001",
+          "bestFor": "Exact hood for RF 24-105mm F4 L IS USM",
+          "pros": [
+            "Maker lists the EW-83N for this precise F4 L model",
+            "Dedicated bayonet replacement for the original supplied hood"
+          ],
+          "cons": [
+            "Different from the RF 24-105mm F4-7.1 IS STM or other 24-105 versions",
+            "No optical result or damage prevention claim"
+          ],
+          "verdict": "Exact hood for RF 24-105mm F4 L IS USM. Different from the RF 24-105mm F4-7.1 IS STM or other 24-105 versions.",
+          "source": "https://www.usa.canon.com/shop/viewaccessories/index/productlist/url_key/rf24-105mm-f4-l-is-usm/?compatible_product_categorization=53486",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.usa.canon.com/shop/viewaccessories/index/productlist/url_key/rf24-105mm-f4-l-is-usm/?compatible_product_categorization=53486; local seller https://www.bhphotovideo.com/c/product/1434052-REG/canon_2964c001_ew_83n_lens_hood.html; UK maker https://www.canon.co.uk/store/canon-ew-83n-lens-hood/2964C001/; local seller https://www.wexphotovideo.com/canon-lens-hood-ew-83n-1674552/. US maker manual also https://gdlp01.c-wss.com/gds/4/0300032164/01/rf24-105f4lisusm-im-eng.pdf#page=15 . Wex describes additional 28-70 model; excluded because maker UK lists only named 24-105 F4 L.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon EW-83N lens hood 2964C001 US",
+          "uk_identifier": "Canon EW-83N lens hood 2964C001 UK"
+        },
+        {
+          "name": "Canon EW-53 lens hood 0579C001",
+          "bestFor": "Exact hood for RF-S 18-45mm F4.5-6.3 IS STM and EF-M 15-45mm F3.5-6.3 IS STM",
+          "pros": [
+            "Named maker-compatible across these two specific kit lenses",
+            "Dedicated hood code 0579C001"
+          ],
+          "cons": [
+            "RF-S and EF-M lenses remain different mounts; only this accessory is shared",
+            "No assumed fit on RF-S 10-18 or other lenses"
+          ],
+          "verdict": "Exact hood for RF-S 18-45mm F4.5-6.3 IS STM and EF-M 15-45mm F3.5-6.3 IS STM. RF-S and EF-M lenses remain different mounts; only this accessory is shared.",
+          "source": "https://www.usa.canon.com/support/p/rf-s18-45mm-f4-5-6-3-is-stm",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.usa.canon.com/support/p/rf-s18-45mm-f4-5-6-3-is-stm; local seller https://www.bhphotovideo.com/c/product/1188042-REG/canon_0579c001_ew_53_lens_hood.html/overview; UK maker https://www.canon.co.uk/store/canon-lens-hood-ew-53/0579C001/; local seller https://www.cameraworld.co.uk/camera-accessories/accessories/lens-caps-hoods/canon-lens-hood-ew-53-for-15-45mm-ef-m-is-stm.html. UK Canon lists both precise hosts, US maker lists RF-S; B&H identifies exact MPN and EF-M host with RF-S in Q&A. Do not imply camera or lens mount interchanges. Exact UK Wex 0579C001 https://www.wexphotovideo.com/canon-ew-53-lens-hood-1583885/ and Castle https://www.castlecameras.co.uk/canon-lens-hood-ew-53/p3070 corroborate.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon EW-53 lens hood 0579C001 US",
+          "uk_identifier": "Canon EW-53 lens hood 0579C001 UK"
+        },
+        {
+          "name": "Nikon HB-97 lens hood 4247 / JMB01901",
+          "bestFor": "Exact hood for NIKKOR Z 14-24mm F2.8 S",
+          "pros": [
+            "Maker specifies compatibility with this named ultra-wide zoom",
+            "Supports 112mm screw-on filters through this dedicated hood"
+          ],
+          "cons": [
+            "Filter not included; do not assume other hood variants or lenses accept it",
+            "No guarantee against flare or impact"
+          ],
+          "verdict": "Exact hood for NIKKOR Z 14-24mm F2.8 S. Filter not included; do not assume other hood variants or lenses accept it.",
+          "source": "https://www.nikonusa.com/p/hb-97-lens-hood/4247/overview",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.nikonusa.com/p/hb-97-lens-hood/4247/overview; local seller https://www.bhphotovideo.com/c/product/1595073-REG/nikon_4247_hb_97_lens_hood_for.html/compatibility; UK maker https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-hood-hb-97-JMB01901; local seller https://www.cameraworld.co.uk/nikon-hb-97-lens-hood-with-filter-thread-for-nikkor-z-14-24mm-f2-8-lens-31349.html. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nikon HB-97 lens hood 4247 US",
+          "uk_identifier": "Nikon HB-97 lens hood JMB01901 UK"
+        },
+        {
+          "name": "Nikon HB-98 bayonet lens hood 4245 / JMB02001",
+          "bestFor": "Exact hood for NIKKOR Z 24-50mm F4-6.3",
+          "pros": [
+            "Maker-specified petal-style bayonet hood",
+            "Exact dedicated short zoom lens"
+          ],
+          "cons": [
+            "Not the Z DX 16-50 kit zoom hood",
+            "Confirm exact lens and supplied accessories"
+          ],
+          "verdict": "Exact hood for NIKKOR Z 24-50mm F4-6.3. Not the Z DX 16-50 kit zoom hood.",
+          "source": "https://www.nikonusa.com/p/hb-98-bayonet-lens-hood/4245/overview",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.nikonusa.com/p/hb-98-bayonet-lens-hood/4245/overview; local seller https://www.bhphotovideo.com/c/product/1800142-REG/nikon_4245_hb_98_bayonet_lens_hood.html; UK maker https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-hood-hb-98-JMB02001; local seller https://www.cameraworld.co.uk/nikon-hb98-lens-hood-for-nikkor-z-24-50mm-lens-405576.html. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nikon HB-98 lens hood 4245 US",
+          "uk_identifier": "Nikon HB-98 lens hood JMB02001 UK"
+        },
+        {
+          "name": "Nikon HB-101 bayonet lens hood 4258 / JMB02301",
+          "bestFor": "Exact hood for NIKKOR Z DX 18-140mm F3.5-6.3 VR",
+          "pros": [
+            "Maker documents bayonet fit for the specified DX zoom",
+            "Flower-design hood"
+          ],
+          "cons": [
+            "Do not assume fit on Nikon F-mount 18-140 or other Z DX lenses",
+            "Check whether hood is already supplied"
+          ],
+          "verdict": "Exact hood for NIKKOR Z DX 18-140mm F3.5-6.3 VR. Do not assume fit on Nikon F-mount 18-140 or other Z DX lenses.",
+          "source": "https://www.nikonusa.com/p/hb-101-lens-hood/4258/overview",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.nikonusa.com/p/hb-101-lens-hood/4258/overview; local seller https://www.bhphotovideo.com/c/product/1667166-REG/nikon_4258_hb_101_lens_hood.html/compatibility; UK maker https://www.nikon.co.uk/en_GB/product/accessories/lens-accessories/lens-hood-hb-101-JMB02301; local seller https://www.wexphotovideo.com/nikon-lens-hood-hb-101-3021996/. UK alternate https://www.castlecameras.co.uk/nikon-hb-101-lens-hood-for-the-nikkor-z-18-140-dx-lens/p14300 . Wex awaiting stock; exact UK Castle current catalogue https://www.castlecameras.co.uk/nikon-hb-101-lens-hood-for-the-nikkor-z-18-140-dx-lens/p14300; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Nikon HB-101 lens hood 4258 US",
+          "uk_identifier": "Nikon HB-101 lens hood JMB02301 UK"
+        },
+        {
+          "name": "Sony ALC-SH167 lens hood",
+          "bestFor": "Exact hood for FE 70-200mm F2.8 GM OSS II (SEL70200GM2)",
+          "pros": [
+            "Maker lists ALC-SH167 among supplied lens accessories",
+            "Replacement for specified second-generation telephoto zoom"
+          ],
+          "cons": [
+            "Different lens generations may use different hoods; no GM I compatibility assumed",
+            "UK special-order only in reviewed source"
+          ],
+          "verdict": "Exact hood for FE 70-200mm F2.8 GM OSS II (SEL70200GM2). Different lens generations may use different hoods; no GM I compatibility assumed.",
+          "source": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel70200gm2/specifications",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel70200gm2/specifications; local seller https://www.districtcamera.com/products/sony-lens-hood-for-fe-70-200mm-f-2-8-gm-oss-ii-lens. US additional https://www.uniquephoto.com/product/sony-alc-sh167-lens-hood . UK Wex currently special order not credited.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ALC-SH167 lens hood US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sony ALC-SH168 lens hood",
+          "bestFor": "Exact hood for FE 24-70mm F2.8 GM II (SEL2470GM2)",
+          "pros": [
+            "Sony names SEL2470GM2 host",
+            "Exact independent seller documents hood filter-adjustment window"
+          ],
+          "cons": [
+            "Filters sold separately; confirm filter access for exact setup",
+            "Do not infer first-generation GM fit from seller Q&A"
+          ],
+          "verdict": "Exact hood for FE 24-70mm F2.8 GM II (SEL2470GM2). Filters sold separately; confirm filter access for exact setup.",
+          "source": "https://www.sony.com/electronics/support/camera-camcorder-accessories-other-camera-accessories/alc-sh168",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.sony.com/electronics/support/camera-camcorder-accessories-other-camera-accessories/alc-sh168; local seller https://www.bhphotovideo.com/c/product/1702566-REG/sony_alc_sh168_lens_hood.html/overview. UK maker out of stock, Park listing uncertain and imports not counted. Window documented by B&H; Sony support establishes precise lens.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sony ALC-SH168 lens hood US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Fujifilm LH-XF16 metal lens hood 16494851",
+          "bestFor": "Exact hood for XF16mm F1.4 R WR",
+          "pros": [
+            "Metal optional hood with exact XF16mm F1.4 host",
+            "Square hood design"
+          ],
+          "cons": [
+            "Not the different XF16mm F2.8 R WR lens",
+            "Check separate accessory pack rather than assume original included hood"
+          ],
+          "verdict": "Exact hood for XF16mm F1.4 R WR. Not the different XF16mm F2.8 R WR lens.",
+          "source": "https://www.fujifilm-x.com/en-us/products/accessories/lh-xf16/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.fujifilm-x.com/en-us/products/accessories/lh-xf16/; local seller https://www.bhphotovideo.com/c/product/1268525-REG/fujifilm_16494851_lh_x16_lens_hood.html/compatibility; UK maker https://eshop.fujifilm-x.com/uk/fujifilm-lens-hood-lh-xf16-xf16mm.html; local seller https://www.ffordes.com/p/16494851/fujifilm/lh-xf16-16mm-f14-xf-metal-lens-hood. UK alternate https://www.castlecameras.co.uk/fujifilm-lens-hood-square-for-the-xf-16mm-f14-lens/p3084 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Fujifilm LH-XF16 metal lens hood 16494851 US",
+          "uk_identifier": "Fujifilm LH-XF16 metal lens hood 16494851 UK"
+        },
+        {
+          "name": "Fujifilm LH-XF27 lens hood 16674853",
+          "bestFor": "Exact hood for XF27mm F2.8 R WR",
+          "pros": [
+            "Maker illustrates hood attached to exact R WR lens",
+            "Distinct dome-profile hood"
+          ],
+          "cons": [
+            "Do not assume original non-WR XF27 fits",
+            "Confirm hood versus separate LHCP-27 hood cap; no cap inferred"
+          ],
+          "verdict": "Exact hood for XF27mm F2.8 R WR. Do not assume original non-WR XF27 fits.",
+          "source": "https://www.fujifilm-x.com/en-us/products/accessories/lh-xf27/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.fujifilm-x.com/en-us/products/accessories/lh-xf27/; local seller https://www.bhphotovideo.com/c/product/1618893-REG/fujifilm_16674853_lh_xf27_lens_hood.html. UK maker inventory notification only; UK local supply not established.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Fujifilm LH-XF27 lens hood 16674853 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OM SYSTEM LH-66D lens hood V335070BW000",
+          "bestFor": "Exact hood for M.Zuiko Digital ED 12-40mm F2.8 PRO and PRO II",
+          "pros": [
+            "Maker explicitly names PRO and PRO II variants",
+            "Exact replacement LH-66D"
+          ],
+          "cons": [
+            "Other M.Zuiko PRO lenses not established compatible",
+            "Verify lens designation and original pack"
+          ],
+          "verdict": "Exact hood for M.Zuiko Digital ED 12-40mm F2.8 PRO and PRO II. Other M.Zuiko PRO lenses not established compatible.",
+          "source": "https://explore.omsystem.com/us/en/lh-66d-lens-hood",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://explore.omsystem.com/us/en/lh-66d-lens-hood; local seller https://www.bhphotovideo.com/c/product/1731275-REG/om_system_v335070bw000_lh_66d_lens_hood_for.html; UK maker https://explore.omsystem.com/gb/en/lh-66d-lens-hood; local seller https://www.wexphotovideo.com/om-system-lh-66d-lens-hood-3034727/. UK alternate https://www.castlecameras.co.uk/om-system-lh-66d-lens-hood-for-the-ez-m1240-2-lens/p14367 . Wex awaiting stock; exact UK Carmarthen https://carmarthencameras.com/products/olympus-lh-66d-lens-hood-om-system-ez-m1240-2, no availability promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OM SYSTEM LH-66D lens hood V335070BW000 US",
+          "uk_identifier": "OM SYSTEM LH-66D lens hood V335070BW000 UK"
+        },
+        {
+          "name": "Sigma LH582-02 lens hood",
+          "bestFor": "Exact hood for 18-50mm F2.8 DC DN Contemporary",
+          "pros": [
+            "Maker identifies exact DC DN Contemporary lens series",
+            "OEM replacement for the named lens"
+          ],
+          "cons": [
+            "Do not confuse with older EX DC 18-50 or other Sigma 18-50 models",
+            "Check complete lens label rather than assume by camera mount"
+          ],
+          "verdict": "Exact hood for 18-50mm F2.8 DC DN Contemporary. Do not confuse with older EX DC 18-50 or other Sigma 18-50 models.",
+          "source": "https://www.sigmaphoto.com/lens-hood-lh582-02",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.sigmaphoto.com/lens-hood-lh582-02; local seller https://www.bhphotovideo.com/c/product/1667700-REG/sigma_lh582_02_585_lens_hood.html/overview; UK maker https://sigmauk.com/lens-hood-lh582-02; local seller https://www.wexphotovideo.com/sigma-lh582-02-lens-hood585h010085126939694-3077731/. UK alternate exact https://carmarthencameras.com/products/sigma-lh582-02-lens-hood .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sigma LH582-02 lens hood US",
+          "uk_identifier": "Sigma LH582-02 lens hood UK"
         }
       ],
       "faqs": [
@@ -169380,10 +170177,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented reusable silicone baking mats by actual dimensions, plain or marked surface, open mesh, temperature limits and care.",
+      "summary": "Compare 14 US and UK reusable baking-mat choices (13 standalone mats and one included-pan set) by actual size, surface, raised edges, markings, oven limits and care.",
       "seoTitle": "Reusable Silicone Baking Mats US & UK: Size, Surface and Care",
-      "seoDescription": "Compare six reusable US and UK silicone baking mats by actual size, printed guides, solid or open mesh surface, maker temperature limits and care.",
-      "introduction": "A reusable baking mat is a removable liner used inside a suitable baking sheet or tray. Unlike the tray itself, an oven-floor liner or a countertop-only pastry mat, it must be intended for its actual baking application and supported inside a correctly sized pan. These six choices use manufacturer documentation and independent regional seller listings, not hands-on performance testing. A manufacturer-stated maximum temperature is a material use limit, not a recipe target or a food safety guarantee.",
+      "seoDescription": "Compare 14 US and UK reusable silicone baking mat choices, including a pan-and-mat set, by actual size, surface, marked guides, oven limits and care.",
+      "introduction": "A reusable baking mat is a removable liner used inside a suitable baking sheet or tray. Unlike the tray itself, an oven-floor liner or a countertop-only pastry mat, it must be intended for its actual baking application and supported inside a correctly sized pan. These 14 choices (including one pan-and-mat set) use manufacturer documentation and independent regional seller listings, not hands-on performance testing. A manufacturer-stated maximum temperature is a material use limit, not a recipe target or a food safety guarantee.",
       "buyingChecklist": [
         "Measure the flat usable inside base and corner shape of the actual baking tray, not only the outside rim or nominal half/quarter designation.",
         "Check the exact mat dimensions and packet label, especially when different sellers report different figures.",
@@ -169431,6 +170228,45 @@
           "reference": {
             "label": "Bake-O-Glide model-specific care and temperatures",
             "url": "https://bakeoglide.kitchen/products/silicone-macaron-meringue-mat"
+          }
+        },
+        {
+          "heading": "Compact or half-sheet: measure before choosing",
+          "body": "US GIR nominal 9×12 is actually 8×11.5 inches, whereas Fat Daddio SM-QTR measures 8.5×11. OXO 11211200 measures 11.5×16.5 and Silpat AE420295-07 is approximately 11.6×16.5 inches. These real dimension differences matter for the inner pan base.",
+          "points": [
+            "A reusable liner is a removable item, unlike a disposable parchment sheet. Choose actual dimensions and inspect the exact packet.",
+            "Do not substitute the use limits of parchment for a silicone product or vice versa.",
+            "GIR permits trimming its own material, but do not extend that permission to reinforced models; choosing an intact correctly sized mat is the conservative approach."
+          ],
+          "reference": {
+            "label": "GIR manufacturer dimensions and material",
+            "url": "https://gir.co/products/baking-mat?variant=26883305373760"
+          }
+        },
+        {
+          "heading": "A standalone mat or complete pan-and-mat set",
+          "body": "USA Pan 1705MT-1 includes a pan and a mat, with the stated pan base 14.25×9.375 inches and a mat 13.25×8.375 inches; Nordic Ware 02113 is a standalone 16×11-inch liner. The set and liner solve different purchase decisions.",
+          "points": [
+            "For the set, observe 450°F and hand-wash the pan; confirm mat-specific care.",
+            "OXO 11211200 permits dishwasher cleaning, whereas Silpat specifies hand care; check packet.",
+            "Retain the lower applicable limit of the pan, liner and oven. These are use limits, not recipe temperatures."
+          ],
+          "reference": {
+            "label": "USA Pan exact two-piece set",
+            "url": "https://www.usapan.com/jelly-roll-pan-and-baking-mat-set-1705mt"
+          }
+        },
+        {
+          "heading": "UK flat, raised lip or larger GN perforated sheet",
+          "body": "Lékué 880346 is a thin flat 40×30 cm liner, while the older black 0231240N01M067 has a 12 mm raised border. Zeal N171S is 42×30 cm. De Buyer 4938.51 GN mesh is much larger (maker title 515×310 mm, specification 510×310 mm), and the maker recommends a perforated aluminium tray. Existing Bake-O-Glide SILBREAD01 mesh measures 400×300mm versus the larger GN mesh; existing SILBOM 400×300mm specifies hand care versus Zeal N171S 420×300mm dishwasher-marked. Compare the actual use limits and tray size.",
+          "points": [
+            "Check exact package because different Lékué revisions and supplier dimensions are not interchangeable.",
+            "A raised lip is a shape distinction, not a leak guarantee.",
+            "Measure available tray space and follow exact cleaning guidance; never use these as oven-floor liners or over direct heat."
+          ],
+          "reference": {
+            "label": "De Buyer exact AIRMAT model and backing tray",
+            "url": "https://www.debuyer.com/en/non-stick-baking-mesh-airmat-silicone-1308.html"
           }
         }
       ],
@@ -169542,6 +170378,151 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Bake O Glide 310 x 410 macaron meringue silicone baking mat UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "OXO Good Grips 11211200 silicone baking mat",
+          "bestFor": "Plain reinforced rectangular mat with dishwasher care and measured 11.5 × 16.5 inch dimensions",
+          "pros": [
+            "Maker states 11.5 × 16.5 inches, silicone and fiberglass, dishwasher safe",
+            "Exact seller MPN 11211200 and independent Target lists 450°F upper oven limit"
+          ],
+          "cons": [
+            "Do not assume half-sheet fit; compare actual usable base width and corner shape",
+            "Maker public overview does not state numeric limit; confirm package and use no higher than lower applicable limit. Not a broiler or direct-heat liner."
+          ],
+          "verdict": "Compare OXO 11211200 for its actual 11.5 × 16.5 inch reinforced liner and documented dishwasher care; measure the tray rather than assume half-sheet fit.",
+          "source": "https://www.oxo.com/oxo-silicone-baking-mat.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.crateandbarrel.com/oxo-11.5x16.5-good-grips-silicone-baking-mat/s418961. Exact US seller item 11211200, 11.5×16.5; Target https://www.target.com/p/-/A-76341892 provides 450°F and direct-heat exclusion in brand Q&A. Kohl’s https://www.kohls.com/product/prd-3310203/oxo-good-grips-silicone-baking-mat.jsp also exact add-to-cart; ignore Abt broiler classification.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 11211200 silicone baking mat US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "GIR Sprinkles 9 x 12 silicone baking mat",
+          "bestFor": "Compact all-silicone mat without the reinforced-fabric construction documented for the OXO",
+          "pros": [
+            "Maker actual dimensions 8 × 11.5 inches despite nominal 9 × 12 title",
+            "Maker 450°F limit and dishwasher care; seller confirms exact Sprinkles quarter-sheet size"
+          ],
+          "cons": [
+            "Measure existing pan; do not assume nominal 9 × 12 inches is actual mat",
+            "Maker permits trimming its own mat; this is not permission for reinforced mats. Choose intact size as our conservative recommendation."
+          ],
+          "verdict": "Compare GIR 9×12 for the compact all-silicone format and actual 8×11.5 inch dimensions; choose an intact liner, not a general permission to cut reinforced mats.",
+          "source": "https://gir.co/products/baking-mat?variant=26883305373760",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://tarzianwest.com/collections/baking-mats-parchment-paper/products/gir-baking-mat-wht-12x17. Tarzian West page default is 9×12 Sprinkles, active add-to-bag, size and material corroborated. Maker variant Sprinkles exact. Grove alternative is out of stock, not used as purchase evidence.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "GIR Sprinkles 9 x 12 silicone baking mat US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "USA Pan 1705MT-1 jelly roll pan with silicone mat set",
+          "bestFor": "Buy matching pan and mat in a single package instead of a liner alone",
+          "pros": [
+            "Maker lists pan base 14.25 × 9.375 × 1 inches, separate mat 13.25 × 8.375 inches",
+            "Two-piece set aluminized steel pan and silicone/fiberglass mat"
+          ],
+          "cons": [
+            "Use set limit 450°F and hand wash pan; check mat-specific instructions",
+            "Seller base 1705MT denotes same jelly-roll set; confirm current suffix and package. No exact fit promised for other pans."
+          ],
+          "verdict": "Choose USA Pan 1705MT-1 if a matching pan-and-mat set is the purchase decision; confirm package suffix, 450°F set limit and pan hand care.",
+          "source": "https://www.usapan.com/jelly-roll-pan-and-baking-mat-set-1705mt",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.berings.com/product/usa-pan-jelly-roll-pan-and-silicone-mat-set/. US independent Bering’s indexed SKU 1705MT, matching maker family; maker current suffix -1 single set. Manufacturer catalogue 2023 corroborates base https://northeastgroup.com/sites/default/files/documents/catalogs/usa_pan_combined_2023_catalog.pdf#page=7. Manufacturer California AB1200 disclosure for pan only https://www.usapan.com/ab-1200-regulation. Seller direct open unavailable but exact indexed seller; verify before purchase.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "USA Pan 1705MT-1 jelly roll pan with silicone mat set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Silpat Original AE420295-07 US half sheet baking mat",
+          "bestFor": "Original manufacturer-coded commercial half-sheet liner with hand-wash care",
+          "pros": [
+            "Maker model catalogue exact AE420295-07 size 420 × 295 mm (approximately 16.5 × 11.6 inches)",
+            "Legacy silicone over fiberglass; exact regional seller uses the former French-made model code"
+          ],
+          "cons": [
+            "Legacy seller descriptions quote differing upper temperatures; current relaunched Original family states 464°F (240°C) but does not identify this older SKU. Confirm packet and use the lower applicable limit.",
+            "Hand wash and store flat or rolled, never cut or fold. No promised pan fit or performance."
+          ],
+          "verdict": "Compare legacy AE420295-07 for its exact half-sheet size and hand care; do not use the separate 2026 relaunch temperature for the older SKU.",
+          "source": "https://www.sasademarle.com/docs/brochure_flexipan_2021_us_bd.pdf#page=60",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.pastrychefsboutique.com/Pastry/baking-mats-and-liners/Silpat-Baking-Mat/matfer-bourgeat-321000-sasa-demarle-silpat-the-original-non-stick-silicone-liner-us-half-size-1162-x-165-295-x-420-mm-ae420295-0. Exact manufacturer catalogue, US supplier model AE420295-07 with add cart; Current manufacturer https://www.silpat.com/ states the 2026 relaunch is a separate China-made family sold exclusively at Crate & Barrel, with 240°C/464°F upper limit; do not conflate with the French-made AE420295-07. The exact former maker care brochure https://www.webstaurantstore.com/documents/pdf/brochure/silpat_brochure.pdf#page=1 confirms model and no cutting or folding. US seller ALFI https://www.alfi.com/product-p/ae420295-07.htm exact. Legacy seller availability subject to confirmation; maker reports Amazon US relaunch Spring 2027. No direct Amazon availability claim. Reviewer exact legacy US SKU supplier https://www.pastrychefsboutique.com/Pastry/baking-mats-and-liners/Silpat-Baking-Mat/sasa-demarle-ae420295-07-sasa-demarle-silpat-the-original-non-stick-silicone-liner-us-half-size-1162-x-165-295-x-420-mm-ae420295",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Silpat Original AE420295-07 US half sheet baking mat US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Zeal N171S French Grey 42 x 30 cm silicone baking sheet",
+          "bestFor": "Longer plain reusable sheet with maker maximum 250°C and rolled storage",
+          "pros": [
+            "Maker N171 family lists 42 × 30 cm and maximum 250°C",
+            "Maker product page includes dishwasher-safe icon; French Grey seller N171S exact"
+          ],
+          "cons": [
+            "Another seller lists 230°C and narrower dimensions for assorted colours; follow exact packet, tray measurement and lower applicable limit",
+            "No promise that sheet fits nominal UK oven tray or delivers non-stick results."
+          ],
+          "verdict": "Choose Zeal N171S for its 42×30cm documented longer sheet and exact care; observed conflicting seller temperature limits require lower applicable limit.",
+          "source": "https://zealzeal.com/products/n171-silicone-baking-sheet-42x30cm",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.hartsofstur.com/zeal-silicone-baking-sheet-french-grey-n171s.html. Harts exact N171S EAN 5036638083745, add to basket, 42×30 cm and 250°C. Different colour listings not counted separately. Maker FAQ https://zealzeal.com/pages/frequently-asked-questions care corroboration.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Zeal N171S French Grey 42 x 30 cm silicone baking sheet UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lekue 880346 transparent 40 x 30 cm silicone baking mat",
+          "bestFor": "Thin reinforced flat rectangular mat with dishwasher care and lower 220°C maker threshold",
+          "pros": [
+            "Maker exact SKU 880346 EAN 8710755880346, 40 × 30 cm and 0.1 cm height",
+            "Maker describes silicone and fiberglass, dishwasher safe, temperatures up to 220°C"
+          ],
+          "cons": [
+            "Flat surface has no raised border; seller height/material fields conflict; rely on exact maker",
+            "Maker feature and material text differ on reinforcement; do not claim all-silicone construction or trim."
+          ],
+          "verdict": "Compare Lékué 880346 for the thin flat 40×30cm format and maker 220°C label, not the older raised-lip format.",
+          "source": "https://www.lekue.com/uk/silicone-baking-mat-40-x-30-cm-transparent/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.wayfair.co.uk/home/pdp/lekue-silicone-baking-mat-40-x-30-cm-leku1062.html. Exact regional listing name, size, construction and dishwasher care; retailer says 1.2 cm height whereas maker 0.1 cm. FormAdore exact SKU 880346 https://formadore.com/lekue-lekue-baking-mat-30-x-40-cm%2C185435 lists 260°C but maker 220°C takes precedence. No stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lekue 880346 transparent 40 x 30 cm silicone baking mat UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "De Buyer AIRMAT 4938.51 GN 1/1 silicone baking mesh",
+          "bestFor": "Large perforated silicone liner for a compatible perforated aluminium tray, not flat closed liner",
+          "pros": [
+            "Maker exact 10-493851 and seller MPN 4938.51; maker dimensions 51 × 31 cm, title 51.5 × 31 cm",
+            "Current maker web states dishwasher safe and 260°C maximum; current catalogue states 280°C for same SKU, choose lower applicable."
+          ],
+          "cons": [
+            "Seller lists 515 mm length; confirm actual item and measure tray before buying",
+            "Maker recommends perforated aluminium backing tray; not included, and GN label is not proof of domestic oven fit. Keep intact and avoid direct heat.",
+            "Maker web 260°C and 2026 catalogue 280°C conflict; confirm exact package, do not exceed lower applicable limit."
+          ],
+          "verdict": "Compare De Buyer 4938.51 as a GN perforated mesh on suitable perforated backing; current web 260°C vs 280°C catalogue conflict requires lower applicable limit.",
+          "source": "https://www.debuyer.com/en/non-stick-baking-mesh-airmat-silicone-1308.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.goforgreenuk.com/de-buyer-airmat-baking-mat-11-gn-hw061. UK seller exact MPN4938.51 310×515 mm, listed stock; maker exact characteristics length 510 mm vs title 515 mm, preserve distinction. No stock or crispness promise. Official catalogue same 10-493851 https://media1.debuyer.com/img/cms/Catalogues/2026/EN_26-07_CATALOGUE%20DE%20BUYER%202026.pdf#page=208 lists 280°C; web 260°C conservative lower reference.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "De Buyer AIRMAT 4938.51 GN 1/1 silicone baking mesh UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lekue 0231240N01M067 black raised edge silicone baking sheet",
+          "bestFor": "Raised 12 mm edge as distinct from a flat reinforced liner",
+          "pros": [
+            "Manufacturer exact catalogue format 40 × 30 × 1.2 cm code 0231240N01M067",
+            "Maker catalogue upper limit 220°C; retailer exact black model and dishwasher care"
+          ],
+          "cons": [
+            "Not the newer US 888045 SKU with different width and height; check package for actual border and dimensions",
+            "Raised lip is not a leak-prevention guarantee; support inside suitable pan and do not use as oven-floor or direct-heat liner."
+          ],
+          "verdict": "Choose legacy Lékué 0231240N01M067 if the exact 12mm raised border is the needed geometry; not newer US 888045 or a leak guarantee.",
+          "source": "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000001202501/388005/1727180627773_4045504505.pdf#page=109",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional listing: https://www.kitchensupplieszone.co.uk/products/lekue-non-spill-silicone-baking-sheet. UK seller exact old model, mainland UK delivery exclusions, supplier-sourced item. Maker product family https://www.lekue.com/uk/non-spill-silicone-baking-tray-40x30-cm-black/ current indexed but direct inaccessible; current US SKU 888045 differs, not substituted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lekue 0231240N01M067 black raised edge silicone baking sheet UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -169551,7 +170532,7 @@
         },
         {
           "question": "Can I trim a silicone baking mat to fit a smaller tray?",
-          "answer": "Do not trim these mats. The solid Bake-O-Mat explicitly prohibits cutting, and the mesh maker’s current FAQ notes that cutting its sealed border exposes the raw edge. Choose the right size."
+          "answer": "Choose an intact correctly sized mat. Solid Bake-O-Mat prohibits cutting and the mesh maker warns cutting its sealed border exposes the raw edge. GIR documents trimming only for its own all-silicone material; do not generalize that permission to reinforced mats."
         },
         {
           "question": "Can a baking mat replace a grill mat or oven floor liner?",
@@ -170878,9 +171859,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven manual paper-corner tools by the shape and nominal size of the cut, selectable profiles and exact regional model choices, separate from filing-hole punches.",
+      "summary": "Compare 15 documented manual corner tools by rounded, notched, bevelled and photo-insertion geometry, exact paper limits and desktop die packages.",
       "seoTitle": "Paper Corner Rounders & Decorative Punches US & UK",
-      "seoDescription": "Compare seven manual corner punches for paper craft and stationery: single and three-way rounds, diagonal cuts, photo corners and decorative profiles.",
+      "seoDescription": "Compare 15 US/UK manual paper corner tools: single and multiple rounded profiles, tag holes, notches and exact desktop die packages. Check maker material limits.",
       "introduction": "A corner rounder changes the outside edge of paper, unlike a filing-hole punch or a paper trimmer. Start with the required appearance: a plain curved corner, diagonal bevel, decorative pattern or a photo insertion slit. Then compare the nominal cut size and permitted material. A bigger corner radius does not say how thick the tool can cut. We compare documented designs from manufacturers and named independent regional listings rather than hands-on cutting tests.",
       "buyingChecklist": [
         "Decide whether you need curved, straight diagonal, decorative or photo insertion profiles.",
@@ -170941,6 +171922,45 @@
           "reference": {
             "label": "We R Makers manufacturer variant selector",
             "url": "https://americancrafts.com/products/crop-a-dile-retro-corner-chomper-tools"
+          }
+        },
+        {
+          "heading": "One profile or several cut types?",
+          "body": "Existing Kadomaru 3 offers a single 5mm round. Kadomaru PRO-NEO offers 3, 5 and 8mm radii; Crafter’s Companion CC-CPT-ROUC lists 4, 7 and 10mm curves and card or paper up to 250gsm. Choose nominal cut size and documented paper limits separately.",
+          "points": [
+            "Do not convert paper weight into stack thickness.",
+            "Check the actual material and exact model instructions.",
+            "Use the maker-listed cut dimensions rather than assuming that all curved profiles are identical."
+          ],
+          "reference": {
+            "label": "Crafter’s Companion specifications",
+            "url": "https://www.crafterscompanion.co.uk/products/crafters-companion-3-in-1-rounded-corner-punch"
+          }
+        },
+        {
+          "heading": "Rounded corners, notches and separate tag holes",
+          "body": "Vaessen 2137-094 combines 5 and 10mm rounds with a separate 4mm hole; the 2137-117 instead provides clipped 5 and 15mm tag corners plus a separate 4mm hole. Spellbinders T-071 produces inward notches sized 0.25, 0.50 or 0.75in rather than rounded outer corners. Compare your intended shape and permitted paper.",
+          "points": [
+            "A round tag hole is not the same as a corner radius.",
+            "A concave notch differs from an outside curve or clipped bevel.",
+            "Check package shape illustrations rather than guessing from tool names."
+          ],
+          "reference": {
+            "label": "Vaessen 2137-094 maker",
+            "url": "https://www.vaessen-creative.com/en/p/vaessen-creative-3-in-1-corner-punch-small-5-10mm-o4mm-2137-094"
+          }
+        },
+        {
+          "heading": "Desktop manual stack machines and the die package",
+          "body": "Akiles Diamond-1 includes a 1/4in die and alignment guides; Lassco CR-20 here is an exact retailer 1/4in die package. The CR-50B offers a larger 9 × 18in table and additional maker cutting-unit series, but selected package excludes the cutting die. These are distinct from small stationery punches.",
+          "points": [
+            "Manufacturer capacity is a maximum, not a promise for a given material.",
+            "Compare included die against machine-only package before ordering.",
+            "Keep supplied guards in place, follow maker instructions, and keep hands clear of the cutting area. Do not modify the machine."
+          ],
+          "reference": {
+            "label": "Lassco CR-50B maker",
+            "url": "https://www.lasscowizer.com/cr-50b-corner-cutter/"
           }
         }
       ],
@@ -171070,6 +172090,158 @@
           "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Confirm the named cut profile, original manufacturer instructions and exact package before buying.",
           "us_identifier": "We R Makers 660258 3-Way Corner Punch Rounded Corners US",
           "uk_identifier": "We R Makers 660258 3-Way Corner Punch Rounded Corners UK"
+        },
+        {
+          "name": "Vaessen Creative 2137-094 3-in-1 rounder and hole punch",
+          "bestFor": "Rounded corners plus a separate small round tag hole",
+          "pros": [
+            "5 and 10mm rounded cut profiles; 4mm diameter hole",
+            "Manufacturer paper weight 120–180gsm",
+            "One tool with three cutting options"
+          ],
+          "cons": [
+            "Retailer lists a wider material range than maker; use maker 120–180gsm limit",
+            "Not a filing-hole punch; use only maker-listed paper projects"
+          ],
+          "verdict": "Rounded corners plus a separate small round tag hole. Retailer lists a wider material range than maker; use maker 120–180gsm limit.",
+          "source": "https://www.vaessen-creative.com/en/p/vaessen-creative-3-in-1-corner-punch-small-5-10mm-o4mm-2137-094",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Scrapbook.com exact vc-2137-094, currently orderable: https://www.scrapbook.com/store/vc-2137-094.html . Maker direct currently not available; independent current regional listing. Avoid retailer broader 90–250gsm and laminate claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vaessen Creative 2137-094 3-in-1 rounder and hole punch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Vaessen Creative 2137-117 small Vintage Tag corner punch",
+          "bestFor": "Bevelled gift-tag corners plus a separate string hole",
+          "pros": [
+            "Two bevelled cut sizes 5 and 15mm",
+            "4mm round hole",
+            "Manufacturer paper weight 120–180gsm"
+          ],
+          "cons": [
+            "Bevel geometry differs from a curved radius; compare intended tag shape",
+            "Not a tag-length cutter; do not assume other materials"
+          ],
+          "verdict": "Bevelled gift-tag corners plus a separate string hole. Bevel geometry differs from a curved radius; compare intended tag shape.",
+          "source": "https://www.vaessen-creative.com/en/p/vaessen-creative-3-in-1-corner-punch-vintage-tag-small-5-15mm-o4mm-2137-117",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Scrapbook.com exact vc-2137-117 UPC 8716052247967 active: https://www.scrapbook.com/store/vc-2137-117.html .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vaessen Creative 2137-117 small Vintage Tag corner punch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sun-Star Kadomaru PRO-NEO Black S4765079",
+          "bestFor": "Compact three-radius stationery punch with choice of entry positions",
+          "pros": [
+            "3, 5 and 8mm maker radii",
+            "Maker lists paper and laminate film",
+            "Body 76 × 48 × 103mm closed"
+          ],
+          "cons": [
+            "Confirm exact thickness limit on supplied package; no universal laminate suitability",
+            "Not the compact Kadomaru 3; avoid unsupported blade replacement or force claims"
+          ],
+          "verdict": "Compact three-radius stationery punch with choice of entry positions. Confirm exact thickness limit on supplied package; no universal laminate suitability.",
+          "source": "https://shop.sun-star-st.jp/c/stationery/stationery-punch/s47650",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact black JAN4901770598840 and model family s47650, official page https://www.sun-star-st.jp/items/220705130626/ . UK The Journal Shop exact S4765079 black active https://www.thejournalshop.com/products/sun-star-kadomaru-stationery-pro-neo-corner-cutter . US Yoseka exact black currently sold out, US offer held. Maker numerical film thickness not in text, omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sun-Star Kadomaru PRO-NEO Black S4765079 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Crafter’s Companion CC-CPT-ROUC 3-in-1 rounded corner punch",
+          "bestFor": "4, 7 and 10mm choices for documented paper or card weights",
+          "pros": [
+            "Three nominal curved corner sizes 4, 7 and 10mm",
+            "Maker specifies paper or card up to 250gsm",
+            "Compact rotating punch format"
+          ],
+          "cons": [
+            "Paper weight is not thickness; do not infer laminate or plastic compatibility",
+            "No other cutting geometry included"
+          ],
+          "verdict": "4, 7 and 10mm choices for documented paper or card weights. Paper weight is not thickness; do not infer laminate or plastic compatibility.",
+          "source": "https://www.crafterscompanion.co.uk/products/crafters-companion-3-in-1-rounded-corner-punch",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Cheshire Crafts exact CC-CPT-ROUC with basket control https://www.cheshirecrafts.co.uk/product-page/crafter-s-companion-3-in-1-rounded-corner-punch . Independent Craftywafty same model https://www.craftywafty.co.uk/products/3-in-1-rounded-corner-punch-by-crafters-companion . US independent supply insufficient; UK only.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Crafter’s Companion CC-CPT-ROUC 3-in-1 rounded corner punch UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Spellbinders T-071 3-in-1 notched corner punch",
+          "bestFor": "Three inward notch sizes, rather than outside corner rounds",
+          "pros": [
+            "0.25, 0.50 and 0.75in notches (maker 6.35, 12.7, 19.0mm)",
+            "One tool with built-in guides",
+            "Body approx 2.4375 × 3 × 1.375in"
+          ],
+          "cons": [
+            "Not a convex rounded-corner profile",
+            "Maker warns small parts and sharp edges; no numeric paper capacity stated"
+          ],
+          "verdict": "Three inward notch sizes, rather than outside corner rounds. Not a convex rounded-corner profile.",
+          "source": "https://spellbinderswholesale.com/products/3-in-1-notched-corner-punch",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Stamplistic exact SKU T-071 orderable in Ohio https://www.stamplistic.com/products/spellbinders-3-in-1-notched-corner-punch . Maker consumer UK stock uncertain, UK held. Independent US Doodlebug exact https://www.thedoodlebuginc.com/shop/PLANNERS-AND-JOURNALS/p/Spellbinders-3-In-1-Punch-Notched-Corner-x86721837.htm .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Spellbinders T-071 3-in-1 notched corner punch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Lassco Wizer CR-20 manual corner cutter with 1/4 inch die",
+          "bestFor": "Small desktop manual stack-rounding package with a named 1/4-inch radius unit",
+          "pros": [
+            "5 × 10.5in chassis",
+            "Maker maximum stock thickness 1/2in; actual material and die limits apply",
+            "Accepts Standard and Special maker cutting units"
+          ],
+          "cons": [
+            "One named 1/4in die in this retailer package; others separate",
+            "Do not assume Large-series units fit or every material reaches maximum capacity"
+          ],
+          "verdict": "Small desktop manual stack-rounding package with a named 1/4-inch radius unit. One named 1/4in die in this retailer package; others separate.",
+          "source": "https://www.lasscowizer.com/cr-20-corner-cutter/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US MyBinding exact 1/4in package https://www.mybinding.com/products/lassco-wizer-cornerounder-cr-20-corner-cutter-with-1-4-die . Maker states paper/plastic products but use exact instructions and compatible cutting unit; no other material claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lassco Wizer CR-20 manual corner cutter with 1/4 inch die US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Lassco Wizer CR-50B manual tabletop corner cutter",
+          "bestFor": "Larger tabletop with additional compatible maker cutting-unit series",
+          "pros": [
+            "9 × 18in table with wooden top",
+            "Accepts Standard, Special and Large maker cutting units",
+            "Maker includes right-angle push block"
+          ],
+          "cons": [
+            "Selected machine package excludes cutting die; budget separately for exact approved unit",
+            "Avoid blanket capacity claims; usable thickness depends on material and unit"
+          ],
+          "verdict": "Larger tabletop with additional compatible maker cutting-unit series. Selected machine package excludes cutting die; budget separately for exact approved unit.",
+          "source": "https://www.lasscowizer.com/cr-50b-corner-cutter/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US MyBinding CR-50B machine/die sold separately https://www.mybinding.com/products/lassco-wizer-cornerounder-cr-50b-heavy-duty-manual-tabletop-corner-rounder-die-sold-separately . US Update Ltd exact machine https://www.updateltd.com/lassco-wizer/manual-corner-rounders/lassco-cr-50b-manual-desktop-corner-rounder-cr50b .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lassco Wizer CR-50B manual tabletop corner cutter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Akiles Diamond-1 manual corner rounding machine",
+          "bestFor": "Manual desktop unit with 1/4-inch die and alignment guides included",
+          "pros": [
+            "Maker 0.4in maximum capacity; actual material limit varies",
+            "1/4in die, L guide, plastic pads and radius alignment guide included",
+            "Other maker dies include 1/8in, 3/8in, 45-degree straight and half-moon"
+          ],
+          "cons": [
+            "Additional shapes need correct separately sold die",
+            "Not the electric Diamond-5; no sheet-count or other material guarantee"
+          ],
+          "verdict": "Manual desktop unit with 1/4-inch die and alignment guides included. Additional shapes need correct separately sold die.",
+          "source": "https://akiles.com/catalog/paper-handling/corner-rounders/diamond-1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Update Ltd exact Diamond-1 with included 1/4in die https://www.updateltd.com/akiles-1/akiles-diamond-1-manual-desktop-corner-rounder-diamond-1 and US MyBinding exact https://www.mybinding.com/products/akiles-diamond-1-corner-rounding-machine-includes-die .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Akiles Diamond-1 manual corner rounding machine US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
