@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5141,
+    "productCount": 5156,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17,7 +17,7 @@
       "title": "Home Office Ergonomics: Practical Keyboard and Mouse Options for US & UK Buyers",
       "category": "Home Office Ergonomics",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 24 US/UK pointing devices by exact hand orientation, trackball and vertical body, size, scroll and button controls, receiver/OS support and documented compatible parts.",
+      "summary": "Compare 27 US/UK ergonomic keyboard and pointing-device records by physical layout, hand orientation, trackball/vertical controls, receiver and OS support, and exact parts.",
       "introduction": "Ergonomic accessories can change how your hands and arms are positioned at a desk, but no single shape suits everyone. Compare the layout, grip style, adjustment options and computer compatibility before choosing. These are research-led product summaries based on manufacturer documentation, not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -460,6 +460,60 @@
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "Razer Basilisk V3 RZ01-04000100-R3M1",
           "us_identifier": "Razer Basilisk V3 RZ01-0400 wired"
+        },
+        {
+          "name": "Logitech Wave Keys for Mac US 920-012402 / UK 920-012408",
+          "bestFor": "Mac legends and supported Bluetooth hosts",
+          "pros": [
+            "Maker Mac-specific key legends; Bluetooth macOS 11+, iPadOS 14+, iOS 14+ at release",
+            "Optional separately sold Bolt receiver; Options+ customization is separate"
+          ],
+          "cons": [
+            "Verify actual current desktop software requirement; no Options+ on iPad/iPhone",
+            "Generic hardware table also lists Windows 10/11+, not the same as Windows-specific legends"
+          ],
+          "verdict": "Choose this layout for Mac-labelled keys and documented compatible Bluetooth hardware, not because every operating system or shortcut is guaranteed.",
+          "source": "https://www.logitech.com/en-us/shop/p/wave-keys-mac.920-012402",
+          "sourceNote": "Exact UK https://secure.logitech.com/en-gb/shop/p/wave-keys-mac.920-012408; Logitech hardware specification https://support.logi.com/hc/en-us/articles/22755316989207-Specification-Wave-Keys-For-Mac; optional receiver support https://support.logi.com/hc/en-ca/articles/22755295110423-Getting-Started-Wave-Keys-For-Mac and current Options+ https://secure.logitech.com/en-us/software/logi-options-plus.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Logitech Wave Keys for Mac 920-012402 US",
+          "uk_identifier": "Logitech Wave Keys for Mac 920-012408 UK"
+        },
+        {
+          "name": "Kinesis Freestyle2 PC KB800PB-us / KB800PB-UK",
+          "bestFor": "Separate exact ANSI PC and UK ISO keyboard layouts",
+          "pros": [
+            "Manufacturer standard 9-inch split, wired USB-A; US ANSI and UK ISO regional options",
+            "Maker PC support Windows 7–11; standard keyboard driver"
+          ],
+          "cons": [
+            "US 20-inch version separately selected, do not assume exact UK variant",
+            "Linux multimedia/calculator keys or browser/remote-session shortcuts may not operate as intended"
+          ],
+          "verdict": "Compare PC-specific legends, split distance and actual desk geometry; choose exact layout and verify hotkeys for your operating system.",
+          "source": "https://kinesis-ergo.com/shop/freestyle2-for-pc-us/",
+          "sourceNote": "Exact UK keyboard https://kinesis-ergo.com/shop/freestyle2-for-pc-foreign/; maker quick start https://kinesis-ergo.com/freestyle2-usb-getting-started/. Do not assume all hotkeys on different OS.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Kinesis Freestyle2 KB800PB-us wired keyboard US",
+          "uk_identifier": "Kinesis Freestyle2 KB800PB-UK wired keyboard UK"
+        },
+        {
+          "name": "Kinesis Freestyle2 Mac KB800HMB-us",
+          "bestFor": "US wired Mac-specific split keyboard",
+          "pros": [
+            "Manufacturer standard 9-inch split, USB-A, Mac-specific hotkeys",
+            "Two-port USB 2.0 hub for low-power peripherals; maker lists OS X 10.4 or newer"
+          ],
+          "cons": [
+            "Legacy stated compatibility does not guarantee current software or future OS; F5–F7 update requirement noted by maker",
+            "Hub not for charging phones/tablets; Mac/PC hotkeys not interchangeable"
+          ],
+          "verdict": "If physical split sections and Mac legends matter, verify your actual current computer port and supported shortcuts; do not assume PC hotkeys behave identically.",
+          "source": "https://kinesis-ergo.com/shop/freestyle2-mac/",
+          "sourceNote": "Exact US SKU and manufacturer setup https://kinesis-ergo.com/freestyle2-usb-getting-started/; low-power USB hub only, no implied hub charging support.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Kinesis Freestyle2 Mac KB800HMB-us keyboard US",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -585,6 +639,19 @@
           "reference": {
             "label": "Razer exact UK Basilisk V3 product family",
             "url": "https://www.razer.com/gb-en/gaming-mice/razer-basilisk-v3"
+          }
+        },
+        {
+          "heading": "Operating system, physical legends and optional customization",
+          "body": "The Wave Keys for Mac is Mac-labelled and lists hardware Bluetooth support at release for macOS 11+, iPadOS 14+ and iOS 14+; its generic hardware table also lists Windows 10/11+, which does not change the legends. Logitech Options+ current desktop installer separately lists macOS 14+ and Windows 10+; verify current support and do not assume iPad/iPhone customization. Kinesis Freestyle2 PC lists standard driver and Windows 7–11, with distinct US ANSI/UK ISO models; Freestyle2 Mac names Mac hotkeys and its separately specified legacy OS support.",
+          "points": [
+            "Choose actual key layout and usage rather than treating keyboard typing and software customization as identical.",
+            "Standard 9-inch split differs from separately ordered 20-inch configuration; check actual model and desk width.",
+            "Linux, remote-session and Mac/PC cross-layout hotkeys may differ; no comfort, typing speed or medical claim."
+          ],
+          "reference": {
+            "label": "Logitech Wave Keys for Mac hardware specification",
+            "url": "https://support.logi.com/hc/en-us/articles/22755316989207-Specification-Wave-Keys-For-Mac"
           }
         }
       ],
@@ -2440,7 +2507,7 @@
       "title": "Best Webcams for Video Calls and Streaming: 4K and 1080p Options for US & UK",
       "category": "Webcams & Video Conferencing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 27 US/UK webcams, conference or overhead cameras and compatible mounting accessories by exact video mode, focus range, audio, USB, field and mount requirements.",
+      "summary": "Compare 28 US/UK webcams, conference or overhead cameras and compatible mounting accessories by exact video mode, focus range, audio, USB, platform/app and mount requirements.",
       "introduction": "Webcam choice depends on more than headline resolution. Check the maximum frame rate at the resolution you intend to use, the field of view, focus behaviour, connection type, privacy controls and software compatibility. The options below are research summaries based on manufacturer documentation, not hands-on tests. Use only for your own video calls or recordings with the knowledge and permission of participants, not monitoring other people or private areas.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -2933,6 +3000,24 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Logitech Brio 105 business webcam US 960-001579 / UK 960-001592",
+          "bestFor": "Documented USB-A webcam hardware and desktop app distinction",
+          "pros": [
+            "Manufacturer 1080p30 and integrated privacy shutter, attached USB-A connection",
+            "Maker hardware Windows 10+ and macOS 10.15+; optional Logi Tune Windows/macOS separately"
+          ],
+          "cons": [
+            "Check actual computer port, adapter and current OS/app support",
+            "No Windows Hello, microphone quality or video performance claim"
+          ],
+          "verdict": "If you use a Mac or Windows laptop, separate basic webcam hardware compatibility from optional management application and actual port; check the exact regional model.",
+          "source": "https://gaming.logitech.com/en-us/business/shop/p/brio-105-business-webcam.960-001579",
+          "sourceNote": "Exact UK https://www.logitech.com/en-gb/business/shop/p/brio-105-business-webcam.960-001592; official detailed hardware and platform specification https://hub.sync.logitech.com/brio105/post/specifications---brio-105-af1JH0K4GmTl3Dg. No supported feature beyond listed connected app/OS.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Logitech Brio 105 960-001579 webcam US",
+          "uk_identifier": "Logitech Brio 105 960-001592 webcam UK"
         }
       ],
       "buyingChecklist": [
@@ -2943,7 +3028,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Best Webcams for Video Calls & Streaming",
-      "seoDescription": "Compare seven US and UK 1080p and 4K webcams: privacy covers, 4K60 formats, field of view, USB connections and desk presentation controls.",
+      "seoDescription": "Compare US and UK webcams by video mode, privacy shutter, field of view, USB connector, Mac/Windows support and exact mount requirements.",
       "faqs": [
         {
           "question": "How do I choose a webcam in the UK?",
@@ -2954,7 +3039,7 @@
           "answer": "A dedicated webcam can offer more flexible positioning, a wider field of view or better controls, but a recent phone or laptop camera may already be sufficient. Compare your lighting, mounting needs, software workflow and audio setup before buying another device."
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -3068,6 +3153,19 @@
           "reference": {
             "label": "Owl official pairing documentation",
             "url": "https://support.owllabs.com/product/s/knowledge/how-many-devices-can-i-pair?language=en_US"
+          }
+        },
+        {
+          "heading": "Mac and Windows: separate hardware from optional desktop controls",
+          "body": "Logitech Brio 105 documents Windows 10+ and macOS 10.15+ hardware compatibility, 1080p30 and attached USB-A. The optional Tune app has its own desktop support requirements. On a Mac check USB-A availability or a suitable supported adapter and the current macOS version; on a Windows laptop check version, application access and physical port. A working USB camera is not evidence of Windows Hello biometric support.",
+          "points": [
+            "Choose camera mode and actual connector before optional framing or management features.",
+            "Check exact app version, permissions and compatible OS; basic hardware listing does not prove every conferencing app.",
+            "No claims about measured camera quality, background effects or authentication."
+          ],
+          "reference": {
+            "label": "Logitech Brio 105 official specifications",
+            "url": "https://hub.sync.logitech.com/brio105/post/specifications---brio-105-af1JH0K4GmTl3Dg"
           }
         }
       ]
@@ -14071,7 +14169,7 @@
       "editorialStatus": "Approved for publication",
       "seoTitle": "Travel Backpacks UK: Underseat 24–28L & 30–40L Carry-On",
       "seoDescription": "Compare UK travel backpacks from underseat bags to larger carry-ons. Check actual external dimensions, harness, laptop fit, packing and airline limits.",
-      "summary": "Compare 26 UK travel backpacks by actual outer size, exact laptop pocket, opening, weight and carry layout; verify current ticket allowance.",
+      "summary": "Compare 28 UK travel backpacks by actual outer dimensions, laptop sleeve, opening, weight, named closure features and current ticket allowance.",
       "introduction": "A travel backpack is not simply a larger daypack. Capacity, external dimensions, harness fit, access style and laptop protection all affect whether it works for a short trip or longer carry-on journey. Airline baggage rules are separate from a manufacturer's “carry-on” description and vary by carrier, fare and route. This guide compares published product specifications; it does not guarantee acceptance by any airline or claim hands-on comfort testing.",
       "buyingChecklist": [
         "Airline policy snapshot checked 31 December 2026: Ryanair free small personal bag 40 × 30 × 20 cm; overhead bag 55 × 40 × 20 cm only with Priority & 2 Cabin Bags.",
@@ -14548,6 +14646,40 @@
           "source": "https://www.cabinzero.com/products/classic-tech-backpack-28l?variant=57003870716291",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pacsafe EXP 28L black 60314100 travel backpack",
+          "bestFor": "28L travel-format pack with named zip hardware",
+          "pros": [
+            "50 × 28.5 × 19 cm / 19.7 × 11.2 × 7.5 in; 1.09 kg / 2.4 lb",
+            "Nominal 16-inch laptop sleeve, duffel grab handle, luggage slip and named lockable zip construction"
+          ],
+          "cons": [
+            "Measure actual device and fully packed bag",
+            "No theft prevention, airline acceptance or comfort guarantee"
+          ],
+          "verdict": "Compare EXP 28L layout and packed dimensions against the larger EXP35/45; verify actual device fit and airline allowance.",
+          "source": "https://pacsafe.co.uk/products/pacsafe-exp-28l-anti-theft-backpack",
+          "sourceNote": "Exact UK maker black SKU60314100 shown on current product page; physical zip features not a theft prevention test. US slate SKU is separate.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "uk_identifier": "Pacsafe EXP 28L black 60314100 UK"
+        },
+        {
+          "name": "Pacsafe GO 25L 35115528 Fresh Mint travel backpack",
+          "bestFor": "25L format, securable zips and luggage slip",
+          "pros": [
+            "46 × 31 × 14 cm, 0.72 kg",
+            "Nominal 16-inch laptop sleeve, luggage slip and maker named securable zips/clip"
+          ],
+          "cons": [
+            "Check actual laptop dimensions, selected color/SKU and packed bag exterior",
+            "No theft, waterproof, comfort or universal airline-fit claim"
+          ],
+          "verdict": "Compare the shallower GO 25L dimensions with EXP 28L and your packed equipment; choose based on layout and current ticket, not a security guarantee.",
+          "source": "https://pacsafe.co.uk/collections/backpacks/products/pacsafe-go-25l-anti-theft-backpack?variant=44286409736378",
+          "sourceNote": "Exact UK maker color/SKU; no independent security or water resistance claim.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "uk_identifier": "Pacsafe GO 25L 35115528 Fresh Mint UK"
         }
       ],
       "decisionSections": [
@@ -14701,9 +14833,22 @@
             "label": "CabinZero exact Classic Tech28",
             "url": "https://www.cabinzero.com/products/classic-tech-backpack-28l?variant=57003870716291"
           }
+        },
+        {
+          "heading": "Lockable zip features and actual smaller pack dimensions",
+          "body": "For a UK smaller travel pack, the black EXP 28L SKU60314100 is listed at 50 × 28.5 × 19 cm; fresh mint GO 25L SKU35115528 is listed at 46 × 31 × 14 cm. Both have maker-described zip or clip construction and a nominal 16-inch laptop sleeve. Compare with the actual current carrier and ticket dimensions rather than a cabin-size label; the 4 cm height difference and 5 cm difference in depth can matter depending on the bag orientation and loaded shape.",
+          "points": [
+            "Measure packed exterior in centimetres, including handles and bulging pockets; compare your current fare’s exact allowed dimensions.",
+            "Check laptop width, depth and thickness; manufacturer diagonal label alone is not a fit guarantee.",
+            "Treat named zip features as physical construction, not verified security."
+          ],
+          "reference": {
+            "label": "Pacsafe exact regional EXP 28L maker model",
+            "url": "https://pacsafe.co.uk/products/pacsafe-exp-28l-anti-theft-backpack"
+          }
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "faqs": [
         {
@@ -29177,10 +29322,10 @@
       "title": "Portable Monitors for Laptops, Travel and Consoles: UK & US Buying Guide",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK and US portable monitors by size, resolution, USB-C/HDMI, battery or wireless mode, stand and actual input timing.",
+      "summary": "Compare 21 UK and US portable monitor records by size, native panel resolution, exact video input, host power, battery, touch and actual input timing.",
       "seoTitle": "Portable Monitors UK & US: USB-C, HDMI, Touch and 17-inch",
       "seoDescription": "Compare US and UK portable monitors: 14–24 inch screens, USB-C and HDMI, battery, 4K, OLED, touch and actual host compatibility.",
       "introduction": "A portable monitor can give a travelling laptop a second screen without turning a hotel desk into a permanent workstation. Start by checking the laptop’s actual video output and available power, not just the shape of its sockets. Choose a compact display for a small table, a larger screen for spreadsheets or supported console play, and touch only if the host supports touch input. This is a research-based comparison of published manufacturer specifications, not hands-on tests.",
@@ -29319,6 +29464,19 @@
           "reference": {
             "label": "ASUS MB16QHG exact USA technology specifications",
             "url": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/asus-zenscreen-mb16qhg/techspec/"
+          }
+        },
+        {
+          "heading": "4K portable models differ by signal, panel and power",
+          "body": "The ASUS ProArt PA16USV lists native 3840 × 2160 60 Hz IPS and an explicit compatible 12G-SDI input, the ViewSonic VX1655-4K-OLED is distinct from IPS VX1655-4K, and espresso 17 Pro is a 17.3-inch 4K60 model with software-dependent touch. Native panel resolution is not a claim that every input supports the same timing or that a source USB-C port provides both power and display.",
+          "points": [
+            "Check input resolution/refresh and signal protocol in the exact manual.",
+            "Do not equate 7.5W USB-C PD with laptop charging or assume a host supplies sufficient power.",
+            "Choose actual panel size/finish and software compatibility without a measured image or latency claim."
+          ],
+          "reference": {
+            "label": "ASUS exact PA16USV UK specifications",
+            "url": "https://www.asus.com/uk/displays-desktops/monitors/proart/proart-display-pa16usv/techspec/"
           }
         }
       ],
@@ -29646,6 +29804,60 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.viewsonic.com/global/products/sheet/VG1656N.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "ASUS ProArt PA16USV portable 4K monitor",
+          "bestFor": "Specialized 4K monitor with documented SDI input",
+          "pros": [
+            "15.6-inch IPS native 3840 × 2160 at 60 Hz; HDMI 2.0 and USB-C DP Alt Mode",
+            "12G-SDI input documented up to 4K60 with compatible source, 7.5W USB-C PD and separate power adapter"
+          ],
+          "cons": [
+            "7.5W PD does not imply adequate laptop charging",
+            "Check exact supported video timing, signal format and separate power; no touch claim"
+          ],
+          "verdict": "Choose this model if the exact SDI, HDMI or USB-C source and separate power requirements suit the intended workflow.",
+          "source": "https://www.asus.com/uk/displays-desktops/monitors/proart/proart-display-pa16usv/techspec/",
+          "sourceNote": "Exact US https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-pa16usv/; regional manufacturer specification. Do not infer all inputs and signal formats or charging capability.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "ASUS ProArt PA16USV portable monitor US",
+          "uk_identifier": "ASUS ProArt PA16USV portable monitor UK"
+        },
+        {
+          "name": "ViewSonic VX1655-4K-OLED portable monitor (US only)",
+          "bestFor": "US 15.6-inch UHD OLED, distinct from IPS variant",
+          "pros": [
+            "Native 3840 × 2160 OLED at 60 Hz; two USB-C DP Alt Mode connections",
+            "Maker conditional 60W PD and mini-HDMI input"
+          ],
+          "cons": [
+            "Power delivery depends on compatible source/supply, requested mode and host",
+            "Do not assume all inputs share timing; check exact manual; no comparative image/latency guarantee"
+          ],
+          "verdict": "Distinguish OLED suffix from the existing IPS VX1655-4K; compare actual host timing and compatible supply before buying.",
+          "source": "https://www.viewsonic.com/us/products/monitors/portable-monitors/vx1655-4k-oled-15-6-uhd-oled-portable-monitor-with-60w-usb-c-and-mini-hdmi.html",
+          "sourceNote": "Exact US model only; named OLED suffix and regional maker technical details.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "ViewSonic VX1655-4K-OLED portable monitor US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "espresso 17 Pro portable monitor",
+          "bestFor": "17.3-inch 4K60 touch display with supported host",
+          "pros": [
+            "Manufacturer lists 17.3-inch 4K60 and USB-C DisplayPort Alt Mode/Thunderbolt compatibility",
+            "Touch depends on supported host/software and power requirements"
+          ],
+          "cons": [
+            "Do not assume every USB-C port outputs display or powers the monitor",
+            "No independently tested panel or touch performance; check exact host and software"
+          ],
+          "verdict": "Compare the larger 17 Pro panel if your host supports display transport and the software required for touch; verify exact power and stand configuration.",
+          "source": "https://uk.espres.so/products/espresso-pro?size=17",
+          "sourceNote": "Exact 17-inch regional selector, US https://us.espres.so/products/espresso-pro?size=17. Manufacturer store evidence, no seller or listing verification.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "espresso 17 Pro 4K monitor US",
+          "uk_identifier": "espresso 17 Pro 4K monitor UK"
         }
       ],
       "faqs": [
@@ -36082,10 +36294,10 @@
       "title": "Travel Backpacks US: Carry-On, Personal Item and Laptop Compartments",
       "category": "Travel Gear",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 25 US travel backpacks by actual packed dimensions, laptop sleeve, weight, clamshell/stowable straps and current allowance.",
+      "summary": "Compare 28 US travel backpacks by actual outer dimensions, laptop sleeve, opening, weight, named closure features and current ticket allowance.",
       "seoTitle": "Travel Backpacks US: Personal Item, Carry-On and Laptop Fit",
       "seoDescription": "Compare Osprey, Cotopaxi, Aer, Thule and Tortuga travel packs by exterior size, capacity, clamshell opening, expansion and laptop fit.",
       "introduction": "Choose a travel backpack by the size you may actually carry on the aircraft, the load you can comfortably carry, and how often you need to open it in transit. A 35 L label does not automatically indicate airline compliance. A bag with a shorter torso fit or more structured laptop compartment can be useful even if its volume is smaller. This is a documented model comparison, not personal travel, durability or comfort testing.",
@@ -36237,6 +36449,19 @@
           "reference": {
             "label": "TOM BIHN Synik22 model",
             "url": "https://www.tombihn.com/products/synik-22?variant=42949883691197"
+          }
+        },
+        {
+          "heading": "Smaller 25L versus 28L pack and named zipper closures",
+          "body": "In the US, Pacsafe EXP 28L slate 60314144 lists 19.7 × 11.2 × 7.5 inches (2.4 lb) and a grab-handle layout; GO 25L jet black 35115130 is 18.1 × 12.2 × 5.5 inches (1.6 lb) with a luggage slip. Both have nominal 16-inch laptop sleeves and named zipper/clip features. Select on measured packed shape and the actual ticket’s personal-item or overhead rules, not a security guarantee.",
+          "points": [
+            "Compare depth with your packed clothing and any protruding items, not the capacity label.",
+            "Match your airline/fare and actual device measurements; no universal underseat claim.",
+            "Named closure construction does not establish theft prevention or comparative durability."
+          ],
+          "reference": {
+            "label": "Pacsafe exact regional EXP 28L maker model",
+            "url": "https://pacsafe.com/products/pacsafe-exp-28l-anti-theft-backpack?variant=46444446154883"
           }
         }
       ],
@@ -36682,6 +36907,40 @@
           "source": "https://www.osprey.com/sojourn-portertm-46l-travel-pack",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Pacsafe EXP 28L slate 60314144 travel backpack",
+          "bestFor": "28L travel-format pack with named zip hardware",
+          "pros": [
+            "50 × 28.5 × 19 cm / 19.7 × 11.2 × 7.5 in; 1.09 kg / 2.4 lb",
+            "Nominal 16-inch laptop sleeve, duffel grab handle, luggage slip and named lockable zip construction"
+          ],
+          "cons": [
+            "Measure actual device and fully packed bag",
+            "No theft prevention, airline acceptance or comfort guarantee"
+          ],
+          "verdict": "Compare EXP 28L layout and packed dimensions against the larger EXP35/45; verify actual device fit and airline allowance.",
+          "source": "https://pacsafe.com/products/pacsafe-exp-28l-anti-theft-backpack?variant=46444446154883",
+          "sourceNote": "Exact US maker slate SKU60314144; physical zip features not a theft prevention test.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Pacsafe EXP 28L slate 60314144 US"
+        },
+        {
+          "name": "Pacsafe GO 25L 35115130 Jet Black travel backpack",
+          "bestFor": "25L format, securable zips and luggage slip",
+          "pros": [
+            "18.1 × 12.2 × 5.5 in, 1.6 lb",
+            "Nominal 16-inch laptop sleeve, luggage slip and maker named securable zips/clip"
+          ],
+          "cons": [
+            "Check actual laptop dimensions, selected color/SKU and packed bag exterior",
+            "No theft, waterproof, comfort or universal airline-fit claim"
+          ],
+          "verdict": "Compare the shallower GO 25L dimensions with EXP 28L and your packed equipment; choose based on layout and current ticket, not a security guarantee.",
+          "source": "https://pacsafe.com/products/pacsafe-go-25l-anti-theft-backpack?variant=51648081822060",
+          "sourceNote": "Exact US maker color/SKU; no independent security or water resistance claim.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Pacsafe GO 25L 35115130 Jet Black US"
         }
       ],
       "faqs": [
@@ -38965,12 +39224,12 @@
       "title": "Game Controllers US & UK: PC, Xbox, PS5 and Switch 2",
       "category": "Gaming Peripherals",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six controller models by actual platform support, connection, power, stick sensor and buttons. Distinguish Switch 2 and Windows variants.",
+      "summary": "Compare seven US/UK controllers and one exact replacement stick module by supported platform, connection, power, sensor design and compatible modular parts.",
       "seoTitle": "Game Controllers US & UK: PC, Xbox, PS5, Switch 2 and Hall Effect",
-      "seoDescription": "Compare six controllers for PC and console gaming. Check Bluetooth vs dongle, wired connection, Hall effect or TMR sensors, charging and platform features.",
+      "seoDescription": "Compare US/UK controllers by platform, Bluetooth/dongle/wired, Hall/TMR, replaceable sticks, charging and exact game/console support.",
       "introduction": "Console software compatibility is the first purchase decision for a game controller. A familiar button layout or a Bluetooth radio does not make a controller compatible with every console. This guide compares manufacturer-documented exact variants, including separate 8BitDo Wireless and Bluetooth models with different platform support. No stick-wear, latency, grip comfort or reliability tests are claimed.",
       "buyingChecklist": [
         "Choose your exact console generation or PC/mobile platform, then check supported connection modes and games.",
@@ -39045,6 +39304,19 @@
           "reference": {
             "label": "Sony supported DualSense devices",
             "url": "https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+          }
+        },
+        {
+          "heading": "Replaceable modules are not drift-proof claims",
+          "body": "Sony documents the DualSense Edge CFI-ZCP1 and its separately sold CFI-ZSM1 stick module. Compare this exact supported replacement relationship before buying; it is not an accessory for the ordinary DualSense model. Magnetic sensor types, swappable caps and modular sticks solve different purchase choices and do not prove longevity or remove all potential drift causes.",
+          "points": [
+            "Check exact controller and compatible accessory; a module is not a second controller.",
+            "Use the manufacturer manual and warranty/service guidance; no DIY electronics or performance result claim.",
+            "Check actual supported game/platform functions and current availability independently."
+          ],
+          "reference": {
+            "label": "Sony CFI-ZSM1 exact Edge replacement accessory",
+            "url": "https://www.playstation.com/en-gb/accessories/stick-module-for-dualsense-edge-wireless-controller/"
           }
         }
       ],
@@ -39156,6 +39428,42 @@
           "source": "https://gamesir.com/products/gamesir-g7-he-xbox-controller/buy",
           "sourceNote": "Official product and manual https://gamesir.com/support/manuals/gamesir-g7-he-xbox-controller list Xbox One/Series and Windows; regional availability not independently verified.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check current price, seller, model suffix, condition, compatible connections and regional warranty. No stock or independent performance guarantee."
+        },
+        {
+          "name": "Sony DualSense Edge CFI-ZCP1 wireless controller",
+          "bestFor": "PS5 controller with separately replaceable stick modules",
+          "pros": [
+            "Exact maker Edge model supports a named separately sold stick module",
+            "Maker documents adjustable controls and swappable stick caps; distinct from ordinary DualSense"
+          ],
+          "cons": [
+            "Check exact controller features, supported platform and game rules",
+            "No measured stick wear, latency or drift-free guarantee"
+          ],
+          "verdict": "Consider Edge only if its exact supported functions and documented module replacement option matter; do not assume ordinary DualSense accepts the module.",
+          "source": "https://direct.playstation.com/en-us/buy-accessories/dualsense-edge-wireless-controller",
+          "sourceNote": "UK exact CFI-ZCP1 manufacturer instruction manual https://www.playstation.com/content/dam/global_pdc/en-gb/corporate/support/manuals/accessories/ps5-accessories/dualsense-wireless-controller-edge/CFI-ZCP1_PS5_Wireless_Controller_Instruction_Manual%24en-gb.pdf#page=14; compatible module https://www.playstation.com/en-gb/accessories/stick-module-for-dualsense-edge-wireless-controller/.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Sony DualSense Edge CFI-ZCP1 wireless controller US",
+          "uk_identifier": "Sony DualSense Edge CFI-ZCP1 wireless controller UK"
+        },
+        {
+          "name": "Sony DualSense Edge CFI-ZSM1 replacement stick module",
+          "bestFor": "Exact compatible separately sold Edge stick module",
+          "pros": [
+            "One module with standard cap, maker names DualSense Edge compatibility",
+            "Exact CFI-ZSM1 accessory separate from the controller"
+          ],
+          "cons": [
+            "Not compatible with ordinary DualSense; verify exact controller",
+            "Not a remedy for every symptom; no drift-prevention/repair-success promise"
+          ],
+          "verdict": "Select only for the documented DualSense Edge CFI-ZCP series, and follow the maker’s exact replacement guidance or service terms.",
+          "source": "https://www.playstation.com/en-gb/accessories/stick-module-for-dualsense-edge-wireless-controller/",
+          "sourceNote": "Exact UK maker accessory; US https://direct.playstation.com/en-us/buy-accessories/stick-module-for-dualsense-edge-wireless-controller; controller instruction manual https://www.playstation.com/content/dam/global_pdc/en-gb/corporate/support/manuals/accessories/ps5-accessories/dualsense-wireless-controller-edge/CFI-ZCP1_PS5_Wireless_Controller_Instruction_Manual%24en-gb.pdf#page=14.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Sony CFI-ZSM1 DualSense Edge stick module US",
+          "uk_identifier": "Sony CFI-ZSM1 DualSense Edge stick module UK"
         }
       ],
       "faqs": [
@@ -113501,10 +113809,10 @@
       "title": "Travel Organisers US & UK: Tech Pouches, Hanging Toiletry Bags and Passport Wallets",
       "category": "Travel & Luggage",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare compact and larger electronics organisers, hanging wash bags and document wallets by capacity, access, packed fit and travel screening requirements.",
+      "summary": "Compare nine US/UK electronics, hanging wash and document organisers by dimensions, capacity, actual access and packed fit; check travel screening separately.",
       "seoTitle": "Best Travel Organisers US & UK: Tech, Toiletries and Documents",
       "seoDescription": "Compare Thule PowerShuttle sizes, hanging Osprey and Thule toiletry organisers and Pacsafe travel wallets; practical carry-on security and liquids rules.",
       "introduction": "Packing cubes group clothes. For small items that need quick access, a tech pouch, hanging toiletry kit and a separate document wallet solve different problems. The most useful organiser is the smallest one that actually holds your equipment and fits inside your fully packed carry-on. Product descriptions here are manufacturer specifications rather than independent durability, security or waterproof tests.",
@@ -113563,6 +113871,19 @@
           "reference": {
             "label": "UK hand luggage restrictions overview",
             "url": "https://www.gov.uk/hand-luggage-restrictions"
+          }
+        },
+        {
+          "heading": "Roll-open wash kit versus a slim cable pouch",
+          "body": "The Osprey Ultralight Roll S23 is a named 1 L hanging roll format, while the US Eagle Creek E-Tools Mini is a slim accessory pouch listed at 7.5 × 4.5 × 1 inch. Measure the loaded pouch, actual cable bend/plug size and bag clearance rather than relying on volume alone.",
+          "points": [
+            "Check airport liquids screening separately from roll or zip organization.",
+            "Keep bulky chargers separate if depth is insufficient; no device-specific fit claim.",
+            "No waterproof, security, weight capacity or durability promise."
+          ],
+          "reference": {
+            "label": "Osprey exact UK roll organiser",
+            "url": "https://www.osprey.com/gb/osprey-ul-roll-organiser-s23?colour=Waterfront+Blue&size=One+Size"
           }
         }
       ],
@@ -113692,6 +114013,42 @@
           "source": "https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet",
           "sourceNote": "Regional manufacturer exact model: https://pacsafe.co.uk/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet; https://pacsafe.com/products/pacsafe-rfidsafe-rfid-blocking-travel-wallet. No independent water, RFID or durability test claims.",
           "availabilityNote": "Exact Amazon market model search only, not confirmed direct listing, price or stock. Verify exact size and seller."
+        },
+        {
+          "name": "Osprey Ultralight Roll Organiser S23 1L",
+          "bestFor": "Hanging roll layout and small item pockets",
+          "pros": [
+            "Maker 1 L capacity with hanging roll and pockets; overall dimensions 11 × 23 × 7 cm (US 2.76 × 9.06 × 4.33 in, order differs)",
+            "Distinct rolling format from Ultralight Zip Organiser"
+          ],
+          "cons": [
+            "Measure loaded contents; no universal pocket fit",
+            "Check liquid-screening rules separately; no waterproof claim"
+          ],
+          "verdict": "Choose roll-style hanging access rather than zip-only packing if the actual items fit the compartments.",
+          "source": "https://www.osprey.com/gb/osprey-ul-roll-organiser-s23?colour=Waterfront+Blue&size=One+Size",
+          "sourceNote": "Exact UK and US https://www.osprey.com/ultralight-roll-organizer-ulrollorgs23-550?color=Black&size=O%2FS model; measurement orientation differs, overall dimensions stated without assumed axis.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Osprey Ultralight Roll Organizer S23 1L US",
+          "uk_identifier": "Osprey Ultralight Roll Organiser S23 1L UK"
+        },
+        {
+          "name": "Eagle Creek Pack-It E-Tools Organizer Mini",
+          "bestFor": "Compact US cable/accessory organiser",
+          "pros": [
+            "Maker 7.5 × 4.5 × 1 in, 2.7 oz; inner organisation and top handle",
+            "Designed for small electronic tools/cables rather than large adapters"
+          ],
+          "cons": [
+            "Measure loaded cables, plugs and actual depth",
+            "Do not infer UK model dimensions or charger compatibility"
+          ],
+          "verdict": "Choose only if actual cables and small accessories fit the stated organizer dimensions; compare larger pouches for bulky adapters.",
+          "source": "https://eaglecreek.com/products/pack-it-e-tools-organizer-mini?_pos=1&_psq=e-tool&_ss=e&_v=1.0",
+          "sourceNote": "Exact US maker model only; do not transpose EU/UK product dimensions.",
+          "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
+          "us_identifier": "Eagle Creek Pack-It E-Tools Organizer Mini US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
