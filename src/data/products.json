@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7586,
+    "productCount": 7633,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -46536,9 +46536,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six wired and wireless headsets and two exact PULSE Elite owner adapter revisions by supported platform, connection, microphone design and regional model.",
+      "summary": "Compare 14 wired and wireless headset models and two exact PULSE Elite owner adapter revisions by supported platform, connection, microphone design and regional model.",
       "seoTitle": "Gaming Headsets US & UK: Wired, Wireless, PS5 and Xbox",
-      "seoDescription": "Compare six gaming headsets and two model-specific PlayStation Link adapters. Check supported platform, connector type and regional model before buying.",
+      "seoDescription": "Compare gaming headset models and PULSE Elite adapters in the US and UK by verified platform variant, USB or analogue connection, wireless mode and microphone format.",
       "introduction": "A headset for a console needs more than good-sounding marketing. Audio output, microphone input, chat controls and wireless pairing depend on platform and exact model. A 3.5 mm analog headset may be simpler for switching devices, while a dedicated radio or dongle can provide a different connection experience. Our picks compare published features and manufacturer compatibility documentation rather than hands-on comfort, microphone samples or latency tests. No model is presented as universally compatible.",
       "buyingChecklist": [
         "Start with your platform and check exact game audio and voice-chat support for its connection type.",
@@ -46613,6 +46613,32 @@
           "reference": {
             "label": "Sony PlayStation Link CFI-ZWA3 connector guide",
             "url": "https://www.playstation.com/en-us/support/hardware/swap-ps-link-adapter/"
+          }
+        },
+        {
+          "heading": "US headset formats: USB wireless, USB wired or 3.5mm",
+          "body": "HyperX Cloud III S A59Z0AA has a removable boom and integrated microphone; Nova 5X 61676 has a retractable microphone and Xbox-specific USB receiver mode. Kraken V4 X is a wired USB-C/A model, while Recon 70 PC TBS-5001-05 connects over 3.5mm and includes a PC splitter.",
+          "points": [
+            "Xbox wireless compatibility is model-specific, unlike an analogue controller headset port.",
+            "Do not infer wired audio from a USB charging cable.",
+            "Check microphone and game-specific chat support separately, including host socket and software."
+          ],
+          "reference": {
+            "label": "SteelSeries manufacturer 5X guide",
+            "url": "https://media.steelseriescdn.com/filer_public/4b/82/4b820d64-909c-4583-8667-105d5096e394/arctis_nova_5_x_wl_pig_mp_approval_04.pdf#page=4"
+          }
+        },
+        {
+          "heading": "UK wireless models differ by console support and wired fallback",
+          "body": "Stealth 600 Gen 3 Xbox TBS-2102-05 includes the designated transmitter for Xbox and a USB mode. Corsair HS80 MAX CA-9011295-EU is not the MAX XB version and has charging-only USB. Logitech G522 adds wired USB audio, whereas Barracuda X 2022 offers a combined 3.5mm analogue cable as its wired option.",
+          "points": [
+            "Verify exact model and cable type, not merely similar branding or colour.",
+            "A 3.5mm port does not guarantee microphone support on every console.",
+            "Wireless switching does not imply simultaneous mixing, and no response-time or sound-quality claims are made."
+          ],
+          "reference": {
+            "label": "Logitech maker wired USB priority support",
+            "url": "https://support.logi.com/hc/en-gb/articles/31260837000087-Audio-is-interrupted-when-I-plug-my-G522-LIGHTSPEED-headset-into-my-PC-or-console-via-USB-cable"
           }
         }
       ],
@@ -46760,6 +46786,150 @@
           "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed listing, seller, stock or price. Confirm the actual regional package, exact code and listed host; use maker or exact local specialist if Amazon does not match.",
           "us_identifier": "Sony CFI-ZWA3 PULSE Elite interchangeable USB Link adapter US",
           "marketOnly": "us"
+        },
+        {
+          "name": "HyperX Cloud III S Wireless A59Z0AA gaming headset",
+          "bestFor": "USB wireless or Bluetooth with removable boom and integrated microphone",
+          "pros": [
+            "HP maker lists 2.4GHz USB wireless and Bluetooth; supplied USB-C dongle and USB-A adapter.",
+            "Detachable boom and built-in mic; maker lists PC, Mac, PS5, PS4, Switch and mobile."
+          ],
+          "cons": [
+            "Not the existing Cloud III wired; no Xbox wireless support specified.",
+            "Instant Pair is only for select OMEN laptops; NGENUITY software Windows 10+ per maker."
+          ],
+          "verdict": "USB wireless or Bluetooth with removable boom and integrated microphone. Not the existing Cloud III wired; no Xbox wireless support specified.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-iii-s-wireless-gaming-headset-%28black-red%29",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact A59Z0AA in stock; maker HP exact SKU. No wired USB audio inferred from charging cable or retailer I/O. Seller: https://www.bhphotovideo.com/c/product/1920058-REG/hyperx_a59z0aa_cloud_iii_s_wireless.html/overview",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "HyperX Cloud III S Wireless A59Z0AA gaming headset US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "SteelSeries Arctis Nova 5X Wireless 61676 gaming headset",
+          "bestFor": "Xbox-compatible USB-C wireless transmitter and switchable Bluetooth",
+          "pros": [
+            "Maker 5X guide names USB-C wireless dongle, USB-A adapter and Xbox/USB transmitter modes.",
+            "Retractable microphone; Quick Switch between 2.4GHz and Bluetooth."
+          ],
+          "cons": [
+            "Only 5X is Xbox-compatible within Nova 5 family; not 5/5P.",
+            "Switch between streams rather than claim simultaneous playback or full chat features across platforms."
+          ],
+          "verdict": "Xbox-compatible USB-C wireless transmitter and switchable Bluetooth. Only 5X is Xbox-compatible within Nova 5 family; not 5/5P.",
+          "source": "https://media.steelseriescdn.com/filer_public/4b/82/4b820d64-909c-4583-8667-105d5096e394/arctis_nova_5_x_wl_pig_mp_approval_04.pdf#page=4",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Best Buy model61676 active cart; maker support https://support.steelseries.com/hc/en-us/articles/40037102319629-Nova-5-Connection-Issues-Troubleshooting confirms 5X-only Xbox. Seller: https://www.bestbuy.com/product/steelseries-arctis-nova-5x-2-4ghz-wireless-over-the-ear-gaming-headset-for-xbox-xs-xbox-one-ps5-ps4-pc-and-switch-switch-2-black/6576919",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "SteelSeries Arctis Nova 5X Wireless 61676 gaming headset US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Razer Kraken V4 X RZ04-05180100-R3U1 wired USB gaming headset",
+          "bestFor": "Wired digital USB-C or USB-A headset with retractable mic",
+          "pros": [
+            "Maker convertible USB-C/A cable, no wireless receiver.",
+            "Retractable cardioid microphone and listed PC, Mac, PlayStation, Switch, Steam Deck and compatible mobile USB hosts."
+          ],
+          "cons": [
+            "Not Kraken V4 or V4 Pro wireless sibling.",
+            "No 3.5mm analogue or Xbox support inferred; additional software features host-dependent."
+          ],
+          "verdict": "Wired digital USB-C or USB-A headset with retractable mic. Not Kraken V4 or V4 Pro wireless sibling.",
+          "source": "https://www.razer.com/gaming-headsets/razer-kraken-v4-x/RZ04-05180100-R3U1",
+          "sourceNote": "Exact US maker direct https://www.razer.com/gaming-headsets/razer-kraken-v4-x/RZ04-05180100-R3U1 current verified order and exact technical https://www.razer.com/gaming-headsets/razer-kraken-v4-x?page=tech-specs ; Best Buy sampled store unavailable, not relied on. No future stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Razer Kraken V4 X RZ04-05180100-R3U1 wired USB gaming headset US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Turtle Beach Recon 70 TBS-5001-05 PC wired headset package",
+          "bestFor": "Analogue 3.5mm PC-oriented kit with included splitter and flip mic",
+          "pros": [
+            "PC pack has nominal 2m 3.5mm connection cable and PC splitter.",
+            "Fixed flip-to-mute microphone; maker lists compatible Xbox, PlayStation, PC and mobile 3.5mm hosts."
+          ],
+          "cons": [
+            "Other Recon 70 SKUs may omit splitter or have shorter cable; do not substitute.",
+            "Host must accept headset audio and microphone on its socket; no universal chat support."
+          ],
+          "verdict": "Analogue 3.5mm PC-oriented kit with included splitter and flip mic. Other Recon 70 SKUs may omit splitter or have shorter cable; do not substitute.",
+          "source": "https://uk.turtlebeach.com/products/recon-70-headset?Color=Black&Platform=PC",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker PC-specific package and US Best Buy TBS-5001-05 active cart, matching contents; UK maker page describes model design only, seller US. Seller: https://www.bestbuy.com/product/turtle-beach-recon-70-multiplatform-gaming-headset-for-pc-ps5-ps4-xbox-series-xs-xbox-one-mobile-black/6579303",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Turtle Beach Recon 70 TBS-5001-05 PC wired headset package US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Turtle Beach Stealth 600 Gen 3 Xbox TBS-2102-05 wireless headset",
+          "bestFor": "Xbox-version USB-A wireless transmitter with alternate USB mode and Bluetooth",
+          "pros": [
+            "Maker quick guide lists USB-A transmitter, Xbox/USB mode selection and switchable Bluetooth.",
+            "Flip-to-mute microphone and supplied USB-A to USB-C charge cable."
+          ],
+          "cons": [
+            "Exact Xbox edition, not PlayStation/PC sibling; no direct Xbox Bluetooth connection.",
+            "QuickSwitch is not simultaneous mixing; advanced features vary by connection mode."
+          ],
+          "verdict": "Xbox-version USB-A wireless transmitter with alternate USB mode and Bluetooth. Exact Xbox edition, not PlayStation/PC sibling; no direct Xbox Bluetooth connection.",
+          "source": "https://cdn.turtlebeach.com/device/qig/stealth-600-gen-3/stealth-600-gen-3_328-2513-v1.pdf#page=1",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Currys Business TBS-2102-05 current stock and retail https://www.currys.co.uk/products/turtle-beach-stealth-600-gen-3-xbox-wireless-gaming-headset-black-10295298.html; maker UK range https://uk.turtlebeach.com/products/stealth-600-headset. Seller: https://business.currys.co.uk/catalogue/tv-entertainment/gaming/gaming-accessories/turtle-beach-stealth-600-gen-3-xbox-wireless-gaming-headset-black/N719008W",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Turtle Beach Stealth 600 Gen 3 Xbox TBS-2102-05 wireless headset UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Corsair HS80 MAX Wireless CA-9011295-EU gaming headset",
+          "bestFor": "USB wireless receiver or Bluetooth with fixed flip-up microphone",
+          "pros": [
+            "Maker lists 2.4GHz USB wireless receiver and Bluetooth mode.",
+            "Fixed omnidirectional microphone, USB charging cable; PC/Mac and PlayStation USB wireless listed."
+          ],
+          "cons": [
+            "Not the HS80 MAX XB version; no Xbox support for this SKU.",
+            "USB cable is charging only for this model; no simultaneous Bluetooth mixing claim."
+          ],
+          "verdict": "USB wireless receiver or Bluetooth with fixed flip-up microphone. Not the HS80 MAX XB version; no Xbox support for this SKU.",
+          "source": "https://www.corsair.com/uk/en/p/gaming-headsets/ca-9011295-eu/hs80-max-wireless-gaming-headset-steel-gray-eu-ca-9011295-eu",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker UK direct exact SKU in stock indexed 3 days ago; regional manufacturer offer. Maker FAQ https://help.corsair.com/hc/en-us/articles/19508600234637-HS80-HS80-MAX-Headset-FAQ. Seller: https://www.corsair.com/uk/en/p/gaming-headsets/ca-9011295-eu/hs80-max-wireless-gaming-headset-steel-gray-eu-ca-9011295-eu Exact non-XB USB charge-only matrix https://help.corsair.com/hc/en-us/articles/360025622891-Headset-Compatibility-and-Console-Support.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Corsair HS80 MAX Wireless CA-9011295-EU gaming headset UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Logitech G522 LIGHTSPEED 981-001544 wireless and wired USB gaming headset",
+          "bestFor": "Three connection formats including actual wired USB audio",
+          "pros": [
+            "Maker lists LIGHTSPEED receiver, Bluetooth and USB wired audio.",
+            "Boom microphone; documented Windows/macOS USB and PS5 support."
+          ],
+          "cons": [
+            "USB wired audio is distinct from a charge-only connection; no Xbox support inferred.",
+            "Maker support says wired USB takes priority when connected; no simultaneous stream or microphone outcome."
+          ],
+          "verdict": "Three connection formats including actual wired USB audio. USB wired audio is distinct from a charge-only connection; no Xbox support inferred.",
+          "source": "https://www.logitechg.com/en-gb/shop/p/g522-lightspeed.981-001544",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker UK direct exact 981-001544 stock; local Currys exact MPN delivery listing; maker https://support.logi.com/hc/en-gb/articles/31260837000087-Audio-is-interrupted-when-I-plug-my-G522-LIGHTSPEED-headset-into-my-PC-or-console-via-USB-cable and specification https://support.logi.com/hc/en-in/articles/29802886723095-Specification-G522-Lightspeed-Gaming-Headset. Seller: https://business.currys.co.uk/catalogue/tv-entertainment/headphones/logitech-g522-lightspeed-wireless-gaming-headset-black/N559630W",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Logitech G522 LIGHTSPEED 981-001544 wireless and wired USB gaming headset UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Razer Barracuda X 2022 RZ04-04430100-R3M1 gaming headset",
+          "bestFor": "Wireless USB-C receiver or Bluetooth plus detachable 3.5mm analogue cable",
+          "pros": [
+            "Maker 2022 guide lists USB-C wireless dongle, Bluetooth, combined 3.5mm audio/mic cable and removable cardioid boom.",
+            "USB-A extender and USB charge cable; exact SKU distinct from 2021 model."
+          ],
+          "cons": [
+            "Xbox analogue audio requires a suitable headset port; do not infer Xbox mic functionality or Xbox wireless.",
+            "Check mobile USB audio support; Bluetooth source switching is not simultaneous mixing."
+          ],
+          "verdict": "Wireless USB-C receiver or Bluetooth plus detachable 3.5mm analogue cable. Xbox analogue audio requires a suitable headset port; do not infer Xbox mic functionality or Xbox wireless.",
+          "source": "https://www.razer.com/gb-en/gaming-headsets/razer-barracuda-x/RZ04-04430100-R3M1",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Scan MPN current in stock, maker manual https://dl.razerzone.com/master-guides/BarracudaX2022/RazerBarracudaX2022-en.pdf#page=5; maker support forum reports Xbox microphone unsupported, excluded claim. Seller: https://www.scan.co.uk/products/razer-barracuda-x-headset-black-71-surround-sound-40mm-drivers-usb-35mm-24ghz-pc-console-switch-mobi",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Razer Barracuda X 2022 RZ04-04430100-R3M1 gaming headset UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -139887,12 +140057,12 @@
       "title": "Precision Screwdriver Sets US & UK: Electronics Tips, Reach and Kit Size",
       "category": "Hand Tools",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight precision screwdriver sets by exact bit inventory, fixed versus interchangeable drivers, case size, reach and ESD specifications for authorized electronics maintenance.",
+      "summary": "Compare 16 documented US and UK precision screwdriver sets by exact tip inventory, fixed drivers versus bits, shank formats, sizes, reach and storage for ordinary consumer electronics.",
       "seoTitle": "Best Precision Screwdriver Sets US & UK: Exact Tips and Reach",
-      "seoDescription": "Compare iFixit, Klein, Wiha and Draper precision sets by tip profiles, 4mm bits, fixed drivers, reach, case size and ESD limits.",
+      "seoDescription": "Compare iFixit, Wera, Klein, Wiha, Stanley, Draper and Sealey precision screwdriver sets by actual bit or driver counts, profile, length and storage.",
       "introduction": "A precision screwdriver set differs from a full-size household tool kit: small fasteners require an exact tip profile, fit and shaft clearance. Choose a compact selection for a documented repair or a wider kit for multiple authorized devices. Our comparison uses manufacturer part numbers and specifications, not hands-on testing or blanket compatibility claims. Use manufacturer-approved servicing instructions, unplug equipment and refer mains or hazardous battery repairs to a qualified professional.",
       "buyingChecklist": [
         "List the exact tips and sizes specified by the equipment manufacturer; similar-looking tips are not interchangeable.",
@@ -139937,6 +140107,45 @@
           "reference": {
             "label": "Wiha 27892 manufacturer specification",
             "url": "https://www.wihatools.com/products/7-piece-esd-safe-picofinishr-precision-torxr-screwdriver-set"
+          }
+        },
+        {
+          "heading": "Fixed drivers versus a two-format bit set",
+          "body": "A package size describes what is included, not which ordinary consumer-electronics fasteners it matches. Count separate handles and shank formats before comparing.",
+          "points": [
+            "iFixit Manta IF145-392-1 includes 112 bits across two shank formats and separate handles.",
+            "iFixit Marlin IF145-396-2 includes five fixed drivers; no interchangeable bit collection.",
+            "Wera 05073675001 and Sealey AK97327 contain twelve and twenty-five fixed drivers respectively."
+          ],
+          "reference": {
+            "label": "iFixit Manta manufacturer inventory",
+            "url": "https://www.ifixit.com/products/manta-driver-kit-112-bit-driver-kit"
+          }
+        },
+        {
+          "heading": "Metric hex selection or dedicated flat tips?",
+          "body": "Choose based on the actual ordinary screw profile and size rather than a set label. A specialist range and mixed set answer different shopping questions.",
+          "points": [
+            "Wera 2052/6 includes four ball-end hex drivers and two smaller straight hex drivers, plus a rack.",
+            "Draper 80797 contains six plain-slot widths only.",
+            "Wiha 26199 combines four slotted widths with four Phillips sizes."
+          ],
+          "reference": {
+            "label": "Wera exact set contents",
+            "url": "https://www.wera.de/en/tools/2052-6-hexagon-screwdriver-set-and-rack-for-electronic-applications/"
+          }
+        },
+        {
+          "heading": "Cases, racks and pouches for standard tool sets",
+          "body": "Storage format can be a useful comparison when the desired ordinary screw sizes are already documented.",
+          "points": [
+            "Stanley 66-052 and Draper 80797 use a plastic case.",
+            "Wiha 26199 and Sealey AK97327 have a pouch.",
+            "Wera 2052/6 has a rack. These are storage differences, not evidence of suitability for electrical work."
+          ],
+          "reference": {
+            "label": "Wiha manufacturer set",
+            "url": "https://www.wihatools.com/products/precision-slotted-phillips-screwdrivers-8-piece-set-in-canvas-pouch"
           }
         }
       ],
@@ -140083,6 +140292,158 @@
           "source": "https://www.drapertools.com/product/28117/draper-tx-star-precision-screwdriver-set-9-piece/",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wera Kraftform Micro 12 Universal 1 05073675001 precision screwdriver set",
+          "bestFor": "Twelve fixed drivers in a pouch across four ordinary profiles",
+          "pros": [
+            "Five slotted drivers 1.5, 1.8, 2, 2.5, 3 mm",
+            "PH00 and PH0 (maker notes modified JCIS 0); TX5 and TX6.",
+            "Three hex sizes 0.9, 1.5 and 2 mm; pouch included"
+          ],
+          "cons": [
+            "Twelve individual drivers rather than a bit library",
+            "Check the exact catalogue profile and size rather than assuming every screw is covered"
+          ],
+          "verdict": "Twelve fixed drivers in a pouch across four ordinary profiles. Twelve individual drivers rather than a bit library.",
+          "source": "https://www.wera.de/en/tools/kraftform-micro-12-universal-1-screwdriver-set-for-electronic-applications",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US offer https://www.supplyhouse.com/Wera-05073675001-Kraftform-Micro-12-Universal-1-12-Piece-Screwdriver-Set-w-Pouch ; UK offer https://hfweldingsupplies.co.uk/product/wera-kraftform-micro-12-universal-1-screwdriver-set-for-electronic-675001/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Wera Kraftform Micro 12 Universal 1 05073675001 precision screwdriver set US",
+          "uk_identifier": "Wera Kraftform Micro 12 Universal 1 05073675001 precision screwdriver set UK"
+        },
+        {
+          "name": "Wera Kraftform Micro 2052/6 05118156001 hex screwdriver and rack set",
+          "bestFor": "Dedicated six metric hex drivers with a storage rack",
+          "pros": [
+            "Four 2052 ball-end drivers: 1.5, 2, 2.5, 3 mm, 60 mm shafts",
+            "Two 2054 straight hex drivers: 0.9 and 1.3 mm, 40 mm shafts",
+            "Six fixed drivers and rack"
+          ],
+          "cons": [
+            "Hex profiles only; no Phillips or slotted drivers",
+            "Two small drivers are not ball-end models"
+          ],
+          "verdict": "Dedicated six metric hex drivers with a storage rack. Hex profiles only; no Phillips or slotted drivers.",
+          "source": "https://www.wera.de/en/tools/2052-6-hexagon-screwdriver-set-and-rack-for-electronic-applications/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker list and 2026 catalogue confirm 4 ball-end plus 2 straight, not all ball-end. US order https://apollousa.com/products/wera-2052-6-hexagon-screwdriver-set-and-rack-for-electronic-applications-05118156001 ; UK order https://www.rapidonline.com/wera-05118156001-2052-6-kraftform-micro-hexagon-screwdrivers-set-of-6-54-7168 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Wera Kraftform Micro 2052/6 05118156001 hex screwdriver and rack set US",
+          "uk_identifier": "Wera Kraftform Micro 2052/6 05118156001 hex screwdriver and rack set UK"
+        },
+        {
+          "name": "iFixit Manta IF145-392-1 112-bit precision driver set",
+          "bestFor": "Two distinct bit-shank formats supplied in one case",
+          "pros": [
+            "112 bits in total across 4 mm and quarter-inch formats",
+            "Separate anodized aluminium driver handles for the two formats",
+            "Case approximately 21.6 x 17.8 x 3.8 cm"
+          ],
+          "cons": [
+            "The two formats are not the same size",
+            "Larger case than Mako; 112 counts bits, not separate screwdrivers"
+          ],
+          "verdict": "Two distinct bit-shank formats supplied in one case. The two formats are not the same size.",
+          "source": "https://www.ifixit.com/products/manta-driver-kit-112-bit-driver-kit",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US and UK direct maker pages; UK https://www.ifixit.com/en-gb/products/manta-driver-kit-112-bit-driver-kit .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "iFixit Manta IF145-392-1 112-bit precision driver set US",
+          "uk_identifier": "iFixit Manta IF145-392-1 112-bit precision driver set UK"
+        },
+        {
+          "name": "iFixit Marlin IF145-396-2 five standard precision screwdrivers",
+          "bestFor": "Five fixed standard drivers with 60 mm shafts",
+          "pros": [
+            "Four Phillips sizes PH000, PH00, PH0, PH1",
+            "One flathead 2.5 mm (maker also labels 3/32 inch)",
+            "60 mm shaft length; magnet-lid storage case"
+          ],
+          "cons": [
+            "Not an interchangeable bit set",
+            "No additional ordinary hex or Torx drivers in this standard five-set"
+          ],
+          "verdict": "Five fixed standard drivers with 60 mm shafts. Not an interchangeable bit set.",
+          "source": "https://www.ifixit.com/products/marlin-screwdriver-set-5-standard-precision-screwdrivers",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US and UK direct maker pages; UK https://www.ifixit.com/en-gb/products/marlin-screwdriver-set-5-standard-precision-screwdrivers .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "iFixit Marlin IF145-396-2 five standard precision screwdrivers US",
+          "uk_identifier": "iFixit Marlin IF145-396-2 five standard precision screwdrivers UK"
+        },
+        {
+          "name": "Draper 80797 six plain slot precision screwdrivers",
+          "bestFor": "Six smaller flat-tip sizes in a dedicated set",
+          "pros": [
+            "Slotted 1.0, 1.2, 1.8, 2.4, 3.0 and 3.5 mm",
+            "Nickel-plated steel bodies with swivel tops",
+            "Plastic case"
+          ],
+          "cons": [
+            "No cross-head or hex driver in this set",
+            "Check the exact width listed on the screw and selected driver"
+          ],
+          "verdict": "Six smaller flat-tip sizes in a dedicated set. No cross-head or hex driver in this set.",
+          "source": "https://www.drapertools.com/product/80797/precision-screwdriver-set-6-x-plain-slot-6-piece/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK order https://www.redboxtools.com/product/draper-80797-precision-screwdriver-set-6-x-plain-slot-6-piece/ ; alternative https://www.mymotorworld.com/draper-precision-screwdriver-set-6-x-plain-slot-6-piece .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Draper 80797 six plain slot precision screwdrivers UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Stanley 66-052 six-piece precision screwdriver set",
+          "bestFor": "Six basic slotted and cross-head fixed drivers in a plastic case",
+          "pros": [
+            "Six fixed drivers; plastic swivel-head handles",
+            "Manufacturer lists Phillips #0 and #1 and slotted 1.4, 2.4 and 3 mm",
+            "Non-magnetic specification and included storage case"
+          ],
+          "cons": [
+            "Maker list leaves one item size unclear; verify exact pack contents if sixth size matters",
+            "No ordinary hex or Torx driver listed"
+          ],
+          "verdict": "Six basic slotted and cross-head fixed drivers in a plastic case. Maker list leaves one item size unclear; verify exact pack contents if sixth size matters.",
+          "source": "https://www.stanleytools.com/en-us/product/66-052/precision-screwdriver-set-6-pc",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US model 66-052 active order https://www.landmsupply.com/stanley-6-piece-precision-screwdriver-set ; US Grainger lists additional 2 mm flat driver but maker line ambiguous https://www.grainger.com/product/STANLEY-Precision-Screwdriver-Set-3PY38 . L&M exact offer excludes AK/CA/HI and displays lead warning; verify regional ordering and product warnings, not nationwide offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Stanley 66-052 six-piece precision screwdriver set US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Wiha 26199 eight precision slotted and Phillips screwdrivers with pouch",
+          "bestFor": "Four flat sizes and four cross-head sizes in a canvas pouch",
+          "pros": [
+            "Slotted 1, 2, 3 and 4 mm",
+            "Phillips PH000, PH00, PH0 and PH1",
+            "Eight fixed drivers, canvas storage pouch"
+          ],
+          "cons": [
+            "No ordinary hex or Torx driver in this package",
+            "Different model from existing Wiha long set 27393"
+          ],
+          "verdict": "Four flat sizes and four cross-head sizes in a canvas pouch. No ordinary hex or Torx driver in this package.",
+          "source": "https://www.wihatools.com/products/precision-slotted-phillips-screwdrivers-8-piece-set-in-canvas-pouch",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US manufacturer order and retailer https://www.digikey.com/en/products/detail/wiha/26199/1987741 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Wiha 26199 eight precision slotted and Phillips screwdrivers with pouch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sealey Premier AK97327 25-piece precision screwdriver set",
+          "bestFor": "Large fixed-driver selection divided among four ordinary profiles",
+          "pros": [
+            "Six slotted and five Phillips drivers including two PH1 variants",
+            "Seven metric hex and seven TRX-Star drivers",
+            "25 separate fixed drivers in a storage pouch"
+          ],
+          "cons": [
+            "25 counts individual drivers, not interchangeable bits",
+            "Two PH1 variants are not different nominal Philips sizes"
+          ],
+          "verdict": "Large fixed-driver selection divided among four ordinary profiles. 25 counts individual drivers, not interchangeable bits.",
+          "source": "https://www.sealey.co.uk/premier-precision-screwdriver-set-25pc-ak97327/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK order https://www.yourspares.co.uk/products/premier-precision-screwdriver-set-25pc . Maker lists two PH1 variants x3.5 and x4, no inferred shank lengths.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey Premier AK97327 25-piece precision screwdriver set UK",
           "marketOnly": "uk"
         }
       ],
@@ -173248,9 +173609,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight removable parked-car windshield shades by vehicle-specific fit, nominal measurements, folding or rolling construction and storage.",
+      "summary": "Compare 15 documented removable parked-car windshield shade models and packages by nominal measurements, vehicle-specific patterns, folding, rolling and separate-panel formats.",
       "seoTitle": "Car Windshield Sunshades US & UK: Fit, Fold or Roll",
-      "seoDescription": "Compare eight parked-car windshield and windscreen shades. Check nominal sizes, custom vehicle fit, fold or roll designs and storage before buying.",
+      "seoDescription": "Compare 15 US and UK parked-car windshield shade models and packages by nominal dimensions, vehicle-specific patterns, roll, fold, umbrella and multiple-panel formats.",
       "introduction": "A removable front windshield sunshade is for a stationary, parked vehicle only, not a driving visibility accessory, film, permanent tint or vehicle cooling system. The useful choices differ in how the shade is shaped, its open dimensions and how it stores. We compare documented manufacturer features, not measured cabin temperature, UV blocking, durability or exact vehicle fit. Remove the entire shade and its components before driving. Never leave a child or pet in a vehicle because it has a sunshade.",
       "buyingChecklist": [
         "Check the exact manufacturer vehicle year, make, model and configuration for custom shades, including listed mirror or sensor differences.",
@@ -173298,6 +173659,32 @@
           "reference": {
             "label": "NHTSA parked-car child safety guidance",
             "url": "https://www.nhtsa.gov/child-safety/help-prevent-hot-car-deaths"
+          }
+        },
+        {
+          "heading": "US compare folding and rolling formats",
+          "body": "AutoShade 41399 is a single nominal 63 x 28.5 inch accordion panel. The HeatShield 3060 is the manufacturer’s front order item for selected 2024 Honda Accord Sedan configurations, with roll-up storage rather than folding. Auto Drive lists a five-unit package of identical 63 x 28.5 inch accordion shades.",
+          "points": [
+            "Confirm vehicle selection rather than assuming another model uses the same pattern.",
+            "Separate-piece dimensions are not combined coverage; count packages once.",
+            "Use only while parked; remove all pieces before driving."
+          ],
+          "reference": {
+            "label": "HeatShield exact storage guidance",
+            "url": "https://www.heatshieldstore.com/faq"
+          }
+        },
+        {
+          "heading": "UK larger panels, umbrella design or a three-piece set",
+          "body": "Streetwize SWFA2 is approximately 140 x 70 cm versus the existing 130 x 60 cm SWFA. Simply SUN003 lists 170 x 95 cm, compared with the 170 x 68 cm SUN002. AMiO 02906 is a 140 x 79 cm umbrella-style item, while SUN300 includes a front panel and two side panels.",
+          "points": [
+            "Match order code and check open dimensions and contours; no universal fit assumption.",
+            "The SUN300 is one package, not three products or a driving visibility accessory.",
+            "Remove every shade before driving. Never leave a child or pet in a vehicle on account of a shade."
+          ],
+          "reference": {
+            "label": "AMiO exact manufacturer specification",
+            "url": "https://amio.pl/fr/pare-soleil-parapluie-super-compact-140x79-cm-am/3-152-6942"
           }
         }
       ],
@@ -173445,6 +173832,132 @@
           "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact product, car fit and manufacturer instructions.",
           "marketOnly": "uk",
           "uk_identifier": "Simply Auto FRO1 standard frost sun windscreen shield UK"
+        },
+        {
+          "name": "AutoShade 41399 Accordion Windshield Sunshade 63 x 28.5 in",
+          "bestFor": "Single accordion double-bubble panel",
+          "pros": [
+            "Maker lists nominal 28.5 x 63 inches",
+            "Double-bubble construction and accordion folding format"
+          ],
+          "cons": [
+            "One unit, not display pack 41399D",
+            "No measured heat, UV or vehicle fit result"
+          ],
+          "verdict": "Compare this single folding panel with a separate-panel design; use only while parked.",
+          "source": "https://causa.com/media/pdf/CustomAccessoriesCatalog-2026.pdf#page=141",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.oreillyauto.com/detail/c/custom-accessories/custom-accessories-white-sunshade/ca00/41399.  Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AutoShade 41399 Accordion Windshield Sunshade 63 x 28.5 in US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "HeatShield 3060 Front Windshield Shade for selected 2024 Honda Accord Sedan",
+          "bestFor": "Vehicle-patterned roll-up shade rather than accordion fold",
+          "pros": [
+            "Maker exact front windshield order item 3060 for the named vehicle",
+            "Manufacturer describes reflective fabric family and roll-up storage"
+          ],
+          "cons": [
+            "No open dimensions published; confirm vehicle year, body and original window configuration",
+            "Not roof, rear or side codes 3060-T1/R1/A1/B1"
+          ],
+          "verdict": "Check the manufacturer’s vehicle selection before buying; no fit promise. Remove before driving.",
+          "source": "https://www.heatshieldstore.com/car-window-shades/2024-honda-accord-sedan",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.heatshieldstore.com/car-window-shades/2024-honda-accord-sedan. Maker family storage guide https://www.heatshieldstore.com/faq specifies roll not fold; direct order page Proceed with order. No variant colour or polymer specification assumed. Reviewed 2027-01-02; no current stock guarantee. Exact maker order verified; holiday closure through Jan4, no shipping or stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "HeatShield 3060 Front Windshield Shade for selected 2024 Honda Accord Sedan US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Auto Drive 5-pack Silver Accordion Windshield Sunshade 63 x 28.5 in",
+          "bestFor": "Retailer-defined five identical shade package",
+          "pros": [
+            "Five separate same-size front panels, each nominal 63 x 28.5 inches",
+            "Own-brand Walmart product detail describes double-bubble construction with silver PET film"
+          ],
+          "cons": [
+            "Five units of one design, not five different shade models",
+            "Not a vehicle-specific fit or performance guarantee"
+          ],
+          "verdict": "Select the exact five-unit package only when several independent parked-car shades are wanted.",
+          "source": "https://www.walmart.com/ip/15358518279",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.walmart.com/ip/15358518279. Walmart own-brand exact multipack item ID 15358518279, direct Walmart sold/shipped and Add to cart; use product details not AI-generated feature summary. Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Auto Drive 5-pack Silver Accordion Windshield Sunshade 63 x 28.5 in US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Streetwize SWFA2 Folding Aluminium Sunshade 140 x 70 cm",
+          "bestFor": "Larger nominal aluminium fold shade versus existing SWFA",
+          "pros": [
+            "Approx. 140 x 70 cm stated by manufacturer",
+            "Suction cups listed for inside windscreen"
+          ],
+          "cons": [
+            "Not the 130 x 60 cm SWFA or premium bubble series",
+            "Dimensions alone do not establish vehicle fit"
+          ],
+          "verdict": "Compare the larger nominal size to available glass dimensions while parked.",
+          "source": "https://www.streetwizeaccessories.com/Catalogue/Streetwize/Travel-Accessories/General-Accessories/Folding-Aluminium-Sunshade-SWFA2",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.accarparts.co.uk/shop/folding-aluminium-sunshade/.  Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Streetwize SWFA2 Folding Aluminium Sunshade 140 x 70 cm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Simply Auto SUN003 Silver Windscreen Sunshade 170 x 95 cm",
+          "bestFor": "Taller same-width fold shade versus SUN002",
+          "pros": [
+            "Maker lists 170 x 95 cm and 3mm EPE foam",
+            "Reversible metallic surface and elastic storage straps"
+          ],
+          "cons": [
+            "Not the 170 x 68 cm SUN002",
+            "Open nominal dimensions not vehicle fit"
+          ],
+          "verdict": "Choose only after comparing nominal height and width with the parked vehicle.",
+          "source": "https://www.simply-brands.com/products/front-windscreen-silver-sunshade/",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.motabitz.com/catalogue/2car06-sunshades. Motabitz exact SUN003 in stock/Add; some other sellers out of stock, no guarantee. Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Simply Auto SUN003 Silver Windscreen Sunshade 170 x 95 cm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "AMiO 02906 Umbrella Windscreen Shade 140 x 79 cm",
+          "bestFor": "Umbrella-style folding mechanism instead of flat-fold panel",
+          "pros": [
+            "Maker exact 140 x 79 cm and reinforced multilayer film",
+            "Includes storage case per maker and local seller"
+          ],
+          "cons": [
+            "Product dimensions 6 x 6 x 33 cm also listed without explicit folded/pack label; omitted",
+            "Check clearance around dashboard and mirror from maker/product dimensions, no fit promise"
+          ],
+          "verdict": "Compare umbrella form with a flat folding panel; remove every part before driving.",
+          "source": "https://amio.pl/fr/pare-soleil-parapluie-super-compact-140x79-cm-am/3-152-6942",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.autodoc.co.uk/amio/20065864. Exact maker EAN 5903293029060 matches AUTODOC UK in stock/Buy. Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "AMiO 02906 Umbrella Windscreen Shade 140 x 79 cm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Simply Auto SUN300 Three Piece Parked Vehicle Sunshade Set",
+          "bestFor": "One windscreen panel plus two side panels for parked use only",
+          "pros": [
+            "Maker front panel 76.2 x 144.8 cm nominal",
+            "Three separate shades, suction cups and reversible reflective surface"
+          ],
+          "cons": [
+            "No measured UV, privacy or temperature result",
+            "Side panel dimensions and catalogue barcode conflict; verify exact offered SKU and remove every shade before driving"
+          ],
+          "verdict": "Compare the three-panel package with a front-only shade; use every component only while stationary.",
+          "source": "https://www.simply-brands.com/products/3-piece-sunshade-set/",
+          "sourceNote": "Exact manufacturer or regional product evidence.  Regional order evidence: https://www.motabitz.com/catalogue/2car06-sunshades. Motabitz exact JRP-SUN300 in stock/Add; maker side dimensions 42x54 vs distributor 41x54 omitted; barcode maker 5056563120568 vs distributor 5056563119357 omitted; both exact SUN300 and identical front dimensions. Reviewed 2027-01-02; no current stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Simply Auto SUN300 Three Piece Parked Vehicle Sunshade Set UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -177840,9 +178353,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight portable work lights by power source, stand or clamp options and local model-specific features.",
+      "summary": "Compare 16 documented portable LED work lights by power system, bare-unit package, tabletop or handheld form, folding tower, bar and magnetic mount arrangement.",
       "seoTitle": "Portable LED Work Lights US & UK: Power, Stands and Mounts",
-      "seoDescription": "Compare eight portable LED work lights, including battery platforms, USB recharge, AAA inspection panels, corded floodlights and mounting choices.",
+      "seoDescription": "Compare 16 portable LED work lights for US and UK buyers by exact regional battery system, package contents, physical tower, bar, handheld and mount options.",
       "introduction": "For portable lighting on ordinary workshop and home DIY surfaces, first decide if you need a local inspection panel, a floor-level floodlight or an elevated light. Compare power supply and positioning features separately from brightness. This guide does not cover permanent site installations, headlamps, general emergency torches or hazardous electrical work. All features are manufacturer documentation, not our own performance tests; use the exact product instructions, electrical supply and suitable working conditions.",
       "buyingChecklist": [
         "Choose a compatible tool battery, built-in rechargeable source, replaceable cells or locally rated mains model.",
@@ -177887,6 +178400,19 @@
           "reference": {
             "label": "Milwaukee M12 ROVER 2367-20 manufacturer reference",
             "url": "https://www.milwaukeetool.com/products/details/m12-rover-service-and-repair-flood-light-w-usb-charging/2367-20"
+          }
+        },
+        {
+          "heading": "Distinguish the power system from the physical light format",
+          "body": "Makita DML814, DML818, DML819 and DML816 share the documented LXT 18V platform but are different tower, folding bar, magnetic-base and handheld forms. The DEWALT handheld family uses distinct US DCL050 20V MAX and UK DCL050-XJ 18V XR identifiers. Bosch GLI 18V-300 uses the Professional system, while Sealey LED186 has an integrated battery. Milwaukee 2357-20 has the modular PACKOUT form and US-specific power documentation.",
+          "points": [
+            "A product model name does not establish compatibility with another battery family, mains supply or attachment point.",
+            "Bare tools do not include separate platform battery packs unless the exact order specifies a kit.",
+            "No runtime, light output, water protection, magnetic support, safety or charging assurance is provided."
+          ],
+          "reference": {
+            "label": "Makita exact tower work-light design",
+            "url": "https://makitatools.com/products/details/DML814"
           }
         }
       ],
@@ -178034,6 +178560,150 @@
           "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify the exact model and power equipment.",
           "marketOnly": "uk",
           "uk_identifier": "NightSearcher NSPOCKETSTAR AAA magnetic inspection light UK"
+        },
+        {
+          "name": "Makita DML814 LXT three-head folding tower work light",
+          "bestFor": "Cordless full-height tower with three independently adjustable heads",
+          "pros": [
+            "Maker 18V LXT platform, light-only package",
+            "Three independently adjustable heads; folds for storage, manufacturer web/manual folded width differs, exact fractional dimension omitted."
+          ],
+          "cons": [
+            "No included battery or charger",
+            "Mount and height dimensions do not establish stability or illumination in any particular location"
+          ],
+          "verdict": "Choose when a folding floor tower and multiple heads are the physical requirements.",
+          "source": "https://makitatools.com/products/details/DML814",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Home Depot https://www.homedepot.com/p/318943880 exact DML814 active offer, current category Add to Cart https://www.homedepot.com/b/Tools-Power-Tools-Jobsite-Jobsite-Lighting/Makita/Free-Delivery/Tripod-Work-Light/N-5yc1vZclqzZygZbwo6pZ1z256qk. UK Screwfix https://www.screwfix.com/p/makita-dml814-2240mm-14-4-18v-li-ion-lxt-cordless-3-head-tower-light-bare/913rf exact bare unit, PowerToolWorld https://www.powertoolworld.co.uk/makita-dml814-18v-lxt-cordless-multi-directional-tower-light-body-only exact UK offer. UK retailer 14.4V also listed not asserted universally; only shared maker 18V LXT. Exact maker manual https://cdn.makitatools.com/apps/cms/doc/prod/DML/3d0de34b-d7fc-4eb2-ab29-7401967313e6_DML813%2C814_IM_NA3-BZ-2104.pdf#page=2, conflicting folded width.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Makita DML814 LXT three-head folding tower work light US",
+          "uk_identifier": "Makita DML814 LXT three-head folding tower work light UK"
+        },
+        {
+          "name": "Makita DML818 LXT foldable LED bar work light",
+          "bestFor": "Two-section light bar rather than tower or handheld torch",
+          "pros": [
+            "Maker 18V LXT platform; foldable upper and lower bar sections, seven listed rotating angles",
+            "US maker package includes telescopic hook and straps; no battery or charger"
+          ],
+          "cons": [
+            "Verify exact regional hook/strap contents and mounting limitations",
+            "No attachment, overhead, illumination or runtime guarantee"
+          ],
+          "verdict": "Choose the fold-in-half bar and separately documented mount format rather than a floor tower.",
+          "source": "https://makitatools.com/products/details/DML818",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Home Depot https://www.homedepot.com/p/331674218 exact DML818 order and current Makita category https://www.homedepot.com/b/Tools-Power-Tools-Jobsite/Makita/Tool-Only/N-5yc1vZclr2ZygZ1z1bezi. UK CPC exact listing OOS, actual UK exact active https://www.toolden.co.uk/electrical-lighting/lighting/site-lighting/work-lights/makita-dml818-18v-lxt-cordless-bar-light-body-only/ and https://www.ukplanettools.co.uk/makita-dml818-18v-lxt-cordless-bar-light-bare-unit-dml818.html ; accessory corroboration https://www.buyaparcel.com/catalog/product/view/id/68640/s/makita-dml818-18v-lxt-lamp-bar-light-cordless-42-led-1700-lumens-rotatable/category/54/. Maker US confirms accessories, UK package confirm with retailer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Makita DML818 LXT foldable LED bar work light US",
+          "uk_identifier": "Makita DML818 LXT foldable LED bar work light UK"
+        },
+        {
+          "name": "Makita DML819 LXT magnetic folding work light",
+          "bestFor": "Magnetic base and retractable hook with folding rotating head",
+          "pros": [
+            "Maker 18V LXT platform, bare light",
+            "Foldable head with nominal 180 degree vertical and 300 degree horizontal swivel; magnetic base and retractable hook"
+          ],
+          "cons": [
+            "Magnetic base is not a universal attachment or support guarantee",
+            "Not the XGT ML013G; battery and charger are not included"
+          ],
+          "verdict": "Choose the magnetic-base form rather than an upright handheld torch, subject to the exact product limitations.",
+          "source": "https://makitatools.com/products/details/DML819",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Acme https://www.acmetools.com/makita-18v-lxt-lithium-ion-led-magnetic-work-light-bare-tool-dml819/S0000000123693.html exact and current Add to Cart category https://www.acmetools.com/makita/18v-lxt/work-lights/. UK D&M https://new.dm-tools.co.uk/Makita-DML819-18V-LXT-Magnetic-Light-Bare-Unit/P30818 exact active order; UK Wickes https://www2.wickes.co.uk/Makita-DML819Z-18V-LXT-Cordless-Magnetic-Light---Bare/p/557664 bare suffix DML819Z; same model not extra product. Maker/retailer lumen inconsistency omitted, no output claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Makita DML819 LXT magnetic folding work light US",
+          "uk_identifier": "Makita DML819 LXT magnetic folding work light UK"
+        },
+        {
+          "name": "Makita DML816 LXT pivoting 18-LED handheld work light",
+          "bestFor": "Handheld swivel and folding head design with hanging hook",
+          "pros": [
+            "Maker 18V LXT, light only; 18 LEDs and head with seven stops",
+            "Metal hook and nominal overall length 15-3/4 inches"
+          ],
+          "cons": [
+            "No battery or charger included",
+            "No other battery platform or attachment guarantee; region listings differ in package UPC/suffix"
+          ],
+          "verdict": "Choose a handheld pivoting head instead of a separate tower or magnetic base.",
+          "source": "https://makitatools.com/products/details/DML816",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Home Depot https://www.homedepot.com/p/320487640 exact DML816 active while current category lists Add to Cart. US maker UPC088381755153. UK Buyaparcel https://www.buyaparcel.com/makita-dml816-18v-14-4v-lxt-lithium-ion-florescent-7-18-led-light-pivot-torch/ ambiguous stock, not relied on; UK L&S https://www.lsengineers.co.uk/led-18v-14-4-lxt-flashlight-for-makita-oem-no-dml816.html exact Add to Cart, alternate DML816X retailer suffix EAN088381755160 not new record. Current UK category exact DML816 https://powertoolmate.co.uk/power-tools/makita-store/cordless-lighting/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Makita DML816 LXT pivoting 18-LED handheld work light US",
+          "uk_identifier": "Makita DML816 LXT pivoting 18-LED handheld work light UK"
+        },
+        {
+          "name": "DEWALT DCL050 / DCL050-XJ handheld area work light",
+          "bestFor": "Handheld articulating lamp with nine head positions",
+          "pros": [
+            "US maker DCL050 20V MAX platform, UK DCL050-XJ 18V XR designation",
+            "Nine-position head and hanging hook documented; bare light"
+          ],
+          "cons": [
+            "UK and US platform labels and package code differ; use correct regional model and maker documentation",
+            "No battery, charger, cross-market interchangeability or illumination guarantee"
+          ],
+          "verdict": "Choose the regional named handheld area light if nine-position articulation matters.",
+          "source": "https://www.dewalt.com/GLOBALBOM/QU/DCL050/12/Instruction_Manual/EN/N357119_DCL050_T12.pdf#page=1",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.dewalt.com/en-us/products/power-tools/lighting lists DCL050 tool only; Home Depot https://www.homedepot.com/p/205322746 exact active model current category Add to Cart. UK official EU DCL050 declaration https://support.dewalt.com/hc/en-us/article_attachments/14407594472461#page=1; Screwfix https://www.screwfix.com/p/dewalt-dcl050-xj-18v-li-ion-xr-cordless-led-work-light-bare/7730g exact DCL050-XJ active offer (local stock check). US and UK product code equivalents discussed as one platform-specific family rather than claimed universal compatibility.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "DEWALT DCL050 20V MAX handheld area work light US",
+          "uk_identifier": "DEWALT DCL050-XJ 18V XR handheld area work light UK"
+        },
+        {
+          "name": "Bosch Professional GLI 18V-300 06014A1100 stick work light",
+          "bestFor": "Slim folding handheld light on the Professional 18V system",
+          "pros": [
+            "Maker exact 06014A1100 18V Professional body-only",
+            "Six LEDs and foldable head; seller documents hanging hook"
+          ],
+          "cons": [
+            "Not the GLI 18V-1900 floodlight already in this guide",
+            "No battery, charger or general cross-platform fit promise"
+          ],
+          "verdict": "Choose a slim folding stick rather than the larger Bosch floodlight.",
+          "source": "https://www.bosch-professional.com/gb/en/products/gli-180-li-06014A1100",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Bosch manufacturer exact SKU 06014A1100 current Add to cart; UK Power Tool World https://www.powertoolworld.co.uk/bosch-gli-18-v-300-cordless-14-4v-18v-jobsite-led-light-body-only-06014a1100 exact body-only offer; ITS https://its.co.uk/pd/GLI-18V-300-Bosch-GLI-18V-300-Cordless-Jobsite-Light---Body-_BOS06014A1100.htm confirms hanging hook. No exact US active manufacturer offer qualified.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch Professional GLI 18V-300 06014A1100 stick work light UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sealey LED186 slim folding inspection light",
+          "bestFor": "Integrated battery and slim articulated inspection arm",
+          "pros": [
+            "Maker 3.7V 2Ah lithium-ion battery; nominal 9 mm slim arm thickness",
+            "Rotates 180 degrees, swivel hook and covered magnetic base; two distinct LED emitters 6W COB and 1W SMD"
+          ],
+          "cons": [
+            "Emitter labels are not a measured whole-light power or brightness claim",
+            "No magnet support, water or charging assurance; not a removable power-tool battery platform"
+          ],
+          "verdict": "Choose an integrated-battery, thin fold-out lamp instead of buying into a removable tool-battery system.",
+          "source": "https://www.sealey.co.uk/rechargeable-slim-folding-inspection-light-6w-cob-led-1w-smd-led-lithium-ion-led186/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Aldea https://aldeagroupuk.com/product/led186-rechargeable-slim-inspection-light/ exact LED186 active cart and current stock; OCL https://ocldirect.co.uk/rechargeable-slim-folding-inspection-light-6w-cob-1w-smd-led-lithium-ion-led186/ matching exact offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sealey LED186 slim folding inspection light UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Milwaukee M18 PACKOUT 2357-20 flood work light",
+          "bestFor": "Modular PACKOUT-form light with independently selectable panel groups",
+          "pros": [
+            "Maker M18 battery or nominal US 120V AC input; three selectable panel-group configurations",
+            "Maker documents PACKOUT modular storage format; bare product"
+          ],
+          "cons": [
+            "No cross-market mains or power-supply interchangeability",
+            "No charging, runtime, support or brightness promise; battery not included"
+          ],
+          "verdict": "Choose when the modular case-style footprint matters; it is not another handheld light or separate tower.",
+          "source": "https://www.milwaukeetool.com/2357-20",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer manual https://documents.milwaukeetool.com/58-14-0252d3.pdf#page=4 exact 2357-20 US model power specs. US Home Depot https://www.homedepot.com/p/314053726 exact regional product; category https://www.homedepot.com/b/Tools-Power-Tools-Jobsite-Jobsite-Lighting/Milwaukee/Milwaukee-M18/Pick-Up-Today/N-5yc1vZclqzZzvZ1z175a5Z1z17rdr current active offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Milwaukee M18 PACKOUT 2357-20 flood work light US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -184523,9 +185193,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight documented manual mandoline models by straight slices, julienne options, holder style, feed format and storage.",
+      "summary": "Compare 16 documented manual mandoline slicers in the US and UK by straight and julienne options, nominal thickness settings, blade material, holder geometry, countertop or handheld format and storage.",
       "seoTitle": "Manual Mandoline Slicers US & UK: Thickness, Holders and Cuts",
-      "seoDescription": "Compare eight US and UK manual mandolines by slice settings, straight or julienne modes, supplied holders, upright or folding format and care.",
+      "seoDescription": "Compare US and UK manual mandolines by blade material, straight or julienne profiles, nominal thickness, holder construction, comb package and storage format.",
       "introduction": "A manual mandoline is a dedicated slicing tool with a guided food holder, adjustable cutting setting or dedicated blade arrangement. It is not a powered circular-blade food slicer, a vegetable peeler, or a pull-cord or grid chopper. Compare ordinary straight slicing against wavy or julienne choices, the supplied holder and the space needed for the tool and its sharp components. All choices here are specified by manufacturers and region-specific sellers, not hands-on tests. A guard, pusher or storage lock does not remove the blade hazard.",
       "buyingChecklist": [
         "Choose straight slicing only or specific additional cutting profiles you will actually use.",
@@ -184575,6 +185245,32 @@
           "reference": {
             "label": "Cuisinart PMAN2 exact listing and manual reference",
             "url": "https://www.cuisinart.com/precisionslice-upright-mandoline/CTG-00-PMAN2.html"
+          }
+        },
+        {
+          "heading": "US straight-only blade, dedicated julienne or a combined format",
+          "body": "OXO 11135900 lists seven straight-slice choices in a handheld form. OXO 1273180 uses a countertop stand and an integrated blade with three straight levels and one julienne setting. Kyocera CSJ-290 BK has four nominal thickness options and a ceramic blade; the separate CSN-182S-NBK is a dedicated julienne model.",
+          "points": [
+            "Choose the cut profiles stated for the exact model.",
+            "The printed or advertised thickness is a nominal selection rather than measured tolerance.",
+            "For the dedicated ceramic julienne model the maker and retailer width claims differ, so do not assume a particular resulting strip width."
+          ],
+          "reference": {
+            "label": "Kyocera exact ceramic adjustable model",
+            "url": "https://cutlery.kyocera.com/ceramic-mandoline-adjustable-slicer-black-made-in-japan-2"
+          }
+        },
+        {
+          "heading": "UK holder geometry, reversible deck and named combs",
+          "body": "OXO 11391800UK has four straight-slice settings and julienne with a side tab and a stored holder. Zyliss E900077 has a rail-guided pusher and three settings. Microplane 48940 uses a reversible deck and adjustable dial for straight and julienne cuts, while de Buyer Swing Plus 2015.03 adds wavy and waffle profiles with documented 4 and 10 mm combs.",
+          "points": [
+            "Different blade or holder layouts are purchasing distinctions, not injury-prevention comparisons.",
+            "Check the complete declared package rather than assuming optional blades are supplied.",
+            "Always refer to exact manufacturer care and use information; no slicing instructions, uniformity or food safety claim is supplied here."
+          ],
+          "reference": {
+            "label": "de Buyer exact Swing Plus package",
+            "url": "https://www.debuyer.com/en/swing-plus-mandoline-128.html"
           }
         }
       ],
@@ -184724,6 +185420,150 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a verified direct listing, price or stock. Confirm exact product, intact included holder, seller and instructions before buying.",
           "marketOnly": "uk",
           "uk_identifier": "GEFU 50441 VIOLI 2.0 julienne V slicer UK"
+        },
+        {
+          "name": "OXO Good Grips Large Adjustable Handheld Mandoline 11135900",
+          "bestFor": "Wider handheld straight-slice layout with seven nominal thickness choices",
+          "pros": [
+            "Maker lists seven thickness options, stainless steel blade and food holder",
+            "Overall listed size 12.75 × 4.75 × 2.25 inches"
+          ],
+          "cons": [
+            "No julienne insert documented for this model",
+            "Overall body dimensions are not blade width or food capacity"
+          ],
+          "verdict": "Choose this format if the seven stated thickness choices and wider ramp match the desired purchase.",
+          "source": "https://www.oxo.com/large-adjustable-hand-held-mandoline-slicer.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.webstaurantstore.com/slicer-hand-adjust-7thick/29711135900.html. Exact model/package reviewed 2027-01-02; no price or availability guarantee. US maker current Add; Webstaurant exact SKU active; other sellers conflict on number of settings, retain maker seven only.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips Large Adjustable Handheld Mandoline 11135900 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips Simple Mandoline Slicer 1273180",
+          "bestFor": "Countertop stand with three straight settings and a julienne format",
+          "pros": [
+            "Angled integrated stainless steel blade; spring-loaded food holder",
+            "Maker lists three straight slice thicknesses plus julienne, overall 14 × 4.5 × 5.375 inches"
+          ],
+          "cons": [
+            "Does not have the V-blade interchangeable package",
+            "No claimed slice tolerance or outcome"
+          ],
+          "verdict": "Compare the integrated blade and countertop form with a handheld straight-only slicer.",
+          "source": "https://www.oxo.com/simple-mandoline-slicer-377.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.bakedeco.com/product/oxo-1273180-simple-mandoline-slicer-48812?categoryId=554. Exact model/package reviewed 2027-01-02; no price or availability guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips Simple Mandoline Slicer 1273180 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kyocera CSJ-290 BK Ceramic Adjustable Mandoline Slicer",
+          "bestFor": "Four nominal straight thickness choices and a ceramic blade",
+          "pros": [
+            "3.5-inch zirconia ceramic blade, supplied holder",
+            "Nominal 0.5, 1.3, 2 and 3 mm slice selections"
+          ],
+          "cons": [
+            "Straight-slice model, no julienne insert documented",
+            "Select exact CSJ-290 BK rather than a similarly named ceramic model"
+          ],
+          "verdict": "Choose the specified ceramic blade and four nominal settings; no material superiority claim.",
+          "source": "https://cutlery.kyocera.com/ceramic-mandoline-adjustable-slicer-black-made-in-japan-2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://cutlery.kyocera.com/ceramic-mandoline-adjustable-slicer-black-made-in-japan-2. Exact model/package reviewed 2027-01-02; no price or availability guarantee. Official US maker exact model current Add; legacy CSN-202 not added as separate comparable product.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kyocera CSJ-290 BK Ceramic Adjustable Mandoline Slicer US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Kyocera CSN-182S-NBK ECOPK Ceramic Julienne Mandoline Slicer",
+          "bestFor": "Dedicated ceramic julienne profile rather than adjustable straight slicer",
+          "pros": [
+            "Maker lists 3.5-inch zirconia ceramic blade and food holder",
+            "Dedicated julienne teeth; nominal body 11 × 3.8 × 2 inches"
+          ],
+          "cons": [
+            "Does not provide the CSJ adjustable straight-slice range",
+            "Maker and sellers conflict on stated strip width; no output-width figure asserted"
+          ],
+          "verdict": "Choose this exact dedicated julienne profile rather than assuming straight-slice adjustment is included.",
+          "source": "https://cutlery.kyocera.com/ceramic-julienne-mandoline-slicer",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://cutlery.kyocera.com/ceramic-julienne-mandoline-slicer. Exact model/package reviewed 2027-01-02; no price or availability guarantee. Maker direct black ECOPK Add current; exact physical CSN-182S-NBK seller https://www.knifecenter.com/item/KCCSN182SNBK/kyocera-advanced-ceramics-black-wide-julienne-mandoline-slicer reports 2.5mm vs maker 3.175mm, omit numerical width.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kyocera CSN-182S-NBK ECOPK Ceramic Julienne Mandoline Slicer US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips Precision Handheld Mandoline 11391800UK",
+          "bestFor": "Handheld five-option format with height-adjustable food holder",
+          "pros": [
+            "Four named straight slice settings and julienne",
+            "Side adjustment tab, clear runway and holder storage beneath; maker dimensions 37.31 × 11.4 × 7.04 cm"
+          ],
+          "cons": [
+            "Not simple straight-only handheld or full countertop interchangeable-blade format",
+            "Nominal setting labels do not imply measured results"
+          ],
+          "verdict": "Compare the side-tab five-option format and holder storage with the other handheld designs.",
+          "source": "https://www.oxouk.com/products/kitchenware/tools-and-gadgets/graters-slicers/precision-handheld-mandoline/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.hartsofstur.com/oxo-good-grips-precision-handheld-mandoline-11391800uk.html. Exact model/package reviewed 2027-01-02; no price or availability guarantee. UK maker code 11391800 and market retailer exact suffix 11391800UK, same product.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "OXO Good Grips Precision Handheld Mandoline 11391800UK UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Zyliss E900077 Handheld Mandoline Slicer",
+          "bestFor": "Handheld format with rail-guided food pusher and push-button julienne option",
+          "pros": [
+            "Three selectable thickness settings; straight and fine julienne profiles",
+            "Included holder; maker overall dimensions 355 × 138 × 60 mm"
+          ],
+          "cons": [
+            "No explicit millimetre values published on the maker listing",
+            "No wavy profile or extra plate package documented"
+          ],
+          "verdict": "Choose for the documented rail-guided pusher package and three nominal choices rather than assuming a particular slice thickness.",
+          "source": "https://zyliss.co.uk/products/handheld-mandoline-slicer-e900077",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://zyliss.co.uk/products/handheld-mandoline-slicer-e900077. Exact model/package reviewed 2027-01-02; no price or availability guarantee. UK maker exact In stock/Add to cart despite generic Sold out sale-template label; dispatch holiday warehouse caveat not a stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Zyliss E900077 Handheld Mandoline Slicer UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Microplane 48940 Adjustable V-Blade Slicer with Julienne",
+          "bestFor": "Adjustable dial and reversible deck with two distinct cut profiles",
+          "pros": [
+            "Stainless steel V-shaped and julienne blade formats, food holder",
+            "Reversible deck; manufacturer catalogue and exact product pages give differing outer dimensions, not relied on."
+          ],
+          "cons": [
+            "No fixed numeric thickness range verified in exact catalogue",
+            "Two cut-profile formats are not the same as more separate interchangeable plates"
+          ],
+          "verdict": "Choose the reversible deck and dial format where that documented package suits the intended kitchen tasks.",
+          "source": "https://www.microplaneintl.com/catalog.pdf#page=65",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://www.cooksmill.co.uk/microplane-adjustable-v-blade-slicer-with-julienne-black. Exact model/package reviewed 2027-01-02; no price or availability guarantee. Manufacturer official catalogue exact code; UK Cooksmill exact MIC-48940 and cart; corroborating UK-targeted https://www.knivesandtools.co.uk/en/pt/-microplane-adjustable-v-blade-mandoline-vegetable-slicer-48940-mandolin.htm. Exact maker page https://www.microplaneintl.com/fr/Produits/Collection-Specialty/mandoline-en-v-avec-lame-a-julienne gives 36×10.3×5.5cm versus catalogue 35.5×10.2×3.5cm; dimensions omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Microplane 48940 Adjustable V-Blade Slicer with Julienne UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "de Buyer Swing Plus Black 2015.03 Mandoline",
+          "bestFor": "Folding-frame countertop mandoline with dual-face blade and two julienne widths",
+          "pros": [
+            "Maker lists 0.5 mm increments up to a 10 mm nominal slice setting",
+            "Micro-lobe and crinkle blade sides, 4 and 10 mm julienne combs and carriage/pusher"
+          ],
+          "cons": [
+            "Optional 2 and 7 mm comb listed separately, not part of stated standard package",
+            "No verified outcome, slice tolerance or blade/holder safety guarantee"
+          ],
+          "verdict": "Choose the documented multi-profile countertop package and named combs rather than counting optional accessories as included.",
+          "source": "https://www.debuyer.com/en/swing-plus-mandoline-128.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional order evidence: https://uk.knivesandtools.eu/en/pt/-debuyer-swing-plus-mandoline-black-2015-03.htm. Exact model/package reviewed 2027-01-02; no price or availability guarantee. Exact maker reference 10-201503 is same model; UK GBP VAT-included retailer order ships from the Netherlands, UK delivery explicit. UK direct distributor had ambiguous stock; not relied on.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "de Buyer Swing Plus Black 2015.03 Mandoline UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -191571,10 +192411,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight passive drawing templates for ordinary paper illustration: irregular French curves, fixed circles, ellipses and mixed geometry.",
+      "summary": "Compare sixteen passive paper drawing templates for decorative art: irregular curves, circle and radius guides, ellipse and square openings, mixed geometry and ordinary lettering.",
       "seoTitle": "Paper Drawing Templates US & UK: French Curves, Circle and Ellipse Stencils",
-      "seoDescription": "Compare eight US and UK passive paper drawing templates by irregular curve edges, fixed circle and ellipse openings, mixed shapes and printed units.",
-      "introduction": "A paper drawing template is a passive flat guide with shaped edges or openings for creating decorative outlines with a pen or pencil. A French curve offers irregular curved edges; a circle or ellipse stencil has predetermined openings; a mixed geometry sheet contains different kinds of outline. Unlike a contour gauge, these tools are not designed to capture physical shapes from objects. Unlike a tape or square, their principal purpose here is drawing shapes on paper. Compare the nominal printed sizes and the exact supplied set. This guide covers ordinary hobby illustrations and decorative paper artwork only, not cutting, technical engineering, official symbols or documents, structural layout, machining, or safety-critical measurements.",
+      "seoDescription": "Compare 16 US and UK passive paper drawing templates by curve edges, circles and radius guides, ellipse and square openings, mixed shapes and decorative lettering.",
+      "introduction": "A paper drawing template is a passive flat guide with shaped edges or openings for creating decorative outlines with a pen or pencil. A French curve offers irregular curved edges; a lettering guide provides character outlines for decorative paper captions; a circle or ellipse stencil has predetermined openings; a mixed geometry sheet contains different kinds of outline. Unlike a contour gauge, these tools are not designed to capture physical shapes from objects. Unlike a tape or square, their principal purpose here is drawing shapes on paper. Compare the nominal printed sizes and the exact supplied set. This guide covers ordinary hobby illustrations and decorative paper artwork only, not cutting, technical engineering, official symbols or documents, structural layout, machining, or safety-critical measurements.",
       "buyingChecklist": [
         "Choose irregular curve edges, complete circular openings, oval openings or a mixed geometric sheet depending on the artwork.",
         "Compare printed size units and the shape range; nominal marks are not measured accuracy.",
@@ -191620,6 +192460,66 @@
           "reference": {
             "label": "Pacific Arc exact ellipse template",
             "url": "https://www.pacificarc.us/product-catalog-collection/templates-pt-578"
+          }
+        },
+        {
+          "heading": "US: dedicated squares or a mixed geometry sheet",
+          "body": "Westcott T-828 lists 39 square openings, 1/16 to 1 3/8 in. The existing T-816 includes several basic shape families.",
+          "points": [
+            "Choose the desired nominal opening and shape selection; more openings do not imply better line accuracy.",
+            "These are decorative paper tracing guides, not cutting guides."
+          ],
+          "reference": {
+            "label": "Westcott T-828 exact model",
+            "url": "https://westcottbrand.com/products/westcott-technical-drawing-template-t-828-parent"
+          }
+        },
+        {
+          "heading": "US: small circular openings versus radius arcs",
+          "body": "Pacific Arc PT-139 lists 55 nominal circles from 3/64 to 1.625 in. PT-154 Circle Radius Master provides circle and arc forms; dealer and maker ranges differ, so check the markings and distinguish partial arcs from full circles.",
+          "points": [
+            "Use full circular openings or partial radius guides according to the intended decorative shape.",
+            "No measured drawing size or curvature result is established."
+          ],
+          "reference": {
+            "label": "Pacific Arc PT-154 official model",
+            "url": "https://www.pacificarc.us/product-catalog-collection/templates-pt-154"
+          }
+        },
+        {
+          "heading": "US: isometric or even ellipse selection",
+          "body": "Pacific Arc PT-527 lists 27 isometric ellipses 1/8 to 2 in, compared with 79 nominal ellipses 1/4 to 1.5 in for the existing PT-578 Even Ellipse Master.",
+          "points": [
+            "The number of openings and nominal size range are separate decisions.",
+            "Not a tolerance or perspective-accuracy comparison."
+          ],
+          "reference": {
+            "label": "Pacific Arc model catalogue",
+            "url": "https://www.pacificarc.us/products/instruments/templates"
+          }
+        },
+        {
+          "heading": "UK: compare two metric circle ranges and mixed template sizes",
+          "body": "Jakar 4646 has a nominal 2–39 mm metric circle range, while Staedtler 576 01 F specifies 1–36 mm. Jakar 4601 General Purpose 1 is a separate compact mixed geometry sheet with dealer-listed circles 2–13 mm; the existing 4641 provides a larger selection.",
+          "points": [
+            "Compare the exact printed openings for the intended decorative shape.",
+            "Check actual sheet dimensions and package; no fit or absolute accuracy is claimed."
+          ],
+          "reference": {
+            "label": "Jakar 4646 maker model",
+            "url": "https://jakar.co.uk/product/template-combo-circle-metric/"
+          }
+        },
+        {
+          "heading": "UK: decorative captions or larger lettering",
+          "body": "Staedtler Mars 572 FL is a single guide with nominal 3.5 and 5 mm letter heights. Jakar 4027 has four separate plastic guides with nominal 5, 10, 20 and 30 mm sizes.",
+          "points": [
+            "Letter height is different from pen nib width; check actual openings and listed drawing tools.",
+            "Ordinary personal art and decorative paper captions only, not official documents or marks."
+          ],
+          "reference": {
+            "label": "Staedtler exact 572 FL",
+            "url": "https://www.staedtler.com/uk/en/products/technical-drawing-instruments/lettering-guides/mars-572-fl-lettering-guide-572-fl/"
           }
         }
       ],
@@ -191766,6 +192666,158 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://www.homesuppliesdirect.com/product/jakar-general-purpose-2-template-green-acrylic-0-76mm-protractor-4641/ ; https://www.mayfairstationers.co.uk/jakar-4641-general-purpose-2-template-circles-squares-triangles-hexagons-3mm-24mm. Maker current listing https://jakar.co.uk/product-category/templates-stencils/templates-2/ identifies 4641.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Jakar 4641 General Purpose 2 geometric drawing template UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Westcott T-828 technical squares drawing template",
+          "bestFor": "Dedicated square outlines for decorative paper layout",
+          "pros": [
+            "Maker lists 39 openings, nominal sizes 1/16 to 1 3/8 in",
+            "Translucent sheet with centering marks",
+            "Maker lists calibrated edges in sixteenths"
+          ],
+          "cons": [
+            "Square format rather than multiple unrelated shapes",
+            "No finished outline accuracy, smudge resistance or cutting suitability"
+          ],
+          "verdict": "Choose the dedicated square-opening sheet for decorative paper grids rather than the mixed-shape T-816.",
+          "source": "https://westcottbrand.com/products/westcott-technical-drawing-template-t-828-parent",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker Add to Cart exact T-828 single; US Quality Art exact WCT-828 stock https://www.qualityart.biz/products/westcott-stencils-template-squares-WCT-828 ; US DK Outlet exact ACMT828 in stock https://shop.dkoutlet.com/technical-squares-drawing-drafting-template . Observe maker product warnings; no chemical safety claim. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Westcott T-828 39 square drawing template inch openings US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Pacific Arc PT-139 Circle Pro 55-opening template",
+          "bestFor": "Denser small nominal circle range on a single sheet",
+          "pros": [
+            "Maker lists 55 circles from 3/64 to 1.625 in",
+            "Maker new-product sheet gives outside size 4.75 × 8 in",
+            "Translucent green plastic family construction"
+          ],
+          "cons": [
+            "Smaller maximum nominal opening than existing T-831; check actual needed size",
+            "No finished drawing diameter guarantee"
+          ],
+          "verdict": "Compare nominal opening distribution and total sheet size rather than treating number of holes as accuracy.",
+          "source": "https://www.pacificarc.us/product-catalog-collection/templates-pt-139",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker size secondary https://www.pacificarc.us/newproducts ; US Drafting Supplies Dew exact PT-139 Add to Cart https://draftingsuppliesdew.com/pacific-arc-pt-139-circle-template ; US ArtSupply model category https://www.artsupply.com/Pacific-Arc-Templates_c_14356.html . Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Pacific Arc PT-139 55 small circle pro drawing template US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Pacific Arc PT-154 Circle Radius Master template",
+          "bestFor": "Circle and radius arc guides for decorative rounded shapes",
+          "pros": [
+            "Maker identifies Circle Radius Master PT-154",
+            "Translucent green plastic template family",
+            "Exact seller describes circle openings and half-circle radius guides"
+          ],
+          "cons": [
+            "Manufacturer range and dealer maximum differ; no large full-circle diameter claimed",
+            "Arc and whole opening are different; check printed marks rather than infer radius or diameter"
+          ],
+          "verdict": "Choose if a partial rounded decorative outline is needed, not assuming the larger scale marks are full circular openings.",
+          "source": "https://www.pacificarc.us/product-catalog-collection/templates-pt-154",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Drafting Supplies Dew exact SKU PT-154 despite PT-145 in URL https://draftingsuppliesdew.com/pacific-arc-pt-145-circle-radius-master ; US Titan Tools Direct exact PT-154 Add Cart https://titantoolsdirect.com/products/pacific-arc-circle-radius-master-template-pt-154 . Maker lists 48 circles 3/64–7 in; dealer describes circle/radii and range to 7.5 in; no numeric range or full-circle count published here. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Pacific Arc PT-154 circle radius master decorative arc drawing template US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Pacific Arc PT-527 isometric ellipse template",
+          "bestFor": "Dedicated isometric ellipse sheet with nominal inch sizes",
+          "pros": [
+            "Maker lists 27 ellipses, 1/8 to 2 in",
+            "Translucent green plastic maker-listed",
+            "Distinct from existing 79-ellipse PT-578 even ellipse master"
+          ],
+          "cons": [
+            "Do not use as a guarantee of a measured drawing or angle",
+            "No structural drafting or machine application evaluated"
+          ],
+          "verdict": "Compare dedicated isometric outlines against even ellipse master for ordinary decorative drawings, using the printed nominal guide.",
+          "source": "https://www.pacificarc.us/products/instruments/templates",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker direct exact PT-527 selected and Add to Cart https://shop.pacificarc.us/products/ellipse-template-guides ; US Drafting Supplies Dew exact PT-527 Add Cart https://draftingsuppliesdew.com/pacific-arc-pt527-isometric-ellipse-template ; maker catalogue range exact and UPC038236027201. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Pacific Arc PT-527 27 isometric ellipse drawing template 1/8 to 2 inch US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Jakar 4646 combo metric circles drawing template",
+          "bestFor": "Metric circle sheet with 2–39 mm nominal range",
+          "pros": [
+            "Maker model 4646 and 2–39 mm designation",
+            "Maker catalogue green impact-modified acrylic with printed markings",
+            "Retailer exact describes 50 nominal circles on one sheet"
+          ],
+          "cons": [
+            "Not Staedtler 576 01 F 1–36 mm circle sheet",
+            "Seller dimensions are inconsistent; no physical sheet-size or accuracy claim"
+          ],
+          "verdict": "Choose the nominal 2–39 mm range where it better matches the needed decorative circles.",
+          "source": "https://jakar.co.uk/product/template-combo-circle-metric/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker acrylic and model https://jakar.co.uk/wp-content/uploads/2024/01/Jakar-Catalogue-2023-Smallest.pdf#page=14 ; US-localized Jackson not used; UK Jackson awaiting stock, UK Mayfair exact 4646 active Add Cart https://www.mayfairstationers.co.uk/office-supplies/graphic-and-art-supplies/stencils-and-templates?p=3 . No stock guarantee. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Jakar 4646 combo metric circle template 2 to 39 mm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Jakar 4601 General Purpose 1 geometric template",
+          "bestFor": "Compact mixed outline sheet with smaller nominal circles than General Purpose 2",
+          "pros": [
+            "Maker exact 4601 General Purpose 1 available in price list",
+            "Green impact-modified acrylic maker catalogue; maker 2019 catalogue gives 156 × 124 mm outside dimensions",
+            "Exact UK seller lists circles 2–13 mm and squares, triangles, rectangles and hexagons"
+          ],
+          "cons": [
+            "Not the larger 4641 General Purpose 2 sheet",
+            "No measured line size, smudge-free result or storage fit claimed"
+          ],
+          "verdict": "Choose the smaller mixed-shape format if desired; compare manufacturer catalogue and actual cut-outs.",
+          "source": "https://jakar.co.uk/wp-content/uploads/2025/03/Price-List-2025-Jakar.pdf#page=3",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker catalogue https://jakar.co.uk/wp-content/uploads/2024/01/Jakar-Catalogue-2023-Smallest.pdf#page=14 and https://jakar.co.uk/wp-content/uploads/2019/05/Jakar%20Catalogue%202019-compressed.pdf#page=14 ; UK Mayfair exact 4601 Add Cart https://www.mayfairstationers.co.uk/jakar-4601-general-purpose-template . Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Jakar 4601 compact general purpose 1 mixed geometry drawing template UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Jakar 4027 four-piece alphanumeric lettering stencil set",
+          "bestFor": "Four sizes of decorative lettering sheets for homemade artwork",
+          "pros": [
+            "2026 maker catalogue identifies four plastic guides",
+            "Nominal sizes 5, 10, 20 and 30 mm",
+            "Maker identifies alphanumeric openings"
+          ],
+          "cons": [
+            "One pack, not four separate models",
+            "Check actual characters on each sheet; no official documents, badges, lettering standards or accuracy evaluated"
+          ],
+          "verdict": "Select one four-size package for decorative labels on paper; check letter set and tools before drawing.",
+          "source": "https://jakar.co.uk/wp-content/uploads/2026/01/Jakar-Catalogue-2026-Jakar-MR_compressed.pdf#page=13",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact Choice Wholesale SKU4027 EAN5012354072041 in stock https://www.choicewholesale.co.uk/collections/craft-supplies/products/jakar-lettering-stencils ; UK B&Q local marketplace exact code Add to Basket https://www.diy.com/departments/jakar-pack-of-4-lettering-stencils-5mm-30mm-colour-coded-plastic-uppercase-lowercase-numerals-symbols-flexible-4027/5012354072041_BQ.prd . Conflicting retailer character sets; only maker alphanumeric stated. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Jakar 4027 four piece decorative lettering stencils 5 10 20 30 mm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Staedtler Mars 572 FL 3.5/5 mm lettering guide",
+          "bestFor": "One small-letter-height template for decorative captions",
+          "pros": [
+            "Maker lists a single template with nominal 3.5 and 5 mm letter heights",
+            "Transparent blue plastic described by regional retailer",
+            "Designed for fine drawing instruments; check maker guidance"
+          ],
+          "cons": [
+            "Letter heights differ from pen-line widths",
+            "No official lettering, document recreation, calibrated result or fit guarantee"
+          ],
+          "verdict": "Choose the single small-letter-height sheet for personal decorative captions, not larger poster-sized lettering.",
+          "source": "https://www.staedtler.com/uk/en/products/technical-drawing-instruments/lettering-guides/mars-572-fl-lettering-guide-572-fl/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK The Online Pen Company exact 572 FL In Stock https://www.theonlinepencompany.com/staedtler-mars-lettering-guide-fineliner ; other Cult Pens backordered not used. UK GreatArt lists 572L shorthand and material https://www.greatart.co.uk/staedtler-mars-572l-lettering-guide-transparent-blue-plastic.html ; exact maker regional page confirms heights. Reviewed 2027-01-02; no Amazon offer, price or stock confirmed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Staedtler Mars 572 FL 3.5 5 mm decorative lettering drawing template UK",
           "marketOnly": "uk"
         }
       ],
