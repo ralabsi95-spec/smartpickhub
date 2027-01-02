@@ -4,12 +4,12 @@
  * Keep this map explicit; do not infer links from title/category similarity.
  */
 export const relatedGuideSlugs = {
-  'bicycle-pannier-bags-us-uk': ['bicycle-floor-pumps-us-uk', 'bicycle-repair-stands-us-uk', 'electric-bikes-us', 'electric-bikes-uk-buying-guide', 'travel-backpacks-us'],
+  'bicycle-pannier-bags-us-uk': ['bicycle-floor-pumps-us-uk', 'bicycle-repair-stands-us-uk', 'electric-bikes-us', 'electric-bikes-uk-buying-guide', 'travel-backpacks-us', 'bicycle-mini-pumps-us-uk'],
   'desktop-paper-trays-us-uk': ['desktop-document-holders-us-uk', 'office-paper-staplers-us-uk', 'office-paper-hole-punches-us-uk', 'desktop-paper-trimmers-us-uk', 'document-file-organizers-us-uk'],
   'folding-camping-chairs-us-uk': ['outdoor-hiking-camping-headlamps-us-uk', 'travel-outdoor-roll-top-dry-bags-us-uk', 'insulated-travel-coffee-mugs-us-uk', 'picnic-ground-blankets-us-uk', 'portable-folding-camping-tables-us-uk'],
   'folding-step-stools-us-uk': ['household-tool-kits-us', 'household-tool-kits-uk-buying-guide', 'folding-workbenches-clamping-tables-us-uk'],
   'pet-grooming-brushes-combs-us-uk': ['pet-water-fountains-us', 'pet-water-fountains-uk-buying-guide', 'manual-cat-litter-boxes-trays-us-uk', 'cordless-vacuum-cleaners-us-uk'],
-  'bicycle-repair-stands-us-uk': ['bicycle-floor-pumps-us-uk', 'electric-bikes-us', 'electric-bikes-uk-buying-guide', 'bicycle-pannier-bags-us-uk'],
+  'bicycle-repair-stands-us-uk': ['bicycle-floor-pumps-us-uk', 'electric-bikes-us', 'electric-bikes-uk-buying-guide', 'bicycle-pannier-bags-us-uk', 'bicycle-mini-pumps-us-uk'],
   'craft-cutting-mats-us-uk': ['sewing-machines-us', 'sewing-machines-uk-buying-guide', 'overlockers-sergers-us-uk', 'desktop-paper-trimmers-us-uk', 'craft-hot-glue-guns-us-uk', 'handheld-led-magnifiers-us-uk'],
   'office-paper-hole-punches-us-uk': ['office-paper-staplers-us-uk', 'desktop-paper-trimmers-us-uk', 'electric-pencil-sharpeners-us-uk', 'desktop-paper-trays-us-uk', 'desktop-binding-machines-us-uk'],
   'craft-hot-glue-guns-us-uk': ['household-tool-kits-us', 'household-tool-kits-uk-buying-guide', 'craft-cutting-mats-us-uk'],
@@ -422,7 +422,7 @@ export const relatedGuideSlugs = {
   'electric-egg-cookers-us-uk': ['digital-kitchen-timers-us-uk', 'food-thermometers-us', 'food-thermometers-uk-buying-guide', 'rice-cookers-us', 'rice-cookers-uk-buying-guide'],
   'desktop-paper-trimmers-us-uk': ['home-office-pouch-laminators-us-uk', 'office-paper-staplers-us-uk', 'paper-shredders-us', 'paper-shredders-uk-buying-guide', 'home-office-dry-erase-whiteboards-us-uk', 'electric-pencil-sharpeners-us-uk', 'craft-cutting-mats-us-uk', 'office-paper-hole-punches-us-uk', 'desktop-paper-trays-us-uk', 'desktop-binding-machines-us-uk'],
   'film-slide-negative-scanners-us-uk': ['document-scanners-us-uk', 'memory-card-readers-us-uk', 'portable-photo-printers-us-uk', 'digital-photo-frames-us-uk', 'portable-ssd-external-storage-us-uk', 'monitor-colour-calibrators-us-uk', 'camera-lens-filters-us-uk', 'camera-lens-pouches-inserts-us-uk'],
-  'bicycle-floor-pumps-us-uk': ['electric-bikes-us', 'electric-bikes-uk-buying-guide', 'household-tool-kits-us', 'household-tool-kits-uk-buying-guide', 'tire-pressure-gauges-us', 'tyre-pressure-gauges-uk-buying-guide', 'bicycle-repair-stands-us-uk', 'bicycle-pannier-bags-us-uk'],
+  'bicycle-floor-pumps-us-uk': ['electric-bikes-us', 'electric-bikes-uk-buying-guide', 'household-tool-kits-us', 'household-tool-kits-uk-buying-guide', 'tire-pressure-gauges-us', 'tyre-pressure-gauges-uk-buying-guide', 'bicycle-repair-stands-us-uk', 'bicycle-pannier-bags-us-uk', 'bicycle-mini-pumps-us-uk'],
   'pasta-rollers-cutters-us-uk': ['stand-mixers-us', 'stand-mixers-uk-buying-guide', 'food-processors-us-uk', 'kitchen-scales-us', 'kitchen-scales-uk-buying-guide'],
   'kitchen-drawer-cutlery-organizers-us-uk': ['food-processors-us-uk', 'meal-prep-containers-us', 'meal-prep-containers-uk-buying-guide', 'home-organisation-label-makers-us-uk', 'manual-salad-spinners-us-uk', 'dish-drying-racks-us-uk', 'kitchen-food-waste-caddies-us-uk', 'manual-food-choppers-us-uk', 'dry-food-pantry-storage-containers-us-uk'],
   'electric-popcorn-makers-us-uk': ['air-fryers-us-uk', 'electric-pressure-multicookers-us-uk', 'kitchen-scales-us', 'kitchen-scales-uk-buying-guide', 'meal-prep-containers-us', 'meal-prep-containers-uk-buying-guide'],
@@ -494,4 +494,5 @@ export const relatedGuideSlugs = {
   'manual-kitchen-measuring-cups-spoons-us-uk': ['kitchen-scales-us', 'kitchen-scales-uk-buying-guide', 'manual-kitchen-colanders-strainers-us-uk', 'manual-vegetable-peelers-us-uk'],
   'document-file-organizers-us-uk': ['desktop-paper-trays-us-uk', 'desktop-document-holders-us-uk', 'paper-shredders-us', 'paper-shredders-uk-buying-guide', 'document-scanners-us-uk'],
   'computer-mouse-pads-desk-mats-us-uk': ['gaming-mice-us-uk', 'mechanical-keyboards-us-uk', 'home-office-ergonomics-us-uk', 'standing-desks-us-uk', 'keyboard-palm-rests-us-uk'],
+  'bicycle-mini-pumps-us-uk': ['bicycle-floor-pumps-us-uk', 'bicycle-repair-stands-us-uk', 'bicycle-pannier-bags-us-uk'],
 } as const;

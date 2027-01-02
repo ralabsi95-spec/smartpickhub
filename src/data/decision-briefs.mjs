@@ -1,6 +1,11 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "bicycle-mini-pumps-us-uk": [
+    {"model": "Topeak Roadie DA TRDA-1 Mini Pump", "decision": "US direct Presta-only carry pump", "detail": "Compare direct head with detachable hose and packed length; verify actual valve and mounting clearance."},
+    {"model": "Topeak Mini Morph G TMM-2GB Portable Pump", "decision": "UK portable foot-pad and hose with gauge", "detail": "Compare smaller carried format with larger Mountain Morph or floor pump, no gauge accuracy or pressure setting claim."},
+    {"model": "Crankbrothers Gem Short 16251 Mini Pump", "decision": "UK convertible Presta or Schrader head", "detail": "Documented selectable modes and 177 mm maker length; check actual included bracket and valve."},
+  ],
   "computer-mouse-pads-desk-mats-us-uk": [
     {"model": "Razer Sphex V3 Small RZ02-03820100-R3U1", "decision": "Very thin US hard pad", "detail": "0.4mm adhesive-backed, confirm actual finish and dimensions; no damage-free removal."},
     {"model": "Logitech Studio Series Desk Mat Mid Grey 956-000052", "decision": "Shallow UK desk mat", "detail": "700×300mm, nominal 2mm with thicker edge; verify keyboard and mouse footprint."},
