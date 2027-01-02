@@ -30,7 +30,8 @@ const htmlFiles = [];
 const checklistSlugs = [
   'integrated-fridge-freezers-uk-buying-guide',
   'cabin-luggage-uk-airline-size-buying-guide',
-  'colour-product-label-printers-us-uk'
+  'colour-product-label-printers-us-uk',
+  'standalone-freezers-uk-buying-guide'
 ];
 const checklistPrefix = '/resources/buyer-checklists/';
 const checklistOrigin = 'https://smartpickhub.net';
@@ -77,7 +78,7 @@ function walk(dir) {
 walk(root);
 if (!htmlFiles.length) errors.push('No HTML pages were generated.');
 
-// Check the three existing, public, first-party resources offline. A missing
+// Check the explicitly approved public, first-party resources offline. A missing
 // build file, mismatched byte, invalid PNG or unapproved reference fails closed.
 const expectedChecklistFiles = checklistSlugs.map(checklistFileName).sort();
 for (const directory of ['public/resources/buyer-checklists', path.join(root, 'resources', 'buyer-checklists')]) {
@@ -85,7 +86,7 @@ for (const directory of ['public/resources/buyer-checklists', path.join(root, 'r
     const entries = fs.readdirSync(directory, { withFileTypes: true });
     const names = entries.map(entry => entry.name).sort();
     if (entries.some(entry => !entry.isFile()) || JSON.stringify(names) !== JSON.stringify(expectedChecklistFiles)) {
-      errors.push(directory + ' must contain exactly the three approved checklist files.');
+      errors.push(directory + ' must contain exactly the approved checklist files.');
     }
   } catch (error) {
     errors.push('Checklist resource directory missing/unreadable: ' + directory + ' (' + error.message + ').');
@@ -103,7 +104,8 @@ for (const slug of checklistSlugs) {
   if (!fs.existsSync(path.join(root, 'guides', slug, 'index.html'))) {
     errors.push('Missing approved checklist guide HTML: ' + slug + '.');
   }
-  const sourceFile = path.join('docs', 'operations', 'assets', 'buyer-checklists-2027-01-01', checklistFileName(slug));
+  const sourceDirectory = slug === 'standalone-freezers-uk-buying-guide' ? 'buyer-checklists-2027-01-02' : 'buyer-checklists-2027-01-01';
+  const sourceFile = path.join('docs', 'operations', 'assets', sourceDirectory, checklistFileName(slug));
   const buildFile = path.join(root, 'resources', 'buyer-checklists', checklistFileName(slug));
   const publicFile = path.join('public', 'resources', 'buyer-checklists', checklistFileName(slug));
   try {
