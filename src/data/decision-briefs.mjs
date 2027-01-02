@@ -1,6 +1,16 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-mandoline-slicers-us-uk": [
+    {"model": "OXO Good Grips Hand-Held Mandoline 1119100 (US)", "decision": "US handheld straight-slice format", "detail": "Maker three nominal settings and supplied food holder; follow instructions and keep sharp parts out of reach."},
+    {"model": "OXO Good Grips Chef's Mandoline 2.0 11194500 (US)", "decision": "US incremental settings and supplied holder", "detail": "Compare the specified setting interval and distinct cut profiles; no precision or safe-handling guarantee."},
+    {"model": "Joseph Joseph Multi-Grip Mandoline Plus 20186 (UK)", "decision": "UK folding handle and julienne choice", "detail": "Compare supplied grip and slice/julienne setting designs; hand wash only as instructed."},
+  ],
+  "usb-ethernet-adapters-us-uk": [
+    {"model": "Plugable USBC-E2500 2.5GbE USB-C and USB-A Adapter", "decision": "US two documented host connector choices", "detail": "Type-C plus included USB-A option; nominal 2.5GbE, verify compatible USB host and equipment."},
+    {"model": "Plugable USBC-E5000 USB-C 5GbE Ethernet Adapter", "decision": "US nominal 5GbE choice", "detail": "Maker recommends USB 10Gbps Type-C host; compare compatible host and local network link class, no throughput claim."},
+    {"model": "TP-Link UE306 USB-A Gigabit Ethernet Adapter", "decision": "UK explicitly documented Switch dock scope", "detail": "Maker names original Nintendo Switch dock; verify exact revision, not universal console or USB-C support."},
+  ],
   "bicycle-mini-pumps-us-uk": [
     {"model": "Topeak Roadie DA TRDA-1 Mini Pump", "decision": "US direct Presta-only carry pump", "detail": "Compare direct head with detachable hose and packed length; verify actual valve and mounting clearance."},
     {"model": "Topeak Mini Morph G TMM-2GB Portable Pump", "decision": "UK portable foot-pad and hose with gauge", "detail": "Compare smaller carried format with larger Mountain Morph or floor pump, no gauge accuracy or pressure setting claim."},
