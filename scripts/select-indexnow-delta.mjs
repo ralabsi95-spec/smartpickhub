@@ -27,15 +27,91 @@ export function parseRelatedMap(text) {
   }
   return {entries:out,remainder:text.replace(match[0],'export const relatedGuideSlugs = {} as const;')};
 }
+// Parse only the ordinary static literal used by the decision-brief catalogue:
+// quoted slug keys, arrays of {model,decision,detail} string-only records.
+// Both historic single-quoted JS and new JSON-style double-quoted entries occur.
+// Never execute the baseline. Unsupported syntax, duplicate keys, expressions,
+// or trailing unconsumed input force the conservative all-guide fallback.
 export function parseDecisionBriefBlocks(text) {
   if(typeof text!=='string')return null;
-  const match=text.match(/const brief = \{[ \t]*\r?\n([\s\S]*?)\r?\n\};/);
-  if(!match)return null;
-  const blocks=new Map();
-  const re=/^[ \t]{2}'([a-z0-9-]+)': \[\r?\n([\s\S]*?)^[ \t]{2}\],?[ \t]*$/gm;
-  for(const m of match[1].matchAll(re)){if(blocks.has(m[1]))return null;blocks.set(m[1],m[2]);}
-  if(!blocks.size||match[1].replace(re,'').trim())return null;
-  return {blocks,remainder:text.replace(match[0],'const brief = {};')};
+  const declaration=[...text.matchAll(/^const brief = \{/gm)];
+  if(declaration.length!==1)return null;
+  const start=declaration[0].index;
+  // Only comment/blank lines may precede the declaration. This excludes a
+  // fake marker embedded in a comment, string, or other executable context.
+  if(!/^(?:[ \t]*(?:\/\/[^\r\n\u2028\u2029]*)?\r?\n)*$/.test(text.slice(0,start)))return null;
+  let pos=start+declaration[0][0].length;
+  const blocks=new Map(), fields=new Set(['model','decision','detail']);
+  const whitespace=()=>{while(/[ \t\r\n]/.test(text[pos]??'!'))pos++;};
+  const take=token=>{whitespace();if(text[pos]!==token)return false;pos++;return true;};
+  // Only literal, single-line strings; accept familiar safe JS escapes.
+  // Preserve raw lexemes: spelling/escaping changes may over-notify, never
+  // suppress content changes. Reject unknown escape syntax instead of guessing.
+  const string=()=>{
+    whitespace();const quote=text[pos];if(quote!=="'"&&quote!=='"')return null;
+    const begin=pos++;
+    while(pos<text.length){
+      const c=text[pos++];
+      if(c===quote)return text.slice(begin,pos);
+      if(c==='\\'){
+        const escape=text[pos++];
+        if(!escape||!"'\"\\/bfnrtv".includes(escape))return null;
+      } else if(c.charCodeAt(0)<32||c==='\u2028'||c==='\u2029')return null;
+    }
+    return null;
+  };
+  const key=()=>{
+    whitespace();
+    if(text[pos]==="'"||text[pos]==='"'){
+      const literal=string();return literal?.slice(1,-1)??null;
+    }
+    const m=/^[A-Za-z][A-Za-z0-9_]*/.exec(text.slice(pos));
+    if(!m)return null;pos+=m[0].length;return m[0];
+  };
+  whitespace();
+  if(text[pos]!=='}')while(true){
+    const slugLiteral=string(),slug=slugLiteral?.slice(1,-1);
+    if(!slug||!(/^[a-z0-9-]+$/).test(slug)||blocks.has(slug)||['constructor','prototype'].includes(slug)||!take(':'))return null;
+    whitespace();const arrayStart=pos;
+    if(!take('['))return null;
+    whitespace();
+    if(text[pos]!==']')while(true){
+      if(!take('{'))return null;
+      const seen=new Set();
+      while(true){
+        const field=key();
+        if(!fields.has(field)||seen.has(field)||!take(':')||string()===null)return null;
+        seen.add(field);
+        whitespace();if(text[pos]==='}')break;
+        if(!take(','))return null;
+        whitespace();if(text[pos]==='}')break;
+      }
+      if(seen.size!==fields.size||!take('}'))return null;
+      whitespace();if(text[pos]===']')break;
+      if(!take(','))return null;
+      whitespace();if(text[pos]===']')break;
+    }
+    if(!take(']'))return null;
+    blocks.set(slug,text.slice(arrayStart,pos));
+    whitespace();if(text[pos]==='}')break;
+    if(!take(','))return null;
+    whitespace();if(text[pos]==='}')break;
+  }
+  if(!take('}')||!take(';'))return null;
+  // The reviewed renderer reads only the current guide's own key. If it
+  // evolves to read other keys or execute transformations, even an unchanged
+  // but unfamiliar renderer cannot establish that a per-key diff is safe.
+  const knownRenderer = `export function getDecisionBrief(guide) {
+  const choices = brief[guide?.slug] ?? [];
+  return choices.flatMap(choice => {
+    const product = guide.products?.find(p => p.name === choice.model);
+    return product?.source ? [{ ...choice, source: product.source }] : [];
+  });
+}
+export const decisionBriefSlugs = Object.keys(brief);`;
+  const suffix=text.slice(pos);
+  if(suffix.replace(/\r\n/g,'\n').trim()!==knownRenderer)return null;
+  return {blocks,remainder:text.slice(0,start)+'const brief = {};'+suffix};
 }
 export function planIndexNowDelta(before, after, changedPaths,context={}) {
   const previous = new Map(published(before).map(g=>[g.slug,g]));
