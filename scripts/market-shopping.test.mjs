@@ -236,3 +236,12 @@ assert.equal(productSafetyHold(ownStand),null);
 assert.ok(get('bicycle-repair-stands-us-uk').every(c=>c.productName!==ownStand.name));
 const eup=catalogPart('bicycle-repair-stands-us-uk','Topeak PrepStand eUP Pro TW031');
 for(const m of ['us','uk'])assert.equal(eligibleMarketplaceIdentifier(eup,m),eup[m+'_identifier']);
+
+// Historical exact UK label printer only: current documented US C6500P survives.
+const widePeel=catalogPart('colour-product-label-printers-us-uk','Epson ColorWorks CW-C6500P gloss peel present printer');
+assert.equal(widePeel.uk_identifier,'Epson ColorWorks CW-C6500Pe BK peel present printer UK');
+assert.equal(regionalMarketplaceHold(widePeel,'uk').kind,'discontinued');
+assert.equal(eligibleMarketplaceIdentifier(widePeel,'uk'),undefined);
+assert.equal(eligibleMarketplaceIdentifier(widePeel,'us'),widePeel.us_identifier);
+assert.equal(productSafetyHold(widePeel),null);
+assert.ok(get('colour-product-label-printers-us-uk').every(c=>c.market!=='uk'||c.productName!==widePeel.name));

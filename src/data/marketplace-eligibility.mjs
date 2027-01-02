@@ -3,6 +3,14 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['Epson ColorWorks CW-C6500P gloss peel present printer', {
+    uk: {
+      kind: 'discontinued',
+      reason: 'historical exact UK model discontinued',
+      notice: 'Epson UK explicitly marks the historical exact product/source C31CH77202 discontinued. The newer UK C31CH77202BK is separately listed but its source has conflicting C6000-series copy; actual width and variant not established. This hold applies only to the old documented model, not the newer model, whole family or US C31CH77A9971. No recall finding.',
+      sources: [{ label: 'Epson UK historical C31CH77202 exact status', url: 'https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-c6500pe-%28bk%29/p/28379' },{ label: 'Epson UK separately listed C31CH77202BK', url: 'https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-cw-c6500pe-%28bk%29/p/57435' }]
+    }
+  }],
   ['Decathlon Bike Workstand 500 8891344 (UK)', {
     uk: {
       kind: 'unverified',

@@ -3,6 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import InstantFilmBudget from '../../components/InstantFilmBudget.astro';
 import FridgeNicheShortlist from '../../components/FridgeNicheShortlist.astro';
 import AirFryerOwnerParts from '../../components/AirFryerOwnerParts.astro';
+import LabelWorkflow from '../../components/LabelWorkflow.astro';
+import { LABEL_WORKFLOW_SLUG } from '../../data/label-workflow.mjs';
 import ScannerWorkflow from '../../components/ScannerWorkflow.astro';
 import { SCANNER_WORKFLOW_SLUG } from '../../data/scanner-workflow.mjs';
 import { AIR_FRYER_PARTS_SLUG } from '../../data/air-fryer-owner-parts.mjs';
@@ -66,6 +68,7 @@ const a4Comparison = contentGuide.a4Comparison;
 const filmBudgetMarket = guide.slug === "instant-cameras-us" ? "US" : guide.slug === "instant-cameras-uk-buying-guide" ? "UK" : null;
 const showFridgeShortlist = guide.slug === FRIDGE_SHORTLIST_SLUG;
 const showOwnerParts = guide.slug === AIR_FRYER_PARTS_SLUG;
+const showLabelWorkflow = guide.slug === LABEL_WORKFLOW_SLUG;
 const showScannerWorkflow = guide.slug === SCANNER_WORKFLOW_SLUG;
 const showProjectorThrow = guide.slug === PROJECTOR_THROW_SLUG;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
@@ -175,6 +178,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <p><a href="#quick-comparison">Compare all documented options</a></p>
       </section>}
       {showOwnerParts && <p><a href="#air-fryer-owner-parts">Already own a fryer? Shortlist exact documented replacement parts</a>.</p>}
+      {showLabelWorkflow && <p><a href="#label-workflow">Compare label width and output mode</a>.</p>}
       {showScannerWorkflow && <p><a href="#scanner-workflow">Match a scanner to your paper workflow</a>.</p>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
@@ -189,6 +193,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {filmBudgetMarket && <a href="#instant-film-budget">Camera and film budget</a>}
       {showFridgeShortlist && <a href="#fridge-niche-shortlist">Cabinet niche and hinge shortlist</a>}
       {showOwnerParts && <a href="#air-fryer-owner-parts">Find the exact replacement part</a>}
+      {showLabelWorkflow && <a href="#label-workflow">Label width and output shortlist</a>}
       {showScannerWorkflow && <a href="#scanner-workflow">Scanner paper-path shortlist</a>}
       {showProjectorThrow && <a href="#projector-throw-estimate">Projector throw-distance estimate</a>}
       <a href="#quick-comparison">Quick comparison</a>
@@ -225,6 +230,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     {filmBudgetMarket && <InstantFilmBudget market={filmBudgetMarket} />}
     {showFridgeShortlist && <FridgeNicheShortlist guide={guide} productIds={productIds} />}
     {showOwnerParts && <AirFryerOwnerParts guide={guide} productIds={productIds} />}
+    {showLabelWorkflow && <LabelWorkflow guide={guide} productIds={productIds} />}
     {showScannerWorkflow && <ScannerWorkflow guide={guide} productIds={productIds} />}
     {showProjectorThrow && <ProjectorThrowEstimate guide={guide} productIds={productIds} />}
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
