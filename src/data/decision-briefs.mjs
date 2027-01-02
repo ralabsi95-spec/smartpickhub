@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "nonlocking-luggage-straps-us-uk": [
+    {"model": "Travelon Luggage Strap 12143", "decision": "US documented adjustable wrap range", "detail": "Maker lists 39–73 inch circumference but descriptive dimensions differ; verify physical case and belt."},
+    {"model": "Go Travel Twin Straps 225", "decision": "UK twin narrow-belt format", "detail": "Exact pair count and webbing width, not twice the strength or security."},
+    {"model": "Status Luggage Strap SLUGSTRAP1", "decision": "UK integrated identification sleeve", "detail": "Separate tag format and contact preference; no tracking, theft prevention or recovery guarantee."},
+  ],
+  "bluetooth-numeric-keypads-us-uk": [
+    {"model": "Satechi Slim Wireless Keypad USB-C", "decision": "Portable 18-key format", "detail": "Compare exact newer USB-C regional SKUs versus older variants; verify the host mapping."},
+    {"model": "iClever KP10 Bluetooth Numeric Keypad", "decision": "US extended 34-key format", "detail": "Maker documents two connected device profiles and exact extra keys; no universal OS or key-mapping promise."},
+    {"model": "3Dconnexion Numpad Pro 3DX-700105", "decision": "Documented programmable Windows numpad", "detail": "Check host software, connection mode and separate proprietary receiver compatibility; do not infer universal input support."},
+  ],
+  "camera-lens-cleaning-tools-us-uk": [
+    {"model": "LensPen Original Black Series (LN ORIGINAL) (US)", "decision": "US curved lens exterior tool", "detail": "Maker describes concave 12mm design; confirm actual coating and manufacturer care. No scratch-free guarantee."},
+    {"model": "LensPen FilterKlear Black Series (LN FILTERKLEAR) (US)", "decision": "US flat filter exterior tool", "detail": "Different surface shape from Original LensPen; follow the exact optical item instructions."},
+    {"model": "Kenro Hurricane Blower KENR014 (UK)", "decision": "UK manual bulb blower", "detail": "Compare non-contact exterior dust tool with contact cloth; not an internal camera or sensor-cleaning procedure."},
+  ],
+  "usb-c-power-meters-us-uk": [
+    {"model": "Plugable USBC-VAMETER3 inline USB-C power meter", "decision": "USB-C EPR range display", "detail": "Compare the maker documented voltage/current range and supported standard; no safety, calibration or charging guarantee."},
+    {"model": "Klein Tools ET920 USB-A and USB-C digital meter", "decision": "US two connector interface designs", "detail": "Actual USB-A and USB-C limits differ; use solely within exact stated ratings and approved instructions."},
+    {"model": "Adafruit 6272 USB-C power monitor with colour graph display", "decision": "Graph rather than numeric-only display", "detail": "Compare the documented display function and exact USB-C connector scope, not a calibrated measurement or protocol control claim."},
+  ],
+  "headphone-dac-amplifiers-us-uk": [
+    {"model": "AudioQuest DragonFly Copper (US)", "decision": "US compact USB audio adapter", "detail": "Compare the actual documented source input and headphone output; no fidelity or device compatibility guarantee."},
+    {"model": "FiiO BTR17 (US)", "decision": "US battery-powered USB or Bluetooth receiver", "detail": "The Bluetooth receiver and USB modes differ; verify source output and exact documented mode."},
+    {"model": "iFi ZEN CAN 3 (UK)", "decision": "UK analogue headphone amplifier", "detail": "Not a USB DAC; choose based on actual analogue signal source and maker output connection."},
+  ],
   "manual-ratcheting-screwdrivers-us-uk": [
     {"model": "Klein Tools 32305 15-in-1 ratcheting screwdriver", "decision": "US multi-bit handle and storage", "detail": "Compare exact bit profile contents and holding arrangement, no torque or repair guarantee."},
     {"model": "Milwaukee 48-22-2905 regular and compact ratcheting screwdriver kit", "decision": "US two-handle kit", "detail": "Full package differs from a single ratcheting handle; check exact included bits, not model-name similarity."},
