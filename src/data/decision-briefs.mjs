@@ -181,7 +181,7 @@ const brief = {
   ],
   'document-scanners-us-uk': [
     {model:'Brother ADS-1800W', decision:'Occasional home batches', detail:'20-sheet automatic feeder. Five theoretical loads for 100 compatible standard sheets; check actual paperwork and supplied software.'},
-    {model:'Epson WorkForce DS-530II 50-sheet duplex scanner', decision:'Intermediate feeder size', detail:'50-sheet ADF at 80gsm; two theoretical loads for 100 compatible sheets. Check exact local model and replacement roller.'},
+    {model:'Epson WorkForce DS-530III B11B286401BY document scanner', decision:'Intermediate UK feeder size', detail:'60-sheet ADF; two theoretical loads for 100 compatible sheets. US Canon R40II is a separate 60-sheet option. Check media limits and exact local rollers.'},
     {model:'Brother ADS-4300N', decision:'Larger recurring stacks', detail:'80-sheet ADF per manufacturer. Compare also the 100-sheet ES-590W in the full buying section; higher hopper capacity does not guarantee total workflow time.'}
   ],
   'food-dehydrators-uk-buying-guide': [
