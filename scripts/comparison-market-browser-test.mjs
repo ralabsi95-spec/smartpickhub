@@ -20,7 +20,7 @@ try{
    await select.waitFor({state:'visible'});
    const links=()=>section.locator('tbody tr:visible th a').evaluateAll(els=>els.map(el=>el.getAttribute('href')));
    const cardIds=()=>page.locator('#product-reviews .product-detail').evaluateAll(els=>els.map(el=>el.id));
-   const expected=market=>ids.filter((id,i)=>market==='all'||eligibleMarketplaceIdentifier(guide.products[i],market)).map(id=>'#'+id);
+   const expected=market=>ids.filter((_,i)=>market==='all'||eligibleMarketplaceIdentifier(guide.products[i],market)).map(id=>'#'+id);
    const all=await links();assert.deepEqual(all,expected('all'));
    assert.deepEqual(await cardIds(),ids);
    const originalUrl=page.url();
@@ -36,7 +36,7 @@ try{
     assert.deepEqual(await page.locator('[data-market-shopping]').evaluateAll(els=>els.map(el=>el.getAttribute('href'))),origEarly);
    }
    // If a row becomes hidden while its link has focus, return focus to select.
-   const hiddenId=ids.find((id,i)=>!eligibleMarketplaceIdentifier(guide.products[i],'uk'));
+   const hiddenId=ids.find((_,i)=>!eligibleMarketplaceIdentifier(guide.products[i],'uk'));
    assert.ok(hiddenId);
    const rowLink=section.locator('tbody th a[href="#'+hiddenId+'"]');
    await rowLink.focus();
