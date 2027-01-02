@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5256,
+    "productCount": 5270,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3543,7 +3543,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 16 US/UK Thunderbolt hubs, desktop docks and compatible power parts by documented downstream ports, host protocol, displays, USB/Ethernet, conditional charging and OS support.",
+      "summary": "Compare 23 US/UK Thunderbolt hubs, desktop docks and compatible power parts by documented downstream ports, host protocol, displays, USB/Ethernet, conditional charging and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3838,6 +3838,132 @@
           "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
           "us_identifier": "OWC OWCTB5HUB5P Thunderbolt 5 Hub US",
           "marketOnly": "us"
+        },
+        {
+          "name": "OWC Thunderbolt Hub OWCTB4HUB5P",
+          "bestFor": "Three downstream Thunderbolt ports, one legacy USB-A port and a 60W-class host",
+          "pros": [
+            "Three downstream Thunderbolt 4 ports and one 10Gb/s USB-A data port.",
+            "Host charging is listed up to 60W; compatible downstream Thunderbolt devices can receive up to 15W per port."
+          ],
+          "cons": [
+            "The host port is not an extra downstream peripheral port; use the included external supply.",
+            "Display and data support depend on the actual computer, OS and connected devices; no throughput or display-count guarantee."
+          ],
+          "verdict": "Choose for a simple powered Thunderbolt expansion hub rather than a full dock with separate Ethernet, card reader or video sockets.",
+          "source": "https://eshop.macsales.com/item/OWC/TB4HUB5P",
+          "sourceNote": "US OWC MacSales exact ordering SKU; OWC expansion and power specifications https://www.owc.com/solutions/thunderbolt-hub . Confirm local adapter and host.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "OWC OWCTB4HUB5P Thunderbolt 4 hub",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC 11-Port Thunderbolt 4 Dock TB4DOCK",
+          "bestFor": "Desktop users needing USB-A, Gigabit Ethernet, audio and card reader alongside Thunderbolt expansion",
+          "pros": [
+            "Three downstream Thunderbolt 4 connections and four USB ports.",
+            "Manufacturer lists Gigabit Ethernet, audio, card reader and up to 96W host charging."
+          ],
+          "cons": [
+            "External power adapter required; this is distinct from the newer Thunderbolt 5 dock.",
+            "Monitor resolution and count depend on exact host, display and OS; check compatible video adapters."
+          ],
+          "verdict": "Choose this US exact TB4 dock if its built-in desk connections replace several adapters; do not pay for TB5 bandwidth if the host cannot use it.",
+          "source": "https://eshop.macsales.com/item/OWC/TB4DOCK/",
+          "sourceNote": "OWC exact TB4DOCK ordering page and 11-port product specs https://www.owc.com/solutions/thunderbolt-dock .",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "OWC TB4DOCK 11 Port Thunderbolt 4 dock",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Plugable USB4-HUB3A Thunderbolt 4 USB4 Hub",
+          "bestFor": "A powered compact hub with legacy USB-A and an included display adapter",
+          "pros": [
+            "Three downstream Thunderbolt 4/USB4 ports plus front USB-A.",
+            "Manufacturer lists up to 60W for the host, an external 100W supply and one USB-C-to-HDMI adapter in the package."
+          ],
+          "cons": [
+            "Not bus powered; the supplied power adapter must be connected.",
+            "Actual port mode and displays depend on host; verify support for the exact Windows or Mac computer and OS."
+          ],
+          "verdict": "Choose this exact model when you need a USB-A accessory or the included HDMI adapter; the TBT4-HUB3C is a different USB-C-focused hub.",
+          "source": "https://plugable.com/products/usb4-hub3a",
+          "sourceNote": "Plugable exact US USB4-HUB3A model page, package list and FAQ; https://kb.plugable.com/usb-hubs-cables-switches/what-are-the-capabilities-of-the-usb4-hub3a-hub-ports-and-what-types-of-devices-can-be-connected .",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "Plugable USB4-HUB3A Thunderbolt 4 USB4 hub",
+          "marketOnly": "us"
+        },
+        {
+          "name": "StarTech TB4CDOCK US / TB4CDOCKUE UK",
+          "bestFor": "Powered workstation with three downstream Thunderbolt ports, legacy USB and SD",
+          "pros": [
+            "Three downstream TB4/USB4 ports with manufacturer-listed up to 15W each; 96W maximum host power.",
+            "Four USB-A ports, Gigabit Ethernet, SD card reader and front host connection."
+          ],
+          "cons": [
+            "The exact local supply, operating-system compatibility and display capabilities matter.",
+            "Physical ports do not guarantee dual extended displays; native host mode and any needed adapters must be supported."
+          ],
+          "verdict": "Choose the regional pack matching your mains connection and host when the SD reader, wired network and several downstream Thunderbolt ports are all required.",
+          "source": "https://www.startech.com/en-gb/products/tb4cdockue",
+          "sourceNote": "UK TB4CDOCKUE and US TB4CDOCK https://www.startech.com/en-us/products/tb4cdock ; exact UK maker package lists universal EU/UK adapter.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "uk_identifier": "StarTech TB4CDOCKUE Thunderbolt 4 dock",
+          "us_identifier": "StarTech TB4CDOCK Thunderbolt 4 dock"
+        },
+        {
+          "name": "OWC USB4 Hub OWCU4HUB6P",
+          "bestFor": "USB4 host with direct HDMI output and a pair of downstream USB4 connections",
+          "pros": [
+            "Two downstream USB4 connectors, two 10Gb/s USB-C connectors and native HDMI 2.1.",
+            "Included 100W supply; maker lists up to 81W host charging."
+          ],
+          "cons": [
+            "The maker specifies 40Gb/s total across two USB4 downstream connectors, up to 20Gb/s each; not independent full-speed storage links.",
+            "Display mode and charging depend on host, monitor and cable; use exact USB4/DSC support table."
+          ],
+          "verdict": "Choose if direct HDMI and USB-C peripherals are the main task; for maximum single-drive bandwidth the maker recommends a direct host connection.",
+          "source": "https://eshop.macsales.com/item/owc-usb4-hub?sku=OWCU4HUB6P",
+          "sourceNote": "OWC exact US ordering SKU and complete port specifications https://www.owc.com/solutions/usb4-hub/ .",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "OWC OWCU4HUB6P USB4 hub",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC USB4 Portable Dock OWCU4TDK9P",
+          "bestFor": "Travel setup with two native HDMI sockets, wired network and wired USB peripherals",
+          "pros": [
+            "Two HDMI 2.1 outputs, 2.5GbE, two USB-A and two USB-C 10Gb/s ports plus downstream USB4 connection.",
+            "Captive host cable; up to 75W pass-through with a compatible separately supplied charger."
+          ],
+          "cons": [
+            "Manufacturer states downstream USB4 data port up to 20Gb/s; host display capability and operating system determine actual monitor modes.",
+            "Bus-powered light use has a shared 15W budget; use compatible external adapter for connected high-power devices as maker instructs."
+          ],
+          "verdict": "Choose for a smaller travel desk with HDMI and networking, not for guaranteed native dual displays or maximum single-drive data speed.",
+          "source": "https://eshop.macsales.com/item/owc-usb4-portable-dock?sku=OWCU4TDK9P",
+          "sourceNote": "OWC exact US manufacturer store U4TDK9P specifications, especially notes 1–3 and cable/power FAQ.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "OWC OWCU4TDK9P USB4 Portable Dock",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC Thunderbolt Go Dock OWCTB4DKG11P",
+          "bestFor": "Transportable full dock with integrated mains supply rather than a separate large brick",
+          "pros": [
+            "Built-in power supply and up to 90W host charging.",
+            "Manufacturer lists 11 total ports, including three Thunderbolt 4 connections, compatible video outputs and 2.5Gb Ethernet."
+          ],
+          "cons": [
+            "Still needs suitable mains power; not a bus-powered or battery dock.",
+            "Host display modes, Thunderbolt Share compatibility, regional cable and network performance require checking."
+          ],
+          "verdict": "Choose this exact Go Dock when a built-in power supply and a full desk connectivity set matter more than a small passive travel adapter.",
+          "source": "https://eshop.macsales.com/item/owc-thunderbolt-go-dock?sku=OWCTB4DKG11P",
+          "sourceNote": "US OWC exact OWCTB4DKG11P manufacturer store; integrated supply and 90W host power documented, no throughput or charging outcome.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "OWC OWCTB4DKG11P Thunderbolt Go Dock",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -4009,6 +4135,18 @@
           "reference": {
             "label": "CalDigit Element 5 exact technical support",
             "url": "https://www.caldigit.com/element-5-hub-support/"
+          }
+        },
+        {
+          "heading": "Is a USB4 downstream port the same as a 40Gb/s storage connection?",
+          "body": "Check the exact downstream controller, not just the port label. OWC USB4 Hub OWCU4HUB6P lists up to 40Gb/s total across its two USB4 ports, up to 20Gb/s per port. The Portable Dock OWCU4TDK9P also lists up to 20Gb/s for its downstream USB4 connector, with separate HDMI and network connections. The manufacturer recommends a direct host connection for maximum single USB4 drive performance.",
+          "points": [
+            "Match the intended host, drive, cable, display and power mode; total link speed is not a guaranteed file transfer.",
+            "If you need several compatible Thunderbolt peripherals rather than native HDMI, compare the powered three-downstream Thunderbolt hubs and their actual power allocations."
+          ],
+          "reference": {
+            "label": "OWC USB4 hub official bandwidth and port specifications",
+            "url": "https://www.owc.com/solutions/usb4-hub/"
           }
         }
       ],
@@ -32366,7 +32504,7 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 29 UK/US documented colour label printer configurations and exact compatible accessory records by ink/toner, print and media width, cutter/peeler, maintenance and approved stock.",
+      "summary": "Compare 35 UK/US documented colour label printer configurations and exact compatible accessory records by ink/toner, print and media width, cutter/peeler, maintenance and approved stock.",
       "seoTitle": "Colour Label Printers for Product Packaging | UK & US Guide",
       "seoDescription": "Choose a colour label printer for product packaging, not a monochrome shipping printer. Compare Epson, Primera, Afinia and DTM by label width, media and cutter or peeler.",
       "introduction": "When a small business needs full-colour product graphics and variable branding, a monochrome shipping or barcode printer is not the same tool. An on-demand colour inkjet label printer may suit short runs and changing artwork; in contrast, commercial preprinted rolls may still make sense for long repeat orders. Choose the printer around your actual label dimensions, coated media, ink and artwork workflow. These comparisons are based on manufacturer regional documentation, not hands-on print samples or confirmed cost-per-label figures.",
@@ -32530,6 +32668,19 @@
           "reference": {
             "label": "Open/save original checklist (PNG, 1000×1500)",
             "url": "https://smartpickhub.net/resources/buyer-checklists/colour-product-label-printers-us-uk-checklist.png"
+          }
+        },
+        {
+          "heading": "Which C4000 replacement ink code matches my printer region and black type?",
+          "body": "Read the exact printer model label. Epson UK documents SJIC42P for C4000e; Epson US documents SJIC41P for C4000. Black type determines which black cartridge is appropriate: gloss BK and matte MK are distinct. Cyan, magenta and yellow are listed for both black configurations within the documented region.",
+          "points": [
+            "US C13T52L120/220/320/420/520 correspond to gloss black/cyan/magenta/yellow/matte black. UK C13T52M140/240/340/440/540 are the separately documented local choices.",
+            "Do not treat one region’s cartridge as a confirmed substitute for another, or switch black types on appearance. Verify current supplier and exact part.",
+            "These are replacement supplies, not additional printer models. Primera’s 057380 is a separately supported cartridge storage accessory."
+          ],
+          "reference": {
+            "label": "Epson US exact SJIC41P compatibility list",
+            "url": "https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P"
           }
         }
       ],
@@ -33054,6 +33205,114 @@
           "sourceNote": "Maker approved stock guide https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610; newer liner bulletin https://customercare.primera.com/portal/en/kb/articles/new-liner.",
           "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
           "us_identifier": "Primera LX610 057216 matte BOPP continuous cutting stock US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson Gloss black SJIC41P-BK (US C13T52L120) / SJIC42P-BK (UK C13T52M140)",
+          "bestFor": "Replacing the gloss black channel in the exact local ColorWorks C4000-series configuration",
+          "pros": [
+            "Epson lists UK C13T52M140 for CW-C4000e gloss-black printer only.",
+            "Epson lists US C13T52L120 for CW-C4000 gloss-black printer only."
+          ],
+          "cons": [
+            "Check the printer’s exact local model and installed ink type before ordering.",
+            "Different regional ordering codes are not evidence of interchangeability; no generic yield, price or stock claim."
+          ],
+          "verdict": "Order the gloss black replacement by the printer’s regional ordering code only; match black ink configuration where relevant.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjic42p-bk-ink-cartridge-for-colorworks-c4000e-bk-%28black%29/p/34125",
+          "sourceNote": "UK maker exact compatible units and SKU; US maker ordering and compatibility https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P. Epson US own store showed unavailable at review; other US supplier catalogs list these parts, not a verified offer. Do not assume cross-region compatibility.",
+          "availabilityNote": "Correct regional exact consumable search; check current seller availability and printer label. Manufacturer US stock was unconfirmed for new purchase; no current stock or price guarantee.",
+          "uk_identifier": "Epson SJIC42P-BK C13T52M140 ColorWorks C4000e Gloss black ink",
+          "us_identifier": "Epson SJIC41P-BK C13T52L120 ColorWorks C4000 Gloss black ink"
+        },
+        {
+          "name": "Epson Cyan SJIC41P-C (US C13T52L220) / SJIC42P-C (UK C13T52M240)",
+          "bestFor": "Replacing the cyan channel in the exact local ColorWorks C4000-series configuration",
+          "pros": [
+            "Epson lists UK C13T52M240 for CW-C4000e both listed gloss- and matte-black printers.",
+            "Epson lists US C13T52L220 for CW-C4000 both listed gloss- and matte-black printers."
+          ],
+          "cons": [
+            "Check the printer’s exact local model and installed ink type before ordering.",
+            "Different regional ordering codes are not evidence of interchangeability; no generic yield, price or stock claim."
+          ],
+          "verdict": "Order the cyan replacement by the printer’s regional ordering code only; match black ink configuration where relevant.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjic42p-c-ink-cartridge-for-colorworks-c4000e-%28cyan%29/p/34128",
+          "sourceNote": "UK maker exact compatible units and SKU; US maker ordering and compatibility https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P. Epson US own store showed unavailable at review; other US supplier catalogs list these parts, not a verified offer. Do not assume cross-region compatibility.",
+          "availabilityNote": "Correct regional exact consumable search; check current seller availability and printer label. Manufacturer US stock was unconfirmed for new purchase; no current stock or price guarantee.",
+          "uk_identifier": "Epson SJIC42P-C C13T52M240 ColorWorks C4000e Cyan ink",
+          "us_identifier": "Epson SJIC41P-C C13T52L220 ColorWorks C4000 Cyan ink"
+        },
+        {
+          "name": "Epson Magenta SJIC41P-M (US C13T52L320) / SJIC42P-M (UK C13T52M340)",
+          "bestFor": "Replacing the magenta channel in the exact local ColorWorks C4000-series configuration",
+          "pros": [
+            "Epson lists UK C13T52M340 for CW-C4000e both listed gloss- and matte-black printers.",
+            "Epson lists US C13T52L320 for CW-C4000 both listed gloss- and matte-black printers."
+          ],
+          "cons": [
+            "Check the printer’s exact local model and installed ink type before ordering.",
+            "Different regional ordering codes are not evidence of interchangeability; no generic yield, price or stock claim."
+          ],
+          "verdict": "Order the magenta replacement by the printer’s regional ordering code only; match black ink configuration where relevant.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjic42p-m-ink-cartridge-for-colorworks-c4000e-%28-magenta%29/p/34131",
+          "sourceNote": "UK maker exact compatible units and SKU; US maker ordering and compatibility https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P. Epson US own store showed unavailable at review; other US supplier catalogs list these parts, not a verified offer. Do not assume cross-region compatibility.",
+          "availabilityNote": "Correct regional exact consumable search; check current seller availability and printer label. Manufacturer US stock was unconfirmed for new purchase; no current stock or price guarantee.",
+          "uk_identifier": "Epson SJIC42P-M C13T52M340 ColorWorks C4000e Magenta ink",
+          "us_identifier": "Epson SJIC41P-M C13T52L320 ColorWorks C4000 Magenta ink"
+        },
+        {
+          "name": "Epson Yellow SJIC41P-Y (US C13T52L420) / SJIC42P-Y (UK C13T52M440)",
+          "bestFor": "Replacing the yellow channel in the exact local ColorWorks C4000-series configuration",
+          "pros": [
+            "Epson lists UK C13T52M440 for CW-C4000e both listed gloss- and matte-black printers.",
+            "Epson lists US C13T52L420 for CW-C4000 both listed gloss- and matte-black printers."
+          ],
+          "cons": [
+            "Check the printer’s exact local model and installed ink type before ordering.",
+            "Different regional ordering codes are not evidence of interchangeability; no generic yield, price or stock claim."
+          ],
+          "verdict": "Order the yellow replacement by the printer’s regional ordering code only; match black ink configuration where relevant.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjic42p-y-ink-cartridge-for-colorworks-c4000e-%28-yellow%29/p/34134",
+          "sourceNote": "UK maker exact compatible units and SKU; US maker ordering and compatibility https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P. Epson US own store showed unavailable at review; other US supplier catalogs list these parts, not a verified offer. Do not assume cross-region compatibility.",
+          "availabilityNote": "Correct regional exact consumable search; check current seller availability and printer label. Manufacturer US stock was unconfirmed for new purchase; no current stock or price guarantee.",
+          "uk_identifier": "Epson SJIC42P-Y C13T52M440 ColorWorks C4000e Yellow ink",
+          "us_identifier": "Epson SJIC41P-Y C13T52L420 ColorWorks C4000 Yellow ink"
+        },
+        {
+          "name": "Epson Matte black SJIC41P-MK (US C13T52L520) / SJIC42P-MK (UK C13T52M540)",
+          "bestFor": "Replacing the matte black channel in the exact local ColorWorks C4000-series configuration",
+          "pros": [
+            "Epson lists UK C13T52M540 for CW-C4000e matte-black printer only.",
+            "Epson lists US C13T52L520 for CW-C4000 matte-black printer only."
+          ],
+          "cons": [
+            "Check the printer’s exact local model and installed ink type before ordering.",
+            "Different regional ordering codes are not evidence of interchangeability; no generic yield, price or stock claim."
+          ],
+          "verdict": "Order the matte black replacement by the printer’s regional ordering code only; match black ink configuration where relevant.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjic42p-mk-ink-cartridge-for-cw-c4000e-mk-%28-matte-black%29/p/34137",
+          "sourceNote": "UK maker exact compatible units and SKU; US maker ordering and compatibility https://epson.com/For-Home/Ink/Epson-SJIC41P-Ink-Cartridges-for-ColorWorks-C4000/i/SJIC41P. Epson US own store showed unavailable at review; other US supplier catalogs list these parts, not a verified offer. Do not assume cross-region compatibility.",
+          "availabilityNote": "Correct regional exact consumable search; check current seller availability and printer label. Manufacturer US stock was unconfirmed for new purchase; no current stock or price guarantee.",
+          "uk_identifier": "Epson SJIC42P-MK C13T52M540 ColorWorks C4000e Matte black ink",
+          "us_identifier": "Epson SJIC41P-MK C13T52L520 ColorWorks C4000 Matte black ink"
+        },
+        {
+          "name": "Primera 057380 ink cartridge garage two pack (US)",
+          "bestFor": "Storage of a removed compatible cartridge when switching dye and pigment",
+          "pros": [
+            "Exact manufacturer two-pack SKU 057380, specified for LX600/LX610/LX910 and listed IP60/Eddie cartridge families.",
+            "Designed to cap a compatible cartridge nozzle while removed from the printer."
+          ],
+          "cons": [
+            "This is a storage accessory, not ink, a maintenance box or a printhead.",
+            "Follow the maker handling/storage instructions; do not assume compatibility with other printers or a guaranteed cartridge lifetime."
+          ],
+          "verdict": "Choose for a documented supported cartridge-swapping workflow rather than buying another ink cartridge solely for storage.",
+          "source": "https://www.primera.com/ink-cartridge-garage.html",
+          "sourceNote": "US Primera official SKU 057380 and named compatibility; no storage life or performance guarantee.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "us_identifier": "Primera 057380 ink cartridge garage two pack",
           "marketOnly": "us"
         }
       ],
@@ -34178,7 +34437,7 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 16 Thunderbolt 5 dock and cable options by host compatibility, actual downstream ports, display limits, charging, Ethernet and internal NVMe expansion.",
+      "summary": "Compare 17 Thunderbolt 5 docks, hubs and cable options by host compatibility, actual downstream ports, display limits, charging, Ethernet and internal NVMe expansion.",
       "seoTitle": "Thunderbolt 5 Docks US & UK: 140W, 10GbE and Multi-Display",
       "seoDescription": "Compare CalDigit TS5 and TS5 Plus, Kensington SD5000T5 and SD5010T5 and OWC 11-port docks by host, display modes, charging, Ethernet and storage.",
       "introduction": "A Thunderbolt 5 dock is worthwhile when your laptop and peripherals can actually use the added bandwidth, charging or display modes. Unlike a general USB-C or Thunderbolt 4 dock, this guide focuses on dedicated Thunderbolt 5 workstations, with five additional models not listed in our general dock comparison. This is a documentation-based comparison, not an independent speed or stability test. Verify the exact laptop, OS, monitors and regional dock kit before buying.",
@@ -34619,6 +34878,24 @@
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "StarTech 183UE-TB5USB4DOCK",
           "us_identifier": "StarTech 183N-TB5USB4DOCK"
+        },
+        {
+          "name": "StarTech 303UE-TB5-HUB UK / 303NA-TB5-HUB US",
+          "bestFor": "Three downstream TB5 ports plus conditional two-PC shared-control workflow",
+          "pros": [
+            "Three downstream Thunderbolt 5 ports and a 10Gb/s USB-A port.",
+            "Up to 140W host charging subject to compatible PD profile; maker lists Thunderbolt Share software for supported Windows hosts."
+          ],
+          "cons": [
+            "Software sharing is not a physical KVM and does not mean two computers charge from the same hub.",
+            "Display capability and bandwidth depend on host, monitor mode, OS and cable; boosted 120Gb/s is not a file-transfer promise."
+          ],
+          "verdict": "Choose the correct local model for compact TB5 port expansion; verify exact compatible Windows PCs and software before relying on Thunderbolt Share.",
+          "source": "https://www.startech.com/en-gb/products/303ue-tb5-hub",
+          "sourceNote": "Exact StarTech UK and US https://www.startech.com/en-us/products/303na-tb5-hub . Regional power packs are not independent hub models.",
+          "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
+          "uk_identifier": "StarTech 303UE-TB5-HUB",
+          "us_identifier": "StarTech 303NA-TB5-HUB"
         }
       ],
       "faqs": [
