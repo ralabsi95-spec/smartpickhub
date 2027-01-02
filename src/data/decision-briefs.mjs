@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "artist-paint-mixing-palettes-us-uk": [
+    {"model": "Masterson Sta-Wet Handy Palette #857", "decision": "US — Compact lidded palette with included sponge and sheets for acrylic painting", "detail": "Maker lists overall 7 × 8.5 × 1 in. Specific compatible sheets and sponge are separate future purchases."},
+    {"model": "New Wave Easy View grey acrylic handheld 11 × 16 in palette", "decision": "US — Solid grey handheld mixing surface with switchable thumb-hole gasket", "detail": "Maker specifies 11 × 16 × 0.13 in acrylic surface. Separate storage container is not included."},
+    {"model": "Mijello Fusion 18 MWP-3018 blue folding palette", "decision": "UK — Folding 18-well plastic model with a removable mixing tray", "detail": "Maker lists MWP-3018 and 270 × 130 × 23 mm format. No leakproof or paint-life promise."},
+  ],
+  "manual-garden-plant-labels-us-uk": [
+    {"model": "Luster Leaf Rapiclip 820 six inch plastic T plant labels 10 pack", "decision": "US — Blank T-shaped plastic label rather than a straight narrow strip", "detail": "T-shaped writing face. Some listings show conflicting quantities; verify retail package has 10 labels."},
+    {"model": "Burgon & Ball GES/PLABELS mixed size beech plant labels 6 pack", "decision": "UK — Three lengths supplied together for different pots and notes", "detail": "Two each of 10 cm, 15 cm and 20 cm lengths. Check writing area rather than total label length."},
+    {"model": "Burgon & Ball Sophie Conran GSC/HERBLAB galvanized herb labels 6 pack", "decision": "UK — Fixed pre-embossed herb names rather than blank writing tags", "detail": "Galvanized steel with embossed names. Fixed names do not cover other herbs or varieties."},
+  ],
+  "paper-drawing-templates-us-uk": [
+    {"model": "Westcott FC-8 eight-piece French curve drawing template set", "decision": "US — Multiple fixed irregular curve shapes for ordinary decorative illustration", "detail": "Maker lists eight French curve pieces in the full-size set. Eight separate pieces need storage; size is not a calibrated curve radius."},
+    {"model": "Westcott T-831 45-circle drawing template", "decision": "US — Dedicated circular openings with fractional and decimal markings for repeated round motifs", "detail": "Maker lists 45 nominal circle diameters from 1/16 inch to 2-1/4 inches. Limited to supplied openings; not an adjustable circle tool."},
+    {"model": "Jakar 4676 Isometric Ellipse Master drawing template", "decision": "UK — Metric ellipse openings for decorative artwork that needs oval shapes", "detail": "Manufacturer catalogue states 2–35mm nominal ellipses. Not the Jakar 4677 Even Ellipse template; do not assume equivalent shapes or size increments."},
+  ],
+  "manual-garden-potting-scoops-us-uk": [
+    {"model": "Fiskars FiberComp 370680 70686935J soil scoop", "decision": "US — One-piece composite scoop for transferring loose growing medium", "detail": "Single-piece FiberComp construction. No calibrated volume documented."},
+    {"model": "Garden Weasel 91362 oversized potting scoop", "decision": "US — Alloy scoop with manufacturer-listed 1.25-inch dish depth", "detail": "1.25-inch scoop depth listed by maker. Tip is serrated; store securely and keep away from children."},
+    {"model": "Garland G61GR garden flat base scoop green", "decision": "UK — Flat-base plastic scoop with a short integrated handle", "detail": "Flat base and raised sides. Dimensions are outside size, not internal volume."},
+  ],
+  "camera-body-caps-us-uk": [
+    {"model": "Canon R-F-3 camera body cap 2428A001", "decision": "US & UK — Original body cap for compatible Canon EOS DSLRs such as EOS 90D", "detail": "Canon UK names EOS 90D and EOS 5D Mark IV in compatibility list. Not R-F-5 for EOS R bodies despite similar codes."},
+    {"model": "Nikon BF-N1 Z-mount camera body cap", "decision": "US & UK — Original body cap for selected Nikon Z cameras including Z6 II", "detail": "Nikon UK names Z6 II among compatible products. Not BF-1B for F-mount DSLRs."},
+    {"model": "Fujifilm BCP-001 X-mount camera body cap", "decision": "US & UK — Original body cap for Fujifilm X-mount interchangeable-lens camera such as X-T5", "detail": "Exact model BCP-001; US 16389795. Not BCP-002 for G-mount bodies."},
+  ],
   "portable-garden-tool-carriers-us-uk": [
     {"model": "Bucket Boss Garden Boss GB20010 bucket organizer", "decision": "US — Pocket organizer for an existing nominal five-US-gallon bucket", "detail": "600-denier polyester ripstop fabric. Bucket and tools not supplied."},
     {"model": "Oniva Picnic Time 546-03-105-000-0 garden bucket tool organizer set", "decision": "US — Wraparound bucket organizer supplied with three hand tools", "detail": "Hooks at top and wraparound design. Bucket not supplied; no universal fit claim."},
