@@ -1,0 +1,69 @@
+---
+import { nicheFamilies, fridgeShortlistRows } from '../data/fridge-niche-shortlist.mjs';
+interface Props {
+  guide: {slug:string,products?:Array<{name:string,source?:string}>};
+  productIds: string[];
+}
+const {guide, productIds} = Astro.props;
+const rows = fridgeShortlistRows(guide,productIds);
+---
+<section id="fridge-niche-shortlist" class="buyer-checklist" aria-labelledby="fridge-niche-title" data-fridge-niche>
+  <h2 id="fridge-niche-title">Shortlist by documented cabinet niche and hinge</h2>
+  <p>Compare {rows.length} sourced UK examples by their manufacturer-listed <strong>installation niche</strong>, furniture door attachment and declared compartment litres. These are documentation groups, not a fit test: a nominal 60 cm cabinet is not a measured clear opening, and a 50/50 or 70/30 label is not a guarantee of panel split.</p>
+  <div class="niche-controls" hidden>
+    <label>Documented niche (H × W × D) <select name="niche"><option value="">All listed niches</option>{nicheFamilies.map(f=><option value={f.id}>{f.label}</option>)}</select></label>
+    <label>Furniture door attachment <select name="hinge"><option value="">All listed hinges</option><option value="fixed">Fixed / flat</option><option value="sliding">Sliding</option></select></label>
+    <button class="button" type="button">Reset filters</button>
+    <p role="status" aria-live="polite" aria-atomic="true">{rows.length} of {rows.length} examples shown.</p>
+  </div>
+  <div class="niche-table" tabindex="0" role="region" aria-label="Manufacturer niche and hinge shortlist">
+    <table><caption>Selected UK models with documented niche and hinge; all dimensions in mm</caption>
+      <thead><tr><th scope="col">Model / card</th><th scope="col">Niche (H × W × D)</th><th scope="col">Hinge</th><th scope="col">Declared fridge / freezer litres</th><th scope="col">Evidence</th></tr></thead>
+      <tbody>{rows.map(row => <tr data-niche={row.niche} data-hinge={row.hinge}>
+        <th scope="row"><a href={'#'+row.anchor}>{row.name}</a></th>
+        <td>{nicheFamilies.find(f=>f.id===row.niche)?.label}</td>
+        <td>{row.hinge==='fixed'?'Fixed / flat':'Sliding'}</td>
+        <td>{row.fresh} L fridge / {row.frozen} L freezer{row.chill !== null && <><br />{row.chill} L separate chill compartment</>}</td>
+        <td><a href={row.source} rel="noopener noreferrer">Maker: {row.name}</a></td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p class="muted">Additional guide models appear in the <a href="#quick-comparison">full comparison</a>. Before buying, measure the clear opening and ask the installer to confirm exact model drawings, panel heights, weight, gaps, door travel, service access and required ventilation. Never alter a cabinet, hinge or ventilation opening based on this shortlist. Filters do not verify installation suitability.</p>
+</section>
+<script>
+  import { matchesFridgeShortlist } from '../data/fridge-niche-shortlist.mjs';
+  for (const section of document.querySelectorAll<HTMLElement>('[data-fridge-niche]')) {
+    const controls = section.querySelector<HTMLElement>('.niche-controls');
+    const niche = section.querySelector<HTMLSelectElement>('select[name="niche"]');
+    const hinge = section.querySelector<HTMLSelectElement>('select[name="hinge"]');
+    const status = section.querySelector<HTMLElement>('[role="status"]');
+    const reset = section.querySelector<HTMLButtonElement>('button');
+    const rows = [...section.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    if (!controls || !niche || !hinge || !status || !reset) continue;
+    const update=()=>{
+      let visible=0;
+      for (const row of rows) {
+        const matches=matchesFridgeShortlist({niche:row.dataset.niche ?? '',hinge:row.dataset.hinge ?? ''},niche.value,hinge.value);
+        row.hidden=!matches;
+        if(matches) visible++;
+      }
+      status.textContent = visible === 0 ? 'No examples in these documentation groups. Reset filters or see the full comparison; this is not a suitability result.' : visible+' of '+rows.length+' examples shown.';
+    };
+    niche.addEventListener('change',update);
+    hinge.addEventListener('change',update);
+    reset.addEventListener('click',()=>{niche.value='';hinge.value='';update();});
+    controls.hidden=false;
+  }
+</script>
+<style>
+  .niche-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;align-items:end;margin-block:1rem;}
+  .niche-controls[hidden],tr[hidden] {display:none;}
+  .niche-controls label {display:grid;gap:.3rem;}
+  .niche-controls select {font:inherit;max-width:100%;min-width:0;padding:.5rem;}
+  .niche-controls button {justify-self:start;}
+  .niche-controls [role="status"] {grid-column:1/-1;margin:0;}
+  .niche-table {overflow-x:auto;max-width:100%;margin-block:1rem;}
+  table {border-collapse:collapse;width:100%;}
+  caption {text-align:left;padding:.5rem 0;font-weight:600;}
+  th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor;}
+</style>
