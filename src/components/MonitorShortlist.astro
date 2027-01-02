@@ -1,0 +1,40 @@
+---
+import {monitorShortlistGroups} from '../data/monitor-shortlist.mjs';
+interface Product {name:string;source?:string;us_identifier?:string;uk_identifier?:string;marketOnly?:string}
+interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
+const {guide,productIds}=Astro.props;
+const groups=monitorShortlistGroups(guide,productIds);
+---
+<section id="monitor-shortlist" class="buyer-checklist" aria-labelledby="monitor-shortlist-title">
+  <h2 id="monitor-shortlist-title">Shortlist 4K monitors by size, refresh and laptop power</h2>
+  <p>All listed models have native 3840 × 2160 resolution. Compare the maker's maximum native refresh and the <strong>maximum power delivery (PD) from the host input to a compatible laptop</strong>, not power from accessory ports. The maximum refresh does not promise that a particular USB-C or Thunderbolt input, host, cable, colour mode or operating system can achieve it.</p>
+  <nav class="shortlist-nav" aria-label="Monitor screen sizes">
+    <ul>{groups.map(g=><li><a href={'#monitor-shortlist-'+g.id}>{g.label} ({g.items.length})</a></li>)}</ul>
+  </nav>
+  {groups.map(g=><section class="shortlist-group" id={'monitor-shortlist-'+g.id} aria-labelledby={'monitor-shortlist-heading-'+g.id}>
+    <h3 id={'monitor-shortlist-heading-'+g.id}>{g.label}</h3>
+    <div class="shortlist-table" role="region" tabindex="0" aria-label={g.label+' monitor comparison'}>
+      <table>
+        <caption>{g.label}: manufacturer-stated native 4K refresh and host power</caption>
+        <thead><tr><th scope="col">Model / details</th><th scope="col">Max native refresh</th><th scope="col">Host input / max PD</th><th scope="col">Guide shopping links</th></tr></thead>
+        <tbody>{g.items.map(r=><tr>
+          <th scope="row"><a href={'#'+r.anchor}>{r.label}</a></th>
+          <td>{r.refresh} Hz</td>
+          <td>{r.hostPort}<br />{r.hostPower} W{r.hostPower===140&&' (EPR)'}</td>
+          <td>{r.market}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+  </section>)}
+  <p class="muted">Rows follow the guide's model order within each size, not a ranking. Shopping labels reflect the guide's eligible regional links, not current stock. Models not included here remain in the product cards below; omission is not proof of incompatibility. Check the laptop's video-output and USB Power Delivery specifications, supported display configuration, full-featured cable and actual workload. 140 W needs compatible Extended Power Range (EPR) host and cable. No guaranteed charging, display chaining, colour accuracy or data throughput is implied.</p>
+</section>
+<style>
+.shortlist-nav ul {display:flex;flex-wrap:wrap;gap:.35rem .9rem;list-style:none;padding:0;margin:0}
+.shortlist-nav a {display:inline-block;padding:.25rem 0}
+.shortlist-group {margin-block:1.25rem}
+.shortlist-group h3 {margin-block:0 .25rem}
+.shortlist-table {overflow-x:auto;max-width:100%;margin-block:.25rem .5rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.25rem 0;font-weight:600}
+th,td {padding:.4rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+</style>

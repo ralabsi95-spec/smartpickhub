@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6484,
+    "productCount": 6524,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -11351,7 +11351,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 40 US/UK NAS enclosure, validated drive and exact compatible accessory records by bays, network, firmware, expansion, memory module and replacement drive-tray fit.",
+      "summary": "Compare 47 US/UK NAS enclosure, validated drive and exact compatible accessory records by SATA and NVMe bays, network connectors, memory, firmware, expansion and replacement tray fit.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -12065,6 +12065,132 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Synology Disk Tray Type D9 UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "QNAP TS-133 single-bay diskless NAS",
+          "bestFor": "One SATA bay, 1GbE and 2GB fixed memory for buyers explicitly choosing a single-drive enclosure.",
+          "pros": [
+            "One 3.5-inch SATA bay, manufacturer lists compatible 3.5-inch SATA HDD or 2.5-inch SATA SSD.",
+            "1GbE Ethernet and 2GB onboard memory."
+          ],
+          "cons": [
+            "One bay cannot supply multi-drive redundancy; keep an independent copy.",
+            "No RAM expansion; check current model support and compatible drives."
+          ],
+          "verdict": "One SATA bay, 1GbE and 2GB fixed memory for buyers explicitly choosing a single-drive enclosure. One bay cannot supply multi-drive redundancy; keep an independent copy.",
+          "source": "https://www.qnap.com/en-us/product/ts-133/specs/hardware",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1696497-REG/qnap_ts_133_us_qnap_tower_nas_1.html/overview; UK https://www.comms-express.com/products/qnap-ts-133-arm-4-core-cortex-a55-1-8ghz-2gb-1-bay-desktop-nas/; UK maker https://www.qnap.com/en-uk/product/ts-133/specs/hardware/hardware. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "QNAP TS-133-US single-bay diskless NAS US",
+          "uk_identifier": "QNAP TS-133 single-bay diskless NAS UK"
+        },
+        {
+          "name": "QNAP TS-233 two-bay diskless NAS",
+          "bestFor": "Two SATA bays with one gigabit link and fixed 2GB memory.",
+          "pros": [
+            "Two SATA bays and one 1GbE network port.",
+            "ARM Cortex-A55 quad-core; 2GB onboard non-expandable memory."
+          ],
+          "cons": [
+            "No second 2.5GbE link; not the TS-216G.",
+            "Check drive support and total usable capacity separately from installed raw capacity."
+          ],
+          "verdict": "Two SATA bays with one gigabit link and fixed 2GB memory. No second 2.5GbE link; not the TS-216G.",
+          "source": "https://www.qnap.com/en-us/product/ts-233/specs/hardware",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1696498-REG/qnap_ts_233_us_qnap_tower_nas_2.html; UK https://www.comms-express.com/products/qnap-ts-233-nas-storage-server-mini-tower-ethernet-lan-white-cortex-a55/; UK maker https://www.qnap.com/en-uk/product/ts-233/specs/hardware/hardware. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "QNAP TS-233-US two-bay diskless NAS US",
+          "uk_identifier": "QNAP TS-233 two-bay diskless NAS UK"
+        },
+        {
+          "name": "QNAP TS-216G two-bay 2.5GbE diskless NAS",
+          "bestFor": "Two SATA bays with both 1GbE and 2.5GbE RJ45 ports and fixed 4GB memory.",
+          "pros": [
+            "Two SATA bays, 4GB non-expandable onboard memory.",
+            "One 1GbE plus one 2.5GbE Ethernet port."
+          ],
+          "cons": [
+            "Network port ratings are not file-copy throughput.",
+            "Check drive compatibility, network equipment and support; drives not included."
+          ],
+          "verdict": "Two SATA bays with both 1GbE and 2.5GbE RJ45 ports and fixed 4GB memory. Network port ratings are not file-copy throughput.",
+          "source": "https://www.qnap.com/en-us/product/ts-216g/specs/hardware",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1818859-REG/qnap_ts_216g_us_tower_nas_2_5gbe.html/specs; UK https://shop.flux-it.co.uk/qnap-ts-216g; UK maker https://www.qnap.com/en-uk/product/ts-216g/specs/hardware. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "QNAP TS-216G-US two-bay 2.5GbE diskless NAS US",
+          "uk_identifier": "QNAP TS-216G two-bay 2.5GbE diskless NAS UK"
+        },
+        {
+          "name": "QNAP TS-632X-4G six-bay SFP+ diskless NAS",
+          "bestFor": "Six SATA bays with built-in pair of 10GbE SFP+ and pair of 2.5GbE RJ45 connectors.",
+          "pros": [
+            "Six 3.5-inch SATA bays and 4GB factory DDR4 memory.",
+            "Two 10GbE SFP+ and two 2.5GbE RJ45 ports listed by QNAP."
+          ],
+          "cons": [
+            "SFP+ is not the same connector as copper RJ45; confirm compatible official network equipment.",
+            "Drives separate; no throughput, failure tolerance or recovery assurance."
+          ],
+          "verdict": "Six SATA bays with built-in pair of 10GbE SFP+ and pair of 2.5GbE RJ45 connectors. SFP+ is not the same connector as copper RJ45; confirm compatible official network equipment.",
+          "source": "https://www.qnap.com/en-us/product/ts-632x/specs/package",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1847037-REG/qnap_ts_632x_4g_us_6_bay_10gbe_nas_quad.html; UK https://shop.flux-it.co.uk/qnap-ts-632x-4g; UK maker https://www.qnap.com/en-uk/product/ts-632x/specs/hardware. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "QNAP TS-632X-4G-US six-bay SFP+ diskless NAS US",
+          "uk_identifier": "QNAP TS-632X-4G six-bay SFP+ diskless NAS UK"
+        },
+        {
+          "name": "UGREEN NASync DH2300 two-bay HDMI diskless NAS",
+          "bestFor": "Two-SATA-bay home NAS with HDMI output, fixed 4GB memory and one 1GbE port.",
+          "pros": [
+            "Two 2.5/3.5-inch SATA bays, 4GB LPDDR4X fixed memory.",
+            "One 1GbE Ethernet port and HDMI output listed by manufacturer."
+          ],
+          "cons": [
+            "No M.2 NVMe storage slots or official virtual-machine support.",
+            "Drives separate; check exact supported application and hardware before purchase."
+          ],
+          "verdict": "Two-SATA-bay home NAS with HDMI output, fixed 4GB memory and one 1GbE port. No M.2 NVMe storage slots or official virtual-machine support.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dh2300-nas-storage",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1929136-REG/ugreen_95432_nasync_dh2300_bundle_with.html/overview; UK https://www.argos.co.uk/product/9885484; UK maker https://ai-uk.ugreen.com/products/ugreen-nasync-dh2300-nas-storage. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "UGREEN NASync DH2300 two-bay HDMI diskless NAS US",
+          "uk_identifier": "UGREEN NASync DH2300 two-bay HDMI diskless NAS UK"
+        },
+        {
+          "name": "UGREEN NASync DH4300 Plus four-bay HDMI diskless NAS",
+          "bestFor": "Four SATA bays, fixed 8GB memory, HDMI and 2.5GbE in a home NAS.",
+          "pros": [
+            "Four 2.5/3.5-inch SATA bays with 8GB fixed LPDDR4X memory.",
+            "One 2.5GbE Ethernet port and HDMI output."
+          ],
+          "cons": [
+            "No M.2 NVMe storage slot or expandable RAM; beware reseller generic descriptions.",
+            "Not the similarly named DXP4800 Plus; check exact storage format and supported apps."
+          ],
+          "verdict": "Four SATA bays, fixed 8GB memory, HDMI and 2.5GbE in a home NAS. No M.2 NVMe storage slot or expandable RAM; beware reseller generic descriptions.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.bhphotovideo.com/c/product/1910765-REG/ugreen_85449_dh4300_plus_nas_enclosure.html; UK https://it-me-up.co.uk/en-gb/product/ugreen-dh4300-plus-grey-diskless-uk-plus-hdmi; UK maker https://ai-uk.ugreen.com/products/ugreen-nasync-dh4300-plus-4-bay-nas. Drives separately purchased. No measured throughput, backup or security guarantee. B&H sampled temporarily out of stock; exact US diskless Micro Center SKU915249 https://www.microcenter.com/product/700007/ugreen-nasync-dh4300-plus-storage-hub-4-bay-diskless-nas-with-hdmi-cable and exact UK 85682 Ballicom https://www.ballicom.co.uk/85682-ugreen-nasync-dh4300-plus.p1697287.html ; no national stock or fulfillment promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "UGREEN NASync DH4300 Plus four-bay HDMI diskless NAS US",
+          "uk_identifier": "UGREEN NASync DH4300 Plus four-bay HDMI diskless NAS UK"
+        },
+        {
+          "name": "UGREEN NASync DXP480T Plus four-slot all-flash NVMe NAS",
+          "bestFor": "Four M.2 NVMe slots with no SATA bays, unlike hybrid disk enclosures.",
+          "pros": [
+            "Four M.2 2280 NVMe storage slots; 8GB DDR5 factory memory.",
+            "One 10GbE RJ45 port and two Thunderbolt 4 ports; separate 128GB system SSD."
+          ],
+          "cons": [
+            "No SATA drive bays; compatible data SSDs separately purchased.",
+            "Thunderbolt networking is not ordinary USB storage; check exact host documentation and supported network equipment."
+          ],
+          "verdict": "Four M.2 NVMe slots with no SATA bays, unlike hybrid disk enclosures. No SATA drive bays; compatible data SSDs separately purchased.",
+          "source": "https://ai.ugreen.com/products/ugreen-nasync-dxp480t-plus-nas-storage",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker hardware specifications; exact independent diskless retailer identity US https://www.adorama.com/ugreen-nasync-dxp480t-plus-4-bay-nas-enclosure-diskless/p/ug25891; UK https://www.scan.co.uk/products/4-bay-ugreen-nasync-dxp480t-plus-desktop-nas-m2-gen4-2280-8gb-ddr5-usb32-gen2-10gbe-8k-hdmi-2x-thund; UK maker https://ai-uk.ugreen.com/products/ugreen-4-slot-m2-nvme-nas. Drives separately purchased. No measured throughput, backup or security guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "UGREEN NASync DXP480T Plus four-slot all-flash NVMe NAS US",
+          "uk_identifier": "UGREEN NASync DXP480T Plus four-slot all-flash NVMe NAS UK"
         }
       ],
       "buyingChecklist": [
@@ -12293,6 +12419,32 @@
           "reference": {
             "label": "Synology DS925+ exact spare parts",
             "url": "https://www.synology.com/en-uk/products/spare_parts?model=DS925%2B&search_by=product"
+          }
+        },
+        {
+          "heading": "Distinguish SATA bay count from memory and network connectors",
+          "body": "QNAP TS-133 has one SATA bay; TS-233 has two and fixed 2GB RAM, TS-216G has two and fixed 4GB RAM with both 1GbE and 2.5GbE. The six-bay TS-632X-4G adds two native SFP+ ports as well as two RJ45 ports. Number of bays is a physical specification, not the amount of usable space or a recovery guarantee.",
+          "points": [
+            "Check hardware support and choose the diskless package or a separately documented drive bundle.",
+            "Keep independent backup copies. A NAS or RAID configuration is not a complete backup strategy.",
+            "Confirm exact network connector type and supported equipment; rated network links do not predict actual throughput."
+          ],
+          "reference": {
+            "label": "QNAP TS-216G hardware",
+            "url": "https://www.qnap.com/en-us/product/ts-216g/specs/hardware"
+          }
+        },
+        {
+          "heading": "Dedicated SATA-only home NAS or all-flash storage?",
+          "body": "UGREEN DH2300 and DH4300 Plus have two and four SATA bays respectively, with fixed memory and HDMI. DXP480T Plus instead has four M.2 NVMe slots and no SATA bays; its system SSD is separate from user data storage. Check model-specific drive compatibility and current software support rather than relying on a generic retailer title.",
+          "points": [
+            "Do not budget for M.2 storage in either DH model.",
+            "Check application support and data drive costs before deciding.",
+            "A Thunderbolt connector on a NAS is not a promise of ordinary direct-attached USB storage mode or any measured speed."
+          ],
+          "reference": {
+            "label": "UGREEN DXP480T Plus hardware",
+            "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp480t-plus-nas-storage"
           }
         }
       ],
@@ -105205,12 +105357,12 @@
       "title": "Freestanding Refrigerator Freezers US: Top vs Bottom Freezer, 24–33 Inch",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eleven US top and bottom freezer refrigerators by exact cabinet/handle dimensions, actual compartment capacity, hinge/drawer access and model-specific operating requirements.",
+      "summary": "Compare 21 US top and bottom freezer refrigerators by exact cabinet or handle dimensions, compartment capacity, hinge and drawer access, and model-specific requirements.",
       "seoTitle": "Freestanding Refrigerator Freezers US: Top vs Bottom Freezer",
-      "seoDescription": "Compare US top and bottom freezer refrigerators from Whirlpool, GE, LG and Frigidaire by actual compartment volume, door clearance, defrost and exact ambient requirements.",
+      "seoDescription": "Compare 21 US top and bottom freezer refrigerators from Whirlpool, GE, LG, Frigidaire, Danby and Blomberg by dimensions, actual volume and access.",
       "introduction": "A traditional freestanding refrigerator with a freezer above or below the fresh-food cabinet can be simpler to compare than a wide French-door or integrated built-in design. This guide focuses on compact and full-size single-door fresh-food formats for US kitchens. Start with the actual opening, delivery pathway and door swing, then compare usable storage and access rather than buying on nominal width or cubic feet alone. The listed models are documented by their US manufacturers; we have not performed cooling, noise, energy or durability tests.",
       "buyingChecklist": [
         "Measure height, width, depth, the delivery route and clearance around door hinges and freezer drawers; use the exact installation drawing.",
@@ -105280,6 +105432,30 @@
           "reference": {
             "label": "Frigidaire FFHT1814WB exact specifications",
             "url": "https://www.frigidaire.com/en/p/kitchen/refrigerators/top-freezer-refrigerators/FFHT1814WB"
+          }
+        },
+        {
+          "heading": "Compare narrow top and bottom freezer cabinet widths before delivery",
+          "body": "LG LT09S2000S is a 22-inch class top freezer (21 7/8-inch manufacturer body width). Danby DFF101B1BSLDB is 23.44 inches wide with a separate upper freezer; Blomberg BRFB1045SS is 23 5/8 inches wide with a bottom freezer and 8.08 fresh / 3.35 frozen cu ft. Frigidaire FFHT1425VV has 13.9 cu ft total and a 27 5/8-inch body, rather than a nominal retailer category width.",
+          "points": [
+            "Measure the cabinet, hinges, handle and opening path separately and compare the exact installation diagram. Counter-depth is not synonymous with built-in or approved flush fitting.",
+            "Do not compare a rounded headline capacity as if it were an exact compartment volume; check current model capacity data."
+          ],
+          "reference": {
+            "label": "Frigidaire exact FFHT1425VV manufacturer body and total-volume specification",
+            "url": "https://www.frigidaire.com/en/p/FFHT1425VV"
+          }
+        },
+        {
+          "heading": "Compare full-size top freezer capacity and bottom freezer storage layout",
+          "body": "LG LTCS20020S lists 20.2 cu ft, including 14.7 fresh / 5.5 frozen. Frigidaire FFTR2045VS is a separate 20 cu ft top-freezer choice, with a deli drawer and glass freezer shelf. Whirlpool WRTX3021TZ is a wider 21.3 cu ft top freezer; LG LRTLS2403S has 23.8 cu ft and a documented internal water dispenser. Blomberg BRFB21612SS is a 16.1 cu ft counter-depth bottom-freezer model; Danby DBM187E1SSDB at 29.50 inches wide lists 13.07 fresh / 5.62 frozen cu ft.",
+          "points": [
+            "Compare actual shelf and drawer access and exact installation depth, not only total volume.",
+            "Dispenser or ice-maker provision does not establish included accessories, water quality or universal compatibility. Follow exact model documentation and qualified installation."
+          ],
+          "reference": {
+            "label": "Danby exact DBM187E1SSDB manufacturer specifications",
+            "url": "https://www.danby.com/en-us/shop/dbm187e1ssdb/"
           }
         }
       ],
@@ -105470,6 +105646,176 @@
           "sourceNote": "Comparison basis: 10.8 total,7.13 fresh/3.67 freezer;23 7/16W ×26 5/8D ×67 11/16H in. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "LG LRBNC1104S 10.8 cu ft bottom freezer refrigerator US"
+        },
+        {
+          "name": "LG LT09S2000S 22-inch class top freezer refrigerator",
+          "bestFor": "Narrow 22-inch class footprint and separate upper freezer",
+          "pros": [
+            "Maker rounds capacity to 9 cu ft class; manufacturer exterior dimensions 21 7/8 W × 61 7/8 H × 25 1/8 D inches (height to hinge, depth without handle).",
+            "Pocket handles and tempered glass fridge shelves"
+          ],
+          "cons": [
+            "Retail listing describes 8.6 cu ft; choose against exact capacity label rather than rounded headline",
+            "Check door opening, required air gaps and delivery access; no garage or outdoor fit claim"
+          ],
+          "verdict": "Narrow 22-inch class footprint and separate upper freezer. Retail listing describes 8.6 cu ft; choose against exact capacity label rather than rounded headline.",
+          "source": "https://www.lg.com/us/refrigerators/lg-lt09s2000s-top-freezer-refrigerator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official exact US model product support https://www.lg.com/us/support/product/lg-LT09S2000S.ASTCNA0 and independent US Lowe’s https://www.lowes.com/pd/LG-8-6-cu-ft-Counter-Depth-Top-Freezer-Refrigerator-Stainless-Steel-ENERGY-STAR-Certified/5016330367 exact LT09S2000S. Maker headline rounded 9, retailer 8.6; no precise conflicting total asserted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG LT09S2000S 22-inch class top freezer refrigerator US"
+        },
+        {
+          "name": "Danby DFF101B1BSLDB 10.1 cu ft top freezer refrigerator",
+          "bestFor": "23.44-inch case width and reversible top-freezer doors",
+          "pros": [
+            "Maker 10.1 cu ft; 23.44 W × 59.63 H × 26.19 D inches",
+            "Automatic defrost, adjustable glass shelves and reversible door design"
+          ],
+          "cons": [
+            "Check actual hinge swing and ventilation; freestanding not enclosed cabinet",
+            "Manufacturer specifies temperature-controlled indoor use, no unrestricted garage claim"
+          ],
+          "verdict": "23.44-inch case width and reversible top-freezer doors. Check actual hinge swing and ventilation; freestanding not enclosed cabinet.",
+          "source": "https://www.danby.com/en-us/shop/dff101b1bsldb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US retailer NFM https://www.nfm.com/danby-10-1-cu--ft--apartment-size-refrigerator-in-stainless-steel-56273279/56273279.html exact model and regional store stock; Town Appliance https://www.townappliance.com/collections/town-appliance-shopping-event/products/danby-dff101b1bsldb-top-freezer-freestanding-refrigerator available to order. Office Depot latest OOS excluded as supply. No stainless-look/colour aliases.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Danby DFF101B1BSLDB 10.1 cu ft top freezer refrigerator US"
+        },
+        {
+          "name": "Frigidaire FFHT1425VV 13.9 cu ft top freezer refrigerator",
+          "bestFor": "Intermediate 27 5/8-inch body and 13.9 cu ft capacity",
+          "pros": [
+            "Official 13.9 cu ft and exact width 27 5/8 inches",
+            "Maker depth with door 90 degrees open 53 5/8 inches; separate optional ice maker provision"
+          ],
+          "cons": [
+            "Retail title nominal 28 or 30 inches not actual manufacturer width",
+            "Hinge height and full installation clearances differ from case; no fit, food safety or ambient guarantee"
+          ],
+          "verdict": "Intermediate 27 5/8-inch body and 13.9 cu ft capacity. Retail title nominal 28 or 30 inches not actual manufacturer width.",
+          "source": "https://www.frigidaire.com/en/p/FFHT1425VV",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Lowe’s https://www.lowes.com/pd/Frigidaire-13-9-cu-ft-Top-Freezer-Refrigerator-Brushed-Steel-ENERGY-STAR/1003015660 and Best Buy https://www.bestbuy.com/product/frigidaire-13-9-cu-ft-top-freezer-refrigerator-fingerprint-resistant-stainless-steel-look/J7CJ3RSPP3 exact VV variant; official current model page controls dimensions and capacity. Lowe’s exact model no longer sold by that retailer. Exact independent regional Shop Appliances https://www.shopappliances.com/products/frigidaire-ffht1425vv ; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Frigidaire FFHT1425VV 13.9 cu ft top freezer refrigerator US"
+        },
+        {
+          "name": "LG LTCS20020S 20.2 cu ft top freezer refrigerator",
+          "bestFor": "30-inch class top freezer with 14.7 fresh and 5.5 freezer compartment volume",
+          "pros": [
+            "Maker exact total 20.2 cu ft, 14.7 fresh and 5.5 freezer; reversible door",
+            "Nominal 30-inch class; manufacturer and regional retailer exact width/depth figures differ, so confirm the current model revision and measurement."
+          ],
+          "cons": [
+            "No factory icemaker promise: optional ice-maker availability must be confirmed by precise model/suffix",
+            "Different depths and hinge clearance from other nominal 30-inch refrigerators; no fit guarantee"
+          ],
+          "verdict": "30-inch class top freezer with 14.7 fresh and 5.5 freezer compartment volume. No factory icemaker promise: optional ice-maker availability must be confirmed by precise model/suffix.",
+          "source": "https://www.lg.com/us/refrigerators/lg-ltcs20020s-top-freezer-refrigerator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official US builder sheet https://www.lg.com/us/business/download/resources/CT00021979/LTCS20020_%20LG%20Builder%20Spec%20Sheet%5B20220726_041203%5D.pdf#page=1; independent US Lowe’s https://www.lowes.com/pd/LG-20-2-cu-ft-Top-Freezer-Refrigerator-Stainless-Steel-ENERGY-STAR/1001840510 exact model. Manufacturer accessory codes differ between pages, so no kit SKU or fit assertion. Manufacturer current builder sheet and older seller dimensions differ; no definitive numerical body dimensions adopted. Exact US Best Buy https://www.bestbuy.com/product/p/6360748 ; no stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG LTCS20020S 20.2 cu ft top freezer refrigerator US"
+        },
+        {
+          "name": "Frigidaire FFTR2045VS 20 cu ft top freezer refrigerator",
+          "bestFor": "30-inch class top freezer with deli drawer and separate adjustable freezer shelf",
+          "pros": [
+            "Maker exact model nominal total 20 cu ft",
+            "Full-width deli drawer, glass freezer shelf and adjustable glass fridge shelving"
+          ],
+          "cons": [
+            "Compare nominal 30-inch class against actual cabinet measurement and complete installation diagram",
+            "Do not assume ambient range, ice maker compatibility or energy consumption from similar model variants"
+          ],
+          "verdict": "30-inch class top freezer with deli drawer and separate adjustable freezer shelf. Compare nominal 30-inch class against actual cabinet measurement and complete installation diagram.",
+          "source": "https://www.frigidaire.com/en/p/kitchen/refrigerators/top-freezer-refrigerators/FFTR2045VS",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker current refrigerators list https://www.frigidaire.com/en/kitchen-appliances/refrigerators/ exact FFTR2045VS; manufacturer spec sheet on Lowe’s https://pdf.lowes.com/productdocuments/e26bba64-5b75-49fc-a3d9-dd10e805418c/60678812.pdf#page=1 ; independent US Lowe’s https://www.lowes.com/pd/Frigidaire-20-cu-ft-Garage-Ready-Top-Freezer-Refrigerator-Stainless-Steel/5013987583 exact FFTR2045VS. Lowe’s availability conflicting; exact current regional Express Kitchens https://expresskitchens.com/fftr2045vs-frigidaire-20-0-cu-ft-top-freezer-refrigerator ; no stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Frigidaire FFTR2045VS 20 cu ft top freezer refrigerator US"
+        },
+        {
+          "name": "Whirlpool WRTX3021TZ 21.3 cu ft top freezer refrigerator",
+          "bestFor": "33-inch class top freezer and 21.3 nominal volume",
+          "pros": [
+            "Maker labels 21.3 cu ft and nominal 33-inch width class",
+            "Three full-width glass fridge shelves, two adjustable, plus adjustable door bins"
+          ],
+          "cons": [
+            "Manufacturer width labels vary by included doors; compare exact dimension guide including handle and hinge",
+            "Do not infer garage readiness or performance from other WRTX series suffixes"
+          ],
+          "verdict": "33-inch class top freezer and 21.3 nominal volume. Manufacturer width labels vary by included doors; compare exact dimension guide including handle and hinge.",
+          "source": "https://www.whirlpool.com/kitchen/refrigeration/refrigerators/top-freezer/p.WRTX3021TZ.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Lowe’s https://www.lowes.com/pd/Whirlpool-Whirlpool-32-8-Inch-Wide-Top-Freezer-Refrigerator-with-Total-Coverage-Cooling-21-3-Cu-Ft/5018887621 exact WRTX3021TZ; manufacturer family dimension guide https://www.whirlpool.com/content/dam/global/documents/202605/dimension-guide-w11821750-revb.pdf#page=1. Existing WRTX5118TZ/3119SW smaller capacities distinct. Exact US Ferguson https://www.fergusonhome.com/whirlpool-wrtx3021tz/s2128513?uid=5206234 ; confirm supply.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Whirlpool WRTX3021TZ 21.3 cu ft top freezer refrigerator US"
+        },
+        {
+          "name": "LG LRTLS2403S 23.8 cu ft top freezer refrigerator with internal water dispenser",
+          "bestFor": "33-inch class top freezer with separately documented internal water dispenser",
+          "pros": [
+            "Manufacturer specification 23.8 cu ft, marketed 24 cu ft; reversible door",
+            "Internal refrigerator water dispenser and optional ice-maker provision"
+          ],
+          "cons": [
+            "Ask installer to check supply and exact manufacturer requirements for dispenser or optional accessory",
+            "No water-quality, ice-output, food safety or fit claim; optional ice maker not presumed supplied"
+          ],
+          "verdict": "33-inch class top freezer with separately documented internal water dispenser. Ask installer to check supply and exact manufacturer requirements for dispenser or optional accessory.",
+          "source": "https://www.lg.com/us/refrigerators/lg-lrtls2403s-top-freezer-refrigerator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official US builder sheet https://www.lg.com/us/business/download/resources/CT00021979/LRTLS2403S%20LG%20Builder%20Spec%20Sheet%5B20220726_041122%5D.pdf#page=1 ; independent US Lowe’s https://www.lowes.com/pd/LG-Garage-Ready-Internal-Water-Dispenser-23-8-cu-ft-Top-Freezer-Refrigerator-Stainless-Steel-ENERGY-STAR/5001931889 and Best Buy https://www.bestbuy.com/product/lg-33-in-wide-23-8-cu-ft-top-freezer-refrigerator-with-internal-water-dispenser-stainless-steel/JJ8VPZS5KL/sku/6470555 exact model. Best Buy alternative SKUs not current new supply; exact regional Plesser’s https://www.plessers.com/lg/lrtls2403s and Associated Appliance https://www.associatedappliance.com/product/lg-33-24-cu-ft-stainless-steel-top-freezer-refrigerator-lrtls2403s-827125 ; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG LRTLS2403S 23.8 cu ft top freezer refrigerator with internal water dispenser US"
+        },
+        {
+          "name": "Blomberg BRFB1045SS 11.43 cu ft counter depth bottom freezer refrigerator",
+          "bestFor": "Narrow 24-inch class bottom freezer with exact compartment split",
+          "pros": [
+            "Maker 11.43 cu ft, 8.08 fresh and 3.35 frozen",
+            "Maker 23 5/8 W × 67 11/16 H × 26 3/8 D inches and reversible door"
+          ],
+          "cons": [
+            "Counter-depth marketing not built-in installation or physical fitting promise",
+            "Independent page may round capacity; use exact maker figures and installation drawing"
+          ],
+          "verdict": "Narrow 24-inch class bottom freezer with exact compartment split. Counter-depth marketing not built-in installation or physical fitting promise.",
+          "source": "https://www.blombergappliances.com/products/24-counter-depth-11-43-bottom-freezer-refrigerator-stainless-brfb1045ss",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Park Ave Appliance https://www.parkaveappliance.com/collections/refrigeration-refrigerators-freestanding-refrigerator-bottom-freezer-refrigerators/products/blomb-brfb1045ss and Town Appliance https://www.townappliance.com/products/blomberg-appliances-brfb1045ss-bottom-freezer-freestanding-refrigerator exact 11.43 BRFB1045SS. No alternate colour credit. Town listing width 23 7/16 inches differs from maker 23 5/8; retain maker-labelled figure only and verify actual installed clearance.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Blomberg BRFB1045SS 11.43 cu ft counter depth bottom freezer refrigerator US"
+        },
+        {
+          "name": "Blomberg BRFB21612SS 16.1 cu ft counter depth bottom freezer refrigerator",
+          "bestFor": "30-inch class freestanding counter-depth bottom freezer with pocket handle",
+          "pros": [
+            "Maker nominal 16.1 cu ft, pocket handle and counter-depth configuration",
+            "Documented frost-free layout and reversible door"
+          ],
+          "cons": [
+            "Check exact door swing and body drawing, not nominal 30-inch fit",
+            "Ice-maker descriptions conflict across sellers; no factory or optional ice-maker assertion"
+          ],
+          "verdict": "30-inch class freestanding counter-depth bottom freezer with pocket handle. Check exact door swing and body drawing, not nominal 30-inch fit.",
+          "source": "https://www.blombergappliances.com/products/30-counter-depth-bottom-freezer-refrigerator",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Plesser’s https://www.plessers.com/blomberg/brfb21612ss exact 16.1 model; Ferguson https://www.fergusonhome.com/blomberg-brfb21612/s1923985?uid=4546328 and Town https://www.townappliance.com/collections/freestanding-bottom-freezer/products/blomberg-appliances-brfb21612ss-bottom-freezer-built-in-refrigerator . Town URL erroneously says built-in; manufacturer lists counter-depth freestanding market class. Different exact 21622SS ice-maker SKU not admitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Blomberg BRFB21612SS 16.1 cu ft counter depth bottom freezer refrigerator US"
+        },
+        {
+          "name": "Danby DBM187E1SSDB 18.7 cu ft bottom freezer refrigerator",
+          "bestFor": "29.50-inch body with documented 13.07 fresh and 5.62 frozen capacity",
+          "pros": [
+            "Maker total 18.7 cu ft; 13.07 fresh, 5.62 frozen",
+            "29.50 W × 67.38 H × 33 D inches; reversible door design and adjustable glass fridge shelves"
+          ],
+          "cons": [
+            "Door/drawer descriptions vary by seller; compare exact configuration and drawing before buying",
+            "Manufacturer specifies climate-controlled indoor location; no fit, cooling or food-safety promise"
+          ],
+          "verdict": "29.50-inch body with documented 13.07 fresh and 5.62 frozen capacity. Door/drawer descriptions vary by seller; compare exact configuration and drawing before buying.",
+          "source": "https://www.danby.com/en-us/shop/dbm187e1ssdb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Home Depot https://www.homedepot.com/p/338866390 and Town Appliance https://www.townappliance.com/products/danby-dbm187e1ssdb-bottom-freezer-freestanding-refrigerator exact model. AJ Madison inventory uncertain; not used as supply.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Danby DBM187E1SSDB 18.7 cu ft bottom freezer refrigerator US"
         }
       ],
       "faqs": [
@@ -133536,9 +133882,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 20 home and small-business label makers and one exact Btag owner tape by keyboard, USB or phone app, tape family, width and direct thermal roll format.",
+      "summary": "Compare 20 home and small-business label makers and eight separately purchased cassette records by keyboard, USB or phone app, tape family, media width and regional pack format.",
       "seoTitle": "Best Home Label Makers US & UK: TZe, Btag, LetraTag and Bluetooth",
-      "seoDescription": "Compare home label makers by keyboard, USB, Bluetooth, tape family and roll format, plus exact Brother Btag-131 cartridge compatibility.",
+      "seoDescription": "Compare home label makers by keyboard, USB, Bluetooth and roll format, plus exact Brother TZe/Btag and DYMO LT/D1 cassette choices.",
       "introduction": "Home organisation label makers print narrow personal labels for storage boxes, folders and external containers. Unlike shipping-label printers or industrial asset tags, these models are selected by cassette family, width, keyboard or mobile workflow and available compatible media. Compare exact tape instructions rather than claiming all labels adhere to every material.",
       "buyingChecklist": [
         "Choose an integrated keyboard for stand-alone labels, or a supported phone app or computer editor.",
@@ -133609,6 +133955,43 @@
           "reference": {
             "label": "Brother PT-N20 tape and print method",
             "url": "https://store.brother.co.uk/devices/label-printer/p-touch/pt/ptn20"
+          }
+        },
+        {
+          "heading": "Match the existing P-touch width and cassette family",
+          "body": "The listed standard TZe consumables TZe-231, TZe-241 and TZe-251 have the same black-on-white format but different 12, 18 and 24 mm widths. The existing PT-H110 is documented at up to 12 mm, US PT-D410 up to 18 mm and CUBE Plus PT-P710BT up to 24 mm. The PT-N20 uses Btag rather than TZe.",
+          "points": [
+            "Check the exact model and media type, not only label width.",
+            "US TZE231G, TZE241G and TZE251G and UK corresponding TZe model codes are documented regional listings, not extra independent model claims.",
+            "Do not confuse outside tape width with printed text height; no surface or durability promise."
+          ],
+          "reference": {
+            "label": "Brother CUBE line exact widths",
+            "url": "https://www.brother-usa.com/label-makers-printers/learn-more/ptouch-cube"
+          }
+        },
+        {
+          "heading": "Decorative ribbon and fabric are distinct media",
+          "body": "UK Brother PT-H200 maker supply list names TZe-R231 decorative ribbon, 12 mm × 4 m. The TZe-FA3 fabric cassette has a different intended media type, 12 mm × 3 m, and US PT-H110 maker lists iron-on fabric support. Neither is the standard black-on-white laminated tape.",
+          "points": [
+            "Check exact host-specific media and manufacturer instructions for suitable material.",
+            "No heat-use directions, adhesion or laundry outcome claims."
+          ],
+          "reference": {
+            "label": "Brother PT-H200 exact craft supply list",
+            "url": "https://store.brother.co.uk/devices/label-printer/p-touch/pt/pth200"
+          }
+        },
+        {
+          "heading": "LetraTag LT paper pack versus LabelManager D1 cassette",
+          "body": "DYMO LT 10697 provides two 12 mm paper rolls in the US; UK S0721510 provides one. The D1 45013/S0720530 is an entirely separate 12 mm standard tape cassette with a named 7 m roll and LabelManager 280 documented D1 support.",
+          "points": [
+            "Nominal 12 mm width does not establish compatibility between LT, D1, TZe and Btag.",
+            "Compare actual pack count and exact machine family. No adhesive or environmental performance claim."
+          ],
+          "reference": {
+            "label": "DYMO D1 exact regional code",
+            "url": "https://www.dymo.co.uk/labels-tapes/labelmanager-d1-tapes/dymo-d1-standard-labels/SAP_S0720530.html"
           }
         }
       ],
@@ -133990,6 +134373,132 @@
           "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed listing, seller, stock or price. Confirm original Btag-131 cassette and exact device before ordering.",
           "us_identifier": "Brother Btag-131 PT-N20 black on clear label tape US",
           "uk_identifier": "Brother Btag-131 PT-N20 black on clear label tape UK"
+        },
+        {
+          "name": "Brother TZe-231 12 mm laminated label tape (US TZE231G / UK TZE231)",
+          "bestFor": "Standard TZe cassette for a 12 mm-capable home P-touch such as PT-H110.",
+          "pros": [
+            "Black print on white, 12 mm × 8 m documented in both regional maker listings.",
+            "Exact US TZE231G and UK TZE231 code distinction."
+          ],
+          "cons": [
+            "Not interchangeable with PT-N20 Btag, DYMO LT/D1 or Brother DK roll supplies.",
+            "Tape width is not text height; no adhesion, durability or surface-use assurance."
+          ],
+          "verdict": "Choose only for the exact TZe-family host and supported width.",
+          "source": "https://www.brother-usa.com/p/label-tapes/TZE231G",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact regional TZe231/231G named package; PT-H110 maker supplies and tape-family/width support https://www.brother-usa.com/p/label-makers/PTH110 ; UK independent Printerland exact code and host. Regional evidence: US https://www.brother-usa.com/p/label-tapes/TZE231G | https://www.staples.com/brother-p-touch-tze231-laminated-label-tape-1-2-x-26-2-ft-12mm-x-8m-black-on-white-tze231g/product_24629134 ; UK https://store.brother.co.uk/supplies/p-touch/tapes/tze/tze231 | https://www.printerland.co.uk/product/brother-tze-231-12mm-labelling-tape-black-on-white-/132385",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother TZE231G 12 mm laminated tape PT H110 US",
+          "uk_identifier": "Brother TZE231 12 mm laminated tape PT H110 UK"
+        },
+        {
+          "name": "Brother TZe-241 18 mm laminated label tape (US TZE241G / UK TZE241)",
+          "bestFor": "Wider TZe cassette for exact 18 mm-capable home P-touch models.",
+          "pros": [
+            "Black print on white, 18 mm × 8 m.",
+            "US PT-D410 is maker-documented with maximum 18 mm and a sample laminated TZe tape."
+          ],
+          "cons": [
+            "Not a substitute for 12 mm-only H110 or P300BT machines.",
+            "Check actual regional model and tape family; no print result, adhesion or durability claim."
+          ],
+          "verdict": "Choose 18 mm only when the maker documents this family and width.",
+          "source": "https://www.brother-usa.com/p/label-tapes/TZE241G",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US SKU TZE241G (maker title TZe241) and UK TZe241; US PT-D410 maker https://www.brother-usa.com/p/office-home-label-makers/PTD410 ; UK Printerland exact cassette and 18 mm host list. Regional evidence: US https://www.brother-usa.com/p/label-tapes/TZE241G | https://www.staples.com/brother-p-touch-laminated-label-tape-3-4-x-26-2-black-on-white-tze241/product_24629115 ; UK https://store.brother.co.uk/supplies/p-touch/tapes/tze/tze241 | https://www.printerland.co.uk/product/brother-tze-241-18mm-labelling-tape-black-on-white-/134431",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother TZE241G 18 mm laminated tape PT D410 US",
+          "uk_identifier": "Brother TZE241 18 mm laminated tape UK"
+        },
+        {
+          "name": "Brother TZe-251 24 mm laminated label tape (US TZE251G / UK TZE251)",
+          "bestFor": "Wider 24 mm TZe cassette for a documented compatible model such as CUBE Plus PT-P710BT.",
+          "pros": [
+            "Black print on white, 24 mm × 8 m.",
+            "Distinct regional SKU and tape width, not the smaller 18 mm pack."
+          ],
+          "cons": [
+            "Not a substitute for the 18 mm-limited PT-D410 or 12 mm PT-H110.",
+            "Check current host compatibility; no text-height, surface or protection assurance."
+          ],
+          "verdict": "Choose only if the exact machine supports 24 mm standard TZe media.",
+          "source": "https://www.brother-usa.com/p/label-tapes/TZE251G",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US TZE251G CDW; UK TZE251 Printerland and ERS; maker CUBE line comparison distinguishes 12/24/36 mm https://www.brother-usa.com/label-makers-printers/learn-more/ptouch-cube ; do not use unrelated 36 mm copy in some individual page recommendation blocks. Regional evidence: US https://www.brother-usa.com/p/label-tapes/TZE251G | https://www.cdw.com/product/brother-tze-251-laminated-tape-1-cassettes/8345387 ; https://www.ptouchdirect.com/ptouch/tze251.html ; https://www.officedepot.com/a/products/9072461/Brother-P-touch-TZe251-Laminated-Label/ ; UK https://store.brother.co.uk/supplies/p-touch/tapes/tze/tze251 | https://www.printerland.co.uk/product/brother-tze-251-24mm-labelling-tape-black-on-white-/134451 ; https://www.ers-online.co.uk/o7845/tze251-brother-tze-standard-laminated-label-tape",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother TZE251G 24 mm laminated tape P touch Cube Plus US",
+          "uk_identifier": "Brother TZE251 24 mm laminated tape P touch Cube Plus UK"
+        },
+        {
+          "name": "Brother TZe-R231 12 mm decorative ribbon cassette",
+          "bestFor": "Decorative ribbon cassette specifically listed for PT-H200 craft label maker.",
+          "pros": [
+            "Maker identifies black print on white ribbon, 12 mm × 4 m.",
+            "Separate ribbon media rather than standard laminated adhesive tape."
+          ],
+          "cons": [
+            "Not a general adhesive label tape or iron-on fabric cassette.",
+            "Check exact host media list rather than assuming all 12 mm TZe machines support ribbon."
+          ],
+          "verdict": "Choose the distinct ribbon cassette only when the exact machine supports it.",
+          "source": "https://store.brother.co.uk/supplies/p-touch/tapes/tze/tzer231",
+          "sourceNote": "Exact manufacturer or regional product evidence. Brother UK PT-H200 exact host listing includes TZe-R231 https://store.brother.co.uk/devices/label-printer/p-touch/pt/pth200 ; Printerland exact local SKU and current listing. US genuine maker exists but credible independent direct current seller not established, UK only. Regional evidence: UK https://store.brother.co.uk/supplies/p-touch/tapes/tze/tzer231 | https://www.printerland.co.uk/product/brother-tze-r231-12mm-ribbon-labelling-tape-black-on-white-/151848 ; https://www.printerbase.co.uk/brother-tzer231-12mm-x-4m-black-on-white-nonadhesive-ribbon-tape-tzer231.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brother TZE R231 12 mm ribbon cassette PT H200 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Brother TZe-FA3 12 mm blue-on-white fabric cassette",
+          "bestFor": "A different maker-listed fabric label cassette rather than decorative loose ribbon.",
+          "pros": [
+            "Blue print on white fabric, 12 mm × 3 m.",
+            "Exact US PT-H110 maker documents iron-on fabric media compatibility."
+          ],
+          "cons": [
+            "Use only with the specifically supported host and maker fabric instructions; no heat-use directions here.",
+            "No adhesion, laundering performance, fabric suitability or child-safety guarantee."
+          ],
+          "verdict": "Choose the documented fabric cassette only where both host and material are manufacturer-supported.",
+          "source": "https://brothermobilesolutions.com/products/media/tapes/tzefa3/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Original manufacturer exact TZe-FA3 and PT-H110 maker https://www.brother-usa.com/p/label-makers/PTH110 ; US PtouchDirect exact genuine SKU TZEFA3 current listing and alternate code TZEFA3G, UK exact tape and local seller; no arbitrary 12 mm compatibility. Regional evidence: US https://brothermobilesolutions.com/products/media/tapes/tzefa3/ | https://www.ptouchdirect.com/ptouch/tzefa3.html ; UK https://store.brother.co.uk/supplies/p-touch/tapes/tze/tzefa3 | https://www.printerland.co.uk/product/brother-tze-fa3-12mm-fabric-tape-blue-on-white-/134420 ; https://www.ers-online.co.uk/o21583/tzefa3-brother-tze-iron-on-fabric-label-tapes",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Brother TZE FA3 12 mm fabric label tape PT H110 US",
+          "uk_identifier": "Brother TZE FA3 12 mm fabric label tape UK"
+        },
+        {
+          "name": "DYMO LetraTag LT black-on-white paper tape (US 10697 two-pack / UK S0721510 single)",
+          "bestFor": "Paper cassette for LetraTag, with different regional pack quantities.",
+          "pros": [
+            "Maker LetraTag LT paper cassette, black on white, 12 mm × approximately 4 m per roll.",
+            "US 10697 two rolls; UK S0721510 one roll, separate package quantity."
+          ],
+          "cons": [
+            "Not DYMO D1 tape despite same nominal width, and not a plastic or fabric LT cassette.",
+            "Compare quantity per regional pack; no adhesion, surface or environmental performance promised."
+          ],
+          "verdict": "Choose the documented LT paper cassette for a supported LetraTag host such as the existing 100H or 200B, not a LabelManager.",
+          "source": "https://www.dymo.com/labels-tapes/letratag-tapes/dymo-letratag-paper-labels/SAP_10697.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer regional package pages. UK maker out of stock, independent Dymo Express exact SKU S0721510 aka 91200 active order listing. US Staples/WebstaurantStore exact 10697 2-pack. Regional evidence: US https://www.dymo.com/labels-tapes/letratag-tapes/dymo-letratag-paper-labels/SAP_10697.html | https://www.staples.com/dymo-letratag-10697-label-maker-tapes-0-5-w-black-on-white-2-pack/product_IM1953106 ; https://www.webstaurantstore.com/dymo-10697-letratag-1-2-x-13-white-paper-label-tape-pack/70310697.html ; UK https://www.dymo.co.uk/labels-tapes/letratag-tapes/dymo-letratag-labels/SAP_S0721510.html | https://www.dymo-express.co.uk/dymo-letratag-tape/s0721510.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "DYMO LetraTag 10697 12 mm paper tape two pack US",
+          "uk_identifier": "DYMO LetraTag S0721510 12 mm paper tape one pack UK"
+        },
+        {
+          "name": "DYMO D1 45013 / S0720530 12 mm standard label cassette",
+          "bestFor": "Standard D1 cassette for supported LabelManager models including the 280.",
+          "pros": [
+            "Black print on white, 12 mm × 7 m, single cassette.",
+            "Manufacturer manual identifies both 45013 and S0720530; LabelManager 280 maker supports 12 mm D1."
+          ],
+          "cons": [
+            "Not the LetraTag paper tape or a 19 mm D1 cartridge.",
+            "Verify host family and exact width; no adhesion, surface or protection guarantee."
+          ],
+          "verdict": "Choose the exact standard D1 cassette for a maker-listed 12 mm host.",
+          "source": "https://download.dymo.com/dymo/user-guides/LabelManager/LM450D/UG/LM450D_UserGuide_en.pdf#page=16",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer UK product and maker code chart gives S0720530/45013 same tape; US Staples exact 45013; UK CPC explicit aliases and 12 mm × 7 m. Existing 280 maker manual https://download.dymo.com/dymo/user-guides/LabelManager/LM280/UG/LM280_UserGuide_en-US.pdf#page=5. Ignore broader retailer compatibility lists. Regional evidence: US https://download.dymo.com/dymo/user-guides/LabelManager/LM450D/UG/LM450D_UserGuide_en.pdf#page=16 | https://www.staples.com/dymo-d1-standard-45013-label-maker-tape-1-2-x-23-black-on-white-45013/product_79511 ; UK https://www.dymo.co.uk/labels-tapes/labelmanager-d1-tapes/dymo-d1-standard-labels/SAP_S0720530.html | https://cpc.farnell.com/dymo/45013/d1-tape-black-white-12mm/dp/LAB0104",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "DYMO D1 45013 12 mm standard tape LabelManager 280 US",
+          "uk_identifier": "DYMO D1 S0720530 12 mm standard tape LabelManager 280 UK"
         }
       ],
       "faqs": [
@@ -152983,10 +153492,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven region-specific electric countertop griddles and teppanyaki plates, plus four compatible accessories, for useful cooking space, grease management, storage and cleaning.",
+      "summary": "Compare 15 US and UK countertop griddle or grill-griddle models and four exact owner accessories by plate format, documented dimensions, heat controls, tray and care requirements.",
       "seoTitle": "Electric Countertop Griddles US & UK: Plate Size and Cleaning",
-      "seoDescription": "Compare seven electric griddles for US and UK kitchens: actual cooking plate size, counter footprint, grease trays, controls, cleaning and four named accessories.",
-      "introduction": "A countertop electric griddle heats its own broad cooking surface. It is not a single-burner hotplate for pans, a hinged sandwich press or an outdoor gas grill. Choose a plate shape that fits your counter and storage, then compare access to the grease tray and the cleaning rules for the exact model. US and UK electrical packages differ and must be matched to the local supply and model label. The seven appliances and four separately identified accessories below are a manufacturer-specification comparison, not hands-on cooking, heat-uniformity, durability or safety testing.",
+      "seoDescription": "Compare US and UK countertop electric griddles: flat or reversible plates, documented surface dimensions, separate controls, tray and owner accessories.",
+      "introduction": "A countertop electric griddle heats its own broad cooking surface. It is not a single-burner hotplate for pans, a hinged sandwich press or an outdoor gas grill. Choose a plate shape that fits your counter and storage, then compare access to the grease tray and the cleaning rules for the exact model. US and UK electrical packages differ and must be matched to the local supply and model label. The 15 appliances and four separately identified accessories below are a manufacturer-specification comparison, not hands-on cooking, heat-uniformity, durability or safety testing.",
       "buyingChecklist": [
         "Compare actual plate dimensions with overall appliance dimensions, maker-required clearance and access to the grease tray.",
         "Decide whether storage requires detachable handles or folding legs, and whether a fixed grease tray suits your cleaning routine.",
@@ -153054,6 +153563,45 @@
           "reference": {
             "label": "Presto exact 0706101 replacement tray",
             "url": "https://www.gopresto.com/product/drip-tray-85888"
+          }
+        },
+        {
+          "heading": "Compare similar plate area but different shape and tray layout",
+          "body": "US Presto 07030 has a 10.5 × 20.5 inch cooking surface; 07023 has a 14 × 15 inch surface and a separate multi-position tray. Both areas are similar, but their front-to-back depth and space for the tray differ. EA-DCC10 has a separate 19 × 12.5 inch plate and cover.",
+          "points": [
+            "Use measured total dimensions and maker clearance, not just plate area, to judge counter space.",
+            "A warming tray or cover does not establish safe food-holding temperatures. Follow the exact model manual.",
+            "Check model-specific approved plates and tray compatibility; do not interchange EA-DCC10 and EA-BDC10 accessories by appearance."
+          ],
+          "reference": {
+            "label": "Presto exact 07023 tray and dimensions",
+            "url": "https://www.gopresto.com/product/cool-touch-electric-griddle-warmer-plus-07023"
+          }
+        },
+        {
+          "heading": "Reversible two-zone plates versus a fixed split surface",
+          "body": "US Hamilton Beach 38546MN offers two separate controls and two reversible plates. UK Wahl ZX833 has one removable plate with smooth and ridged portions and a single temperature control. They serve different regional and configuration decisions, not interchangeable electrical models.",
+          "points": [
+            "A single split surface cannot be switched to entirely smooth simply by turning both plates over.",
+            "Wahl specifies a non-immersible cooking plate and separate washable drip tray. Follow the manual over contradictory merchant dishwasher statements.",
+            "No claim about temperature accuracy, cooking results or heat-safe handles."
+          ],
+          "reference": {
+            "label": "Hamilton Beach exact 38546MN plate controls",
+            "url": "https://hamiltonbeach.com/3-in-1-grill-griddle-38546mn"
+          }
+        },
+        {
+          "heading": "UK narrower rectangular and elongated flat plates",
+          "body": "Geepas GET63074UK lists a nominal 43 × 23 cm plate; the Quest 35490 is about 47–48 × 26 cm and 32529A lists 70 × 23 cm. These are cooking surfaces, not appliance footprints. Compare uninterrupted width and available storage space.",
+          "points": [
+            "Maker and retailer measurements can differ slightly; confirm the exact version rather than promising fit.",
+            "Check actual UK plug and label, allowed placement and the exact manual. Do not assume outdoor suitability or absence of smoke.",
+            "A removable tray is not a removable cooking plate; check the unit-specific cleaning guidance."
+          ],
+          "reference": {
+            "label": "Quest current X70 manufacturer exact model",
+            "url": "https://www.benross.com/buy/electric-teppanyaki-grill-x70_3837.htm"
           }
         }
       ],
@@ -153252,6 +153800,158 @@
           "availabilityNote": "Exact regional model or part search only, not a verified direct Amazon listing, price, stock or local seller. Check the full model and local electrical or part compatibility before purchase.",
           "us_identifier": "Zojirushi EA-YBC01 compatible Takoyaki plate EA-BDC10 US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Presto 07030 rectangular electric griddle",
+          "bestFor": "Wide rectangular single-surface griddle with backstop ledge and slide-out tray",
+          "pros": [
+            "10.5 × 20.5 inch maker cooking surface",
+            "Adjustable heat controller and backstop ledge",
+            "Slide-out drip tray"
+          ],
+          "cons": [
+            "Not the 07061 removable-handle model; some seller or earlier maker descriptions give 20 rather than 20.5 inches; confirm revision",
+            "Cooking plate dimensions are not footprint. US retailer displays California lead warning; read packaging and exact care instructions."
+          ],
+          "verdict": "Wide rectangular single-surface griddle with backstop ledge and slide-out tray. Not the 07061 removable-handle model; some seller or earlier maker descriptions give 20 rather than 20.5 inches; confirm revision.",
+          "source": "https://www.gopresto.com/product/presto-20-inch-cool-touch-electric-griddle-07030",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.landmsupply.com/presto-20-inch-cool-touch-electric-griddle. Exact 07030 and 10.5 × 20.5 inch surface at L&M; retailer lists California lead warning. Indexed Home Depot https://www.homedepot.com/p/100607052 and BrandsMart exact https://www.brandsmartusa.com/products/housewares-small-kitchen-appliances-electric-griddles-and-burners-07030 (20 inch described; current maker 20.5). No claim about coating chemistry or safe touching.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Presto 07030 rectangular electric griddle US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Presto 07023 electric Griddle Warmer Plus",
+          "bestFor": "Choose near-square flat surface with separate multi-position removable tray",
+          "pros": [
+            "14 × 15 inch maker cooking surface",
+            "Separate flip-position removable tray",
+            "120 V 1500 W maker rating"
+          ],
+          "cons": [
+            "Tray is not proof of safe or controlled food-holding temperatures",
+            "Accessory positions affect clearance; do not move or remove while hot."
+          ],
+          "verdict": "Choose near-square flat surface with separate multi-position removable tray. Tray is not proof of safe or controlled food-holding temperatures.",
+          "source": "https://www.gopresto.com/product/cool-touch-electric-griddle-warmer-plus-07023",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.everythingkitchens.com/presto-cool-touch-14inx15in-electric-griddle-warmer-plus-prst-07023.html. Exact regional SKU PRST-07023; corroborated current https://www.newegg.com/p/19V-000D-00064?Item=19V-000D-00064. Manufacturer describes tray functions but no holding temperature stated or adopted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Presto 07023 electric Griddle Warmer Plus US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Hamilton Beach 38546MN two zone reversible grill griddle",
+          "bestFor": "Choose independently adjustable zones and mix of smooth and ridged surfaces",
+          "pros": [
+            "Two reversible removable plates",
+            "180 sq in total maker cooking surface",
+            "Two separate adjustable controls; 1400 W total"
+          ],
+          "cons": [
+            "Not one uninterrupted flat plate",
+            "Distinct 38546MN label; no automatic food outcome or independent power allowance inferred"
+          ],
+          "verdict": "Choose independently adjustable zones and mix of smooth and ridged surfaces. Not one uninterrupted flat plate.",
+          "source": "https://hamiltonbeach.com/3-in-1-grill-griddle-38546mn",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.acehardware.com/departments/home-and-decor/small-appliances/indoor-cooking-grills/6259121. Exact 38546MN manufacturer and Ace; Home Depot exact https://www.homedepot.com/p/313494576. Original 38546 not separately counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hamilton Beach 38546MN two zone reversible grill griddle US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Zojirushi Gourmet Sizzler EA-DCC10 electric griddle",
+          "bestFor": "Larger rectangular removable plate and cover format",
+          "pros": [
+            "19 × 12.5 inch maker cooking surface",
+            "Separate removable cooking plate and body guard",
+            "Supplied lid and stainless steel spatula per maker"
+          ],
+          "cons": [
+            "Not the EA-BDC10 interchangeable plate accessory family",
+            "Maker lists California chemical-exposure warning; review label. Verify exact parts and care."
+          ],
+          "verdict": "Larger rectangular removable plate and cover format. Not the EA-BDC10 interchangeable plate accessory family.",
+          "source": "https://store.zojirushi.com/products/eadcc/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.kohls.com/product/prd-1755831/zojirushi-gourmet-sizzler-low-profile-electric-griddle.jsp?bvstate=pg%3A2%2Fct%3Ar. Exact EA-DCC10 and active Kohl’s seller. Maker page mixed add-to-cart/sale OOS markup, do not claim availability; Target exact https://www.target.com/p/-/A-94081132. No interchangeability assumed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Zojirushi Gourmet Sizzler EA-DCC10 electric griddle US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Quest 35490 X48 electric teppanyaki grill",
+          "bestFor": "Mid-length rectangular flat plate with drip tray and adjustable thermostat",
+          "pros": [
+            "Maker brand manual 35490 identifies exact model",
+            "47–48 cm nominal plate length and 26 cm nominal width across maker sources",
+            "Adjustable thermostat and drip tray"
+          ],
+          "cons": [
+            "Benross lists 48 cm, Quest product and retailer say 47 cm; check actual plate and footprint",
+            "Not a second model merely because listing appends A to its code"
+          ],
+          "verdict": "Mid-length rectangular flat plate with drip tray and adjustable thermostat. Benross lists 48 cm, Quest product and retailer say 47 cm; check actual plate and footprint.",
+          "source": "https://www.questappliances.co.uk/large-teppanyaki-grill/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.diy.com/departments/quest-35490-medium-teppanyaki-grill/5025301354909_BQ.prd. Manufacturer manual linked from Quest exact 35490; Benross exact 35490 https://www.benross.com/buy/non-stick-electric-teppanyaki-grill-x48_493.htm confirms differing nominal length. Independent B&Q exact barcode 5025301354909; https://www.robertdyas.co.uk/quest-35490-2000w-electric-teppanyaki-grill-black.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Quest 35490 X48 electric teppanyaki grill UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Quest 32529A X70 electric teppanyaki grill",
+          "bestFor": "Longer narrow 70 × 23 cm nominal flat plate and five-position control",
+          "pros": [
+            "70 × 23 cm maker baking surface",
+            "Five thermostatic settings",
+            "220–240 V 50 Hz 1800 W exact maker rating"
+          ],
+          "cons": [
+            "Case and cable clearance separate from cooking area",
+            "No cooking capacity or temperature accuracy promise; 32529 and 32529A not both counted"
+          ],
+          "verdict": "Longer narrow 70 × 23 cm nominal flat plate and five-position control. Case and cable clearance separate from cooking area.",
+          "source": "https://www.benross.com/buy/electric-teppanyaki-grill-x70_3837.htm",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.robertdyas.co.uk/quest-electric-teppanyaki-grill-x70. Exact 32529A Robert Dyas and GardenCentre https://www.gardencentre.co.uk/quest-electric-teppanyaki-grill-x70 (EAN 5025301325299); Quest product 32529 nominal manual https://www.questappliances.co.uk/xl-teppanyaki-grill/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Quest 32529A X70 electric teppanyaki grill UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Geepas GET63074UK electric teppanyaki grill",
+          "bestFor": "Shorter rectangular griddle format with removable collection tray and detachable control cord",
+          "pros": [
+            "Maker nominal 43 × 23 cm cooking surface",
+            "Adjustable temperature control",
+            "Removable grease tray and detachable cord"
+          ],
+          "cons": [
+            "Regional merchant describes 43.5 × 23.5 cm; confirm actual surface and separate body footprint",
+            "No smokeless, outdoor suitability or touch-temperature claim"
+          ],
+          "verdict": "Shorter rectangular griddle format with removable collection tray and detachable control cord. Regional merchant describes 43.5 × 23.5 cm; confirm actual surface and separate body footprint.",
+          "source": "https://geepas.co.uk/products/electric-teppanyaki-table-top-grill-43x23cm-non-stick-griddle",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.efghousewares.co.uk/geepas-electric-teppanyaki-grill-240v-2000w-130958. Exact independent UK wholesaler supplier code GET63074UK and barcode 6294015571073 (trade login); matching barcode in independent UK retailer B&Q URL https://www.diy.com/departments/geepas-electric-teppanyaki-grill-non-stick-adjustable-temperature-43-5x23-5cm/6294015571073_BQ.prd and UK marketplace Tesco https://www.tesco.com/shop/en-GB/products/325508624; exact eBay independent seller SKU https://www.ebay.co.uk/itm/316610403312. Do not treat merchant nominal measurement as maker exact.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Geepas GET63074UK electric teppanyaki grill UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wahl James Martin ZX833 electric tabletop griddle grill",
+          "bestFor": "Single removable cooking plate combining flat and ridged areas with separate drip tray",
+          "pros": [
+            "Flat and ridged zones on one plate",
+            "Removable plate and drip tray",
+            "Original manual confirms detachable temperature control and UK three-pin plug"
+          ],
+          "cons": [
+            "Maker instructions prohibit immersion of grill plate or electrical parts despite some retailer dishwasher claims",
+            "Single control, not equivalent to separately controlled reversible plates"
+          ],
+          "verdict": "Single removable cooking plate combining flat and ridged areas with separate drip tray. Maker instructions prohibit immersion of grill plate or electrical parts despite some retailer dishwasher claims.",
+          "source": "https://www.wahl.co.uk/app/uploads/2018/08/ZB210-James-Martin-Healthy-Table-Top-Grill-InstructionS-ZX833-Rev.4-08-18.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional independent supplier: https://www.tesco.com/shop/en-GB/products/325117770. Exact UK Tesco marketplace Rashmian Limited and independent UK Ryman https://www.ryman.co.uk/wahl-zx833-james-martin-1500w-table-top-health-grill-1. Official manual pp 6,7,13,14 specifies removable unit, no immersion of plate, detachable original control and UK plug. B&Q out of stock not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Wahl James Martin ZX833 electric tabletop griddle grill UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -166934,9 +167634,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare eight manual watering cans by regional capacity, body material, direct or shower outlet, attachment and filled water mass.",
+      "summary": "Compare sixteen manual US and UK watering cans by actual nominal capacity, body material, handle layout, shower or direct outlet, nozzle selection and exact rose attachment system.",
       "seoTitle": "Manual Garden Watering Cans US & UK: Capacity, Rose and Spout Choices",
-      "seoDescription": "Compare eight manual watering cans for US and UK buyers, including small indoor spouts, visible fill marks, larger outdoor cans and removable roses.",
+      "seoDescription": "Compare 16 manual watering cans for US and UK buyers by capacity, handle layout, direct or shower spout, separate rose and documented ferrule compatibility.",
       "introduction": "Choose a watering can by its real capacity, body and outlet construction, fill opening and storage space. Compare the exact regional models below for ordinary manual gardening, not hose attachments, pressure sprayers, automatic irrigation, drinking water or chemical handling. US and UK gallon and pint units differ; read the exact product listing, and treat approximate litre figures from makers as nominal. No hands-on tests of water distribution, pressure, comfort, leak resistance, lifetime or plant outcomes were conducted.",
       "buyingChecklist": [
         "Confirm nominal capacity and actual water load before deciding on size. A larger can need not be filled completely.",
@@ -166984,6 +167684,45 @@
           "reference": {
             "label": "Burgon & Ball Waterfall features",
             "url": "https://www.burgonandball.com/products/waterfall-watering-can-5-litre-british-racing-green"
+          }
+        },
+        {
+          "heading": "Two different Bloem outlet designs",
+          "body": "The US Aqua Rite AW21-72 is a 56-fluid-ounce direct narrow-spout can. The Deluxe DWC2-36 is a larger two-handle, two-US-gallon can with removable shower nozzle. It differs from the existing Easy Pour design, which changes mode with a rotating head.",
+          "points": [
+            "Compare a removable attachment with a selector; these are not interchangeable parts.",
+            "Confirm US fluid-ounce capacity and the actual filled load rather than an ergonomics promise.",
+            "Do not apply a leak-proof or plant protection claim."
+          ],
+          "reference": {
+            "label": "Bloem exact Deluxe maker specifications",
+            "url": "https://bloemliving.com/products/deluxe-watering-can"
+          }
+        },
+        {
+          "heading": "Haws two different brass ferrule systems at the same labeled capacity",
+          "body": "The US-listed Haws Bearwood Brook and Warley Fall both carry the maker two-gallon name. The current maker specifications list 9 L, while US retailer Bloomist lists 8.8 L for the exact models. Confirm actual capacity rather than assuming either figure is measured. Bearwood Brook 198-2-GRN has a traditional spout and No.4 brass ferrule, matched to the General Purpose rose only. Warley Fall 188-2-GRN has a long spout, No.3 brass ferrule and supplied all-brass fine-spray high-flow rose and downspout. Haws UK confirms the different ferrule families; do not interpret the two-gallon label as two US gallons.",
+          "points": [
+            "Check the actual ferrule and maker guidance; these heads do not have universal compatibility.",
+            "The US retailer provides California Proposition 65 lead exposure warnings for both Haws products. Read the current packaging; do not use these as drinking-water or food contact containers.",
+            "No measured reach, water pressure, spray pattern performance or plant result."
+          ],
+          "reference": {
+            "label": "Haws rose and ferrule compatibility",
+            "url": "https://haws.co.uk/pages/rose-compatibility-which-roses-fit-which-cans"
+          }
+        },
+        {
+          "heading": "Four UK layouts for different storage and attachment needs",
+          "body": "Haws Sutton Splash 450-GRN comes with a fine-spray round rose and downspout and a nominal 2.25 L rating, while the Burgon & Ball GEN/ICCHARC is a 0.7 L steel direct spout with beech handle. Strata GN007 is a compact 6.5 L dual-handle model; Ward GN016 has a larger 10 L capacity and wrap handle. These are product form and package differences rather than durability or performance rankings.",
+          "points": [
+            "Check the actual supplied outlet and attachment fit. Sutton is not compatible with all Haws rose families, and the maker does not recommend coarse or high-flow roses for this model.",
+            "Compare filled volume, handle positions and storage dimensions; neither determines a safe lifting limit.",
+            "For ordinary garden watering only; follow maker instructions and local restrictions."
+          ],
+          "reference": {
+            "label": "Strata GN007 exact maker",
+            "url": "https://strataproducts.co.uk/product/space-watering-can-with-rose-6-5l/"
           }
         }
       ],
@@ -167138,6 +167877,158 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker catalogue GTW/W5DG EAN 5019360005742 https://device.report/m/40ca7cd19ab8ddd309bfcf895b231dbf1a1d201f97a823bd666285983046f94c.pdf#page=47 ; exact named 5 L British Racing Green UK Coolings listing https://www.coolings.co.uk/shop/products/garden-care/watering-and-irrigation/watering-cans/burgon-and-ball-waterfall-watering-can-5-l-british-racing-green.html . Coolings exact sampled OOS; alternate exact UK RHS https://www.rhsplants.co.uk/product/_/waterfall-watering-can-british-racing-green/classid.2000050858/ and exact maker SKU https://burgonandballusa.com/collections/watering-cans/products/waterfall-watering-can-5l-green. No stock guarantee.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Burgon & Ball Waterfall GTW/W5DG 5 L watering can UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bloem Aqua Rite AW21-72 56 fl oz watering can",
+          "bestFor": "Small narrow-spout one-piece plastic can without shower attachment",
+          "pros": [
+            "56 US fluid ounces",
+            "12 × 4.25 × 7.5 inches nominal L×W×H",
+            "Peri-Blue exact SKU; curved top or side grip"
+          ],
+          "cons": [
+            "No shower rose specified",
+            "Not the larger 144 oz family variant; no leak or pouring-accuracy claim"
+          ],
+          "verdict": "Small narrow-spout one-piece plastic can without shower attachment. No shower rose specified.",
+          "source": "https://bloemliving.com/products/aqua-rite-watering-can",
+          "sourceNote": "Exact manufacturer and independent US evidence: https://www.acehardware.com/departments/lawn-and-garden/watering-and-irrigation/watering-cans/7039477. Exact AW21-72 UPC 087404012617 maker and Ace; Home Depot https://www.homedepot.com/p/332817658 exact model corroboration. No colour variants counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Bloem Aqua Rite AW21-72 56 fl oz watering can US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bloem Deluxe DWC2-36 2 US gallon dual handle watering can",
+          "bestFor": "Top and rear handles plus removable shower nozzle instead of rotating mode selector",
+          "pros": [
+            "2 US gallons / 256 US fl oz",
+            "Top and rear separate handles",
+            "Removable nozzle for alternate outlet configuration"
+          ],
+          "cons": [
+            "Different removable nozzle from existing Easy Pour rotating selector",
+            "Confirm package and storage; no comfort, leak or water outcome claim"
+          ],
+          "verdict": "Top and rear handles plus removable shower nozzle instead of rotating mode selector. Different removable nozzle from existing Easy Pour rotating selector.",
+          "source": "https://bloemliving.com/products/deluxe-watering-can",
+          "sourceNote": "Exact manufacturer and independent US evidence: https://www.homedepot.com/p/332832409. Maker exact DWC2-36 mint UPC 087404012839 and independent Home Depot exact model. One retail can not multipack; no extra colour credit.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Bloem Deluxe DWC2-36 2 US gallon dual handle watering can US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Haws Bearwood Brook 198-2-GRN traditional spout two gallon watering can",
+          "bestFor": "Traditional metal can with No.4 brass ferrule and dedicated general-purpose rose",
+          "pros": [
+            "Maker two-gallon label: current manufacturer 9 L; US retailer 8.8 L",
+            "Galvanised steel with painted finish",
+            "Coarse general-purpose rose and No.4 brass ferrule identified"
+          ],
+          "cons": [
+            "Manufacturer and US retailer litre figures differ; confirm exact volume. Not two US gallons.",
+            "No interchange with No.3 rose range; US retailer displays California Proposition 65 lead warning; read packaging"
+          ],
+          "verdict": "Traditional metal can with No.4 brass ferrule and dedicated general-purpose rose. Manufacturer and US retailer litre figures differ; confirm exact volume. Not two US gallons.",
+          "source": "https://haws.co.uk/products/the-bearwood-brook-green-two-gallon",
+          "sourceNote": "Exact manufacturer and independent US evidence: https://bloomist.com/products/the-bearwood-brook-green-2-gallon-metal-watering-can. Maker exact 198-2-GRN with compatibility page https://haws.co.uk/pages/rose-compatibility-which-roses-fit-which-cans; US Bloomist exact 198-2-GRN currently active and reports 8.8 L versus current maker 9 L, lead warning. Retailer calls spout long-reach but maker classifies as traditional; meter dimensions omitted due retailer mismatch; no food/drinking claim. The exact current UK maker capacity field is Two Gallon (9 L); US retailer reports 8.8 L. Do not treat either as confirmed measured capacity.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Haws Bearwood Brook 198-2-GRN traditional spout two gallon watering can US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Haws Warley Fall 188-2-GRN long reach two gallon watering can",
+          "bestFor": "Long metal spout with No.3 brass ferrule and detachable rose and downspout",
+          "pros": [
+            "Maker two-gallon label: current manufacturer 9 L; US retailer 8.8 L",
+            "Galvanised steel with powder-coated finish",
+            "Fine spray high-flow all-brass rose and separate downspout supplied"
+          ],
+          "cons": [
+            "Manufacturer and US retailer litre figures differ; confirm exact volume. Not two US gallons.",
+            "No universal fit with No.4 rose; US retailer displays California Proposition 65 lead warning; review packaging"
+          ],
+          "verdict": "Long metal spout with No.3 brass ferrule and detachable rose and downspout. Manufacturer and US retailer litre figures differ; confirm exact volume. Not two US gallons.",
+          "source": "https://haws.co.uk/collections/outdoor-watering-cans/products/the-warley-fall-green-two-gallon",
+          "sourceNote": "Exact manufacturer and independent US evidence: https://bloomist.com/products/the-warley-fall-green-metal-watering-can. Maker exact 188-2-GRN, US Bloomist exact selectable 2-gallon MPN 188-2-GRN, active, lead warning and reports 8.8 L versus current maker 9 L. Maker compatibility guidance https://haws.co.uk/pages/rose-compatibility-which-roses-fit-which-cans. Do not count 188-1 colour/size variant or give retailer dimensions. The exact current UK maker capacity field is Two Gallon (9 L); US retailer reports 8.8 L. Do not treat either as confirmed measured capacity.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Haws Warley Fall 188-2-GRN long reach two gallon watering can US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Haws Sutton Splash 450-GRN WEB 2.25 L watering can",
+          "bestFor": "Small outdoor plastic long-spout design with a supplied brass-faced round rose and downspout",
+          "pros": [
+            "2.25 L / four UK pint nominal label",
+            "Plastic body",
+            "Round brass-faced fine spray rose and separate downspout"
+          ],
+          "cons": [
+            "Use only exact maker-listed plastic-ferrule-compatible attachments; maker does not recommend coarse and high-flow roses",
+            "Size field and separate marketing paragraph conflict; use explicit 2.25 L specification and exact retailer"
+          ],
+          "verdict": "Small outdoor plastic long-spout design with a supplied brass-faced round rose and downspout. Use only exact maker-listed plastic-ferrule-compatible attachments; maker does not recommend coarse and high-flow roses.",
+          "source": "https://haws.co.uk/products/the-sutton-splash?variant=40343262855204",
+          "sourceNote": "Exact manufacturer and independent UK evidence: https://www.birstall.co.uk/products/haws-watering-cans-2-25-litre-conservatory-can-green-.html. Maker WEB-450-GRN and active UK retailer 450-GRN match exact green Sutton 2.25 L. Maker and retailer dimensions differ slightly, omitted. Current maker page uses 2.25 L in spec but lower paragraph erroneously describes one gallon, not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Haws Sutton Splash 450-GRN WEB 2.25 L watering can UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Strata Ward GN016 10 L wrap handle watering can",
+          "bestFor": "Large single wrap-handle plastic can with detachable rose",
+          "pros": [
+            "10 L nominal capacity",
+            "Wrap handle and broad fill opening",
+            "Detachable spray rose"
+          ],
+          "cons": [
+            "Compare load and actual storage space with smaller models",
+            "No debris filtration, spill prevention or carry comfort claim"
+          ],
+          "verdict": "Large single wrap-handle plastic can with detachable rose. Compare load and actual storage space with smaller models.",
+          "source": "https://strataproducts.co.uk/product/ward-watering-can-with-rose-10l/",
+          "sourceNote": "Exact manufacturer and independent UK evidence: https://www.barnitts.co.uk/products/details/485737.html. Exact maker GN016 and independent Barnitts GN016; green SKU GN016WGN corroborated by https://peaseofgarforth.co.uk/product/10l-ward-green-plastic-watering-can. No other colour or size counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Strata Ward GN016 10 L wrap handle watering can UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Strata GN007 Space 6.5 L dual handle watering can",
+          "bestFor": "Narrow storage profile with two handles and removable rose",
+          "pros": [
+            "6.5 L nominal capacity",
+            "Dual handles",
+            "Maker compact 26 × 12 × 39 cm H×W×L"
+          ],
+          "cons": [
+            "Shape matters for shelf clearance; check actual spout orientation",
+            "No automatic pouring precision, leak or water outcome guarantee"
+          ],
+          "verdict": "Narrow storage profile with two handles and removable rose. Shape matters for shelf clearance; check actual spout orientation.",
+          "source": "https://strataproducts.co.uk/product/space-watering-can-with-rose-6-5l/",
+          "sourceNote": "Exact manufacturer and independent UK evidence: https://www.barnitts.co.uk/products/details/111234.html. Exact GN007 maker and current Barnitts, also https://www.gts-shop.co.uk/strata-6-5-litre-value-watering-can-green. Retailer claims rotating as well as detachable; maker only detachable, rotation not claimed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Strata GN007 Space 6.5 L dual handle watering can UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Burgon & Ball GEN/ICCHARC 0.7 L steel indoor watering can with beech handle",
+          "bestFor": "Compact direct slender spout with separate wooden handle",
+          "pros": [
+            "0.7 L capacity",
+            "Powder-coated moulded steel and beech wood handle",
+            "22.5 × 10 × 14.5 cm nominal length × max width × max height"
+          ],
+          "cons": [
+            "No rose supplied as described; do not assume retrofit",
+            "Follow maker care for mixed materials; no leak or durability promise"
+          ],
+          "verdict": "Compact direct slender spout with separate wooden handle. No rose supplied as described; do not assume retrofit.",
+          "source": "https://www.burgonandball.com/collections/indoor-watering-cans/products/indoor-watering-can-charcoal",
+          "sourceNote": "Exact manufacturer and independent UK evidence: https://www.longacres.co.uk/burgon-and-ball-indoor-watering-can-charcoal-gen-iccharc/. Exact manufacturer charcoal model/material/dimensions and independent Longacres GEN/ICCHARC, also https://allotmate-essentials.com/collections/all/products/burgon-and-ball-indoor-watering-can-charcoal lists EAN 5019360014591. Distinct from existing 5 L Waterfall, not a colour-only alias.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Burgon & Ball GEN/ICCHARC 0.7 L steel indoor watering can with beech handle UK",
           "marketOnly": "uk"
         }
       ],
