@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "portable-garden-tool-carriers-us-uk": [
+    {"model": "Bucket Boss Garden Boss GB20010 bucket organizer", "decision": "US — Pocket organizer for an existing nominal five-US-gallon bucket", "detail": "600-denier polyester ripstop fabric. Bucket and tools not supplied."},
+    {"model": "Oniva Picnic Time 546-03-105-000-0 garden bucket tool organizer set", "decision": "US — Wraparound bucket organizer supplied with three hand tools", "detail": "Hooks at top and wraparound design. Bucket not supplied; no universal fit claim."},
+    {"model": "Burgon & Ball Sophie Conran GSC/TRUG galvanized garden tool trug", "decision": "UK — Rigid two-compartment garden carrier", "detail": "Two open compartments. No lid or small individual fabric pockets."},
+  ],
+  "camera-lens-caps-us-uk": [
+    {"model": "Canon E-43 43mm front lens cap 6317B001", "decision": "US & UK — Original front cap for Canon RF50mm F1.8 STM", "detail": "43mm filter diameter and bundled E-43 specified by Canon. Not a rear mount cap or body cap."},
+    {"model": "Sony ALC-F55S 55mm front lens cap", "decision": "US & UK — Original front cap for Sony E 18–135mm F3.5–5.6 OSS SEL18135", "detail": "Sony lists 55mm filter diameter for SEL18135. Not ALC-R1EM rear cap."},
+    {"model": "Nikon LF-N1 Z-mount rear lens cap", "decision": "US & UK — Original rear cap for named Nikon Z lenses such as Z 28mm f/2.8", "detail": "Mount-end cap, no front filter measurement needed. Not Nikon F-mount LF-4."},
+  ],
+  "manual-contour-gauges-us-uk": [
+    {"model": "General Tools 837 6-inch stainless steel contour gauge", "decision": "US — Compact metal-pin profile comb for small decorative craft shapes", "detail": "Manufacturer specifies 6-inch nominal format and stainless steel pins. Metal pins may not suit delicate finishes; check on a scrap piece."},
+    {"model": "General Tools 834X 10-inch extended-pin locking contour gauge", "decision": "US — Choose an extended-depth lockable gauge for deeper ordinary decorative recesses", "detail": "Maker specifies 10-inch nominal format and built-in end lock. Larger pin travel and depth do not establish accuracy or fit."},
+    {"model": "Vitrex 103200 200mm linkable locking profile gauge", "decision": "UK — Choose a locking gauge whose maker specifies connection of two matching gauges for larger ordinary contours", "detail": "Manufacturer identifies 103200 200mm model and connection of two matching gauges. A single unit listing is not a two-piece pack; verify package and connector details."},
+  ],
   "manual-office-date-number-stamps-us-uk": [
     {"model": "Trodat Printy 4820 self-inking date stamp", "decision": "US & UK — Compact date-only mechanical stamp with integral pad for ordinary paper notes", "detail": "Maker identifies 4 mm nominal date characters and self-inking design. Different regional date layouts and year-band batches may be sold; confirm the supplied package."},
     {"model": "Trodat Printy 4850/L1 Received mini date stamp 76313", "decision": "UK — Choose a single fixed received label with adjustable date for internal mail handling", "detail": "UK exact stock phrase received and adjustable date, 3.8 mm nominal characters per independent exact listing. Fixed message cannot be changed into other phrases."},
