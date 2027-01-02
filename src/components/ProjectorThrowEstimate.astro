@@ -1,0 +1,86 @@
+---
+import { projectorThrowRows, estimateProjectorThrow, projectorRangeNote, defaultDiagonal, minDiagonal, maxDiagonal } from '../data/projector-throw.mjs';
+interface Props {
+  guide: {slug:string,products?:Array<{name:string,source?:string}>};
+  productIds: string[];
+}
+const {guide,productIds}=Astro.props;
+const rows=projectorThrowRows(guide,productIds);
+const initial=estimateProjectorThrow(defaultDiagonal,1.2);
+---
+<section id="projector-throw-estimate" class="buyer-checklist" aria-labelledby="projector-throw-title" data-projector-throw>
+  <h2 id="projector-throw-title">Estimate projector distance for a 16:9 picture</h2>
+  <p>How much space might an 80-inch picture need? Start with the desired visible diagonal, then estimate the horizontal lens-to-screen distance using the model's documented throw ratio. Width and height of an uncorrected 16:9 picture follow from its diagonal: width = diagonal × 16 ÷ √337, height = diagonal × 9 ÷ √337. Multiply width by throw ratio to estimate lens distance before any digital correction.</p>
+  <p>For example, at 80 inches diagonal, the nominal picture is {initial.width.toFixed(1)} inches wide and {initial.height.toFixed(1)} inches high. A 1.2:1 throw ratio gives about {initial.distance.toFixed(1)} inches ({initial.distanceMetres.toFixed(2)} m) of lens distance.</p>
+  <form class="throw-controls" hidden novalidate>
+    <label for="throw-screen-diagonal">Desired 16:9 image diagonal (inches)</label>
+    <input id="throw-screen-diagonal" data-diagonal type="number" min={minDiagonal} max={maxDiagonal} step="any" inputmode="decimal" value={defaultDiagonal} required aria-describedby="throw-range-help" />
+    <p id="throw-range-help" class="muted">Enter 1–300 inches for geometry only; this is not the supported size range of any model.</p>
+    <div class="throw-actions"><button class="button" type="submit">Estimate distance</button><button class="button" type="reset">Reset to 80 inches</button></div>
+    <p role="status" aria-live="polite" aria-atomic="true" data-throw-status>80-inch example shown below.</p>
+  </form>
+  <div class="throw-table" tabindex="0" role="region" aria-label="Estimated lens distance by projector model">
+    <table><caption data-throw-caption>Lens distance estimates for an 80-inch 16:9 picture (not a model fit test)</caption>
+      <thead><tr><th scope="col">Exact model</th><th scope="col">Documented ratio and source region</th><th scope="col">Estimated lens-to-screen distance</th><th scope="col">Maker image size and limits</th></tr></thead>
+      <tbody>{rows.map(row=>{
+        const estimate=estimateProjectorThrow(defaultDiagonal,row.ratio);
+        return <tr data-ratio={row.ratio} data-listed={row.listedRange?.join(',') ?? ''} data-recommended={row.recommendedRange?.join(',') ?? ''}>
+          <th scope="row"><a href={'#'+row.anchor}>{row.name}</a></th>
+          <td>{row.ratio}:1 <br/><a href={row.source} rel="noopener noreferrer">{row.market} maker specifications</a>{row.aspectNote && <><br/>{row.aspectNote}</>}</td>
+          <td data-distance>{estimate.distance.toFixed(1)} in ({estimate.distanceMetres.toFixed(2)} m)</td>
+          <td>{row.listedRange ? `${row.listedRange[0]}–${row.listedRange[1]} in listed` : 'Exact optical range not provided here.'}{row.recommendedRange && <>; {row.recommendedRange[0]}–{row.recommendedRange[1]} in recommended.</>}<br/><span data-range-note>{projectorRangeNote(defaultDiagonal,row.listedRange,row.recommendedRange)}</span></td>
+        </tr>;
+      })}</tbody>
+    </table>
+  </div>
+  <p class="muted">Sources refer to the stated UK or US regional model documentation, not proof of the same regional bundle or availability. The estimate assumes a flat, perpendicular 16:9 optical picture, not letterboxing or digital zoom. Keystone or screen-fit processing can crop or reduce the usable image; it cannot change the fixed optical throw ratio. Measure from the lens, not the projector casing. Verify the exact manufacturer's minimum and maximum projection distance and image size, lens offset, focus, ventilation, power and mounting instructions. This is not confirmation of room fit, visibility, brightness or safe mounting.</p>
+</section>
+<script>
+  import { estimateProjectorThrow, projectorRangeNote, defaultDiagonal } from '../data/projector-throw.mjs';
+  const readRange=(value:string|undefined)=>{
+    if (!value) return undefined;
+    const pair=value.split(',').map(Number);
+    return pair.length===2 && pair.every(Number.isFinite) ? pair : undefined;
+  };
+  for(const section of document.querySelectorAll<HTMLElement>('[data-projector-throw]')){
+    const form=section.querySelector('form');
+    const input=section.querySelector<HTMLInputElement>('[data-diagonal]');
+    const status=section.querySelector<HTMLElement>('[data-throw-status]');
+    const caption=section.querySelector<HTMLElement>('[data-throw-caption]');
+    const rows=[...section.querySelectorAll<HTMLElement>('tr[data-ratio]')];
+    if(!form || !input || !status || !caption) continue;
+    const update=(value:string)=>{
+      try{
+        const dimensions=estimateProjectorThrow(value,1.2);
+        const estimates=rows.map(row=>estimateProjectorThrow(value,Number(row.dataset.ratio)));
+        rows.forEach((row,i)=>{
+          const distance=row.querySelector<HTMLElement>('[data-distance]');
+          const note=row.querySelector<HTMLElement>('[data-range-note]');
+          if(distance) distance.textContent=`${estimates[i].distance.toFixed(1)} in (${estimates[i].distanceMetres.toFixed(2)} m)`;
+          if(note) note.textContent=projectorRangeNote(dimensions.diagonal,readRange(row.dataset.listed),readRange(row.dataset.recommended));
+        });
+        caption.textContent=`Lens distance estimates for a ${dimensions.diagonal}-inch 16:9 picture (not a model fit test)`;
+        status.textContent=`${dimensions.diagonal}-inch picture: ${dimensions.width.toFixed(1)} inches wide × ${dimensions.height.toFixed(1)} inches high. Estimates updated below; check each model's limits.`;
+        input.removeAttribute('aria-invalid');
+      } catch(error){
+        input.setAttribute('aria-invalid','true');
+        status.textContent=(error instanceof Error ? error.message : 'Check the diagonal.')+' Previous example remains visible.';
+      }
+    };
+    form.addEventListener('submit',event=>{event.preventDefault();update(input.value);});
+    form.addEventListener('reset',event=>{event.preventDefault();input.value=String(defaultDiagonal);update(input.value);});
+    input.addEventListener('input',()=>{input.removeAttribute('aria-invalid');status.textContent='Enter a diagonal and select Estimate distance to update the previous results.';});
+    form.hidden=false;
+  }
+</script>
+<style>
+  .throw-controls {display:grid;gap:.5rem;margin-block:1rem;}
+  .throw-controls[hidden] {display:none;}
+  .throw-controls input {font:inherit;box-sizing:border-box;max-width:100%;width:16rem;padding:.5rem;}
+  .throw-actions {display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+  .throw-controls p {margin:0;}
+  .throw-table {overflow-x:auto;max-width:100%;margin-block:1rem;}
+  table {width:100%;border-collapse:collapse;}
+  caption {text-align:left;padding:.5rem 0;font-weight:600;}
+  td,th {padding:.5rem;border:1px solid currentColor;vertical-align:top;text-align:left;}
+</style>
