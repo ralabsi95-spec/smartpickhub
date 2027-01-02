@@ -12,7 +12,15 @@ test('actual catalogue: exact topic and product code outrank incidental substrin
  assertAhead('tablet','tablets-for-work-study-us-uk','webcams-video-calls-streaming-us-uk');
  assertAhead('tablet','tablets-for-work-study-us-uk','desktop-tablet-stands-us-uk');
  assertAhead('printer','home-printers-us-uk','monitor-colour-calibrators-us-uk');
- assertAhead('headphone dac','headphone-dac-amplifiers-us-uk','noise-cancelling-headphones-us-uk');
+ // Previously the noise-cancelling guide matched DAC only through the
+ // compacted phrase "wired accessories"; its accurate updated summary
+ // no longer contains that accidental substring.
+ const dacResults=order('headphone dac');
+ assert.equal(dacResults[0],'headphone-dac-amplifiers-us-uk');
+ assert.ok(!dacResults.includes('noise-cancelling-headphones-us-uk'));
+ assertAhead('headphone','noise-cancelling-headphones-us-uk','headphone-dac-amplifiers-us-uk');
+ assertAhead('headphone','noise-cancelling-headphones-us-uk','desktop-computer-speakers-us-uk');
+ assertAhead('dac','headphone-dac-amplifiers-us-uk','dash-cams-us-uk');
  assertAhead('24C','document-file-organizers-us-uk','ice-coolers-us');
  assertAhead('S11','tablets-for-work-study-us-uk','thunderbolt-usb-c-docking-stations-us-uk');
  assertAhead('USB hub','usb-data-hubs-us-uk','4k-usb-c-monitors-home-office-us-uk');
