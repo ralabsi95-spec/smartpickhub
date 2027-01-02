@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "computer-mouse-pads-desk-mats-us-uk": [
+    {"model": "Razer Sphex V3 Small RZ02-03820100-R3U1", "decision": "Very thin US hard pad", "detail": "0.4mm adhesive-backed, confirm actual finish and dimensions; no damage-free removal."},
+    {"model": "Logitech Studio Series Desk Mat Mid Grey 956-000052", "decision": "Shallow UK desk mat", "detail": "700×300mm, nominal 2mm with thicker edge; verify keyboard and mouse footprint."},
+    {"model": "Corsair MM700 RGB Extended CH-9417070-WW", "decision": "Powered extended US mat", "detail": "930×400×4mm, USB attachment and lighting; allow connection clearance, no data rate or charging guarantee."},
+  ],
+  "document-file-organizers-us-uk": [
+    {"model": "IRIS USA Letter File Box with Handle 110977", "decision": "US letter-size hanging file format", "detail": "Handle and built-in stationery compartment; confirm rail span and loaded weight."},
+    {"model": "Really Useful Box 24L Clear 24C Foolscap Suspension File Box", "decision": "UK foolscap hanging-file format", "detail": "Maker 24L specifically foolscap; compare 19C A4 and measure folder hooks."},
+    {"model": "Snopake Electra Multicoloured Organiser 15173 A4", "decision": "UK loose A4 document indexing", "detail": "13 compartments with plain tabs and flap; not a suspension file box or privacy protection."},
+  ],
+  "manual-kitchen-measuring-cups-spoons-us-uk": [
+    {"model": "OXO Good Grips Measuring Cup Set 11132000 (US)", "decision": "US fixed level-rim cups", "detail": "Compare four stated cup sizes to recipes requiring volume, no actual measurement tolerance."},
+    {"model": "OXO Good Grips Adjustable Measuring Cup 1250080 (US)", "decision": "US twist-plunger transfer format", "detail": "Nominal two-cup capacity and moving silicone disk for sticky ingredients; not guaranteed emptying or accuracy."},
+    {"model": "Joseph Joseph Align 2-piece Jug Set 40109 (UK)", "decision": "UK angled large and mini jug", "detail": "1 L and 50 mL separately, hand-wash, not microwave/dishwasher safe, maximum 70°C liquid."},
+  ],
+  "manual-garden-hand-trowels-us-uk": [
+    {"model": "Corona ComfortGEL Premium Transplanter CT 3324", "decision": "US depth-marked stainless transplanter", "detail": "Compare pointed serrated edge and inch markings against general trowel; follow label and plant instructions."},
+    {"model": "Burgon & Ball RHS Mid Handled Trowel GTH/SHTMHRHS", "decision": "UK 48 cm overall length", "detail": "Compare 30 cm standard and 48 cm mid-handle with documented 7 cm width; no ergonomic benefit guarantee."},
+    {"model": "Spear & Jackson Mini 3 Piece Stainless Hand Tool Set MINI3PS", "decision": "UK compact potting kit", "detail": "Separate 49 mm and 30 mm wide trowel blades plus cultivator; choose kit only if all three formats matter."},
+  ],
   "manual-retractable-tape-measures-us-uk": [
     {"model": "Milwaukee 48-22-1825 25 ft Auto-Lock", "decision": "US auto-lock vs manual lock", "detail": "Maker confirms blade locks as extended, marked fractions; not an accuracy guarantee."},
     {"model": "FastCap ProCarpenter PSSR-16 Standard Reverse", "decision": "US reversible imperial reading", "detail": "Left/right reading orientation compared to both-face printing, not the metric PMMR."},
