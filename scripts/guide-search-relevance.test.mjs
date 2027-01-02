@@ -94,3 +94,12 @@ test('new specific accessories remain discoverable apart from adjacent guides',(
   ['desktop cable identification labels','desktop-cable-identification-labels-us-uk'],
  ])assert.equal(order(q)[0],slug,q);
 });
+
+test('new storage-media routes are distinct from reader and case guides',()=>{
+ for(const [q,slug] of [
+  ['USB flash drive','usb-flash-drives-us-uk'],
+  ['microSD memory card','sd-microsd-memory-cards-us-uk'],
+  ['memory card reader','memory-card-readers-us-uk'],
+  ['camera memory card case','camera-memory-card-cases-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
