@@ -26,7 +26,14 @@ try{
    }
  }
  assert.equal(await page.locator('[data-market-shopping="uk"]').count(),1);assert.equal(await page.locator('[data-market-shopping="us"]').count(),1);
- await page.getByRole('link',{name:'Match your tablet to a listed keyboard and pen',exact:true}).focus();await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,'#tablet-compatibility');
+ const jump=page.getByRole('link',{name:'Match your tablet to a listed keyboard and pen',exact:true});
+ assert.equal(await jump.getAttribute('href'),'#tablet-compatibility');
+ await jump.focus();assert.ok(await jump.evaluate(el=>document.activeElement===el));
+ // Same-document fragment navigation may complete after keyboard.press returns.
+ // Wait for the exact destination; failure still times out the quality gate.
+ await Promise.all([page.waitForURL(url=>url.hash==='#tablet-compatibility'),page.keyboard.press('Enter')]);
+ assert.equal(new URL(page.url()).hash,'#tablet-compatibility');
+ assert.ok(await section.isVisible());
  await section.locator('.compatibility-table').focus();assert.ok(await section.locator('.compatibility-table').evaluate(el=>document.activeElement===el&&el.clientWidth<=window.innerWidth));
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1));
  if(javaScriptEnabled){const axe=await new AxeBuilder({page}).include('#tablet-compatibility').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();assert.deepEqual(axe.violations.map(v=>({id:v.id,impact:v.impact})),[]);}
