@@ -1,0 +1,32 @@
+---
+import {espressoCompatibilityRows} from '../data/espresso-compatibility.mjs';
+interface Product {name:string;source?:string;us_identifier?:string;uk_identifier?:string;marketOnly?:string}
+interface Guide {slug:string;products?:Product[];publicationStatus?:string;editorialStatus?:string}
+interface Props {guide:Guide;productIds:string[];guides:Guide[]}
+const {guide,productIds,guides}=Astro.props;
+const rows=espressoCompatibilityRows(guide,productIds,guides);
+---
+<section id="espresso-compatibility" class="buyer-checklist" aria-labelledby="espresso-compatibility-title">
+  <h2 id="espresso-compatibility-title">Match a one-cup basket to your exact espresso machine</h2>
+  <p>Check the machine label before buying a replacement basket. This shortlist compares selected Sage UK and Breville US manufacturer-listed one-cup part codes, then links to the relevant local accessory cards and their sources. The same nominal diameter alone does not establish fit.</p>
+  <div class="compatibility-table" role="region" tabindex="0" aria-label="Espresso machine and regional one-cup basket compatibility table">
+    <table>
+      <caption>Selected one-cup filter baskets only; not a complete parts or compatibility catalogue</caption>
+      <thead><tr><th scope="col">Machine or exact bundle</th><th scope="col">Breville US</th><th scope="col">Sage UK</th></tr></thead>
+      <tbody>{rows.map(r=><tr>
+        <th scope="row"><a href={'#'+r.anchor}>{r.machine}</a></th>
+        <td>{r.US?<><strong>Model: {r.US}</strong>{r.USParts.length?<ul>{r.USParts.map(part=><li><a href={part.href} aria-label={'US basket '+part.code+' – '+part.label}>{part.code}</a> – {part.label}{!part.shopping&&<strong> (shopping paused)</strong>}</li>)}</ul>:<p>No selected part confirmed here.</p>}</>:<>No US machine or bundle example listed in this row.</>}</td>
+        <td>{r.UK?<><strong>Model: {r.UK}</strong>{r.UKParts.length?<ul>{r.UKParts.map(part=><li><a href={part.href} aria-label={'UK basket '+part.code+' – '+part.label}>{part.code}</a> – {part.label}{!part.shopping&&<strong> (shopping paused)</strong>}</li>)}</ul>:<p>No selected part confirmed here.</p>}</>:<>No UK machine or bundle example listed in this row.</>}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p class="muted">UK machine labels may use an SES prefix while Sage's UK accessory page lists the corresponding BES family; verify the exact local suffix and current manufacturer listing, including any production-code restrictions. “No selected part confirmed here” means no verified pairing in this table, not that a machine has no compatible basket. An unlisted machine, Lelit or Gaggia model with the same diameter does not inherit these pairings. The US Dual Boiler BES920XL is the stainless version on the maker’s BES920 family page. One-cup baskets, two-cup baskets, portafilter holders and cleaning discs are different purchases. Follow the exact machine instructions; no extraction, performance, fit or availability guarantee.</p>
+</section>
+<style>
+.compatibility-table {overflow-x:auto;max-width:100%;margin-block:1rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.5rem 0;font-weight:600}
+th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+td ul {padding-inline-start:1.1rem;margin-block:.4rem 0}
+td p {margin-block:.4rem 0}
+</style>
