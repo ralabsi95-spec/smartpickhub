@@ -1,0 +1,40 @@
+---
+import {dehumidifierShortlistGroups} from '../data/dehumidifier-shortlist.mjs';
+interface Product {name:string;source?:string;uk_identifier?:string;marketOnly?:string}
+interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
+const {guide,productIds}=Astro.props;
+const groups=dehumidifierShortlistGroups(guide,productIds);
+---
+<section id="dehumidifier-shortlist" class="buyer-checklist" aria-labelledby="dehumidifier-shortlist-title">
+  <h2 id="dehumidifier-shortlist-title">Shortlist UK dehumidifiers by documented extraction conditions</h2>
+  <p>Compare compressor and desiccant models using manufacturer-reported extraction in litres per day, not the headline model capacity. Only compare values within the <strong>same temperature and relative humidity (RH)</strong> table, and check each maker's test method, fan setting and operating limits. Even matching temperature and RH do not guarantee identical test methods.</p>
+  <nav class="shortlist-nav" aria-label="Dehumidifier test conditions">
+    <ul>{groups.map(g=><li><a href={'#dehumidifier-shortlist-'+g.id}>{g.label} ({g.items.length})</a></li>)}</ul>
+  </nav>
+  {groups.map(g=><section class="shortlist-group" id={'dehumidifier-shortlist-'+g.id} aria-labelledby={'dehumidifier-shortlist-heading-'+g.id}>
+    <h3 id={'dehumidifier-shortlist-heading-'+g.id}>{g.label}</h3>
+    <div class="shortlist-table" role="region" tabindex="0" aria-label={'Extraction at '+g.label}>
+      <table>
+        <caption>Manufacturer-reported litres/day at {g.label}</caption>
+        <thead><tr><th scope="col">Model / details</th><th scope="col">Technology</th><th scope="col">Litres/day</th></tr></thead>
+        <tbody>{g.items.map(r=><tr>
+          <th scope="row"><a href={'#'+r.anchor}>{r.name}</a>{!r.shopping&&<strong class="shopping-paused"> (shopping paused)</strong>}</th>
+          <td>{r.technology}</td>
+          <td>{r.rate}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+  </section>)}
+  <p class="muted">Rows are not ranked. DD8L Pro values are explicitly labelled by fan speed; other entries reproduce the model's published value without assuming an equivalent fan setting. Models or test conditions not listed here remain in the product details below; missing data are not evidence of inferior performance or incompatibility. Test figures are not actual removal in your room, or advice on suitability at a given temperature. No health, damp treatment, laundry time, energy cost or savings claim is made. Check the model's current instructions for permitted operating temperatures, location, ventilation and drainage before buying.</p>
+</section>
+<style>
+.shortlist-nav ul {display:flex;flex-wrap:wrap;gap:.35rem .9rem;list-style:none;padding:0;margin:0}
+.shortlist-nav a {display:inline-block;padding:.25rem 0}
+.shortlist-group {margin-block:1.25rem}
+.shortlist-group h3 {margin-block:0 .25rem}
+.shortlist-table {overflow-x:auto;max-width:100%;margin-block:.25rem .5rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.25rem 0;font-weight:600}
+th,td {padding:.4rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+.shopping-paused {display:block}
+</style>

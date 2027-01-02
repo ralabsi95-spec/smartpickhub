@@ -5,6 +5,8 @@ import FridgeNicheShortlist from '../../components/FridgeNicheShortlist.astro';
 import AirFryerOwnerParts from '../../components/AirFryerOwnerParts.astro';
 import LabelWorkflow from '../../components/LabelWorkflow.astro';
 import { LABEL_WORKFLOW_SLUG } from '../../data/label-workflow.mjs';
+import DehumidifierShortlist from '../../components/DehumidifierShortlist.astro';
+import { DEHUMIDIFIER_SHORTLIST_SLUG } from '../../data/dehumidifier-shortlist.mjs';
 import FreezerFormat from '../../components/FreezerFormat.astro';
 import { FREEZER_FORMAT_SLUG } from '../../data/freezer-format.mjs';
 import ShaverCompatibility from '../../components/ShaverCompatibility.astro';
@@ -79,6 +81,7 @@ const filmBudgetMarket = guide.slug === "instant-cameras-us" ? "US" : guide.slug
 const showFridgeShortlist = guide.slug === FRIDGE_SHORTLIST_SLUG;
 const showOwnerParts = guide.slug === AIR_FRYER_PARTS_SLUG;
 const showLabelWorkflow = guide.slug === LABEL_WORKFLOW_SLUG;
+const showDehumidifierShortlist = guide.slug === DEHUMIDIFIER_SHORTLIST_SLUG;
 const showFreezerFormat = guide.slug === FREEZER_FORMAT_SLUG;
 const showShaverCompatibility = SHAVER_COMPATIBILITY_SLUGS.includes(guide.slug);
 const showEspressoCompatibility = guide.slug === ESPRESSO_COMPATIBILITY_SLUG;
@@ -194,6 +197,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       </section>}
       {showOwnerParts && <p><a href="#air-fryer-owner-parts">Already own a fryer? Shortlist exact documented replacement parts</a>.</p>}
       {showLabelWorkflow && <p><a href="#label-workflow">Compare label width and output mode</a>.</p>}
+      {showDehumidifierShortlist && <p><a href="#dehumidifier-shortlist">Shortlist dehumidifiers by matched extraction conditions</a>.</p>}
       {showFreezerFormat && <p><a href="#freezer-format">Shortlist freezers by installation format and dimensions</a>.</p>}
       {showShaverCompatibility && <p><a href="#shaver-compatibility">Match your shaver to exact listed replacement parts</a>.</p>}
       {showEspressoCompatibility && <p><a href="#espresso-compatibility">Find the documented one-cup basket for your espresso machine</a>.</p>}
@@ -214,6 +218,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {showFridgeShortlist && <a href="#fridge-niche-shortlist">Cabinet niche and hinge shortlist</a>}
       {showOwnerParts && <a href="#air-fryer-owner-parts">Find the exact replacement part</a>}
       {showLabelWorkflow && <a href="#label-workflow">Label width and output shortlist</a>}
+      {showDehumidifierShortlist && <a href="#dehumidifier-shortlist">Matched-condition extraction shortlist</a>}
       {showFreezerFormat && <a href="#freezer-format">Freezer installation formats</a>}
       {showShaverCompatibility && <a href="#shaver-compatibility">Shaver replacement compatibility</a>}
       {showEspressoCompatibility && <a href="#espresso-compatibility">One-cup basket compatibility</a>}
@@ -256,6 +261,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     {showFridgeShortlist && <FridgeNicheShortlist guide={guide} productIds={productIds} />}
     {showOwnerParts && <AirFryerOwnerParts guide={guide} productIds={productIds} />}
     {showLabelWorkflow && <LabelWorkflow guide={guide} productIds={productIds} />}
+    {showDehumidifierShortlist && <DehumidifierShortlist guide={guide} productIds={productIds} />}
     {showFreezerFormat && <FreezerFormat guide={guide} productIds={productIds} />}
     {showShaverCompatibility && <ShaverCompatibility guide={guide} productIds={productIds} />}
     {showEspressoCompatibility && <EspressoCompatibility guide={guide} productIds={productIds} guides={data.guides} />}
