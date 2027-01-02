@@ -19,6 +19,8 @@ function run(t, overrides = {}) {
   t.after(() => rmSync(dist, { recursive: true, force: true }));
   const files = { '/robots.txt': robots, '/index.html': home, '/sitemap.xml': sitemap, ...overrides.files };
   for (const [name, value] of Object.entries(files)) writeFileSync(join(dist, name), value);
+  const deltaFile=join(dist,'indexnow-delta.json');
+  writeFileSync(deltaFile,JSON.stringify(overrides.delta ?? {expectedSha:sha,baseSha:'b'.repeat(40),mode:'selected',paths:['/']}));
   const responses = {
     '/deployment.json': JSON.stringify({ commit: sha }),
     '/robots.txt': robots, '/': home, '/sitemap.xml': sitemap,
@@ -42,7 +44,7 @@ function run(t, overrides = {}) {
   `;
   const result = spawnSync(process.execPath, ['--input-type=module', '--eval', mock], {
     env: { DIST_DIR: dist, PUBLIC_SITE_URL: origin, INDEXNOW_KEY: key,
-      EXPECTED_DEPLOYMENT_SHA: sha, ...overrides.env },
+      EXPECTED_DEPLOYMENT_SHA: sha, INDEXNOW_DELTA_FILE: deltaFile, ...overrides.env },
     encoding: 'utf8', timeout: 5000,
   });
   assert.equal(result.status, overrides.failure ? 1 : 0, result.stderr + result.stdout);
@@ -65,10 +67,10 @@ function run(t, overrides = {}) {
     assert.equal(calls.at(-1), post);
     assert.equal(post.redirect, 'error');
     assert.equal(post.url, 'https://api.indexnow.org/indexnow');
-    assert.deepEqual(post.body, { host: 'smartpickhub.net', key, keyLocation: origin + '/' + key + '.txt', urlList: [origin + '/'] });
+    assert.deepEqual(post.body, { host: 'smartpickhub.net', key, keyLocation: origin + '/' + key + '.txt', urlList: overrides.expectedUrls ?? [origin + '/'] });
     assert.match(result.stdout + result.stderr, overrides.failure ? /mock transport failed|IndexNow returned HTTP/ : /accepted notification/);
   } else {
-    assert.match(result.stdout, /IndexNow skipped|key file prepared/);
+    assert.match(result.stdout + result.stderr, overrides.failure ? /Missing or invalid release delta/ : /IndexNow skipped|key file prepared/);
   }
   return reads.map(call => new URL(call.url).pathname);
 }
@@ -130,3 +132,16 @@ test('local child sitemap on a foreign origin fails before any network access', 
   const index = '<sitemapindex><sitemap><loc>https://example.org/sitemap-0.xml</loc></sitemap></sitemapindex>';
   assert.deepEqual(run(t, { files: { '/sitemap.xml': index } }), []);
 });
+
+test('verified exact release with no material changed URLs does not post', t => run(t,{delta:{expectedSha:sha,baseSha:'b'.repeat(40),mode:'selected',paths:[]}}));
+
+test('valid two-URL sitemap sends just the changed URL', t => {
+  const xml='<urlset><url><loc>'+origin+'/</loc></url><url><loc>'+origin+'/guides/alpha/</loc></url></urlset>';
+  run(t,{files:{'/sitemap.xml':xml},live:{'/sitemap.xml':xml},delta:{expectedSha:sha,baseSha:'b'.repeat(40),mode:'selected',paths:['/guides/alpha/']},expectedUrls:[origin+'/guides/alpha/'],submit:true});
+});
+test('missing or stale delta fails closed after exact live verification; no POST',t=>{
+  run(t,{env:{INDEXNOW_DELTA_FILE:''},failure:true});
+  run(t,{delta:{expectedSha:'c'.repeat(40),baseSha:'b'.repeat(40),mode:'selected',paths:['/']},failure:true});
+});
+
+test('known exact prior attempt verifies live but never replays POST',t=>run(t,{delta:{expectedSha:sha,baseSha:'b'.repeat(40),mode:'selected',paths:['/'],alreadyAttempted:true}}));

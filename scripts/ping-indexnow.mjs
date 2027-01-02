@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
+import { selectEligibleUrls } from './select-indexnow-delta.mjs';
 
 const siteValue = process.env.PUBLIC_SITE_URL ?? process.env.SITE_URL ?? 'https://smartpickhub.net';
 const apiKey = process.env.INDEXNOW_KEY ?? 'smartpickhub-20261119-7f3c9a2d4b6e8a1c';
@@ -150,6 +151,26 @@ for (let attempt = 1; attempt <= attempts; attempt++) {
   }
 }
 
+// Verify the complete live release, then notify only actual material changes.
+let delta;
+try {
+  delta = JSON.parse(await fs.readFile(process.env.INDEXNOW_DELTA_FILE ?? '', 'utf8'));
+  pageUrls = selectEligibleUrls(pageUrls, delta, expectedDeploymentSha);
+} catch (error) {
+  throw new Error('Missing or invalid release delta: ' + error.message);
+}
+
+// A release-level attempt ledger is written by the workflow before this CLI.
+if (delta.alreadyAttempted) skip('exact production verified; prior attempt or confirmed checkpoint already recorded for this SHA, no replay.');
+const confirmPath = process.env.INDEXNOW_CONFIRMATION_FILE;
+async function writeConfirmation(status,count) {
+  if (confirmPath) await fs.writeFile(confirmPath, JSON.stringify({sha:expectedDeploymentSha,status,count})+'\n','utf8');
+}
+if (!pageUrls.length) {
+  await writeConfirmation('verified-no-delta',0);
+  skip('verified production, no material changed eligible URLs in the release delta.');
+}
+
 // Never replay a POST, including redirects or an ambiguous transport failure.
 const response = await fetch('https://api.indexnow.org/indexnow', {
   method: 'POST',
@@ -166,4 +187,5 @@ if (!response.ok) {
   const body = await response.text();
   throw new Error(`IndexNow returned HTTP ${response.status}: ${body.slice(0, 500)}`);
 }
+await writeConfirmation('accepted',pageUrls.length);
 console.log(`IndexNow accepted notification for ${pageUrls.length} URLs on ${site.hostname}. Acceptance is not a guarantee of crawling or indexing.`);
