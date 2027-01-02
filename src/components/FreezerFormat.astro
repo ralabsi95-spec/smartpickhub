@@ -1,0 +1,42 @@
+---
+import {freezerFormatGroups} from '../data/freezer-format.mjs';
+interface Product {name:string;source?:string;uk_identifier?:string;marketOnly?:string}
+interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
+const {guide,productIds}=Astro.props;
+interface FreezerRow {name:string;body:string;niche:string|null;hinge:string|null;anchor:string;shopping:boolean}
+interface FreezerGroup {id:string;label:string;integrated:boolean;items:FreezerRow[]}
+const groups: FreezerGroup[]=freezerFormatGroups(guide,productIds);
+---
+<section id="freezer-format" class="buyer-checklist" aria-labelledby="freezer-format-title">
+  <h2 id="freezer-format-title">Shortlist UK freezers by installation format</h2>
+  <p>Choose the type of space first, then compare the documented dimensions (height × width × depth, in mm). Body dimensions are appliance dimensions, <strong>not</strong> a required opening. Integrated models show a separate manufacturer installation niche where documented.</p>
+  <nav class="format-nav" aria-label="Freezer installation formats">
+    <ul>{groups.map(g=><li><a href={'#freezer-format-'+g.id}>{g.label} ({g.items.length})</a></li>)}</ul>
+  </nav>
+  {groups.map(g=><section class="format-group" id={'freezer-format-'+g.id} aria-labelledby={'freezer-format-heading-'+g.id}>
+    <h3 id={'freezer-format-heading-'+g.id}>{g.label}</h3>
+    <div class="format-table" role="region" tabindex="0" aria-label={g.label+' dimensions'}>
+      <table>
+        <caption>Appliance dimensions{g.integrated?' and documented clear niche':''} (mm)</caption>
+        <thead><tr><th scope="col">Model / details</th><th scope="col">Body (H × W × D)</th>{g.integrated&&<th scope="col">Clear niche (H × W × D) / attachment</th>}</tr></thead>
+        <tbody>{g.items.map(r=><tr>
+          <th scope="row"><a href={'#'+r.anchor}>{r.name}</a>{!r.shopping&&<strong class="shopping-paused"> (shopping paused)</strong>}</th>
+          <td>{r.body}</td>
+          {g.integrated&&<td>{r.niche??'Niche not listed here'}<br />{r.hinge??'Attachment not confirmed here'}</td>}
+        </tr>)}</tbody>
+      </table>
+    </div>
+  </section>)}
+  <p class="muted">A listed dimension or hinge style does not guarantee fit. Confirm the exact installation drawing, clear aperture, ventilation, door or lid travel, furniture panel details, access and installation requirements with the manufacturer or installer. Unlisted niche or attachment information is unknown in this shortlist, not an indication of incompatibility. No placement, climate, food-storage or performance suitability is assessed here.</p>
+</section>
+<style>
+.format-nav ul {display:flex;flex-wrap:wrap;gap:.35rem .9rem;list-style:none;padding:0;margin:0}
+.format-nav a {display:inline-block;padding:.25rem 0}
+.format-group {margin-block:1.25rem}
+.format-group h3 {margin-block:0 .25rem}
+.format-table {overflow-x:auto;max-width:100%;margin-block:.25rem .5rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.25rem 0;font-weight:600}
+th,td {padding:.4rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+.shopping-paused {display:block}
+</style>
