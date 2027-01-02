@@ -112,3 +112,8 @@ test('replacement headphone cable intent reaches separate buyer guide',()=>{
  assert.equal(order('headphone replacement cable')[0],'headphone-replacement-cables-us-uk');
  assert.equal(order('headphone dac')[0],'headphone-dac-amplifiers-us-uk');
 });
+
+test('reusable cooler packs are a distinct accessory purchase rather than a cooler',()=>{
+ assert.equal(order('reusable cooler ice packs')[0],'reusable-cooler-ice-packs-us-uk');
+ assert.equal(order('passive cool box')[0],'passive-cool-boxes-uk-buying-guide');
+});
