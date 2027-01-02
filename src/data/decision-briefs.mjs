@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "bicycle-repair-stands-us-uk": [
+    {"model": "Park Tool PCS-9.3 Home Mechanic Repair Stand", "decision": "Manual frame/seatpost clamp option", "detail": "Confirm the bike maker permits the clamping location and use the stand maker’s exact load and position instructions."},
+    {"model": "Park Tool PCS-12.2 Home Mechanic Bench Mount Repair Stand", "decision": "Permanent bench layout", "detail": "Unlike a folding floor stand this requires an appropriate bench and maker-approved mounting arrangement; compare reach and support."},
+    {"model": "Topeak PrepStand X TW022 Fork-Mount Workstand", "decision": "Fork/axle support rather than clamping a frame tube", "detail": "Check exact axle and supported adapter compatibility before buying; no universal bike fit."},
+  ],
+  "craft-cutting-mats-us-uk": [
+    {"model": "Hemline Gold 4092.HG A3 mat", "decision": "UK compact craft-workspace surface", "detail": "Compare actual maker dimensions and printed units, not nominal paper size alone."},
+    {"model": "Prym Love 611465 foldable mat", "decision": "UK foldable storage format", "detail": "Compare the exact supported opened and folded dimensions; no desk-protection guarantee."},
+    {"model": "OLFA RM-CLIPS/3-01 35 x 70 mat set", "decision": "US modular larger layout", "detail": "The exact bundle contains three compatible mats and clips; measure the actual working space."},
+  ],
+  "office-paper-hole-punches-us-uk": [
+    {"model": "Leitz NeXXt 50080025 Two-Hole Punch", "decision": "UK two-hole filing geometry", "detail": "Check paper format, hole spacing and rated sheet stock against the actual ring binder."},
+    {"model": "Bostitch EZ Squeeze HP40 Three-Hole Punch", "decision": "US three-hole letter filing", "detail": "The maker documents a different hole layout than UK two-hole binders; verify local paper and ring spacing."},
+    {"model": "Rapesco ECO P1100 0247 Heavy-Duty Punch", "decision": "UK larger batch of paper", "detail": "Use only the manufacturer’s stated paper grade and sheet limit; compare exact replacement part support."},
+  ],
+  "craft-hot-glue-guns-us-uk": [
+    {"model": "Gorilla Dual Temp Mini Hot Glue Gun (US)", "decision": "US compact craft tool", "detail": "Match the specified mini stick diameter, temperature setting and local supply; follow exact material instructions."},
+    {"model": "Bosch GluePen 06032A2070 Micro USB Charger kit (UK)", "decision": "UK cordless small craft tool", "detail": "Compare the documented 7 mm stick specification and included charger with the exact local package."},
+    {"model": "Bosch AdvancedGlue 18V 0603264800 bare tool (UK)", "decision": "UK existing compatible battery platform owner", "detail": "Check the exact manufacturer-listed battery/charger compatibility and separately required parts, not just voltage."},
+  ],
+  "projector-screens-us-uk": [
+    {"model": "Elite Screens Manual B M100H (US)", "decision": "US manual installed screen", "detail": "100-inch 16:9 standard throw only; check complete housing and installation drawing."},
+    {"model": "Sapphire SFL200WSF10 16:10 floor pull-up screen (UK)", "decision": "UK temporary presentation screen", "detail": "Manufacturer lists 1982 × 1239 mm view in 16:10 ratio; verify packed case, floor and standard-throw geometry."},
+    {"model": "Elite Screens ezCinema Tab-Tension CLR 5 FT102H-CLR5 (US)", "decision": "US bottom-positioned UST", "detail": "Specified UST surface differs from ordinary matte white; not suitable for standard or conventional short throw."},
+  ],
   "paper-shredders-us": [
     {"model": "Fellowes Powershred LX210 5015201", "decision": "16-sheet manual feed under maker conditions", "detail": "The US specification lists P-4, Letter 20 lb paper and 20 min run/15 min cool; check actual media and duty cycle."},
     {"model": "Fellowes AutoMax 100MA 4704001", "decision": "Automatic versus manual feed", "detail": "Maker lists 100 auto-feed sheets or 10 manual under stated conditions; verify supported paper and batch format."},
