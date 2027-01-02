@@ -72,3 +72,14 @@ test('recent dedicated topic paths are discoverable through ordinary guide searc
   ['USB-C to HDMI','usb-c-display-adapters-us-uk'],
  ])assert.equal(order(q)[0],slug,q);
 });
+
+test('new cable and stationery guides are discoverable without swallowing adjacent intents',()=>{
+ for(const [q,slug] of [
+  ['USB C data cable','usb-c-data-cables-us-uk'],
+  ['HDMI cable','hdmi-cables-us-uk'],
+  ['Ethernet patch cable','ethernet-patch-cables-us-uk'],
+  ['desktop stationery organizer','desktop-stationery-organizers-us-uk'],
+  ['HDMI switch','hdmi-switches-splitters-us-uk'],
+  ['Ethernet cable tester','ethernet-cable-testers-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
