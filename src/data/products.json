@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5041,
+    "productCount": 5048,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -17,7 +17,7 @@
       "title": "Home Office Ergonomics: Practical Keyboard and Mouse Options for US & UK Buyers",
       "category": "Home Office Ergonomics",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 23 US/UK pointing devices by exact hand orientation, trackball and vertical body, size, scroll and button controls, receiver/OS support and documented compatible parts.",
+      "summary": "Compare 24 US/UK pointing devices by exact hand orientation, trackball and vertical body, size, scroll and button controls, receiver/OS support and documented compatible parts.",
       "introduction": "Ergonomic accessories can change how your hands and arms are positioned at a desk, but no single shape suits everyone. Compare the layout, grip style, adjustment options and computer compatibility before choosing. These are research-led product summaries based on manufacturer documentation, not hands-on test results.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -442,6 +442,24 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Razer Basilisk V3 wired RZ01-0400 family",
+          "bestFor": "Right-handed nonvertical mouse with onboard profiles",
+          "pros": [
+            "Manufacturer describes a right-handed shaped body with thumb rest.",
+            "Five onboard profiles and physical profile switching are documented."
+          ],
+          "cons": [
+            "Wired nonvertical shape is not a vertical mouse or medical device.",
+            "Configure using supported software; verify which functions persist without it and exact regional connector/model."
+          ],
+          "verdict": "Consider this when stored profiles and physical switching matter more than a vertical grip; verify software and individual function support rather than assuming all macros or settings persist.",
+          "source": "https://www.razer.com/gb-en/gaming-mice/razer-basilisk-v3",
+          "sourceNote": "Official UK product family and US manufacturer https://www.razer.com/gaming-mice/razer-basilisk-v3 ; UK listing RZ01-04000100-R3M1.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Razer Basilisk V3 RZ01-04000100-R3M1",
+          "us_identifier": "Razer Basilisk V3 RZ01-0400 wired"
         }
       ],
       "buyingChecklist": [
@@ -453,7 +471,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home Office Ergonomic Keyboards & Mice",
       "seoDescription": "Compare ergonomic keyboards and mice for home offices. Explore split and curved layouts, hand fit, connectivity and practical desk setup choices.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -555,6 +573,18 @@
           "reference": {
             "label": "Logitech exact Business model datasheet",
             "url": "https://www.logitech.com/content/dam/logitech/en/business/pdf/mx-master-4-business-datasheet.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Onboard mouse profiles versus software-only customization",
+          "body": "Razer’s original wired Basilisk V3 RZ01-0400 family has a right-handed nonvertical shape with thumb rest, five onboard profiles and profile switching as documented by the UK and US maker pages. Choose this feature if switching stored button/DPI profiles with the physical mouse matters; verify individual functions and supported configuration software.",
+          "points": [
+            "Do not confuse the original wired V3 with V3 Pro or vertical models.",
+            "Onboard memory does not guarantee every macro, software-dependent feature, OS or device compatibility; no comfort, pain relief or measured performance claim."
+          ],
+          "reference": {
+            "label": "Razer exact UK Basilisk V3 product family",
+            "url": "https://www.razer.com/gb-en/gaming-mice/razer-basilisk-v3"
           }
         }
       ],
@@ -14826,7 +14856,7 @@
       "editorialStatus": "Approved for publication",
       "seoTitle": "Best Dehumidifiers UK: Choose the Right Type and Capacity",
       "seoDescription": "Compare compressor and desiccant dehumidifiers for UK homes. Understand extraction rates, room temperature, noise, running costs, tank size and drainage before buying.",
-      "summary": "Compare 32 UK dehumidifiers and exact compatible accessories by conditioned extraction figures, operating limits, tank/drain layout, controls, weight and model-specific filters or spares.",
+      "summary": "Compare 34 UK dehumidifiers and exact compatible accessories by conditioned extraction figures, operating limits, tank/drain layout, controls, weight and model-specific filters or spares.",
       "introduction": "A dehumidifier can help manage excess indoor moisture, condensation and laundry drying, but the right choice depends on room temperature, moisture load and how often the appliance will run. A larger litres-per-day label is not automatically better: extraction changes with temperature and relative humidity, and a model suited to a heated living room may not be the best fit for a cold garage or spare room. This guide compares selected models using published manufacturer specifications, not hands-on testing. Check the current listing, warranty, included accessories and regional electrical details before ordering.",
       "buyingChecklist": [
         "Identify the room's typical temperature while the dehumidifier will run. Compare extraction figures at realistic temperature and relative humidity, not only the headline capacity.",
@@ -15406,9 +15436,43 @@
           "source": "https://probreeze.com/products/replacement-hepa-h13-filter-for-aeradry-2-in-1-air-purifier-and-dehumidifier",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "EcoAir HOS-100006 model-specific drain hose",
+          "bestFor": "Exact DC18 MK2 and DC26 manufacturer-listed hose",
+          "pros": [
+            "Maker lists 11.5 mm internal and 14.5 mm external diameter.",
+            "Maker compatibility list names DC18 MK2 and DC26."
+          ],
+          "cons": [
+            "Not a universal hose or a diameter-only replacement.",
+            "Check manufacturer manual and supplier service route; no modification or unattended use assumption."
+          ],
+          "verdict": "Match the exact appliance model and part HOS-100006 before ordering; do not substitute the legacy DC18 hose from its similar model name.",
+          "source": "https://spares.ecoairdirect.com/products/hos-100006",
+          "sourceNote": "Official manufacturer spare part fit list; check service-centre restrictions and current terms.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "EcoAir HOS-100006 dehumidifier drain hose"
+        },
+        {
+          "name": "EcoAir HOS-100007 model-specific drain hose",
+          "bestFor": "Exact older DC12/DC14/DC18 family hose",
+          "pros": [
+            "Maker lists 14 mm internal and 16 mm external diameter.",
+            "Manufacturer lists DC18, DC12 and DC14; the list is different from DC18 MK2."
+          ],
+          "cons": [
+            "A matching brand does not establish cross-model fit.",
+            "Check supplier service-centre limitations and manual; no hose modification."
+          ],
+          "verdict": "For legacy DC18, check HOS-100007 in the exact maker parts list rather than assuming the DC18 MK2 HOS-100006 will fit.",
+          "source": "https://spares.ecoairdirect.com/products/hos-100007",
+          "sourceNote": "Official manufacturer spare part fit list; confirm exact generation.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "EcoAir HOS-100007 dehumidifier drain hose"
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "decisionSections": [
         {
           "heading": "Choose compressor or desiccant around room temperature",
@@ -15620,6 +15684,18 @@
           "reference": {
             "label": "Pro Breeze PB-D-33 exact safety and control manual",
             "url": "https://cdn.shopify.com/s/files/1/0668/4075/6504/files/PB-D-33W-K-UK-Manual-978f3c786e.pdf?v=1797078641"
+          }
+        },
+        {
+          "heading": "Exact drainage hose and owner-accessible filter part families",
+          "body": "The EcoAir HOS-100006 is listed for DC18 MK2 and DC26, with stated 11.5 mm inside / 14.5 mm outside diameter; HOS-100007 is listed for DC18 (not DC18 MK2), DC12 and DC14, with 14 mm inside / 16 mm outside diameter. This is a maker part-number distinction, not an invitation to fit a generic hose by diameter. EcoAir FDE-100014 is listed for DD3 Classic MK2/MK3 model DD-100017, whereas FDE-100001 lists DD3 Simple and specified legacy Classic models; FDE-100000 lists DD1 Classic/Simple/DD122. Check the exact part family.",
+          "points": [
+            "Use only the permitted drainage arrangement and manufacturer-approved service route; no hose extension or modification and no unattended-operation promise.",
+            "Manufacturer lists dry brush/vacuum care for these specific filters, not washing; the Meaco ABC owner guide distinguishes accessible filter care from non-user-serviceable internals. Do not open the appliance or clean internal coils."
+          ],
+          "reference": {
+            "label": "EcoAir official HOS-100006 exact part and fit list",
+            "url": "https://spares.ecoairdirect.com/products/hos-100006"
           }
         }
       ],
@@ -91332,10 +91408,10 @@
       "title": "Under-Sink Water Filters UK: BRITA vs Doulton Tap Systems",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten UK under-sink systems and exact compatible replacement cartridges by housing, installed space, documented media and manufacturer conditions for already potable mains.",
+      "summary": "Compare twelve UK under-sink systems and exact compatible replacement cartridges by housing, installed space, documented media and manufacturer conditions for already potable mains.",
       "seoTitle": "Under-Sink Water Filters UK: BRITA P1, 3-Way & Doulton",
       "seoDescription": "Compare UK BRITA mypure P1, 3-way filter tap and Doulton Kingfisher, DUO and TRIO for already potable mains water. Check plumbing and cartridges.",
       "introduction": "Choose an under-sink filter only after identifying what you want to change about your existing drinking water and confirming that the supply is already potable. The Drinking Water Inspectorate explains that public supplies in England and Wales are routinely tested and extra domestic treatment is not necessary to protect health. If you suspect contamination or unusual quality, contact the water supplier or appropriate local authority first. This comparison covers five UK systems documented by their manufacturers, organised by outlet arrangement, number of housings and maintenance, not a tested purification ranking.",
@@ -91407,6 +91483,18 @@
           "reference": {
             "label": "BRITA mypure P1 exact cartridge manual",
             "url": "https://www.brita.co.uk/dam/jcr%3Ae6e3ca0d-50bd-478e-be25-58575a2fbd43/brita-filter-mypure-p1-instruction-manual-EN.pdf"
+          }
+        },
+        {
+          "heading": "Match Waterdrop cartridge option to exact installed system",
+          "body": "Waterdrop’s UK replacement listing identifies activated carbon block and the WD-RF10 option for 10UA/10UB. WD-RF10-UF is a separate maker-listed replacement for the 10UA-UF system. Check the existing appliance label and manufacturer compatibility before ordering.",
+          "points": [
+            "Do not assume a cartridge with a similar name is a compatible upgrade.",
+            "Already potable treated mains only; match original system and consult qualified support as needed. No filtration efficacy, health or certification claim or replacement procedure."
+          ],
+          "reference": {
+            "label": "Waterdrop UK exact WD-RF10 replacement option",
+            "url": "https://www.waterdropfilter.co.uk/products/wd-rf10-15-17"
           }
         }
       ],
@@ -91580,6 +91668,40 @@
           "source": "https://doulton.com/products/sediment-reduction-cartridge-9e04-for-duo-systems",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Waterdrop WD-RF10 carbon-block replacement cartridge",
+          "bestFor": "Exact 10UA/10UB replacement family",
+          "pros": [
+            "Manufacturer lists activated carbon block and names the 10UA/10UB option.",
+            "Distinct from the WD-RF10-UF cartridge for the named ultrafiltration system."
+          ],
+          "cons": [
+            "Check the current exact model family and approved part identifier.",
+            "No contaminant reduction, service-life, health, private-water or certification claim."
+          ],
+          "verdict": "Match the WD-RF10 option to the supported 10UA/10UB system when replacing an exact carbon-block cartridge; do not infer fit from cartridge length or assumed upgrade.",
+          "source": "https://www.waterdropfilter.co.uk/products/wd-rf10-15-17",
+          "sourceNote": "Official UK Waterdrop replacement listing; verify selected option.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Waterdrop WD-RF10 replacement filter 10UA 10UB"
+        },
+        {
+          "name": "Waterdrop WD-RF10-UF replacement cartridge",
+          "bestFor": "Exact maker-listed 10UA-UF system replacement",
+          "pros": [
+            "Distinct manufacturer replacement SKU WD-RF10-UF.",
+            "Check manufacturer 10UA-UF system listing and part family."
+          ],
+          "cons": [
+            "No universal cross-family compatibility or upgrade implied.",
+            "No membrane pore-size, contaminant-removal, water-safety or health claim."
+          ],
+          "verdict": "Choose WD-RF10-UF only for the exact supported UF system, not as an assumed interchangeable WD-RF10 carbon cartridge.",
+          "source": "https://www.waterdropfilter.co.uk/products/replacement-ultrafiltration-undersink-water-filter-wd-rf10-uf",
+          "sourceNote": "Exact UK maker cartridge https://www.waterdropfilter.co.uk/products/under-sink-ultrafiltration-water-filter-direct-connect-filtration-system identifies 10UA-UF.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Waterdrop WD-RF10-UF replacement filter 10UA-UF"
         }
       ],
       "faqs": [
@@ -106992,6 +107114,18 @@
             "label": "Waterdrop exact WD-M6SL UK appliance and named filter family",
             "url": "https://www.waterdropfilter.co.uk/products/waterdrop-m6sl-mineral-reverse-osmosis-system-countertop-water-filter"
           }
+        },
+        {
+          "heading": "AquaTru Classic versus Carafe Stage 4 replacement",
+          "body": "AquaTru UK lists the Classic/Under Sink VOC Carbon Filter Stage 4 separately from its Carafe VOC Carbon Filter Stage 4. Its guide describes activated coconut fibre carbon in the Stage 4 filter; this does not establish the literal coconut-shell specification or any independent contaminant-removal performance.",
+          "points": [
+            "Match the exact unit family before ordering; do not substitute similarly named Stage 4 parts.",
+            "Use manufacturer-approved feed water and exact model instructions; no water-quality, taste, lifetime or safety guarantee."
+          ],
+          "reference": {
+            "label": "AquaTru UK exact filter types and compatibility",
+            "url": "https://aquatru.co.uk/blogs/news/understanding-aquatru-filters-types-benefits-and-compatibility"
+          }
         }
       ],
       "products": [
@@ -107147,6 +107281,40 @@
           "sourceNote": "Exact UK maker appliance and replacement filter family.",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "Waterdrop WD-M6SL countertop RO glass pitcher"
+        },
+        {
+          "name": "AquaTru Classic and Under Sink VOC Carbon Filter Stage 4",
+          "bestFor": "Exact Classic/Under Sink approved Stage 4 part",
+          "pros": [
+            "UK maker lists this Stage 4 filter for Classic and Under Sink units.",
+            "Separate Carafe Stage 4 part in the maker range."
+          ],
+          "cons": [
+            "Do not infer fit across all AquaTru models.",
+            "No independent filtration or lifetime guarantee."
+          ],
+          "verdict": "For an existing Classic or listed Under Sink model, verify this named Stage 4 product rather than buying the smaller Carafe-specific cartridge.",
+          "source": "https://aquatru.co.uk/products/aquatru-voc-carbon-filter",
+          "sourceNote": "AquaTru UK exact Classic/Under Sink Stage 4 listing.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "AquaTru Classic Under Sink VOC carbon filter stage 4"
+        },
+        {
+          "name": "AquaTru Carafe VOC Carbon Filter Stage 4",
+          "bestFor": "Exact Carafe Stage 4 replacement",
+          "pros": [
+            "Maker identifies this as the Carafe VOC carbon Stage 4 part.",
+            "Separate from Classic/Under Sink filter listing."
+          ],
+          "cons": [
+            "Exact appliance and region matter; no cross-family fit assumed.",
+            "No independent contaminant, capacity-life or water-safety guarantee."
+          ],
+          "verdict": "If your existing countertop unit is the Carafe, verify the Carafe Stage 4 part rather than a Classic-labelled replacement.",
+          "source": "https://aquatru.co.uk/products/aquatru-carafe-voc-carbon-filter-4",
+          "sourceNote": "AquaTru UK exact Carafe Stage 4 listing.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "AquaTru Carafe VOC carbon filter stage 4"
         }
       ],
       "faqs": [
