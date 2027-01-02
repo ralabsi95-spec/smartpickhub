@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
+import { productAnchorIds } from '../src/data/guide-navigation.mjs';
 import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
 
 const root = 'dist';
@@ -279,10 +280,23 @@ for (const file of htmlFiles) {
       if (!hasToken(link.rel, 'sponsored') || !hasToken(link.rel, 'nofollow')) routeErrors.push('Amazon UK affiliate link missing sponsored/nofollow rel attributes');
       if (!(link.url.pathname.startsWith('/s') && link.url.searchParams.has('k')) && !/^\/dp\/[A-Z0-9]{10}$/.test(link.url.pathname)) routeErrors.push('Amazon UK link is neither a search URL nor a verified ASIN URL');
     }
-    for (const product of guide.products) {
+    const productIds = productAnchorIds(guide.products);
+    const productSectionTags = [...html.matchAll(/<section\b[^>]*>/gi)].map(match => match[0]).filter(tag => hasToken(attr(tag,'class'),'product-detail'));
+    const actualProductIds = productSectionTags.map(tag => attr(tag, 'id'));
+    if (actualProductIds.length !== productIds.length || new Set(actualProductIds).size !== actualProductIds.length ||
+        actualProductIds.some((id, index) => id !== productIds[index])) routeErrors.push('product detail anchors must be unique and match the catalogue order');
+    const compareStart = html.indexOf('id="quick-comparison"');
+    const compareEnd = compareStart < 0 ? -1 : html.indexOf('</section>', compareStart);
+    const compareHtml = compareStart >= 0 && compareEnd > compareStart ? html.slice(compareStart,compareEnd) : '';
+    const compareProductIds = [...compareHtml.matchAll(/<a\b[^>]*>/gi)]
+      .map(match => attr(match[0], 'href')).filter(href => href.startsWith('#product-')).map(href=>href.slice(1));
+    if (compareProductIds.length !== productIds.length || compareProductIds.some((id,index) => id !== productIds[index])) {
+      routeErrors.push('quick comparison links must target each corresponding unique product card');
+    }
+    for (const [productIndex, product] of guide.products.entries()) {
       const hold = productSafetyHold(product);
       if (hold) {
-        const id = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
+        const id = 'id="' + productIds[productIndex] + '"';
         const start = html.indexOf(id);
         const end = start >= 0 ? html.indexOf('</section>', start) : -1;
         const heldSection = start >= 0 && end > start ? html.slice(start, end) : '';
@@ -293,7 +307,7 @@ for (const file of htmlFiles) {
       }
       if (product.us_identifier && !productUsLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
       if (product.uk_identifier && !productUkLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
-      const productSectionId = 'id="product-' + product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '"';
+      const productSectionId = 'id="' + productIds[productIndex] + '"';
       const productSectionStart = html.indexOf(productSectionId);
       const productSectionEnd = productSectionStart >= 0 ? html.indexOf('</section>', productSectionStart) : -1;
       const productSection = productSectionStart >= 0 && productSectionEnd >= 0 ? html.slice(productSectionStart, productSectionEnd) : '';

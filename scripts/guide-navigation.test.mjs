@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { categoryFragment, categoryHref, readCategoryFragment, guideSearchText, matchesGuideSearch } from '../src/data/guide-navigation.mjs';
+import fs from 'node:fs';
+import { categoryFragment, categoryHref, readCategoryFragment, guideSearchText, matchesGuideSearch, legacyProductAnchor, productAnchorIds } from '../src/data/guide-navigation.mjs';
 
 test('category deep link uses a fragment and the existing guide index; ampersand/plus round trip', () => {
   const category = 'Coffee & Kitchen + Home';
@@ -27,4 +28,25 @@ test('punctuation and diacritics are normalized and whitespace is safe', () => {
   const text=guideSearchText({title:'Kärcher Wi-Fi USB-C 4×6'});
   for (const query of ['karcher wifi','usb c','usbc','4x6','4 6']) assert.equal(matchesGuideSearch(text,query),true,query);
   assert.equal(matchesGuideSearch(text,'  '),true);
+});
+
+test('product anchors preserve legacy identity and distinguish plus-name collisions', () => {
+  const products = [{name:'Polaroid Now Generation 3'}, {name:'Polaroid Now+ Generation 3'}, {name:'Polaroid Now Generation 3-2'}];
+  assert.deepEqual(productAnchorIds(products), ['product-polaroid-now-generation-3','product-polaroid-now-generation-3-3','product-polaroid-now-generation-3-2']);
+  assert.deepEqual(productAnchorIds(products.slice(0,2)), ['product-polaroid-now-generation-3','product-polaroid-now-generation-3-2']);
+  assert.equal(productAnchorIds([{name:'reviews'}])[0], 'product-reviews-2');
+  assert.deepEqual(productAnchorIds([{name:'RØDE PSA1 microphone boom arm'},{name:'RØDE PSA1+ microphone boom arm'}]), ['product-r-de-psa1-microphone-boom-arm','product-r-de-psa1-microphone-boom-arm-2']);
+});
+test('every catalogue guide has unique product anchors and preserves its first unreserved legacy target', () => {
+  const {guides}=JSON.parse(fs.readFileSync(new URL('../src/data/products.json',import.meta.url),'utf8'));
+  for(const guide of guides) {
+    const ids=productAnchorIds(guide.products);
+    assert.equal(ids.length,new Set(ids).size,guide.slug);
+    const reserved=new Set(['product-reviews','product-reviews-title','product-comparison']);
+    for(const [i, product] of guide.products.entries()) {
+      const legacy=legacyProductAnchor(product.name);
+      if(!reserved.has(legacy)) assert.equal(ids[i],legacy,guide.slug + ' ' + product.name);
+      reserved.add(legacy);
+    }
+  }
 });

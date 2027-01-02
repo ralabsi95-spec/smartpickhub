@@ -5,7 +5,7 @@ import data from '../../data/products.json';
 import { buildAffiliateUrl } from '../../config/affiliate';
 import { relatedGuideSlugs } from '../../data/related-guides';
 import { getMarketShoppingChoices } from '../../data/market-shopping.mjs';
-import { categoryHref } from '../../data/guide-navigation.mjs';
+import { categoryHref, productAnchorIds } from '../../data/guide-navigation.mjs';
 import { productSafetyHold } from '../../data/product-safety-holds.mjs';
 import { getDecisionBrief } from '../../data/decision-briefs.mjs';
 
@@ -59,6 +59,7 @@ const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
+const productIds = productAnchorIds(products);
 const holds = products.map(productSafetyHold).filter(Boolean);
 type DecisionBriefChoice = { model: string; decision: string; detail: string; source: string };
 const brief = (getDecisionBrief(guide) as DecisionBriefChoice[]).filter(choice => !productSafetyHold({name:choice.model}));
@@ -156,7 +157,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <h2 id="decision-brief-title">Choose by your main need</h2>
         <p class="muted">A quick comparison of documented specifications, not a product-test ranking.</p>
         <ul>{brief.map(choice => (
-          <li><strong>{choice.decision}:</strong> <a href={`#product-${choice.model.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{choice.model}</a> — {choice.detail} <a href={choice.source} rel="noopener noreferrer">Manufacturer specifications</a>.</li>
+          <li><strong>{choice.decision}:</strong> <a href={'#' + productIds[products.findIndex(product => product.name === choice.model)]}>{choice.model}</a> — {choice.detail} <a href={choice.source} rel="noopener noreferrer">Manufacturer specifications</a>.</li>
         ))}</ul>
         <p><a href="#quick-comparison">Compare all documented options</a></p>
       </section>}
@@ -210,9 +211,9 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <table>
           <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">{a4Comparison ? 'Copying, feeder and paper input' : 'Key decision point'}</th></tr></thead>
           <tbody>
-            {products.map((product) => (
+            {products.map((product, index) => (
               <tr>
-                <th scope="row"><a href={`#product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>{product.name}</a></th>
+                <th scope="row"><a href={'#' + productIds[index]}>{product.name}</a></th>
                 {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
                 <td>{productSafetyHold(product) ? (productSafetyHold(product)?.kind === 'availability' ? 'Purchase links paused: discontinued model' : 'Purchase links paused: recall check') : product.bestFor}</td>
                 <td>{productSafetyHold(product)?.label ?? a4Comparison?.[product.uk_identifier ?? ''] ?? product.pros?.[0] ?? product.verdict}</td>
@@ -241,7 +242,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       <h2 id="product-reviews-title">Product details</h2>
       <p class="muted">The advantages and limitations below are based on manufacturer documentation and editorial analysis. They are not claims of physical product testing.</p>
       {products.map((product, index) => (
-        <section class="card product-detail" id={`product-${product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>
+        <section class="card product-detail" id={productIds[index]}>
           <div class="product-detail-heading">
             <span class="product-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{product.name}</h3>
