@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "artist-watercolour-brush-sets-us-uk": [
+    {"model": "Princeton Aqua Elite 4850SET400 Professional four-brush set", "decision": "US & UK — Two round sizes alongside angle shader and wash brush", "detail": "Maker specifies Round 2, Round 8, Angle Shader 1/2 in, and Wash 3/4 in. No liner, mottler or travel case listed for this set."},
+    {"model": "Royal Talens Van Gogh Series 191 round brush set 000/0/2", "decision": "UK — Three small numbered rounds from the same synthetic line", "detail": "Exact maker set title sizes 000, 0 and 2. No broad-size round or non-round shape included."},
+    {"model": "da Vinci CASANEO 5382-1593 three-brush travel set", "decision": "US & UK — Three travel rounds with two-part handles and supplied faux-leather case", "detail": "Maker identifies two-part handles, synthetic fibres and supplied faux-leather case. Does not include size 8 or a non-round brush."},
+  ],
+  "camera-carry-straps-us-uk": [
+    {"model": "Peak Design Slide SL-BK-3 adjustable camera strap", "decision": "US & UK — Wider adjustable neck, shoulder or crossbody strap with maker Anchor Link system", "detail": "Nominal 45 mm webbing width; approximately 99–145 cm length. Not a wrist or hand-grip strap."},
+    {"model": "Peak Design Cuff CF-BL-3 camera wrist strap", "decision": "US & UK — Separate adjustable wrist loop rather than a full-length strap", "detail": "Camera wrist strap with Anchor Link connection. Not a neck or crossbody strap."},
+    {"model": "Canon ER-L1 EOS R3 wide strap 4898C001", "decision": "US & UK — Original wide strap supplied with the Canon EOS R3", "detail": "Canon EOS R3 accessory list names ER-L1. Not the ER-100B original EOS R neck strap."},
+  ],
+  "manual-garden-bulb-planters-us-uk": [
+    {"model": "Corona CT 4080 wooden handle bulb planter", "decision": "US — Compact carbon-steel core planter with wood handle and depth marker", "detail": "Carbon steel head. No exact core diameter verified."},
+    {"model": "ProPlugger P246XL bulb planter with depth rings", "decision": "US — Narrow nominal 2⅛-inch diameter with three selectable depth rings", "detail": "Nominal 2-1/8 inch diameter. Not a three-inch opening."},
+    {"model": "Kent & Stowe 70100145 long handled bulb planter 6 cm", "decision": "UK — 101 cm ash-handled tool with 6 cm nominal core", "detail": "6 cm nominal core diameter. Scale marking is not a recommended plant depth."},
+  ],
+  "manual-rolling-pins-us-uk": [
+    {"model": "JK Adams FRP-1 French tapered 20.5-inch hardwood rolling pin", "decision": "US — One-piece tapered hardwood form without separate handles", "detail": "Exact maker J-FRP-1/C variant with two nominal family diameters; local FRP-1 is 20.5 × 1.75 in. Not a straight full-width dowel; maximum diameter is not constant along length."},
+    {"model": "JK Adams PAT-1 Patisserie 15-inch barrel handled rolling pin", "decision": "US — Long hardwood barrel on a steel ball-bearing handle arrangement", "detail": "Maker lists J-PAT-1/C, 15-inch barrel, 24.5-inch overall length. Overall length includes handles, not all working width."},
+    {"model": "Joseph Joseph PrecisionPin 40113 multicolour adjustable rolling pin", "decision": "UK — Beech pin with five removable ring pairs for nominal spacing settings", "detail": "Maker lists five approximate settings: 2, 4, 6, 8 and 10 mm. Settings are approximate, not calibrated or guaranteed finished dough thickness."},
+  ],
   "manual-paper-scoring-boards-us-uk": [
     {"model": "Scor-Pal SP108 Eighths 12 × 12 in scoring board", "decision": "US — Full-size imperial paper scoring area with three raised borders", "detail": "Maker states 12 × 12 in scoring area, 1/8 in grooves and three raised borders. Working area is not the outside board dimensions."},
     {"model": "EK Tools 54-00102 standard scoring board", "decision": "US & UK — Larger rectangular board with alignment triangle and folding tool", "detail": "Maker 13 × 14.25 in board and supplied alignment triangle and bone folder. Do not treat overall board size as measured scoring area."},
