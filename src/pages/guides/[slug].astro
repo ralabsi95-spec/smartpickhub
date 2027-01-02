@@ -5,6 +5,8 @@ import FridgeNicheShortlist from '../../components/FridgeNicheShortlist.astro';
 import AirFryerOwnerParts from '../../components/AirFryerOwnerParts.astro';
 import LabelWorkflow from '../../components/LabelWorkflow.astro';
 import { LABEL_WORKFLOW_SLUG } from '../../data/label-workflow.mjs';
+import ShaverCompatibility from '../../components/ShaverCompatibility.astro';
+import { SHAVER_COMPATIBILITY_SLUGS } from '../../data/shaver-compatibility.mjs';
 import EspressoCompatibility from '../../components/EspressoCompatibility.astro';
 import { ESPRESSO_COMPATIBILITY_SLUG } from '../../data/espresso-compatibility.mjs';
 import TabletCompatibility from '../../components/TabletCompatibility.astro';
@@ -75,6 +77,7 @@ const filmBudgetMarket = guide.slug === "instant-cameras-us" ? "US" : guide.slug
 const showFridgeShortlist = guide.slug === FRIDGE_SHORTLIST_SLUG;
 const showOwnerParts = guide.slug === AIR_FRYER_PARTS_SLUG;
 const showLabelWorkflow = guide.slug === LABEL_WORKFLOW_SLUG;
+const showShaverCompatibility = SHAVER_COMPATIBILITY_SLUGS.includes(guide.slug);
 const showEspressoCompatibility = guide.slug === ESPRESSO_COMPATIBILITY_SLUG;
 const showTabletCompatibility = guide.slug === TABLET_COMPATIBILITY_SLUG;
 const showThunderboltWorkflow = guide.slug === THUNDERBOLT_WORKFLOW_SLUG;
@@ -188,6 +191,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       </section>}
       {showOwnerParts && <p><a href="#air-fryer-owner-parts">Already own a fryer? Shortlist exact documented replacement parts</a>.</p>}
       {showLabelWorkflow && <p><a href="#label-workflow">Compare label width and output mode</a>.</p>}
+      {showShaverCompatibility && <p><a href="#shaver-compatibility">Match your shaver to exact listed replacement parts</a>.</p>}
       {showEspressoCompatibility && <p><a href="#espresso-compatibility">Find the documented one-cup basket for your espresso machine</a>.</p>}
       {showTabletCompatibility && <p><a href="#tablet-compatibility">Match your tablet to a listed keyboard and pen</a>.</p>}
       {showThunderboltWorkflow && <p><a href="#thunderbolt-workflow">Compare real downstream Thunderbolt ports</a>.</p>}
@@ -206,6 +210,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {showFridgeShortlist && <a href="#fridge-niche-shortlist">Cabinet niche and hinge shortlist</a>}
       {showOwnerParts && <a href="#air-fryer-owner-parts">Find the exact replacement part</a>}
       {showLabelWorkflow && <a href="#label-workflow">Label width and output shortlist</a>}
+      {showShaverCompatibility && <a href="#shaver-compatibility">Shaver replacement compatibility</a>}
       {showEspressoCompatibility && <a href="#espresso-compatibility">One-cup basket compatibility</a>}
       {showTabletCompatibility && <a href="#tablet-compatibility">Tablet keyboard and pen compatibility</a>}
       {showThunderboltWorkflow && <a href="#thunderbolt-workflow">Thunderbolt hub and dock shortlist</a>}
@@ -246,6 +251,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     {showFridgeShortlist && <FridgeNicheShortlist guide={guide} productIds={productIds} />}
     {showOwnerParts && <AirFryerOwnerParts guide={guide} productIds={productIds} />}
     {showLabelWorkflow && <LabelWorkflow guide={guide} productIds={productIds} />}
+    {showShaverCompatibility && <ShaverCompatibility guide={guide} productIds={productIds} />}
     {showEspressoCompatibility && <EspressoCompatibility guide={guide} productIds={productIds} guides={data.guides} />}
     {showTabletCompatibility && <TabletCompatibility guide={guide} productIds={productIds} />}
     {showThunderboltWorkflow && <ThunderboltWorkflow guide={guide} productIds={productIds} />}

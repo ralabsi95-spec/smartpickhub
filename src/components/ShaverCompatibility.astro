@@ -1,0 +1,31 @@
+---
+import {shaverCompatibilityRows} from '../data/shaver-compatibility.mjs';
+interface Product {name:string;source?:string;us_identifier?:string;uk_identifier?:string;marketOnly?:string}
+interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
+const {guide,productIds}=Astro.props;
+const rows=shaverCompatibilityRows(guide,productIds);
+const market=guide.slug==='electric-shavers-us'?'US':'UK';
+---
+<section id="shaver-compatibility" class="buyer-checklist" aria-labelledby="shaver-compatibility-title">
+  <h2 id="shaver-compatibility-title">Match replacement parts to your exact {market} shaver</h2>
+  <p>Read the full model code on the shaver and check the current manufacturer listing. This shortlist links to the documented parts on this page; a series name, appearance or similar model number alone does not establish fit.</p>
+  <div class="compatibility-table" role="region" tabindex="0" aria-label={market+' shaver replacement compatibility table'}>
+    <table>
+      <caption>Selected exact models and locally listed parts, not a complete compatibility catalogue</caption>
+      <thead><tr><th scope="col">Shaver model</th><th scope="col">Documented replacement choice</th></tr></thead>
+      <tbody>{rows.map(r=><tr>
+        <th scope="row"><a href={'#'+r.anchor} aria-label={r.name}>{r.model}</a><br />{r.name}{!r.shopping&&<strong> (shopping paused)</strong>}</th>
+        <td>{r.parts.length?<ul>{r.parts.map(part=><li><a href={'#'+part.anchor} aria-label={part.code+' – '+part.type}>{part.code}</a> – {part.type}{!part.shopping&&<strong> (shopping paused)</strong>}</li>)}</ul>:<p>No selected part confirmed here. {r.note}</p>}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p class="muted">“No selected part confirmed here” and unlisted models mean this shortlist has no confirmed local card pairing, not that a compatible part does not exist. A cassette, rotary head pack, outer foil, inner blade or cleaning cartridge is a different purchase. Check the exact region and generation, package contents and any pod requirement; the maker's current compatibility list takes precedence. No fit or availability guarantee.</p>
+</section>
+<style>
+.compatibility-table {overflow-x:auto;max-width:100%;margin-block:1rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.5rem 0;font-weight:600}
+th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+td ul {padding-inline-start:1.1rem;margin:0}
+td p {margin:0}
+</style>
