@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "document-cameras-visualisers-us-uk": [
+    {"model": "IPEVO V4K 8MP USB visualiser 5-880-4-01-00", "decision": "USB teaching or desk demonstration", "detail": "The maker lists a 342 × 255 mm shooting area and separate resolution/frame-rate modes. Check the host application."},
+    {"model": "IPEVO VZ-R ULTRA 13MP dual-mode 5-928-2-08-00", "decision": "Direct HDMI display or USB", "detail": "Check the two modes separately: 4096 × 3072 USB versus 3840 × 2160 HDMI. The microphone is USB-only; HDMI power supply is not included."},
+    {"model": "HUE HD Pro 1080p camera-only PX0000", "decision": "Manual focus and a flexible neck", "detail": "The camera-only SKU excludes separate software and case; check the local listing and whether manual focus suits your teaching workflow."},
+  ],
+  "barcode-scanners-us-uk": [
+    {"model": "Zebra LS2208 Wired 1D Barcode Scanner", "decision": "Linear UPC and Code 128 only", "detail": "Choose a supported linear reader rather than paying for an imager if no 2D code is required. Verify host interface and kit."},
+    {"model": "Zebra DS2208 Corded 2D Barcode Scanner", "decision": "Wired QR and Data Matrix", "detail": "Match required symbologies and USB operating mode to the actual host and application."},
+    {"model": "Zebra DS9308 Hands-Free Presentation Scanner", "decision": "Stationary presentation counter", "detail": "A fixed presentation form is different from a cordless handheld. Check required media and interface."},
+  ],
+  "laser-levels-us-uk": [
+    {"model": "Bosch Quigo Plus 0603663600 (UK)", "decision": "UK wall cross-line package", "detail": "The manufacturer lists a supplied 1.1 m tripod and AAA batteries; verify the exact order number."},
+    {"model": "Bosch GLL50-40G (US)", "decision": "US room-wide horizontal reference", "detail": "Compare the documented 360-degree horizontal pattern and local package; Class 2, follow the maker instructions."},
+    {"model": "SKIL LL932401 (US)", "decision": "US decorative spacing reference", "detail": "The maker documents a cross-line model with projected spacing marks. Match the pattern to ordinary decorating needs."},
+  ],
+  "folding-workbenches-clamping-tables-us-uk": [
+    {"model": "WORX Pegasus WX051 Folding Work Table and Sawhorse", "decision": "Worktable versus sawhorse mode", "detail": "Manufacturer ratings are separate for each configuration, not additive or interchangeable. Match local manual."},
+    {"model": "WORX Sidekick WX066 Portable Work Table", "decision": "US compact storage", "detail": "Compare the documented packed size and worktop dimensions before buying; do not equate the worktable rating to clamping force."},
+    {"model": "BLACK+DECKER Workmate WM825-XJ (UK)", "decision": "UK vertical vise-jaw option", "detail": "Match the documented jaw layout and supplied hardware to the intended task; check maker instructions."},
+  ],
   'electric-countertop-griddles-us-uk': [
     {model:'Presto 22-inch Electric Griddle 07061', decision:'US wide open plate with removable handles', detail:'The maker documents a nominal 22 × 11.5-inch cooking surface and slide-out tray; check complete footprint and exact storage arrangement.'},
     {model:'Princess Table Chef Compact Black 103010 (01.103010.02.001)', decision:'Compact UK plate with detachable cleaning parts', detail:'The exact UK item lists a 33 × 25 cm plate and removable plate/tray dishwasher approval; never wash electrical components.'},
