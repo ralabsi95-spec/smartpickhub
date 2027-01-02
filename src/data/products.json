@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5070,
+    "productCount": 5089,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -7290,7 +7290,7 @@
       "title": "Espresso Machines Compared: US & UK Manual, Integrated Grinder and Assisted Workflows",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 22 US/UK espresso machines by separate grinder or integrated grinding, exact portafilter/basket, assisted versus manual tamping and steam controls, using regional manufacturer evidence.",
+      "summary": "Compare 23 US/UK espresso machines and two exact US machine/grinder bundles by grinding workflow, portafilter and baskets, tamping, controls and documented regional specifications.",
       "introduction": "Choose the workflow and local model before the brand. Compare a compact Dedica or Bambino with a separate grinder, Barista Express or Arte Evo with integrated grinding, Touch models with guided settings, and Impress models with assisted tamping. A dual-boiler or separate-grinder machine has a different footprint, preparation sequence and accessories. Verify exact local voltage, basket size, included accessories and service terms. These are research-led comparisons, not our own espresso testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -7697,6 +7697,60 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "De’Longhi Dedica Style EC685.M EX:4 UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Breville BEP501BTR1BNA1 Bambino Plus and Baratza Encore ESP US bundle",
+          "bestFor": "Machine, separate grinder and named 54mm preparation tools",
+          "pros": [
+            "Maker lists Bambino Plus with Baratza Encore ESP, 54mm tamper/portafilter/baskets, 480ml jug and cleaning accessories.",
+            "Published separate machine 7.7×12.6×12.2 in and grinder 5.1×5.9×13.4 in (W×D×H)."
+          ],
+          "cons": [
+            "Scale not listed among named bundle items; confirm exact seller package.",
+            "US bundle only, no space fit, circuit or measured espresso result."
+          ],
+          "verdict": "Compare this named separate grinder and machine kit if the included preparation tools meet your needs; verify exact US package and counter clearance, not a complete scale-inclusive claim.",
+          "source": "https://www.breville.com/en-us/product/bep501?sku=BEP501BTR1BNA1",
+          "sourceNote": "Official US maker exact bundle.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Breville BEP501BTR1BNA1 Bambino Plus Encore ESP bundle",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Breville BEP920BSS1BUS1 Dual Boiler and Smart Grinder Pro US bundle",
+          "bestFor": "Separate grinder and machine with named 58mm tools",
+          "pros": [
+            "Maker lists Dual Boiler and Smart Grinder Pro, 58mm integrated tamper, baskets and named grinder accessories.",
+            "Exact bundle SKU, not a separate different machine version."
+          ],
+          "cons": [
+            "Scale not listed; verify actual package.",
+            "Check exact US supply and counter space, no performance or fit guarantee."
+          ],
+          "verdict": "Compare the Dual Boiler bundle as a different named package from a Bambino kit; verify basket, preparation tools, space and exact seller contents.",
+          "source": "https://www.breville.com/en-us/product/bep920?sku=BEP920BSS1BUS1",
+          "sourceNote": "Official US maker exact bundle.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Breville BEP920BSS1BUS1 Dual Boiler Smart Grinder Pro bundle",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Profitec DRIVE CM500009-00 stainless espresso machine",
+          "bestFor": "Documented rotary-pump model and source-water arrangement",
+          "pros": [
+            "Maker lists rotary pump, 0.75L/2.0L dual boilers and 2.8L tank or fixed water connection.",
+            "Published 340×485×420mm without portafilter, 340×590×420mm with; 31kg."
+          ],
+          "cons": [
+            "Maker lists different US 115V and UK 230V ratings; exact local version and approved setup required.",
+            "No noise, pressure performance, DIY water connection or fixed countertop-fit claim."
+          ],
+          "verdict": "Compare this exact rotary-pump model when that design is a buying requirement; verify regional version, service access and professional assessment of any fixed installation.",
+          "source": "https://www.profitec-espresso.com/en/products/drive",
+          "sourceNote": "Official Profitec model and regional ratings; authorised dealer locator https://www.profitec-espresso.com/en/storelocator",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Profitec DRIVE CM500009-00 230V UK",
+          "us_identifier": "Profitec DRIVE CM500009-00 115V US"
         }
       ],
       "buyingChecklist": [
@@ -7709,7 +7763,7 @@
       "publicationStatus": "published",
       "seoTitle": "Espresso Machines US & UK | Separate Grinder vs Assisted Workflow",
       "seoDescription": "Compare US and UK manual and semi-automatic espresso machines by separate/integrated grinder, guided tamping, basket and steam settings. Verify exact local model.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -7799,6 +7853,18 @@
             "label": "Breville Touch Impress maker",
             "url": "https://www.breville.com/en-us/product/bes881"
           }
+        },
+        {
+          "heading": "Named machine and grinder bundles versus separately bought accessories",
+          "body": "Breville BEP501BTR1BNA1 US names Bambino Plus, Encore ESP and a 54mm tamper, portafilter, baskets and pitcher; BEP920BSS1BUS1 US names Dual Boiler, Smart Grinder Pro and 58mm integrated tamper. Neither maker package list names a scale. Compare actual included contents separately from individual machine listings and check required workspace. Profitec DRIVE CM500009-00 documents rotary pump, dual boilers and tank/fixed-water options; manufacturer gives different regional voltage ratings.",
+          "points": [
+            "Check actual measured counter/service clearance with the exact manual, not generic cupboard or apartment suitability. Do not infer circuit compatibility from voltage alone.",
+            "No measured noise, performance, service, water connection or safety claim; seek qualified support for any fixed installation."
+          ],
+          "reference": {
+            "label": "Breville exact US Bambino/Encore bundle",
+            "url": "https://www.breville.com/en-us/product/bep501?sku=BEP501BTR1BNA1"
+          }
         }
       ],
       "faqs": [
@@ -7829,7 +7895,7 @@
       "title": "Tablets for Work, Study and Everyday Use: iPad and Galaxy Tab Compared",
       "category": "Tablets & Mobile Computing",
       "publishedAt": "2026-11-16",
-      "summary": "Compare iPad and Galaxy Tab choices for office work and study by required apps and files, compatible keyboard or pen, screen size, external displays and total setup cost.",
+      "summary": "Compare eight US/UK iPad and Galaxy Tab devices and nine exact compatible optional accessories for office work and study: apps, displays, keyboard layout, pen compatibility and total setup cost.",
       "introduction": "A tablet's value depends on the tasks and accessories it must support. Compare display size, storage, keyboard and stylus compatibility, cellular options and the cost of the complete setup. Current chip generations and available configurations vary by country. This guide now compares both iPadOS and selected Samsung Android devices. Choose the operating system required for your applications and organization first, not a processor ranking; the specifications are sourced from manufacturers, not hands-on tests.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -7965,6 +8031,168 @@
           "source": "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/galaxy-tab-s12-ultra-256gb-gray-wi-fi-sku-sm-x940nzaaxar/",
           "sourceNote": "US and UK manufacturer documentation for equivalent regional configurations; UK source: https://www.samsung.com/uk/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/. No independent performance, runtime or price comparison.",
           "availabilityNote": "Amazon US/UK exact regional model search, not a verified list or live availability. Verify actual storage, color, Wi-Fi/cellular variant, accessories, regional warranty and seller."
+        },
+        {
+          "name": "Apple Magic Keyboard for 13-inch iPad Pro M5/M4 black MWR53B/A UK / MWR53LL/A US",
+          "bestFor": "Exact 13-inch iPad Pro M5/M4 keyboard family",
+          "pros": [
+            "Apple documents haptic trackpad and 14-key function row.",
+            "USB-C pass-through for charging; exact British English vs US English models."
+          ],
+          "cons": [
+            "Not a keyboard for iPad Air or older 12.9-inch iPad Pro by size alone.",
+            "Pass-through charging port is not a general data hub; verify supported version."
+          ],
+          "verdict": "Choose the matching Pro 13-inch keyboard with the desired regional layout; do not assume a similar 13-inch Air or earlier Pro case fits.",
+          "source": "https://www.apple.com/uk/shop/product/mwr53b/a/magic-keyboard-for-ipad-pro-13%E2%80%91inch-m5-british-english-black",
+          "sourceNote": "Official UK and US maker model evidence https://www.apple.com/shop/product/mwr53ll/a/magic-keyboard-for-ipad-pro-13%E2%80%91inch-m5-us-english-black",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Apple Magic Keyboard iPad Pro 13 inch M5 MWR53B/A",
+          "us_identifier": "Apple Magic Keyboard iPad Pro 13 inch M5 MWR53LL/A"
+        },
+        {
+          "name": "Apple Magic Keyboard for iPad Air 11-inch M4 black MGYX4B/A UK / MGYX4LL/A US",
+          "bestFor": "Exact Air 11-inch M4 keyboard family",
+          "pros": [
+            "Maker documents glass trackpad, 14-key function row and floating design.",
+            "USB-C pass-through charging; exact regional keyboard layout."
+          ],
+          "cons": [
+            "Do not infer haptic trackpad or cross-family fit.",
+            "Verify exact Air model and local layout before ordering."
+          ],
+          "verdict": "Compare the exact Air 11-inch keyboard for M4 to the separate Pro keyboard family; choose the matching regional layout.",
+          "source": "https://www.apple.com/uk/shop/product/mgyx4b/a/magic-keyboard-for-ipad-air-11%E2%80%91inch-m4-british-english-black",
+          "sourceNote": "Official UK and US maker model evidence https://www.apple.com/shop/product/mgyx4ll/a/magic-keyboard-for-ipad-air-11%E2%80%91inch-m4-us-english-black",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Apple Magic Keyboard iPad Air 11 inch M4 MGYX4B/A",
+          "us_identifier": "Apple Magic Keyboard iPad Air 11 inch M4 MGYX4LL/A"
+        },
+        {
+          "name": "Apple Magic Keyboard Folio for iPad A16 MQDP3B/A UK / MQDP3LL/A US",
+          "bestFor": "Exact detachable keyboard folio for iPad A16",
+          "pros": [
+            "Apple describes two magnetic pieces, built-in trackpad and 14-key function row.",
+            "UK British English and US English exact keyboard options."
+          ],
+          "cons": [
+            "Do not infer fit with iPad Air, Pro or mini.",
+            "Check desired typing surface, layout and tablet generation; no comfort guarantee."
+          ],
+          "verdict": "Choose the A16 folio when its detachable design suits your setup; do not substitute a Magic Keyboard for a different tablet family.",
+          "source": "https://www.apple.com/uk/shop/product/mqdp3b/a/magic-keyboard-folio-for-ipad-a16-british-english",
+          "sourceNote": "Official UK and US maker model evidence https://www.apple.com/shop/product/mqdp3ll/a/magic-keyboard-folio-for-ipad-a16-us-english",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Apple Magic Keyboard Folio iPad A16 MQDP3B/A",
+          "us_identifier": "Apple Magic Keyboard Folio iPad A16 MQDP3LL/A"
+        },
+        {
+          "name": "Apple Pencil Pro MX2D3ZM/A UK / MX2D3AM/A US",
+          "bestFor": "Pen for documented Pro M5, Air M4 and mini A20 Pro models",
+          "pros": [
+            "Apple documents magnetic pairing/charging and supported squeeze/barrel roll features.",
+            "Among listed iPads the maker compatibility names Pro 13 M5, Air 11 M4 and mini A20 Pro."
+          ],
+          "cons": [
+            "Not compatible with the listed iPad A16.",
+            "Individual pen features depend on app/OS support."
+          ],
+          "verdict": "Check exact iPad model before choosing Pencil Pro; Apple Pencil USB-C is a distinct option for A16 and supported models.",
+          "source": "https://www.apple.com/uk/shop/product/mx2d3zm/a/apple-pencil-pro",
+          "sourceNote": "Official UK and US maker model evidence https://www.apple.com/shop/product/mx2d3am/a/apple-pencil-pro",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Apple Pencil Pro MX2D3ZM/A",
+          "us_identifier": "Apple Pencil Pro MX2D3AM/A"
+        },
+        {
+          "name": "Apple Pencil USB-C MUWA3ZM/A UK / MUWA3AM/A US",
+          "bestFor": "Compatible USB-C pen option for listed iPad A16",
+          "pros": [
+            "Maker documents USB-C cable pairing and charging, magnetic storage.",
+            "Compatible with the listed A16 per maker."
+          ],
+          "cons": [
+            "No pressure sensitivity, unlike Pencil Pro; magnetic storage is not wireless charging.",
+            "Verify actual tablet generation and app/OS support."
+          ],
+          "verdict": "Choose this pen when the documented A16 compatibility and USB-C charging workflow suit your intended use; do not buy Pencil Pro for A16.",
+          "source": "https://www.apple.com/uk/shop/product/muwa3zm/a/apple-pencil-usb-c",
+          "sourceNote": "Official UK and US maker model evidence https://www.apple.com/shop/product/muwa3am/a/apple-pencil-usb-c",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Apple Pencil USB C iPad A16 MUWA3ZM/A",
+          "us_identifier": "Apple Pencil USB C iPad A16 MUWA3AM/A"
+        },
+        {
+          "name": "Samsung Galaxy Tab S10 FE Book Cover Keyboard EF-DX725BWEGGB UK / EF-DX725UWEGUJ US",
+          "bestFor": "Exact supported 10.9-inch S10 FE full keyboard cover",
+          "pros": [
+            "Maker identifies the full keyboard cover with trackpad for S10 FE 10.9 and other specifically named models.",
+            "Exact UK and US regional accessory codes."
+          ],
+          "cons": [
+            "Do not assume fit for FE+ or S11.",
+            "Check keyboard layout, named tablet generation and software support."
+          ],
+          "verdict": "Choose the exact full keyboard where a trackpad and documented S10 FE compatibility matter; avoid choosing by screen size alone.",
+          "source": "https://www.samsung.com/uk/support/model/EF-DX725BWEGGB/",
+          "sourceNote": "Official UK and US maker model evidence https://www.samsung.com/us/business/mobile-accessories/book-cover-keyboard-ai-key-galaxy-tab-s10-lite-s10-fe-s10-fe-5g-s9-s9-5g-s9-fe-s9-fe-5g-sku-ef-dx725uweguj/",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Samsung Galaxy Tab S10 FE Book Cover Keyboard EF-DX725BWEGGB",
+          "us_identifier": "Samsung Galaxy Tab S10 FE Book Cover Keyboard EF-DX725UWEGUJ"
+        },
+        {
+          "name": "Samsung Galaxy Tab S11 Book Cover Keyboard Slim EF-DX730BBEGGB UK / EF-DX730UBEGUJ US",
+          "bestFor": "Exact S11 11-inch slim keyboard cover",
+          "pros": [
+            "Manufacturer exactly names S11 model and regional accessory code.",
+            "Integrated keyboard cover, UK model supported in documented bundle."
+          ],
+          "cons": [
+            "No inferred compatibility with S11 Ultra or other cases.",
+            "Verify actual keyboard layout and package; no trackpad or pen-holder claim."
+          ],
+          "verdict": "Match the S11 11-inch exact accessory code instead of a similar S10 FE or Ultra keyboard cover.",
+          "source": "https://www.samsung.com/uk/support/model/EF-DX730BBEGGB/",
+          "sourceNote": "Official UK and US maker model evidence https://www.samsung.com/us/mobile-accessories/book-cover-keyboard-slim-galaxy-tab-s11-sku-ef-dx730ubeguj/ Exact UK bundle illustration and model: https://www.samsung.com/uk/tablets/galaxy-tab-s/galaxy-tab-s11-grey-128gb-wi-fi-essentials-bundle-f-x730nzaggb/",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Samsung Galaxy Tab S11 Book Cover Keyboard Slim EF-DX730BBEGGB",
+          "us_identifier": "Samsung Galaxy Tab S11 Book Cover Keyboard Slim EF-DX730UBEGUJ"
+        },
+        {
+          "name": "Samsung Galaxy Tab S12+ Book Cover Keyboard Slim EF-DX840BBEGGB UK / EF-DX840UBEGUJ US",
+          "bestFor": "Exact S12+ slim keyboard without trackpad",
+          "pros": [
+            "Maker lists S12+ only and supported One UI 8+ conditions.",
+            "UK description notes no trackpad; use supported touch or S Pen input."
+          ],
+          "cons": [
+            "Not S12 Ultra or 11-inch model.",
+            "Exact regional layout and software compatibility must be confirmed."
+          ],
+          "verdict": "Choose the S12+ Slim only for the named model and if a separate trackpad is not required; do not infer fit from similarly named Galaxy Tab variants.",
+          "source": "https://www.samsung.com/uk/business/mobile-accessories/galaxy-tab-s12-plus-book-cover-keyboard-slim-black-ef-dx840bbeggb/",
+          "sourceNote": "Official UK and US maker model evidence https://www.samsung.com/us/mobile-accessories/galaxy-tab-s12-plus-book-cover-keyboard-slim-black-sku-ef-dx840ubeguj/",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Samsung Galaxy Tab S12 Plus Book Cover Keyboard Slim EF-DX840BBEGGB",
+          "us_identifier": "Samsung Galaxy Tab S12 Plus Book Cover Keyboard Slim EF-DX840UBEGUJ"
+        },
+        {
+          "name": "Samsung Galaxy Tab S12 Ultra / S11 Ultra Pro Keyboard EF-DX935BSEGGB UK / EF-DX935USEGUJ US",
+          "bestFor": "Exact named Ultra models Pro keyboard with trackpad",
+          "pros": [
+            "Maker documents aluminium body and trackpad; S12 Ultra and S11 Ultra named supported models.",
+            "Check supported One UI version and regional layout."
+          ],
+          "cons": [
+            "Not compatible with S12+ simply because of similar model family.",
+            "No productivity, typing speed or software compatibility guarantee."
+          ],
+          "verdict": "Compare the exact Ultra Pro keyboard with trackpad when one of the stated Ultra tablets is owned; confirm the version and regional layout.",
+          "source": "https://www.samsung.com/uk/business/mobile-accessories/galaxy-tab-s11-ultra-pro-keyboard-silver-ef-dx935bseggb/",
+          "sourceNote": "Official UK and US maker model evidence https://www.samsung.com/us/mobile-accessories/galaxy-tab-s11-ultra-pro-keyboard-silver-sku-ef-dx935useguj/",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Samsung Galaxy Tab S12 Ultra S11 Ultra Pro Keyboard EF-DX935BSEGGB",
+          "us_identifier": "Samsung Galaxy Tab S12 Ultra S11 Ultra Pro Keyboard EF-DX935USEGUJ"
         }
       ],
       "buyingChecklist": [
@@ -7998,7 +8226,7 @@
         }
       ],
       "seoDescription": "Choose an iPad or Galaxy Tab for office work and study by required apps, files, keyboard, display and total setup cost; compare model-specific accessory support.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -8077,6 +8305,18 @@
           "reference": {
             "label": "Apple iPad mini battery test conditions",
             "url": "https://support.apple.com/en-us/149482"
+          }
+        },
+        {
+          "heading": "Match the exact keyboard and pen before buying",
+          "body": "For iPad Pro 13-inch M5/M4 and Air 11-inch M4, choose their separately named Magic Keyboard families; the A16 uses the distinct Magic Keyboard Folio. Pencil Pro is documented for the listed Pro, Air and mini A20 Pro but not the A16; Pencil USB-C is a separate supported A16 choice, wired pairing/charging and no pressure sensitivity. Samsung full EF-DX725 keyboard is for the specifically supported S10 FE family; EF-DX730 Slim names S11 11-inch, EF-DX840 Slim names S12+ (no trackpad), and EF-DX935 Pro names S12 Ultra/S11 Ultra with trackpad.",
+          "points": [
+            "Compare regional keyboard layout and exact tablet generation/SKU; similar screen measurements do not establish fit.",
+            "Check the actual package, supported OS/app and complete setup cost; keyboard and pen records are optional accessories, not additional tablet models."
+          ],
+          "reference": {
+            "label": "Apple official Pencil compatibility",
+            "url": "https://support.apple.com/en-gb/108937"
           }
         }
       ]
@@ -14256,8 +14496,8 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "seoTitle": "Cabin Luggage Size UK: Ryanair, easyJet, BA & 55cm Cases",
-      "seoDescription": "Compare 20 UK cabin bags: Ryanair, easyJet and BA personal items, 55cm overhead suitcases, four-wheel spinners, dimensions and expansion.",
-      "summary": "Compare 20 UK cabin bags including personal items and 55cm overhead cases by actual exterior size, weight, depth, wheel layout and fare rules.",
+      "seoDescription": "Compare 24 UK cabin bags and one model-specific wheel accessory by documented assembled size, wheel design and current airline fare rules.",
+      "summary": "Compare 24 UK cabin bags and one model-specific wheel accessory by assembled exterior size where documented, weight, depth, wheel layout, storage design and fare rules.",
       "introduction": "Choosing cabin luggage in the UK starts with checking your airline's baggage allowance—not simply buying a suitcase labelled “cabin size”. A small under-seat bag may be included with your ticket, while a larger overhead cabin suitcase can require Priority boarding, an additional purchase or an eligible fare. Ryanair, easyJet, British Airways, Jet2 and Wizz Air have different size and weight rules. This guide compares their published allowances and manufacturer-documented personal-item and overhead cabin bags. Check the allowance attached to your booking and the airline's latest baggage policy before travelling.",
       "buyingChecklist": [
         "Ryanair (checked 31 December 2026): one free small personal bag up to 40 × 30 × 20 cm under the seat; a second 10kg overhead cabin bag up to 55 × 40 × 20 cm requires Priority & 2 Cabin Bags.",
@@ -14643,6 +14883,106 @@
           "source": "https://www.americantourister.co.uk/neovibe-spinner-4-wheels-55cm-true-black/159930-0651.html",
           "sourceNote": "Official American Tourister UK product page, exact SKU and listed measurements. No independent weighing, capacity or wheel noise test.",
           "availabilityNote": "Exact UK Amazon model search only, not a verified direct listing. Check SKU, colour, unexpanded dimensions, seller stock, price and the current airline allowance."
+        },
+        {
+          "name": "it Luggage Convertible Wheel Away Cabin Black",
+          "bestFor": "Removable-wheel construction with documented storage dimensions",
+          "pros": [
+            "Maker lists entire assembled exterior 55.5×39.5×22.5cm, 38L, 2.85kg.",
+            "Maker separately documents wheels-off 50×39.5×22.5cm for storage comparison."
+          ],
+          "cons": [
+            "Do not plan cabin allowance on wheel-removed dimensions; full assembled exterior and carrier rules govern.",
+            "No guarantee of airline acceptance, durability or noise."
+          ],
+          "verdict": "Choose the larger Convertible model if removable wheels matter for home storage and ordinary handling. Check the assembled full dimensions against current carrier and fare limits, never remove components to bypass rules.",
+          "source": "https://itluggage.com/products/convertible-cabin-black",
+          "sourceNote": "Official UK maker exact model.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "it Luggage Convertible Wheel Away Cabin Black",
+          "dimensions": "55.5 × 39.5 × 22.5 cm (assembled)",
+          "emptyWeight": "2.85 kg (maker)",
+          "capacity": "38 L (maker)"
+        },
+        {
+          "name": "it Luggage Convertible Wheel Away Underseat Black",
+          "bestFor": "Smaller removable-wheel case with documented storage dimensions",
+          "pros": [
+            "Maker lists assembled exterior 50.5×33.5×20cm, 26L, 2.49kg.",
+            "Separately documented wheels-off storage size 45×33.5×20cm."
+          ],
+          "cons": [
+            "Underseat is maker model name, not universal under-seat eligibility.",
+            "Never remove wheels to bypass baggage dimensions; carrier/fare and assembled exterior matter."
+          ],
+          "verdict": "Compare the smaller Convertible case if storage and handling matter; use complete assembled dimensions for travel planning rather than the smaller storage measurement.",
+          "source": "https://itluggage.com/products/convertible-underseat-black",
+          "sourceNote": "Official UK maker exact model.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "it Luggage Convertible Wheel Away Underseat Black",
+          "dimensions": "50.5 × 33.5 × 20 cm (assembled)",
+          "emptyWeight": "2.49 kg (maker)",
+          "capacity": "26 L (maker)"
+        },
+        {
+          "name": "Antler Heritage Stripe Cabin Basalt Navy",
+          "bestFor": "Cabin case with documented designed-for-repair wheels",
+          "pros": [
+            "Maker lists 55×37×23cm, 39L and 3.6kg.",
+            "Maker describes wheels designed for replacement/repair, not quick detachable."
+          ],
+          "cons": [
+            "Antler FAQ states spare wheels are not stocked by Antler; qualified repair centre may help.",
+            "No free replacement, durability, noise or airline acceptance guarantee."
+          ],
+          "verdict": "Choose the Heritage Stripe when repairability is part of the decision; check actual repair service for the exact model and current full exterior baggage allowance.",
+          "source": "https://www.antler.co.uk/products/cabin-suitcase-basalt-navy-heritage-stripe",
+          "sourceNote": "Official UK maker and repair caveat https://www.antler.co.uk/pages/frequently-asked-questions",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Antler Heritage Stripe Cabin Basalt Navy",
+          "dimensions": "55 × 37 × 23 cm (maker exterior)",
+          "emptyWeight": "3.6 kg (maker)",
+          "capacity": "39 L (maker)"
+        },
+        {
+          "name": "JustPack Rebound PL106 Cabin 20 inch",
+          "bestFor": "Removable-wheel case with model-matched spares",
+          "pros": [
+            "Brand-store lists Cabin 20-inch PL106 and detachable eight spinner wheels.",
+            "Exact PL106 replacement wheel listing distinct from other cases."
+          ],
+          "cons": [
+            "Confirm complete assembled exterior dimensions and expansion state; nominal 20-inch alone is not airline fit.",
+            "No claim of airline approval, wheel life or noise."
+          ],
+          "verdict": "Compare the named case if model-matched repair parts and removable-wheel storage are important; use the whole assembled case for airline planning.",
+          "source": "https://ezzyrol.com/products/justpack-pl106-unbreakable-pp-suitcase",
+          "sourceNote": "Brand owner UK store https://ezzyrol.com/blogs/news/our-brands-ezzyrol-justpack-grant-masman",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "JustPack Rebound PL106 Cabin 20 inch",
+          "dimensions": "Confirm complete assembled packed exterior",
+          "emptyWeight": "Not verified",
+          "capacity": "Not verified"
+        },
+        {
+          "name": "Replacement wheels for JustPack PL106 Rebound",
+          "bestFor": "Exact manufacturer store-listed PL106-compatible wheels",
+          "pros": [
+            "Store explicitly names PL106 PP Luggage Set compatibility.",
+            "Replacement collection lists wheels sold in pairs."
+          ],
+          "cons": [
+            "PL106 is case model compatibility code, not a verified wheel part-number SKU.",
+            "Do not assume other models fit or current stock/repair outcome."
+          ],
+          "verdict": "Match the case model code to the manufacturer listing before buying replacement wheels; no generic diameter-based compatibility.",
+          "source": "https://ezzyrol.com/products/justpack-pl106-replacement-luggage-wheels",
+          "sourceNote": "UK brand store exact match and collection https://ezzyrol.com/collections/replacement-wheels",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "JustPack Rebound PL106 replacement wheels",
+          "dimensions": "Not applicable — wheel accessory",
+          "emptyWeight": "Not applicable",
+          "capacity": "Not applicable"
         }
       ],
       "decisionSections": [
@@ -14773,9 +15113,21 @@
             "label": "American Tourister UK Bon Air exact SKU and listed dimensions",
             "url": "https://www.americantourister.co.uk/bon-air-spinner-4-wheels-55cm-black/59422-1041.html"
           }
+        },
+        {
+          "heading": "Removable wheels for storage versus repairable or fixed wheels",
+          "body": "it Luggage Convertible Cabin Black lists full assembled exterior 55.5×39.5×22.5cm and separately wheels-off storage dimensions 50×39.5×22.5cm; the smaller Convertible Underseat Black lists assembled 50.5×33.5×20cm and storage 45×33.5×20cm. Underseat is a maker name, not a universal allowance. Antler Heritage Stripe documents designed-for-repair wheels, not quick removal; Antler FAQ says spare wheels are not stocked by Antler. JustPack PL106 Rebound lists detachable wheels and an exact named PL106 wheel replacement pair; verify model. Cabin Max Anode expandable maker describes wheels as included and not detachable.",
+          "points": [
+            "Wheels-off dimensions are for home storage and normal handling only. Never remove parts to defeat an airline sizing rule; use complete assembled packed exterior and current carrier/fare rules.",
+            "No case is guaranteed admission, durability or quietness; verify every actual packed dimension, handle/wheels and expansion state."
+          ],
+          "reference": {
+            "label": "it Luggage exact Convertible Cabin specification",
+            "url": "https://itluggage.com/products/convertible-cabin-black"
+          }
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "airlineComparison": [
         {
           "airline": "Ryanair",
@@ -65166,10 +65518,10 @@
       "title": "US Espresso Portafilters and Prep Tools: 54 vs 58 mm, Pitchers and Compatible Parts",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 46 US espresso preparation, cleaning and exact-compatible part records by basket fit, milk jug size, single-dose storage, water testing, shower screens and model-specific replacements.",
+      "summary": "Compare 48 US espresso preparation, cleaning and exact-compatible part records by basket fit, milk jug size, single-dose storage, water testing, shower screens and model-specific replacements.",
       "seoTitle": "Best US Espresso Prep Tools: 54 vs 58 mm, Pitchers and Exact Parts",
       "seoDescription": "Compare US espresso prep tools, 54 and 58 mm baskets and portafilters, 12/20 oz pitchers, water filters, brushes and exact machine-specific parts.",
       "introduction": "Do not buy a complete espresso accessory kit just because the accessories share a diameter. A bottomless portafilter serves a different purpose from a dosing funnel or a tamper. Start with the machine model on the rating label and the basket you already use. This guide uses Breville's US product documentation, not hands-on testing.",
@@ -65329,6 +65681,18 @@
           "reference": {
             "label": "Breville water guidance",
             "url": "https://www.breville.com/en-us/support/article/ka0QU000002VvldYAC"
+          }
+        },
+        {
+          "heading": "Drawer and matched preparation kit are different purchases",
+          "body": "Rattleware 5004978 maker lists 11×7×6 inch stainless knock box drawer intended under grinder; verify equipment and support rather than assuming a machine fit. Normcore 58.5mm Barista Essentials Kit lists tamp mat station V2, spring tamper V4, distributor, puck screen, dosing funnel and WDT. Machine/grinder are not part of that accessory set.",
+          "points": [
+            "Match actual basket/portafilter dimensions with maker size guide; nominal diameter alone is insufficient.",
+            "No appliance heat mat, load capacity or extraction-quality claim."
+          ],
+          "reference": {
+            "label": "Normcore exact 58.5mm accessory kit",
+            "url": "https://www.normcorewares.com/products/normcore-barista-essentials-kit-58-5mm"
           }
         }
       ],
@@ -66114,6 +66478,40 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Breville SP0001635 58mm Showerhead Seal US"
+        },
+        {
+          "name": "Rattleware 5004978 knock box drawer",
+          "bestFor": "Exact US grinder-side knock drawer",
+          "pros": [
+            "Maker lists stainless drawer 11×7×6 inches.",
+            "Intended under grinder layout per maker."
+          ],
+          "cons": [
+            "Check dimensions and support requirements for the actual grinder/counter.",
+            "No assumed machine load capacity, fit or safe appliance support."
+          ],
+          "verdict": "Choose the exact drawer when its published footprint and maker-intended layout meet your counter needs; confirm equipment and support conditions.",
+          "source": "https://rattleware.com/product/5004978/",
+          "sourceNote": "Official manufacturer exact product.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Rattleware 5004978 stainless knock box drawer"
+        },
+        {
+          "name": "Normcore Barista Essentials Kit 58.5mm",
+          "bestFor": "Accessory set for compatible existing espresso machine",
+          "pros": [
+            "Maker lists 58.5mm variant with tamp mat station V2, spring tamper V4, distributor, puck screen, dosing funnel V2 and WDT V2.",
+            "Check exact size guide and basket fit before ordering."
+          ],
+          "cons": [
+            "Machine and grinder not included. Not all nominal 58mm equipment is compatible.",
+            "No extraction-quality or performance guarantee."
+          ],
+          "verdict": "Choose the named accessory set only when the existing exact basket and portafilter fit the included tools; do not assume it is a complete coffee-machine kit.",
+          "source": "https://www.normcorewares.com/products/normcore-barista-essentials-kit-58-5mm",
+          "sourceNote": "Official maker exact 58.5mm kit and sizing https://www.normcorewares.com/pages/find-your-size",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Normcore Barista Essentials Kit 58.5mm"
         }
       ],
       "faqs": [
