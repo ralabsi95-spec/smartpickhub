@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5057,
+    "productCount": 5070,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3445,7 +3445,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 11 US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
+      "summary": "Compare 12 US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3651,6 +3651,23 @@
           "source": "https://psref.lenovo.com/accessory/40AY0090UK",
           "sourceNote": "Exact UK 40AY0090UK and US 40AY0090US PSREF: https://psref.lenovo.com/accessory/40AY0090US?tab=Specifications ; service parts https://smartsupport.lenovo.com/gb/en/solutions/pd500519.",
           "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, price or stock."
+        },
+        {
+          "name": "CalDigit TS4 UK 230W replacement power supply",
+          "bestFor": "Exact maker-approved replacement for existing TS4",
+          "pros": [
+            "Maker UK replacement listing specifies 230W PSU for TS4/T4.",
+            "Verify UK cord and actual dock part, not a generic supply."
+          ],
+          "cons": [
+            "Do not infer fit with TS5 or TS5 Plus.",
+            "No DIY modification, charging or universal compatibility claim."
+          ],
+          "verdict": "Match the exact TS4 model and UK manufacturer replacement listing; a visually similar supply for another Thunderbolt generation is not established compatible.",
+          "source": "https://uk.caldigit.com/products/230w-psu-for-ts4",
+          "sourceNote": "Official CalDigit UK exact replacement supply.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "CalDigit TS4 230W replacement PSU UK"
         }
       ],
       "buyingChecklist": [
@@ -3797,6 +3814,18 @@
           "reference": {
             "label": "Dell WD19S official administrator guide",
             "url": "https://downloads.dell.com/topicspdf/dell-wd19s-130w-dock_Administrator-Guide_en-us.pdf#page=5"
+          }
+        },
+        {
+          "heading": "Replacement dock supply and supported display combinations",
+          "body": "CalDigit UK lists the 230W PSU specifically for TS4/T4, not TS5 or TS5 Plus. It describes TS4 dual 5K60 or 6K60 support only when the GPU and displays meet DSC1.2 and DisplayPort 1.4 HBR3 requirements. Lenovo 40AY has separately listed exact service supply and host documentation.",
+          "points": [
+            "Match the original model and regional supply before contacting maker support; no electrical adaptation.",
+            "Check the actual host, monitor, cable and OS requirements; no generic dual 5K/6K guarantee."
+          ],
+          "reference": {
+            "label": "CalDigit TS4 exact manufacturer model",
+            "url": "https://www.caldigit.com/thunderbolt-station-4/"
           }
         }
       ],
@@ -17548,7 +17577,7 @@
       "title": "Food Dehydrators UK: Stackable Trays vs Shelf-Style Machines",
       "category": "Food Dehydrators",
       "publishedAt": "2026-12-15",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "summary": "Compare UK food dehydrators by actual tray materials and dimensions, cabinet or stackable layout, temperature and timer settings, cleaning and validated food-specific preparation.",
       "introduction": "A food dehydrator removes moisture from prepared foods using controlled heat and airflow. The main choice is between compact stackable trays and cabinet-style machines with shelves and horizontal airflow. Compare usable tray area, temperature range, timer, cleaning and storage space rather than tray count alone. This guide uses manufacturer and supplier specifications and is not a food-safety certification or hands-on test. For frequent batches, the Buffalo CS950 is a manufacturer-documented commercial cabinet with ten removable stainless steel trays; check the complete installation, hygiene and process requirements before selecting it instead of a home stackable model.",
       "seoTitle": "Best Food Dehydrators UK: Home, Commercial & Tray Guide",
@@ -17666,6 +17695,18 @@
           "reference": {
             "label": "UKHSA ready-to-eat food guidelines",
             "url": "https://assets.publishing.service.gov.uk/media/66debd72e87ad2f1218265e1/UKHSA-ready-to-eat-guidelines-2024.pdf#page=42"
+          }
+        },
+        {
+          "heading": "Dishwasher-permitted grids versus separate fruit roll sheets",
+          "body": "Klarstein Fruit Jerky Plus 9 10031936 describes its chrome grids as dishwasher-safe; do not transfer that permission to its drip tray or other parts. The exact EDFD08 manual recommends handwashing and has conditional top-rack guidance; follow the manual rather than treating all components as dishwasher-safe. electriQ EQDDSS-FRSheet is a separate named accessory for EQDDSS, not a universal or included sheet.",
+          "points": [
+            "Check specific component materials, maker cleaning instructions and exact model compatibility.",
+            "No overnight or unsupervised drying, food safety or completed-drying guarantee."
+          ],
+          "reference": {
+            "label": "electriQ EDFD08 exact manual cleaning guidance",
+            "url": "https://www.electriq.co.uk/files/pdf/EDFD08-Manual.pdf#page=22"
           }
         }
       ],
@@ -17853,16 +17894,16 @@
           "uk_identifier": "electriQ EDFD08 Pro digital food dehydrator UK",
           "bestFor": "6 plastic shelf cabinet and long timer",
           "pros": [
-            "27.5×30.5cm plastic shelves, maker top-rack dishwasher only",
+            "27.5×30.5cm plastic shelves; exact manual recommends handwashing and gives conditional top-rack dishwasher guidance",
             "35–70°C in 5°C steps, 0–48h timer, 220–240V"
           ],
           "cons": [
             "Not stainless trays; follow manual washing",
             "31.5H×34.5W×45D cm body"
           ],
-          "verdict": "Choose actual tray material and area, temperature/timer range and manual cleaning requirements. Use food-specific validated preservation guidance; a dial setting or timer does not prove safe food temperature, dryness or shelf life.",
+          "verdict": "Choose EDFD08 for its plastic shelf layout and conditional cleaning instructions if those suit your counter and chosen compatible food process; follow exact manual handwashing/top-rack limits, not generic dishwasher permission or a promise of drying performance.",
           "source": "https://www.electriq.co.uk/p/edfd08/electriq-pro-digital-food-dehydrator-with-6-shelves-and-48-hour-timer",
-          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EDFD08-Manual.pdf#page=6.",
+          "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: https://www.electriq.co.uk/files/pdf/EDFD08-Manual.pdf#page=6. Exact cleaning instructions: https://www.electriq.co.uk/files/pdf/EDFD08-Manual.pdf#page=22",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
         },
         {
@@ -17932,6 +17973,23 @@
           "source": "https://www.sousvidetools.com/food-dehydrators/sousvidetoolsr-6-tray-stainless-steel-food-dehydrator",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "electriQ EQDDSS-FRSheet fruit roll sheet",
+          "bestFor": "Exact spare accessory for named EQDDSS dehydrator",
+          "pros": [
+            "Manufacturer lists separately sold EQDDSS-FRSheet for EQDDSS.",
+            "Distinct part identifier, not a general sheet or stated included accessory."
+          ],
+          "cons": [
+            "Verify exact appliance model and maker cleaning instructions.",
+            "No recipe, drying time, food safety or interchangeable tray claim."
+          ],
+          "verdict": "Match the exact EQDDSS model and separately listed sheet rather than assuming another dehydrator accepts it.",
+          "source": "https://www.electriq.co.uk/p/eqddss-frsheet/",
+          "sourceNote": "Official UK maker exact accessory.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "electriQ EQDDSS-FRSheet fruit roll sheet"
         }
       ],
       "faqs": [
@@ -28861,10 +28919,10 @@
       "title": "Desktop KVM Switches UK & US: Share Monitors, Keyboard and Mouse Between Computers",
       "category": "Computer Accessories",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 11 US/UK desktop KVM switches by actual hosts and monitor outputs, HDMI or DP, native dual outputs versus MST, USB and required adapter.",
+      "summary": "Compare 12 US/UK desktop KVM switches by actual hosts and monitor outputs, HDMI or DP, native dual outputs versus MST, USB and required adapter.",
       "seoTitle": "KVM Switches UK & US: Dual Monitors, HDMI, USB-C and 4K",
       "seoDescription": "Compare desktop KVM switches US & UK: HDMI/DisplayPort, dual screens, native host outputs or MST, USB keyboard/mouse and adapter requirements.",
       "introduction": "A keyboard-video-mouse switch lets several computers take turns using the same desk peripherals. It differs from a dock, which adds connections to one computer, and from an HDMI-only switch, which normally leaves keyboard and mouse connections separate. Count the hosts, screens and usable video outputs before comparing spec sheets; a higher video rating does not automatically make a KVM compatible with the rest of your desk. This is a manufacturer-specification comparison rather than an independently tested ranking.",
@@ -28954,6 +29012,18 @@
           "reference": {
             "label": "ATEN CS1924M maker manual",
             "url": "https://assets.aten.com/product/manual/cs1922m-cs1924m_um_w_2021-10-08.pdf#page=28"
+          }
+        },
+        {
+          "heading": "Physical USB-C dual-host button versus software sharing",
+          "body": "StarTech 129UE-USBC-KVM-DOCK UK and 129N-USBC-KVM-DOCK US document two physical USB-C Gen2 10Gbps PC host ports, a selection button and dual DisplayPort outputs. Manufacturer describes 90W active and 45W standby USB PD with the supplied 180W PSU, subject to supported hosts. Display output depends on the supported host/OS and required DisplayLink driver; hotkey switching separately depends on supported StarTechLink software and is distinct from the physical selector.",
+          "points": [
+            "This is a physical USB-C host selector, not a native Thunderbolt switch. Thunderbolt Share software is a different approach.",
+            "Check actual monitors, host display support, driver permissions and exact regional supply; no universal display or charging guarantee."
+          ],
+          "reference": {
+            "label": "StarTech exact two-host hardware manual",
+            "url": "https://sgcdn.startech.com/005329/media/sets/129XX-USBC-KVM-DOCK_Manual/129N.UE-USBC-KVM-DOCK_REV1.pdf#page=1"
           }
         }
       ],
@@ -29155,6 +29225,24 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "ATEN CS1924M MST KVM US",
           "uk_identifier": "ATEN CS1924M MST KVM UK"
+        },
+        {
+          "name": "StarTech 129UE-USBC-KVM-DOCK UK / 129N-USBC-KVM-DOCK US",
+          "bestFor": "Physical two-host USB-C KVM dock with documented monitor support",
+          "pros": [
+            "Maker documents PC1/PC2 USB-C host ports and physical selection button.",
+            "Dual DisplayPort outputs, conditional USB PD and DisplayLink driver requirements."
+          ],
+          "cons": [
+            "This is USB-C 10Gbps host connectivity, not a native Thunderbolt KVM.",
+            "Display mode, active/standby charging and hotkeys depend on exact compatible host/software."
+          ],
+          "verdict": "Choose this named two-host dock when a physical selector is required; verify supported Windows/macOS DisplayLink and exact regional bundled supply and monitor requirements.",
+          "source": "https://www.startech.com/en-gb/products/129ue-usbc-kvm-dock",
+          "sourceNote": "Official UK and US regional products https://www.startech.com/en-us/products/129n-usbc-kvm-dock ; common exact manual https://sgcdn.startech.com/005329/media/sets/129XX-USBC-KVM-DOCK_Manual/129N.UE-USBC-KVM-DOCK_REV1.pdf#page=1",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "StarTech 129UE-USBC-KVM-DOCK",
+          "us_identifier": "StarTech 129N-USBC-KVM-DOCK"
         }
       ],
       "faqs": [
@@ -29189,11 +29277,11 @@
       "title": "4×6 Thermal Shipping Label Printers UK: Royal Mail and Small-Business Buying Guide",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 20 UK shipping printers and approved label media by exact roll/fanfold support, printable width, interface, sensor, carrier PDF format and regional driver.",
+      "summary": "Compare 21 UK shipping printers and approved label media by exact roll/fanfold support, printable width, interface, sensor, carrier PDF format and regional driver.",
       "seoTitle": "4×6 Shipping Label Printers UK: Royal Mail, USB, Wi-Fi & Bluetooth",
       "seoDescription": "Compare five UK thermal label printers for parcel dispatch, including Brother, MUNBYN and Zebra. Check 6×4 stock, actual-size PDF, connection and label cost.",
       "introduction": "If you send parcels from a spare room or a small packing bench, a thermal label printer can remove the cutting and taping of paper labels. For UK orders, match the carrier’s actual 6×4 format and your shipping platform before buying. Direct thermal models use heat-sensitive media, not ink or toner, but compatible replacement labels still cost money. This is a comparison of official specifications and UK product documentation, not a hands-on test or a guarantee of carrier acceptance.",
@@ -29329,6 +29417,18 @@
           "reference": {
             "label": "Brother exact label roll compatibility",
             "url": "https://store.brother.co.uk/supplies/label-printers/labels/bde/bde1j152102102"
+          }
+        },
+        {
+          "heading": "Narrow two-colour office labels are not standard 4×6 shipping labels",
+          "body": "Brother QL-810Wc provides maker-documented USB/Wi-Fi and supported AirPrint; QL-820NWBc adds Bluetooth/Ethernet and LCD. For UK black/red thermal labels, the maker identifies the special 62mm DK-22251 paper, not full-colour ink. These narrower machines are not substitutes for 4×6 shipping printers.",
+          "points": [
+            "Match exact carrier account format and permitted media; no certification or blanket label-size claim.",
+            "Check exact UK app, OS, connection and DK roll."
+          ],
+          "reference": {
+            "label": "Brother UK DK-22251 official black/red media",
+            "url": "https://store.brother.co.uk/supplies/label-printers/labels/dk/dk22251"
           }
         }
       ],
@@ -29672,6 +29772,23 @@
           "source": "https://store.brother.co.uk/supplies/label-printers/labels/bde/bde1j152102102",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother QL-810Wc UK narrow office label printer",
+          "bestFor": "Narrow black/red thermal office labels, USB or Wi-Fi",
+          "pros": [
+            "Maker documents Wi-Fi/USB and AirPrint for compatible settings.",
+            "Special DK black/red media is a two-colour thermal choice, not full-colour ink."
+          ],
+          "cons": [
+            "Not standard 4×6 shipping format or Bluetooth model.",
+            "Check exact UK DK roll and supported app/driver."
+          ],
+          "verdict": "Compare QL-810Wc for narrower office stock when USB/Wi-Fi and special black/red labels are required; choose QL-820NWBc separately for named added interfaces.",
+          "source": "https://store.brother.co.uk/devices/label-printer/ql/ql810wc",
+          "sourceNote": "Official UK manufacturer and DK-22251 media https://store.brother.co.uk/supplies/label-printers/labels/dk/dk22251",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Brother QL-810Wc UK label printer"
         }
       ],
       "faqs": [
@@ -29694,11 +29811,11 @@
       "title": "4×6 Thermal Shipping Label Printers US: USPS, UPS and Online Seller Workflows",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 21 US shipping printers and approved label media by exact media, roll core and diameter, sensor, interface, driver and direct thermal configuration.",
+      "summary": "Compare 23 US shipping printers and approved label media by exact media, roll core and diameter, sensor, interface, driver and direct thermal configuration.",
       "seoTitle": "4×6 Thermal Shipping Label Printers US: Rollo, Brother & DYMO",
       "seoDescription": "Compare US shipping label printers for USPS, UPS, FedEx and online sellers. Choose USB or Wi-Fi, check label-stock compatibility, drivers and ongoing costs.",
       "introduction": "For an eBay, Shopify or other online seller, a 4×6 thermal printer can simplify the packing station when orders become frequent. The printer puts the carrier-created label onto compatible heat-sensitive stock; it does not purchase postage by itself. Start with the label format your actual shipping workflow supports, then decide how many computers or mobile devices need to print. This comparison relies on published model and carrier documentation rather than independent product testing.",
@@ -29821,6 +29938,18 @@
           "reference": {
             "label": "Brother RD009U1S compatibility",
             "url": "https://www.brother-usa.com/p/label-printer-rolls/RD009U1S"
+          }
+        },
+        {
+          "heading": "Narrow office format and rated standard-label speed",
+          "body": "Brother QL-810WC and QL-820NWBC support narrow office label formats, with manufacturer-listed up to 110 standard black address labels per minute at 300dpi under its stated conditions. QL-820NWBC adds interfaces including Bluetooth/Ethernet; verify exact software. Special US DK2251 black/red media is not full-colour ink.",
+          "points": [
+            "Neither model is a standard 4×6 shipping-label printer.",
+            "Rated standard black speed is not measured throughput or two-colour speed; compare actual supported media and software."
+          ],
+          "reference": {
+            "label": "Brother US exact QL-810WC model",
+            "url": "https://www.brother-usa.com/p/desktop-label-printers/QL810WC"
           }
         }
       ],
@@ -30181,6 +30310,40 @@
           "source": "https://www.brother-usa.com/p/label-printer-rolls/RD009U1S",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Brother QL-810WC US narrow office label printer",
+          "bestFor": "Narrow office address labels with supported USB/Wi-Fi",
+          "pros": [
+            "Maker lists USB/Wi-Fi and AirPrint; standard black address labels up to 110/min at 300dpi under maker conditions.",
+            "Compatible black/red special DK media."
+          ],
+          "cons": [
+            "Not a standard 4×6 printer or Bluetooth model.",
+            "Published speed is not real job throughput or two-colour speed."
+          ],
+          "verdict": "Compare exact narrow US stock, supported software and the maker-rated standard black label speed; do not infer performance on all media.",
+          "source": "https://www.brother-usa.com/p/desktop-label-printers/QL810WC",
+          "sourceNote": "Official US maker exact model and DK2251 https://www.brother-usa.com/p/label-printer-rolls/DK2251",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Brother QL-810WC label printer"
+        },
+        {
+          "name": "Brother QL-820NWBC US narrow office label printer",
+          "bestFor": "Narrow office black/red labels with Bluetooth or Ethernet options",
+          "pros": [
+            "Manufacturer names Bluetooth/Ethernet/Wi-Fi/USB and LCD.",
+            "Special DK2251 compatible black/red paper, up to 62mm-class labels."
+          ],
+          "cons": [
+            "Not a standard 4×6 or full-colour label printer.",
+            "Check exact regional media and supported app/driver; no carrier approval claim."
+          ],
+          "verdict": "Consider this exact US model when narrower office label stock and additional connectivity matter; verify black/red DK2251 format before buying.",
+          "source": "https://www.brother-usa.com/p/thermal-printers-labelers/QL820NWBC",
+          "sourceNote": "Official US maker exact model.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "Brother QL-820NWBC label printer"
         }
       ],
       "faqs": [
@@ -32088,10 +32251,10 @@
       "title": "Thunderbolt 5 Docking Stations US & UK: 140W, Multi-Display and Fast Storage",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 15 Thunderbolt 5 dock and cable options by host compatibility, actual downstream ports, display limits, charging, Ethernet and internal NVMe expansion.",
+      "summary": "Compare 16 Thunderbolt 5 dock and cable options by host compatibility, actual downstream ports, display limits, charging, Ethernet and internal NVMe expansion.",
       "seoTitle": "Thunderbolt 5 Docks US & UK: 140W, 10GbE and Multi-Display",
       "seoDescription": "Compare CalDigit TS5 and TS5 Plus, Kensington SD5000T5 and SD5010T5 and OWC 11-port docks by host, display modes, charging, Ethernet and storage.",
       "introduction": "A Thunderbolt 5 dock is worthwhile when your laptop and peripherals can actually use the added bandwidth, charging or display modes. Unlike a general USB-C or Thunderbolt 4 dock, this guide focuses on dedicated Thunderbolt 5 workstations, with five additional models not listed in our general dock comparison. This is a documentation-based comparison, not an independent speed or stability test. Verify the exact laptop, OS, monitors and regional dock kit before buying.",
@@ -32229,6 +32392,18 @@
           "reference": {
             "label": "Sonnet exact 0TB model tech specs",
             "url": "https://www.sonnettech.com/product/echo13-thunderbolt5-ssd-dock/techspecs.html"
+          }
+        },
+        {
+          "heading": "Media slots, vertical stand and two-PC sharing are separate decisions",
+          "body": "StarTech 183UE-TB5USB4DOCK UK and 183N-TB5USB4DOCK US document separate CFexpress Type B/XQD and SD Express slots. That is useful for the named media workflows, not a promise of Type A support or measured transfer rate. Manufacturer describes vertical placement with an included stand; verify current package contents because the itemised package list does not separately name it. Thunderbolt Share can support a KVM-like shared-control workflow with compatible Windows PCs; check exact software and host requirements.",
+          "points": [
+            "Thunderbolt Share is not a physical dual-host switch or proof of simultaneous laptop charging. For physical USB-C host selection, see our desktop KVM switch comparison.",
+            "Do not equate a Thunderbolt link with native 20Gbps USB-C Gen 2x2 peripheral support. No thermal or throughput guarantee."
+          ],
+          "reference": {
+            "label": "StarTech exact UK 183UE Thunderbolt 5 dock",
+            "url": "https://www.startech.com/en-gb/products/183ue-tb5usb4dock"
           }
         }
       ],
@@ -32502,6 +32677,24 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech 183UE-TB5USB4DOCK UK / 183N-TB5USB4DOCK US",
+          "bestFor": "CFexpress Type B/XQD and SD Express media ingest on supported host",
+          "pros": [
+            "Maker separately lists CFexpress Type B/XQD and SD Express slots; check actual card family.",
+            "Maker describes a vertical stand and conditional Thunderbolt Share for compatible Windows PCs."
+          ],
+          "cons": [
+            "Not CFexpress Type A or measured transfer speed; confirm exact host, software and package.",
+            "Thunderbolt Share is not a physical two-host KVM or simultaneous two-laptop charging."
+          ],
+          "verdict": "Choose the exact regional dock when its documented media slots or conditional Thunderbolt Share workflow solve a real task. Match the supplied PSU, host and card, not only the Thunderbolt generation.",
+          "source": "https://www.startech.com/en-gb/products/183ue-tb5usb4dock",
+          "sourceNote": "Official UK and US regional models https://www.startech.com/en-us/products/183n-tb5usb4dock ; official slot details https://media.startech.com/cms/pdfs/183n-tb5usb4dock_datasheet.pdf#page=6",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "StarTech 183UE-TB5USB4DOCK",
+          "us_identifier": "StarTech 183N-TB5USB4DOCK"
         }
       ],
       "faqs": [
@@ -50926,10 +51119,10 @@
       "title": "Best Food Vacuum Sealers for Home Kitchens (US & UK)",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 13 sealers and compatible consumables, from handheld valve bags to countertop edge and chamber systems. Match bag compatibility, portion size, sealing settings and safe storage requirements.",
+      "summary": "Compare 17 sealers and compatible consumables, from handheld valve bags to countertop edge and chamber systems. Match bag compatibility, portion size, sealing settings and safe storage requirements.",
       "seoTitle": "Best Food Vacuum Sealers US & UK | Edge vs Chamber",
       "seoDescription": "Compare FoodSaver, NESCO and Anova vacuum sealers by bags, roll cutter, moist or dry settings, chamber size and safe food storage.",
       "introduction": "Choose the package system first: handheld valve bags, a countertop heat sealer, or an enclosed chamber. This guide compares product specifications, not measured seal strength, savings, shelf life or taste. Vacuum packaging removes air but does not sterilise food, make perishables shelf-stable, or replace safe refrigeration, freezing or approved preservation methods. UK and US electrical variants differ.",
@@ -51004,6 +51197,18 @@
           "reference": {
             "label": "USDA vacuum packaging guidance",
             "url": "https://ask.fsis.usda.gov/article/What-is-vacuum-packaging"
+          }
+        },
+        {
+          "heading": "Separate double seals, handheld formats and jar accessories",
+          "body": "Luvele LDPVS140WUK documents a dual seal strip and 22/28cm rolls. FoodSaver Mini 2217128 is a US cordless handheld for compatible valve bags/containers; Handheld+ 2205435 combines a detachable handheld and countertop heat sealer. For US FoodSaver jar accessories the maker names 2159406 regular/wide-mouth kit for specified Ball/Kerr mason jars; the exact kit listing says accessory hose is not included, so check exact compatible hose, machine and jar. Do not infer UK compatibility.",
+          "points": [
+            "Choose format and bag compatibility before machine. Maker-stated consecutive seals are conditional, not real large-batch throughput or seal strength.",
+            "Vacuum sealing is not canning, sterilisation or a replacement for food-specific safe storage, refrigeration or validated preparation. No food preservation guarantee."
+          ],
+          "reference": {
+            "label": "FoodSaver exact US jar-sealer FAQ",
+            "url": "https://help.foodsaver.com/s/article/Jar-sealer-faq"
           }
         }
       ],
@@ -51242,6 +51447,78 @@
           "sourceNote": "Official regional manufacturer documentation.",
           "availabilityNote": "Exact regional Amazon model search only, not verified seller listing, stock or price. Verify correct plug/voltage, compatible bags and food-contact instructions.",
           "us_identifier": "FoodSaver 2185538 11 inch x 12 foot twin vacuum seal rolls US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Luvele Deluxe Pro LDPVS140WUK vacuum sealer",
+          "bestFor": "UK dual seal-strip countertop bag workflow",
+          "pros": [
+            "Maker lists dual seal strip and 22/28cm rolls.",
+            "Exact UK 220–240V 50/60Hz version."
+          ],
+          "cons": [
+            "Do not infer preservation, seal integrity or throughput from dual strips.",
+            "Match approved bag/roll and exact maker instructions."
+          ],
+          "verdict": "Choose this named UK model when a dual-strip seal arrangement is a preferred documented feature; no seal-strength or food-storage safety guarantee.",
+          "source": "https://www.luvele.co.uk/products/luvele-deluxe-pro-vacuum-sealer",
+          "sourceNote": "Official UK manufacturer exact model.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Luvele Deluxe Pro LDPVS140WUK vacuum sealer"
+        },
+        {
+          "name": "FoodSaver Mini handheld cordless sealer 2217128",
+          "bestFor": "US handheld compatible valve-bag or container format",
+          "pros": [
+            "Manufacturer names cordless handheld with charging dock.",
+            "Listed for compatible maker valve bags and containers."
+          ],
+          "cons": [
+            "Not a countertop heat sealer or generic bag fit.",
+            "No preservation, room-temperature storage or battery-runtime promise."
+          ],
+          "verdict": "Consider the exact handheld 2217128 when compatible valve bags or containers rather than heat-seal rolls suit your intended workflow.",
+          "source": "https://www.foodsaver.com/shop/food-vacuum-sealers/handheld-vacuum-sealers/foodsaver-mini-handheld-vacuum-sealer-marinate-setting-cordless-vacuum-sealer-with-charging-dock-black/SAP_2217128.html",
+          "sourceNote": "Official US manufacturer exact product.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "FoodSaver Mini handheld vacuum sealer 2217128",
+          "marketOnly": "us"
+        },
+        {
+          "name": "FoodSaver Handheld+ 2-in-1 2205435",
+          "bestFor": "US combined handheld and countertop sealing kit",
+          "pros": [
+            "Manufacturer names detachable handheld and countertop vacuum sealing modes.",
+            "Check exact starter kit and compatible format for each."
+          ],
+          "cons": [
+            "Different bags and accessories are not interchangeable.",
+            "No guarantee of seal strength, safe storage or food preservation."
+          ],
+          "verdict": "Compare the exact 2205435 when both the compatible handheld format and countertop heat-sealing arrangement are needed; verify kit contents and maker instructions.",
+          "source": "https://www.foodsaver.com/shop/featured/shop-our-latest-products/foodsaver-handheld-2-in-1-vacuum-sealing-system-handheld-and-countertop-vacuum-sealer-8-piece-starter-kit/SAP_2205435.html",
+          "sourceNote": "Official US manufacturer exact kit.",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "FoodSaver Handheld Plus 2 in 1 2205435",
+          "marketOnly": "us"
+        },
+        {
+          "name": "FoodSaver 2159406 regular and wide mouth jar sealer kit",
+          "bestFor": "Exact US maker jar-accessory choice",
+          "pros": [
+            "Manufacturer FAQ identifies regular and wide mouth jar seals for specified Ball/Kerr mason jars.",
+            "VS3130 maker support identifies FCARWJAH000 compatibility; check actual adapter and part.",
+            "Exact kit listing says accessory hose is not included."
+          ],
+          "cons": [
+            "Not a canning, sterilization or shelf-stable preservation method.",
+            "No universal jar fit, UK model interchange, or storage safety guarantee."
+          ],
+          "verdict": "Check exact FoodSaver unit, hose/adapter and approved jar type before choosing a jar accessory; this seals only as specified by the maker, not a food-safety process.",
+          "source": "https://help.foodsaver.com/s/article/Jar-sealer-faq",
+          "sourceNote": "Official US manufacturer FAQ and exact VS3130 maker support https://www.foodsaver.com/shop/food-vacuum-sealers/countertop-vacuum-sealers/foodsaver-vs3130-premier-multi-use-vacuum-sealing-food-preservation-system/SAP_2159402.html?actionPoint=Show&bvrrp=Main_Site-en_US%2Fquestions%2Fproduct%2F2%2FSP_3180324.htm Exact kit contents: https://www.foodsaver.com/shop/vacuum-seal-containers-accessories/jar-bottle-sealers/foodsaver-jar-sealing-kit-with-wide-mouth-jar-sealer-regular-jar-sealer/SAP_2159406.html",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "us_identifier": "FoodSaver 2159406 regular wide mouth jar sealer kit",
           "marketOnly": "us"
         }
       ],
@@ -53499,7 +53776,7 @@
       "title": "Best Food Dehydrators for US Kitchens: Stackable vs Cabinet",
       "category": "Food Dehydrators",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare US stackable and cabinet food dehydrators by usable tray area, actual tray material, airflow layout, temperature settings, timers and validated food preservation requirements.",
@@ -53577,6 +53854,18 @@
           "reference": {
             "label": "USDA FSIS jerky temperature guidance",
             "url": "https://ask.fsis.usda.gov/article/Why-is-temperature-important-when-making-jerky"
+          }
+        },
+        {
+          "heading": "COSORI tray cleaning and included fruit roll sheet are separate",
+          "body": "The COSORI Premium Pro CFD-P101-SUS exact manual distinguishes stainless trays, stated dishwasher-safe, from the mesh screen and fruit roll sheet, which are not dishwasher-safe. It names one mesh screen and one fruit roll sheet in the package. Confirm actual regional package and use the manufacturer cleaning instructions.",
+          "points": [
+            "Do not infer all dehydrator parts share dishwasher permission or substitute sheets across models.",
+            "No food safety, drying time, storage or product-performance promise."
+          ],
+          "reference": {
+            "label": "COSORI exact US CFD-P101-SUS manual",
+            "url": "https://cosori.com/cdn/shop/files/D3_01.00_M1_CFD-P101-SUS_2022-06-08_US_en.pdf?v=4128417551299621778"
           }
         }
       ],
@@ -118097,10 +118386,10 @@
       "title": "Home Organisation Label Makers US & UK: Keyboard, Bluetooth and Tape Width",
       "category": "Home Office & Productivity",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 18 personal-use label makers by standalone keyboard, USB or phone app, tape family and width, direct thermal roll format and charging.",
+      "summary": "Compare 20 home and small-business label makers by standalone keyboard, USB or phone app, tape family and width, direct thermal roll format and charging.",
       "seoTitle": "Best Home Label Makers US & UK: TZe, Btag, LetraTag and Bluetooth",
       "seoDescription": "Compare 18 label makers for home storage and files: TZe, Btag, D1, LetraTag and direct thermal rolls, keyboard, Bluetooth, USB and reusable workflows.",
       "introduction": "Home organisation label makers print narrow personal labels for storage boxes, folders and external containers. Unlike shipping-label printers or industrial asset tags, these models are selected by cassette family, width, keyboard or mobile workflow and available compatible media. Compare exact tape instructions rather than claiming all labels adhere to every material.",
@@ -118148,6 +118437,18 @@
           "reference": {
             "label": "Brother PT-H500 UK",
             "url": "https://store.brother.co.uk/devices/label-printer/p-touch/pt/pth500"
+          }
+        },
+        {
+          "heading": "Small mono product and retail labels compared with home tape labels",
+          "body": "Phomemo M110 supports stated 20–50mm media, 203dpi, mobile Bluetooth and computer USB Labelife. M220 supports stated 20–75mm media (up to 72mm print width), 203dpi, mobile Bluetooth versus computer USB-C. Both are monochrome direct thermal, not full-colour ink or standard 4×6 shipping format.",
+          "points": [
+            "Use actual desired label dimensions and supported app/OS, not a broad retail or carrier claim.",
+            "Coloured paper does not mean full-colour printing. Verify actual media and applicable regulatory requirements independently."
+          ],
+          "reference": {
+            "label": "Phomemo M220 exact UK model",
+            "url": "https://phomemo.com/en-gb/products/m220-label-maker"
           }
         }
       ],
@@ -118475,6 +118776,42 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "NIIMBOT D11_H Upgraded 300dpi Label Maker US",
           "uk_identifier": "NIIMBOT D11_H Upgraded 300dpi Label Maker UK"
+        },
+        {
+          "name": "Phomemo M110 portable thermal label maker",
+          "bestFor": "Compact mono small product labels with mobile workflow",
+          "pros": [
+            "Maker lists 20–50mm media, 203dpi, mobile Bluetooth Print Master.",
+            "Documented Windows/macOS computer USB Labelife workflow."
+          ],
+          "cons": [
+            "Not a full-colour or 4×6 shipping printer.",
+            "Coloured media is not coloured ink; check actual label fit and supported app."
+          ],
+          "verdict": "Consider this exact model for narrow small product labels and a phone workflow; verify label dimensions and software before purchase.",
+          "source": "https://phomemo.com/en-gb/products/m110-label-maker",
+          "sourceNote": "Exact UK and US maker pages https://phomemo.com/products/m110-label-maker?variant=43683458580709",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Phomemo M110 portable thermal label maker",
+          "us_identifier": "Phomemo M110 portable thermal label maker"
+        },
+        {
+          "name": "Phomemo M220 portable thermal label maker",
+          "bestFor": "Wider mono small retail or price-tag labels",
+          "pros": [
+            "Maker lists 20–75mm media, up to 72mm print width, 203dpi.",
+            "Mobile Bluetooth versus computer USB-C Labelife."
+          ],
+          "cons": [
+            "Not full-colour ink, standard 4×6 or guaranteed label durability.",
+            "Verify exact media/enclosure/format and software; no regulatory-label compliance claim."
+          ],
+          "verdict": "Choose the larger documented label-media range only when the actual price or product label needs it; compare M110 as a narrower alternative.",
+          "source": "https://phomemo.com/en-gb/products/m220-label-maker",
+          "sourceNote": "Exact UK and US maker pages https://phomemo.com/products/m220-label-maker",
+          "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
+          "uk_identifier": "Phomemo M220 portable thermal label maker",
+          "us_identifier": "Phomemo M220 portable thermal label maker"
         }
       ],
       "faqs": [
