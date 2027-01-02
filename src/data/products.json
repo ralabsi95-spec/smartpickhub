@@ -7,7 +7,7 @@
   "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
   "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
   "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-  "productCount": 8670,
+  "productCount": 8713,
   "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
   "lastApproved": "2026-12-22"
  },
@@ -9231,7 +9231,7 @@
    "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
    "category": "Storage & Backup",
    "publishedAt": "2026-11-16",
-   "summary": "Compare 53 US/UK NAS enclosure, validated drive and exact compatible accessory records by SATA and NVMe bays, networking, fixed or expandable memory, app listings and model-specific parts.",
+   "summary": "Compare 59 US/UK NAS, expansion enclosure, validated drive and model-specific accessory records by SATA and NVMe bays, physical host and network ports, memory and exact package.",
    "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
    "editorialStatus": "Approved for publication",
    "products": [
@@ -9867,12 +9867,84 @@
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "us_identifier": "ASUSTOR Flashstor 12 Pro FS6712X NAS US",
      "uk_identifier": "ASUSTOR Flashstor 12 Pro FS6712X NAS UK"
+    },
+    {
+     "name": "QNAP TR-002 two-bay USB-C diskless expansion enclosure",
+     "bestFor": "Two nominal SATA drive positions in a USB-C external enclosure",
+     "pros": ["Two 3.5-inch nominal SATA positions; maker also lists 2.5-inch SATA drives","One USB-C host receptacle","Tower-form diskless enclosure"],
+     "cons": ["Not the four-bay TR-004 already in this guide","Not a standalone NAS; consult exact manufacturer supported NAS and drive lists"],
+     "verdict": "Two nominal SATA drive positions in a USB-C external enclosure. Not the four-bay TR-004 already in this guide.",
+     "source": "https://www.qnap.com/en-us/product/tr-002/specs/hardware",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker specs and US TR-002-US B&H current in stock https://www.bhphotovideo.com/c/product/1477996-REG/qnap_tr_002_us_2_bay_3_5_sata_hdd.html/specs ; UK exact TR-002 Ballicom active low stock https://www.ballicom.co.uk/qnap-tr-002.p1455060.html . No mode-selection, hardware configuration or operation advice.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "QNAP TR-002 two-bay USB-C diskless expansion enclosure US",
+     "uk_identifier": "QNAP TR-002 two-bay USB-C diskless expansion enclosure UK"
+    },
+    {
+     "name": "QNAP TL-D800C eight-bay USB-C diskless expansion enclosure",
+     "bestFor": "Eight nominal SATA drive positions in one USB-C external tower",
+     "pros": ["Eight nominal 3.5-inch SATA bays","One USB-C host receptacle","Maker lists 2.5-inch SATA drives as a nominal option; diskless enclosure"],
+     "cons": ["Not the four-bay TR-004 or the SFF-8088 TL-D400S","Not a standalone NAS or a universal host/drive fit claim"],
+     "verdict": "Eight nominal SATA drive positions in one USB-C external tower. Not the four-bay TR-004 or the SFF-8088 TL-D400S.",
+     "source": "https://www.qnap.com/en-us/product/tl-d800c/specs/hardware",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact maker US store offer TL-D800C-US in stock https://store.qnap.com/tl-d800c-us.html ; UK manufacturer page https://www.qnap.com/en-uk/product/tl-d800c and exact UK Comms Express active in stock https://www.comms-express.com/products/qnap-tl-d800c-storage-drive-enclosure-hdd-ssd-enclosure-black-grey-2-5-3-5/ .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "QNAP TL-D800C eight-bay USB-C diskless expansion enclosure US",
+     "uk_identifier": "QNAP TL-D800C eight-bay USB-C diskless expansion enclosure UK"
+    },
+    {
+     "name": "QNAP TL-D400S four-bay SFF-8088 diskless expansion enclosure",
+     "bestFor": "Four nominal SATA positions with SFF-8088 host receptacle and listed PCIe card package",
+     "pros": ["Four nominal 3.5-inch SATA positions","One SFF-8088 host receptacle; maker lists QXP PCIe card in the package","Tower form, diskless"],
+     "cons": ["Not a USB-C host receptacle","Do not assume support from a NAS based on the connector alone"],
+     "verdict": "Four nominal SATA positions with SFF-8088 host receptacle and listed PCIe card package. Not a USB-C host receptacle.",
+     "source": "https://www.qnap.com/en-us/product/tl-d400s/specs/hardware",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact QNAP maker hardware and feature https://www.qnap.com/en-us/product/tl-d400s ; UK exact NetworkDistri current 6 in stock https://www.networkdistri.co.uk/product/-tl-d400s-1 and UK PCNova exact in stock https://www.pcnova.co.uk/qnap-tl-d400s-storage-drive-enclosure-hdd-ssd-enclosure-black-grey-2-5-3-5.html . US maker back-in-stock/preorder; US market deliberately omitted; no PCIe card fit or operation claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "QNAP TL-D400S four-bay SFF-8088 diskless expansion enclosure UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Synology DX517 five-bay eSATA diskless expansion enclosure",
+     "bestFor": "Five-bay eSATA expansion enclosure for explicitly listed older DiskStation families",
+     "pros": ["Five nominal SATA drive bays","One eSATA receptacle","Manufacturer Applied Models list includes DS923+ and DS920+ explicitly"],
+     "cons": ["Not the newer DX525 model","Drives sold separately; exact supported host list applies, not every DiskStation"],
+     "verdict": "Five-bay eSATA expansion enclosure for explicitly listed older DiskStation families. Not the newer DX525 model.",
+     "source": "https://www.synology.com/en-us/store/DX517?selectedStore=US",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact B&H in stock https://www.bhphotovideo.com/c/product/1333823-REG/synology_dx517_5_bay_expansion_nas.html ; UK maker exact https://www.synology.com/en-uk/store/DX517?selectedStore=GB and local Comms Express exact in stock https://www.comms-express.com/products/synology-dx517-5-bay-capacity-expansion-for-synology-diskstation/ . No volume creation, data or compatibility guarantee.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Synology DX517 five-bay eSATA diskless expansion enclosure US",
+     "uk_identifier": "Synology DX517 five-bay eSATA diskless expansion enclosure UK"
+    },
+    {
+     "name": "QNAP TS-432X-4G four-bay SFP+ NAS",
+     "bestFor": "Four-bay NAS chassis with one SFP+ port and 4 GB factory memory",
+     "pros": ["Four nominal 3.5-inch SATA bays","One SFP+ port, two labelled 2.5Gb Ethernet ports and two USB ports","4 GB DDR4 SODIMM; one memory slot with manufacturer 16 GB maximum"],
+     "cons": ["Different chassis from existing TS-632X-4G six-bay model","Port labels are hardware labels, not throughput or network compatibility promises"],
+     "verdict": "Four-bay NAS chassis with one SFP+ port and 4 GB factory memory. Different chassis from existing TS-632X-4G six-bay model.",
+     "source": "https://www.qnap.com/en-us/product/ts-432x/specs/hardware",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker TS-432X-4G-US in stock https://store.qnap.com/ts-432x-4g-us.html plus B&H current in stock https://www.bhphotovideo.com/c/product/1847036-REG/qnap_ts_432x_4g_us_4_bay_10gbe_nas_quad.html/overview ; UK maker https://www.qnap.com/en-uk/product/ts-432x and exact UK https://ukstore.qnap.com/ts-432x-4g.html in stock, corroborated https://shop.avoira.com/qnap-ts-432x-4g-nas-storage-server-tower-alpine-alpine-al-524-4-gb-ddr4-qnap-qts-black-ts-432x-4g.html .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "QNAP TS-432X-4G four-bay SFP+ NAS US",
+     "uk_identifier": "QNAP TS-432X-4G four-bay SFP+ NAS UK"
+    },
+    {
+     "name": "QNAP TS-832PX-4G eight-bay dual SFP+ NAS",
+     "bestFor": "Eight-bay NAS chassis with two SFP+ ports and 4 GB factory memory",
+     "pros": ["Eight nominal 3.5-inch SATA bays","Two SFP+ ports, two labelled 2.5Gb Ethernet ports and three USB ports","4 GB DDR4 SODIMM; one memory slot, maker 16 GB maximum"],
+     "cons": ["M.2 listed only via optional PCIe adapter, not built-in M.2 sockets","Not the six-bay TS-632X-4G or eight-bay Synology DS1825+"],
+     "verdict": "Eight-bay NAS chassis with two SFP+ ports and 4 GB factory memory. M.2 listed only via optional PCIe adapter, not built-in M.2 sockets.",
+     "source": "https://www.qnap.com/en-us/product/ts-832px/specs/hardware",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact US maker TS-832PX-4G-US in stock https://store.qnap.com/ts-832px-4g-us.html plus US regional Connection https://www.govconnection.com/product/qnap-ts-832px-4g-us-nas-enclosure/ts-832px-4g-us/41197825 ; UK maker https://www.qnap.com/en-uk/product/ts-832px and exact UK maker in stock https://ukstore.qnap.com/ts-832px-4g.html plus regional retailer https://www.comms-express.com/products/qnap-ts-832px-4g-4-core-1-7ghz-4gb-8-bay-desktop-nas/ .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "QNAP TS-832PX-4G eight-bay dual SFP+ NAS US",
+     "uk_identifier": "QNAP TS-832PX-4G eight-bay dual SFP+ NAS UK"
     }
    ],
    "buyingChecklist": ["Choose bay count based on usable capacity, redundancy plan and expected expansion—not raw disk capacity alone.","Check CPU/RAM, network ports, upgrade options and whether link aggregation or 10GbE is supported.","Review the manufacturer's drive compatibility list and any restrictions on third-party drives.","Budget for NAS-rated disks, off-site backup, power protection and software/security update support."],
    "publicationStatus": "published",
    "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
-   "seoDescription": "Compare US and UK NAS by drive slots, network ports, memory, model-specific app support, expansion and compatible parts.",
+   "seoDescription": "Compare US and UK NAS and expansion enclosures by drive slots, physical connectors, factory memory, model-specific expansion and compatible parts.",
    "updatedAt": "2027-01-02",
    "showDecisionSections": true,
    "decisionSections": [
@@ -10072,6 +10144,24 @@
      "reference": {
       "label": "ASUSTOR FS6712X model downloads",
       "url": "https://www.asustor.com/en/services/downloads?product_id=80"
+     }
+    },
+    {
+     "heading": "Separate external drive-bay enclosures from standalone NAS chassis",
+     "body": "QNAP TR-002 and TL-D800C are external two- and eight-bay USB-C enclosures, while TL-D400S has four SATA positions and an SFF-8088 host receptacle. Synology DX517 instead has five nominal SATA bays and one eSATA receptacle.",
+     "points": ["An enclosure is not a standalone NAS.","Physical connector labels do not establish support by any NAS model.","Use the manufacturer’s exact current supported-host and drive documentation; no universal fit or data outcome is implied."],
+     "reference": {
+      "label": "QNAP exact eight-bay enclosure hardware",
+      "url": "https://www.qnap.com/en-us/product/tl-d800c/specs/hardware"
+     }
+    },
+    {
+     "heading": "Four or eight drive bays with SFP+ hardware labels",
+     "body": "QNAP TS-432X-4G has four nominal SATA bays and one SFP+ port. TS-832PX-4G has eight bays and two SFP+ ports. Both list 4 GB of DDR4 memory in a single SODIMM slot with manufacturer 16 GB maximum.",
+     "points": ["The TS-832PX-4G lists M.2 as an optional PCIe adapter, not native M.2 sockets.","Distinguish factory memory from a seller bundle or optional component.","Port ratings are labels, not transfer or network-performance guarantees."],
+     "reference": {
+      "label": "QNAP exact eight-bay NAS hardware",
+      "url": "https://www.qnap.com/en-us/product/ts-832px/specs/hardware"
      }
     }
    ],
@@ -18911,9 +19001,9 @@
    "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare 18 UK coffee grinders and three exact owner accessories by burr type, adjustment, dose controls, documented brew range and grounds collection fit.",
+   "summary": "Compare 18 UK coffee grinder models and ten exact owner accessories by maker-labelled burr type, controls, grounds collection and documented model/part choices.",
    "seoTitle": "UK Coffee Grinders: Filter, Espresso and Dosing Compared",
-   "seoDescription": "Compare UK coffee grinders by brew range, burrs, manual or timed and weight-based dosing controls, and exact owner accessories.",
+   "seoDescription": "Compare UK coffee grinder models and exact owner accessories, including Sage BCG820 separate grounds container, holder sizes, hopper and tray.",
    "introduction": "If most mornings start with a cafetière or pour-over, begin with the Baratza Encore or Wilfa Zense. If you also use a portafilter espresso machine, the Encore ESP offers a more concentrated espresso adjustment range. The Sage Smart Grinder Pro adds timed dosing for repeated drinks, while the Wilfa Uniform Evo combines fine adjustment with a scale in its lid. These are manufacturer-documented comparisons, not hands-on taste or noise tests. Choose the exact UK model and check the plug, rating and available accessories before ordering. If counter space or fine espresso adjustment matters, compare the hand-powered J-Ultra with the electric stepless Opus 2; neither removes the need to weigh your dose.",
    "buyingChecklist": ["Start with your brewer: filter machines and cafetières need medium-to-coarse grinding; a traditional non-pressurised espresso basket needs small adjustments near the fine end. A grinder that merely reaches a fine setting may not offer the incremental control your espresso needs.","Compare dosing workflows. A pulse switch leaves you in control of stopping; a timer repeats a duration, not necessarily an identical mass; a separate or lid-mounted scale lets you weigh beans or grounds. For repeatable espresso, weigh the dose rather than relying on the number of seconds alone.","Check where the grounds go. If you grind into a portafilter, confirm its diameter and handle clearance against the holder. A dosing cup can be more flexible if you alternate between machines.","Measure the grinder footprint and leave vertical room for the hopper, lid or burr removal. Check the manufacturer's cleaning instructions and compatible replacement burrs, rather than washing internal parts or assuming every removable part is dishwasher-safe.","Do not choose purely by burr diameter, number of settings or marketing claims. Confirm the exact UK electrical package and look for controls and range that suit your daily brew."],
    "products": [
@@ -19147,6 +19237,83 @@
      "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional seller: https://clumsygoat.co.uk/products/eureka-mignon-specialita-home-coffee-grinder?variant=33977947586605. Exact standard model at UK Clumsy Goat, corroborated UK plug by https://machina-coffee.com/collections/eureka-best-sellers/products/eureka-mignon-specialita-espresso-grinder-bl-matt-black; two programmable doses documented official https://www.eureka.co.it/en/news/id/70/. No colour count.",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "uk_identifier": "Eureka Mignon Specialita 55 UK coffee grinder UK"
+    },
+    {
+     "name": "Sage SP0013196 BCG820 bean hopper",
+     "bestFor": "Separate bean hopper",
+     "pros": ["The separate upper bean hopper, not the grounds container","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Do not assume a hopper lid is included; confirm package contents before purchase","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate bean hopper. Do not assume a hopper lid is included; confirm package contents before purchase.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013196?sku=SP0013196",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Bean Hopper listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013196 BCG820 bean hopper UK"
+    },
+    {
+     "name": "Sage SP0013198 BCG820 coffee grounds container cap seal",
+     "bestFor": "Separate cap seal",
+     "pros": ["Named cap seal for the grounds container","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Not the container body or its lid","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate cap seal. Not the container body or its lid.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013198?sku=SP0013198",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Coffee Grounds Container Cap Seal listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013198 BCG820 coffee grounds container cap seal UK"
+    },
+    {
+     "name": "Sage SP0013199 BCG820 coffee grounds container lid",
+     "bestFor": "Separate grounds-container lid",
+     "pros": ["Lid-only manufacturer listing","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Container body and cap seal are separate listings","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate grounds-container lid. Container body and cap seal are separate listings.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013199?sku=SP0013199",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Coffee Grounds Container Lid Only listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013199 BCG820 coffee grounds container lid UK"
+    },
+    {
+     "name": "Sage SP0013200 BCG820 coffee grounds container",
+     "bestFor": "Separate grounds-container body",
+     "pros": ["Grounds container, not the upper bean hopper","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Do not assume the separately listed lid and cap seal are included","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate grounds-container body. Do not assume the separately listed lid and cap seal are included.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013200?sku=SP0013200",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Grinds Container listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013200 BCG820 coffee grounds container UK"
+    },
+    {
+     "name": "Sage SP0013201 BCG820 58 mm portafilter holder",
+     "bestFor": "Separate 58 mm holder",
+     "pros": ["Manufacturer-labelled 58 mm holder for the grinder","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Different listing from the 50–54 mm holder; not a portafilter","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate 58 mm holder. Different listing from the 50–54 mm holder; not a portafilter.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013201?sku=SP0013201",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Portafilter Holder 58mm listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013201 BCG820 58 mm portafilter holder UK"
+    },
+    {
+     "name": "Sage SP0013202 BCG820 50–54 mm portafilter holder",
+     "bestFor": "Separate 50–54 mm holder",
+     "pros": ["Manufacturer-labelled 50–54 mm holder for the grinder","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Different listing from the 58 mm holder; not a portafilter","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate 50–54 mm holder. Different listing from the 58 mm holder; not a portafilter.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013202?sku=SP0013202",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Portafilter Holder 50-54mm listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013202 BCG820 50–54 mm portafilter holder UK"
+    },
+    {
+     "name": "Sage SP0013203 BCG820 grinder catch tray",
+     "bestFor": "Separate exterior grinder tray",
+     "pros": ["Manufacturer-labelled grinder catch tray","Sage lists BCG820 and BEP920 as named hosts"],
+     "cons": ["Not the grounds container or espresso machine drip tray","No universal model or portafilter compatibility assumed"],
+     "verdict": "Separate exterior grinder tray. Not the grounds container or espresso machine drip tray.",
+     "source": "https://www.sageappliances.com/en-gb/product/sp0013203?sku=SP0013203",
+     "sourceNote": "Exact manufacturer or regional product evidence. Sage UK exact Grinder Catch Tray listing, GBP Add to cart, exact Works With BCG820 and BEP920. Manufacturer UK user-guide component diagram: https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Sage SP0013203 BCG820 grinder catch tray UK"
     }
    ],
    "faqs": [
@@ -19212,6 +19379,24 @@
      "reference": {
       "label": "Melitta exact UK Calibra documentation",
       "url": "https://www.melitta.co.uk/small-electric-appliances/coffee-grinders/calibra"
+     }
+    },
+    {
+     "heading": "Identify the separate Sage grinder container parts",
+     "body": "Sage lists three different grounds-container items for the BCG820 Smart Grinder Pro: SP0013200 container, SP0013199 lid and SP0013198 cap seal. The upper bean hopper SP0013196 is a different purchase. The maker also names the BEP920 Dynamic Duo package for these parts. The UK component diagram shows the bean hopper and grounds container separately.",
+     "points": ["Compare the exact part code with the full grinder model.","Check the contents of each order; the container, lid and seal are listed separately.","Do not infer that a part is supplied as a complete assembly or that it matches other Sage grinders."],
+     "reference": {
+      "label": "Sage UK Smart Grinder Pro component diagram",
+      "url": "https://assets.sageappliances.com/BCG820/Documents/SCG820_UK_UG2_A25_LR.pdf#page=5"
+     }
+    },
+    {
+     "heading": "Distinguish the two holder sizes and the exterior tray",
+     "body": "The BCG820 listing names SP0013202 as a 50–54 mm portafilter holder and SP0013201 as a 58 mm holder. SP0013203 is an exterior grinder catch tray, not a holder or grounds container. The two holders are accessories for the named grinder and are not portafilters.",
+     "points": ["Compare the maker-labelled holder size rather than assuming broad fit from the brand.","The listed hosts are BCG820 and BEP920; other coffee-machine and stand-alone grinder model ranges are not inferred."],
+     "reference": {
+      "label": "Sage UK exact 58 mm holder listing",
+      "url": "https://www.sageappliances.com/en-gb/product/sp0013201?sku=SP0013201"
      }
     }
    ]
@@ -64557,12 +64742,12 @@
    "title": "Action Cameras US: Compact 4K, 5.3K and 8K Modes",
    "category": "Travel Gear",
    "publishedAt": "2026-12-31",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare US action camera bodies, card or internal storage, capture aspect ratios and documented HERO13 spare-battery compatibility.",
+   "summary": "Compare 15 US action-camera, factory-bundle and accessory records by body and package format, storage labels, included batteries, molded case and exact lens guard.",
    "seoTitle": "Action Cameras US: Compact 4K, 5.3K and 8K Modes",
-   "seoDescription": "Compare US GoPro, DJI and Insta360 action cameras: 4K modes and aspect ratios, removable vs internal storage, battery compatibility and body/pod water limits.",
+   "seoDescription": "Compare US GoPro, DJI and Insta360 action camera bodies and factory kits, battery packages, storage case and exact replacement lens guard.",
    "introduction": "For ordinary US travel video, compare the GoPro HERO and HERO Black formats, Insta360 Ace and GO models and DJI Osmo Action bodies. The compact and larger bodies have distinct storage, battery and recording modes. Choose the actual supported mode, mount and accessory; no camera performance test or live stock is claimed.",
    "buyingChecklist": ["Check the supported resolution, aspect ratio, frame rate and stabilization combination rather than one headline number.","Confirm storage card requirements, battery and charger package, app and subscription terms.","Compare exact bare and cased water ratings, seals and manufacturer restrictions.","Mount equipment only where safe and permitted; do not operate a camera while controlling a vehicle or compromise safety equipment.","Check regional warranty and current safety notices; use manufacturer-compatible batteries and accessories."],
    "showDecisionSections": true,
@@ -64601,6 +64786,24 @@
      "reference": {
       "label": "US AEDBD-201 authorized dealer",
       "url": "https://www.bhphotovideo.com/c/product/1846701-REG/gopro_aedbd_201_dual_battery_charger_with.html"
+     }
+    },
+    {
+     "heading": "Compare complete factory bundles, not just camera bodies",
+     "body": "The Action 6 Adventure Combo CP.OS.00000506.02 has the same Action 6 camera as the Standard Combo but includes three named batteries, a battery case and an extension rod. HERO13 Black Creator Edition CHDFB-131-TH adds the named Volta grip, Media Mod and Light Mod to the HERO13 Black body. Neither is another camera generation.",
+     "points": ["List the physical components already owned before comparing the box.","Compare a complete factory package with standalone parts rather than assuming retailer extras are included.","No battery runtime or recording performance outcome is promised."],
+     "reference": {
+      "label": "DJI Adventure Combo manufacturer package",
+      "url": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381"
+     }
+    },
+    {
+     "heading": "Separate storage cases from replaceable camera parts",
+     "body": "The Casey ABSSC-002 is a molded storage case with a removable pouch. The GO Ultra Lens Guard two-pack is a pair of manufacturer-listed parts for a specific camera, not a carrying case or new camera.",
+     "points": ["Casey maker outer listing: 22.5 × 16 × 9.5 cm; actual interior clearance needs checking.","GO Ultra two guard package is not intended as a generic GO 3S accessory.","Confirm exact US model and local offer before ordering."],
+     "reference": {
+      "label": "GoPro Casey manufacturer case",
+      "url": "https://gopro.com/en/us/shop/lifestyle-gear/casey-semi-hard-camera-case/ABSSC-002.html"
      }
     }
    ],
@@ -64725,6 +64928,50 @@
      "sourceNote": "Documented comparison basis: 1/1.1-inch CMOS, f/2–f/4; listed 4K120 at 4:3/16:9. US maker regional store https://us.store.dji.com/products/osmo-action-6 ; exact US retailer https://www.bhphotovideo.com/c/product/1928318-REG/dji_cp_os_00000505_02_osmo_action_6_standard.html",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "us_identifier": "DJI Osmo Action 6 Standard Combo CP.OS.00000505.02 US"
+    },
+    {
+     "name": "DJI Osmo Action 6 Adventure Combo CP.OS.00000506.02",
+     "bestFor": "Complete Action 6 camera package with three batteries and battery case",
+     "pros": ["Same Action 6 camera model, not a new sensor generation","Three Extreme Battery Plus 1950 mAh batteries in listed package","Multifunctional Battery Case 3 and 1.5 m extension rod"],
+     "cons": ["Not the Standard Combo box","Compare included parts with accessories already owned"],
+     "verdict": "Complete Action 6 camera package with three batteries and battery case. Not the Standard Combo box.",
+     "source": "https://www.bhphotovideo.com/c/product/1928319-REG/dji_cp_os_00000506_02_osmo_action_6_adventure.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. Official box comparison; exact US regional SKU CP.OS.00000506.02 current in-stock seller https://www.bhphotovideo.com/c/product/1928319-REG/dji_cp_os_00000506_02_osmo_action_6_adventure.html. The kit is the same camera body with a separately named package; no operating or performance claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "DJI Osmo Action 6 Adventure Combo CP.OS.00000506.02 US"
+    },
+    {
+     "name": "GoPro HERO13 Black Creator Edition CHDFB-131-TH",
+     "bestFor": "Factory creator package with camera, grip, light and media module",
+     "pros": ["HERO13 Black body plus Volta battery grip","Media Mod and Light Mod listed in box","Separate carrying case in package"],
+     "cons": ["Not a separate camera generation","Do not count retailer-added memory card or promotional extras as factory contents"],
+     "verdict": "Factory creator package with camera, grip, light and media module. Not a separate camera generation.",
+     "source": "https://gopro.com/en/us/shop/cameras/learn/hero13-creator-edition/CHDFB-131-master.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact CHDFB-131-TH https://www.bhphotovideo.com/c/product/1846708-REG/gopro_chdfb_131_th_hero_13_black_creator.html?msockid=0a1363fcb3e46241276c752cb2a663cd current stock; official creator package also https://gopro.com/en/lr/shop/cameras/learn/hero13-creator-edition/CHDFB-131-master.html .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GoPro HERO13 Black Creator Edition CHDFB-131-TH US"
+    },
+    {
+     "name": "GoPro Casey ABSSC-002 semi-hard camera carry case",
+     "bestFor": "Compression-molded storage case with separate pouch",
+     "pros": ["Maker lists 22.5 × 16 × 9.5 cm case dimensions","Customizable storage dividers","One molded case and removable pouch"],
+     "cons": ["Case only; camera and pictured accessories not included","Case dimensions do not guarantee internal room or impact protection"],
+     "verdict": "Compression-molded storage case with separate pouch. Case only; camera and pictured accessories not included.",
+     "source": "https://gopro.com/en/us/shop/lifestyle-gear/casey-semi-hard-camera-case/ABSSC-002.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact ABSSC-002 active in-stock B&H https://www.bhphotovideo.com/c/product/1585606-REG/gopro_abssc_002_casey.html/overview . Maker family lists HERO13 Black among named models; confirm dimensions independently.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GoPro Casey ABSSC-002 semi-hard camera carry case US"
+    },
+    {
+     "name": "Insta360 GO Ultra Lens Guard two-pack CINSBBEL",
+     "bestFor": "Maker-named removable lens guard pair for GO Ultra",
+     "pros": ["Two lens guards in the maker package","Curved reinforced-glass construction","Official accessory scope lists GO Ultra"],
+     "cons": ["Not a complete camera or GO 3S lens guard","No scratch, drop, image or water performance guarantee"],
+     "verdict": "Maker-named removable lens guard pair for GO Ultra. Not a complete camera or GO 3S lens guard.",
+     "source": "https://store.insta360.com/product/go-ultra-lens-guard?from=products_recommended",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact current US direct maker cart and local seller https://www.bhphotovideo.com/c/product/1917966-REG/insta360_cinsbbel_lens_guard_for_go.html/overview. US B&H MFR CINSBBEL; UK Cameraworld uses C-108234 retail SKU, exact name and two-pack cross-check from UK maker store.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Insta360 GO Ultra Lens Guard two-pack CINSBBEL US"
     }
    ],
    "faqs": [
@@ -64747,12 +64994,12 @@
    "title": "Action Cameras UK: Video Modes, Water Ratings and Storage",
    "category": "Travel Gear",
    "publishedAt": "2026-12-31",
-   "updatedAt": "2027-01-01",
+   "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare UK action camera bundles by removable camera/pod format, conditional water ratings, memory cards and exact battery generation.",
+   "summary": "Compare 15 UK action-camera, factory-bundle and accessory records by removable camera/pod format, package contents, battery case, separate storage case, utility frame and lens guard.",
    "seoTitle": "Action Cameras UK: Video Modes, Water Ratings and Storage",
-   "seoDescription": "Compare UK GoPro, DJI and Insta360 action cameras: 4K modes and aspect ratios, removable vs internal storage, battery compatibility and body/pod water limits.",
+   "seoDescription": "Compare UK GoPro, DJI and Insta360 camera bodies, regional bundles, battery case, storage case, utility frame and model-specific lens guard.",
    "introduction": "For ordinary UK action footage, compare GoPro and Insta360 camera formats alongside DJI Osmo Action 4, 5 Pro and 6. Regional included accessories, mounting and app support affect the practical choice. The maximum specification is not an everyday performance or safety promise.",
    "buyingChecklist": ["Check the supported resolution, aspect ratio, frame rate and stabilization combination rather than one headline number.","Confirm storage card requirements, battery and charger package, app and subscription terms.","Compare exact bare and cased water ratings, seals and manufacturer restrictions.","Mount equipment only where safe and permitted; do not operate a camera while controlling a vehicle or compromise safety equipment.","Check regional warranty and current safety notices; use manufacturer-compatible batteries and accessories."],
    "showDecisionSections": true,
@@ -64791,6 +65038,24 @@
      "reference": {
       "label": "GoPro HERO13 UK charger kit",
       "url": "https://gopro.com/en/gb/shop/mounts-accessories/hero13-black-dual-battery-charger-enduro-batteries/AEDBD-201-master.html"
+     }
+    },
+    {
+     "heading": "UK Standard Combo versus Adventure Combo contents",
+     "body": "The UK Action 6 Adventure Combo CP.OS.00000506.03 includes the same camera model as the Standard Combo and additional physical accessories, notably two extra Extreme Battery Plus batteries, a Battery Case 3 and an extension rod.",
+     "points": ["Compare the existing kit contents, not just the camera name.","Check UK regional exact packaging rather than assuming US suffixes.","No runtime, temperature or recording outcome is inferred."],
+     "reference": {
+      "label": "DJI UK Adventure Combo package",
+      "url": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381"
+     }
+    },
+    {
+     "heading": "A travel case, a removable frame or a lens guard pair?",
+     "body": "UK Casey LITE ABCCS-002 is a separate storage case. The Osmo Action 6 Utility Frame is one listed model-specific accessory frame. Insta360 GO Ultra Lens Guard is a pair of replaceable glass parts explicitly named for GO Ultra. These are three different purchases.",
+     "points": ["Casey LITE listed case dimensions: 20 × 12.5 × 6 cm; no internal fit guarantee.","Utility Frame listed dimensions: 85.2 × 33 × 56.3 mm; not the complete accessory bundle.","GO Ultra guard is a two-piece set rather than an action camera or GO 3S part."],
+     "reference": {
+      "label": "GoPro UK Casey LITE manufacturer case",
+      "url": "https://gopro.com/en/gb/shop/lifestyle-gear/casey-lite-lightweight-camera-case/ABCCS-002.html"
      }
     }
    ],
@@ -64915,6 +65180,50 @@
      "sourceNote": "Documented comparison basis: Dual charger, two HERO13 Enduro batteries, USB-C and per-slot status LEDs. US regional distribution https://www.bhphotovideo.com/c/product/1846701-REG/gopro_aedbd_201_dual_battery_charger_with.html ; UK AEDBD-201-EU https://www.wexphotovideo.com/gopro-dual-battery-charger-hero13-black-3188564/",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "uk_identifier": "GoPro HERO13 Dual Battery Charger + 2 Enduro AEDBD-201 UK"
+    },
+    {
+     "name": "DJI Osmo Action 6 Adventure Combo CP.OS.00000506.03",
+     "bestFor": "Complete Action 6 camera package with three batteries and battery case",
+     "pros": ["Same Action 6 camera model, not a new sensor generation","Three Extreme Battery Plus 1950 mAh batteries in listed package","Multifunctional Battery Case 3 and 1.5 m extension rod"],
+     "cons": ["Not the Standard Combo box","Compare included parts with accessories already owned"],
+     "verdict": "Complete Action 6 camera package with three batteries and battery case. Not the Standard Combo box.",
+     "source": "https://store.dji.com/uk/product/osmo-action-6-adventure-combo?set_region=GB&vid=207381",
+     "sourceNote": "Exact manufacturer or regional product evidence. Official box comparison; exact UK regional SKU CP.OS.00000506.03 current in-stock seller https://www.scan.co.uk/products/dji-osmo-action-6-adventure-combo-4k120-155-fov-f2-f4-38mp-20m-waterproof-dual-oled-4-hour-battery-l. The kit is the same camera body with a separately named package; no operating or performance claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "DJI Osmo Action 6 Adventure Combo CP.OS.00000506.03 UK"
+    },
+    {
+     "name": "GoPro Casey LITE ABCCS-002 camera carry case",
+     "bestFor": "Smaller listed storage-case footprint with removable divider",
+     "pros": ["Maker lists 20 × 12.5 × 6 cm case dimensions","Customizable internal storage and carry handle","Distinct Casey LITE model rather than larger standard Casey"],
+     "cons": ["Case only; camera and pictured accessories not included","Listed dimensions do not establish usable interior clearance or protection"],
+     "verdict": "Smaller listed storage-case footprint with removable divider. Case only; camera and pictured accessories not included.",
+     "source": "https://gopro.com/en/gb/shop/lifestyle-gear/casey-lite-lightweight-camera-case/ABCCS-002.html",
+     "sourceNote": "Exact manufacturer or regional product evidence. UK exact ABCCS-002 Sportsbikeshop https://www.sportsbikeshop.co.uk/motorcycle_parts/content_prod/905639 and https://moto101.co.uk/products/gopro-casey-lite both active; Wex awaiting stock not counted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "GoPro Casey LITE ABCCS-002 camera carry case UK"
+    },
+    {
+     "name": "Insta360 GO Ultra Lens Guard two-pack",
+     "bestFor": "Maker-named removable lens guard pair for GO Ultra",
+     "pros": ["Two lens guards in the maker package","Curved reinforced-glass construction","Official accessory scope lists GO Ultra"],
+     "cons": ["Not a complete camera or GO 3S lens guard","No scratch, drop, image or water performance guarantee"],
+     "verdict": "Maker-named removable lens guard pair for GO Ultra. Not a complete camera or GO 3S lens guard.",
+     "source": "https://store.insta360.com/gb/product/go-ultra-lens-guard",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact current UK direct maker cart and local seller https://www.cameraworld.co.uk/insta360-go-ultra-lens-guard.html. US B&H MFR CINSBBEL; UK Cameraworld uses C-108234 retail SKU, exact name and two-pack cross-check from UK maker store.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Insta360 GO Ultra Lens Guard two-pack UK"
+    },
+    {
+     "name": "DJI Osmo Action 6 Utility Frame",
+     "bestFor": "Separate one-piece manufacturer frame rather than an entire camera or accessory bundle",
+     "pros": ["Maker names Osmo Action 6 host","One utility frame; maker dimensions 85.2 × 33 × 56.3 mm","Separate frame accessory, not a camera body or storage case"],
+     "cons": ["Not the multi-piece protective accessory kit","Confirm the named model; no actual fit or protection promise"],
+     "verdict": "Separate one-piece manufacturer frame rather than an entire camera or accessory bundle. Not the multi-piece protective accessory kit.",
+     "source": "https://store.dji.com/uk/product/osmo-action-6-utility-frame?set_region=GB&vid=212361",
+     "sourceNote": "Exact manufacturer or regional product evidence. UK DJI retail exact frame https://dji-retail.co.uk/products/osmo-action-6-utility-frame active pickup/cart; manufacturer exact NLL listing https://store.dji.com/nl/product/osmo-action-6-utility-frame?set_region=NL confirms size and 1-piece package.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "DJI Osmo Action 6 Utility Frame UK"
     }
    ],
    "faqs": [
@@ -84400,9 +84709,9 @@
    "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare 21 US chest and upright freezers by manufacturer-listed capacity, cabinet width, defrost type, selectable modes and storage layout.",
+   "summary": "Compare 21 US chest and upright freezers by manufacturer-listed format, capacity and storage layout, plus six exact GE replacement shelf, bin and basket options.",
    "seoTitle": "Standalone Freezers US: Chest vs Upright, Compact and Garage",
-   "seoDescription": "Compare 21 US freezers from GE, Whirlpool, Danby, Frigidaire, Midea and Whynter by chest/upright format, capacity and exact model buying checks.",
+   "seoDescription": "Compare 21 US chest and upright freezers and six GE owner storage parts by exact model, shelf depth, bin location and basket format.",
    "introduction": "A standalone freezer is for extra frozen-food capacity, rather than a combined kitchen refrigerator and freezer. The buying choice depends on the shape of the space, access to the foods, defrost method and whether the proposed room meets the exact appliance’s permitted operating conditions. Compare these US-market manufacturer-documented models; no independent energy, temperature recovery, noise or power outage performance testing has been carried out.",
    "buyingChecklist": ["Measure the cabinet and operating clearance including the lid height or door swing, ventilation and delivery route.","Choose chest baskets or upright shelves around the packaging you need to access.","Check the exact manual’s ambient operating range and installation requirements, especially for garages and unconditioned rooms.","Compare each exact EnergyGuide label and defrost method instead of assuming the same cost for every freezer.","Use an appliance thermometer to check temperatures; follow USDA advice for outages and CPSC recalls by model/serial. Keep children away from appliances and follow safe disposal guidance."],
    "showDecisionSections": true,
@@ -84477,6 +84786,24 @@
      "reference": {
       "label": "Whynter UDF-139SS official model data",
       "url": "https://whynter.com/product/udf-139ss/"
+     }
+    },
+    {
+     "heading": "Distinguish shelf depths and bin positions within one upright freezer",
+     "body": "The GE FUF17DLRDWW parts diagram names WR71X27252 full glass shelf, WR71X27251 half glass shelf, WR71X27246 upper bin and WR71X27247 lower bin as separate purchase choices. The owner manual identifies full-depth and partial-depth shelf formats and removable drawers/baskets.",
+     "points": ["Choose the corresponding existing shelf depth or bin position from the full model-specific parts diagram.","Drawer-cover assemblies with rail brackets are different parts and not included in this comparison.","No dimensions or load rating are established by the part numbers alone."],
+     "reference": {
+      "label": "GE FUF17DLRDWW exact cabinet shelf diagram",
+      "url": "https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17DLRDWW/3/0/0/0/CABINET_%26_SHELVES"
+     }
+    },
+    {
+     "heading": "Do not interchange upright and chest freezer baskets",
+     "body": "GE FUF17SMRAWW lists wire basket WR71X30186; the distinct chest freezer FCM7STBWW lists WR71X41827. These are owner storage parts for different exact appliance revisions, not interchangeable baskets.",
+     "points": ["Confirm the complete appliance label rather than selecting by cabinet size or brand.","A manufacturer-coded basket is not evidence of a particular physical fit, load capacity or cooling result for another model.","Use model-specific manufacturer documentation for any part-selection questions."],
+     "reference": {
+      "label": "GE FCM7STBWW exact freezer basket diagram",
+      "url": "https://www.geapplianceparts.com/store/parts/ModelSectionParts/FCM7STBWW/1/0/0/0/FREEZER_PARTS"
      }
     }
    ],
@@ -84711,6 +85038,72 @@
      "sourceNote": "Exact manufacturer or regional product evidence. Current independent US retail model evidence https://www.homedepot.com/p/305780353. Maker exact UDF-139SS UPC852749006665; a suffix variation UPC850014459475 omitted. Current Home Depot exact checkout listing and category cart.",
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "us_identifier": "Whynter UDF-139SS 13.8 cu ft convertible upright freezer US"
+    },
+    {
+     "name": "GE WR71X27252 full glass shelf assembly for FUF17DLRDWW",
+     "bestFor": "Full-depth listed glass shelf format for this exact upright revision",
+     "pros": ["Exact GE US genuine part number WR71X27252","Named host revision FUF17DLRDWW","Maker diagram names full glass shelf as distinct item 303"],
+     "cons": ["Not the half-depth shelf or drawer-cover assemblies","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Full-depth listed glass shelf format for this exact upright revision. Not the half-depth shelf or drawer-cover assemblies.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X27252",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 303: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17DLRDWW/3/0/0/0/CABINET_%26_SHELVES; owner documentation identifies removable shelves/bins/baskets as applicable: https://images.salsify.com/image/upload/s--IW0JdO1p--/dabb50f3437587ea65b07876cf2ec0977cfc4c56.pdf. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X27252 full glass shelf assembly for FUF17DLRDWW US"
+    },
+    {
+     "name": "GE WR71X27251 half glass shelf assembly for FUF17DLRDWW",
+     "bestFor": "Partial-depth listed glass shelf format for this exact upright revision",
+     "pros": ["Exact GE US genuine part number WR71X27251","Named host revision FUF17DLRDWW","Maker diagram names half glass shelf as distinct item 304"],
+     "cons": ["Not the full-depth shelf or drawer-cover assemblies","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Partial-depth listed glass shelf format for this exact upright revision. Not the full-depth shelf or drawer-cover assemblies.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X27251",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 304: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17DLRDWW/3/0/0/0/CABINET_%26_SHELVES; owner documentation identifies removable shelves/bins/baskets as applicable: https://images.salsify.com/image/upload/s--IW0JdO1p--/dabb50f3437587ea65b07876cf2ec0977cfc4c56.pdf. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X27251 half glass shelf assembly for FUF17DLRDWW US"
+    },
+    {
+     "name": "GE WR71X27246 upper freezer bin for FUF17DLRDWW",
+     "bestFor": "Upper removable bin rather than lower bin or shelf",
+     "pros": ["Exact GE US genuine part number WR71X27246","Named host revision FUF17DLRDWW","Maker diagram names upper bin separately as item 302"],
+     "cons": ["Not the lower bin WR71X27247 or drawer cover","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Upper removable bin rather than lower bin or shelf. Not the lower bin WR71X27247 or drawer cover.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X27246",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 302: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17DLRDWW/3/0/0/0/CABINET_%26_SHELVES; owner documentation identifies removable shelves/bins/baskets as applicable: https://images.salsify.com/image/upload/s--IW0JdO1p--/dabb50f3437587ea65b07876cf2ec0977cfc4c56.pdf. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X27246 upper freezer bin for FUF17DLRDWW US"
+    },
+    {
+     "name": "GE WR71X27247 lower freezer bin for FUF17DLRDWW",
+     "bestFor": "Lower removable bin rather than upper bin or shelf",
+     "pros": ["Exact GE US genuine part number WR71X27247","Named host revision FUF17DLRDWW","Maker diagram names lower bin separately as item 306"],
+     "cons": ["Not the upper bin WR71X27246 or drawer cover","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Lower removable bin rather than upper bin or shelf. Not the upper bin WR71X27246 or drawer cover.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X27247",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 306: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17DLRDWW/3/0/0/0/CABINET_%26_SHELVES; owner documentation identifies removable shelves/bins/baskets as applicable: https://images.salsify.com/image/upload/s--IW0JdO1p--/dabb50f3437587ea65b07876cf2ec0977cfc4c56.pdf. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X27247 lower freezer bin for FUF17DLRDWW US"
+    },
+    {
+     "name": "GE WR71X30186 wire freezer basket for FUF17SMRAWW",
+     "bestFor": "Separate wire basket for the exact alternative upright layout",
+     "pros": ["Exact GE US genuine part number WR71X30186","Named host revision FUF17SMRAWW","Maker diagram names wire basket item 304 independently of wire shelves"],
+     "cons": ["Not the glass-shelf revision bins or chest basket","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Separate wire basket for the exact alternative upright layout. Not the glass-shelf revision bins or chest basket.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X30186",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 304: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FUF17SMRAWW/3/0/0/0/CABINET_%26_SHELVES; owner documentation identifies removable shelves/bins/baskets as applicable: https://images.salsify.com/image/upload/s--IW0JdO1p--/dabb50f3437587ea65b07876cf2ec0977cfc4c56.pdf. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X30186 wire freezer basket for FUF17SMRAWW US"
+    },
+    {
+     "name": "GE WR71X41827 chest freezer basket for FCM7STBWW",
+     "bestFor": "Separate chest freezer basket for exact model revision",
+     "pros": ["Exact GE US genuine part number WR71X41827","Named host revision FCM7STBWW","Maker diagram labels freezer basket item 7 separately from other hardware"],
+     "cons": ["Not the upright wire basket WR71X30186; material not verified","Match full model and serial/revision using the maker lookup, not assumed fit"],
+     "verdict": "Separate chest freezer basket for exact model revision. Not the upright wire basket WR71X30186; material not verified.",
+     "source": "https://www.geapplianceparts.com/store/parts/spec/WR71X41827",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact GE Appliances US direct current Add to Cart and model-specific parts diagram 7: https://www.geapplianceparts.com/store/parts/ModelSectionParts/FCM7STBWW/1/0/0/0/FREEZER_PARTS; owner documentation identifies removable shelves/bins/baskets as applicable: https://www.geappliances.com/appliance/GE-7-0-Cu-Ft-Manual-Defrost-Chest-Freezer-FCM7STWW. No physical measurements, package extras or load claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "GE WR71X41827 chest freezer basket for FCM7STBWW US"
     }
    ],
    "faqs": [
@@ -132916,9 +133309,9 @@
    "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare fifteen portable camping tables by surface material, shape, height settings, folded storage dimensions and care.",
+   "summary": "Compare 24 documented US/UK portable folding camping tables by tabletop shape, open dimensions, folded storage sizes and factory package contents.",
    "seoTitle": "Folding Camping Tables US & UK: Height, Top and Pack Size",
-   "seoDescription": "Compare 15 US and UK folding camping tables: mesh, aluminium, laminate, bamboo and rigid inserts, height settings and pack size.",
+   "seoDescription": "Compare portable folding camping tables in the US and UK by tabletop shape, manufacturer-listed size, packed dimensions and carrying case.",
    "introduction": "Portable campsite tables are designed for ordinary meals, games and setting down belongings, rather than serving as seats, steps or workbenches. Match the height to actual seating, measure open and packed space, and check the maker’s care and setup requirements. These are published specifications, not independent load, stability or weather testing. Set up only on a suitable flat firm surface as instructed, keep clear of hinges, follow the exact model load limit, and do not sit or stand on a table. A general camping table is not assumed suitable for a lit stove, hot grill or other hot equipment.",
    "buyingChecklist": ["Compare open tabletop area and height with actual seating and knee clearance.","Measure the complete folded dimensions rather than relying on the word compact.","Choose mesh with cup holders, folding hard panels, roll-up slats or a single-piece flat fold.","Consider rain exposure and the exact material-specific care instructions.","Follow the exact maker load and intended-use instructions; do not assume suitability for a stove or use as a seat."],
    "showDecisionSections": true,
@@ -132993,6 +133386,24 @@
      "reference": {
       "label": "Robens exact aluminium table specifications",
       "url": "https://www.robens.de/en-gb/shop/furniture/outdoor-furniture/tables/adventure-aluminium-table-s"
+     }
+    },
+    {
+     "heading": "Compare round, square and rectangular maker-listed dimensions",
+     "body": "Helinox Side Table M lists a round 35 cm surface, Café Table lists a square 60 cm surface and 68 cm height, and the US Table One Hard Top L has a rectangular 29.5 × 22.5 in surface. Robens Adventure Aluminium Table L lists 58 × 77 cm width and length.",
+     "points": ["Open table dimensions and packed dimensions are separate quantities.","Do not infer seating space or storage fit from the name or nominal dimensions.","The Café Table packed-size feature text and specification differ on the UK page, so no numeric packed value is compared."],
+     "reference": {
+      "label": "Helinox exact Café Table dimensions",
+      "url": "https://helinox.co.uk/products/cafe-table?variant=39759941402702"
+     }
+    },
+    {
+     "heading": "Folding panels and separate tabletop pieces",
+     "body": "Snow Peak LV-010TR and LV-015TR are the medium and large folding-panel tables with carrying cases. Ozen SLV-171 is a much smaller two-piece tabletop package. UK LV-034TR Bamboo My Table distinguishes its top plate from overall size; LV-100TR is a different low rectangular table.",
+     "points": ["Review actual package parts and exact model code.","Compare regional manufacturer size labels without promising storage fit.","A carry bag does not establish suitability for any particular luggage or vehicle."],
+     "reference": {
+      "label": "Snow Peak exact medium table",
+      "url": "https://www.snowpeak.com/collections/furniture/products/single-action-table-medium-lv-010tr"
      }
     }
    ],
@@ -133176,6 +133587,114 @@
      "availabilityNote": "Regional tagged Amazon exact-model search only; no confirmed direct listing, seller, price or stock. Verify exact version, current retailer and instructions.",
      "marketOnly": "uk",
      "uk_identifier": "Outwell Custer Round 531168 bamboo camping table UK"
+    },
+    {
+     "name": "Helinox Table One Hard Top L 11022 black camping table",
+     "bestFor": "Rectangular 29.5 × 22.5 in listed tabletop and zip case",
+     "pros": ["29.5 × 22.5 in tabletop; 19.5 in height","24 × 6.5 × 5 in packed size","Full zip carry case"],
+     "cons": ["L differs from original Table One Hard Top","No UK variant offer established"],
+     "verdict": "Rectangular 29.5 × 22.5 in listed tabletop and zip case. L differs from original Table One Hard Top.",
+     "source": "https://helinox.com/products/table-one-hard-top-large?variant=46151134445742",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact SKU11022 available:true in public manufacturer .js and current Add; UK same SKU not found so excluded.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Helinox Table One Hard Top L 11022 black camping table US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Helinox Café Table 11078 black folding table",
+     "bestFor": "Square 60 × 60 cm top and 68 cm maker-listed height",
+     "pros": ["60 × 60 cm surface, 68 cm assembled height","High-pressure laminate top","Flat zip carrying case"],
+     "cons": ["UK feature text and specification differ on numeric packed size; omitted","No seating, fit or capacity inference"],
+     "verdict": "Square 60 × 60 cm top and 68 cm maker-listed height. UK feature text and specification differ on numeric packed size; omitted.",
+     "source": "https://helinox.com/products/cafe-table?variant=43399249395886",
+     "sourceNote": "Exact manufacturer or regional product evidence. Both exact black SKU11078 available:true direct .js; UK https://helinox.co.uk/products/cafe-table?variant=39759941402702 .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Helinox Café Table 11078 black folding table US",
+     "uk_identifier": "Helinox Café Table 11078 black folding table UK"
+    },
+    {
+     "name": "Helinox Side Table M 11072 black round table",
+     "bestFor": "Round 35 cm maker-labelled surface and 45 cm height",
+     "pros": ["35 cm round surface, 45 cm height","57 × 36 × 5 cm packed L×W×H","Mesh carrying bag"],
+     "cons": ["Not the smaller Side Table","No US current exact offer established"],
+     "verdict": "Round 35 cm maker-labelled surface and 45 cm height. Not the smaller Side Table.",
+     "source": "https://helinox.co.uk/products/side-table-m?variant=40115581648974",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK black SKU11072 public .js available:true and UK Buy Now; no US product endpoint.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Helinox Side Table M 11072 black round table UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Robens Adventure Aluminium Table L 550021",
+     "bestFor": "Rectangular 58 × 77 cm table with 54 cm labelled height",
+     "pros": ["58 × 77 × 54 cm (W×L×H)","78 × 16 × 5.5 cm maker pack size","Aluminium top and frame; carry bag"],
+     "cons": ["Different from existing S 550022","Retailer alloy grade differs; grade omitted"],
+     "verdict": "Rectangular 58 × 77 cm table with 54 cm labelled height. Different from existing S 550022.",
+     "source": "https://www.robens.de/en-gb/shop/furniture/outdoor-furniture/adventure-aluminium-table-l",
+     "sourceNote": "Exact manufacturer or regional product evidence. Maker exact 550021, EAN5709388128690 currently preorder listing; UK local Ocean Trail exact 550021 specs and actual product .js available:true https://oceantrail.co.uk/products/robens-adventure-aluminium-table-l (seller internal SKU139771); Crawley pickup available.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Robens Adventure Aluminium Table L 550021 UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Snow Peak Renewed Single Action Table Medium LV-010TR",
+     "bestFor": "Medium rectangular bamboo table, carry case and folding-panel body",
+     "pros": ["US maker listed 36 × 28 × 26 in (L×W×H)","US maker stowed 36 × 14.5 × 3.5 in","UK maker open 720 × 900 × 660 mm, table and case"],
+     "cons": ["Not the existing Low M LV-071TR","Regional dimension figures are nominal rounded labels, not fit assurance"],
+     "verdict": "Medium rectangular bamboo table, carry case and folding-panel body. Not the existing Low M LV-071TR.",
+     "source": "https://www.snowpeak.com/collections/furniture/products/single-action-table-medium-lv-010tr",
+     "sourceNote": "Exact manufacturer or regional product evidence. US direct today Add at exact SKU and Brooklyn pickup available. UK exact SKU public .js available:true https://www.snowpeak.co.uk/products/lv-010tr . Case textile wording varies; only case included stated.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Snow Peak Renewed Single Action Table Medium LV-010TR US",
+     "uk_identifier": "Snow Peak Renewed Single Action Table Medium LV-010TR UK"
+    },
+    {
+     "name": "Snow Peak Renewed Single Action Table Large LV-015TR",
+     "bestFor": "Large rectangular bamboo top, carry case and longer nominal folded panel",
+     "pros": ["US maker 48 × 28 × 26 in open (L×W×H)","US maker stowed 48 × 14.5 × 3.5 in","UK maker open 720 × 1215 × 660 mm, carry case"],
+     "cons": ["Not LV-010TR Medium or Large Light","Regional dimension figures are nominal rounded labels, not fit assurance"],
+     "verdict": "Large rectangular bamboo top, carry case and longer nominal folded panel. Not LV-010TR Medium or Large Light.",
+     "source": "https://www.snowpeak.com/products/single-action-table-large-1",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact active Add and Brooklyn pickup available. UK exact SKU .js available:true https://www.snowpeak.co.uk/products/lv-015tr .",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Snow Peak Renewed Single Action Table Large LV-015TR US",
+     "uk_identifier": "Snow Peak Renewed Single Action Table Large LV-015TR UK"
+    },
+    {
+     "name": "Snow Peak Ozen Solo Table SLV-171",
+     "bestFor": "Small two-piece tabletop package with 11.7 × 8.3 in nominal surface",
+     "pros": ["Maker size L11.7 × W8.3 × D3.3 in","Stowed L11.7 × W4.2 × D1 in","Two tabletop pieces, two legs and storage case"],
+     "cons": ["Not a large dining table","No cooking, windscreen, fit or safety claim"],
+     "verdict": "Small two-piece tabletop package with 11.7 × 8.3 in nominal surface. Not a large dining table.",
+     "source": "https://www.snowpeak.com/collections/snow-peak/products/ozen-solo-table",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact SKU current Add and Brooklyn pickup available. UK exact current product endpoint not established; UK omitted.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Snow Peak Ozen Solo Table SLV-171 US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Snow Peak Bamboo My Table LV-034TR",
+     "bestFor": "Small bamboo tabletop with stated overall and top plate dimensions",
+     "pros": ["Overall 450 × 335 × 385 mm","Top plate 450 × 300 × 12 mm","Laminated bamboo and aluminium stand"],
+     "cons": ["Top plate dimensions differ from external dimensions","Not the stainless steel My Table"],
+     "verdict": "Small bamboo tabletop with stated overall and top plate dimensions. Top plate dimensions differ from external dimensions.",
+     "source": "https://www.snowpeak.co.uk/products/lv-034tr",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer SKU public product .js LV-034TR available:true and Add; no US seller presumed.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Snow Peak Bamboo My Table LV-034TR UK",
+     "marketOnly": "uk"
+    },
+    {
+     "name": "Snow Peak Renewed Single Action Low Table LV-100TR",
+     "bestFor": "Low rectangular 846 × 496 × 400 mm body and carrying case",
+     "pros": ["846 × 496 × 400 mm maker size","Laminated bamboo top and aluminium legs","Table and carrying case"],
+     "cons": ["Not existing Low M LV-071TR","No other regional offer inferred"],
+     "verdict": "Low rectangular 846 × 496 × 400 mm body and carrying case. Not existing Low M LV-071TR.",
+     "source": "https://www.snowpeak.co.uk/products/single-action-low-table-lv-100tr",
+     "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker LV-100TR .js available:true; Add. No US active offer independently established.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "uk_identifier": "Snow Peak Renewed Single Action Low Table LV-100TR UK",
+     "marketOnly": "uk"
     }
    ],
    "faqs": [
@@ -149484,9 +150003,9 @@
    "updatedAt": "2027-01-02",
    "publicationStatus": "published",
    "editorialStatus": "Approved for publication",
-   "summary": "Compare eleven exact US and UK Bluetooth audio receiver models by analog and digital outputs, input direction, USB storage or DAC functions, power package and physical controls.",
+   "summary": "Compare 18 exact US and UK Bluetooth audio receiver models by analogue and digital output labels, RCA, optical, coaxial or XLR connector format, physical controls and package contents.",
    "seoTitle": "Bluetooth Audio Receivers US & UK: RCA, AUX and Optical Output",
-   "seoDescription": "Compare eleven US and UK Bluetooth audio receivers: RCA, 3.5mm, optical or coaxial outputs, digital inputs, USB storage or DAC and power packages.",
+   "seoDescription": "Compare 18 Bluetooth audio receivers in the US and UK by RCA, optical, coaxial or XLR outputs, receiver direction, physical controls and documented power package.",
    "introduction": "If your existing amplifier, stereo receiver or powered speakers have a suitable wired audio input, a dedicated Bluetooth audio receiver can be a purchase option to consider for audio from a compatible phone or computer. It receives Bluetooth and supplies wired audio; a TV Bluetooth transmitter does the opposite. Passive speakers still require their own suitable amplifier. This shortlist compares eleven exact US and UK receiver models using manufacturer documentation and regional order evidence, not hands-on tests. Some also take documented wired inputs or play media from USB storage. No sound quality, range, latency, codec negotiation or universal compatibility is guaranteed.",
    "buyingChecklist": ["Identify a spare manufacturer-approved analog line-level or digital audio input on the existing stereo or powered speakers. Do not confuse phono or speaker terminals with line-level inputs.","Check whether you want a receiver rather than a transmitter; direction is essential on optical ports.","Compare actual audio sockets against the cable supplied: RCA pair, 3.5mm output, optical OUT or coaxial OUT.","Compare the exact regional power package and USB connector role, not the plug shape alone.","Check whether a source device and receiver document a shared Bluetooth audio format; no audio result is inferred from a codec list.","Check the amplifier and source documentation, actual seller, package generation and order status before buying."],
    "showDecisionSections": true,
@@ -149561,6 +150080,33 @@
      "reference": {
       "label": "Arylic BR10 exact connection and box contents",
       "url": "https://www.arylic.com/products/br10-bluetooth-audio-receiver"
+     }
+    },
+    {
+     "heading": "Check whether the receiver is an analogue or digital output model",
+     "body": "The 1Mii B06HD lists 3.5 mm and stereo RCA analogue outputs. BluDento B2 lists stereo RCA, digital optical and digital coaxial outputs, and a separately required power adapter. Its USB audio description conflicts with the detailed Bluetooth-only input listing, so this comparison does not assume a USB audio input.",
+     "points": ["Compare the output connector separately from the device receiving audio.","Check the named hardware port and exact regional power package.","A receiver is not a TV Bluetooth transmitter or powered-speaker amplifier."],
+     "reference": {
+      "label": "BluDento B2 exact manufacturer physical output specification",
+      "url": "https://www.bludento.com/products/bludento-b2"
+     }
+    },
+    {
+     "heading": "One physical XLR connector or two in one receiver?",
+     "body": "Alto Total 2 is supplied as a single unit with one XLR output. Alto Ultimate has two XLR outputs on one unit; extra XLR cable is not included. Radial BT-Pro V2 is a separate box with two XLR outputs and a labelled headphone socket. These are physical package distinctions, not claims about speaker support or sound.",
+     "points": ["Count connectors on the exact supplied unit, not optional separately sold receivers.","Compare the manufacturer’s output labels with the intended equipment requirements.","No electrical routing, connection or performance advice is provided."],
+     "reference": {
+      "label": "Alto Ultimate manufacturer package details",
+      "url": "https://www.altoprofessional.com/products/bluetooth-ultimate"
+     }
+    },
+    {
+     "heading": "Compare direct-box and desktop control packages",
+     "body": "Rolls HR187 lists XLR, RCA and 3.5 mm analogue output choices with a level control. Tascam RX-BT10MKII lists XLR and RCA line output pairs, front level control and rear stereo/mono selector, plus named accessories. The Radial box instead has a separate headphone socket and its own control labels.",
+     "points": ["Look for documented line output and actual socket labels.","Check the exact model generation; Tascam RX-BT10MKII is not the earlier RX-BT10.","Control labels are not evidence of an audio outcome, setup compatibility or safety."],
+     "reference": {
+      "label": "Tascam RX-BT10MKII exact manufacturer product specification",
+      "url": "https://www.tascam.eu/en/rx-bt10mkii"
      }
     }
    ],
@@ -149696,6 +150242,90 @@
      "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
      "us_identifier": "1Mii B06Pro Plus Bluetooth Audio Receiver US",
      "marketOnly": "us"
+    },
+    {
+     "name": "BluDento B2 Bluetooth audio receiver",
+     "bestFor": "Receiver with RCA, optical and coaxial outputs and separately required power adapter",
+     "pros": ["Stereo RCA analogue outputs","Optical TOSLINK and SPDIF coaxial digital output labels","Maker lists external USB power adapter not included"],
+     "cons": ["USB audio input claim conflicts within maker page; no USB audio use inferred","Not a transmitter; UK local order not established"],
+     "verdict": "Receiver with RCA, optical and coaxial outputs and separately required power adapter. USB audio input claim conflicts within maker page; no USB audio use inferred.",
+     "source": "https://www.bludento.com/products/bludento-b2",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.bludento.com/products/bludento-b2. Maker exact B2 direct current Add, explicitly US warehouse stock for noncustom orders. Non-US ships from China; UK local offer not credited. Maker USB DAC title conflicts with detailed Audio Input Bluetooth only; no wired USB input or simultaneous-output claim.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "BluDento B2 Bluetooth audio receiver US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "1Mii B06HD Bluetooth audio receiver",
+     "bestFor": "Rechargeable receiver with 3.5 mm and stereo RCA analogue output labels",
+     "pros": ["3.5 mm analogue audio output and stereo RCA output labels","Built-in rechargeable battery; compact receiver form","Maker exact B06HD model, not B06HD+ or B06Pro+"],
+     "cons": ["No optical or coaxial output claimed for this model","Voltage, Bluetooth revision and runtime not adopted"],
+     "verdict": "Rechargeable receiver with 3.5 mm and stereo RCA analogue output labels. No optical or coaxial output claimed for this model.",
+     "source": "https://shop.1mii.com/products/b06mini-bluetooth-hifi-receiver",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://shop.1mii.com/products/b06mini-bluetooth-hifi-receiver. Exact product heading and pictures B06HD despite legacy URL b06mini; maker direct Add in USD, US shipping policy https://shop.1mii.com/policies/shipping-policy; no exact current UK local seller retained, no stock warehouse claim. Qualcomm confirms model identity https://www.aptx.com/products/1mii-b06hd-bluetooth-receiver.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "1Mii B06HD Bluetooth audio receiver US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Radial BT-Pro V2 R800-1057-00 Bluetooth audio receiver direct box",
+     "bestFor": "Desktop receiver with dual XLR outputs, separate headphone socket and level control",
+     "pros": ["Two balanced XLR analogue outputs","Separate labelled 3.5 mm headphone output","Front level and mono-sum controls; USB-C power label"],
+     "cons": ["Not a USB DAC data input; source is Bluetooth","Check output type and exact included regional power package"],
+     "verdict": "Desktop receiver with dual XLR outputs, separate headphone socket and level control. Not a USB DAC data input; source is Bluetooth.",
+     "source": "https://www.radialeng.com/product/bt-pro-v2",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.bhphotovideo.com/c/product/1552479-REG/radial_engineering_r800_1057_bt_pro_v2_bluetooth_di.html/overview; UK exact regional order: https://www.thomann.co.uk/radial_engineering_bt_pro_v2.htm. Exact maker part R800 1057 00 https://www.radialeng.com/product/bt-pro-v2/faq and https://www.radialeng.com/wp-content/uploads/2020/01/Radial-SmartSheet-BT-Pro-v2.pdf. B&H exact current stock/Add; UK Thomann exact named model in stock/Add, regional distributor POLAR backordered but exact MPN corroboration https://polar.uk.com/radial-engineering-bt-pro-v2-stereo-bluetooth-active-di-direct-box. No electrical routing or use procedure.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Radial BT-Pro V2 R800-1057-00 Bluetooth audio receiver direct box US",
+     "uk_identifier": "Radial BT-Pro V2 R800-1057-00 Bluetooth audio receiver direct box UK"
+    },
+    {
+     "name": "Alto Professional Bluetooth Total 2 BTTOTALMK2 audio receiver",
+     "bestFor": "Single XLR receiver physical plug package with rechargeable battery",
+     "pros": ["One XLR output connector on the supplied unit","Rechargeable battery; Micro-USB charging connector label","One receiver in standard box"],
+     "cons": ["Not Bluetooth Ultimate dual-XLR model","A second receiver is separate; no stereo or device outcome promised"],
+     "verdict": "Single XLR receiver physical plug package with rechargeable battery. Not Bluetooth Ultimate dual-XLR model.",
+     "source": "https://www.altoprofessional.com/products/bluetooth-total-2",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.performanceaudio.com/products/alto-professional-bluetooth-total-mkii-battery-powered-bluetooth-receiver; UK exact regional order: https://www.thomann.co.uk/alto_bluetooth_total_2.htm. Total 2 and Total MKII are same exact model, seller US Performance Audio current 4 stock; exact B&H MFR BTTOTALMK2 https://www.bhphotovideo.com/c/product/1634991-REG/alto_professional_bttotalmk2_bluetooth_total_mkii.html/overview. UK current Thomann new item 518766 in stock. Single unit, not original Total or linked two-unit bundle.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Alto Professional Bluetooth Total 2 BTTOTALMK2 audio receiver US",
+     "uk_identifier": "Alto Professional Bluetooth Total 2 BTTOTALMK2 audio receiver UK"
+    },
+    {
+     "name": "Alto Professional Bluetooth Ultimate BTULTIMATE audio receiver",
+     "bestFor": "Two physical XLR outputs on one rechargeable receiver",
+     "pros": ["Dual XLR outputs in one receiver","Maker labelled Mono/Stereo control","Micro-USB charging cable listed"],
+     "cons": ["Extra XLR cable and power adapter not included","Not a two-receiver set or a powered-speaker amplifier"],
+     "verdict": "Two physical XLR outputs on one rechargeable receiver. Extra XLR cable and power adapter not included.",
+     "source": "https://www.altoprofessional.com/products/bluetooth-ultimate",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.performanceaudio.com/products/alto-professional-bluetooth-ultimate-battery-powered-stereo-bluetooth-receiver; UK exact regional order: https://www.knightsoundandlight.com/products/alto-bluetooth-ultimate. US current exact stock 2; B&H MFR BTULTIMATE exact https://www.bhphotovideo.com/c/product/1634992-REG/alto_professional_btultimate_alto_professional_bluetooth_total.html/overview. UK Knight today In Stock/Add. Maker box contents and control labels only; no stereo result guarantee.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Alto Professional Bluetooth Ultimate BTULTIMATE audio receiver US",
+     "uk_identifier": "Alto Professional Bluetooth Ultimate BTULTIMATE audio receiver UK"
+    },
+    {
+     "name": "Rolls HR187 Bluetooth audio receiver direct box",
+     "bestFor": "Box with stereo RCA, XLR and 3.5 mm analogue output choices",
+     "pros": ["Pair of XLR outputs and stereo RCA outputs","Separate 3.5 mm output; physical level control","Maker-listed mono/stereo switch and dedicated power adapter package"],
+     "cons": ["No optical/coaxial output claimed","UK exact current order not established"],
+     "verdict": "Box with stereo RCA, XLR and 3.5 mm analogue output choices. No optical/coaxial output claimed.",
+     "source": "https://we.rolls.com/product/HR187",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.performanceaudio.com/products/rolls-hr187-stereo-professional-bluetooth-direct-box. US exact Performance Audio stock and B&H exact HR187 https://www.bhphotovideo.com/c/product/1609332-REG/rolls_hr187_stereo_professional_bluetooth_direct.html; manufacturer manual https://www.rolls.com/doc/manuals/manual_HR187.pdf#page=1. No electrical, sound or operation claims.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Rolls HR187 Bluetooth audio receiver direct box US",
+     "marketOnly": "us"
+    },
+    {
+     "name": "Tascam RX-BT10MKII Bluetooth audio receiver",
+     "bestFor": "Separate line-output pairs and manufacturer-labelled external control connector",
+     "pros": ["Stereo RCA and balanced XLR line output pairs","Front output-level control; rear stereo/mono selector","Manufacturer-listed Euroblock connector, antenna and power adapter in box"],
+     "cons": ["Not the original RX-BT10; exact MKII model","No claim of installation, device support or audio performance"],
+     "verdict": "Separate line-output pairs and manufacturer-labelled external control connector. Not the original RX-BT10; exact MKII model.",
+     "source": "https://www.tascam.eu/en/rx-bt10mkii",
+     "sourceNote": "Exact manufacturer or regional product evidence. US exact regional order: https://www.sweetwater.com/store/detail/RXBT10MKII--tascam-rx-bt10mkii-bluetooth-audio-receiver; UK exact regional order: https://www.audiovolt.co.uk/collections/newest-products-at-audio-volt/products/tascam-rx-bt10mkii-professional-bluetooth-audio-stereo-receiver. Exact manufacturer MKII and UK Audio Volt direct Add, corroborated yesterday Thomann UK exact current stock https://www.thomann.co.uk/tascam_rx_bt10mkii.htm. US Sweetwater exact 4 in stock; official manual https://manual.tascam.jp/rx-bt10mkii/om/en/manual.html. No external terminal connection instructions.",
+     "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+     "us_identifier": "Tascam RX-BT10MKII Bluetooth audio receiver US",
+     "uk_identifier": "Tascam RX-BT10MKII Bluetooth audio receiver UK"
     }
    ],
    "faqs": [
