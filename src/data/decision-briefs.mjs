@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-retractable-tape-measures-us-uk": [
+    {"model": "Milwaukee 48-22-1825 25 ft Auto-Lock", "decision": "US auto-lock vs manual lock", "detail": "Maker confirms blade locks as extended, marked fractions; not an accuracy guarantee."},
+    {"model": "FastCap ProCarpenter PSSR-16 Standard Reverse", "decision": "US reversible imperial reading", "detail": "Left/right reading orientation compared to both-face printing, not the metric PMMR."},
+    {"model": "Hultafors Talmeter 359203 3m", "decision": "UK dedicated marking edges", "detail": "Exact 3m metric internal/external marking format, distinct from longer ordinary sliding hooks."},
+  ],
+  "manual-kitchen-colanders-strainers-us-uk": [
+    {"model": "OXO Good Grips 5 qt Stainless Steel Colander 11330900 (US)", "decision": "US freestanding batch bowl", "detail": "Compare nominal 5 US qt / 4.7 L against outer dimensions and actual sink; perforations are not a measured mesh rating."},
+    {"model": "Cuisinart Mesh Strainers Set CTG-00-3MS (US)", "decision": "US three-size mesh set", "detail": "Compare documented 3⅛, 5½, 7⅞-inch diameters with receiving bowls; no volume or mesh aperture implied."},
+    {"model": "Joseph Joseph Droplet Large Colander 1000007 (UK)", "decision": "UK folding-handle bowl", "detail": "Measure H10 × W36.7 × D20 cm; folded envelope not confirmed and maker says not to place on hot pans."},
+  ],
+  "garden-hose-nozzles-watering-wands-us-uk": [
+    {"model": "Dramm Adjustable Hose Nozzle 12380", "decision": "US twist-barrel control", "detail": "Compare continuous adjustment and barrel shutoff with trigger controls; verify exact hose fit."},
+    {"model": "Gilmour Watering Wand 820172-1001", "decision": "US compact 15.25-inch reach", "detail": "Compare documented reach and thumb-operated eight-pattern format with a handheld nozzle; no safe-access guarantee."},
+    {"model": "GARDENA Comfort Spray Lance 18334-20", "decision": "UK 90 cm tiltable head", "detail": "Compare maker’s 75 cm Classic soft jet and 90 cm Comfort two-pattern tiltable model; confirm Classic seller-length discrepancy and actual inlet."},
+  ],
   "nonlocking-luggage-straps-us-uk": [
     {"model": "Travelon Luggage Strap 12143", "decision": "US documented adjustable wrap range", "detail": "Maker lists 39–73 inch circumference but descriptive dimensions differ; verify physical case and belt."},
     {"model": "Go Travel Twin Straps 225", "decision": "UK twin narrow-belt format", "detail": "Exact pair count and webbing width, not twice the strength or security."},

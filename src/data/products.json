@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5683,
+    "productCount": 5723,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -12490,7 +12490,7 @@
       "title": "Home and Small-Office Printers US & UK: Ink Tank, Cartridge, Laser and LED",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 25 US/UK home and office printers by print-only or multifunction, duplex print versus scan, working footprint, recommended volume, networking and local consumables.",
+      "summary": "Compare 25 US/UK home and office printers and 10 exact supply or maintenance part records by print/scan capability, footprint, networking and region-specific consumable compatibility.",
       "introduction": "Start with your usual documents, colour needs and page frequency. The original UK A4 toner shortlist includes mono and colour laser/LED models. US and UK home inkjet choices add cartridge or refillable tank workflows. Match current regional supplies and paper size, then decide if a flatbed, ADF, two-sided scan or print-only device suits you.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -12952,6 +12952,186 @@
           "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
           "uk_identifier": "HP Color LaserJet Pro 4202dw 4RA88F#B19 UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Canon MC-G05 Maintenance Cartridge 6176C001 (US)",
+          "bestFor": "Replace the specified GX1020/GX2020 service cartridge rather than buying a refill bottle.",
+          "pros": [
+            "Manufacturer identifies a user-replaceable maintenance cartridge for GX1020 and GX2020",
+            "Exact OEM part 6176C001 in US retail listing"
+          ],
+          "cons": [
+            "Not a printhead or supply of printable ink",
+            "Do not assume GX4050 or other MegaTank models use this cartridge"
+          ],
+          "verdict": "For the specified GX1020 or GX2020 service-cartridge requirement, identify 6176C001 in your regional manual; do not order ink bottles for a maintenance-box message.",
+          "source": "https://www.usa.canon.com/shop/p/mc-g05-maintenance-cartridge",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon US explicitly lists GX1020 and GX2020. Independent exact regional listing: https://www.bhphotovideo.com/c/product/1794299-REG/canon_6176c001_mc_g05_maintenance_cartridge.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon MC-G05 6176C001 maintenance cartridge US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon MC-G03 Maintenance Cartridge 5794C001 (UK)",
+          "bestFor": "Replace the GX4050 maintenance cartridge identified by Canon UK.",
+          "pros": [
+            "Manufacturer identifies a cartridge for GX4050 and other explicitly listed models",
+            "Collects excess ink associated with head cleaning and overspray"
+          ],
+          "cons": [
+            "Not an ink refill or replacement printhead",
+            "Does not establish compatibility with US GX2020"
+          ],
+          "verdict": "GX4050 owners can compare this documented 5794C001 UK waste-ink cartridge with their actual maintenance message, not GX2020 parts.",
+          "source": "https://www.canon.co.uk/store/canon-mc-g03-maintenance-cartridge/5794C001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon UK exact SKU 5794C001 lists MAXIFY GX4050. Independent exact regional listing: https://www.printerland.co.uk/product/canon-mc-g03-maintenance-cartridge/151868.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Canon MC-G03 5794C001 maintenance cartridge UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon BH-G2 Black Print Head 6160C002 (US)",
+          "bestFor": "Buy the black replacement printhead only for the specified GX1020/GX2020.",
+          "pros": [
+            "Manufacturer explicitly identifies the black user-replaceable head",
+            "Separate from the colour printhead and maintenance cartridge"
+          ],
+          "cons": [
+            "Not a cure for every printing fault",
+            "Follow the exact maker instructions; do not assume other printer compatibility"
+          ],
+          "verdict": "For the GX1020 or GX2020 when maker guidance specifies a black-head replacement, match BH-G2; colour CH-G2 is a different component.",
+          "source": "https://www.usa.canon.com/shop/catalog/product/view/id/197108",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon maker identifies GX1020 and GX2020. Independent exact regional listing: https://www.dell.com/en-us/shop/imaging/apd/canon-bh-g2-original-inkjet-printhead-black-1-each/jht15m/6160c002.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon BH-G2 6160C002 black print head US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon CH-G2 Color Print Head 6161C002 (US)",
+          "bestFor": "Buy the separately identified colour replacement head for GX1020/GX2020.",
+          "pros": [
+            "Maker specifies a user-replaceable colour head for GX1020 and GX2020",
+            "Different part from black BH-G2 and cartridge MC-G05"
+          ],
+          "cons": [
+            "Does not include black head or ink bottles",
+            "Do not infer that replacement will resolve a print-quality issue"
+          ],
+          "verdict": "Choose CH-G2 only where the exact Canon GX1020/GX2020 service guidance calls for the colour head, not the black BH-G2.",
+          "source": "https://www.usa.canon.com/shop/p/ch-g2-color-print-head",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon US identifies the exact head and two compatible models; B&H exact product code. Independent exact regional listing: https://www.bhphotovideo.com/c/product/1794298-REG/canon_6161c002_ch_g2_color_print_head.html/includes.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon CH-G2 6161C002 color print head US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Epson T04D1 Ink Maintenance Box T04D100 / C13T04D100",
+          "bestFor": "Choose the exact maintenance box identified by the US ET-2980 manual.",
+          "pros": [
+            "US ET-2980 user guide specifies T04D100",
+            "UK C13T04D100 separately listed for ET-2950 and ET-3950"
+          ],
+          "cons": [
+            "Not a bottle of print ink",
+            "Do not assume every EcoTank accepts the same part; confirm local manual and device message"
+          ],
+          "verdict": "Check the exact printer list and region before choosing T04D100 or C13T04D100; the waste-ink box does not refill the printer.",
+          "source": "https://files.support.epson.com/docid/cpd6/cpd64024.pdf#page=147",
+          "sourceNote": "Exact manufacturer or regional product evidence. US ET-2980 manual gives part code; Epson UK regional C13T04D100 https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/xp-5100-wf-2860dwf-et-3700-et-4750-l6000-et-15000-series-maintenance-box/p/22138 lists ET-2950/3950; exact independent UK https://www.printerland.co.uk/product/epson-maintenance-box/140193. Epson UK appeared out of stock in sampled maker listing; no supply promise. Independent exact regional listing: https://www.bhphotovideo.com/c/product/1396533-REG/epson_t04d100_ink_maintenance_box_for.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Epson T04D100 ink maintenance box US",
+          "uk_identifier": "Epson C13T04D100 T04D1 ink maintenance box UK"
+        },
+        {
+          "name": "Brother DR-248CL CMYK Drum Unit Pack (UK)",
+          "bestFor": "Choose the documented four-colour drum pack, rather than toner cartridges, for MFC-L8390CDW.",
+          "pros": [
+            "Brother lists the black, cyan, magenta and yellow drum pack",
+            "Exact MFC-L8390CDW supply code independently corroborated"
+          ],
+          "cons": [
+            "Not a toner cartridge set",
+            "Confirm the device service indication rather than assume the drum needs replacement"
+          ],
+          "verdict": "Compare the DR-248CL drum package only for the documented compatible Brother device and actual drum replacement instruction; toner is separate.",
+          "source": "https://store.brother.co.uk/supplies/laser/drums/dr/dr248cl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Brother model-specific original supplies page https://www.brother.co.uk/supplies/mfc-l8390cdw and datasheet https://www.brother.eu/-/media/product-downloads/devices/printers/mfc/mfcl8390cdw/mfc-l8390cdw---datasheet.pdf?hash=316ECBE4D1F5042B1E9E73C9BE29CA7E4F34F6E2&rev=23f1b8d114a14a01abf0f9e5657e295e#page=12 list DR248CL. Independent exact regional listing: https://www.printerland.co.uk/consumables/toner-cartridges/brother-toner-cartridges/brother-mfc-laser-series/brother-mfc-l8390cdw-multifunction-printer-toner-cartridges/39017.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brother DR-248CL drum unit pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Brother BU-229CL Transfer Belt Unit (UK)",
+          "bestFor": "Buy the specified MFC-L8390CDW belt unit separately from drums and waste toner box.",
+          "pros": [
+            "Maker MFC-L8390CDW datasheet identifies BU229CL",
+            "Independent UK exact product listing confirms separate transfer belt"
+          ],
+          "cons": [
+            "Not toner or a drum unit",
+            "Manufacturer manual and actual service message determine whether this replacement is appropriate"
+          ],
+          "verdict": "A belt request on the compatible Brother model points to BU-229CL; do not confuse this part with a drum pack or waste toner box.",
+          "source": "https://www.brother.eu/-/media/product-downloads/devices/printers/mfc/mfcl8390cdw/mfc-l8390cdw---datasheet.pdf?hash=316ECBE4D1F5042B1E9E73C9BE29CA7E4F34F6E2&rev=23f1b8d114a14a01abf0f9e5657e295e#page=12",
+          "sourceNote": "Exact manufacturer or regional product evidence. MFC-L8390CDW datasheet page 12 lists BU229CL separately; selected regional compatibility only. Independent exact regional listing: https://www.printerland.co.uk/consumables/toner-cartridges/brother-toner-cartridges/brother-mfc-laser-series/brother-mfc-l8390cdw-multifunction-printer-toner-cartridges/39017.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brother BU-229CL transfer belt UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Brother WT-229CL Waste Toner Box (UK)",
+          "bestFor": "Select the documented waste toner box when instructed by the MFC-L8390CDW service message.",
+          "pros": [
+            "Manufacturer describes a separate waste toner unit",
+            "Exact MFC-L8390CDW datasheet identifies WT229CL"
+          ],
+          "cons": [
+            "Not a container of printable toner",
+            "Follow the printer maker handling and disposal instructions"
+          ],
+          "verdict": "For the exact supported Brother printer when the waste-toner-box instruction appears, compare WT-229CL rather than a transfer belt or toner cartridge.",
+          "source": "https://store.brother.co.uk/supplies/laser/toner/wt/wt229cl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact printer datasheet https://www.brother.eu/-/media/product-downloads/devices/printers/mfc/mfcl8390cdw/mfc-l8390cdw---datasheet.pdf?hash=316ECBE4D1F5042B1E9E73C9BE29CA7E4F34F6E2&rev=23f1b8d114a14a01abf0f9e5657e295e#page=12 and UK listing. Independent exact regional listing: https://www.printerland.co.uk/consumables/toner-cartridges/brother-toner-cartridges/brother-mfc-laser-series/brother-mfc-l8390cdw-multifunction-printer-toner-cartridges/39017.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Brother WT-229CL waste toner box UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Canon GI-25 CMY Ink Bottle Value Pack 6277C002 (US)",
+          "bestFor": "Buy the three-colour GX2020 refill pack when the selected colours need topping up.",
+          "pros": [
+            "Contains separate cyan, magenta and yellow bottles",
+            "Canon US GX2020 accessory listing identifies GI-25 family"
+          ],
+          "cons": [
+            "No black ink in this pack",
+            "Only use exact specified series; no page yield or cost-per-page prediction"
+          ],
+          "verdict": "This documented cyan, magenta and yellow package omits black; compare the exact GX printer ink family before ordering.",
+          "source": "https://www.usa.canon.com/shop/p/gi-25-cmy-ink-bottle-value-pack",
+          "sourceNote": "Exact manufacturer or regional product evidence. Canon support https://support.usa.canon.com/kb/s/article/ART180888 specifies GI-25 for GX1020/GX2020. Independent exact regional listing: https://www.bhphotovideo.com/c/product/1794308-REG/canon_6277c002_gi_25_ink_bottle_value.html/overview.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Canon GI-25 CMY 6277C002 ink bottle value pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Canon GI-56BK Black Ink Bottle 4412C001 (UK)",
+          "bestFor": "Buy one exact black refill bottle for MAXIFY GX4050, rather than a multi-colour set.",
+          "pros": [
+            "Canon UK lists the GX4050 among compatible devices",
+            "Single black bottle, not a replacement head or cartridge"
+          ],
+          "cons": [
+            "Does not include cyan, magenta or yellow ink",
+            "Not a US GX2020 GI-25 bottle; do not extrapolate actual page yield"
+          ],
+          "verdict": "GX4050 owners needing black ink should match GI-56BK and its listed regional devices; it is not the US GI-25 colour pack.",
+          "source": "https://www.canon.co.uk/store/canon-gi-56bk-black-ink-bottle/4412C001/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer and local retailer both document GX4050 compatibility. Independent exact regional listing: https://www.printerland.co.uk/product/canon-gi-56bk-black-ink-bottle-6-000-pages-/150118.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Canon GI-56BK 4412C001 black ink bottle UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -12961,7 +13141,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Home Printers US & UK: Ink Tank, Inkjet, A4 Laser and LED",
-      "seoDescription": "Compare US/UK home printers by print-only or all-in-one, duplex printing vs ADF scanning, paper size, network and exact regional cartridges.",
+      "seoDescription": "Compare US/UK home printers, duplex printing vs ADF scanning, footprint, network and exact regional ink, drums, maintenance boxes and printheads.",
       "updatedAt": "2027-01-02",
       "a4Comparison": {
         "Brother MFC-L8390CDW": "Copy and scan · 50-sheet two-sided feeder · 30-sheet multipurpose tray",
@@ -13041,6 +13221,32 @@
           "reference": {
             "label": "HP 3202dw UK exact product specifications",
             "url": "https://www.hp.com/gb-en/products/printers/product-details/product-specifications/2101440582"
+          }
+        },
+        {
+          "heading": "Buy the right ink or maintenance part for the exact regional printer",
+          "body": "The US Canon GX2020 accepts the GI-25 ink family, MC-G05 maintenance cartridge and separate BH-G2 black and CH-G2 colour printheads. UK GX4050 uses GI-56 ink and MC-G03 maintenance cartridge. The US ET-2980 manual specifies Epson T04D100; UK Epson lists C13T04D100 for ET-2950 and ET-3950. A maintenance box is not printable ink. A colour refill pack without black is not a complete four-colour set.",
+          "points": [
+            "Match the full model and local manufacturer supply list. These named regional printer examples are not universal compatibility pairs.",
+            "Buy a replacement printhead or maintenance part only when appropriate under the maker instructions; do not assume a replacement diagnoses or fixes a fault.",
+            "Compare current local supply prices and package contents before choosing a printer or refill; no yield, lifetime or savings promise."
+          ],
+          "reference": {
+            "label": "Canon US GX2020 support and specified ink family",
+            "url": "https://www.usa.canon.com/support/p/megatank-maxify-gx2020-wireless-home-office-all-in-one-printer"
+          }
+        },
+        {
+          "heading": "Separate drum, transfer belt and waste toner box on Brother colour LED models",
+          "body": "For the UK MFC-L8390CDW, Brother identifies DR248CL as the drum pack, BU229CL as the transfer belt and WT229CL as the waste toner box. All are different from toner cartridges. Compare the exact part code, device message and manufacturer service instructions before purchasing; the UK supply list does not establish compatibility with its US regional counterpart.",
+          "points": [
+            "Do not replace every consumable on a generic calendar; consult the exact printer message and maker instructions.",
+            "Use manufacturer guidance for handling, replacement and disposal.",
+            "Check local retailer exact OEM identity and package contents; no stock, interval or print-quality guarantee."
+          ],
+          "reference": {
+            "label": "Brother MFC-L8390CDW original model supply datasheet",
+            "url": "https://www.brother.eu/-/media/product-downloads/devices/printers/mfc/mfcl8390cdw/mfc-l8390cdw---datasheet.pdf?hash=316ECBE4D1F5042B1E9E73C9BE29CA7E4F34F6E2&rev=23f1b8d114a14a01abf0f9e5657e295e#page=12"
           }
         }
       ],
@@ -109909,12 +110115,12 @@
       "title": "Video Baby Monitors US: Non-WiFi, Dual Cameras, Parent Unit and App",
       "category": "Home Comfort",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten documented US audio/video baby monitors and two exact accessories by local versus app viewing, parent display, camera count, split screen, battery, privacy and safe placement.",
+      "summary": "Compare ten documented US audio/video monitor kits and six exact owner accessories by local versus app viewing, display, camera count, replacement compatibility and safe placement.",
       "seoTitle": "Best Video Baby Monitors US: Non-WiFi, Split Screen and Parent Unit",
-      "seoDescription": "Compare VTech, Infant Optics, HelloBaby, eufy and Motorola US video baby monitors by local/app connection, display, two cameras, battery, lens and safety.",
+      "seoDescription": "Compare US video baby monitors and owner accessories by parent display, local/app connection, included cameras, replacement compatibility and safe placement.",
       "introduction": "An ordinary audio/video baby monitor can provide a picture or sound feed, but it is not a medical device, a substitute for adult supervision or a way to prevent SIDS. Follow pediatrician and American Academy of Pediatrics safe-sleep guidance. Keep every camera, monitor and electrical cord at least three feet from all parts of cribs, bassinets and play yards, completely out of reach, including wall-mounted cords. Never mount a camera on or inside a crib. Compare features based on how you actually need to view the room, and verify recalls and the precise model before purchase. These are documented specifications, not independent range, picture, security or safety tests.",
       "buyingChecklist": [
         "Choose local non-WiFi only or genuinely useful in-home parent screen plus authorized remote app access.",
@@ -110020,6 +110226,18 @@
           "reference": {
             "label": "VTech exact model adapter listing",
             "url": "https://www.vtechphones.com/search-results?parameters=819"
+          }
+        },
+        {
+          "heading": "Replace the exact parent display or add a model-specific camera",
+          "body": "Babysense HD S2 (HDS2) has separate genuine replacement parent display and add-on camera listings. An additional camera requires its matching existing HDS2 display; a replacement display is not a second simultaneous parent unit, and a camera is paired to one parent display at a time. Neither accessory is a complete monitor. HDS2 cannot be interchanged with V43 or other model lines. In the US, the original DXR-8 PRO standalone display explicitly excludes the battery and camera; it is not the PRO SS display. The non-HD V43 add-on camera is a distinct incompatible alternative for V43 owners only.",
+          "points": [
+            "Use only the exact approved region/model power supply. HDS2 manufacturer placement instructions specify at least six feet from the crib and the exact add-on camera manual requires at least 2 metres (about 6.6 ft); keep at least 2 metres and follow any greater manual distance. Keep every unit and cord fully out of reach. Never place a monitor or cord on or within a cot/crib. Follow the exact manual: https://helpcenter.babysensemonitors.com/hc/en-us/article_attachments/21027018605212; accessory manual https://m.media-amazon.com/images/I/B1PhYROUoFL.pdf#page=1 V43 instructions require both units and mains cords at least six feet from children: https://helpcenter.babysensemonitors.com/hc/en-us/article_attachments/11931176143772.",
+            "Check the exact model and serial for recall remedies before purchase. The US recall concerns the parent display labelled VBM55RX in the Babysense Max View VBM55 kit, not the camera or HDS2/V43 identity; affected owners should stop using the recalled display and follow the official free replacement remedy, not buy another display: https://www.cpsc.gov/Recalls/2026/Babysense-Max-View-Baby-Monitors-Recalled-Due-to-Fire-Hazard-Manufactured-by-Hisense. Other products are not guaranteed recall-free. A monitor does not replace adult supervision."
+          ],
+          "reference": {
+            "label": "Babysense exact HD S2 replacement parent unit",
+            "url": "https://www.babysensemonitors.com/products/parent-unit-for-5-split-screen-video-baby-monitor-hd-s2"
           }
         }
       ],
@@ -110227,6 +110445,74 @@
           "source": "https://www.infantoptics.com/accessories/dxr8-pro-ss-camera-unit",
           "sourceNote": "Exact US manufacturer model/part DXR-8 PRO SS Camera Unit, documented audio/video features; not independent SmartPickHub testing.",
           "availabilityNote": "Exact US Amazon model search, not a verified direct listing. Confirm genuine model/pack, current supply, recall status, approved power supply and safe placement. Keep all monitors/cords at least 3 ft from sleep spaces and out of reach; no stock, price, range, security or safety guarantee."
+        },
+        {
+          "name": "Infant Optics DXR-8 PRO Replacement Monitor Unit",
+          "bestFor": "Existing original 5-inch DXR-8 PRO owners needing replacement display",
+          "us_identifier": "Infant Optics DXR-8 PRO standalone replacement monitor unit without camera or battery",
+          "pros": [
+            "Maker lists the exact standalone display with two round-pin power arrangements",
+            "Retains existing compatible DXR-8 PRO camera"
+          ],
+          "cons": [
+            "No battery or camera included; not complete kit",
+            "Maker limits this display to DXR-8 PRO; do not assume PRO SS or original DXR-8 compatibility"
+          ],
+          "verdict": "Only the original DXR-8 PRO owner with a matching camera should compare this standalone display; source the required battery and approved power components through the maker.",
+          "source": "https://www.infantoptics.com/accessories/dxr-8-pro-monitor-unit",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://www.bestbuy.com/site/questions/infant-optics-dxr-8-pro-white/6464555/question/a6fe3195-9271-379e-9ae8-37ca76c44e8a https://www.retailmarket.net/products/infant-optics-standalone-monitor-for-dxr-8-pro-without-camera-unit-battery-not-compatible-with-dxr-8-camera-units/. No independent SmartPickHub testing or confirmed direct Amazon listing. Best Buy Q&A is contextual corroboration rather than a standalone retailer offer; manufacturer-direct verified only. No Amazon listing claim.",
+          "availabilityNote": "Exact Amazon US model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. Keep all units and cords at least three feet from sleep areas and inaccessible; follow any stricter maker directions. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
+        },
+        {
+          "name": "Babysense HD S2 Add-On Camera",
+          "bestFor": "Existing HD S2 owners comparing an additional camera rather than replacing the complete set",
+          "us_identifier": "Babysense HDS2 HD S2 additional camera for exact HD S2 monitor",
+          "pros": [
+            "Exact HDS2 model support only",
+            "Manufacturer lists pan/tilt and up to four paired cameras"
+          ],
+          "cons": [
+            "Parent unit not included",
+            "Not compatible with V43 or other model families; no simultaneous audio or reliable detection guarantee"
+          ],
+          "verdict": "For an existing HDS2 display owner seeking another compatible camera, confirm the genuine camera-only part and regional power supply with the maker; not a full kit.",
+          "source": "https://www.babysensemonitors.com/products/add-on-camera-for-video-baby-monitor-hd-s2",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://www.walmart.com/ip/1079832179. No independent SmartPickHub testing or confirmed direct Amazon listing.",
+          "availabilityNote": "Exact Amazon US model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. For HDS2 use the stricter manufacturer placement distance (at least 2 metres (about 6.6 ft); follow any greater distance specified by the exact manual), never place monitor or cords within reach; check the exact regional manual. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
+        },
+        {
+          "name": "Babysense HD S2 Replacement Parent Unit",
+          "bestFor": "Existing HD S2 camera owners replacing the display",
+          "us_identifier": "Babysense HDS2 HD S2 replacement 5 inch parent monitor unit",
+          "pros": [
+            "Original replacement display for HDS2 cameras only",
+            "Manufacturer lists included rechargeable 4000 mAh battery"
+          ],
+          "cons": [
+            "Camera not included; requires existing HD S2 camera",
+            "Not an additional simultaneous parent display; a camera pairs to one parent unit at a time"
+          ],
+          "verdict": "For an existing HDS2 camera owner who needs a replacement display rather than a second active parent unit, compare the official display-only part and confirm compatibility.",
+          "source": "https://www.babysensemonitors.com/products/parent-unit-for-5-split-screen-video-baby-monitor-hd-s2",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://www.walmart.com/ip/2375488211. No independent SmartPickHub testing or confirmed direct Amazon listing.",
+          "availabilityNote": "Exact Amazon US model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. For HDS2 use the stricter manufacturer placement distance (at least 2 metres (about 6.6 ft); follow any greater distance specified by the exact manual), never place monitor or cords within reach; check the exact regional manual. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
+        },
+        {
+          "name": "Babysense V43 Non-HD Add-On Camera",
+          "bestFor": "Existing non-HD V43 owners choosing exact camera accessory rather than incompatible HD S2",
+          "us_identifier": "Babysense V43 non HD add on camera for V43 split screen monitor",
+          "pros": [
+            "Maker states V43-only support and up to four paired cameras",
+            "Separate camera for existing parent unit"
+          ],
+          "cons": [
+            "Not compatible with HDS2 or other models",
+            "Parent unit not included; no shared audio or coverage guarantee"
+          ],
+          "verdict": "For V43 owners only, confirm this non-HD V43 camera and approved power supply; neither HDS2 nor a replacement display is the same purchase.",
+          "source": "https://www.babysensemonitors.com/products/add-on-camera-for-video-baby-monitor-v43",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://www.walmart.com/ip/626007957. No independent SmartPickHub testing or confirmed direct Amazon listing. Exact V43 manual p3 requires both units and cords at least six feet from babies and children https://helpcenter.babysensemonitors.com/hc/en-us/article_attachments/11931176143772.",
+          "availabilityNote": "Exact Amazon US model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. Keep all units and cords at least six feet from babies and children, out of cribs and playpens, and inaccessible; follow any stricter maker directions. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
         }
       ],
       "faqs": [
@@ -110261,12 +110547,12 @@
       "title": "Video Baby Monitors UK: Local Parent Unit, Two Cameras and Wi-Fi",
       "category": "Home Comfort",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten documented UK audio/video monitors by dedicated parent unit, connection, included cameras, screen, battery, privacy, recall checks and safe placement.",
+      "summary": "Compare ten documented UK audio/video monitor kits and two exact HDS2 owner accessories by connection, included cameras, screen, model-specific replacements and safe placement.",
       "seoTitle": "Best Video Baby Monitors UK: Non-WiFi, Two Cameras and Parent Unit",
-      "seoDescription": "Compare UK VTech, LeapFrog and Philips Avent video baby monitors by local connection, Wi-Fi app, camera count, display, battery, privacy and safe positioning.",
+      "seoDescription": "Compare UK video baby monitors and exact owner accessories by connection, included cameras, display, replacement compatibility and safe placement.",
       "introduction": "Choose an ordinary audio/video monitor for occasional viewing and listening, not a medical device or a replacement for a caregiver. NHS safer sleep guidance recommends a separate cot in the same room as you for the first six months, with your baby placed on their back. A monitor does not reduce the risk of sudden infant death syndrome (SIDS). Keep the monitor and all cords at least one metre from the cot, entirely out of reach even as the child grows, and never attach a camera or cable to the cot. These are UK manufacturer specifications and comparison criteria; we did not test the models, signal range, safety or privacy.",
       "buyingChecklist": [
         "Decide if a local parent screen is enough or authorised remote app access is genuinely required.",
@@ -110348,6 +110634,18 @@
           "reference": {
             "label": "The Lullaby Trust clear cot guidance",
             "url": "https://www.lullabytrust.org.uk/baby-safety/safer-sleep-information/keeping-a-clear-cot/"
+          }
+        },
+        {
+          "heading": "Replace the exact parent display or add a model-specific camera",
+          "body": "Babysense HD S2 (HDS2) has separate genuine replacement parent display and add-on camera listings. An additional camera requires its matching existing HDS2 display; a replacement display is not a second simultaneous parent unit, and a camera is paired to one parent display at a time. Neither accessory is a complete monitor. HDS2 cannot be interchanged with V43 or other model lines. VTech UK generally does not offer stand-alone extra cameras for existing UK systems; the HDS2 part is not a VTech accessory.",
+          "points": [
+            "Use only the exact approved region/model power supply. HDS2 manufacturer placement instructions specify at least six feet from the crib and the exact add-on camera manual requires at least 2 metres (about 6.6 ft); keep at least 2 metres and follow any greater manual distance. Keep every unit and cord fully out of reach. Never place a monitor or cord on or within a cot/crib. Follow the exact manual: https://helpcenter.babysensemonitors.com/hc/en-us/article_attachments/21027018605212; accessory manual https://m.media-amazon.com/images/I/B1PhYROUoFL.pdf#page=1",
+            "Check the exact model and serial for recall remedies before purchase. The UK recall concerns the Babysense Max View VBM55RX parent display with serial starting MVRX, not the HDS2/V43 identity; affected owners should stop using the recalled display and follow the official replacement remedy, not buy another display: https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-babysense-max-view-wireless-digital-video-baby-monitor-2604-0191. Other products are not guaranteed recall-free. A monitor does not replace adult supervision."
+          ],
+          "reference": {
+            "label": "Babysense exact HD S2 replacement parent unit",
+            "url": "https://babysensemonitors.co.uk/products/parent-unit-for-5-split-screen-video-baby-monitor-hd-s2"
           }
         }
       ],
@@ -110521,6 +110819,40 @@
           "source": "https://www.philips.co.uk/shop/UK_Klarna/mother-child-care/baby-monitors-thermometers/connected-connected-baby-monitor/p/SCD951_26",
           "sourceNote": "Exact UK manufacturer model SCD951/26; specifications are manufacturer-described, not independently tested.",
           "availabilityNote": "Exact Amazon UK model search, not a verified direct offer. Confirm precise UK pack, approved mains adaptor, current price, recall status and availability; keep camera and every cord at least 1 metre from cot and entirely out of reach. No stock, range, safety or privacy guarantee."
+        },
+        {
+          "name": "Babysense HD S2 Add-On Camera",
+          "bestFor": "Existing HD S2 owners comparing an additional camera rather than replacing the complete set",
+          "uk_identifier": "Babysense HDS2 HD S2 additional camera for exact HD S2 monitor",
+          "pros": [
+            "Exact HDS2 model support only",
+            "Manufacturer lists pan/tilt and up to four paired cameras"
+          ],
+          "cons": [
+            "Parent unit not included",
+            "Not compatible with V43 or other model families; no simultaneous audio or reliable detection guarantee"
+          ],
+          "verdict": "For an existing HDS2 display owner seeking another compatible camera, confirm the genuine camera-only part and regional power supply with the maker; not a full kit.",
+          "source": "https://babysensemonitors.co.uk/products/add-on-camera-for-video-baby-monitor-hds2",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://mythriftymom.co.uk/products/babysense-replacement-add-on-camera-for-hds2-video-baby-monitor-pan-tilt-wall-or-table-mount. No independent SmartPickHub testing or confirmed direct Amazon listing.",
+          "availabilityNote": "Exact Amazon UK model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. For HDS2 use the stricter manufacturer placement distance (at least 2 metres (about 6.6 ft); follow any greater distance specified by the exact manual), never place monitor or cords within reach; check the exact regional manual. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
+        },
+        {
+          "name": "Babysense HD S2 Replacement Parent Unit",
+          "bestFor": "Existing HD S2 camera owners replacing the display",
+          "uk_identifier": "Babysense HDS2 HD S2 replacement 5 inch parent monitor unit",
+          "pros": [
+            "Original replacement display for HDS2 cameras only",
+            "Manufacturer lists included rechargeable 4000 mAh battery"
+          ],
+          "cons": [
+            "Camera not included; requires existing HD S2 camera",
+            "Not an additional simultaneous parent display; a camera pairs to one parent unit at a time"
+          ],
+          "verdict": "For an existing HDS2 camera owner who needs a replacement display rather than a second active parent unit, compare the official display-only part and confirm compatibility.",
+          "source": "https://babysensemonitors.co.uk/products/parent-unit-for-5-split-screen-video-baby-monitor-hd-s2",
+          "sourceNote": "Regional manufacturer accessory listing; separate retail identity evidence: https://mythriftymom.co.uk/products/babysense-replacement-parent-unit-for-hds2-video-baby-monitor-easy-pairing-guide. No independent SmartPickHub testing or confirmed direct Amazon listing.",
+          "availabilityNote": "Exact Amazon UK model search only. Confirm genuine part, approved regional adapter, exact existing system, current recall status and supply. For HDS2 use the stricter manufacturer placement distance (at least 2 metres (about 6.6 ft); follow any greater distance specified by the exact manual), never place monitor or cords within reach; check the exact regional manual. No stock, price, runtime, range, privacy or safety guarantee. Confirm genuine OEM parts through the manufacturer first; Amazon search is not a verified accessory listing and other kits or aftermarket parts are not substitutes."
         }
       ],
       "faqs": [
@@ -152467,6 +152799,738 @@
         {
           "question": "Does an ID sleeve mean a lost bag will be returned?",
           "answer": "No. It is an identification accessory, not a tracking device or recovery guarantee."
+        }
+      ]
+    },
+    {
+      "slug": "garden-hose-nozzles-watering-wands-us-uk",
+      "title": "Garden Hose Nozzles and Watering Wands US & UK: Spray, Grip and Reach",
+      "category": "Garden & Outdoor",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight documented US and UK hose-end nozzles and watering wands by control mechanism, spray pattern, reach and head angle.",
+      "seoTitle": "Garden Hose Nozzles and Watering Wands US & UK",
+      "seoDescription": "Compare eight exact hose-end nozzle and lance choices by barrel, trigger or thumb control, spray pattern, nominal reach and regional connectors.",
+      "introduction": "Hose-end nozzles direct water by hand, while longer wands and spray lances offer a different reach and handling format. This guide compares eight regional examples from maker documentation and independently identified retail models rather than hands-on testing. It excludes pressure washers, chemical sprayers and automated timers. Check the actual hose connection, permitted local use and maker instructions; do not rely on universal compatibility, quantified pressure, water saving or durability claims.",
+      "buyingChecklist": [
+        "Choose a twist barrel, squeeze trigger or thumb lever.",
+        "Compare continuous adjustment with indexed spray choices.",
+        "Check actual reach and whether the spray head tilts.",
+        "Confirm the local hose inlet, any adapter and supplied package.",
+        "Use for intended outdoor garden watering; shut off after use and follow local water restrictions."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose how the water is controlled",
+          "body": "The Dramm 12380 adjusts the spray and shuts off by rotating the barrel. Melnor 420C uses a rear trigger and has a separate flow control; R301 uses a thumb-operated flow lever and indexed pattern dial. Hozelock 2691 uses a pistol grip with a documented locking trigger.",
+          "points": [
+            "Compare direct twist, squeeze trigger and thumb lever against the controls you prefer.",
+            "Do not leave a latched nozzle running unattended; shut off the water supply after use."
+          ],
+          "reference": {
+            "label": "Dramm adjustable nozzle specifications",
+            "url": "https://rainwand.com/model/adjustable-hose-nozzle/"
+          }
+        },
+        {
+          "heading": "A pattern dial is different from a rotating nozzle",
+          "body": "The US R301 and UK 2691 have eight indexed spray patterns. GARDENA 18300-20 varies the spray continuously. Compare the settings actually documented for each model rather than interpreting the number of patterns as a performance score.",
+          "points": [
+            "Choose soft spray for delicate watering only where appropriate to the plant.",
+            "Keep directed water away from people, animals and electrical equipment."
+          ],
+          "reference": {
+            "label": "GARDENA continuously adjustable nozzle",
+            "url": "https://www.gardena.com/uk/products/watering/nozzles-sprayers/cleaning-nozzle/967305901.html"
+          }
+        },
+        {
+          "heading": "Select a wand or lance only when reach matters",
+          "body": "The Gilmour 820172-1001 has 15.25 inches of maker-described reach. GARDENA Classic 18332-20 measures 75 cm and has a soft spray jet; Comfort 18334-20 measures 90 cm with a tiltable head and two pattern choices. These are different reach and spray decisions, not comparable experimentally measured outcomes. The Classic maker nominal 75 cm conflicts with one exact retailer reporting 60 cm; confirm the actual seller revision.",
+          "points": [
+            "Compare nominal length and whether the head pivots against the actual bed or container layout.",
+            "Stay on stable ground, and avoid reaching beyond safe access."
+          ],
+          "reference": {
+            "label": "GARDENA Comfort spray lance",
+            "url": "https://www.gardena.com/uk/products/watering/nozzles-sprayers/comfort-spray-lance/967633001.html"
+          }
+        },
+        {
+          "heading": "Check the actual regional connector and hose setup",
+          "body": "A nozzle and watering lance are hose-end accessories, not watering timers, pesticide tank sprayers, pressure-washer lances or irrigation pumps. Hozelock support describes connecting 2691 to a compatible click connector; Melnor 420C also has a threaded outlet for accessories. That outlet is not the hose inlet.",
+          "points": [
+            "Check the inlet connection and required adapter for the exact local hose; do not infer universal fit from a nominal hose diameter.",
+            "Follow maker instructions and local watering restrictions. Turn off the water supply and drain as instructed before storage."
+          ],
+          "reference": {
+            "label": "Hozelock support for 2691",
+            "url": "https://hozelock.zendesk.com/hc/en-gb/articles/360012441140--Multi-Plus-Gun-2691-FAQ-s"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Dramm Adjustable Hose Nozzle 12380",
+          "bestFor": "Traditional twist-barrel brass nozzle",
+          "pros": [
+            "Solid brass body, with continuous twist adjustment from fine cone to concentrated stream.",
+            "Barrel also controls shutoff."
+          ],
+          "cons": [
+            "No trigger or indexed pattern dial; compare control preference and hose connection.",
+            "No measured durability or flow comparison.",
+            "Maker explicitly lists low-pressure use as unsuitable; confirm the water supply with maker guidance."
+          ],
+          "verdict": "Compare this model if traditional twist-barrel brass nozzle is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://rainwand.com/model/adjustable-hose-nozzle/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller model 12380 https://www.macshardware.com/2922388/product/dramm-12380; retailer Ace MFR 60-12380 https://www.acehardware.com/departments/lawn-and-garden/watering-and-irrigation/nozzles-and-wands/7007771.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dramm Adjustable Hose Nozzle 12380 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Melnor Aqua Gun 420C",
+          "bestFor": "Rear-trigger adjustable nozzle with accessory tip",
+          "pros": [
+            "Rear trigger varies spray and a separate flow control is documented.",
+            "Manufacturer lists threaded accessory tip; retailer specifies plastic body."
+          ],
+          "cons": [
+            "Accessory thread and hose-end fit must be checked separately.",
+            "No indexed multi-pattern settings claimed."
+          ],
+          "verdict": "Compare this model if rear-trigger adjustable nozzle with accessory tip is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://www.melnor.com/products/nozzle",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US HD Supply MFG 420C https://hdsupplysolutions.com/p/melnor-aqua-gun-nozzle-p294819; Zoro exact MFR 420C https://www.zoro.com/melnor-aqua-gun-nozzle-420c/i/G310191426/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Melnor Aqua Gun 420C US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Melnor RelaxGrip R301",
+          "bestFor": "Thumb lever and eight indexed spray patterns",
+          "pros": [
+            "Maker identifies eight spray patterns and a thumb-operated flow control.",
+            "Maker describes a metal core and slip-resistant grip."
+          ],
+          "cons": [
+            "No measured fatigue reduction or medical benefit.",
+            "Confirm exact R301 rather than other RelaxGrip variants."
+          ],
+          "verdict": "Compare this model if thumb lever and eight indexed spray patterns is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://www.melnor.com/products/relaxgrip-metal-thumb-control-8-pattern-nozzle",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US retailer MPN R301 UPC042206156921 https://ranzohardware.com/product/melnor-8-pattern-adjustable-multi-pattern-metal-hose-nozzle.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Melnor RelaxGrip R301 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Gilmour Watering Wand 820172-1001",
+          "bestFor": "Compact 15.25-inch reach wand",
+          "pros": [
+            "Model 2017 item 820172-1001, specified reach 15.25 inches.",
+            "Eight indexed spray patterns and thumb flow control."
+          ],
+          "cons": [
+            "The specified reach is not a guarantee that a particular basket can be reached comfortably.",
+            "Check the actual seller suffix and hose connection."
+          ],
+          "verdict": "Compare this model if compact 15.25-inch reach wand is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://gilmour.com/products/nozzles-wands/watering-nozzles-wands/8-pattern-thumb-control-watering-wand-15-25-reach-2017/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US seller McCoy’s 820172-1001 https://www.mccoys.com/shop/p/7132566-052303-30/gilmour-820172-1001-watering-wand-8-spray-pattern-zinc-15-14-in-l-wand; exact independent Red Hill https://www.redhillgeneralstore.com/lawn/Gilmour-820172-1001-Watering-Wand.htm.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Gilmour Watering Wand 820172-1001 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "GARDENA Cleaning Nozzle 18300-20",
+          "bestFor": "Compact continuously adjustable nozzle",
+          "pros": [
+            "Maker lists fine mist through focused jet rather than fixed indexed spray positions.",
+            "Compact hose-end format with adjustable spray."
+          ],
+          "cons": [
+            "Not a pressure-washer accessory.",
+            "Confirm actual quick-connect hardware and whether it is included."
+          ],
+          "verdict": "Compare this model if compact continuously adjustable nozzle is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://www.gardena.com/uk/products/watering/nozzles-sprayers/cleaning-nozzle/967305901.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK independent model18300-20 https://www.worldofwatering.co.uk/gardena-cleaning-nozzle-18300-20 and https://www.longacres.co.uk/gardena-cleaning-nozzle-18300-20/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GARDENA Cleaning Nozzle 18300-20 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Hozelock Multi Plus Gun 2691",
+          "bestFor": "Eight-pattern pistol grip with trigger lock",
+          "pros": [
+            "Maker support documents eight distinct spray settings.",
+            "UK independent seller identifies powder-coated die-cast body and lockable trigger."
+          ],
+          "cons": [
+            "Spray-pattern names vary across listings; confirm the current dial.",
+            "Requires a compatible hose-end connection; no universal fit or unattended use.",
+            "Detailed maker FAQ and exact regional sellers list eight patterns but the introductory FAQ says three; confirm the actual dial."
+          ],
+          "verdict": "Compare this model if eight-pattern pistol grip with trigger lock is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://hozelock.zendesk.com/hc/en-gb/articles/360012441140--Multi-Plus-Gun-2691-FAQ-s",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK 2691 https://www.tornevalley.co.uk/product/hozelock-2691-multi-plus-spray-gun/ and retail SKU2691P6001 https://www.lsengineers.co.uk/2691-multi-plus-spray-gun-metal-by-hozelock-2691p6001.html. Maker FAQ has an inconsistent introductory three-pattern sentence but its detailed list and exact retailer specify eight; verify dial on current 2691.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hozelock Multi Plus Gun 2691 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GARDENA Classic Spray Lance 18332-20",
+          "bestFor": "75 cm lance with one soft spray jet",
+          "pros": [
+            "Maker lists 75 cm length and gentle spray jet.",
+            "Variable flow and lockable pulse trigger."
+          ],
+          "cons": [
+            "One spray design rather than a two-pattern head.",
+            "No pressure, frost damage or reach guarantee.",
+            "Maker specifies 75 cm; one exact retailer describes 60 cm. Confirm the physical item and revision before buying."
+          ],
+          "verdict": "Compare this model if 75 cm lance with one soft spray jet is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://www.gardena.com/uk/products/watering/nozzles-sprayers/classic-spray-lance/967307801.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK independent model 18332-20 https://www.worldofwatering.co.uk/gardena-classic-spray-lance-18332-20 and https://www.cleanstore.co.uk/products/Product.asp?ID=21108. Manufacturer specifies 75 cm, but the exact World of Watering retailer text describes 60 cm. Verify physical length and seller revision.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GARDENA Classic Spray Lance 18332-20 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GARDENA Comfort Spray Lance 18334-20",
+          "bestFor": "90 cm lance with tiltable head",
+          "pros": [
+            "Maker specifies a 90 cm length and adjustable head angle.",
+            "Two spray patterns and lockable trigger with flow control."
+          ],
+          "cons": [
+            "Do not treat nominal length as guaranteed safe access to a high basket.",
+            "Use only ordinary intended hose-end watering, not pressure washing."
+          ],
+          "verdict": "Compare this model if 90 cm lance with tiltable head is the preferred format; confirm actual local connector, maker instructions and seller.",
+          "source": "https://www.gardena.com/uk/products/watering/nozzles-sprayers/comfort-spray-lance/967633001.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK independent 18334-20 https://www.worldofwatering.co.uk/gardena-comfort-spray-lance-18334-20; B&Q EAN4078500017282 exact https://www.diy.com/departments/gardena-comfort-spray-18334-20-adjustable-lance-extension/4078500017282_BQ.prd.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GARDENA Comfort Spray Lance 18334-20 UK",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are a watering lance and pressure washer lance interchangeable?",
+          "answer": "No. This guide covers hand-directed garden hose-end accessories. Check the maker’s intended use and exact fitting; do not connect these items to a pressure washer."
+        },
+        {
+          "question": "Does an eight-pattern nozzle deliver more water than a twist nozzle?",
+          "answer": "The count describes choices rather than measured flow. Actual flow depends on the water supply and the exact model, and no comparison is established here."
+        },
+        {
+          "question": "Should I select a 75 cm or 90 cm lance?",
+          "answer": "The Classic 18332-20 has a 75 cm length and a soft spray jet; Comfort 18334-20 adds a 90 cm length, tiltable head and two patterns. Measure your garden layout and use only from stable, safe ground."
+        },
+        {
+          "question": "Will the US and UK hose connectors interchange?",
+          "answer": "Do not assume interchangeability. Check the exact inlet, the existing hose-end connection and required approved adapter before buying."
+        },
+        {
+          "question": "Can a lockable trigger be left running?",
+          "answer": "No unattended use is recommended. Shut off the supply when finished and follow the instructions for drainage and storage."
+        }
+      ]
+    },
+    {
+      "slug": "manual-kitchen-colanders-strainers-us-uk",
+      "title": "Manual Kitchen Colanders & Strainers US & UK: Perforations, Mesh and Storage",
+      "category": "Kitchen",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight exact kitchen drainage and sifting choices by opening style, capacity, bowl support and storage format.",
+      "seoTitle": "Kitchen Colanders & Strainers US & UK: Mesh, Size and Storage",
+      "seoDescription": "Eight documented regional choices: compare 5-quart colanders, fine mesh strainers, nesting and folding handles, plus a drum sieve.",
+      "introduction": "A perforated colander holds a batch of produce or pasta while liquid drains; a fine-mesh strainer or sieve is shaped for smaller particles and different prep tasks. The useful distinction is the dimensions, surface geometry and support, not an assumed universal result. These eight products are compared from manufacturer and regional seller evidence, without hands-on tests, price comparisons, mesh aperture measurements or food safety claims. Check the exact version and follow product care instructions. Hot liquids can scald; use an appropriate stable surface and never put a product on hot cookware unless the maker permits it.",
+      "buyingChecklist": [
+        "Choose perforations versus fine mesh according to the actual ingredient and preparation task.",
+        "Compare basket volume and exterior dimensions separately, including handles.",
+        "Check bowl or sink support physically; a nominal diameter does not establish a fit.",
+        "Consider a set, nested bodies or folding handles to suit your drawer or cupboard.",
+        "Confirm the exact local model, intended use and cleaning instructions; avoid unsupported hot-pan or frying uses."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Perforated bowl or wide handheld mesh?",
+          "body": "OXO 11330900 has a stated 5-quart volume and a perforated body with feet. OXO 38991 has a fine stainless mesh and an opposing support loop for a receiving vessel. They are different shapes and neither establishes a tested drainage rate.",
+          "points": [
+            "Choose depth and capacity when holding a larger batch, or a mesh surface when ingredient size makes the openings important.",
+            "Check actual receiving vessel diameter and support before use; no particular particle retention is assured."
+          ],
+          "reference": {
+            "label": "Manufacturer model specifications",
+            "url": "https://www.oxo.com/shop/kitchenware/5qt-stainless-steel-colander.html"
+          }
+        },
+        {
+          "heading": "Three mesh sizes or an individual small strainer?",
+          "body": "Cuisinart CTG-00-3MS includes 3⅛, 5½ and 7⅞ inch strainers. OXO 1136000 instead offers a single nominal 3 inch unit; OXO 38991 is a single nominal 8 inch version. Consider how often you use each diameter and the room for storing the long handles.",
+          "points": [
+            "A diameter is not a volume measurement.",
+            "A set does not establish a finer mesh than a single utensil."
+          ],
+          "reference": {
+            "label": "Manufacturer model specifications",
+            "url": "https://www.cuisinart.com/mesh-strainers-set-of-3/CTG-00-3MS.html"
+          }
+        },
+        {
+          "heading": "Nest bowls or fold their handles?",
+          "body": "Joseph Joseph 40094 is a two-colander nesting set. Droplet 1000007 has folding handles on one body with maker dimensions H10 × W36.7 × D20 cm; separate folded size is not established. The non-folding Square 40088 offers a different upright handle and pouring geometry.",
+          "points": [
+            "Measure your own cupboard and tray arrangement.",
+            "Keep the Droplet away from the top of hot pans as instructed by the maker."
+          ],
+          "reference": {
+            "label": "Manufacturer model specifications",
+            "url": "https://www.josephjoseph.com/products/droplet-large-colander-with-folding-handle-white"
+          }
+        },
+        {
+          "heading": "Shallow drum sieve for baking versus perforated food-draining bowl",
+          "body": "KitchenCraft KCSIEVE200 provides a low mesh working surface rather than a deep basket. Its manufacturer cites sifting and purée preparation; no mesh opening size is specified. The square Joseph Joseph 40088 is designed for rinsing and draining instead.",
+          "points": [
+            "Choose the working geometry for your intended task.",
+            "No guarantee of perfectly smooth results or food-safety performance."
+          ],
+          "reference": {
+            "label": "Manufacturer model specifications",
+            "url": "https://uk.lifetimebrandseurope.com/kitchencraft-stainless-steel-drum-sieve/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "OXO Good Grips 5 qt Stainless Steel Colander 11330900 (US)",
+          "bestFor": "Freestanding 5-quart perforated basket",
+          "pros": [
+            "Maker lists 5 US qt / 4.7 L nominal capacity.",
+            "Stainless steel perforated body and raised feet; maker dimensions 11.032 × 12.411 × 6.2 in."
+          ],
+          "cons": [
+            "Full volume is not a working fill limit or sink-fit guarantee.",
+            "No hole diameter or comparative drainage speed established."
+          ],
+          "verdict": "Compare this full-size freestanding bowl for larger batches against handheld mesh formats.",
+          "source": "https://www.oxo.com/5qt-stainless-steel-colander.html",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.bakedeco.com/product/oxo-stainless-steel-colander-5-qt-69048?categoryId=287. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "us",
+          "us_identifier": "OXO 11330900 5 quart colander US"
+        },
+        {
+          "name": "OXO Good Grips 8-inch Strainer 38991 (US)",
+          "bestFor": "Large handled fine-mesh strainer",
+          "pros": [
+            "Stainless steel double-rod construction, small opposing bowl-rest loop.",
+            "Maker dimensions 15.2 × 8 × 3.5 in; dishwasher safe."
+          ],
+          "cons": [
+            "Rim width does not give the basket volume.",
+            "No exact mesh aperture or fit for every bowl established."
+          ],
+          "verdict": "Choose according to the actual receiving bowl and particles to strain.",
+          "source": "https://www.oxo.com/8-strainer.html",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.webstaurantstore.com/oxo-38991-good-grips-8-x-3-1-2-fine-stainless-steel-mesh-strainer-with-black-handle/29738991.html. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "us",
+          "us_identifier": "OXO 38991 8 inch mesh strainer US"
+        },
+        {
+          "name": "OXO Good Grips 3-inch Mini Strainer 1136000 (US)",
+          "bestFor": "Small cup-scale fine mesh",
+          "pros": [
+            "Maker lists nominal 3-inch size; individual overall dimension values have no clear unit labels, so are not compared.",
+            "Opposing loop and stainless steel double-rod frame."
+          ],
+          "cons": [
+            "Much smaller opening than the 8-inch version; no capacity assumed.",
+            "Cup fit depends on actual rim; no heat or filtration guarantee."
+          ],
+          "verdict": "Consider this for small citrus or tea preparation rather than a large batch.",
+          "source": "https://www.oxo.com/3-in-mini-strainer.html",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.webstaurantstore.com/oxo-1136000-good-grips-3-x-1-1-2-fine-stainless-steel-mesh-mini-strainer-with-black-handle/2971136000.html. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "us",
+          "us_identifier": "OXO 1136000 3 inch mini strainer US"
+        },
+        {
+          "name": "Cuisinart Mesh Strainers Set CTG-00-3MS (US)",
+          "bestFor": "Three-piece mesh set",
+          "pros": [
+            "Three stated diameters: 3⅛, 5½ and 7⅞ in.",
+            "Maker specifies stainless steel mesh."
+          ],
+          "cons": [
+            "Three pieces are distinct sizes, not one combined capacity.",
+            "No mesh aperture comparison or bowl fit claimed."
+          ],
+          "verdict": "A set is useful when alternating between small and wider bowls; compare whether you need all three sizes.",
+          "source": "https://www.cuisinart.com/mesh-strainers-set-of-3/CTG-00-3MS.html",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.brandsmartusa.com/products/housewares-food-prep-kitchen-gadgets-ctg-00-3ms. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "us",
+          "us_identifier": "Cuisinart CTG 00 3MS mesh strainer set US"
+        },
+        {
+          "name": "Joseph Joseph Square Colander 40088 (UK)",
+          "bestFor": "Square corner pouring and upright handle",
+          "pros": [
+            "Vertical handle and corner pouring geometry.",
+            "Exact green polypropylene model; retailer confirms dishwasher-safe construction."
+          ],
+          "cons": [
+            "Square shape may not nest with round bowls.",
+            "No tip resistance or capacity guarantee."
+          ],
+          "verdict": "Compare the upright handle format with the two-piece nesting or folding-handle designs.",
+          "source": "https://www.josephjoseph.com/products/square-colander-green",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.currys.co.uk/products/joseph-joseph-square-colander-green-10310160.html. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Joseph Joseph 40088 square colander UK"
+        },
+        {
+          "name": "Joseph Joseph Nest 2-piece Colander Set 40094 (UK)",
+          "bestFor": "Two perforated bowls that nest",
+          "pros": [
+            "Two sizes stack inside one another; vertical handles.",
+            "Maker documents large drainage openings."
+          ],
+          "cons": [
+            "Set dimensions include both units and are not the capacity of either.",
+            "Large openings are not a fine sieve."
+          ],
+          "verdict": "Compare this two-piece package if separate small and larger colanders are wanted without two separate shelf footprints.",
+          "source": "https://www.josephjoseph.com/products/nest-colanders-grey",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.johnlewis.com/joseph-joseph-square-nest-colanders-set-of-2-grey/p3240569. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Joseph Joseph 40094 nest colanders set UK"
+        },
+        {
+          "name": "Joseph Joseph Droplet Large Colander 1000007 (UK)",
+          "bestFor": "Folding handles on rigid colander",
+          "pros": [
+            "Handles fold inward for storage; feet and corner pouring shape.",
+            "Maker dimensions H10 × W36.7 × D20 cm; dishwasher safe."
+          ],
+          "cons": [
+            "The maker does not give separate folded dimensions here; do not assume bowl collapse.",
+            "Maker specifically says not to place on hot pans."
+          ],
+          "verdict": "Compare a fold-away handle rather than a nested set if handle clearance is the storage issue.",
+          "source": "https://www.josephjoseph.com/products/droplet-large-colander-with-folding-handle-white",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.potterscookshop.co.uk/products/joseph-joseph-droplet-colander-with-folding-handle-large-1000007. Not a stock or performance check. Exact independent UK eCookshop: https://www.ecookshop.co.uk/ecookshop/m/product.asp?pid=1000007.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Joseph Joseph 1000007 Droplet large folding handle colander UK"
+        },
+        {
+          "name": "KitchenCraft Stainless Steel Drum Sieve KCSIEVE200 (UK)",
+          "bestFor": "Tamis drum for sifting and purée preparation",
+          "pros": [
+            "Fine mesh in low cylindrical stainless steel form.",
+            "Maker gives 20.4 × 19.7 × 5.3 cm dimensions; dishwasher safe."
+          ],
+          "cons": [
+            "Not a deep freestanding colander for large pasta batches.",
+            "No specified mesh aperture; retailer nominal 20.5 cm differs slightly from measured maker dimensions."
+          ],
+          "verdict": "Choose the drum when shallow mesh working area is the priority rather than handled basket geometry.",
+          "source": "https://uk.lifetimebrandseurope.com/kitchencraft-stainless-steel-drum-sieve/",
+          "sourceNote": "Exact independent regional seller confirms model identity and relevant design: https://www.thecrockltd.co.uk/products/kitchen-craft-stainless-steel-drum-sieve. Not a stock or performance check.",
+          "availabilityNote": "Exact regional tagged Amazon search, not a verified direct listing, price or stock. Confirm the model and maker instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "KitchenCraft KCSIEVE200 stainless steel drum sieve UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can a colander and a sieve be used interchangeably?",
+          "answer": "Not always. Perforated bodies and mesh structures differ; choose by ingredient, depth, opening size and the maker’s intended use."
+        },
+        {
+          "question": "Does an 8-inch strainer fit every 8-inch bowl?",
+          "answer": "No. The nominal rim diameter is not a compatible support-span measurement. Check actual rim shape, handle support and stability."
+        },
+        {
+          "question": "Does the Droplet bowl collapse?",
+          "answer": "The manufacturer identifies folding handles for storage; a collapsing bowl or separate folded dimension is not established."
+        },
+        {
+          "question": "Which one handles hot pans?",
+          "answer": "Do not assume any compatibility. Follow the manufacturer instructions and avoid hot liquids splashing. Joseph Joseph explicitly says not to place the Droplet on hot pans."
+        }
+      ]
+    },
+    {
+      "slug": "manual-retractable-tape-measures-us-uk",
+      "title": "Manual Retractable Tape Measures US & UK: Scales, Locks and Hooks",
+      "category": "Hand Tools",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight exact US and UK retractable tape measures by printed scale, blade length, lock type, hook and reading format.",
+      "seoTitle": "Manual Tape Measures US & UK: Imperial, Metric and Lock Choices",
+      "seoDescription": "Compare eight regional manual tape measures: inch and metric scales, manual or auto lock, reverse-reading, marking edges, magnetic hooks and LED.",
+      "introduction": "For everyday furniture dimensions, shelving and household DIY, a spring-retractable measuring blade provides a physical scale without laser distance calculation. Compare these eight exact regional choices using manufacturer documentation and independent seller identity, not hands-on accuracy or comparative performance tests. This guide excludes laser meters, digital readouts, long survey tapes and flexible tailoring tapes. Use only for ordinary measurements on accessible, stable objects, not safety-critical, electrical or industrial work.",
+      "buyingChecklist": [
+        "Select a printed scale that matches the instructions and the actual measuring span.",
+        "Compare the manually operated or automatic lock and return mechanism.",
+        "Choose ordinary, magnetic or dedicated marking hook according to the actual surface.",
+        "Check width, direction, regional model code and whether illumination needs charging.",
+        "Inspect the tape for damaged blade or hook, retract under control and avoid electrical equipment."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose the printed units and useful measuring length",
+          "body": "The USA examples include 25 ft inch-scale and 16 ft reversible inch-scale choices. In Britain 0-30-656 lists both metric and imperial units; 0-33-720 and Talmeter 359203 use metric scales. Consider the longest actual object or floor span you need to check, plus the space for your hand and tape case. The tape length is not a guarantee that the blade stays straight throughout that distance.",
+          "points": [
+            "Choose the scale used by your furniture instructions or project drawing.",
+            "Nominal fully extended tape length, maker reach and unsupported standout are different quantities."
+          ],
+          "reference": {
+            "label": "Stanley 0-33-720 exact specification",
+            "url": "https://www.stanleytools.co.uk/en-gb/product/0-33-720/fatmax-bladearmor-5m-32mm-wide-tape-measure"
+          }
+        },
+        {
+          "heading": "Manual slide lock versus automatic locking",
+          "body": "Standard PowerLock 33-425 uses a manually operated lock. Milwaukee 48-22-1825 automatically locks as the tape is extended and offers labelled fractions. Decide which handling style is easier for your ordinary measurements, rather than equating automatic locking with better accuracy.",
+          "points": [
+            "Release the blade under control and keep fingers clear of the edge and case opening.",
+            "Do not let the blade snap back; follow instructions, keep clear of children and check damage before use."
+          ],
+          "reference": {
+            "label": "Milwaukee auto-lock design",
+            "url": "https://www.milwaukeetool.com/products/details/25ft-auto-lock-tape-measure/48-22-1825"
+          }
+        },
+        {
+          "heading": "Read the scale from either side, or choose the magnetic hook",
+          "body": "FastCap PSSR-16 provides a reverse-readable inch scale for left/right orientation. Milwaukee 48-22-1025M has printing on both sides of the blade and a magnet at its end. Those are different features: readability direction does not establish magnetic attachment.",
+          "points": [
+            "A magnet is helpful only on suitable ferromagnetic surfaces; not aluminium, glass, wood or every type of stainless steel.",
+            "Do not use metal tapes near live electrical equipment and keep magnets away from sensitive devices according to their instructions."
+          ],
+          "reference": {
+            "label": "FastCap PSSR family scale",
+            "url": "https://www.fastcap.com/product/procarpenter-tape-measure?cat=12"
+          }
+        },
+        {
+          "heading": "Choose a dedicated marking tape or ordinary movable end hook",
+          "body": "A movable end hook on regular tapes accounts for the hook thickness when shifting between inside and outside contact. Hultafors Talmeter 359203 is a distinct format with combined measurement and marking edges for transferring lengths. Compare the 3 m metric format to longer everyday tapes; neither design is a substitute for checking an actual object or opening.",
+          "points": [
+            "Do not treat movement in an intact designed sliding hook as a defect; inspect for damage or bending.",
+            "Use marking edges only as prescribed by the manufacturer and keep fingers clear."
+          ],
+          "reference": {
+            "label": "Hultafors Talmeter 3 m",
+            "url": "https://hultafors.com/en-gb/products/marking-measure-talmeter-2m-3m?variant=55034785530242"
+          }
+        },
+        {
+          "heading": "Illumination as a separate choice",
+          "body": "The UK Milwaukee 4932492469 measures mechanically but includes an LED and an internal rechargeable battery via micro-USB. Ordinary unlit tapes need no charging. Compare the light feature with the additional charging and storage requirements, and ensure there is sufficient general room light.",
+          "points": [
+            "Choose lighting as a convenience, not a guarantee of safe work in poor visibility.",
+            "Use the supplied charging instructions; do not modify a tape or its battery."
+          ],
+          "reference": {
+            "label": "Milwaukee LED magnetic model",
+            "url": "https://uk.milwaukeetool.eu/en-gb/led-magnetic-tape-measure-75-m/"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Stanley PowerLock 33-425 25 ft",
+          "bestFor": "Manual slide-lock, 25 ft imperial blade",
+          "pros": [
+            "Maker identifies a 25 ft blade and manually operated lock.",
+            "1 in wide blade and movable end hook."
+          ],
+          "cons": [
+            "Check actual markings and sliding hook condition.",
+            "Not an automatic lock, laser measure, or calibration reference."
+          ],
+          "verdict": "Compare manual slide-lock, 25 ft imperial blade with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.stanleytools.com/en-us/product/33-425/33-425",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Acme Tools: https://www.acmetools.com/stanley-25-ft-x-1-in-chrome-case-powerlock-classic-tape-measure-33-425/076174334258.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Stanley PowerLock 33-425 25 ft US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Milwaukee 48-22-1825 25 ft Auto-Lock",
+          "bestFor": "Blade locks as extended; marked fractions",
+          "pros": [
+            "Manufacturer describes automatic locking and printed fractional scale.",
+            "25 ft overall nominal tape length."
+          ],
+          "cons": [
+            "Do not assume the older 48-22-6825 is identical.",
+            "Release mechanism differs from a conventional manual lock; guide return slowly."
+          ],
+          "verdict": "Compare blade locks as extended; marked fractions with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.milwaukeetool.com/products/details/25ft-auto-lock-tape-measure/48-22-1825",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Home Depot: https://www.homedepot.com/p/331341994. Exact US Acme model: https://www.acmetools.com/milwaukee-25-ft-auto-lock-tape-measure-48-22-1825/S0000000077568.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Milwaukee 48-22-1825 25 ft Auto-Lock US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Milwaukee 48-22-1025M 25 ft Magnetic",
+          "bestFor": "Magnet at end and two-sided scale",
+          "pros": [
+            "Maker lists low-profile magnet and printing on both sides.",
+            "25 ft tape for ordinary length checks."
+          ],
+          "cons": [
+            "Magnet only works on suitable ferromagnetic material; do not assume it grips all metals.",
+            "No independent accuracy or sustained reach test."
+          ],
+          "verdict": "Compare magnet at end and two-sided scale with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.milwaukeetool.com/products/details/25ft-magnetic-tape-measure/48-22-1025m",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Acme Tools: https://www.acmetools.com/milwaukee-25-ft-magnetic-tape-measure-48-22-1025m/S0000000060871.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Milwaukee 48-22-1025M 25 ft Magnetic US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "FastCap ProCarpenter PSSR-16 Standard Reverse",
+          "bestFor": "16 ft with left- or right-hand reading",
+          "pros": [
+            "Standard reverse scale permits reading from either direction.",
+            "Erasable notepad and compact case documented."
+          ],
+          "cons": [
+            "Standard PSSR is not the metric PMMR model.",
+            "16 ft is shorter than selected 25 ft choices."
+          ],
+          "verdict": "Compare 16 ft with left- or right-hand reading with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.fastcap.com/product/procarpenter-tape-measure?cat=12",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US Woodcraft PSSR-16: https://www.woodcraft.com/products/fastcap-tape-measure-lefty-righty; retailer SKU FC.PSSR-16 https://www.homedepot.com/p/301963620.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "FastCap ProCarpenter PSSR-16 Standard Reverse US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Stanley FATMAX BladeArmor 0-33-720 5m",
+          "bestFor": "5 m metric-only blade, 32 mm width",
+          "pros": [
+            "Maker lists 32 mm blade and 5 m configuration.",
+            "Multi-catch movable end hook for different edges."
+          ],
+          "cons": [
+            "Metric only; do not assume imperial markings.",
+            "Do not infer safe unsupported extension from a named length."
+          ],
+          "verdict": "Compare 5 m metric-only blade, 32 mm width with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.stanleytools.co.uk/en-gb/product/0-33-720/fatmax-bladearmor-5m-32mm-wide-tape-measure",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK RS: https://uk.rs-online.com/web/p/tape-measures/6675931 and ITS https://its.co.uk/pd/033720-Stanley-FatMax-Blade-Armor-Tape-Measure-5m-Metric-_STA033720.htm; note B&Q and Power Tool World out of stock when sampled, no stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Stanley FATMAX BladeArmor 0-33-720 5m UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Stanley Tylon 0-30-656 8m/26ft",
+          "bestFor": "Longer dual-unit tape with 25 mm blade",
+          "pros": [
+            "Maker lists 8 m/26 ft and 25 mm blade width.",
+            "Single-sided scale and small sliding end hook."
+          ],
+          "cons": [
+            "Longer tape is not the same as greater unsupported measuring span.",
+            "No alternative scale printed on reverse documented."
+          ],
+          "verdict": "Compare longer dual-unit tape with 25 mm blade with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://www.stanleytools.co.uk/en-gb/product/0-30-656/tylon-26-ft8m-25mm-wide-tape-measure",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Screwfix: https://www.screwfix.com/p/stanley-8m-tape-measure/59369.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Stanley Tylon 0-30-656 8m/26ft UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Hultafors Talmeter 359203 3m",
+          "bestFor": "Dedicated internal/external mark-and-measure edges",
+          "pros": [
+            "Manufacturer variant 359203 lists 3 m millimetre-graduated 16 mm steel tape.",
+            "Combined marking and measurement edges; reverse diameter scale."
+          ],
+          "cons": [
+            "Metric-only; shorter than 5 m or 8 m choices.",
+            "Marking edges and spring return need careful handling; not a cutting tool."
+          ],
+          "verdict": "Compare dedicated internal/external mark-and-measure edges with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://hultafors.com/en-gb/products/marking-measure-talmeter-2m-3m?variant=55034785530242",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker variant also https://hultafors.com/en-gl/products/marking-measure-talmeter-2m-3m?variant=55034785530242; UK authorised retailer ITS https://its.co.uk/pd/359203-Hultafors-Talmeter-Measuring-Tape-3m-Metric-_HUL359203.htm. ITS historical/no longer available; exact independent UK B&Q 7392333592011 https://www.diy.com/departments/hultafors-359203-talmeter-marking-measure-tape-3m-width-16mm-hultalm3/7392333592011_BQ.prd and UK Planet Tools https://www.ukplanettools.co.uk/talmeter-marking-measure-3m-w-idth-16mm-359203.html; no stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hultafors Talmeter 359203 3m UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Milwaukee 4932492469 LED Magnetic 7.5m",
+          "bestFor": "Manual tape with rechargeable illumination",
+          "pros": [
+            "Maker documents integrated 100 lumen LED and micro-USB charging.",
+            "7.5 m nominal length with magnetic hook and double-sided 30 mm blade per manufacturer."
+          ],
+          "cons": [
+            "LED requires charging; not a substitute for suitable ambient lighting.",
+            "Retailer blade-width figures differ on some pages; check exact physical version."
+          ],
+          "verdict": "Compare manual tape with rechargeable illumination with the actual span, scale, and handling you need for ordinary household measurements. Confirm actual seller and model.",
+          "source": "https://uk.milwaukeetool.eu/en-gb/led-magnetic-tape-measure-75-m/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Toolden: https://www.toolden.co.uk/hand-tools/tape-measures/milwaukee-4932492469-led-magnetic-tape-measure-7-5m/ and Power Tool World https://www.powertoolworld.co.uk/milwaukee-4932492469-led-7-5m-tape-measure.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Milwaukee 4932492469 LED Magnetic 7.5m UK",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are printed inches and centimetres interchangeable readings?",
+          "answer": "No. Read the intended scale and avoid mixing numeric values. Check the exact regional SKU rather than assuming both scales are printed."
+        },
+        {
+          "question": "Does advertised reach mean the same as tape length?",
+          "answer": "No. Nominal blade length is the full measuring range; reach and unsupported standout are maker-specific descriptions and depend on conditions."
+        },
+        {
+          "question": "Does auto-lock mean more accurate?",
+          "answer": "No comparative accuracy test was performed. It describes how the blade is held. Check the actual hook, blade alignment and instructions."
+        },
+        {
+          "question": "Does a magnetic hook stick to every metal surface?",
+          "answer": "No. It requires suitable ferromagnetic material. Avoid live electrical equipment and follow device and magnet safety instructions."
+        },
+        {
+          "question": "Is the model with LED a digital tape measure?",
+          "answer": "No. The 4932492469 uses a physical printed scale; the LED is a separate illumination feature."
+        },
+        {
+          "question": "Do these tape measures guarantee furniture installation fit?",
+          "answer": "No. Check actual geometry and manufacturer instructions. No installation, safety-critical accuracy or calibration guarantee is made."
         }
       ]
     }
