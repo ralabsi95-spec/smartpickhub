@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import InstantFilmBudget from '../../components/InstantFilmBudget.astro';
 import FridgeNicheShortlist from '../../components/FridgeNicheShortlist.astro';
+import AirFryerOwnerParts from '../../components/AirFryerOwnerParts.astro';
+import { AIR_FRYER_PARTS_SLUG } from '../../data/air-fryer-owner-parts.mjs';
 import ProjectorThrowEstimate from '../../components/ProjectorThrowEstimate.astro';
 import { PROJECTOR_THROW_SLUG } from '../../data/projector-throw.mjs';
 import { FRIDGE_SHORTLIST_SLUG } from '../../data/fridge-niche-shortlist.mjs';
@@ -61,6 +63,7 @@ const contentGuide = guide as GuideWithDecisionSections;
 const a4Comparison = contentGuide.a4Comparison;
 const filmBudgetMarket = guide.slug === "instant-cameras-us" ? "US" : guide.slug === "instant-cameras-uk-buying-guide" ? "UK" : null;
 const showFridgeShortlist = guide.slug === FRIDGE_SHORTLIST_SLUG;
+const showOwnerParts = guide.slug === AIR_FRYER_PARTS_SLUG;
 const showProjectorThrow = guide.slug === PROJECTOR_THROW_SLUG;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
@@ -168,6 +171,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         ))}</ul>
         <p><a href="#quick-comparison">Compare all documented options</a></p>
       </section>}
+      {showOwnerParts && <p><a href="#air-fryer-owner-parts">Already own a fryer? Shortlist exact documented replacement parts</a>.</p>}
       {guide.introduction && <p class="guide-introduction">{guide.introduction}</p>}
       <figure class="guide-cover">
         <img src={coverImage} alt={'Original SmartPickHub editorial cover for ' + guide.title} width="720" height="1080" fetchpriority="high" decoding="async" />
@@ -180,6 +184,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {(guide.airlineComparison?.length ?? 0) > 0 && <a href="#airline-size-guide">Airline size guide</a>}
       {filmBudgetMarket && <a href="#instant-film-budget">Camera and film budget</a>}
       {showFridgeShortlist && <a href="#fridge-niche-shortlist">Cabinet niche and hinge shortlist</a>}
+      {showOwnerParts && <a href="#air-fryer-owner-parts">Find the exact replacement part</a>}
       {showProjectorThrow && <a href="#projector-throw-estimate">Projector throw-distance estimate</a>}
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
@@ -214,6 +219,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     )}
     {filmBudgetMarket && <InstantFilmBudget market={filmBudgetMarket} />}
     {showFridgeShortlist && <FridgeNicheShortlist guide={guide} productIds={productIds} />}
+    {showOwnerParts && <AirFryerOwnerParts guide={guide} productIds={productIds} />}
     {showProjectorThrow && <ProjectorThrowEstimate guide={guide} productIds={productIds} />}
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
       <h2 id="comparison-overview-title">Quick comparison</h2>
