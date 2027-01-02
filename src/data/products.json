@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6052,
+    "productCount": 6086,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -43545,12 +43545,12 @@
       "title": "Monitor Arms US & UK: Single, Dual, Ultrawide and Freestanding",
       "category": "Monitors & Home Office Displays",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 22 US/UK monitor arm records by exact display size, weight, VESA, geometry, clamp/grommet range, triple mounts and laptop or USB hub options.",
+      "summary": "Compare 27 documented US/UK monitor mount and accessory records by arm format, screen and desk requirements, actual USB hub versus passthrough, and exact original accessory number.",
       "seoTitle": "Monitor Arms US & UK: VESA, Weight Capacity and Desk Mounts",
-      "seoDescription": "Compare five single, dual and heavy-duty monitor mounts by load range, VESA fit, clamp or freestanding base, curved-screen geometry and desk safety.",
+      "seoDescription": "Compare US/UK monitor arms by screen requirements, arm geometry, USB connectivity and exact manufacturer grommet, notebook tray and plastics kits.",
       "introduction": "A monitor arm can free working space and help adjust screen position, but it also transfers substantial loads to a mounting surface. Start with the monitor weight without its original stand, VESA pattern and mounting geometry. Then check the mount’s documented range, including minimum load for a counterbalanced arm, and the desk’s material, condition and load limits. This is a specification-led guide, not a load test or a guarantee of ergonomic outcomes.",
       "buyingChecklist": [
         "Find the screen weight without original stand, plus any attached accessory or adapter, in manufacturer documentation.",
@@ -43662,6 +43662,31 @@
           "reference": {
             "label": "StarTech pole mount product specification",
             "url": "https://www.startech.com/en-us/products/armpivotv2"
+          }
+        },
+        {
+          "heading": "An integrated USB hub differs from a passive port extension",
+          "body": "The ARCTIC Z1 Gen 3 AEMNT00052A documents a true four-port USB 2.0 hub on its single-display arm, while the existing UK AV:Link is a dual-arm choice. Do not infer charging, display signal or universal monitor/desk compatibility from a USB connector.",
+          "points": [
+            "Confirm the desired number of screens and actual hub versus passthrough.",
+            "Use the exact product manufacturer specifications; reseller summaries conflict on maximum screen sizes."
+          ],
+          "reference": {
+            "label": "ARCTIC Z1 exact manufacturer",
+            "url": "https://www.arctic.de/en/Z1-Gen-3/AEMNT00052A"
+          }
+        },
+        {
+          "heading": "Identify the existing arm before choosing original accessories",
+          "body": "The Ergotron 98-034 is a grommet kit for specified LX short-pole single/direct models including a replacement for 45-241-224. The 98-035 instead names particular LX tall-pole and dual-arm models; 45-537-224 documentation also names the 50-193-200 notebook tray. The 98-742-630 plastics kit is LX Pro only, not older LX.",
+          "points": [
+            "Check the exact model label and specified accessory numbers rather than transferring across generations.",
+            "For any mounted load ask the maker or qualified mounting professional to check the arm, desktop and equipment; no universal fit or installation advice.",
+            "Replace only owner-accessible covers as instructed by the maker; no structural or tension mechanism repair."
+          ],
+          "reference": {
+            "label": "Ergotron short-pole grommet kit",
+            "url": "https://www.ergotron.com/en-us/products/product-details/98-034"
           }
         }
       ],
@@ -44059,6 +44084,97 @@
           "source": "https://avsl.com/product/129.529UK-full-motion-gas-spring-desktop-monitor-arms-with-usb-hub",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "ARCTIC Z1 Gen 3 AEMNT00052A single monitor arm with USB hub",
+          "bestFor": "Choose an actual four-port USB 2.0 hub integrated into a single-display mount, rather than USB passthrough.",
+          "pros": [
+            "Maker documents four USB 2.0 ports at the mount base.",
+            "Single-display arm with cable management."
+          ],
+          "cons": [
+            "Not the separate Z1 Pro or a multi-monitor mount.",
+            "Do not assume USB video, laptop charging, desk fit or load capacity from the hub designation. Confirm all monitor and desktop requirements with their manufacturers."
+          ],
+          "verdict": "Choose an actual four-port USB 2.0 hub integrated into a single-display mount, rather than USB passthrough. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.arctic.de/en/Z1-Gen-3/AEMNT00052A",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller evidence: US https://www.memoryc.com/47946-arctic-z1-gen-3-desk-mount-monitor-arm-with-usb-hub.html?fc=US ; UK https://www.youritdelivered.com/arctic-z1-gen-3-desk-mount-monitor-arm-with-usb-hub-aemnt00052a/ ; https://it-me-up.co.uk/en-gb/product/arctic-z1-gen-3-single-monitor-arm. US held decision US-MA-014 consumes the new US credit; no duplicate exact US key. Retailer size/spec copy conflicts; maker confirms 4x USB2.0, no screen-size/USB-power numeric claim adopted. Exact maker PDF https://www.arctic.de/media/66/a9/74/1690892863/Spec_Sheet_Z1_Gen3_EN.pdf#page=1; alternate US exact MPN/UPC seller https://shop.americandigitals.com/arctic-products.html and https://www.memoryc.com/peripherals/monitor-arms-stands/c-210/arctic/b-205, UK Manchester-PC https://www.manchester-pc.co.uk/ecom/p/arctic-z1-gen-3-desk-mount-monitor-arm-with-usb-hub-aemnt00052a/. Trust maker USB2 not retailer contradictory copy; no stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ARCTIC Z1 Gen 3 AEMNT00052A single monitor arm with USB hub US",
+          "uk_identifier": "ARCTIC Z1 Gen 3 AEMNT00052A single monitor arm with USB hub UK"
+        },
+        {
+          "name": "Ergotron 98-034 LX single short pole grommet mount kit",
+          "bestFor": "Choose the original documented replacement grommet kit for LX 45-241-224 (or specific listed short-pole mounts).",
+          "pros": [
+            "Maker specifically lists 45-241-224 and 45-241-026 as models supplied with this kit, which can serve as replacement.",
+            "Separate hardware kit, not a new arm."
+          ],
+          "cons": [
+            "Not the 98-035 tall-pole kit or LX low-profile clamp; check exact model against maker list.",
+            "No hole drilling or fitting advice; ask desk maker or mounting professional whether the location is suitable."
+          ],
+          "verdict": "Choose the original documented replacement grommet kit for LX 45-241-224 (or specific listed short-pole mounts). Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/98-034",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller evidence: https://www.bhphotovideo.com/c/product/1656682-REG/ergotron_98_034_kit_lx_grommet_mount.html.  Exact official SKU accessory list PDF https://media.ergotron.com/reserved/resources/05-056-eo-orig.pdf#page=2; only explicitly approved host.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ergotron 98-034 LX single short pole grommet mount kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ergotron 98-035 LX tall pole and select dual arm grommet kit",
+          "bestFor": "Choose the separately identified grommet kit for the listed LX tall-pole and dual-arm families.",
+          "pros": [
+            "Maker cites select LX Dual Side-by-Side, LX Dual Stacking and LX Desk Mount Arm Tall Pole models.",
+            "Distinct from short-pole 98-034 and documented for listed 45-537-224 by the maker host page."
+          ],
+          "cons": [
+            "Not every LX dual arm or different generation is covered; confirm exact part and host.",
+            "No claim of existing hole suitability, safe load or installation."
+          ],
+          "verdict": "Choose the separately identified grommet kit for the listed LX tall-pole and dual-arm families. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/98-035",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller evidence: https://www.connection.com/product/ergotron-grommet-mount-kit-for-lx-dual-arm/98-035/35896741 ; https://www.bhphotovideo.com/c/product/1656683-REG/ergotron_98_035_kit_lx_dual_arm.html/overview. Exact host maker page https://www.ergotron.com/en-us/products/product-details/45-295 lists 45-537-224 and accessory 98-035; no inference for existing 45-509.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ergotron 98-035 LX tall pole and select dual arm grommet kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ergotron 50-193-200 notebook tray for specified LX arms",
+          "bestFor": "Choose a separately ordered notebook tray for a documented compatible arm instead of buying a complete laptop stand.",
+          "pros": [
+            "Maker identifies this exact black notebook tray as a separate accessory; the LX tall-pole host page lists it.",
+            "Adjustable open-sided mounting plate and supplied fastening components per manufacturer."
+          ],
+          "cons": [
+            "Arm is not included; choose only after checking actual host, notebook dimensions, mass and maker instructions.",
+            "No universal fit, load promise or assembly steps."
+          ],
+          "verdict": "Choose a separately ordered notebook tray for a documented compatible arm instead of buying a complete laptop stand. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/50-193",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller evidence: https://business.officedepot.com/a/products/191375/Ergotron-Notebook-Arm-Mount-Tray/ ; https://www.ergodirect.com/14715-ergotron-50-193-200-notebook-laptop-tray.html. Exact maker UK page https://www.ergotron.com/en-gb/products/product-details/50-193 and host 45-537-224 https://www.ergotron.com/en-us/products/product-details/45-295.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ergotron 50-193-200 notebook tray for specified LX arms US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ergotron 98-742-630 LX Pro plastics replacement kit",
+          "bestFor": "Order the manufacturer-listed LX Pro cable-cover/plastic kit when original covers are missing rather than replacing the arm.",
+          "pros": [
+            "Manufacturer documents replacement kit for LX Pro arms and extensions including cable management covers and joint flanges.",
+            "Exact light-grey kit code confirmed by independent retailer; verify requested finish."
+          ],
+          "cons": [
+            "Not compatible with legacy LX or other product families.",
+            "This is not a load-bearing mechanism upgrade; do not attempt structural or tension mechanism servicing. Consult manufacturer for any other component issue.",
+            "Manufacturer lists a California Proposition 65 DEHP warning; follow product label and maker information."
+          ],
+          "verdict": "Order the manufacturer-listed LX Pro cable-cover/plastic kit when original covers are missing rather than replacing the arm. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.ergotron.com/en-us/products/product-details/98-742",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller evidence: https://www.ergodirect.com/20252-ergotron-98-742-630-lx-pro-universal-plastics-replacement-kit.html ; https://www.beachaudio.com/ergotron-98-742-630-accessory-universal-plastics-replacement-kit-lx-pro-esw/. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ergotron 98-742-630 LX Pro plastics replacement kit US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -60714,12 +60830,12 @@
       "title": "Best Dishwashers for US Kitchens: Size, Racks and Drying",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare US built-in, floor-standing portable and drawer dishwashers by actual dimensions, rack capacity, tub/drying, declared sound and energy/water ratings.",
+      "summary": "Compare fourteen US built-in, floor-standing portable and drawer dishwashers plus four exact owner-removable baskets, clip and filter accessories.",
       "seoTitle": "Best Dishwashers US | Fit, Noise, Racks & Drying",
-      "seoDescription": "Compare US dishwasher models for different kitchen sizes, rack layouts and drying features. Check declared energy use, installation and exact model.",
+      "seoDescription": "Compare 14 US dishwasher model records by fitting, rack and drying hardware, plus four documented model-matched removable owner parts.",
       "introduction": "US buyers need to decide between a 24-inch built-in, 18-inch built-in and floor-standing portable model before comparing feature lists. A portable model still needs safe, compatible power and water connections. These models use exact manufacturer specifications, not household cleaning, noise, water or drying tests. Verify installation and recall information by model and serial; no appliance is universally suitable for every kitchen.",
       "buyingChecklist": [
         "Measure the actual opening, height, depth, door clearance and utility access against the exact installation manual; nominal width is not an installation drawing.",
@@ -60792,6 +60908,32 @@
           "reference": {
             "label": "ENERGY STAR dishwasher standardized criteria",
             "url": "https://www.energystar.gov/products/dishwashers/key_product_criteria"
+          }
+        },
+        {
+          "heading": "Select the actual owner-removable basket or clip",
+          "body": "GE GDT650SYV0FS built-in uses the WD28X24469 silverware basket. GPT225SSL0SS floor-standing portable uses WD28X24747 basket and lid. WD12X25301 is a separate removable bottle-jet clip on the built-in model, not plumbing or a retrofit spray system.",
+          "points": [
+            "Match the full model suffix as printed on the appliance and GE diagram.",
+            "The retired middle and side lids in GDT650SYV0FS diagram point to WD28X24469; do not assume an older separate lid is currently supplied.",
+            "No internal tubing, electrical assemblies or dishwasher disassembly is covered."
+          ],
+          "reference": {
+            "label": "GE exact GDT650SYV0FS lower rack diagram",
+            "url": "https://www.geapplianceparts.com/store/parts/ModelSectionParts/GDT650SYV0FS/6/0/0/0/LOWER_RACK_ASSEMBLY"
+          }
+        },
+        {
+          "heading": "Identify the maker-documented removable filter assembly",
+          "body": "For GDT650SYV0FS, the GE parts diagram calls WD12X25995 the Fine Filter and Basket Assembly. The applicable GD*650–670 owner manual calls the removable cup-shaped assembly the Ultra-Fine Filter. Use the part number and picture, not the term alone. Do not confuse it with surrounding filter plates, sump or pump parts.",
+          "points": [
+            "Only the ordinary owner-cleanable assembly documented by the applicable manual is included.",
+            "Follow the exact owner manual for access, cleaning and reassembly; stop before any service-only access.",
+            "No cleaning, drying, drainage or hygiene outcome is promised."
+          ],
+          "reference": {
+            "label": "GE owner filter guidance",
+            "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35611"
           }
         }
       ],
@@ -61038,6 +61180,74 @@
           "source": "https://www.mieleusa.com/product/12496690/fully-integrated-dishwashers-in-standard-size-g-7186-scvi-sfp-autodos-stainless-steel",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "GE WD28X24469 silverware basket for GDT650SYV0FS dishwasher",
+          "bestFor": "Replace removable silverware basket in the exact GE 24-inch built-in model suffix",
+          "pros": [
+            "Manufacturer diagram item 761 lists WD28X24469.",
+            "Same OEM part is documented successor to discontinued lid-middle WD28X24476 and lid-side WD28X24477; do not count those separately."
+          ],
+          "cons": [
+            "For exact GDT650SYV0FS only in this comparison; check original machine suffix.",
+            "Not a lower rack or third-rack tray; confirm actual package/lid design."
+          ],
+          "verdict": "Replace removable silverware basket in the exact GE 24-inch built-in model suffix. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.geapplianceparts.com/store/parts/spec/WD28X24469",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact lower rack diagram https://www.geapplianceparts.com/store/parts/ModelSectionParts/GDT650SYV0FS/6/0/0/0/LOWER_RACK_ASSEMBLY; owner model family manual https://static.pcrichard.com/docs/GDT650SYVFS_Owners-Manual_01.pdf#page=20. Independent regional listing: https://partsdr.com/part/wd28x24469-silverware-basket-assembly?model=gdt650syv0fs-ge-dishwasher; https://www.repairclinic.com/ProductDetail/2464556",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "GE GDT650SYV0FS WD28X24469 silverware basket US"
+        },
+        {
+          "name": "GE WD28X24747 silverware basket and lid for GPT225SSL0SS dishwasher",
+          "bestFor": "Replace portable dishwasher removable silverware basket and lid assembly",
+          "pros": [
+            "Exact GE rack diagram item 761 identifies WD28X24747.",
+            "Distinct from the GDT650SYV0FS basket; no width-only compatibility."
+          ],
+          "cons": [
+            "Only exact GPT225SSL0SS suffix documented here; not universal across floor-standing portable machines.",
+            "Check whether the basket/lid design matches the original assembly."
+          ],
+          "verdict": "Replace portable dishwasher removable silverware basket and lid assembly. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.geapplianceparts.com/store/parts/spec/WD28X24747",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact rack assembly https://www.geapplianceparts.com/store/parts/ModelSectionParts/GPT225SSL0SS/4/0/0/0/RACK_ASSEMBLIES; official model specification describes removable silverware basket arrangement https://products.geappliances.com/appliance/gea-pdf/GPT225SSLSS . Independent regional listing: https://partsdr.com/appliance-models/gpt225ssl0ss-ge-dishwasher/parts/dishrack-or-components; https://www.repairclinic.com/ProductDetail/2250895",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "GE GPT225SSL0SS WD28X24747 silverware basket and lid US"
+        },
+        {
+          "name": "GE WD12X25301 removable bottle washer clip for GDT650SYV0FS",
+          "bestFor": "Replace the existing removable upper-rack bottle-jet clip only",
+          "pros": [
+            "Exact GE diagram item 634 lists WD12X25301.",
+            "GE owner support confirms clips on existing bottle jets are removable items."
+          ],
+          "cons": [
+            "Clip only, not jet nozzle, pipe or hose; not a retrofit to a model lacking the bottle-jet feature.",
+            "Do not assume a particular number of clips supplied or bottle fit, cleaning or hygiene outcome."
+          ],
+          "verdict": "Replace the existing removable upper-rack bottle-jet clip only. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.geapplianceparts.com/store/parts/spec/WD12X25301",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact host diagram https://www.geapplianceparts.com/store/parts/ModelSectionParts/GDT650SYV0FS/5/0/0/0/UPPER_RACK_ASSEMBLY and manufacturer owner removable-clip support https://products.geappliances.com/appliance/gea-support-search-content?contentId=16821; no water components changed. Independent regional listing: https://partsdr.com/part/wd12x25301-bottle-washer-clip; https://www.ereplacementparts.com/models/dishwasher/general-electric/id1362231/gdt650syv0fs/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "GE GDT650SYV0FS WD12X25301 bottle washer clip US"
+        },
+        {
+          "name": "GE WD12X25995 removable filter and basket assembly for GDT650SYV0FS",
+          "bestFor": "Choose the removable cup-shaped filter assembly rather than surrounding mesh plate or pump",
+          "pros": [
+            "GE diagram item 451 identifies Fine Filter and Basket Assembly WD12X25995.",
+            "GE GD*650–670 owner manual describes owner removal and care of the Ultra-Fine Filter assembly and, where present, its inner basket."
+          ],
+          "cons": [
+            "GE parts catalogue calls the item fine filter; owner manual calls cup assembly Ultra-Fine. Do not substitute separate flat mesh plate or internal service part.",
+            "Only normal owner-cleanable filter access described by applicable manual; no leak, drainage, cleaning or hygiene guarantee."
+          ],
+          "verdict": "Choose the removable cup-shaped filter assembly rather than surrounding mesh plate or pump. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.geapplianceparts.com/store/parts/spec/WD12X25995",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact GE diagram https://www.geapplianceparts.com/store/parts/ModelSectionParts/GDT650SYV0FS/7/0/0/0/MOTOR%2C_SUMP_%26_FILTER_ASSEMBLY; maker owner support https://products.geappliances.com/appliance/gea-support-search-content?contentId=35611 and GE US owner manual rev7 copy https://static.pcrichard.com/docs/GDT650SYVFS_Owners-Manual_01.pdf#page=20; eReplacementParts incorrectly says this is no longer made while current GE diagram directly offers part and Parts Dr exact OEM offers it. No universal stock promise. Independent regional listing: https://partsdr.com/part/wd12x25995-fine-filter?model=gdt650syv0fs-ge-dishwasher",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "GE GDT650SYV0FS WD12X25995 removable fine filter basket assembly US"
         }
       ],
       "faqs": [
@@ -61064,12 +61274,12 @@
       "title": "Best Dishwashers for UK Kitchens: Size, Racks and Drying",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK freestanding, slimline and integrated dishwashers by actual fitting dimensions, racks, drying, Eco energy/water labels and noise.",
+      "summary": "Compare fourteen UK dishwasher model records and three detachable owner accessories by fitting, racks, drying hardware, labels, display and dosing. Older unavailable models remain owner references.",
       "seoTitle": "Best Dishwashers UK | Fit, Noise, Racks & Drying",
-      "seoDescription": "Compare UK dishwasher models for different kitchen sizes, rack layouts and drying features. Check declared energy use, installation and exact model.",
+      "seoDescription": "Compare UK dishwashers by actual dimensions, rack layout, drying hardware, display and dosing, plus three model-matched removable accessories.",
       "introduction": "UK buyers need to decide between a 60 cm full-size or 45 cm slimline appliance and freestanding or fully integrated fitting before shopping. A fully integrated appliance needs a compatible furniture door and cabinet. These models use exact manufacturer specifications, not household cleaning, noise, water or drying tests. Verify installation and recall information by model and serial; no appliance is universally suitable for every kitchen.",
       "buyingChecklist": [
         "Measure the actual opening, height, depth, door clearance and utility access against the exact installation manual; nominal width is not an installation drawing.",
@@ -61142,6 +61352,32 @@
           "reference": {
             "label": "AEG exact integrated model label specifications",
             "url": "https://www.aeg.co.uk/kitchen/dishwashing/dishwashers/quiet-dishwasher/gi8200x5tn/"
+          }
+        },
+        {
+          "heading": "Match the actual E-Nr and rack before buying detachable holders",
+          "body": "Bosch SMV2HTX02G/69 lists SMZ5002 aluminium silverware cassette and SMZ2014 glass basket. The cassette goes inside an existing cutlery basket; the glass basket is a lower-rack insert whose alternative loads are 12 glasses or 24 cups. SMS4EKW06G/47 lists separate SMZ5300 four-glass holder which needs a VarioFlex or VarioFlexPlus basket. These are separate owner accessories, not interchangeable whole rack assemblies.",
+          "points": [
+            "SMZ5002 is not a replacement for the complete silverware basket.",
+            "SMZ5300 is not compatible with Vario baskets; check the E-Nr and exact existing basket.",
+            "Observe dishware and appliance maker instructions; no protection against breakage or tarnish is guaranteed."
+          ],
+          "reference": {
+            "label": "Bosch exact host /69 owner accessories",
+            "url": "https://www.bosch-home.co.uk/en/productservice/SMV2HTX02G-69"
+          }
+        },
+        {
+          "heading": "Floor projection and automatic detergent dosing are different buying decisions",
+          "body": "Bosch SMV6ZCX10G uses TimeLight to project status information onto the floor. Its manual says the projection may not be visible with a forward base panel or flush eye-level cabinet configuration. Miele G7672 SCVi and taller G7655 SCVi XXL use an integrated PowerDisk dispenser; this is a different feature from ordinary detergent-tray detection or a door-opening drying mechanism.",
+          "points": [
+            "SMV6ZCX10G is a separate current model; do not substitute older SMV6ZCX01G silently.",
+            "G7655 SCVi XXL is 845mm tall, while standard G7672 is 805mm. Confirm exact cabinet and approved installation.",
+            "Check ongoing availability of manufacturer-specified detergent; no cleaning, usage duration, savings or accessibility promise."
+          ],
+          "reference": {
+            "label": "Bosch exact TimeLight manual",
+            "url": "https://media3.bsh-group.com/Documents/9001913413_B.pdf#page=35"
           }
         }
       ],
@@ -61255,7 +61491,7 @@
         {
           "name": "Bosch SMV6ZCX01G Series 6 integrated dishwasher",
           "uk_identifier": "Bosch SMV6ZCX01G Series 6 integrated dishwasher UK",
-          "bestFor": "60cm integrated Zeolith drying",
+          "bestFor": "Existing-owner reference: 60cm integrated Zeolith drying",
           "pros": [
             "H815×W598×D550mm, 14 settings, C75kWh/100 Eco cycles, 9.5L/cycle, 44dB",
             "Zeolith/heat exchanger, third rack, 3-stage Rackmatic, TimeLight"
@@ -61264,10 +61500,10 @@
             "Cabinet niche H815–875mm W600–608mm; not guaranteed fit",
             "Eco cycle 3h55; drying mode is not comparable tested results"
           ],
-          "verdict": "Compare exact cabinet opening, door swing and installation manual, documented rack and drying features and matched Eco label figures. Not an independent cleaning/noise test or guarantee for a specific household.",
+          "verdict": "Historical SMV6ZCX01G owner reference only: maker marks original new unit unavailable and a regional retailer substitutes SMV6ZCX10G. Compare exact revised model, cabinet and manufacturer instructions separately; original shopping paused.",
           "source": "https://www.bosch-home.co.uk/en/product/dishwashers/built-in-dishwashers/built-in-dishwashers-60cm-width/SMV6ZCX01G",
-          "sourceNote": "Official manufacturer exact regional model evidence.",
-          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+          "sourceNote": "Official manufacturer exact regional model evidence. Current independent source-review confirms the older exact model manufacturer/retailer lifecycle conflict or unavailability. The product and original identifier remain documented; exact new shopping paused, no all-seller stock or safety/recall claim.",
+          "availabilityNote": "Existing-owner reference; exact original UK new-unit purchase route not established and shopping paused. Verify manufacturer support and actual local model."
         },
         {
           "name": "Beko BDFN26451W freestanding dishwasher",
@@ -61323,7 +61559,7 @@
         {
           "name": "Miele G 7185 SCVi XXL AutoDos integrated dishwasher",
           "uk_identifier": "Miele G 7185 SCVi XXL AutoDos integrated dishwasher UK",
-          "bestFor": "Taller XXL integrated model",
+          "bestFor": "Existing-owner reference: Taller XXL integrated model",
           "pros": [
             "H845×W598×D550mm, 14 settings, B64kWh/100 Eco cycles, 8.4L/cycle, 43dB",
             "AutoOpen drying and AutoDos, Eco199 minutes"
@@ -61332,10 +61568,10 @@
             "Not a standard 805mm drop-in",
             "Check exact opening and door hinge before purchase"
           ],
-          "verdict": "Compare exact cabinet opening, door swing and installation manual, documented rack and drying features and matched Eco label figures. Not an independent cleaning/noise test or guarantee for a specific household.",
+          "verdict": "Historical G7185 AutoDos XXL owner reference: maker lists permanently out of stock and sampled regional seller discontinued. Compare current G7655 exact labelled configuration for a new purchase, without assuming niche or feature equivalence.",
           "source": "https://www.miele.co.uk/product/12423770/fully-integrated-dishwasher-xxl-g-7185-scvi-xxl-autodos-stainless-steel",
-          "sourceNote": "Official manufacturer exact regional model evidence.",
-          "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+          "sourceNote": "Official manufacturer exact regional model evidence. Current independent source-review confirms the older exact model manufacturer/retailer lifecycle conflict or unavailability. The product and original identifier remain documented; exact new shopping paused, no all-seller stock or safety/recall claim.",
+          "availabilityNote": "Existing-owner reference; exact original UK new-unit purchase route not established and shopping paused. Verify manufacturer support and actual local model."
         },
         {
           "name": "AEG GI8200X5TN integrated ComfortLift dishwasher",
@@ -61353,6 +61589,91 @@
           "source": "https://www.aeg.co.uk/kitchen/dishwashing/dishwashers/quiet-dishwasher/gi8200x5tn/",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Bosch SMZ5002 00646179 dishwasher silverware cassette",
+          "bestFor": "Separate silverware cassette for existing compatible cutlery basket",
+          "pros": [
+            "Maker describes aluminium cassette placed inside existing cutlery basket.",
+            "One holder, 5.5 × 20.2 × 4.1 cm maker dimensions; exact SMV2HTX02G/69 accessory list."
+          ],
+          "cons": [
+            "Not a replacement whole utensil basket or a guarantee against tarnish.",
+            "Confirm full E-Nr and existing cutlery basket; do not assume drawer-only models support it."
+          ],
+          "verdict": "Separate silverware cassette for existing compatible cutlery basket. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/dishwashers/dishwasher-accessories/baskets-and-holders/silverware-baskets/00646179",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker service list https://www.bosch-home.co.uk/en/productservice/SMV2HTX02G-69; product heading calls it Cutlery Basket but usage explicitly cassette inserted in existing basket. No corrosion or tarnish guarantee. Independent regional listing: https://fixpart.co.uk/product/bosch-siemens-00646179-cutlery-basket-dishwasher?economy=1",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch SMV2HTX02G 69 SMZ5002 00646179 silverware cassette UK"
+        },
+        {
+          "name": "Bosch SMZ2014 00670481 glass basket",
+          "bestFor": "Choose full-size removable glass basket with alternative glass/cup capacities",
+          "pros": [
+            "Manufacturer 49 × 34 × 26 cm; up to 12 long-stemmed glasses or 24 cups as alternative loads.",
+            "One basket, sits in lower rack with compatible folding tines; listed on exact SMV2HTX02G/69 owner accessory page."
+          ],
+          "cons": [
+            "Not 12 glasses plus 24 cups simultaneously.",
+            "No guarantee that every glass fits or survives washing; verify actual rack and dishware maker directions."
+          ],
+          "verdict": "Choose full-size removable glass basket with alternative glass/cup capacities. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/dishwashers/dishwasher-accessories/baskets-and-holders/baskets/00670481",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact owner centre https://www.bosch-home.co.uk/en/productservice/SMV2HTX02G-69; manufacturer lists older superseded part references but only one current record. Independent regional listing: https://fixpart.co.uk/product/bosch-siemens-smz2014-00670481-basket-dishwasher",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch SMV2HTX02G 69 SMZ2014 00670481 glass basket UK"
+        },
+        {
+          "name": "Bosch SMZ5300 00791039 four-glass holder rack",
+          "bestFor": "Choose smaller four-glass removable holder specifically for VarioFlex or VarioFlexPlus rack",
+          "pros": [
+            "Maker lists up to four wine/champagne glasses, max 245 mm high and 105 mm diameter.",
+            "Exact SMS4EKW06G/47 service accessory page; compatible VarioFlex/VarioFlexPlus baskets specified."
+          ],
+          "cons": [
+            "Not suitable for Vario baskets; do not assume existing rack from width alone.",
+            "One holder, 263.7 × 223 × 223 mm; no protection or cleaning guarantee."
+          ],
+          "verdict": "Choose smaller four-glass removable holder specifically for VarioFlex or VarioFlexPlus rack. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/dishwashing/accessories/baskets-and-holders/bottle-holders/00791039",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact owner centre https://www.bosch-home.co.uk/en/productservice/SMS4EKW06G-47 and named VarioFlex family https://www.bosch-home.co.uk/en/product/dishwashers/freestanding-dishwashers/freestanding-dishwashers-with-60cm-width/SMS4EKW06G. Independent regional listing: https://fixpart.co.uk/product/bosch-siemens-00791039-cutlery-basket-accessories-dishwasher; https://spares4bosch.co.uk/accessories-basket-smz5300-00791039-dishwasher-glass-holder-bosch-siemens-SKU261908",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch SMS4EKW06G 47 SMZ5300 00791039 four glass VarioFlex holder UK"
+        },
+        {
+          "name": "Bosch SMV6ZCX10G Series 6 integrated TimeLight dishwasher",
+          "bestFor": "Current 60cm integrated choice with documented floor-projected indication",
+          "pros": [
+            "H815×W598×D550 mm, 14 settings; B label 65 kWh/100 Eco cycles, 9 L/Eco cycle and 40 dB(A) declared.",
+            "TimeLight projects status/time information; VarioDrawer and VarioFlex layout, Zeolith and heat-exchanger drying hardware."
+          ],
+          "cons": [
+            "Manufacturer manual says projection is not visible with forward plinth or flush eye-level installation; not guaranteed visible.",
+            "Confirm exact appliance opening and installation with qualified installer; no cleaning, noise or drying outcome claim."
+          ],
+          "verdict": "Current 60cm integrated choice with documented floor-projected indication. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bosch-home.co.uk/en/product/dishwashers/built-in-dishwashers/fully-integrated-dishwasher-60cm/SMV6ZCX10G",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker model-specific manual https://media3.bsh-group.com/Documents/9001913413_B.pdf#page=35 and declared specification https://media3.bosch-home.com/Documents/specsheet/en-GB/SMV6ZCX10G.pdf#page=2 . Old SMV6ZCX01G manufacturer page now unavailable; retailer Appliance City substitutes 10G; separate model, not alias. Independent regional listing: https://markselectrical.co.uk/smv6zcx10g_bosch-fully-integrated-dishwasher; https://www.plumbworld.co.uk/bosch-series-6-smv6zcx10g-fi-14-place-dishwasher-102807-1286496",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch SMV6ZCX10G Series 6 TimeLight floor display integrated dishwasher UK"
+        },
+        {
+          "name": "Miele G 7655 SCVi XXL AutoDos 12423980 integrated dishwasher",
+          "bestFor": "Current taller 845mm XXL integrated automatic-dosing option",
+          "pros": [
+            "H845×W598×D550 mm, 14 settings; A label 54 kWh/100 Eco cycles and 8.4 L/Eco cycle, 42 dB(A) declared.",
+            "Maker AutoDos integrated PowerDisk dispensing and separate 3D MultiFlex cutlery tray."
+          ],
+          "cons": [
+            "Not standard-height 805 mm G7672; verify exact cabinet and panel requirements.",
+            "Automatic dispenser requires compatible PowerDisk; no detergent consumption, cleaning, hygiene or cost guarantee."
+          ],
+          "verdict": "Current taller 845mm XXL integrated automatic-dosing option. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.miele.co.uk/product/12423980/fully-integrated-dishwasher-xxl-g-7655-scvi-xxl-autodos-obsidian-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer product material 12423980, EAN 4002516738459. Official datasheet https://media.miele.com/downloads/n-/gb/FS_12423980_GBE_GB-en-GB.pdf . Existing G7185 is permanently out of stock per manufacturer; new record a distinct current model, not alias. Independent regional listing: https://www.fields.org.uk/products/miele-g7655scvi-xxl-fully-integrated-tall-dishwasher-autodose-power-disk-extra-height?variant=58080527515996",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Miele G 7655 SCVi XXL AutoDos 12423980 integrated dishwasher UK"
         }
       ],
       "faqs": [
@@ -107721,12 +108042,12 @@
       "title": "Upright Carpet Cleaners UK: Compact, Large-Tank and Pet Washers",
       "category": "Cleaning & Floorcare",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented UK upright carpet washers by room size, pet tools, water tanks, handling, fabric compatibility and maintenance.",
+      "summary": "Compare five UK upright carpet washers and three exact replacement accessories by whole-room format, tanks, handling and model-specific owner-parts choice.",
       "seoTitle": "Best Upright Carpet Cleaners UK: Compact and Full-Room Washers",
-      "seoDescription": "Compare upright carpet washers in the UK by actual room size, dual tanks, pet tools and cleaning mode. Distinguish spot cleaners, steam and material restrictions.",
+      "seoDescription": "Compare five UK upright carpet washers by handling and tank design, plus three exact VAX Compact Power and SmartWash owner replacement choices.",
       "introduction": "For whole-room carpet washing, compare upright extraction machines separately from portable spot cleaners and hard-floor wet/dry cleaners. A compact upright may suit smaller carpeted spaces; a larger dual-tank washer can reduce refills but adds handling weight. Carpet construction and treatment restrictions matter more than a promising stain or drying claim. Manufacturer specifications, not hands-on tests, underpin this comparison.",
       "buyingChecklist": [
         "Check carpet or rug supplier’s care label and exact appliance manual before purchase.",
@@ -107783,6 +108104,19 @@
           "reference": {
             "label": "BISSELL UK exact steam model manual",
             "url": "https://www.bissell.co.uk/akeneo_cdn/BUN7089E/bis_user_guide"
+          }
+        },
+        {
+          "heading": "Already own a VAX? Compact Power and Platinum SmartWash tanks differ",
+          "body": "VAX lists clean water tank 1-2-142125 and separate cap 1-3-142126 for CWCPV011 and CDCW-CPXP. The separate 1-3-142413 clean water tank belongs to the named Platinum SmartWash and Pet-Design models CDCW-SWXS, CDCW-SWXSRB, CDCW-SWXP and CDCW-SWXPRB. These are model-specific external owner parts, not evidence that all VAX containers interchange.",
+          "points": [
+            "Identify the clean-water container, used-water container or cap before ordering.",
+            "Confirm the maker list and genuine regional package; a similar shape or brand name does not establish compatibility.",
+            "Switch off and unplug before normal owner removal per the user instructions. Follow manufacturer directions; no internal repair, leak prevention or material/cleaning guarantee."
+          ],
+          "reference": {
+            "label": "VAX exact Compact Power owner support",
+            "url": "https://support.vax.co.uk/carpet-and-hard-floor-cleaners/all-carpet-cleaners/carpet-cleaners/compact-power-range"
           }
         }
       ],
@@ -107871,6 +108205,57 @@
           "source": "https://www.bissell.co.uk/akeneo_cdn/BUN7089E/bis_user_guide",
           "sourceNote": "Exact UK model and manufacturer documentation (retail corroboration where noted); no independent cleaning, drying or odour tests.",
           "availabilityNote": "Exact UK Amazon model search rather than verified listing. Confirm current seller, exact kit, carpet compatibility, spare parts, stock and warranty."
+        },
+        {
+          "name": "VAX 1-2-142125 Compact Power clean water tank",
+          "bestFor": "Choose a named Compact Power clean water container rather than the used-water tank.",
+          "pros": [
+            "Manufacturer lists exact CWCPV011 and CDCW-CPXP models",
+            "Clean-water container is distinct from the separately listed cap"
+          ],
+          "cons": [
+            "Not the dirty-water recovery tank or SmartWash tank",
+            "Check actual supplied pieces and full machine code; no leak or cleaning outcome promise"
+          ],
+          "verdict": "Choose a named Compact Power clean water container rather than the used-water tank. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.vax.co.uk/spares-and-solutions/spares/compact-power-cwt",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://www.directvacuums.co.uk/vax-cwcpv011-clean-water-tank-cap-genuine-replacement-for-compact-power-1.html. Independent Direct Vacuums exact genuine clean tank names both hosts; alternate part-code corroboration https://reliapart.co.uk/carpet-cleaner-clean-water-tank-for-vax-cdcw-cpxp-cwcpv011-1-2-142125/ was out of stock; no stock claim. Manufacturer exact two hosts with direct ordering controls at review. Independent DirectVacuums/Reliapart exact identity but sampled out of stock; Comet exact genuine refurbished CWCPV011 only https://www.comet.co.uk/p/genuine-clean-water-tank-for-vax-compact-power-upright-carpet-cleaner-cwcpv011~p120404960/?condition=refurbished; no independent new-stock or refurbished-condition suitability guarantee. Verify genuine exact host and new part with manufacturer.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "uk_identifier": "VAX 1-2-142125 Compact Power clean water tank UK"
+        },
+        {
+          "name": "VAX 1-3-142126 Compact Power clean water tank cap",
+          "bestFor": "Choose the original separate cap for listed Compact Power tanks.",
+          "pros": [
+            "Exact CWCPV011 and CDCW-CPXP from maker",
+            "Separate cap, not complete water tank"
+          ],
+          "cons": [
+            "Not a SmartWash or generic cap",
+            "Confirm package before buying; no sealing or repair guarantee"
+          ],
+          "verdict": "Choose the original separate cap for listed Compact Power tanks. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.vax.co.uk/spares-and-solutions/spares/cwt-cap-1-3-142126",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://www.partmaster.co.uk/vacuum-cleaner-floorcare/vax/cwt-cap/product.pl?path=66532,66555&pid=5506475. Manufacturer part and genuine UK Partmaster code both exact.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "uk_identifier": "VAX 1-3-142126 Compact Power clean water tank cap UK"
+        },
+        {
+          "name": "VAX 1-3-142413 Platinum SmartWash clean water tank",
+          "bestFor": "Choose the clean-water tank for named Platinum SmartWash and Pet-Design models.",
+          "pros": [
+            "Maker specifies CDCW-SWXS, CDCW-SWXSRB, CDCW-SWXP and CDCW-SWXPRB",
+            "A separate clean-water container, not recovery tank"
+          ],
+          "cons": [
+            "Not the Compact Power 1-2-142125 clean tank",
+            "Do not confuse with version-dependent detergent tank; no fit or cleaning guarantee"
+          ],
+          "verdict": "Choose the clean-water tank for named Platinum SmartWash and Pet-Design models. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.vax.co.uk/water-tank-1-3-142413",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://www.partmaster.co.uk/carpet-washer/platinum-smartwash-cdcw-swxs/water-tank/product.pl?model_ref=14652428&path=163753&pid=5407141&shop=vax. Partmaster exact part 13142413 alias 1-3-142413 labels genuine. UK Spares Online additional exact SKU: https://spares-online.co.uk/product/genuine-vax-platinum-smart-wash-carpet-cleaner-clean-water-tank-cdcw-swxsrb/ . Avoid conflicting SPARES2GO offers described elsewhere as aftermarket.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "uk_identifier": "VAX 1-3-142413 Platinum SmartWash clean water tank UK"
         }
       ],
       "faqs": [
@@ -107897,12 +108282,12 @@
       "title": "Upright Carpet Cleaners US: Compact, Pet and Full-Room Extractors",
       "category": "Cleaning & Floorcare",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented US upright carpet washers by room size, pet tools, water tanks, handling, fabric compatibility and maintenance.",
+      "summary": "Compare five US upright carpet washers and five exact owner accessories by format, tanks, handling and documented BISSELL 3588F part identity.",
       "seoTitle": "Best Upright Carpet Cleaners US: Compact, Pet and Full-Room",
-      "seoDescription": "Compare upright carpet washers in the US by actual room size, dual tanks, pet tools and cleaning mode. Distinguish spot cleaners, steam and material restrictions.",
+      "seoDescription": "Compare five US upright carpet washers by format, tanks and handling, plus five exact BISSELL Revolution 3588F replacement tank, cap, hose and tool choices.",
       "introduction": "Choose a carpet extraction washer for whole-room carpet cleaning rather than treating a portable spot machine, hard-floor washer or dry vacuum as interchangeable. A compact model can suit a smaller home, while a full-size upright and hose may suit regular carpeted-room cleaning. Surface compatibility, actual tank access, machine handling and ongoing formula cost are the important differences. Manufacturer specifications, not hands-on tests, underpin this comparison.",
       "buyingChecklist": [
         "Check carpet or rug supplier’s care label and exact appliance manual before purchase.",
@@ -107959,6 +108344,19 @@
           "reference": {
             "label": "CPSC specific older upright recall",
             "url": "https://www.cpsc.gov/Recalls/2005/CPSC-BISSELL-Announce-Recall-to-Repair-Upright-Carpet-Cleaners-"
+          }
+        },
+        {
+          "heading": "Already own a Revolution 3588F? Match the detachable component, not the family name",
+          "body": "The BISSELL 3588F Pet Pro Plus US parts catalogue identifies different owner parts: 1610043 clean tank and cap, 1633782 dirty tank, 1606410 Easy Fill cap, 1606420 external hose, and 1603650 hose-end stair tool. The cap alone and complete tank assembly are distinct purchases. The current manufacturer specifies eight feet for 1606420; a conflicting retailer title should not override the exact package instructions.",
+          "points": [
+            "Use the full machine model label and exact part number, not an image or generic ProHeat search.",
+            "A hose or stair attachment is not the same purchasing decision as a portable spot machine; compare the separate local spot-cleaner guide for a whole appliance.",
+            "Use only manufacturer-approved materials and owner-removable accessories. Switch off and unplug before owner maintenance as directed; no internal repair or cleaning-outcome claim."
+          ],
+          "reference": {
+            "label": "Exact 3588F manufacturer parts list",
+            "url": "https://www.bissell.com/en-us/parts/3588F/"
           }
         }
       ],
@@ -108047,6 +108445,91 @@
           "source": "https://www.bissell.com/en-us/product/revolution-hydrosteam-upright-carpet-upholstery-cleaner-4117.html",
           "sourceNote": "Exact US model and manufacturer documentation (retail corroboration where noted); no independent cleaning, drying or odour tests.",
           "availabilityNote": "Exact US Amazon model search rather than verified listing. Confirm current seller, exact kit, carpet compatibility, spare parts, stock and warranty."
+        },
+        {
+          "name": "BISSELL 1610043 ProHeat 2X Revolution clean solution tank with cap",
+          "bestFor": "Replace the clean-water container assembly rather than the recovery tank or a cap alone.",
+          "pros": [
+            "Manufacturer lists tank, cap and insert",
+            "Exact 3588F Pet Pro Plus US model is listed in manufacturer compatibility"
+          ],
+          "cons": [
+            "Not the used-water recovery tank",
+            "Confirm complete model and package contents; no leak or cleaning result guarantee"
+          ],
+          "verdict": "Replace the clean-water container assembly rather than the recovery tank or a cap alone. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bissell.com/en-us/product/clean-solution-tank-w-cap-for-proheat-2x-revolution-1610043.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://evacuumstore.com/products/bissell-1610043-clean-solution-tank-with-cap. Exact 3588F parts list https://www.bissell.com/en-us/parts/3588F/; maker compatibility list also names 3588F. Exact additional region seller https://acevacuums.com/collections/bissell-vacuum-parts/products/bissell-proheat-2x-clean-water-tank-1610043.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "us_identifier": "BISSELL 1610043 ProHeat 2X Revolution clean solution tank with cap US"
+        },
+        {
+          "name": "BISSELL 1633782 ProHeat 2X Revolution black dirty tank assembly",
+          "bestFor": "Replace the black recovery tank for the exact listed 3588F machine.",
+          "pros": [
+            "Dedicated dirty tank assembly, not the feed tank",
+            "Exact 3588F Pet Pro Plus listing from manufacturer"
+          ],
+          "cons": [
+            "Do not infer interchangeability from tank colour or ProHeat family name",
+            "Check the complete package and exact machine; no leak or performance promise"
+          ],
+          "verdict": "Replace the black recovery tank for the exact listed 3588F machine. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bissell.com/en-us/product/dirty-tank-assembly-black-for-select-carpet-cleaners-1633782.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://www.ezvacuum.com/products/bissell-tank-dirty-bissell-p3061-vacuum-1633782. Exact 3588F in maker parts directory https://www.bissell.com/en-us/parts/3588F/ and model compatibility page; US seller OEM part with the same code. Exact additional region seller https://acevacuums.com/products/bissell-dirty-water-tank-proheat-revolution-1633782 .",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "us_identifier": "BISSELL 1633782 ProHeat 2X Revolution black dirty tank assembly US"
+        },
+        {
+          "name": "BISSELL 1606410 Easy Fill clean tank cap",
+          "bestFor": "Replace only the named Easy Fill cap when a complete tank is not required.",
+          "pros": [
+            "Separate cap for the Easy Fill system",
+            "Manufacturer includes this part in the 3588F exact US model directory"
+          ],
+          "cons": [
+            "Not a complete tank or a generic cap",
+            "No leak prevention or repair outcome claim; inspect actual assembly and ask the maker if uncertain"
+          ],
+          "verdict": "Replace only the named Easy Fill cap when a complete tank is not required. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bissell.com/en-us/product/clean-tank-cap-for-easy-fill-tank-system-1606410.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://evacuumstore.com/products/bissell-1606410-clean-tank-cap-for-easy-fill-tank-system. Manufacturer exact 3588F directory https://www.bissell.com/en-us/parts/3588F/ identifies this cap.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "us_identifier": "BISSELL 1606410 Easy Fill clean tank cap US"
+        },
+        {
+          "name": "BISSELL 1606420 eight-foot upright carpet cleaner hose assembly",
+          "bestFor": "Choose the original external detachable hose for a listed upright model.",
+          "pros": [
+            "Current maker lists nominal 8-foot hose assembly",
+            "Maker exact 3588F parts directory includes this hose"
+          ],
+          "cons": [
+            "Not a complete handheld tool kit or a replacement internal hose",
+            "One alternate seller calls the same code 10 feet; use current 8-foot maker specification and supplied package"
+          ],
+          "verdict": "Choose the original external detachable hose for a listed upright model. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bissell.com/en-us/product/hose-assembly-8-for-select-upright-carpet-cleaners-1606420.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://www.ezvacuum.com/products/bissell-hose-assembly-for-proheat-2x-revolution-carpet-cleaner-8-feet-1606420-160-6420. Exact 3588F maker directory https://www.bissell.com/en-us/parts/3588F/; EZvacuum identifies same code and eight-foot nominal length. Alternate Vacuums R Us title conflicts, omitted. Original exact maker 8 ft, independent seller Ace https://acevacuums.com/products/bissell-proheat-2x-revolution-hose-assembly-1606420; no seller 10ft figure.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "us_identifier": "BISSELL 1606420 eight-foot upright carpet cleaner hose assembly US"
+        },
+        {
+          "name": "BISSELL 1603650 three-in-one stair tool",
+          "bestFor": "Choose the named removable hose-end tool when an upright owner needs the three-profile accessory.",
+          "pros": [
+            "Dedicated three-in-one tool with separate contact profiles",
+            "Exact 3588F manufacturer parts list includes this tool"
+          ],
+          "cons": [
+            "Not a complete carpet washer or hose assembly",
+            "No claim about stair safety, stain removal or fabric suitability; follow both machine and surface maker instructions"
+          ],
+          "verdict": "Choose the named removable hose-end tool when an upright owner needs the three-profile accessory. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.bissell.com/en-us/product/3in1-stair-tool-for-select-carpet-cleaners-1603650.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent regional seller: https://acevacuums.com/products/bissell-upright-3-in-1-stair-tool-1603650. Manufacturer exact 3588F parts catalogue https://www.bissell.com/en-us/parts/3588F/; independent Virginia dealer exact code listing.",
+          "availabilityNote": "Exact tagged regional Amazon model search only, not a confirmed direct listing, price, stock or seller. Check original part number, full machine model, package and current manufacturer compatibility before buying.",
+          "us_identifier": "BISSELL 1603650 three-in-one stair tool US"
         }
       ],
       "faqs": [
@@ -108073,13 +108556,13 @@
       "title": "Garden Sprayers UK: Handheld, 5L Pressure and Backpack Models",
       "category": "Garden & Outdoor",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five UK garden sprayers by capacity, carrying format, manual or battery pump, nozzle features and documented compatibility.",
+      "summary": "Compare 9 documented UK garden sprayers by nominal capacity, carrying format, handheld or separate wand, manual or battery design and model-specific limits.",
       "seoTitle": "Best Garden Sprayers UK: Manual and Battery Backpack Options",
-      "seoDescription": "Compare five UK garden sprayers by capacity, carrying format, manual or battery pump, nozzle features and documented compatibility.",
-      "introduction": "Compare five UK garden sprayers by capacity, carrying format, manual or battery pump, nozzle features and documented compatibility. Focus on practical purchase decisions for permitted garden watering or other label-approved use. These are manufacturer specifications, not hands-on tests; no specific chemical or pesticide treatment is recommended.",
+      "seoDescription": "Compare UK garden sprayers by model, capacity, tank and wand format, manual or battery design, carrying features and documented limits.",
+      "introduction": "Compare 9 documented UK garden sprayers by nominal capacity, carrying format, handheld or separate wand, manual or battery design and model-specific limits. These manufacturer specifications are for plain-water garden shopping decisions, not laboratory or hands-on tests; confirm label and current seller. No chemical treatment, pressure, efficacy, application or repair advice.",
       "buyingChecklist": [
         "Choose manageable tank size and actual filled carry weight for the intended task.",
         "Compare manual and powered pumping; check complete battery/charger kit and approved service parts.",
@@ -108135,6 +108618,19 @@
           "reference": {
             "label": "HSE home and garden guidance",
             "url": "https://www.hse.gov.uk/pesticides/using-pesticides/garden-home.htm"
+          }
+        },
+        {
+          "heading": "Extra manual formats: hand-held, shoulder tank and knapsack",
+          "body": "The Spear & Jackson 2LPAPS is a compact 2 L hand sprayer; its 8LPAPS is a shoulder-strap tank with a separate lance. Draper 82469 manufacturer manual lists 10 L maximum tank capacity and 8 L working capacity, while the Hozelock 4716B has a listed 16 L knapsack size. Size names and maximum labelled fills are not necessarily identical: Hozelock 100-001-816 also appears with 17 L total volume and 16 L fill. Compare label, empty size and carry format, not assumed capability.",
+          "points": [
+            "For a 5 L versus 8 L comparison, compare the documented Gardena 5 L Comfort and Spear & Jackson 8LPAPS. This is already covered by the capacity decision, not a further independent keyword.",
+            "Follow the exact manufacturer fill label; a nameplate volume is not permission to fill to the rim.",
+            "Consider actual water mass and available storage; no pressure, ease-of-carry, reach, or plant-outcome guarantee."
+          ],
+          "reference": {
+            "label": "Spear & Jackson 8 L exact manufacturer specifications",
+            "url": "https://www.spear-and-jackson.com/products/garden-tools/watering-irrigation/pump-action-pressure-sprayers/8-litre-pump-action-pressure?qt-product_page_quicktab=4"
           }
         }
       ],
@@ -108223,6 +108719,78 @@
           "source": "https://uk.ryobitools.eu/cleaning-tools/cordless-garden-cleaning-tools/cordless-chemical-sprayers/ry18bpsb/ry18bpsb-0/",
           "sourceNote": "Exact UK manufacturer model RY18BPSB-0; features and capacities from manufacturer documentation, not independent spray or durability testing.",
           "availabilityNote": "Exact UK Amazon model search, not verified listing. Confirm exact model, current seller, battery/charger contents, replacement parts, permitted liquids, instructions and stock."
+        },
+        {
+          "name": "Spear & Jackson 2LPAPS 2 L pump action garden sprayer",
+          "bestFor": "A small hand-carried 2 L format",
+          "pros": [
+            "2 L manufacturer-listed capacity",
+            "Hand-operated format with adjustable brass nozzle",
+            "Translucent bottle with markings"
+          ],
+          "cons": [
+            "Smaller than a separate tank/lance model",
+            "Confirm fill limits on exact product label; no output guarantee"
+          ],
+          "verdict": "A small hand-carried 2 L format. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools/watering-irrigation/pump-action-pressure-sprayers/2-litre-pump-action-pressure",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://www.primetools.co.uk/product/spear-jackson-2lpaps-pump-action-pressure-sprayer-2-litre-2l/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Spear & Jackson 2LPAPS 2 L pump action garden sprayer UK"
+        },
+        {
+          "name": "Spear & Jackson 8LPAPS 8 L pump action garden sprayer",
+          "bestFor": "A separate tank, hose and shoulder-strap format at listed 8 L capacity",
+          "pros": [
+            "8 L manufacturer-listed capacity",
+            "Shoulder strap and separate wand",
+            "Manufacturer lists 1.30 kg empty; independent seller identifies 560 mm wand"
+          ],
+          "cons": [
+            "Full water contents are much heavier than empty tank",
+            "Do not infer universal spare part compatibility"
+          ],
+          "verdict": "A separate tank, hose and shoulder-strap format at listed 8 L capacity. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools/watering-irrigation/pump-action-pressure-sprayers/8-litre-pump-action-pressure?qt-product_page_quicktab=4",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://shop.ernestdoe.com/products/spear-jackson-8l-pump-action-pressure-sprayer",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Spear & Jackson 8LPAPS 8 L pump action garden sprayer UK"
+        },
+        {
+          "name": "Draper 82469 PS10/B 10 L tank garden sprayer",
+          "bestFor": "Manufacturer-listed 10 L maximum tank size, 8 L working capacity, separate lance",
+          "pros": [
+            "Exact maker manual lists 10 L maximum tank capacity and 8 L working capacity.",
+            "Hand-operated pump configuration",
+            "Separate spray lance and carrying strap"
+          ],
+          "cons": [
+            "Nominal/maximum capacity is not permission to exceed product fill label",
+            "Not a backpack or powered model"
+          ],
+          "verdict": "Manufacturer-listed 10 L maximum tank size, 8 L working capacity, separate lance. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.drapertools.com/product/82469/pressure-sprayer-10l/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://ciponline.co.uk/products/draper-10l-pressure-sprayer-model-no-ps10-b-p103632 ; exact maker manual https://s3-eu-west-1.amazonaws.com/cdn.production.aws.eu-w1.pimberly.com/public/asset/raw/5c49d364cea10b002eb87a28/abd2e22d/5c9f6d9dafa5480011680f6a/faa5451f/82469ins.pdf#page=1 Exact PS10/B manufacturer manual p1 explicitly distinguishes the 10 L maximum tank size and 8 L working capacity.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Draper 82469 PS10/B 10 L tank garden sprayer UK"
+        },
+        {
+          "name": "Hozelock Pulsar Plus Comfort 4716B 100-001-816 16 L knapsack sprayer",
+          "bestFor": "A manually operated larger knapsack with maker-listed 16 L size",
+          "pros": [
+            "Maker catalogue identifies SAP 100-001-816 / 4716B0000",
+            "Listed 16 L size and adjustable carry straps",
+            "Supplied 60 cm aluminium lance listed by maker"
+          ],
+          "cons": [
+            "UK listings may call this 17 L total/16 L fill; confirm exact label and version",
+            "Do not judge carrying suitability or output by tank size alone"
+          ],
+          "verdict": "A manually operated larger knapsack with maker-listed 16 L size. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://cdn.hozelock.fr/wp-content/uploads/2024/06/I900-100-313-Hozelock-2024-Catalogue-International.pdf#page=57",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://www.tradesuperstoreonline.co.uk/collections/gardens-landscaping/products/4716b-pulsar-plus-comfort-knapsack-sprayer-16-litre ; same exact code 17 L total/16 L fill retailer https://www.powertoolsdirect.com/hozelock-4716b-pulsar-plus-comfort-knapsack-sprayer-17-litre ; maker original 4716 manual https://media.adeo.com/media/1323034/media.pdf#page=1 Exact alternate UK ITS https://its.co.uk/pd/hozelock-4716-pulsar-plus-comfort-knapsack-sprayer-16l-_hoz100001816.htm; generation B not inferred from older A manual.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hozelock Pulsar Plus Comfort 4716B 100-001-816 16 L knapsack sprayer UK"
         }
       ],
       "faqs": [
@@ -108249,13 +108817,13 @@
       "title": "Garden Sprayers US: 1, 2, 3 and 4 Gallon Pump and Backpack Models",
       "category": "Garden & Outdoor",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented US garden sprayers by 1–4 gallon size, carrying method, pump type, filter and nozzle features.",
+      "summary": "Compare 7 documented US garden sprayers by nominal capacity, carrying format, handheld or separate wand, manual or battery design and model-specific limits.",
       "seoTitle": "Best Garden Sprayers US: Pump vs Battery Backpack",
-      "seoDescription": "Compare five documented US garden sprayers by 1–4 gallon size, carrying method, pump type, filter and nozzle features.",
-      "introduction": "Compare five documented US garden sprayers by 1–4 gallon size, carrying method, pump type, filter and nozzle features. Focus on practical purchase decisions for permitted garden watering or other label-approved use. These are manufacturer specifications, not hands-on tests; no specific chemical or pesticide treatment is recommended.",
+      "seoDescription": "Compare US garden sprayers by model, capacity, tank and wand format, manual or battery design, carrying features and documented limits.",
+      "introduction": "Compare 7 documented US garden sprayers by nominal capacity, carrying format, handheld or separate wand, manual or battery design and model-specific limits. These manufacturer specifications are for plain-water garden shopping decisions, not laboratory or hands-on tests; confirm label and current seller. No chemical treatment, pressure, efficacy, application or repair advice.",
       "buyingChecklist": [
         "Choose manageable tank size and actual filled carry weight for the intended task.",
         "Compare manual and powered pumping; check complete battery/charger kit and approved service parts.",
@@ -108311,6 +108879,19 @@
           "reference": {
             "label": "EPA pesticide label requirements",
             "url": "https://www.epa.gov/pesticide-labels/introduction-pesticide-labels"
+          }
+        },
+        {
+          "heading": "A small handheld bottle versus a large manual backpack",
+          "body": "The Chapin 1002 uses a 48 US fluid-ounce poly bottle and integrated nozzle, rather than the separate hose-and-wand format in the 1–3 gallon SureSpray options. The Solo 485 is a separate 5 US gallon manual backpack choice alongside the existing 4-gallon options. Compare actual size, storage space and supplied carrying components.",
+          "points": [
+            "The tank capacity is not a tested working volume or reason to exceed the maker fill marking.",
+            "Check the seller and complete model, and do not assume a different size or pump version fits existing accessories.",
+            "This guide covers plain-water garden choices only. No chemical, treatment, application, pressure, efficacy or repair advice."
+          ],
+          "reference": {
+            "label": "Solo 485 exact manufacturer specifications",
+            "url": "https://us.solo.global/product/485-backpack-sprayer-5-gallon-diaphragm/"
           }
         }
       ],
@@ -108399,6 +108980,42 @@
           "source": "https://chapinusa.com/shop/pro-backpack-sprayers/63924-24v-battery-backpack-sprayer/",
           "sourceNote": "Exact US manufacturer model 63924; features and capacities from manufacturer documentation, not independent spray or durability testing.",
           "availabilityNote": "Exact US Amazon model search, not verified listing. Confirm exact model, current seller, battery/charger contents, replacement parts, permitted liquids, instructions and stock."
+        },
+        {
+          "name": "Chapin 1002 48 fl oz handheld pump garden sprayer",
+          "bestFor": "Compact manual sprayer with integrated nozzle, not a hose-and-wand tank",
+          "pros": [
+            "48 US fluid-ounce listed tank",
+            "Poly bottle with wide-mouth opening",
+            "Adjustable poly nozzle"
+          ],
+          "cons": [
+            "Smaller than a gallon tank model",
+            "No separate extension wand or measured spray performance claim"
+          ],
+          "verdict": "Compact manual sprayer with integrated nozzle, not a hose-and-wand tank. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://chapinusa.com/shop/chapin-sprayers/48-ounce-handheld-sprayer/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://www.tractorsupply.com/tsc/product/chapin-multipurpose-sprayer-48-oz-1002",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Chapin 1002 48 fl oz handheld pump garden sprayer US"
+        },
+        {
+          "name": "Solo 485 5 US gallon manual backpack garden sprayer",
+          "bestFor": "Larger manual backpack choice with supplied wand and straps",
+          "pros": [
+            "5 US gallon listed tank",
+            "Fold-away handle and wand retainers",
+            "Supplied shoulder straps and waist belt listed by maker"
+          ],
+          "cons": [
+            "A filled 5-gallon tank has substantial water mass",
+            "No recommendation for chemical use; no carrying-comfort or output guarantee"
+          ],
+          "verdict": "Larger manual backpack choice with supplied wand and straps. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://us.solo.global/product/485-backpack-sprayer-5-gallon-diaphragm/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact regional retailer: https://gemplers.com/products/solo-5-gal-standard-backpack-sprayer-with-diaphragm-pump",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Solo 485 5 US gallon manual backpack garden sprayer US"
         }
       ],
       "faqs": [
@@ -122099,9 +122716,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine US/UK electronics, hanging wash and document organisers by dimensions, capacity, actual access and packed fit; check travel screening separately.",
+      "summary": "Compare 15 documented US/UK tech, hanging wash, zip pouch and document organisers by size, capacity, compartment layout and access; check travel screening separately.",
       "seoTitle": "Best Travel Organisers US & UK: Tech, Toiletries and Documents",
-      "seoDescription": "Compare Thule PowerShuttle sizes, hanging Osprey and Thule toiletry organisers and Pacsafe travel wallets; practical carry-on security and liquids rules.",
+      "seoDescription": "Compare Thule, Osprey, Peak Design, Eagle Creek and Pacsafe travel organisers by actual dimensions, pocket layout, hanging wash and document formats.",
       "introduction": "Packing cubes group clothes. For small items that need quick access, a tech pouch, hanging toiletry kit and a separate document wallet solve different problems. The most useful organiser is the smallest one that actually holds your equipment and fits inside your fully packed carry-on. Product descriptions here are manufacturer specifications rather than independent durability, security or waterproof tests.",
       "buyingChecklist": [
         "Lay out plugs, coiled cables and devices; compare actual contents with pouch dimensions and pocket shape.",
@@ -122171,6 +122788,30 @@
           "reference": {
             "label": "Osprey exact UK roll organiser",
             "url": "https://www.osprey.com/gb/osprey-ul-roll-organiser-s23?colour=Waterfront+Blue&size=One+Size"
+          }
+        },
+        {
+          "heading": "Folded pockets versus a flatter organiser",
+          "body": "The Peak Design Small Tech Pouch is nominally 1 L and has 12 pockets, whereas the Regular is 2 L with a different internal layout. Eagle Creek E-Tools Pro has a flatter 29 × 20 × 5 cm external envelope and is distinct from the already-listed Mini. Choose the pouch layout based on items and packing area, not nominal litres alone.",
+          "points": [
+            "Measure cords and plugs before choosing.",
+            "Check that the exact bag opening permits access to pockets when packed."
+          ],
+          "reference": {
+            "label": "Peak Design tech pouch size comparison",
+            "url": "https://www.peakdesign.com/products/tech-pouch"
+          }
+        },
+        {
+          "heading": "Standing, hanging or two separate wash compartments",
+          "body": "Peak Design Small Wash Pouch has a hanging hook and magnetic toothbrush pocket; Eagle Creek Reveal Quick Trip S provides two full-length zip compartments and an external mesh-sided pocket. Osprey Padded Organizer is a distinct 2 L zip pouch with 3 mm foam rather than the existing hanging Zip or Roll formats.",
+          "points": [
+            "If bottles need a separately presented transparent bag, check the current departure airport rules.",
+            "Padding or coated fabric does not establish leak containment, impact or hygiene protection."
+          ],
+          "reference": {
+            "label": "Eagle Creek Reveal Quick Trip S",
+            "url": "https://eaglecreek.com/products/pack-it-reveal-quick-trip-s"
           }
         }
       ],
@@ -122336,6 +122977,114 @@
           "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
           "us_identifier": "Eagle Creek Pack-It E-Tools Organizer Mini US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Peak Design Tech Pouch Small 1L BTP-S-BK-1 black",
+          "bestFor": "Compact clamshell tech pouch with nested accessory pockets",
+          "pros": [
+            "Manufacturer lists 12 internal pockets including four folded larger pockets and one pen loop",
+            "Clamshell opening and separate external grab handle"
+          ],
+          "cons": [
+            "Less nominal volume than regular model; measure packed contents",
+            "No charging functionality, device protection or universal fit claim"
+          ],
+          "verdict": "Compact clamshell tech pouch with nested accessory pockets. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.peakdesign.com/products/tech-pouch?Color=Black&Size=Small",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://www.bhphotovideo.com/c/product/1827150-REG/peak_design_btp_s_bk_1_tech_pouch_small_black.html; UK independent seller: https://harrisoncameras.co.uk/products/peak-design-tech-pouch-small-black-btp-s-bk-1. B&H generic copy includes regular-model cable pass-through; not asserted for Small. Maker Small-specific layout overrides generic retailer description.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Peak Design Tech Pouch Small 1L BTP-S-BK-1 black US",
+          "uk_identifier": "Peak Design Tech Pouch Small 1L BTP-S-BK-1 black UK"
+        },
+        {
+          "name": "Peak Design Tech Pouch Regular 2L BTP-BK-3 black",
+          "bestFor": "Larger tech pouch with folded pockets and exterior zip pocket",
+          "pros": [
+            "2 L nominal variant; distinct from 1 L small size",
+            "Clamshell-style opening and exterior pocket listed"
+          ],
+          "cons": [
+            "Bulkier than small variant; contents and bag-opening dimensions vary",
+            "Retailer and maker pocket-count conventions differ; no count or charging claim"
+          ],
+          "verdict": "Larger tech pouch with folded pockets and exterior zip pocket. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.peakdesign.com/products/tech-pouch?Color=Black&Size=Regular",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://www.bhphotovideo.com/c/product/1695084-REG/peak_design_btp_bk_2_travel_tech_2l_pouch.html; UK independent seller: https://www.wexphotovideo.com/peak-design-tech-pouch-v2-black-3191977/. Both exact current retailer MPN fields BTP-BK-3 despite URL legacy suffix. Exact UK Castle model https://www.castlecameras.co.uk/peak-design-tech-pouch-v2-black/p23126 and Harrison https://harrisoncameras.co.uk/products/peak-design-tech-pouch-black-btp-bk-2 current 3 code and 2 L.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Peak Design Tech Pouch Regular 2L BTP-BK-3 black US",
+          "uk_identifier": "Peak Design Tech Pouch Regular 2L BTP-BK-3 black UK"
+        },
+        {
+          "name": "Peak Design Small Wash Pouch 1L BWP-S-BK-2 black",
+          "bestFor": "Small stand-up or hanging toiletry pouch with dedicated toothbrush compartment",
+          "pros": [
+            "Separate internal zip pocket and stowable hanging hook",
+            "Magnetic toothbrush pocket closure; nominal 1 L variant"
+          ],
+          "cons": [
+            "Not a transparent cabin liquids bag",
+            "Check exact Small size and SKU; no liquid containment or hygiene claim"
+          ],
+          "verdict": "Small stand-up or hanging toiletry pouch with dedicated toothbrush compartment. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.peakdesign.com/products/wash-pouch/?Color=Black&Size=Small",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://www.bhphotovideo.com/c/product/1683382-REG/peak_design_bwp_s_bk_1_small_wash_pouch.html; UK independent seller: https://www.wexphotovideo.com/peak-design-wash-pouch-small-v2-black-3191982/. Wex exact BWP-S-BK-2 identity but contradictory generic 2.5 L copy; Small 1 L B&H exact and Pictureline https://www.pictureline.com/products/peak-design-wash-pouch-small-black; UK additional exact https://theoutdoorscompany.co.uk/product/small-wash-pouch/ lists out of stock. No price/stock claim. Exact UK CameraWorld 1 L matching UPC818373026240 https://www.cameraworld.co.uk/peak-wash-pouch-v2-small-black.html; Wex conflicting 2.5 L copy not used, omit conflicting external dimensions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Peak Design Small Wash Pouch 1L BWP-S-BK-2 black US",
+          "uk_identifier": "Peak Design Small Wash Pouch 1L BWP-S-BK-2 black UK"
+        },
+        {
+          "name": "Eagle Creek Pack-It E-Tools Organizer Pro",
+          "bestFor": "Wider shallow technology accessory pouch rather than Mini",
+          "pros": [
+            "Maker lists exterior 29 × 20 × 5 cm (11.5 × 8 × 2 in)",
+            "Padded back panel, stretch pockets, zippered mesh pocket and attachment loops"
+          ],
+          "cons": [
+            "More bag footprint than the existing Mini",
+            "No impact protection, device fit, electrical or closure-security claim"
+          ],
+          "verdict": "Wider shallow technology accessory pouch rather than Mini. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://eaglecreek.com/products/pack-it-e-tools-organizer-pro",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://www.questoutdoors.com/products/eagle-creek-pack-it-e-tools-organizer-pro; UK independent seller: https://ultralightoutdoorgear.co.uk/pack-it-e-tools-organizer-pro/. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Eagle Creek Pack-It E-Tools Organizer Pro US",
+          "uk_identifier": "Eagle Creek Pack-It E-Tools Organizer Pro UK"
+        },
+        {
+          "name": "Eagle Creek Pack-It Reveal Quick Trip S toiletry bag",
+          "bestFor": "Two-compartment zip-open wash kit without a hanging-hook requirement",
+          "pros": [
+            "Manufacturer lists 25 × 13 × 8 cm (10 × 5 × 3 in) exterior",
+            "Two main compartments have long zip openings, plus external mesh-sided zip pocket"
+          ],
+          "cons": [
+            "Not transparent throughout and not a screening-approved liquids bag",
+            "No leakproof, water-resistance or loaded fit claim"
+          ],
+          "verdict": "Two-compartment zip-open wash kit without a hanging-hook requirement. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://eaglecreek.com/products/pack-it-reveal-quick-trip-s",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://www.travelcountry.com/shop/eagle-creek/Pack-It-Reveal-Quick-Trip.html; UK independent seller: https://ultralightoutdoorgear.co.uk/eagle-creek-pack-it-reveal-quick-trip/. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Eagle Creek Pack-It Reveal Quick Trip S toiletry bag US",
+          "uk_identifier": "Eagle Creek Pack-It Reveal Quick Trip S toiletry bag UK"
+        },
+        {
+          "name": "Osprey Ultralight Padded Organizer S23 2L",
+          "bestFor": "Small padded multipurpose carry pouch rather than hanging Zip or Roll organizer",
+          "pros": [
+            "Maker lists nominal 2 L and 3 mm foam padding",
+            "Zipper opening and separate internal organiser pockets"
+          ],
+          "cons": [
+            "Foam thickness is not an independently tested shock-protection rating",
+            "US maker lists California Proposition 65 warning for dimethylformamide; regional stock varies"
+          ],
+          "verdict": "Small padded multipurpose carry pouch rather than hanging Zip or Roll organizer. Verify exact model and current manufacturer use or fit limits against regional seller; no outcome, stock or universal fit guarantee.",
+          "source": "https://www.osprey.com/ultralight-padded-organizer-ulpaddedorgs23-489",
+          "sourceNote": "Exact manufacturer or regional product evidence. US independent seller: https://wanderlustoutfitters.com/product/osprey/ultralight-padded-organizer-2/; UK independent seller: https://www.basecampgear.co.uk/ultralight-padded-organiser/. UK maker https://www.osprey.com/gb/osprey-ul-padded-organiser-s23; maker has out-of-stock indicators; local sellers verify exact format and no live stock guarantee. Exact additional US LuggageBase https://luggagebase.com/products/osprey-ultralight-padded-organizer; no stock promise and differing published metric/imperial dimension order omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Osprey Ultralight Padded Organizer S23 2L US",
+          "uk_identifier": "Osprey Ultralight Padded Organizer S23 2L UK"
         }
       ],
       "faqs": [

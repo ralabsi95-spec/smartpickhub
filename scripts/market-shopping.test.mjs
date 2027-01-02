@@ -245,3 +245,21 @@ assert.equal(eligibleMarketplaceIdentifier(widePeel,'uk'),undefined);
 assert.equal(eligibleMarketplaceIdentifier(widePeel,'us'),widePeel.us_identifier);
 assert.equal(productSafetyHold(widePeel),null);
 assert.ok(get('colour-product-label-printers-us-uk').every(c=>c.market!=='uk'||c.productName!==widePeel.name));
+
+// Cohort316 exact UK new-unit holds preserve older dishwasher records without
+// conflating a distinct newer model or asserting a recall.
+for(const name of ['Bosch SMV6ZCX01G Series 6 integrated dishwasher','Miele G 7185 SCVi XXL AutoDos integrated dishwasher']){
+ const p=catalogPart('dishwashers-uk-buying-guide',name);
+ assert.ok(p.uk_identifier);
+ assert.equal(regionalMarketplaceHold(p,'uk')?.kind,'unverified');
+ assert.equal(regionalMarketplaceHold(p,'us'),null);
+ assert.equal(productSafetyHold(p),null);
+ assert.equal(eligibleMarketplaceIdentifier(p,'uk'),undefined);
+ assert.ok(marketplaceDescription(p).includes(regionalMarketplaceHold(p,'uk').notice));
+ assert.ok(get('dishwashers-uk-buying-guide').every(c=>c.productName!==name));
+}
+for(const name of ['Bosch SMV6ZCX10G Series 6 integrated TimeLight dishwasher','Miele G 7655 SCVi XXL AutoDos 12423980 integrated dishwasher']){
+ const p=catalogPart('dishwashers-uk-buying-guide',name);
+ assert.equal(eligibleMarketplaceIdentifier(p,'uk'),p.uk_identifier);
+ assert.equal(regionalMarketplaceHold(p,'uk'),null);
+}
