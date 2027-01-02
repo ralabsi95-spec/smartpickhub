@@ -47,7 +47,7 @@ jobs:
       - name: Test product intake dry-run end-to-end in isolated workspace
         run: npm run import:integration-test
       - name: Test production and preview verification without external submissions
-        run: node --test scripts/ping-indexnow.test.mjs scripts/select-indexnow-delta.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs scripts/film-budget.test.mjs scripts/fridge-niche-shortlist.test.mjs scripts/air-fryer-owner-parts.test.mjs scripts/projector-throw.test.mjs scripts/accessibility-scheduler.test.mjs
+        run: node --test scripts/ping-indexnow.test.mjs scripts/select-indexnow-delta.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs scripts/regional-hold-notice.test.mjs scripts/film-budget.test.mjs scripts/fridge-niche-shortlist.test.mjs scripts/air-fryer-owner-parts.test.mjs scripts/projector-throw.test.mjs scripts/accessibility-scheduler.test.mjs
       - name: Test editorial delta safeguard
         run: node --test scripts/editorial-quality-preflight.test.mjs
       - name: Review objective defects in new or changed model cards

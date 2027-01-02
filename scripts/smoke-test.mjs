@@ -5,6 +5,7 @@ import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
 import { productAnchorIds } from '../src/data/guide-navigation.mjs';
 import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
 import { eligibleMarketplaceIdentifier, productRegionalHolds } from '../src/data/marketplace-eligibility.mjs';
+import { hasExactRegionalNotice } from './regional-hold-notice.mjs';
 
 const root = 'dist';
 const errors = [];
@@ -411,9 +412,7 @@ for (const file of htmlFiles) {
         routeErrors.push('missing product detail section for ' + product.name);
       } else {
         for (const regional of regionalHolds) {
-          const marker = 'data-product-regional-hold="' + regional.market + '"';
-          if (!productSection.includes(marker) || !productSection.includes(regional.reason) ||
-              !regional.sources.every(source => productSection.includes(source.url))) {
+          if (!hasExactRegionalNotice(productSection, regional)) {
             routeErrors.push('missing exact regional eligibility notice/source on card: ' + product.name);
           }
           if (productSection.includes('data-product-safety-hold')) routeErrors.push('regional eligibility hold must not globally pause product: ' + product.name);
