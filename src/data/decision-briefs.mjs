@@ -1,6 +1,16 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  'portable-monitors-us-uk': [
+    {model:'Dell Pro P 14 Portable Monitor P1425', decision:'Documents and a compatible USB-C host', detail:'The 1920 × 1200 16:10 panel gives extra vertical pixels; check DP Alt Mode and the charger needed for pass-through.'},
+    {model:'ASUS ZenScreen MB16ACV', decision:'USB-A fallback on supported computers', detail:'USB-A mode needs compatible software and permission to install the driver; it is not universal USB video.'},
+    {model:'ViewSonic VA1655', decision:'A separate HDMI video source', detail:'Mini-HDMI and USB-C inputs are listed; ensure a suitable separate power arrangement for HDMI mode.'}
+  ],
+  'small-office-laser-printers-us': [
+    {model:'Brother MFC-L8900CDW', decision:'Bound Legal-size originals', detail:'The US model lists Legal-size scanner glass and a 70-sheet duplex ADF.'},
+    {model:'HP Color LaserJet Pro MFP 3301fdw', decision:'Loose Legal-size originals', detail:'Legal-size scanning is through the supported automatic feeder, not the scanner glass; verify the actual media specifications.'},
+    {model:'Brother HL-L2460DW', decision:'Print-only monochrome workflow', detail:'For Letter/Legal duplex printing without copy or scan requirements; check paper and toner needs.'}
+  ],
   'cordless-vacuum-cleaners-us-uk': [
     {model:'Dyson V15 Detect Absolute Cordless Vacuum', decision:'Hard-floor priority', detail:'The illuminated Fluffy Optic head is designed for hard floors; check which head comes in your local kit.'},
     {model:'Shark Stratos Cordless Vacuum', decision:'Mixed carpet and hard floors', detail:'Compare the documented DuoClean floorhead and battery bundle instead of treating suction figures as directly comparable.'},
