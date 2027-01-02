@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5124,
+    "productCount": 5141,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -9019,7 +9019,7 @@
       "title": "Portable Projectors: Brightness, Battery and Streaming Features",
       "category": "Home Entertainment",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 19 US/UK portable projector models by native resolution, reported brightness measurement basis, actual battery versus external supply, throw and input compatibility.",
+      "summary": "Compare 23 US/UK portable projector models by displayed resolution, reported brightness basis, internal battery versus external power, optical throw and input compatibility.",
       "introduction": "Projector brightness claims use different measurement standards, so do not compare ANSI lumens and ISO lumens as if identical. Consider ambient light, screen size, throw distance, autofocus, keystone correction, battery runtime and whether streaming apps are licensed on the device.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -9103,9 +9103,9 @@
             "Check power requirements and restrictions for charging while operating; maker specifies >65W for that use",
             "No brightness or runtime guarantee; use correct regional adapter, stable surface and ventilation"
           ],
-          "verdict": "Compare brightness under same measurement standard, native resolution, lens-to-screen distance, required compatible power, ventilation and exact regional streaming support. No brightness, image quality, movie runtime or weather-safety guarantee.",
+          "verdict": "Consider GV50 when a built-in battery and native 1080p laser are useful; for gaming check the exact wired Game Boost mode and required image correction, and compare optical distance and charging requirements.",
           "source": "https://www.benq.com/en-us/projector/portable/gv50/spec.html",
-          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/projector/portable/gv50.html; power https://www.benq.eu/en-uk/support/downloads-faq/faq/product/application/projector-faq-kn-00215.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK: https://www.benq.eu/en-uk/projector/portable/gv50.html; power https://www.benq.eu/en-uk/support/downloads-faq/faq/product/application/projector-faq-kn-00215.html Maker mode note: https://www.benq.com/en-me/support/faq/0324037.html.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "BenQ GV50 Portable Laser Projector US",
           "uk_identifier": "BenQ GV50 Portable Laser Projector UK"
@@ -9312,7 +9312,7 @@
           "name": "BenQ GP100A portable projector",
           "bestFor": "Mains/external-PD only with display inputs",
           "pros": [
-            "Native1920×1080 LED,1000 ANSI lumens stated;1.194 throw",
+            "Native1920×1080 LED,1000 ANSI lumens stated;maker current product spec 1.2 throw",
             "No built-in battery; compatible USB-C PD20V input, full mode requires stated100W; USB-C DP/HDMI"
           ],
           "cons": [
@@ -9321,7 +9321,7 @@
           ],
           "verdict": "Choose a powered native 1080p projector if the listed 1000 ANSI lumen class and fixed throw fit your room; lower external PD may restrict modes.",
           "source": "https://www.benq.com/en-us/projector/portable/gp100a/spec.html",
-          "sourceNote": "Comparison basis: Native1920×1080 LED,1000 ANSI lumens stated;1.194 throw. Manual https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/GP100/UM_EN_240325103000.pdf",
+          "sourceNote": "Comparison basis: Native1920×1080 LED,1000 ANSI lumens stated;maker current product spec 1.2 throw (rounded). Manual https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/GP100/UM_EN_240325103000.pdf Check exact image size/distance in manual.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "BenQ GP100A portable projector US",
           "marketOnly": "us"
@@ -9361,6 +9361,78 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "ViewSonic M2e portable projector US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Optoma ML1080ST short-throw portable projector",
+          "bestFor": "Compact short-throw native 1080p projector",
+          "pros": [
+            "Native 1920 × 1080; fixed 0.78:1 maker throw ratio",
+            "RGB laser light source; external compatible USB-C PD 3.0 supported subject to maker requirements"
+          ],
+          "cons": [
+            "Do not assume any USB-C supply can power the projector",
+            "Lens distance not case distance; check optical size range and ventilation"
+          ],
+          "verdict": "Compare short throw against a conventional 1.2:1 model when available lens-to-screen distance is limited.",
+          "source": "https://www.optoma.co.uk/product/ml1080st",
+          "sourceNote": "Exact regional specifications; US https://www.optomausa.com/product/ml1080st. Check power requirements in matching documentation.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "Optoma ML1080ST US",
+          "uk_identifier": "Optoma ML1080ST UK"
+        },
+        {
+          "name": "LG CineBeam S PU615U portable ultra-short-throw projector",
+          "bestFor": "Compact powered UST for a documented screen size range",
+          "pros": [
+            "Manufacturer lists displayed 3840 × 2160 DLP resolution and 40–100 inch image",
+            "Maker describes ultra-short 0.25 throw ratio; use exact placement guidance"
+          ],
+          "cons": [
+            "No internal battery; USB-C 4K30 display input has maker limitations, not HDR",
+            "Short-throw placement is sensitive to alignment; do not equate case gap and optical ratio"
+          ],
+          "verdict": "Choose this only if the maker placement diagram, actual image size, mains supply and surface suit your setup.",
+          "source": "https://www.lg.com/us/projectors/lg-pu615u-4k-laser-projector",
+          "sourceNote": "UK https://www.lg.com/uk/projectors/all-projectors/pu615u/; regional LG product specifications; throw ratio described in manufacturer launch material https://www.lg.com/uk/about-lg/press-media/lg-reveals-multifunctional-3-in-1-projector/lgsubscribe/. No claim about physical DMD mirror count.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG CineBeam S PU615U US",
+          "uk_identifier": "LG CineBeam S PU615U UK"
+        },
+        {
+          "name": "LG CineBeam Q PU600U smart portable projector",
+          "bestFor": "Portable-size powered UHD display with conventional throw",
+          "pros": [
+            "Manufacturer lists displayed 3840 × 2160 DLP; 50–120 inch image and 1.2 throw ratio",
+            "HDMI and USB-C inputs per maker"
+          ],
+          "cons": [
+            "No onboard battery; confirm supplied regional power and ports",
+            "Image size and light performance depend on actual setup; no native DMD mirror-count claim"
+          ],
+          "verdict": "Compare the required lens distance and mains supply with the UST CineBeam S or native 1080p battery models.",
+          "source": "https://www.lg.com/us/projectors/lg-pu600u-smart-portable-projector",
+          "sourceNote": "Exact US maker listing and UK https://www.lg.com/uk/projectors/cinebeamq/pu600u/; check supported input resolution and mode from regional specifications.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG CineBeam Q PU600U US",
+          "uk_identifier": "LG CineBeam Q PU600U UK"
+        },
+        {
+          "name": "LG CineBeam Q HU710PB smart portable projector",
+          "bestFor": "Earlier CineBeam Q exact model with displayed UHD",
+          "pros": [
+            "Manufacturer lists displayed 3840 × 2160 DLP and 1.2 throw ratio",
+            "HDMI/USB-C inputs; maker documents USB-C 4K30 without HDR"
+          ],
+          "cons": [
+            "No onboard battery; check exact regional operating and adapter requirements",
+            "Do not assume the newer PU600U model accessories or software are interchangeable"
+          ],
+          "verdict": "Compare exact HU710PB and PU600U regional models and inputs, not just the CineBeam Q family name.",
+          "source": "https://www.lg.com/us/projectors/lg-hu710pb-smart-portable-projector",
+          "sourceNote": "Exact US and UK https://www.lg.com/uk/projectors/portable-lifestyle-projectors/hu710pb/ listings; displayed-resolution claim only, not physical DMD mirror count.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG CineBeam Q HU710PB US",
+          "uk_identifier": "LG CineBeam Q HU710PB UK"
         }
       ],
       "buyingChecklist": [
@@ -9371,7 +9443,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Portable Projectors: Buying Guide",
-      "seoDescription": "Compare portable projectors US & UK by native resolution, ANSI/ISO versus LED light labels, actual battery or AC/PD power, throw and USB-C/HDMI compatibility.",
+      "seoDescription": "Compare US/UK portable projectors by native and displayed resolution, short throw vs standard throw, reported brightness, battery or mains power and HDMI/USB-C inputs.",
       "decisionSections": [
         {
           "heading": "Bedroom placement and image size",
@@ -9464,6 +9536,32 @@
             "label": "UK OPSS BenQ GV31 recall",
             "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-benq-gv31-portable-mini-projector-2605-0190"
           }
+        },
+        {
+          "heading": "Match throw distance and displayed resolution",
+          "body": "The Optoma ML1080ST lists a fixed 0.78:1 throw ratio, the LG CineBeam S PU615U is a separately documented ultra-short-throw design, and the LG CineBeam Q models list 1.2. A smaller numeric throw ratio means less approximate optical distance for equal image width; it does not guarantee physical fit. LG lists displayed 3840 × 2160 resolution on these DLP models, whereas the BenQ GV50 lists native 1920 × 1080 with support for other input resolutions.",
+          "points": [
+            "Use lens-to-image geometry and maker placement diagrams, not a case-to-wall gap or digital keystone.",
+            "Check the exact minimum/maximum image size, alignment and ventilation.",
+            "Check displayed resolution separately from accepted signal, and mains-only versus internal battery."
+          ],
+          "reference": {
+            "label": "Optoma ML1080ST exact UK specification",
+            "url": "https://www.optoma.co.uk/product/ml1080st"
+          }
+        },
+        {
+          "heading": "Gaming input mode and lag claims",
+          "body": "BenQ lists GV50 at 22.4 ms for 1080p/60 Hz, and GP100A US at 26.5 ms for 1080p/60 Hz. These are maker values, not our tests or matched mode comparisons. The GV50 maker describes Game Boost for compatible wired HDMI or USB-C display input and automatic image-correction reset; check the exact mode notes.",
+          "points": [
+            "Do not infer identical lag for wireless casting, other resolutions or refresh rates.",
+            "Verify what changes in Game Boost; maker mode note documents image-correction reset.",
+            "Test your console input and screen placement within seller return terms."
+          ],
+          "reference": {
+            "label": "BenQ GV50 UK exact specification",
+            "url": "https://www.benq.eu/en-uk/projector/portable/gv50/spec.html"
+          }
         }
       ],
       "faqs": [
@@ -9492,7 +9590,7 @@
           "answer": "No. Check how the manufacturer labels and measures brightness. This guide does not convert LED lumens or rank different test methodologies as identical, and no daylight performance is assumed."
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true
     },
     {
@@ -11396,7 +11494,7 @@
       "title": "Home and Small-Office Printers US & UK: Ink Tank, Cartridge, Laser and LED",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 21 US/UK home and office printers by print-only or multifunction, duplex print versus scan, feeder size, network and local consumables.",
+      "summary": "Compare 25 US/UK home and office printers by print-only or multifunction, duplex print versus scan, working footprint, recommended volume, networking and local consumables.",
       "introduction": "Start with your usual documents, colour needs and page frequency. The original UK A4 toner shortlist includes mono and colour laser/LED models. US and UK home inkjet choices add cartridge or refillable tank workflows. Match current regional supplies and paper size, then decide if a flatbed, ADF, two-sided scan or print-only device suits you.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -11781,6 +11879,83 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Canon MAXIFY GX4050 5779C008 UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "HP LaserJet M209dw 6GW62F#B19",
+          "bestFor": "Mono print-only with maker recommended monthly volume 200–2,000",
+          "pros": [
+            "Maker recommended monthly volume 200–2,000 pages, not duty-cycle maximum",
+            "Body W355 × D279.5 × H205 mm; maker max W355 × D426.5 × H265 mm",
+            "150-sheet input",
+            "Maker lists AirPrint; check current operating system and printer setup."
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "Consider the M209dw when you print mono files and the 150-sheet input and maker 200–2,000 page recommended workload match; measure output and toner access separately.",
+          "source": "https://www.hp.com/gb-en/shop/products/printers/hp-laserjet-m209dw-printer-6gw62f-b19",
+          "sourceNote": "Exact UK maker product and specification https://h20195.www2.hp.com/v2/GetPDF.aspx/c07058491.pdf#page=3; confirm model suffix, local voltage, toner and supported OS. Manufacturer data sheet explicitly lists macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 15 Sequoia; not a guarantee for every intervening or later version.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "uk_identifier": "HP LaserJet M209dw 6GW62F#B19 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "HP LaserJet Pro 4002dw 2Z606F#B19",
+          "bestFor": "Mono print-only with maker recommended monthly volume 750–4,000",
+          "pros": [
+            "Maker recommended monthly volume 750–4,000 pages, not duty-cycle maximum",
+            "Closed W381 × D357 × H216 mm; fully open W381 × D781 × H241 mm per exact family manual",
+            "AirPrint and auto duplex"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "Compare the UK 4002dw with the smaller M209dw when usual mono workload is nearer the stated 750–4,000 recommended pages; allow the documented full-open depth.",
+          "source": "https://www.hp.com/gb-en/shop/products/printers/hp-laserjet-pro-4002dw-printer-2z606f-b19",
+          "sourceNote": "Exact UK maker product and specification https://support.hp.com/gb-en/product/product-specs/hp-laserjet-pro-4001-4004n-dn-dw-d-printer-series/35911606; confirm model suffix, local voltage, toner and supported OS. Fully-open dimensions: https://kaas.hpcloud.hp.com/pdf-public/pdf_3956609_en-US-1.pdf#page=18.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "uk_identifier": "HP LaserJet Pro 4002dw 2Z606F#B19 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "HP Color LaserJet Pro 3202dw 499R0F#B19",
+          "bestFor": "Colour print-only with maker recommended monthly volume 150–2,500",
+          "pros": [
+            "Maker recommended monthly volume 150–2,500 pages, not duty-cycle maximum",
+            "Body W390 × D419.12 × H254.19 mm; stated standby maximum W390 × D472 × H266 mm (not full service clearance)",
+            "AirPrint and USB/Ethernet/Wi-Fi"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "If colour is needed and print-only is sufficient, check the UK 3202dw stated 150–2,500 page range, exact AirPrint/OS support and full working clearance beyond its standby dimensions.",
+          "source": "https://www.hp.com/gb-en/shop/products/printers/hp-color-laserjet-pro-3202dw-499r0f-b19",
+          "sourceNote": "Exact UK maker product and specification https://www.hp.com/gb-en/products/printers/product-details/product-specifications/2101440582; confirm model suffix, local voltage, toner and supported OS.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "uk_identifier": "HP Color LaserJet Pro 3202dw 499R0F#B19 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "HP Color LaserJet Pro 4202dw 4RA88F#B19",
+          "bestFor": "Colour print-only with maker recommended monthly volume 750–4,000",
+          "pros": [
+            "Maker recommended monthly volume 750–4,000 pages, not duty-cycle maximum",
+            "Closed W421 × D427 × H264 mm; fully open W421 × D916 × H264 mm (standard configuration)",
+            "250+50 sheet standard input; optional 550-sheet tray"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "Compare the UK 4202dw recommended 750–4,000 page range and optional tray only if actual colour jobs and fully opened space warrant them.",
+          "source": "https://www.hp.com/gb-en/shop/products/printers/hp-color-laserjet-pro-4202dw-printer-4ra88f-b19",
+          "sourceNote": "Exact UK maker product and specification https://www8.hp.com/h20195/V2/GetPDF.aspx/c08638025#page=3; confirm model suffix, local voltage, toner and supported OS. Fully opened and optional tray dimensions: https://kaas.hpcloud.hp.com/pdf-public/pdf_6088102_en-US-1.pdf#page=18.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "uk_identifier": "HP Color LaserJet Pro 4202dw 4RA88F#B19 UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -11791,7 +11966,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home Printers US & UK: Ink Tank, Inkjet, A4 Laser and LED",
       "seoDescription": "Compare US/UK home printers by print-only or all-in-one, duplex printing vs ADF scanning, paper size, network and exact regional cartridges.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "a4Comparison": {
         "Brother MFC-L8390CDW": "Copy and scan · 50-sheet two-sided feeder · 30-sheet multipurpose tray",
         "Brother MFC-L3740CDW": "Copy and scan · 50-sheet feeder",
@@ -11855,6 +12030,21 @@
           "reference": {
             "label": "Canon GX4000 exact scan manual",
             "url": "https://ij.manual.canon/ij/webmanual/Manual/All/GX4000%20series/EN/UG/ug-118.html"
+          }
+        },
+        {
+          "heading": "Measure the working footprint and monthly workload",
+          "body": "HP M209dw lists a body size 355 × 279.5 × 205 mm (W/D/H) and maximum 355 × 426.5 × 265 mm; HP 3202dw colour body is 390 × 419.12 × 254.19 mm and listed standby maximum 390 × 472 × 266 mm. Neither is a full clearance guarantee; paper loading, lid/access and maintenance require additional room. HP recommends monthly 200–2,000 pages for M209dw, 750–4,000 for 4002dw, 150–2,500 for 3202dw and 750–4,000 for 4202dw. HP 4001/4002 and 4201/4202 manuals distinguish fully-open depths of 781 mm and 916 mm (standard configuration); these differ from closed or generic maximum figures. Allow additional room for installation and maintenance.",
+          "points": [
+            "Compare typical month and peaks against recommended volume, not maximum duty cycle.",
+            "Check exact paper support, print-only versus scanning and local supplies.",
+            "HP 3202dw UK lists AirPrint and specific macOS versions 12–15 in compatible OS notes; verify current OS and setup rather than assuming all software works.",
+            "The optional 550-sheet tray changes 4201/4202 full-open dimensions to W421 × D928 × H420 mm; use the maker installation and service clearance guidance.",
+            "For mono M209dw: the manufacturer lists AirPrint and names macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 15 Sequoia. Check the current version and printing setup rather than assume continuous compatibility."
+          ],
+          "reference": {
+            "label": "HP 3202dw UK exact product specifications",
+            "url": "https://www.hp.com/gb-en/products/printers/product-details/product-specifications/2101440582"
           }
         }
       ],
@@ -20095,12 +20285,12 @@
       "title": "US Office Laser Printers for Letter and Legal Paper",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven US office laser printers for Letter/Legal paper, mono/colour output, separate toner supplies and duplex print or scan.",
+      "summary": "Compare 11 US office laser printers for Letter/Legal paper, mono/color output, working footprint, recommended monthly volume, toner supplies and duplex print or scan.",
       "seoTitle": "US Laser Printers for Letter and Legal Paper Compared",
-      "seoDescription": "Compare 7 US laser printers with documented paper input and duplex features, mono or colour, ADF and flatbed choices, Letter/Legal and exact toner.",
+      "seoDescription": "Compare 11 US laser printers: print-only or multi-function, mono/color, duplex, ADF and flatbed, working footprint, recommended monthly volume and local toner.",
       "introduction": "For color work with fragile Legal originals, choose the Brother MFC-L8900CDW. Its glass fits the entire page. For loose forms that can go through a feeder, consider the HP 3301fdw. If every job starts as a file and black toner is all you need, the Brother HL-L2460DW prints both sizes double-sided.",
       "buyingChecklist": [
         "Measure a typical original. US Letter is 8.5 × 11 inches and Legal is 8.5 × 14 inches. A 13-inch setting can cut off a signature line.",
@@ -20229,6 +20419,79 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Brother MFC-L5700DW Business Mono Laser All-in-One US"
+        },
+        {
+          "name": "HP LaserJet M209dw 6GW62F#BGJ",
+          "bestFor": "Mono print-only with maker recommended monthly volume 200–2,000",
+          "pros": [
+            "Maker recommended monthly volume 200–2,000 pages, not duty-cycle maximum",
+            "Body W355 × D279.5 × H205 mm; maker max W355 × D426.5 × H265 mm",
+            "150-sheet input",
+            "Maker lists AirPrint; check current operating system and printer setup."
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "Consider the M209dw when you print mono files and the 150-sheet input and maker 200–2,000 page recommended workload match; measure output and toner access separately.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hp-laserjet-m209dw-printer",
+          "sourceNote": "Exact US maker product and specification https://h20195.www2.hp.com/v2/GetPDF.aspx/c07058491.pdf#page=3; confirm model suffix, local voltage, toner and supported OS. Manufacturer data sheet explicitly lists macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 15 Sequoia; not a guarantee for every intervening or later version.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "HP LaserJet M209dw 6GW62F#BGJ US"
+        },
+        {
+          "name": "HP LaserJet Pro 4001dw 2Z601F#BGJ",
+          "bestFor": "Mono print-only with maker recommended monthly volume 750–4,000",
+          "pros": [
+            "Maker recommended monthly volume 750–4,000 pages, not duty-cycle maximum",
+            "Closed W381 × D357 × H216 mm; fully open W381 × D781 × H241 mm per exact family manual",
+            "AirPrint and auto duplex"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "For a US mono print-only workflow, compare the 4001dw recommended 750–4,000 page range and 781 mm fully opened depth with available shelf space and local supplies.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hp-laserjet-pro-4001dw-printer-2z601f-bgj",
+          "sourceNote": "Exact US maker product and specification https://h20195.www2.hp.com/v2/getpdf.aspx/c08197296.pdf#page=4; confirm model suffix, local voltage, toner and supported OS. Fully-open dimensions: https://kaas.hpcloud.hp.com/pdf-public/pdf_3956609_en-US-1.pdf#page=18.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "HP LaserJet Pro 4001dw 2Z601F#BGJ US"
+        },
+        {
+          "name": "HP Color LaserJet Pro 3201dw 499Q9F#BGJ",
+          "bestFor": "Color print-only with maker recommended monthly volume 150–2,500",
+          "pros": [
+            "Maker recommended monthly volume 150–2,500 pages, not duty-cycle maximum",
+            "Body W390 × D419.12 × H254.19 mm; standby maximum W390 × D472 × H266 mm, not fully opened",
+            "AirPrint and auto duplex"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "Choose whether the US 3201dw print-only workflow and 150–2,500 recommended monthly pages cover your color jobs; confirm input and output access separately.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hp-color-laserjet-pro-3201dw-printer",
+          "sourceNote": "Exact US maker product and specification https://www8.hp.com/h20195/V2/GetPDF.aspx/c08905396#page=2; confirm model suffix, local voltage, toner and supported OS. US datasheet names macOS 12 Monterey, 13 Ventura and 14 Sonoma; check current supported version and printing setup.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "HP Color LaserJet Pro 3201dw 499Q9F#BGJ US"
+        },
+        {
+          "name": "HP Color LaserJet Pro 4201dw 4RA86F#BGJ",
+          "bestFor": "Color print-only with maker recommended monthly volume 750–4,000",
+          "pros": [
+            "Maker recommended monthly volume 750–4,000 pages, not duty-cycle maximum",
+            "Closed W421 × D427 × H264 mm; fully open W421 × D916 × H264 mm (standard configuration)",
+            "250+50 sheet standard input; optional 550-sheet tray"
+          ],
+          "cons": [
+            "Print-only; no scanner or ADF",
+            "Maximum dimensions are not installation/service clearance; check local supplies and current OS support"
+          ],
+          "verdict": "For larger US color print workloads compare the 4201dw maker 750–4,000 range and tray options, accounting for the exact fully opened dimensions and paper handling.",
+          "source": "https://www.hp.com/us-en/shop/pdp/hp-color-laserjet-pro-4201dw-printer",
+          "sourceNote": "Exact US maker product and specification https://h20195.www2.hp.com/v2/getpdf.aspx/c08502286.pdf#page=4; confirm model suffix, local voltage, toner and supported OS. Fully opened and optional tray dimensions: https://kaas.hpcloud.hp.com/pdf-public/pdf_6088102_en-US-1.pdf#page=18.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "HP Color LaserJet Pro 4201dw 4RA86F#BGJ US"
         }
       ],
       "faqs": [
@@ -20270,6 +20533,22 @@
           "reference": {
             "label": "Canon MF753Cdw II support",
             "url": "https://www.usa.canon.com/support/p/imageclass-mf753cdw-ii"
+          }
+        },
+        {
+          "heading": "Match print-only volume, occupied space and Mac printing",
+          "body": "The HP M209dw (200–2,000 recommended monthly pages) and 4001dw (750–4,000) are mono print-only; 3201dw (150–2,500) and 4201dw (750–4,000) are color print-only. HP lists AirPrint for the named families; verify your actual macOS version and network setup. The 4001dw sheet lists 381 × 357 × 216 mm body and 381 × 634 × 241 mm maximum (W/D/H). Maximum dimensions are not full service clearance. HP 4001/4002 and 4201/4202 manuals distinguish fully-open depths of 781 mm and 916 mm (standard configuration); these differ from closed or generic maximum figures. Allow additional room for installation and maintenance.",
+          "points": [
+            "Measure shelf, output and loading access; choose exact regional model.",
+            "Separate recommended monthly volume from maximum duty cycle.",
+            "If regular scans/copies are needed choose a suitable multifunction device; print-only models cannot scan.",
+            "The optional 550-sheet tray changes 4201/4202 full-open dimensions to W421 × D928 × H420 mm; use the maker installation and service clearance guidance.",
+            "For mono M209dw: the manufacturer lists AirPrint and names macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 15 Sequoia. Check the current version and printing setup rather than assume continuous compatibility.",
+            "US 3201dw AirPrint: the cited US sheet names macOS 12 Monterey, 13 Ventura and 14 Sonoma; stated standby maximum depth 472 mm is not full clearance. Check current OS support."
+          ],
+          "reference": {
+            "label": "HP LaserJet Pro 4001dw US family spec sheet",
+            "url": "https://h20195.www2.hp.com/v2/getpdf.aspx/c08197296.pdf#page=4"
           }
         }
       ],
@@ -21197,12 +21476,12 @@
       "title": "TV Soundbars: UK and US Guide to Dialogue, Atmos and Subwoofers",
       "category": "Audio & Home Entertainment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 13 US and UK TV soundbars by physical bar/sub/rear arrangement, virtual versus actual upward channels, ARC/eARC/optical and source HDMI passthrough.",
+      "summary": "Compare 16 US and UK TV soundbars by physical bar/sub/rear arrangement, virtual versus actual upward channels, ARC/eARC/optical and exact TV model compatibility.",
       "seoTitle": "TV Soundbars UK & US: Dialogue, HDMI eARC and Dolby Atmos",
-      "seoDescription": "Compare 13 TV soundbars US and UK: one-bar, separate sub or physical rears, virtual vs up-firing channels, HDMI ARC/eARC, optical and source inputs.",
+      "seoDescription": "Compare 16 TV soundbars US and UK: included sub/rears, virtual vs up-firing channels, HDMI ARC/eARC, optical and named TV compatibility.",
       "introduction": "Start with the port on your TV, not its brand or the largest channel number. The Sonos Ray is a compact optical-input option for a small cabinet. The Beam (Gen 2) offers HDMI ARC/eARC and virtualised height effects for supported Dolby Atmos content without requiring a separate subwoofer. The Samsung HW-Q600F adds dedicated up-firing speakers and a subwoofer; use the UK /XU or US /ZA model and confirm TV compatibility. These are manufacturer-documented trade-offs, not listening tests.",
       "buyingChecklist": [
         "Check that your TV actually has an optical output or HDMI port labelled ARC/eARC. Standard HDMI sockets do not automatically send TV sound back. Match the TV, bar, source format and cable; optical is an alternative but does not deliver the same high-bandwidth Atmos formats as HDMI eARC.",
@@ -21446,6 +21725,60 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar US",
           "uk_identifier": "JBL Bar 1000MK2 7.1.4 Soundbar UK"
+        },
+        {
+          "name": "LG SC9S US / USC9S UK 3.1.3 soundbar",
+          "bestFor": "Named LG TV and bracket compatibility",
+          "pros": [
+            "Separate subwoofer, maker 3.1.3 channel arrangement",
+            "LG documents specific OLED C-series bracket and TV compatibility, not every LG model"
+          ],
+          "cons": [
+            "Verify bracket sizes and model-year list in your market separately from WOW Orchestra",
+            "Check HDMI eARC/ARC support on exact television and cable"
+          ],
+          "verdict": "For a named compatible LG OLED, check model-year bracket and audio-feature lists independently before buying.",
+          "source": "https://www.lg.com/us/soundbars/lg-sc9s-soundbar",
+          "sourceNote": "UK exact https://www.lg.com/uk/speakers/soundbars/usc9s/. Example exact maker bundles https://www.lg.com/us/home-audio/lg-oled77c3pua-sc9s-bundle and https://www.lg.com/uk/tvs-soundbars/oled-evo/oled77c54la-usc9s/; check regional year/size rather than treating every LG TV as compatible.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG SC9S Soundbar US",
+          "uk_identifier": "LG USC9S Soundbar UK"
+        },
+        {
+          "name": "LG S95TR US / US95TR UK 9.1.5 soundbar",
+          "bestFor": "Included physical rears and sub with LG TV feature options",
+          "pros": [
+            "Maker lists included rear speakers and subwoofer; 9.1.5 channel arrangement",
+            "UK exact model lists HDMI input and eARC/ARC output, optical, AirPlay 2 and Chromecast"
+          ],
+          "cons": [
+            "Confirm supported specific LG TV model-year and any software update requirements",
+            "Rear placement and mains access; no room coverage or surround result claim"
+          ],
+          "verdict": "Compare physical speaker arrangement and exact TV-return connection, not channel number alone.",
+          "source": "https://www.lg.com/us/soundbars/lg-s95tr-home-theater-soundbar",
+          "sourceNote": "UK model prefix US95TR is the market-specific model name, not a US destination: https://www.lg.com/uk/speakers/soundbars/us95tr/. Verify listed WOW Orchestra TV families and software.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG S95TR Soundbar US",
+          "uk_identifier": "LG US95TR Soundbar UK"
+        },
+        {
+          "name": "LG S90TY US / US90TY UK 5.1.3 soundbar",
+          "bestFor": "Included subwoofer without assuming included rear kit",
+          "pros": [
+            "Maker lists 5.1.3 arrangement with separate subwoofer",
+            "Named LG TV feature and port compatibility per exact regional page"
+          ],
+          "cons": [
+            "Check included versus optional hardware; do not assume rear speakers included",
+            "Confirm exact TV model, firmware and placement"
+          ],
+          "verdict": "Compare included components against the S95TR package and inspect the TV-return ports.",
+          "source": "https://www.lg.com/us/soundbars/lg-s90ty-soundbar",
+          "sourceNote": "UK exact https://www.lg.com/uk/speakers/soundbars/us90ty/; different regional prefix. Exact maker model page, no comparative acoustic results.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "LG S90TY Soundbar US",
+          "uk_identifier": "LG US90TY Soundbar UK"
         }
       ],
       "faqs": [
@@ -21495,6 +21828,32 @@
           "reference": {
             "label": "JBL Bar 300MK2 official product",
             "url": "https://www.jbl.com/BAR-300MK2.html"
+          }
+        },
+        {
+          "heading": "LG TV audio features are model-year specific",
+          "body": "LG’s manufacturer bundles show OLED77C3PUA with SC9S in the US and OLED77C54LA with USC9S in the UK. These are specific pairings. The bracket supported sizes and WOW Orchestra compatibility lists are different requirements. Compare exact eARC/ARC or optical availability and compatible features on the actual TV and bar.",
+          "points": [
+            "Use the exact market model number and TV model-year list; UK LG soundbar names may start with U.",
+            "Do not assume every OLED or LG television supports the same feature or mounting bracket.",
+            "Check package contents and firmware before purchasing."
+          ],
+          "reference": {
+            "label": "LG UK exact OLED77C54LA / USC9S pairing",
+            "url": "https://www.lg.com/uk/tvs-soundbars/oled-evo/oled77c54la-usc9s/"
+          }
+        },
+        {
+          "heading": "Home-theatre rear channels versus audio room groups",
+          "body": "Sonos documents grouping rooms for playback, but warns that grouping non-home-theatre products with a home-theatre product for TV audio can lead to skips or stops. A multiroom audio group is different from the dedicated rear speakers in a compatible theatre system. Existing Sonos Beam, Arc and Ray configurations require the appropriate supported ecosystem.",
+          "points": [
+            "Check supported exact speaker pairing and TV connection.",
+            "Do not assume grouping arbitrary Wi-Fi, Bluetooth or Alexa speakers creates rear channels.",
+            "No guarantee of synchronized TV audio across rooms."
+          ],
+          "reference": {
+            "label": "Sonos grouping and TV audio troubleshooting",
+            "url": "https://support.sonos.com/en-gb/article/tv-audio-stops-or-skips-when-non-home-theater-products-are-grouped-with-a-home-theater-product"
           }
         }
       ],
@@ -47592,10 +47951,10 @@
       "title": "Ergonomic Office Chairs US & UK: Seat Fit, Adjustment and Materials",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 29 US/UK office chair records by actual seat dimensions and adjustment, lumbar height versus physical depth or tension, regional configuration and desk fit. One standard Branch record is retained under a purchase hold pending recall clearance.",
+      "summary": "Compare 31 US/UK office seating records by seat dimensions and adjustment, lumbar height versus depth or tension, regional configuration and desk fit. Includes two kneeling alternatives; one standard Branch chair is retained under a purchase hold pending recall clearance.",
       "seoTitle": "Ergonomic Office Chairs US & UK: Seat Fit, Adjustment and Materials",
       "seoDescription": "Compare office chairs US & UK by exact lumbar height/depth or tension, seat slide, arm adjustment and actual desk fit. Check official product safety notices.",
       "introduction": "Choose the chair that fits your desk and body measurements rather than a generic best-for-everyone ranking. Feet need suitable support, the seat should support the thighs without pressing behind the knees, and arms should not stop the chair reaching the desk. The shortlist uses manufacturer specifications without sitting, comfort, lifespan or medical testing. Chair adjustments can support a workable setup, but no chair guarantees pain relief.",
@@ -47724,6 +48083,19 @@
           "reference": {
             "label": "Herman Miller Mirra 2 UK adjustment guide",
             "url": "https://www.hermanmiller.com/en_gb/content/dam/hermanmiller/documents/user_information/Mirra_2_Chairs_adjustment_guide.pdf"
+          }
+        },
+        {
+          "heading": "Kneeling seating: backrest, desk and space choices",
+          "body": "Varier Variable and Variable Plus use a different seating geometry from an adjustable task chair. In the cited configurations both list a 50 cm seat height, 41.5 cm seat width and maker testing up to 110 kg. Plus adds a fixed upholstered backrest and has a larger overall depth (79 versus 72 cm). Use a fit trial, not a body-height or posture guarantee.",
+          "points": [
+            "Measure available desk height and floor clearance; the maker describes a roughly 71–76 cm desk range.",
+            "Check the exact configuration, individual fit and returns.",
+            "Treat this as an alternative seating format, not a claim of pain relief or all-day replacement."
+          ],
+          "reference": {
+            "label": "Varier Variable Plus exact manufacturer specifications",
+            "url": "https://www.varierfurniture.com/en/variable-plus/13001011301412"
           }
         }
       ],
@@ -48249,6 +48621,42 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Steelcase Amia office chair US",
           "uk_identifier": "Steelcase Amia office chair UK"
+        },
+        {
+          "name": "Varier Variable kneeling chair",
+          "bestFor": "Alternative kneeling seat without a backrest",
+          "pros": [
+            "Curved runners and no backrest; stated seat height 50 cm, seat width 41.5 cm",
+            "Maker lists overall W52 × D72 × H51 cm, tested up to 110 kg"
+          ],
+          "cons": [
+            "Fixed geometry requires an individual fit trial and desk check",
+            "Not a substitute for every desk-chair task or suitable for every user"
+          ],
+          "verdict": "Consider as an alternate seating option if the geometry and support suit your measured workstation; do not assume medical or all-day comfort benefits.",
+          "source": "https://www.varierfurniture.com/en/variable/10001012131412",
+          "sourceNote": "Maker exact sample configuration 10001012131412; regional online partners https://www.varierfurniture.com/en/authorized-partners-online; US distributor https://varierchairs.com/kneeling-chairs/variable-balans//. Check fabric and selected configuration.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "Varier Variable kneeling chair US",
+          "uk_identifier": "Varier Variable kneeling chair UK"
+        },
+        {
+          "name": "Varier Variable Plus kneeling chair",
+          "bestFor": "Alternative kneeling seat with a fixed upholstered backrest",
+          "pros": [
+            "Fixed upholstered backrest; stated seat height 50 cm and seat width 41.5 cm",
+            "Maker lists overall W47 × D79 × H92 cm, tested up to 110 kg"
+          ],
+          "cons": [
+            "Greater overall depth than Variable (79 vs 72 cm); measure room and desk clearance.",
+            "Fixed geometry, no all-day comfort or back support outcome claimed"
+          ],
+          "verdict": "Compare the two formats by backrest, space and trial fit rather than a claimed posture or health benefit.",
+          "source": "https://www.varierfurniture.com/en/variable-plus/13001011301412",
+          "sourceNote": "Maker exact sample configuration 13001011301412; regional partners https://www.varierfurniture.com/en/authorized-partners-online; US distributor https://varierchairs.com/kneeling-chairs/variable-plus/. Check exact fabric/configuration.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing. Check selected version, local seller, current price and return terms. No stock or independent testing claim.",
+          "us_identifier": "Varier Variable Plus kneeling chair US",
+          "uk_identifier": "Varier Variable Plus kneeling chair UK"
         }
       ],
       "faqs": [
