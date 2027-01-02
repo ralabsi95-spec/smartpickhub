@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "car-windshield-sunshades-us-uk": [
+    {"model": "WeatherTech SunShade TS1508 — selected 2025 RAV4 Hybrid (US)", "decision": "US selected-vehicle roll-up design", "detail": "Exact 2025 RAV4 Hybrid example, verify actual configuration and remove all shade components before driving."},
+    {"model": "AutoShade Jumbo Magic Shades 1203006B (US)", "decision": "US separate twist-fold panels", "detail": "Catalogue dimensions are not a combined coverage calculation; handle the frame carefully away from faces."},
+    {"model": "Simply Auto Silver Sunshade SUN002 170 × 68 cm (UK)", "decision": "UK measurement-based folding shade", "detail": "Compare the nominal size with actual windshield shape, no fit or temperature guarantee. Parked use only."},
+  ],
+  "dry-pet-food-storage-containers-us-uk": [
+    {"model": "Simplehuman X-Large CW1889 Pet Food Can / Bin", "decision": "Removable bucket and magnetic scoop", "detail": "Measure the full original package and verify opening dimensions; nominal capacity is not a bag-fit guarantee."},
+    {"model": "IRIS USA WeatherPro 300500 3-Piece Container Combo (US)", "decision": "US two separate bins", "detail": "The exact kit lists 32.5 qt and 8 qt containers, not one combined cavity. Prevent child or pet access."},
+    {"model": "Curver PetLife 04346 Dry Food Keeper 2L 3253924836799 (UK)", "decision": "UK compact sliding opening", "detail": "Compare a small sliding-access keeper with a scoop-access bin; no specified mass capacity."},
+  ],
+  "exercise-yoga-mats-us-uk": [
+    {"model": "Manduka PRO Yoga Mat 6mm Standard 71 inch", "decision": "Wider standard rolled mat", "detail": "180 × 66 cm maker size; check actual local weight, usable space and exact care instructions."},
+    {"model": "JadeYoga Travel Mat 68 inch 1/8 inch", "decision": "Foldable natural rubber travel format", "detail": "Compare nominal 3 mm/1⁄8 inch thickness and packed space; maker allergy and indoor-use restrictions."},
+    {"model": "adidas Training Mat 10mm 183 x 61cm", "decision": "UK NBR floor mat and strap", "detail": "Different material from same-size EVA/TPE model; no grip, protection or outcome guarantee."},
+  ],
+  "car-trunk-organizers-us-uk": [
+    {"model": "High Road Trunk & Cargo Bin HR-3524-BLK", "decision": "US open two-compartment tote", "detail": "Compare actual sections, handles and folded footprint; not a cargo restraint."},
+    {"model": "Streetwize SWBO7 Removable-Divider Boot Organiser", "decision": "UK removable dividers", "detail": "Maker lists 52 × 34 × 30 cm; confirm current seller revision because other dimensions differ."},
+    {"model": "Simply Auto STB01 Carpet Boot Bag", "decision": "UK narrow boot storage", "detail": "55 × 15 × 23 cm outer dimensions according to distributor; verify actual vehicle space and access."},
+  ],
+  "standalone-freezers-uk-buying-guide": [
+    {"model": "Beko CF4098W", "decision": "Compact chest with top access", "detail": "98 L and one basket; check overhead clearance and the maker’s exact ambient and defrost instructions."},
+    {"model": "Beko FFP4671W", "decision": "Tall upright drawer access", "detail": "256 L and five listed drawers; Freezer Guard is a model-specific feature, not universal garage approval."},
+    {"model": "NEFF GU7212FE0G built-under freezer", "decision": "UK furniture-door under-worktop", "detail": "85 L, 820 × 600 × 550 mm niche and flat hinge. Confirm actual installation drawing, door panel and ventilation."},
+  ],
   "bicycle-pannier-bags-us-uk": [
     {"model": "ORTLIEB Back-Roller Classic Pair F5301 QL2.1", "decision": "Two rear panniers with exact hook system", "detail": "Compare the documented two-bag set, rack rail fit and local included hardware, not nominal total litres alone."},
     {"model": "ORTLIEB Sport-Roller Plus F6208 QL2.1 Single", "decision": "Single bag versus a pair", "detail": "The named 14.5 L bag is a single bag for supported rack geometry; check exact rack and lower hook."},

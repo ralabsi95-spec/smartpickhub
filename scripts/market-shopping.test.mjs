@@ -211,3 +211,18 @@ assert.equal(productRegionalHolds(sony).length,0);assert.equal(productSafetyHold
 assert.ok(sony.sourceNote.includes('00347413')&&sony.sourceNote.includes('00349835'));
 assert.ok(sony.cons.some(t=>t.includes('serial- and colour-specific')));
 console.log('Cohort 291 exact regional lifecycle and serial-program fixtures passed.');
+
+// Cohort 294 exact UK lifecycle hold; retain the older model for existing owners.
+const oldFreezer=catalogPart('standalone-freezers-uk-buying-guide','Bosch GSN36VWEPG');
+assert.equal(oldFreezer.uk_identifier,'Bosch GSN36VWEPG 242L upright freezer UK');
+const freezerHold=regionalMarketplaceHold(oldFreezer,'uk');
+assert.equal(freezerHold.kind,'unverified');
+assert.equal(freezerHold.sources.length,2);
+assert.equal(productSafetyHold(oldFreezer),null);
+assert.equal(eligibleMarketplaceIdentifier(oldFreezer,'uk'),undefined);
+assert.ok(get('standalone-freezers-uk-buying-guide').every(c=>c.productName!==oldFreezer.name));
+for (const name of ['Bosch GSN29VWEVG 200L upright freezer','NEFF GI7815CE0G tall built-in freezer','Bosch GIV21AFE0 96L built-in freezer']){
+ const p=catalogPart('standalone-freezers-uk-buying-guide',name);
+ assert.equal(eligibleMarketplaceIdentifier(p,'uk'),p.uk_identifier);
+ assert.equal(regionalMarketplaceHold(p,'uk'),null);
+}
