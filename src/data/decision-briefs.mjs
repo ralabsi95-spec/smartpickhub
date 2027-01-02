@@ -35,8 +35,14 @@ const brief = {
     {model:'Philips Shaver 3000 S3144/00 Wet Dry Rotary', decision:'Rotary head', detail:'Five-direction flex head per maker; compare actual rinse/charge instructions and replacement parts rather than skin-effect claims.'}
   ],
   'document-scanners-us-uk': [
-    {model:'Brother ADS-1800W', decision:'Occasional home batches', detail:'20-sheet automatic feeder. Check actual paperwork and supplied software.'},
-    {model:'Brother ADS-4300N', decision:'Larger recurring stacks', detail:'80-sheet ADF per manufacturer. Higher nominal capacity does not guarantee total workflow time.'}
+    {model:'Brother ADS-1800W', decision:'Occasional home batches', detail:'20-sheet automatic feeder. Five theoretical loads for 100 compatible standard sheets; check actual paperwork and supplied software.'},
+    {model:'Epson WorkForce DS-530II 50-sheet duplex scanner', decision:'Intermediate feeder size', detail:'50-sheet ADF at 80gsm; two theoretical loads for 100 compatible sheets. Check exact local model and replacement roller.'},
+    {model:'Brother ADS-4300N', decision:'Larger recurring stacks', detail:'80-sheet ADF per manufacturer. Compare also the 100-sheet ES-590W in the full buying section; higher hopper capacity does not guarantee total workflow time.'}
+  ],
+  'food-dehydrators-uk-buying-guide': [
+    {model:'Klarstein Fruit Jerky Plus 6 Food Dehydrator (10031935)', decision:'Small herbs or berries', detail:'The manufacturer lists a non-stick sheet for small pieces that may fall through the mesh. Check compatible accessories.'},
+    {model:'Klarstein Fruit Jerky Plus 9 10031936 food dehydrator', decision:'More nominal tray area', detail:'Nine trays instead of six; nominal similar tray width and depth. No tested usable load or speed claim; drip tray does not establish a herb sheet is included.'},
+    {model:'Andrew James Digital Food Dehydrator (6 Stackable Trays)', decision:'Varying food thickness', detail:'Two tray heights per maker. Do not infer drying results or meat safety from the tray layout.'}
   ],
   'colour-product-label-printers-us-uk': [
     {model:'Epson ColorWorks CW-C4000e (UK) / CW-C4000 (US)', decision:'Four-inch-class colour product labels', detail:'Pigment ink and compatible label stock. Check actual print width, not only media width.'},

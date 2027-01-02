@@ -1,0 +1,78 @@
+---
+interface Props { market: 'US' | 'UK' }
+const { market } = Astro.props;
+const symbol = market === 'US' ? '$' : '£';
+const locale = market === 'US' ? 'en_us' : 'en_gb';
+const instaxUs = market === 'US';
+const instaxSource = 'https://instax.co.uk/your-instax-film-pack-guide-what-to-buy-and-when/';
+const formats = [
+  { format: 'Instax Mini', models: instaxUs ? 'mini 13, mini 41, mini 99, mini LiPlay+' : 'mini 12, mini 13, mini 99, mini Evo, mini LiPlay+', print: '86 × 54', image: '62 × 46', bundle: instaxUs ? '20 sheets (2 × 10)' : '10 or 20 sheets', source: instaxUs ? 'https://www.instaxus.com/film/mini-white-film/' : instaxSource },
+  { format: 'Instax Square', models: 'SQUARE SQ40', print: '86 × 72', image: '62 × 62', bundle: instaxUs ? '20 sheets (2 × 10)' : '10 or 20 sheets', source: instaxUs ? 'https://www.instaxus.com/film/square-white-film/' : instaxSource },
+  { format: 'Instax Wide', models: instaxUs ? 'WIDE 400, WIDE Evo' : 'WIDE 400', print: '86 × 108', image: '62 × 99', bundle: instaxUs ? '20 sheets (2 × 10)' : '10 or 20 sheets', source: instaxUs ? 'https://www.instaxus.com/film/wide-white-film/' : instaxSource },
+  { format: 'Polaroid i-Type', models: 'Now Gen 3, Now+ Gen 3, Flip, I-2', print: '107 × 88', image: '79 × 77', bundle: '8 sheets', source: `https://www.polaroid.com/${locale}/products/color-itype-instant-film` },
+  { format: 'Polaroid Go', models: 'Go Generation 3', print: '66.6 × 53.9', image: '47 × 46', bundle: '16 sheets (2 × 8)', source: `https://www.polaroid.com/${locale}/products/color-go-instant-film` }
+];
+---
+<section id="instant-film-budget" class="buyer-checklist" aria-labelledby="film-budget-title" data-film-budget data-currency={market === 'US' ? 'USD' : 'GBP'}>
+  <h2 id="film-budget-title">Compare the camera and film budget</h2>
+  <p>Instax formats are not interchangeable; Polaroid compatibility is model-specific. Check the exact model and package. For two camera options, enter your own local camera or bundle prices and the number of compatible film sheets. We do not supply live prices or predict how many photos you will discard.</p>
+  <div class="film-table" tabindex="0" role="region" aria-label="Instant film compatibility table">
+    <table><caption>Nominal dimensions and example manufacturer film packs</caption>
+      <thead><tr><th scope="col">Format</th><th scope="col">Compatible listed models</th><th scope="col">Whole print (mm)</th><th scope="col">Image (mm)</th><th scope="col">Example package</th></tr></thead>
+      <tbody>{formats.map(row => <tr><th scope="row">{row.format}</th><td>{row.models}</td><td>{row.print}</td><td>{row.image}</td><td><a href={row.source}>{row.bundle} — manufacturer</a></td></tr>)}</tbody>
+    </table>
+  </div>
+  <p class="muted">The listed i-Type models also support other film types as specified by Polaroid; i-Type film is not for vintage cameras. Check <a href="https://support.polaroid.com/hc/en-us/articles/115012394347-What-film-do-I-use-with-Polaroid-cameras">exact Polaroid model compatibility</a> and <a href={instaxUs ? "https://www.instaxus.com/faqs/what-instax-instant-film-formats-do-you-offer/" : "https://instax.co.uk/faq/what-instax-film-formats-work-with-each-product/"}>Instax film format compatibility</a>. Measure the actual print or sleeve when fit is close. Analog cameras generally expose film on each shot; hybrid models let you select images for printing. Input the sheets you expect to use, plus any spare sheets.</p>
+  <form class="film-form" hidden>
+    <div class="film-inputs"><label>Planned print exposures <input name="plannedExposures" type="number" min="1" max="10000" required step="1" inputmode="numeric" /></label><label>Optional spare exposures <input name="spareExposures" type="number" min="0" max="10000" value="0" required step="1" inputmode="numeric" /></label></div>
+    <div class="film-options">{['A','B'].map(option => <fieldset><legend>Camera option {option}</legend>
+      <label>Camera or kit price ({symbol}) <input name={`${option}-cameraPrice`} type="number" min="0" max="999999.99" step="0.01" inputmode="decimal" required /></label>
+      <label>Compatible sheets included in kit <input name={`${option}-includedExposures`} type="number" min="0" max="10000" step="1" value="0" inputmode="numeric" required /></label>
+      <label>Sheets per film package <input name={`${option}-packExposures`} type="number" min="1" max="500" step="1" inputmode="numeric" required /></label>
+      <label>Film package price ({symbol}) <input name={`${option}-packPrice`} type="number" min="0" max="999999.99" step="0.01" inputmode="decimal" required /></label>
+    </fieldset>)}</div>
+    <button class="button" type="submit">Calculate both budgets</button>
+    <div class="film-result" role="status" aria-live="polite" aria-atomic="true"></div>
+  </form>
+  <p>To compare manually, subtract included compatible sheets from your planned and spare exposures (minimum zero), divide by the number of sheets per purchased package, round up to the next whole package, then multiply by package price and add the camera or kit price.</p>
+  <p class="muted">Estimate only: excludes delivery, taxes not entered in the prices, accessories and batteries. Unused sheets are the remaining number after planned and spare exposures, not a guaranteed number of successful photos. Both options must use the same currency. This calculator performs its arithmetic in your browser; it does not send your entered prices to a server.</p>
+</section>
+<script>
+  import {filmBudget} from '../data/film-budget.mjs';
+  for (const section of document.querySelectorAll<HTMLElement>('[data-film-budget]')) {
+    const form = section.querySelector('form');
+    const output = section.querySelector<HTMLElement>('.film-result');
+    if (!form || !output) continue;
+    const currency = section.dataset.currency === 'USD' ? 'USD' : 'GBP';
+    const formatter = new Intl.NumberFormat(currency === 'USD' ? 'en-US' : 'en-GB', {style:'currency',currency});
+    const fmt = (amount: number) => formatter.format(amount / 100);
+    form.addEventListener('input', () => {output.textContent = '';});
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const value = (name: string) => String(data.get(name) ?? '');
+      try {
+        const results = ['A','B'].map(option => filmBudget({plannedExposures:value('plannedExposures'),spareExposures:value('spareExposures'),cameraPrice:value(`${option}-cameraPrice`),includedExposures:value(`${option}-includedExposures`),packExposures:value(`${option}-packExposures`),packPrice:value(`${option}-packPrice`)}));
+        const lines = results.map((result,index) => `Option ${index === 0 ? 'A' : 'B'}: ${fmt(result.totalCost)} total; buy ${result.packsToBuy} additional film packages (${fmt(result.extraFilmCost)}); ${result.unusedExposures} sheets remain beyond planned and spare exposures; ${fmt(result.filmCostPerExposure)} per purchased film sheet.`);
+        const diff = results[0].totalCost - results[1].totalCost;
+        const summary = diff === 0 ? 'Both have the same entered total.' : `Option ${diff < 0 ? 'A' : 'B'} costs ${fmt(Math.abs(diff))} less on your entered figures.`;
+        output.replaceChildren(...[...lines, summary].map(line => {const p = document.createElement('p'); p.textContent = line; return p;}));
+      } catch (error) { output.textContent = error instanceof Error ? error.message : 'Check your entered values and try again.'; }
+    });
+    form.hidden = false;
+  }
+</script>
+<style>
+  .film-table {overflow-x:auto;max-width:100%;margin-block:1rem;}
+  table {border-collapse:collapse;width:100%;}
+  caption {text-align:left;padding:.5rem 0;font-weight:600;}
+  th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor;}
+  .film-form[hidden] {display:none;}
+  .film-form {display:grid;gap:1rem;margin-block:1rem;}
+  .film-options,.film-inputs {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;}
+  fieldset {min-width:0;display:grid;gap:.6rem;padding:1rem;border:1px solid currentColor;border-radius:.5rem;}
+  label {display:grid;gap:.25rem;}
+  input {font:inherit;min-width:0;box-sizing:border-box;width:100%;padding:.4rem;}
+  .film-form button {justify-self:start;}
+  .film-result {font-weight:600;}
+</style>
