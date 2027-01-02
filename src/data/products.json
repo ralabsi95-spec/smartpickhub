@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6605,
+    "productCount": 6653,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -45447,10 +45447,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented gaming displays by native resolution, panel, port-specific refresh rate and console support, rather than marketing response times.",
+      "summary": "Compare fourteen documented gaming display records by native resolution, panel, input timing and console support, including one held owner reference.",
       "seoTitle": "Gaming Monitors US & UK: 1440p, 4K, OLED and 120Hz Console",
-      "seoDescription": "Compare six gaming monitors, 1080p through 4K, IPS and OLED, HDMI and DisplayPort refresh limits, VRR and console compatibility.",
-      "introduction": "A gaming monitor is a different purchase from an office USB-C display or a portable screen. Start with the resolution and frame rate your PC or console can actually deliver. Match that to the exact input timing table, not the highest refresh figure on the box. This guide compares manufacturer specifications for six models; no independent input-lag, overshoot, HDR brightness or panel longevity tests have been performed.",
+      "seoDescription": "Compare 14 gaming monitor records from Full HD to dual QHD and 4K, with port-specific refresh, LCD and OLED choices, and documented regional limits.",
+      "introduction": "A gaming monitor is a different purchase from an office USB-C display or a portable screen. Start with the resolution and frame rate your PC or console can actually deliver. Match that to the exact input timing table, not the highest refresh figure on the box. This guide compares manufacturer specifications for thirteen active comparison records and one held owner reference; no independent input-lag, overshoot, HDR brightness or panel longevity tests have been performed.",
       "buyingChecklist": [
         "Choose the native resolution: 1080p for a smaller display or lower GPU load, 1440p for more detail, 4K when GPU and games can drive it.",
         "Check exact HDMI and DisplayPort supported resolution, refresh, colour format, DSC and VRR combinations.",
@@ -45524,6 +45524,42 @@
           "reference": {
             "label": "MSI USB-C specifications",
             "url": "https://us.msi.com/Monitor/MPG-321URX-QD-OLED/Specification"
+          }
+        },
+        {
+          "heading": "Compare the input timing, not only the panel refresh label",
+          "body": "The UK AOC Q27G3XMN/BK lists 48–180Hz over DisplayPort and 48–144Hz over HDMI. ASRock PGO27QFS documents QHD 240Hz on HDMI and DisplayPort. The US Dell AW2725Q lists 4K 240Hz via DP1.4 with DSC and via HDMI2.1 FRL; LG 27GX790A-B lists QHD up to 480Hz with DP2.1. These are documented screen timings, not matched game frame-rate or response tests.",
+          "points": [
+            "Match source GPU, actual resolution, compression support, cable and desired VRR/HDR combination. Native refresh does not guarantee frame rate.",
+            "Use exact regional models and verify input timing if choosing high-refresh console modes."
+          ],
+          "reference": {
+            "label": "AOC UK input-specific frequency table",
+            "url": "https://www.aoc.com/uk/gaming/monitors/q27g3xmn_bk"
+          }
+        },
+        {
+          "heading": "21:9 and 32:9 require different game and desk checks",
+          "body": "The existing 34GN850-B remains a held owner reference. US AW3425DW provides a separate 3440×1440 QD-OLED 240Hz choice; UK iiyama ProLite XCB4594DQSN-B1 is a wider 5120×1440 VA 165Hz model. A 32:9 screen has a different pixel workload and game framing than 21:9, and neither format guarantees console ultrawide support.",
+          "points": [
+            "Check actual game and source aspect-ratio support, screen width and stand depth.",
+            "Do not infer the same refresh in PBP or KVM modes; see the exact manual."
+          ],
+          "reference": {
+            "label": "iiyama UK model specifications",
+            "url": "https://iiyama.com/gb_en/products/prolite-xcb4594dqsn-b1/"
+          }
+        },
+        {
+          "heading": "USB-C input and charging power are not the same feature",
+          "body": "UK white XG27ACSR-W Gen2 (up to 220Hz overclocked) supports USB-C DP Alt Mode and 15W PD; XG27ACDNG additionally offers up to90W PD and KVM. Both require compatible source video and cable. US Dell AW3425DW and AW2725Q instead list a USB-C downstream charging port, not a display input.",
+          "points": [
+            "Confirm actual laptop power requirements, GPU capabilities and supported modes.",
+            "A downstream USB port or integrated KVM is not a universal docking station."
+          ],
+          "reference": {
+            "label": "ASUS UK exact XG27ACDNG technical specifications",
+            "url": "https://rog.asus.com/uk/monitors/27-to-31-5-inches/rog-strix-oled-xg27acdng/spec/"
           }
         }
       ],
@@ -45635,6 +45671,151 @@
           "source": "https://www.lg.com/us/monitors/lg-34gn850-b-gaming-monitor",
           "sourceNote": "US and UK exact DP timing table specifies 144Hz 10-bit RGB or 160Hz overclock. UK source: https://www.lg.com/uk/monitors/gaming/34gn850-b/",
           "availabilityNote": "LG US explicitly marks the 34GN850-B discontinued. UK retains a separate technical listing, but sampled exact UK seller listings were unavailable or end-of-life-listed; new-unit UK purchase is not verified. US and UK shopping paused, not a claim of all retailer stock, UK manufacturer discontinuation or recall."
+        },
+        {
+          "name": "AOC Q27G3XMN/BK 27 inch QHD Mini LED gaming monitor",
+          "bestFor": "336-zone Mini LED VA with different input frequency ceilings",
+          "pros": [
+            "27in 2560×1440 Fast VA with Mini LED and 336 local-dimming zones",
+            "Maker vertical frequencies 48–180Hz DP1.4; 48–144Hz HDMI2.0",
+            "Height adjustment 130mm, pivot, 100×100mm mounting pattern"
+          ],
+          "cons": [
+            "Refresh rate and dimming behaviour depend on source and mode; no measured HDR, blooming or response guarantee",
+            "Maximum input frequency is not an achieved frame rate; no assumed console VRR"
+          ],
+          "verdict": "Compare this LCD backlight option when local-dimming architecture matters; DP and HDMI ceilings differ, so check the exact supported timing before buying.",
+          "source": "https://www.aoc.com/uk/gaming/monitors/q27g3xmn_bk",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.currys.co.uk/products/aoc-q27g3xmnbk-quad-hd-27-va-mini-led-gaming-monitor-black-10265220.html. UK maker Fast VA confirmed; seller packaging copy says IPS in one line so use official VA specification, not seller copy.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "AOC Q27G3XMN/BK 27 inch QHD Mini LED gaming monitor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS ROG Strix XG27ACSR-W Gen2 27 inch QHD 220Hz OC gaming monitor",
+          "bestFor": "QHD Fast IPS with USB-C signal input and modest 15W PD",
+          "pros": [
+            "2560×1440 Fast IPS, 220Hz overclocked maximum, DP1.4 DSC, HDMI2.1 FRL and USB-C DP Alt Mode",
+            "UK maker 15W USB-C PD, 110mm height adjustment; 100×100mm VESA"
+          ],
+          "cons": [
+            "15W PD does not imply full laptop charging or simultaneous max-resolution/refresh",
+            "No integrated speakers; check actual source timing"
+          ],
+          "verdict": "Compare white Gen2 XG27ACSR-W rather than older XG27ACS or unavailable black SKU, with maker-listed up-to-220Hz overclock and compatible input; 15W is not full gaming-laptop charging.",
+          "source": "https://rog.asus.com/uk/monitors/27-to-31-5-inches/rog-strix-xg27acs-w-gen2-xg27acsr-w/spec/",
+          "sourceNote": "Exact UK white maker XG27ACSR-W regional source; independent exact current UK Overclockers https://www.overclockers.co.uk/asus-rog-strix-xg27acsr-wr-w-gen2-27-qhd-2560x1440-fast-ips-220hz-oc-0.3ms-fast-ips-freesync-g-sync-widescreen-gaming-monitor-white/MON-ASU-08401.html and House of Computers https://houseofcomputers.co.uk/product/asus-rog-strix-xg27acsr-w-27-qhd-220hz-0-3ms-fast-ips-gaming-monitor/. Black variant preorder/unavailable on reviewed sellers; no second color-variant credit. Manufacturer UK table identifies 220Hz OC, no native unqualified refresh or current stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ASUS ROG Strix XG27ACSR-W Gen2 27 inch QHD 220Hz OC gaming monitor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS ROG Strix XG27ACDNG QHD 360Hz QD OLED gaming monitor",
+          "bestFor": "QHD OLED with documented KVM and 90W USB-C PD",
+          "pros": [
+            "26.5in viewable 2560×1440 QD-OLED, 360Hz maker maximum",
+            "DP1.4 DSC, HDMI2.1, USB-C DP Alt Mode up to 90W PD and integrated KVM"
+          ],
+          "cons": [
+            "Check OLED panel-care and regional warranty terms; no burn-in-free guarantee",
+            "Actual port modes and simultaneous PD depend on source/cable; KVM is not an independent multi-display dock"
+          ],
+          "verdict": "Compare when the same monitor must switch between a compatible laptop and a gaming PC; the KVM and 90W PD are separate from the conditional 360Hz display mode.",
+          "source": "https://rog.asus.com/uk/monitors/27-to-31-5-inches/rog-strix-oled-xg27acdng/spec/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.currys.co.uk/products/asus-rog-strix-xg27acdng-quad-hd-27-qdoled-gaming-monitor-black-10296018.html. Independent Scan exact new record LN153753.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ASUS ROG Strix XG27ACDNG QHD 360Hz QD OLED gaming monitor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASRock Phantom Gaming PGO27QFS QHD 240Hz WOLED monitor",
+          "bestFor": "Multiple physical video inputs with listed QHD 240Hz timing",
+          "pros": [
+            "27in flat 2560×1440 WOLED, 240Hz maximum; manual lists QHD 240Hz on HDMI and DP",
+            "Two HDMI2.1, two DP1.4 and USB-C DP Alt Mode with stated 15W PD; FreeSync Premium Pro"
+          ],
+          "cons": [
+            "Actual GPU and input mode must support selected timing; no 240fps promise",
+            "OLED care and exact regional support terms matter; 15W PD not a gaming-laptop charger"
+          ],
+          "verdict": "Consider this flat WOLED model when multiple HDMI and DisplayPort sources are useful; verify the desired timing and power separately.",
+          "source": "https://pg.asrock.com/Monitors/PGO27QFS/index.asp",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.scan.co.uk/products/27-asrock-pgo27qfs-gaming-monitor-woled-2560x1440-240hz-freesync-premium-pro-003ms-hdr-usb32-gen2-hd. Exact maker timing manual https://download.asrock.com/Manual/PGO27QFS.pdf#page=28. UK local retailer exact model confirms regional supply; maker global spec.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ASRock Phantom Gaming PGO27QFS QHD 240Hz WOLED monitor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "iiyama ProLite XCB4594DQSN-B1 45 inch Dual QHD 165Hz monitor",
+          "bestFor": "32:9 dual-QHD width for compatible games and shared desk",
+          "pros": [
+            "45in curved 1500R VA, 5120×1440 at 165Hz declared",
+            "KVM, USB-C dock with stated 90W PD, height/tilt adjustment"
+          ],
+          "cons": [
+            "Check actual game support for 32:9; not two independent gaming screens or 165Hz on every combined source mode",
+            "Wide 1090mm body and cable clearance need measured space; no physical fit or guaranteed host charging"
+          ],
+          "verdict": "Compare this 32:9 work-and-game display only when the actual game and host can use 5120×1440 and the desk can accommodate the stand; PBP/KVM and single-source refresh are separate choices.",
+          "source": "https://iiyama.com/gb_en/products/prolite-xcb4594dqsn-b1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.scan.co.uk/products/45-iiyama-g-master-xcb4594dqsn-b1-1500r-va-5120x1440-165hz-08ms-adaptivesync-hdr-30001-450cd-m-hdmi. Official ProLite identity, not seller prose G-Master; exact SKU matches. Exact current UK Continental Ltd seller https://www.iiyama-monitors.co.uk/products/monitors/xcb4594dqsn-b1; Scan listed preorder/overdue at check. Use maker 1500R, not conflicting generic 1800R retailer copy; no stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "iiyama ProLite XCB4594DQSN-B1 45 inch Dual QHD 165Hz monitor UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "LG UltraGear 27GX790A-B QHD 480Hz OLED gaming monitor",
+          "bestFor": "Higher QHD refresh target with documented DP2.1",
+          "pros": [
+            "27in 2560×1440 OLED, maker maximum 480Hz",
+            "DisplayPort 2.1, HDMI inputs, FreeSync Premium Pro and G-SYNC Compatible"
+          ],
+          "cons": [
+            "A GPU and cable supporting the required modes are needed; no 480fps guarantee or claim for every input",
+            "OLED care and model-specific warranty terms; no measured response or HDR performance comparison"
+          ],
+          "verdict": "Compare this 27-inch OLED for a PC that can drive high QHD frame rates; check actual DisplayPort mode before choosing rather than relying on a nominal connector version.",
+          "source": "https://www.lg.com/us/monitors/lg-27gx790a-b-gaming-monitor",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.bestbuy.com/product/lg-ultragear-27-oled-qhd-480hz-0-03ms-nvidia-g-sync-amd-freesync-premium-pro-gaming-monitor-hdmi-x2-displayport-usb-black/JJ8VPZTF8C. ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LG UltraGear 27GX790A-B QHD 480Hz OLED gaming monitor US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Dell Alienware AW3425DW 34 inch 240Hz QD OLED ultrawide gaming monitor",
+          "bestFor": "21:9 ultrawide 240Hz at documented HDMI and DP timings",
+          "pros": [
+            "3440×1440, 240Hz QD-OLED, maker 1800R curve",
+            "Two HDMI2.1 support up to 3440×1440 240Hz FRL; DP1.4 up to same with DSC"
+          ],
+          "cons": [
+            "Check game/platform aspect support; consoles may scale or letterbox",
+            "USB-C downstream 15W charging is not a video input; OLED care required"
+          ],
+          "verdict": "Compare as a documented currently offered US 21:9 alternative to the held LG 34GN850-B, not the same model; verify your game, GPU input timing and actual desk dimensions.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/alienware-34-240hz-qd-oled-gaming-monitor-aw3425dw/aw3425dw_monitor/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.microcenter.com/product/696546/alienware-34-aw3425dw-342-2k-wqhd-3440-x-1440-240hz-curved-screen-gaming-monitor. US maker active direct model page, exact Micro Center listing. UK Dell alternate URL displays unavailable, no UK identifier added.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Alienware AW3425DW 34 inch 240Hz QD OLED ultrawide gaming monitor US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Dell Alienware AW2725Q 27 inch 4K 240Hz QD OLED gaming monitor",
+          "bestFor": "Compact 4K OLED format versus 31.5 inch 4K options",
+          "pros": [
+            "26.7in viewable 3840×2160 QD-OLED; maker 240Hz",
+            "DP1.4 4K240 with DSC, two HDMI2.1 4K240 FRL, one HDMI supports eARC/ARC passthrough"
+          ],
+          "cons": [
+            "USB-C 15W downstream charging is not a display input",
+            "GPU and source content determine achievable refresh; no HDR/latency/console or burn-in outcome guarantee"
+          ],
+          "verdict": "Compare with the existing 31.5-inch MSI MPG 321URX when display size and port layout matter; choose by exact timings and OLED care rather than assuming the same USB-C features.",
+          "source": "https://www.dell.com/en-us/shop/monitors/apd/alienware-27-4k-qd-oled-gaming-monitor-aw2725q/aw2725q_monitor/-",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact current regional catalogue identity corroborated by https://www.bestbuy.com/product/alienware-aw2725q-27-qd-oled-4k-uhd-240hz-0-03-ms-freesync-and-g-sync-gaming-monitor-with-hdr-hdmi-displayport-black/J3K4L63R85. US maker alternate offer page says unavailable but primary AW2725Q current cart and independent Best Buy cart observed; no stock claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Alienware AW2725Q 27 inch 4K 240Hz QD OLED gaming monitor US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -57879,12 +58060,12 @@
       "title": "Bluetooth Item Finders US & UK: Keys, Wallets and Your Own Luggage",
       "category": "Portable Power & Travel Tech",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Five item finders compared by compatible phone ecosystem, tag or wallet-card shape, replaceable or rechargeable battery and privacy safeguards.",
+      "summary": "Compare 12 item finders and one separate holder by smartphone ecosystem, attachment shape, battery design and responsible-use limitations.",
       "seoTitle": "Bluetooth Item Finders US & UK: Keys, Wallets and Your Own Luggage",
-      "seoDescription": "Choose Bluetooth item finders for your own keys, wallet or luggage. Compare Apple Find My, Samsung SmartThings, Google Find Hub and Tile compatibility and limitations.",
+      "seoDescription": "Compare Bluetooth own-item finders across Apple Find My, Samsung SmartThings, Google Find Hub and Life360, including wallet cards, loops and a separate key-ring accessory.",
       "introduction": "A Bluetooth item finder is for recovering your own misplaced belongings, not tracking people, pets or someone else’s property. Start with the phone ecosystem you already use and the shape of the item: a tag suits keys while a flat card may fit a wallet. The reported location can depend on nearby participating devices and network connectivity; it is not continuous GPS, a guarantee of recovery or a substitute for emergency assistance. This guide compares documented compatibility and product features, not measured coverage, accuracy or battery life.",
       "buyingChecklist": [
         "Use only your own items or with clear informed permission of the owner. Never track people, pets or another person’s property without appropriate consent.",
@@ -57946,6 +58127,32 @@
           "reference": {
             "label": "Apple unwanted tracking guidance",
             "url": "https://support.apple.com/en-us/119874"
+          }
+        },
+        {
+          "heading": "Compare network and attachment before choosing a new finder",
+          "body": "Google Pixel Tag and moto tag 2 use Google Find Hub; Android support is model- and phone-dependent. Chipolo LOOP supports Apple Find My or Google Find Hub, one network at a time. eufy SmartTrack Card E30 uses Apple Find My. Tile Mate, Slim and Sticker use the Tile/Life360 ecosystem instead. Match your phone and ordinary belongings: a loop or ring for your keys, a flat card for your wallet and an adhesive model for your own remote.",
+          "points": [
+            "A holder such as Apple FineWoven is a separate accessory, not a functioning finder.",
+            "Use an ordinary item finder only for your own belongings; never use it to monitor people, animals or vehicles.",
+            "Nearby network reports and direction features cannot guarantee continuous location or recovery."
+          ],
+          "reference": {
+            "label": "Chipolo LOOP manufacturer network and attachment details",
+            "url": "https://chipolo.net/en-us/products/chipolo-loop"
+          }
+        },
+        {
+          "heading": "Compare battery replacement and charging connectors",
+          "body": "Pixel Tag and moto tag 2 use replaceable CR2032 cells; follow the manufacturer’s handling and disposal guidance and keep coin cells away from children. LOOP recharges over USB-C, whereas eufy E30 recharges using its supplied magnetic adapter with USB-C cable. Tile Mate, Slim and Sticker 2024 models have nonreplaceable batteries.",
+          "points": [
+            "Do not assume a USB-C rechargeable model can charge on a Qi pad or that two card models share a charging adapter.",
+            "Check exact model generation before ordering a holder or accessory.",
+            "No battery-duration or network-coverage outcome has been measured here."
+          ],
+          "reference": {
+            "label": "Life360 exact model table",
+            "url": "https://support.life360.com/hc/en-us/articles/30583020129047-Tile-Models"
           }
         }
       ],
@@ -58039,6 +58246,153 @@
           "source": "https://www.life360.com/tile-trackers/products/tile-pro",
           "sourceNote": "Manufacturer current US product and UK https://www.life360.com/en-gb/tile-trackers/product/black-pro; model table https://support.life360.com/hc/en-us/articles/30583020129047-Tile-Models distinguishes 2024 and older generations.",
           "availabilityNote": "Exact regional model search on Amazon, not a verified direct listing. Check generation, compatible devices, included accessories, regional power plug if applicable, seller and current price. No stock or independent test claim."
+        },
+        {
+          "name": "Google Pixel Tag 2026 Bluetooth item finder",
+          "bestFor": "Dedicated Google Find Hub finder for a compatible Android phone",
+          "pros": [
+            "Android 9 or later listed by Google",
+            "Replaceable CR2032 coin cell"
+          ],
+          "cons": [
+            "Not an Apple Find My tag",
+            "Nearby direction features depend on supported handset; location is not guaranteed"
+          ],
+          "verdict": "Choose this Android-specific model if you already use Find Hub and prefer a replaceable coin cell.",
+          "source": "https://store.google.com/us/product/pixel_tag?hl=en-US",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker: https://store.google.com/gb/product/pixel_tag?hl=en-GB. Fog model GA12506-US at Best Buy; John Lewis UK model GA12506-WW. Regional independent seller evidence: US: https://www.bestbuy.com/product/google-pixel-tag-fog/J39TC82TVL UK: https://www.johnlewis.com/google-pixel-tag-1-pack-fog/p115777890",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Google Pixel Tag 2026 Bluetooth item finder US",
+          "uk_identifier": "Google Pixel Tag 2026 Bluetooth item finder UK"
+        },
+        {
+          "name": "Chipolo LOOP USB-C rechargeable item finder",
+          "bestFor": "Switchable Apple or Google network with integrated flexible loop",
+          "pros": [
+            "Flexible silicone attachment loop",
+            "USB-C rechargeable battery",
+            "Apple Find My or Google Find Hub, one network at a time"
+          ],
+          "cons": [
+            "Not simultaneous membership of both networks",
+            "Requires recharging; do not assume published battery duration"
+          ],
+          "verdict": "Choose LOOP rather than POP for its rechargeable design and built-in flexible loop, not for a promised coverage range.",
+          "source": "https://chipolo.net/en-us/products/chipolo-loop",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker: https://chipolo.net/en/products/chipolo-loop; device identification https://support.chipolo.net/hc/en-us/articles/39575614045725-Which-Chipolo-do-I-have. UK seller code RSO-0000004-001; retailer battery duration differs from maker, deliberately omitted. Regional independent seller evidence: US: https://www.target.com/p/-/A-1007933984 UK: https://www.caseluggage.com/products/chipolo-loop-tracker-rso-0000004-001",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Chipolo LOOP USB-C rechargeable item finder US",
+          "uk_identifier": "Chipolo LOOP USB-C rechargeable item finder UK"
+        },
+        {
+          "name": "Motorola moto tag 2 PG38C08026 Bluetooth item finder",
+          "bestFor": "Find Hub tag with replaceable battery and phone-dependent nearby features",
+          "pros": [
+            "Google Find Hub for compatible Android phones",
+            "Replaceable CR2032 cell",
+            "UWB and Bluetooth Channel Sounding hardware listed"
+          ],
+          "cons": [
+            "UWB and Channel Sounding require compatible phones and software",
+            "Not Apple Find My; location and direction accuracy are not guaranteed"
+          ],
+          "verdict": "Check your exact Android handset and supported nearby-finding features, not just the tracker specification.",
+          "source": "https://www.motorola.com/gb/en/p/motoaccessories/moto-tag-2/pg38c08026",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Oak single tag; UWB requires supported Android 12+ phone; channel sounding requires enabled compatible Bluetooth 6.0 Android 16+ phone. John Lewis specifications contradict their own product copy on rechargeability; manufacturer CR2032 replaceable coin cell governs. No US seller credited. Regional independent seller evidence: UK: https://www.johnlewis.com/motorola-moto-tag-2-bluetooth-item-finder-oak/p115320173",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Motorola moto tag 2 PG38C08026 Bluetooth item finder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Life360 Tile Mate 2024 T1801 Bluetooth item finder",
+          "bestFor": "Square tag for households choosing the separate Tile/Life360 ecosystem",
+          "pros": [
+            "37.6 × 37.6 × 7.4 mm body",
+            "Life360 compatible 2024 generation; nonreplaceable battery"
+          ],
+          "cons": [
+            "Requires its own app ecosystem rather than Apple Find My or Google Find Hub",
+            "Battery is not user replaceable"
+          ],
+          "verdict": "Choose the Mate shape if you already use Tile/Life360 and accept its sealed battery.",
+          "source": "https://support.life360.com/hc/en-us/articles/30583020129047-Tile-Models",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact 2024 model T1801, retail code RE-60011; Target 2024 product UPC 819039024952. Regional independent seller evidence: US: https://www.target.com/p/-/A-91700380 UK: https://www.argos.co.uk/product/4495927 UK Argos 2024 generation EAN 819039024914 differs from US UPC; not the same retail SKU.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Life360 Tile Mate 2024 T1801 Bluetooth item finder US",
+          "uk_identifier": "Life360 Tile Mate 2024 T1801 Bluetooth item finder UK"
+        },
+        {
+          "name": "Life360 Tile Slim 2024 T2101 wallet item finder",
+          "bestFor": "Flat sealed-battery card for your own wallet",
+          "pros": [
+            "53.9 × 85.4 × 2.5 mm body",
+            "Life360 compatible 2024 generation; nonreplaceable battery"
+          ],
+          "cons": [
+            "Requires Tile/Life360 ecosystem rather than Apple Find My or Google Find Hub",
+            "Measure your wallet pocket; cannot recharge or replace battery"
+          ],
+          "verdict": "Compare its flat shape and nonreplaceable battery against rechargeable wallet cards before choosing.",
+          "source": "https://support.life360.com/hc/en-us/articles/30583020129047-Tile-Models",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact 2024 model; UK manufacturer product family https://www.life360.com/en-gb/tile-trackers/products/tile-slim. US availability not credited because Target exact product stock was unclear. Regional independent seller evidence: UK: https://www.argos.co.uk/product/4495862",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Life360 Tile Slim 2024 T2101 wallet item finder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "eufy SmartTrack Card E30 T87B1011 rechargeable item finder",
+          "bestFor": "Rechargeable Apple Find My-compatible wallet card with wired magnetic adapter",
+          "pros": [
+            "Built-in rechargeable battery",
+            "Magnetic charging adapter and USB-C cable",
+            "Apple Find My compatibility"
+          ],
+          "cons": [
+            "Not Google Find Hub; not a Qi wireless charging card",
+            "Charging depends on keeping supplied adapter; battery not user replaceable"
+          ],
+          "verdict": "Choose E30 for its documented charging adapter and Apple network; keep adapter for future charging.",
+          "source": "https://service.eufy.com/product-description/a08J1000000YST0IAO/eufy-smarttrack-card-e30",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact SKU US reference https://us.eufy.com/blogs/smart-tracker/storefront-how-long-does-airtag-battery-life-last; full contents and Find My support https://uk.eufy.com/products/t87b1011. UK independent E30 seller unconfirmed (Argos older card not same). Regional independent seller evidence: US: https://www.bhphotovideo.com/c/product/1891335-REG/eufy_security_t87b1011_rechargeable_smarttrack_card_e30.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "eufy SmartTrack Card E30 T87B1011 rechargeable item finder US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Life360 Tile Sticker 2024 ST1901 adhesive item finder",
+          "bestFor": "Adhesive shape for your own household remote or controller",
+          "pros": [
+            "28.2 × 28 × 7.8 mm body",
+            "Adhesive rear; nonreplaceable battery"
+          ],
+          "cons": [
+            "Requires its own Tile/Life360 ecosystem, not Apple Find My or Google Find Hub",
+            "Check attachment location and manufacturer instructions; battery cannot be replaced"
+          ],
+          "verdict": "Choose an adhesive format only for a suitable surface on an item you own; never use it to monitor people, animals or vehicles.",
+          "source": "https://support.life360.com/hc/en-us/articles/30583020129047-Tile-Models",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact 2024 product and format https://www.life360.com/en-gb/tile-trackers/product/black-sticker. B&Q independent listed 2024 single, UPC 0819039025300. Regional independent seller evidence: UK: https://www.diy.com/departments/life360-tile-sticker-2024-1-pack-black/0819039025300_BQ.prd B&Q marketplace listing sold/shipped by Thames Distribution Ltd, not B&Q direct; no stock promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Life360 Tile Sticker 2024 ST1901 adhesive item finder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Apple AirTag FineWoven Key Ring 2026 MKG44ZM/A",
+          "bestFor": "Apple-branded key-ring accessory for an existing AirTag",
+          "pros": [
+            "Manufacturer lists stainless-steel ring and microtwill holder",
+            "Exact black accessory model confirmed separately from tracker"
+          ],
+          "cons": [
+            "AirTag is sold separately; this accessory cannot locate anything",
+            "Not intended for other brands; no security or retention guarantee"
+          ],
+          "verdict": "Choose this holder only if you own a matching AirTag and need a key-ring attachment.",
+          "source": "https://www.apple.com/shop/product/mkg44zm/a/airtag-finewoven-key-ring-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. Best Buy exact 2026 black MKG44ZM/A SKU 6583634; UK John Lewis exact item OOS, UK not credited. Regional independent seller evidence: US: https://www.bestbuy.com/product/apple-airtag-finewoven-key-ring-2026-black/JJGCQP6SWJ",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Apple AirTag FineWoven Key Ring 2026 MKG44ZM/A US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -152640,12 +152994,12 @@
       "title": "Desktop Microphone Boom Arms US & UK: Load, Thread and Desk Fit",
       "category": "Home Office & Productivity",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven microphone support arms by maker load range, threads, adapters, base or clamp and low versus traditional arm clearance.",
+      "summary": "Compare 17 documented microphone support arms by maker load range, threaded connector and adapter, weighted base or clamp, cable routing and low versus traditional arm clearance.",
       "seoTitle": "Desktop Microphone Boom Arms US & UK: Load, Thread and Desk Fit",
-      "seoDescription": "Compare RØDE and Elgato desktop microphone arms. Check combined microphone and mount weight, thread adapter, clamp thickness and low-profile clearance.",
+      "seoDescription": "Compare 17 US/UK microphone boom-arm records from RØDE, Elgato, K&M, Shure, Hercules, Gator and Samson. Check combined mounted mass, exact thread, clamp and reach.",
       "introduction": "A microphone arm positions a microphone; it does not by itself fix audio quality or vibration. The important compatibility checks are the total supported mass, native threaded connection, desk mount and movement around your monitor. A spring arm may have a minimum as well as maximum working load.",
       "buyingChecklist": [
         "Weigh the microphone, shock mount, pop filter and other attached parts together.",
@@ -152694,6 +153048,32 @@
           "reference": {
             "label": "RØDE DS2 US",
             "url": "https://rode.com/en-us/products/ds2"
+          }
+        },
+        {
+          "heading": "Weighted base, low-profile arm or larger clamp reach",
+          "body": "RØDE DS3 uses a weighted base without a desk clamp and lists up to 1.5 kg, while the LPA1 is a distinct low-profile clamp model with up to 2 kg. The US Gator 2500 provides a 33-inch low-profile arm with 55 mm clamp maximum. Samson MBA38 and MBA48 have 38- and 48-inch maximum reach respectively, each with a 3-inch maximum grip. Compare the actual arm movement, total microphone and holder mass and exact instructions rather than assuming these dimensions prove desk fit.",
+          "points": [
+            "RØDE LPA1 product page says 70 mm maximum desk thickness; user guide says 65 mm. Follow the supplied exact instructions and confirm the actual revision before ordering.",
+            "Use the maximum combined supported mass only as a selection check, not a guarantee; consider minimum loads where documented.",
+            "No audio or vibration improvement is inferred from mounting format."
+          ],
+          "reference": {
+            "label": "RØDE LPA1 exact user guide",
+            "url": "https://rode.com/en-us/user-guides/lpa1"
+          }
+        },
+        {
+          "heading": "Cable routing, included wiring and thread adapter are different decisions",
+          "body": "The K&M 23840 has no included microphone cable; 23850 includes a five-metre 3-pin XLR cable; 23868 includes a desk clamp and table flange plus cable routing. Hercules DG107B has a compact adaptive desk/tube clamp and multiple thread options. SH-BROADCAST1 includes a threaded extension and cable clips; current Gator V2 lists 1.8kg in technical table but 2kg in descriptive copy and earlier instructions; use the conservative table and check actual version.",
+          "points": [
+            "Check microphone and mount threads; an adapter adds height and mass.",
+            "Check the local package and exact clamp range, not family-name similarities.",
+            "A channel or cable clip does not establish an included microphone cable or signal performance."
+          ],
+          "reference": {
+            "label": "K&M 23850 exact technical data",
+            "url": "https://www.k-m.de/en/microphone-desk-arms/23850-microphone-desk-arm-black"
           }
         }
       ],
@@ -152823,6 +153203,196 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Elgato Wave Mic Arm Pro black US",
           "uk_identifier": "Elgato Wave Mic Arm Pro black UK"
+        },
+        {
+          "name": "RØDE DS3 weighted-base studio arm",
+          "bestFor": "No-clamp weighted desktop base and articulated ball head",
+          "pros": [
+            "Maker supports mounted equipment up to 1.5 kg",
+            "3/8, 1/4 and 5/8 inch with included adapters",
+            "Weighted base rather than desk clamp"
+          ],
+          "cons": [
+            "Uses desktop surface space",
+            "No separate minimum load or fit guarantee"
+          ],
+          "verdict": "Choose DS3 when its weighted no-clamp base and stated 1.5kg limit meet the actual desktop and combined mount mass; surface space is required.",
+          "source": "https://rode.com/en-us/products/ds3",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://rode.com/en-us/products/ds3; independent regional seller https://www.sweetwater.com/store/detail/DS3--rode-ds3-desktop-studio-arm; UK maker https://rode.com/en-gb/products/ds3?variant_sku=DS3; independent regional seller https://www.guitarguitar.co.uk/product/260811461597027--rode-ds3-professional-desktop-studio-arm. Exact black DS3, not DS2 950 g or white color alias.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "RØDE DS3 weighted-base studio arm US",
+          "uk_identifier": "RØDE DS3 weighted-base studio arm UK"
+        },
+        {
+          "name": "RØDE LPA1 low-profile studio arm",
+          "bestFor": "Low-profile ball-head arm with 750 mm maker stated horizontal reach",
+          "pros": [
+            "Maximum mounted equipment mass 2 kg",
+            "3/8 native ball-head thread with included 1/4 and 5/8 adapters",
+            "Clamp attachment and four cable clips"
+          ],
+          "cons": [
+            "Maker product/support headline up to 70 mm; user guide says up to 65 mm. Follow exact supplied guide and verify before purchase; do not assume 70 mm clearance",
+            "Measure monitor and actual cable/holder clearance"
+          ],
+          "verdict": "Compare LPA1 for its 750mm reach and low profile; follow supplied 65mm user guide, not the 70mm headline clamp figure.",
+          "source": "https://rode.com/en-us/products/lpa1",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://rode.com/en-us/products/lpa1; independent regional seller https://www.sweetwater.com/store/detail/LPA1--rode-lpa1-microphone-desk-arm; UK maker https://rode.com/en-gb/products/lpa1; independent regional seller https://www.scan.co.uk/products/rode-lpa1-low-profile-studio-arm. Exact support https://help.rode.com/hc/en-us/articles/17792146920463-What-Microphones-and-Desks-Are-Compatible-with-the-R%C3%98DE-LPA1 and conflicting installation guide https://rode.com/en-us/user-guides/lpa1. Use conservative user guide and confirm exact revision.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "RØDE LPA1 low-profile studio arm US",
+          "uk_identifier": "RØDE LPA1 low-profile studio arm UK"
+        },
+        {
+          "name": "Shure by Gator SH-BROADCAST1 articulating desk arm",
+          "bestFor": "Threaded extension adapter and conventional above-desk arm",
+          "pros": [
+            "Maker up to 55 mm clamp",
+            "Supports US and Euro microphone clip threads; included threaded extension adapter for clearance",
+            "Current Gator V2 specification lists maximum 1.8 kg"
+          ],
+          "cons": [
+            "Current V2 technical table 1.8 kg vs descriptive copy 2 kg; older instructions also 2 kg. Follow conservative technical table and confirm actual supplied revision.",
+            "Separate microphone and cable choice; no universal fit"
+          ],
+          "verdict": "Compare SH-BROADCAST1 for its specific threaded extension with conservative 1.8kg technical-table limit; verify supplied revision because maker copy conflicts.",
+          "source": "https://www.shure.com/en-US/products/accessories/gator-boom-arm?variant=SH-BROADCAST1",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.shure.com/en-US/products/accessories/gator-boom-arm?variant=SH-BROADCAST1; independent regional seller https://www.bhphotovideo.com/c/product/1770446-REG/shure_sh_broadcast1_podcast_boom_articulating_microphone.html/overview; UK maker https://www.shure.com/en-GB/products/accessories/gator-boom-arm?variant=SH-BROADCAST1; independent regional seller https://www.gear4music.com/Recording-and-Computers/Shure-Deluxe-Articulating-Desktop-Mic-Boom-Stand/5KEW. Gator current V2 exact MPN https://gatorco.com/product/sh-broadcast1/ and old instructions https://gatorco.com/wp-content/uploads/2024/04/SH-BROADCAST1_Instructions-WEB_04.04.24.pdf#page=1 disagree load and reach. No reach claim and no unverified higher rating. UK alternate Thomann https://www.thomann.co.uk/shure_broadcast_boom_arm.htm. Current V2 maker page itself has conflicting 1.8kg technical table and 2kg descriptive copy; older instructions also 2kg. No higher rating implied.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Shure by Gator SH-BROADCAST1 articulating desk arm US",
+          "uk_identifier": "Shure by Gator SH-BROADCAST1 articulating desk arm UK"
+        },
+        {
+          "name": "König & Meyer 23840-300-55 microphone desk arm",
+          "bestFor": "0.8 kg named arm with no integrated microphone cable",
+          "pros": [
+            "Maker maximum total load 0.8 kg",
+            "3/8 and 5/8 inch threaded connector",
+            "Maker flat clamp range 10–51 mm; four cable clips supplied"
+          ],
+          "cons": [
+            "Cable is not included",
+            "Confirm actual clamp geometry and thread with holder"
+          ],
+          "verdict": "Compare K&M 23840 for the 0.8kg arm without included microphone cable; budget exact wiring separately.",
+          "source": "https://www.k-m.de/us/microphone-desk-arms/23840-microphone-desk-arm-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.k-m.de/us/microphone-desk-arms/23840-microphone-desk-arm-black; independent regional seller https://www.bhphotovideo.com/c/product/1622172-REG/k_m_23840_300_55_23840_microphone_desk_arm.html/overview; UK maker https://www.k-m.de/en/microphone-desk-arms/23840-microphone-desk-arm-black; independent regional seller https://www.gear4music.com/Recording-and-Computers/KandM-23840-Microphone-Desk-Arm-Black/5BEM. Gear4music recent UK category states supplier stock; Thomann UK exact in stock https://www.thomann.co.uk/km_23840_microphone_arm.htm; exact regional Canford MPN https://www.canford.co.uk/Products/53-051_K%26M-23840-ADJUSTABLE-MIC-ARM-With-desk-clamp-460-960mm-range-0.8kg-capacity special order. Follow maker rather than differing retailer minimum numbers.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "König & Meyer 23840-300-55 microphone desk arm US",
+          "uk_identifier": "König & Meyer 23840-300-55 microphone desk arm UK"
+        },
+        {
+          "name": "König & Meyer 23850-321-55 microphone desk arm",
+          "bestFor": "0.8 kg arm with supplied 5 m 3-pin XLR cable",
+          "pros": [
+            "Maker 0.8 kg maximum load",
+            "3/8 and 5/8 inch threaded connector",
+            "Current manufacturer clamp range 10–51 mm flat; 5 m XLR cable"
+          ],
+          "cons": [
+            "Optional 23855 flange is separately listed",
+            "Older retailer descriptions quote differing clamp limits; verify actual revision/pack"
+          ],
+          "verdict": "Choose K&M 23850 for its supplied 5m 3-pin XLR cable and 0.8kg rating; optional flange is separate.",
+          "source": "https://www.k-m.de/us/microphone-desk-arms/23850-microphone-desk-arm-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.k-m.de/us/microphone-desk-arms/23850-microphone-desk-arm-black; independent regional seller https://www.bhphotovideo.com/c/product/1641909-REG/k_m_23850_321_55_microphone_desk_arm_black.html/overview; UK maker https://www.k-m.de/en/microphone-desk-arms/23850-microphone-desk-arm-black; independent regional seller https://studiocare.com/collections/hardware/products/k-m-23850-microphone-desk-arm-with-table-clamp. UK current local retailer exact model family available and independent exact MPN as ordered-on-demand Canford https://www.canford.co.uk/Products/53-052_K%26M-23850-ADJUSTABLE-MIC-ARM-With-desk-clamp-460-960mm-range-0.8kg-capacity. Current exact maker variant confirms details; do not extrapolate prior clamp.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "König & Meyer 23850-321-55 microphone desk arm US",
+          "uk_identifier": "König & Meyer 23850-321-55 microphone desk arm UK"
+        },
+        {
+          "name": "König & Meyer 23868-000-55 microphone desk arm",
+          "bestFor": "Slim 1 kg arm with supplied table clamp and table flange",
+          "pros": [
+            "Maker 1 kg maximum load",
+            "Threaded connector 3/8 and 5/8 inch",
+            "Maker flat clamp range 3–50 mm; 430–805 mm length and included table flange"
+          ],
+          "cons": [
+            "Cable-routing channel does not establish included microphone cable",
+            "Follow exact maker documentation; no guarantee desk fit"
+          ],
+          "verdict": "Compare K&M 23868 for its supplied clamp and table flange plus 1kg rated mass; routing does not imply included cable.",
+          "source": "https://www.k-m.de/us/products/microphone-stands/microphone-desk-arms/23868-microphone-desk-arm-black",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.k-m.de/us/products/microphone-stands/microphone-desk-arms/23868-microphone-desk-arm-black; independent regional seller https://www.bhphotovideo.com/c/product/1944480-REG/k_m_23868_000_55_microphone_desk_arm.html/overview; UK maker https://www.k-m.de/en/microphone-stands/23868-microphone-desk-arm-black; independent regional seller https://www.thomann.co.uk/km_23868_microphone_desk_arm.htm?type=quickSearch. UK local exact Canford https://www.canford.co.uk/Products/53-050_K%26M-23868-ADJUSTABLE-MIC-ARM-With-desk-clamp-430-805mm-range-1kg-capacity-internally-wired; supply through UK-facing Thomann with UK shipping, taxes included. Manufacturer exact PDF https://www.k-m.de/media/pdf/28/f1/3a/23868-000-55.pdf#page=2. No inference from Canford internally wired title.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "König & Meyer 23868-000-55 microphone desk arm US",
+          "uk_identifier": "König & Meyer 23868-000-55 microphone desk arm UK"
+        },
+        {
+          "name": "Hercules DG107B podcast microphone arm",
+          "bestFor": "Compact adaptive desk/tube clamp and three thread attachment choices",
+          "pros": [
+            "Maker 1 kg maximum load",
+            "3/8 microphone thread with 5/8 adapter and 1/4-20 option",
+            "Maker US clamping range 15–35 mm; folded 90 × 80 × 455 mm"
+          ],
+          "cons": [
+            "Narrower published clamp range than many desk-only arms",
+            "Confirm actual shape and revision; tube compatibility not universal"
+          ],
+          "verdict": "Choose DG107B if its documented desk/tube clamp 15–35mm and thread options fit your actual mounting surface; no universal fit.",
+          "source": "https://herculesstands.us/product/dg107b/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://herculesstands.us/product/dg107b/; independent regional seller https://www.bhphotovideo.com/c/product/1641123-REG/hercules_stands_dg107b_universal_podcast_mic.html; UK maker https://herculesstands.com/international/products/multimedia/podcast-mic/dg107b; independent regional seller https://www.gear4music.com/Recording-and-Computers/Hercules-DG107B-Podcast-Microphone-and-Camera-Arm/42P0. Gear4music UK current supplier-stock category; Promenade UK exact alternate https://www.promenademusic.co.uk/hercules-dg107b-podcast-arm-stand/; maker international lists desk/tube and load; retailer clamp figures differ; use documented exact regional instructions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Hercules DG107B podcast microphone arm US",
+          "uk_identifier": "Hercules DG107B podcast microphone arm UK"
+        },
+        {
+          "name": "Gator Frameworks GFWMICBCBM2500 low-profile boom",
+          "bestFor": "Low-profile 33-inch arm and magnetic cable cover",
+          "pros": [
+            "Maker maximum 4.4 lb (2 kg)",
+            "Clamp up to 2.17 in (55 mm)",
+            "5/8-27 and 3/8-16 thread compatibility; integrated magnetic cable cover"
+          ],
+          "cons": [
+            "Check microphone and mount dimensions against desk/monitor",
+            "UK independent local supply not established"
+          ],
+          "verdict": "Compare Gator 2500 for its 33-inch low-profile reach, 55mm clamp and magnetic cover; measure actual arm movement.",
+          "source": "https://gatorco.com/product/gfwmicbcbm2500/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://gatorco.com/product/gfwmicbcbm2500/; independent regional seller https://www.bhphotovideo.com/c/product/1910316-REG/gator_gfwmicbcbm2500_frameworks_low_profile_broadcast.html/overview. Exact maker technical specification lists maximum 2 kg separately from arm net mass 2.5 kg. US only; additional active https://bswusa.com/gator-gfwmicbcbm2500/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Gator Frameworks GFWMICBCBM2500 low-profile boom US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Samson MBA38 38-inch microphone boom arm",
+          "bestFor": "38-inch maximum reach and 3-inch maximum clamp grip",
+          "pros": [
+            "5 lb maker maximum load",
+            "5/8-27 microphone clip thread",
+            "C-clamp and table flange supplied; 38-inch maximum reach"
+          ],
+          "cons": [
+            "Measure arm swing rather than assume fit",
+            "No UK local supply verified"
+          ],
+          "verdict": "Compare MBA38 for 38-inch maximum reach and 3-inch max clamp grip; measure exact movement and combined mass.",
+          "source": "https://www.samsontech.com/products/accessories/microphone-stands/mba38/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.samsontech.com/products/accessories/microphone-stands/mba38/; independent regional seller https://www.bhphotovideo.com/c/product/1330667-REG/samson_samba38_mba38.html/overview. US exact SKU SAMBA38. UK listings mostly imports; not qualified.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samson MBA38 38-inch microphone boom arm US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Samson MBA48 48-inch microphone boom arm",
+          "bestFor": "Longer named 48-inch maximum reach for a wider desk setup",
+          "pros": [
+            "Maker 5 lb maximum load",
+            "5/8-27 microphone clip thread",
+            "3-inch maximum grip C-clamp and flange supplied"
+          ],
+          "cons": [
+            "Larger maximum reach requires clearance; no fit promise",
+            "US only; UK active local supply not established"
+          ],
+          "verdict": "Compare MBA48 for 48-inch maximum reach rather than MBA38; allow separate clearance and actual clamp fit.",
+          "source": "https://www.samsontech.com/products/accessories/microphone-stands/mba48/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker https://www.samsontech.com/products/accessories/microphone-stands/mba48/; independent regional seller https://www.bhphotovideo.com/c/product/1540295-REG/samson_samba48_microphone_boom_arm_stand.html/overview. US exact SKU SAMBA48, distinct length from MBA38. US alternative https://www.samash.com/samson-mba48-48-microphone-boom-arm-smb48xxxx-p.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samson MBA48 48-inch microphone boom arm US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -164787,10 +165357,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven standalone Bluetooth numeric keypads for compact keyboards and laptops, from basic number blocks to navigation and programmable keys.",
+      "summary": "Compare thirteen documented Bluetooth numeric keypad configurations by physical layout, simple or mechanical controls, calculator mode, host compatibility, receiver and power.",
       "seoTitle": "Bluetooth Numeric Keypads US & UK: Compact Number Pads Compared",
-      "seoDescription": "Compare seven Bluetooth number pads by numeric layout, shortcut keys, device switching, charging or AAA batteries, and exact regional compatibility.",
-      "introduction": "A separate number pad adds numeric input without replacing a compact laptop or full keyboard. This guide compares six compact standalone Bluetooth keypads and one larger specialist Windows option, using manufacturer and local seller documentation rather than hands-on tests. Check the numeric layout, actual keys, compatible operating system and power source before selecting. Do not confuse a Bluetooth data connection with a USB charging port, or a receiver-based wireless keypad with Bluetooth.",
+      "seoDescription": "Compare 13 documented Bluetooth number pads by layout, mechanical switches, standalone calculator, host OS, receiver modes and power.",
+      "introduction": "A separate number pad adds numeric input without replacing a compact laptop or keyboard. Compare 13 documented configurations, from simple scissor keypads to mechanical models with macro columns, a real calculator display, or a software-controlled break indicator. Check the actual keys, operating system, app requirements and power before buying. A USB-C charging port does not establish wired input; a wireless receiver does not establish Bluetooth. This is source-based comparison rather than hands-on testing.",
       "buyingChecklist": [
         "Compare the actual number and placement of keys, not just the 10-key label.",
         "Verify decimal and equals key mapping for your chosen input language and application.",
@@ -164858,6 +165428,45 @@
           "reference": {
             "label": "3Dconnexion Numpad Pro UK maker store",
             "url": "https://3dconnexion.com/uk/product/numpad-pro/buy/"
+          }
+        },
+        {
+          "heading": "Full-height mechanical or low-profile mechanical?",
+          "body": "The Keychron Q0 Max assembled Q0M-M1 has a 118 × 137mm metal housing and a left macro column and knob. The K0 Max K0M-H4 is 99 × 116mm and uses the specified low-profile Milk POM switch family. EPOMAKER EK21 is a more conventional compact 20% numpad with a knob and VIA support. These are actual layout and configuration distinctions, not measured typing speed or comfort.",
+          "points": [
+            "Compare the footprint, key height and extra controls against your existing keyboard.",
+            "A barebones Q0 package lacks switches and keycaps; select an assembled version if those should be included.",
+            "Check supported switch families and configuration connection requirements; a mechanical switch socket is not a universal fit."
+          ],
+          "reference": {
+            "label": "Keychron Q0 Max maker specifications",
+            "url": "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad"
+          }
+        },
+        {
+          "heading": "A real calculator display or only an application shortcut?",
+          "body": "8BitDo Retro 18 N Edition has both a standalone calculator mode with its own nine-digit display and a dedicated Windows Calculator application shortcut. It also supports numeric input with a compatible Windows or Android host. The software is documented for firmware updates, not remapping. The R-Go wireless Numpad Break instead adds a software-controlled colour break indicator, not a calculator display.",
+          "points": [
+            "For calculation away from a host choose the separate calculator mode.",
+            "A calculator shortcut opens the compatible host application; it is not the same feature as a display.",
+            "On R-Go, check compatibility of the Break software separately; the indicator does not establish a health outcome."
+          ],
+          "reference": {
+            "label": "8BitDo Retro 18 maker specifications",
+            "url": "https://www.8bitdo.com/retro-18-mechanical-numpad/"
+          }
+        },
+        {
+          "heading": "Receiver flexibility and host matching",
+          "body": "Targus AKP14GL is an 18-key design with Bluetooth or included 2.4GHz USB-A receiver. The maker lists Windows, macOS and ChromeOS and automatic OS detection. Its USB-C cable is documented for charging, not wired typing. By contrast the specified Keychron models, EK21 and 8BitDo document actual wired input as a separate mode.",
+          "points": [
+            "A receiver uses a compatible host port; Bluetooth does not require that receiver.",
+            "Compare operating systems and application shortcut behavior before purchasing.",
+            "Do not infer security, latency, runtime or universal compatibility from the connection type."
+          ],
+          "reference": {
+            "label": "Targus AKP14GL maker specifications",
+            "url": "https://us.targus.com/products/wireless-numeric-ecosmart-keypad-akp14gl"
           }
         }
       ],
@@ -164987,6 +165596,120 @@
           "availabilityNote": "Exact regional model search, not a verified direct Amazon listing. Confirm current local seller, actual model, host OS, keyboard layout and charging or connection method before buying.",
           "us_identifier": "3Dconnexion Numpad Pro 3DX-700105",
           "uk_identifier": "3Dconnexion Numpad Pro 3DX-700105"
+        },
+        {
+          "name": "Keychron Q0 Max Q0M-M1 assembled Carbon Black Jupiter Red",
+          "bestFor": "Full-height mechanical layout with a left macro column and rotary encoder",
+          "pros": [
+            "118 × 137mm maker dimensions; full-metal housing",
+            "Bluetooth, 2.4GHz receiver or wired USB-C",
+            "Assembled Gateron Jupiter Red switches; standard-profile mechanical hot-swap support"
+          ],
+          "cons": [
+            "Wider footprint than K0 Max",
+            "Launcher configuration requires supported browser and wired connection; barebones versions omit switches and keycaps"
+          ],
+          "verdict": "Compare Q0 Max Q0M-M1 for the full-height mechanical layout, left macro column and encoder if desk width allows; check actual selected switch and modes.",
+          "source": "https://www.keychron.com/products/keychron-q0-max-qmk-custom-number-pad",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Mechanical Keyboards exact Q0M-M1 selected and orderable: https://mechanicalkeyboards.com/products/Keychron-Q0-Max-Numpad?variant=48497437999404 . Maker direct selected variant backordered; independent retail listing checked.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Keychron Q0 Max Q0M-M1 assembled Carbon Black Jupiter Red US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Keychron K0 Max K0M-H4 low-profile Banana",
+          "bestFor": "Low-profile mechanical numeric block with a left macro column and knob",
+          "pros": [
+            "99 × 116mm listed footprint",
+            "Bluetooth, 2.4GHz or wired USB-C",
+            "Low-profile Milk POM switch family; RGB and hot-swap"
+          ],
+          "cons": [
+            "Maker specifies Gateron/Keychron low-profile mechanical switches only; no full-height MX or low-profile optical interchange.",
+            "Configurator requires a supported browser and wired connection"
+          ],
+          "verdict": "Compare K0 Max K0M-H4 when a lower mechanical profile and left macro column matter; only exact supported low-profile mechanical switch family applies.",
+          "source": "https://www.keychron.com/products/keychron-k0-max-qmk-wireless-custom-number-pad",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Mechanical Keyboards selected K0M-H4 Banana Milk POM exact SKU with cart and inventory: https://mechanicalkeyboards.com/products/keychron-k0-max-wireless-hotswap-low-profile-numpad . Model family maker source; Bluetooth version discrepancy omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Keychron K0 Max K0M-H4 low-profile Banana US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Targus AKP14GL Wireless Numeric EcoSmart Keypad",
+          "bestFor": "Simple 18-key keypad for a Windows/macOS/ChromeOS desk with receiver or Bluetooth",
+          "pros": [
+            "18 full-size keys",
+            "Bluetooth or included 2.4GHz USB-A receiver",
+            "Maker lists auto-switch OS detection and rechargeable Li-ion capacitor"
+          ],
+          "cons": [
+            "USB-C charging cable is not documented as a wired data mode",
+            "Receiver needs compatible USB-A port; verify app shortcuts"
+          ],
+          "verdict": "Choose AKP14GL for its simple 18-key layout and documented receiver/Bluetooth modes; USB-C charging does not establish wired data.",
+          "source": "https://us.targus.com/products/wireless-numeric-ecosmart-keypad-akp14gl",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US NeutronUSA exact AKP14GL, exact code and current inventory dated Jan 1 2027: https://www.neutronusa.com/prod.cfm/6079848 . DirectDial US alternate https://www.directdial.com/us/item/targus-r-wireless-numeric-ecosmart-r-keypad/akp14gl .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Targus AKP14GL Wireless Numeric EcoSmart Keypad US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "8BitDo Retro 18 Mechanical Numpad N Edition",
+          "bestFor": "Number pad and independent nine-digit calculator mode in one unit",
+          "pros": [
+            "18 mechanical keys and built-in display",
+            "Bluetooth, 2.4GHz and wired USB; supported Windows and Android hosts",
+            "Dedicated Windows Calculator application shortcut distinct from calculator mode"
+          ],
+          "cons": [
+            "Manufacturer documents Ultimate Software V2 for firmware update only, not key remapping",
+            "Do not assume Mac or Xbox console compatibility"
+          ],
+          "verdict": "Choose Retro 18 N if the independently operating calculator display matters alongside numeric input; maker software is firmware-update-only, not a remapping promise.",
+          "source": "https://www.8bitdo.com/retro-18-mechanical-numpad/",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Micro Center exact N Edition SKU 755645 https://www.microcenter.com/product/685613/8bitdo-retro-18-mechanical-numpad-n-edition ; UK The Pi Hut N Edition SKU 106162 selected and orderable https://thepihut.com/products/8bitdo-retro-18-mechanical-numpad . UK source prose about software macros conflicts with maker, excluded.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "8BitDo Retro 18 Mechanical Numpad N Edition US",
+          "uk_identifier": "8BitDo Retro 18 Mechanical Numpad N Edition UK"
+        },
+        {
+          "name": "R-Go Tools RGOCONMWLBL Numpad Break wireless black",
+          "bestFor": "Separate low-profile scissor keypad with a software-controlled break indicator",
+          "pros": [
+            "Separate numeric layout can be placed independently of main keyboard",
+            "Scissor keys; built-in colour indicator controlled by R-Go Break software",
+            "Maker documents Bluetooth wireless model"
+          ],
+          "cons": [
+            "Check host support for indicator software separately from ordinary numeric input",
+            "Do not confuse wireless SKU with similarly named wired model"
+          ],
+          "verdict": "Compare RGOCONMWLBL for host-independent ordinary numeric input and the separate software-controlled break indicator; verify exact supported OS for the indicator.",
+          "source": "https://shop.r-go-tools.com/ergonomic-keyboards/r-go-numpad-break-black-wireless/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact US manufacturer model and independent B&H RGOCONMWLBL https://www.bhphotovideo.com/c/product/1934361-REG/r_go_tools_rgoconmwlbl_ergonomic_wireless_numpad_break.html ; US DirectDial alternate https://www.directdial.com/us/item/r-go-tools-numpad-break-numeric-keypad/rgoconmwlbl ; UK Monkey Office exact RGOCONMWLBL active https://www.monkeyoffice.co.uk/product/r-go-numpad-break-numeric-keypad-wireless-black-rgoconmwlbl/pc5962 ; UK KeyboardCo https://www.keyboardco.com/product.asp?PRODUCT=3170 . No medical outcome claimed; seller disagrees on wireless detail, use maker Bluetooth evidence.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "R-Go Tools RGOCONMWLBL Numpad Break wireless black US",
+          "uk_identifier": "R-Go Tools RGOCONMWLBL Numpad Break wireless black UK"
+        },
+        {
+          "name": "EPOMAKER EK21 20% VIA mechanical number pad",
+          "bestFor": "Compact conventional mechanical keypad with a rotary knob and VIA configuration",
+          "pros": [
+            "Bluetooth, 2.4GHz receiver and wired USB-C",
+            "Manufacturer specifies VIA support and 3/5-pin mechanical switch sockets",
+            "Compact layout with separate rotary knob"
+          ],
+          "cons": [
+            "VIA configuration is separate from Bluetooth input; verify mode, setup and firmware for exact model.",
+            "Not a standalone calculator; seller and maker count keys differently, so compare layout image"
+          ],
+          "verdict": "Compare EK21 for the compact mechanical block, separate knob and VIA setup; verify exact supported firmware and wired/configuration procedure rather than assume Bluetooth config.",
+          "source": "https://epomaker.com/products/epomaker-ek21",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US Thock King San Jose, exact EK21 black selected Add to cart https://www.thockking.com/products/epomaker-ek21-20-number-pad-tri-mode-via-numpad-mechanical-keyboard?variant=52261560975576 . Official maker page lists selectable switch variants; no particular included switch claimed.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "EPOMAKER EK21 20% VIA mechanical number pad US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -169098,9 +169821,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven regional manual graters and zesters by grating pattern, folding or box design, included holders, catch containers and storage requirements.",
+      "summary": "Compare 15 regional manual graters and zesters by grating pattern, specialty surfaces, folding or box design, included covers, collection, rotary format and storage requirements.",
       "seoTitle": "Manual Kitchen Graters and Zesters US & UK: Which Design?",
-      "seoDescription": "Compare seven manual US and UK graters and zesters by fine, coarse, ribbon and rotary designs, included grip, collection and storage.",
+      "seoDescription": "Compare 15 manual US and UK graters and zesters by fine, coarse, ribbon, specialty spice and rotary designs, included collection and storage.",
       "introduction": "Manual graters and zesters use shaped openings to grate food, unlike peelers which remove thin outer layers, mandolines focused on slices, or powered food processors. These documented products cover dedicated fine rasp, folding surfaces, box grater, ribbon grater and handheld rotary drum. Choose by the intended texture and actual included components, not generic claims of sharpness or speed. We compared manufacturer documentation and local retailer listings, not hands-on tests.",
       "buyingChecklist": [
         "Decide whether you need fine zest, coarse or medium grating, ribbon-shaped openings or one fine rotary drum.",
@@ -169149,6 +169872,45 @@
           "reference": {
             "label": "Zyliss E900074",
             "url": "https://zyliss.co.uk/products/professional-rotary-cheese-grater-set"
+          }
+        },
+        {
+          "heading": "Specialty narrow spice rasp or a single-panel coarse grater",
+          "body": "The US Microplane 46016 spice rasp has a narrow 4 7/8 × 7/16 inch working surface. The Gourmet 45000 is a much wider single coarse panel. OXO 11216100 has a single coarse panel with snap-on cover, while 11216000 offers paired coarse and medium surfaces.",
+          "points": [
+            "A coarse pattern is not interchangeable with a dedicated citrus zester or fine spice rasp.",
+            "Confirm actual dimensions and included covers; a storage cover is not an in-use food holder.",
+            "US Microplane maker pages carry California Proposition 65 nickel warnings; review current packaging."
+          ],
+          "reference": {
+            "label": "Microplane exact 46016",
+            "url": "https://microplane.com/products/premium-classic-spice-rasp-grater"
+          }
+        },
+        {
+          "heading": "Separate fine grating, peeling and slicing choices",
+          "body": "US Microplane 48910 specifically combines three ginger preparation surfaces. The UK Rösle 95068/121068 is a narrow nutmeg grater with rounded handle storage and a cleaning brush. These are distinct product formats rather than a single better blade.",
+          "points": [
+            "Multiple sharp surfaces require exact manufacturer care; keep hands clear and do not assume a storage cover is a food holder.",
+            "Do not infer storage timelines, flavour or grating outcomes.",
+            "Check regional seller package and restrictions for bladed goods."
+          ],
+          "reference": {
+            "label": "Rösle exact nutmeg grater code and EAN",
+            "url": "https://www.roesle.com/en/nutmeg-grater-18cm-71-in/"
+          }
+        },
+        {
+          "heading": "UK wide paddle, box with ginger base or countertop rotary",
+          "body": "Microplane 45011 offers a wider ultra-coarse paddle, while 45002 is a medium ribbon. Cuisipro 746850 has four box faces and separate ginger grating base; Joseph Joseph 20225 includes a separate food grip and catch base. Zyliss E900070 single coarse drum uses a countertop suction foot and attachable clamp, distinct from handheld E900074 fine drum with container.",
+          "points": [
+            "Check the exact Zyliss single-drum box; shared maker imagery and details also show the three-drum set.",
+            "Cuisipro UK seller advises hand washing; maker US page lists top-rack dishwasher but recommends handwashing. Follow exact package instructions.",
+            "Check storage, actual counter placement and supplied guards. No claim of universal fit or injury prevention."
+          ],
+          "reference": {
+            "label": "Zyliss exact single/three-drum distinction",
+            "url": "https://zyliss.co.uk/products/gourmet-drum-grater"
           }
         }
       ],
@@ -169277,6 +170039,158 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker exact E900074, UK independent Potters exact URL and EAN 5011268806544 exact listing. No delivery promise; maker warehouse move notice may delay dispatch. Independent regional listing: https://www.potterscookshop.co.uk/products/zyliss-professional-rotary-cheese-grater-set-e900074 The exact maker set includes a lid for the collecting container; no food storage duration or safety claim.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Zyliss E900074 professional rotary cheese grater with container UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Microplane Gourmet 45000 coarse paddle grater",
+          "bestFor": "Single coarse paddle with maker 5.25 × 2.625 inch working grating surface",
+          "pros": [
+            "Exact 45000-1PK maker code",
+            "5.25 × 2.625 inch grating area",
+            "Stainless frame, TPE handle and protective storage cover"
+          ],
+          "cons": [
+            "Single coarse pattern, not 45002 medium ribbon or 45011 wider ultra-coarse",
+            "Storage cover is not an in-use holder. US maker carries California Proposition 65 nickel warning; review package."
+          ],
+          "verdict": "Compare 45000 if a single coarse paddle with 5.25 × 2.625-inch working surface suits the task; it is neither medium ribbon 45002 nor ultra-coarse 45011.",
+          "source": "https://microplane.com/products/gourmet-series-coarse-grater",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://www.webstaurantstore.com/microplane-gourmet-black-coarse-grater-45000/98A45000.html. Exact 45000 maker and US Webstaurantstore; corroborated https://www.wasserstrom.com/restaurant-supplies-equipment/microplane-45000-gourmet-series-s-s-coarse-grater-110482. US maker carries California Proposition 65 nickel warning; review package.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Microplane Gourmet 45000 coarse paddle grater US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OXO Good Grips 11216100 Etched Coarse Grater",
+          "bestFor": "Single-panel coarse grater with snap-on cover rather than folding two-panel package",
+          "pros": [
+            "Etched stainless-steel coarse surface",
+            "Soft handle and non-slip foot",
+            "Snap-on storage cover"
+          ],
+          "cons": [
+            "Not existing 11216000 two-fold model; only one grating surface",
+            "Published retailer dimensions differ; check actual footprint. No safety guarantee from the non-slip foot."
+          ],
+          "verdict": "Choose OXO 11216100 for one etched coarse panel and snap-on storage cover, rather than the separate two-fold 11216000 model.",
+          "source": "https://www.oxo.com/etched-coarse-grater.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://eastbayrestaurantsupply.com/products/oxo11216100. Exact US seller model 11216100; maker UK exact code https://www.oxouk.com/products/etched-coarse-grater/ corroborates. Kohl’s exact 11216100 https://www.kohls.com/product/prd-7312836/oxo-good-grips-etched-coarse-grater.jsp.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OXO Good Grips 11216100 Etched Coarse Grater US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Microplane Premium Classic 46016 black spice rasp grater",
+          "bestFor": "Narrow specialty rasp designed for hard spices",
+          "pros": [
+            "Maker 46016-1PK black model",
+            "Grating surface 4 7/8 × 7/16 inches",
+            "Reusable protective storage cover included"
+          ],
+          "cons": [
+            "Not the wider citrus zester 46020 or a general-purpose coarse grater",
+            "No included food grip documented; keep fingers clear and follow manual. US maker carries California Proposition 65 nickel warning; review package."
+          ],
+          "verdict": "Compare 46016 for the manufacturer-described hard-spice rasp, not the wider 46020 citrus zester or a general coarse grate.",
+          "source": "https://microplane.com/products/premium-classic-spice-rasp-grater",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://www.webstaurantstore.com/microplane-premium-classic-9-black-spice-grater-46016/98A46016.html. Exact 46016 maker, local US seller; manufacturer international exact reference https://www.microplaneintl.com/en/our-products/premium-classic-series/spice-grater. US maker carries California Proposition 65 nickel warning; review package.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Microplane Premium Classic 46016 black spice rasp grater US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Microplane 48910 three in one ginger grater tool",
+          "bestFor": "Ginger-specific fine grater with additional built-in peeling and slicing surfaces",
+          "pros": [
+            "Exact maker 48910-1PK",
+            "Wide fine grating panel, side peeling and separate slicing surface",
+            "Protective storage cover reported by exact seller"
+          ],
+          "cons": [
+            "Not a full-size mandoline or a multi-coarseness grater; no holder guaranteed",
+            "Several exposed sharp surfaces; use only as instructed, keep fingers clear and store covered. US maker carries California Proposition 65 nickel warning; review package."
+          ],
+          "verdict": "Choose 48910 for its ginger-specific fine grate and additional peeling/slicing surfaces; not a full-size mandoline or holder guarantee.",
+          "source": "https://microplane.com/products/3-in-1-ginger-tool-black-grey",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://www.webstaurantstore.com/microplane-3-in-1-ginger-grater-tool-48910/98A48910.html. Exact 48910 manufacturer and US Webstaurantstore; cover documented by seller. US maker carries California Proposition 65 nickel warning; review package.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Microplane 48910 three in one ginger grater tool US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Microplane Gourmet 45011 wide ultra coarse grater",
+          "bestFor": "Wider paddle with ultra-coarse pattern instead of standard ribbon or fine rasp",
+          "pros": [
+            "Exact 45011 black model; protective cover",
+            "Maker overall dimensions 31.5 × 11 × 3 cm",
+            "Wider grating surface than other named Gourmet styles"
+          ],
+          "cons": [
+            "Storage cover not dishwasher safe per maker; not an in-use guard",
+            "Optional standard Gourmet slider must not be assumed compatible with this wider 45011."
+          ],
+          "verdict": "Compare 45011 for the wide ultra-coarse paddle instead of narrower ribbon or fine rasp; storage cover is not an in-use guard.",
+          "source": "https://www.microplaneintl.com/en/our-products/gourmet-series/ultra-coarse-grater",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://www.hartsofstur.com/microplane-gourmet-wide-ultra-coarse-grater-45011.html. Exact UK Harts and Art of Living https://aolcookshop.co.uk/collections/graters/products/microplane-gourmet-series-ultra-coarse-grater MPN 45011 barcode 0098399450117. Retailer age-verification rules may apply. Exact manufacturer 45011-1PK US primary fallback https://microplane.com/products/gourmet-series-ultra-coarse-grater documents 5.25 × 4in surface; retain UK exact seller evidence, no US-market credit for this record.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Microplane Gourmet 45011 wide ultra coarse grater UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Cuisipro SGT 746850 four sided box grater with ginger base",
+          "bestFor": "Four box faces plus a separate ginger-grating base",
+          "pros": [
+            "Manufacturer lists fine, coarse, ultra-coarse, shaver and ginger grating surfaces",
+            "UK exact seller documents removable ginger-grating base",
+            "Maker stainless steel and nominal 9.5 inch height"
+          ],
+          "cons": [
+            "UK seller requires hand washing; US manufacturer allows top-rack dishwasher but recommends hand washing; follow exact package instructions",
+            "No separate food holder or precision measurement established; do not infer safe handling."
+          ],
+          "verdict": "Compare Cuisipro 746850 for four grating faces and separate ginger base; follow exact package care because regional washing advice differs.",
+          "source": "https://www.cuisiprousa.com/products/cuisipro-silver-stainless-steel-4-sided-box-grater-9-5-746850",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://aolcookshop.co.uk/collections/keen-cook-25-50/products/cuisipro-sgt-4-sided-box-grater. Exact maker SKU 746850 and independent UK Art of Living MPN 746850, barcode 065506068503; local Harts https://www.hartsofstur.com/cuisipro-sgt-24cm-4-sided-box-grater-csp746850.html. Care difference explicitly noted; conservative hand wash. Retailer age-verified delivery for bladed products.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Cuisipro SGT 746850 four sided box grater with ginger base UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Rosle 95068 121068 nutmeg grater",
+          "bestFor": "Specialty nutmeg grater with built-in storage area and separate cleaning brush",
+          "pros": [
+            "Maker current code 121068, old code 95068, EAN 4004293950680",
+            "18/10 stainless steel and nominal 18 cm tool",
+            "Rounded handle storage, silicone brush in lid and protective cover"
+          ],
+          "cons": [
+            "Old/new code is one product, not two variants",
+            "Storage feature does not establish food storage duration or hygiene; use cover for storage, not in-use guard."
+          ],
+          "verdict": "Choose the exact Rösle 95068/121068 nutmeg format and storage/brush arrangement; the old/new code identifies one product.",
+          "source": "https://www.roesle.com/en/nutmeg-grater-18cm-71-in/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://www.potterscookshop.co.uk/products/rosle-stainless-steel-18cm-nutmeg-grater-ros-95068. Official current article 121068 explicitly identifies prior 95068, UK Potters exact EAN 4004293950680 and add-to-cart. Maker direct shipping limited so UK retailer used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Rosle 95068 121068 nutmeg grater UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Zyliss Gourmet E900070 single coarse drum countertop grater",
+          "bestFor": "Countertop manual drum grater with coarse drum, suction foot and attachable clamp",
+          "pros": [
+            "Exact single E900070 package with coarse stainless drum",
+            "Suction foot and attachable table clamp per maker",
+            "Cast aluminium housing, body hand-wash recommended"
+          ],
+          "cons": [
+            "Maker shared variant page displays three drums in generic box contents; single package confirmed by exact UK seller, set sold separately",
+            "Measure actual counter/clamp arrangement; do not infer universal counter fit or safe stability."
+          ],
+          "verdict": "Compare E900070 for its single coarse drum, suction foot and attachable clamp; verify current single-drum package rather than three-drum set.",
+          "source": "https://zyliss.co.uk/products/gourmet-drum-grater",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact local seller: https://aolcookshop.co.uk/products/zyliss-gourmet-drum-grater. Exact E900070 UK seller one coarse drum and barcode 5011268809194; manufacturer explicitly distinguishes single vs three-drum set but common spec list mixes variants. No extra drums counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Zyliss Gourmet E900070 single coarse drum countertop grater UK",
           "marketOnly": "uk"
         }
       ],
@@ -170189,9 +171103,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven handheld garden forks by tine arrangement, head material, width and reach, with exact US and UK product references.",
+      "summary": "Compare fifteen handheld garden forks by tine arrangement, head material, handle format, width and length, with exact US and UK references.",
       "seoTitle": "Manual Garden Hand Forks US & UK: Tines, Head Width and Handle Length",
-      "seoDescription": "Compare seven manual garden hand forks for US and UK buyers, including narrow two-tine, straight, twisted and round-tined designs and mid-length handles.",
+      "seoDescription": "Compare 15 US and UK manual garden hand forks by tine geometry, stainless or carbon steel, actual grip and head dimensions, and mid-length handles.",
       "introduction": "A hand fork has an open tine head rather than the solid scoop of a trowel or the cutting jaws of secateurs. The compact designs here are distinct from full-length digging forks, powered cultivators and bulb planters. Compare actual head shape and handle dimensions for your available working and storage space. This is a source-based comparison of manual hand tools, not a test of comfort, effort, bending strength, weeding effectiveness, soil performance or plant outcomes.",
       "buyingChecklist": [
         "Choose head width and the number and shape of tines; leave room around other garden objects.",
@@ -170239,6 +171153,42 @@
           "reference": {
             "label": "Burgon & Ball exact mid-handled fork",
             "url": "https://www.burgonandball.com/products/mid-handled-fork-rhs-endorsed"
+          }
+        },
+        {
+          "heading": "US head material and actual tine spacing",
+          "body": "Garden Guru FORK is stainless; FORKC has high carbon steel tines. Both have molded handle and hanging hole. Existing Sneeboer 8008-140250 is narrow two-tine with maker-listed 4 cm head width; separate 5020-140248 has three tines, nominal 3 1/8-inch head and 8 5/8-inch cherry handle.",
+          "points": [
+            "Choose head material and width by actual working and storage space, not a soil or rust test.",
+            "Check exact handle variant; do not treat different woods alone as different tools."
+          ],
+          "reference": {
+            "label": "Sneeboer exact three-tine model and handle table",
+            "url": "https://sneeboer.com/en-us/hand-forged-garden-tools/weeding-fork-3t"
+          }
+        },
+        {
+          "heading": "UK stainless or carbon steel and contrasting handle storage",
+          "body": "Kent & Stowe 70100072 uses stainless steel and ash with cranked shaft; existing 70100272 is carbon steel. Darlac DP541 has a rubber handle with hanging hole. Wilkinson Sword 1111122W uses ash and leather hanging strap; UK retailer lists 75mm head width and 325mm total length.",
+          "points": [
+            "Check maker care for exact head and handle; stainless does not mean maintenance-free.",
+            "Compare actual grip, storage and available space; no comfort or fit assurance."
+          ],
+          "reference": {
+            "label": "Kent & Stowe exact stainless fork",
+            "url": "https://kentandstowe.com/products/kent-stowe-stainless-steel-hand-fork"
+          }
+        },
+        {
+          "heading": "Short contoured grip or midi handle?",
+          "body": "Spear & Jackson Select 3053EL has a contoured bi-material handle and tanged stainless head. Traditional Stainless 5110WF has a 12-inch hardwood handle, not 12-inch overall tool. Its retailer head-size descriptions conflict, so check actual tool. Existing Burgon & Ball mid-handled fork lists 47 cm overall length; compare handle and overall length separately.",
+          "points": [
+            "A mid-handled fork requires different storage and clearance; no leverage, comfort or digging result guarantee.",
+            "Protect pointed tines and store away from children."
+          ],
+          "reference": {
+            "label": "Spear & Jackson exact 5110WF mid-handle",
+            "url": "https://www.spear-and-jackson.com/products/garden-tools/traditional-stainless/garden-hand-tools/traditional-stainless-midi-weed-fork"
           }
         }
       ],
@@ -170374,6 +171324,154 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Maker catalogue GTH/SHFMHRHS https://device.report/m/40ca7cd19ab8ddd309bfcf895b231dbf1a1d201f97a823bd666285983046f94c.pdf#page=14 ; exact UK Waterperry https://www.waterperrygardens.co.uk/shop/Hand-Fork-Stainless-Mid-Handled-M32239 ; UK Longacres https://www.longacres.co.uk/burgon-and-ball-rhs-stainless-mid-handled-fork-gth-shfmhrhs/ .",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Burgon & Ball GTH/SHFMHRHS RHS mid-handled stainless fork UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Garden Guru FORK stainless steel garden hand fork",
+          "bestFor": "Stainless steel tines with molded handle and hanging hole",
+          "pros": [
+            "Stainless steel tines",
+            "Molded handle and hanging hole"
+          ],
+          "cons": [
+            "Not carbon-steel FORKC",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Choose FORK for its stainless head, moulded grip and hanging hole; compare the distinct FORKC carbon-steel head and its care.",
+          "source": "https://www.gardengurutools.com/products/hand-fork",
+          "sourceNote": "Exact manufacturer and independent US retailer evidence: https://www.northerntool.com/products/garden-guru-hand-fork-model-fork-6215141. Exact independent Northern Tool FORK.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Garden Guru FORK stainless steel garden hand fork US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Garden Guru FORKC carbon steel garden hand fork",
+          "bestFor": "Carbon steel instead of stainless member of same range",
+          "pros": [
+            "High carbon steel tines",
+            "Molded handle and hanging hole"
+          ],
+          "cons": [
+            "Confirm material-specific care; not the stainless FORK",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Compare FORKC if a carbon-steel head is the preferred material; check its care separately from stainless FORK.",
+          "source": "https://www.gardengurutools.com/products/garden-guru-hand-weeder-fork",
+          "sourceNote": "Exact manufacturer and independent US retailer evidence: https://www.homedepot.com/p/700005014. Indexed exact independent Home Depot FORKC; direct item fetch unavailable, exact current Home Depot category listing with add-to-cart https://www.homedepot.com/b/Outdoors-Garden-Center-Garden-Tools-Gardening-Tools/GARDEN-GURU/Carbon-Steel/N-5yc1vZc5qqZy5lZ1z1xqth. Lowe’s exact FORKC sold by maker is not primary independent confirmation. Maker generic sold-out badge also shows Add to cart; exact Home Depot indexed ship-to-home category cart evidence; no availability claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Garden Guru FORKC carbon steel garden hand fork US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Sneeboer 5020-140248 cherry 3-tine hand weeding fork",
+          "bestFor": "Three-tine head with longer cherry handle than existing two-tine model",
+          "pros": [
+            "3 1/8 in nominal head width and 4 3/8 in blade length",
+            "8 5/8 in cherry handle; 13 5/8 in nominal total length",
+            "Stainless steel head"
+          ],
+          "cons": [
+            "Not short-handle 5020-140250 or existing two-tine 8008-140250",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Choose Sneeboer 5020-140248 for maker-listed three-tine geometry and longer 8⅝-inch cherry handle; distinguish the short and two-tine models.",
+          "source": "https://sneeboer.com/en-us/hand-forged-garden-tools/weeding-fork-3t",
+          "sourceNote": "Exact manufacturer and independent US retailer evidence: https://dutchgardentools.com/garden-tools/hand-weeding-fork-3-tined. Exact manufacturer and independent US New Hampshire dealer 5020-140248 see https://sneeboer.com/en-us/dealers/united-states. Retailer conflicting weight omitted; manufacturer length used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "us_identifier": "Sneeboer 5020-140248 cherry 3-tine hand weeding fork US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Darlac DP541 stainless steel rubber-handled hand fork",
+          "bestFor": "Rubber grip and hanging hole in compact fork",
+          "pros": [
+            "Maker model DP541, SKU 56945",
+            "Rubber handle and hanging hole",
+            "Stainless steel head"
+          ],
+          "cons": [
+            "Compare actual dimensions; no fit or comfort assurance",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Choose DP541 for its documented compact head, rubber grip and hanging hole; check actual dimensions without a comfort promise.",
+          "source": "https://darlac.com/product/dp541-hand-fork/",
+          "sourceNote": "Exact manufacturer and independent UK retailer evidence: https://www.tornevalley.co.uk/product/darlac-dp541-hand-fork/. Exact maker and Torne Valley model DP541.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Darlac DP541 stainless steel rubber-handled hand fork UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Kent & Stowe 70100072 stainless steel hand fork",
+          "bestFor": "Stainless alternative to existing carbon steel 70100272",
+          "pros": [
+            "Stainless steel head",
+            "Ash wood handle and cranked shaft"
+          ],
+          "cons": [
+            "Distinct head material; no rustproof or matching care assumption",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Compare Kent & Stowe 70100072 stainless with the existing 70100272 carbon-steel alternative, without inferring rustproofness.",
+          "source": "https://kentandstowe.com/products/kent-stowe-stainless-steel-hand-fork",
+          "sourceNote": "Exact manufacturer and independent UK retailer evidence: https://www.gordonrigg.com/product/kent-stowe-stainless-steel-hand-fork/. Manufacturer and active UK Gordon Rigg exact stock number 70100072.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Kent & Stowe 70100072 stainless steel hand fork UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Wilkinson Sword 1111122W stainless steel hand fork",
+          "bestFor": "Ash handle and documented head size for storage comparison",
+          "pros": [
+            "Stainless steel head and ash handle",
+            "Leather hanging strap",
+            "UK retailer lists 75mm head width and 325mm total length"
+          ],
+          "cons": [
+            "Retailer dimensions nominal; confirm actual tool",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Use the documented 75mm head width and ash handle of Wilkinson 1111122W to compare storage needs; retailer dimensions nominal.",
+          "source": "https://www.wilkinsonsword-tools.co.uk/products/wilkinson-sword-stainless-steel-hand-fork",
+          "sourceNote": "Exact manufacturer and independent UK retailer evidence: https://www.thegreenreaper.co.uk/products/wilkinson-sword-stainless-steel-hand-fork. Maker exact 1111122W and independent Green Reaper current regional model.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Wilkinson Sword 1111122W stainless steel hand fork UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Spear & Jackson Select Stainless Weed Fork 3053EL",
+          "bestFor": "Contoured bi-material handle with tanged stainless head",
+          "pros": [
+            "Bi-material contoured grip",
+            "Tanged, mirror-polished stainless head"
+          ],
+          "cons": [
+            "Compare actual handle and head rather than comfort guarantee",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Compare 3053EL for its contoured bi-material handle and tanged stainless head; no fit or comfort outcome assumed.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools-outdoor-living/select-stainless/garden-hand-tools/select-stainless-weed-fork",
+          "sourceNote": "Exact manufacturer and independent UK retailer evidence: https://www.primetools.co.uk/brand/spear-jackson/page/8/. Exact maker and independent UK PrimeTools category exact 3053EL with add-to-basket; direct path inaccessible. Exact C&W Berry https://www.cwberry.com/spear-jackson-3053el-select-stainless-steel-weed-fork corroborates. Exact C&W Berry regional category https://www.cwberry.com/outdoor-and-garden/garden-tools/garden-hand-forks-and-trowels corroborates; delivery varies.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Spear & Jackson Select Stainless Weed Fork 3053EL UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Spear & Jackson Traditional Stainless Midi Weed Fork 5110WF",
+          "bestFor": "Mid-length hardwood handle rather than compact Select fork",
+          "pros": [
+            "12-inch handle length (not overall length)",
+            "Mirror-polished stainless head and hardwood handle",
+            "Leather hanging strap"
+          ],
+          "cons": [
+            "Not long-handled 5510WF; head-size retailer figures differ, omitted",
+            "No measured strength, handling, corrosion or plant result."
+          ],
+          "verdict": "Choose 5110WF for its distinct 12-inch hardwood handle, not the long 5510WF; confirm actual tool envelope before purchase.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools/traditional-stainless/garden-hand-tools/traditional-stainless-midi-weed-fork",
+          "sourceNote": "Exact manufacturer and independent UK retailer evidence: https://www.primetools.co.uk/product/spear-jackson-5010tr-traditional-stainless-steel-midi-12-long-handle-weed-fork/. Exact maker 5110WF; PrimeTools exact title/model despite misleading slug. UK corroboration https://www.magrigg.co.uk/spear-jackson-traditional-stainless-steel-long-handled-weed-fork-12.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, price or stock.",
+          "uk_identifier": "Spear & Jackson Traditional Stainless Midi Weed Fork 5110WF UK",
           "marketOnly": "uk"
         }
       ],
