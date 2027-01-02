@@ -23,6 +23,19 @@ const guides = isPreviewBuild ? allGuides : approvedGuides;
 const sitemapGuides = guides;
 const expectedGuideMap = new Map(guides.map(guide => [guide.slug, guide]));
 const htmlFiles = [];
+// Only these independently reviewed checklist assets may be published in this
+// resource directory. Original artwork remains in the operations archive.
+const checklistSlugs = [
+  'integrated-fridge-freezers-uk-buying-guide',
+  'cabin-luggage-uk-airline-size-buying-guide',
+  'colour-product-label-printers-us-uk'
+];
+const checklistPrefix = '/resources/buyer-checklists/';
+const checklistOrigin = 'https://smartpickhub.net';
+const checklistLabel = 'Open/save original checklist (PNG, 1000×1500)';
+const checklistFileName = (slug) => slug + '-checklist.png';
+const checklistUrl = (slug) => checklistOrigin + checklistPrefix + checklistFileName(slug);
+const checklistSlugsSet = new Set(checklistSlugs);
 let robotsTxtDisallowAll = false;
 
 function attr(tag, name) {
@@ -61,6 +74,63 @@ function walk(dir) {
 }
 walk(root);
 if (!htmlFiles.length) errors.push('No HTML pages were generated.');
+
+// Check the three existing, public, first-party resources offline. A missing
+// build file, mismatched byte, invalid PNG or unapproved reference fails closed.
+const expectedChecklistFiles = checklistSlugs.map(checklistFileName).sort();
+for (const directory of ['public/resources/buyer-checklists', path.join(root, 'resources', 'buyer-checklists')]) {
+  try {
+    const entries = fs.readdirSync(directory, { withFileTypes: true });
+    const names = entries.map(entry => entry.name).sort();
+    if (entries.some(entry => !entry.isFile()) || JSON.stringify(names) !== JSON.stringify(expectedChecklistFiles)) {
+      errors.push(directory + ' must contain exactly the three approved checklist files.');
+    }
+  } catch (error) {
+    errors.push('Checklist resource directory missing/unreadable: ' + directory + ' (' + error.message + ').');
+  }
+}
+for (const slug of checklistSlugs) {
+  const guide = approvedGuides.find(item => item.slug === slug);
+  const url = checklistUrl(slug);
+  const matches = (guide?.decisionSections ?? []).filter(section => section.reference?.url === url);
+  if (!guide || !guide.showDecisionSections || matches.length !== 1 || matches[0].reference.label !== checklistLabel ||
+      matches[0].points?.length !== 3 || !matches[0].heading || !matches[0].body ||
+      !matches[0].points.every(point => typeof point === 'string' && point.trim())) {
+    errors.push('Missing or malformed approved accessible checklist decision section: ' + slug + '.');
+  }
+  if (!fs.existsSync(path.join(root, 'guides', slug, 'index.html'))) {
+    errors.push('Missing approved checklist guide HTML: ' + slug + '.');
+  }
+  const sourceFile = path.join('docs', 'operations', 'assets', 'buyer-checklists-2027-01-01', checklistFileName(slug));
+  const buildFile = path.join(root, 'resources', 'buyer-checklists', checklistFileName(slug));
+  const publicFile = path.join('public', 'resources', 'buyer-checklists', checklistFileName(slug));
+  try {
+    const sourceBytes = fs.readFileSync(sourceFile);
+    const publishedBytes = fs.readFileSync(publicFile);
+    const builtBytes = fs.readFileSync(buildFile);
+    if (!publishedBytes.equals(sourceBytes) || !builtBytes.equals(sourceBytes)) {
+      errors.push('Checklist PNG differs from the original archived bytes: ' + slug + '.');
+    }
+    const metadata = await sharp(builtBytes).metadata();
+    if (metadata.format !== 'png' || metadata.width !== 1000 || metadata.height !== 1500) {
+      errors.push('Checklist must be a true 1000×1500 PNG: ' + slug + '.');
+    } else {
+      // Decode the pixels as well, rather than trusting an image header alone.
+      const decoded = await sharp(builtBytes).raw().toBuffer({ resolveWithObject: true });
+      if (decoded.info.width !== 1000 || decoded.info.height !== 1500) errors.push('Invalid decoded checklist dimensions: ' + slug + '.');
+    }
+  } catch (error) {
+    errors.push('Checklist PNG failed offline read/decode: ' + slug + ' (' + error.message + ').');
+  }
+}
+for (const guide of allGuides) {
+  for (const section of guide.decisionSections ?? []) {
+    if (typeof section.reference?.url === 'string' && section.reference.url.includes(checklistPrefix) &&
+        (!checklistSlugsSet.has(guide.slug) || section.reference.url !== checklistUrl(guide.slug))) {
+      errors.push('Unapproved guide checklist reference: ' + guide.slug + '.');
+    }
+  }
+}
 
 const robotsPath = path.join(root, 'robots.txt');
 const robotsText = fs.existsSync(robotsPath) ? fs.readFileSync(robotsPath, 'utf8') : '';
@@ -135,6 +205,16 @@ for (const file of htmlFiles) {
   const guide = isGuideRoute ? expectedGuideMap.get(parts[1]) : null;
   const routeErrors = [];
   if (isGuideRoute && !guide) routeErrors.push('unexpected guide route is not eligible for this deployment');
+  const checklistHrefs = [...html.matchAll(/<a\b[^>]*>/gi)]
+    .map(match => attr(match[0], 'href'))
+    .filter(href => href.includes(checklistPrefix));
+  if (guide && checklistSlugsSet.has(guide.slug)) {
+    if (checklistHrefs.length !== 1 || checklistHrefs[0] !== checklistUrl(guide.slug)) {
+      routeErrors.push('approved checklist guide must render exactly one correct first-party checklist href');
+    }
+  } else if (checklistHrefs.length) {
+    routeErrors.push('unexpected checklist resource link on this route');
+  }
   const webpImageTags = [...html.matchAll(/<img\b[^>]*src=["'][^"']*\/images\/webp\/[^"']+["'][^>]*>/gi)].map(match => match[0]);
   for (const imageTag of webpImageTags) {
     if (attr(imageTag, 'width') !== '720' || attr(imageTag, 'height') !== '1080') {
