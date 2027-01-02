@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6759,
+    "productCount": 6808,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -80019,6 +80019,19 @@
       "showDecisionSections": true,
       "decisionSections": [
         {
+          "heading": "What is the difference between Kärcher WV 1 and WV 1 Compact?",
+          "body": "For the exact UK WV 1 (1.633-011.0, August 2022 data sheet) and WV 1 Compact (1.633-635.0, December 2026), Kärcher lists the same 250 mm working width, 100 mL dirty-water tank, 25-minute runtime and 150-minute charging time. The Compact is listed at 0.50 kg rather than 0.55 kg and uses a USB-C charging cable with its supplied power supply. It is 290 mm tall versus 275 mm on the documented WV 1. Different older WV 1 documentation and retail listings report other runtimes, so identify the part number and manual rather than using the name alone.",
+          "points": [
+            "The older WV 1 data sheet lists replacement charger 2.633-115.0; do not assume charger interchangeability.",
+            "Both exact maker sheets list 250 mm black replacement blades 2.633-128.0; the Compact also lists optional 170 mm nozzle 2.633-605.0, not supplied in standard pack. Check exact compatibility for your machine.",
+            "Use only reachable smooth indoor surfaces and compare manufacturer ratings, not guaranteed actual runtime."
+          ],
+          "reference": {
+            "label": "Kärcher UK WV 1 (1.633-011.0) technical data sheet",
+            "url": "https://s1.kaercher-media.com/documents/datasheets/machines/en_GB/1.633-011.0_PI_en_GB.pdf"
+          }
+        },
+        {
           "heading": "Choose a nozzle for the panes you can safely reach",
           "body": "The WV1 Compact lists a 250 mm nozzle. WV2 Universal Precision and WV5 Ultra Max offer listed narrow nozzles for narrower panes and a wider head for larger areas.",
           "points": [
@@ -80085,7 +80098,7 @@
           ],
           "verdict": "Choose if small reachable panes and quick condensation pickup are the priority.",
           "source": "https://prod.prod.globalwebsite.app.kaercher.com/uk/home-garden/window-vacs/wv-1-compact-window-vac-16336350.html",
-          "sourceNote": "Kärcher UK states exact part number, nozzle, tank, charging and approximate runtime.",
+          "sourceNote": "Kärcher UK states exact part number, nozzle, tank, charging and approximate runtime. Exact UK December 2026 maker data sheet https://s1.kaercher-media.com/documents/datasheets/machines/en_GB/1.633-635.0_PI_en_GB.pdf lists 250mm,100mL,25-minute rated runtime and USB-C supplied charger/cable; older UK August 2022 WV 1 1.633-011.0 https://s1.kaercher-media.com/documents/datasheets/machines/en_GB/1.633-011.0_PI_en_GB.pdf different exact article model; no interchangeable charger or other generation inference.",
           "availabilityNote": "Amazon UK exact-model search, not a verified direct listing. Confirm seller, exact model, regional package, safety notices and availability."
         },
         {
@@ -132391,12 +132404,12 @@
       "title": "Travel Wi-Fi Routers US & UK: Hotel Ethernet, Wi-Fi and USB Tethering",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare portable Wi-Fi 6 and Wi-Fi 7 travel routers for authorized hotel Ethernet/Wi-Fi or compatible phone tethering, wired ports, USB-C power and firmware.",
+      "summary": "Compare 14 documented US and UK portable Wi-Fi 5, Wi-Fi 6 and Wi-Fi 7 routers for authorized networks, wired port layout, regional radio bands, USB-C power and firmware checks.",
       "seoTitle": "Best Travel Wi-Fi Routers US & UK | Hotel Internet & USB-C Power",
-      "seoDescription": "Compare TP-Link Roam and GL.iNet Beryl/Slate travel routers by authorized upstream connection, Wi-Fi 6/7, Ethernet ports, USB-C power and VPN compatibility.",
+      "seoDescription": "Compare 14 US and UK travel routers by Wi-Fi generation, Ethernet port layout, permitted regional bands, USB-C power and firmware compatibility.",
       "introduction": "A travel router can share an existing authorised network among your own compatible devices, when the property or employer permits it. It is not automatically a cellular hotspot, internet subscription, or replacement for a whole-home mesh. Choose the actual upstream input, available Ethernet ports, power profile, firmware and client compatibility; do not assume it will bypass captive portals, guest restrictions or work policies.",
       "buyingChecklist": [
         "Check which upstream connection you can legitimately use: Ethernet, authorized Wi-Fi connection or compatible phone tethering subject to carrier terms.",
@@ -132453,6 +132466,30 @@
           "reference": {
             "label": "GL.iNet Slate 7 exact user guide",
             "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+          }
+        },
+        {
+          "heading": "Dedicated wired ports or smaller single-port travel model",
+          "body": "The UK ASUS RT-AX50 Go has one combined WAN/LAN port, while RT-AX57 Go has separate gigabit WAN and LAN ports. RT-BE58 Go has a 2.5GbE WAN and 1GbE LAN rather than two multi-gigabit Ethernet ports. US Cudy TR3000 hardware 1.0 specifies 2.5GbE WAN and gigabit LAN; the retailer does not identify hardware revision.",
+          "points": [
+            "Confirm the actual port layout and revision rather than buying by Wi-Fi label.",
+            "Verify local plug, power adapter and current exact firmware before purchase; use only on networks where permitted."
+          ],
+          "reference": {
+            "label": "ASUS UK mini travel router comparison",
+            "url": "https://www.asus.com/uk/blog/secure-and-transform-your-portable-workspace/"
+          }
+        },
+        {
+          "heading": "Wi-Fi 5 port choices and 6GHz compatibility in the UK",
+          "body": "GL.iNet Slate Plus GL-A1300 and Opal GL-SFT1200 each list three gigabit Ethernet ports, but USB 3.0 and USB 2.0 respectively. Slate 7 Pro GL-BE10000 documents three bands including 6GHz and two 2.5GbE ports, whereas RT-BE58 Go is dual-band and has 1GbE LAN.",
+          "points": [
+            "For 6GHz, verify compatible regional clients and permitted channels; no measured speed or range claim follows from the labels.",
+            "Compare firmware maintenance and exact regional support before buying older models."
+          ],
+          "reference": {
+            "label": "GL.iNet UK Slate 7 Pro specification",
+            "url": "https://www.gl-inet.com/en-gb/products/gl-be10000/"
           }
         }
       ],
@@ -132582,6 +132619,132 @@
           "sourceNote": "Official manufacturer exact regional model evidence; supporting documentation: UK manufacturer: https://www.gl-inet.com/en-gb/products/gl-axt1800/.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "uk_identifier": "GL.iNet Slate AX GL-AXT1800 travel router UK"
+        },
+        {
+          "name": "ASUS RT-AX57 Go travel router",
+          "bestFor": "Separate gigabit WAN and LAN connections in a portable Wi-Fi 6 model",
+          "pros": [
+            "Dual-band Wi-Fi 6; one gigabit WAN and one gigabit LAN",
+            "USB-C power port and included power adapter listed by maker"
+          ],
+          "cons": [
+            "No 6GHz band; actual service speed depends on upstream connection and clients",
+            "Use permitted networks only; confirm exact regional adapter and firmware support"
+          ],
+          "verdict": "If wired upstream and a separate wired client are both important, compare AX57 Go with AX50 Go single combined port in the UK or Cudy TR3000 in the US.",
+          "source": "https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax57-go/techspec/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer https://www.asus.com/uk/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax57-go/techspec/; US exact B&H https://www.bhphotovideo.com/c/product/1809850-REG/asus_rt_ax57_go_ax3000_dual.html; UK local https://www.clove.co.uk/products/asus-rt-ax57-go-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-white and https://www.scan.co.uk/products/asus-rt-ax57-go-ax3000-wifi-6-travel-router-dual-band-24plus5ghz-574plus2402mbps-mu-mimo-4g-5g-mobil",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "ASUS RT-AX57 Go travel router US",
+          "uk_identifier": "ASUS RT-AX57 Go travel router UK"
+        },
+        {
+          "name": "ASUS RT-AX50 Go travel router",
+          "bestFor": "Small Wi-Fi 6 router when one combined Ethernet port is sufficient",
+          "pros": [
+            "Maker 85g and 70mm maximum footprint; dual-band Wi-Fi 6",
+            "One WAN/LAN combined port; USB-C power"
+          ],
+          "cons": [
+            "No second Ethernet port for a simultaneous independent wired link",
+            "Check actual power supply and permitted upstream network mode"
+          ],
+          "verdict": "Choose AX50 Go for its stated smaller footprint only if a combined single Ethernet connection meets the planned wiring, rather than the AX57 Go two dedicated ports.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-ax50-go/techspec/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker comparison https://www.asus.com/uk/blog/secure-and-transform-your-portable-workspace/; UK exact retail MPN 90IG09T0-MO0B00 https://box.co.uk/asus-rt-ax50-go-wifi-router-90ig09t0-mo0b00; https://www.ballicom.co.uk/90ig09t0-mo0b00-asus-rt-ax50-go.p1717621.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ASUS RT-AX50 Go travel router UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUS RT-BE58 Go travel router",
+          "bestFor": "Dual-band Wi-Fi 7 router with 2.5GbE upstream and gigabit wired client",
+          "pros": [
+            "2.5GbE WAN plus one 1GbE LAN confirmed in maker specifications",
+            "USB-A mobile tethering port and USB-C power; 2.4/5GHz only"
+          ],
+          "cons": [
+            "No 6GHz band or multi-gigabit LAN; do not infer speed from the WAN label",
+            "Confirm UK package, compatible clients and firmware; use only on permitted networks"
+          ],
+          "verdict": "Choose BE58 Go over AX57 Go if a 2.5GbE upstream port or dual-band Wi-Fi 7 is wanted; note the remaining LAN port is only gigabit.",
+          "source": "https://www.asus.com/uk/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact 90IG09Q0-MO3C00 https://www.comms-express.com/products/asus-90ig09q0-mo3c00-rt-be58-go-be3600-dual-band-wi-fi-7-travel-router-4g-5g/; seller Argos has contradictory port count so not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ASUS RT-BE58 Go travel router UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Cudy TR3000 travel router",
+          "bestFor": "Wi-Fi 6 travel router with 2.5GbE WAN and gigabit LAN",
+          "pros": [
+            "Documented TR3000 hardware 1.0: 2.5GbE WAN, gigabit LAN and USB-A 3.0",
+            "USB-C power input and dual-band Wi-Fi 6"
+          ],
+          "cons": [
+            "Verify hardware revision with seller before ordering or selecting firmware",
+            "No actual throughput or coverage guarantee; confirm compatible power source"
+          ],
+          "verdict": "Choose TR3000 if its 2.5GbE WAN interface fits the planned upstream, but verify revision and compare the AX57 Go dedicated gigabit ports before paying.",
+          "source": "https://www.cudy.com/products/tr3000-1-0",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact retailer https://www.sweetwater.com/store/detail/TR3000--cudy-tr3000-wi-fi-6-travel-router; retailer does not state revision; shown manufacturer specs specifically hardware 1.0, confirm revision before purchase.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Cudy TR3000 travel router US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "GL.iNet Slate Plus GL-A1300 travel router",
+          "bestFor": "Three gigabit Ethernet ports and USB 3 for older Wi-Fi 5 clients",
+          "pros": [
+            "Wi-Fi 5 dual-band; one WAN and two LAN gigabit ports",
+            "USB 3.0 port; separate USB-C 5V/3A power input"
+          ],
+          "cons": [
+            "Older Wi-Fi generation than Beryl AX; actual throughput not established",
+            "Check current exact-model firmware and UK support period before buying"
+          ],
+          "verdict": "Compare Slate Plus with Opal for the USB 3.0 versus USB 2.0 data interface while keeping the same three-port wired layout, not for a promised speed result.",
+          "source": "https://www.gl-inet.com/en-gb/products/gl-a1300",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker UK warehouse sold out as checked; exact UK active CLI Secure listing https://shop.clisecure.com/products/gl-inet-slate-plus-gl-a1300-vpn-encrypted-gigabit-travel-router; UK support period https://www.gl-inet.com/en-gb/pages/psti-support-period; maker firmware status Active as checked 2027-01-02, not a guarantee: https://www.gl-inet.com/en-us/pages/firmware-versions/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GL.iNet Slate Plus GL-A1300 travel router UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GL.iNet Opal GL-SFT1200 travel router",
+          "bestFor": "Wi-Fi 5 model with two wired LAN client ports and a USB 2.0 port",
+          "pros": [
+            "Dual-band Wi-Fi 5; one gigabit WAN and two gigabit LAN ports",
+            "USB 2.0 port and USB-C 5V/3A power input"
+          ],
+          "cons": [
+            "Older Wi-Fi generation; not the similarly named GL-SF1200",
+            "Check exact firmware and UK support period; USB 2.0 differs from Slate Plus USB 3.0"
+          ],
+          "verdict": "For a buyer needing two wired LAN client sockets but no USB 3 data port, compare Opal with Slate Plus and independently verify current maintenance status.",
+          "source": "https://www.gl-inet.com/en-gb/products/gl-sft1200/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker UK warehouse EU+UK plug selector https://www.gl-inet.com/en-gb/products/gl-sft1200?_fid=9fd502298&_pos=14&_ss=c; UK support https://www.gl-inet.com/en-gb/pages/psti-support-period; maker firmware status Active as checked 2027-01-02, not a guarantee: https://www.gl-inet.com/en-us/pages/firmware-versions/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GL.iNet Opal GL-SFT1200 travel router UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "GL.iNet Slate 7 Pro GL-BE10000 travel router",
+          "bestFor": "Tri-band Wi-Fi 7 option when permitted compatible 6GHz local clients matter",
+          "pros": [
+            "Three bands including 6GHz; two manufacturer-rated 2.5GbE ports",
+            "USB 3.0 Type-C data port and separate USB PD power input"
+          ],
+          "cons": [
+            "Check regional radio rules and client compatibility; UK warehouse EU-version selector needs plug check",
+            "No guaranteed throughput, coverage or security; check current support and firmware"
+          ],
+          "verdict": "Compare Slate 7 Pro with dual-band Slate 7 GL-BE3600 or ASUS BE58 Go if a permitted compatible 6GHz band matters, rather than assuming a faster upstream.",
+          "source": "https://www.gl-inet.com/en-gb/products/gl-be10000/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker direct UK warehouse EU-version selector; regional product specification https://www.gl-inet.com/en-gb/products/gl-be10000?country=GB; support https://www.gl-inet.com/en-gb/pages/psti-support-period and https://www.gl-inet.com/en-us/pages/firmware-versions/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "GL.iNet Slate 7 Pro GL-BE10000 travel router UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -147811,12 +147974,12 @@
       "title": "Best Laptop Sleeves US & UK: Exact Fit, Hard Shell, Padding and Carry Options",
       "category": "Computing & Accessories",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare twelve exact laptop sleeves and slipcases by measured internal width/depth/thickness, rigid versus textile construction, zipper opening and separate accessory carry.",
+      "summary": "Compare 20 documented laptop sleeves and slipcases by actual compartment or recommended chassis dimensions where available, hard shell versus soft padding, magnetic or zip closure, and accessory carry.",
       "seoTitle": "Best Laptop Sleeves US & UK: Exact Fit, Hard Shell, Padding and Carry Options",
-      "seoDescription": "Find a laptop sleeve by actual chassis dimensions, not only screen size. Compare rigid clamshells, memory foam, padded textile, accessory pockets and handles.",
+      "seoDescription": "Compare 20 US/UK laptop sleeves by maker-documented chassis dimensions, closure, padding and carry handles. Check actual laptop size rather than screen diagonal.",
       "introduction": "Laptop sleeves are different from fully featured backpacks. Select by measured laptop width, depth and thickness including its case, hinge and feet. A laptop advertised as 14 inches may differ substantially from another with the same diagonal. Compare internal compartment dimensions and closure, then decide if a rigid shell, textile padding, pocket or handle fits your carry routine. No hands-on drop, abrasion, waterproof or thermal claims are made.",
       "buyingChecklist": [
         "Measure complete chassis width, depth and thickness; compare manufacturer compartment and stricter fit recommendations.",
@@ -147864,6 +148027,32 @@
           "reference": {
             "label": "Thule Subterra model specification",
             "url": "https://www.thule.com/en-us/laptop-bags-sleeves/laptop-sleeves-and-cases/thule-subterra-macbook-sleeve-14-_-3205031"
+          }
+        },
+        {
+          "heading": "Compare compact and thicker laptop envelopes rather than diagonals",
+          "body": "Standard ThinkPad 13 is 322 × 222.8 × 19.8 mm (tighter than rounded seller figures), while the Urban 13 lists 338 × 230 × 28 mm. The Dell CV4425 lists 330 × 235 × 20 mm and CV4625 lists 360 × 255 × 25 mm. The standard ThinkPad 15 is documented at 380.6 × 262 × 33.9 mm in the manufacturer family sheet. Check each axis independently, particularly thickness including feet and shell.",
+          "points": [
+            "Use a ruler across the complete chassis; do not assume a close numerical match leaves room for the zipper or lining.",
+            "Only manufacturer maximum-fit/compartment fields are used, not exterior dimensions.",
+            "If a seller supplies a different envelope for the exact model, confirm actual revision and use the smaller documented limit until clarified."
+          ],
+          "reference": {
+            "label": "Lenovo ThinkPad sleeve dimensions",
+            "url": "https://techtoday.lenovo.com/sites/default/files/2024-08/lenovo-thinkpad-sleeve-datasheet-ww-en.pdf"
+          }
+        },
+        {
+          "heading": "Compare magnetic closure, retractable handles and plain zip sleeves",
+          "body": "The Professional 14-inch ThinkPad sleeve uses a magnetic opening. Its reviewed manufacturer documents do not provide three-axis internal dimensions, so a measured fit cannot be established. The two Dell Urban CV4425 and CV4625 sleeves instead use retractable handles and zipped front pockets. Case Logic LAPS-117 is a large zipper sleeve without a standard handle; its seller publishes a smaller laptop size than its maker compartment figure.",
+          "points": [
+            "Choose a carry handle only if you intend to carry the sleeve separately.",
+            "Keep chargers and rigid accessories from pressing on the device; do not force the closure.",
+            "Unplug and allow the laptop to cool before storage; do not operate it inside a sleeve."
+          ],
+          "reference": {
+            "label": "Dell EcoLoop Urban sleeve",
+            "url": "https://www.dell.com/en-us/shop/cases/apd/dell-pro-3-ecoloop-urban-sleeve-14-cv4425/6kr7j/6kr7j"
           }
         }
       ],
@@ -148083,6 +148272,159 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Targus CVR217 17 Laptop Slipcase Sleeve US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Lenovo ThinkPad 13-inch Sleeve 4X40N18008",
+          "bestFor": "Compact standard ThinkPad sleeve with retractable handle and accessory zip",
+          "pros": [
+            "Maker fit specification approximately 322 × 223 × 20 mm; precise published family dimensions 322.4 × 222.8 × 19.8 mm",
+            "Separate front accessory pocket and retractable padded handle",
+            "Neoprene design described in manufacturer family datasheet"
+          ],
+          "cons": [
+            "Check exact laptop including shell and feet",
+            "No independent fit or damage test",
+            "Maker more precise fit dimensions 322×222.8×19.8mm, use these tighter axes rather than rounded retailer figures."
+          ],
+          "verdict": "Compact standard ThinkPad sleeve with retractable handle and accessory zip. Check exact laptop including shell and feet.",
+          "source": "https://techtoday.lenovo.com/sites/default/files/2024-08/lenovo-thinkpad-sleeve-datasheet-ww-en.pdf",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Lenovo exact part https://www.lenovo.com/gb/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18008 and Technoworld exact active 0191545397776 https://www.technoworld.com/lenovo-4x40n18008-notebook-case-33-cm-13-sleeve-case-black-4x40n18008 . Maker Japan exact sizing https://www.lenovo.com/jp/ja/p/accessories-and-software/cases-and-bags/sleeves/4x40n18008 . UK Bechtle exact 322×223×20mm https://www.bechtle.com/gb/shop/lenovo-thinkpad-33cm-13-sleeve--4176761--p; maker more precise fit dimensions 322×222.8×19.8mm; use lower precise figures, no fit guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lenovo ThinkPad 13-inch Sleeve 4X40N18008 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lenovo ThinkPad 14-inch Sleeve 4X40N18009",
+          "bestFor": "Standard 14-inch ThinkPad sleeve for wider measured chassis",
+          "pros": [
+            "Maker lists fit up to 344 × 247 × 24 mm",
+            "Retractable handle and outside accessory zipper",
+            "Dedicated padded notebook compartment"
+          ],
+          "cons": [
+            "Maker family datasheet lists 24.4 mm, use stricter 24 mm product specification",
+            "Not a universal 14-inch chassis match"
+          ],
+          "verdict": "Standard 14-inch ThinkPad sleeve for wider measured chassis. Maker family datasheet lists 24.4 mm, use stricter 24 mm product specification.",
+          "source": "https://www.lenovo.com/my/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18009",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional maker US https://www.lenovo.com/us/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18009 and UK https://www.lenovo.com/gb/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18009 . US Connection exact active https://www.connection.com/product/lenovo-thinkpad-14-sleeve-black/4x40n18009/34181866 and UK Misco exact 100+ displayed https://www.misco.co.uk/product/Accessories/Laptop-Cases/Lenovo/Lenovo---Notebook-sleeve---14-?prodid=3574473 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lenovo ThinkPad 14-inch Sleeve 4X40N18009 US",
+          "uk_identifier": "Lenovo ThinkPad 14-inch Sleeve 4X40N18009 UK"
+        },
+        {
+          "name": "Lenovo ThinkPad 15-inch Sleeve 4X40N18010",
+          "bestFor": "Standard ThinkPad sleeve when chassis thickness requires a roomier size",
+          "pros": [
+            "Maker lists fit up to 381 × 262 × 34 mm; family datasheet 380.6 × 262 × 33.9 mm",
+            "Retractable padded handle and separate zipped accessory pocket",
+            "Soft sleeve format rather than hard clamshell"
+          ],
+          "cons": [
+            "Use the lower precise size from maker datasheet for conservative comparison",
+            "Compare external dimensions with backpack before purchase"
+          ],
+          "verdict": "Standard ThinkPad sleeve when chassis thickness requires a roomier size. Use the lower precise size from maker datasheet for conservative comparison.",
+          "source": "https://www.lenovo.com/hk/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18010",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker family exact PDF https://techtoday.lenovo.com/sites/default/files/2024-08/lenovo-thinkpad-sleeve-datasheet-ww-en.pdf ; US Lenovo exact part on current collection https://www.lenovo.com/buy/us/en/thinkpad-durable-sleeves-0avz00a and UK regional exact listing https://www.lenovo.com/gb/en/p/accessories-and-software/cases-and-bags/sleeves/4x40n18010 . US CDW https://www.cdw.com/product/lenovo-thinkpad-15-sleeve/4757376 and UK Box https://box.co.uk/4x40n18010-lenovo-professional-laptop-sleeve-case .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lenovo ThinkPad 15-inch Sleeve 4X40N18010 US",
+          "uk_identifier": "Lenovo ThinkPad 15-inch Sleeve 4X40N18010 UK"
+        },
+        {
+          "name": "Lenovo Urban 13-inch Laptop Sleeve GX40Z50940",
+          "bestFor": "Wider compact chassis than standard 13-inch ThinkPad sleeve with corner inserts",
+          "pros": [
+            "Fit up to 338 × 230 × 28 mm",
+            "Polyester exterior, corner bumpers and separate accessory zip",
+            "External 350 × 240 × 30 mm according to maker"
+          ],
+          "cons": [
+            "Compare actual chassis, not model name or user reviews",
+            "No measured impact or waterproof claim"
+          ],
+          "verdict": "Wider compact chassis than standard 13-inch ThinkPad sleeve with corner inserts. Compare actual chassis, not model name or user reviews.",
+          "source": "https://www.lenovo.com/sg/en/p/accessories-and-software/cases-and-bags/sleeves/gx40z50940?bvstate=pg%3A14%2Fct%3Ar",
+          "sourceNote": "Exact manufacturer or regional product evidence. Regional maker US https://www.lenovo.com/us/en/p/accessories-and-software/cases-and-bags/sleeves/gx40z50940?groupId=m1fbm and UK https://www.lenovo.com/gb/en/p/accessories-and-software/cases-and-bags/sleeves/gx40z50940 . US Best Buy exact model 6593812 sold by Best Buy https://www.bestbuy.com/product/lenovo-urban-13-laptop-sleeve-case-charcoal-gray/JJ8F5L7PKH and UK Comms Express https://www.comms-express.com/products/lenovo-gx40z50940-13-inch-laptop-urban-sleeve-13in-grey/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Lenovo Urban 13-inch Laptop Sleeve GX40Z50940 US",
+          "uk_identifier": "Lenovo Urban 13-inch Laptop Sleeve GX40Z50940 UK"
+        },
+        {
+          "name": "Dell Pro EcoLoop Urban 11-14 Sleeve CV4425",
+          "bestFor": "Retractable-handle urban sleeve for compact measured chassis",
+          "pros": [
+            "Maker maximum laptop dimensions 330 × 235 × 20 mm",
+            "300D woven outer fabric and foam padding",
+            "Large front zipper pocket; retractable handle"
+          ],
+          "cons": [
+            "Maximum device dimensions are not the outer sleeve dimensions",
+            "No universal fit merely because laptop is labelled 14 inches"
+          ],
+          "verdict": "Retractable-handle urban sleeve for compact measured chassis. Maximum device dimensions are not the outer sleeve dimensions.",
+          "source": "https://www.dell.com/en-us/shop/cases/apd/dell-pro-3-ecoloop-urban-sleeve-14-cv4425/6kr7j/6kr7j",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact https://www.dell.com/en-gb/shop/cases/apd/dell-pro-1114-ecoloop-urban-sleeve-cv4425-/tfgyy/- . US Connection exact DELL-CV4425 https://www.connection.com/product/dell-dell-ecoloop-urban-sleeve-for-11-14-notebooks/dell-cv4425/41813897 and UK Bechtle https://www.bechtle.com/gb/shop/dell-ecoloop-urban-sleeve-11-14--4831663--p .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro EcoLoop Urban 11-14 Sleeve CV4425 US",
+          "uk_identifier": "Dell Pro EcoLoop Urban 11-14 Sleeve CV4425 UK"
+        },
+        {
+          "name": "Dell Pro EcoLoop Urban 15-16 Sleeve CV4625",
+          "bestFor": "Larger urban sleeve with retractable handle and front storage",
+          "pros": [
+            "Maker maximum laptop dimensions 360 × 255 × 25 mm",
+            "300D woven fabric and foam walls",
+            "Separate front zipper pocket and retractable handle"
+          ],
+          "cons": [
+            "Some regional seller headings say 14–16 inches; maker model says 15–16 inches",
+            "Do not infer suitability for a 16-inch workstation from diagonal alone"
+          ],
+          "verdict": "Larger urban sleeve with retractable handle and front storage. Some regional seller headings say 14–16 inches; maker model says 15–16 inches.",
+          "source": "https://www.dell.com/en-us/shop/cases/apd/dell-pro-15-16-ecoloop-urban-sleeve-cv4625/944hf/944hf",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact https://www.dell.com/en-gb/shop/cases/apd/dell-pro-15-16-ecoloop-urban-sleeve-cv4625/t0xdh/t0xdh . US B&H exact https://www.bhphotovideo.com/c/product/1892016-REG/dell_dell_cv4625_ecoloop_urban_sleeve_1516.html/overview and Connection exact active https://www.connection.com/product/dell-dell-ecoloop-urban-sleeve-for-14-16-notebooks/dell-cv4625/41813896 . UK John Lewis 83020302 current add to basket https://www.johnlewis.com/dell-cv4625-pro-ecoloop-urban-sleeve-for-15-inch-16-inch-laptops-grey/p116123837 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Dell Pro EcoLoop Urban 15-16 Sleeve CV4625 US",
+          "uk_identifier": "Dell Pro EcoLoop Urban 15-16 Sleeve CV4625 UK"
+        },
+        {
+          "name": "Case Logic LAPS-117 3201364 17.3-inch Laptop Sleeve",
+          "bestFor": "Large padded zip sleeve without shoulder strap",
+          "pros": [
+            "Maker compartment lists 16.4 × 11.8 × 1.8 in when ordered width × depth × thickness",
+            "Polyester and foam with woven details on sides",
+            "Top zipper, no standard carry handle or shoulder strap"
+          ],
+          "cons": [
+            "Retailer publishes a smaller device envelope of 15.5 × 10.5 × 1.0 in; confirm actual supplied size and use stricter limit until resolved",
+            "Maker direct notify only; independent seller has an exact currently orderable listing"
+          ],
+          "verdict": "Large padded zip sleeve without shoulder strap. Retailer publishes a smaller device envelope of 15.5 × 10.5 × 1.0 in; confirm actual supplied size and use stricter limit until resolved.",
+          "source": "https://www.caselogic.com/en-us/laptop-bags/laptop-sleeves/case-logic-17-173-laptop-sleeve-_-3201364",
+          "sourceNote": "Exact manufacturer or regional product evidence. US B&H exact LAPS-117 UPC085854221801 current in stock https://www.bhphotovideo.com/c/product/919801-REG/case_logic_laps_117_17_laptop_sleeve.html/overview ; SHI exact part 3201364 limited https://www.shi.com/product/34876256/Case-Logic-LAPS-117 . Conflict explicitly retained; not fit assurance.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Case Logic LAPS-117 3201364 17.3-inch Laptop Sleeve US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Lenovo ThinkPad Professional 14-inch Sleeve 4X41L51716",
+          "bestFor": "Magnetic closure instead of a perimeter zip",
+          "pros": [
+            "Manufacturer describes magnetic closure and front accessory pocket",
+            "Manufacturer brochure specifies bamboo-fabric inner lining",
+            "Nominal up to 14-inch laptop size"
+          ],
+          "cons": [
+            "Reviewed exact manufacturer materials do not establish a usable internal three-axis size; ask seller to confirm",
+            "Do not treat exterior dimensions as internal or presume closure suitability"
+          ],
+          "verdict": "Magnetic closure instead of a perimeter zip. Reviewed exact manufacturer materials do not establish a usable internal three-axis size; ask seller to confirm.",
+          "source": "https://www.lenovo.com/gb/en/p/accessories-and-software/cases-and-bags/sleeves/4x41l51716?bvstate=pg%3A2%2Fct%3Ar&cid=gb%3Aseo%3A41h72l",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker brochure exact SKU https://techtoday.lenovo.com/sites/default/files/2024-05/Lenovo%20Carrying%20Case%20Brochure.pdf#page=7 . UK Comms Express exact active https://comms-express.co.uk/products/lenovo-4x41l51716-laptop-14in-sleeve-black/ and Ballicom https://www.ballicom.co.uk/4x41l51716-lenovo.p1577089.html ; Currys Business exact https://business.currys.co.uk/catalogue/computing/computing-accessories/laptop-accessories/lenovo-notebook-sleeve-eco-friendly/P301309P . Exact UK supplier https://www.comms-express.com/products/lenovo-4x41l51716-laptop-14in-sleeve-black/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lenovo ThinkPad Professional 14-inch Sleeve 4X41L51716 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -162495,9 +162837,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare seven reusable picnic ground blankets by open footprint, packed dimensions, fabric layers, carry method and maker care instructions.",
+      "summary": "Compare 15 reusable picnic ground blankets by open footprint, packed dimensions, material, carry method and model-specific care.",
       "seoTitle": "Picnic Blankets US & UK: Folding, Roll-Up and Ground Rugs",
-      "seoDescription": "Compare seven picnic and camping ground blankets by dimensions, packed weight, layers, carry method and exact care guidance.",
+      "seoDescription": "Compare 15 US and UK picnic blankets and ground rugs by open and packed dimensions, material, carry format and exact care.",
       "introduction": "A picnic ground blanket is a flat removable surface for ordinary outdoor sitting and lounging, not a heated blanket, thermal sleeping mat, shelter or cooler bag. Compare the clear ground area, packed envelope and layers before buying. We compare documented maker specifications without independent water, warmth, durability or seating-capacity tests. Follow manufacturer care and use instructions, and keep away from heat and flames.",
       "buyingChecklist": [
         "Measure the usable ground area and avoid obstructions.",
@@ -162544,6 +162886,45 @@
           "reference": {
             "label": "YETI exact care guidance",
             "url": "https://www.yeti.com/outdoor-living/blankets/lowlands-blanket.html"
+          }
+        },
+        {
+          "heading": "Fold-to-tote designs can require opposite care routines",
+          "body": "Oniva Vista is 59 × 51 in, with a zip-fold tote at 12.8 × 16.5 × 2 in. The 70 × 80 in Blanket Tote XL folds to 18 × 11 × 5 in. Vista permits warm machine wash and medium machine drying, whereas XL is hand surface-wash only.",
+          "points": [
+            "Check the care label even for products from the same brand.",
+            "Compare both open and folded measurements rather than the name XL.",
+            "No weather or seating-capacity guarantee."
+          ],
+          "reference": {
+            "label": "Oniva Vista specifications",
+            "url": "https://www.picnictime.com/products/vista-outdoor-picnic-blanket-and-tote"
+          }
+        },
+        {
+          "heading": "Long ground covers versus lightweight sheets",
+          "body": "Little Unicorn XX-Large is 5 × 10 ft open and 5.6 lb while Grand Trunk Adventure Sheet is 7 ft × 4 ft 10 in and 12 oz with an attached sack. Neither weight nor padding establishes equal ground protection.",
+          "points": [
+            "Compare actual clear ground footprint and listed carrying weight.",
+            "Do not assume Grand Trunk supplies stakes or has tested wind resistance.",
+            "Follow exact manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Little Unicorn XX-Large documented dimensions",
+            "url": "https://littleunicorn.com/products/outdoor-blanket-primrose-patch"
+          }
+        },
+        {
+          "heading": "UK rectangles and square wool alternatives",
+          "body": "Highlander PIC007-MG is 135 × 175 cm; Trespass Throw is 135 × 120 cm. Navigate 36008 is 200 × 140 cm and retailer Harts states a 17 × 36 × 17 cm roll. Tweedmill 145 cm random recycled wool is square with webbing straps and random top colour. Navigate 36008 maker 200×140cm versus existing St Helens GH126B 200×150cm; no documented packed size for the latter. Compare Tweedmill 145cm square recycled wool with webbing versus Lifeventure Plain Hex 150cm square polyester with supplied pouch.",
+          "points": [
+            "Verify 36008 against model and barcode, not a differing retailer dimension.",
+            "For storage, measure actual rolled envelope; several models lack explicit packed dimensions.",
+            "Follow label care without extrapolating from different fibre or backing materials."
+          ],
+          "reference": {
+            "label": "Navigate 2026 exact model catalogue",
+            "url": "https://www.navigate.ltd.uk/uploads/asset_file/2_0_navigate-summer-living-catalogue-2026-qr.pdf#page=32"
           }
         }
       ],
@@ -162674,6 +163055,157 @@
           "availabilityNote": "Exact regional tagged Amazon model search, not a confirmed direct listing, seller, stock or price. Verify exact model and care label before purchase.",
           "marketOnly": "uk",
           "uk_identifier": "St Helens GH126B 150x200 fleece picnic blanket UK"
+        },
+        {
+          "name": "Oniva Vista 821-00-138-000-0 picnic blanket tote",
+          "bestFor": "Zip-fold polyester tote with documented machine laundry",
+          "pros": [
+            "Maker specifies 59 × 51 in open and 12.8 × 16.5 × 2 in folded; 1.7 lb",
+            "100% polyester, adjustable strap, exterior pocket",
+            "Machine wash warm and medium-heat machine dry per maker"
+          ],
+          "cons": [
+            "Do not dry-clean or iron per maker",
+            "No measured weather, seating or ground-protection claim",
+            "Scheels lists a California Proposition 65 warning; see the exact seller disclosure."
+          ],
+          "verdict": "Compare the zip-fold construction and manufacturer laundry instructions with the hand-wash-only XL.",
+          "source": "https://www.picnictime.com/products/vista-outdoor-picnic-blanket-and-tote",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact blue stripe model in maker SKU list and retailer Scheels; currently orderable named blue stripe also https://www.target.com/p/-/A-84222691 . No other pattern credited. Independent regional evidence: https://www.scheels.com/p/picnic-time-vista-outdoor-picnic-blanket-%26-tote/99967-821-00-138-000-0/ Scheels labels Blue Stripe, and Tractor Supply https://www.tractorsupply.com/tsc/product/oniva-vista-outdoor-picnic-blanket-tote-821-00-1547563 labels the same SKU Fun Stripe/Aqua; verify the selected code, not colour names.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Oniva Vista 821-00-138-000-0 picnic blanket tote US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Oniva Blanket Tote XL 920-00-107-000-0",
+          "bestFor": "Larger fleece-topped hand-wash-only folding tote",
+          "pros": [
+            "Maker specifies 70 × 80 in open and 18 × 11 × 5 in folded, 2.2 lb",
+            "Fleece top; maker labels underside water-resistant; shoulder strap and zipped flap pocket",
+            "Maker states 45% polyester, 45% polyethylene vinyl acetate, 10% polyurethane"
+          ],
+          "cons": [
+            "Hand surface-wash with warm water and mild soap; do not machine wash or dry, iron or dry-clean",
+            "Backing description does not establish whole-product protection"
+          ],
+          "verdict": "Select the larger open rectangle if the folded envelope and hand-care method suit your plans.",
+          "source": "https://www.picnictime.com/products/blanket-tote-xl-outdoor-picnic-blanket",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact 920-00-107-000-0 blue stripe navy flap, corroborated at Academy https://www.academy.com/p/picnic-time-xl-blanket-tote and active named SKU https://steinmart.com/products/blanket-tote-xl-outdoor-picnic-blanket . Other colours not counted. Independent regional evidence: https://www.lowes.com/pd/Picnic-Time-Blanket-Tote-XL-Outdoor-Picnic-Blanket-Blue-Stripe-Pattern-with-Navy-Flap/3429821",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Oniva Blanket Tote XL 920-00-107-000-0 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Little Unicorn Primrose Patch XX-Large 5 x 10 ft outdoor blanket",
+          "bestFor": "Long rectangular padded bagless fold",
+          "pros": [
+            "Maker states 5 × 10 ft open, 15.5 × 13 × 7.5 in folded, 5.6 lb for XX-Large",
+            "100% polyester, light padding, shoulder strap and zipped pocket",
+            "Maker describes water-resistant surface and wipe/shake cleaning"
+          ],
+          "cons": [
+            "Target Q&A mentions a smaller folded size; use exact maker XX-Large dimensions, confirm version",
+            "No seat-count, thermal, child-use or whole-blanket waterproof promise; check exact care label"
+          ],
+          "verdict": "Compare the 10-foot length and 5.6 lb maker weight with the smaller Oniva XL rather than assuming either fits your storage.",
+          "source": "https://littleunicorn.com/products/outdoor-blanket-primrose-patch",
+          "sourceNote": "Exact manufacturer or regional product evidence. Named print and exact XX-Large size; UB2401 corroboration https://www.albeebaby.com/collections/outdoor-play/products/little-unicorn-outdoor-blanket-5-x-10-primrose-patch (not relied on for stock). Target add to cart. Independent regional evidence: https://www.target.com/p/-/A-83721910",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Little Unicorn Primrose Patch XX-Large 5 x 10 ft outdoor blanket US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Grand Trunk Adventure Sheet 7 ft x 4 ft 10 in",
+          "bestFor": "Thin coated nylon picnic sheet with attached stuff sack",
+          "pros": [
+            "Maker states 7 ft × 4 ft 10 in open and 12 oz",
+            "Polyurethane-coated parachute nylon, anchor pockets and corner stake loops",
+            "Stuff sack attached to sheet"
+          ],
+          "cons": [
+            "No exact packed dimensions, supplied stakes or wind resistance established",
+            "Manufacturer lists California Proposition 65 arsenic warning; consult source; no protection claim"
+          ],
+          "verdict": "Compare the sheet footprint and attached sack with the existing Matador pocket design; do not assume identical packing or ground comfort.",
+          "source": "https://www.grandtrunk.com/products/adventure-sheet",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact model Adventure Sheet, retailer heading Adventure Blanket but product text and dimensions match (7 ft × 4.83 ft). Maker warning also https://www.grandtrunk.com/collections/featured-products/products/adventure-sheet . No separate colour credited. Independent regional evidence: https://www.dickssportinggoods.com/p/grand-trunk-adventure-sheet-19gtradvntrshtxxxodr/19gtradvntrshtxxxodr",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Grand Trunk Adventure Sheet 7 ft x 4 ft 10 in US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Highlander PIC007-MG Midnight Glen picnic blanket",
+          "bestFor": "Acrylic top with sponge and foil-base roll",
+          "pros": [
+            "Maker states flat 135 × 175 cm, 120 g/m² acrylic top, sponge and foil base",
+            "Integrated carry handle; maker also describes polypropylene base"
+          ],
+          "cons": [
+            "Neither maker packed dimensions nor weight populated; check exact storage envelope",
+            "Layer labels are not measured water or weather performance; follow label care"
+          ],
+          "verdict": "Choose for actual rectangular area and documented material combination, not an assumed degree of padding.",
+          "source": "https://highlander-outdoor.com/products/picnic-blanket",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact PIC007-MG maker; regional seller named Midnight Glen and 135 × 175 cm, add to bag. Other active regional corroboration https://www.newforestclothing.co.uk/products/highlander-picnic-blanket-midnight-glen . Independent regional evidence: https://www.tiso.com/products/highlander-picnic-blanket-unisex-blue",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Highlander PIC007-MG Midnight Glen picnic blanket UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Trespass Throw UUACMID10043 picnic blanket",
+          "bestFor": "Smaller rectangular folded acrylic picnic rug",
+          "pros": [
+            "Maker states 135 × 120 cm and check design",
+            "Maker describes acrylic and 600D polyester cover, folding carry handle"
+          ],
+          "cons": [
+            "No exact folded dimensions or weight published on maker page",
+            "No demonstrated whole-product weather performance; consult exact care label"
+          ],
+          "verdict": "Compare its smaller rectangle with Highlander’s larger 135 × 175 cm format, and confirm folded dimensions if storage is constrained.",
+          "source": "https://www.trespass.com/throw-waterproof-blanket",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact product name and size, independent retailer exact product code UUACMID10043 and add to basket. Material descriptions identify components, not a tested coating performance. Independent regional evidence: https://www.arranactive.co.uk/p/trespass-throw-waterproof-picnic-blanket",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Trespass Throw UUACMID10043 picnic blanket UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Navigate Three Rivers XL 36008 picnic blanket",
+          "bestFor": "Long 200 × 140 cm roll with two carry options",
+          "pros": [
+            "Maker 2026 catalogue specifies 200 × 140 cm and model 36008",
+            "Exact local seller lists rolled envelope 17 × 36 × 17 cm and adjustable shoulder handle plus smaller hand handle",
+            "Independent retailer describes underside as waterproof; no measured claim made"
+          ],
+          "cons": [
+            "Other retailer lists 170 × 200 cm for similar listing; verify model and barcode 5060822360084",
+            "Exact manufacturer care and weight not established; follow label"
+          ],
+          "verdict": "Select the 200 × 140 cm specified version based on its exact rolled envelope, not the conflicting retailer listing.",
+          "source": "https://www.navigate.ltd.uk/uploads/asset_file/2_0_navigate-summer-living-catalogue-2026-qr.pdf#page=32",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker catalogue exact model 36008; Harts exact SKU and EAN plus active price/cart; second same EAN 200 × 140 https://aolcookshop.co.uk/products/three-rivers-xl-picnic-blanket . Dunelm contrary size omitted. Independent regional evidence: https://www.hartsofstur.com/three-rivers-200-x-140cm-xl-picnic-blanket-36008.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Navigate Three Rivers XL 36008 picnic blanket UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Tweedmill Random Recycled Wool Picnic Rug Roll 145 cm",
+          "bestFor": "Square wool rug with webbing straps and random top colour",
+          "pros": [
+            "Maker unique named 145 × 145 cm design with recycled wool surface, brown backing and webbing straps",
+            "Maker specifies random colour, not a selectable pattern",
+            "Independent UK seller describes machine washing"
+          ],
+          "cons": [
+            "Retailer additional-information dimensions 30 × 10 × 10 cm not explicitly identified as packed; verify before buying",
+            "Maker laundry settings not stated; follow label and do not infer thermal or water protection"
+          ],
+          "verdict": "Compare its square wool design and random colour restriction with polyester pouch designs, keeping laundry and weather assumptions separate.",
+          "source": "https://tweedmill.com/picnic-/picnic-rug-roll/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker category has exactly one random all-wool model, actual product https://tweedmill.com/recycled/random-recycled-rug-roll temporarily challenge; UK Wildlife Gift Shop OURRRR003 matching brown backing, square and random colours, active Add to basket. Independent regional evidence: https://thewildlifegiftshop.co.uk/shop/recycled-wool-picnic-rug-roll-by-tweedmill-145cm/?v=7885444af42e",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tweedmill Random Recycled Wool Picnic Rug Roll 145 cm UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -166125,10 +166657,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six documented US and UK inline USB meters by display, connector support, PD range and measurement scope.",
+      "summary": "Compare nine documented US and UK inline USB meters by display, connector support, saved readings, PD range and measurement scope.",
       "seoTitle": "USB-C Power Meters US & UK: Display and PD Range",
       "seoDescription": "Compare exact USB-C and USB-A inline power meters, PD scope, numeric and graph displays, cumulative energy and data pass-through limitations.",
-      "introduction": "An inline USB power meter shows what is happening in an existing compatible consumer USB connection. This guide compares six exact models for ordinary consumer reading only, not general electrical measurements, fault diagnosis, mains work, active protocol control, or calibration. The design, connector scope, display type and documented PD support differ by model. A readout is not a guarantee of charger capability, battery health, charging performance, electrical safety, or USB compliance. Follow the product documentation for intended compatibility and do not exceed any rated device or cable limits. Evidence is documentary rather than hands-on test results.",
+      "introduction": "An inline USB power meter shows what is happening in an existing compatible consumer USB connection. This guide compares nine exact models for ordinary consumer reading only, not general electrical measurements, fault diagnosis, mains work, active protocol control, or calibration. The design, connector scope, display type and documented PD support differ by model. A readout is not a guarantee of charger capability, battery health, charging performance, electrical safety, or USB compliance. Follow the product documentation for intended compatibility and do not exceed any rated device or cable limits. Evidence is documentary rather than hands-on test results.",
       "buyingChecklist": [
         "Check native connector type and exact model limits.",
         "Distinguish a measurement range from a documented USB PD protocol range.",
@@ -166152,7 +166684,7 @@
         },
         {
           "heading": "PD range, measurement display range and charging rate are different",
-          "body": "Plugable identifies its older USBC-VAMETER as a 100W PD 3.0 model, while the current VAMETER3 supports up to 240W with PD 3.1 EPR. The historical 100W model is not a purchase recommendation here. Adafruit models list measurement ranges rather than equivalent PD certification.",
+          "body": "Plugable USBC-VAMETER is the separate 100W PD 3.0 model, while USBC-VAMETER3 supports up to 240W with PD 3.1 EPR. Those numbers describe manufacturer protocol scopes, not an output or a charging speed. The older model expressly excludes EPR. Adafruit and UNI-T models list measurement ranges rather than equivalent PD certification.",
           "points": [
             "The display reading is an observed value, not the charger’s advertised maximum.",
             "A meter is not a power source and cannot establish the compatible rate of the entire USB connection."
@@ -166184,6 +166716,19 @@
           "reference": {
             "label": "StarTech USBC-PWRTESTER inline USB-C power tester manufacturer evidence",
             "url": "https://www.startech.com/en-gb/products/usbc-pwrtester"
+          }
+        },
+        {
+          "heading": "Saved records or live numeric readings?",
+          "body": "UNI-T UT658C and UT658DUAL both specify ten saved data sets; the former is USB-C only while the latter has native USB-A and USB-C connections. Both list the same 4–24V measurement range, but their connector scope differs. A saved screen reading is not the same as a calibrated reading or measured internal battery capacity.",
+          "points": [
+            "Compare local storage and connector coverage in the exact model documentation.",
+            "Do not infer PD EPR, output power or a particular data speed from USB-C connector shape.",
+            "Only ordinary consumer USB display readings are in scope, not active protocol triggering, electronic loads, repair or diagnosis."
+          ],
+          "reference": {
+            "label": "UNI-T UT658 series manufacturer specifications",
+            "url": "https://meters.uni-trend.com/product/ut658-series"
           }
         }
       ],
@@ -166217,12 +166762,12 @@
             "Not compatible with Thunderbolt 3 according to maker.",
             "No guarantee of 10Gbps speeds or a particular display resolution in a given connection."
           ],
-          "verdict": "Consider if you need a UK-documented meter with explicitly listed data and video mode support, subject to the whole compatible connection.",
+          "verdict": "Consider if you need a US- and UK-documented meter with explicitly listed data and video mode support, subject to the whole compatible connection.",
           "source": "https://www.startech.com/en-gb/products/usbc-pwrtester",
-          "sourceNote": "Exact UK seller https://cpc.farnell.com/startech/usbc-pwrtester/usb-c-power-tester-digital-multimeter/dp/IN10125. No general-purpose meter or mains testing claim.",
+          "sourceNote": "Exact UK seller https://cpc.farnell.com/startech/usbc-pwrtester/usb-c-power-tester-digital-multimeter/dp/IN10125. No general-purpose meter or mains testing claim. US maker https://www.startech.com/en-us/products/usbc-pwrtester ; US B&H exact https://www.bhphotovideo.com/c/product/1978052-REG/startech_usbc_pwrtester_usb_c_power_tester_digital.html and Connection exact https://www.connection.com/product/startech.com-portable-usb-c-bi-directional-voltage-cable-and-port-power-current-meter-tester/usbc-pwrtester/41843766 .",
           "availabilityNote": "Exact model search, not a verified direct Amazon offer. Check intended regional seller and exact revision.",
           "uk_identifier": "StarTech USBC PWRTESTER USB C power meter",
-          "marketOnly": "uk"
+          "us_identifier": "StarTech USBC PWRTESTER USB C power meter"
         },
         {
           "name": "Klein Tools ET920 USB-A and USB-C digital meter",
@@ -166237,10 +166782,10 @@
           ],
           "verdict": "Compare for ordinary consumer devices with both native Type-A and Type-C charging connections within the listed limits.",
           "source": "https://www.kleintools.com/catalog/usb-digital-meters/usb-digital-meter-usb-and-usb-c",
-          "sourceNote": "Exact US retailer https://www.homedepot.com/p/306911428; exact manual https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET920%20Web%20Instructions.pdf#page=1.",
+          "sourceNote": "Exact US retailer https://www.homedepot.com/p/306911428; exact manual https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET920%20Web%20Instructions.pdf#page=1. UK maker https://www.kleintools.co.uk/catalog/usb-digital-meters/usb-digital-meter-usb-and-usb-c ; UK RS exact ET920 #270-7993 https://uk.rs-online.com/web/p/multimeters/2707993 ; UK Farnell exact https://uk.farnell.com/klein-tools/et920/digital-meter-usb-a-c-3-to-20vdc/dp/2947097 .",
           "availabilityNote": "Exact model search, not a verified direct Amazon offer. Check intended regional seller and exact revision.",
           "us_identifier": "Klein Tools ET920 USB A and USB C digital meter",
-          "marketOnly": "us"
+          "uk_identifier": "Klein Tools ET920 USB A and USB C digital meter"
         },
         {
           "name": "Adafruit 4232 multifunctional USB A and C digital meter",
@@ -166295,6 +166840,63 @@
           "availabilityNote": "Exact model search, not a verified direct Amazon offer. Check intended regional seller and exact revision.",
           "us_identifier": "Adafruit 6272 USB C graphing power meter",
           "uk_identifier": "Adafruit 6272 USB C graphing power meter"
+        },
+        {
+          "name": "UNI-T UT658C USB-C digital meter",
+          "bestFor": "USB-C-only cable-bodied numerical readout with ten saved data sets",
+          "pros": [
+            "USB-C input and output; manufacturer 4–24V display range.",
+            "Maker lists ten sets of data storage and voltage, current, power, capacity and energy readouts.",
+            "Maker body dimensions 93 × 45 × 13mm; QC4.0 listed for C ports."
+          ],
+          "cons": [
+            "Not the dual-connector model UT658DUAL or electronic-load UT658LOAD.",
+            "No documented EPR support or certification outcome; readouts only."
+          ],
+          "verdict": "USB-C-only cable-bodied numerical readout with ten saved data sets. Not the dual-connector model UT658DUAL or electronic-load UT658LOAD.",
+          "source": "https://meters.uni-trend.com/product/ut658-series",
+          "sourceNote": "Exact manufacturer or regional product evidence. UKTek exact model 7369701 https://uktek.co.uk/repair-tools/uni-t-ut658c-series-usb-power-meter-digital-voltage-tester . Do not use diagnostic, active test or resistance instructions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "UNI-T UT658C USB-C digital meter",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "UNI-T UT658DUAL USB-A and USB-C digital meter",
+          "bestFor": "Separate Type-A and Type-C connections and saved data sets",
+          "pros": [
+            "Maker lists native A and C input/output connectors and 4–24V display range.",
+            "Ten data sets; maker dimensions 93 × 55 × 13mm.",
+            "QC3.0 for A and QC4.0 for C are manufacturer protocol labels."
+          ],
+          "cons": [
+            "Ports have different documented scopes; not an adapter or simultaneous dual-port measurement claim.",
+            "Not the UT658LOAD electronic load; no EPR or data rate promise."
+          ],
+          "verdict": "Separate Type-A and Type-C connections and saved data sets. Ports have different documented scopes; not an adapter or simultaneous dual-port measurement claim.",
+          "source": "https://meters.uni-trend.com/product/ut658-series",
+          "sourceNote": "Exact manufacturer or regional product evidence. Switch Electronics exact MPN UT658DUAL SKU486821 https://www.switchelectronics.co.uk/products/ut658dual-usb-a-c-tester-uni-t .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "UNI-T UT658DUAL USB-A and USB-C digital meter",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Plugable USBC-VAMETER USB-C power meter",
+          "bestFor": "Standard-range PD 3.0 older model distinct from VAMETER3",
+          "pros": [
+            "Maker explicitly documents 5–20V PD 3.0, up to 100W as protocol scope.",
+            "OLED numeric reading and screen orientation button; bidirectional flow indication.",
+            "Maker lists USB data and alternate-mode video pass-through."
+          ],
+          "cons": [
+            "Does not support PD 3.1 EPR and excludes Intel Thunderbolt 3.",
+            "Verify exact revision; VAMETER3 is a different model."
+          ],
+          "verdict": "Standard-range PD 3.0 older model distinct from VAMETER3. Does not support PD 3.1 EPR and excludes Intel Thunderbolt 3.",
+          "source": "https://plugable.com/products/usbc-vameter",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK LambdaTek C-B47940482 exact older MPN https://www.lambda-tek.com/plugable-USBC-VAMETER-sh/C-B47940482 and PCNova https://www.pcnova.co.uk/plugable-technologies-usb-c-power-meter-tester-for-monitoring-usb-c-connections-digital-multimeter-for-usb-c-cables-laptops-phones-chargers-driverless.html ; not a stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Plugable USBC-VAMETER USB-C power meter",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
@@ -166933,10 +167535,10 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six nonlocking external suitcase strap models and packages by adjustment range, webbing width, buckle and ID options.",
+      "summary": "Compare 12 documented nonlocking luggage strap records by stated length, width, buckle or hook-and-loop fastening, and pack contents.",
       "seoTitle": "Nonlocking Luggage Straps US & UK: Length and ID Choices",
-      "seoDescription": "Six exact suitcase strap models and packages: compare adjustable circumference, webbing width, single or twin straps, and identification sleeves.",
-      "introduction": "An ordinary adjustable luggage strap wraps around a normally closed suitcase or travel bag. It is distinct from a trolley sleeve on a backpack, packing cube compression zip, luggage rack, keyed lock or load restraint for a vehicle. These six exact choices are compared by maker specifications and documented regional seller identity, not hands-on testing. Use only for intended luggage marking and normal handling. Keep handles and wheels accessible, do not use to compensate for an unsafe or broken case closure, and check carrier instructions. No strap guarantees fit, safety, baggage protection, identification or theft prevention.",
+      "seoDescription": "Compare nonlocking luggage straps in the US and UK by documented length, width, single or twin package, closure style and identification options.",
+      "introduction": "An ordinary adjustable luggage strap wraps around a normally closed suitcase or travel bag. It is distinct from a trolley sleeve on a backpack, packing cube compression zip, luggage rack, keyed lock or load restraint for a vehicle. These 12 documented choices are compared by maker specifications and documented regional seller identity, not hands-on testing. Use only for intended luggage marking and normal handling. Keep handles and wheels accessible, do not use to compensate for an unsafe or broken case closure, and check carrier instructions. No strap guarantees fit, safety, baggage protection, identification or theft prevention.",
       "buyingChecklist": [
         "Measure the full loaded case path separately from the nominal strap length.",
         "Check buckle type and strap width; compare physical clearance.",
@@ -166992,6 +167594,32 @@
           "reference": {
             "label": "Samsonite TA Revolution Luggage Strap 50mm 155590-1041 manufacturer evidence",
             "url": "https://www.samsonite.co.uk/ta-revolution-luggage-strap-50mm--black/155590-1041.html"
+          }
+        },
+        {
+          "heading": "Compare width, closure and actual usable length",
+          "body": "UK Antler uses a listed 170 cm by 3.5 cm format. US Erickson 58400 is one inch wide and six feet long, while Buckle-Down LS-W30443 uses a two-inch webbing width and 40–71-inch adjustment range. The separate short VELSTRAP 90440 twin pack uses hook-and-loop webbing with a D-ring rather than a standard clip. Its 36-inch length makes it a different choice for small bags only.",
+          "points": [
+            "Do not equate the strap material or physical width with strength or protection.",
+            "Measure a normally closed and loaded bag along the intended path; nominal webbing length is not necessarily usable loop size.",
+            "Keep wheels and handles accessible and follow maker instructions; straps never substitute for a correctly working case closure."
+          ],
+          "reference": {
+            "label": "Antler 170 cm strap",
+            "url": "https://www.antler.co.uk/products/luggage-strap-cobalt-blue"
+          }
+        },
+        {
+          "heading": "Two different lengths versus a single strap",
+          "body": "US Kikkerland TT57 supplies two differently sized straps rather than one long strap. Manufacturer catalogues and retailer dimensions do not agree, so check the supplied pair. Samsonite 91156-1041 is a single plain buckle product distinct from the 91152 combination-lock product.",
+          "points": [
+            "Verify exact SKU and closure style before ordering.",
+            "A pair may suit two different paths; check actual length and width separately.",
+            "Do not use as a lifting handle, vehicle restraint or to force a bag closed."
+          ],
+          "reference": {
+            "label": "Kikkerland TT57",
+            "url": "https://kikkerland.com/products/world-traveler-luggage-straps"
           }
         }
       ],
@@ -167103,6 +167731,120 @@
           "availabilityNote": "Exact regional tagged Amazon model search, not a verified direct listing, price or stock. Confirm the model, buckle and measurements.",
           "uk_identifier": "Samsonite TA Revolution 155590 1041 luggage strap UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Antler adjustable luggage strap 170 cm",
+          "bestFor": "Narrow 3.5 cm strap with documented overall size",
+          "pros": [
+            "Manufacturer 170 × 3.5 × 0.2 cm overall dimensions",
+            "Independent retailer specifies polyester construction",
+            "Adjustable buckle strap designed alongside Icon Stripe cases"
+          ],
+          "cons": [
+            "Retailer generic fastening field says zip; maker collection identifies buckle/clasp",
+            "Usable loop range not documented; check actual case wrap"
+          ],
+          "verdict": "Choose this relatively narrow listed format if its physical dimensions suit the intended wrap around your normally closed case.",
+          "source": "https://www.antler.co.uk/products/luggage-strap-cobalt-blue",
+          "sourceNote": "Exact manufacturer or regional product evidence. John Lewis product 74406505 and matching dimensions; maker collection https://www.antler.co.uk/collections/luggage-straps confirms buckle or clasp. One construction only, no separate colour variants. Independent local seller evidence: https://www.johnlewis.com/antler-adjustable-luggage-strap/colbalt-blue/p112585774",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Antler adjustable luggage strap 170 cm UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Kikkerland TT57 World Traveler luggage straps",
+          "bestFor": "Pair of unequal length straps with different buckle widths",
+          "pros": [
+            "Maker identifies TT57 as a two-piece pack",
+            "Polyester webbing and POM material listed",
+            "Maker 2024 catalogue lists shorter 127 cm and longer 185 cm overall lengths; listed widths 4.6 and 5.7 cm"
+          ],
+          "cons": [
+            "Published dimensions vary across retail and catalogue revisions; inspect actual pair",
+            "Not a single full-length belt; measure each strap separately"
+          ],
+          "verdict": "Choose the unequal-length two-strap pack if two different wrap paths are needed; verify dimensions for each piece.",
+          "source": "https://kikkerland.com/products/world-traveler-luggage-straps",
+          "sourceNote": "Exact manufacturer or regional product evidence. Ace exact MPN TT57 lists add-to-cart. Irv’s sold out https://www.irvsluggage.com/products/world-traveler-luggage-straps and differing published lengths 122.6/132.7 cm; Kikkerland branded catalogue https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/369113-EU_SPRING24-Catalog-Lowres_compressed.pdf#page=104. Independent local seller evidence: https://www.acehardware.com/departments/storage-and-organization/travel-and-luggage/travel-accessories/9104250",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kikkerland TT57 World Traveler luggage straps US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Buckle-Down LS-W30443 2 inch luggage strap",
+          "bestFor": "Single polyester strap with explicitly listed adjustment range",
+          "pros": [
+            "Manufacturer 40–71 inches adjustable range",
+            "2-inch webbing width and plastic clip",
+            "High-density polyester listed by maker"
+          ],
+          "cons": [
+            "No documented usable wrap outside the stated range",
+            "Do not use as a load-bearing handle or fastening for a defective case"
+          ],
+          "verdict": "Choose this single two-inch strap if its documented adjustment range meets your measured wrap.",
+          "source": "https://www.buckle-down.com/products/luggage-strap-2-0-digital-camo",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US retail business exact SKU LS-W30443 and UPC 700146406611; retailer Shopify Collective fulfillment. One construction only, no pattern variants credited. Independent local seller evidence: https://www.flyclothing.com/collections/buckle-down/products/luggage-strap-2-0-digital-camo US Flyclothing collection https://www.flyclothing.com/collections/buckle-down corroborates manufacturer’s named pattern; exact maker SKU/UPC govern.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Buckle-Down LS-W30443 2 inch luggage strap US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Erickson 58400 luggage strap 1 inch by 6 feet",
+          "bestFor": "Narrow polyester strap with quick-release buckle",
+          "pros": [
+            "Manufacturer branded catalogue identifies 58400, USA only, 1 inch by 6 feet",
+            "Independent seller describes quick-release buckle",
+            "Independent retailer C-A-L Ranch identifies polyester"
+          ],
+          "cons": [
+            "Nominal length is not the same as usable loop circumference",
+            "Use only for intended ordinary luggage marking; not a vehicle restraint, handle or repair"
+          ],
+          "verdict": "Choose the one-inch format rather than a broader belt only if the measured luggage path suits the strap.",
+          "source": "https://assets.unilogcorp.com/187/ITEM/DOC/Erickson_102899662_Catalog.pdf#page=22",
+          "sourceNote": "Exact manufacturer or regional product evidence. Documented maker catalogue item 58400; further exact dedicated suitcase listing https://www.etrailer.com/Accessories-and-Parts/Erickson/EM58400.html. No load rating or transport restraint instructions. Independent local seller evidence: https://www.calranch.com/products/automotive/tarps-tiedowns/tie-downs/erickson-luggage-strap-red-1-in-x-6-ft-0116858400",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Erickson 58400 luggage strap 1 inch by 6 feet US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "VELCRO Brand VELSTRAP 90440 all purpose straps 36 inches two pack",
+          "bestFor": "Short hook-and-loop fastening pair for a small luggage wrap",
+          "pros": [
+            "Maker All-Purpose range includes luggage use",
+            "36 × 2 inches each, two per pack documented in maker catalogue",
+            "Hook-and-loop fastening with D-ring slot, not a keyed or combination lock"
+          ],
+          "cons": [
+            "Only 36 inches nominal length; measure small bags and do not assume suitcase fit",
+            "All-purpose accessory not a dedicated full-size suitcase strap; never use for lifting or vehicle restraint"
+          ],
+          "verdict": "Choose this short adjustable hook-and-loop pair only for a measured small luggage wrap, not as a full-length suitcase strap.",
+          "source": "https://www.velcro.com/products/organization/all-purpose-straps/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker SKU 90440 and corroborating maker catalogue https://www.zoro.com/static/cms/enhanced_pdf/Essendant%20Inc_VEK95172xxPRODLITxx01xx077ed8.pdf#page=3. Exact US local seller also https://kbacehardware.com/p/blk-velcro-strap-075967904401. Independent local seller evidence: https://www.homedepot.com/p/202261929",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "VELCRO Brand VELSTRAP 90440 all purpose straps 36 inches two pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Samsonite 91156-1041 luggage strap",
+          "bestFor": "Single plain ABS buckle strap with documented maximum wrap",
+          "pros": [
+            "Manufacturer exact 911561041 lists polypropylene strap and ABS buckle",
+            "Maker describes adjustment up to 72 inches",
+            "Overall dimensions listed as 72 × 2.5 × 0.8 inches, not stated webbing width"
+          ],
+          "cons": [
+            "Not the separately numbered combination-lock 91152 or UK 155590",
+            "US retailer includes California Proposition 65 warning; check package notice and seller details"
+          ],
+          "verdict": "Choose this exact plain-buckle North American model if its documented wrap and actual buckle dimensions suit your bag.",
+          "source": "https://www.samsonite.ca/en/samsonite/samsonite-travel-accessories/samsonite-luggage-strap/911561041.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. North American maker exact SKU and US local Staples delivery listing. Title says polyester but body/maker specify polypropylene; use maker and note conflict. No-lock exact UPC corroboration https://snapklik.com/en-ca/product/02P64PX7EWK05. Staples warning DEHP; https://www.p65warnings.ca.gov/. Independent local seller evidence: https://www.staples.com/samsonite-luggage-strap-polyester-black-91156-1041/product_24357200",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsonite 91156-1041 luggage strap US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -175261,9 +176003,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six dedicated manual soil-transfer scoops by bowl shape, head materials and documented dimensions for transferring loose potting mix.",
+      "summary": "Compare fifteen manual potting scoops by bowl geometry, head and handle materials, storage features and documented dimensions for loose growing media.",
       "seoTitle": "Manual Garden Potting Scoops US & UK: Bowl Shape, Material and Size",
-      "seoDescription": "Compare six manual potting scoops for US and UK buyers: composite, plastic, steel and alloy deep bowls, flat bases, and documented tool dimensions.",
+      "seoDescription": "Compare fifteen US and UK manual garden potting scoops: plastic, composite, aluminum and steel heads, rounded and flat bases, hanging options and documented size labels.",
       "introduction": "A potting scoop has a deep bowl intended to move loose potting mix or compost from a bag or container to another container. A conventional hand trowel is generally shaped for digging and transplanting, while a hand fork has open tines rather than a retaining bowl. This comparison focuses only on transferring loose gardening media, not digging, root cutting or opening sacks. Compare the real scoop size with the mouth of the receiving container and storage area. No tests of transfer speed, effort, spills, strength, comfort or plant outcomes were conducted.",
       "buyingChecklist": [
         "Compare depth, shape and head width, especially when a receiving pot has a small opening.",
@@ -175311,6 +176053,58 @@
           "reference": {
             "label": "Spear & Jackson Elements exact soil scoop",
             "url": "https://www.spear-and-jackson.com/products/garden-tools-outdoor-living/elements/garden-hand-tools/elements-soil-scoop"
+          }
+        },
+        {
+          "heading": "US stainless vs aluminum scoop shortlist",
+          "body": "AMES 2445400 has a gel insert, hanging hole and maker overall 13.75 × 3.875 × 1.375 inches. Barebones GDN-092 instead uses a walnut handle, high-sided stainless bowl and maker 12.5 × 3.5 × 1.5 inches outside size. Radius DIG 15611 has a die-cast aluminum head with an elliptical grip, not an exact bowl depth figure.",
+          "points": [
+            "Compare AMES versus Barebones for handle material, storage and overall footprint.",
+            "Compare Radius DIG versus Barebones for head material and grip design.",
+            "Overall height, width and length are not the head depth, internal capacity or receiving-pot clearance."
+          ],
+          "reference": {
+            "label": "AMES exact model",
+            "url": "https://www.homebyames.com/en-us/lawn-garden/garden-landscape-tools/hand-tools/specialty-hand-tools/2445400.html"
+          }
+        },
+        {
+          "heading": "US shorter classic PS versus the larger AMES footprint",
+          "body": "Garden Works Classic PS uses a birch handle and maker catalogue 10.5 × 2.5 inch dimensions; AMES 2445400 is listed by its manufacturer at 13.75 × 3.875 inches height and width, with gel grip and hanging hole.",
+          "points": [
+            "PS has serrated edges and should be stored securely.",
+            "The two makers describe outside dimensions, not a test of volume.",
+            "For a narrow receiving opening, ask for actual head geometry; these figures alone do not guarantee fit."
+          ],
+          "reference": {
+            "label": "Garden Works exact PS",
+            "url": "https://www.giftandgardenworks.com/products/gw-potting-scoop"
+          }
+        },
+        {
+          "heading": "UK rounded bowl, flat base or separate wooden handle",
+          "body": "Garland W2020 has a rounded plastic underside and is listed at 28.5 × 10 × 8.5 cm overall. Existing G61GR is the distinct flat-base version at 29 × 10 × 9 cm. Draper 30953 has a separate ash handle and a head made with 30% recycled plastic, listed as 150 × 100 mm.",
+          "points": [
+            "Choose the underside shape independently of colour.",
+            "Draper has a hanging loop; W2020 has a recessed handle grip.",
+            "Neither shape establishes stability or spill prevention."
+          ],
+          "reference": {
+            "label": "Garland exact rounded scoop",
+            "url": "https://www.garlandproducts.com/shop/compost-scoop-green.html"
+          }
+        },
+        {
+          "heading": "UK three stainless heads: compare width labels and handle construction",
+          "body": "Burgon & Ball RHS GTH/SCSRHS has a maker maximum head width of 9 cm and overall length of 31 cm; exact retailer Longacres instead lists 8.5 cm width. Sophie Conran GSC/SCOOP is enclosed, with maker overall 28 × 7 cm and beech/brass construction. Wilkinson Sword 1111215W uses an ash handle; its exact retailer lists 330 mm overall, 90 mm head width and 150 mm blade length.",
+          "points": [
+            "Sophie overall width and RHS maximum head width are different measurement labels.",
+            "Wilkinson measurements are from its exact retailer, not the maker current page.",
+            "A scoop that is marginally smaller than a pot opening may still not suit the task; confirm actual head shape."
+          ],
+          "reference": {
+            "label": "Burgon & Ball RHS exact scoop",
+            "url": "https://www.burgonandball.com/products/compost-scoop-rhs-endorsed"
           }
         }
       ],
@@ -175428,6 +176222,177 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Spear & Jackson Elements 4055NB carbon steel soil scoop UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "AMES 2445400 gel grip stainless soil scoop",
+          "bestFor": "Stainless steel scoop with hanging hole and gel insert",
+          "pros": [
+            "Stainless steel head",
+            "Polypropylene and TPE grip with gel insert",
+            "Maker overall 13.75 × 3.875 × 1.375 inches, hanging hole"
+          ],
+          "cons": [
+            "Overall dimensions are not head depth or capacity",
+            "No comfort or strength claim"
+          ],
+          "verdict": "Choose the AMES when a documented hanging hole and stainless head matter, rather than inferring capacity from the outside size.",
+          "source": "https://www.homebyames.com/en-us/lawn-garden/garden-landscape-tools/hand-tools/specialty-hand-tools/2445400.html",
+          "sourceNote": "Exact US Tractor Supply 2445400 https://www.tractorsupply.com/tsc/product/ames-stainles-steel-gel-grip-soil-scoop-2445400 and Home Depot exact active category https://www.homedepot.com/b/Outdoors-Garden-Center-Garden-Tools-Gardening-Tools-Garden-Trowels/Ames/N-5yc1vZc5qwZ5i .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "us",
+          "us_identifier": "AMES 2445400 gel grip stainless soil scoop US"
+        },
+        {
+          "name": "Barebones GDN-092 Walnut Black garden scoop",
+          "bestFor": "Stainless high-sided head and walnut handle",
+          "pros": [
+            "High-sided deep bowl",
+            "Maker specifies heat-treated 430 stainless scoop and 410 shaft",
+            "12.5 × 3.5 × 1.5 inches overall"
+          ],
+          "cons": [
+            "Maker advises indoor storage and dry-care mineral oil",
+            "Maker California Proposition 65 warning; no corrosion or spill claim"
+          ],
+          "verdict": "Consider the GDN-092 for a separate walnut handle and specifically documented stainless grades; plan for indoor storage.",
+          "source": "https://barebonesliving.com/collections/garden/products/garden-scoop",
+          "sourceNote": "Exact named Walnut/Black GDN-092 on maker page; US Ecological Market exact SKU and UPC 819665010923 https://ecologicalmarket.com/products/garden-scoop . GDN-680 ash/mint is not counted separately.",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "us",
+          "us_identifier": "Barebones GDN-092 Walnut Black garden scoop US"
+        },
+        {
+          "name": "Radius Garden DIG 15611 aluminum hand scooper",
+          "bestFor": "Cast aluminum scoop with flattened elliptical grip",
+          "pros": [
+            "Die-cast aluminum head",
+            "Elliptical thermoplastic elastomer and polypropylene grip",
+            "Ace lists 13-inch nominal overall size"
+          ],
+          "cons": [
+            "Maker California Proposition 65 warning",
+            "No documented exact head depth on selected red SKU page; other listings differ on blade length"
+          ],
+          "verdict": "Select the DIG as an aluminum-head alternative to stainless steel tools; verify the actual head opening rather than transferring dimensions from another Radius model.",
+          "source": "https://radiusgarden.com/products/radius-garden-15611-dig-aluminum-hand-scooper-red",
+          "sourceNote": "Exact US Toledo Indoor Garden 15611 UPC 817085015245 https://toledoindoorgarden.com/products/radius-garden-dig-red-scooper and Ace item 7823313 manufacturer 15611 https://www.acehardware.com/departments/lawn-and-garden/gardening-tools/digging-tools/7823313 .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "us",
+          "us_identifier": "Radius Garden DIG 15611 aluminum hand scooper US"
+        },
+        {
+          "name": "Garden Works Classic PS potting scoop",
+          "bestFor": "Narrower purpose-labelled stainless scoop with birch handle",
+          "pros": [
+            "Maker 18-gauge stainless steel blade and solid birch handle",
+            "Maker catalogue lists 10.5 × 2.5 inches tool dimensions",
+            "Maker identifies blade 20% smaller than own Soil Scoops"
+          ],
+          "cons": [
+            "Serrated edges; secure storage away from children",
+            "Maker direct page sold out; exact regional retailer listings vary"
+          ],
+          "verdict": "The Classic PS is the shorter, narrower model compared with Garden Works’ full Soil Scoop range; no capacity or fit is established.",
+          "source": "https://www.giftandgardenworks.com/products/gw-potting-scoop",
+          "sourceNote": "Garden Works maker catalogue model Birch PS https://cdnc.heyzine.com/files/uploaded/0bb8565bc4297761b6d1b38acd4566872eb053ab-4.pdf#page=6 ; exact US Ace Mfr PS https://www.acehardware.com/departments/lawn-and-garden/gardening-tools/digging-tools/7063926 and Harmony Farm current Garden Works named smaller Potting Scoop SKU 12719 with Add to Cart https://www.store.harmonyfarm.com/potting-scoop/ .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "us",
+          "us_identifier": "Garden Works Classic PS potting scoop US"
+        },
+        {
+          "name": "Garland W2020 rounded compost scoop green",
+          "bestFor": "Moulded rounded bowl with separate profile from the flat G61GR",
+          "pros": [
+            "Rounded plastic bowl",
+            "Maker overall 28.5 × 10 × 8.5 cm",
+            "Recessed grip shown in maker catalogue"
+          ],
+          "cons": [
+            "Overall measurements not usable volume",
+            "No spill or stability guarantee; other colours not additional models"
+          ],
+          "verdict": "Choose the rounded W2020 if that underside profile suits your storage and receiving container; the G61GR is the distinct flat-base design.",
+          "source": "https://www.garlandproducts.com/shop/compost-scoop-green.html",
+          "sourceNote": "Maker 2027 catalogue W2020 https://www.garlandproducts.com/media/wysiwyg/Trade/Garland_2027_Trade_Catalogue.pdf#page=184 ; exact UK Longacres https://www.longacres.co.uk/garland-compost-scoop-green-w2020/ and BPS https://www.bpsbuildit.co.uk/compost-scoop-green--1 . Do not confuse misleading retailer URLs that show G61GR.",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "uk",
+          "uk_identifier": "Garland W2020 rounded compost scoop green UK"
+        },
+        {
+          "name": "Draper 30953 garden scoop",
+          "bestFor": "Separate ash handle and partly recycled plastic head",
+          "pros": [
+            "Plastic head containing 30% recycled plastic per maker",
+            "Ash handle and hanging loop",
+            "Listed 150 × 100 mm head and 140 mm handle"
+          ],
+          "cons": [
+            "Head dimensions are not volume",
+            "No environmental impact or strength comparison established"
+          ],
+          "verdict": "Compare Draper’s separate ash handle and specified plastic head dimensions with Garland’s one-piece rounded scoop.",
+          "source": "https://www.drapertools.com/product/30953/garden-scoop/",
+          "sourceNote": "Exact UK Arnold Clark 30953 with technical details https://www.arnoldclarkautoparts.com/products/draper-hand-scoop-30953 and exact UK shop listing https://www.mytoolshed.co.uk/draper-garden-scoop/prod/837693/?manId=draper .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "uk",
+          "uk_identifier": "Draper 30953 garden scoop UK"
+        },
+        {
+          "name": "Burgon & Ball RHS GTH/SCSRHS stainless compost scoop",
+          "bestFor": "Deep stainless bowl with maker maximum head width",
+          "pros": [
+            "Deep dish and tall sides",
+            "Maker overall length 31 cm, maximum head width 9 cm",
+            "Hardwood handle and leather hanging cord"
+          ],
+          "cons": [
+            "Longacres lists 8.5 cm width, different from maker maximum; check actual width",
+            "No measured internal bowl capacity"
+          ],
+          "verdict": "Use the RHS model’s stated maximum head width as an initial shortlist, then confirm actual dimensions if a receiving pot opening is close.",
+          "source": "https://www.burgonandball.com/products/compost-scoop-rhs-endorsed",
+          "sourceNote": "Exact UK Longacres model GTH/SCSRHS https://www.longacres.co.uk/burgon-and-ball-rhs-stainless-compost-scoop-gth-scsrhs/ and Waterperry Gardens https://www.waterperrygardens.co.uk/shop/burgon-and-ball-compost-scoop-M50820 .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "uk",
+          "uk_identifier": "Burgon & Ball RHS GTH/SCSRHS stainless compost scoop UK"
+        },
+        {
+          "name": "Burgon & Ball Sophie Conran GSC/SCOOP compost scoop",
+          "bestFor": "Enclosed stainless bowl with documented 7 cm overall width",
+          "pros": [
+            "Enclosed stainless scoop design",
+            "Waxed beech handle and brass ferrule",
+            "Maker overall 28 × 7 cm"
+          ],
+          "cons": [
+            "Width is stated overall, not a clearance or bowl volume",
+            "Maker direct listing sold out; regional seller listing checked separately"
+          ],
+          "verdict": "Consider the Sophie Conran for its narrower stated overall width and enclosed bowl, not a claim that it fits any specific pot.",
+          "source": "https://www.burgonandball.com/products/sophie-conran-compost-scoop",
+          "sourceNote": "Exact UK Farrar & Tanner GSC/SCOOP (indexed title, current named identical specs and Add to Basket) https://www.farrar-tanner.co.uk/sophie-conran-compost-scoop and UK Worm That Turned named product https://www.worm.co.uk/products/sc-compost-scoop .",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "uk",
+          "uk_identifier": "Burgon & Ball Sophie Conran GSC/SCOOP compost scoop UK"
+        },
+        {
+          "name": "Wilkinson Sword 1111215W stainless steel compost scoop",
+          "bestFor": "Deep polished stainless bowl and ash handle",
+          "pros": [
+            "Deep bowl and polished stainless steel head",
+            "Weather-treated ash handle",
+            "The Green Reaper lists 330 mm overall, 90 mm head width and 150 mm blade length"
+          ],
+          "cons": [
+            "Measurements from exact retailer, maker current page does not specify dimensions",
+            "No spill, strength or comfort claim"
+          ],
+          "verdict": "Choose the Wilkinson Sword to compare a separate wood handle and retailer-documented head length against the shorter RHS model; confirm physical measurements before buying.",
+          "source": "https://www.wilkinsonsword-tools.co.uk/products/wilkinson-sword-stainless-steel-compost-scoop",
+          "sourceNote": "Exact UK The Green Reaper 1111215W https://www.thegreenreaper.co.uk/products/wilkinson-sword-stainless-steel-compost-scoop . Exact model on current maker page; retailer measurements labelled separately.",
+          "availabilityNote": "Tagged exact regional Amazon model search, not a confirmed direct listing, seller, stock or price.",
+          "marketOnly": "uk",
+          "uk_identifier": "Wilkinson Sword 1111215W stainless steel compost scoop UK"
         }
       ],
       "faqs": [
@@ -175916,9 +176881,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six passive artist paint-mixing palettes and one exact owner refill by open wells, folding or lidded trays, flat disposable pads and solid handheld surfaces.",
+      "summary": "Compare twelve passive artist paint-mixing palettes and three exact owner refills by lidded trays, removable pans, porcelain wells and paper or solid handheld surfaces.",
       "seoTitle": "Artist Paint Mixing Palettes US & UK: Wells, Pads and Lidded Trays",
-      "seoDescription": "Compare six US and UK artist paint mixing palettes and one refill by wells, size, handheld or flat layout, closure and included sheets.",
+      "seoDescription": "Compare twelve US/UK artist mixing palettes and three exact refills: removable pans, wet palette cups, open and covered porcelain wells.",
       "introduction": "A mixing palette is an empty surface or tray for ordinary decorative painting. It is different from a paper drawing template: it holds paint separately from the paper being decorated. Compare the named models by physical layout, documented dimensions, material, included accessories and whether a separate cover is supplied. A paint-specific paper or refill is not interchangeable with all other palette paper. This guide concerns supplies for hobby painting only, not paints, solvents, food use or technical applications.",
       "buyingChecklist": [
         "Choose a segmented well layout or an open flat area based on the number of separate mixtures desired.",
@@ -175963,6 +176928,42 @@
           "reference": {
             "label": "New Wave Grey Pad manufacturer",
             "url": "https://newwaveart.com/products/grey-pad-rectangular-paper-palette"
+          }
+        },
+        {
+          "heading": "Larger lidded work surface or integrated cup storage?",
+          "body": "Masterson Premier #105 offers a nominal 12 × 16in working area and included paper and sponge. Painter’s Pal #912 instead has a nominal 9 × 12in palette, external body 12 × 13 × 1.5in, five lidded cups and a brush storage compartment. Match the exact refill size to the host.",
+          "points": [
+            "Decide whether extra flat mixing space or separate cups matter more.",
+            "No paint lifetime, preservation, airtightness or spill guarantee is made."
+          ],
+          "reference": {
+            "label": "Masterson Painter’s Pal manufacturer evidence",
+            "url": "https://mastersonart.com/products/masterson-sta-wet-painters-pal-1"
+          }
+        },
+        {
+          "heading": "Fixed wells or individually removable empty pans?",
+          "body": "Holbein RP-24 lists 24 wells and extra supplied removable pans: 26 small and four large. Its separate small 210193 pack contains ten 21 × 45mm pans; large 210194 contains five 43 × 45mm pans. The maker specifies watercolour only, without solvents or soaking.",
+          "points": [
+            "Compare the exact host and refill part numbers.",
+            "No paint is included in the refill packs and no other brand compatibility is inferred."
+          ],
+          "reference": {
+            "label": "Holbein RP family exact manufacturer document",
+            "url": "https://www.holbein.co.jp/dcms_media/other/2211watercolor-palette_news-en.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Small covered porcelain or larger open wells?",
+          "body": "Jack Richeson 420716 is a covered nominal 4 × 3.25in porcelain tray with 12 wells. 420717 is an open 4.75 × 3.5in tray with twelve larger nominal 3/4in wells; 420718 is a covered nominal 7 × 4.75in tray with maker-labeled 22 wells. The number of wells and their nominal diameter describe the product, not mixing capacity or results.",
+          "points": [
+            "Distinguish included lids from airtightness claims.",
+            "Porcelain is breakable; follow the maker care instructions."
+          ],
+          "reference": {
+            "label": "Richeson exact miniature palette maker variants",
+            "url": "https://decoartbrands.com/products/jack-richeson-miniature-porcelain-palette"
           }
         }
       ],
@@ -176092,6 +177093,152 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Daler Rowney D404210400 A4 yellow tear off oil palette 50 sheets UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Masterson Sta-Wet Premier Palette 105",
+          "bestFor": "Large rectangular 12 × 16in working area with matching paper and sponge",
+          "pros": [
+            "Lidded tray; five acrylic sheets and one sponge included.",
+            "Maker workable area 12 × 16in."
+          ],
+          "cons": [
+            "Different paper sizes from Handy and Painter’s Pal.",
+            "No drying time, preservation or spill guarantee."
+          ],
+          "verdict": "Large rectangular 12 × 16in working area with matching paper and sponge. Different paper sizes from Handy and Painter’s Pal.",
+          "source": "https://mastersonart.com/products/sta-wet-premier-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Jackson APM105 barcode738998001050 https://www.jacksonsart.com/masterson-sta-wet-premier-palette-16x12in-apx-40-1x30-5cm ; US Texas Art Supply exact MPN105 https://www.texasart.com/products/masterson-sta-wet-premier-palette and Merriartist https://merriartist.com/products/me105 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Masterson Sta-Wet Premier Palette 105",
+          "us_identifier": "Masterson Sta-Wet Premier Palette 105"
+        },
+        {
+          "name": "Masterson Sta-Wet Painter's Pal 912",
+          "bestFor": "9 × 12in palette with five lidded paint cups and brush storage",
+          "pros": [
+            "Maker tray exterior 12 × 13 × 1.5in; working palette 9 × 12in.",
+            "Five acrylic sheets, sponge, tray/lid and five lidded paint cups included.",
+            "Brush storage beneath removable cup-holder tray."
+          ],
+          "cons": [
+            "Not the 12 × 16in Premier.",
+            "No paint preservation duration or leakproof guarantee."
+          ],
+          "verdict": "9 × 12in palette with five lidded paint cups and brush storage. Not the 12 × 16in Premier.",
+          "source": "https://mastersonart.com/products/masterson-sta-wet-painters-pal-1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Bromleys MAR912 https://www.artsupplies.co.uk/p/masterson-sta-wet-painters-pal/MAR912 ; US Wet Paint M912 https://wetpaintart.com/masterson-sta-wet-painters-pal-9x12-palette/ and US Office Depot MPN912 https://business.officedepot.com/a/products/483934/Masterson-Sta-Wet-Painters-Pal-Watercolor/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Masterson Sta-Wet Painter's Pal 912",
+          "us_identifier": "Masterson Sta-Wet Painter's Pal 912"
+        },
+        {
+          "name": "Holbein RP-24 210191 watercolour palette",
+          "bestFor": "Rearrangeable 24-well system with spare empty pans",
+          "pros": [
+            "Maker 24-well layout; 26 small and 4 large empty pans supplied.",
+            "Closed width 270mm, depth138mm, height30mm.",
+            "ABS palette and polypropylene pans."
+          ],
+          "cons": [
+            "Watercolour only; maker excludes acrylic/oils and solvents.",
+            "Not a 30-well RP-30; no universal pan fit."
+          ],
+          "verdict": "Rearrangeable 24-well system with spare empty pans. Watercolour only; maker excludes acrylic/oils and solvents.",
+          "source": "https://www.holbein.co.jp/dcms_media/other/2211watercolor-palette_news-en.pdf#page=2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker overview https://www.holbein.co.jp/en/products/accessory/palette.html ; UK Jackson WBPAL191 https://www.jacksonsart.com/holbein-watercolour-palette-rp-24 . Regional distribution restriction at Jackson; no US offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Holbein RP-24 210191 watercolour palette",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Holbein 210193 RP palette small replacement pans 10 pack",
+          "bestFor": "Exact small single-slot owner refill for RP palettes",
+          "pros": [
+            "Ten empty polypropylene pans; maker 21 × 45mm each.",
+            "Orderable separately; designated RP palette family."
+          ],
+          "cons": [
+            "Not complete palette or paint; large pack different.",
+            "Confirm exact RP system; no universal pan fit."
+          ],
+          "verdict": "Exact small single-slot owner refill for RP palettes. Not complete palette or paint; large pack different.",
+          "source": "https://www.holbein.co.jp/dcms_media/other/2211watercolor-palette_news-en.pdf#page=2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Jackson WBPALRS https://www.jacksonsart.com/holbein-watercolour-palette-with-removable-pans-small ; manufacturer barcode4938331210668. No US offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Holbein 210193 RP palette small replacement pans 10 pack",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Holbein 210194 RP palette large replacement pans 5 pack",
+          "bestFor": "Exact larger twin-position pan owner refill for RP palettes",
+          "pros": [
+            "Five empty polypropylene pans; maker 43 × 45mm each.",
+            "Separate large size distinguished from 210193."
+          ],
+          "cons": [
+            "Not complete palette or paint; no other brand fit inferred.",
+            "Watercolour only per maker."
+          ],
+          "verdict": "Exact larger twin-position pan owner refill for RP palettes. Not complete palette or paint; no other brand fit inferred.",
+          "source": "https://www.holbein.co.jp/dcms_media/other/2211watercolor-palette_news-en.pdf#page=2",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Jackson WBPALRL https://www.jacksonsart.com/holbein-watercolour-palette-with-removable-pans-large ; manufacturer barcode4938331210675. No US offer.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Holbein 210194 RP palette large replacement pans 5 pack",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Jack Richeson 420716 miniature porcelain palette",
+          "bestFor": "12 shallow-position wells and separate lid in compact rectangular format",
+          "pros": [
+            "Maker 4 × 3.25in tray with twelve nominal 5/8in wells.",
+            "Porcelain and supplied lid."
+          ],
+          "cons": [
+            "No seal or spill guarantee; porcelain can break.",
+            "Not 420717 open medium tray."
+          ],
+          "verdict": "12 shallow-position wells and separate lid in compact rectangular format. No seal or spill guarantee; porcelain can break.",
+          "source": "https://decoartbrands.com/products/jack-richeson-miniature-porcelain-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. US John Neal Books exact 420716 https://www.johnnealbooks.com/product/12-well-porcelain-palette-with-cover and Wet Paint exact https://wetpaintart.com/jack-richeson-porcelain-palette-4x3-12-well-w-lid/ . Exact active US Central Art Supply https://www.centralartsupply.com/shop/Brushes--Painting-Tools/Painting-Tools--Accessories/Watercolor-Palettes/p/PORCELAIN-12-WELL-W-LID-x49724367.htm matching UPC717304081986 tied to 420716 by John Neal; Wet Paint and John Neal availability uncertain. No inventory promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Jack Richeson 420716 miniature porcelain palette",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Jack Richeson 420717 medium porcelain palette",
+          "bestFor": "12 larger-diameter open well tray",
+          "pros": [
+            "Maker 4.75 × 3.5in and twelve 3/4in wells.",
+            "Porcelain; separate lid not listed."
+          ],
+          "cons": [
+            "No spill or staining guarantee.",
+            "Not the covered 420716 or 420718."
+          ],
+          "verdict": "12 larger-diameter open well tray. No spill or staining guarantee.",
+          "source": "https://decoartbrands.com/products/jack-richeson-miniature-porcelain-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Commercial Art Supply exact 420717-AS https://www.theartstorecny.com/jack-richeson-porcelain-palette-12-well-medium-tra.html .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Jack Richeson 420717 medium porcelain palette",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Jack Richeson 420718 large porcelain palette",
+          "bestFor": "Larger covered tray with maker-labeled 22 wells",
+          "pros": [
+            "Maker nominal 7 × 4.75in, 5/8in wells.",
+            "Porcelain; lid supplied."
+          ],
+          "cons": [
+            "Seller title sometimes differs on well count; maker 22-well label governs.",
+            "Not impact resistant, sealed or guaranteed spill-proof."
+          ],
+          "verdict": "Larger covered tray with maker-labeled 22 wells. Seller title sometimes differs on well count; maker 22-well label governs.",
+          "source": "https://decoartbrands.com/products/jack-richeson-miniature-porcelain-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Commercial Art Supply exact 420718-AS https://www.theartstorecny.com/jack-richeson-22-well-porcelain-palette-with-lid-l.html and Artist Supply Source exact JRC-420718 https://www.artistsupplysource.com/product/1128813/22-well-large-tray-with-lid-7-x-4-34-58-wells/ . Wet Paint calls same MPN 21 in title; maker label only.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Jack Richeson 420718 large porcelain palette",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
