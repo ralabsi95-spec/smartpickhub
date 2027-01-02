@@ -1,4 +1,4 @@
-import { productSafetyHold } from './product-safety-holds.mjs';
+import { eligibleMarketplaceIdentifier } from './marketplace-eligibility.mjs';
 // Explicit subject equivalences, not product or voltage equivalences.
 // Exact same-subject regional suffix pairs are resolved automatically below.
 const alternateSubjects = [
@@ -68,9 +68,7 @@ const focus = slug => slug === 'cabin-luggage-uk-airline-size-buying-guide'
     ? 'uk' : /-us(?:-buying-guide)?$/.test(slug) ? 'us' : null;
 const stem = slug => slug.replace(/-(?:us|uk)(?:-buying-guide)?$/, '');
 const published = guide => guide.publicationStatus === 'published' && guide.editorialStatus === 'Approved for publication';
-const usable = (product, market) =>
-  !productSafetyHold(product) && Boolean(product?.[market + '_identifier']?.trim()) &&
-  (!product.marketOnly || product.marketOnly === market);
+const usable = (product, market) => Boolean(eligibleMarketplaceIdentifier(product, market));
 
 /** Pick known regional models, never transplant an unverified opposite-market product identifier.
  * A UK-focused guide with historical US search links sends the US shopper to a matching US guide

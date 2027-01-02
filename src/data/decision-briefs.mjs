@@ -1,6 +1,16 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  'home-weather-stations-us-uk': [
+    {model:'Ecowitt WS2910', decision:'US local display for the basic outdoor array', detail:'The documented US 915 MHz package pairs a 6.8-inch console with the WS69 array; select the exact local radio frequency.'},
+    {model:'Ecowitt GW1201', decision:'UK gateway without an indoor screen', detail:'The UK 868 MHz GW1200 and WS69 package uses a gateway rather than a local display; verify current app, network and power requirements.'},
+    {model:'Ecowitt HP2553H', decision:'Separate rainfall and wind sensor placement', detail:'The named kit pairs separate WS80 and WH40H sensors with a TFT console. Check the exact local frequency and suitable siting; no accuracy guarantee.'}
+  ],
+  'kitchen-scales-uk-buying-guide': [
+    {model:'Salter High Capacity 10 kg SA00644FEU12', decision:'Large bowl or batch ingredients', detail:'The UK maker lists a 10 kg limit and 1 g display increments; allow for the container weight and check capacity.'},
+    {model:'Salter Heston Dual Platform 1049A HBBKDR', decision:'Large ingredients and small quantities in one scale', detail:'Compare the 10 kg and 200 g platforms and their listed 1 g / 0.1 g display increments; increments are not a calibration claim.'},
+    {model:'Joseph Joseph TriScale White 40071', decision:'Compact folding storage', detail:'The named folding scale opens for a container and provides tare; check the specified weight limit and stable surface.'}
+  ],
   'portable-monitors-us-uk': [
     {model:'Dell Pro P 14 Portable Monitor P1425', decision:'Documents and a compatible USB-C host', detail:'The 1920 × 1200 16:10 panel gives extra vertical pixels; check DP Alt Mode and the charger needed for pass-through.'},
     {model:'ASUS ZenScreen MB16ACV', decision:'USB-A fallback on supported computers', detail:'USB-A mode needs compatible software and permission to install the driver; it is not universal USB video.'},

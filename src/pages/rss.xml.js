@@ -1,3 +1,5 @@
+import { productSafetyHold } from '../data/product-safety-holds.mjs';
+import { hasRegionalMarketplaceHold } from '../data/marketplace-eligibility.mjs';
 import data from '../data/products.json';
 
 const escapeXml = (value = '') => String(value).replace(/[<>&'"]/g, (char) => ({
@@ -23,7 +25,7 @@ export function GET(context) {
   const items = guides.map((guide) => {
     const link = new URL(`/guides/${guide.slug}/`, site).href;
     const image = new URL(`/images/pinterest/${guide.slug}.png`, site).href;
-    const productTerms = [...new Set((guide.products ?? []).map((product) => product.name).filter(Boolean))];
+    const productTerms = [...new Set((guide.products ?? []).filter(product => !productSafetyHold(product) && !hasRegionalMarketplaceHold(product)).map((product) => product.name).filter(Boolean))];
     const keywordSummary = productTerms.length
       ? ` Products covered: ${productTerms.slice(0, 6).join(', ')}.`
       : '';
