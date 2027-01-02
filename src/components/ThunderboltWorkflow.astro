@@ -1,0 +1,67 @@
+---
+import {thunderboltWorkflowRows,dockKinds} from '../data/thunderbolt-workflow.mjs';
+interface Props {
+ guide:{slug:string,products?:Array<{name:string,source?:string,us_identifier?:string,uk_identifier?:string,marketOnly?:string}>};
+ productIds:string[];
+}
+const {guide,productIds}=Astro.props;
+const rows=thunderboltWorkflowRows(guide,productIds);
+---
+<section id="thunderbolt-workflow" class="buyer-checklist" aria-labelledby="thunderbolt-workflow-title" data-thunderbolt-workflow>
+ <h2 id="thunderbolt-workflow-title">Choose a Thunderbolt hub by its actual downstream ports</h2>
+ <p>Count the Thunderbolt or USB4 devices you need to plug in directly. Do not count the host connection, ordinary USB-C data ports or power input as spare Thunderbolt ports. A full desktop dock with native display outputs may need fewer spare Thunderbolt ports than a hub using display adapters.</p>
+ <div class="workflow-controls" hidden>
+  <label>Marketplace <select name="market"><option value="">Both markets</option><option value="UK">United Kingdom</option><option value="US">United States</option></select></label>
+  <label>Device layout <select name="kind"><option value="">All listed layouts</option>{dockKinds.map(k=><option value={k.id}>{k.label}</option>)}</select></label>
+  <label>Exact number of downstream TB/USB4 ports <select name="ports"><option value="">Any listed count</option>{[0,1,2,3].map(n=><option value={n.toString()}>{n}</option>)}</select></label>
+  <button class="button" type="button">Reset filters</button>
+  <p role="status" aria-live="polite" aria-atomic="true">{rows.length} of {rows.length} regional examples shown.</p>
+ </div>
+ <div class="workflow-table" role="region" tabindex="0" aria-label="Thunderbolt downstream port and host power shortlist">
+ <table>
+  <caption>Physical port counts and conditional maker host charging, not tested performance</caption>
+  <thead><tr><th scope="col">Model / product card</th><th scope="col">Layout and downstream ports</th><th scope="col">Host charging and evidence</th></tr></thead>
+  <tbody>{rows.map(r=><tr data-thunderbolt-market={r.market} data-thunderbolt-kind={r.kind} data-thunderbolt-ports={r.ports}>
+   <th scope="row"><a href={'#'+r.anchor}>{r.name}</a></th>
+   <td>{r.market}: {r.label}<br/>{r.ports} {r.protocol==='TB4 host only'?'TB/USB4 downstream (TB4 host only)':r.protocol+' downstream'}</td>
+   <td>{r.power}. {r.detail} <a href={r.url} data-thunderbolt-source={r.market} rel="noopener noreferrer">{r.market} model evidence: {r.name}</a></td>
+  </tr>)}</tbody>
+ </table>
+ </div>
+ <p class="muted">Start with the laptop manufacturer's exact port protocol, power input and display capabilities. Physical ports do not promise independent bandwidth, PCIe tunnelling, monitor count, charging, or support on every USB-C host. Available features depend on the host, cables, OS, firmware and peripherals; <a href="https://kb.plugable.com/question/1011854" rel="noopener noreferrer">Plugable documents older Thunderbolt 3 host variants</a> where only one downstream connection may operate in Thunderbolt mode. Charging also depends on power negotiation and load. Check the local power supply and seller. This is a selected editorial shortlist, not a stock, fit, compatibility or performance guarantee. No result means no listed example, not that no such model exists. Other choices remain in the <a href="#quick-comparison">full comparison</a>. Filter selections stay on this page.</p>
+</section>
+<script>
+ import {matchesThunderboltWorkflow} from '../data/thunderbolt-workflow.mjs';
+ for(const section of document.querySelectorAll<HTMLElement>('[data-thunderbolt-workflow]')){
+  const controls=section.querySelector<HTMLElement>('.workflow-controls');
+  const market=section.querySelector<HTMLSelectElement>('select[name="market"]');
+  const kind=section.querySelector<HTMLSelectElement>('select[name="kind"]');
+  const ports=section.querySelector<HTMLSelectElement>('select[name="ports"]');
+  const reset=section.querySelector<HTMLButtonElement>('button');
+  const status=section.querySelector<HTMLElement>('[role="status"]');
+  const rows=[...section.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+  if(!controls||!market||!kind||!ports||!reset||!status)continue;
+  const update=()=>{
+   let count=0;
+   for(const row of rows){
+    const visible=matchesThunderboltWorkflow({market:row.dataset.thunderboltMarket??'',kind:row.dataset.thunderboltKind??'',ports:Number(row.dataset.thunderboltPorts)},market.value,kind.value,ports.value);
+    row.hidden=!visible;if(visible)count++;
+   }
+   status.textContent=count?count+' of '+rows.length+' regional examples shown.':'No listed examples match these filters.';
+  };
+  for(const control of [market,kind,ports])control.addEventListener('change',update);
+  reset.addEventListener('click',()=>{market.value='';kind.value='';ports.value='';update();});controls.hidden=false;
+ }
+</script>
+<style>
+  .workflow-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;align-items:end;margin-block:1rem}
+  .workflow-controls[hidden],tr[hidden] {display:none}
+  .workflow-controls label {display:grid;gap:.3rem;min-width:0}
+  .workflow-controls select {font:inherit;max-width:100%;min-width:0;width:100%;padding:.5rem}
+  .workflow-controls button {justify-self:start}
+  .workflow-controls [role="status"] {grid-column:1/-1;margin:0}
+  .workflow-table {overflow-x:auto;max-width:100%;margin-block:1rem}
+  table {border-collapse:collapse;width:100%}
+  caption {text-align:left;padding:.5rem 0;font-weight:600}
+  th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+</style>
