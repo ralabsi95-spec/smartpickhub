@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-ratcheting-screwdrivers-us-uk": [
+    {"model": "Klein Tools 32305 15-in-1 ratcheting screwdriver", "decision": "US multi-bit handle and storage", "detail": "Compare exact bit profile contents and holding arrangement, no torque or repair guarantee."},
+    {"model": "Milwaukee 48-22-2905 regular and compact ratcheting screwdriver kit", "decision": "US two-handle kit", "detail": "Full package differs from a single ratcheting handle; check exact included bits, not model-name similarity."},
+    {"model": "Wera Kraftform Kompakt 27 RA 2 ratcheting screwdriver set", "decision": "UK ratchet plus fixed mode", "detail": "Check exact holder interface, contents and maker instructions; no universal bit or tool fit."},
+  ],
+  "handheld-led-magnifiers-us-uk": [
+    {"model": "Carson MiniBrite PO-25 (US)", "decision": "US slide-out pocket design", "detail": "Compare nominal maker magnification and lens dimensions separately; no suitability for a particular vision condition."},
+    {"model": "Carson HandHeld SV-55GL (US)", "decision": "US larger main lens plus spot lens", "detail": "Different nominal main and spot powers; not independent optical test data."},
+    {"model": "Rolson 60331 Foldable LED Rectangular Magnifying Glass (UK)", "decision": "UK folding rectangular lens", "detail": "Compare exact storage form and separate nominal lens regions; keep cells secured and follow instructions."},
+  ],
+  "portable-led-work-lights-us-uk": [
+    {"model": "Milwaukee M18 ROVER 2366-20 (US)", "decision": "US dual supported supply options", "detail": "Confirm exact battery platform and maker US mains rating; no universal electrical compatibility."},
+    {"model": "DEWALT DCL079B (US)", "decision": "US integrated tripod format", "detail": "Compare packed and deployed size with actual workspace, no stability or illumination guarantee."},
+    {"model": "NightSearcher Galaxy 1200 NSGALAXY1200 (UK)", "decision": "UK integrated rechargeable work light", "detail": "Compare documented charging arrangement and stand features; no tested runtime or output promise."},
+  ],
+  "ethernet-cable-testers-us-uk": [
+    {"model": "Klein Tools LAN Scout Jr. 2 VDV526-200 (US)", "decision": "US LCD wiremap and split-pair indication", "detail": "Compare the exact documented wiremap display for authorized disconnected unpowered copper cabling; no throughput or certification claim."},
+    {"model": "Klein Tools Scout Pro 3 Starter Kit VDV501-851 (US)", "decision": "US exact starter kit and locators", "detail": "Check listed tester, five test/ID and five separate ID-only locator sets, not other PoE variants."},
+    {"model": "TREND Networks VDV II Plus R158008 (UK)", "decision": "UK additional length/fault display", "detail": "Compare the documented open/cut pair distance indication separately from Pro model features; no link certification or live testing."},
+  ],
+  "portable-folding-camping-tables-us-uk": [
+    {"model": "Helinox Table One (US)", "decision": "US mesh-top low table", "detail": "Compare the exact open size and specified mesh material; no tested load or suitability for hot cooking gear."},
+    {"model": "GCI Outdoor Compact Camp Table 20 (US)", "decision": "US fold-flat design", "detail": "Maker documents open and folded dimensions; check storage envelope and the intended use."},
+    {"model": "Outwell Canmore M 531191 (UK)", "decision": "UK roll-top table format", "detail": "Exact local SKU and current maker specifications; preorder observed, not a stock or fit promise."},
+  ],
   "adjustable-wrenches-spanners-us-uk": [
     {"model": "Crescent AC3PC 3-piece adjustable wrench set", "decision": "US smaller three-tool package", "detail": "Compare exact package contents and intended fastener geometry; not a torque rating."},
     {"model": "CHANNELLOCK 812PW reversible jaw adjustable wrench", "decision": "US reversible jaw design", "detail": "Compare maker nominal jaw capacity and documented orientations, no pressure or torque guarantee."},
