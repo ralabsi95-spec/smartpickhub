@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5175,
+    "productCount": 5199,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -9848,7 +9848,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 31 US/UK home NAS enclosures, validated drives and exact supported accessories by bay format, networking, supported workflows, firmware and model-specific compatibility.",
+      "summary": "Compare 35 US/UK NAS enclosure, validated drive and exact compatible accessory records by bays, network, firmware, supported workflows, expansion and memory model fit.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -10400,6 +10400,78 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Synology E10G22-T1-Mini 10GbE upgrade module",
+          "bestFor": "Named compatible DS1525+ network upgrade",
+          "pros": [
+            "Maker lists 10GbE RJ45 module and exact compatible DS1525+",
+            "Exact regional US and UK manufacturer store product"
+          ],
+          "cons": [
+            "Do not assume DS925+, DS725+ or DS1825+ accepts this module by family name",
+            "Check other network components and actual supported host; no throughput, connection or data guarantee"
+          ],
+          "verdict": "Compare this exact upgrade only for the maker-documented compatible NAS and network requirements; follow manufacturer service guidance rather than assuming every NAS accepts it.",
+          "source": "https://www.synology.com/en-uk/store/E10G22-T1-Mini",
+          "sourceNote": "US exact store https://www.synology.com/en-us/store/E10G22-T1-Mini?selectedStore=US, DS1525+ official model https://www.synology.com/en-us/products/DS1525%2B.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Synology E10G22-T1-Mini network module US",
+          "uk_identifier": "Synology E10G22-T1-Mini network module UK"
+        },
+        {
+          "name": "Synology D4ES03-16G 16GB ECC DDR4 memory module (UK)",
+          "bestFor": "Exact named compatible memory module for specific DiskStations",
+          "pros": [
+            "Maker lists ECC DDR4 unbuffered SODIMM 16GB module; specific DS1825+, DS1525+, DS925+, DS725+ model compatibility",
+            "Regional UK manufacturer store lists exact part"
+          ],
+          "cons": [
+            "Module size is not system maximum; check exact model capacity and compatible module pairing",
+            "No US store verified; not assumed compatible with DS225+/425+/224+ or other similar chassis"
+          ],
+          "verdict": "Check the exact manufacturer memory model list and supported capacity before purchasing this UK module; do not infer compatibility from DDR4 form factor.",
+          "source": "https://www.synology.com/en-uk/store/D4ES03-16G",
+          "sourceNote": "UK exact store and maker technical compatibility list https://www.synology.com/en-us/products/DDR4; regional US purchase not verified.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Synology D4ES03-16G 16GB ECC memory UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure",
+          "bestFor": "Exact USB-C expansion enclosure for documented families",
+          "pros": [
+            "Maker 4 SATA bays, USB 3.2 Gen2 Type-C, 90W documented power supply, ADM4.2.4 onward",
+            "Named Nimbustor Gen2, Drivestor Lite/Pro Gen2 and first Flashstor family compatibility"
+          ],
+          "cons": [
+            "Expansion drives do not combine with internal NAS drives in the same RAID array per maker; exact family/OS only",
+            "No universal data protection, transfer-rate, capacity or power guarantee"
+          ],
+          "verdict": "Choose this external enclosure only if the specified NAS and ADM version are in the maker fit list, and if its separate storage arrangement meets your intended use.",
+          "source": "https://www.asustor.com/en-gb/product/AS5004U",
+          "sourceNote": "Exact UK model and regional applied family https://www.asustor.com/en-gb/product/AS5004U_belonging?tab=3; official US exact store SKU 90-AS5004U00-M010 https://store.asustor.com/products/asustor-xpanstor-4-as5004u-4-bay-expansion-unit-usb-3-1-gen-2-type-c-nas-storage-capacity-expander. Check regional supply and current availability.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure US",
+          "uk_identifier": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure UK"
+        },
+        {
+          "name": "QNAP TR-004 USB-C four-bay storage enclosure",
+          "bestFor": "Documented external enclosure for compatible model, including HS-264",
+          "pros": [
+            "Four SATA bays, USB-C 3.2 Gen1 as documented by maker",
+            "Named HS-264 manufacturer guide page 20 lists TR-004; separate enclosure"
+          ],
+          "cons": [
+            "Check supported host/OS and exact connection; not all NAS enclosures are interchangeable",
+            "No RAID/data integrity, capacity or performance guarantee; follow manufacturer storage guidance"
+          ],
+          "verdict": "Compare the exact TR-004 separate enclosure when your existing host or NAS documentation explicitly supports it; no universal expansion or data-protection claim.",
+          "source": "https://www.qnap.com/en-uk/product/tr-004/specs/hardware",
+          "sourceNote": "US specifications https://www.qnap.com/en-us/product/tr-004/specs/hardware; exact HS-264 guide https://download.qnap.com/TechnicalDocument/Storage/Home%20NAS/hs-264/hs-264-ug-en-us.pdf#page=20.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "QNAP TR-004 four bay USB storage enclosure US",
+          "uk_identifier": "QNAP TR-004 four bay USB storage enclosure UK"
         }
       ],
       "buyingChecklist": [
@@ -10411,7 +10483,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
       "seoDescription": "Compare Synology, QNAP and ASUSTOR NAS options in US and UK: drive bays, 2.5GbE, optional 10GbE, NVMe, backup and compatibility.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -10589,6 +10661,19 @@
           "reference": {
             "label": "Synology DS925+ drive compatibility list",
             "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size"
+          }
+        },
+        {
+          "heading": "Exact expansion, memory and network upgrade fit",
+          "body": "Synology DS1525+ documents the E10G22-T1-Mini network upgrade; that does not imply DS925+/DS725+ or similar model support. D4ES03-16G is a named 16GB module for specific DiskStations, not the system maximum. ASUSTOR AS5004U has an explicit model/ADM compatibility list and its drives cannot be combined with internal NAS drives in the same RAID array. QNAP HS-264 manufacturer guide names TR-004 separate USB enclosure, not universal expansion.",
+          "points": [
+            "Verify the exact manufacturer model, firmware, connector and accessory before ordering.",
+            "Compare separate power and network components; do not infer sustained speed or capacity from a headline.",
+            "Maintain separate backups and use manufacturer/service guidance for hardware changes; no RAID or data-protection guarantee."
+          ],
+          "reference": {
+            "label": "ASUSTOR exact applied AS5004U model list",
+            "url": "https://www.asustor.com/en-gb/product/AS5004U_belonging?tab=3"
           }
         }
       ],
@@ -31974,7 +32059,7 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 22 UK/US documented colour label printer configurations and compatible accessories by dye/pigment or dry toner, print versus media width, ink, cutter, peeler and separate rewinding.",
+      "summary": "Compare 29 UK/US documented colour label printer configurations and exact compatible accessory records by ink/toner, print and media width, cutter/peeler, maintenance and approved stock.",
       "seoTitle": "Colour Label Printers for Product Packaging | UK & US Guide",
       "seoDescription": "Choose a colour label printer for product packaging, not a monochrome shipping printer. Compare Epson, Primera, Afinia and DTM by label width, media and cutter or peeler.",
       "introduction": "When a small business needs full-colour product graphics and variable branding, a monochrome shipping or barcode printer is not the same tool. An on-demand colour inkjet label printer may suit short runs and changing artwork; in contrast, commercial preprinted rolls may still make sense for long repeat orders. Choose the printer around your actual label dimensions, coated media, ink and artwork workflow. These comparisons are based on manufacturer regional documentation, not hands-on print samples or confirmed cost-per-label figures.",
@@ -32112,6 +32197,19 @@
           "reference": {
             "label": "Epson US CW-C6500A gloss exact product",
             "url": "https://epson.com/For-Work/Printers/Label/ColorWorks-CW-C6500A-Color-Inkjet-Label-Printer-with-Auto-Cutter-%28Gloss%29/p/C31CH77A9991"
+          }
+        },
+        {
+          "heading": "Order compatible ink, maintenance boxes and cutting stock by SKU",
+          "body": "Epson SJMB4000 C33S021601 is documented for CW-C4000/e and UK CW-D3800e; UK SJMB7500 C33S020596 is a different box for C7500/C7500G/C8000e. Primera 053496 dye, 053491 pigment and 053013 Ultra Black dye are different named tri-colour cartridges; exact US and UK model fit differs. LX610 digital contour cutting uses maker-approved chipped continuous stock; US exact 057211 gloss paper and 057216 matte BOPP current maker listings list 4.75in ×125ft rolls, distinct from printing pre-die-cut stock.",
+          "points": [
+            "Match exact machine suffix, consumable number, ink type and printer media settings before buying.",
+            "Check artwork width and actual liner, cut/peel workflow, and current part supply.",
+            "No yield, savings, waterproof, food compliance or stock guarantee. Use representative sample labels with actual compatible media."
+          ],
+          "reference": {
+            "label": "Primera LX610 exact approved label stock guidance",
+            "url": "https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610"
           }
         }
       ],
@@ -32511,6 +32609,132 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Epson SJMB6000-6500 C33S021501 maintenance box US",
           "uk_identifier": "Epson SJMB6000-6500 C33S021501 maintenance box UK"
+        },
+        {
+          "name": "Epson SJMB4000 C33S021601 ColorWorks maintenance box",
+          "bestFor": "Exact manufacturer waste-ink maintenance box for named models",
+          "pros": [
+            "UK maker names CW-C4000e and CW-D3800e; US CW-C4000 exact spec lists same part",
+            "Separate maintenance box, not ink or a media roll"
+          ],
+          "cons": [
+            "Do not assume US D3800 or C6000/C6500 uses this part",
+            "Verify exact printer model and follow device service/maintenance guidance; no lifetime or savings claim"
+          ],
+          "verdict": "Choose SJMB4000 only for the documented local C4000 family or UK D3800e model, and check current supply before purchasing the printer.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjmb4000-c4000e-maintenance-box/p/34146",
+          "sourceNote": "US C4000 manufacturer specification https://mediaserver.goepson.com/ImConvServlet/imconv/f10c8aae56ed8c7e74e7f5318b1014309f9b706f/original?assetDescr=ColorWorks_C4000_Label_Printer_Specification_Sheet_CPD-61505_FINAL.pdf#page=3.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Epson SJMB4000 C33S021601 maintenance box US",
+          "uk_identifier": "Epson SJMB4000 C33S021601 maintenance box UK"
+        },
+        {
+          "name": "Epson SJMB7500 C33S020596 ColorWorks maintenance box (UK)",
+          "bestFor": "Exact maintenance box for named C7500/C8000e family",
+          "pros": [
+            "UK maker lists C7500, C7500G and C8000e compatibility",
+            "Different part from SJMB4000 and existing SJMB6000-6500"
+          ],
+          "cons": [
+            "Check exact regional model revision; no US C8000 compatibility claim",
+            "Not ink; follow maker maintenance guide, no yield or cost promise"
+          ],
+          "verdict": "Select this UK maintenance box only if your exact product documentation confirms C33S020596, not a visually similar box.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjmb7500%3A-maintenance-box-for-colorworks-c7500%2C-c7500g%2C-c8000e/p/14184",
+          "sourceNote": "UK exact C8000e MK maker listing https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-cw-c8000e-%28mk%29/p/46710.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Epson SJMB7500 C33S020596 maintenance box UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Primera 053496 CMY dye colour ink cartridge",
+          "bestFor": "Exact single tri-colour dye cartridge for named printer models",
+          "pros": [
+            "Maker identifies single tri-colour dye cartridge SKU 053496",
+            "US exact supported LX600/LX610; UK regional distributor lists LX610e and LX600e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Choose the dye CMY cartridge only for named compatible models and the actual ink/media workflow, not a presumed output colour or water result.",
+          "source": "https://www.primera.com/lx610-dye-color-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053496 colour ink cartridge US",
+          "uk_identifier": "Primera 053496 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera 053491 CMY pigment colour ink cartridge",
+          "bestFor": "Exact single tri-colour pigment cartridge for named printer models",
+          "pros": [
+            "Maker identifies single tri-colour pigment cartridge SKU 053491",
+            "US exact supported LX600/LX610/IP60; UK regional distributor lists LX610e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Compare the named pigment cartridge against dye only when the exact printer and selected media support it; no label durability claim.",
+          "source": "https://www.primera.com/lx610-pigment-color-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053491 colour ink cartridge US",
+          "uk_identifier": "Primera 053491 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera 053013 CMY Ultra Black dye colour ink cartridge",
+          "bestFor": "Exact single CMY/Ultra Black dye cartridge (process black, not separate standalone black) for named printer models",
+          "pros": [
+            "Maker identifies single CMY/Ultra Black dye cartridge (process black, not separate standalone black) SKU 053013",
+            "US exact supported LX600/LX610/LX910; UK regional distributor lists LX610e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Select the named Ultra Black dye cartridge only if the exact local printer and intended artwork use the maker-supported ink workflow; process black is not separate ink.",
+          "source": "https://www.primera.com/dye-ultrablack-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053013 colour ink cartridge US",
+          "uk_identifier": "Primera 053013 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera LX610 057211 premium gloss paper two-roll approved cutting stock (US)",
+          "bestFor": "Exact approved chipped LX610 continuous gloss paper option",
+          "pros": [
+            "Current exact maker listing two rolls, 4.75in × 125ft each",
+            "Named approved digital-contour-cutting stock, distinct from ordinary pre-die-cut printing media"
+          ],
+          "cons": [
+            "Maker explicitly says this continuous stock does not work with AP-Series Label Applicators; confirm exact label workflow.",
+            "No waterproof, food compliance, print outcome or package availability claim"
+          ],
+          "verdict": "Choose the exact approved continuous paper roll only if the LX610 digital cutting workflow is required; verify the current roll and liner specification before buying.",
+          "source": "https://www.primera.com/lx610-premium-gloss-paper-2-rolls-continuous.html",
+          "sourceNote": "Maker approved stock guide https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610; current listing length rather than prior liner revision.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera LX610 057211 gloss continuous cutting stock US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Primera LX610 057216 extreme white matte BOPP two-roll approved cutting stock (US)",
+          "bestFor": "Exact approved chipped LX610 continuous matte BOPP option",
+          "pros": [
+            "Current exact maker listing two rolls, 4.75in × 125ft each",
+            "Named digital cutting format and liner; maker bulletin documents newer liner length"
+          ],
+          "cons": [
+            "Maker explicitly says this continuous stock does not work with AP-Series Label Applicators; do not assume fit with other printers.",
+            "Material name does not prove finished waterproof or food-compliant label"
+          ],
+          "verdict": "Compare this exact BOPP stock and compatible ink/sample workflow only for supported LX610 contour cutting, not all matte media.",
+          "source": "https://www.primera.com/lx610-matte-bopp-2-rolls-continuous.html",
+          "sourceNote": "Maker approved stock guide https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610; newer liner bulletin https://customercare.primera.com/portal/en/kb/articles/new-liner.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera LX610 057216 matte BOPP continuous cutting stock US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -66762,7 +66986,7 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 48 US espresso preparation, cleaning and exact-compatible part records by basket fit, milk jug size, single-dose storage, water testing, shower screens and model-specific replacements.",
+      "summary": "Compare 54 US espresso preparation, cleaning and exact-compatible part records by basket type/size, milk jugs, storage, testing and model-specific replacements.",
       "seoTitle": "Best US Espresso Prep Tools: 54 vs 58 mm, Pitchers and Exact Parts",
       "seoDescription": "Compare US espresso prep tools, 54 and 58 mm baskets and portafilters, 12/20 oz pitchers, water filters, brushes and exact machine-specific parts.",
       "introduction": "Do not buy a complete espresso accessory kit just because the accessories share a diameter. A bottomless portafilter serves a different purpose from a dosing funnel or a tamper. Start with the machine model on the rating label and the basket you already use. This guide uses Breville's US product documentation, not hands-on testing.",
@@ -66934,6 +67158,19 @@
           "reference": {
             "label": "Normcore exact 58.5mm accessory kit",
             "url": "https://www.normcorewares.com/products/normcore-barista-essentials-kit-58-5mm"
+          }
+        },
+        {
+          "heading": "Compare US one-cup basket and cleaning disc part codes",
+          "body": "Breville US SP0001518 and SP0001519 name different one-cup 54mm basket formats for specific models, distinct from the previously listed 2-cup SP0001520/1521. SP0024834 is specifically listed for Bambino BES450/BES500 and US BEP501; do not substitute solely by diameter. SP0016051 is a separate 58mm one-cup choice, while SP0001517 and SP0013695 are distinct cleaning disc SKUs with separate model lists.",
+          "points": [
+            "Check the exact machine and regional maker part code.",
+            "A single-wall/dual-wall basket or cleaning disc does not imply improved extraction or general compatibility.",
+            "Use model-specific manufacturer care instructions; no internal repair procedure, cleaning efficacy or food-safety guarantee."
+          ],
+          "reference": {
+            "label": "Breville SP0024834 exact US Bambino basket",
+            "url": "https://www.breville.com/en-us/product/SP0024834"
           }
         }
       ],
@@ -67753,6 +67990,108 @@
           "sourceNote": "Official maker exact 58.5mm kit and sizing https://www.normcorewares.com/pages/find-your-size",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "us_identifier": "Normcore Barista Essentials Kit 58.5mm"
+        },
+        {
+          "name": "Breville SP0001518 54mm one-cup single-wall filter basket",
+          "bestFor": "One-cup single-wall basket for named Sage/Breville models",
+          "pros": [
+            "Exact manufacturer part SP0001518; 54mm one-cup single-wall filter basket",
+            "Maker US compatibility lists BES450/500/878/880/881"
+          ],
+          "cons": [
+            "One-cup versus existing two-cup; no extraction/fit beyond listed model.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001518 only for the exact local maker-compatible model (BES450/500/878/880/881); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001518",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001518 54mm one-cup single-wall filter basket US"
+        },
+        {
+          "name": "Breville SP0001519 54mm one-cup dual-wall filter basket",
+          "bestFor": "One-cup dual-wall basket for named Barista family",
+          "pros": [
+            "Exact manufacturer part SP0001519; 54mm one-cup dual-wall filter basket",
+            "Maker US compatibility lists BES881/878/880/876/870"
+          ],
+          "cons": [
+            "Do not infer fit with Bambino dual-wall SP0024834 from diameter.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001519 only for the exact local maker-compatible model (BES881/878/880/876/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001519",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001519 54mm one-cup dual-wall filter basket US"
+        },
+        {
+          "name": "Breville SP0016051 58mm one-cup sandblasted filter basket",
+          "bestFor": "Exact 58mm named one-cup basket choice",
+          "pros": [
+            "Exact manufacturer part SP0016051; 58mm one-cup sandblasted filter basket",
+            "Maker US compatibility lists BES985/BES995/BES920/BEP920"
+          ],
+          "cons": [
+            "Verify exact machine/bundle model and basket; no extraction claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0016051 only for the exact local maker-compatible model (BES985/BES995/BES920/BEP920); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0016051",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0016051 58mm one-cup sandblasted filter basket US"
+        },
+        {
+          "name": "Breville SP0001517 54mm cleaning disc",
+          "bestFor": "Named model-specific cleaning disc, not basket or puck screen",
+          "pros": [
+            "Exact manufacturer part SP0001517; 54mm cleaning disc",
+            "Maker US compatibility lists BES881/500/878/880/876"
+          ],
+          "cons": [
+            "Use exact maker cleaning guidance; no universal fit or hygiene guarantee.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001517 only for the exact local maker-compatible model (BES881/500/878/880/876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001517",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001517 54mm cleaning disc US"
+        },
+        {
+          "name": "Breville SP0024834 54mm one-cup dual-wall Bambino filter basket",
+          "bestFor": "Model-specific Bambino one-cup dual-wall basket",
+          "pros": [
+            "Exact manufacturer part SP0024834; 54mm one-cup dual-wall Bambino filter basket",
+            "Maker US compatibility lists BES450/BES500 and US bundle BEP501"
+          ],
+          "cons": [
+            "Distinct from SP0001519 Barista family; do not infer interchange by 54mm.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0024834 only for the exact local maker-compatible model (BES450/BES500 and US bundle BEP501); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/SP0024834",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0024834 54mm one-cup dual-wall Bambino filter basket US"
+        },
+        {
+          "name": "Breville SP0013695 54mm cleaning disc",
+          "bestFor": "Exact distinct cleaning disc for listed machine family",
+          "pros": [
+            "Exact manufacturer part SP0013695; 54mm cleaning disc",
+            "Maker US compatibility lists BES876"
+          ],
+          "cons": [
+            "Different SKU even where maker model list overlaps; no interchange guarantee or internal cleaning instructions.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0013695 only for the exact local maker-compatible model (BES876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/SP0013695",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0013695 54mm cleaning disc US"
         }
       ],
       "faqs": [
@@ -93326,12 +93665,12 @@
       "title": "Sage Espresso Portafilters and Prep Tools UK: 54 vs 58 mm",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six UK Sage accessories by machine compatibility, basket size and purpose, from dosing and levelling to tamping and bottomless portafilters.",
+      "summary": "Compare 13 UK Sage espresso preparation and cleaning accessory records by actual model code, one-cup basket formats, portafilter, compatible cleaning disc and approved tool.",
       "seoTitle": "Sage 54 vs 58 mm Espresso Prep Tools UK Buying Guide",
-      "seoDescription": "Compare six Sage UK portafilters, dosing funnel, distribution tool and force gauge tampers. Match exact 54 or 58 mm machine and basket first.",
+      "seoDescription": "Compare UK Sage preparation tools, 54/58mm portafilters and one-cup baskets, exact cleaning discs and compatibility by machine model and SKU.",
       "introduction": "Before buying an espresso preparation accessory in the UK, identify the machine and basket already in your kitchen. Sage sells separate 54 mm and 58 mm tools; the regional model code differs from the US Breville range. A dosing funnel contains grounds, the Distribution Duo handles distribution and levelling, a tamper compacts the dose, and a naked portafilter exposes the underside of the basket. This is a focused comparison of the Sage UK range using the maker’s documentation, not a cross-brand or hands-on ranking.",
       "buyingChecklist": [
         "Start with the exact machine code and maker compatibility list; equal nominal diameters do not establish identical locking geometry.",
@@ -93375,6 +93714,19 @@
           "reference": {
             "label": "Sage UK 58 mm naked portafilter",
             "url": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1"
+          }
+        },
+        {
+          "heading": "Select the exact UK model code and one-cup basket or disc",
+          "body": "Sage UK lists SP0001518 single-wall one-cup and SP0001519 dual-wall one-cup 54mm for named Barista models, while SP0024834 names Bambino BES450/BES500 and BEP500 bundle compatibility. SP0016051 is a separately listed 58mm one-cup basket. SP0001517 and SP0013695 are different maker cleaning discs with distinct model lists, and BES006UK is a named steam wand cleaner with its own compatible codes. Diameter and product name alone do not demonstrate interchangeability.",
+          "points": [
+            "Use the exact machine/model code, accessory SKU and current UK maker fit list.",
+            "Distinguish one-cup from two-cup and single-wall from dual-wall; a cleaning disc is not a puck screen or brewing basket.",
+            "Follow only documented maker external care and service guidance; no cleaning result or extraction performance promise."
+          ],
+          "reference": {
+            "label": "Sage SP0024834 exact UK Bambino basket",
+            "url": "https://www.sageappliances.com/en-gb/product/sp0024834"
           }
         }
       ],
@@ -93480,6 +93832,125 @@
           "source": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1",
           "sourceNote": "Sage GB documents the Sage Naked Portafilter 58 mm regional accessory, model SEA304WLW0ZEU1; match the machine and basket before purchase.",
           "availabilityNote": "Exact UK model search, not an inspected Amazon product listing. Confirm the model, included parts, seller and availability; no stock or price claim."
+        },
+        {
+          "name": "Sage SP0001518 54mm one-cup single-wall filter basket",
+          "bestFor": "One-cup single-wall basket for named Sage/Breville models",
+          "pros": [
+            "Exact manufacturer part SP0001518; 54mm one-cup single-wall filter basket",
+            "Maker UK compatibility lists BES878/880/870"
+          ],
+          "cons": [
+            "A one-cup basket, not a two-cup model; no extraction or fit beyond listed machine models.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001518 only for the exact local maker-compatible model (BES878/880/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001518",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001518 54mm one-cup single-wall filter basket UK"
+        },
+        {
+          "name": "Sage SP0001519 54mm one-cup dual-wall filter basket",
+          "bestFor": "One-cup dual-wall basket for named Barista family",
+          "pros": [
+            "Exact manufacturer part SP0001519; 54mm one-cup dual-wall filter basket",
+            "Maker UK compatibility lists BES878/880/870"
+          ],
+          "cons": [
+            "Do not infer fit with Bambino dual-wall SP0024834 from diameter.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001519 only for the exact local maker-compatible model (BES878/880/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001519",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001519 54mm one-cup dual-wall filter basket UK"
+        },
+        {
+          "name": "Sage SP0016051 58mm one-cup sandblasted filter basket",
+          "bestFor": "Exact 58mm named one-cup basket choice",
+          "pros": [
+            "Exact manufacturer part SP0016051; 58mm one-cup sandblasted filter basket",
+            "Maker UK compatibility lists BES995/BES920/BES985/BEP920"
+          ],
+          "cons": [
+            "Verify exact machine/bundle model and basket; no extraction claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0016051 only for the exact local maker-compatible model (BES995/BES920/BES985/BEP920); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0016051",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0016051 58mm one-cup sandblasted filter basket UK"
+        },
+        {
+          "name": "Sage SP0001517 54mm cleaning disc",
+          "bestFor": "Named model-specific cleaning disc, not basket or puck screen",
+          "pros": [
+            "Exact manufacturer part SP0001517; 54mm cleaning disc",
+            "Maker UK compatibility lists BES878/880/870/875/882"
+          ],
+          "cons": [
+            "Use exact maker cleaning guidance; no universal fit or hygiene guarantee.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001517 only for the exact local maker-compatible model (BES878/880/870/875/882); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001517?sku=SP0001517",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001517 54mm cleaning disc UK"
+        },
+        {
+          "name": "Sage BES006UK steam wand cleaner",
+          "bestFor": "UK manufacturer approved cleaner for named steam wand models",
+          "pros": [
+            "Exact manufacturer part BES006UK; steam wand cleaner",
+            "Maker UK compatibility lists SES990BSS2G1UK1, BES980UK, BES920UK, SES880BSS2GUK1, SES500BSS4GUK1, BES875UK, BES810BSSUK"
+          ],
+          "cons": [
+            "Only exact maker listed machine codes and approved external care; no chemical/cleaning efficacy or internal repair claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose BES006UK only for the exact local maker-compatible model (SES990BSS2G1UK1, BES980UK, BES920UK, SES880BSS2GUK1, SES500BSS4GUK1, BES875UK, BES810BSSUK); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/bes006uk",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage BES006UK steam wand cleaner UK"
+        },
+        {
+          "name": "Sage SP0024834 54mm one-cup dual-wall Bambino filter basket",
+          "bestFor": "Model-specific Bambino one-cup dual-wall basket",
+          "pros": [
+            "Exact manufacturer part SP0024834; 54mm one-cup dual-wall Bambino filter basket",
+            "Maker UK compatibility lists BES450/BES500 and UK bundle BEP500"
+          ],
+          "cons": [
+            "Distinct from SP0001519 Barista family; do not infer interchange by 54mm.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0024834 only for the exact local maker-compatible model (BES450/BES500 and UK bundle BEP500); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0024834",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0024834 54mm one-cup dual-wall Bambino filter basket UK"
+        },
+        {
+          "name": "Sage SP0013695 54mm cleaning disc",
+          "bestFor": "Exact distinct cleaning disc for listed machine family",
+          "pros": [
+            "Exact manufacturer part SP0013695; 54mm cleaning disc",
+            "Maker UK compatibility lists BES810/BES870/BES876"
+          ],
+          "cons": [
+            "Different SKU even where maker model list overlaps; no interchange guarantee or internal cleaning instructions.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0013695 only for the exact local maker-compatible model (BES810/BES870/BES876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0013695",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0013695 54mm cleaning disc UK"
         }
       ],
       "faqs": [
