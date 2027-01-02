@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-can-openers-us-uk": [
+    {"model": "OXO Good Grips Soft-Handled Can Opener 28081 (US)", "decision": "US conventional rim opener", "detail": "Compare the documented grip mechanism and exact can rim; no force or ease guarantee."},
+    {"model": "OXO Good Grips Smooth Edge 1049953 (US)", "decision": "US side-edge opening system", "detail": "Manufacturer-described cutting method differs from a conventional cut; no injury-free promise."},
+    {"model": "Joseph Joseph Can-Do Plus 20098 (UK)", "decision": "UK longer handle and ring-pull hook", "detail": "Distinct from compact Can-Do 20005; verify the actual lid and rim types."},
+  ],
+  "picnic-ground-blankets-us-uk": [
+    {"model": "Matador Pocket Blanket 63 × 44 in (US)", "decision": "US compact ground covering", "detail": "Compare opened surface with packed dimensions, not an insulation or capacity claim."},
+    {"model": "NEMO Victory Patio Medium Ground Blanket (US)", "decision": "US rectangular ground covering", "detail": "Compare the exact 88 × 50 inch footprint and roll strap to the available area."},
+    {"model": "Lifeventure Picnic Blanket Plain Hex 63703 (UK)", "decision": "UK square blanket and corner loops", "detail": "150 × 150 cm nominal, verify actual selected SKU; pegs not included, no wind or moisture guarantee."},
+  ],
+  "desktop-binding-machines-us-uk": [
+    {"model": "GBC CB12 WSM200022 manual CombBind machine", "decision": "US smaller 20lb paper batches", "detail": "Manufacturer manual rates 12 sheets per punch and approximately 150 bound on its stated paper basis."},
+    {"model": "GBC WireBind WB15 4410065 manual binding machine", "decision": "UK wire document format", "detail": "125 sheets at 80gsm is a model rating, not identical to comb spine capacity."},
+    {"model": "GBC MultiBind MB20 4410039 manual comb and wire machine", "decision": "UK two distinct binding formats", "detail": "Current maker 270 comb or 125 wire at 70gsm; older conflicting literature does not establish a larger eligible spine."},
+  ],
+  "garden-kneelers-seats-us-uk": [
+    {"model": "Backyard Expressions Garden Kneeler 905764", "decision": "US reversible folding frame", "detail": "Compare exact kneeling and sitting surfaces; follow model markings and never use as a step or mobility aid."},
+    {"model": "Step2 EverTough Garden Hopper 551199", "decision": "US seat and separate tool storage", "detail": "Removable pad and rolling design; no suitability for moving while seated or uneven ground."},
+    {"model": "St Helens Home & Garden Folding Kneeler Cushion GH035", "decision": "UK folding ground pad", "detail": "Compare open and folded sizes separately; follow cover care, not a waterproof claim."},
+  ],
+  "manual-vegetable-peelers-us-uk": [
+    {"model": "OXO Good Grips Swivel Peeler 20081 (US)", "decision": "US inline swivel steel blade", "detail": "Compare swivel orientation and maker cleaning guidance to a transverse Y blade."},
+    {"model": "Kuhn Rikon Original Swiss Peeler 2773 (US)", "decision": "US carbon steel Y blade", "detail": "Maker recommends hand washing and thorough drying; material choice rather than a speed claim."},
+    {"model": "Joseph Joseph Switch 2-in-1 Peeler 20227 (UK)", "decision": "UK selectable plain or julienne blade", "detail": "Choose the specified output and follow exact care instructions; no comparative speed guarantee."},
+  ],
   "car-windshield-sunshades-us-uk": [
     {"model": "WeatherTech SunShade TS1508 — selected 2025 RAV4 Hybrid (US)", "decision": "US selected-vehicle roll-up design", "detail": "Exact 2025 RAV4 Hybrid example, verify actual configuration and remove all shade components before driving."},
     {"model": "AutoShade Jumbo Magic Shades 1203006B (US)", "decision": "US separate twist-fold panels", "detail": "Catalogue dimensions are not a combined coverage calculation; handle the frame carefully away from faces."},

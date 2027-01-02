@@ -3,6 +3,22 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['Epson ColorWorks CW-C6500P gloss peel present printer', {
+    uk: {
+      kind: 'discontinued',
+      reason: 'historical exact UK model discontinued',
+      notice: 'Epson UK explicitly marks the historical exact product/source C31CH77202 discontinued. The newer UK C31CH77202BK is separately listed but its source has conflicting C6000-series copy; actual width and variant not established. This hold applies only to the old documented model, not the newer model, whole family or US C31CH77A9971. No recall finding.',
+      sources: [{ label: 'Epson UK historical C31CH77202 exact status', url: 'https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-c6500pe-%28bk%29/p/28379' },{ label: 'Epson UK separately listed C31CH77202BK', url: 'https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-cw-c6500pe-%28bk%29/p/57435' }]
+    }
+  }],
+  ['Decathlon Bike Workstand 500 8891344 (UK)', {
+    uk: {
+      kind: 'unverified',
+      reason: 'exact UK independent marketplace evidence not verified',
+      notice: 'Decathlon UK still documents exact article 8891344. Independent UK seller or exact Amazon offering not established; the marketplace link is paused while the manufacturer reference remains available. No claim of product discontinuation, recall or all-seller unavailability.',
+      sources: [{ label: 'Decathlon UK exact 8891344 manufacturer product', url: 'https://www.decathlon.co.uk/p/bike-workstand-500/342419/c1m8891344' }]
+    }
+  }],
   ["Epson WorkForce ES-580W", {"uk": {"kind": "discontinued", "reason": "discontinued UK model", "notice": "Epson UK explicitly marks B11B258401BY discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson UK exact B11B258401BY status", "url": "https://www.epson.co.uk/en_GB/products/scanners/consumer/workforce-es-580w-a4-auto-duplex-scanner-with-wi-fi-and-easy-to-use-touchscreen/p/30514"}]}}],
   ["Epson DS-1630 B11B239201 flatbed and ADF scanner", {"us": {"kind": "discontinued", "reason": "discontinued US model", "notice": "Epson US explicitly marks B11B239201 discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson US exact B11B239201 status", "url": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-1630-Flatbed-Color-Document-Scanner/p/B11B239201"}]}}],
   ["Epson WorkForce DS-1660W flatbed and ADF scanner", {"uk": {"kind": "discontinued", "reason": "discontinued UK model", "notice": "Epson UK explicitly marks B11B244401BY discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson UK exact B11B244401BY status", "url": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-1660w/p/18804"}]}}],

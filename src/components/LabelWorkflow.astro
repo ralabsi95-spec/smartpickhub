@@ -1,0 +1,67 @@
+---
+import {labelWorkflowRows,outputModes} from '../data/label-workflow.mjs';
+interface Props {
+ guide:{slug:string,products?:Array<{name:string,source?:string,us_identifier?:string,uk_identifier?:string,marketOnly?:string}>};
+ productIds:string[];
+}
+const {guide,productIds}=Astro.props;
+const rows=labelWorkflowRows(guide,productIds);
+---
+<section id="label-workflow" class="buyer-checklist" aria-labelledby="label-workflow-title" data-label-workflow>
+ <h2 id="label-workflow-title">Compare label artwork width and output mode</h2>
+ <p>Shortlist by listed maximum printable width, local model and output mode. Measure the printed artwork including any required bleed; liner and roll widths are separate. LX610 pre-cut printing is listed at 127 mm. US contour mode is rated 104 mm; UK contour is conservatively listed at 104 mm from DTM's chipped-media FAQ because its specification table differs. Confirm the exact media and model revision.</p>
+ <div class="workflow-controls" hidden>
+  <label>Marketplace <select name="market"><option value="">Both markets</option><option value="UK">United Kingdom</option><option value="US">United States</option></select></label>
+  <label>Output mode <select name="mode"><option value="">All listed modes</option>{outputModes.map(m=><option value={m.id}>{m.label}</option>)}</select></label>
+  <label>Minimum listed print width <select name="width"><option value="">Any listed width</option>{[100,104,105,108,120,127,150,200,212,213].map(w=><option value={w.toString()}>{w} mm or more</option>)}</select></label>
+  <button class="button" type="button">Reset filters</button>
+  <p role="status" aria-live="polite" aria-atomic="true">{rows.length} of {rows.length} listed regional modes shown.</p>
+ </div>
+ <div class="workflow-table" role="region" tabindex="0" aria-label="Label artwork and output mode shortlist">
+  <table>
+   <caption>Selected exact examples; width is the listed maximum, or conservative source-backed limit, not a media compatibility promise</caption>
+   <thead><tr><th scope="col">Model / product card</th><th scope="col">Regional mode and maximum print width</th><th scope="col">Evidence and limitations</th></tr></thead>
+   <tbody>{rows.map(r=><tr data-label-market={r.market} data-label-mode={r.mode} data-label-width={r.width}>
+    <th scope="row"><a href={'#'+r.anchor}>{r.name}</a></th>
+    <td>{r.market}: {r.label}, {r.width} mm</td>
+    <td>{r.detail} <a href={r.url} data-label-source={r.market} rel="noopener noreferrer">{r.market==='UK'&&r.name.startsWith('Primera')?'EMEA':'Local'} specifications: {r.name}</a></td>
+   </tr>)}</tbody>
+  </table>
+ </div>
+ <p class="muted">This is an editorial shortlist, not a fit, stock, price or compliance guarantee. Select an actual width and confirm printable margins, liner, roll core, thickness, sensing, driver and approved media with the exact local model. A peeler does not automatically apply a label; a straight cutter does not cut arbitrary contours. Check the LX610 chipped stock and contour software separately. Test a sample on the intended packaging; no waterproof or food-contact claim. No result means no listed example, not that no model exists. See the <a href="#quick-comparison">full comparison</a> for other devices and supplies. Filter selections stay on this page.</p>
+</section>
+<script>
+ import {matchesLabelWorkflow} from '../data/label-workflow.mjs';
+ for(const section of document.querySelectorAll<HTMLElement>('[data-label-workflow]')){
+  const controls=section.querySelector<HTMLElement>('.workflow-controls');
+  const market=section.querySelector<HTMLSelectElement>('select[name="market"]');
+  const mode=section.querySelector<HTMLSelectElement>('select[name="mode"]');
+  const width=section.querySelector<HTMLSelectElement>('select[name="width"]');
+  const reset=section.querySelector<HTMLButtonElement>('button');
+  const status=section.querySelector<HTMLElement>('[role="status"]');
+  const rows=[...section.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+  if(!controls||!market||!mode||!width||!reset||!status)continue;
+  const update=()=>{
+   let count=0;
+   for(const row of rows){
+    const visible=matchesLabelWorkflow({market:row.dataset.labelMarket??'',mode:row.dataset.labelMode??'',width:Number(row.dataset.labelWidth)},market.value,mode.value,width.value);
+    row.hidden=!visible;if(visible)count++;
+   }
+   status.textContent=count?count+' of '+rows.length+' listed regional modes shown.':'No listed examples match these filters.';
+  };
+  for(const control of [market,mode,width])control.addEventListener('change',update);
+  reset.addEventListener('click',()=>{market.value='';mode.value='';width.value='';update();});controls.hidden=false;
+ }
+</script>
+<style>
+  .workflow-controls {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;align-items:end;margin-block:1rem}
+  .workflow-controls[hidden],tr[hidden] {display:none}
+  .workflow-controls label {display:grid;gap:.3rem;min-width:0}
+  .workflow-controls select {font:inherit;max-width:100%;min-width:0;width:100%;padding:.5rem}
+  .workflow-controls button {justify-self:start}
+  .workflow-controls [role="status"] {grid-column:1/-1;margin:0}
+  .workflow-table {overflow-x:auto;max-width:100%;margin-block:1rem}
+  table {border-collapse:collapse;width:100%}
+  caption {text-align:left;padding:.5rem 0;font-weight:600}
+  th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+</style>
