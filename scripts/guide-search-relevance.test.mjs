@@ -103,3 +103,7 @@ test('new storage-media routes are distinct from reader and case guides',()=>{
   ['camera memory card case','camera-memory-card-cases-us-uk'],
  ])assert.equal(order(q)[0],slug,q);
 });
+
+test('keycap sets are discoverable as a separate accessory choice',()=>{
+ assert.equal(order('mechanical keyboard keycap set')[0],'mechanical-keyboard-keycap-sets-us-uk');
+});
