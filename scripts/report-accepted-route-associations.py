@@ -19,12 +19,26 @@ for f in files:
   key=norm(r.get('phrase') or r.get('normalized_phrase') or '')
   if not key:continue
   route=(r.get('route') or r.get('proposed_route') or '').strip()
-  for segment in route.split(';'):
+  for segment in (route+';'+(r.get('slug') or '')).split(';'):
    actual=segment.strip().removeprefix('proposed:').removeprefix('existing:').strip('/').removeprefix('guides/')
    accepted[key].add(actual)
-  src[key].append({'ledger':f,'phrase':r.get('phrase'),'market':r.get('market'),'route_label':route,'status':state,'usage_label':r.get('usage'),'source_id':r.get('source_id')})
+  src[key].append({'ledger':f,'phrase':r.get('phrase'),'market':r.get('market') or r.get('source_market'),'route_label':route,'status':state,'usage_label':r.get('usage'),'source_id':r.get('source_id')})
   usages[r.get('usage','missing')]+=1
 mapped={k for k,rs in accepted.items() if rs&live};missing=set(accepted)-mapped
 data={'snapshot':a.ref,'approved_guides':len(live),'independent_accepted_keys':len(accepted),'accepted_keys_with_at_least_one_approved_route':len(mapped),'accepted_keys_without_approved_route':len(missing),'keys_linked_to_multiple_approved_routes':sum(len(rs&live)>1 for rs in accepted.values()),'note':'Route association from accepted ledger, not proof of literal phrase presence, indexing, impressions, traffic or demand; usage labels can be historical.'}
+manifest='docs/operations/legacy-accepted-substantive-evidence-329.json'
+if manifest in files:
+ checked=json.loads(show(manifest))
+ seen=set()
+ evidence_counts=collections.Counter()
+ for r in checked['rows']:
+  key=r['normalized_phrase']
+  if key in seen or key not in accepted:raise ValueError('Unrecognized or repeated audited key: '+key)
+  seen.add(key)
+  status=r['substantive_status']
+  if status=='covered' and not (set(r['confirmed_routes'])&live):
+   evidence_counts['previously_covered_route_not_currently_approved']+=1
+  else:evidence_counts[status]+=1
+ data['legacy_substantive_evidence_review']={'snapshot':checked['baseline'],'reviewed_existing_keys':len(seen),'counts':dict(evidence_counts),'note':'Separate subset review. No added accepted keys and no indexing, exact phrase occurrence, demand or conversion claim.'}
 print(json.dumps(data,indent=2))
 if a.unmapped_output:a.unmapped_output.write_text(json.dumps([{'normalized_phrase':k,'rows':src[k]} for k in sorted(missing)],ensure_ascii=False,indent=2)+'\n')
