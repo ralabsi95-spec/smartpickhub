@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7782,
+    "productCount": 7815,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -30735,12 +30735,12 @@
       "title": "Home Weather Stations: Four Ecowitt Kits for UK and US Homes",
       "category": "Home Monitoring",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Choose a garden weather station by wind and rain sensor placement, console or gateway access, and the right 868 or 915 MHz radio version.",
+      "summary": "Compare 22 documented regional weather station and owner-accessory records by sensor hardware, included display or gateway, local history and matching radio region.",
       "seoTitle": "Home Weather Stations: Four Ecowitt Kits for UK and US Homes",
-      "seoDescription": "Choose a garden weather station by wind and rain sensor placement, console or gateway access, and the right 868 or 915 MHz radio version.",
+      "seoDescription": "Compare US and UK home weather station sensor arrays, displays, local storage, separate rain collectors and model-specific replacement receivers.",
       "introduction": "Choose the WS2910 for a colour screen and a single outdoor array. Pick the GW1201 if you prefer an app to a console. The Wittboy GW2001 swaps spinning cups for ultrasonic wind sensing. For a garden where the best wind site would make the rain gauge hard to reach, choose the split HP2553H.",
       "buyingChecklist": [
         "Select the correct sensor radio before comparing accessories. Look for the UK 868 MHz or US 915 MHz version. A Wi-Fi connection to the router cannot translate between incompatible outdoor sensor frequencies.",
@@ -30811,6 +30811,83 @@
           "reference": {
             "label": "Ecowitt WS69 manufacturer replacement information",
             "url": "https://shop.ecowitt.com/en-gb/collections/all-products/products/ws69"
+          }
+        },
+        {
+          "heading": "UK Ecowitt versus Bresser: compare rain and wind hardware",
+          "body": "Ecowitt HP2564 uses WS90 piezoelectric rainfall sensing and ultrasonic wind with HP2560_C 7-inch TFT console. Bresser 7002580/14509 has 5-in-1 cup-and-vane and rain collector hardware with a 5.7-inch colour display. Both have model-specific UK 868MHz variants.",
+          "points": [
+            "The Bresser catalogue number changed without changing the model; do not count twice.",
+            "A combined array is different from a separate rain collector such as the US WH40H or supplied Ecowitt HP2553H split array.",
+            "No comparison of rainfall accuracy, wind accuracy or forecast performance."
+          ],
+          "reference": {
+            "label": "Bresser exact 7002580 or 14509 UK model",
+            "url": "https://www.bresseruk.com/p/bresser-wi-fi-colour-weather-station-with-5-in-1-professional-sensor-7002580"
+          }
+        },
+        {
+          "heading": "AcuRite Iris versus Ambient Weather WS-2902D: console and outdoor readings",
+          "body": "AcuRite Iris 01539MCB includes a vertical colour display and a 5-in-1 array that covers temperature, humidity, rain and wind direction/speed. Ambient Weather WS-2902D includes a colour console, additional listed UV and solar radiation readings, and Wi-Fi upload support.",
+          "points": [
+            "AcuRite 01539MCB is not the separate direct-to-Wi-Fi Iris package; no online upload feature assumed.",
+            "The products have separate manufacturer receiver/array ecosystems and must not be treated as interchangeable.",
+            "No accuracy or forecasting superiority."
+          ],
+          "reference": {
+            "label": "Ambient Weather WS-2902D manufacturer specification",
+            "url": "https://ambientweather.com/ws-2902-smart-weather-station"
+          }
+        },
+        {
+          "heading": "Davis Vantage Vue versus Ambient Weather WS-2902D: display and storage",
+          "body": "The Davis Vantage Vue 6242 package includes its 6357 sensor suite and 6313 touchscreen receiver; the Davis console stores historical data locally. Ambient WS-2902D includes a colour LCD and 915MHz radio array with Wi-Fi service uploads.",
+          "points": [
+            "Davis separately lists 6313 receiver and 6357 array for owners; they are not two complete stations.",
+            "Manufacturer documentation establishes local history for 6313, not identical long-term data resolution or cloud storage across products.",
+            "No measured radio coverage or accuracy comparison."
+          ],
+          "reference": {
+            "label": "Davis 6242, 6357, 6313 exact product spec sheet",
+            "url": "https://cdn.shopify.com/s/files/1/0515/5992/3873/files/DS6242_6357_6313_rev_A_pec_Sheet.pdf?v=1699412539"
+          }
+        },
+        {
+          "heading": "Local storage and separate accessory-channel records",
+          "body": "The Davis 6313 WeatherLink Console stores local historical records without Wi-Fi. Ambient Weather WS-2000/WS-5000 support time-stamped archive memory and SD export; maker says the supplementary channels 1–8 are SD-only rather than in console flash. Ecowitt GW3002 uses microSD gateway storage as a separate design.",
+          "points": [
+            "Local live reading, local historical storage, removable SD logging and online storage are separate purchase choices.",
+            "Optional data cards and cloud plans differ; no retention-duration or loss-free claim.",
+            "No setup or data-export instructions."
+          ],
+          "reference": {
+            "label": "Ambient Weather WS-2000 support including console archive and SD-only channels",
+            "url": "https://ambientweather.com/support/ws-2000-weather-station-support/"
+          }
+        },
+        {
+          "heading": "Davis multiple transmitting suites versus priority selection",
+          "body": "Davis 6313 manufacturer documentation names a receiver for up to eight distinct transmitting stations and depicts both Vantage Vue 6357 and Vantage Pro2 6322 suites. The HP2564 maker instead explicitly prioritises source sensors measuring an overlapping parameter.",
+          "points": [
+            "Multi-transmitter capability does not mean every parameter from every array appears simultaneously.",
+            "The exact manufacturer receiver and separately ordered sensor suite determine the documented options. No coverage, inter-brand or fit guarantee."
+          ],
+          "reference": {
+            "label": "Davis manufacturer multi-transmitter illustration",
+            "url": "https://cdn.shopify.com/s/files/1/0515/5992/3873/files/93004_342_WL_Cons_Multi_recs.pdf?v=1698374510"
+          }
+        },
+        {
+          "heading": "Tempest versus Ambient Weather WS-5000: rain mechanism and included display",
+          "body": "Tempest includes its sensor and Wi-Fi hub, no dedicated display; maker names haptic rainfall and ultrasonic wind measurement. WS-5000 has ultrasonic wind, separate rain cup and TFT colour console with archived data SD export.",
+          "points": [
+            "WS-5000-RAIN is offered separately by Ambient Weather as the replacement collector, and marked WH40E.",
+            "Do not confuse it with the replacement WS-5000-ARRAY wind sensor or Ecowitt WH40H.",
+            "No comparative weather performance or protection guarantee."
+          ],
+          "reference": {
+            "label": "Ambient Weather WS-5000 official full package",
+            "url": "https://ambientweather.com/ws-5000-ultrasonic-smart-weather-station"
           }
         }
       ],
@@ -31082,6 +31159,134 @@
           "sourceNote": "Manufacturer exact model evidence.",
           "availabilityNote": "Exact regional Amazon model search only; no verified direct listing, stock or price. Check radio market, kit contents, outdoor installation and return terms.",
           "us_identifier": "Ambient Weather WS-5000-ARRAY ultrasonic replacement array US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "AcuRite Iris 01539MCB 5-in-1 vertical colour display weather station",
+          "bestFor": "Five outdoor sensor readings and vertical colour console",
+          "pros": [
+            "Maker identifies exact 01539MCB with a vertical colour display and integrated wind/rain sensor.",
+            "Outdoor temperature, humidity, wind speed, wind direction and rainfall; indoor display lists barometric pressure."
+          ],
+          "cons": [
+            "No Wi-Fi upload documentation established for this exact package.",
+            "No accuracy, signal-range or forecast result assurance."
+          ],
+          "verdict": "Five outdoor sensor readings and vertical colour console. No Wi-Fi upload documentation established for this exact package.",
+          "source": "https://www.acurite.com/products/5-in-1-color-weather-station-temperature-humidity-wind-rain",
+          "sourceNote": "Exact manufacturer or regional product evidence. Brand site exact 01539MCB currently backorder; AcuRite sold-and-shipped exact 01539MCB on Walmart US https://www.walmart.com/ip/358401227 today Add to cart with Jan8–13 example ship; no current stock or delivery promise.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "AcuRite Iris 01539MCB 5-in-1 vertical colour display weather station US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Bresser 7002580 14509 5-in-1 Wi-Fi colour weather station",
+          "bestFor": "UK 868MHz integrated cup/vane and rain sensor with 5.7-inch colour display",
+          "pros": [
+            "Manufacturer UK current 14509, former 7002580 same EAN4007922058429.",
+            "5-in-1 integrated wind/temperature/humidity/rain assembly with colour screen and manufacturer-listed Weather Underground/Weathercloud publishing.",
+            "Manufacturer station 168 × 143 × 24 mm nominal."
+          ],
+          "cons": [
+            "Same SKU under updated number, not a separate model; not 7-in-1 sibling.",
+            "No measured accuracy or forecast reliability claim."
+          ],
+          "verdict": "UK 868MHz integrated cup/vane and rain sensor with 5.7-inch colour display. Same SKU under updated number, not a separate model; not 7-in-1 sibling.",
+          "source": "https://www.bresseruk.com/p/bresser-wi-fi-colour-weather-station-with-5-in-1-professional-sensor-7002580",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer storefront today available and cart; old/new product number same. Official manual confirms three cups and vane https://www.bresseruk.com/media/d9/1d/b4/1742375020/Manual_7002580-7002581-7902580-7902581-7802580_WIFI-Colour-Weather-Station_de-en_BRESSER_v032025a.pdf#page=2.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bresser 7002580 14509 5-in-1 Wi-Fi colour weather station UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Ecowitt Wittboy Pro HP2564 WS90 HP2560_C display weather station",
+          "bestFor": "WS90 haptic rainfall and ultrasonic wind array packaged with 7-inch TFT display",
+          "pros": [
+            "Exact model combines WS90 outdoor array and HP2560_C display/gateway.",
+            "Maker lists piezoelectric rain measurement and ultrasonic wind; local display and Wi-Fi service options.",
+            "Distinct regional options UK 868MHz or North America 915MHz."
+          ],
+          "cons": [
+            "Not the screenless Wittboy GW2001 or split HP2553H.",
+            "Maker prioritises overlapping sensor measurements; no simultaneous independent display assurance."
+          ],
+          "verdict": "WS90 haptic rainfall and ultrasonic wind array packaged with 7-inch TFT display. Not the screenless Wittboy GW2001 or split HP2553H.",
+          "source": "https://shop.ecowitt.com/collections/starter-product/products/wittboy-pro-hp2564",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker active current 915MHz North America selected on https://shop.ecowitt.com/collections/starter-product/products/wittboy-pro-hp2564 and UK 868MHz selected https://shop.ecowitt.com/en-gb/products/wittboy-pro-hp2564?variant=42374041141410 Add to cart; region-specific frequency options, CN shipping origin disclosed, no delivery guarantees or cross-frequency claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ecowitt Wittboy Pro HP2564 WS90 HP2560_C display weather station 915 MHz US",
+          "uk_identifier": "Ecowitt Wittboy Pro HP2564 WS90 HP2560_C display weather station 868 MHz UK"
+        },
+        {
+          "name": "Ecowitt WH40H 915MHz standalone rain gauge sensor",
+          "bestFor": "Separate self-emptying rain collector for listed Ecowitt receiver families",
+          "pros": [
+            "Maker WH40H lists 3.5cm extension-height funnel and one rain sensor.",
+            "Maker identifies GW1200/GW2000/GW3000 and HP2550/HP2560 among supported receivers."
+          ],
+          "cons": [
+            "Receiver and AA battery not included; no console or wind sensor part.",
+            "Some sensor channels overlap; no independent dual-rain or improved accuracy claim."
+          ],
+          "verdict": "Separate self-emptying rain collector for listed Ecowitt receiver families. Receiver and AA battery not included; no console or wind sensor part.",
+          "source": "https://shop.ecowitt.com/products/wh40h",
+          "sourceNote": "Exact manufacturer or regional product evidence. US 915MHz selected active manufacturer Add today; UK 868 variant restocking label not relied on. Source notes host compatibility may change with firmware; no cross-frequency claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ecowitt WH40H 915MHz standalone rain gauge sensor US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Davis WeatherLink Console 6313 standalone display receiver",
+          "bestFor": "Replacement/local-history display receiver, supports multiple documented transmitting suites",
+          "pros": [
+            "Maker exact 6313 touchscreen display and locally stored historical data, Wi-Fi not required for local display and storage.",
+            "Manufacturer diagram identifies up to eight transmitting stations and names Vantage Vue 6357 plus Vantage Pro2 6322."
+          ],
+          "cons": [
+            "Not a complete weather station; outdoor array purchased separately.",
+            "No assumption that every variable from every transmitter is shown at once; cloud options have separate conditions."
+          ],
+          "verdict": "Replacement/local-history display receiver, supports multiple documented transmitting suites. Not a complete weather station; outdoor array purchased separately.",
+          "source": "https://www.davisinstruments.com/products/weatherlink-console",
+          "sourceNote": "Exact manufacturer or regional product evidence. US manufacturer exact 6313 Add today; official multi-transmitter diagram https://cdn.shopify.com/s/files/1/0515/5992/3873/files/93004_342_WL_Cons_Multi_recs.pdf?v=1698374510 and spec sheet https://cdn.shopify.com/s/files/1/0515/5992/3873/files/DS6242_6357_6313_rev_A_pec_Sheet.pdf?v=1699412539; no UK version inferred.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Davis WeatherLink Console 6313 standalone display receiver US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Davis Vantage Vue 6357 US integrated sensor suite only",
+          "bestFor": "Separate Vantage Vue array for a documented US receiver family",
+          "pros": [
+            "Manufacturer lists integrated temperature, humidity, wind speed/direction and rainfall measurements.",
+            "SKU 6357 US variant, outdoor sensor suite only; manufacturer diagram identifies the 6313 receiver."
+          ],
+          "cons": [
+            "No display or complete station package included; not metric 6357M.",
+            "No transmission-range, protective weather or accuracy assurance."
+          ],
+          "verdict": "Separate Vantage Vue array for a documented US receiver family. No display or complete station package included; not metric 6357M.",
+          "source": "https://www.davisinstruments.com/collections/weather/products/vantage-vue-wireless-integrated-sensor-suite",
+          "sourceNote": "Exact manufacturer or regional product evidence. Davis direct exact US 6357 version selected Add (recent); exact model and receiver source https://cdn.shopify.com/s/files/1/0515/5992/3873/files/DS6242_6357_6313_rev_A_pec_Sheet.pdf?v=1699412539. No multiple region inference.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Davis Vantage Vue 6357 US integrated sensor suite only US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Ambient Weather WS-5000-RAIN WH40E replacement rain collector",
+          "bestFor": "Separate named rain collector for documented WS-5000 and WS-2000 receiver families",
+          "pros": [
+            "Manufacturer commercial part WS-5000-RAIN; printing WH40E.",
+            "Maker lists removable lid and exact compatible WS-5000 and WS-2000 station names."
+          ],
+          "cons": [
+            "Not the ultrasonic WS-5000-ARRAY or complete station; not Ecowitt WH40H.",
+            "No generic fit, rainfall accuracy or calibration procedure."
+          ],
+          "verdict": "Separate named rain collector for documented WS-5000 and WS-2000 receiver families. Not the ultrasonic WS-5000-ARRAY or complete station; not Ecowitt WH40H.",
+          "source": "https://ambientweather.com/amwewsreraco.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. US maker current exact SKU In stock and Add to Cart; printed WH40E not a second product.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Ambient Weather WS-5000-RAIN WH40E replacement rain collector US",
           "marketOnly": "us"
         }
       ],
@@ -71214,12 +71419,12 @@
       "title": "Best Washing Machines for UK Kitchens and Utility Rooms: 7–12 kg",
       "category": "Laundry",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 31 UK washer and compatible built-under accessory records by complete dimensions, programme load, energy, water and spin labels; historical discontinued models are identified.",
+      "summary": "Compare 35 UK washer and compatible built-under accessory records by complete dimensions, named programme load limits, energy, water and spin labels; historical discontinued models are identified.",
       "seoTitle": "Best Washing Machines UK | 7–12 kg, Slim & Integrated",
-      "seoDescription": "Compare Beko, Haier, LG, Samsung and Bosch UK washing machines. Check full depth, integrated fit, Eco 40–60 labels, load ratings and programme limits.",
+      "seoDescription": "Compare UK washing machines by full dimensions, named programme and load limits, capacity, energy labels, controls and model-specific installation format.",
       "introduction": "Start with the real space and regular wash load. A 7 kg shallow-body appliance may be right for some compact spaces; a 9–11 kg machine may suit different loads. Integrated appliances require a compatible cabinet and furniture door, unlike a standard freestanding washer. Specifications are manufacturer-declared: this guide does not provide independent wash, noise, energy or durability tests. It covers washing machines only, not combination washer-dryers or spare-part installations. On 1 January 2027 we checked the current Beko range and replaced two discontinued models in the new-purchase comparison with BWC7121W and BM3WT31041W; their old records remain at the end for existing owners.",
       "buyingChecklist": [
         "Measure complete appliance depth including door and connections, and exact opening/clearance requirements. Do not confuse cabinet depth with fit in the room.",
@@ -71368,6 +71573,19 @@
           "reference": {
             "label": "Miele UK approved building-under accessory",
             "url": "https://www.miele.co.uk/product/9709940/building-under-kit-ubs-w1-g"
+          }
+        },
+        {
+          "heading": "A named bedding programme is not a king-size promise",
+          "body": "Headline wash load, a dedicated Duvet cycle and an app-downloaded Bedding cycle are different buying criteria. The LG F4Y511WBLN1 model-linked manual limits its named Duvet programme to 2.5kg and one down duvet (printed p27). Beko BM3WT1241IW lists 12kg headline capacity, but its manual restricts the Duvet programme to a single machine-washable fibre double duvet, at most 200×200cm, and excludes cotton-filled items. AEG LFR61144UD names a Duvet cycle but no exact king-size permission is established. Samsung WW10FG5U34AEEU lists Bedding under downloaded cycles instead.",
+          "points": [
+            "Check the exact duvet filling, dry item weight, size and its own care label against the specific model programme restrictions, or ask the manufacturer for clarification.",
+            "Do not use nominal capacity or a generic buying guide as a guarantee of duvet suitability; no cleaning or fit result is asserted.",
+            "No integrated cabinet-door under-50cm or shallow stacking compatibility has been established; these remain separate unresolved purchase decisions."
+          ],
+          "reference": {
+            "label": "LG exact suffix linked manual, p27 programme table",
+            "url": "https://gscs-b2c.lge.com/open/downloadFile?fileId=Edb6IySvllxzvo61oFLKmw#page=28"
           }
         }
       ],
@@ -71910,6 +72128,74 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Miele UBS W1/G 9709940 building-under kit UK"
+        },
+        {
+          "name": "LG F4Y511WBLN1 11kg washing machine",
+          "bestFor": "11kg washer with separate Duvet programme and explicit 2.5kg programme limit",
+          "pros": [
+            "Maker lists Duvet programme; linked F4 family manual specifies maximum 2.5kg and one down duvet",
+            "Nominal 11kg rated cotton/Eco capacity; physical drawing gives 565mm body depth"
+          ],
+          "cons": [
+            "The Duvet cycle limit is not the nominal 11kg rating",
+            "Generic maker FAQ about king-size bedding does not establish exact permitted size; check actual bedding care label and manual"
+          ],
+          "verdict": "11kg washer with separate Duvet programme and explicit 2.5kg programme limit. The Duvet cycle limit is not the nominal 11kg rating.",
+          "source": "https://www.lg.com/uk/laundry/washing-machines/f4y511wbln1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact Appliance City in stock and Add to Basket https://www.appliancecity.co.uk/laundry/washing-machines/freestanding-washing-machines/lg-f4y511wbln1-11kg-washing-machine-1400rpm-white/; UK support exact suffix https://www.lg.com/uk/support/product-support/cs-F4Y511WBLN1.ABWQPUK/ links family manual https://gscs-b2c.lge.com/open/downloadFile?fileId=Edb6IySvllxzvo61oFLKmw#page=28; 2.5kg Duvet limit p27. No Wi-Fi assertion because product page fields and generic prose differ. UK regional mirror of exact maker manual https://s3-eu-west-1.amazonaws.com/media.markselectrical.co.uk/manuals/F4Y511WBLN1.pdf#page=27 confirms limited Duvet programme.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LG F4Y511WBLN1 11kg washing machine UK"
+        },
+        {
+          "name": "Beko BM3WT1241IW 12kg washing machine",
+          "bestFor": "12kg rated machine with named Duvet programme and documented size/filling restrictions",
+          "pros": [
+            "Manufacturer lists 12kg, 1400rpm maximum selection and 845×600×630mm product dimensions (H×W×D)",
+            "Model-specific Duvet/DownWear cycle, separately named SteamTherapy feature"
+          ],
+          "cons": [
+            "Manual limits duvet eligibility to one machine-washable fibre double duvet up to 200×200cm; cotton-filled items excluded",
+            "SteamTherapy is not a washing programme; no king-size or wash outcome promise"
+          ],
+          "verdict": "12kg rated machine with named Duvet programme and documented size/filling restrictions. Manual limits duvet eligibility to one machine-washable fibre double duvet up to 200×200cm; cotton-filled items excluded.",
+          "source": "https://www.beko.co.uk/appliances/laundry/washing-machines/product/freestanding-12kg-1400rpm-washing-machine-ironfast-recycledtub-bm3wt1241i-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact white code BM3WT1241IW within maker family BM3WT1241I; exact AO Available https://ao.com/product/bm3wt1241iw-beko-energyspin-washing-machine-white-101397-1.aspx; model manual https://bekoplc.blob.core.windows.net/bekoupload/manuals/BM3WT1241IW.pdf#page=25 printed p25.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Beko BM3WT1241IW 12kg washing machine UK"
+        },
+        {
+          "name": "Samsung WW10FG5U34AEEU 10kg washing machine",
+          "bestFor": "Downloaded Bedding cycle rather than an explicitly listed built-in Duvet programme",
+          "pros": [
+            "Maker lists 10kg rating, 575mm nominal depth and 630mm depth including projections",
+            "Bedding is named among downloaded cycles; SmartThings supported; auto dispensing not listed"
+          ],
+          "cons": [
+            "Bedding cycle listing does not establish duvet size/weight eligibility or availability without app prerequisites",
+            "Full depth differs from nominal depth; neither establishes installation fit"
+          ],
+          "verdict": "Downloaded Bedding cycle rather than an explicitly listed built-in Duvet programme. Bedding cycle listing does not establish duvet size/weight eligibility or availability without app prerequisites.",
+          "source": "https://www.samsung.com/uk/washers-and-dryers/washing-machines/ww5000f-front-loading-smartthings-ai-energy-mode-grade-a-energy-efficiency-ai-ecobubble-10kg-white-ww10fg5u34aeeu/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact model white in stock at Appliance City https://www.appliancecity.co.uk/laundry/washing-machines/freestanding-washing-machines/samsung-laundry-ww10fg5u34aeeu/ and Euronics Molesey https://www.mrcentre.co.uk/samsung-ww10fg5u34aeeu-white-500027072.html. Maker specifications override retailers for no AI Wash, no Auto Dispense and white color; cycle list distinguishes downloaded Bedding.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Samsung WW10FG5U34AEEU 10kg washing machine UK"
+        },
+        {
+          "name": "AEG LFR61144UD 914915910 10kg washing machine",
+          "bestFor": "10kg washer with named Duvet programme and four-compartment UniversalDose drawer",
+          "pros": [
+            "Exact PNC 914915910, 69L maker drum volume, 10kg rating and 847×597×660mm maximum dimensions",
+            "Maker names Duvet programme and UniversalDose drawer; connectivity listed No"
+          ],
+          "cons": [
+            "No specific king-size duvet permission established; rating does not establish maximum permitted duvet load",
+            "Not an app-download workflow; confirm named programme and fabric restrictions with exact documentation"
+          ],
+          "verdict": "10kg washer with named Duvet programme and four-compartment UniversalDose drawer. No specific king-size duvet permission established; rating does not establish maximum permitted duvet load.",
+          "source": "https://www.aeg.co.uk/laundry/laundry/washing-machines/10-kg-washing-machine/lfr61144ud/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer direct OOS but UK Currys exact active delivery https://www.currys.co.uk/products/aeg-6000-universaldose-lfr61144ud-10-kg-1400-rpm-washing-machine-white-10266644.html ; UK Currys Business exact active stock corroborates https://business.currys.co.uk/catalogue/domestic-appliances/laundry/washing-machines/free-standing/aeg-lfr61144ud/B548348B?from=category. No wash/detergent efficacy assertions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "AEG LFR61144UD 914915910 10kg washing machine UK"
         }
       ],
       "faqs": [
@@ -73543,12 +73829,12 @@
       "title": "Best American-Style and French-Door Fridge Freezers UK: Plumbed vs Non-Plumbed",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 24 UK American-style refrigerator/freezer models by actual body and installation dimensions, door architecture, compartment volume, energy label and exact dispenser/ice type.",
+      "summary": "Compare 30 UK American-style refrigerator/freezers by actual body and delivery dimensions, vertical versus multi-door layout, full-width versus split shelves, compartment volumes and exact water or ice options.",
       "seoTitle": "Best American Fridge Freezers UK | Water, Fit & Capacity",
-      "seoDescription": "Compare Samsung, LG and Haier UK American and French-door fridge freezers, 70–91cm widths, plumbing, tank water, ice, capacity and energy.",
+      "seoDescription": "Compare 30 UK American-style and French-door fridge freezers by body width, delivery dimensions, main shelf layout and plumbed or tank-fed water and ice choices.",
       "introduction": "A large-format fridge freezer changes the buying decision: the parcel may not pass a doorway, side-by-side shelves differ from multi-door storage, and ice/water systems can introduce plumbing or tank maintenance. Compare exact regional models, actual installed dimensions and the kind of access you need. No physical test or cooling ranking is claimed. For conventional tall or integrated appliances, use our separate guides.",
       "buyingChecklist": [
         "Measure delivery route, doorways, corners, full product dimensions, floor support and installation clearances; confirm handling logistics with the retailer.",
@@ -73647,6 +73933,43 @@
           "reference": {
             "label": "Samsung exact non-plumbed twist ice model",
             "url": "https://www.samsung.com/uk/refrigerators/built-in-french-door/rf5000c-french-door-smartthings-495l-silver-rf50c532es9-eu/"
+          }
+        },
+        {
+          "heading": "True side-by-side models under 900mm body width",
+          "body": "Fridgemaster MS83430EB and MS83430DEB1 each list W832mm; electriQ eiQ84SBSFFINOX lists W836mm. These really have adjacent vertical fridge and freezer compartments, unlike narrower upper-fridge French or quad-door designs. The 832mm DEB1 lists packed width 902mm, despite its compact body.",
+          "points": [
+            "MS83430DEB1 has a non-plumbed door water dispenser and a manual ice tray; MS83430EB does not list a door water dispenser. electriQ maker lists 247L fridge and 183L freezer separately.",
+            "Measure access, door swing, ventilation and exact clearances with the supplier; no guaranteed opening or installation fit. A narrow body does not enlarge the width of the individual fridge column."
+          ],
+          "reference": {
+            "label": "Fridgemaster MS83430DEB1 exact body and package dimensions",
+            "url": "https://fridgemaster.co.uk/american-fridge-freezer/ms83430deb1/"
+          }
+        },
+        {
+          "heading": "Full-width main fridge shelves versus split shelves and door racks",
+          "body": "On exact Haier HCR5919EHMP and HFR79F19EFGK, the UK retailer describes three full-width main fridge shelves; the manufacturer lists three adjustable shelves for HCR and two adjustable shelves for HFR. That is not the same as adjustable door racks or an exact millimetre tray allowance. LG GMGS50DEEP has a shared upper fridge but its maker specification explicitly lists four split shelves (three fixed and one folding).",
+          "points": [
+            "A French-door or four-door description alone does not prove one-piece shelves; check exact main-cabinet illustrations and usable measurements. Conventional side-by-side upper-to-lower columns are a different layout.",
+            "For wide items, ask the retailer for the exact usable shelf span at the selected height, not the outside cabinet width. No tray fit or shelf load guarantee.",
+            "HCR5919EHMP 908mm wide, HFR79F19EFGK 905mm wide, LG GMGS50DEEP 835mm wide. Compare complete appliance and delivery dimensions separately."
+          ],
+          "reference": {
+            "label": "Haier HFR79F19EFGK exact full-width main shelf description",
+            "url": "https://www.hbh-woolacotts.co.uk/refrigeration/american-fridge-freezers/non-plumbed-american-fridge-freezers/HFR79F19EFGK"
+          }
+        },
+        {
+          "heading": "Keep full-width shelf preference separate from dispensing and plumbing",
+          "body": "Haier HCR5919EHMP names a direct-plumbed external water dispenser and automatic ice maker; seller describes full-width fridge shelves. The maker also mentions an ice water tank in its feature copy, so the precise ice-feed connection is not inferred. HFR79F19EFGK is non-plumbed with tank-fed automatic ice; this does not establish a drinking-water dispenser.",
+          "points": [
+            "LG GMGS50DEEP requires a water connection and documents automatic ice plus cubed/crushed dispensing, but it has split shelves. Fridgemaster MS83430DEB1 has a non-plumbed door water dispenser with a manual ice tray in its separate freezer column.",
+            "Compare the shelf layout and separately confirm actual water and ice arrangement with the maker and qualified installer. No filtration, ice output, food safety or installation guarantee."
+          ],
+          "reference": {
+            "label": "Haier HCR5919EHMP exact plumbed external water dispenser specifications",
+            "url": "https://www.haier-europe.com/en_GB/products/34005006-hcr5919ehmp-uk"
           }
         }
       ],
@@ -74063,6 +74386,113 @@
           "source": "https://www.beko.co.uk/appliances/refrigerators/american-style-fridge-freezers/product/american-style-fridge-freezer-harvestfresh-asd2442v-black-steel-stainless-steel-effect",
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact UK model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller."
+        },
+        {
+          "name": "Fridgemaster MS83430EB side-by-side fridge freezer",
+          "bestFor": "Separate tall compartments; the maker does not list a door water dispenser.",
+          "pros": [
+            "Manufacturer width 832mm, height 1780mm; standard body depth 623mm",
+            "Separate fridge and freezer columns; four main fridge shelves reported by maker"
+          ],
+          "cons": [
+            "Side-by-side partition limits potential shelf span; no measured shelf width",
+            "No installation opening or delivery fit follows from body dimensions"
+          ],
+          "verdict": "Separate tall compartments; the maker does not list a door water dispenser. Side-by-side partition limits potential shelf span; no measured shelf width.",
+          "source": "https://fridgemaster.co.uk/american-fridge-freezer/ms83430eb/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer exact model, current AO https://ao.com/product/ms83430eb-fridgemaster-american-fridge-freezer-black-98606-27.aspx and available delivery listing; silver ES same platform excluded. No contradictory freezing-capacity values used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Fridgemaster MS83430EB side-by-side fridge freezer UK"
+        },
+        {
+          "name": "Fridgemaster MS83430DEB1 side-by-side fridge freezer",
+          "bestFor": "832mm side-by-side with non-plumbed water option instead of MS83430EB no dispenser",
+          "pros": [
+            "Maker body W832 x H1777 x D610mm, listed packed W902 x H1882 x D701mm",
+            "Non-plumbed water dispenser, separate freezer manual ice tray",
+            "Maker 4 fridge shelves, 4 freezer shelves plus two freezer drawers"
+          ],
+          "cons": [
+            "Neither the water dispenser nor manual tray is automatic ice production",
+            "Side-by-side shelves are compartment-specific, not full cabinet-width shelves"
+          ],
+          "verdict": "832mm side-by-side with non-plumbed water option instead of MS83430EB no dispenser. Neither the water dispenser nor manual tray is automatic ice production.",
+          "source": "https://fridgemaster.co.uk/american-fridge-freezer/ms83430deb1/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact EAN 5055784702973, explicitly side-by-side; active UK Argos https://www.argos.co.uk/product/8924250 and AO exact item in stocked collection https://ao.com/l/fridge_freezers-fridgemaster-217-savea340multibuy-in_stock/1-6-20-24-270/ ; AO category label multi-door not relied upon. Confirm packed dimensions with seller.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Fridgemaster MS83430DEB1 side-by-side fridge freezer UK"
+        },
+        {
+          "name": "electriQ eiQ84SBSFFINOX side-by-side fridge freezer",
+          "bestFor": "836mm wide and 1740mm high side-by-side alternative",
+          "pros": [
+            "Maker essential specifications W836 x H1740 x D636mm",
+            "Four fridge shelves and one drawer; four freezer shelves and one drawer",
+            "Maker lists separate 247L fridge and 183L freezer compartments"
+          ],
+          "cons": [
+            "Column layout not full width; no published usable shelf measurement",
+            "Current maker rounded 840mm category width differs from exact 836mm body; verify opening separately"
+          ],
+          "verdict": "836mm wide and 1740mm high side-by-side alternative. Column layout not full width; no published usable shelf measurement.",
+          "source": "https://www.electriq.co.uk/p/eiq84sbsffinox/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact electriQ manufacturer/private label UK Buy Online, current exact Appliances Direct https://www.appliancesdirect.co.uk/p/eiq84sbsffinox/electriq-eiq84sbsffinox--american-fridge-freezer displayed UK next-day delivery and Condition New. Three adjustable shelves versus four total stated; no adjustment-count ambiguity quoted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "electriQ eiQ84SBSFFINOX side-by-side fridge freezer UK"
+        },
+        {
+          "name": "Haier HCR5919EHMP 34005006 four-door fridge freezer",
+          "bestFor": "Full-width fridge cabinet shelves with plumbed external water dispenser",
+          "pros": [
+            "Manufacturer W908 x H1900 x D648mm, packed W978mm",
+            "Manufacturer three adjustable glass fridge shelves; UK seller describes three full-width main fridge shelves, separately from door balconies",
+            "Maker names automatic ice maker and plumbed external water dispenser"
+          ],
+          "cons": [
+            "Actual shelf span not provided; retailer body dimensions differ, use manufacturer values and exact drawing",
+            "Maker water-dispenser text confirms plumbing, ice-feed text mentions a tank; do not assume ice plumbing method"
+          ],
+          "verdict": "Full-width fridge cabinet shelves with plumbed external water dispenser. Actual shelf span not provided; retailer body dimensions differ, use manufacturer values and exact drawing.",
+          "source": "https://www.haier-europe.com/en_GB/products/34005006-hcr5919ehmp-uk",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact manufacturer EAN6901018087257 direct Add to basket today. Exact HBH Woolacotts shelf description https://www.hbh-woolacotts.co.uk/refrigeration/american-fridge-freezers/plumbed-american-fridge-freezers/HCR5919EHMP (retailer body dimensions conflict; no retailer dimensions used). UK available maker offer, no ice output or ice supply inference.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Haier HCR5919EHMP 34005006 four-door fridge freezer UK"
+        },
+        {
+          "name": "Haier HFR79F19EFGK UK 34005706 French-door fridge freezer",
+          "bestFor": "Unpartitioned full-width main fridge shelves plus non-plumbed tank-fed automatic ice",
+          "pros": [
+            "Manufacturer W905 x H1900 x D748mm, packed W980mm",
+            "Manufacturer two adjustable glass fridge shelves; exact UK retailer describes three full-width fridge shelves total",
+            "Manufacturer water supply Tank and automatic ice maker; separate freezer drawers"
+          ],
+          "cons": [
+            "No measured usable shelf span; evaluate actual rack and drawer configuration",
+            "Not a claim of a drinking-water dispenser or plumbing-free compatibility with any location"
+          ],
+          "verdict": "Unpartitioned full-width main fridge shelves plus non-plumbed tank-fed automatic ice. No measured usable shelf span; evaluate actual rack and drawer configuration.",
+          "source": "https://www.haier-europe.com/en_GB/products/34005706-hfr79f19efgk-uk",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact maker commercial code HFR79F19EFGK(UK) product34005706. Exact shelf description https://www.hbh-woolacotts.co.uk/refrigeration/american-fridge-freezers/non-plumbed-american-fridge-freezers/HFR79F19EFGK (not relied on for availability). Current UK Currys https://www.currys.co.uk/products/haier-series-7-hfr79f19efgk-fridge-freezer-sapphire-glass-10263790.html and AO https://ao.com/product/hfr79f19efgk-haier-fd-90-series-7-american-fridge-freezer-stainless-steel-101478-27.aspx?cmredirectionvalue=Haier+Fridge+Freezer offer delivery. Two adjustable versus three total not conflated; mixed drawer counts omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Haier HFR79F19EFGK UK 34005706 French-door fridge freezer UK"
+        },
+        {
+          "name": "LG GMGS50DEEP Fit and Max four-door fridge freezer",
+          "bestFor": "835mm multi-door model with explicitly split tempered-glass shelf arrangement",
+          "pros": [
+            "Manufacturer product W835 x H1860 x D696mm",
+            "Maker fridge shelf specification four split glass shelves, three fixed and one folding",
+            "Maker factory automatic ice and cube/crushed dispensing; plumbing required"
+          ],
+          "cons": [
+            "Upper fridge compartment geometry does not imply one-piece full-width shelves",
+            "Maker capacity and separate depth fields conflict with retailers/diagram; compare exact installation drawing and label rather than inferred figures"
+          ],
+          "verdict": "835mm multi-door model with explicitly split tempered-glass shelf arrangement. Upper fridge compartment geometry does not imply one-piece full-width shelves.",
+          "source": "https://www.lg.com/uk/fridge-freezers/multi-door-fridge-freezers/gmgs50deep/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK manufacturer model barcode8806096893197. Active UK Appliance City https://www.appliancecity.co.uk/refrigeration/american-style-fridge-freezers/lg-84cm-french-style-instaview-fridge-freezer-ice-water-gmgs50deep-black/ in stock/Add to Basket, dimensions confirmed. No capacity, door-only depth or counter-depth claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LG GMGS50DEEP Fit and Max four-door fridge freezer UK"
         }
       ],
       "faqs": [
@@ -74088,9 +74518,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 28 documented standalone and integrated freezer records by chest/upright, true under-counter or tall cabinet fit, fixed/sliding hinge, label capacity/energy and climate limits.",
+      "summary": "Compare 35 documented standalone and integrated freezer records by chest or upright layout, under-counter or tall cabinet format, drawer and door type, capacity and declared energy label.",
       "seoTitle": "Best Freezers UK | Chest, Upright & Garage Fit",
-      "seoDescription": "Compare UK chest, upright and integrated freezers by capacity, ambient conditions, fixed/sliding furniture door, exact under-counter or tall installation dimensions.",
+      "seoDescription": "Compare 35 UK freezers by chest, upright, under-counter and integrated format, drawer layout, defrost type, capacity and declared annual energy label.",
       "introduction": "A separate freezer can be useful for batch cooking or additional storage without replacing the refrigerator. Chest designs favour deep storage and need overhead access; upright designs use shelves or drawers, and fitted under-counter models need the correct cabinetry. Choose the exact placement and ambient specification before choosing a size. These are manufacturer-specification comparisons, not independent freezing or energy tests.",
       "buyingChecklist": [
         "Measure the body and required clearance, lid/door access, delivery route and suitable floor.",
@@ -74226,6 +74656,32 @@
           "reference": {
             "label": "Open/save original checklist (PNG, 1000×1500)",
             "url": "https://smartpickhub.net/resources/buyer-checklists/standalone-freezers-uk-buying-guide-checklist.png"
+          }
+        },
+        {
+          "heading": "Compare declared energy labels within a freezer format",
+          "body": "Compare A–G energy class and annual kWh from the same label generation against similar freezer volume and defrost format. This is a specification comparison rather than an energy-use test or savings prediction.",
+          "points": [
+            "Automatic-defrost chest: Hisense FT280WN3SGD 277L D 198 kWh/year; Haier HCE300NFEK 294L E 253 kWh/year. Their overhead access differs from front drawers.",
+            "Matched 199L, 1455mm freestanding NoFrost uprights: Liebherr FNc 4625 C 142 kWh/year and FNd 4635 D 177 kWh/year. The label figures differ, not a household consumption prediction.",
+            "Separate the under-counter class and integrated category rather than comparing a 199L model with a 90L model."
+          ],
+          "reference": {
+            "label": "Liebherr matched FNc 4625 energy fiche",
+            "url": "https://assets-cdn.liebherr.com/versions/27fff074-e2e6-4121-9125-281a47752945/original/"
+          }
+        },
+        {
+          "heading": "Freestanding compact and integrated under-counter labels are distinct",
+          "body": "Decide on the physical category before comparing annual energy labels. A furniture-door integrated appliance is not interchangeable with a freestanding compact freezer.",
+          "points": [
+            "IceKing IK90TNFWH 90L D 146 kWh/year, three drawers and automatic defrost; existing Beko UFF4584W 86L E 163 kWh/year on the printed label (maker technical figure 162.51), automatic defrost.",
+            "Integrated SmartFrost Liebherr SUFc 3703 declared 94L C 113 kWh/year, manual defrost; existing Bosch GIV21AFE0 96L E 176 kWh/year, Low Frost, different aperture.",
+            "Miele FNUS 7040 D 74L D 149.70 kWh/year and three drawers, NoFrost, fixed door; compare similar 74L built-in NoFrost rather than larger manual-defrost models."
+          ],
+          "reference": {
+            "label": "IceKing exact UK product specification",
+            "url": "https://www.ice-king.co.uk/product/iceking-ik90tnfwh-frost-free-under-counter-freezer-in-white/"
           }
         }
       ],
@@ -74715,6 +75171,125 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Bosch GIV21AFE0 96L built-in freezer UK"
+        },
+        {
+          "name": "Hisense FT280WN3SGD 277L automatic-defrost chest freezer",
+          "bestFor": "Mid-large chest with two baskets and declared class D annual figure",
+          "pros": [
+            "277L, 198 kWh/year declared; class D",
+            "847×1114×630mm HWD; automatic defrost, two baskets"
+          ],
+          "cons": [
+            "Top access and body width are not installation clearance",
+            "Baskets are not pull-out drawers; annual label is not measured household use"
+          ],
+          "verdict": "Compare label values against other similar-volume automatic-defrost chest freezers, not a whole-market efficiency ranking.",
+          "source": "https://uk.hisense.com/products/cooling/freezers/chest-freezers/CH-FREEZ-BD-BC-280W-FT280WN3SGD-HSN/p/000000000020018057",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact 20018057 EAN6979048651052; exact AO UK current Add to basket https://ao.com/l/chest_freezers-hisense-silver-upto12monthsifc-in_stock/1-6-17-24-270/32-33/ and B&Q https://www.diy.com/departments/hisense-277l-freestanding-chest-freezer-ft280wn3sgd/6979048651052_BQ.prd.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Hisense FT280WN3SGD 277L automatic-defrost chest freezer UK"
+        },
+        {
+          "name": "Haier HCE300NFEK 294L frost-free chest freezer",
+          "bestFor": "Similar-volume frost-free chest with alternative declared label",
+          "pros": [
+            "294L, E, 253 kWh/year declared by maker",
+            "865×1205×620mm HWD; No Frost and zero drawers"
+          ],
+          "cons": [
+            "Different capacity and body dimensions from Hisense FT280WN3SGD",
+            "Retail listing identifies one basket, not drawer; check actual overhead clearance"
+          ],
+          "verdict": "Compare disclosed capacity and declared annual figures with the 277L Hisense; no real-world savings guarantee.",
+          "source": "https://www.haier-europe.com/en_GB/products/37001740-hce300nfek?variant=46615632609469",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact 37001740/EAN6930265319279 product title and images chest, generic table category erroneously upright; retailer exact title/format confirms chest. AO exact current Add to basket https://ao.com/l/chest_freezers-haier-stainless_steel-upto12monthsifc-in_stock/1-6-17-24-270/32-33/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Haier HCE300NFEK 294L frost-free chest freezer UK"
+        },
+        {
+          "name": "Liebherr FNc 4625 Plus NoFrost 199L upright freezer",
+          "bestFor": "Class C label on same-volume NoFrost freestanding upright",
+          "pros": [
+            "199L, C, 142 kWh/year declared",
+            "1455×597×675mm HWD; NoFrost; recessed grip"
+          ],
+          "cons": [
+            "Check model-specific clearance and door access separately",
+            "Not a guaranteed consumption, food storage or performance result"
+          ],
+          "verdict": "Compare this 199L upright against the identically sized FNd 4635 on label figures and handle style.",
+          "source": "https://www.liebherr.com/en-gb/p/fnc-4625-3011733",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker direct In stock and Add to basket; exact supplier energy fiche https://assets-cdn.liebherr.com/versions/27fff074-e2e6-4121-9125-281a47752945/original/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Liebherr FNc 4625 Plus NoFrost 199L upright freezer UK"
+        },
+        {
+          "name": "Liebherr FNd 4635 Plus NoFrost 199L upright freezer",
+          "bestFor": "Class D matched-volume upright with slimline handle",
+          "pros": [
+            "199L, D, 177 kWh/year declared",
+            "1455×597×675mm HWD; NoFrost, slimline door handle"
+          ],
+          "cons": [
+            "No installation or household energy result implied by equal body dimensions",
+            "Handle/access requirements and room suitability must be checked"
+          ],
+          "verdict": "Compare 199L FNc 4625 when the declared annual figure or recessed grip is a different purchase preference.",
+          "source": "https://www.liebherr.com/en-gb/p/fnd-4635-3011733",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker direct In stock and Add to basket; exact supplier energy fiche https://assets-cdn.liebherr.com/versions/e2f135fd-a4f6-433c-81b4-a27b2326f8eb/original/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Liebherr FNd 4635 Plus NoFrost 199L upright freezer UK"
+        },
+        {
+          "name": "IceKing IK90TNFWH 90L under-counter frost-free freezer",
+          "bestFor": "Freestanding compact frost-free format with three drawers",
+          "pros": [
+            "90L, D, 146 kWh/year declared; three drawers",
+            "850×550×590mm HWD, automatic defrost"
+          ],
+          "cons": [
+            "Freestanding, not furniture-door integrated",
+            "Compare stated body dimensions and label; actual consumption and room suitability not established"
+          ],
+          "verdict": "Compare the 90L D label with the existing 86L Beko E frost-free model, keeping capacity and body width distinct.",
+          "source": "https://www.ice-king.co.uk/product/iceking-ik90tnfwh-frost-free-under-counter-freezer-in-white/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact EAN5061131431144, exact UK Sonic Direct today immediate dispatch/current checkout https://www.sonicdirect.co.uk/prod/Fridges/IceKing-IK90TNFWH-85cm-High-Undercounter-Freezer-Frost-Free-in-White-55cm-Wide.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "IceKing IK90TNFWH 90L under-counter frost-free freezer UK"
+        },
+        {
+          "name": "Liebherr SUFc 3703 Pure 94L integrated SmartFrost freezer",
+          "bestFor": "Fixed-door integrated taller under-counter aperture and C label",
+          "pros": [
+            "94L declared total, C, 113 kWh/year, manual defrost per supplier fiche",
+            "859×597×556mm HWD, aperture 860–920×600×560mm; fixed door"
+          ],
+          "cons": [
+            "SmartFrost is not automatic NoFrost; different aperture from 820mm models",
+            "Some retailers list conflicting class and dimensions; verify exact supplier model and label"
+          ],
+          "verdict": "Compare only with a similar-volume built-in manual/Low Frost freezer; separate aperture and fixed-door requirements from label figures.",
+          "source": "https://www.liebherr.com/en-gb/p/sufc-3703-3011735",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact model fiche SUFc 3703_994787751 https://assets-cdn.liebherr.com/versions/727d5dbe-5413-4f18-a102-87e1e86dbba7/original/ (94.6L compartment, 94L total as declared; do not use other seller rounded 95L). Current UK Hot & Cold exact EAN9005382254899 in stock Add, matching C/113 and body dimensions https://www.hotandcold.co.uk/products/SUFc3703.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Liebherr SUFc 3703 Pure 94L integrated SmartFrost freezer UK"
+        },
+        {
+          "name": "Miele FNUS 7040 D 74L built-under NoFrost freezer",
+          "bestFor": "Fixed-door lower under-counter aperture and three drawers",
+          "pros": [
+            "74L, D, declared 149.70 kWh/year and three freezer drawers",
+            "818×597×550mm HWD; niche 820–880×600×560mm, fixed door, NoFrost"
+          ],
+          "cons": [
+            "Maker requires kitchen fronts at least 720mm high; exact drawing needed",
+            "Not a substitute for a freestanding freezer, no fit or energy result guaranteed"
+          ],
+          "verdict": "Compare the 74L NoFrost model with the separate larger SmartFrost built-in category; verify cabinet and actual order.",
+          "source": "https://www.miele.co.uk/product/12519380/built-under-freezer-82-88-cm-niche-height-fnus-7040-d",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact material 12519380/EAN4002516779322 in stock, delivery 1–3 days; technical product sheet https://media.miele.com/downloads/n-/gb/FS_12519380_GBE_GB-en-GB.pdf.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Miele FNUS 7040 D 74L built-under NoFrost freezer UK"
         }
       ],
       "faqs": [
@@ -74749,12 +75324,12 @@
       "title": "Best UPS Battery Backups UK: Home Office, PC and Networking",
       "category": "Home Office & Productivity",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK 230 V UPS options for measured computer and network loads: VA and watts, waveform, sockets, load-dependent runtime, battery service and shutdown.",
+      "summary": "Compare 18 UK 230 V UPS models by VA and watts, waveform, socket formats, rack or tower design, manufacturer runtime information and exact NAS compatibility-list examples.",
       "seoTitle": "Best UPS UK | Battery Backup, Watts & Runtime",
-      "seoDescription": "Compare APC and CyberPower UK UPS models for desktop PCs, home office and networking. Check VA vs watts, UK/IEC outlets, pure sine and runtime.",
+      "seoDescription": "Compare UK 230V UPS models by VA/watts, UK or IEC outlets, rack versus tower format and exact Synology model-list examples. No shutdown guarantee.",
       "introduction": "A UPS provides time to keep compatible equipment running briefly or shut it down safely during a power interruption. The first decision is the actual electrical load, the second is the required runtime and socket compatibility. These are manufacturer-specification comparisons, not independent runtime or safety tests; a consumer UPS is not intended as a life-safety supply.",
       "buyingChecklist": [
         "Confirm a UK 230 V model and approved plugs and connectors; never substitute a US 120 V unit or improvise adapters.",
@@ -74827,6 +75402,32 @@
           "reference": {
             "label": "APC regional battery compatibility and service FAQ",
             "url": "https://www.se.com/uk/en/faqs/FAQ000276881/"
+          }
+        },
+        {
+          "heading": "Synology model lists and UK rack or tower choices",
+          "body": "Synology lists APC BR900MI for DS725+ and APC SMT750RMI2UNC for DS223 as Vendor Recommended. The exact UK 230V BR900MI is a tower with six C13 outlets, while SMT750RMI2UNC is a 2U rack model with four C13 outlets and a bundled network card. The compatibility-list label is evidence for these specific pairings only; it does not promise DSM standby or shutdown outcomes.",
+          "points": [
+            "Compare exact UPS and NAS model suffix, firmware and the type of communication specified by the NAS maker.",
+            "The SMT750RMI2UNC network card in the bundle is a purchase distinction, not proof of NAS network management compatibility.",
+            "A rackmount label or socket count does not establish clearance, power suitability or whole-rack compatibility."
+          ],
+          "reference": {
+            "label": "Synology DS223 compatibility list",
+            "url": "https://www.synology.com/en-global/compatibility?category=upses&model=DS223&search_by=products"
+          }
+        },
+        {
+          "heading": "QNAP examples require a NAS-specific confirmation",
+          "body": "QNAP names APC SMT1000IC and SMX1500RMI2U in general guidance. Both are offered in UK 230V variants, but an exact NAS-model compatibility-table entry has not been established here. The SMT1000IC has tower format and eight C13 outlets; SMX1500RMI2U has rack/tower convertible format and eight C13 outlets with a separate approved battery module option. Neither is verified for a particular QNAP NAS by this comparison.",
+          "points": [
+            "Check the actual NAS model in QNAP’s compatibility list; USB or an optional network card alone is insufficient.",
+            "Confirm outlet format, package, professional support and actual system requirements before purchase.",
+            "No data-protection, runtime, shutdown or installation outcome is promised."
+          ],
+          "reference": {
+            "label": "QNAP UK general guidance",
+            "url": "https://www.qnap.com/en-uk/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips"
           }
         }
       ],
@@ -75073,6 +75674,75 @@
           "source": "https://www.se.com/uk/en/product/BX1200MI/apc-backups-1200va-tower-230v-6-iec-c13-outlets-avr/",
           "sourceNote": "Official manufacturer exact UK regional model rating and features; supporting documentation: https://www.se.com/uk/en/faqs/FAQ000276881/.",
           "availabilityNote": "Exact model search, not a verified direct Amazon listing, stock or price. Confirm UK 230V model, compatible input lead, load and actual seller."
+        },
+        {
+          "name": "APC Back-UPS Pro BR900MI",
+          "bestFor": "230V tower with six IEC C13 outlets and a DS725+ compatibility-list entry",
+          "pros": [
+            "Maker 900VA/540W, six C13 outlets, tower body 190 × 91 × 310mm (H × W × D).",
+            "Synology DS725+ list labels BR900MI Vendor Recommended."
+          ],
+          "cons": [
+            "Not UK wall sockets; no general NAS compatibility or shutdown promise.",
+            "Exact NAS hardware and firmware revision may affect operation.",
+            "Maker announces discontinuation on 30 June 2027; verify exact availability and future support. No replacement-model NAS compatibility assumed."
+          ],
+          "verdict": "230V tower with six IEC C13 outlets and a DS725+ compatibility-list entry. Not UK wall sockets; no general NAS compatibility or shutdown promise.",
+          "source": "https://www.se.com/uk/en/product/BR900MI/apc-backups-pro-900va-540w-tower-230v-6x-iec-c13-outlets-avr-lcd-user-replaceable-battery/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Synology model list https://www.synology.com/en-us/compatibility?category=upses&model=DS725%2B&search_by=products; exact Comms Express UK in-stock https://www.comms-express.com/products/apc-br900mi-back-ups-pro-900va/ Maker UK announces scheduled discontinuation 30 June 2027; current exact seller offer observed, no future support or replacement compatibility assumption.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Back-UPS Pro BR900MI UK"
+        },
+        {
+          "name": "APC Smart-UPS SMT750RMI2UNC",
+          "bestFor": "2U rack format with bundled network card and exact DS223 compatibility-list entry",
+          "pros": [
+            "750VA/500W, 230V, four C13 outlets.",
+            "Synology DS223 list labels exact SMT750RMI2UNC Vendor Recommended; maker specifies bundled network card."
+          ],
+          "cons": [
+            "Distinct suffix from SMT750RMI2UC; no whole rack load or physical fit promise.",
+            "Synology entry does not establish shutdown or network-card interoperability."
+          ],
+          "verdict": "2U rack format with bundled network card and exact DS223 compatibility-list entry. Distinct suffix from SMT750RMI2UC; no whole rack load or physical fit promise.",
+          "source": "https://www.se.com/uk/en/product/SMT750RMI2UNC/apc-smartups-line-interactive-750va-rackmount-2u-230v-4x-iec-c13-outlets-network-card-avr-lcd/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Synology list https://www.synology.com/en-global/compatibility?category=upses&model=DS223&search_by=products; exact UK Comms Express in stock https://www.comms-express.com/products/apc-smt750rmi2unc-smart-ups-750va-with-network-card/ Official localized Synology DS223 list corroborates exact vendor-recommended entry https://www.synology.com/it-it/compatibility?category=upses&model=DS223&search_by=products.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Smart-UPS SMT750RMI2UNC UK"
+        },
+        {
+          "name": "APC Smart-UPS SMT1000IC",
+          "bestFor": "230V tower with eight IEC C13 outlets, SmartConnect and SmartSlot",
+          "pros": [
+            "1000VA/700W, line-interactive tower, eight IEC C13 outlets.",
+            "QNAP official FAQ specifically names SMT1000IC as a USB Smart-UPS example."
+          ],
+          "cons": [
+            "QNAP example is not a verified model-specific NAS compatibility entry; check exact NAS separately.",
+            "SmartConnect and SmartSlot are distinct; no network management subscription or function assumed."
+          ],
+          "verdict": "230V tower with eight IEC C13 outlets, SmartConnect and SmartSlot. QNAP example is not a verified model-specific NAS compatibility entry; check exact NAS separately.",
+          "source": "https://www.se.com/uk/en/product/SMT1000IC/apc-smartups-line-interactive-1000va-tower-230v-8x-iec-c13-outlets-smartconnect-port%2Bsmartslot-avr-lcd/",
+          "sourceNote": "Exact manufacturer or regional product evidence. QNAP example https://www.qnap.com/en-us/how-to/faq/article/how-do-i-use-a-ups-with-my-qnap-nas; exact UK Comms Express in stock https://www.comms-express.com/products/apc-smt1000ic-smart-ups-1000va-lcd-230v-with-smartconnect/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Smart-UPS SMT1000IC UK"
+        },
+        {
+          "name": "APC Smart-UPS X SMX1500RMI2U",
+          "bestFor": "230V rack or tower model with eight C13 outlets and separate battery-module option",
+          "pros": [
+            "1500VA, 2U rack/tower convertible, 230V, eight C13 outlets.",
+            "Maker identifies external battery model SMX48RMBP2U as optional."
+          ],
+          "cons": [
+            "No rack fit or load promise; no connection procedure.",
+            "QNAP guidance names SMX1500RMI2U as an example; exact NAS model-specific compatibility remains unverified."
+          ],
+          "verdict": "230V rack or tower model with eight C13 outlets and separate battery-module option. No rack fit or load promise; no connection procedure.",
+          "source": "https://www.se.com/uk/en/product/SMX1500RMI2U/apc-smartups-x-line-interactive-1500va-rack-tower-convertible-2u-230v-8x-c13-iec-smartslot-extended-runtime/",
+          "sourceNote": "Exact manufacturer or regional product evidence. QNAP UK general example https://www.qnap.com/en-uk/reference/does-a-nas-need-a-ups-qnap-setup-guide-buying-tips; exact UK Comms Express in stock https://www.comms-express.com/products/apc-smx1500rmi2u-smart-ups-x-1500va/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "APC Smart-UPS X SMX1500RMI2U UK"
         }
       ],
       "faqs": [
@@ -138406,12 +139076,12 @@
       "title": "Garden Shredders and Electric Wood Chippers US & UK: Blade, Turbine and Cordless",
       "category": "DIY & Tools",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare UK and US household garden shredders by documented branch size, mechanism, power requirements and bag or bin collection.",
+      "summary": "Compare ten UK and US garden shredder and wood chipper machines and two exact UK owner collection accessories by documented mechanism, power source and bag or box package.",
       "seoTitle": "Garden Shredders & Electric Wood Chippers US & UK: Buying Guide",
-      "seoDescription": "Compare Bosch AXT, Einhell and WEN household garden shredders by branch capacity, blade or turbine, corded versus cordless and collector.",
+      "seoDescription": "Compare regional household garden shredders and wood chippers by documented drum, blade or turbine mechanism, power source, supplied collector and exact UK replacement bags.",
       "introduction": "A household garden shredder is not a leaf vacuum or a professional tree-service chipper. Choose one for the type and diameter of material permitted in its exact instructions, local power and storage requirements. These are specification-based comparisons of domestic machines, not recommendations to process oversized branches or undertake tree work. The published maximum diameter is an upper limit rather than a promise of continuous performance.",
       "buyingChecklist": [
         "Compare permitted material, stated branch diameter, weight and storage access; oversized or uncertain material needs an appropriate professional disposal option.",
@@ -138468,6 +139138,32 @@
           "reference": {
             "label": "NIOSH chipper hazard overview",
             "url": "https://www.cdc.gov/niosh/bulletin/2015/wood-chipper.html"
+          }
+        },
+        {
+          "heading": "Compare documented drum and impact mechanisms and collector types",
+          "body": "LawnMaster SDS2810-01 has a manufacturer-described cutter drum and a nominal 60L rigid translucent collection box. The separate FD2402-01 impact model has a rapid double-sided blade and nominal 50L bag. Bosch UniversalShredder 2x18V-25 is a cordless bare-unit package with a supplied 28L fabric collector; the two batteries and charger are not included.",
+          "points": [
+            "Drum/roller, turbine and impact blade describe distinct named cutter formats. These do not establish comparable material results, noise or throughput.",
+            "The Bosch model uses two 18V batteries, not one; single-18V intent remains unverified.",
+            "Nominal collector litres do not indicate load mass or property-size coverage."
+          ],
+          "reference": {
+            "label": "LawnMaster exact SDS2810-01 manufacturer model",
+            "url": "https://www.cleva-uk.com/products/lawnmaster-quiet-garden-shredder"
+          }
+        },
+        {
+          "heading": "Exact optional or replacement collector choices",
+          "body": "Bosch F016800690 is a separately available collection bag named for the UniversalShredder 2x18V-25 and AXT Rapid 2000/2200. LawnMaster part 181006116 is a separately available 50L collection bag for FD2402-01 specifically.",
+          "points": [
+            "Neither bag is evidence for interchangeability with a rigid-box model.",
+            "Verify exact machine model and part code with the maker before buying. No fitting or repair instructions.",
+            "These are UK owner accessories; US model compatibility is not asserted."
+          ],
+          "reference": {
+            "label": "Bosch exact optional collection bag",
+            "url": "https://www.bosch-diy.com/gb/en/p/collection-bag-f016800690"
           }
         }
       ],
@@ -138593,6 +139289,96 @@
           "availabilityNote": "Exact model Amazon search only; direct listing, stock and price not confirmed. Verify manual, local model and recalls.",
           "us_identifier": "WEN 41119 15 Amp Electric Wood Chipper with 12 Gallon Bag US",
           "marketOnly": "us"
+        },
+        {
+          "name": "LawnMaster SDS2810-01 electric drum garden shredder",
+          "bestFor": "Cutter drum mechanism with included rigid collection box",
+          "pros": [
+            "Cleva identifies drum against a steel plate, distinct from rapid-blade and turbine machines.",
+            "Maker lists nominal 60L translucent collection box and corded machine format."
+          ],
+          "cons": [
+            "Not a cordless model or a separate replacement collection box.",
+            "No claim of quietness, throughput, particular material performance or large-garden coverage."
+          ],
+          "verdict": "Cutter drum mechanism with included rigid collection box. Not a cordless model or a separate replacement collection box.",
+          "source": "https://www.cleva-uk.com/products/lawnmaster-quiet-garden-shredder",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact Cleva direct Buy Now and UK Screwfix current approved-supplier delivery; Screwfix categorises the cutting mechanism as roller blade. Local offer: https://www.screwfix.com/p/lawnmaster-sds2810-01-2800w-190kg-hr-quiet-garden-shredder-240v/689cu",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LawnMaster SDS2810-01 electric drum garden shredder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "LawnMaster FD2402-01 electric impact garden shredder",
+          "bestFor": "Named rapid double-sided blade format with nominal 50L bag",
+          "pros": [
+            "Maker identifies impact double-sided blade mechanism and corded model.",
+            "Nominal 50L collection bag, maker lists supplied accessories including spare double-sided blade."
+          ],
+          "cons": [
+            "Not the SDS2810-01 drum model or rigid collection box formulation.",
+            "No claim of specific material results, throughput or noise; no blade handling advice."
+          ],
+          "verdict": "Named rapid double-sided blade format with nominal 50L bag. Not the SDS2810-01 drum model or rigid collection box formulation.",
+          "source": "https://www.cleva-uk.com/products/lawnmaster-impact-garden-shredder",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact Cleva direct Buy Now and UK Screwfix current delivery; manufacturer model specifications only. Local offer: https://www.screwfix.com/p/lawnmaster-fd2402-01-2400w-100kg-hr-impact-garden-shredder-240v/730cu",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LawnMaster FD2402-01 electric impact garden shredder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch UniversalShredder 2x18V-25 06008E0001 bare cordless shredder",
+          "bestFor": "Two named 18V battery package format, bare unit",
+          "pros": [
+            "Manufacturer documents two 18V batteries for 36V-class power; batteries and charger excluded from this SKU.",
+            "Maker lists supplied 28L fabric collection bag."
+          ],
+          "cons": [
+            "Not a single-battery 18V shredder.",
+            "No battery interchangeability or runtime claim; verify exact model and package."
+          ],
+          "verdict": "Two named 18V battery package format, bare unit. Not a single-battery 18V shredder.",
+          "source": "https://www.bosch-diy.com/gb/en/p/universalshredder-2x18v-25-06008e0001",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Planet Tools exact bare-unit in stock; maker explicitly bare SKU and fabric collection bag despite category table describing collection box. Omit mechanistic details where page/retailer conflict. Local offer: https://www.ukplanettools.co.uk/bosch-universal-shredder-2-x-18v-25-cordless-shredder-bare-unit-06008e0001.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch UniversalShredder 2x18V-25 06008E0001 bare cordless shredder UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bosch F016800690 garden shredder collection bag",
+          "bestFor": "Exact optional fabric collector for explicitly listed Bosch shredders",
+          "pros": [
+            "Manufacturer names UniversalShredder 2x18V-25 and AXT Rapid 2000/2200.",
+            "Exact part F016800690, EAN 4053423678840."
+          ],
+          "cons": [
+            "Not the rigid AXT 25 TC box; no capacity equivalence assumed.",
+            "No universal collection-system, load, attachment or performance guarantee."
+          ],
+          "verdict": "Exact optional fabric collector for explicitly listed Bosch shredders. Not the rigid AXT 25 TC box; no capacity equivalence assumed.",
+          "source": "https://www.bosch-diy.com/gb/en/p/collection-bag-f016800690",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Campbell Miller SKU and EAN in stock; CPC UK exact alternative https://cpc.farnell.com/bosch-homegarden-green/f-016-800-690/cordless-shredder-replacement/dp/SI20945. Do not extrapolate third-party nominal bag volume or load rating. Local offer: https://www.campbellmillertools.co.uk/products/bosch-diy-28l-shredder-collection-bag-f016800690",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Bosch F016800690 garden shredder collection bag UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "LawnMaster 181006116 collection bag for FD2402-01",
+          "bestFor": "Exact spare fabric collection bag for the named LawnMaster impact model",
+          "pros": [
+            "Maker direct part 181006116, nominal 50L.",
+            "Maker explicitly names FD2402-01 impact shredder."
+          ],
+          "cons": [
+            "Not the SDS2810-01 collection box and not a complete shredder.",
+            "No universal fit, collection or load claim."
+          ],
+          "verdict": "Exact spare fabric collection bag for the named LawnMaster impact model. Not the SDS2810-01 collection box and not a complete shredder.",
+          "source": "https://www.cleva-uk.com/products/collection-bag-impact-shredder",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Cleva manufacturer direct Buy Now and UK dispatch offer; official host accessories list https://www.cleva-uk.com/collections/fd2402-01-accessories. Local offer: https://www.cleva-uk.com/products/collection-bag-impact-shredder",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "LawnMaster 181006116 collection bag for FD2402-01 UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [
