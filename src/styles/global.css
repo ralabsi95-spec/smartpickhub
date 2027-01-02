@@ -84,6 +84,13 @@ main { min-height: 70vh; padding-block: 2.5rem; }
 .comparison-overview tbody th { min-width: 180px; font-weight: 700; }
 .comparison-overview tbody tr:last-child th, .comparison-overview tbody tr:last-child td { border-bottom: 0; }
 .comparison-overview a { text-decoration: underline; text-underline-offset: .15em; }
+/* Optional mixed-market comparison pilot: controls and rows only, not product cards. */
+[data-market-comparison="true"] .comparison-market-controls { display:grid; gap:.4rem; justify-items:start; margin-block:1rem; }
+[data-market-comparison="true"] .comparison-market-controls[hidden], [data-market-comparison="true"] tr[hidden] { display:none; }
+[data-market-comparison="true"] .comparison-market-controls label { font-weight:700; }
+[data-market-comparison="true"] .comparison-market-controls select { font:inherit; padding:.6rem .75rem; max-width:100%; min-height:44px; color:inherit; background:white; border:1px solid currentColor; border-radius:.5rem; }
+[data-market-comparison="true"] .comparison-market-controls p { margin:.2rem 0; }
+
 
 /* Homepage refresh: editorial hierarchy, responsive discovery cards and clear calls to action. */
 .home-hero {
