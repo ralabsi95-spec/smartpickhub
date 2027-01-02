@@ -3,6 +3,14 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['Bosch GSN36VWEPG', {
+    uk: {
+      kind: 'unverified',
+      reason: 'current UK new-unit purchase not verified',
+      notice: 'Bosch UK marks exact GSN36VWEPG no longer available; sampled John Lewis exact listing is out of stock. UK new-unit shopping is paused pending verified local seller evidence. This is not a confirmed discontinuation, recall or all-retailer stock finding.',
+      sources: [{ label: 'Bosch UK exact GSN36VWEPG product status', url: 'https://www.bosch-home.co.uk/en/product/cooling-and-freezing/freezers/freestanding-upright-freezers/GSN36VWEPG' }, { label: 'John Lewis exact GSN36VWEPG listing', url: 'https://www.johnlewis.com/bosch-series-4-gsn36vwepg-freestanding-freezer-white/p111123806' }]
+    }
+  }],
   ['BISSELL CrossWave OmniForce 3882', {
     us: {
       kind: 'unverified',

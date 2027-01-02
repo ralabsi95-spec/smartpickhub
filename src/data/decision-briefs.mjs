@@ -1,6 +1,56 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "car-windshield-sunshades-us-uk": [
+    {"model": "WeatherTech SunShade TS1508 — selected 2025 RAV4 Hybrid (US)", "decision": "US selected-vehicle roll-up design", "detail": "Exact 2025 RAV4 Hybrid example, verify actual configuration and remove all shade components before driving."},
+    {"model": "AutoShade Jumbo Magic Shades 1203006B (US)", "decision": "US separate twist-fold panels", "detail": "Catalogue dimensions are not a combined coverage calculation; handle the frame carefully away from faces."},
+    {"model": "Simply Auto Silver Sunshade SUN002 170 × 68 cm (UK)", "decision": "UK measurement-based folding shade", "detail": "Compare the nominal size with actual windshield shape, no fit or temperature guarantee. Parked use only."},
+  ],
+  "dry-pet-food-storage-containers-us-uk": [
+    {"model": "Simplehuman X-Large CW1889 Pet Food Can / Bin", "decision": "Removable bucket and magnetic scoop", "detail": "Measure the full original package and verify opening dimensions; nominal capacity is not a bag-fit guarantee."},
+    {"model": "IRIS USA WeatherPro 300500 3-Piece Container Combo (US)", "decision": "US two separate bins", "detail": "The exact kit lists 32.5 qt and 8 qt containers, not one combined cavity. Prevent child or pet access."},
+    {"model": "Curver PetLife 04346 Dry Food Keeper 2L 3253924836799 (UK)", "decision": "UK compact sliding opening", "detail": "Compare a small sliding-access keeper with a scoop-access bin; no specified mass capacity."},
+  ],
+  "exercise-yoga-mats-us-uk": [
+    {"model": "Manduka PRO Yoga Mat 6mm Standard 71 inch", "decision": "Wider standard rolled mat", "detail": "180 × 66 cm maker size; check actual local weight, usable space and exact care instructions."},
+    {"model": "JadeYoga Travel Mat 68 inch 1/8 inch", "decision": "Foldable natural rubber travel format", "detail": "Compare nominal 3 mm/1⁄8 inch thickness and packed space; maker allergy and indoor-use restrictions."},
+    {"model": "adidas Training Mat 10mm 183 x 61cm", "decision": "UK NBR floor mat and strap", "detail": "Different material from same-size EVA/TPE model; no grip, protection or outcome guarantee."},
+  ],
+  "car-trunk-organizers-us-uk": [
+    {"model": "High Road Trunk & Cargo Bin HR-3524-BLK", "decision": "US open two-compartment tote", "detail": "Compare actual sections, handles and folded footprint; not a cargo restraint."},
+    {"model": "Streetwize SWBO7 Removable-Divider Boot Organiser", "decision": "UK removable dividers", "detail": "Maker lists 52 × 34 × 30 cm; confirm current seller revision because other dimensions differ."},
+    {"model": "Simply Auto STB01 Carpet Boot Bag", "decision": "UK narrow boot storage", "detail": "55 × 15 × 23 cm outer dimensions according to distributor; verify actual vehicle space and access."},
+  ],
+  "standalone-freezers-uk-buying-guide": [
+    {"model": "Beko CF4098W", "decision": "Compact chest with top access", "detail": "98 L and one basket; check overhead clearance and the maker’s exact ambient and defrost instructions."},
+    {"model": "Beko FFP4671W", "decision": "Tall upright drawer access", "detail": "256 L and five listed drawers; Freezer Guard is a model-specific feature, not universal garage approval."},
+    {"model": "NEFF GU7212FE0G built-under freezer", "decision": "UK furniture-door under-worktop", "detail": "85 L, 820 × 600 × 550 mm niche and flat hinge. Confirm actual installation drawing, door panel and ventilation."},
+  ],
+  "bicycle-pannier-bags-us-uk": [
+    {"model": "ORTLIEB Back-Roller Classic Pair F5301 QL2.1", "decision": "Two rear panniers with exact hook system", "detail": "Compare the documented two-bag set, rack rail fit and local included hardware, not nominal total litres alone."},
+    {"model": "ORTLIEB Sport-Roller Plus F6208 QL2.1 Single", "decision": "Single bag versus a pair", "detail": "The named 14.5 L bag is a single bag for supported rack geometry; check exact rack and lower hook."},
+    {"model": "Topeak MTX TrunkBag DXP 2.0 TT9635B2", "decision": "Compatible trunkbag and side panels", "detail": "Maker specifies the exact MTX QuickTrack 2.0 and supported side-frame arrangement; do not assume a conventional rack or different generation interface."},
+  ],
+  "desktop-paper-trays-us-uk": [
+    {"model": "Deflecto DocuTray 63904 Two-Tray Set", "decision": "US two trays and orientation", "detail": "Manufacturer documents the two-piece format; compare exact paper orientation and only the specified stacking method."},
+    {"model": "Safco Onyx 3264BL Mixed File Sorter", "decision": "US mixed upright and flat filing", "detail": "Compare the named upright slots and flat trays rather than assuming a stackable full-size letter inbox."},
+    {"model": "Durable OPTIMO 1700786058 A3 Landscape Tray", "decision": "UK A3 landscape paper", "detail": "Maker documents a larger landscape format; compare actual internal and outside dimensions before buying."},
+  ],
+  "folding-camping-chairs-us-uk": [
+    {"model": "Vango Micro Chair CHVMICRO0000010", "decision": "UK compact packed size", "detail": "Compare the exact maker packed dimensions and chair mass against space available; claimed load is a separate measure."},
+    {"model": "Coleman Cooler Quad Chair 2000035686", "decision": "US chair with an integrated cooler pocket", "detail": "Compare documented chair rating and the included pocket format; no cooling-time claim."},
+    {"model": "GCI Outdoor Slim-Fold Director’s Chair XL 369339-GCIO001", "decision": "US director-style folding layout", "detail": "Compare exact current variant size, rating and carrying arrangement. Do not extrapolate to other generations."},
+  ],
+  "folding-step-stools-us-uk": [
+    {"model": "COSCO BIG Step One-Step 11248NVY1E (US)", "decision": "US one-step footprint", "detail": "Compare exact stated standing step and manufacturer load; never assume advertised reach height is platform height."},
+    {"model": "Werner Handy 12752 Two-Step Stool (UK)", "decision": "UK two-step storage envelope", "detail": "Check the current maker dimensions and actual unit because listing figures can differ; use the manufacturer designated standing surfaces only."},
+    {"model": "Werner Odd Job 31389800 Folding Platform (UK)", "decision": "UK low square work platform", "detail": "The manufacturer lists a distinct standing platform rather than a step stool with rail/tray. Follow exact rating and use warnings."},
+  ],
+  "pet-grooming-brushes-combs-us-uk": [
+    {"model": "FURminator P-92925 Medium Dog Short Hair Undercoat Tool (US)", "decision": "US short-haired medium shedding dogs only when suitable", "detail": "Exact documented weight and coat restrictions; not a universal brush or suitable for non-shedding/sensitive pets."},
+    {"model": "Andis Self-Cleaning Slicker Brush 68570 (US)", "decision": "US slicker with hair-release feature", "detail": "The built-in release removes collected hair; it does not mean the tool disinfects itself."},
+    {"model": "Ancol Ergo Soft Cat Brush 433400 (UK)", "decision": "UK soft-bristle cat finish", "detail": "The soft brush differs from a pin brush or steel comb; choose for appropriate routine coat care, not severe mats."},
+  ],
   "bicycle-repair-stands-us-uk": [
     {"model": "Park Tool PCS-9.3 Home Mechanic Repair Stand", "decision": "Manual frame/seatpost clamp option", "detail": "Confirm the bike maker permits the clamping location and use the stand maker’s exact load and position instructions."},
     {"model": "Park Tool PCS-12.2 Home Mechanic Bench Mount Repair Stand", "decision": "Permanent bench layout", "detail": "Unlike a folding floor stand this requires an appropriate bench and maker-approved mounting arrangement; compare reach and support."},
