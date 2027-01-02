@@ -226,3 +226,13 @@ for (const name of ['Bosch GSN29VWEVG 200L upright freezer','NEFF GI7815CE0G tal
  assert.equal(eligibleMarketplaceIdentifier(p,'uk'),p.uk_identifier);
  assert.equal(regionalMarketplaceHold(p,'uk'),null);
 }
+
+// Exact maker-direct-only UK workstand; preserve raw ID and source while pausing affiliate CTA.
+const ownStand=catalogPart('bicycle-repair-stands-us-uk','Decathlon Bike Workstand 500 8891344 (UK)');
+assert.ok(ownStand.uk_identifier);
+assert.equal(regionalMarketplaceHold(ownStand,'uk').kind,'unverified');
+assert.equal(eligibleMarketplaceIdentifier(ownStand,'uk'),undefined);
+assert.equal(productSafetyHold(ownStand),null);
+assert.ok(get('bicycle-repair-stands-us-uk').every(c=>c.productName!==ownStand.name));
+const eup=catalogPart('bicycle-repair-stands-us-uk','Topeak PrepStand eUP Pro TW031');
+for(const m of ['us','uk'])assert.equal(eligibleMarketplaceIdentifier(eup,m),eup[m+'_identifier']);

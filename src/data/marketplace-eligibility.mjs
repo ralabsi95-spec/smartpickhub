@@ -3,6 +3,14 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['Decathlon Bike Workstand 500 8891344 (UK)', {
+    uk: {
+      kind: 'unverified',
+      reason: 'exact UK independent marketplace evidence not verified',
+      notice: 'Decathlon UK still documents exact article 8891344. Independent UK seller or exact Amazon offering not established; the marketplace link is paused while the manufacturer reference remains available. No claim of product discontinuation, recall or all-seller unavailability.',
+      sources: [{ label: 'Decathlon UK exact 8891344 manufacturer product', url: 'https://www.decathlon.co.uk/p/bike-workstand-500/342419/c1m8891344' }]
+    }
+  }],
   ["Epson WorkForce ES-580W", {"uk": {"kind": "discontinued", "reason": "discontinued UK model", "notice": "Epson UK explicitly marks B11B258401BY discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson UK exact B11B258401BY status", "url": "https://www.epson.co.uk/en_GB/products/scanners/consumer/workforce-es-580w-a4-auto-duplex-scanner-with-wi-fi-and-easy-to-use-touchscreen/p/30514"}]}}],
   ["Epson DS-1630 B11B239201 flatbed and ADF scanner", {"us": {"kind": "discontinued", "reason": "discontinued US model", "notice": "Epson US explicitly marks B11B239201 discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson US exact B11B239201 status", "url": "https://epson.com/For-Work/Scanners/Document-Scanners/Epson-DS-1630-Flatbed-Color-Document-Scanner/p/B11B239201"}]}}],
   ["Epson WorkForce DS-1660W flatbed and ADF scanner", {"uk": {"kind": "discontinued", "reason": "discontinued UK model", "notice": "Epson UK explicitly marks B11B244401BY discontinued. New-unit shopping is paused for the exact local model; owner documentation remains. This is a lifecycle notice, not a recall or all-retailer stock assertion.", "sources": [{"label": "Epson UK exact B11B244401BY status", "url": "https://www.epson.co.uk/en_GB/products/scanners/document-scanner/workforce-ds-1660w/p/18804"}]}}],
