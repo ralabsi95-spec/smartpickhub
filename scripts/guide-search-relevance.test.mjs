@@ -72,3 +72,25 @@ test('recent dedicated topic paths are discoverable through ordinary guide searc
   ['USB-C to HDMI','usb-c-display-adapters-us-uk'],
  ])assert.equal(order(q)[0],slug,q);
 });
+
+test('new cable and stationery guides are discoverable without swallowing adjacent intents',()=>{
+ for(const [q,slug] of [
+  ['USB C data cable','usb-c-data-cables-us-uk'],
+  ['HDMI cable','hdmi-cables-us-uk'],
+  ['Ethernet patch cable','ethernet-patch-cables-us-uk'],
+  ['desktop stationery organizer','desktop-stationery-organizers-us-uk'],
+  ['HDMI switch','hdmi-switches-splitters-us-uk'],
+  ['Ethernet cable tester','ethernet-cable-testers-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
+
+test('new specific accessories remain discoverable apart from adjacent guides',()=>{
+ for(const [q,slug] of [
+  ['USB Bluetooth computer adapter','usb-bluetooth-computer-adapters-us-uk'],
+  ['optical audio cable','optical-audio-cables-us-uk'],
+  ['bookends','desk-shelf-bookends-us-uk'],
+  ['eyeglass storage case','eyeglass-storage-cases-us-uk'],
+  ['plant pot saucer','plant-pot-saucers-drip-trays-us-uk'],
+  ['desktop cable identification labels','desktop-cable-identification-labels-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
