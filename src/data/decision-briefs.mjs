@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-paper-scoring-boards-us-uk": [
+    {"model": "Scor-Pal SP108 Eighths 12 × 12 in scoring board", "decision": "US — Full-size imperial paper scoring area with three raised borders", "detail": "Maker states 12 × 12 in scoring area, 1/8 in grooves and three raised borders. Working area is not the outside board dimensions."},
+    {"model": "EK Tools 54-00102 standard scoring board", "decision": "US & UK — Larger rectangular board with alignment triangle and folding tool", "detail": "Maker 13 × 14.25 in board and supplied alignment triangle and bone folder. Do not treat overall board size as measured scoring area."},
+    {"model": "We R Makers 71339 Score & Fold Tool 5.75 in", "decision": "US — Separate paper-folding hand tool identified by maker for Envelope Punch Board use as well as standalone bone-folder format", "detail": "Maker names 5.75 in Score & Fold Tool. No universal board or punch compatibility established."},
+  ],
+  "manual-kitchen-whisks-beaters-us-uk": [
+    {"model": "OXO Good Grips 74391 stainless steel flat whisk", "decision": "US — Flat wire pattern for ordinary mixing in shallow receptacles", "detail": "Maker specifies flat stainless steel wires and teardrop-shaped handle. Open flat pattern differs from deeper balloon loops."},
+    {"model": "Brød & Taylor HK-100 13.5-inch dough whisk", "decision": "US — Open-loop dough mixing whisk with molded silicone handle", "detail": "Maker specifies 13.5 in total length, stainless steel wire running through the handle. Not a powered mixer, kneading attachment or balloon whisk."},
+    {"model": "Joseph Joseph Twist 10539 green convertible whisk", "decision": "UK — One manually convertible whisk with fold-flat storage", "detail": "Manufacturer lists silicone-coated steel wires, flat and balloon configurations. A single convertible utensil, not two separate whisks."},
+  ],
+  "garden-plant-support-ties-clips-us-uk": [
+    {"model": "Luster Leaf Rapiclip 808 hinged plant support clips 15 pack", "decision": "US — Hinged plastic clip format instead of individual twist ties", "detail": "15 clips per retail pack. Not a universal stem or stake diameter."},
+    {"model": "Luster Leaf Rapiclip 841 garden plant twist tie 100 foot dispenser", "decision": "US — Continuous plastic-coated wire dispenser for different chosen lengths", "detail": "100 ft roll. Different from the 848 fixed eight-inch ties."},
+    {"model": "VELCRO Brand ONE-WRAP VEL-EC60202 plant ties 12 mm x 5 m", "decision": "UK — UK retail roll of adjustable self-gripping tape", "detail": "12 mm × 5 m roll. Check exact pack code and length, not American lengths."},
+  ],
   "manual-dough-bench-bowl-scrapers-us-uk": [
     {"model": "OXO Good Grips 73281 marked stainless steel bench scraper", "decision": "US — Stainless rectangular metal bench scraper with reference markings", "detail": "Maker specifies stainless steel and large soft handle; inch markings shown. Reference markings are not calibrated instruments or portion-weight measures."},
     {"model": "Ateco 1303 compact flexible bowl scraper", "decision": "US — Small flexible plastic tool for curved mixing bowls and flat edges", "detail": "Maker identifies 5.25 × 3.5 inch scraper for bowl contents and flat surfaces. No handled steel blade or ruler markings."},
