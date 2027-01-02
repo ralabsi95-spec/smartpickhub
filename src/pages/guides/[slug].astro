@@ -100,6 +100,9 @@ const socialImage = `/images/pinterest/${guide.slug}.png`;
 const coverImage = `/images/webp/${guide.slug}.webp`;
 const products = (guide.products ?? []) as ProductWithOptionalImage[];
 const productIds = productAnchorIds(products);
+// Small pilot for mixed-market guides with long comparison tables. All
+// rows and product cards remain in the static HTML and default to visible.
+const showMarketComparisonFilter = ['air-fryers-us-uk','home-air-purifiers-us-uk','home-printers-us-uk'].includes(guide.slug);
 const holds = products.map(productSafetyHold).filter(Boolean);
 type DecisionBriefChoice = { model: string; decision: string; detail: string; source: string };
 const brief = (getDecisionBrief(guide) as DecisionBriefChoice[]).filter(choice => !productSafetyHold({name:choice.model}));
@@ -280,15 +283,25 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     {showScannerWorkflow && <ScannerWorkflow guide={guide} productIds={productIds} />}
     {showPowerStationRuntime && <PowerStationRuntime guide={guide} productIds={productIds} />}
     {showProjectorThrow && <ProjectorThrowEstimate guide={guide} productIds={productIds} />}
-    <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
+    <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title" data-market-comparison={showMarketComparisonFilter ? "true" : undefined}>
       <h2 id="comparison-overview-title">Quick comparison</h2>
       <p class="muted">Use this table to shortlist products. It is not a hands-on test ranking.</p>
+      {showMarketComparisonFilter && <div class="comparison-market-controls" hidden>
+        <label for="comparison-market">Compare by Amazon shopping market</label>
+        <select id="comparison-market" aria-describedby="comparison-market-hint">
+          <option value="all">All documented products</option>
+          <option value="us">With Amazon US search links</option>
+          <option value="uk">With Amazon UK search links</option>
+        </select>
+        <p id="comparison-market-hint" class="muted">Filters this table only, based on the guide's regional search links, not current seller stock or product suitability. All product details and buying options below remain visible.</p>
+        <p role="status" aria-live="polite" aria-atomic="true">{products.length} of {products.length} documented records shown.</p>
+      </div>}
       <div class="table-wrap">
         <table>
           <thead><tr><th scope="col">Product</th>{guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><th scope="col">Dimensions</th><th scope="col">Empty weight</th><th scope="col">Capacity</th></>}<th scope="col">Best for</th><th scope="col">{a4Comparison ? 'Copying, feeder and paper input' : 'Key decision point'}</th></tr></thead>
           <tbody>
             {products.map((product, index) => (
-              <tr>
+              <tr data-market-us={showMarketComparisonFilter ? String(Boolean(eligibleMarketplaceIdentifier(product,'us'))) : undefined} data-market-uk={showMarketComparisonFilter ? String(Boolean(eligibleMarketplaceIdentifier(product,'uk'))) : undefined}>
                 <th scope="row"><a href={'#' + productIds[index]}>{product.name}</a></th>
                 {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
                 <td>{productSafetyHold(product) ? (productSafetyHold(product)?.kind === 'availability' ? 'Purchase links paused: discontinued model' : 'Purchase links paused: recall check') : <>{product.bestFor}{productRegionalHolds(product).map(hold => <><br/><strong data-market-eligibility-summary={hold.market}>{hold.market.toUpperCase()} shopping links paused: {hold.reason}</strong></>)}</>}</td>
@@ -396,3 +409,35 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
   </article>
   <script type="application/ld+json" set:html={jsonLd} />
 </Layout>
+
+<script>
+  for(const section of document.querySelectorAll<HTMLElement>('[data-market-comparison="true"]')){
+    const controls=section.querySelector<HTMLElement>('.comparison-market-controls');
+    const market=section.querySelector<HTMLSelectElement>('#comparison-market');
+    const status=controls?.querySelector<HTMLElement>('[role="status"]');
+    const rows=[...section.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    if(!controls||!market||!status) continue;
+    const update=()=>{
+      let visible=0;
+      for(const row of rows){
+        const show=market.value==='all'||(market.value==='us'&&row.dataset.marketUs==='true')||(market.value==='uk'&&row.dataset.marketUk==='true');
+        if(!show&&row.contains(document.activeElement)) market.focus();
+        row.hidden=!show;
+        if(show) visible++;
+      }
+      status.textContent=visible+' of '+rows.length+' documented records shown.';
+    };
+    market.value='all'; // A fresh document always begins with every documented row.
+    market.addEventListener('change',update);
+    window.addEventListener('pageshow',update);
+    update();
+    controls.hidden=false;
+  }
+</script>
+<style>
+  .comparison-market-controls { display:grid; gap:.4rem; justify-items:start; margin-block:1rem; }
+  .comparison-market-controls[hidden], #quick-comparison tr[hidden] { display:none; }
+  .comparison-market-controls label { font-weight:700; }
+  .comparison-market-controls select { font:inherit; padding:.6rem .75rem; max-width:100%; min-height:44px; color:inherit; background:white; border:1px solid currentColor; border-radius:.5rem; }
+  .comparison-market-controls p { margin:.2rem 0; }
+</style>
