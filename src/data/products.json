@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 7815,
+    "productCount": 7850,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -4397,6 +4397,19 @@
             "label": "StarTech UK named compatible accessories",
             "url": "https://www.startech.com/en-gb/products/199ue-usbc-dock"
           }
+        },
+        {
+          "heading": "Save this buyer decision map: how to choose a Thunderbolt hub or dock",
+          "body": "This original printable map is a companion to the existing comparison, not a hands-on test. The maker specifications identify distinct host and downstream connections. Confirm the exact local model and your laptop, cable and screen support; no display or charging guarantee.",
+          "points": [
+            "Check the exact host port standard; sharing the USB-C connector shape does not establish Thunderbolt capability.",
+            "Count usable downstream connections separately from the host connection. CalDigit Element Hub lists three downstream TB4 ports, four USB-A ports and up to 60W host charging; TS4 lists two downstream TB4 ports, five USB-A ports, DisplayPort and up to 98W host charging.",
+            "Verify the exact laptop and dock display limits, each screen resolution and refresh rate, host charging watts rather than the external supply rating, and the regional power supply."
+          ],
+          "reference": {
+            "url": "https://smartpickhub.net/resources/buyer-checklists/thunderbolt-usb-c-docking-stations-us-uk-checklist.png",
+            "label": "Open/save original checklist (PNG, 1000×1500)"
+          }
         }
       ],
       "updatedAt": "2027-01-02",
@@ -4420,7 +4433,7 @@
       "title": "Best Portable SSDs for Fast External Storage: US & UK Buying Guide",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 21 US and UK portable SSD choices by exact generation, protocol, host/cable compatibility, conditional phone or console workflow, capacity and supplied accessories.",
+      "summary": "Compare 25 US and UK portable SSD choices by exact generation, USB and Thunderbolt protocol, host and cable requirements, storage capacity, physical connector format and documented lifecycle.",
       "introduction": "Portable SSD performance depends on the drive and the port on the computer, phone or tablet. A USB 3.2 Gen 2x2 drive may not reach its advertised maximum on a host that supports only 10Gbps USB, and USB4 or Thunderbolt compatibility should be checked separately. Maximum sequential speeds are manufacturer test figures, not guaranteed everyday transfer rates. For important files, a portable SSD should supplement a tested backup strategy rather than serve as the only copy.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -4485,22 +4498,22 @@
         },
         {
           "name": "Kingston XS2000 Portable SSD",
-          "bestFor": "Travellers who value a very small, lightweight drive with a removable protective sleeve.",
+          "bestFor": "Legacy 2TB model comparison and existing-owner documentation; manufacturer lists exact SXS2000/2000G discontinued.",
           "us_identifier": "Kingston XS2000 Portable SSD 2TB",
           "uk_identifier": "Kingston XS2000 Portable SSD 2TB",
           "pros": [
             "Pocket-sized design weighing approximately 28.9g",
             "USB 3.2 Gen 2x2 with sequential read/write speeds up to 2,000MB/s",
-            "IP55 protection when used with the included removable rubber sleeve and capacities up to 4TB"
+            "Maker nominal IP55 under IEC/EN 60529 with the removable sleeve; clean and dry-use conditions apply."
           ],
           "cons": [
             "Full performance requires USB 3.2 Gen 2x2; a 10Gbps USB-C port will limit transfer speeds",
-            "The IP55 protective rating depends on using the included rubber sleeve",
+            "Nominal rating depends on the documented configuration; no connected-storage exposure or protection guarantee.",
             "Small physical size makes it easier to misplace, so a protective carry case may be useful"
           ],
-          "verdict": "A highly portable option for users who want a small drive for travel. Confirm the host's USB speed and keep the sleeve fitted when relying on its stated environmental protection.",
+          "verdict": "Retained for existing owners and comparison with current exact models. Kingston lists SXS2000/2000G discontinued; remaining retail stock does not establish ongoing production. No environmental or data protection guarantee.",
           "source": "https://www.kingston.com/datasheets/SXS2000_en.pdf",
-          "sourceNote": "Kingston's official XS2000 datasheet lists USB 3.2 Gen 2x2, up to 2,000MB/s, 28.9g weight, capacities to 4TB and IP55 with the rubber sleeve."
+          "sourceNote": "Kingston's official XS2000 datasheet lists USB 3.2 Gen 2x2, up to 2,000MB/s, 28.9g weight, capacities to 4TB and IP55 with the rubber sleeve. Exact global and GB 2TB lifecycle listings https://www.kingston.com/en/memory/search/discontinuedmodels?partId=SXS2000%2F2000G and https://www.kingston.com/unitedkingdom/en/memory/search/discontinuedmodels?partId=SXS2000%2F2000G. US DigiKey exact lifecycle https://www.digikey.com/en/products/detail/kingston-technology/SXS2000-2000G/21705094."
         },
         {
           "name": "Samsung T7 Shield Portable SSD 4TB Black",
@@ -4808,6 +4821,78 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "LaCie Rugged SSD Pro5 STNA2000400 2TB Thunderbolt 5 portable SSD UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Samsung P9 MU-PJ2T0G 2TB USB4 portable SSD",
+          "bestFor": "2TB USB4 Gen 3x2 model with exact region-specific P9 packages",
+          "pros": [
+            "Maker lists USB4 Gen 3x2 40Gbps interface and 2TB capacity",
+            "USB-C cable package and maker software support on listed operating systems"
+          ],
+          "cons": [
+            "USB connector shape does not establish USB4 host support",
+            "No sustained 8K recording or editing outcome, security or data-protection claim"
+          ],
+          "verdict": "2TB USB4 Gen 3x2 model with exact region-specific P9 packages. USB connector shape does not establish USB4 host support.",
+          "source": "https://www.samsung.com/uk/memory-storage/portable-ssd/p9-portable-ssd-2tb-jet-black-mu-pj2t0g-ww/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK MU-PJ2T0G/WW in stock and basket https://cpc.farnell.com/samsung/mu-pj2t0g-ww/ssd-p9-portable-usb4-gen3x2-2tb/dp/CS39760 and CMS exact https://store.cmsdistribution.com/en-gb/samsung-portable-ssd-p9-2tb-black. Exact US MU-PJ2T0G/AM maker https://www.samsung.com/us/memory-storage/portable-ssd/p9-2tb-external-ssd-usb-4-sku-mu-pj2t0g-am/ is direct OOS; B&H exact active https://www.bhphotovideo.com/c/product/1996159-REG/samsung_mu_pj2t0g_am_2tb_p9_usb4_portable.html/overview. No suffix interchange or throughput claims.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Samsung P9 MU-PJ2T0G/AM 2TB USB4 portable SSD US",
+          "uk_identifier": "Samsung P9 MU-PJ2T0G/WW 2TB USB4 portable SSD UK"
+        },
+        {
+          "name": "Kingston Dual Portable SSD SPSD/1TB",
+          "bestFor": "1TB drive with USB-A and USB-C plug formats on the same body",
+          "pros": [
+            "Exact 1TB SSD and maker USB 3.2 Gen 2 interface",
+            "Integrated USB-A and USB-C connectors rather than a separate data cable"
+          ],
+          "cons": [
+            "No IP rating stated for this model; do not inherit XS2000 rating",
+            "Host clearance and software support must be checked; no simultaneous-host or performance promise"
+          ],
+          "verdict": "1TB drive with USB-A and USB-C plug formats on the same body. No IP rating stated for this model; do not inherit XS2000 rating.",
+          "source": "https://www.kingston.com/unitedkingdom/en/ssd/dual-portable-solid-state-drive-spsd?partnum=spsd%2F1tb",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact KingstonMemoryShop In Stock and basket https://www.kingstonmemoryshop.co.uk/usb-flash-drives/1tb-1000gb-kingston-dual-portable-spsd-1tb-usb-3-2-gen2-flash-drive. US exact DigiKey current stock and Add https://www.digikey.com/en/products/detail/kingston-technology/SPSD-1TB/28176743; maker US https://www.kingston.com/en/ssd/dual-portable-solid-state-drive-spsd?partnum=spsd%2F1tb. Retail flash-drive category is physical shape; maker identifies SSD.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Kingston Dual Portable SSD SPSD/1TB US",
+          "uk_identifier": "Kingston Dual Portable SSD SPSD/1TB UK"
+        },
+        {
+          "name": "ADATA SC750 SC750-1000G-CCBK 1TB portable SSD",
+          "bestFor": "1TB retractable single USB-C connector rather than dual plug or cabled design",
+          "pros": [
+            "Maker lists USB 3.2 Gen 2 10Gbps interface and retractable Type-C connector",
+            "Exact 1TB black titanium SKU in manufacturer datasheet"
+          ],
+          "cons": [
+            "Single connector, no built-in USB-A plug; check host clearance",
+            "No performance, direct recording, device fit or data recovery claim"
+          ],
+          "verdict": "1TB retractable single USB-C connector rather than dual plug or cabled design. Single connector, no built-in USB-A plug; check host clearance.",
+          "source": "https://www.adata.com/en/consumer/category/12/external-solid-state-drive-sc750/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact SKU datasheet https://webapi3.adata.com/storage/downloadfile/datasheet_sc750_external_solid_state_drive_v2.pdf#page=3. UK IT Supplies exact current local stock https://www.it-supplies-ltd.co.uk/collections/storage/products/adata-sc750-1tb-usb-c-portable-ssd-usb-3-2-gen-2-1000mb-s-black-titanium and exact Technoworld cart https://www.technoworld.com/adata-sc750-1-tb-usb-type-c-3-2-gen-2-3-1-gen-2-black-sc750-1000g-ccbk. US maker pre-order excluded.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ADATA SC750 SC750-1000G-CCBK 1TB portable SSD UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ADATA SD810 SD810-1000G-CSG 1TB portable SSD",
+          "bestFor": "1TB cabled USB 20Gbps interface with specified closed-port-cover test rating",
+          "pros": [
+            "USB 3.2 Gen 2x2 interface, listed USB-C to C cable, exact silver model code",
+            "Manufacturer states IP68 only when port cover is firmly closed"
+          ],
+          "cons": [
+            "The port-cover condition excludes an inference about exposure with cable connected",
+            "No waterproof, immersion-use, data protection or durability guarantee; check exact host support"
+          ],
+          "verdict": "1TB cabled USB 20Gbps interface with specified closed-port-cover test rating. The port-cover condition excludes an inference about exposure with cable connected.",
+          "source": "https://www.adata.com/en/consumer/category/external-ssds-and-hard-drives/external-solid-state-drive-sd810/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact SKU datasheet https://webapi3.adata.com/storage/downloadfile/datasheet_sd810_external_solid_state_drive_v3.pdf#page=3; exact UK eTech Networks https://www.etechnetworks.co.uk/adata-sd810-1-tb-usb-type-c-usb-3-2-gen-2x2-black-silver-sd810-1000g-csg.html current listing plus category stock and Add to Basket. US maker OOS, not used.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "ADATA SD810 SD810-1000G-CSG 1TB portable SSD UK",
+          "marketOnly": "uk"
         }
       ],
       "buyingChecklist": [
@@ -4828,7 +4913,7 @@
           "answer": "Reliability depends on the drive model, controller and NAND design, thermal behaviour, firmware, usage and handling. Review the manufacturer's warranty and support terms, and keep a separate backup of important files. No portable SSD should be treated as the only copy of valuable data."
         }
       ],
-      "seoDescription": "Compare portable SSDs by capacity, USB or Thunderbolt interface, host compatibility, durability and security. Check real device support before choosing external storage.",
+      "seoDescription": "Compare US and UK portable SSDs by capacity, USB and Thunderbolt protocol, connector design, documented ratings and exact model lifecycle.",
       "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
@@ -4953,6 +5038,45 @@
           "reference": {
             "label": "SanDisk V3 official product",
             "url": "https://www.sandisk.com/products/ssd/external-ssd/sandisk-extreme-portable-ssd-v3?sku=SDSSDE70-2T00-G25"
+          }
+        },
+        {
+          "heading": "Fingerprint hardware and remaining stock are different from a security result",
+          "body": "Samsung T7 Touch MU-PC1T0K/WW is a legacy design whose maker manual documents a fingerprint reader. Remaining marketplace stock is not proof of ongoing manufacturer production or support. We have not added it as a current recommendation. A physical fingerprint sensor or encryption feature is not a privacy, security or recovery guarantee.",
+          "points": [
+            "No current-generation fingerprint-based model has been qualified; verify manufacturer lifecycle and support.",
+            "Do not assume that every host supports access features, or that biometric hardware establishes security, privacy or recovery.",
+            "Keep separate backups. No upgrade procedures or security guarantees."
+          ],
+          "reference": {
+            "label": "Samsung T7 Touch model manual",
+            "url": "https://semiconductor.samsung.com/resources/user-manual/Samsung_Portable_SSD_T7_Touch_User_Manual_English_1.1.pdf"
+          }
+        },
+        {
+          "heading": "An IP label is a specific test rating, not a guarantee for connected storage",
+          "body": "The existing Kingston XS2000 is listed with a nominal IP55 rating under IEC/EN 60529 with the included sleeve; its maker requires the drive to be clean and dry before use. The exact 2TB SXS2000/2000G is now in its discontinued-model lookup, although a UK seller lists remaining stock. With the added ADATA SD810 the manufacturer states IP68 under a closed-port-cover condition. Different ratings and conditions are separate, and neither implies suitable exposure while transferring files.",
+          "points": [
+            "Check exact model lifecycle and rated configuration; a similar newer model does not inherit the same rating.",
+            "Do not infer waterproofness, safe wet connection, immersion use or data preservation from a nominal label.",
+            "No independent test or waterproofness claims; verify manufacturer documents and keep separate copies."
+          ],
+          "reference": {
+            "label": "Kingston official XS2000 specification and IP55 test conditions",
+            "url": "https://www.kingston.com/datasheets/xs2000_en.pdf#page=4"
+          }
+        },
+        {
+          "heading": "Choose the physical plug format before comparing USB protocol labels",
+          "body": "Samsung P9 has a cabled USB4 Gen 3x2 interface; its US 2TB suffix is /AM versus the UK /WW listing. Kingston Dual SPSD/1TB is a dual-plug body, while ADATA SC750 is a single retractable USB-C form. ADATA SD810 is a cabled USB 3.2 Gen 2x2 form.",
+          "points": [
+            "A USB-C connector does not by itself indicate USB4 or Gen 2x2 support. Check host documentation and exact package.",
+            "Direct-plug bodies require physical clearance; no universal fit or simultaneous-host use claim.",
+            "No peak speed, sustained 8K workload, Lightroom catalogue or data-access performance guarantee."
+          ],
+          "reference": {
+            "label": "Kingston Dual Portable SSD exact 1TB maker specifications",
+            "url": "https://www.kingston.com/unitedkingdom/en/ssd/dual-portable-solid-state-drive-spsd?partnum=spsd%2F1tb"
           }
         }
       ]
@@ -17723,8 +17847,8 @@
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "seoTitle": "Travel Backpacks UK: Underseat 24–28L & 30–40L Carry-On",
-      "seoDescription": "Compare UK travel backpacks from underseat bags to larger carry-ons. Check actual external dimensions, harness, laptop fit, packing and airline limits.",
-      "summary": "Compare 28 UK travel backpacks by actual outer dimensions, laptop sleeve, opening, weight, named closure features and current ticket allowance.",
+      "seoDescription": "Compare UK travel backpacks by declared empty weight, dimensions, capacity and access. Distinguish included rain covers from waterproof claims; check carrier allowances.",
+      "summary": "Compare 33 UK travel backpacks by nominal capacity, declared empty weight, external dimensions, laptop sleeve, opening, named closure and cover features and current ticket allowance.",
       "introduction": "A travel backpack is not simply a larger daypack. Capacity, external dimensions, harness fit, access style and laptop protection all affect whether it works for a short trip or longer carry-on journey. Airline baggage rules are separate from a manufacturer's “carry-on” description and vary by carrier, fare and route. This guide compares published product specifications; it does not guarantee acceptance by any airline or claim hands-on comfort testing.",
       "buyingChecklist": [
         "Airline policy snapshot checked 31 December 2026: Ryanair free small personal bag 40 × 30 × 20 cm; overhead bag 55 × 40 × 20 cm only with Priority & 2 Cabin Bags.",
@@ -18235,6 +18359,92 @@
           "sourceNote": "Exact UK maker color/SKU; no independent security or water resistance claim.",
           "availabilityNote": "Exact regional Amazon model search, not verified direct listing, stock, seller or price. Confirm exact model, local availability and return terms. No independent test claim.",
           "uk_identifier": "Pacsafe GO 25L 35115528 Fresh Mint UK"
+        },
+        {
+          "name": "Osprey Daylite Travel Pack 35 F24 10006136 Black",
+          "bestFor": "35L suitcase-opening format with maker declared 0.92kg pack weight",
+          "pros": [
+            "35L, 49×37×26cm HWD and 0.92kg maker-listed empty pack weight.",
+            "Suitcase-style opening, external laptop compartment and luggage pass-through."
+          ],
+          "cons": [
+            "Different width and depth from similarly rated 36L models; no airline acceptance claim.",
+            "Water-repellent fabric is not evidence of whole-pack waterproofness."
+          ],
+          "verdict": "35L suitcase-opening format with maker declared 0.92kg pack weight. Different width and depth from similarly rated 36L models; no airline acceptance claim.",
+          "source": "https://www.osprey.com/gb/osprey-daylite-carry-on-travel-pack-35l-f24?colour=Black&size=One+Size",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK Case Luggage black SKU 10006136 and specification https://www.caseluggage.com/products/osprey-daylite-10006136-carry-on-travel-backpack; UK Ellis Brigham black active Add to bag https://www.ellis-brigham.com/osprey-daylite-travel-pack-35-292742901 and Tredz black/Gravel Tan current offer https://www.tredz.co.uk/.Osprey-Daylite-Travel-Pack-35-Backpack_285135.htm. Maker direct variant may be out of stock.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Osprey Daylite Travel Pack 35 F24 10006136 Black UK"
+        },
+        {
+          "name": "Eagle Creek Tour Lite Travel Pack 28L EC060601010 Black",
+          "bestFor": "Smaller nominal 28L clamshell, 0.9kg maker-listed pack weight",
+          "pros": [
+            "Metric dimensions 48×30×15cm and 0.9kg declared empty weight.",
+            "Clamshell access and padded laptop sleeve."
+          ],
+          "cons": [
+            "Do not infer fit from capacity or the sleeve label; confirm actual laptop and loaded bag.",
+            "No waterproof or security performance claim.",
+            "Maker product title identifies nominal 28L, another maker collection table states 27L; no interior volume assumption."
+          ],
+          "verdict": "Smaller nominal 28L clamshell, 0.9kg maker-listed pack weight. Do not infer fit from capacity or the sleeve label; confirm actual laptop and loaded bag.",
+          "source": "https://eaglecreek.com/products/tour-lite-travel-pack-28l",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official EU corroboration https://eaglecreek.eu/products/tour-lite-travel-pack-28l; UK Go Places black available variant and active order https://www.goplaces.co.uk/products/eagle-creek-tour-lite-28l-travel-backpack; black EAN810174993677. Metric maker figures maintained; imperial depth conflicts with metric depth, no unit conversion used. UK seller exact black SKU EC060601010, one-time variant available.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Eagle Creek Tour Lite Travel Pack 28L EC060601010 Black UK"
+        },
+        {
+          "name": "Eagle Creek Tour Lite Travel Pack 38L EC060602010 Black",
+          "bestFor": "38L clamshell alternative with stowable hip belt and 1.1kg declared pack weight",
+          "pros": [
+            "38L nominal, metric 55×35×23cm and 1.1kg declared weight.",
+            "Clamshell access and stowable hip belt."
+          ],
+          "cons": [
+            "Different external body dimensions and nominal capacity from 28L.",
+            "No fit, packing duration or protection claim."
+          ],
+          "verdict": "38L clamshell alternative with stowable hip belt and 1.1kg declared pack weight. Different external body dimensions and nominal capacity from 28L.",
+          "source": "https://eaglecreek.com/products/tour-lite-travel-pack-38l",
+          "sourceNote": "Exact manufacturer or regional product evidence. Official EU corroboration https://eaglecreek.eu/products/tour-lite-travel-pack-38l; UK Go Places exact 38L current in stock and Add to cart https://www.goplaces.co.uk/collections/off-to-uni/products/eagle-creek-tour-lite-38l-travel-backpack. Manufacturer metric dimensions retained without unit conversion. UK seller black exact SKU EC060602010, EAN810174993707, one-time variant available (Desert Violet also available; no colour credit).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Eagle Creek Tour Lite Travel Pack 38L EC060602010 Black UK"
+        },
+        {
+          "name": "Forclaz Travel 500 Organiser 40L 8735937 Black",
+          "bestFor": "40L suitcase-opening pack with included separate rain cover",
+          "pros": [
+            "Maker 55×32×27cm HWD, 1.3kg and 40L nominal capacity.",
+            "Included rain cover, fixed back length and large opening."
+          ],
+          "cons": [
+            "Rain cover is separate from pack construction; maker warns water can reach the back of the bag in heavy rain.",
+            "No waterproof, packed dimension or airline acceptance guarantee."
+          ],
+          "verdict": "40L suitcase-opening pack with included separate rain cover. Rain cover is separate from pack construction; maker warns water can reach the back of the bag in heavy rain.",
+          "source": "https://www.decathlon.co.uk/p/40-l-travel-backpack-travel-500-organiser-black/338564/c382c382m8735937",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Decathlon direct exact ID 8735937 current Add to basket; independent UK Very exact black product https://www.very.co.uk/decathlon-travel-500-40l-organizer-backpack-black/1601301465.prd. Maker support explains rain cover limits https://support.decathlon.co.uk/travel500-organizer-backpack.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Forclaz Travel 500 Organiser 40L 8735937 Black UK"
+        },
+        {
+          "name": "Osprey Farpoint Trek 55 S26 Black",
+          "bestFor": "Travel-and-trekking frame pack with included dual-purpose AirCover",
+          "pros": [
+            "55L, 74×36×38cm HWD, 1.79kg maker-listed pack weight.",
+            "Included AirCover doubles as rain cover; separate from regular Farpoint 55 daypack configuration."
+          ],
+          "cons": [
+            "Larger external dimensions; no carry-on or checked luggage acceptance promise.",
+            "Rain cover does not establish whole-bag waterproofness; verify exact edition and contents."
+          ],
+          "verdict": "Travel-and-trekking frame pack with included dual-purpose AirCover. Larger external dimensions; no carry-on or checked luggage acceptance promise.",
+          "source": "https://www.osprey.com/gb/farpoint-trek-55-s26?colour=Black&size=One+Size",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Alpinetrek exact model 1790g current stock https://www.alpinetrek.co.uk/osprey-farpoint-trek-55-travel-backpack-bf/; Snowleader UK exact black 1790g, dimensions 74×36×38cm, in stock https://www.snowleader.co.uk/en/farpoint-trek-55-black-1-OSPR01893.html. UK maker currently variant out of stock. No substitution of older F22 55 figures.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Osprey Farpoint Trek 55 S26 Black UK"
         }
       ],
       "decisionSections": [
@@ -18400,6 +18610,32 @@
           "reference": {
             "label": "Pacsafe exact regional EXP 28L maker model",
             "url": "https://pacsafe.co.uk/products/pacsafe-exp-28l-anti-theft-backpack"
+          }
+        },
+        {
+          "heading": "Compare empty pack weight within a similar capacity bracket",
+          "body": "A lightweight purchase decision needs declared empty-pack weight alongside nominal volume, external dimensions and included hardware. Existing UK CabinZero Classic 36L is listed at 700g, Osprey Daylite 35 F24 at 0.92kg and Eagle Creek Tour Lite 38 at 1.1kg. Among nominal 40L models, Forclaz Travel 500 Organiser is listed at 1.3kg and existing Osprey Farpoint 40 at 1.48kg. These are manufacturer figures, not a matched-load weigh-in.",
+          "points": [
+            "Compare dimensions and capacities rather than assuming a smaller weight means a more useful pack.",
+            "Empty pack weight does not establish wearer comfort, overall loaded weight, or airline allowance.",
+            "Manufacturer figures and retailer measurements may differ; verify the actual pack and edition."
+          ],
+          "reference": {
+            "label": "Osprey UK Daylite 35 exact F24 specifications",
+            "url": "https://www.osprey.com/gb/osprey-daylite-carry-on-travel-pack-35l-f24?colour=Black&size=One+Size"
+          }
+        },
+        {
+          "heading": "A provided rain cover is not a waterproof backpack",
+          "body": "Forclaz Travel 500 Organiser 40L includes a separate rain cover; its maker support notes that heavy rain may reach the pack back. The Osprey Farpoint Trek 55 S26 includes an AirCover that also serves as a rain cover. The Osprey Daylite fabric is described as water-repellent; that does not establish complete-pack waterproofness.",
+          "points": [
+            "Compare included cover, optional cover, and the construction of the bag as separate purchase criteria.",
+            "No rain exposure duration, protection rating, submersion or waterproof outcome is inferred.",
+            "Packing needs, trip duration, and actual loaded dimensions remain individual choices; check current carrier allowance."
+          ],
+          "reference": {
+            "label": "Decathlon manufacturer support on the rain cover limitations",
+            "url": "https://support.decathlon.co.uk/travel500-organizer-backpack"
           }
         }
       ],
@@ -56852,9 +57088,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten UK rice cookers and five compatible accessories by uncooked capacity, grain settings, switch or programmable controls, steam clearance and cleaning. Distinguish dry rice cups from cooked servings.",
+      "summary": "Compare twelve UK rice cookers and nine named compatible owner accessories by uncooked capacity, grain programmes, cooking-pot materials, lid parts and controls. Distinguish dry rice cups from cooked servings.",
       "seoTitle": "Rice Cookers UK: Small Batches, Brown Rice and Easy Care",
-      "seoDescription": "Compare ten UK rice cookers and five exact owner accessories by grain programs, capacity labels, cook/warm controls and cleaning.",
+      "seoDescription": "Compare twelve UK rice cookers and nine model-specific owner accessories by grain programmes, pot material, dry capacity, controls and replacement lids.",
       "introduction": "Two cups of white rice can fit a machine that cannot take two cups of brown rice. Start with the grain you use most and check both limits in the manual. Then decide whether you want to wash a glass lid and bowl or clean a hinged lid and steam vent in exchange for more programme choices. This comparison uses manufacturer specifications, without hands-on testing.",
       "buyingChecklist": [
         "Choose the UK version rated for 230 V, 50 Hz with a UK plug. Check the rating plate. A plug adapter cannot change voltage.",
@@ -56975,6 +57211,43 @@
           "reference": {
             "label": "Russell Hobbs 19750 manufacturer specification",
             "url": "https://uk.russellhobbs.com/rice-cooker-steamer-19750"
+          }
+        },
+        {
+          "heading": "Named Basmati menu or general long-grain menu?",
+          "body": "Gastroback UK item 62519 explicitly names a Basmati programme; the existing Tsuki YUM-TS04T names white/long grain and identifies basmati among supported grain types. Compare programme labels and capacity rather than inferring that one produces better rice.",
+          "points": [
+            "The Gastroback 3L appliance capacity is not a dry-rice measurement. Its stainless steel inserts are distinct from the non-stick saucepan.",
+            "A Basmati label alone does not establish cooking results, nutritional differences or timing."
+          ],
+          "reference": {
+            "label": "Gastroback UK model 62519 programme list",
+            "url": "https://gastroback.co.uk/products/kitchen-cook-wine/rice-cooker-multicook/2147/rice-cooker-ricecontrol-low-carb-steam-3-l"
+          }
+        },
+        {
+          "heading": "Stainless steel inner pot versus a stainless steel lid or steam basket",
+          "body": "Tatung TAC-11RM UK version lists SUS304 steel for its inner pot, outer pot, lids and steam tray. Its 1.98L uncooked rice and 3.5L inner-pot figures are separate UK seller specifications. In contrast, Yum Asia Sakura uses a ceramic-coated bowl with a stainless steel inner lid, and Gastroback 62519 has a non-stick saucepan with stainless steel steam inserts.",
+          "points": [
+            "Check which part is actually steel in the exact local package; a stainless exterior, lid or insert is not a steel cooking pot.",
+            "No material preference establishes a health, food safety, lifespan or cooking advantage."
+          ],
+          "reference": {
+            "label": "Tatung exact UK importer model TAC-11RM",
+            "url": "https://taipec.com/product/tatung-rice-cooker-aqua-blue%E6%B0%B4%E8%97%8D-colour-tac-11rm-4-sets-ctn240v-50hzuk-plug-single-unit/"
+          }
+        },
+        {
+          "heading": "When a rice cooker seal is part of a removable lid",
+          "body": "For Sakura YUM-EN15 / YUM-EN15W, Yum Asia support specifies replacing the complete inner lid unit if its gasket is damaged or worn. The separate UK replacement lid is listed by the maker; Bamboo has its own exact inner lid for YUM-IH15 / YUM-IH152 / YUM-IH15B, not a shared part.",
+          "points": [
+            "For Kumo, the manufacturer states that the seal is not designed to be removed and advises contacting its support if it has come loose; do not assume that an owner can order a separate ring.",
+            "Tefal RK100815 has a maker-listed SS-996470 glass lid with a silicone ring, while Cool Touch RK1568UK uses SS-993201. Match the original model rather than buying by diameter.",
+            "No standalone universal gasket, repair procedure or sealing guarantee."
+          ],
+          "reference": {
+            "label": "Yum Asia Sakura gasket support guidance",
+            "url": "https://help.yum-asia.com/yum-asia-rice-cookers/i-removed-the-rubber-silicone-gasket-on-my-sakura"
           }
         }
       ],
@@ -57235,6 +57508,111 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Exact regional seller: https://www.argos.co.uk/product/1408601. UK brand direct listing active; retailer manufacturer Q&A confirms exact 19750 and aluminium inner pan.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Russell Hobbs 19750 1.8L Rice Cooker and Steamer UK"
+        },
+        {
+          "name": "Gastroback RiceControl 62519 rice cooker",
+          "bestFor": "A named Basmati programme instead of a general white or long-grain programme",
+          "pros": [
+            "UK maker item 62519 lists Basmati, Sushi, Risotto, Whole Grain and Rice Pudding among eight automatic programmes",
+            "Maker lists 3L appliance capacity, coated non-stick saucepan, shallow and deep stainless steel steamer inserts",
+            "Touch display and separate manual steam programme"
+          ],
+          "cons": [
+            "Stainless steel steamer inserts are not a stainless steel rice bowl",
+            "3L appliance label is not an uncooked-rice capacity; named menus do not establish better results"
+          ],
+          "verdict": "A named Basmati programme instead of a general white or long-grain programme. Stainless steel steamer inserts are not a stainless steel rice bowl.",
+          "source": "https://gastroback.co.uk/products/kitchen-cook-wine/rice-cooker-multicook/2147/rice-cooker-ricecontrol-low-carb-steam-3-l",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker product page actively offered Ready to ship and Add to shopping cart on review date; 62519 item code in heading and specification (42519 appearing in German asset alt names not treated as UK code). 220–240V/50–60Hz listed; plug type not asserted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Gastroback RiceControl 62519 rice cooker UK"
+        },
+        {
+          "name": "Tatung TAC-11RM stainless steel rice cooker",
+          "bestFor": "Actual stainless steel inner cooking pot and separate warm switch",
+          "pros": [
+            "UK importer lists SUS304 stainless steel inner and outer pots, lids and steaming tray",
+            "UK market version 240V 50Hz, UK plug, 1.98L uncooked rice; separate listed 3.5L inner-pot capacity",
+            "Included measuring cup, spatula and steaming tray"
+          ],
+          "cons": [
+            "Not a digital Basmati programme",
+            "Do not confuse raw rice volume with inner-pot volume; non-UK regional listing differs in pot capacity"
+          ],
+          "verdict": "Actual stainless steel inner cooking pot and separate warm switch. Not a digital Basmati programme.",
+          "source": "https://store.tatung.co.jp/pages/rm-spec",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker Japan RM model table confirms TAC-11RM identity; authorized Singapore distributor https://www.tatung.sg/product-page/premium-tac-11rm-11-cups-stainless-steel confirms steel pot & 1.98L raw but regional 4L total differs; exact UK importer https://taipec.com/product/tatung-rice-cooker-aqua-blue%E6%B0%B4%E8%97%8D-colour-tac-11rm-4-sets-ctn240v-50hzuk-plug-single-unit/ lists UK plug, 3.5L inner pot, current In stock and Add to basket; use only UK figures.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tatung TAC-11RM stainless steel rice cooker UK"
+        },
+        {
+          "name": "Yum Asia Sakura YUM-EN15 stainless steel replacement inner lid",
+          "bestFor": "Manufacturer named replacement inner-lid unit for Sakura seal issues",
+          "pros": [
+            "Maker lists model YUM-EN15 and YUM-EN15W",
+            "Stainless steel complete inner lid, double clip fastening",
+            "Manufacturer support directs owners of Sakura with damaged or worn gasket to replace the entire inner lid unit"
+          ],
+          "cons": [
+            "Not standalone replacement gasket or universal lid",
+            "No sealing, pressure or fit guarantee"
+          ],
+          "verdict": "Manufacturer named replacement inner-lid unit for Sakura seal issues. Not standalone replacement gasket or universal lid.",
+          "source": "https://yum-asia.com/uk/product/sakura-stainless-steel-inner-lid/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK direct maker In stock Add to cart; exact support guidance https://help.yum-asia.com/yum-asia-rice-cookers/i-removed-the-rubber-silicone-gasket-on-my-sakura; no instructions for replacing or pulling gasket. Exact maker manual https://yum-asia.com/wp-content/uploads/sites/55/2024/10/Sakura-YUM-EN15-Manual-EN.pdf#page=20 lists ILSS-EN15.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Yum Asia Sakura YUM-EN15 stainless steel replacement inner lid UK"
+        },
+        {
+          "name": "Yum Asia Bamboo YUM-IH15 stainless steel replacement inner lid",
+          "bestFor": "Model-specific complete detachable Bamboo inner-lid part",
+          "pros": [
+            "Maker lists YUM-IH15, YUM-IH152 and YUM-IH15B",
+            "Stainless steel inner lid, double clip fastening"
+          ],
+          "cons": [
+            "Not a cooking bowl or an independent seal",
+            "Not established for Sakura or other induction models"
+          ],
+          "verdict": "Model-specific complete detachable Bamboo inner-lid part. Not a cooking bowl or an independent seal.",
+          "source": "https://yum-asia.com/uk/product/bamboo-stainless-steel-inner-lid/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK direct maker In stock Add to cart; exact Bamboo manufacturer manual identifies removable inner lid and gasket as assembly https://yum-asia.com/wp-content/uploads/sites/4/2021/07/Bamboo-YUM-IH15-2-B-manual-EN.pdf. Exact maker manual https://yum-asia.com/uk/wp-content/uploads/sites/3/2021/07/Bamboo-YUM-IH15-2-B-manual-EN.pdf#page=21 lists ILSS-IH15.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Yum Asia Bamboo YUM-IH15 stainless steel replacement inner lid UK"
+        },
+        {
+          "name": "Tefal SS-993201 glass lid for RK1568UK rice cooker",
+          "bestFor": "Exact glass lid for the existing Cool Touch RK1568UK",
+          "pros": [
+            "Manufacturer part SS-993201",
+            "Maker lists one compatible product RK1568UK; glass lid"
+          ],
+          "cons": [
+            "Different from separate silicone ring, not established for RK100815",
+            "No sealing, fit or cooking result claim"
+          ],
+          "verdict": "Exact glass lid for the existing Cool Touch RK1568UK. Different from separate silicone ring, not established for RK100815.",
+          "source": "https://www.tefal.co.uk/accessories-store/Lid-SS-993201/a/1500993201",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK direct maker product page Stock available and Add to cart; exact compatibility table one product.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tefal SS-993201 glass lid for RK1568UK rice cooker UK"
+        },
+        {
+          "name": "Tefal SS-996470 glass lid for RK100815 rice cooker",
+          "bestFor": "Existing-owner option for Classic Rice Cook New 10 Cup RK100815 with lid and ring as one listed part",
+          "pros": [
+            "Manufacturer part SS-996470 glass lid; description lists a silicone ring and perforated lid",
+            "Maker lists one compatible product RK100815"
+          ],
+          "cons": [
+            "Not a standalone seal or a lid for existing RK1568UK",
+            "No pressure, seal performance or fit guarantee"
+          ],
+          "verdict": "Existing-owner option for Classic Rice Cook New 10 Cup RK100815 with lid and ring as one listed part. Not a standalone seal or a lid for existing RK1568UK.",
+          "source": "https://www.tefal.co.uk/accessories-store/Glass-lid-%2810-bowls%29-SS-996470/a/7235002562",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK direct maker product page Stock available and Add to cart; exact one-product compatibility table RK100815. Host model documentation https://www.tefal.co.uk/instructions-for-use/c/Rice-Cook-New-10-Cup-RK100815/csp/1500633460. No pressure procedure.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Tefal SS-996470 glass lid for RK100815 rice cooker UK"
         }
       ],
       "faqs": [
@@ -65279,9 +65657,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 27 sealers, consumables and compatible accessories, from handheld valve bags to countertop edge and chamber systems, removable gasket references, seal profiles, continuous rolls, pre-cut bags and external jar attachments. Confirm regional model and part compatibility.",
+      "summary": "Compare US and UK food vacuum sealers, compatible packaging, documented jar-attachment formats and model-specific removable owner accessories.",
       "seoTitle": "Best Food Vacuum Sealers US & UK | Edge vs Chamber",
-      "seoDescription": "Compare US and UK vacuum sealers, exact compatible rolls, pre-cut bags, valve bags, gasket references and accessory formats.",
+      "seoDescription": "Compare regional edge, chamber and handheld vacuum sealers, compatible bags and rolls, named jar attachments and exact owner replacement accessories.",
       "introduction": "Choose the package system first: handheld valve bags, a countertop heat sealer, or an enclosed chamber. This guide compares product specifications, not measured seal strength, savings, shelf life or taste. Vacuum packaging removes air but does not sterilise food, make perishables shelf-stable, or replace safe refrigeration, freezing or approved preservation methods. UK and US electrical variants differ.",
       "buyingChecklist": [
         "Match the machine and intended food to manufacturer-approved food-contact pouches or valve accessories.",
@@ -65414,6 +65792,30 @@
           "reference": {
             "label": "FoodSaver UK exact FGP252X mixed consumables",
             "url": "https://www.foodsaver.co.uk/accessories-bags-and-rolls/foodsaver-consumables-combo-pack-fgp252x/SP_2477475.html"
+          }
+        },
+        {
+          "heading": "A separately sold UK jar attachment has specific dimensions",
+          "body": "Lava Flex Jar-Sealer VL1193 is a named hood and hose accessory for the Lava family, not a vacuum sealer machine. Its manufacturer lists an internal diameter of up to 106mm and height of up to 150mm. The manufacturer lists the Flex accessory with the exact V.100 Premium X; the UK host VL0100XP has an active regional seller offer. The accessory is a separate purchase; the current UK accessory seller lists back-order, and the manufacturer lists direct Great Britain parcel shipping.",
+          "points": [
+            "Confirm the precise host model and manufacturer-listed jar and lid requirements; dimensions alone are not compatibility evidence.",
+            "The attachment is not a canner or sterilisation device and does not establish food preservation or safe storage. Do not substitute it for established food-safety requirements."
+          ],
+          "reference": {
+            "label": "Lava exact VL1193 manufacturer page",
+            "url": "https://la-va.com/en/lava-flex-sealer-for-jars/"
+          }
+        },
+        {
+          "heading": "A sealing tape, rubber strip and chamber gasket are different owner purchase choices",
+          "body": "Lava offers distinct glass-fabric sealing tape VE0208 for its V.100 Premium X double-seam variant, hard rubber strip VE0702 for documented two-seam Premium X models and foam chamber seal set VE0101 for the named V.100–V.300 series. In the US, Avid Armor separately offers a USV20-selected chamber lid gasket and a USV20-selected rubber seal pad.",
+          "points": [
+            "A sealing tape is not a heating element or a rigid seal-bar assembly. A chamber gasket is not the rubber seal pad.",
+            "Confirm the exact model and selected variant with the manufacturer. No fitting, troubleshooting, repair or seal-performance outcome is provided."
+          ],
+          "reference": {
+            "label": "Lava V.100 Premium X manual, spare-parts section",
+            "url": "https://la-va.com/download/gebrauchsanleitungen/Lava_BDA_V100PX_DE_EN_Web.pdf#page=22"
           }
         }
       ],
@@ -65905,6 +66307,114 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "FoodSaver FGP252X mixed rolls and pre-cut bags pack UK",
           "marketOnly": "uk"
+        },
+        {
+          "name": "Lava VL1193 Flex Jar-Sealer attachment",
+          "bestFor": "Separately sold jar hood and hose for named Lava appliance family",
+          "pros": [
+            "Manufacturer part VL1193; ABS body with silicone seals and approximately 80cm hose.",
+            "Internal hood dimensions stated as up to 106mm diameter and 150mm height; named Lava vacuum sealers including documented V.100 Premium X family."
+          ],
+          "cons": [
+            "Not an appliance or a canning/sterilisation device.",
+            "Jar dimensions alone do not establish lid/jar eligibility or safe storage; confirm exact model and attachment documentation."
+          ],
+          "verdict": "Separately sold jar hood and hose for named Lava appliance family. Not an appliance or a canning/sterilisation device.",
+          "source": "https://la-va.com/en/lava-flex-sealer-for-jars/",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Game Larder exact VL1193 available on back-order, not UK stock https://gamelarder.com/product/flex-jar-sealer/; manufacturer international Great Britain parcel delivery https://la-va.com/en/service-contact/payment-shipping/; host family https://la-va.com/en/vacuum-sealer-v.100-premium-x/. No cross-brand claim. Exact maker V.100 Premium X VL0100XP order and separate UK Game Larder host offering https://gamelarder.com/product/lava-v-100-premium-x/; maker listing identifies Flex accessory, no promotion or package promise. Manufacturer direct order ships to Great Britain; confirm delivery/import terms.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lava VL1193 Flex Jar-Sealer attachment UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lava VE0208 sealing tape for V.100 Premium X double-seam model",
+          "bestFor": "Named removable glass-fabric sealing tape, not heating element",
+          "pros": [
+            "Maker exact article VE0208 and selected V.100 Premium X two-seam variant.",
+            "Manufacturer identifies PTFE glass-fabric tape as a separately sold owner replacement component."
+          ],
+          "cons": [
+            "Not the hard rubber welding strip, foam gasket or heating element.",
+            "Model and seam count distinguish variants; verify exact article with maker before purchase."
+          ],
+          "verdict": "Named removable glass-fabric sealing tape, not heating element. Not the hard rubber welding strip, foam gasket or heating element.",
+          "source": "https://la-va.com/en/sealing-tape-V.100-Premium-X-2-fold/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact SKU active cart with explicit Great Britain parcel shipping https://la-va.com/en/service-contact/payment-shipping/; UK Game Larder sells Lava V100–300 tape family https://gamelarder.com/product/vacuum-sealer-sealing-tape/ but does not expose exact VE0208 variant code, so exact maker order is the regional evidence. Official V100 model manual names replaceable tape https://la-va.com/download/gebrauchsanleitungen/Lava_BDA_V100PX_DE_EN_Web.pdf#page=22.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lava VE0208 sealing tape for V.100 Premium X double-seam model UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lava VE0702 hard rubber welding strip for Premium X two-seam machines",
+          "bestFor": "Distinct named lid rubber strip for V.100 to V.300 Premium X two-seam family",
+          "pros": [
+            "Maker article VE0702, named V.100 Premium X to V.300 Premium X two-seam variant.",
+            "Hard rubber lid component, separately listed from sealing tape and foam seal set."
+          ],
+          "cons": [
+            "Not electrical heating element or glass-fabric tape.",
+            "Do not infer fit to older single-seam, triple-seam or other models."
+          ],
+          "verdict": "Distinct named lid rubber strip for V.100 to V.300 Premium X two-seam family. Not electrical heating element or glass-fabric tape.",
+          "source": "https://la-va.com/en/hard-rubber-welding-strip-For-V.100-Premium-X-to-V.300-Premium-X-2-fold-seam/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer exact active article, Great Britain parcel shipping https://la-va.com/en/service-contact/payment-shipping/; original V100 Premium X manual confirms separate owner component https://la-va.com/download/gebrauchsanleitungen/Lava_BDA_V100PX_DE_EN_Web.pdf#page=22.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lava VE0702 hard rubber welding strip for Premium X two-seam machines UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lava VE0101 foam rubber sealing set for V.100 to V.300 models",
+          "bestFor": "Named upper and lower foam seals, not sealing tape",
+          "pros": [
+            "Maker exact article VE0101 selected V.100 to V.300 series.",
+            "Manufacturer describes separate cover and lower seal set, distinct from hard rubber strip and glass-fabric tape."
+          ],
+          "cons": [
+            "Not another variant for V.400 or V.500.",
+            "No guarantee of seal quality or restored performance."
+          ],
+          "verdict": "Named upper and lower foam seals, not sealing tape. Not another variant for V.400 or V.500.",
+          "source": "https://la-va.com/en/foam-rubber-sealing-set-For-V.100-to-V.300-all-series/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker active order plus Great Britain parcel shipping https://la-va.com/en/service-contact/payment-shipping/; UK Game Larder V100–300 seal set family listed https://gamelarder.com/product-category/lava-vacuum-sealers/.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Lava VE0101 foam rubber sealing set for V.100 to V.300 models UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Avid Armor Ultra Series USV20 replacement lid gasket",
+          "bestFor": "USV20-selected removable chamber lid gasket",
+          "pros": [
+            "Maker product selector explicitly names USV20.",
+            "Lid gasket is separately listed from seal pad and seal bar."
+          ],
+          "cons": [
+            "Not a complete machine; other Ultra models have separate selections.",
+            "No restoration, vacuum performance or universal-fit guarantee."
+          ],
+          "verdict": "USV20-selected removable chamber lid gasket. Not a complete machine; other Ultra models have separate selections.",
+          "source": "https://avidarmor.com/collections/chamber-vacuum-sealer-parts/products/lid-gasket-replacement-ultra-series-chamber-sealers",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact USV20 selected on US manufacturer storefront with active Add to cart; no separate public part number visible. Official model-specific replacement documentation linked; no procedure provided.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Avid Armor Ultra Series USV20 replacement lid gasket US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Avid Armor Ultra Series USV20 replacement rubber seal pad",
+          "bestFor": "USV20-selected separate rubber pad for lid",
+          "pros": [
+            "Maker selector explicitly names USV20.",
+            "Distinct named rubber seal pad, not chamber lid gasket or the complete seal bar."
+          ],
+          "cons": [
+            "Not a complete appliance, gasket or electrical element.",
+            "No sealing, restoration or food storage outcome claim."
+          ],
+          "verdict": "USV20-selected separate rubber pad for lid. Not a complete appliance, gasket or electrical element.",
+          "source": "https://avidarmor.com/products/rubber-seal-pad-replacement-ultra-series-chamber-sealers",
+          "sourceNote": "Exact manufacturer or regional product evidence. USV20 selected on US maker exact active Add to cart; maker classifies separate owner-replaceable pad, no separate public part number visible.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Avid Armor Ultra Series USV20 replacement rubber seal pad US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -96151,9 +96661,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare nine UK countertop blenders and six documented owner accessories by vessel type, controls, and exact jug, bottle, lid, cap or seal compatibility.",
+      "summary": "Compare 14 UK blenders and eight documented owner accessories by jug or personal vessel, cordless options, speed controls, optional vacuum pump and exact component compatibility.",
       "seoTitle": "Countertop Blenders UK: Personal Cups, Jugs and Combos",
-      "seoDescription": "Compare nine UK countertop blenders and six exact model-matched accessories. Check jar size, controls, compatible lids, caps, seals and other parts.",
+      "seoDescription": "Compare 14 UK blenders and eight accessories by glass or personal vessels, cordless designs, speed controls, vacuum options and exact replacement parts.",
       "introduction": "Countertop blenders differ from handheld immersion blenders. A personal cup suits a cold single serving, while a jug can hold more ingredients and a combo provides both options. These comparisons are based on model specifications, not hands-on blending, health outcomes or measured noise. Nutrition and blending quality are not guaranteed.",
       "buyingChecklist": [
         "Choose individual cups or jug capacity based on typical servings.",
@@ -96252,6 +96762,55 @@
           "reference": {
             "label": "Tefal BL871D40 accessory catalogue",
             "url": "https://www.tefal.co.uk/accessories-store/csp/7211004857"
+          }
+        },
+        {
+          "heading": "Cordless portable designs: compare marked capacities and package configuration",
+          "body": "Ninja Blast BC151UKBK has a 530ml vessel with 470ml marked maximum and one-button control. Ninja Blast Max BC251UKGY has a 570ml removable Twist and Go vessel with 490ml marked maximum and three named controls. nutribullet Flip 02705 instead has a 590ml insulated stainless steel vessel with 450ml marked maximum and a combined lid/motor design. These are distinct from the existing mains-powered personal cups.",
+          "points": [
+            "Nominal cup volume is not the marked maximum. Compare actual cup material and control choices; no runtime, leakproof, insulation-duration or food-result claims.",
+            "Affected BlendJet 2 and Nutribullet GO NBG-100 portable models are the subjects of exact UK recall notices; they are not included. Check official current model and serial notices at https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-blendjet-2-portable-blender-2312-0143 and https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nutribullet-go-nbg-100-rechargeable-blender-2503-0160. Other models are not certified recall-free.",
+            "Consult the exact maker manual and temperature and vessel limits, particularly for sealed portable cups."
+          ],
+          "reference": {
+            "label": "Ninja Blast Max exact specification and marked fill capacity",
+            "url": "https://www.sharkninja.co.uk/ninja-blast-max-portable-blender-cool-grey-bc251ukgy/BC251UKGY.html"
+          }
+        },
+        {
+          "heading": "Optional vacuum system versus ordinary household jug",
+          "body": "Sage Super Q SBL920BSS2GUK1 is a household countertop blender that its maker positions as a commercial-style design. Its 2L jug, 700ml cup, twelve manual speed settings, five presets, supplied tamper and spatula are documented. The compatible Vac Q SBL002SIL0NEU1 is a separate purchase, not included equipment or a built-in vacuum machine.",
+          "points": [
+            "The Vac Q maker also names Q SBL820 and Fresh & Furious SBL620. Confirm the actual appliance and compatible jug/lid with Sage before purchasing.",
+            "No claim that vacuum changes nutrients, taste, colour, texture, food storage or shelf life. Commercial-style design does not establish commercial-duty rating or superior blending."
+          ],
+          "reference": {
+            "label": "Sage exact Super Q model and compatible separately sold option",
+            "url": "https://www.sageappliances.com/en-gb/product/bbl920?sku=SBL920BSS2GUK1"
+          }
+        },
+        {
+          "heading": "Exact replacement tamper versus a generic utensil",
+          "body": "Sage officially identifies SP0025021 as a replacement tamper for Super Q BBL920 and Q BBL820. The UK Super Q SBL920BSS2GUK1 storefront lists the same named tamper. This is a model-specific replacement decision, not a universal accessory.",
+          "points": [
+            "Confirm the full-size jar and lid with the manufacturer; do not infer fit to the personal cup.",
+            "This comparison does not explain blade access, accessory operation or repairs. Follow exact manufacturer guidance."
+          ],
+          "reference": {
+            "label": "Sage exact replacement tamper SP0025021",
+            "url": "https://www.sageappliances.com/en-gb/product/sp0025021"
+          }
+        },
+        {
+          "heading": "Glass jug with variable speed choices",
+          "body": "Magimix Power 4 Satin 11630 lists a borosilicate glass jug of 2.5L nominal and 1.8L working volume. Its exact UK trade model lists eight speed settings and pulse, unlike conventional two-speed glass jugs such as Tefal BL435840.",
+          "points": [
+            "Compare the speed selector layout, marked working volume and included jug choice rather than assuming a texture or material-temperature result.",
+            "11630 is the standard package, not the Premium package with extra cups and mill. Quiet certification is not a matched comparison of measured noise."
+          ],
+          "reference": {
+            "label": "Magimix exact UK trade Power 4 reference 11630 controls",
+            "url": "https://trade.magimix.co.uk/s-11630/blender-power-4-satin/"
           }
         }
       ],
@@ -96510,6 +97069,126 @@
           "sourceNote": "Exact manufacturer or regional product evidence. Additional original UK supplier https://spares4tefal.co.uk/sealing-materials-ms-651088-seal-cover-bowl-blender-groupe-seb-SKU535709?cPath=28411_24794_28482_58178_58187 .  Independent exact UK original seller https://spares2repair.co.uk/sealing-materials-ms-651088-seal-cover-bowl-blender-groupe-seb-SKU535709?cPath=28411_24794_28486_37961_37981.",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Tefal BL871D40 MS-651088 jug lid seal UK"
+        },
+        {
+          "name": "Ninja Blast BC151UKBK cordless portable blender",
+          "bestFor": "Original portable blending vessel and one-button control",
+          "pros": [
+            "Maker 530ml vessel and 470ml marked maximum capacity",
+            "One-button control, USB-C charging cable and separate vessel cap included"
+          ],
+          "cons": [
+            "Not the BC251UK Max detachable powered-base arrangement or three mode control",
+            "No run-time, leakage or food preparation result promised"
+          ],
+          "verdict": "Original portable blending vessel and one-button control. Not the BC251UK Max detachable powered-base arrangement or three mode control.",
+          "source": "https://www.sharkninja.co.uk/ninja-blast-cordless-portable-blender-black-bc151ukbk/BC151UKBK.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact maker black model, current UK Currys https://www.currys.co.uk/products/ninja-blast-bc151ukbk-cordless-blender-black-10262645.html and Argos https://www.argos.co.uk/product/4721251 available. Maker product weight/dimensions conflict with technical table; not quoted. Recall IDs NBG-100 and BlendJet 2 excluded.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ninja Blast BC151UKBK cordless portable blender UK"
+        },
+        {
+          "name": "Ninja Blast Max BC251UKGY cordless portable blender",
+          "bestFor": "Removable Twist and Go vessel with three named control modes",
+          "pros": [
+            "Maker 570ml nominal cup, 490ml marked maximum fill",
+            "Three named modes: Crush, Smoothie and Manual Blend; charging cable supplied",
+            "Cup and motor base are distinct package components"
+          ],
+          "cons": [
+            "Not the original BC151UK control or charging package",
+            "No material, texture, noise, runtime, leakage or carry-fit result established"
+          ],
+          "verdict": "Removable Twist and Go vessel with three named control modes. Not the original BC151UK control or charging package.",
+          "source": "https://www.sharkninja.co.uk/ninja-blast-max-portable-blender-cool-grey-bc251ukgy/BC251UKGY.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker exact grey BC251UKGY direct Add to cart; Argos https://www.argos.co.uk/product/7225936/GM-Variant and UK regional John Lewis https://www.johnlewis.com/ninja-blast-max-portable-food-blender/p113818152 order page; Euronics agent https://myapplianceshop.co.uk/product/ninja-bc251ukgy-blast-max-570ml-cordless-portable-blender-in-cool-grey/ exact Add. Conflicting maker weights omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Ninja Blast Max BC251UKGY cordless portable blender UK"
+        },
+        {
+          "name": "nutribullet Flip 02705 black cordless portable blender",
+          "bestFor": "Insulated stainless steel personal vessel instead of transparent plastic cup",
+          "pros": [
+            "Maker 590ml nominal insulated stainless steel cup, 450ml marked maximum",
+            "Integrated lid/motor design with USB-C cable supplied"
+          ],
+          "cons": [
+            "Smaller marked capacity than nominal cup size",
+            "No claimed insulation duration, battery endurance, leakage or ingredient performance"
+          ],
+          "verdict": "Insulated stainless steel personal vessel instead of transparent plastic cup. Smaller marked capacity than nominal cup size.",
+          "source": "https://nutribullet.co.uk/products/nutribullet-flip",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact named black UK maker product currently In stock, Currys exact commercial code 02705 and current delivery https://www.currys.co.uk/products/nutribullet-flip-02705-portable-blender-black-10274299.html . Maker table has inconsistent 111.1V versus 11.1V elsewhere; voltage omitted. Not recalled model NBG-100, see https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-nutribullet-go-nbg-100-rechargeable-blender-2503-0160. No blanket recall-free claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "nutribullet Flip 02705 black cordless portable blender UK"
+        },
+        {
+          "name": "Sage Super Q SBL920BSS2GUK1 countertop blender",
+          "bestFor": "Household appliance marketed with commercial-style controls and optional named vacuum pump",
+          "pros": [
+            "Maker 2L jug and 700ml personal cup; 12 speed settings and five one-touch programmes",
+            "Maker lists supplied tamper and spatula; optional separate Vac Q documented"
+          ],
+          "cons": [
+            "Not certified as a commercial-use machine by this comparison",
+            "Vacuum pump sold separately. No jar material, blade performance, texture, wattage or noise comparison established"
+          ],
+          "verdict": "Household appliance marketed with commercial-style controls and optional named vacuum pump. Not certified as a commercial-use machine by this comparison.",
+          "source": "https://www.sageappliances.com/en-gb/product/bbl920?sku=SBL920BSS2GUK1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK official exact SBL920BSS2GUK1 direct Add to cart; maker links BBL920 parts page and names SBL920 family on Vac Q listing. Manufacturer UK site wattage conflicts with current UK-form manual; omitted. No commercial-use, texture or performance warranty claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage Super Q SBL920BSS2GUK1 countertop blender UK"
+        },
+        {
+          "name": "Sage Vac Q SBL002SIL0NEU1 vacuum blender pump",
+          "bestFor": "Manufacturer-listed optional vacuum component for named blender families",
+          "pros": [
+            "Exact separately sold Sage model SBL002SIL0NEU1",
+            "Maker specifically names Super Q SBL920, Q SBL820 and Fresh & Furious SBL620; check named vessel with manufacturer"
+          ],
+          "cons": [
+            "Not a stand-alone blender or integral vacuum mechanism",
+            "No vacuum pressure, preservation, texture, health or universal attachment guarantee"
+          ],
+          "verdict": "Manufacturer-listed optional vacuum component for named blender families. Not a stand-alone blender or integral vacuum mechanism.",
+          "source": "https://www.sageappliances.com/en-gb/product/sbl002sil0neu1",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact direct Sage Add to cart; also maker lists on exact Super Q SBL920BSS2GUK1 as usually purchased separately. No instructions or vacuum performance claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage Vac Q SBL002SIL0NEU1 vacuum blender pump UK"
+        },
+        {
+          "name": "Sage SP0025021 Super Q and Q Tamper Blend",
+          "bestFor": "Model-specific replacement tamper for named appliance families",
+          "pros": [
+            "Maker code SP0025021, listed for Super Q BBL920 and Q BBL820",
+            "Separate accessory rather than replacement jug or blade"
+          ],
+          "cons": [
+            "Confirm exact applicable full-size jug and lid with Sage; no universal fit",
+            "No use or handling instructions and no performance claim"
+          ],
+          "verdict": "Model-specific replacement tamper for named appliance families. Confirm exact applicable full-size jug and lid with Sage; no universal fit.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0025021",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK official Sage part direct Add to cart; exact Super Q listing connects BBL920 accessory and SBL920BSS2GUK1 unit https://www.sageappliances.com/en-gb/product/bbl920?sku=SBL920BSS2GUK1. The maker names appliance family only, no inferred compatibility with personal cup.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage SP0025021 Super Q and Q Tamper Blend UK"
+        },
+        {
+          "name": "Magimix Blender Power 4 Satin 11630 glass jug blender",
+          "bestFor": "Glass jug preference with more than two speed controls",
+          "pros": [
+            "Maker reference 11630, EAN 5018399116306; borosilicate glass jug 2.5L total / 1.8L working capacity",
+            "Official trade sheet lists eight speed settings and pulse; maker product page four preset programmes"
+          ],
+          "cons": [
+            "Standard package, not Premium bundle of two BlendCups and mill",
+            "No comparative durability, noise or texture results; do not infer allowed temperatures from glass alone"
+          ],
+          "verdict": "Glass jug preference with more than two speed controls. Standard package, not Premium bundle of two BlendCups and mill.",
+          "source": "https://www.magimix.co.uk/blender/144-151-blender-power-4.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK maker satin standard SKU11630 and Add to basket/UK delivery, EAN5018399116306. Official UK trade exact model controls https://trade.magimix.co.uk/s-11630/blender-power-4-satin/. Quiet Mark certification not used as absolute quietness/relative evidence; no performance claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Magimix Blender Power 4 Satin 11630 glass jug blender UK"
         }
       ],
       "faqs": [
@@ -140172,9 +140851,9 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 11 automatic bread makers and seven separately named owner replacement parts by loaf sizes, menus, dispensers, and exact pan and kneading blade compatibility.",
+      "summary": "Compare 13 automatic bread makers and 12 separately named owner replacement parts by loaf sizes, menus, dispensers, blade arrangements and exact pan or paddle identifiers.",
       "seoTitle": "Best Bread Makers US & UK: Loaf Sizes, Sourdough & Dispensers",
-      "seoDescription": "Compare US and UK bread makers by loaf size, menus and dispensers, plus exact Morphy Richards, Russell Hobbs and Zojirushi pan and blade parts.",
+      "seoDescription": "Compare 13 US and UK bread makers and 12 exact owner parts by nominal loaf size, programmes, dispensers, paddle types and pan identifiers.",
       "introduction": "An automatic bread maker combines mixing, rising and baking, while some programmes make dough or starter for separate baking. Start with the loaf size you actually eat, the recipes you need and whether dispensers or programmable steps are worth the cost. UK and US models use different local electrical supplies and loaf-size conventions. This is a manufacturer-specification comparison, not a test of bread texture, energy use or durability.",
       "buyingChecklist": [
         "Pick the actual loaf weight and countertop footprint, including the space needed to open the lid.",
@@ -140257,6 +140936,32 @@
           "reference": {
             "label": "Zojirushi BB-PDC20 exact owner manual",
             "url": "https://www.zojirushi.com/servicesupport/manuals/manual_pdf/bb_pdc20_e.pdf#page=35"
+          }
+        },
+        {
+          "heading": "A folding paddle is not a twin-paddle machine",
+          "body": "Choose a specific tool arrangement rather than counting loose accessory parts. The Sage BBM800BSSUK comes with a collapsible bread/dough paddle and a separate fixed jam paddle. It is not a twin-paddle kneading design.",
+          "points": [
+            "The documented folding type is a feature choice, not a proven bread texture or performance result.",
+            "Sage stainless steel refers to the housing; the pan is not established as solid stainless steel.",
+            "A ceramic-coated pan is a coated component, not a solid ceramic pan. The older Panasonic SD-ZP2000 has a documented ceramic-lined replacement pan; new machine availability was not confirmed."
+          ],
+          "reference": {
+            "label": "Sage UK BBM800 specification",
+            "url": "https://www.sageappliances.com/en-gb/product/BBM800"
+          }
+        },
+        {
+          "heading": "Match the owner blade and pan to the manufacturer model",
+          "body": "Use the exact host identification and part code. Similar-looking paddles and pans should not be assumed interchangeable.",
+          "points": [
+            "Sage BBM800: folding SP0000590 and fixed SP0000591 have different maker-described uses.",
+            "Panasonic standard ADD96E226 vs rye-menu ADD97E226: seller names separate supported host families; confirm exact UK model before ordering.",
+            "Panasonic ADA12B211 is a ceramic-lined SD-ZP2000-family pan assembly; blade excluded."
+          ],
+          "reference": {
+            "label": "Panasonic manufacturer family blade documentation",
+            "url": "https://tda.panasonic-europe-service.com/docs/1524942985-6011-8778A1146FF78297ECC598D7B3E52BEEFF3626C7/tsn3/data/ALL/SDYR2550SXE/OI/1021189/DZ52B2264.pdf#page=6"
           }
         }
       ],
@@ -140578,6 +141283,132 @@
           "availabilityNote": "Exact tagged regional Amazon part-number search, not a verified direct listing, stock or price. Confirm the complete appliance model, revision, original part, seller and actual included pieces before purchase.",
           "marketOnly": "us",
           "us_identifier": "Zojirushi 8-BBV-P300 BB-CEC20 replacement baking pan US"
+        },
+        {
+          "name": "Sage BBM800BSSUK Custom Loaf bread maker",
+          "bestFor": "UK machine with a folding kneading blade and separate fixed jam paddle",
+          "pros": [
+            "Manufacturer documents collapsible bread/dough paddle and fixed jam-only paddle",
+            "Manual and automatic programmes, nine custom settings and fruit/nut dispenser"
+          ],
+          "cons": [
+            "Two supplied alternatives are not a twin-kneading arrangement",
+            "Maker identifies stainless steel housing, not an uncoated stainless steel bread pan"
+          ],
+          "verdict": "Choose the documented folding-paddle format if that specific component is the deciding feature; it is not proof of bread results.",
+          "source": "https://www.sageappliances.com/en-gb/product/BBM800",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer exact BBM800BSSUK (SKU page https://www.sageappliances.com/en-gb/product/bbm800?sku=BBM800BSSUK), current direct Add to cart. Costco UK exact BBM800BSS https://www.costco.co.uk/Appliances/Small-Kitchen-Appliances/Cooking-Specialty/Sage-The-Custom-Loaf-Pro-Breadmaker-BBM800BSS/p/494196 corroborates paddles and programme labels.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage BBM800BSSUK Custom Loaf bread maker UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sage SP0000590 BBM800 collapsible mixing paddle",
+          "bestFor": "Replacement folding blade for the Sage Custom Loaf host",
+          "pros": [
+            "Exact manufacturer spare SP0000590",
+            "Maker lists BBM800 as compatible; collapsible type distinct from fixed paddle"
+          ],
+          "cons": [
+            "One detachable component, no bread pan or machine",
+            "Confirm exact host and regional SKU, no universal fit or outcome claim"
+          ],
+          "verdict": "Match the folding type and exact machine designation before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0000590",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer direct current Add to cart; maker BBM800 documentation https://www.sageappliances.com/en-gb/product/BBM800 identifies intended bread/dough paddle.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage SP0000590 BBM800 collapsible mixing paddle UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Sage SP0000591 BBM800 fixed mixing paddle",
+          "bestFor": "Replacement fixed jam paddle for the Sage Custom Loaf host",
+          "pros": [
+            "Exact manufacturer spare SP0000591",
+            "Maker lists BBM800; machine specification distinguishes fixed jam-only paddle"
+          ],
+          "cons": [
+            "One spare paddle, not the folding bread/dough type",
+            "No interchangeable or two-paddle claim"
+          ],
+          "verdict": "Choose this only for the manufacturer-named fixed paddle purchase.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0000591",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK manufacturer direct current Add to cart; host appliance https://www.sageappliances.com/en-gb/product/BBM800 specifies fixed paddle for jam only.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sage SP0000591 BBM800 fixed mixing paddle UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Panasonic SD-PN100KXC Automatic Mini bread maker",
+          "bestFor": "Small UK loaf-size chassis with rectangular bread pan",
+          "pros": [
+            "Maker approximately 400g loaf format and 18 automatic programmes",
+            "255×307×290mm WDH; rectangular non-stick fluorine-coated pan in maker comparison"
+          ],
+          "cons": [
+            "Smaller nominal loaf format than standard Panasonic ranges",
+            "No ceramic or uncoated stainless steel pan claim; no baking result asserted"
+          ],
+          "verdict": "Choose the mini format if the nominal 400g size meets the buying need.",
+          "source": "https://www.panasonic.com/uk/consumer/home-appliances/breadmakers/sd-pn100.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK maker model family + exact KXC regional local Stuart Westmoreland available to order https://stuartwestmoreland.co.uk/products/panasonic-pn100-mini-bread-maker-black-sd-pn100kxc?variant=54554954727765 and AO exact in-stock Add https://ao.com/l/small_cooking_appliances-panasonic-in_stock/1-6-270/55-94/. Panasonic maker direct unavailable; current retailer offer only. Coating source https://www.panasonic.com/uk/consumer/home-appliances-learn/home-appliances/breadmaker-comparison.html.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Panasonic SD-PN100KXC Automatic Mini bread maker UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Panasonic ADD96E226 standard bread maker kneading blade",
+          "bestFor": "Exact standard blade for the documented SD-YR and SD-R/B series",
+          "pros": [
+            "Genuine Panasonic part code ADD96E226 from UK specialist; non-stick coated",
+            "Seller lists SD-YR2550, SD-YR2540, SD-R2530 and SD-B2510 families"
+          ],
+          "cons": [
+            "Not the comb-shaped rye blade; verify full regional model suffix with seller",
+            "Spare blade only; no repair instructions or fit/result guarantee"
+          ],
+          "verdict": "Select the standard blade only for the exact supported host after confirming the regional label.",
+          "source": "https://www.kitchenwareonline.com/products/panasonic-sd-r2530-kneading-blade",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK exact specialist today In stock/Add; second UK part source https://spares4panasonic.co.uk/panasonic-kneader-hook-add96e226-kneading-blade-b-uni-SKU857284; Panasonic maker family manual https://tda.panasonic-europe-service.com/docs/1524942985-6011-8778A1146FF78297ECC598D7B3E52BEEFF3626C7/tsn3/data/ALL/SDYR2550SXE/OI/1021189/DZ52B2264.pdf#page=6 distinguishes standard and rye blade (manual not a part-number listing).",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Panasonic ADD96E226 standard bread maker kneading blade UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Panasonic ADD97E226 rye-menu bread maker kneading blade",
+          "bestFor": "Separate rye-menu blade for named Panasonic SD-YR families",
+          "pros": [
+            "Exact genuine spare identifier ADD97E226 from UK specialist",
+            "Seller lists SD-YR2550 and SD-YR2540; maker family manual calls out rye-menu blade for those models only"
+          ],
+          "cons": [
+            "Not the standard ADD96E226 blade; not documented for SD-R2530/B2510",
+            "Full regional host identification must be confirmed; no recipe or performance claim"
+          ],
+          "verdict": "Compare the two separate blade identifiers for the exact host rather than buying by appearance.",
+          "source": "https://www.kitchenwareonline.com/products/panasonic-sd-yr2540-kneading-blade-rye-bread",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK specialist current In stock/Add, UK secondary https://www.fiyo.co.uk/breadmaker/panasonic/panasonic-kneading-paddle-kneading-blade-combed-straight-bread-maker-add97e226 ; maker family manual https://tda.panasonic-europe-service.com/docs/1524942985-6011-8778A1146FF78297ECC598D7B3E52BEEFF3626C7/tsn3/data/ALL/SDYR2550SXE/OI/1021189/DZ52B2264.pdf#page=6.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Panasonic ADD97E226 rye-menu bread maker kneading blade UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Panasonic ADA12B211 SD-ZP2000 ceramic-lined replacement bread pan",
+          "bestFor": "Exact replacement pan for owners of the older SD-ZP2000 family",
+          "pros": [
+            "Exact spare code ADA12B211; specialist identifies ceramic lining",
+            "Pan assembly with mounted shaft; kneading blade not included"
+          ],
+          "cons": [
+            "For existing legacy appliance owners, not a currently verified new ceramic-pan bread maker",
+            "Coating is not a solid ceramic body; confirm regional host suffix and current part"
+          ],
+          "verdict": "Choose this part only for verified SD-ZP2000-family ownership; not a universal ceramic pan.",
+          "source": "https://www.kitchenwareonline.com/products/panasonic-sd-zp2000-bread-pan",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK specialist code and contents, indexed In stock/Add; current UK separate supplier https://spares4panasonic.co.uk/panasonic-container-ada12b211-bread-pan-assembly-SKU497717 and https://www.fiyo.co.uk/breadmaker/bread-pan/panasonic-ada12b211-bread-baking-machine list in stock. Panasonic older maker comparison https://experience-fresh.panasonic.co.uk/product/breadmaker/breadmaker-comparison/ identifies oval ceramic-coated SD-ZP2000 pan; machine availability not asserted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Panasonic ADA12B211 SD-ZP2000 ceramic-lined replacement bread pan UK",
+          "marketOnly": "uk"
         }
       ],
       "faqs": [

@@ -263,3 +263,15 @@ for(const name of ['Bosch SMV6ZCX10G Series 6 integrated TimeLight dishwasher','
  assert.equal(eligibleMarketplaceIdentifier(p,'uk'),p.uk_identifier);
  assert.equal(regionalMarketplaceHold(p,'uk'),null);
 }
+
+// C357 retired exact XS2000 2TB; identifiers retained, current alternatives unaffected.
+const xs2000=catalogPart('portable-ssd-external-storage-us-uk','Kingston XS2000 Portable SSD');
+for(const market of ['us','uk']){
+ assert.equal(xs2000[market+'_identifier'],'Kingston XS2000 Portable SSD 2TB');
+ assert.equal(regionalMarketplaceHold(xs2000,market).kind,'discontinued');
+ assert.equal(eligibleMarketplaceIdentifier(xs2000,market),undefined);
+ assert.ok(get('portable-ssd-external-storage-us-uk').every(c=>c.market!==market||c.productName!==xs2000.name));
+ assert.ok(get('portable-ssd-external-storage-us-uk').some(c=>c.market===market&&c.productName!==xs2000.name));
+}
+assert.equal(productSafetyHold(xs2000),null);
+assert.equal(regionalMarketplaceHold({name:'Kingston XS1000 Portable SSD'},'us'),null);
