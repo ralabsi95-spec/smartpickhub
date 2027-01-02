@@ -147,3 +147,36 @@ for (const guide of all) {
   }
 }
 console.log('Exact regional and US-only lifecycle holds preserve identifiers, surviving market links, descriptions and global-hold semantics.');
+
+// Conflicting exact storefront/support records pause only affected US recommendations.
+const dockGuide = bySlug('thunderbolt-usb-c-docking-stations-us-uk');
+const dock = dockGuide.products.find(p=>p.name==='Kensington SD5780T Thunderbolt 4 Dock');
+const iceGuide = bySlug('countertop-ice-makers-us-uk');
+const opal = iceGuide.products.find(p=>p.name==='GE Profile Opal 2.0 Ultra XPIO13SWSS');
+const filter = iceGuide.products.find(p=>p.name==='GE Profile Opal P4INKFILTR carbon filter');
+for (const [guide, product] of [[dockGuide,dock],[iceGuide,opal]]) {
+  const hold = regionalMarketplaceHold(product,'us');
+  assert.equal(hold.kind,'unverified');
+  assert.equal(hold.sources.length,2);
+  assert.equal(hold.sources[0].url,product.source);
+  assert.equal(productRegionalHolds(product).length,1);
+  assert.equal(regionalMarketplaceHold(product,'uk'),null);
+  assert.equal(productSafetyHold(product),null);
+  assert.equal(eligibleMarketplaceIdentifier(product,'us'),undefined);
+  assert.ok(marketplaceDescription(product).includes(hold.notice));
+  assert.ok(get(guide.slug).every(c=>c.market!=='us' || c.productName!==product.name));
+  assert.ok(get(guide.slug).some(c=>c.market==='us' && c.kind==='current' && c.productName!==product.name));
+}
+assert.equal(dock.us_identifier,'Kensington SD5780T Thunderbolt 4 Dock');
+assert.equal(eligibleMarketplaceIdentifier(dock,'uk'),dock.uk_identifier);
+assert.ok(dock.sourceNote.includes('one host-facing and two downstream'));
+assert.ok(dock.sourceNote.includes('2026-12-31'));
+assert.match(regionalMarketplaceHold(dock,'us').sources[1].url,/k33040na/);
+assert.equal(opal.us_identifier,'GE Profile Opal 2.0 Ultra XPIO13SWSS nugget ice maker side tank US');
+assert.equal(opal.uk_identifier,undefined);
+assert.equal(eligibleMarketplaceIdentifier(opal,'uk'),undefined);
+assert.equal(regionalMarketplaceHold(opal,'us').sources[1].url,'https://products.geappliances.com/appliance/gea-specs/XPIO13SWSS/parts');
+assert.equal(eligibleMarketplaceIdentifier(filter,'us'),filter.us_identifier);
+assert.equal(hasRegionalMarketplaceHold(filter),false);
+assert.equal(regionalMarketplaceHold({name:'Kensington SD5760T Thunderbolt 4 Dock'},'us'),null);
+assert.equal(regionalMarketplaceHold({name:'GE Profile Opal 2.0 Ultra XPIO13SCSS'},'us'),null);

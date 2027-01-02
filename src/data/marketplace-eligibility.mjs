@@ -23,6 +23,28 @@ const regionalHolds = new Map([
         { label: 'Epson US EF-30 V11HC43920 specifications', url: 'https://epson.com/For-Home/Projectors/Streaming-Entertainment/EF-30-Smart-Personal-Projector/p/V11HC43920' }
       ]
     }
+  }],
+  ['Kensington SD5780T Thunderbolt 4 Dock', {
+    us: {
+      kind: 'unverified',
+      reason: 'US purchase eligibility not verified',
+      notice: 'Kensington US K33040NA storefront reports the model unavailable while retaining ordering controls; exact owner support remains documented. Current US purchase eligibility is unverified, not a discontinued-model or recall finding. UK shopping remains separate; verify local SKU and current security-update support.',
+      sources: [
+        { label: 'Kensington US K33040NA product page', url: 'https://www.kensington.com/p/products/device-docking-connectivity-products/laptop-docks-usb-accessories/sd5780t-thunderbolt-4-dual-4k-docking-station-with-96w-pd-winmac/' },
+        { label: 'Kensington US K33040NA support', url: 'https://customer.kensington.com/us/us/s/k33040na/sd5780t_thunderbolt__4_dual_4k_6k_docking_station_with_96w_pd___windows_macos' }
+      ]
+    }
+  }],
+  ['GE Profile Opal 2.0 Ultra XPIO13SWSS', {
+    us: {
+      kind: 'unverified',
+      reason: 'US model lifecycle not verified',
+      notice: 'GE storefront reports production has stopped, but the exact XPIO13SWSS owner center lists manufacturing from May 2024 to present. US new-unit shopping is paused until the conflict is clarified. This is not a confirmed discontinued-model or recall finding; documented compatible accessories remain separate choices for existing owners.',
+      sources: [
+        { label: 'GE exact XPIO13SWSS storefront', url: 'https://www.geappliances.com/appliance/GE-Profile-Opal-2-0-Ultra-Nugget-Ice-Maker-with-Side-Tank-and-Scale-Inhibiting-Filter-XPIO13SWSS' },
+        { label: 'GE exact XPIO13SWSS owner center and parts', url: 'https://products.geappliances.com/appliance/gea-specs/XPIO13SWSS/parts' }
+      ]
+    }
   }]
 ]);
 
