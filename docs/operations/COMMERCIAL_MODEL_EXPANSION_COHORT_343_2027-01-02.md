@@ -1,0 +1,10 @@
+# C343 — 46 exact product records, 80 qualified buying decisions
+Candidate 524 guides /7,255 products /15,924 independently qualified (79.62% of 20,000)/25,049 raw normalized; 4,574 US and 4,277 UK destination checks. Exact predecessor 4a05badb8bb37d6e479cb8fc3c18d2e044e8573c. +46 records/+80 accepted (+86 raw, six held). All keys globally deduplicated; no new routes, volume, price or availability promises.
+- Memory card readers: 9 exact records/17 accepted, physical card type and protocol, ProGrade PG02 current exact regional Filmtools listing; no throughput or recovery guarantee.
+- USB Ethernet adapters: 7/12, hold Sabrent NT-SS5G and comparison pending active exact regional supply; UK Belkin INC019btBK confirmed by exact Currys Business offer. Ordinary authorized networking, no throughput, security or privacy guarantee.
+- Travel clotheslines: 7/12, hold Simplify Living and comparison pending independent current offer. Exact package distinctions; keep away from children, supervised use, no adhesion/load/drying guarantee.
+- Under-desk cable management: 8/14, exact VIVO, Duronic and Dellonda products; dimensional source caveats; no electrical, heat or load guarantee.
+- Desktop book/cookbook stands: 7/12, hold Homescapes AC1449 and related comparison due coming-back-soon/OOS. Lipper, Yamazaki, BergHOFF, Fellowes, Robert Welch, IF and IKEA exact records; preserve existing safety/placement checklist, no fit or stability guarantee.
+- Camera lens cleaning: 8/13, dry exterior-only cleaning tools, exact regional models including LensPen, Kinetronics, Spudz, Hahnel, VSGO, Filmsticks, Hama; no sensor/internal use, coating or damage guarantee.
+
+Six independent source/intent reviews, held six weak rows; six affected guides, zero editorial defects/flags, catalogue/regional/market/anchors/relevance passed. Preserve existing routes, tags and early regional CTAs. Full exact CI, both previews, predecessor exact live before merge, main CI/guard and only then IndexNow. Acceptance is not indexing. No purchases or destructive changes.
