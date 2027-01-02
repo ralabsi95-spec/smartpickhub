@@ -1,0 +1,31 @@
+---
+import {tabletCompatibilityRows} from '../data/tablet-compatibility.mjs';
+interface Props {
+ guide:{slug:string,products?:Array<{name:string,source?:string,us_identifier?:string,uk_identifier?:string,marketOnly?:string,sourceNote?:string}>};
+ productIds:string[];
+}
+const {guide,productIds}=Astro.props;
+const rows=tabletCompatibilityRows(guide,productIds);
+---
+<section id="tablet-compatibility" class="buyer-checklist" aria-labelledby="tablet-compatibility-title">
+ <h2 id="tablet-compatibility-title">Match your exact tablet to a listed keyboard and pen</h2>
+ <p>Choose the exact tablet generation and size first. These documented pairings link to the relevant product cards, with US and UK accessory part numbers side by side. Similar screen sizes alone do not establish fit.</p>
+ <div class="compatibility-table" role="region" tabindex="0" aria-label="Tablet and regional keyboard and pen compatibility table">
+ <table>
+  <caption>Selected model-specific accessory choices, not an exhaustive compatibility list</caption>
+  <thead><tr><th scope="col">Tablet model</th><th scope="col">Keyboard option</th><th scope="col">Pen option</th></tr></thead>
+  <tbody>{rows.map(r=><tr>
+    <th scope="row"><a href={'#'+r.anchor}>{r.tablet}</a></th>
+    <td>{r.keyboardRecord ? <><a href={'#'+r.keyboardRecord.anchor}>{r.keyboardRecord.name.split(' UK / ')[0].replace(/ [A-Z0-9-]+(?:\/A)?$/, '')}</a><br/><strong>US:</strong> {r.keyboardRecord.US}{!r.keyboardRecord.usShopping && <strong> (shopping paused)</strong>}<br/><strong>UK:</strong> {r.keyboardRecord.UK}{!r.keyboardRecord.ukShopping && <strong> (shopping paused)</strong>}<br/>{r.keyboardDetail}</> : <>{r.keyboardDetail} Other options have not been assessed.</>}</td>
+    <td>{r.penRecord ? <><a href={'#'+r.penRecord.anchor}>{r.penRecord.name.split(' UK / ')[0].replace(/ [A-Z0-9-]+(?:\/A)?$/, '')}</a><br/><strong>US:</strong> {r.penRecord.US}{!r.penRecord.usShopping && <strong> (shopping paused)</strong>}<br/><strong>UK:</strong> {r.penRecord.UK}{!r.penRecord.ukShopping && <strong> (shopping paused)</strong>}<br/>{r.penDetail}</> : r.penDetail}</td>
+  </tr>)}</tbody>
+ </table>
+ </div>
+ <p class="muted">“No exact keyboard cover in this guide” means no listed example, not that other keyboards cannot work. Included pen does not identify a separately verified replacement pen. Other compatible pens and accessories may exist. Check the exact product card sources, current manufacturer model compatibility, regional keyboard layout, software requirements and seller package before ordering. No universal fit, stock or performance guarantee.</p>
+</section>
+<style>
+.compatibility-table {overflow-x:auto;max-width:100%;margin-block:1rem}
+table {border-collapse:collapse;width:100%;overflow-wrap:anywhere}
+caption {text-align:left;padding:.5rem 0;font-weight:600}
+th,td {padding:.5rem;text-align:left;vertical-align:top;border:1px solid currentColor}
+</style>

@@ -3,6 +3,14 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['Samsung Galaxy Tab S10 FE Book Cover Keyboard EF-DX725BWEGGB UK / EF-DX725UWEGUJ US', {
+    us: {
+      kind: 'unverified',
+      reason: 'current exact US keyboard purchase not verified',
+      notice: 'Samsung US exact EF-DX725UWEGUJ displays out of stock and not available; the sampled Best Buy exact listing reports no new condition availability. An academic seller listing was identified but current availability is not established. US shopping is paused while exact compatibility and UK shopping remain; not confirmed discontinuation or recall and not an all-seller stock claim.',
+      sources: [{label: 'Samsung US exact EF-DX725UWEGUJ',url:'https://www.samsung.com/us/mobile-accessories/galaxy-tab-s9-book-cover-keyboard-ai-key-white-sku-ef-dx725uweguj/'},{label:'Best Buy exact keyboard',url:'https://www.bestbuy.com/product/samsung-galaxy-tab-s9-s9-fe-s10-fe-book-cover-keyboard-white/J3ZYG24SL4'},{label:'HiEd exact regional listing',url:'https://store.hied.com/item/Samsung/Laptop%20Bag/2046210'}]
+    }
+  }],
   ['Epson ColorWorks CW-C6500P gloss peel present printer', {
     uk: {
       kind: 'discontinued',
