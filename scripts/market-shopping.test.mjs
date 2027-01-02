@@ -78,3 +78,72 @@ for (const name of ['GE GFQ14ESSNWW 2.4 cu ft washer condenser dryer combo','Hai
  assert.ok(p?.us_identifier); assert.equal(productSafetyHold(p)?.kind,'availability');
  assert.ok(get('washer-dryers-us').every(x=>x.productName!==name));
 }
+
+// Regional eligibility must preserve original IDs and the opposite documented
+// marketplace, while preserving the former all-market legacy/recall holds.
+import { eligibleMarketplaceIdentifier, regionalMarketplaceHold, productRegionalHolds, marketplaceDescription, hasRegionalMarketplaceHold } from '../src/data/marketplace-eligibility.mjs';
+const projectorGuide = bySlug('portable-projectors-us-uk');
+const ef21 = projectorGuide.products.find(p => p.name === 'Epson EF-21G Mini Laser Projector');
+const ef30 = projectorGuide.products.find(p => p.name === 'Epson EF-30 Smart Personal Projector');
+const fh02 = projectorGuide.products.find(p => p.name === 'Epson CO-FH02 Full HD Smart Projector');
+assert.equal(ef21.us_identifier,'Epson EpiqVision Mini EF21 Laser Projector');
+assert.equal(ef21.uk_identifier,'Epson EF-21G');
+assert.equal(ef30.us_identifier,'Epson EF-30 Smart Personal Projector');
+assert.equal(ef30.uk_identifier,'Epson EF-30 Smart Personal Projector');
+assert.equal(productSafetyHold(ef21),null);
+assert.equal(productSafetyHold(ef30),null);
+assert.equal(eligibleMarketplaceIdentifier(ef21,'us'),undefined);
+assert.equal(eligibleMarketplaceIdentifier(ef21,'uk'),ef21.uk_identifier);
+assert.equal(regionalMarketplaceHold(ef21,'us').kind,'discontinued');
+assert.equal(regionalMarketplaceHold(ef21,'uk'),null);
+assert.deepEqual(regionalMarketplaceHold(ef21,'us').sources.map(s=>new URL(s.url).pathname.split('/').pop()),['V11HB35320','V11HB35020']);
+assert.equal(eligibleMarketplaceIdentifier(ef30,'us'),ef30.us_identifier);
+assert.equal(eligibleMarketplaceIdentifier(ef30,'uk'),undefined);
+assert.equal(regionalMarketplaceHold(ef30,'uk').kind,'unverified');
+assert.ok(regionalMarketplaceHold(ef30,'uk').sources[0].url.endsWith('/V11HC43920'));
+assert.equal(regionalMarketplaceHold(ef30,'us'),null);
+assert.equal(eligibleMarketplaceIdentifier(fh02,'us'),fh02.us_identifier);
+assert.equal(eligibleMarketplaceIdentifier(fh02,'uk'),fh02.uk_identifier);
+assert.equal(fh02.sourceNote.includes('V11HA85020'),true);
+assert.equal(fh02.sourceNote.includes('V11HA85040'),true);
+assert.ok(projectorGuide.decisionSections.some(s=>s.reference?.url.endsWith('/V11HA85020')));
+assert.equal(hasRegionalMarketplaceHold(fh02),false);
+for (const p of [ef21,ef30]) {
+  assert.equal(productRegionalHolds(p).length,1);
+  assert.ok(marketplaceDescription(p).includes(productRegionalHolds(p)[0].notice));
+  assert.ok(hasRegionalMarketplaceHold(p));
+}
+// Do not broaden the exact lifecycle hold to other names or suffixes.
+assert.equal(regionalMarketplaceHold({name:'Epson EF-21W Mini Laser Projector'},'us'),null);
+const mock = getMarketShoppingChoices({slug:'mock-us-uk', products:[ef21,ef30,fh02]},[]);
+assert.deepEqual(mock.map(c=>[c.market,c.productName,c.identifier]),[['us',ef30.name,ef30.us_identifier],['uk',ef21.name,ef21.uk_identifier]]);
+assert.ok(get('portable-projectors-us-uk').every(c => !(c.market==='us' && c.productName===ef21.name) && !(c.market==='uk' && c.productName===ef30.name)));
+const alternate = getMarketShoppingChoices({slug:'mock-us-uk',products:[ef21]},[]);
+assert.equal(alternate[0].kind,'category');
+assert.equal(alternate[1].productName,ef21.name);
+for (const name of ['GE APFA08YBMW 5,300 SACC','GE APHS08WWF 8,000 DOE SACC']) {
+  const p = bySlug('portable-air-conditioners-us').products.find(p => p.name === name);
+  assert.ok(p.us_identifier);
+  assert.equal(p.uk_identifier,undefined);
+  assert.equal(productSafetyHold(p).kind,'availability');
+  assert.match(productSafetyHold(p).source,/geappliances\.com/);
+  assert.equal(eligibleMarketplaceIdentifier(p,'us'),undefined);
+  assert.equal(eligibleMarketplaceIdentifier(p,'uk'),undefined);
+  assert.equal(productRegionalHolds(p).length,0);
+  assert.ok(get('portable-air-conditioners-us').every(choice=>choice.productName!==p.name));
+}
+for (const p of [held,...bySlug('washer-dryers-us').products.filter(p=>productSafetyHold(p))]) {
+  assert.equal(eligibleMarketplaceIdentifier(p,'us'),undefined);
+  assert.equal(eligibleMarketplaceIdentifier(p,'uk'),undefined);
+  assert.equal(marketplaceDescription(p),productSafetyHold(p).notice);
+  assert.equal(productRegionalHolds(p).length,0);
+}
+for (const guide of all) {
+  for (const product of guide.products) {
+    if (productSafetyHold(product) || hasRegionalMarketplaceHold(product)) continue;
+    for (const market of ['us','uk']) {
+      assert.equal(eligibleMarketplaceIdentifier(product,market),product[market+'_identifier'] || undefined,guide.slug+' '+product.name);
+    }
+  }
+}
+console.log('Exact regional and US-only lifecycle holds preserve identifiers, surviving market links, descriptions and global-hold semantics.');

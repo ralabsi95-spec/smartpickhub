@@ -1,3 +1,4 @@
+import { hasRegionalMarketplaceHold } from '../src/data/marketplace-eligibility.mjs';
 import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -25,7 +26,7 @@ const items = eligible.map((guide) => {
   const xSuffix = ` Read the guide: ${url}`;
   const xLead = trimTo(`${guide.title}. ${guide.summary}`, Math.max(1, 259 - xSuffix.length));
   const xText = `${xLead}${xSuffix}`;
-  const productNames = [...new Set((guide.products ?? []).filter(p => !productSafetyHold(p)).map((p) => p.name).filter(Boolean))].slice(0, 5);
+  const productNames = [...new Set((guide.products ?? []).filter(p => !productSafetyHold(p) && !hasRegionalMarketplaceHold(p)).map((p) => p.name).filter(Boolean))].slice(0, 5);
   const productSection = productNames.length
     ? `\n\n## Products covered\n\n${productNames.map((name) => `- ${name}`).join('\n')}\n`
     : '';

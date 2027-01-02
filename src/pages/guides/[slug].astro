@@ -11,6 +11,7 @@ import { relatedGuideSlugs } from '../../data/related-guides';
 import { getMarketShoppingChoices } from '../../data/market-shopping.mjs';
 import { categoryHref, productAnchorIds } from '../../data/guide-navigation.mjs';
 import { productSafetyHold } from '../../data/product-safety-holds.mjs';
+import { eligibleMarketplaceIdentifier, productRegionalHolds, marketplaceDescription } from '../../data/marketplace-eligibility.mjs';
 import { getDecisionBrief } from '../../data/decision-briefs.mjs';
 
 type ProductWithOptionalImage = (typeof data.guides)[number]['products'][number] & {
@@ -70,8 +71,8 @@ const holds = products.map(productSafetyHold).filter(Boolean);
 type DecisionBriefChoice = { model: string; decision: string; detail: string; source: string };
 const brief = (getDecisionBrief(guide) as DecisionBriefChoice[]).filter(choice => !productSafetyHold({name:choice.model}));
 const markets = [
-  products.some((product) => product.us_identifier) && 'US',
-  products.some((product) => product.uk_identifier) && 'UK'
+  products.some((product) => eligibleMarketplaceIdentifier(product,'us')) && 'US',
+  products.some((product) => eligibleMarketplaceIdentifier(product,'uk')) && 'UK'
 ].filter(Boolean).join(' and ');
 const marketShopping = getMarketShoppingChoices(guide, data.guides);
 const relatedSlugs = relatedGuideSlugs[guide.slug as keyof typeof relatedGuideSlugs] ?? [];
@@ -96,7 +97,7 @@ const itemList = {
     item: {
       '@type': 'Thing',
       name: product.name,
-      description: productSafetyHold(product)?.notice ?? product.verdict ?? product.bestFor ?? undefined
+      description: marketplaceDescription(product)
     }
   }))
 };
@@ -163,7 +164,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
         <h2 id="decision-brief-title">Choose by your main need</h2>
         <p class="muted">A quick comparison of documented specifications, not a product-test ranking.</p>
         <ul>{brief.map(choice => (
-          <li><strong>{choice.decision}:</strong> <a href={'#' + productIds[products.findIndex(product => product.name === choice.model)]}>{choice.model}</a> — {choice.detail} <a href={choice.source} rel="noopener noreferrer">Manufacturer specifications</a>.</li>
+          <li><strong>{choice.decision}:</strong> <a href={'#' + productIds[products.findIndex(product => product.name === choice.model)]}>{choice.model}</a> — {choice.detail} {productRegionalHolds({name:choice.model}).map(hold => <strong>{hold.market.toUpperCase()} shopping links paused ({hold.reason}). </strong>)}<a href={choice.source} rel="noopener noreferrer">Manufacturer specifications</a>.</li>
         ))}</ul>
         <p><a href="#quick-comparison">Compare all documented options</a></p>
       </section>}
@@ -225,7 +226,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
               <tr>
                 <th scope="row"><a href={'#' + productIds[index]}>{product.name}</a></th>
                 {guide.slug === "cabin-luggage-uk-airline-size-buying-guide" && <><td>{'dimensions' in product ? product.dimensions : ''}{'expandedDimensions' in product && product.expandedDimensions && 'dimensions' in product && product.expandedDimensions !== product.dimensions ? ` (expanded: ${product.expandedDimensions})` : ''}</td><td>{'emptyWeight' in product ? product.emptyWeight : ''}</td><td>{'capacity' in product ? product.capacity : ''}</td></> }
-                <td>{productSafetyHold(product) ? (productSafetyHold(product)?.kind === 'availability' ? 'Purchase links paused: discontinued model' : 'Purchase links paused: recall check') : product.bestFor}</td>
+                <td>{productSafetyHold(product) ? (productSafetyHold(product)?.kind === 'availability' ? 'Purchase links paused: discontinued model' : 'Purchase links paused: recall check') : <>{product.bestFor}{productRegionalHolds(product).map(hold => <><br/><strong data-market-eligibility-summary={hold.market}>{hold.market.toUpperCase()} shopping links paused: {hold.reason}</strong></>)}</>}</td>
                 <td>{productSafetyHold(product)?.label ?? a4Comparison?.[product.uk_identifier ?? ''] ?? product.pros?.[0] ?? product.verdict}</td>
               </tr>
             ))}
@@ -251,21 +252,26 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     <section id="product-reviews" aria-labelledby="product-reviews-title">
       <h2 id="product-reviews-title">Product details</h2>
       <p class="muted">The advantages and limitations below are based on manufacturer documentation and editorial analysis. They are not claims of physical product testing.</p>
-      {products.map((product, index) => (
+      {products.map((product, index) => {
+        const usIdentifier = eligibleMarketplaceIdentifier(product,'us');
+        const ukIdentifier = eligibleMarketplaceIdentifier(product,'uk');
+        const regionalHolds = productRegionalHolds(product);
+        return (
         <section class="card product-detail" id={productIds[index]}>
           <div class="product-detail-heading">
             <span class="product-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{product.name}</h3>
           </div>
           {productSafetyHold(product) ? <p class="disclosure" data-product-safety-hold><strong>Purchase links paused:</strong> {productSafetyHold(product)?.notice} <a href={productSafetyHold(product)?.source}>{productSafetyHold(product)?.label}</a></p> : <>
-          {product.us_identifier || product.uk_identifier ? (
+          {regionalHolds.map(hold => <p class="disclosure" data-product-regional-hold={hold.market}><strong>{hold.market.toUpperCase()} shopping links paused: {hold.reason}.</strong> {hold.notice} {hold.sources.map(source => <><a href={source.url}>{source.label}</a>{' '}</>)}</p>)}
+          {usIdentifier || ukIdentifier || regionalHolds.length ? (
             <div class="early-product-actions">
               <p class="affiliate-link-label">Quick shopping options (Amazon links are paid):</p>
               <div class="product-actions">
-                {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
-                {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
-                {!product.us_identifier && product.uk_identifier && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
-                {!product.uk_identifier && product.us_identifier && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
+                {usIdentifier && <a class="button" href={buildAffiliateUrl('us', usIdentifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
+                {ukIdentifier && <a class="button secondary" href={buildAffiliateUrl('uk', ukIdentifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
+                {!usIdentifier && (ukIdentifier || regionalHolds.some(hold=>hold.market==='us')) && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
+                {!ukIdentifier && (usIdentifier || regionalHolds.some(hold=>hold.market==='uk')) && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
               </div>
             </div>
           ) : null}
@@ -290,14 +296,15 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
           <p class="affiliate-context">Amazon links below open marketplace search results for the model phrase unless a verified direct product page is explicitly identified. Confirm the exact model, seller, regional variant and current terms before ordering.</p>
           <p class="affiliate-link-label">Shopping options (Amazon links are paid):</p>
           <div class="product-actions">
-            {product.us_identifier && <a class="button" href={buildAffiliateUrl('us', product.us_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
-            {product.uk_identifier && <a class="button secondary" href={buildAffiliateUrl('uk', product.uk_identifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
-            {!product.us_identifier && product.uk_identifier && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
-            {!product.uk_identifier && product.us_identifier && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
+            {usIdentifier && <a class="button" href={buildAffiliateUrl('us', usIdentifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon US for ${product.name}`}>Search Amazon US</a>}
+            {ukIdentifier && <a class="button secondary" href={buildAffiliateUrl('uk', ukIdentifier)} rel="sponsored nofollow noopener" target="_blank" aria-label={`Search Amazon UK for ${product.name}`}>Search Amazon UK</a>}
+            {!usIdentifier && (ukIdentifier || regionalHolds.some(hold=>hold.market==='us')) && <a class="button secondary market-alternative-button" href="#quick-market-us" data-market-alternative="us">See US alternatives</a>}
+            {!ukIdentifier && (usIdentifier || regionalHolds.some(hold=>hold.market==='uk')) && <a class="button secondary market-alternative-button" href="#quick-market-uk" data-market-alternative="uk">See UK alternatives</a>}
           </div>
           </>}
         </section>
-      ))}
+        );
+      })}
     </section>
 
     {(guide.faqs?.length ?? 0) > 0 && (

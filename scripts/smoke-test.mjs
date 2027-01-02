@@ -4,6 +4,7 @@ import sharp from 'sharp';
 import { getMarketShoppingChoices } from '../src/data/market-shopping.mjs';
 import { productAnchorIds } from '../src/data/guide-navigation.mjs';
 import { productSafetyHold } from '../src/data/product-safety-holds.mjs';
+import { eligibleMarketplaceIdentifier, productRegionalHolds } from '../src/data/marketplace-eligibility.mjs';
 
 const root = 'dist';
 const errors = [];
@@ -325,10 +326,10 @@ for (const file of htmlFiles) {
     const ukLinks = amazonLinks.filter(link => link.market === 'uk');
     amazonUsLinks = usLinks.length;
     amazonUkLinks = ukLinks.length;
-    const expectedUsLinks = guide.products.filter(product => !productSafetyHold(product) && product.us_identifier).length * 2;
+    const expectedUsLinks = guide.products.filter(product => eligibleMarketplaceIdentifier(product,'us')).length * 2;
     const productUsLinks = usLinks.filter(link => !link.quickMarket);
     if (productUsLinks.length !== expectedUsLinks) routeErrors.push('expected early and lower Amazon US product links (' + expectedUsLinks + '); found ' + productUsLinks.length);
-    const expectedUkLinks = guide.products.filter(product => !productSafetyHold(product) && product.uk_identifier).length * 2;
+    const expectedUkLinks = guide.products.filter(product => eligibleMarketplaceIdentifier(product,'uk')).length * 2;
     const productUkLinks = ukLinks.filter(link => !link.quickMarket);
     if (productUkLinks.length !== expectedUkLinks) routeErrors.push('expected early and lower Amazon UK product links (' + expectedUkLinks + '); found ' + productUkLinks.length);
     const earlyStart = html.indexOf('id="quick-shopping"');
@@ -385,8 +386,23 @@ for (const file of htmlFiles) {
         if (heldSection.includes('class="early-product-actions"') || heldSection.includes('class="affiliate-context"')) routeErrors.push('held product must not expose purchase buttons: ' + product.name);
         continue;
       }
-      if (product.us_identifier && !productUsLinks.some(link => matchesIdentifier(link.url, product.us_identifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
-      if (product.uk_identifier && !productUkLinks.some(link => matchesIdentifier(link.url, product.uk_identifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
+      const usIdentifier = eligibleMarketplaceIdentifier(product,'us');
+      const ukIdentifier = eligibleMarketplaceIdentifier(product,'uk');
+      const regionalHolds = productRegionalHolds(product);
+      for (const regional of regionalHolds) {
+        const identifier = product[regional.market + '_identifier'];
+        // A held local search must disappear from every affiliate surface, including quick choices.
+        if (identifier && amazonLinks.some(link => link.market === regional.market && matchesIdentifier(link.url, identifier))) {
+          routeErrors.push('region-held product must not have a ' + regional.market + ' marketplace link: ' + product.name);
+        }
+        const rowNeedle = 'data-market-eligibility-summary="' + regional.market + '"';
+        const rowLinkIndex = compareHtml.indexOf('href="#' + productIds[productIndex] + '"');
+        const rowEnd = compareHtml.indexOf('</tr>',rowLinkIndex);
+        const comparisonRow = rowLinkIndex >= 0 && rowEnd >= 0 ? compareHtml.slice(rowLinkIndex,rowEnd) : '';
+        if (!comparisonRow.includes(rowNeedle)) routeErrors.push('missing regional eligibility notice in comparison: ' + product.name);
+      }
+      if (usIdentifier && !productUsLinks.some(link => matchesIdentifier(link.url, usIdentifier))) routeErrors.push('Amazon US URL does not match catalogue identifier for ' + product.name);
+      if (ukIdentifier && !productUkLinks.some(link => matchesIdentifier(link.url, ukIdentifier))) routeErrors.push('Amazon UK URL does not match catalogue identifier for ' + product.name);
       const productSectionId = 'id="' + productIds[productIndex] + '"';
       const productSectionStart = html.indexOf(productSectionId);
       const productSectionEnd = productSectionStart >= 0 ? html.indexOf('</section>', productSectionStart) : -1;
@@ -394,20 +410,46 @@ for (const file of htmlFiles) {
       if (!productSection) {
         routeErrors.push('missing product detail section for ' + product.name);
       } else {
+        for (const regional of regionalHolds) {
+          const marker = 'data-product-regional-hold="' + regional.market + '"';
+          if (!productSection.includes(marker) || !productSection.includes(regional.reason) ||
+              !regional.sources.every(source => productSection.includes(source.url))) {
+            routeErrors.push('missing exact regional eligibility notice/source on card: ' + product.name);
+          }
+          if (productSection.includes('data-product-safety-hold')) routeErrors.push('regional eligibility hold must not globally pause product: ' + product.name);
+          // JSON-LD's descriptive Thing must not imply a globally eligible recommendation.
+          const itemList = graph.find(item => item['@type'] === 'ItemList');
+          const description = itemList?.itemListElement?.[productIndex]?.item?.description ?? '';
+          if (!description.includes(regional.notice)) routeErrors.push('JSON-LD must describe actual regional hold: ' + product.name);
+        }
         const earlyActionsStart = productSection.indexOf('class="early-product-actions"');
         const earlyActionsEnd = productSection.indexOf('class="product-verdict"', earlyActionsStart);
         const earlyActions = earlyActionsStart >= 0
           ? productSection.slice(earlyActionsStart, earlyActionsEnd >= 0 ? earlyActionsEnd : undefined)
           : '';
-        if (product.us_identifier && !earlyActions.includes('Search Amazon US')) routeErrors.push('early Amazon US button is missing before the product verdict for ' + product.name);
-        if (product.uk_identifier && !earlyActions.includes('Search Amazon UK')) routeErrors.push('early Amazon UK button is missing before the product verdict for ' + product.name);
+        if (usIdentifier && !earlyActions.includes('Search Amazon US')) routeErrors.push('early Amazon US button is missing before the product verdict for ' + product.name);
+        if (ukIdentifier && !earlyActions.includes('Search Amazon UK')) routeErrors.push('early Amazon UK button is missing before the product verdict for ' + product.name);
         const lowerActionsStart = productSection.indexOf('class="affiliate-context"');
         const lowerActions = lowerActionsStart >= 0 ? productSection.slice(lowerActionsStart) : '';
-        if (product.us_identifier && !lowerActions.includes('Search Amazon US')) routeErrors.push('lower Amazon US button is missing for ' + product.name);
-        if (product.uk_identifier && !lowerActions.includes('Search Amazon UK')) routeErrors.push('lower Amazon UK button is missing for ' + product.name);
+        if (usIdentifier && !lowerActions.includes('Search Amazon US')) routeErrors.push('lower Amazon US button is missing for ' + product.name);
+        if (ukIdentifier && !lowerActions.includes('Search Amazon UK')) routeErrors.push('lower Amazon UK button is missing for ' + product.name);
+        for (const regional of regionalHolds) {
+          const other = regional.market === 'us' ? 'uk' : 'us';
+          const identifier = eligibleMarketplaceIdentifier(product,other);
+          const expectedHost = other === 'us' ? 'www.amazon.com' : 'www.amazon.co.uk';
+          const expectedTag = other === 'us' ? 'smartpickh0bc-20' : 'smartpickhubu-21';
+          if (identifier) for (const [placement, actions] of [['early',earlyActions],['lower',lowerActions]]) {
+            const matchingLinks = [...actions.matchAll(/<a\b[^>]*>/gi)].map(match => {
+              try { return new URL(attr(match[0],'href').replace(/&amp;/g,'&').replace(/&#38;/g,'&')); }
+              catch { return null; }
+            }).filter(url => url && url.hostname===expectedHost && url.searchParams.get('tag')===expectedTag && matchesIdentifier(url,identifier));
+            if (matchingLinks.length !== 1) routeErrors.push('region-limited product must retain exactly one correct opposite-market '+placement+' link: '+product.name);
+          }
+        }
+
         for (const market of ['us','uk']) {
           const other = market === 'us' ? 'uk' : 'us';
-          if (!product[market + '_identifier'] && product[other + '_identifier']) {
+          if (!eligibleMarketplaceIdentifier(product,market) && (eligibleMarketplaceIdentifier(product,other) || regionalHolds.some(hold => hold.market === market))) {
             for (const [placement, actions] of [['early',earlyActions],['lower',lowerActions]]) {
               if (!actions.includes('data-market-alternative="' + market + '"') || !actions.includes('href="#quick-market-' + market + '"')) {
                 routeErrors.push(placement + ' alternative market button missing for ' + product.name + ' (' + market + ')');
