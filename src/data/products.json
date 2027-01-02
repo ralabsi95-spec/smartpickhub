@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5539,
+    "productCount": 5578,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -46192,12 +46192,12 @@
       "title": "12V car battery chargers and maintainers for US garages",
       "category": "Car Battery Chargers",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "summary": "Compare nine US battery charger models and three exact charging accessories by supported chemistry, charging versus maintenance capacity, current and connection method.",
       "seoTitle": "12V car battery chargers and maintainers for US garages",
-      "seoDescription": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "seoDescription": "Compare US car battery chargers by chemistry, charge versus maintenance range, selectable current, and compatible cables and connectors.",
       "introduction": "For an occasional driver, the first question is whether the battery needs charging or just maintaining during storage. A 2 A unit may cover a small battery, while a 70 Ah car battery sits outside the GENIUS2 charging range. For that example, compare the 5 A GENIUS5 with the 4.3 A CTEK MXS 5.0 NA if the battery maker permits those rates.",
       "buyingChecklist": [
         "Read the battery label for voltage, chemistry and amp-hours (Ah). Look up missing details by part number.",
@@ -46266,6 +46266,32 @@
           "reference": {
             "label": "NOCO GENIUS1 exact US specifications",
             "url": "https://no.co/genius1/specs"
+          }
+        },
+        {
+          "heading": "Deep-cycle lead-acid versus starter batteries and adjustable current",
+          "body": "CTEK MULTI US 7002 56-353 specifies 7A and 14–150Ah charging, with maintenance up to225Ah; its manual identifies compatible deep-cycle as well as starter batteries. Battery Tender 15/8/2 offers selectable current for individual supported 12V batteries. NXT 5 NA provides distinct motorcycle/car programs and a 4.3A maximum, not 5A. The US manual separates 1.2–110Ah charging from maintenance up to160Ah. Check individual battery voltage, chemistry, permitted current, equipment charging location and local mains type before purchase.",
+          "points": [
+            "A lawn tractor or RV label alone cannot determine suitable voltage, battery construction, charge current or system architecture. Compare only compatible individual batteries, not an entire connected bank or on-board marine installation.",
+            "Treat storefront capacity summaries as incomplete: read the model-specific manual for charging versus maintaining. No runtime, recharge-time or battery-life guarantee.",
+            "Never charge frozen, damaged or leaking batteries, use unapproved modes or improvise wiring. Follow equipment, battery and charger manuals, ventilation and ignition-source precautions; seek qualified service when unclear."
+          ],
+          "reference": {
+            "label": "CTEK US MULTI US 7002 technical sheet",
+            "url": "https://www.ctek.com/storage/F6483877C1A24381E8486C23CC417BC3C6BC6DDBA80A025B1C46E0E70B84DA81/00000000000000000000000000019501/pdf/media/a1162aea1b004f9fa00f603bce2c2a0d/MULTI_US_7002-productsheet-low-US-EN.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Supplied clamp/eyelet leads versus exact replacement accessories",
+          "body": "MULTI US 7002 includes separate CONNECT clamp and M10 eyelet leads. Buying a replacement is a different decision: NOCO GC002 has M6 eyelets and X-Connect for GENIUS1/2/5/10 and other listed models; GC009 is an X-Connect-to-SAE adapter, not a battery charger. Battery Tender 081-0069-6 is for listed standard SAE families; the Power Tender 15/8/2 has hardwired clamps, not an interchangeable SAE harness.",
+          "points": [
+            "Check manufacturer compatibility, terminal size, connector polarity and safe rated current; appearance alone is not evidence that two quick connectors can be joined.",
+            "Use only manufacturer-approved connection points and instructions. If terminal access, polarity or permitted fitting is unclear, ask a qualified technician rather than attempting an improvised connection.",
+            "These accessories are not extra chargers, jump starters or an assurance of safe charging."
+          ],
+          "reference": {
+            "label": "NOCO GC009 exact US accessory specification",
+            "url": "https://no.co/gc009/specs"
           }
         }
       ],
@@ -46371,6 +46397,108 @@
           "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
           "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
           "us_identifier": "CTEK MUS 4.3 Test and Charge Battery Charger US"
+        },
+        {
+          "name": "CTEK MULTI US 7002 56-353 Battery Charger",
+          "bestFor": "12V lead-acid and documented deep-cycle charging",
+          "us_identifier": "CTEK MULTI US 7002 56-353 Battery Charger US",
+          "pros": [
+            "7A nominal output; manufacturer product sheet distinguishes 14–150Ah charging and up to 225Ah maintenance",
+            "Supplied interchangeable CONNECT clamps and M10 eyelet lead"
+          ],
+          "cons": [
+            "US store lists 110–115V AC; product sheet/manual lists 100–115V. Confirm exact device marking, appropriate supply and manufacturer requirements; do not assume ordinary 120V compatibility.",
+            "Lead-acid only; no general RV bank, on-board marine or damaged-battery suitability"
+          ],
+          "verdict": "Use for compatible healthy individual 12V lead-acid batteries including deep-cycle models only when battery and equipment manuals permit. No reconditioning or repair instruction.",
+          "source": "https://ctek.com/en-us/products/multi-us-7002",
+          "sourceNote": "Exact US item 56-353; product sheet https://www.ctek.com/storage/F6483877C1A24381E8486C23CC417BC3C6BC6DDBA80A025B1C46E0E70B84DA81/00000000000000000000000000019501/pdf/media/a1162aea1b004f9fa00f603bce2c2a0d/MULTI_US_7002-productsheet-low-US-EN.pdf#page=2 and manufacturer manual model 1018 identify starter and deep-cycle batteries. Exact separate US Tire Rack channel https://www.tirerack.com/accessories/ctek-multi-us-7002-battery-charger.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "CTEK NXT 5 NA 40-658 Battery Charger",
+          "bestFor": "Separate motorcycle and car programs; ambient temperature compensation",
+          "us_identifier": "CTEK NXT 5 NA 40-658 Battery Charger US",
+          "pros": [
+            "4.3A max; US manual distinguishes 1.2–110Ah charging and up to160Ah maintenance",
+            "Motorcycle and car programs, supplied clamps and U-terminal, built-in ambient temperature compensation"
+          ],
+          "cons": [
+            "110–120VAC local model; listing name does not indicate 5A output",
+            "Manual includes lead-acid safety warning alongside lithium specifications; confirm current written manufacturer guidance before considering lithium, not recommended here"
+          ],
+          "verdict": "Compare for compatible healthy lead-acid motorcycle and car batteries. Follow approved connections and permitted current; no wet-use or unattended charging guarantee, no force/recondition advice.",
+          "source": "https://ctek.com/en-us/products/nxt-5-na",
+          "sourceNote": "Exact US 40-658/model1090. Manual https://ctek.com/cdn/shop/files/NXT_5-manual_US_EN.pdf?v=11737266067551821506 pp7–9 separates capacity and includes approved battery programs; safety section bars rain/snow and damaged/frozen battery use. US independent exact Pit Stop USA https://pitstopusa.com/products/ctek-nxt-5-na-12v-4-3a-battery-charger-and-maintainer; manual p2 California Proposition 65 disclosure.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "Battery Tender Power Tender 15/8/2 Amp 022-0234-DL-WH",
+          "bestFor": "One selectable-current 12V charger for compatible individual batteries",
+          "us_identifier": "Battery Tender Power Tender 15/8/2 Amp 022-0234-DL-WH US",
+          "pros": [
+            "2A, 8A or 15A selectable output, 120V AC US source",
+            "LCD charging-status and battery type indication, hardwired alligator clips"
+          ],
+          "cons": [
+            "No detachable SAE lead supplied; do not assume adapter compatibility",
+            "Higher charge rate is not suitable for every battery; no charge-time, recovery or bank-size guarantee"
+          ],
+          "verdict": "Compare the selectable current with the battery maker’s limit for each healthy supported battery; use only approved chemistry, connections and charging location.",
+          "source": "https://www.batterytender.com/products/battery-tender%C2%AE-12v-15-amp-8-amp-2-amp-selectable-chemistry-battery-charger",
+          "sourceNote": "Exact US model 022-0234-DL-WH manufacturer page; individual 12V battery only.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "NOCO GC009 X-Connect SAE Adapter",
+          "bestFor": "Approved adapter for an existing compatible SAE charger lead",
+          "us_identifier": "NOCO GC009 X-Connect SAE Adapter US",
+          "pros": [
+            "X-Connect female to SAE adapter",
+            "Maker explicitly lists GENIUS1, GENIUS2, GENIUS5 and GENIUS10"
+          ],
+          "cons": [
+            "Not a charger, not an interchangeable universal SAE harness",
+            "Confirm wiring polarity, rated current and both connectors with the manuals; no improvisation"
+          ],
+          "verdict": "Choose only when the existing SAE lead is documented compatible with the exact charger and vehicle connection.",
+          "source": "https://no.co/gc009/specs",
+          "sourceNote": "Exact NOCO US specifications and compatibility list.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "NOCO GC002 X-Connect M6 Eyelet Terminal Connector",
+          "bestFor": "Exact approved M6 eyelet accessory",
+          "us_identifier": "NOCO GC002 X-Connect M6 Eyelet Terminal Connector US",
+          "pros": [
+            "M6 eyelets and X-Connect female, nominal cable length 18.5in",
+            "Maker lists GENIUS1/2/5/10 and excludes Boost UltraSafe jump starters"
+          ],
+          "cons": [
+            "Requires approved M6 terminal fit and exact charger compatibility",
+            "Do not substitute for a jump-starter clamp or assume fit with other brands"
+          ],
+          "verdict": "Use solely for compatible charger and battery equipment; ask a qualified installer if terminal access or connection approval is uncertain.",
+          "source": "https://no.co/gc002/specs",
+          "sourceNote": "Exact NOCO US specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "Battery Tender 081-0069-6 Ring Terminal SAE Harness",
+          "bestFor": "Battery Tender standard-series SAE eyelet accessory",
+          "us_identifier": "Battery Tender 081-0069-6 Ring Terminal SAE Harness US",
+          "pros": [
+            "Maker exact SKU 081-0069-6, 18-inch ring terminal harness with SAE quick disconnect",
+            "Listed compatible with standard Junior/Plus and listed SAE quick-disconnect families"
+          ],
+          "cons": [
+            "Not the separate heavy-duty 081-0210 cable for PowerPlus/WaveCharge Pro",
+            "Not for hardwired-clamp Power Tender 15/8/2 by default; confirm rated current, connector and approved terminal fit"
+          ],
+          "verdict": "Choose only for the documented compatible Battery Tender SAE charger, not a generic cross-brand replacement.",
+          "source": "https://www.batterytender.com/products/battery-tender%C2%AE-ring-terminal-accessory-cable",
+          "sourceNote": "Exact Battery Tender US product source; high-output-family alternative https://www.batterytender.com/products/powerplus-and-wavecharge-pro-ring-terminal-cable. US exact independent Grainger https://www.grainger.com/product/BATTERY-TENDER-Fused-Ring-Terminal-Harness-10W845 and Ace https://www.acehardware.com/departments/automotive-rv-and-marine/batteries-and-booster-cables/automotive-battery-chargers/8292526; manufacturer template ambiguous, no stock promise.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
         }
       ],
       "faqs": [
@@ -148425,6 +148553,989 @@
         {
           "question": "Can I put every manual can opener in the dishwasher?",
           "answer": "No. Brabantia Profile 250187 lists dishwasher care, while the Joseph Joseph 20005 and 20098 specify wiping clean and not immersing the tool."
+        }
+      ]
+    },
+    {
+      "slug": "manual-garden-secateurs-us-uk",
+      "title": "Manual Garden Secateurs & Pruning Shears US & UK: Bypass, Anvil and Ratchet",
+      "category": "Garden & Outdoor",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight manual one-hand garden pruners by blade mechanism, hand orientation, manufacturer diameter and parts support.",
+      "seoTitle": "Manual Secateurs US & UK: Bypass, Anvil and Ratchet Pruners",
+      "seoDescription": "Compare eight manual gardening secateurs and pruning shears by blade action, handedness, manufacturer diameter and catch or ratchet design.",
+      "introduction": "One-hand manual garden secateurs differ by whether the blade passes a counterblade or meets an anvil, whether the tool has a ratchet, and the intended hand geometry. This guide is about ordinary manual gardening tools, not powered pruning, loppers, pruning saws or elevated work. Manufacturer diameters are limits listed for the named tools, not independent cutting results. Follow maker instructions; use only for intended gardening tasks and do not force a jammed blade. Keep hands clear of edges and store closed away from children.",
+      "buyingChecklist": [
+        "Choose the manufacturer-documented blade type for the intended plant material.",
+        "Check declared hand orientation and sizing; comfort is individual.",
+        "Use the exact manufacturer diameter as a stated limit, not a cutting guarantee.",
+        "Compare ratchet mechanisms, catches and product-specific replaceable parts.",
+        "Check manufacturer care and relevant recall notices; do not use damaged or recalled tools."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Bypass or anvil mechanism?",
+          "body": "FELCO 2 is classified by its maker as bypass for young branches despite the maker calling its counterblade an anvil blade. FELCO 31 instead has a true anvil mechanism and is intended for hard or dead wood. GARDENA A/S also uses an anvil with a flat plastic surface. Check the intended material rather than relying on a word in the component name.",
+          "points": [
+            "A bypass blade passes a counterblade; an anvil blade meets a surface.",
+            "None of the listed diameters is a performance test."
+          ],
+          "reference": {
+            "label": "FELCO 31 Anvil Pruner (US) manufacturer reference",
+            "url": "https://america.felco.com/products/felco-31"
+          }
+        },
+        {
+          "heading": "Large right-hand, medium or left-hand geometry?",
+          "body": "FELCO 2 is listed for large right hands, FELCO 6 for medium right hands, and FELCO 9 for large left hands; these are different models rather than repeated colour choices. The Darlac DP1030A uses slim profile handles and dual-position catch. Check actual hand sizing rather than assuming a size label ensures fit.",
+          "points": [
+            "Use the maker hand orientation and sizing information.",
+            "Choose a distinct model rather than inferring compatibility from similar shape."
+          ],
+          "reference": {
+            "label": "FELCO 9 Left-Hand Bypass Pruner (US) manufacturer reference",
+            "url": "https://america.felco.com/products/felco-9"
+          }
+        },
+        {
+          "heading": "Conventional anvil or a ratchet mechanism?",
+          "body": "GARDENA A/S 8855-20 has an 18 mm specification and conventional anvil design. GARDENA SmartCut 8798-20 has a three-step individually activatable ratchet and 25 mm maker specification; Spear & Jackson 6358RS has a four-step ratchet and 20 mm maker specification. These are different documented mechanisms, not rankings of cutting power.",
+          "points": [
+            "Never exceed manufacturer limits or force a jammed tool.",
+            "Check exact model, material and instructions."
+          ],
+          "reference": {
+            "label": "GARDENA SmartCut Comfort 8798-20 (UK) manufacturer reference",
+            "url": "https://www.gardena.com/uk/products/tree-shrub-care/secateurs/ratchet-secateurs-smartcut/966453001.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "FELCO 2 Classic Bypass Pruner (US)",
+          "bestFor": "A large right-handed bypass model with documented replacement parts.",
+          "pros": [
+            "Maker labels it right-handed, large hand size and bypass for young branches.",
+            "Manufacturer technical diameter 0.98 in; forged aluminium handles and hardened steel blade."
+          ],
+          "cons": [
+            "Large is not a guarantee of hand fit.",
+            "Diameter is a manufacturer specification, not independent cutting assurance."
+          ],
+          "verdict": "Choose for the classic right-hand configuration and documented parts support rather than assuming all bypass handles fit alike.",
+          "source": "https://america.felco.com/products/felco-2?country=US",
+          "sourceNote": "Exact maker and regional retailer: https://www.homedepot.com/p/202101401. UPC783929100012; F2 regional retail alias, one model.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "FELCO 2 classic large right hand bypass pruning shears US"
+        },
+        {
+          "name": "FELCO 6 Medium Bypass Pruner (US)",
+          "bestFor": "A medium right-handed bypass handle geometry.",
+          "pros": [
+            "Manufacturer specifies medium right-hand configuration and 0.79 in diameter.",
+            "Forged aluminium handles and hardened steel blade."
+          ],
+          "cons": [
+            "Some retailers round or report different diameter; use exact maker specification.",
+            "No measured fit or force reduction claim."
+          ],
+          "verdict": "Choose the smaller medium-hand model rather than assuming the larger FELCO 2 is preferable for every hand.",
+          "source": "https://america.felco.com/products/felco-6",
+          "sourceNote": "Exact maker and regional retailer: https://www.homedepot.com/p/202101415. UPC783929100043; exact standard F6, no custom/Elite variants counted.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "FELCO 6 medium right hand bypass pruning shears US"
+        },
+        {
+          "name": "FELCO 9 Left-Hand Bypass Pruner (US)",
+          "bestFor": "A dedicated large left-handed one-hand bypass model.",
+          "pros": [
+            "Maker specifies left-hand orientation and 0.98 in technical diameter.",
+            "Angled head and listed spare parts."
+          ],
+          "cons": [
+            "Not the same right-hand configuration as FELCO 2.",
+            "Hand size and orientation do not guarantee grip comfort or protection."
+          ],
+          "verdict": "Choose if the left-hand geometry is required; confirm the maker hand sizing information rather than selecting by colour.",
+          "source": "https://america.felco.com/products/felco-9",
+          "sourceNote": "Exact maker and regional retailer: https://www.homedepot.com/p/202101456. UPC783929100074; F9 retail alias.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "FELCO 9 large left hand bypass pruning shears US"
+        },
+        {
+          "name": "FELCO 31 Anvil Pruner (US)",
+          "bestFor": "An anvil mechanism with model-specific replaceable anvil; exact retailer describes brass.",
+          "pros": [
+            "Maker describes anvil for hard or dead wood and large universal-handed configuration.",
+            "Documented screw-mounted adjustable anvil and replacement 31/4."
+          ],
+          "cons": [
+            "Not a bypass tool for young green branches.",
+            "No force, cutting quality or universal fit guarantee."
+          ],
+          "verdict": "Choose by the exact straight-anvil architecture and required compatible spare parts rather than treating bypass and anvil as interchangeable.",
+          "source": "https://america.felco.com/products/felco-31",
+          "sourceNote": "Exact maker and regional retailer: https://www.amleo.com/felco-model-31-anvil-hand-pruners-1-inch-cutting-capacity/p/31FEL. Spare anvil https://america.felco.com/products/31-4 ; maker diameter varies in roundings, omitted here. Exact A.M. Leonard listing identifies brass; exact manufacturer 31/4 confirms replacement.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "us",
+          "us_identifier": "FELCO 31 large universal hand anvil pruning shears US"
+        },
+        {
+          "name": "GARDENA Garden Secateurs A/S 8855-20 (UK)",
+          "bestFor": "A conventional anvil model with a documented 18 mm diameter.",
+          "pros": [
+            "Maker specifies anvil blade contacting a flat plastic surface.",
+            "18 mm manufacturer diameter and storage catch."
+          ],
+          "cons": [
+            "Designed for dry branch/twig use according to maker.",
+            "Not a guarantee of cutting any particular branch or injury prevention."
+          ],
+          "verdict": "Choose for a conventional small anvil format if the specified intended material suits your needs.",
+          "source": "https://www.gardena.com/uk/products/tree-shrub-care/secateurs/garden-secateurs-as/967047901.html",
+          "sourceNote": "Exact maker and regional retailer: https://mincost.co.uk/products/gardena-garden-small-anvil-secateurs. 8855-20 EAN4078500018661; do not conflate other packaging references.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "GARDENA 8855-20 AS anvil secateurs 18mm UK"
+        },
+        {
+          "name": "GARDENA SmartCut Comfort 8798-20 (UK)",
+          "bestFor": "A three-stage individually activatable ratchet mechanism.",
+          "pros": [
+            "Maker states three-step ratchet function and anvil cutting type.",
+            "25 mm maximum diameter in exact maker technical table."
+          ],
+          "cons": [
+            "Retailer descriptions may cite lower limits; check model instructions.",
+            "No effort reduction or branch completion guarantee."
+          ],
+          "verdict": "Choose when the individually activated three-step ratchet design is the deciding feature, not as permission to exceed the rated diameter.",
+          "source": "https://www.gardena.com/uk/products/tree-shrub-care/secateurs/ratchet-secateurs-smartcut/966453001.html",
+          "sourceNote": "Exact maker and regional retailer: https://www.cleanstore.co.uk/products/Product.asp?ID=21265. 8798-20 / 966453001 EAN4078500879804; alternate UK channel https://www.interismo.co.uk/gardena/comfort-ratchet-secateurs-smartcut.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "GARDENA 8798-20 SmartCut three step ratchet anvil secateurs UK"
+        },
+        {
+          "name": "Spear & Jackson Razorsharp Advance 6358RS (UK)",
+          "bestFor": "A different four-stage anvil ratchet layout.",
+          "pros": [
+            "Maker specifies four-step ratchet, 20 mm maximum diameter.",
+            "High carbon steel blade and metal locking catch."
+          ],
+          "cons": [
+            "Intended for older or dead wood, not identical to a bypass model.",
+            "No independent force, durability or cutting performance claim."
+          ],
+          "verdict": "Choose the documented four-stage design if appropriate, comparing it with the distinct three-stage SmartCut.",
+          "source": "https://www.spear-and-jackson.com/products/garden-tools/razorsharp-cutting/secateurs/razorsharp-advance-ratchet-secateurs",
+          "sourceNote": "Exact maker and regional retailer: https://www.primetools.co.uk/product/spear-and-jackson-6358rs-razorsharp-advance-ratchet-secateurs-2/. Maker 2025 catalogue confirms ratchet anvil classification https://www.spear-and-jackson.com/files/2025%20S%26J%20Garden%20Tools%20Web%20Cataolgue.pdf#page=7.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Spear Jackson 6358RS four step ratchet anvil secateurs UK"
+        },
+        {
+          "name": "Darlac Expert Bypass DP1030A (UK)",
+          "bestFor": "A bypass model with slim handle and dual-position catch.",
+          "pros": [
+            "Maker specifies SK5 carbon steel and dual-position catch.",
+            "Maker lists 25 mm nominal diameter; exact retail sources list 215 mm overall length."
+          ],
+          "cons": [
+            "Slim handle does not establish suitability for all hand sizes.",
+            "No cutting-force or fatigue-reduction claim."
+          ],
+          "verdict": "Choose if the slim geometry and alternate catch setting matter; verify the exact product and intended live-stem use.",
+          "source": "https://darlac.com/tools/darlac-expert-bypass-secateurs/",
+          "sourceNote": "Exact maker and regional retailer: https://www.bataltd.co.uk/darlac-expert-bypass-pruner/p7253. Manufacturer homepage https://darlac.com/ confirms 25 mm for DP1030A; B&Q exact EAN5038210020216 https://www.diy.com/departments/darlac-expert-bypass-pruners-secateurs-dp1030a-garden-general-purpose-25mm-cut/5038210020216_BQ.prd.",
+          "availabilityNote": "Regional tagged Amazon model search only; not a confirmed direct listing, seller, price or stock. Verify exact model, intended use and instructions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Darlac DP1030A Expert slim handle bypass secateurs UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a bypass pruner the same as an anvil pruner?",
+          "answer": "No. The bypass cutting blade passes a counterblade, while a true anvil cutter meets a surface. Select the manufacturer-specified mechanism and intended material."
+        },
+        {
+          "question": "Does the cutting diameter mean every branch of that size can be cut?",
+          "answer": "No. This is a manufacturer specification, not evidence of cutting performance across materials and conditions. Follow the intended material and model limits; do not force the tool."
+        },
+        {
+          "question": "Are left and right-hand secateurs interchangeable?",
+          "answer": "Not necessarily. FELCO 9 is a dedicated large left-hand model, whereas FELCO 2 is large right-hand and FELCO 6 medium right-hand. Confirm the maker hand sizing."
+        },
+        {
+          "question": "Are three-step and four-step ratchets the same mechanism?",
+          "answer": "Both are ratchets, but the documented GARDENA SmartCut and Spear & Jackson 6358RS differ in stated step count and diameter. No comparative effort or safety conclusion is supported."
+        }
+      ]
+    },
+    {
+      "slug": "shower-bathroom-caddies-us-uk",
+      "title": "Shower & Bathroom Caddies US & UK: Location, Tiers and Storage",
+      "category": "Home",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight named shower and bathroom organizers by intended location, tiers, adjustable shelves, removable trays and grooming-item compartments.",
+      "seoTitle": "Shower Caddies & Bathroom Organizers US & UK: Tiers and Layout",
+      "seoDescription": "Compare eight named caddies for compatible shower door, rail or corner locations, adjustable shelves, bottle collars and countertop grooming storage.",
+      "introduction": "Start with the permitted location and the ordinary items you intend to store. A shower-door hanger, rail basket, corner caddy and countertop grooming organizer have different placement requirements. This guide compares eight exact regional products using source documentation, not tests of attachment, stability, fit, corrosion, load or hygiene. Follow the specific manufacturer instructions and confirm fixture suitability before buying.",
+      "buyingChecklist": [
+        "Confirm the intended fixture or countertop location is suitable and permitted.",
+        "Measure actual exterior clearances and access for toiletries.",
+        "Compare number and arrangement of shelves, hooks and compartments.",
+        "Check documented cleaning and mounting requirements.",
+        "Never treat an ordinary storage organizer as a structural support."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose a permitted location before the basket",
+          "body": "A door hanger, a rail hook, a corner format and a countertop organiser solve different storage problems. For example BT1101 and QM260441 identify different intended attachment locations; EasyStore 70513 is a separate grooming organizer, not a shower fixture. Verify whether the actual shower/door/rail manufacturer permits the chosen accessory.",
+          "points": [
+            "Measure the available area and the opening or movement of the door independently.",
+            "Do not hang anything from an unsuitable fixture or assume a surface can support an organizer."
+          ],
+          "reference": {
+            "label": "Croydex exact rail model",
+            "url": "https://www.croydex.co.uk/product-369.html"
+          }
+        },
+        {
+          "heading": "Adjustable levels versus named tier count",
+          "body": "simplehuman BT1098 documents shelving movement vertically and sideways. BT1064 uses vertical adjustment in a corner layout. Croydex QM264341 lists three basket levels within a 632 x 250 x 184mm exterior. Compare shelf arrangement and actual toiletry dimensions; do not infer usable clearance from outside dimensions.",
+          "points": [
+            "Check actual bottle height and the room to remove items.",
+            "Do not claim a bottle will securely fit based on an approximate width."
+          ],
+          "reference": {
+            "label": "simplehuman BT1098 maker",
+            "url": "https://www.simplehuman.com/products/hanging-shower-caddy-standard"
+          }
+        },
+        {
+          "heading": "Bottle collars, hooks and small compartments",
+          "body": "Umbra Flex 023460-660 uses two shelves, flexible bands, hooks and bottle collars. OXO 13208800 offers removable trays, hooks and drainage openings. These details separate small accessory storage from ordinary bottle shelf space. A countertop caddy such as 70513 keeps small grooming items away from the shower mounting decision.",
+          "points": [
+            "A hook is a separate storage point, not a load rating.",
+            "Do not infer bottle fit or spill performance from the collar design."
+          ],
+          "reference": {
+            "label": "Umbra model details",
+            "url": "https://www.umbra.com/products/flex-shower-caddy"
+          }
+        },
+        {
+          "heading": "Cleaning access and materials",
+          "body": "Different models use wire-frame shelving, molded plastic or removable trays. OXO specifies removable trays and drainage slots, and EasyStore 70513 requires washing/drying by hand. Compare the manufacturer’s exact cleaning instructions rather than assuming resistance to specific cleaning chemicals or corrosion.",
+          "points": [
+            "Drainage openings do not prove hygiene, mould prevention or water retention results.",
+            "Check cleaning compatibility and inspection guidance for the exact mounting system; no pressure or adhesive performance assumed."
+          ],
+          "reference": {
+            "label": "OXO three-tier maker",
+            "url": "https://www.oxo.com/more-oxo/aluminum-3-tier-shower-caddy.html"
+          }
+        },
+        {
+          "heading": "Dimensions describe the exterior, not fit or permitted loading",
+          "body": "Croydex single rail caddy has stated outer 280 x 180 x 130mm, while the three-tier model is larger. Umbra’s maker description and specification block differ, so verify actual size. No attachment load is established by this comparison.",
+          "points": [
+            "Follow any maker maximum load and the fixture/surface manufacturer restrictions.",
+            "Do not treat a storage caddy as a grab rail, support or safety device."
+          ],
+          "reference": {
+            "label": "Croydex rail dimensions",
+            "url": "https://www.croydex.co.uk/product-369.html"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "simplehuman BT1098 Medium Adjustable Shower Caddy",
+          "bestFor": "Hanging wire shelves with documented adjustments",
+          "pros": [
+            "Stainless steel and anodized aluminum according to maker.",
+            "Wire-frame shelves move vertically and sideways; maker names Medium."
+          ],
+          "cons": [
+            "Confirm fixture compatibility and actual product dimensions; follow exact mounting instructions.",
+            "No load, rust resistance, stability or universal fit promise."
+          ],
+          "verdict": "Compare when shelf position adjustment matters more than a fixed tier layout.",
+          "source": "https://www.simplehuman.com/products/hanging-shower-caddy-standard",
+          "sourceNote": "Exact US maker SKU BT1098, independent local Home Depot model listing https://www.homedepot.com/b/Bath-Shower-Accessories-Shower-Caddies/simplehuman/N-5yc1vZcfvrZ3hm Exact US Home Depot listing https://www.homedepot.com/p/206009371.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "simplehuman BT1098 Medium Adjustable Shower Caddy",
+          "marketOnly": "us"
+        },
+        {
+          "name": "simplehuman BT1101 Over Door Adjustable Shower Caddy",
+          "bestFor": "Door-hanging layout with movable shelves",
+          "pros": [
+            "Adjustable hanger designed for compatible shower doors.",
+            "Maker specifies adjustable shelves, stainless steel and anodized aluminum."
+          ],
+          "cons": [
+            "Check the door manufacturer permits the accessory and confirm clearance; no universal fit or load claim.",
+            "Do not infer the hanger suits a different door or screen."
+          ],
+          "verdict": "Consider this door-oriented model only where the actual door and maker instructions are compatible.",
+          "source": "https://www.simplehuman.com/products/hanging-shower-caddy-over-door",
+          "sourceNote": "Exact US maker BT1101 and Home Depot https://www.homedepot.com/b/Bath-Shower-Accessories-Shower-Caddies/simplehuman/N-5yc1vZcfvrZ3hm Exact US Home Depot listing https://www.homedepot.com/p/312177131.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "simplehuman BT1101 Over Door Adjustable Shower Caddy",
+          "marketOnly": "us"
+        },
+        {
+          "name": "simplehuman BT1064 Corner Shower Caddy",
+          "bestFor": "Freestanding corner caddy; confirm exact surface and manufacturer specifications.",
+          "pros": [
+            "Corner-shaped caddy; maker lists vertically adjustable shelves.",
+            "Stainless steel and anodized aluminum."
+          ],
+          "cons": [
+            "Confirm the actual placement requirements and available corner space.",
+            "Do not infer suitability on every wet floor or surface."
+          ],
+          "verdict": "Consider if the corner layout and vertical shelf movement match the available permitted location.",
+          "source": "https://www.simplehuman.com/products/corner-shower-caddy",
+          "sourceNote": "Exact US maker BT1064 and Home Depot https://www.homedepot.com/b/Bath-Shower-Accessories-Shower-Caddies/simplehuman/N-5yc1vZcfvrZ3hm Exact US Home Depot listing https://www.homedepot.com/p/202671040.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "simplehuman BT1064 Corner Shower Caddy",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Umbra Flex Shower Caddy 023460-660",
+          "bestFor": "Two plastic shelves with silicone bands and inverted-bottle collars",
+          "pros": [
+            "Two shelves, rigid plastic frame, flexible bands, four hooks and bottle collars.",
+            "Maker documents hanging over a compatible shower head or curtain rod; integrated drainage."
+          ],
+          "cons": [
+            "Maker page gives conflicting exterior dimensions; confirm actual model size.",
+            "No bottle retention, germ/mould prevention, load or fixture fit promise."
+          ],
+          "verdict": "Compare when the bottle collars and flexible-band layout suit the intended toiletry bottles, subject to exact placement instructions.",
+          "source": "https://www.umbra.com/products/flex-shower-caddy",
+          "sourceNote": "Exact same white SKU US/UK https://uk.umbra.com/products/flex-shower-caddy; US Target https://www.target.com/p/-/A-93290248 and UK Cotswold Trading https://www.cotswoldtrading.com/homeware-c5/bathroom-accessories-c224/umbra-flex-white-shower-caddy-p48486. Maker descriptive dimensions differ from specification block; exact outside size to confirm. No colour count. Current maker US/UK shows backorder, not discontinuation; US Ace exact https://www.acehardware.com/departments/storage-and-organization/bath-and-kitchen/shower-caddies/6085274 and named UK local retailer. No immediate stock claim.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "Umbra Flex Shower Caddy 023460-660",
+          "uk_identifier": "Umbra Flex Shower Caddy 023460-660"
+        },
+        {
+          "name": "OXO Good Grips 13208800 Aluminum 3-Tier Shower Caddy",
+          "bestFor": "Three-tier frame with removable trays",
+          "pros": [
+            "Anodized aluminum construction, removable trays, drain slots and accessory hooks.",
+            "Maker describes StrongHold hook and adjustable suction cups."
+          ],
+          "cons": [
+            "Follow surface and fixture restrictions; do not infer suction compatibility from a photograph.",
+            "No load, adhesion, water pooling or rust performance guarantee."
+          ],
+          "verdict": "Choose to compare removable trays and three storage levels if the exact mounting conditions are suitable.",
+          "source": "https://www.oxo.com/more-oxo/aluminum-3-tier-shower-caddy.html",
+          "sourceNote": "Exact US maker SKU13208800, local named Macy’s listing https://www.macys.com/shop/product/oxo-good-grips-aluminum-3-tier-shower-caddy?ID=14246279; dimensions differ at other retailers, omitted. Exact US Home Depot listing https://www.homedepot.com/p/303993091.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "OXO Good Grips 13208800 Aluminum 3-Tier Shower Caddy",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Croydex QM260441 Shower Riser Rail Hook Over Caddy",
+          "bestFor": "Single basket for compatible shower riser rail",
+          "pros": [
+            "Chrome-plated steel and self-adhesive pad; maker documents rail-hook design.",
+            "Exterior 280 x 180 x 130mm (H x W x D)."
+          ],
+          "cons": [
+            "Confirm the exact rail and surface restrictions before buying; do not assume a universal standard.",
+            "No tested attachment strength, load or corrosion promise."
+          ],
+          "verdict": "Compare the compact single basket with larger multi-tier formats if fewer storage groups are required.",
+          "source": "https://www.croydex.co.uk/product-369.html",
+          "sourceNote": "Exact UK maker QM260441, 280 x 180 x 130mm HWD; independent local retail suffix QM260441RD at https://www.robertdyas.co.uk/croydex-shower-hook-over-caddy, no extra variant credit. Exact UK retailer https://www.victorianplumbing.co.uk/croydex-hanging-shower-riser-rail-caddy-chrome-plated.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "uk_identifier": "Croydex QM260441 Shower Riser Rail Hook Over Caddy",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Croydex QM264341 Hook Over Three Tier Basket",
+          "bestFor": "Over-screen three-tier wire basket",
+          "pros": [
+            "Maker data sheet lists 632 x 250 x 184mm HWD.",
+            "Three basket levels; named hook-over format."
+          ],
+          "cons": [
+            "Confirm the actual permitted screen/door mounting and clearances.",
+            "Do not infer that all screens accept it; no load, corrosion or stability promise."
+          ],
+          "verdict": "Consider the three levels if distinct groups of toiletries warrant a taller documented footprint.",
+          "source": "https://www.croydex.co.uk/media/Pixel_Downloads/QM260241/WMA%20080%20R06%20Croydex%20Wire%20storage%20baskets%20-%20Rust%20Free.pdf#page=1",
+          "sourceNote": "Exact maker instructions and maker data sheet held by UK retailer https://www.plumbworld.co.uk/documents/croydex-hook-over-three-tier-basket-qm264341-data-sheet.pdf#page=1; UK local product https://www.wickes.co.uk/Croydex-Chrome-Hook-Over-3-Tier-Shower-Basket---250mm/p/143581. Exact UK retailer https://www.plumbworld.co.uk/croydex-hook-over-three-tier-basket-qm264341-18189-1258443 confirms manufacturer dimensions and scope.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "uk_identifier": "Croydex QM264341 Hook Over Three Tier Basket",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Joseph Joseph EasyStore Bathroom Storage Caddy 70513",
+          "bestFor": "Separate grooming-item compartments for bathroom counter",
+          "pros": [
+            "Different compartment shapes and depths; exterior H11.6 x W24.9 x D11.9cm.",
+            "Maker specifies washing and drying by hand."
+          ],
+          "cons": [
+            "Countertop grooming organizer, not a shower-mounted caddy or verified wet-floor accessory.",
+            "No non-slip, hygiene or waterproof guarantee."
+          ],
+          "verdict": "Choose a separate counter organizer where smaller grooming items do not need to be stored inside the shower.",
+          "source": "https://www.josephjoseph.com/products/easystore-bathroom-caddy-light-grey",
+          "sourceNote": "Exact US maker https://us.josephjoseph.com/products/easystore-bathroom-caddy-light-gray; independent US Ace https://www.acehardware.com/departments/home-and-decor/bath/bathroom-accessories/6739486 and UK Victorian Plumbing https://www.victorianplumbing.co.uk/joseph-joseph-easy-store-bathroom-caddy-white-grey-70513. Colour matched once. US maker includes California Proposition 65 disclosure; consult exact regional product page.",
+          "availabilityNote": "Exact regional product search; not a confirmed Amazon listing, stock or price. Verify the model and intended mounting or placement with the manufacturer instructions.",
+          "us_identifier": "Joseph Joseph EasyStore Bathroom Storage Caddy 70513",
+          "uk_identifier": "Joseph Joseph EasyStore Bathroom Storage Caddy 70513"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will a caddy fit any shower door or rail?",
+          "answer": "No. Confirm the actual fixture, door movement, clearances and model-specific instructions. No universal fit is established."
+        },
+        {
+          "question": "What is the difference between adjustable and fixed shelf levels?",
+          "answer": "Adjustable models document movement of specific shelves; fixed-tier models have predetermined levels. Verify actual bottle dimensions and permitted arrangement."
+        },
+        {
+          "question": "Can I use a countertop grooming caddy inside the shower?",
+          "answer": "Not by assumption. Joseph Joseph 70513 is a bathroom grooming organizer; use it on a suitable countertop per its intended use."
+        },
+        {
+          "question": "Do drain slots mean an organizer prevents mould?",
+          "answer": "No such guarantee is established. Compare documented openings and cleaning access; follow exact care instructions."
+        },
+        {
+          "question": "Can a hanging caddy support other items or a person?",
+          "answer": "No such suitability is established. Only ordinary approved storage contents, fixture compatibility and manufacturer load limits apply; never use it as a support."
+        }
+      ]
+    },
+    {
+      "slug": "folding-luggage-racks-us-uk",
+      "title": "Folding Luggage Racks US & UK: Guest Room Suitcase Stands",
+      "category": "Travel Essentials",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight folding luggage racks by open and folded size, frame, raised back, shoe shelf or removable laundry basket.",
+      "seoTitle": "Folding Luggage Racks US & UK: Size, Shelf & Rear Bar",
+      "seoDescription": "Compare eight guest-room suitcase stands by documented open and folded dimensions, metal or wood frame, shelf, removable basket and rear bar.",
+      "introduction": "A folding luggage rack gives a guest a temporary space to unpack a suitcase without taking over the bed. It is room furniture, not a travel trolley, airline accessory, step stool or seat. The useful comparisons are the open support area and aisle clearance, folded depth and height, and whether shoes or laundry need separate storage. Frame dimensions are not usable suitcase base dimensions. Measure your actual bag and room, follow the exact assembly and load instructions, and use on a level floor as intended. No comparative load, stability, wall protection or injury-prevention testing was performed.",
+      "buyingChecklist": [
+        "Measure the actual suitcase base and available open floor area, including walking clearance.",
+        "Compare folded width, depth and height, not shipping carton dimensions.",
+        "Choose whether a shelf, removable basket, rear bar or plain top is useful.",
+        "Obtain the model-specific load limit and observe any separate shelf or basket limits; not all maker load figures use the same test.",
+        "Never sit, climb or stand on a luggage rack; use it only for its stated purpose."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "A shelf, a basket or a single-tier rack?",
+          "body": "In the US, the Raya 29322 has a separate lower shelf and a 20-inch overall open width. The Dora 92535 has a removable fabric basket and a wider 26.6-inch overall frame. The Scarlett 94420 has neither lower storage feature.",
+          "points": [
+            "Measure actual bag support needs separately from overall frame width.",
+            "A lower shelf or basket has its own intended contents and limits."
+          ],
+          "reference": {
+            "label": "Winsome Dora 92535 manufacturer",
+            "url": "https://www.winsomewood.com/products/92535"
+          }
+        },
+        {
+          "heading": "Measure the folded profile before choosing",
+          "body": "Winsome Tavin 93522 is listed by Staples at about 2.20 inches folded depth, while Target lists 3.02 inches for Raya 29322. In the UK, Corby LGR0002 is listed at 55mm folded depth, the brand's ST-HH-LR-BLACK at 60mm and Corby York at 150mm. These are published product measurements, not a universal fit promise.",
+          "points": [
+            "A slim depth does not tell you the folded height or width.",
+            "Do not confuse package measurements with folded dimensions; dimensions may vary by version."
+          ],
+          "reference": {
+            "label": "Corby Ashton LGR0002 manufacturer",
+            "url": "https://www.corbyofwindsor.com/product-page/ashton-luggage-rack-without-back-black"
+          }
+        },
+        {
+          "heading": "Does a raised rear bar change placement?",
+          "body": "The Corby Ashton LGR0001 includes a raised rear bar; LGR0002 is backless. The maker currently lists different folded heights and depths, and older documentation does not consistently match every LGR0001 dimension.",
+          "points": [
+            "Check the exact supplied revision and room clearance; a rear bar does not guarantee wall protection.",
+            "A backless rack still needs enough space around the suitcase."
+          ],
+          "reference": {
+            "label": "Corby Ashton LGR0001 manufacturer",
+            "url": "https://www.corbyofwindsor.com/product-page/ashton-luggage-rack-with-back-c-black"
+          }
+        },
+        {
+          "heading": "Wood or metal frame?",
+          "body": "Scarlett 94420 and York use solid wood with nylon straps. Tavin 93522 and Harbour Housewares ST-HH-LR-BLACK use metal with nylon straps. Neither material alone establishes a higher load, better stability or floor protection.",
+          "points": [
+            "Choose the intended furniture type and follow model-specific use instructions.",
+            "No independent load or stability comparison is available."
+          ],
+          "reference": {
+            "label": "Harbour Housewares brand product specification",
+            "url": "https://www.rinkit.com/products/black-folding-metal-luggage-rack"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Winsome Scarlett Folding Luggage Rack 94420 (US)",
+          "bestFor": "Solid wood curved-leg single-tier luggage support.",
+          "pros": [
+            "26.6 × 18.7 × 20 in (W×D×H), maker-listed; no assembly required.",
+            "Target gives folded 26.5 × 3.5 × 26.8 in (W×D×H); check your actual storage space."
+          ],
+          "cons": [
+            "No lower shelf or laundry basket.",
+            "Compare the open and folded footprint; do not treat the curved legs as a stability claim.",
+            "Manufacturer and local retailer give conflicting load ratings; neither number is used here; confirm the actual model label."
+          ],
+          "verdict": "Choose this one-tier wood rack when a lower shelf is unnecessary.",
+          "source": "https://www.winsomewood.com/products/94420",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.target.com/p/-/A-53533238. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "us",
+          "us_identifier": "Winsome Scarlett 94420 folding wood luggage rack US"
+        },
+        {
+          "name": "Winsome Tavin Folding Luggage Rack 93522 (US)",
+          "bestFor": "Straight-leg metal and nylon rack.",
+          "pros": [
+            "22.7 × 16.2 × 21.2 in (W×D×H); maker specifies no assembly.",
+            "Staples lists folded 22.68 × 2.20 × 26.18 in (W×D×H)."
+          ],
+          "cons": [
+            "No lower shelf; the maker's antique bronze finish is sometimes described as black by retailers.",
+            "Compare actual luggage base width; the folded size is not the shipping carton size."
+          ],
+          "verdict": "Choose a plain metal folding design when the narrower documented open width and simple storage matter.",
+          "source": "https://www.winsomewood.com/products/93522",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.staples.com/Winsome-Tavin-Metal-Foldable-Straight-Leg-Luggage-Rack-Black/product_55767. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "us",
+          "us_identifier": "Winsome Tavin 93522 folding metal luggage rack US"
+        },
+        {
+          "name": "Winsome Raya Luggage Rack with Shelf 29322 (US)",
+          "bestFor": "Lower shelf for shoes and a narrower top frame.",
+          "pros": [
+            "Solid wood and nylon; maker open 20 × 14.1 × 24.8 in (W×D×H).",
+            "Separate lower shelf. Exact black variant; Target lists folded 20 × 3.02 × 27.92 in (W×D×H)."
+          ],
+          "cons": [
+            "The shelf is not a second full-width suitcase stand; follow its separate stated limits.",
+            "Check suitcase base dimensions and room around the rack, not its outer airline size."
+          ],
+          "verdict": "Choose the narrower frame and separate lower shelf when the bag and available floor space suit both.",
+          "source": "https://www.winsomewood.com/products/29322",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.target.com/p/-/A-91238544. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "us",
+          "us_identifier": "Winsome Raya 29322 folding luggage rack with shoe shelf US"
+        },
+        {
+          "name": "Winsome Dora Luggage Rack with Fabric Basket 92535 (US)",
+          "bestFor": "Removable fabric basket rather than a rigid shoe shelf.",
+          "pros": [
+            "Solid wood, nylon and fabric; maker open 26.6 × 18.7 × 20 in (W×D×H).",
+            "Removable lower basket and no assembly required according to maker."
+          ],
+          "cons": [
+            "No verified maker folded dimensions quoted; measure storage clearance before buying.",
+            "Use the basket for its intended storage function, not as a second suitcase platform."
+          ],
+          "verdict": "Choose Dora if a removable laundry basket is the practical difference, rather than another rigid shelf.",
+          "source": "https://www.winsomewood.com/products/92535",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.staples.com/Winsome-Dora-Wood-Foldadle-Luggage-Rack-With-Removable-Fabric-Basket-Espresso/product_55679. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "us",
+          "us_identifier": "Winsome Dora 92535 folding luggage rack removable basket US"
+        },
+        {
+          "name": "Corby of Windsor York Wooden Luggage Rack Black (UK)",
+          "bestFor": "Solid wood frame and nylon straps.",
+          "pros": [
+            "Maker open 485 × 655 × 385 mm (H×W×D).",
+            "Maker folded 600 × 655 × 150 mm (H×W×D); some retailer dimensions differ, so check exact version."
+          ],
+          "cons": [
+            "Thicker stated folded depth than the two Ashton models in this comparison.",
+            "No rear bar or lower shelf specified; no fit guarantee."
+          ],
+          "verdict": "Choose this wooden frame if room for the maker-listed folded depth is available.",
+          "source": "https://www.corbyofwindsor.com/product-page/york-luggage-rack-black",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.hotelsuppliesltd.co.uk/products/corby-york-wooden-luggage-rack-black. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Corby York wooden folding luggage rack UK"
+        },
+        {
+          "name": "Corby of Windsor Ashton Luggage Rack with Back LGR0001 Black (UK)",
+          "bestFor": "Raised rear bar on a folding steel frame.",
+          "pros": [
+            "Tubular steel and nylon straps; raised back is part of this variant.",
+            "Maker current product page lists folded 865 × 620 × 75 mm (H×W×D)."
+          ],
+          "cons": [
+            "Current product page and older catalogue dimensions differ; confirm supplied revision and clearance.",
+            "Rear bar is not a guarantee that luggage will not touch a wall; not a backrest for people."
+          ],
+          "verdict": "Choose the raised rear-bar model only if its shape suits the proposed position and storage space.",
+          "source": "https://www.corbyofwindsor.com/product-page/ashton-luggage-rack-with-back-c-black",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.hotelsuppliesltd.co.uk/products/corby-ashton-metal-luggage-rack-with-backstand-black. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Corby Ashton LGR0001 folding luggage rack with back UK"
+        },
+        {
+          "name": "Corby of Windsor Ashton Luggage Rack without Back LGR0002 Black (UK)",
+          "bestFor": "Backless steel frame with slim folded profile.",
+          "pros": [
+            "Maker open 480 × 620 × 440 mm (H×W×D).",
+            "Maker folded 630 × 620 × 55 mm (H×W×D); nylon straps."
+          ],
+          "cons": [
+            "No raised rear bar; position the rack with suitable wall and walkway clearance.",
+            "No universal suitcase fit or stability result."
+          ],
+          "verdict": "Choose the backless variant rather than assuming both Ashtons share the same open or folded dimensions.",
+          "source": "https://www.corbyofwindsor.com/product-page/ashton-luggage-rack-without-back-black",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.hotelsuppliesltd.co.uk/products/corby-ashton-metal-luggage-rack-black. Folded dimensions are maker values unless another source is explicitly named.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Corby Ashton LGR0002 folding luggage rack without back UK"
+        },
+        {
+          "name": "Harbour Housewares Folding Metal Luggage Rack ST-HH-LR-BLACK (UK)",
+          "bestFor": "Black stainless-steel frame and nylon straps with folding design.",
+          "pros": [
+            "Brand storefront open 67 × 38 × 55 cm (W×D×H).",
+            "Brand storefront folded 67 × 6 × 66 cm (W×D×H); rubber feet listed."
+          ],
+          "cons": [
+            "No load limit is quoted here; obtain exact limit before use.",
+            "No lower shelf or rear bar listed; rubber feet do not guarantee protection or stability."
+          ],
+          "verdict": "Choose when the documented 6 cm folded profile and relatively shallow open depth suit the available space.",
+          "source": "https://www.rinkit.com/products/black-folding-metal-luggage-rack",
+          "sourceNote": "Exact regional maker or brand product specification; independent local seller documentation: https://www.diy.com/departments/harbour-housewares-folding-luggage-rack-black-portable-metal-suitcase-holder-travel-storage-stand/5055415167409_BQ.prd. Folded dimensions are maker values unless another source is explicitly named. B&Q listing is sold/shipped by Rinkit brand seller, not independent; exact UK Robert Dyas EAN5055415167409 https://www.robertdyas.co.uk/folding-metal-luggage-rack-45-black and named independent consumer retail routes https://www.argos.co.uk/product/77n6jh8b and https://www.dunelm.com/product/harbour-housewares-luggage-rack-1000250756. No separate fulfilment or stock claim.",
+          "availabilityNote": "Regional tagged Amazon exact-model search only; not a confirmed direct listing, seller, price or stock. Verify variant, load instructions and dimensions.",
+          "marketOnly": "uk",
+          "uk_identifier": "Harbour Housewares ST HH LR BLACK folding luggage rack UK"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I use a folding luggage rack as a step stool or seat?",
+          "answer": "No. These models are intended to support luggage. Do not sit, stand or climb on the rack."
+        },
+        {
+          "question": "Is the folded rack size the same as the parcel size?",
+          "answer": "No. Folding dimensions refer to the product when stored, not its packaging. For example the maker gives Corby LGR0002 a folded depth of 55mm; allow storage clearance for the width and height too."
+        },
+        {
+          "question": "Should I buy a luggage rack with a shelf or a basket?",
+          "answer": "The US Raya 29322 has a rigid lower shelf, while Dora 92535 has a removable fabric basket. A single-tier rack has less storage structure. Check intended contents and separate maker load instructions."
+        },
+        {
+          "question": "Does a raised rear bar guarantee wall protection?",
+          "answer": "No. LGR0001 includes a raised rear bar, while LGR0002 is backless, but the bag may extend beyond the rack. Confirm the actual bag dimensions and provide adequate clearance."
+        }
+      ]
+    },
+    {
+      "slug": "adjustable-wrenches-spanners-us-uk",
+      "title": "Adjustable Wrenches & Spanners US & UK: Jaw Sizes, Sets and Spare Parts",
+      "category": "Hand Tools",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight exact US and UK adjustable wrench tools or sets, plus one documented model-specific replacement jaw.",
+      "seoTitle": "Adjustable Wrenches & Spanners US & UK: Sets and Jaw Sizes",
+      "seoDescription": "Compare exact US and UK adjustable wrench sets, slim and reversible jaws, adjustment mechanisms and model-specific spare parts.",
+      "introduction": "An adjustable wrench or spanner has a variable open jaw for compatible workpieces. It is different from a socket set, fixed-size wrench or calibrated torque tool. Compare nominal and actual dimensions, jaw opening and head shape, adjustment type and local product markings. This guide contains eight exact tool or set records and one spare part; it uses documentary research rather than hands-on performance testing. Follow manufacturer instructions, wear appropriate protection and never substitute an adjustable tool for a specified torque tool or specialist equipment.",
+      "buyingChecklist": [
+        "Check exact jaw opening and measured fastener dimensions separately from nominal handle length.",
+        "Measure access clearance for head thickness and width.",
+        "Compare actual set contents, adjustment mechanism and documented jaw shape.",
+        "Do not interpret measurement scales as calibrated torque or precision measurement instruments.",
+        "Confirm exact model/part marking and manufacturer guidance, especially for worn or damaged items."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Choose a jaw opening, not just a handle length",
+          "body": "The UK Draper 70409 specification lists 22, 27 and 31mm jaw openings and nominal 150, 200 and 250mm tool lengths; its contents list 160mm rather than 150mm for the shortest tool. Confirm that physical length before purchase. The US AC3PC package lists different inch openings for its three tools; a nominal 8in label alone does not specify the jaw capacity. Check the actual fastener across opposite flats plus surrounding clearance.",
+          "points": [
+            "Jaw opening is not a pipe diameter rating or load rating.",
+            "A longer handle does not establish permissible torque."
+          ],
+          "reference": {
+            "label": "Draper 70409 three-piece adjustable spanner set manufacturer evidence",
+            "url": "https://www.drapertools.com/product/70409/adjustable-wrench-set-3-piece/"
+          }
+        },
+        {
+          "heading": "Three-piece or five-piece set?",
+          "body": "Crescent AC3PC includes 6, 8 and 10in wrenches. AC5PC includes those lengths plus 12 and 15in. Buy the assortment corresponding to the sizes you actually need, rather than buying overlapping sets for more tool count.",
+          "points": [
+            "The inventory here counts each package once.",
+            "Check exact part numbers, not simply the colour or grip finish."
+          ],
+          "reference": {
+            "label": "Crescent AC5PC 5-piece adjustable wrench set manufacturer evidence",
+            "url": "https://www.crescenttool.com/all-tools/wrenches-pliers-drivers/adjustable-wrenches/ac5pc-5-piece-adjustable-wrench-set-6-8-10-12-15"
+          }
+        },
+        {
+          "heading": "Compact wrench or documented thin jaw?",
+          "body": "Klein D506-4 lists a 0.5in opening and 4.5in overall length; the maker does not establish a particular thin-jaw dimension in the cited specifications. The UK Bahco 9031-T has a 38mm opening and a 4.5mm thin-jaw dimension in its maker catalogue. These examples apply to different workpiece sizes; a compact tool is not inherently more capable.",
+          "points": [
+            "Aperture, jaw thickness, head width and overall size are different measurements.",
+            "Do not assume tight locations are accessible without measuring the actual clearances."
+          ],
+          "reference": {
+            "label": "Bahco ERGO 9031-T slim jaw adjustable spanner manufacturer evidence",
+            "url": "https://bahco.com/media/media-download/catalogue/CAT%C3%81LOGO%20AUTOMOCION%202019.pdf#page=76"
+          }
+        },
+        {
+          "heading": "Adjustment mechanism and jaw geometry",
+          "body": "Stanley FMHT13128-0 uses a press-wheel adjustment mechanism. CHANNELLOCK 812PW and Draper 04300 instead feature reversible jaws with a toothed side. Check the correct jaw type and actual task instructions; no grip or slippage guarantee.",
+          "points": [
+            "A toothed jaw can mark a workpiece; choose equipment specifically intended for the material and task.",
+            "No gas, electrical, pressurized-system or vehicle-critical repair guidance is provided."
+          ],
+          "reference": {
+            "label": "STANLEY FATMAX FMHT13128-0 quick adjustable wrench manufacturer evidence",
+            "url": "https://www.stanleytools.co.uk/en-gb/product/fmht13128-0/12-300mm-quick-adjustable-wrench"
+          }
+        },
+        {
+          "heading": "Check the exact spare part before replacing a wrench",
+          "body": "Bahco lists the spare jaw 9031T-1 specifically for the 9031-T. Its table assigns other models different parts. Check model marking, exact part and manufacturer service advice rather than assuming any 8in replacement jaw will fit.",
+          "points": [
+            "Do not use or modify damaged tools.",
+            "The spare card describes a part, not a complete adjustable wrench or repair instructions."
+          ],
+          "reference": {
+            "label": "Bahco 9031T-1 spare jaw for 9031-T manufacturer evidence",
+            "url": "https://www.bahco.com/gb_en/productpdf/download/file/id/39644/name/Spare_Jaw_for_Central_Nut_Adjustable_Wrenches.pdf/#page=2"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Crescent AC3PC 3-piece adjustable wrench set",
+          "bestFor": "Three conventional jaw sizes",
+          "pros": [
+            "6, 8 and 10in nominal wrench lengths; maker lists respective jaw openings 15/16, 1-1/8 and 1-5/16in.",
+            "Chrome finish and adjustment knurl; a set of three complete tools."
+          ],
+          "cons": [
+            "No 12 or 15in wrench in this package.",
+            "Maker page carries a California Proposition 65 warning."
+          ],
+          "verdict": "Compare when those three lengths and jaw sizes cover ordinary workpiece dimensions.",
+          "source": "https://www.crescenttool.com/all-tools/wrenches-pliers-drivers/adjustable-wrenches/ac3pc-3-piece-adjustable-wrench-set-6-8-10",
+          "sourceNote": "Exact US retailer https://www.homedepot.com/p/313326642; maker inch capacities retained, not rounded metric conversions.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "us_identifier": "Crescent AC3PC 3 piece adjustable wrench set",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Crescent AC5PC 5-piece adjustable wrench set",
+          "bestFor": "Set adds 12 and 15in nominal sizes",
+          "pros": [
+            "Five complete wrenches: 6, 8, 10, 12 and 15in.",
+            "Laser-etched SAE and metric scales; chrome finish."
+          ],
+          "cons": [
+            "Includes existing smaller sizes as well as the larger ones; avoid purchasing both sets unnecessarily.",
+            "Check actual jaw opening and clearance for each exact tool; longer handle is not a torque rating."
+          ],
+          "verdict": "Consider if larger handles and more sizes are needed in a single package rather than a smaller set.",
+          "source": "https://www.crescenttool.com/all-tools/wrenches-pliers-drivers/adjustable-wrenches/ac5pc-5-piece-adjustable-wrench-set-6-8-10-12-15",
+          "sourceNote": "Exact US retailer https://www.homedepot.com/p/317742495; distinct package contents, not five new individual models.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "us_identifier": "Crescent AC5PC 5 piece adjustable wrench set",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Klein D506-4 precision adjustable wrench",
+          "bestFor": "Compact 0.5in jaw opening for small fasteners",
+          "pros": [
+            "Nominal 4in, maker actual overall length 4.5in and jaw capacity 0.5in.",
+            "Nonreversible jaw, laser-etched SAE and metric markings; plastic-dipped handle."
+          ],
+          "cons": [
+            "Only 0.5in maximum jaw opening; actual access depends on head and surrounding clearance.",
+            "Plastic-dipped handle is not electrical insulation; no measured thin-jaw dimension is established here."
+          ],
+          "verdict": "Compare when the documented 4.5in envelope and 0.5in aperture suit the measured workpiece, not when a particular thin-jaw profile is required.",
+          "source": "https://www.kleintools.com/catalog/adjustable-wrenches/precision-adjustable-wrench-4-inch",
+          "sourceNote": "Exact US UPC092644675010; retailer lists D5064 (same model alias) https://www.lowes.com/pd/Klein-Tools-Adjustable-Wrench-Plastic-Dipped-4-Inch/5016241143. No weight, grip or strength performance claim.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "us_identifier": "Klein D506-4 precision adjustable wrench",
+          "marketOnly": "us"
+        },
+        {
+          "name": "CHANNELLOCK 812PW reversible jaw adjustable wrench",
+          "bestFor": "Reversible smooth/toothed jaw design",
+          "pros": [
+            "Maker lists 1.77in jaw capacity and 12.32in overall length.",
+            "Reversible jaw, laser-engraved inch and millimetre scales on opposite faces."
+          ],
+          "cons": [
+            "Do not infer a pipe diameter rating from jaw opening.",
+            "Maker includes California Proposition 65 warning; not a prescribed-torque tool."
+          ],
+          "verdict": "Consider when reversible jaw geometry is required for an appropriate ordinary workpiece after checking the instructions.",
+          "source": "https://www.channellock.com/product/812pw/",
+          "sourceNote": "Exact US retailer https://www.supplyhouse.com/Channellock-812PW-12-Adjustable-Wrench-w-Reversible-Jaw. No plumbing or gas instruction.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "us_identifier": "Channellock 812PW reversible jaw adjustable wrench",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Draper 70409 three-piece adjustable spanner set",
+          "bestFor": "Metric-listed three-tool assortment; maker shortest length conflicts (150mm specification versus 160mm contents)",
+          "pros": [
+            "Maker specifications list 150, 200 and 250mm lengths with respective jaw openings 22, 27 and 31mm.",
+            "Chrome vanadium steel, satin chrome finish, laser-etched measurement markings."
+          ],
+          "cons": [
+            "Maker contents list 160mm instead of the 150mm specification for the shortest tool; confirm its actual length before purchase.",
+            "Actual fit and head clearance must be checked; not equivalent to US set dimensions."
+          ],
+          "verdict": "Compare these three exact jaw sizes against intended fasteners and storage space.",
+          "source": "https://www.drapertools.com/product/70409/adjustable-wrench-set-3-piece/",
+          "sourceNote": "Exact UK retailer https://www.diy.com/departments/draper-adjustable-wrench-set-3-piece-70409/5059482015908_BQ.prd; exact maker stock code70409. Maker specification lists 150mm shortest; contents list 160mm. Capacities are as listed in the maker specification, with no actual length inference.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "uk_identifier": "Draper 70409 adjustable spanner set",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Draper 04300 reversible adjustable spanner",
+          "bestFor": "Reversible angled jaw with dual scale",
+          "pros": [
+            "UK maker lists nominal 300mm model, 41mm jaw capacity and 83.5mm head width.",
+            "Reversible jaw, smooth and serrated design; metric/SAE scale."
+          ],
+          "cons": [
+            "UK retailer and EU listing use 307mm name for same code; verify actual length rather than assuming 300mm clearance.",
+            "No pipe diameter rating or torque guarantee."
+          ],
+          "verdict": "Consider when the documented jaw shape and width suit the intended workpiece.",
+          "source": "https://www.drapertools.com/product/04300/reversible-adjustable-wrench-300mm/",
+          "sourceNote": "Exact UK model 04300 EAN5059482079061, UK retailer https://www.arnoldclarkautoparts.com/products/draper-reversible-adj-wrench-12-04300 lists 307mm in contents; no length-based recommendation.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "uk_identifier": "Draper 04300 reversible adjustable spanner",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "STANLEY FATMAX FMHT13128-0 quick adjustable wrench",
+          "bestFor": "Press-wheel adjustment mechanism",
+          "pros": [
+            "Nominal 300mm/12in model; wheel press mechanism and conventional fine adjustment.",
+            "15-degree offset parallel jaws, bi-material handle."
+          ],
+          "cons": [
+            "Maker range page quotes 33mm maximum across range; exact SKU jaw capacity not separately confirmed here.",
+            "No timing, gripping, torque or productivity claim."
+          ],
+          "verdict": "Compare for the different adjustment mechanism, with actual capacity confirmed separately.",
+          "source": "https://www.stanleytools.co.uk/en-gb/product/fmht13128-0/12-300mm-quick-adjustable-wrench",
+          "sourceNote": "Exact retailer https://www.powertoolworld.co.uk/stanley-fmht13128-0-fatmax-300mm-12-quick-adjustable-wrench EAN3253560131289. Nominal listing rather than measured overall size.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "uk_identifier": "Stanley FATMAX FMHT13128 0 quick adjustable wrench",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bahco ERGO 9031-T slim jaw adjustable spanner",
+          "bestFor": "Wide opening with thin jaw profile",
+          "pros": [
+            "Manufacturer catalogue lists 218mm length, 38mm opening and 4.5mm thin-jaw dimension.",
+            "Metric scale and exact 9031-T spare jaw support."
+          ],
+          "cons": [
+            "Nominal 8in label differs from actual 218mm maker length; some historical catalogue/retailer figures differ.",
+            "Neither thin profile nor wider opening establishes torque or access for every fastener."
+          ],
+          "verdict": "Compare where measured jaw thickness and aperture both matter.",
+          "source": "https://bahco.com/media/media-download/catalogue/CAT%C3%81LOGO%20AUTOMOCION%202019.pdf#page=76",
+          "sourceNote": "Maker catalogue model 9031-T, UK exact manufacturer datasheet via retailer https://assets.cef.co.uk/downloads/pdg/bahco_9031-t_datasheet/bahco_9031-t_datasheet.pdf#page=1 and local retailer https://www.cef.co.uk/catalogue/products/4392978-ergo-200mm-adjustable-wrench-with-slim-and-wide-jaw ; exact 218mm/38mm corroborated. Avoid comparative thinning percentages.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "uk_identifier": "Bahco 9031 T slim jaw adjustable spanner",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Bahco 9031T-1 spare jaw for 9031-T",
+          "bestFor": "Exact replacement jaw rather than complete wrench",
+          "pros": [
+            "Manufacturer UK spare-parts table assigns 9031T-1 to model 9031-T.",
+            "Separate part for a single named wrench, not a tool bundle."
+          ],
+          "cons": [
+            "Not listed for plain 9031 or 9031P.",
+            "Do not repair or use a damaged tool without following manufacturer service instructions."
+          ],
+          "verdict": "If seeking the named spare part, match the actual marking and ask the maker whether replacement is appropriate.",
+          "source": "https://www.bahco.com/gb_en/productpdf/download/file/id/39644/name/Spare_Jaw_for_Central_Nut_Adjustable_Wrenches.pdf/#page=2",
+          "sourceNote": "Exact UK seller https://www.redboxtools.com/product/bahco-9031t-1-spare-jaw-for-9031-t-adjustable-wrench/ ; compatibility table only, no installation procedure.",
+          "availabilityNote": "Exact local item search; not a verified direct Amazon listing, stock or price. Check model marking, fit and maker instructions before buying.",
+          "uk_identifier": "Bahco 9031T 1 spare jaw 9031 T",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is an 8in adjustable wrench rated to open 8 inches?",
+          "answer": "No. Nominal handle or tool length is different from maximum jaw opening. Check exact listed dimensions."
+        },
+        {
+          "question": "Do larger wrench sets contain better-rated tools?",
+          "answer": "Not necessarily. The number of tools and included lengths are different from strength or torque ratings; no comparative load testing is claimed."
+        },
+        {
+          "question": "Can a wrench with inch and mm markings be used as a measuring instrument?",
+          "answer": "No precision calibration is established here. Use an appropriate measuring tool when accurate dimensions are required."
+        },
+        {
+          "question": "Are reversible jaws universal pipe tools?",
+          "answer": "No. A reversible jaw does not establish suitability for every material, pipe diameter or application. Follow maker instructions."
+        },
+        {
+          "question": "Does Bahco 9031T-1 fit all 8in spanners?",
+          "answer": "No. The manufacturer lists it for 9031-T; check the exact original marking before purchasing."
+        },
+        {
+          "question": "Can I use these for prescribed torque?",
+          "answer": "No calibrated torque capability is established. Use the specified appropriate tool and qualified service for safety-critical work."
         }
       ]
     }
