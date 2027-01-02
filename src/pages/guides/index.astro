@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import data from '../../data/products.json';
 import { guideSearchText } from '../../data/guide-navigation.mjs';
+import { guideRelevanceData } from '../../data/guide-search-relevance.mjs';
 const deploymentEnv = process.env.DEPLOYMENT_ENV;
 const isPreviewBuild = deploymentEnv
   ? deploymentEnv !== 'production'
@@ -37,8 +38,9 @@ const categories = [...new Set(guides.map((guide) => guide.category).filter(Bool
       <div class="grid guide-grid" id="guide-grid">
         {guides.map((guide) => {
           const searchText = guideSearchText(guide);
+          const relevance = guideRelevanceData(guide);
           return (
-            <article class="card guide-card" data-guide-card data-category={guide.category ?? ''} data-search={searchText}>
+            <article class="card guide-card" data-guide-card data-category={guide.category ?? ''} data-search={searchText} data-search-title={relevance.titleText} data-search-topic-length={relevance.topicLength} data-model-tokens={relevance.modelTokens}>
               <a class="guide-card-cover" href={`/guides/${guide.slug}/`} tabindex="-1" aria-hidden="true"><img src={`/images/webp/${guide.slug}.webp`} alt={`${guide.title} buying guide cover`} width="720" height="1080" loading="lazy" decoding="async" /></a>
               <div class="guide-card-content">
                 <span class="category-tag">{guide.category}</span>
@@ -60,23 +62,51 @@ const categories = [...new Set(guides.map((guide) => guide.category).filter(Bool
 
   <script>
     import { categoryFragment, readCategoryFragment, matchesGuideSearch } from '../../data/guide-navigation.mjs';
+    import { orderGuideMatches } from '../../data/guide-search-relevance.mjs';
     const searchInput = document.querySelector<HTMLInputElement>('#guide-search');
     const categorySelect = document.querySelector<HTMLSelectElement>('#guide-category');
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-guide-card]'));
+    const grid = document.querySelector<HTMLElement>('#guide-grid');
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-guide-card]')).map((card,index)=>({card,index,search:card.dataset.search??'',titleText:card.dataset.searchTitle??'',topicLength:Number(card.dataset.searchTopicLength??card.dataset.searchTitle?.length??0),modelTokens:card.dataset.modelTokens??''}));
     const count = document.querySelector<HTMLElement>('#guide-results-count');
     const emptyState = document.querySelector<HTMLElement>('#guide-no-results');
 
     function filterGuides() {
       const query = searchInput?.value ?? '';
       const category = categorySelect?.value ?? '';
-      let visible = 0;
+      const matches: typeof cards = [];
+      // Capture focus before hiding or moving a result. The search/category
+      // controls themselves never move and must keep focus while typing.
+      const active = document.activeElement;
+      const activeResult = active instanceof HTMLElement && grid?.contains(active) ? active : null;
+      const activeCard = activeResult?.closest<HTMLElement>('[data-guide-card]');
+      let focusedResultMatchesQuery = true;
 
-      for (const card of cards) {
-        const matchesQuery = matchesGuideSearch(card.dataset.search ?? '', query);
-        const matchesCategory = !category || card.dataset.category === category;
+      for (const entry of cards) {
+        const matchesQuery = matchesGuideSearch(entry.search, query);
+        const matchesCategory = !category || entry.card.dataset.category === category;
         const show = matchesQuery && matchesCategory;
-        card.hidden = !show;
-        if (show) visible += 1;
+        if (entry.card === activeCard) focusedResultMatchesQuery = matchesQuery;
+        entry.card.hidden = !show;
+        if (show) matches.push(entry);
+      }
+      const visible = matches.length;
+      const desired = orderGuideMatches(matches,query).map(entry=>entry.card);
+      if (grid && visible) {
+        const current = Array.from(grid.querySelectorAll<HTMLElement>('[data-guide-card]:not([hidden])'));
+        // Move existing nodes rather than CSS visual ordering or cloned links.
+        // Hidden cards stay hidden; clearing the query restores original order.
+        if (desired.some((card,i)=>card!==current[i])) grid.append(...desired);
+      }
+
+      // Reparenting an anchor can blur it. Restore only the originally focused
+      // result, and do not scroll a still-visible result back into view. If it
+      // was filtered out, return to the control that can recover the result.
+      if (activeResult && activeCard) {
+        if (activeCard.hidden) {
+          (focusedResultMatchesQuery ? categorySelect ?? searchInput : searchInput ?? categorySelect)?.focus();
+        } else if (activeResult.isConnected && document.activeElement !== activeResult) {
+          activeResult.focus({preventScroll:true});
+        }
       }
 
       if (count) count.textContent = `Showing ${visible} of ${cards.length} guides`;

@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {guideRelevanceData,orderGuideMatches} from '../src/data/guide-search-relevance.mjs';
+import {guideSearchText,matchesGuideSearch} from '../src/data/guide-navigation.mjs';
+const {guides}=JSON.parse(fs.readFileSync(new URL('../src/data/products.json',import.meta.url)));
+const cards=guides.map((g,index)=>({slug:g.slug,category:g.category,index,search:guideSearchText(g),...guideRelevanceData(g)}));
+const matching=(q,category='')=>cards.filter(c=>matchesGuideSearch(c.search,q)&&(!category||c.category===category));
+const order=(q,cat='')=>orderGuideMatches(matching(q,cat),q).map(c=>c.slug);
+test('actual catalogue: exact topic and product code outrank incidental substring or subtitle',()=>{
+ const assertAhead=(query,strong,weak)=>{const ranked=order(query);assert.ok(ranked.includes(strong));assert.ok(ranked.includes(weak));assert.ok(ranked.indexOf(strong)<ranked.indexOf(weak),query);};
+ assertAhead('tablet','tablets-for-work-study-us-uk','webcams-video-calls-streaming-us-uk');
+ assertAhead('tablet','tablets-for-work-study-us-uk','desktop-tablet-stands-us-uk');
+ assertAhead('printer','home-printers-us-uk','monitor-colour-calibrators-us-uk');
+ assertAhead('headphone dac','headphone-dac-amplifiers-us-uk','noise-cancelling-headphones-us-uk');
+ assertAhead('24C','document-file-organizers-us-uk','ice-coolers-us');
+ assertAhead('S11','tablets-for-work-study-us-uk','thunderbolt-usb-c-docking-stations-us-uk');
+ assertAhead('USB hub','usb-data-hubs-us-uk','4k-usb-c-monitors-home-office-us-uk');
+});
+test('order changes only existing matches, keeps stable ties, restores original ordering on clear',()=>{
+ for(const q of ['tablet','printer','usb hub','headphone dac','24C','S11','a16','karcher','BES920XL','EF-DX725BWEGGB','   ','🧪','doesnotmatch_x927']){
+  const subset=matching(q),ranked=orderGuideMatches(subset,q);
+  assert.equal(ranked.length,subset.length);assert.deepEqual(new Set(ranked.map(c=>c.slug)),new Set(subset.map(c=>c.slug)));
+  assert.deepEqual(subset.map(c=>c.index),subset.map(c=>c.index).sort((a,b)=>a-b));
+  assert.deepEqual(orderGuideMatches(ranked,''),subset);
+ }
+ const tied=[{index:5,titleText:'USB hubs'},{index:1,titleText:'USB hubs'},{index:3,titleText:'USB hubs'}];
+ assert.deepEqual(orderGuideMatches(tied,'usb hub').map(c=>c.index),[1,3,5]);
+});
+test('category remains caller-owned and limits the same set, including no results',()=>{
+ for(const category of [cards[0].category,cards.find(c=>c.slug==='document-file-organizers-us-uk').category]){
+  const subset=matching('24C',category);assert.deepEqual(new Set(order('24C',category)),new Set(subset.map(c=>c.slug)));
+  assert.deepEqual(order('',category),matching('',category).map(c=>c.slug));
+ }
+ assert.deepEqual(order('zzx-no-results-123xy'),[]);
+});
+test('synthetic token boundaries and punctuation; model-like substring is not exact model',()=>{
+ const make=(index,title,products)=>({index,search:guideSearchText({title,products}),...guideRelevanceData({title,products})});
+ const broad=make(0,'Accessories for offices: printer notes',[{name:'A1234 tabletop'}]),exact=make(1,'Office printers',[{name:'Maker A123'}]);
+ assert.deepEqual(orderGuideMatches([broad,exact],'printer').map(c=>c.index),[1,0]);
+ assert.deepEqual(orderGuideMatches([broad,exact],'A123').map(c=>c.index),[1,0]);
+ const x=make(2,'Keyboard',[{name:'Maker EF-DX725BWEGGB 12 inch'}]);
+ assert.ok(x.modelTokens.split(' ').includes('efdx725bweggb'));
+ assert.ok(!x.modelTokens.split(' ').includes('12inch'));
+ assert.deepEqual(orderGuideMatches([exact,broad,x],'').map(c=>c.index),[0,1,2]);
+});

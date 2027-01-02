@@ -47,7 +47,7 @@ jobs:
       - name: Test product intake dry-run end-to-end in isolated workspace
         run: npm run import:integration-test
       - name: Test production and preview verification without external submissions
-        run: node --test scripts/ping-indexnow.test.mjs scripts/select-indexnow-delta.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs scripts/regional-hold-notice.test.mjs scripts/film-budget.test.mjs scripts/fridge-niche-shortlist.test.mjs scripts/air-fryer-owner-parts.test.mjs scripts/scanner-workflow.test.mjs scripts/thunderbolt-workflow.test.mjs scripts/tablet-compatibility.test.mjs scripts/espresso-compatibility.test.mjs scripts/label-workflow.test.mjs scripts/projector-throw.test.mjs scripts/accessibility-scheduler.test.mjs
+        run: node --test scripts/ping-indexnow.test.mjs scripts/select-indexnow-delta.test.mjs scripts/verify-cloudflare-previews.test.mjs scripts/market-shopping.test.mjs scripts/regional-hold-notice.test.mjs scripts/film-budget.test.mjs scripts/fridge-niche-shortlist.test.mjs scripts/air-fryer-owner-parts.test.mjs scripts/scanner-workflow.test.mjs scripts/thunderbolt-workflow.test.mjs scripts/tablet-compatibility.test.mjs scripts/guide-search-relevance.test.mjs scripts/espresso-compatibility.test.mjs scripts/label-workflow.test.mjs scripts/projector-throw.test.mjs scripts/accessibility-scheduler.test.mjs
       - name: Test editorial delta safeguard
         run: node --test scripts/editorial-quality-preflight.test.mjs
       - name: Review objective defects in new or changed model cards
@@ -124,6 +124,11 @@ jobs:
       - name: Test espresso model-to-regional-basket compatibility table
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
         run: node scripts/espresso-compatibility-browser-test.mjs
+        env:
+          BASE_URL: http://127.0.0.1:4321
+      - name: Test guide library relevance, categories and local-only search
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
+        run: node scripts/guide-search-relevance-browser-test.mjs
         env:
           BASE_URL: http://127.0.0.1:4321
       - name: Test label width and output shortlist and local-only filters
