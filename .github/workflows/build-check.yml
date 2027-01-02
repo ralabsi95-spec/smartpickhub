@@ -146,6 +146,11 @@ jobs:
         run: node scripts/espresso-compatibility-browser-test.mjs
         env:
           BASE_URL: http://127.0.0.1:4321
+      - name: Test optional comparison market filtering
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
+        run: node scripts/comparison-market-browser-test.mjs
+        env:
+          BASE_URL: http://127.0.0.1:4321
       - name: Test guide library relevance, categories and local-only search
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
         run: node scripts/guide-search-relevance-browser-test.mjs
