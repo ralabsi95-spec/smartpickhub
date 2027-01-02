@@ -22,6 +22,8 @@ import { THUNDERBOLT_WORKFLOW_SLUG } from '../../data/thunderbolt-workflow.mjs';
 import ScannerWorkflow from '../../components/ScannerWorkflow.astro';
 import { SCANNER_WORKFLOW_SLUG } from '../../data/scanner-workflow.mjs';
 import { AIR_FRYER_PARTS_SLUG } from '../../data/air-fryer-owner-parts.mjs';
+import PowerStationRuntime from '../../components/PowerStationRuntime.astro';
+import { POWER_STATION_RUNTIME_SLUG } from '../../data/power-station-runtime.mjs';
 import ProjectorThrowEstimate from '../../components/ProjectorThrowEstimate.astro';
 import { PROJECTOR_THROW_SLUG } from '../../data/projector-throw.mjs';
 import { FRIDGE_SHORTLIST_SLUG } from '../../data/fridge-niche-shortlist.mjs';
@@ -91,6 +93,7 @@ const showEspressoCompatibility = guide.slug === ESPRESSO_COMPATIBILITY_SLUG;
 const showTabletCompatibility = guide.slug === TABLET_COMPATIBILITY_SLUG;
 const showThunderboltWorkflow = guide.slug === THUNDERBOLT_WORKFLOW_SLUG;
 const showScannerWorkflow = guide.slug === SCANNER_WORKFLOW_SLUG;
+const showPowerStationRuntime = guide.slug === POWER_STATION_RUNTIME_SLUG;
 const showProjectorThrow = guide.slug === PROJECTOR_THROW_SLUG;
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const socialImage = `/images/pinterest/${guide.slug}.png`;
@@ -230,6 +233,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
       {showTabletCompatibility && <a href="#tablet-compatibility">Tablet keyboard and pen compatibility</a>}
       {showThunderboltWorkflow && <a href="#thunderbolt-workflow">Thunderbolt hub and dock shortlist</a>}
       {showScannerWorkflow && <a href="#scanner-workflow">Scanner paper-path shortlist</a>}
+      {showPowerStationRuntime && <a href="#power-station-runtime">Portable power station runtime estimate</a>}
       {showProjectorThrow && <a href="#projector-throw-estimate">Projector throw-distance estimate</a>}
       <a href="#quick-comparison">Quick comparison</a>
       <a href="#buying-checklist">What to check</a>
@@ -274,6 +278,7 @@ const jsonLd = JSON.stringify(structuredData).replace(/</g, '\\u003c');
     {showTabletCompatibility && <TabletCompatibility guide={guide} productIds={productIds} />}
     {showThunderboltWorkflow && <ThunderboltWorkflow guide={guide} productIds={productIds} />}
     {showScannerWorkflow && <ScannerWorkflow guide={guide} productIds={productIds} />}
+    {showPowerStationRuntime && <PowerStationRuntime guide={guide} productIds={productIds} />}
     {showProjectorThrow && <ProjectorThrowEstimate guide={guide} productIds={productIds} />}
     <section class="comparison-overview" id="quick-comparison" aria-labelledby="comparison-overview-title">
       <h2 id="comparison-overview-title">Quick comparison</h2>

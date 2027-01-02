@@ -1,0 +1,77 @@
+---
+import {powerStationRuntimeRows,estimatePowerStationRuntime,runtimeLabel,DEFAULT_LOAD,DEFAULT_FRACTION,MAX_LOAD} from '../data/power-station-runtime.mjs';
+interface Props {guide:{slug:string,products?:Array<{name:string,source?:string,us_identifier?:string,uk_identifier?:string}>}; productIds:string[];}
+const {guide,productIds}=Astro.props;
+const rows=powerStationRuntimeRows(guide,productIds);
+---
+<section id="power-station-runtime" class="buyer-checklist" aria-labelledby="power-station-runtime-title" data-power-runtime>
+  <h2 id="power-station-runtime-title">Estimate portable power station runtime for a steady noncritical load</h2>
+  <p>Hours ≈ maker-rated battery energy (Wh) × assumed usable-energy percentage ÷ 100 ÷ constant load (W). For planning only, compare the same assumed fraction and load on these exact regional models. For example, 512 Wh × 80% ÷ 100 W gives about 4.1 hours. The 80% is an adjustable illustrative assumption, not a measured efficiency or guarantee.</p>
+  <p>Use ordinary noncritical, steady loads only. Never use this estimate for medical devices, life-safety or other critical equipment, uninterrupted service, home wiring, cycling or surge loads. This is not a compatibility or electrical safety test.</p>
+  <form class="runtime-controls" hidden novalidate>
+    <label for="runtime-load">Total steady noncritical AC load (watts)</label>
+    <input id="runtime-load" data-runtime-load type="number" min="1" max={MAX_LOAD} step="any" inputmode="decimal" value={DEFAULT_LOAD} required aria-describedby="runtime-load-help"/>
+    <p id="runtime-load-help" class="muted">Enter 1–2,500 W for arithmetic; not a recommendation to connect a load. Results are withheld above a model's listed continuous AC rating.</p>
+    <label for="runtime-fraction">Assumed usable energy (%)</label>
+    <input id="runtime-fraction" data-runtime-fraction type="number" min="1" max="100" step="any" inputmode="decimal" value={DEFAULT_FRACTION} required aria-describedby="runtime-fraction-help"/>
+    <p id="runtime-fraction-help" class="muted">Enter 1–100%. Includes your assumed net conversion/reserve loss from nominal energy; 100% is an ideal mathematical upper bound, not achievable output.</p>
+    <div class="runtime-actions"><button class="button" type="submit">Estimate runtime</button><button class="button" type="reset">Reset assumptions</button></div>
+    <p role="status" aria-live="polite" aria-atomic="true" data-runtime-status>100 W and 80% illustrative example shown below.</p>
+  </form>
+  <div class="runtime-table" tabindex="0" role="region" aria-label="Illustrative runtime comparison by portable power station">
+    <table><caption data-runtime-caption>Illustrative hours at 100 W and assumed 80% net usable energy</caption>
+      <thead><tr><th scope="col">Exact model</th><th scope="col">Maker nominal battery and continuous AC output</th><th scope="col">Estimated hours</th><th scope="col">UK waveform documentation</th></tr></thead>
+      <tbody>{rows.map(row=><tr data-wh={row.wh} data-watts={row.watts}>
+        <th scope="row"><a href={'#'+row.anchor}>{row.name}</a></th>
+        <td>{row.wh} Wh; {row.watts} W continuous<br/>
+          {!row.us?<a href={row.uk} rel="noopener noreferrer">UK maker specifications (UK-only card)</a>:row.uk===row.us?<a href={row.uk} rel="noopener noreferrer">Maker manual (UK and US regional specifications)</a>:<><a href={row.uk} rel="noopener noreferrer">UK maker specifications</a><br/><a href={row.us} rel="noopener noreferrer">US maker specifications</a></>}
+        </td>
+        <td data-runtime-hours>{runtimeLabel(estimatePowerStationRuntime(row.wh,row.watts,DEFAULT_LOAD,DEFAULT_FRACTION))}</td>
+        <td>{row.ukWaveform?row.ukWaveform+' — UK manufacturer documentation lists 230 V, 50 Hz AC and the stated rated watts.':'Not documented in this comparison.'}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p class="muted">Actual usable energy varies with battery condition, charge level, temperature, inverter overhead, automatic shutoff and changing load; short or very low loads may differ substantially. A lower steady wattage than the listed continuous output does not establish appliance compatibility. The waveform label and rating are separate maker specifications; neither guarantees suitability. Use the exact local variant and manufacturer's requirements. No inputs are transmitted or stored by this calculator.</p>
+</section>
+<script>
+  import {estimatePowerStationRuntime,runtimeInputs,runtimeLabel,DEFAULT_LOAD,DEFAULT_FRACTION} from '../data/power-station-runtime.mjs';
+  for(const section of document.querySelectorAll<HTMLElement>('[data-power-runtime]')){
+    const form=section.querySelector('form');
+    const load=section.querySelector<HTMLInputElement>('[data-runtime-load]');
+    const fraction=section.querySelector<HTMLInputElement>('[data-runtime-fraction]');
+    const status=section.querySelector<HTMLElement>('[data-runtime-status]');
+    const caption=section.querySelector<HTMLElement>('[data-runtime-caption]');
+    const rows=[...section.querySelectorAll<HTMLElement>('tr[data-wh][data-watts]')];
+    if(!form||!load||!fraction||!status||!caption)continue;
+    const update=()=>{
+      load.removeAttribute('aria-invalid');fraction.removeAttribute('aria-invalid');
+      try{
+        const args=runtimeInputs(load.value,fraction.value);
+        const results=rows.map(row=>estimatePowerStationRuntime(Number(row.dataset.wh),Number(row.dataset.watts),args.load,args.fraction));
+        rows.forEach((row,i)=>{const cell=row.querySelector<HTMLElement>('[data-runtime-hours]');if(cell)cell.textContent=runtimeLabel(results[i]);});
+        caption.textContent='Illustrative hours at '+args.load+' W and assumed '+args.fraction+'% net usable energy';
+        status.textContent='Updated for '+args.load+' W and '+args.fraction+'% assumed usable energy; '+results.filter(r=>r.overRating).length+' of '+rows.length+' models have a listed continuous AC rating below this load. No compatibility or runtime guarantee.';
+      }catch(error){
+        const message=error instanceof Error?error.message:'Check your inputs.';
+        if(message.includes('steady load'))load.setAttribute('aria-invalid','true');
+        else if(message.includes('percentage'))fraction.setAttribute('aria-invalid','true');
+        status.textContent=message+' Previous example remains visible.';
+      }
+    };
+    form.addEventListener('submit',event=>{event.preventDefault();update();});
+    form.addEventListener('reset',event=>{event.preventDefault();load.value=String(DEFAULT_LOAD);fraction.value=String(DEFAULT_FRACTION);update();});
+    form.addEventListener('input',()=>{load.removeAttribute('aria-invalid');fraction.removeAttribute('aria-invalid');status.textContent='Select Estimate runtime to update the previous example.';});
+    form.hidden=false;
+  }
+</script>
+<style>
+.runtime-controls{display:grid;gap:.5rem;margin-block:1rem}
+.runtime-controls[hidden]{display:none}
+.runtime-controls input{font:inherit;box-sizing:border-box;width:16rem;max-width:100%;padding:.5rem}
+.runtime-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.runtime-controls p{margin:0}
+.runtime-table{overflow-x:auto;max-width:100%;margin-block:1rem}
+table{width:100%;border-collapse:collapse}
+caption{text-align:left;padding:.5rem 0;font-weight:600}
+td,th{padding:.5rem;border:1px solid currentColor;vertical-align:top;text-align:left}
+</style>

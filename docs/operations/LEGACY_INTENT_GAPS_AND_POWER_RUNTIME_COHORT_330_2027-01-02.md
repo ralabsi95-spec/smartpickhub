@@ -1,0 +1,12 @@
+# C330 – strengthen existing purchase decisions, no new accepted credit
+
+Baseline native a92d947 (archive #329), candidate after #301: 524 guides, 6,605 product records (+2), 14,810 independently qualified, 23,914 normalized raw. All ten pre-existing held substantive-evidence keys addressed in candidate, not counted newly qualified. The immutable #329 historical snapshot (235 substantive / 10 held) remains intact. `legacy-accepted-intent-resolutions-330.json` explicitly marks candidate only until exact production gate confirms.
+
+- UK Wave Keys standard 920-012301 exact footprint/receiver and distinct Mac bundle; compare existing K860 and split board.
+- UK Tapo D230S1 v1 with H200 and D235 Wi-Fi model: live two-way conversation, separate recorded replies and chimes.
+- US Whynter ARC-1230WN cooling-only Sleep mode: setpoint timing differs between manuals, no quiet/temperature guarantee; latest 2026 manual source. US Classic160 219ft² and OasisMist 215–430ft² comparison, real dimensions and conditional care.
+- US Roborock F25 Ultra and ACE Pro distinguish heated dock self-clean from drying and floor steam; maker air outlet temperature not water. Dyson V16 640975-01 exact US whole-machine sealed five-stage HEPA is separate dry configuration; correct exact Gen5 7.72lb and date availability caveat.
+- Both-region leaf blower worth-it section versus manual rake/broom, complete local basket with battery count/charger and separate collection; US DCBL722B exact brushless candidate #301 and UK maker-specific brushless. No cost, runtime or performance claims.
+- Portable power runtime estimator: four exact existing regional models, nominal Wh × assumed usable share ÷ steady W; withhold above continuous rated output; explicit noncritical only, no medical/critical, compatibility, cycling/surge or wiring guidance. No transmitted/stored inputs; labelled controls, static noJS example/table, keyboard, mobile, anchor, both-region CTA, network and axe gated. All four UK exact makers document pure sine, 230V/50Hz; EcoFlow EF-RV-H02-1 286Wh (not expansion) exact manual regional spec. No new product record or key for utility.
+
+Two exact new records (UK Logitech standard and US Dyson V16); zero new keyword credit; no new guide or external spend. Independent reviews completed; candidate requires local validation, exact-head complete CI and both preview markers, expected-head merge only after #301 exact live, main CI+production guard and IndexNow.
