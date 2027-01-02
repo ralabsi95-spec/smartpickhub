@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "paper-drawing-templates-us-uk": [
+    {"model": "Westcott FC-8 eight-piece French curve drawing template set", "decision": "US — Multiple fixed irregular curve shapes for ordinary decorative illustration", "detail": "Maker lists eight French curve pieces in the full-size set. Eight separate pieces need storage; size is not a calibrated curve radius."},
+    {"model": "Westcott T-831 45-circle drawing template", "decision": "US — Dedicated circular openings with fractional and decimal markings for repeated round motifs", "detail": "Maker lists 45 nominal circle diameters from 1/16 inch to 2-1/4 inches. Limited to supplied openings; not an adjustable circle tool."},
+    {"model": "Jakar 4676 Isometric Ellipse Master drawing template", "decision": "UK — Metric ellipse openings for decorative artwork that needs oval shapes", "detail": "Manufacturer catalogue states 2–35mm nominal ellipses. Not the Jakar 4677 Even Ellipse template; do not assume equivalent shapes or size increments."},
+  ],
+  "manual-garden-potting-scoops-us-uk": [
+    {"model": "Fiskars FiberComp 370680 70686935J soil scoop", "decision": "US — One-piece composite scoop for transferring loose growing medium", "detail": "Single-piece FiberComp construction. No calibrated volume documented."},
+    {"model": "Garden Weasel 91362 oversized potting scoop", "decision": "US — Alloy scoop with manufacturer-listed 1.25-inch dish depth", "detail": "1.25-inch scoop depth listed by maker. Tip is serrated; store securely and keep away from children."},
+    {"model": "Garland G61GR garden flat base scoop green", "decision": "UK — Flat-base plastic scoop with a short integrated handle", "detail": "Flat base and raised sides. Dimensions are outside size, not internal volume."},
+  ],
+  "camera-body-caps-us-uk": [
+    {"model": "Canon R-F-3 camera body cap 2428A001", "decision": "US & UK — Original body cap for compatible Canon EOS DSLRs such as EOS 90D", "detail": "Canon UK names EOS 90D and EOS 5D Mark IV in compatibility list. Not R-F-5 for EOS R bodies despite similar codes."},
+    {"model": "Nikon BF-N1 Z-mount camera body cap", "decision": "US & UK — Original body cap for selected Nikon Z cameras including Z6 II", "detail": "Nikon UK names Z6 II among compatible products. Not BF-1B for F-mount DSLRs."},
+    {"model": "Fujifilm BCP-001 X-mount camera body cap", "decision": "US & UK — Original body cap for Fujifilm X-mount interchangeable-lens camera such as X-T5", "detail": "Exact model BCP-001; US 16389795. Not BCP-002 for G-mount bodies."},
+  ],
   "portable-garden-tool-carriers-us-uk": [
     {"model": "Bucket Boss Garden Boss GB20010 bucket organizer", "decision": "US — Pocket organizer for an existing nominal five-US-gallon bucket", "detail": "600-denier polyester ripstop fabric. Bucket and tools not supplied."},
     {"model": "Oniva Picnic Time 546-03-105-000-0 garden bucket tool organizer set", "decision": "US — Wraparound bucket organizer supplied with three hand tools", "detail": "Hooks at top and wraparound design. Bucket not supplied; no universal fit claim."},
