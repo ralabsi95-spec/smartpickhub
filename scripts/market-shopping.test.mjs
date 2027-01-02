@@ -180,3 +180,34 @@ assert.equal(eligibleMarketplaceIdentifier(filter,'us'),filter.us_identifier);
 assert.equal(hasRegionalMarketplaceHold(filter),false);
 assert.equal(regionalMarketplaceHold({name:'Kensington SD5760T Thunderbolt 4 Dock'},'us'),null);
 assert.equal(regionalMarketplaceHold({name:'GE Profile Opal 2.0 Ultra XPIO13SCSS'},'us'),null);
+
+// Scoped exact lifecycle discoveries from cohort 291: preserve raw IDs and
+// nonaffected regional choices, never call technical availability a recall.
+const catalogPart=(slug,name)=>bySlug(slug).products.find(p=>p.name===name);
+const cohort291=[
+  ['best-wet-dry-floor-cleaners-us','BISSELL CrossWave OmniForce 3882','us','unverified'],
+  ['robot-vacuum-mops-us-uk','Roborock Saros 10R Robot Vacuum','uk','unverified'],
+  ['electric-kettles-uk-buying-guide','Bosch Styline TWK86103GB','uk','unverified'],
+  ['induction-hobs-uk-buying-guide','Bosch PIB375FB1E 30cm domino induction hob','uk','unverified'],
+  ['gaming-monitors-us-uk','LG UltraGear 34GN850-B 34 inch ultrawide','us','discontinued'],
+  ['gaming-monitors-us-uk','LG UltraGear 34GN850-B 34 inch ultrawide','uk','unverified']
+];
+for(const [slug,name,market,kind] of cohort291){
+  const p=catalogPart(slug,name);assert.ok(p[market+'_identifier']);
+  const h=regionalMarketplaceHold(p,market);assert.equal(h.kind,kind);assert.equal(productSafetyHold(p),null);
+  assert.ok(h.sources.every(s=>s.url.startsWith('https://')));
+  assert.equal(eligibleMarketplaceIdentifier(p,market),undefined);
+  assert.ok(marketplaceDescription(p).includes(h.notice));
+  assert.ok(get(slug).every(c=>c.market!==market||c.productName!==name));
+  assert.ok(get(slug).some(c=>c.market===market && c.productName!==name));
+}
+const saros=catalogPart('robot-vacuum-mops-us-uk','Roborock Saros 10R Robot Vacuum');
+assert.equal(eligibleMarketplaceIdentifier(saros,'us'),saros.us_identifier);
+assert.equal(regionalMarketplaceHold({name:'Roborock Saros 10 Robot Vacuum'},'uk'),null);
+const lg=catalogPart('gaming-monitors-us-uk','LG UltraGear 34GN850-B 34 inch ultrawide');
+assert.equal(productRegionalHolds(lg).length,2);assert.equal(regionalMarketplaceHold({name:'LG 34GN850P-B'},'uk'),null);
+const sony=catalogPart('noise-cancelling-headphones-us-uk','Sony ULT WEAR Wireless Noise Cancelling Headphones');
+assert.equal(productRegionalHolds(sony).length,0);assert.equal(productSafetyHold(sony),null);
+assert.ok(sony.sourceNote.includes('00347413')&&sony.sourceNote.includes('00349835'));
+assert.ok(sony.cons.some(t=>t.includes('serial- and colour-specific')));
+console.log('Cohort 291 exact regional lifecycle and serial-program fixtures passed.');

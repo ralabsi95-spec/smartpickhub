@@ -3,6 +3,56 @@ import { productSafetyHold } from './product-safety-holds.mjs';
 // Exact catalogue-name + region holds preserve the stored identifiers. These
 // are lifecycle/evidence holds, not recalls or assertions of retailer stock.
 const regionalHolds = new Map([
+  ['BISSELL CrossWave OmniForce 3882', {
+    us: {
+      kind: 'unverified',
+      reason: 'current US purchase eligibility not verified',
+      notice: 'BISSELL US model 3882 product page displayed No Longer Available on 2 January 2027; owner resources remain. US new-unit shopping is paused until exact current local seller evidence. This is not a confirmed discontinuation, recall or all-retailer stock finding.',
+      sources: [{ label: 'BISSELL exact US model 3882 status and owner resources', url: 'https://www.bissell.com/en-us/product/crosswave-omniforce-allinone-multisurface-cleaner-3882.html' }]
+    }
+  }],
+  ['Roborock Saros 10R Robot Vacuum', {
+    uk: {
+      kind: 'unverified',
+      reason: 'exact UK model purchase not verified',
+      notice: 'Roborock documents Saros 10R on its US product page; its proposed exact UK 10R route redirects to the homepage. UK Saros 10 is separately named, not an equivalent model. UK shopping is paused awaiting exact local product and seller evidence, not a recall or discontinuation finding.',
+      sources: [{ label: 'Roborock exact US Saros 10R', url: 'https://us.roborock.com/pages/roborock-saros-10r' },{ label: 'Roborock UK homepage and model references', url: 'https://uk.roborock.com/' }]
+    }
+  }],
+  ['Bosch Styline TWK86103GB', {
+    uk: {
+      kind: 'unverified',
+      reason: 'current UK purchase eligibility not verified',
+      notice: 'Bosch UK marks exact TWK86103GB no longer available. UK new-unit shopping is paused pending exact local seller evidence; specifications remain available for owner reference, not a recall or confirmed end of support.',
+      sources: [{ label: 'Bosch UK exact kettle TWK86103GB page', url: 'https://www.bosch-home.co.uk/en/product/TWK86103GB' }]
+    }
+  }],
+  ['Bosch PIB375FB1E 30cm domino induction hob', {
+    uk: {
+      kind: 'unverified',
+      reason: 'current UK purchase eligibility not verified',
+      notice: 'Bosch UK marks exact PIB375FB1E no longer available. UK new-unit shopping is paused pending exact local seller evidence. Existing technical dimensions remain an owner reference; this is not a recall or all-retailer stock assertion.',
+      sources: [{ label: 'Bosch UK exact PIB375FB1E page', url: 'https://www.bosch-home.co.uk/en/product/PIB375FB1E?country=GB' }]
+    }
+  }],
+  ['LG UltraGear 34GN850-B 34 inch ultrawide', {
+    us: {
+      kind: 'discontinued',
+      reason: 'discontinued US model',
+      notice: 'LG US explicitly marks the exact 34GN850-B discontinued; US new-unit shopping is paused. The separate UK technical listing is not proof of current seller or stock. This is a lifecycle notice, not a recall.',
+      sources: [{ label: 'LG US exact 34GN850-B discontinued notice', url: 'https://www.lg.com/us/monitors/lg-34gn850-b-gaming-monitor' }]
+    },
+    uk: {
+      kind: 'unverified',
+      reason: 'current UK new-unit purchase not verified',
+      notice: 'LG UK retains technical information but no current exact new-unit purchase was established; sampled Currys Business and other exact UK seller pages were unavailable or end-of-life-listed. UK shopping is paused pending current new-unit evidence; this is not a manufacturer UK discontinuation or recall finding.',
+      sources: [
+        { label: 'LG UK exact family technical page', url: 'https://www.lg.com/uk/monitors/gaming/34gn850-b/' },
+        { label: 'Currys Business exact 34GN850-B product page', url: 'https://business.currys.co.uk/catalogue/computing/pc-monitors/lg-ultragear-34gn850-quad-hd-34-curved-nano-ips-lcd-gaming-monitor-black/N766323W?from=category&heat=title' },
+        { label: 'Watercooling UK exact 34GN850-B listing', url: 'https://www.watercoolinguk.co.uk/product/lg-ultragear-34gn850-b-86-36-cm-34-160hz-freesync-g-sync-comp-ips-dp-hdmi/' }
+      ]
+    }
+  }],
   ['Epson EF-21G Mini Laser Projector', {
     us: {
       kind: 'discontinued',
