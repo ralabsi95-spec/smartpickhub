@@ -1,6 +1,21 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "paper-shredders-us": [
+    {"model": "Fellowes Powershred LX210 5015201", "decision": "16-sheet manual feed under maker conditions", "detail": "The US specification lists P-4, Letter 20 lb paper and 20 min run/15 min cool; check actual media and duty cycle."},
+    {"model": "Fellowes AutoMax 100MA 4704001", "decision": "Automatic versus manual feed", "detail": "Maker lists 100 auto-feed sheets or 10 manual under stated conditions; verify supported paper and batch format."},
+    {"model": "Fellowes Powershred 36052 7-gallon waste bags", "decision": "Existing LX200 or LX210 owner", "detail": "Maker instructions identify 36052 for those models, not 36053 for LX220."},
+  ],
+  "paper-shredders-uk-buying-guide": [
+    {"model": "Leitz IQ Slim Home Office P4 80011000", "decision": "Narrow UK home-office unit", "detail": "Maker lists 23 L bin and 6 min documented run cycle; confirm width and actual cooling terms."},
+    {"model": "Leitz IQ Protect Premium 10X P4 80920000", "decision": "Separate UK 10-sheet P-4 option", "detail": "Maker lists up to ten 80 gsm sheets and 18 L bin; compare use pattern, not a guaranteed security outcome."},
+    {"model": "Leitz IQ AS100 80080000 polybags 40L", "decision": "Compatible named Office Pro owner", "detail": "UK support identifies Office Pro P5/P6+ compatibility. Do not assume these bags are required by the Slim."},
+  ],
+  "digital-photo-frames-us-uk": [
+    {"model": "Aluratek ADMPF510F motion-sensor digital photo frame", "decision": "US local-media playback", "detail": "The maker documents motion-triggered display wake and removable-media playback; keep original photo files elsewhere."},
+    {"model": "Grouptronics Gallery10 GTDP-GALLERY10-BLACK photo frame", "decision": "UK invited app sharing", "detail": "Frameo uses network/app sharing; check current free versus paid per-send limits and compatible software."},
+    {"model": "Familink 10-inch connected 4G photo frame", "decision": "UK 4G option where supported", "detail": "The exact model uses a SIM; connectivity subscription after its introductory period is separate from the content plan. Verify local mobile coverage and current terms."},
+  ],
   "document-cameras-visualisers-us-uk": [
     {"model": "IPEVO V4K 8MP USB visualiser 5-880-4-01-00", "decision": "USB teaching or desk demonstration", "detail": "The maker lists a 342 × 255 mm shooting area and separate resolution/frame-rate modes. Check the host application."},
     {"model": "IPEVO VZ-R ULTRA 13MP dual-mode 5-928-2-08-00", "decision": "Direct HDMI display or USB", "detail": "Check the two modes separately: 4096 × 3072 USB versus 3840 × 2160 HDMI. The microphone is USB-only; HDMI power supply is not included."},
