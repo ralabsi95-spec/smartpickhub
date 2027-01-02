@@ -3,7 +3,9 @@ import {shaverCompatibilityRows} from '../data/shaver-compatibility.mjs';
 interface Product {name:string;source?:string;us_identifier?:string;uk_identifier?:string;marketOnly?:string}
 interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
 const {guide,productIds}=Astro.props;
-const rows=shaverCompatibilityRows(guide,productIds);
+interface ShaverPart {name:string;code:string;type:string;anchor:string;shopping:boolean}
+interface ShaverRow {name:string;model:string;anchor:string;shopping:boolean;parts:ShaverPart[]}
+const rows: ShaverRow[]=shaverCompatibilityRows(guide,productIds);
 const market=guide.slug==='electric-shavers-us'?'US':'UK';
 ---
 <section id="shaver-compatibility" class="buyer-checklist" aria-labelledby="shaver-compatibility-title">

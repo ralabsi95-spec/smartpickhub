@@ -3,7 +3,9 @@ import {freezerFormatGroups} from '../data/freezer-format.mjs';
 interface Product {name:string;source?:string;uk_identifier?:string;marketOnly?:string}
 interface Props {guide:{slug:string;products?:Product[]};productIds:string[]}
 const {guide,productIds}=Astro.props;
-const groups=freezerFormatGroups(guide,productIds);
+interface FreezerRow {name:string;body:string;niche:string|null;hinge:string|null;anchor:string;shopping:boolean}
+interface FreezerGroup {id:string;label:string;integrated:boolean;items:FreezerRow[]}
+const groups: FreezerGroup[]=freezerFormatGroups(guide,productIds);
 ---
 <section id="freezer-format" class="buyer-checklist" aria-labelledby="freezer-format-title">
   <h2 id="freezer-format-title">Shortlist UK freezers by installation format</h2>
