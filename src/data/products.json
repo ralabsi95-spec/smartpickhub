@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5572,
+    "productCount": 5578,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -46192,12 +46192,12 @@
       "title": "12V car battery chargers and maintainers for US garages",
       "category": "Car Battery Chargers",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "summary": "Compare nine US battery charger models and three exact charging accessories by supported chemistry, charging versus maintenance capacity, current and connection method.",
       "seoTitle": "12V car battery chargers and maintainers for US garages",
-      "seoDescription": "Compare four US chargers by charging current, battery capacity and storage use. Check AGM, EFB and lithium restrictions before choosing.",
+      "seoDescription": "Compare US car battery chargers by chemistry, charge versus maintenance range, selectable current, and compatible cables and connectors.",
       "introduction": "For an occasional driver, the first question is whether the battery needs charging or just maintaining during storage. A 2 A unit may cover a small battery, while a 70 Ah car battery sits outside the GENIUS2 charging range. For that example, compare the 5 A GENIUS5 with the 4.3 A CTEK MXS 5.0 NA if the battery maker permits those rates.",
       "buyingChecklist": [
         "Read the battery label for voltage, chemistry and amp-hours (Ah). Look up missing details by part number.",
@@ -46266,6 +46266,32 @@
           "reference": {
             "label": "NOCO GENIUS1 exact US specifications",
             "url": "https://no.co/genius1/specs"
+          }
+        },
+        {
+          "heading": "Deep-cycle lead-acid versus starter batteries and adjustable current",
+          "body": "CTEK MULTI US 7002 56-353 specifies 7A and 14–150Ah charging, with maintenance up to225Ah; its manual identifies compatible deep-cycle as well as starter batteries. Battery Tender 15/8/2 offers selectable current for individual supported 12V batteries. NXT 5 NA provides distinct motorcycle/car programs and a 4.3A maximum, not 5A. The US manual separates 1.2–110Ah charging from maintenance up to160Ah. Check individual battery voltage, chemistry, permitted current, equipment charging location and local mains type before purchase.",
+          "points": [
+            "A lawn tractor or RV label alone cannot determine suitable voltage, battery construction, charge current or system architecture. Compare only compatible individual batteries, not an entire connected bank or on-board marine installation.",
+            "Treat storefront capacity summaries as incomplete: read the model-specific manual for charging versus maintaining. No runtime, recharge-time or battery-life guarantee.",
+            "Never charge frozen, damaged or leaking batteries, use unapproved modes or improvise wiring. Follow equipment, battery and charger manuals, ventilation and ignition-source precautions; seek qualified service when unclear."
+          ],
+          "reference": {
+            "label": "CTEK US MULTI US 7002 technical sheet",
+            "url": "https://www.ctek.com/storage/F6483877C1A24381E8486C23CC417BC3C6BC6DDBA80A025B1C46E0E70B84DA81/00000000000000000000000000019501/pdf/media/a1162aea1b004f9fa00f603bce2c2a0d/MULTI_US_7002-productsheet-low-US-EN.pdf#page=2"
+          }
+        },
+        {
+          "heading": "Supplied clamp/eyelet leads versus exact replacement accessories",
+          "body": "MULTI US 7002 includes separate CONNECT clamp and M10 eyelet leads. Buying a replacement is a different decision: NOCO GC002 has M6 eyelets and X-Connect for GENIUS1/2/5/10 and other listed models; GC009 is an X-Connect-to-SAE adapter, not a battery charger. Battery Tender 081-0069-6 is for listed standard SAE families; the Power Tender 15/8/2 has hardwired clamps, not an interchangeable SAE harness.",
+          "points": [
+            "Check manufacturer compatibility, terminal size, connector polarity and safe rated current; appearance alone is not evidence that two quick connectors can be joined.",
+            "Use only manufacturer-approved connection points and instructions. If terminal access, polarity or permitted fitting is unclear, ask a qualified technician rather than attempting an improvised connection.",
+            "These accessories are not extra chargers, jump starters or an assurance of safe charging."
+          ],
+          "reference": {
+            "label": "NOCO GC009 exact US accessory specification",
+            "url": "https://no.co/gc009/specs"
           }
         }
       ],
@@ -46371,6 +46397,108 @@
           "sourceNote": "Exact manufacturer regional model/specification or genuine accessory; no independent charging, service life or diagnosis claims.",
           "availabilityNote": "Exact Amazon regional model or accessory search only; not verified direct listing, stock or price. Confirm correct region, kit, terms and seller.",
           "us_identifier": "CTEK MUS 4.3 Test and Charge Battery Charger US"
+        },
+        {
+          "name": "CTEK MULTI US 7002 56-353 Battery Charger",
+          "bestFor": "12V lead-acid and documented deep-cycle charging",
+          "us_identifier": "CTEK MULTI US 7002 56-353 Battery Charger US",
+          "pros": [
+            "7A nominal output; manufacturer product sheet distinguishes 14–150Ah charging and up to 225Ah maintenance",
+            "Supplied interchangeable CONNECT clamps and M10 eyelet lead"
+          ],
+          "cons": [
+            "US store lists 110–115V AC; product sheet/manual lists 100–115V. Confirm exact device marking, appropriate supply and manufacturer requirements; do not assume ordinary 120V compatibility.",
+            "Lead-acid only; no general RV bank, on-board marine or damaged-battery suitability"
+          ],
+          "verdict": "Use for compatible healthy individual 12V lead-acid batteries including deep-cycle models only when battery and equipment manuals permit. No reconditioning or repair instruction.",
+          "source": "https://ctek.com/en-us/products/multi-us-7002",
+          "sourceNote": "Exact US item 56-353; product sheet https://www.ctek.com/storage/F6483877C1A24381E8486C23CC417BC3C6BC6DDBA80A025B1C46E0E70B84DA81/00000000000000000000000000019501/pdf/media/a1162aea1b004f9fa00f603bce2c2a0d/MULTI_US_7002-productsheet-low-US-EN.pdf#page=2 and manufacturer manual model 1018 identify starter and deep-cycle batteries. Exact separate US Tire Rack channel https://www.tirerack.com/accessories/ctek-multi-us-7002-battery-charger.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "CTEK NXT 5 NA 40-658 Battery Charger",
+          "bestFor": "Separate motorcycle and car programs; ambient temperature compensation",
+          "us_identifier": "CTEK NXT 5 NA 40-658 Battery Charger US",
+          "pros": [
+            "4.3A max; US manual distinguishes 1.2–110Ah charging and up to160Ah maintenance",
+            "Motorcycle and car programs, supplied clamps and U-terminal, built-in ambient temperature compensation"
+          ],
+          "cons": [
+            "110–120VAC local model; listing name does not indicate 5A output",
+            "Manual includes lead-acid safety warning alongside lithium specifications; confirm current written manufacturer guidance before considering lithium, not recommended here"
+          ],
+          "verdict": "Compare for compatible healthy lead-acid motorcycle and car batteries. Follow approved connections and permitted current; no wet-use or unattended charging guarantee, no force/recondition advice.",
+          "source": "https://ctek.com/en-us/products/nxt-5-na",
+          "sourceNote": "Exact US 40-658/model1090. Manual https://ctek.com/cdn/shop/files/NXT_5-manual_US_EN.pdf?v=11737266067551821506 pp7–9 separates capacity and includes approved battery programs; safety section bars rain/snow and damaged/frozen battery use. US independent exact Pit Stop USA https://pitstopusa.com/products/ctek-nxt-5-na-12v-4-3a-battery-charger-and-maintainer; manual p2 California Proposition 65 disclosure.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "Battery Tender Power Tender 15/8/2 Amp 022-0234-DL-WH",
+          "bestFor": "One selectable-current 12V charger for compatible individual batteries",
+          "us_identifier": "Battery Tender Power Tender 15/8/2 Amp 022-0234-DL-WH US",
+          "pros": [
+            "2A, 8A or 15A selectable output, 120V AC US source",
+            "LCD charging-status and battery type indication, hardwired alligator clips"
+          ],
+          "cons": [
+            "No detachable SAE lead supplied; do not assume adapter compatibility",
+            "Higher charge rate is not suitable for every battery; no charge-time, recovery or bank-size guarantee"
+          ],
+          "verdict": "Compare the selectable current with the battery maker’s limit for each healthy supported battery; use only approved chemistry, connections and charging location.",
+          "source": "https://www.batterytender.com/products/battery-tender%C2%AE-12v-15-amp-8-amp-2-amp-selectable-chemistry-battery-charger",
+          "sourceNote": "Exact US model 022-0234-DL-WH manufacturer page; individual 12V battery only.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "NOCO GC009 X-Connect SAE Adapter",
+          "bestFor": "Approved adapter for an existing compatible SAE charger lead",
+          "us_identifier": "NOCO GC009 X-Connect SAE Adapter US",
+          "pros": [
+            "X-Connect female to SAE adapter",
+            "Maker explicitly lists GENIUS1, GENIUS2, GENIUS5 and GENIUS10"
+          ],
+          "cons": [
+            "Not a charger, not an interchangeable universal SAE harness",
+            "Confirm wiring polarity, rated current and both connectors with the manuals; no improvisation"
+          ],
+          "verdict": "Choose only when the existing SAE lead is documented compatible with the exact charger and vehicle connection.",
+          "source": "https://no.co/gc009/specs",
+          "sourceNote": "Exact NOCO US specifications and compatibility list.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "NOCO GC002 X-Connect M6 Eyelet Terminal Connector",
+          "bestFor": "Exact approved M6 eyelet accessory",
+          "us_identifier": "NOCO GC002 X-Connect M6 Eyelet Terminal Connector US",
+          "pros": [
+            "M6 eyelets and X-Connect female, nominal cable length 18.5in",
+            "Maker lists GENIUS1/2/5/10 and excludes Boost UltraSafe jump starters"
+          ],
+          "cons": [
+            "Requires approved M6 terminal fit and exact charger compatibility",
+            "Do not substitute for a jump-starter clamp or assume fit with other brands"
+          ],
+          "verdict": "Use solely for compatible charger and battery equipment; ask a qualified installer if terminal access or connection approval is uncertain.",
+          "source": "https://no.co/gc002/specs",
+          "sourceNote": "Exact NOCO US specifications.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
+        },
+        {
+          "name": "Battery Tender 081-0069-6 Ring Terminal SAE Harness",
+          "bestFor": "Battery Tender standard-series SAE eyelet accessory",
+          "us_identifier": "Battery Tender 081-0069-6 Ring Terminal SAE Harness US",
+          "pros": [
+            "Maker exact SKU 081-0069-6, 18-inch ring terminal harness with SAE quick disconnect",
+            "Listed compatible with standard Junior/Plus and listed SAE quick-disconnect families"
+          ],
+          "cons": [
+            "Not the separate heavy-duty 081-0210 cable for PowerPlus/WaveCharge Pro",
+            "Not for hardwired-clamp Power Tender 15/8/2 by default; confirm rated current, connector and approved terminal fit"
+          ],
+          "verdict": "Choose only for the documented compatible Battery Tender SAE charger, not a generic cross-brand replacement.",
+          "source": "https://www.batterytender.com/products/battery-tender%C2%AE-ring-terminal-accessory-cable",
+          "sourceNote": "Exact Battery Tender US product source; high-output-family alternative https://www.batterytender.com/products/powerplus-and-wavecharge-pro-ring-terminal-cable. US exact independent Grainger https://www.grainger.com/product/BATTERY-TENDER-Fused-Ring-Terminal-Harness-10W845 and Ace https://www.acehardware.com/departments/automotive-rv-and-marine/batteries-and-booster-cables/automotive-battery-chargers/8292526; manufacturer template ambiguous, no stock promise.",
+          "availabilityNote": "Exact US model or part search, not a verified direct Amazon listing or stock, price or performance promise. Confirm supplied local accessories, seller and manufacturer requirements."
         }
       ],
       "faqs": [
