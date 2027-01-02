@@ -1,6 +1,31 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "manual-paper-corner-rounders-punches-us-uk": [
+    {"model": "Vaessen Creative 2137-004 Heavy Duty 3-in-1 corner punch", "decision": "Choose relatively large rounded profiles for paper craft projects.", "detail": "Manufacturer lists rounded 10, 15 and 20 mm nominal profiles Larger rounded profile is not a material capacity rating"},
+    {"model": "Vaessen Creative 2137-118 small photo corners punch", "decision": "Choose a corner treatment or photo insertion slit rather than just a plain round.", "detail": "Three distinct profiles including 5 mm straight/bevel and 6 mm photo insertion slit Maker and seller disagree on the nominal rounded size; do not select this model on that disputed number"},
+    {"model": "Vaessen Creative 2137-092 diagonal corner punch", "decision": "Choose one of three diagonal cuts instead of curved corners.", "detail": "5, 10 and 15 mm nominal diagonal cut options from maker Diagonal cut sizes are not rounded radii"},
+  ],
+  "manual-garden-watering-cans-us-uk": [
+    {"model": "Dramm 12441 2 L red watering can", "decision": "Compact plastic can with a long spout and removable plastic rose", "detail": "2 L nominal capacity Opaque body; no visible water level"},
+    {"model": "Behrens 208RH 2 US gallon galvanized watering can", "decision": "Large steel-bodied can with permanent shower-style outlet", "detail": "2 US gallons nominal Rosehead not intended to be removed"},
+    {"model": "Bloem EZPWC2.6 Easy Pour 2.6 US gallon watering can", "decision": "Larger resin can whose head rotates between shower and stream", "detail": "2.6 US gallons nominal A full can contains substantially more water mass than small indoor choices"},
+  ],
+  "manual-combination-squares-us-uk": [
+    {"model": "Starrett 11H-4-4R 4-inch combination square", "decision": "Compact inch-scale head and short rule for small decorative craft pieces", "detail": "Cast-iron head and hardened steel photo-engraved rule; 4R scale Short rule is not suitable for larger reference distances"},
+    {"model": "Empire E250IM 12-inch 300mm True Blue combination square", "decision": "Read both inch and metric markings on a mid-length rule", "detail": "Exact E250IM maker variant has inch/metric markings, not metric-only E250M Check the printed scales on the actual model before purchase"},
+    {"model": "Empire E280 16-inch True Blue combination square", "decision": "Longer nominal inch-scale rule for wider ordinary wooden craft panels", "detail": "16-inch rule model E280; maker lists separate metric E280M variant Extra length can be awkward on small items; confirm clear working space"},
+  ],
+  "manual-kitchen-graters-zesters-us-uk": [
+    {"model": "Microplane Premium Classic 46020 black zester", "decision": "Choose a narrow, dedicated fine rasp for citrus zest and hard cheese", "detail": "Single etched stainless steel grating surface and a soft handle. One grating pattern rather than selectable coarse or medium surfaces."},
+    {"model": "OXO Good Grips 11216000 Etched Two-Fold Grater", "decision": "Choose two different folding or separable grating panels and compact storage", "detail": "Coarse and medium etched stainless steel surfaces; the manufacturer documents standing the pair upright or separating them for bowl use. No included catch container is documented for this model."},
+    {"model": "OXO Good Grips 11231700 Etched Box Grater with Removable Zester", "decision": "Choose four functions with a removable zester and lidded collection container", "detail": "Coarse and medium graters, slicer and detachable zester in a four-sided assembly. Box form is bulkier than a flat rasp or folding panel set."},
+  ],
+  "camera-memory-card-cases-us-uk": [
+    {"model": "Think Tank SD Pixel Pocket Rocket V2 740222", "decision": "Nine small-format card slots in a folding pocket wallet", "detail": "Maker lists nine SD or nine CFexpress Type A cards Nine alternatives, not eighteen slots"},
+    {"model": "Think Tank Pixel Pocket Rocket V2 740221", "decision": "Capacity for ten larger-format cards and a separate zipped pocket for loose small cards", "detail": "Maker lists ten CFast or CFexpress Type B cards Not the smaller SD Pixel version"},
+    {"model": "Think Tank Secure Pixel Pocket Rocket V2 740224", "decision": "Alternative-size wallet with individual zipper-enclosed pockets", "detail": "Maker lists six CFast or CFexpress Type B or twelve SD or CFexpress Type A cards These are alternative capacities, not additive counts"},
+  ],
   "reusable-silicone-baking-mats-us-uk": [
     {"model": "Fat Daddio’s SM-QTR 11 × 8.5 in baking mat", "decision": "Choose a compact mat with smaller actual length and width than the half-sheet designs", "detail": "Current manufacturer chart and BakeDeco both specify 11 × 8.5 inches. The manufacturer’s SP-QTR pan has an 11.25 × 8 inch interior bottom, narrower than this mat. A quarter-sheet label alone is not proof of fit."},
     {"model": "Mercer Culinary M31093OR half-size marked silicone mat", "decision": "Choose printed inch and centimetre guide marks and angled corners", "detail": "Maker catalogue and exact US sellers list 11⅞ × 16½ inches. Wider than the Nordic Ware 16 × 11-inch mat. Measure usable tray base and corner profile before ordering."},
