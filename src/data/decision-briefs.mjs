@@ -1,6 +1,26 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "reusable-silicone-baking-mats-us-uk": [
+    {"model": "Fat Daddio’s SM-QTR 11 × 8.5 in baking mat", "decision": "Choose a compact mat with smaller actual length and width than the half-sheet designs", "detail": "Current manufacturer chart and BakeDeco both specify 11 × 8.5 inches. The manufacturer’s SP-QTR pan has an 11.25 × 8 inch interior bottom, narrower than this mat. A quarter-sheet label alone is not proof of fit."},
+    {"model": "Mercer Culinary M31093OR half-size marked silicone mat", "decision": "Choose printed inch and centimetre guide marks and angled corners", "detail": "Maker catalogue and exact US sellers list 11⅞ × 16½ inches. Wider than the Nordic Ware 16 × 11-inch mat. Measure usable tray base and corner profile before ordering."},
+    {"model": "Nordic Ware Deluxe 02113 silicone baking mat 16 × 11 in", "decision": "Choose the narrower, unmarked rectangular half-sheet-style mat", "detail": "Manufacturer 16 × 11-inch nominal dimensions and fibre core with silicone surface. Maker direct store shows unavailable; verify independent seller and exact SKU."},
+  ],
+  "bicycle-phone-mounts-us-uk": [
+    {"model": "Nite Ize Wraptor WPT-09-R3", "decision": "Direct flexible phone harness plus removable strap for bar or stem", "detail": "Manufacturer lists WPT-09-R3, 360-degree orientation and a bar/stem mounting strap. Measure the actual phone with case and keep straps away from controls/sensors; no promise for every phone or shape."},
+    {"model": "Quad Lock Handlebar/Stem Mount QLM-BMP-BL", "decision": "Compact case-system mount directly on a suitable round stem or bar", "detail": "Manufacturer states 23 mm tall and 35 mm wide with dual-stage lock design. Separate compatible Quad Lock case or maker-approved adaptor is required; not an ordinary bare-phone clamp."},
+    {"model": "Peak Design Out Front Bike Mount V2 M-BM-AA-BK-2", "decision": "Rigid forward mount with documented round-bar collar sizes", "detail": "V2 has a rigid aluminium mount and SlimLink magnetic/mechanical interface. Requires a separate compatible Peak Design case or universal adapter. Not for tapered or non-round bars."},
+  ],
+  "desktop-speaker-stands-isolation-supports-us-uk": [
+    {"model": "Kanto S2 angled desktop speaker stands", "decision": "Low-profile pair for small speakers with a documented seating surface.", "detail": "Current maker: 16° fixed upward tilt; 7.2 × 10.1 cm speaker resting surface US retailer older listing gives 8 lb and different construction; follow current exact manufacturer and actual package instructions, not higher retailer value"},
+    {"model": "Kanto S4 angled desktop speaker stands", "decision": "Choose a larger seating surface than S2 without a tall column.", "detail": "16° fixed upward angle; 9.9 × 15.6 cm actual resting surface Actual resting surface is smaller than the outside footprint"},
+    {"model": "Kanto S6 angled desktop speaker stands", "decision": "Choose a wider low-profile speaker platform while retaining the S4 load category.", "detail": "16° fixed tilt; 12.2 × 18 cm resting surface Larger physical platform does not increase the rating over S4"},
+  ],
+  "camera-lens-hoods-us-uk": [
+    {"model": "Canon ES-65B lens hood 4518C001", "decision": "Original dedicated hood for Canon RF 50mm F1.8 STM", "detail": "Exact original part 4518C001 Not selected only by 50mm focal length"},
+    {"model": "Canon EW-73D lens hood 1277C001", "decision": "Original hood for EF-S 18–135mm f/3.5–5.6 IS USM nano zoom", "detail": "Petal-shaped hood documented by UK supplier Do not assume the earlier EF-S 18–135mm IS STM uses this hood"},
+    {"model": "Canon ET-74B lens hood 0578C001", "decision": "Original dedicated hood for EF 70–300mm f/4–5.6 IS II USM", "detail": "Maker explicitly names the II USM zoom Not the same identifier as ET-74 or ET-73"},
+  ],
   "manual-mandoline-slicers-us-uk": [
     {"model": "OXO Good Grips Hand-Held Mandoline 1119100 (US)", "decision": "US handheld straight-slice format", "detail": "Maker three nominal settings and supplied food holder; follow instructions and keep sharp parts out of reach."},
     {"model": "OXO Good Grips Chef's Mandoline 2.0 11194500 (US)", "decision": "US incremental settings and supplied holder", "detail": "Compare the specified setting interval and distinct cut profiles; no precision or safe-handling guarantee."},
