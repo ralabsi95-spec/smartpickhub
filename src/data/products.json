@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5171,
+    "productCount": 5238,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3543,7 +3543,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 12 US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
+      "summary": "Compare 16 US/UK Thunderbolt hubs, desktop docks and compatible power parts by documented downstream ports, host protocol, displays, USB/Ethernet, conditional charging and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3766,6 +3766,78 @@
           "sourceNote": "Official CalDigit UK exact replacement supply.",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "CalDigit TS4 230W replacement PSU UK"
+        },
+        {
+          "name": "CalDigit Element 5 E5 Thunderbolt 5 Hub",
+          "bestFor": "Compact multi-TB5 hub with USB ports",
+          "pros": [
+            "One TB5 host, three downstream TB5 (maker 15W each), three USB-A and two USB-C 10Gbps ports",
+            "Included external 180W power supply; maker host charging up to 90W"
+          ],
+          "cons": [
+            "USB 3 host connection does not expose Thunderbolt-only devices; check exact host and cable",
+            "No guaranteed display count, transfer rate or charging; external adapter needs space"
+          ],
+          "verdict": "Consider Element 5 when the documented extra downstream Thunderbolt and USB ports suit a compatible host; compare brick space and port allocation with your actual devices.",
+          "source": "https://us.caldigit.com/products/thunderbolt-5-element-5-hub",
+          "sourceNote": "Exact US/UK https://uk.caldigit.com/products/thunderbolt-5-element-5-hub maker packages; technical source https://www.caldigit.com/element-5-hub-support/. Host and downstream capabilities depend on actual negotiated protocol.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "CalDigit Element 5 E5 Thunderbolt 5 Hub US",
+          "uk_identifier": "CalDigit Element 5 E5 Thunderbolt 5 Hub UK"
+        },
+        {
+          "name": "Plugable TBT4-HUB3C Thunderbolt 4 Hub",
+          "bestFor": "Compact TB4/USB4 hub with named compatible supply",
+          "pros": [
+            "One host and three downstream TB4/USB4, maker up to 15W each; external 110W supply",
+            "Maker host charging up to 60W; included USB-C to HDMI adapter, not a native HDMI socket"
+          ],
+          "cons": [
+            "Older TB3 implementation may not support all downstream functions; check actual host and OS",
+            "Video depends on compatible computer/display/adapter; not a full Ethernet/SD dock"
+          ],
+          "verdict": "Choose if three downstream Thunderbolt ports and 60W-class host allocation fit your supported desk or travel setup; check regional power cord and actual charging requirement.",
+          "source": "https://plugable.com/products/tbt4-hub3c",
+          "sourceNote": "Exact manufacturer TBT4-HUB3C page, named US/UK destinations and power cable; display adapter included per maker. No independent test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "Plugable TBT4-HUB3C Thunderbolt 4 Hub US",
+          "uk_identifier": "Plugable TBT4-HUB3C Thunderbolt 4 Hub UK"
+        },
+        {
+          "name": "Sonnet Echo 5 ECHO-HB5-T4 Thunderbolt 4 Hub (US)",
+          "bestFor": "US compact three-port TB4 hub with USB-A",
+          "pros": [
+            "Three downstream TB4 up to 15W each and one 10Gbps USB-A up to 7.5W",
+            "External 100W adapter, maker host up to 85W varies with overall usage; named OS/host requirements"
+          ],
+          "cons": [
+            "Maker current specs list macOS15+ and Windows11 25H2+; check exact supported host/OS",
+            "No guaranteed host charging, video or downstream bandwidth; UK package not verified"
+          ],
+          "verdict": "Consider this US hub when your supported host and existing peripherals match the three downstream ports and separate USB-A connection; verify current OS support and total power.",
+          "source": "https://www.sonnettech.com/product/echo5-thunderbolt4-hub/techspecs.html",
+          "sourceNote": "Exact manufacturer ECHO-HB5-T4 specifications; host allocation varies with other loads. No UK regional package claim.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "Sonnet Echo 5 ECHO-HB5-T4 Thunderbolt 4 Hub US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC Thunderbolt 5 Hub OWCTB5HUB5P (US)",
+          "bestFor": "US compact TB5 hub with conditional higher host power allocation",
+          "pros": [
+            "One TB5 host, three downstream TB5, one 10Gbps USB-A; external 180W supply",
+            "Maker host allocation 100–140W depending connected downstream load and negotiation"
+          ],
+          "cons": [
+            "Host may accept less, check PD profile/cable and actual laptop; no assured 140W",
+            "UK regional power package not verified, no claim of added display engines or guaranteed speed"
+          ],
+          "verdict": "Compare this US hub if your supported TB5 host needs three downstream ports and the documented dynamic charging allocation; do not assume the largest figure is always available.",
+          "source": "https://eshop.macsales.com/item/OWC/TB5HUB5P/",
+          "sourceNote": "Exact US maker OWCTB5HUB5P and manual https://eshop.macsales.com/manuals/owc-thunderbolt-5-hub-support-manual; conditional supply allocation, no per-port speed/charging guarantee.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "OWC OWCTB5HUB5P Thunderbolt 5 Hub US",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -3924,6 +3996,19 @@
           "reference": {
             "label": "CalDigit TS4 exact manufacturer model",
             "url": "https://www.caldigit.com/thunderbolt-station-4/"
+          }
+        },
+        {
+          "heading": "Choose a compact hub by downstream ports, charging and actual host",
+          "body": "For an actual Thunderbolt host with several Thunderbolt peripherals, start with the number of downstream Thunderbolt ports rather than the total advertised port count. Plugable TBT4-HUB3C and CalDigit Element 5 both document three downstream ports, but host power is listed up to 60W and 90W respectively, and both use external supplies (110W versus 180W). The US Sonnet Echo 5 lists up to85W subject to total usage, while OWC TB5 Hub’s 100–140W allocation depends on downstream load and negotiation. These are maker limits, not performance or charging results. If you need built-in Ethernet, card readers or display ports, compare a full dock such as TS4 instead.",
+          "points": [
+            "Check exact host Thunderbolt/USB4 support, OS and actual video capability; USB-C shape alone is not evidence.",
+            "Count compatible peripherals and actual downstream connections; external adapters may consume ports and power.",
+            "Compare host power limits, full power brick footprint and supported cable/device protocol, not a guaranteed charging rate or monitor count."
+          ],
+          "reference": {
+            "label": "CalDigit Element 5 exact technical support",
+            "url": "https://www.caldigit.com/element-5-hub-support/"
           }
         }
       ],
@@ -6354,7 +6439,7 @@
       "title": "Noise-Cancelling Over-Ear Headphones: Comfort, Calls and Battery Choices",
       "category": "Audio & Headphones",
       "publishedAt": "2026-11-16",
-      "summary": "Compare over-ear wireless headphones by active noise cancellation, call microphones, comfort, battery claims and device compatibility.",
+      "summary": "Compare seven wireless over-ear headphone models and two exact compatible earpad sets by named host, wired accessories, battery claim conditions and model-specific replacement choices.",
       "introduction": "Over-ear headphones are personal-fit products. Before choosing, compare clamp force and ear-cup dimensions, controls, multipoint support, wired listening options, codec compatibility and replacement ear pads. Battery and noise-cancellation claims come from manufacturers and vary with settings.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -6446,6 +6531,78 @@
           "source": "https://support.bose.co.uk/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen",
           "sourceNote": "UK specifications and dual-device guide: https://support.bose.co.uk/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen and https://support.bose.co.uk/article/quietcomfort-ultra-headphones-2nd-gen-using-multiple-bluetooth-connections . US specifications: https://support.bose.com/article/product-specifications-bose-quietcomfort-ultra-headphones-2nd-gen?language=en_US ; US product page https://www.bose.com/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html .",
           "availabilityNote": "Manufacturer specifications reviewed 30 December 2026. Search link for the exact model; live listing, seller, stock and price not independently confirmed."
+        },
+        {
+          "name": "Sennheiser MOMENTUM 4 Wireless black 509266",
+          "bestFor": "Around-ear headphones with documented wired accessory package",
+          "pros": [
+            "Maker Bluetooth 5.2, SBC/AAC/aptX/aptX Adaptive conditional host support and USB-C charge",
+            "Manufacturer includes 3.5/2.5mm audio cable and case; stated runtime conditional Bluetooth+ANC at medium volume on iPhone"
+          ],
+          "cons": [
+            "Verify phone codec, playback context and actual package",
+            "No comfort, comparative ANC, runtime or audio quality guarantee"
+          ],
+          "verdict": "Compare this model if wired accessory options and named supported codecs fit your actual devices; battery figures reflect maker conditions, not measured use.",
+          "source": "https://us.sennheiser-hearing.com/products/momentum-4-wireless",
+          "sourceNote": "Exact US maker black 509266 and UK https://uk.sennheiser-hearing.com/products/momentum-4-wireless.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Sennheiser MOMENTUM 4 Wireless 509266 US",
+          "uk_identifier": "Sennheiser MOMENTUM 4 Wireless 509266 UK"
+        },
+        {
+          "name": "Sennheiser ACCENTUM Wireless headphones",
+          "bestFor": "Around-ear wireless model with USB-C, not Plus/SE",
+          "pros": [
+            "Maker Bluetooth5.2 and USB-C charging",
+            "Maker conditional 50h Bluetooth+ANC iPhone medium volume; stated package includes USB-C cable"
+          ],
+          "cons": [
+            "Do not assume an included carry case or analog audio cable from other variants",
+            "Confirm exact host and accessory need; no measured comfort or ANC claims"
+          ],
+          "verdict": "Choose between the exact ACCENTUM and MOMENTUM package based on supplied cable/physical controls and supported device features rather than an untested sound ranking.",
+          "source": "https://us.sennheiser-hearing.com/collections/black/products/accentum-wireless",
+          "sourceNote": "Exact US and UK https://uk.sennheiser-hearing.com/products/accentum-wireless manufacturer pages; not ACCENTUM Plus or SE.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Sennheiser ACCENTUM Wireless headphones US",
+          "uk_identifier": "Sennheiser ACCENTUM Wireless headphones UK"
+        },
+        {
+          "name": "Sennheiser MOMENTUM 4/5 and HDB630 OEM earpad set",
+          "bestFor": "Exact named replacement cushions for maker-listed models",
+          "pros": [
+            "Manufacturer regional listings name MOMENTUM4/5 and HDB630 compatibility",
+            "Exact pair accessory, not a replacement headphone"
+          ],
+          "cons": [
+            "Check actual device headband generation and maker current fit list",
+            "No universal fit, ANC, material life or comfort guarantee"
+          ],
+          "verdict": "Choose only the maker-listed compatible earpads for the exact model; verify the current product variant before replacing instead of assuming matching appearance.",
+          "source": "https://us.sennheiser-hearing.com/products/momentum-4-earpads",
+          "sourceNote": "UK current maker exact variant https://uk.sennheiser-hearing.com/products/earpad-momentum-5?variant=44653601161500; official MOMENTUM4 manual https://cdn.sennheiser-hearing.com/product-documents/product-downloads/momentum-4-wireless/Instruction%20manual%20MOMENTUM%204%20Wireless/Instruction_manual_MOMENTUM_4_Wireless.pdf#page=35.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Sennheiser OEM MOMENTUM 4 5 HDB630 replacement earpads US",
+          "uk_identifier": "Sennheiser OEM MOMENTUM 4 5 HDB630 replacement earpads UK"
+        },
+        {
+          "name": "Bose QuietComfort Ultra Headphones 2nd Gen Cushion Kit CMWB-QCUH2-CUSHIONKIT",
+          "bestFor": "Exact second generation pair of replacement ear cushions",
+          "pros": [
+            "Maker explicitly names QuietComfort Ultra Headphones 2nd Gen",
+            "Separate replacement cushion kit, not first-generation kit"
+          ],
+          "cons": [
+            "Verify actual generation, color/package and maker parts list",
+            "No comparative seal, ANC, comfort or lifespan promise"
+          ],
+          "verdict": "If you own the named second-generation Bose model, check this exact OEM cushion kit rather than assuming the first-generation part fits.",
+          "source": "https://www.bose.com/p/accessories/ear-cushion-kit-quietcomfort-ultra-headphones-2nd-gen/CMWB-QCUH2-CUSHIONKIT.html",
+          "sourceNote": "Exact UK https://www.bose.co.uk/p/accessories/ear-cushion-kit-quietcomfort-ultra-headphones-2nd-gen/CMWB-QCUH2-CUSHIONKIT.html and manufacturer support https://support.bose.co.uk/article/quietcomfort-ultra-headphones-2nd-gen-replacing-the-ear-cushions.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Bose CMWB-QCUH2-CUSHIONKIT 2nd Gen US",
+          "uk_identifier": "Bose CMWB-QCUH2-CUSHIONKIT 2nd Gen UK"
         }
       ],
       "buyingChecklist": [
@@ -6456,7 +6613,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Noise-Cancelling Headphones: Buying Guide",
-      "seoDescription": "Compare wireless over-ear noise-cancelling headphones by comfort, call quality, battery claims, device compatibility and everyday controls.",
+      "seoDescription": "Compare US/UK over-ear wireless headphones by exact device and accessory support, conditional maker battery figures, ANC controls and compatible replacement cushions.",
       "decisionSections": [
         {
           "heading": "Noise cancelling for the commute or a long flight",
@@ -6475,6 +6632,19 @@
             "Sony WH-1000XM6 supports LDAC; confirm codec availability in your phone settings.",
             "Check the Bose product manual for multipoint and USB audio operation; the actual call quality depends on the environment and device."
           ]
+        },
+        {
+          "heading": "Replacement pads and actual headphone model generation",
+          "body": "MOMENTUM 4 and ACCENTUM Wireless have distinct documented package and codec requirements; matching family name does not establish bundled accessories. Sennheiser lists named MOMENTUM 4/5/HDB630 replacement pads, and Bose identifies the separate QuietComfort Ultra 2nd Gen cushion kit by exact model. Choose based on the actual model and supported parts rather than assume every similar-shaped cup shares cushions.",
+          "points": [
+            "Check full model generation, package contents and exact official replacement part.",
+            "Codec and wired options depend on current host and cable; conditional runtime figures are not universal.",
+            "No comfort, health, isolation or noise-cancellation improvement claim from replacing cushions."
+          ],
+          "reference": {
+            "label": "Bose exact 2nd Gen OEM cushion kit",
+            "url": "https://www.bose.com/p/accessories/ear-cushion-kit-quietcomfort-ultra-headphones-2nd-gen/CMWB-QCUH2-CUSHIONKIT.html"
+          }
         }
       ],
       "faqs": [
@@ -6487,7 +6657,7 @@
           "answer": "Look for multipoint and compatible Bluetooth call support, and verify whether your work device permits the companion app or USB connection. Switching between two sources does not guarantee the sound quality of a headset with a dedicated boom microphone."
         }
       ],
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true
     },
     {
@@ -6495,7 +6665,7 @@
       "title": "Wireless Earbuds: ANC, Fit, Battery and Phone Compatibility",
       "category": "Audio & Headphones",
       "publishedAt": "2026-11-16",
-      "summary": "Compare true-wireless earbuds by fit options, active noise cancellation, ecosystem features, battery claims and water resistance.",
+      "summary": "Compare six true-wireless models and three exact compatible tip/case accessories by supported host, case/charge options, model generation and named replacement fit.",
       "introduction": "Earbud comfort and seal affect sound and noise cancellation. Check the supplied tip sizes, case dimensions, single-charge versus case-inclusive battery figures, water-resistance rating and which features require a particular phone ecosystem. Confirm model generation because names can be similar.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -6578,6 +6748,78 @@
           "source": "https://www.soundcore.com/uk/products/a3957-liberty-5-tws-earbuds?position=Liberty+5",
           "sourceNote": "Regional manufacturer sources: https://www.soundcore.com/uk/products/a3957-liberty-5-tws-earbuds?position=Liberty+5 and https://www.soundcore.com/products/a3957-liberty-5-tws-earbuds?position=Liberty+5 . Battery conditions and call modes: https://service.soundcore.com/article-description/soundcore-Liberty-5-Earbuds-FAQ . Do not substitute Liberty 4 NC or Liberty 5 Pro.",
           "availabilityNote": "Manufacturer specifications reviewed 30 December 2026. Search link for the exact model; live listing, seller, stock and price not independently confirmed."
+        },
+        {
+          "name": "Google Pixel Buds Pro 2",
+          "bestFor": "Documented earbud ecosystem and tip options",
+          "pros": [
+            "Maker Bluetooth4.0+ compatible basic audio, touch controls and USB-C/Qi case",
+            "Four named tip sizes XS/S/M/L; device-specific features have other requirements"
+          ],
+          "cons": [
+            "No universal fit or small-ear comfort guarantee",
+            "Check exact phone, app and feature support separately from basic audio"
+          ],
+          "verdict": "Compare Pixel Buds Pro 2 if the actual phone ecosystem, case charging and documented tip choices suit; do not infer seal or ANC quality from listed tip sizes.",
+          "source": "https://store.google.com/us/product/pixel_buds_pro_2_specs?hl=en-US",
+          "sourceNote": "Exact UK https://store.google.com/gb/product/pixel_buds_pro_2_specs?hl=en-GB, regional manufacturer specs.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Google Pixel Buds Pro 2 US",
+          "uk_identifier": "Google Pixel Buds Pro 2 UK"
+        },
+        {
+          "name": "Google Pixel Buds Pro 2 replacement eartip set",
+          "bestFor": "Exact model-specific OEM set",
+          "pros": [
+            "Maker lists replacement XS/S/M/L set for Pixel Buds Pro 2",
+            "Separate accessory, not a replacement earbud pair"
+          ],
+          "cons": [
+            "Verify exact 2 model not another Pixel Buds generation",
+            "No universal fit, seal, ANC or comfort guarantee"
+          ],
+          "verdict": "Select the exact Google replacement eartip set only if the named model matches; try sizes individually without assuming a fit result.",
+          "source": "https://store.google.com/us/product/replacement_pixel_buds_pro_2_eartip_set?hl=en-US",
+          "sourceNote": "Exact UK https://store.google.com/gb/product/replacement_pixel_buds_pro_2_eartip_set?hl=en-GB manufacturer accessory.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Google Pixel Buds Pro 2 replacement eartip set US",
+          "uk_identifier": "Google Pixel Buds Pro 2 replacement eartip set UK"
+        },
+        {
+          "name": "Apple AirPods Pro 3 five-pair ear tips MGYV4ZM/A",
+          "bestFor": "Exact OEM five-size set for Pro 3",
+          "pros": [
+            "Manufacturer names AirPods Pro 3, five pairs XXS/XS/S/M/L",
+            "Distinct accessory not a headset or older Pro-compatible assumption"
+          ],
+          "cons": [
+            "Do not substitute from older AirPods Pro without confirmed fit",
+            "No guarantee of comfort or isolation"
+          ],
+          "verdict": "Choose this exact multi-size set only for the named Pro 3 model; comparing other models by shape alone does not establish fit.",
+          "source": "https://www.apple.com/shop/product/mgyv4zm/a/airpods-pro-3-ear-tips-5-pairs",
+          "sourceNote": "Exact UK https://www.apple.com/uk/shop/product/mgyv4zm/a/airpods-pro-3-ear-tips-5-pairs manufacturer product.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Apple AirPods Pro 3 ear tips MGYV4ZM/A US",
+          "uk_identifier": "Apple AirPods Pro 3 ear tips MGYV4ZM/A UK"
+        },
+        {
+          "name": "soundcore Liberty 5 A3957 charging case (US)",
+          "bestFor": "Named genuine replacement case for Liberty 5",
+          "pros": [
+            "Exact maker Liberty 5 charging case accessory, not earbuds",
+            "Named compatible Liberty 5 model, distinguish Pro/Max variants"
+          ],
+          "cons": [
+            "Verify exact model number and actual case/earbud pairing instructions; UK case not verified",
+            "No guaranteed charging result or compatibility with other generations"
+          ],
+          "verdict": "Select only the genuine case explicitly named for Liberty 5 A3957 when replacing that component; confirm current maker support and parts supply.",
+          "source": "https://www.soundcore.com/products/liberty-5-charging-case",
+          "sourceNote": "Exact US manufacturer product title; no guessed accessory SKU or UK package.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "soundcore Liberty 5 A3957 replacement charging case US",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -6588,7 +6830,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "Wireless Earbuds: ANC, Fit & Battery Guide",
-      "seoDescription": "Compare wireless earbuds by fit, active noise cancellation, battery life, water resistance and phone compatibility. Check features by exact model.",
+      "seoDescription": "Compare US/UK earbuds by actual ecosystem, model generation, case charging, conditional maker battery claims and compatible replacement tips or case.",
       "decisionSections": [
         {
           "heading": "Secure fit for workouts and rain",
@@ -6616,6 +6858,19 @@
             "If you use both laptop and phone, confirm the device switching behavior rather than assuming all earbuds have multipoint.",
             "iPhone buyers should check OS-dependent features, case compatibility and accessibility options."
           ]
+        },
+        {
+          "heading": "Exact tips and charging cases are generation-specific",
+          "body": "Google Pixel Buds Pro 2 maker lists four tip sizes and its named replacement set; Apple AirPods Pro 3 MGYV4ZM/A is a different five-pair model-specific set. soundcore lists a separate Liberty 5 charging case in the US, not an earbud pair or cross-generation case. Check actual earbud model, parts availability and supported phone features before purchase.",
+          "points": [
+            "Tip sizes alone do not prove comfort, secure fit or superior noise cancellation.",
+            "Distinguish exact case and tip accessory from a full earbud package.",
+            "Confirm actual pairing, supported charger and maker compatibility; no comparative quality or lifespan claim."
+          ],
+          "reference": {
+            "label": "Google Pixel Buds Pro 2 official replacement tips",
+            "url": "https://store.google.com/us/product/replacement_pixel_buds_pro_2_eartip_set?hl=en-US"
+          }
         }
       ],
       "faqs": [
@@ -6632,7 +6887,7 @@
           "answer": "Bluetooth listening is widely available, but codecs, companion app features and device switching vary by model, OS and phone. Check the exact combination before buying."
         }
       ],
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true
     },
     {
@@ -9763,7 +10018,7 @@
       "title": "Home and Small-Business NAS: Drive Bays, Network Ports and Expansion",
       "category": "Storage & Backup",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 31 US/UK home NAS enclosures, validated drives and exact supported accessories by bay format, networking, supported workflows, firmware and model-specific compatibility.",
+      "summary": "Compare 35 US/UK NAS enclosure, validated drive and exact compatible accessory records by bays, network, firmware, supported workflows, expansion and memory model fit.",
       "introduction": "A NAS is a storage platform, not a backup by itself. Choose bay count based on capacity and redundancy plans, then compare network speed, memory upgradeability, expansion, supported drives, snapshots and off-site backup. Check the manufacturer's current compatibility list before buying disks.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -10315,6 +10570,78 @@
           "sourceNote": "Official manufacturer exact regional model evidence.",
           "availabilityNote": "Exact US model search, not a verified direct Amazon listing, stock or price. Confirm exact regional model and current seller.",
           "marketOnly": "us"
+        },
+        {
+          "name": "Synology E10G22-T1-Mini 10GbE upgrade module",
+          "bestFor": "Named compatible DS1525+ network upgrade",
+          "pros": [
+            "Maker lists 10GbE RJ45 module and exact compatible DS1525+",
+            "Exact regional US and UK manufacturer store product"
+          ],
+          "cons": [
+            "Do not assume DS925+, DS725+ or DS1825+ accepts this module by family name",
+            "Check other network components and actual supported host; no throughput, connection or data guarantee"
+          ],
+          "verdict": "Compare this exact upgrade only for the maker-documented compatible NAS and network requirements; follow manufacturer service guidance rather than assuming every NAS accepts it.",
+          "source": "https://www.synology.com/en-uk/store/E10G22-T1-Mini",
+          "sourceNote": "US exact store https://www.synology.com/en-us/store/E10G22-T1-Mini?selectedStore=US, DS1525+ official model https://www.synology.com/en-us/products/DS1525%2B.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Synology E10G22-T1-Mini network module US",
+          "uk_identifier": "Synology E10G22-T1-Mini network module UK"
+        },
+        {
+          "name": "Synology D4ES03-16G 16GB ECC DDR4 memory module (UK)",
+          "bestFor": "Exact named compatible memory module for specific DiskStations",
+          "pros": [
+            "Maker lists ECC DDR4 unbuffered SODIMM 16GB module; specific DS1825+, DS1525+, DS925+, DS725+ model compatibility",
+            "Regional UK manufacturer store lists exact part"
+          ],
+          "cons": [
+            "Module size is not system maximum; check exact model capacity and compatible module pairing",
+            "No US store verified; not assumed compatible with DS225+/425+/224+ or other similar chassis"
+          ],
+          "verdict": "Check the exact manufacturer memory model list and supported capacity before purchasing this UK module; do not infer compatibility from DDR4 form factor.",
+          "source": "https://www.synology.com/en-uk/store/D4ES03-16G",
+          "sourceNote": "UK exact store and maker technical compatibility list https://www.synology.com/en-us/products/DDR4; regional US purchase not verified.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Synology D4ES03-16G 16GB ECC memory UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure",
+          "bestFor": "Exact USB-C expansion enclosure for documented families",
+          "pros": [
+            "Maker 4 SATA bays, USB 3.2 Gen2 Type-C, 90W documented power supply, ADM4.2.4 onward",
+            "Named Nimbustor Gen2, Drivestor Lite/Pro Gen2 and first Flashstor family compatibility"
+          ],
+          "cons": [
+            "Expansion drives do not combine with internal NAS drives in the same RAID array per maker; exact family/OS only",
+            "No universal data protection, transfer-rate, capacity or power guarantee"
+          ],
+          "verdict": "Choose this external enclosure only if the specified NAS and ADM version are in the maker fit list, and if its separate storage arrangement meets your intended use.",
+          "source": "https://www.asustor.com/en-gb/product/AS5004U",
+          "sourceNote": "Exact UK model and regional applied family https://www.asustor.com/en-gb/product/AS5004U_belonging?tab=3; official US exact store SKU 90-AS5004U00-M010 https://store.asustor.com/products/asustor-xpanstor-4-as5004u-4-bay-expansion-unit-usb-3-1-gen-2-type-c-nas-storage-capacity-expander. Check regional supply and current availability.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure US",
+          "uk_identifier": "ASUSTOR XPANSTOR4 AS5004U expansion enclosure UK"
+        },
+        {
+          "name": "QNAP TR-004 USB-C four-bay storage enclosure",
+          "bestFor": "Documented external enclosure for compatible model, including HS-264",
+          "pros": [
+            "Four SATA bays, USB-C 3.2 Gen1 as documented by maker",
+            "Named HS-264 manufacturer guide page 20 lists TR-004; separate enclosure"
+          ],
+          "cons": [
+            "Check supported host/OS and exact connection; not all NAS enclosures are interchangeable",
+            "No RAID/data integrity, capacity or performance guarantee; follow manufacturer storage guidance"
+          ],
+          "verdict": "Compare the exact TR-004 separate enclosure when your existing host or NAS documentation explicitly supports it; no universal expansion or data-protection claim.",
+          "source": "https://www.qnap.com/en-uk/product/tr-004/specs/hardware",
+          "sourceNote": "US specifications https://www.qnap.com/en-us/product/tr-004/specs/hardware; exact HS-264 guide https://download.qnap.com/TechnicalDocument/Storage/Home%20NAS/hs-264/hs-264-ug-en-us.pdf#page=20.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "QNAP TR-004 four bay USB storage enclosure US",
+          "uk_identifier": "QNAP TR-004 four bay USB storage enclosure UK"
         }
       ],
       "buyingChecklist": [
@@ -10326,7 +10653,7 @@
       "publicationStatus": "published",
       "seoTitle": "Home NAS Storage US & UK | 2-bay, 4-bay and Networking",
       "seoDescription": "Compare Synology, QNAP and ASUSTOR NAS options in US and UK: drive bays, 2.5GbE, optional 10GbE, NVMe, backup and compatibility.",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -10504,6 +10831,19 @@
           "reference": {
             "label": "Synology DS925+ drive compatibility list",
             "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS925%2B&search_by=drives&sort_col=size"
+          }
+        },
+        {
+          "heading": "Exact expansion, memory and network upgrade fit",
+          "body": "Synology DS1525+ documents the E10G22-T1-Mini network upgrade; that does not imply DS925+/DS725+ or similar model support. D4ES03-16G is a named 16GB module for specific DiskStations, not the system maximum. ASUSTOR AS5004U has an explicit model/ADM compatibility list and its drives cannot be combined with internal NAS drives in the same RAID array. QNAP HS-264 manufacturer guide names TR-004 separate USB enclosure, not universal expansion.",
+          "points": [
+            "Verify the exact manufacturer model, firmware, connector and accessory before ordering.",
+            "Compare separate power and network components; do not infer sustained speed or capacity from a headline.",
+            "Maintain separate backups and use manufacturer/service guidance for hardware changes; no RAID or data-protection guarantee."
+          ],
+          "reference": {
+            "label": "ASUSTOR exact applied AS5004U model list",
+            "url": "https://www.asustor.com/en-gb/product/AS5004U_belonging?tab=3"
           }
         }
       ],
@@ -31885,11 +32225,11 @@
       "title": "Colour Product Label Printers UK & US: Inkjet, Custom Shapes and Bottle Labels",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
-      "summary": "Compare 22 UK/US documented colour label printer configurations and compatible accessories by dye/pigment or dry toner, print versus media width, ink, cutter, peeler and separate rewinding.",
+      "summary": "Compare 29 UK/US documented colour label printer configurations and exact compatible accessory records by ink/toner, print and media width, cutter/peeler, maintenance and approved stock.",
       "seoTitle": "Colour Label Printers for Product Packaging | UK & US Guide",
       "seoDescription": "Choose a colour label printer for product packaging, not a monochrome shipping printer. Compare Epson, Primera, Afinia and DTM by label width, media and cutter or peeler.",
       "introduction": "When a small business needs full-colour product graphics and variable branding, a monochrome shipping or barcode printer is not the same tool. An on-demand colour inkjet label printer may suit short runs and changing artwork; in contrast, commercial preprinted rolls may still make sense for long repeat orders. Choose the printer around your actual label dimensions, coated media, ink and artwork workflow. These comparisons are based on manufacturer regional documentation, not hands-on print samples or confirmed cost-per-label figures.",
@@ -32014,6 +32354,32 @@
           "reference": {
             "label": "Epson UK D6500Ae exact model",
             "url": "https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-d6500ae/p/51945"
+          }
+        },
+        {
+          "heading": "Wider colour artwork or peel-and-present labels?",
+          "body": "Epson CW-C6500A US gloss model states maximum 212 mm (8.34 in) print width on 25–216 mm media. The distinct UK CW-C6500Ae BK listing states 25.4–215.9 mm media width; confirm actual printable width in the exact regional specification. The CW-C6000P matte peel-and-present model lists maximum 108 mm print width, with UK 50–112 mm and US 50.8–112 mm media widths. Its peeler is a different workflow from the C6000A cross-cutter and the Primera contour-cutting model.",
+          "points": [
+            "Measure printed artwork and liner media separately; confirm actual margins and roll dimensions.",
+            "Select whether you need cut labels, peel-present labels or custom contours; no automatic applicator assumed.",
+            "Confirm compatible local pigment ink, liner and media, and sample labels in the actual use case. No cost, print speed or compliance promise."
+          ],
+          "reference": {
+            "label": "Epson US CW-C6500A gloss exact product",
+            "url": "https://epson.com/For-Work/Printers/Label/ColorWorks-CW-C6500A-Color-Inkjet-Label-Printer-with-Auto-Cutter-%28Gloss%29/p/C31CH77A9991"
+          }
+        },
+        {
+          "heading": "Order compatible ink, maintenance boxes and cutting stock by SKU",
+          "body": "Epson SJMB4000 C33S021601 is documented for CW-C4000/e and UK CW-D3800e; UK SJMB7500 C33S020596 is a different box for C7500/C7500G/C8000e. Primera 053496 dye, 053491 pigment and 053013 Ultra Black dye are different named tri-colour cartridges; exact US and UK model fit differs. LX610 digital contour cutting uses maker-approved chipped continuous stock; US exact 057211 gloss paper and 057216 matte BOPP current maker listings list 4.75in ×125ft rolls, distinct from printing pre-die-cut stock.",
+          "points": [
+            "Match exact machine suffix, consumable number, ink type and printer media settings before buying.",
+            "Check artwork width and actual liner, cut/peel workflow, and current part supply.",
+            "No yield, savings, waterproof, food compliance or stock guarantee. Use representative sample labels with actual compatible media."
+          ],
+          "reference": {
+            "label": "Primera LX610 exact approved label stock guidance",
+            "url": "https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610"
           }
         }
       ],
@@ -32413,6 +32779,132 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Epson SJMB6000-6500 C33S021501 maintenance box US",
           "uk_identifier": "Epson SJMB6000-6500 C33S021501 maintenance box UK"
+        },
+        {
+          "name": "Epson SJMB4000 C33S021601 ColorWorks maintenance box",
+          "bestFor": "Exact manufacturer waste-ink maintenance box for named models",
+          "pros": [
+            "UK maker names CW-C4000e and CW-D3800e; US CW-C4000 exact spec lists same part",
+            "Separate maintenance box, not ink or a media roll"
+          ],
+          "cons": [
+            "Do not assume US D3800 or C6000/C6500 uses this part",
+            "Verify exact printer model and follow device service/maintenance guidance; no lifetime or savings claim"
+          ],
+          "verdict": "Choose SJMB4000 only for the documented local C4000 family or UK D3800e model, and check current supply before purchasing the printer.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjmb4000-c4000e-maintenance-box/p/34146",
+          "sourceNote": "US C4000 manufacturer specification https://mediaserver.goepson.com/ImConvServlet/imconv/f10c8aae56ed8c7e74e7f5318b1014309f9b706f/original?assetDescr=ColorWorks_C4000_Label_Printer_Specification_Sheet_CPD-61505_FINAL.pdf#page=3.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Epson SJMB4000 C33S021601 maintenance box US",
+          "uk_identifier": "Epson SJMB4000 C33S021601 maintenance box UK"
+        },
+        {
+          "name": "Epson SJMB7500 C33S020596 ColorWorks maintenance box (UK)",
+          "bestFor": "Exact maintenance box for named C7500/C8000e family",
+          "pros": [
+            "UK maker lists C7500, C7500G and C8000e compatibility",
+            "Different part from SJMB4000 and existing SJMB6000-6500"
+          ],
+          "cons": [
+            "Check exact regional model revision; no US C8000 compatibility claim",
+            "Not ink; follow maker maintenance guide, no yield or cost promise"
+          ],
+          "verdict": "Select this UK maintenance box only if your exact product documentation confirms C33S020596, not a visually similar box.",
+          "source": "https://www.epson.co.uk/en_GB/products/ink-and-paper/ink-consumables/sjmb7500%3A-maintenance-box-for-colorworks-c7500%2C-c7500g%2C-c8000e/p/14184",
+          "sourceNote": "UK exact C8000e MK maker listing https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-cw-c8000e-%28mk%29/p/46710.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Epson SJMB7500 C33S020596 maintenance box UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Primera 053496 CMY dye colour ink cartridge",
+          "bestFor": "Exact single tri-colour dye cartridge for named printer models",
+          "pros": [
+            "Maker identifies single tri-colour dye cartridge SKU 053496",
+            "US exact supported LX600/LX610; UK regional distributor lists LX610e and LX600e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Choose the dye CMY cartridge only for named compatible models and the actual ink/media workflow, not a presumed output colour or water result.",
+          "source": "https://www.primera.com/lx610-dye-color-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053496 colour ink cartridge US",
+          "uk_identifier": "Primera 053496 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera 053491 CMY pigment colour ink cartridge",
+          "bestFor": "Exact single tri-colour pigment cartridge for named printer models",
+          "pros": [
+            "Maker identifies single tri-colour pigment cartridge SKU 053491",
+            "US exact supported LX600/LX610/IP60; UK regional distributor lists LX610e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Compare the named pigment cartridge against dye only when the exact printer and selected media support it; no label durability claim.",
+          "source": "https://www.primera.com/lx610-pigment-color-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053491 colour ink cartridge US",
+          "uk_identifier": "Primera 053491 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera 053013 CMY Ultra Black dye colour ink cartridge",
+          "bestFor": "Exact single CMY/Ultra Black dye cartridge (process black, not separate standalone black) for named printer models",
+          "pros": [
+            "Maker identifies single CMY/Ultra Black dye cartridge (process black, not separate standalone black) SKU 053013",
+            "US exact supported LX600/LX610/LX910; UK regional distributor lists LX610e"
+          ],
+          "cons": [
+            "Do not infer compatibility across all LX or separate ink families",
+            "No print quality, UV, water resistance, yield or compliance claim"
+          ],
+          "verdict": "Select the named Ultra Black dye cartridge only if the exact local printer and intended artwork use the maker-supported ink workflow; process black is not separate ink.",
+          "source": "https://www.primera.com/dye-ultrablack-ink-cartridge-high-yield.html",
+          "sourceNote": "Exact US manufacturer and regional UK distributor ink list https://dtm-print.eu/en/pages/lx610e-faq.html. Check local model/ink/stock compatibility.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera 053013 colour ink cartridge US",
+          "uk_identifier": "Primera 053013 colour ink cartridge UK"
+        },
+        {
+          "name": "Primera LX610 057211 premium gloss paper two-roll approved cutting stock (US)",
+          "bestFor": "Exact approved chipped LX610 continuous gloss paper option",
+          "pros": [
+            "Current exact maker listing two rolls, 4.75in × 125ft each",
+            "Named approved digital-contour-cutting stock, distinct from ordinary pre-die-cut printing media"
+          ],
+          "cons": [
+            "Maker explicitly says this continuous stock does not work with AP-Series Label Applicators; confirm exact label workflow.",
+            "No waterproof, food compliance, print outcome or package availability claim"
+          ],
+          "verdict": "Choose the exact approved continuous paper roll only if the LX610 digital cutting workflow is required; verify the current roll and liner specification before buying.",
+          "source": "https://www.primera.com/lx610-premium-gloss-paper-2-rolls-continuous.html",
+          "sourceNote": "Maker approved stock guide https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610; current listing length rather than prior liner revision.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera LX610 057211 gloss continuous cutting stock US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Primera LX610 057216 extreme white matte BOPP two-roll approved cutting stock (US)",
+          "bestFor": "Exact approved chipped LX610 continuous matte BOPP option",
+          "pros": [
+            "Current exact maker listing two rolls, 4.75in × 125ft each",
+            "Named digital cutting format and liner; maker bulletin documents newer liner length"
+          ],
+          "cons": [
+            "Maker explicitly says this continuous stock does not work with AP-Series Label Applicators; do not assume fit with other printers.",
+            "Material name does not prove finished waterproof or food-compliant label"
+          ],
+          "verdict": "Compare this exact BOPP stock and compatible ink/sample workflow only for supported LX610 contour cutting, not all matte media.",
+          "source": "https://www.primera.com/lx610-matte-bopp-2-rolls-continuous.html",
+          "sourceNote": "Maker approved stock guide https://customercare.primera.com/portal/en/kb/articles/what-type-of-labels-can-i-use-in-my-lx610; newer liner bulletin https://customercare.primera.com/portal/en/kb/articles/new-liner.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Primera LX610 057216 matte BOPP continuous cutting stock US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -32431,6 +32923,10 @@
         {
           "question": "What colour label printer should I choose for product labels rather than shipping labels?",
           "answer": "For full-colour branding, compare appropriate colour inkjet or other documented colour technologies using the actual label stock and artwork. An ordinary monochrome direct-thermal shipping printer darkens heat-sensitive stock and is a different tool. Decide desired print width, liner, cutter/peeler and driver, then compare exact models."
+        },
+        {
+          "question": "Should a professional colour label workflow use a wider printer or a peeler?",
+          "answer": "Choose by actual artwork width and how labels leave the machine. The Epson CW-C6500A US gloss specification lists up to 212 mm print and an auto cross-cutter; the CW-C6000P matte lists up to 108 mm print and a peeler for compatible media. Check exact regional print and liner limits, the needed output workflow and a sample before buying. Neither guarantees application speed or suitability."
         }
       ]
     },
@@ -33207,10 +33703,10 @@
       "title": "Tower Fans US & UK: Quiet Bedrooms, Compact Rooms and Smart Controls",
       "category": "Home Comfort",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five documented tower fan models for personal airflow, slim footprints, adjustable oscillation, night mode and smart controls in the UK and US.",
+      "summary": "Compare nine UK/US tower fan models and two exact-compatible replacement remotes by actual dimensions, layout, local controls, timer and oscillation options.",
       "seoTitle": "Tower Fans US & UK: Bedroom, Compact and Smart Fan Guide",
       "seoDescription": "Compare compact and full-height tower fans, speed ranges, oscillation, remote and app controls, energy ratings and regional model fit.",
       "introduction": "A tower fan moves existing room air across your skin and can make a desk, sofa or bed feel more comfortable. It does not remove heat from the room like an air conditioner. Choose a model primarily for where you sit, the available floor footprint and how much control you need. The shortlist compares documented manufacturer specifications; we have not independently measured airflow, electricity use or sound.",
@@ -33287,6 +33783,19 @@
           "reference": {
             "label": "CDC heat guidance",
             "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-low-income.html"
+          }
+        },
+        {
+          "heading": "Exact replacement remotes and adjustable tower layouts",
+          "body": "Meaco Sefte 19/Smart36 remote and Shark TF200S series 551SE200EUK are distinct named replacement accessories, not universal controllers. Shark TurboBlade pivots between listed vertical and horizontal layouts; the US Vornado143 has fixed contoured outlets rather than a rotating body. Honeywell HYF290B and Lasko TDC487 document different timer, dimming or speed controls. None of these establishes measured airflow, noise or room cooling.",
+          "points": [
+            "Match the exact existing fan generation before ordering a replacement remote; verify manufacturer fit and current supply.",
+            "Measure full footprint and permitted clearances in the actual configuration, not a claimed height alone.",
+            "A timer or named DC motor does not establish lower costs, quietness or health benefits. Use exact local manufacturer instructions."
+          ],
+          "reference": {
+            "label": "Shark exact UK TF200S replacement remote",
+            "url": "https://www.sharkninja.co.uk/shark-remote-tf200suk/551SE200EUK.html"
           }
         }
       ],
@@ -33378,6 +33887,114 @@
           "source": "https://lasko.com/products/lasko-ecoquiet-42-dc-tower-fan-oscillating-12-speed-remote",
           "sourceNote": "US maker page identifies T42700, 12 speeds, DC motor and input range.",
           "availabilityNote": "Regional exact-model Amazon search, not a verified direct listing. Match model, rated voltage/frequency, plug, supplied remote and local warranty with the seller. Price, stock and tested performance are not asserted."
+        },
+        {
+          "name": "Meaco Sefte 19 and Smart 36 tower fan replacement remote (UK)",
+          "bestFor": "Exact named replacement for compatible Sefte tower models",
+          "pros": [
+            "Maker names existing Sefte 19-inch and Smart36-inch tower fan fit",
+            "Separate remote control, batteries included per maker listing"
+          ],
+          "cons": [
+            "Not assumed compatible with 6/8/10 air circulators or other Meaco fans",
+            "Verify current exact part and supply; no stock or improvement claim"
+          ],
+          "verdict": "Choose this named remote only if your existing tower fan is in the exact Meaco compatibility list; confirm current availability and maker pairing instructions.",
+          "source": "https://www.meaco.com/products/meacofan-sefte-19-tower-fan-remote-control",
+          "sourceNote": "Exact named UK maker remote, variant62044399174019, not a universal fan controller.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Meaco Sefte 19 Smart 36 tower fan replacement remote UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Honeywell QuietSet HYF290B tower fan (US)",
+          "bestFor": "US tower model with physical remote and dimming choices",
+          "pros": [
+            "Maker 39.8in height and 15.75in width, not both base dimensions",
+            "Eight settings, five dimming choices, oscillation, 1/2/4/8h auto-off and remote"
+          ],
+          "cons": [
+            "Check actual base clearance and placement, not just overall width",
+            "QuietSet name is not a measured noise result; no airflow or running-cost claim"
+          ],
+          "verdict": "Compare exact controls, actual footprint and optional shutoff timer if a physical remote and dimming settings matter; no quietness or cooling guarantee.",
+          "source": "https://www.honeywellpluggedin.com/fans/quietset-tower-fan/",
+          "sourceNote": "Exact US Honeywell HYF290B maker page, named dimensions and control options.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Honeywell QuietSet HYF290B tower fan US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Vornado 143 29-inch tower circulator (US)",
+          "bestFor": "US fixed outlet tower circulation design",
+          "pros": [
+            "Maker 29-inch height and contoured fixed outlets; non-oscillating design",
+            "Documented 1/2/4/8h timer"
+          ],
+          "cons": [
+            "No rotating body; choose by placement, not advertised coverage",
+            "No comparative airflow, sound or room cooling claim"
+          ],
+          "verdict": "Choose this if a fixed outlet layout suits your intended position rather than requiring oscillation; verify actual dimensions and settings.",
+          "source": "https://vornado.com/products/143-29-tower-circulator",
+          "sourceNote": "Exact manufacturer model 143, not the recalled heater or discontinued 154/184 variants; no recall-free claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Vornado 143 29 inch non oscillating tower circulator US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Shark TurboBlade TF200SUK multi-directional cooling fan (UK)",
+          "bestFor": "UK pivoting vertical/horizontal fan format",
+          "pros": [
+            "Maker adjustable vertical 112–128cm; horizontal 80–96cm height and 80cm width",
+            "Ten speeds, pivot/twist vent directions, maker up to180° oscillation and included magnetic remote"
+          ],
+          "cons": [
+            "Measure actual clearance for both configurations; no universal base fit",
+            "Cooling fan not air purifier or heater; no sound, airflow performance or temperature guarantee"
+          ],
+          "verdict": "Compare whether the actual pivoting body and remote-controlled positions suit the available space; confirm manufacturer placement limits and exact local model.",
+          "source": "https://www.sharkninja.co.uk/shark-turboblade-high-speed-multi-directional-cooling-fan-system/TF200SUK.html",
+          "sourceNote": "Exact UK maker TF200SUK model; no contradictory base-size or local voltage claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Shark TurboBlade TF200SUK tower fan UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Shark TF200S series remote 551SE200EUK (UK)",
+          "bestFor": "Named compatible TurboBlade remote replacement",
+          "pros": [
+            "Exact UK maker 551SE200EUK part for TF200SUK series; batteries included",
+            "Maker support describes power and speed without remote while other settings use remote"
+          ],
+          "cons": [
+            "Not the TH200 heating variant or other fan families",
+            "Confirm existing exact model/part and current availability; no universal pairing promise"
+          ],
+          "verdict": "Choose the manufacturer-listed replacement remote only if your existing TF200S series is explicitly compatible; do not infer compatibility with similarly named Shark devices.",
+          "source": "https://www.sharkninja.co.uk/shark-remote-tf200suk/551SE200EUK.html",
+          "sourceNote": "Exact UK product and manufacturer support https://support.sharkninja.co.uk/article/TF200SUK-Series-Shark-TurboBlade-Fan-How-to-Use.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Shark 551SE200EUK TF200S replacement remote UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Lasko TDC487 48-inch DC-motor tower fan (US)",
+          "bestFor": "Tall US tower with documented timed oscillation",
+          "pros": [
+            "Maker H48 × W12.5 × D12.5in, 12 speeds and 45° oscillation",
+            "12-hour timer, supplied remote (two AAA batteries not included per manual), DC motor"
+          ],
+          "cons": [
+            "Exact maker manual specifies 120V AC input; DC describes motor only. Confirm actual base clearance and current seller availability.",
+            "No app assumed, no measured noise, energy-use, airflow or room temperature claim"
+          ],
+          "verdict": "Compare the exact tall model and remote/timer options with the shorter Vornado or Honeywell designs; do not infer current supply from the manufacturer listing.",
+          "source": "https://lasko.com/collections/fans/products/lasko-48-dc-tower-fan-oscillating-12-speed-remote-timer",
+          "sourceNote": "Exact US TDC487 maker page and linked manual https://images.salsify.com/image/upload/s--X8JxEM_c--/zithbf3lgzmhcmaddpm5.pdf#page=2 (120V AC input); page3 remote batteries. No local UK package claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Lasko TDC487 48 inch DC tower fan US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -35110,12 +35727,12 @@
       "title": "Powerline Network Adapters US & UK: Ethernet, Wi-Fi and HomePlug vs G.hn",
       "category": "Home Networking",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Five regionally documented powerline kits for wired or wireless connectivity in another room, considering wiring, sockets, protocol and port count.",
+      "summary": "Compare 11 US/UK powerline starter kits and compatible add-ons by HomePlug AV2 versus G.hn, wired/Wi-Fi endpoint, local socket, port count and exact model revision.",
       "seoTitle": "Powerline Network Adapters US & UK: Ethernet, Wi-Fi and G.hn",
-      "seoDescription": "Compare five HomePlug AV2 and G.hn kits, wired versus Wi-Fi, passthrough sockets, local variants and actual electrical-network constraints.",
+      "seoDescription": "Compare US/UK powerline adapters: HomePlug AV2 vs G.hn, starter kit vs add-on, wired or Wi-Fi, local sockets and manufacturer model compatibility.",
       "introduction": "Powerline networking can use existing household electrical wiring as a data path between compatible adapters. It can be an alternative when Ethernet is not already installed and a wireless extender cannot get a reliable upstream signal. Performance varies substantially with the home’s electrical layout and interference. This is a specification comparison, not a guarantee that any kit works in every home. Never alter electrical wiring to make these products work.",
       "buyingChecklist": [
         "Confirm local plug and rated input, intended indoor placement and manufacturer guidance. Use only appropriate undamaged sockets.",
@@ -35178,6 +35795,32 @@
             "label": "TP-Link TL-PA7017P kit specifications",
             "url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017p-kit/"
           }
+        },
+        {
+          "heading": "Starter pair versus one compatible add-on",
+          "body": "The UK TP-Link PGW2440 and US NexusLink GPL-1200PT-KIT are named G.hn pairs; UK devolo Magic 2 LAN triple 07017 and WiFi 6 next 07204 are individually sold add-ons for supported existing Magic systems. TRENDnet US TPL-423E2K is a HomePlug AV2 two-adapter kit while TPL-423E is one compatible add-on. G.hn and HomePlug AV2 are different technologies; the number of Ethernet ports is not measured backhaul speed.",
+          "points": [
+            "Confirm compatible standards and exact product revision, starter kit vs single item and whether the existing endpoints support it.",
+            "Use local, maker-approved socket products and instructions. Do not alter household electrical wiring or assume cross-circuit success.",
+            "Actual performance depends on premises and interference; no throughput, gaming latency, range or service-duration guarantee."
+          ],
+          "reference": {
+            "label": "TP-Link exact UK G.hn PGW2440 kit",
+            "url": "https://www.tp-link.com/uk/home-networking/powerline/pgw2440-kit/"
+          }
+        },
+        {
+          "heading": "A sales-lifecycle notice is specific to regional hardware revision",
+          "body": "TP-Link’s updated US list uses EOS dates (sales lifecycle), separately from firmware support or recalls. US TL-PA7017P KIT v4.0 is listed Feb 26, 2026 and v4.6 scheduled Jan 16, 2027; earlier V8 included non-P TL-PA7017 KIT US v4.6 for Jan 16 but the newer US list does not include that model. The WPA7517 kit also has exact older US/UK revision entries. Ask the manufacturer for current status of the seller’s specific revision before buying; a notice is not evidence that every variant has ended support.",
+          "points": [
+            "Check exact printed hardware version and market, not model name alone.",
+            "Sales EOS does not certify ongoing or ended firmware support or product safety.",
+            "Do not buy an announced discontinued variant assuming current local manufacturer support; ask maker and seller for current lifecycle."
+          ],
+          "reference": {
+            "label": "TP-Link US updated exact EOS list V9.1",
+            "url": "https://static.tp-link.com/upload/manual/2026/202612/20261225/US%20EOS_List_Home%20-%20V9.1.pdf"
+          }
         }
       ],
       "products": [
@@ -35196,8 +35839,8 @@
           ],
           "verdict": "Choose when a simple wired endpoint is sufficient and compatible sockets are available.",
           "source": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
-          "sourceNote": "US maker page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017-kit/ plus official UK datasheet confirm model and local kit.",
-          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+          "sourceNote": "US maker page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017-kit/ plus official UK datasheet confirm model and local kit. Older manufacturer V8 sales-lifecycle list https://static.tp-link.com/upload/manual/2026/202608/20260827/EOL%20List_Home%20Networking%20-%20V8.pdf#page=92 scheduled US v4.6 EOS Jan 16, 2027; newer US V9.1 does not list TL-PA7017 KIT, so verify current sales/firmware status directly with maker. Not model-wide or safety recall.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions. Check the exact hardware revision and current manufacturer status before selecting."
         },
         {
           "name": "TP-Link TL-PA7017P KIT",
@@ -35214,8 +35857,8 @@
           ],
           "verdict": "Consider when a wired-only link is useful and a supported passthrough outlet matters.",
           "source": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017p-kit/",
-          "sourceNote": "US model page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017p-kit/ verify UK/US local versions.",
-          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+          "sourceNote": "US model page and UK https://www.tp-link.com/uk/home-networking/powerline/tl-pa7017p-kit/ verify UK/US local versions. Newer US manufacturer EOS V9.1 p71 https://static.tp-link.com/upload/manual/2026/202612/20261225/US%20EOS_List_Home%20-%20V9.1.pdf#page=71 lists US v4.0 EOS Feb 26, 2026 and US v4.6 planned Jan 16, 2027. These are model/revision sales dates, not a firmware support or safety recall assertion.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions. Verify the seller revision and the current maker lifecycle before purchase; not all variants share a date."
         },
         {
           "name": "TP-Link TL-WPA7517 KIT",
@@ -35232,8 +35875,8 @@
           ],
           "verdict": "Choose when a documented Wi-Fi 5 endpoint and Ethernet are useful in a remote room.",
           "source": "https://www.tp-link.com/us/home-networking/powerline/tl-wpa7517-kit/",
-          "sourceNote": "US and UK https://www.tp-link.com/uk/home-networking/powerline/tl-wpa7517-kit/ official pages. Regional speed conflict avoided; confirm exact kit and revision.",
-          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+          "sourceNote": "US and UK https://www.tp-link.com/uk/home-networking/powerline/tl-wpa7517-kit/ official pages. Regional speed conflict avoided; confirm exact kit and revision. Newer US EOS V9.1 p73 https://static.tp-link.com/upload/manual/2026/202612/20261225/US%20EOS_List_Home%20-%20V9.1.pdf#page=73 names US1.0 EOS Oct 25, 2022 and US1.6 EOS Dec 9, 2023; UK current maker FAQ https://www.tp-link.com/uk/support/faq/3562/ links V8 list, UK v1.0 Dec 9, 2023. Revision-specific sales status, not a model-wide end-of-support or recall claim.",
+          "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions. Ask maker about exact hardware revision lifecycle before buying."
         },
         {
           "name": "TP-Link TL-WPA7817 KIT",
@@ -35269,6 +35912,114 @@
           "source": "https://www.tp-link.com/uk/home-networking/powerline/pg2400p-kit/",
           "sourceNote": "UK manufacturer and UK datasheet https://static.tp-link.com/upload/product-overview/2023/202301/20230105/PG2400P%20KIT%28UK%291.0_Datasheet.pdf#page=5 confirm UK plug, G.hn and incompatibility with HomePlug.",
           "availabilityNote": "Exact model regional Amazon search, not a verified direct listing. Compare exact hardware revision, local plug and electrical rating, manufacturer firmware, warranty and bundle; no current price, stock, throughput or range assertions."
+        },
+        {
+          "name": "TP-Link PGW2440 KIT G.hn Wi-Fi 6 (UK)",
+          "bestFor": "UK G.hn starter kit with remote Wi-Fi 6",
+          "pros": [
+            "Maker PGW2440 Wi-Fi endpoint has one Gigabit port and PG2400P passthrough base two Gigabit ports",
+            "G.hn protocol, exact UK plug kit and remote Wi-Fi 6"
+          ],
+          "cons": [
+            "Not a HomePlug AV2 kit; do not mix standards",
+            "No throughput, coverage or electrical-layout guarantee; use only approved local product"
+          ],
+          "verdict": "Consider when you require a documented G.hn starter pair plus Wi-Fi at the remote end; check actual existing standard and local sockets first.",
+          "source": "https://www.tp-link.com/uk/home-networking/powerline/pgw2440-kit/",
+          "sourceNote": "Official exact UK kit specifications; no US package claim.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "TP-Link PGW2440 KIT G.hn Wi-Fi 6 UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "devolo Magic 2 LAN triple 07017 add-on (UK)",
+          "bestFor": "Three wired ports on compatible existing Magic network",
+          "pros": [
+            "Maker single add-on 07017, three Gigabit Ethernet ports",
+            "Magic G.hn family, not dLAN HomePlug"
+          ],
+          "cons": [
+            "Single adapter is not a complete starter kit; check exact existing system",
+            "No guarantee across separate circuits or mixed adapters"
+          ],
+          "verdict": "Choose this exact UK add-on only with the documented Magic ecosystem when several wired endpoints are needed; confirm existing adapter and package.",
+          "source": "https://www.devolo.co.uk/en/products/devolo-magic-2-lan-triple",
+          "sourceNote": "Exact maker UK product and add-on package, compatible Magic family only.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "devolo Magic 2 LAN triple 07017 add-on UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "devolo Magic 2 WiFi 6 next 07204 add-on (UK)",
+          "bestFor": "Remote UK Wi-Fi 6 on compatible Magic G.hn ecosystem",
+          "pros": [
+            "Single add-on 07204, maker lists two Gigabit Ethernet ports",
+            "Wi-Fi 6 endpoint on 2.4/5GHz, existing compatible Magic only"
+          ],
+          "cons": [
+            "Not a starter pair or dLAN adapter; verify exact system",
+            "No roaming, speed or remote coverage guarantee"
+          ],
+          "verdict": "Compare this documented Wi-Fi add-on with the wired-only LAN triple if your existing UK Magic network needs a remote wireless endpoint.",
+          "source": "https://www.devolo.co.uk/en/products/devolo-magic-2-wifi-6-next",
+          "sourceNote": "Exact UK maker article number and ecosystem specifications.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "devolo Magic 2 WiFi 6 next 07204 add-on UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "TRENDnet TPL-423E2K V1 powerline kit (US)",
+          "bestFor": "US paired HomePlug AV2 kit with passthrough",
+          "pros": [
+            "Two named adapters, each one Gigabit Ethernet port and integrated passthrough outlet",
+            "Maker HomePlug AV2, North America Type B configuration"
+          ],
+          "cons": [
+            "Check physical socket, exact hardware revision and complete kit",
+            "No adapter speed, range or separate-circuit guarantee"
+          ],
+          "verdict": "Choose the exact two-adapter US starter kit when a compatible wired endpoint is required; do not equate Gigabit ports with actual powerline throughput.",
+          "source": "https://www.trendnet.com/products/powerline/Powerline-1300-AV2-Adapter-Kit-with-Built-in-Outlet-TPL-423E2K",
+          "sourceNote": "Official US maker exact V1 kit and manual https://downloads.trendnet.com/TPL-423E/manual/UG_TPL-423E_E2K%28v1.0R%29.pdf#page=3.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "TRENDnet TPL-423E2K V1 Powerline kit US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "TRENDnet TPL-423E V1 single powerline adapter (US)",
+          "bestFor": "US single compatible HomePlug AV2 expansion adapter",
+          "pros": [
+            "One named adapter with one Gigabit port and North America NEMA 5-15 integrated outlet",
+            "Maker shared TPL-423E/E2K manual documents V1 model"
+          ],
+          "cons": [
+            "Not a two-adapter pair; check compatible existing HomePlug AV2 kit",
+            "Check exact rated outlet and form, not circuit/throughput performance"
+          ],
+          "verdict": "Select this single adapter only to extend a documented compatible existing TRENDnet HomePlug AV2 setup; otherwise compare the two-unit starter kit.",
+          "source": "https://www.trendnet.com/products/powerline/Powerline-1300-AV2-Adapter-with-Built-in-Outlet-TPL-423E",
+          "sourceNote": "Official US exact single model and manual https://downloads.trendnet.com/TPL-423E/manual/UG_TPL-423E_E2K%28v1.0R%29.pdf#page=3; regional US store family documented.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "TRENDnet TPL-423E V1 single powerline adapter US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "NexusLink GPL-1200PT-KIT G.hn passthrough pair (US)",
+          "bestFor": "US G.hn wired starter kit with passthrough",
+          "pros": [
+            "Manufacturer two named G.hn adapters with one Gigabit Ethernet port each",
+            "Integrated outlet on exact US model; distinct from HomePlug kits"
+          ],
+          "cons": [
+            "Check current seller supply and exact local package",
+            "Not HomePlug AV2 compatible; no range/throughput guarantee"
+          ],
+          "verdict": "Compare G.hn starter choices if you are not extending an existing HomePlug AV2 setup; verify actual model and wiring suitability without altering electrical wiring.",
+          "source": "https://nexuslinkusa.com/product/gpl-1200pt-kit/",
+          "sourceNote": "Exact US maker site and named model; no live stock claim or regional UK substitution.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "NexusLink GPL-1200PT-KIT G.hn powerline kit US",
+          "marketOnly": "us"
         }
       ],
       "faqs": [
@@ -56714,7 +57465,7 @@
       "title": "Best Water Softeners for Hard Water: UK Whole-Home Buying Guide",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare UK-market ion-exchange water softeners by measured hardness, capacity, service flow, regeneration, salt and qualified installation requirements.",
@@ -56792,6 +57543,19 @@
           "reference": {
             "label": "UK DWI hardness and treatment information",
             "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/"
+          }
+        },
+        {
+          "heading": "Harvey vs Kinetico: compare the named models, not brand claims",
+          "body": "HarveyArc and Kinetico Premier Compact are non-electric twin-cylinder/tank systems, but differ in cabinet and salt. HarveyArc lists W202 × D438 × H487 mm and Mini Curve 2.15 kg blocks; Premier Compact lists W219 × D468 × H498 mm and 4 kg rectangular block salt. Harvey describes 56 L/min peak for Arc; Kinetico lists 41 L/min HE and 51 L/min HF maximum for Compact. Peak versus maximum figures without identical pressure-drop conditions are not a defensible flow ranking. For larger systems, Harvey HVX lists W250 × D440 × H500 mm plus a separate six-block salt cabinet and 80 L/min peak; Kinetico Premier Plus lists W480 × D396 × H645 mm, approved tablet or Kinetico block salt, and its manual states 22.7 L/min at 1 bar pressure drop. These numbers use different conditions and cannot decide a brand winner.",
+          "points": [
+            "Compare exact cabinet dimensions and additional refill/service clearance with a qualified installer; do not assume a nominal cupboard fit.",
+            "Ask for a written site-specific assessment of actual measured hardness, simultaneous demand, dynamic supply conditions and acceptable pressure drop, using matched flow data.",
+            "Compare approved salt, installation/service quotation and maintenance terms. Retain separate drinking-water guidance; a softener does not make unsafe water drinkable."
+          ],
+          "reference": {
+            "label": "Kinetico Premier Plus exact installer manual, page 6",
+            "url": "https://www.kinetico.co.uk/app/uploads/2025/09/3046_PremierPlusXP-InstallManual_003.pdf#page=6"
           }
         }
       ],
@@ -57021,6 +57785,10 @@
         {
           "question": "Should softened water be used for drinking?",
           "answer": "The DWI advises keeping the kitchen drinking and cooking tap unsoftened. Follow relevant water authority guidance and consult a health professional for individual needs."
+        },
+        {
+          "question": "Is Harvey or Kinetico better for a mains-pressure home?",
+          "answer": "Neither is universally better. Choose the exact model using measured hardness, simultaneous demand, matched flow at stated pressure-drop conditions and cabinet/refill clearance from a qualified installer. Published peak, maximum and pressure-drop figures are not interchangeable. Compare approved salt, installation and service terms; no universal fit or pressure result is implied."
         }
       ]
     },
@@ -66643,7 +67411,7 @@
       "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 48 US espresso preparation, cleaning and exact-compatible part records by basket fit, milk jug size, single-dose storage, water testing, shower screens and model-specific replacements.",
+      "summary": "Compare 54 US espresso preparation, cleaning and exact-compatible part records by basket type/size, milk jugs, storage, testing and model-specific replacements.",
       "seoTitle": "Best US Espresso Prep Tools: 54 vs 58 mm, Pitchers and Exact Parts",
       "seoDescription": "Compare US espresso prep tools, 54 and 58 mm baskets and portafilters, 12/20 oz pitchers, water filters, brushes and exact machine-specific parts.",
       "introduction": "Do not buy a complete espresso accessory kit just because the accessories share a diameter. A bottomless portafilter serves a different purpose from a dosing funnel or a tamper. Start with the machine model on the rating label and the basket you already use. This guide uses Breville's US product documentation, not hands-on testing.",
@@ -66815,6 +67583,19 @@
           "reference": {
             "label": "Normcore exact 58.5mm accessory kit",
             "url": "https://www.normcorewares.com/products/normcore-barista-essentials-kit-58-5mm"
+          }
+        },
+        {
+          "heading": "Compare US one-cup basket and cleaning disc part codes",
+          "body": "Breville US SP0001518 and SP0001519 name different one-cup 54mm basket formats for specific models, distinct from the previously listed 2-cup SP0001520/1521. SP0024834 is specifically listed for Bambino BES450/BES500 and US BEP501; do not substitute solely by diameter. SP0016051 is a separate 58mm one-cup choice, while SP0001517 and SP0013695 are distinct cleaning disc SKUs with separate model lists.",
+          "points": [
+            "Check the exact machine and regional maker part code.",
+            "A single-wall/dual-wall basket or cleaning disc does not imply improved extraction or general compatibility.",
+            "Use model-specific manufacturer care instructions; no internal repair procedure, cleaning efficacy or food-safety guarantee."
+          ],
+          "reference": {
+            "label": "Breville SP0024834 exact US Bambino basket",
+            "url": "https://www.breville.com/en-us/product/SP0024834"
           }
         }
       ],
@@ -67634,6 +68415,108 @@
           "sourceNote": "Official maker exact 58.5mm kit and sizing https://www.normcorewares.com/pages/find-your-size",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "us_identifier": "Normcore Barista Essentials Kit 58.5mm"
+        },
+        {
+          "name": "Breville SP0001518 54mm one-cup single-wall filter basket",
+          "bestFor": "One-cup single-wall basket for named Sage/Breville models",
+          "pros": [
+            "Exact manufacturer part SP0001518; 54mm one-cup single-wall filter basket",
+            "Maker US compatibility lists BES450/500/878/880/881"
+          ],
+          "cons": [
+            "One-cup versus existing two-cup; no extraction/fit beyond listed model.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001518 only for the exact local maker-compatible model (BES450/500/878/880/881); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001518",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001518 54mm one-cup single-wall filter basket US"
+        },
+        {
+          "name": "Breville SP0001519 54mm one-cup dual-wall filter basket",
+          "bestFor": "One-cup dual-wall basket for named Barista family",
+          "pros": [
+            "Exact manufacturer part SP0001519; 54mm one-cup dual-wall filter basket",
+            "Maker US compatibility lists BES881/878/880/876/870"
+          ],
+          "cons": [
+            "Do not infer fit with Bambino dual-wall SP0024834 from diameter.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001519 only for the exact local maker-compatible model (BES881/878/880/876/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001519",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001519 54mm one-cup dual-wall filter basket US"
+        },
+        {
+          "name": "Breville SP0016051 58mm one-cup sandblasted filter basket",
+          "bestFor": "Exact 58mm named one-cup basket choice",
+          "pros": [
+            "Exact manufacturer part SP0016051; 58mm one-cup sandblasted filter basket",
+            "Maker US compatibility lists BES985/BES995/BES920/BEP920"
+          ],
+          "cons": [
+            "Verify exact machine/bundle model and basket; no extraction claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0016051 only for the exact local maker-compatible model (BES985/BES995/BES920/BEP920); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0016051",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0016051 58mm one-cup sandblasted filter basket US"
+        },
+        {
+          "name": "Breville SP0001517 54mm cleaning disc",
+          "bestFor": "Named model-specific cleaning disc, not basket or puck screen",
+          "pros": [
+            "Exact manufacturer part SP0001517; 54mm cleaning disc",
+            "Maker US compatibility lists BES881/500/878/880/876"
+          ],
+          "cons": [
+            "Use exact maker cleaning guidance; no universal fit or hygiene guarantee.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001517 only for the exact local maker-compatible model (BES881/500/878/880/876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/sp0001517",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0001517 54mm cleaning disc US"
+        },
+        {
+          "name": "Breville SP0024834 54mm one-cup dual-wall Bambino filter basket",
+          "bestFor": "Model-specific Bambino one-cup dual-wall basket",
+          "pros": [
+            "Exact manufacturer part SP0024834; 54mm one-cup dual-wall Bambino filter basket",
+            "Maker US compatibility lists BES450/BES500 and US bundle BEP501"
+          ],
+          "cons": [
+            "Distinct from SP0001519 Barista family; do not infer interchange by 54mm.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0024834 only for the exact local maker-compatible model (BES450/BES500 and US bundle BEP501); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/SP0024834",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0024834 54mm one-cup dual-wall Bambino filter basket US"
+        },
+        {
+          "name": "Breville SP0013695 54mm cleaning disc",
+          "bestFor": "Exact distinct cleaning disc for listed machine family",
+          "pros": [
+            "Exact manufacturer part SP0013695; 54mm cleaning disc",
+            "Maker US compatibility lists BES876"
+          ],
+          "cons": [
+            "Different SKU even where maker model list overlaps; no interchange guarantee or internal cleaning instructions.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0013695 only for the exact local maker-compatible model (BES876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.breville.com/en-us/product/SP0013695",
+          "sourceNote": "Official exact US product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "us_identifier": "Breville SP0013695 54mm cleaning disc US"
         }
       ],
       "faqs": [
@@ -69811,10 +70694,10 @@
       "title": "US Stationary Exercise Bikes: Folding, Upright and Indoor Cycling",
       "category": "Wearables & Fitness Tech",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare five US exercise bike formats by folded size, rider fit, resistance and console or app needs.",
+      "summary": "Compare eight US stationary exercise bike models including folding, upright, indoor cycling, mini and full-seat recumbent formats by actual dimensions, user limits, controls and fit guidance.",
       "seoTitle": "Stationary Exercise Bikes US: Folding, Upright and Mini Bikes",
       "seoDescription": "Compare Sunny X-Bikes, upright and mini bike and Schwinn IC4 by footprint, rider limits, resistance and app requirements.",
       "introduction": "The first choice is how much space you can dedicate to a bike. A folding upright or supported X-bike is different from an indoor cycling frame or a mini pedal unit. Compare the published intended rider fit and the space needed to mount and pedal safely, rather than only the advertised folded size. No ride testing or objective noise ranking is claimed.",
@@ -69851,6 +70734,19 @@
           "reference": {
             "label": "Schwinn IC4 product documentation",
             "url": "https://www.schwinnfitness.com/products/schwinn-ic4-indoor-cycling-bike"
+          }
+        },
+        {
+          "heading": "Compare full-seat recumbent formats using actual dimensions",
+          "body": "Schwinn 290, Sunny SF-RB422003 and SF-RB420046 are named US full-seat recumbents rather than folding upright or mini-pedal formats. The maker lists 66.4 × 28 × 47in / 330lb for Schwinn; Sunny Essentials 52.4 × 26.4 × 42.5in / 220lb; Sunny Elite 56.7 × 26.4 × 46.1in / 300lb. These are maker dimensions and stated maximums, not a measured fit, comfort or medical outcome ranking.",
+          "points": [
+            "Measure mount/dismount and pedal clearance beyond the product body and check actual seat adjustment.",
+            "Use exact manufacturer intended user limit and operating/assembly instructions; do not infer suitability by age or medical condition.",
+            "Compare display, app requirements and resistance controls; no measured performance or noise guarantee."
+          ],
+          "reference": {
+            "label": "Schwinn exact US 290 recumbent specifications",
+            "url": "https://www.schwinnfitness.com/products/schwinn-290-recumbent-bike"
           }
         }
       ],
@@ -69939,6 +70835,57 @@
           "source": "https://www.schwinnfitness.com/products/schwinn-ic4-indoor-cycling-bike",
           "sourceNote": "Schwinn US IC4 specifications document magnetic levels, handlebars and pedal configuration.",
           "availabilityNote": "Amazon US exact-model search, not a verified direct listing. Confirm seller, exact model, regional package, safety notices and availability."
+        },
+        {
+          "name": "Schwinn 290 Recumbent Bike",
+          "bestFor": "US full-seat recumbent format with documented adjustment",
+          "pros": [
+            "Maker L66.4 × W28 × H47 in, rated max 330lb",
+            "Adjustable seat with vented backrest, 25 magnetic resistance levels and LCD; separate app compatibility check"
+          ],
+          "cons": [
+            "Check actual mount/dismount clearance and maker supply 110–120V circuit requirements",
+            "No comfort, fitness result or measured noise guarantee"
+          ],
+          "verdict": "Compare this full-seat recumbent geometry with the smaller Sunny models if the published dimensions, adjustment and rating meet your actual needs; measure adequate clearance.",
+          "source": "https://www.schwinnfitness.com/products/schwinn-290-recumbent-bike",
+          "sourceNote": "Exact maker model specification; no medical/activity outcome.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Schwinn 290 Recumbent Bike US"
+        },
+        {
+          "name": "Sunny SF-RB422003 Essentials recumbent exercise bike",
+          "bestFor": "US recumbent with documented smaller frame and seat travel",
+          "pros": [
+            "Maker L52.4 × W26.4 × H42.5in, max 220lb and stated inseam 25.2–34.3in",
+            "Fore/aft seat, eight magnetic levels and optional Bluetooth SunnyFit"
+          ],
+          "cons": [
+            "Body measures and rated max do not guarantee fit or comfort",
+            "Check required clearance, setup and exact app/device support; no noise or fitness result claim"
+          ],
+          "verdict": "Choose only if actual measured space, weight range and seat adjustment suit your requirements compared with full-size Schwinn or other Sunny formats.",
+          "source": "https://sunnyhealthfitness.com/products/essential-interactive-series-recumbent-bike-sf-rb422003",
+          "sourceNote": "Exact US manufacturer SF-RB422003 model and stated fit range.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Sunny SF-RB422003 Essentials recumbent bike US"
+        },
+        {
+          "name": "Sunny SF-RB420046 Elite recumbent exercise bike",
+          "bestFor": "US recumbent with different published seat range and controls",
+          "pros": [
+            "Maker L56.7 × W26.4 × H46.1in, max300lb; stated inseam22.1–31.2in",
+            "Fore/aft seat, 12 magnetic levels, mesh back and optional app"
+          ],
+          "cons": [
+            "Inseam reference is manufacturer-specific, not fit assurance",
+            "Check exact model and clearance; no app, noise or exercise effect guarantee"
+          ],
+          "verdict": "Compare this stated seat range, controls and footprint with SF-RB422003 before buying; the higher rated weight or level count alone is not proof of suitability.",
+          "source": "https://sunnyhealthfitness.com/products/elite-interactive-series-exercise-recumbent-bike-sf-rb420046",
+          "sourceNote": "Exact US manufacturer Elite SKU and source.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Sunny SF-RB420046 Elite recumbent bike US"
         }
       ],
       "faqs": [
@@ -69961,13 +70908,13 @@
       "title": "UK Home Exercise Bikes: Compact, Folding and Self-Powered",
       "category": "Wearables & Fitness Tech",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare four Domyos UK exercise bikes by real footprint, rider fit, resistance and self-powered controls.",
+      "summary": "Compare eight UK Domyos and Sunny exercise bike models by upright, folding or semi/recumbent format, actual footprint, manufacturer user limits and controls.",
       "seoTitle": "Exercise Bikes UK Buying Guide: Folding, Upright and Self-Powered",
-      "seoDescription": "Compare Domyos EB120, EB520 B, EB900 B and X-Bike 100 V2 by size, rider fit and controls.",
-      "introduction": "A room that doubles as a living room may benefit from a folding model. A larger permanent bike can offer more programmes or adjustments, but is more difficult to move. This guide compares four exact UK Domyos products, not claimed hands-on testing or exercise outcomes.",
+      "seoDescription": "Compare UK folding, upright and recumbent exercise bikes by actual footprint, manufacturer rider limits, resistance controls and exact models.",
+      "introduction": "For a UK room used for other activities, choose the actual installed and folded footprint before considering controls. This guide compares compact Domyos models and fixed UK semi-recumbent, recumbent and upright Sunny frames; check local model-specific user limits and the space required to mount and pedal. Published specifications are not hands-on tests or exercise/comfort outcomes.",
       "buyingChecklist": [
         "Measure footprint in use and folded, including mounting and dismounting clearance.",
         "Check the exact rider weight and height/inseam limits, seat and pedal adjustment, and local voltage or battery requirements.",
@@ -70001,6 +70948,19 @@
           "reference": {
             "label": "Exact EB520 B support",
             "url": "https://support.decathlon.co.uk/domyos-eb-520-b-2024-user-guide-and-repairs"
+          }
+        },
+        {
+          "heading": "UK fixed semi-recumbent versus upright and compact formats",
+          "body": "The UK Domyos EB Seat 966114 is a larger nonfolding semi-recumbent; the named local Sunny SF-RB4616SMART and SF-RB424006 are different recumbent frames with 8 versus 16 levels, while Active200 SF-B124067 is an upright cycling frame. Compare actual UK dimensions and stated user limits rather than importing US listings; 135kg local Sunny limits and 150kg Domyos are manufacturer/retailer data, not universal fit or fitness result.",
+          "points": [
+            "Allow complete mounting and pedalling clearance and measure actual user reach to controls; compare seat adjustment in the exact manual.",
+            "Verify home-use instructions and rated limits for the local SKU; no assumption about medical or age-specific suitability.",
+            "Check whether a tablet, app or powered console is needed; tablet is not included with EB Seat."
+          ],
+          "reference": {
+            "label": "Decathlon exact UK EB Seat model",
+            "url": "https://www.decathlon.co.uk/p/semi-recumbent-connected-exercise-bike-eb-seat/324292/m966114"
           }
         }
       ],
@@ -70072,6 +71032,74 @@
           "source": "https://www.decathlon.co.uk/p/exercise-bike-x-bike-100-v2-black/381526/c1m9002014",
           "sourceNote": "Decathlon UK specifies X-Bike 100 V2 reference 9002014, dimensions and optional backrest.",
           "availabilityNote": "Amazon UK exact-model search, not a verified direct listing. Confirm seller, exact model, regional package, safety notices and availability."
+        },
+        {
+          "name": "Domyos EB Seat 966114 semi-recumbent exercise bike",
+          "bestFor": "UK fixed semi-recumbent format with full seat",
+          "pros": [
+            "Manufacturer UK L163 × W68 × H110cm, 36kg product, max150kg",
+            "Electric nonfolding bike, 15 motorised levels and LCD; tablet not included"
+          ],
+          "cons": [
+            "Requires actual mounting/pedalling clearance; check maker home-use instructions",
+            "No medical, comfort, fitness outcome or universal rider-fit claim"
+          ],
+          "verdict": "Choose this semi-recumbent only if its nonfolding footprint and actual seat adjustment can be accommodated; confirm local power and user limit.",
+          "source": "https://www.decathlon.co.uk/p/semi-recumbent-connected-exercise-bike-eb-seat/324292/m966114",
+          "sourceNote": "Exact Decathlon UK Domyos EB Seat 966114 listing; no cross-market capability assertion.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Domyos EB Seat 966114 semi recumbent exercise bike UK"
+        },
+        {
+          "name": "Sunny SF-RB4616SMART UK recumbent exercise bike",
+          "bestFor": "UK local full-seat recumbent with adjustable seat",
+          "pros": [
+            "UK retailer exact D143 × W67 × H110cm, max135kg",
+            "Eight magnetic levels and fore/aft adjustable seat"
+          ],
+          "cons": [
+            "UK rating differs from US listing; do not transplant US capacities",
+            "Measure actual seat and mounting clearance; no noise/comfort or fitness result"
+          ],
+          "verdict": "Compare the exact UK local model against the longer Domyos semi-recumbent and confirm its published user limit and footprint with your own space.",
+          "source": "https://jllfitness.co.uk/products/sunny-health-fitness-smart-heavy-duty-recumbent-bike",
+          "sourceNote": "Exact UK listing and OEM model https://sunnyhealthfitness.com/products/smart-magnetic-resistance-recumbent-bike-with-easy-adjustable-seat-sf-rb4616smart; UK-specific published dimensions/rating, no US transfer.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Sunny SF-RB4616SMART recumbent bike UK"
+        },
+        {
+          "name": "Sunny SF-RB424006 UK recumbent exercise bike",
+          "bestFor": "UK local 16-level recumbent model with seat adjustment",
+          "pros": [
+            "UK listing L131.57 × W65.02 × H117.09cm, max135kg",
+            "Fore/aft adjustable seat, 16 magnetic levels and included named bands"
+          ],
+          "cons": [
+            "Do not infer US model capacity or clinical suitability",
+            "Check actual clearance and home-use manufacturer instructions; no fitness outcome guarantee"
+          ],
+          "verdict": "Choose this exact UK format if seat adjustment, actual dimensions and provided accessories suit the intended space; compare not by untested intensity or comfort.",
+          "source": "https://jllfitness.co.uk/products/16-level-smart-magnetic-resistance-recumbent-bike",
+          "sourceNote": "Exact UK listing; OEM exact model https://sunnyhealthfitness.com/products/corezy-16-level-smart-magnetic-resistance-recumbent-bike-with-workout-bands-sf-rb424006, UK dimensions and max differ from US.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Sunny SF-RB424006 recumbent bike UK"
+        },
+        {
+          "name": "Sunny Active200 SF-B124067 UK indoor cycling bike",
+          "bestFor": "UK local upright cycling frame distinct from recumbent",
+          "pros": [
+            "UK listing L121 × W57 × H108cm, max135kg, maker named 10kg flywheel",
+            "Magnetic resistance, vertical/horizontal seat and adjustable handlebars"
+          ],
+          "cons": [
+            "Upright frame has different mounting/space requirements from full-seat bike",
+            "No comfort, measured noise, speed or exercise result claim"
+          ],
+          "verdict": "Consider the local upright frame if its actual published seat/handle geometry, clearance and user limit suit; choose the appropriate format rather than rating fitness outcomes.",
+          "source": "https://jllfitness.co.uk/products/sunny-health-fitness-active-200-smart-magnetic-cycling-exercise-bike",
+          "sourceNote": "Exact UK retailer model and OEM https://sunnyhealthfitness.com/products/active-200-indoor-cycling-stationary-exercise-bike-sf-b124067; do not transpose US package or capacity.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "uk_identifier": "Sunny Active200 SF-B124067 exercise bike UK"
         }
       ],
       "faqs": [
@@ -79983,21 +81011,21 @@
     },
     {
       "slug": "outdoor-pizza-ovens-us",
-      "title": "Outdoor Pizza Ovens US: Gas and Multi-Fuel 12–14 Inch Models",
+      "title": "Outdoor Pizza Ovens US: Gas, Multi-Fuel and Electric Models",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare outdoor-only US ovens by 12–14-inch cooking format, local propane cylinder and supplied regulator, optional burners and permitted cooking space.",
-      "seoTitle": "Outdoor Pizza Ovens US: Gas and Multi-Fuel 12–14 Inch Models",
-      "seoDescription": "Compare outdoor-only pizza ovens by size, fuel, portability, accessory requirements and safe installation space.",
-      "introduction": "These outdoor fuel-burning ovens are not indoor countertop ovens. Choose only after confirming a safe and permitted open-air cooking area. Gas-only units remove the need to manage solid fuel, while multi-fuel units add choices and more maintenance. This comparison uses regional manufacturer specifications, not hands-on cooking, measured heat-up times or a guarantee of cooking performance.",
+      "summary": "Compare seven US outdoor-only pizza oven models by actual 12–24 inch cooking format, exact electric or propane/multi-fuel package, accessories and permitted open-air site.",
+      "seoTitle": "Outdoor Pizza Ovens US | Gas, Multi-Fuel & Electric Options",
+      "seoDescription": "Compare US outdoor pizza ovens by local electric, propane or multi-fuel format, actual cooking surface and included accessories. Check exact maker site requirements.",
+      "introduction": "The US models below include local outdoor electric appliances as well as fuel-burning ovens. A 120V Ninja outdoor oven is a distinct purchase from a US propane Ooni or multi-fuel Roccbox arrangement, not an indoor countertop oven or a UK package. Start with your permitted open-air location, actual cooking space and the manufacturer’s complete site instructions; compare supplied stone, pan and fuel format before buying. No hands-on cooking or timed performance is claimed.",
       "buyingChecklist": [
         "Confirm an open outdoor site with full manufacturer clearances, stable noncombustible support and local permission.",
-        "Do not choose a fuel-burning oven for indoor, enclosed, balcony or porch use.",
+        "All named ovens here are outdoor models; follow the exact manufacturer directions and do not use indoors or in enclosed spaces. No balcony or porch suitability is assumed.",
         "Check cooking area and peel clearance, not just external footprint.",
-        "Verify locally approved exact fuel, regulator and any separately purchased burner.",
+        "For fuel-burning models verify exact locally approved fuel, regulator and any separately sold burner; for electric models confirm local rated supply and maker outdoor instructions.",
         "Keep people and pets away from hot equipment, supervise use, and let the unit cool fully before storage or movement."
       ],
       "showDecisionSections": true,
@@ -80030,7 +81058,7 @@
         },
         {
           "heading": "Outdoor fire and carbon monoxide safety",
-          "body": "Fuel-burning ovens create heat and carbon monoxide. Never use these ovens indoors, on balconies or porches, or in tents, garages, covered enclosed spaces or near combustibles. Fire restrictions, weather and local rules can make outdoor cooking unsafe; do not use if conditions or permissions are unsuitable. Follow the exact manufacturer clearances, shutdown and cooling procedures. Keep children and pets away.",
+          "body": "Fuel-burning ovens create heat and carbon monoxide. Never use these ovens indoors, on balconies or porches, or in tents, garages, covered enclosed spaces or near combustibles. Fire restrictions, weather and local rules can make outdoor cooking unsafe; do not use if conditions or permissions are unsuitable. Follow the exact manufacturer clearances, shutdown and cooling procedures. Keep children and pets away. The exact US electric Ninja models are also manufacturer-designated outdoor ovens, not permission for indoor or enclosed use. Verify the named local appliance supply and exact manufacturer outdoor placement rules; do not improvise supply or fuel changes.",
           "points": [
             "Choose a stable noncombustible setting far from anything that can burn.",
             "Never leave the operating oven unattended.",
@@ -80039,6 +81067,19 @@
           "reference": {
             "label": "US Fire Administration outdoor fire safety",
             "url": "https://www.usfa.fema.gov/prevention/outdoor-fires/index.html"
+          }
+        },
+        {
+          "heading": "US outdoor electric versus propane: actual local model and cooking size",
+          "body": "Ninja Woodfire OO101 and Artisan MO201 are documented outdoor-only US electric models with separate stated 120V input and different named mode/accessory sets. MO201 includes the 12 × 12in stone and bake tray. The larger Ooni Koda 2 Max UU-P2B100 is a distinct US propane model with a 24in surface and two controlled zones; do not assume natural-gas variant or UK burner components fit. These are different purchase formats, not matched cooking tests.",
+          "points": [
+            "Check actual permitted open-air site, manufacturer clearances and regional product instructions before choosing. Never use the outdoor model indoors or in an enclosed location.",
+            "Verify exact voltage/power/fuel marking and included accessories; refer electrical or fuel installation needs to qualified service and maker, no modification.",
+            "Compare external footprint, cooking surface and storage needs; no timed cooking or energy result."
+          ],
+          "reference": {
+            "label": "Ninja Artisan MO201 US exact product",
+            "url": "https://www.sharkninja.com/ninja-artisan-5-in-1-portable-electric-pizza-outdoor-oven/MO201.html"
           }
         }
       ],
@@ -80110,12 +81151,63 @@
           "us_identifier": "Gozney Roccbox Outdoor Pizza Oven",
           "sourceNote": "Regional manufacturer model specifications only; not tested heat-up, fuel efficiency or baking performance.",
           "availabilityNote": "Amazon US exact-model search, not a verified direct listing. Confirm local variant, compatible fuel and accessories, current recalls, seller and availability."
+        },
+        {
+          "name": "Ninja Woodfire OO101 electric outdoor oven (US)",
+          "bestFor": "US local 120V electric outdoor oven with maker modes",
+          "pros": [
+            "Maker 120V/1700W exact US product, 12-inch pizza format, eight named modes",
+            "Pizza stone and Pro-Heat Pan; maker optional pellets for smoke flavor, not primary heating fuel"
+          ],
+          "cons": [
+            "Outdoor use only under manufacturer instructions; do not assume covered/indoor placement or electrical substitution",
+            "Check actual regional appliance specifications, included package and lawful site, no cooking outcome guarantee"
+          ],
+          "verdict": "If the supplied US electric outdoor format and actual 12-inch cooking area suit your permitted open-air space, compare the accessory bundle and modes rather than assumed heat-up results.",
+          "source": "https://www.sharkninja.com/ninja-woodfire-8-in-1-outdoor-oven/OO101.html",
+          "sourceNote": "Exact manufacturer OO101 US. Not UK OO101UK or outlet interchangeable.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Ninja Woodfire OO101 US"
+        },
+        {
+          "name": "Ninja Artisan MO201 electric outdoor pizza oven (US)",
+          "bestFor": "US 120V five-mode outdoor electric pizza oven",
+          "pros": [
+            "Maker 120V/1760W, Pizza/Bake/Broil/Warm/Proof five modes",
+            "12 × 12 inch stone plus bake tray; L22.52×W15.87×H12.36 in listed"
+          ],
+          "cons": [
+            "Outdoor only, check exact maker placement and compatible local supply",
+            "US package and controls differ from MO201UK; no cooking or warm-time promise"
+          ],
+          "verdict": "Compare the MO201’s actual US mode list, included 12-inch stone and footprint with Woodfire and larger propane alternatives; no assumed cooking result.",
+          "source": "https://www.sharkninja.com/ninja-artisan-5-in-1-portable-electric-pizza-outdoor-oven/MO201.html",
+          "sourceNote": "Exact US MO201 manufacturer specification; no UK voltage/mode transfer.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Ninja Artisan MO201 electric outdoor pizza oven US"
+        },
+        {
+          "name": "Ooni Koda 2 Max UU-P2B100 propane outdoor pizza oven (US)",
+          "bestFor": "US exact large 24-inch cooking surface propane model",
+          "pros": [
+            "Manufacturer 24-inch cooking surface and two independently controlled zones",
+            "Named US propane variant UU-P2B100, not natural gas UU-P2B400"
+          ],
+          "cons": [
+            "No fuel conversion, attachment or installation guidance; use exact manufacturer and qualified service",
+            "Larger appliance requires permitted open-air space and maker clearances; no cooking throughput or fit guarantee"
+          ],
+          "verdict": "Choose the exact propane model only when the maker’s site requirements and larger cooking area suit; check local package, storage, and exact fuel type rather than assuming model variants interchange.",
+          "source": "https://ooni.com/products/ooni-koda-2-max?variant=41547082530913",
+          "sourceNote": "Exact US propane model manufacturer listing; IDs corroborated by authorized US retailer https://www.homedepot.com/p/338909263 and maker response https://www.bestbuy.com/site/questions/ooni-koda-2-max-gas-powered-outdoor-pizza-oven-black/6587724. No stock claim.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "us_identifier": "Ooni Koda 2 Max UU-P2B100 propane US"
         }
       ],
       "faqs": [
         {
           "question": "Can an outdoor gas oven be used on a balcony or inside?",
-          "answer": "No. These are outdoor fuel-burning ovens and this guide does not recommend balcony, porch, enclosed or indoor use. A suitable approved outdoor location is required."
+          "answer": "The fuel-burning models are outdoor-only; the electric models here also require manufacturer-approved open-air locations. No balcony, porch, enclosed or indoor suitability is implied. Follow exact manufacturer and local fire-safety requirements."
         },
         {
           "question": "Will the US Koda 2 come with the gas bottle?",
@@ -80129,21 +81221,21 @@
     },
     {
       "slug": "outdoor-pizza-ovens-uk-buying-guide",
-      "title": "Outdoor Pizza Ovens UK: Gas and Multi-Fuel Garden Models",
+      "title": "Outdoor Pizza Ovens UK: Garden Gas, Multi-Fuel and Electric Models",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare garden pizza ovens in the UK by local patio-gas regulator and cylinder requirements, optional burner package, cooking size, handling and permitted open-air space.",
-      "seoTitle": "Outdoor Pizza Ovens UK: Gas and Multi-Fuel Garden Models",
-      "seoDescription": "Compare outdoor-only pizza ovens by size, fuel, portability, accessory requirements and safe installation space.",
-      "introduction": "These outdoor fuel-burning ovens are not indoor countertop ovens. Choose only after confirming a safe and permitted open-air cooking area. Gas-only units remove the need to manage solid fuel, while multi-fuel units add choices and more maintenance. This comparison uses regional manufacturer specifications, not hands-on cooking, measured heat-up times or a guarantee of cooking performance.",
+      "summary": "Compare seven UK garden pizza ovens by local electric or fuel package, actual cooking surface, named accessories, handling and permitted open-air space.",
+      "seoTitle": "Outdoor Pizza Ovens UK | Garden Gas, Multi-Fuel & Electric Options",
+      "seoDescription": "Compare UK garden pizza ovens by local electric, gas or multi-fuel models, actual cooking size, package and open-air site requirements.",
+      "introduction": "For a UK garden, compare the exact local product package rather than import a US appliance or regulator. The UK electric Woodfire and Artisan bundles differ in stated electrical requirements and accessories from the US versions; gas and multi-fuel models have their own exact setup requirements. First establish a permitted open-air location, full maker clearances and actual handling/storage space, then choose a cooking size and accessory bundle. No cooking-speed, safety or quality result is guaranteed.",
       "buyingChecklist": [
         "Confirm an open outdoor site with full manufacturer clearances, stable noncombustible support and local permission.",
-        "Do not choose a fuel-burning oven for indoor, enclosed, balcony or porch use.",
+        "All named ovens here are outdoor models; follow the exact manufacturer directions and do not use indoors or in enclosed spaces. No balcony or porch suitability is assumed.",
         "Check cooking area and peel clearance, not just external footprint.",
-        "Verify locally approved exact fuel, regulator and any separately purchased burner.",
+        "For fuel-burning models verify exact locally approved fuel, regulator and any separately sold burner; for electric models confirm local rated supply and maker outdoor instructions.",
         "Keep people and pets away from hot equipment, supervise use, and let the unit cool fully before storage or movement."
       ],
       "showDecisionSections": true,
@@ -80176,7 +81268,7 @@
         },
         {
           "heading": "Outdoor fire and carbon monoxide safety",
-          "body": "Fuel-burning ovens create heat and carbon monoxide. Never use these ovens indoors, on balconies or porches, or in tents, garages, covered enclosed spaces or near combustibles. Fire restrictions, weather and local rules can make outdoor cooking unsafe; do not use if conditions or permissions are unsuitable. Follow the exact manufacturer clearances, shutdown and cooling procedures. Keep children and pets away.",
+          "body": "Fuel-burning ovens create heat and carbon monoxide. Never use these ovens indoors, on balconies or porches, or in tents, garages, covered enclosed spaces or near combustibles. Fire restrictions, weather and local rules can make outdoor cooking unsafe; do not use if conditions or permissions are unsuitable. Follow the exact manufacturer clearances, shutdown and cooling procedures. Keep children and pets away. The exact UK electric Ninja models are also manufacturer-designated outdoor ovens, not permission for indoor or enclosed use. Verify the named local appliance supply and exact manufacturer outdoor placement rules; do not improvise supply or fuel changes.",
           "points": [
             "Choose a stable noncombustible setting far from anything that can burn.",
             "Never leave the operating oven unattended.",
@@ -80185,6 +81277,19 @@
           "reference": {
             "label": "London Fire Brigade outdoor cooking safety",
             "url": "https://www.london-fire.gov.uk/safety/the-home/cooking/bbqs/"
+          }
+        },
+        {
+          "heading": "UK four-mode electric bundle or larger garden multi-fuel format",
+          "body": "The UK Ninja Artisan MO201UK maker lists Pizza/Bake/Air Fry/Prove and a UK package including 12in stone, 30 × 30cm tray, peel and air fry basket. Woodfire OO101UK lists a separate 240V/2400W garden product and accessory bundle. Ooni Karu 2 Pro UU-P2EE00 is a larger 17in cooking surface multi-fuel model with a wood/lump-charcoal standard package; an exact optional compatible gas burner is sold separately. Choose by actual local product and permitted open-air garden location.",
+          "points": [
+            "Keep UK and US product codes, voltage/fuel and package distinct. Follow manufacturer instructions and use qualified advice for any installation requirements; do not convert fuel or electrical equipment.",
+            "Check stable site, local outdoor permissions and full manufacturer clearances. No balcony, roof or enclosed-space approval is implied.",
+            "Compare outside footprint, handling weight and storage against actual pizza format, not an untested cooking result."
+          ],
+          "reference": {
+            "label": "Ninja Artisan MO201UK exact UK product",
+            "url": "https://www.sharkninja.co.uk/ninja-artisan-electric-outdoor-pizza-oven-air-fryer-mo201uk/MO201UK.html"
           }
         }
       ],
@@ -80256,12 +81361,63 @@
           "uk_identifier": "Gozney Roccbox Outdoor Pizza Oven",
           "sourceNote": "Regional manufacturer model specifications only; not tested heat-up, fuel efficiency or baking performance. UK maker regional regulator guidance https://help.gozney.com/hc/en-gb/articles/4821275660689-Will-the-regulator-provided-with-Roccbox-fit-the-gas-bottles-in-my-country",
           "availabilityNote": "Amazon UK exact-model search, not a verified direct listing. Confirm local variant, compatible fuel and accessories, current recalls, seller and availability."
+        },
+        {
+          "name": "Ninja Woodfire OO101UK electric outdoor oven (UK)",
+          "bestFor": "UK local 240V electric outdoor oven with named bundle",
+          "pros": [
+            "Maker UK 240V/2400W, 61.49L × 53.7W × 46.99H cm and eight named modes",
+            "Pizza stone, roast rack, Pro Bake Tray, pellet scoop and maker sample pellets"
+          ],
+          "cons": [
+            "Outdoor use only under maker instructions; do not assume covered/indoor or plug conversion",
+            "UK package not the US model; no cooking or smoke result guarantee"
+          ],
+          "verdict": "Compare the UK Woodfire’s exact package and permitted outdoor location against the compact UK Artisan; maker mode names do not prove cooking performance.",
+          "source": "https://www.sharkninja.co.uk/ninja-woodfire-electric-outdoor-oven-artisan-pizza-maker-and-bbq-smoker-oo101uk/OO101UK.html",
+          "sourceNote": "Exact UK OO101UK manufacturer page, no US supply assumptions.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "Ninja Woodfire OO101UK electric outdoor oven UK"
+        },
+        {
+          "name": "Ninja Artisan MO201UK electric outdoor pizza oven (UK)",
+          "bestFor": "UK four-mode outdoor electric oven with specific accessories",
+          "pros": [
+            "Maker manual 220–240V/1760W and four modes Pizza/Bake/Air Fry/Prove",
+            "12in stone, 30×30cm tray, peel and air fry basket, L57.2 × W40.31 × H31.39 cm"
+          ],
+          "cons": [
+            "Outdoor only, check actual maker instructions and site; UK package differs from US MO201",
+            "No suitability of extension lead, wiring or enclosed-space assumptions; no cooking result claim"
+          ],
+          "verdict": "Compare the local four-mode bundle and actual footprint with the Woodfire; do not assume US five-mode product controls or accessories are identical.",
+          "source": "https://www.sharkninja.co.uk/ninja-artisan-electric-outdoor-pizza-oven-air-fryer-mo201uk/MO201UK.html",
+          "sourceNote": "Exact UK maker product and manual https://prd-live-ish18-lovefoodi.sharkninja.com/INTERSHOP/web/WFS/SharkNinja-GB-Site/en_GB/ninja-responsive/GBP/ViewProductAttachment-OpenFile?DirectoryPath=&FileName=MO201UK_IB_MP_241209_Mv1_LR.pdf&LocaleId=&UnitName=SharkNinja-GB#page=1.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "Ninja Artisan MO201UK electric outdoor pizza oven UK"
+        },
+        {
+          "name": "Ooni Karu 2 Pro UU-P2EE00 outdoor multi-fuel pizza oven (UK)",
+          "bestFor": "Larger UK multi-fuel outdoor model with named optional burner",
+          "pros": [
+            "Maker nominal 16in pizza, 17in cooking surface, glass door and digital hub, 26.75kg",
+            "Standard wood/lump-charcoal package, specific compatible gas burner separately sold"
+          ],
+          "cons": [
+            "Fuel and optional burner are model-specific; no conversion or installation instruction",
+            "Verify permitted outdoor site, exact package and carry/storage needs; no cooking result guarantee"
+          ],
+          "verdict": "Compare the larger Karu 2 Pro solid-fuel package against smaller local garden models; confirm separately sold optional burner and exact maker instructions before purchase.",
+          "source": "https://uk.ooni.com/products/ooni-karu-2-pro",
+          "sourceNote": "Exact UK maker and authorized retailer model UU-P2EE00 https://www.argos.co.uk/product/8217747; no availability claim.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, price or stock. Confirm local SKU, current seller, compatible configuration and manufacturer instructions.",
+          "uk_identifier": "Ooni Karu 2 Pro UU-P2EE00 UK"
         }
       ],
       "faqs": [
         {
           "question": "Can an outdoor gas oven be used on a balcony or inside?",
-          "answer": "No. These are outdoor fuel-burning ovens and this guide does not recommend balcony, porch, enclosed or indoor use. A suitable approved outdoor location is required."
+          "answer": "The fuel-burning models are outdoor-only; the electric models here also require manufacturer-approved open-air locations. No balcony, porch, enclosed or indoor suitability is implied. Follow exact manufacturer and local fire-safety requirements."
         },
         {
           "question": "Can I use the US model or cylinder regulator with a UK pizza oven?",
@@ -87596,16 +88752,16 @@
     },
     {
       "slug": "under-sink-water-filters-us",
-      "title": "Under-Sink Water Filters US: Certified Claims, Flow and Cartridge Cost",
+      "title": "Under-Sink Water Filters US: Certified Claims, Flow and Cartridge Fit",
       "category": "Home & DIY Tools",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare three US under-sink drinking-water filters by exact documented certification claims, flow, installation and cartridge replacement. Choose from actual water-quality evidence, not blanket purification promises.",
-      "seoTitle": "Under-Sink Water Filters US: Certification, Flow and Cartridge Cost",
+      "summary": "Compare five US under-sink filter systems and four exact compatible replacement records by documented claim scope, rated gallons, dedicated vs existing faucet and service conditions.",
+      "seoTitle": "Under-Sink Water Filters US | System and Cartridge Fit",
       "seoDescription": "Compare US under-sink filters by certified reduction claims, dedicated versus existing faucet, rated gallons and cartridge replacement. Check testing and local advice.",
-      "introduction": "If you have a particular tap-water concern, begin with a utility water-quality report and appropriate testing rather than a filter advertisement. Match the exact system and replacement cartridge to the contaminant claim in an independent certification directory. These three plumbed-in cold-water filters differ by flow, rated capacity, faucet requirements and certification scope. They are not universal water purifiers; this comparison uses documented manufacturer and certifier information, not our own water tests. If your water is unsafe, its quality is unknown, or an advisory is in effect, follow the advice of your local authority rather than relying on any consumer filter.",
+      "introduction": "If you have a particular tap-water concern, begin with a utility water-quality report and appropriate testing rather than a filter advertisement. Match the exact system and replacement cartridge to the contaminant claim in an independent certification directory. These five documented cold-water systems and their exact named replacement parts differ by flow, rated capacity, faucet requirements and certification scope. They are not universal water purifiers; this comparison uses documented manufacturer and certifier information, not our own water tests. If your water is unsafe, its quality is unknown, or an advisory is in effect, follow the advice of your local authority rather than relying on any consumer filter.",
       "buyingChecklist": [
         "Identify the contaminant of concern through a utility report and appropriate state-certified laboratory testing. Consult your utility or health department.",
         "Verify exact system and filter element in the certification directory: a standard number alone does not establish reduction of every contaminant.",
@@ -87692,6 +88848,19 @@
             "label": "NSF water treatment standards",
             "url": "https://www.nsf.org/consumer-resources/articles/standards-water-treatment-systems"
           }
+        },
+        {
+          "heading": "Dedicated faucet versus existing tap and exact replacement cartridge",
+          "body": "AP Easy Complete includes a dedicated faucet and specifies C-Complete 5618044 (also named for AP Easy LC), while the existing 3MFF100 is a different system using 3MFF101 5613432. Pentair H-104 EV961211 and H-300 EV927072 are separate named replacement cartridges; H-104 and H-300 maker rated 1,000 and 300 US gallons respectively under stated conditions. H-300 separately requires a faucet. Rated volumes do not establish actual water treatment, lifespan or safe drinking water.",
+          "points": [
+            "Match exact installed system, cartridge and manufacturer conditions, not a similar body or family name; verify current replacement part supply.",
+            "Have a qualified installer assess cabinet/service clearance, faucet arrangement and local requirements; no DIY plumbing instruction.",
+            "Use only for appropriate already potable supply and verify any specific contaminant claim in the exact independent certification record. If unsafe/unknown/advisory, follow local authority."
+          ],
+          "reference": {
+            "label": "Solventum exact AP Easy C-Complete compatibility",
+            "url": "https://www.solventum.com/en-us/home/v/v000217068/"
+          }
         }
       ],
       "products": [
@@ -87745,6 +88914,108 @@
           "source": "https://www.livelarq.com/home/larq-under-sink-water-filter",
           "sourceNote": "Manufacturer US system and independently listed advanced filter: https://info.nsf.org/Certified/DWTU/Listings.asp?CompanyName=LARQ&Standard=053. Listing states 1452 gallons; no guarantee of home outlet concentration.",
           "availabilityNote": "Amazon US exact-model search only, not a verified listing. Confirm exact system, cartridge, current certification, plumbing compatibility, seller, service and return policy. No live stock or price claim."
+        },
+        {
+          "name": "Pentair Everpure H-104 cartridge EV961211",
+          "bestFor": "Exact replacement for named H-104 system",
+          "pros": [
+            "Maker names EV9612-11 / EV961211 replacement part for H-104",
+            "Manufacturer rated 1,000 US gallons at stated 0.5gpm; service interval conditional"
+          ],
+          "cons": [
+            "For documented compatible already potable-water system; no universal fit",
+            "Follow maker maintenance guidance, annual or earlier as stated conditions require; no health, cost or contaminant claim"
+          ],
+          "verdict": "Choose this replacement only for the exact H-104 system and check current part supply and service conditions; rated gallons are not guaranteed real-world capacity.",
+          "source": "https://www.pentair.com/en-us/home-water-treatment/filter-replacements/h-104-cartridge/sku/ev961211.html",
+          "sourceNote": "Exact Pentair model/part datasheet; no additional certified reduction claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Pentair Everpure H-104 EV961211 replacement cartridge US"
+        },
+        {
+          "name": "3M Aqua-Pure 3MFF101 5613432 replacement cartridge",
+          "bestFor": "Exact replacement part for listed 3MFF100 existing-faucet system",
+          "pros": [
+            "Manufacturer 3MFF101 catalog5613432 product ID7000125865, names 3MFF100 compatible system",
+            "Maker service schedule up to 12 months under stated usage, earlier as required"
+          ],
+          "cons": [
+            "Not AP Easy Complete / C-Complete part; confirm actual installed system",
+            "No capacity or contaminant performance claim, use manufacturer conditions and qualified service"
+          ],
+          "verdict": "Order the exact 3MFF101 part for the documented 3MFF100 system; do not treat age alone as a performance guarantee.",
+          "source": "https://www.solventum.com/en-us/home/v/v000151777/",
+          "sourceNote": "Exact manufacturer part and compatible 3MFF100; prior accepted 3mff100 system with 3mff101 cartridge US not newly credited.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "3M Aqua-Pure 3MFF101 5613432 replacement cartridge US"
+        },
+        {
+          "name": "3M Aqua-Pure AP Easy Complete 04-99534 system",
+          "bestFor": "Exact dedicated-faucet cold-water filter system",
+          "pros": [
+            "Maker names dedicated faucet included, 750 US gal rated cold water",
+            "Listed body W3.04 × H12.5 in, separate from existing-faucet 3MFF100"
+          ],
+          "cons": [
+            "Actual installation and service clearance must be assessed by qualified installer",
+            "Only appropriate already potable supply; no contaminant/health or actual capacity claim"
+          ],
+          "verdict": "Compare a named dedicated-faucet system if that distinction suits a qualified installer’s assessment and available cabinet clearance; verify the exact replacement part.",
+          "source": "https://www.solventum.com/en-us/home/v/v000217064/",
+          "sourceNote": "Exact Solventum system product and family https://www.solventum.com/en-us/home/f/b40068613/. No new certification claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "3M Aqua-Pure AP Easy Complete 04-99534 system US"
+        },
+        {
+          "name": "3M Aqua-Pure AP Easy C-Complete 5618044 replacement cartridge",
+          "bestFor": "Exact compatible replacement for AP Easy Complete or AP Easy LC",
+          "pros": [
+            "Manufacturer names AP Easy Complete and AP Easy LC; exact 5618044 cartridge",
+            "Maker W2.38 × H11.66 in, 750 US gal rated under manufacturer conditions"
+          ],
+          "cons": [
+            "Not 3MFF101; verify exact installed model",
+            "No guaranteed service life, actual water quality or removal claim"
+          ],
+          "verdict": "Choose C-Complete only if the actual installed system is on the maker fit list; match clearance, service and replacement requirements through qualified support.",
+          "source": "https://www.solventum.com/en-us/home/v/v000217068/",
+          "sourceNote": "Exact Solventum part and family table https://www.solventum.com/en-us/home/f/b40071059/.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "3M Aqua-Pure AP Easy C-Complete 5618044 US"
+        },
+        {
+          "name": "Pentair Everpure H-300 EV927076 drinking water system",
+          "bestFor": "Named single-stage dedicated-faucet option",
+          "pros": [
+            "Manufacturer H-300 lists rated 300 US gal and separate faucet required",
+            "Distinct exact system from H-104, H-300-HSD or NXT"
+          ],
+          "cons": [
+            "Already potable water only; separate faucet and cabinet clearance require qualified assessment",
+            "No guaranteed capacity or certification transfer to similar models"
+          ],
+          "verdict": "Compare H-300 when the exact named separate-faucet configuration and replacement supply meet the installer’s assessment; compare manufacturer rated capacity with H-104 but not an efficacy ranking.",
+          "source": "https://www.pentair.com/en-us/home-water-treatment/under-sink-filtration-systems/h-300-drinking-water-system.html",
+          "sourceNote": "Exact manufacturer EV927076 H-300 model; no new certification claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Pentair Everpure H-300 EV927076 system US"
+        },
+        {
+          "name": "Pentair Everpure H-300 cartridge EV927072",
+          "bestFor": "Exact H-300 replacement cartridge",
+          "pros": [
+            "Maker EV927072 named compatible H-300 replacement and rated 300 US gal at 0.5gpm",
+            "Manufacturer service guidance annual or earlier depending conditions"
+          ],
+          "cons": [
+            "Not generic H-series or H-300-HSD/NXT interchangeable cartridge",
+            "Already potable water only; actual service, water quality and claim scope depend on exact system"
+          ],
+          "verdict": "Order EV927072 only for the exact named compatible H-300 and follow manufacturer and qualified service guidance; no stock or actual lifetime claim.",
+          "source": "https://www.pentair.com/en-us/home-water-treatment/filter-replacements/h-300-cartridge.html",
+          "sourceNote": "Exact Pentair model and H-series owner guide https://www.pentair.com/content/dam/extranet/nam/filtration/everpure/residential/manuals/ev307043-h-series-manual.pdf#page=3; no plumbing instructions or health claim.",
+          "availabilityNote": "Exact regional Amazon model/part search, not verified direct listing, stock or price. Confirm current seller, exact model/compatibility, local package and manufacturer instructions.",
+          "us_identifier": "Pentair Everpure H-300 EV927072 replacement cartridge US"
         }
       ],
       "faqs": [
@@ -93207,12 +94478,12 @@
       "title": "Sage Espresso Portafilters and Prep Tools UK: 54 vs 58 mm",
       "category": "Coffee & Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare six UK Sage accessories by machine compatibility, basket size and purpose, from dosing and levelling to tamping and bottomless portafilters.",
+      "summary": "Compare 13 UK Sage espresso preparation and cleaning accessory records by actual model code, one-cup basket formats, portafilter, compatible cleaning disc and approved tool.",
       "seoTitle": "Sage 54 vs 58 mm Espresso Prep Tools UK Buying Guide",
-      "seoDescription": "Compare six Sage UK portafilters, dosing funnel, distribution tool and force gauge tampers. Match exact 54 or 58 mm machine and basket first.",
+      "seoDescription": "Compare UK Sage preparation tools, 54/58mm portafilters and one-cup baskets, exact cleaning discs and compatibility by machine model and SKU.",
       "introduction": "Before buying an espresso preparation accessory in the UK, identify the machine and basket already in your kitchen. Sage sells separate 54 mm and 58 mm tools; the regional model code differs from the US Breville range. A dosing funnel contains grounds, the Distribution Duo handles distribution and levelling, a tamper compacts the dose, and a naked portafilter exposes the underside of the basket. This is a focused comparison of the Sage UK range using the maker’s documentation, not a cross-brand or hands-on ranking.",
       "buyingChecklist": [
         "Start with the exact machine code and maker compatibility list; equal nominal diameters do not establish identical locking geometry.",
@@ -93256,6 +94527,19 @@
           "reference": {
             "label": "Sage UK 58 mm naked portafilter",
             "url": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1"
+          }
+        },
+        {
+          "heading": "Select the exact UK model code and one-cup basket or disc",
+          "body": "Sage UK lists SP0001518 single-wall one-cup and SP0001519 dual-wall one-cup 54mm for named Barista models, while SP0024834 names Bambino BES450/BES500 and BEP500 bundle compatibility. SP0016051 is a separately listed 58mm one-cup basket. SP0001517 and SP0013695 are different maker cleaning discs with distinct model lists, and BES006UK is a named steam wand cleaner with its own compatible codes. Diameter and product name alone do not demonstrate interchangeability.",
+          "points": [
+            "Use the exact machine/model code, accessory SKU and current UK maker fit list.",
+            "Distinguish one-cup from two-cup and single-wall from dual-wall; a cleaning disc is not a puck screen or brewing basket.",
+            "Follow only documented maker external care and service guidance; no cleaning result or extraction performance promise."
+          ],
+          "reference": {
+            "label": "Sage SP0024834 exact UK Bambino basket",
+            "url": "https://www.sageappliances.com/en-gb/product/sp0024834"
           }
         }
       ],
@@ -93361,6 +94645,125 @@
           "source": "https://www.sageappliances.com/en-gb/product/sea304wlw0zeu1",
           "sourceNote": "Sage GB documents the Sage Naked Portafilter 58 mm regional accessory, model SEA304WLW0ZEU1; match the machine and basket before purchase.",
           "availabilityNote": "Exact UK model search, not an inspected Amazon product listing. Confirm the model, included parts, seller and availability; no stock or price claim."
+        },
+        {
+          "name": "Sage SP0001518 54mm one-cup single-wall filter basket",
+          "bestFor": "One-cup single-wall basket for named Sage/Breville models",
+          "pros": [
+            "Exact manufacturer part SP0001518; 54mm one-cup single-wall filter basket",
+            "Maker UK compatibility lists BES878/880/870"
+          ],
+          "cons": [
+            "A one-cup basket, not a two-cup model; no extraction or fit beyond listed machine models.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001518 only for the exact local maker-compatible model (BES878/880/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001518",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001518 54mm one-cup single-wall filter basket UK"
+        },
+        {
+          "name": "Sage SP0001519 54mm one-cup dual-wall filter basket",
+          "bestFor": "One-cup dual-wall basket for named Barista family",
+          "pros": [
+            "Exact manufacturer part SP0001519; 54mm one-cup dual-wall filter basket",
+            "Maker UK compatibility lists BES878/880/870"
+          ],
+          "cons": [
+            "Do not infer fit with Bambino dual-wall SP0024834 from diameter.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001519 only for the exact local maker-compatible model (BES878/880/870); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001519",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001519 54mm one-cup dual-wall filter basket UK"
+        },
+        {
+          "name": "Sage SP0016051 58mm one-cup sandblasted filter basket",
+          "bestFor": "Exact 58mm named one-cup basket choice",
+          "pros": [
+            "Exact manufacturer part SP0016051; 58mm one-cup sandblasted filter basket",
+            "Maker UK compatibility lists BES995/BES920/BES985/BEP920"
+          ],
+          "cons": [
+            "Verify exact machine/bundle model and basket; no extraction claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0016051 only for the exact local maker-compatible model (BES995/BES920/BES985/BEP920); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0016051",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0016051 58mm one-cup sandblasted filter basket UK"
+        },
+        {
+          "name": "Sage SP0001517 54mm cleaning disc",
+          "bestFor": "Named model-specific cleaning disc, not basket or puck screen",
+          "pros": [
+            "Exact manufacturer part SP0001517; 54mm cleaning disc",
+            "Maker UK compatibility lists BES878/880/870/875/882"
+          ],
+          "cons": [
+            "Use exact maker cleaning guidance; no universal fit or hygiene guarantee.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0001517 only for the exact local maker-compatible model (BES878/880/870/875/882); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0001517?sku=SP0001517",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0001517 54mm cleaning disc UK"
+        },
+        {
+          "name": "Sage BES006UK steam wand cleaner",
+          "bestFor": "UK manufacturer approved cleaner for named steam wand models",
+          "pros": [
+            "Exact manufacturer part BES006UK; steam wand cleaner",
+            "Maker UK compatibility lists SES990BSS2G1UK1, BES980UK, BES920UK, SES880BSS2GUK1, SES500BSS4GUK1, BES875UK, BES810BSSUK"
+          ],
+          "cons": [
+            "Only exact maker listed machine codes and approved external care; no chemical/cleaning efficacy or internal repair claim.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose BES006UK only for the exact local maker-compatible model (SES990BSS2G1UK1, BES980UK, BES920UK, SES880BSS2GUK1, SES500BSS4GUK1, BES875UK, BES810BSSUK); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/bes006uk",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage BES006UK steam wand cleaner UK"
+        },
+        {
+          "name": "Sage SP0024834 54mm one-cup dual-wall Bambino filter basket",
+          "bestFor": "Model-specific Bambino one-cup dual-wall basket",
+          "pros": [
+            "Exact manufacturer part SP0024834; 54mm one-cup dual-wall Bambino filter basket",
+            "Maker UK compatibility lists BES450/BES500 and UK bundle BEP500"
+          ],
+          "cons": [
+            "Distinct from SP0001519 Barista family; do not infer interchange by 54mm.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0024834 only for the exact local maker-compatible model (BES450/BES500 and UK bundle BEP500); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0024834",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0024834 54mm one-cup dual-wall Bambino filter basket UK"
+        },
+        {
+          "name": "Sage SP0013695 54mm cleaning disc",
+          "bestFor": "Exact distinct cleaning disc for listed machine family",
+          "pros": [
+            "Exact manufacturer part SP0013695; 54mm cleaning disc",
+            "Maker UK compatibility lists BES810/BES870/BES876"
+          ],
+          "cons": [
+            "Different SKU even where maker model list overlaps; no interchange guarantee or internal cleaning instructions.",
+            "Inspect exact machine code and regional part listing; no universal cross-brand compatibility."
+          ],
+          "verdict": "Choose SP0013695 only for the exact local maker-compatible model (BES810/BES870/BES876); compare its named accessory purpose and check the current maker guidance before purchasing.",
+          "source": "https://www.sageappliances.com/en-gb/product/sp0013695",
+          "sourceNote": "Official exact UK product and model compatibility list; other market listings may differ.",
+          "availabilityNote": "Exact regional Amazon model/part search, not a verified direct listing, stock or price. Confirm exact model, compatibility, regional seller and current availability.",
+          "uk_identifier": "Sage SP0013695 54mm cleaning disc UK"
         }
       ],
       "faqs": [
