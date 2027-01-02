@@ -31,7 +31,8 @@ const checklistSlugs = [
   'integrated-fridge-freezers-uk-buying-guide',
   'cabin-luggage-uk-airline-size-buying-guide',
   'colour-product-label-printers-us-uk',
-  'standalone-freezers-uk-buying-guide'
+  'standalone-freezers-uk-buying-guide',
+  'cordless-window-vacuums-uk-buying-guide'
 ];
 const checklistPrefix = '/resources/buyer-checklists/';
 const checklistOrigin = 'https://smartpickhub.net';
@@ -104,7 +105,7 @@ for (const slug of checklistSlugs) {
   if (!fs.existsSync(path.join(root, 'guides', slug, 'index.html'))) {
     errors.push('Missing approved checklist guide HTML: ' + slug + '.');
   }
-  const sourceDirectory = slug === 'standalone-freezers-uk-buying-guide' ? 'buyer-checklists-2027-01-02' : 'buyer-checklists-2027-01-01';
+  const sourceDirectory = ['standalone-freezers-uk-buying-guide', 'cordless-window-vacuums-uk-buying-guide'].includes(slug) ? 'buyer-checklists-2027-01-02' : 'buyer-checklists-2027-01-01';
   const sourceFile = path.join('docs', 'operations', 'assets', sourceDirectory, checklistFileName(slug));
   const buildFile = path.join(root, 'resources', 'buyer-checklists', checklistFileName(slug));
   const publicFile = path.join('public', 'resources', 'buyer-checklists', checklistFileName(slug));
