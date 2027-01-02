@@ -52,3 +52,23 @@ test('synthetic token boundaries and punctuation; model-like substring is not ex
  assert.ok(!x.modelTokens.split(' ').includes('12inch'));
  assert.deepEqual(orderGuideMatches([exact,broad,x],'').map(c=>c.index),[0,1,2]);
 });
+
+test('recent dedicated topic paths are discoverable through ordinary guide search',()=>{
+ for(const [q,slug] of [
+  ['10G switch','10gbe-network-switches-us-uk'],
+  ['10 Gigabit switch','10gbe-network-switches-us-uk'],
+  ['10GbE switch','10gbe-network-switches-us-uk'],
+  ['2.5GbE switch','2-5gbe-network-switches-us-uk'],
+  ['POS printer','desktop-thermal-receipt-printers-us-uk'],
+  ['receipt printer','desktop-thermal-receipt-printers-us-uk'],
+  ['record player','home-vinyl-record-turntables-us-uk'],
+  ['optical disc drive','external-optical-disc-drives-us-uk'],
+  ['portable blu ray writer','external-optical-disc-drives-us-uk'],
+  ['conference speakerphone','conference-speakerphones-us-uk'],
+  ['USB Wi-Fi adapter','usb-wifi-network-adapters-us-uk'],
+  ['Bluetooth audio receiver','bluetooth-audio-receivers-us-uk'],
+  ['Bluetooth audio transmitter','tv-bluetooth-audio-transmitters-us-uk'],
+  ['HDMI switch','hdmi-switches-splitters-us-uk'],
+  ['USB-C to HDMI','usb-c-display-adapters-us-uk'],
+ ])assert.equal(order(q)[0],slug,q);
+});
