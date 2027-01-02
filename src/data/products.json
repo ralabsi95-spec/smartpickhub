@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 6252,
+    "productCount": 6292,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3543,7 +3543,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 23 US/UK Thunderbolt hubs, desktop docks and compatible power parts by documented downstream ports, host protocol, displays, USB/Ethernet, conditional charging and OS support.",
+      "summary": "Compare 22 US/UK docking stations and hubs, one compatible power part and three model-specific external mounting accessories by exact host, peripheral requirements and manufacturer-supported placement.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3964,6 +3964,60 @@
           "availabilityNote": "Exact regional model search, not a verified direct Amazon listing, current seller, price or stock. Confirm supplied local cable, host and return policy.",
           "us_identifier": "OWC OWCTB4DKG11P Thunderbolt Go Dock",
           "marketOnly": "us"
+        },
+        {
+          "name": "StarTech SSPMSUDWM surface mounting plate for 199N and 199UE docks",
+          "bestFor": "Flat-surface or under-desk plate for explicitly supported 199N-USBC-DOCK or 199UE-USBC-DOCK",
+          "pros": [
+            "Manufacturer-listed surface mounting plate, steel",
+            "Separately sold accessory identified by exact host dock documentation"
+          ],
+          "cons": [
+            "Not a universal dock mount or VESA-only accessory",
+            "Confirm approved surface, clearance and qualified professional mounting per maker guidance; dock sold separately"
+          ],
+          "verdict": "Flat-surface or under-desk plate for explicitly supported 199N-USBC-DOCK or 199UE-USBC-DOCK. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.startech.com/en-gb/products/sspmsudwm",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact maker https://www.startech.com/en-us/products/sspmsudwm ; independent US https://www.cdw.com/product/startech-docking-station-mount-wall-mount-under-desk-mounting-plate-ta/5843406 ; independent UK https://uk.rs-online.com/web/p/pc-stands/2133117 . UK direct maker out of stock but local retailer lists exact item. Exact supported hosts on both maker dock pages: https://www.startech.com/en-us/products/199n-usbc-dock and https://www.startech.com/en-gb/products/199ue-usbc-dock explicitly list this accessory; only these named hosts are asserted here.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech SSPMSUDWM surface mounting plate for 199N and 199UE docks US",
+          "uk_identifier": "StarTech SSPMSUDWM surface mounting plate for 199N and 199UE docks UK"
+        },
+        {
+          "name": "StarTech SSPMSVESA compact VESA mounting plate for 199UE dock",
+          "bestFor": "Back-of-monitor VESA plate for expressly supported UK 199UE-USBC-DOCK",
+          "pros": [
+            "Maker lists 75 × 75 or 100 × 100 mm VESA format",
+            "Specific recessed-monitor limit up to 7 mm in manufacturer specifications"
+          ],
+          "cons": [
+            "Check exact display, stand, recess and compatible dock; no universal fit",
+            "No mounting instructions; qualified professional installation per maker; dock sold separately"
+          ],
+          "verdict": "Back-of-monitor VESA plate for expressly supported UK 199UE-USBC-DOCK. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.startech.com/en-gb/products/sspmsvesa",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent UK exact https://www.comms-express.co.uk/products/startech-sspmsvesa-docking-station-mount-vesa-compatible-steel/ ; maker UK direct current listing. US direct and independent RS/Newegg list out of stock or backorder, so no US shopping credit. Exact supported hosts on both maker dock pages: https://www.startech.com/en-us/products/199n-usbc-dock and https://www.startech.com/en-gb/products/199ue-usbc-dock explicitly list this accessory; only these named hosts are asserted here.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "StarTech SSPMSVESA compact VESA mounting plate for 199UE dock UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "StarTech DOCK-NUC-VESA-MOUNT extension bracket for 199N and 199UE docks",
+          "bestFor": "Extension-plate VESA option for explicitly listed StarTech 199N-USBC-DOCK or 199UE-USBC-DOCK",
+          "pros": [
+            "Manufacturer 75 × 75 or 100 × 100 mm VESA patterns",
+            "Extension plate with multiple mounting slots; separate SKU from SSPMSVESA"
+          ],
+          "cons": [
+            "Confirm actual monitor, mounting arrangement and approved compatible model; no universal NUC/dock fit",
+            "Professional mounting per maker guidance; dock, monitor and other devices purchased separately"
+          ],
+          "verdict": "Extension-plate VESA option for explicitly listed StarTech 199N-USBC-DOCK or 199UE-USBC-DOCK. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.startech.com/en-gb/products/dock-nuc-vesa-mount",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact maker https://www.startech.com/en-us/products/dock-nuc-vesa-mount ; independent https://www.cdw.com/product/startech-vesa-mounting-bracket-for-nuc-thin-clients-or-laptop-docking-stati/8070077 ; UK exact https://business.currys.co.uk/catalogue/computing/components-upgrades/cables-adaptors-power/startech-com-vesa-mounting-bracket-for-nuc-thin-clients-or-laptop-docking-statio/P313794P . Exact supported hosts on both maker dock pages: https://www.startech.com/en-us/products/199n-usbc-dock and https://www.startech.com/en-gb/products/199ue-usbc-dock explicitly list this accessory; only these named hosts are asserted here.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "StarTech DOCK-NUC-VESA-MOUNT extension bracket for 199N and 199UE docks US",
+          "uk_identifier": "StarTech DOCK-NUC-VESA-MOUNT extension bracket for 199N and 199UE docks UK"
         }
       ],
       "buyingChecklist": [
@@ -3974,7 +4028,7 @@
       ],
       "publicationStatus": "published",
       "seoTitle": "How to Choose a Thunderbolt Hub or USB-C Dock | US & UK",
-      "seoDescription": "Choose by laptop port, downstream Thunderbolt ports, display limits and charging; compare a compact hub with full USB-C and Thunderbolt docking stations.",
+      "seoDescription": "Choose Thunderbolt and USB-C docks or hubs by documented host and port compatibility, then compare separately sold model-specific mounting accessories.",
       "showDecisionSections": true,
       "decisionSections": [
         {
@@ -4147,6 +4201,18 @@
           "reference": {
             "label": "OWC USB4 hub official bandwidth and port specifications",
             "url": "https://www.owc.com/solutions/usb4-hub/"
+          }
+        },
+        {
+          "heading": "Match a docking station mount to the exact host",
+          "body": "StarTech names three separately purchased mounting accessories on its 199N-USBC-DOCK and 199UE-USBC-DOCK pages. SSPMSUDWM is a flat-surface mount; SSPMSVESA is a compact monitor VESA plate with documented recess limits; DOCK-NUC-VESA-MOUNT is an extension bracket. These are different external placement formats, not additional dock electronics.",
+          "points": [
+            "Verify the dock, display and mounting arrangement against manufacturer documentation; an apparently similar bracket does not establish fit.",
+            "Use qualified professional installation as the maker requires. No physical-security, load, cooling or protection promise."
+          ],
+          "reference": {
+            "label": "StarTech UK named compatible accessories",
+            "url": "https://www.startech.com/en-gb/products/199ue-usbc-dock"
           }
         }
       ],
@@ -91919,12 +91985,12 @@
       "title": "Meal Prep Containers US: Glass Sets and Divided Lunch Boxes",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 10 documented regional food storage and meal prep options by glass/steel/plastic material, fixed divider or independently lidded portions, actual volume and model-specific lid/heating limits.",
+      "summary": "Compare 14 US food storage and portable lunch container choices by material, tray capacity, fixed or removable compartments and day-use layout.",
       "seoTitle": "Meal Prep Containers US: Glass Sets and Divided Lunch Boxes",
-      "seoDescription": "Compare regional glass, stainless steel and food storage containers by portions, fixed/removable dividers, separate sealed pods and exact microwave, oven and cold-storage limits.",
+      "seoDescription": "Compare 14 US meal prep and lunch containers, including glass and steel, stackable lunch boxes, removable dividers and salad bowls with trays.",
       "introduction": "Choose a container by how you plan to store, carry and reheat a portion. Sets often count lids in the headline number. A storage vessel does not keep perishable food at a safe temperature by itself, and even well-made glass can break. This comparison is based on regional manufacturer specifications, not a hands-on test.",
       "buyingChecklist": [
         "Count actual vessels and lid sizes; compare portion volume and base footprint.",
@@ -92033,6 +92099,19 @@
           "reference": {
             "label": "Bentgo MicroSteel exact manufacturer conditions",
             "url": "https://bentgo.com/products/bentgo-microsteel-lunch-box"
+          }
+        },
+        {
+          "heading": "Choose a stacked box, removable tray or separate toppings bowl",
+          "body": "The Bentgo Classic uses two stacked boxes with 3.5 US cups combined. Fresh uses a single removable tray with an optional divider; its stated tray capacity is 4.9 cups. The All-in-One Salad bowl has a documented 6.75 cups without its toppings tray and 3.8 cups with the tray in place. LunchBots Large Trio is a fixed three-section stainless steel box for dry foods.",
+          "points": [
+            "Check the volume with any insert fitted, not merely the nominal full bowl capacity.",
+            "Choose fixed dividers, movable dividers or separate boxes to suit the intended organization.",
+            "Confirm component-specific manufacturer care and actual bag fit rather than a general compatibility assumption."
+          ],
+          "reference": {
+            "label": "Bentgo Salad exact bowl and tray capacities",
+            "url": "https://bentgo.com/products/bentgo-salad-container"
           }
         }
       ],
@@ -92206,6 +92285,74 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "ECOlunchbox Blue Water Bento Seal Cup Trio US"
+        },
+        {
+          "name": "Bentgo Classic BENTGO-S slate stackable lunch box",
+          "bestFor": "Two detachable stacking containers with nested storage and included utensil set",
+          "pros": [
+            "Maker specifies 3.5 US cups combined: bottom 2 cups, upper sections 0.75 cup each.",
+            "Main containers nest; supplied plastic utensils, divider and nylon strap."
+          ],
+          "cons": [
+            "Maker expressly says this model is not leakproof; no transport guarantee.",
+            "Lids, divider and strap need separate care; do not put lids or divider in dishwasher."
+          ],
+          "verdict": "Two detachable stacking containers with nested storage and included utensil set. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://bentgo.com/products/bentgo-classic-lunch-box",
+          "sourceNote": "Exact manufacturer or regional product evidence. Target and OfficeDepot slate UPC 817387022347; Best Buy model BENTGO-S exact but no longer available there. Direct maker default gray variant backordered; no general stock promise. Independent regional seller: https://www.target.com/p/-/A-79701051; https://www.officedepot.com/a/products/5354201/Bentgo-Classic-All-In-One-Lunch/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo Classic BENTGO S slate two layer lunch box US"
+        },
+        {
+          "name": "Bentgo Fresh BGOFR-2Y gray removable-tray lunch box",
+          "bestFor": "Three-compartment removable tray with optional fourth section",
+          "pros": [
+            "Maker lists 4.9 cups tray capacity and 9.2 × 7 × 2.4 in tray dimensions.",
+            "Optional divider and removable tray; tray is top-rack dishwasher suitable."
+          ],
+          "cons": [
+            "Outer shell hand washing recommended.",
+            "Manufacturer specifically says Fresh is not compatible with Bentgo Insulated Bag; compare actual bag dimensions."
+          ],
+          "verdict": "Three-compartment removable tray with optional fourth section. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://bentgo.com/products/bentgo-fresh-lunch-box",
+          "sourceNote": "Exact manufacturer or regional product evidence. Gray UPC 817387021067 matches both local retailers and Best Buy BGOFR-2Y model, though Best Buy no longer offers new condition. Independent regional seller: https://www.target.com/p/-/A-54368071; https://business.officedepot.com/a/products/6870427/Bentgo-Fresh-4-Compartment-Bento-Style/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo Fresh BGOFR 2Y removable divider lunch box US"
+        },
+        {
+          "name": "Bentgo All-in-One Salad gray 54 oz container",
+          "bestFor": "Separate toppings tray and sauce pot within one bowl",
+          "pros": [
+            "Maker specifies 6.75 cups bowl without tray versus 3.8 cups with tray installed.",
+            "Toppings tray, 2.8 fl oz sauce container and reusable fork included."
+          ],
+          "cons": [
+            "Do not add the full bowl figure to the tray volume; tray takes space.",
+            "Confirm carry-bag dimensions; no containment or freshness guarantee."
+          ],
+          "verdict": "Separate toppings tray and sauce pot within one bowl. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://bentgo.com/products/bentgo-salad-container",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker gray variant 10283624131 https://bentgo.com/products/bentgo-salad-container?variant=10283624131 is backordered; Target exact gray UPC 853975005385, current independent listing, no stock promise. Independent regional seller: https://www.target.com/p/-/A-54368133",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Bentgo All in One Salad 54 oz gray 853975005385 US"
+        },
+        {
+          "name": "LunchBots Large Trio LB-TRIOB-AQUA-DOTS three-section steel lunch box",
+          "bestFor": "Fixed three-section stainless-steel box with optional exterior dots cover",
+          "pros": [
+            "Maker specifies stainless steel interior/lid and 32 fl oz nominal volume, 8 × 6 × 1.75 in.",
+            "Fixed one-large/two-small sections; dishwasher suitable."
+          ],
+          "cons": [
+            "Manufacturer specifies dry-food use; not a liquid transport container.",
+            "Fixed metal dividers do not offer rearrangement; follow maker care."
+          ],
+          "verdict": "Fixed three-section stainless-steel box with optional exterior dots cover. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://lunchbots.com/products/large-trio",
+          "sourceNote": "Exact manufacturer code/UPC 810023200390. Maker and Target sampled sold out; exact Target UPC listing https://www.target.com/p/-/A-1001311448 ; alternative regional Walmart marketplace https://www.walmart.com/ip/2418822705 was orderable at review, sold by MoveAbility Brands and fulfilled by Walmart. Walmart generic volume conflicts; retain maker 32 fl oz only. No stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "LunchBots Large Trio LB TRIOB AQUA DOTS stainless bento US"
         }
       ],
       "faqs": [
@@ -92232,12 +92379,12 @@
       "title": "Meal Prep Containers UK: Glass Freezer Dishes and Lunch Boxes",
       "category": "Kitchen Appliances",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare 8 documented regional food storage and meal prep options by glass/steel/plastic material, fixed divider or independently lidded portions, actual volume and model-specific lid/heating limits.",
+      "summary": "Compare 11 UK meal prep and packed lunch container choices by material, dividers, nested storage, usable capacity and day-use layout.",
       "seoTitle": "Meal Prep Containers UK: Glass Freezer Dishes and Lunch Boxes",
-      "seoDescription": "Compare regional glass, stainless steel and food storage containers by portions, fixed/removable dividers, separate sealed pods and exact microwave, oven and cold-storage limits.",
+      "seoDescription": "Compare 11 UK meal prep containers and lunch boxes, including glass, steel, adjustable dividers, separate inserts and upright lunch pots.",
       "introduction": "Choose a container by how you plan to store, carry and reheat a portion. Sets often count lids in the headline number. A storage vessel does not keep perishable food at a safe temperature by itself, and even well-made glass can break. This comparison is based on regional manufacturer specifications, not a hands-on test.",
       "buyingChecklist": [
         "Count actual vessels and lid sizes; compare portion volume and base footprint.",
@@ -92333,6 +92480,19 @@
           "reference": {
             "label": "Exact manufacturer heating and care guidance",
             "url": "https://black-blum.com/products/glass-lunch-bowl"
+          }
+        },
+        {
+          "heading": "A movable divider, removable dish or smaller upright pot",
+          "body": "Sistema Bento Create 21695 provides movable dividers, a hinged lid and separate 130ml Mini Bite. Black+Blum Original is a wide 1 L plastic box with removable dish, small sauce pot and fork. Its 450ml Glass Lunch Pot is a single upright glass vessel with separate outer base and lid rather than a divider-based meal box.",
+          "points": [
+            "Compare nominal measurements and actual bag clearance.",
+            "Evaluate separate inserts and dividers before deciding how much usable space you need.",
+            "Follow component-specific care instructions. These boxes do not establish containment, temperature or food-storage guarantees."
+          ],
+          "reference": {
+            "label": "Sistema Bento Create exact model",
+            "url": "https://www.sistemaplastics.com/uk/1-48l-bento-createtm-to-gotm-with-mini-bitetm"
           }
         }
       ],
@@ -92472,6 +92632,57 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Black and Blum Glass Lunch Bowl 750ml UK"
+        },
+        {
+          "name": "Sistema Bento Create TO GO 21695 1.48L with Mini Bite",
+          "bestFor": "Adjustable food compartments and small separate 130ml pot",
+          "pros": [
+            "Maker specifies 1.48 L nominal container and included 130 ml Mini Bite.",
+            "Moveable dividers, hinged lid and dimensions 247 × 185 × 64 mm."
+          ],
+          "cons": [
+            "Maker explicitly does not describe the outer container as leakproof; use its care guidance.",
+            "The 130 ml pot is included; do not add it to total capacity without a separate maker figure."
+          ],
+          "verdict": "Adjustable food compartments and small separate 130ml pot. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.sistemaplastics.com/uk/1-48l-bento-createtm-to-gotm-with-mini-bitetm",
+          "sourceNote": "Exact manufacturer or regional product evidence. UK Trago exact named 1.48 L configuration; additional UK seller lists MPN 21695. Trago click-and-collect only when confirmed; no stock claim. Independent regional seller: https://www.trago.co.uk/sistema-1-48l-bento-create.html; https://www.ebay.co.uk/itm/256675129174 Trago suffix 21695A and barcode 9414202216953; exact matching regional 1.48 L + mini bite https://www.luxplus.co.uk/product/sistema-bento-create-to-go-with-mini-bite-1-48-l-minty-teal-1-pcs ; confirm availability.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Sistema Bento Create 21695 1.48 L moveable divider and Mini Bite UK"
+        },
+        {
+          "name": "Black+Blum Original Lunch Box 1L olive with inner dish",
+          "bestFor": "Flat square 1L lunch box with optional inner dish and separate sauce pot",
+          "pros": [
+            "Maker lists 20 × 20 × 5.5 cm dimensions and 1 L capacity.",
+            "Removable internal dish, small separate sauce container and stainless-steel fork."
+          ],
+          "cons": [
+            "Square footprint may require broad bag; check dimensions.",
+            "Do not infer separate dish capacities from 1 L nominal volume; no spill or freshness guarantee."
+          ],
+          "verdict": "Flat square 1L lunch box with optional inner dish and separate sauce pot. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://black-blum.com/products/original-lunch-box?variant=2966072066088",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent exact plastic Original olive product, Green Tulip barcode 5060089725527. Distinct from existing steel Original-type large lunch box. Independent regional seller: https://www.johnlewis.com/black-blum-square-plastic-lunch-box-original-1l/olive/p6380963; https://www.greentulip.co.uk/products/lunch-box-original?variant=56346401800574",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black Blum Original Lunch Box 1L olive inner dish sauce pot UK"
+        },
+        {
+          "name": "Black+Blum Glass Lunch Pot GR-LB-S015 slate 450ml",
+          "bestFor": "Compact upright glass pot with separate outer base and metal lid",
+          "pros": [
+            "Maker states 450 ml borosilicate glass, outer base with wood fibre and stainless steel lid.",
+            "Dimensions 9.5 × 9.5 × 11 cm; all components designated dishwasher suitable."
+          ],
+          "cons": [
+            "Glass care requires following exact manufacturer instructions; do not assume the lid has the same appliance compatibility as glass.",
+            "Single pot rather than multi-compartment meal box; no insulation or impact guarantee."
+          ],
+          "verdict": "Compact upright glass pot with separate outer base and metal lid. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://black-blum.com/collections/lunch-boxes/products/glass-lunch-pot",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact model and barcode 5060089725558 at regional sellers; Robert Dyas reports out of stock while GardenCentre lists availability. No current stock promise. Distinct from existing 750ml bowl. Independent regional seller: https://www.gardencentre.co.uk/black-43-blum-glass-lunch-bowl-450ml-slate; https://www.diy.com/departments/black-blum-glass-lunch-pot-450ml-slate/5060089725558_BQ.prd",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Black Blum GR LB S015 slate 450ml glass lunch pot UK"
         }
       ],
       "faqs": [
@@ -92502,12 +92713,12 @@
       "title": "Desk Fans and Air Circulators US: Directed Airflow and Room Circulation",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten US tabletop fans and air circulators by footprint, manual tilt, automatic oscillation, controls, timer and local power arrangement.",
+      "summary": "Compare 14 US tabletop fans and air circulators by freestanding or clip-base format, footprint, manual direction, automatic oscillation, controls and timer.",
       "seoTitle": "Desk Fans and Air Circulators US: Directed Airflow and Room Circulation",
-      "seoDescription": "Compare US desk air circulators from Vornado, Honeywell and Dreo: manual direction vs automatic sweep, variable speed, footprint and remote/app controls.",
+      "seoDescription": "Compare US Vornado, Honeywell and Dreo desk fans: compact or clip bases, variable or discrete speeds, footprint, tilt, automatic sweep and remote controls.",
       "introduction": "This guide is for freestanding tabletop and small room circulators, rather than vertical tower fans, space heaters or air conditioning. It compares regional manufacturer specifications, not hands-on measurements. Select a fan for the space and controls you need rather than an unverified loudness or cooling claim.",
       "buyingChecklist": [
         "Measure the base and check unobstructed airflow.",
@@ -92589,6 +92800,18 @@
           "reference": {
             "label": "Dreo US TurboPoly Table 315",
             "url": "https://www.dreo.com/products/turbopoly-table-fan-315"
+          }
+        },
+        {
+          "heading": "Compact base, clip base or medium controls",
+          "body": "Vornado Pivot CR1-0281-06 is a six-inch tall freestanding model, while Pivot Clip CR1-0387-06 uses a clip with a stated 1.5-inch opening. Medium 633DC uses a variable dial; 560 uses four discrete push-button settings and a manually adjustable glide bar.",
+          "points": [
+            "Measure the actual available desktop area and vertical clearance.",
+            "A clip opening does not establish fit or grip; check the maker instructions and permitted placement."
+          ],
+          "reference": {
+            "label": "Vornado Pivot Clip maker specifications",
+            "url": "https://vornado.com/products/pivot-clip-parent"
           }
         }
       ],
@@ -92754,6 +92977,74 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Dreo TurboPoly Table Fan 511 CF511 US"
+        },
+        {
+          "name": "Vornado Pivot CR1-0281-06 personal air circulator",
+          "bestFor": "Compact freestanding three-speed desk fan",
+          "pros": [
+            "Three manual speeds with pivoting direction",
+            "Maker dimensions 5.1 × 5.73 × 6 in (D × W × H)"
+          ],
+          "cons": [
+            "Not automatic oscillation; choose by physical footprint",
+            "Black regional model; do not confuse with Pivot Clip or Pivot Heat"
+          ],
+          "verdict": "Compact freestanding three-speed desk fan. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://vornado.com/products/pivot-personal-parent",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact black US retailer Home Depot https://www.homedepot.com/p/306643074 ; maker family dimensions and controls current. Alternate BJ’s CR1-0281-113 demonstrates same Pivot family but not same colour code; not counted separately.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vornado Pivot CR1-0281-06 personal air circulator US"
+        },
+        {
+          "name": "Vornado Pivot Clip CR1-0387-06 personal air circulator",
+          "bestFor": "Clip-base option rather than freestanding desk footprint",
+          "pros": [
+            "Three speeds, manual pivoting head and swiveling body",
+            "Maker lists 1.5 in clip opening; 5.95 × 5.7 × 9.87 in D × W × H"
+          ],
+          "cons": [
+            "Check manufacturer permitted surfaces and dimensions; clip opening is not a fit guarantee",
+            "No automatic sweep claim; no use on beds or baby furniture suggested"
+          ],
+          "verdict": "Clip-base option rather than freestanding desk footprint. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://vornado.com/products/pivot-clip-parent",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact seller Home Depot https://www.homedepot.com/p/313334996 ; maker black selected; current Home Depot ordering listing. Color variants not counted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vornado Pivot Clip CR1-0387-06 personal air circulator US"
+        },
+        {
+          "name": "Vornado 633DC CR1-0274-73 medium air circulator",
+          "bestFor": "Larger variable-speed dial option than existing 533DC",
+          "pros": [
+            "Variable mechanical speed control; manufacturer medium format",
+            "8.65 × 12 × 13.75 in D × W × H maker dimensions"
+          ],
+          "cons": [
+            "Larger footprint than 533DC; no energy or noise savings inferred",
+            "No automatic sweep, remote or app promise; seller alternate dimensional naming omitted"
+          ],
+          "verdict": "Larger variable-speed dial option than existing 533DC. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://vornado.com/products/633dc-energy-smart-medium-air-circulator",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact independent Lowe’s https://www.lowes.com/pd/Vornado-9-4-in-120-Volt-99-Speed-High-Velocity-Indoor-White-Desk-Fan/1003113522 and Ace https://www.acehardware.com/departments/heating-and-cooling/portable-and-exhaust-fans/household-fans/6863526 ; alternate AcmeTools current exact SKU catalogue https://www.acmetools.com/vornado/electric/fans/ ; seller Sylvane open-box/different suffix backorder ignored. Maker describes continuous variable dial rather than Lowe’s numerical 99 speed catalog field. Lowe’s sampled out of stock; manufacturer offered direct ordering, exact Ace catalog remains evidence; no stock guarantee.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vornado 633DC CR1-0274-73 medium air circulator US"
+        },
+        {
+          "name": "Vornado 560 CR1-0276-06 medium air circulator",
+          "bestFor": "Medium four-button fan with manually adjustable glide bar",
+          "pros": [
+            "Four discrete push-button speed selections; adjustable chrome glide bar",
+            "10.28 × 12.07 × 13.47 in D × W × H maker listing"
+          ],
+          "cons": [
+            "Deeper listed body than 630 and 633DC; compare occupied base space",
+            "Manual direction rather than automatic oscillation; no reach or performance claim"
+          ],
+          "verdict": "Medium four-button fan with manually adjustable glide bar. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://vornado.com/products/560-medium-air-circulator",
+          "sourceNote": "Exact manufacturer or regional product evidence. US Home Depot exact black https://www.homedepot.com/p/301764378 ; Target exact family black https://www.target.com/p/-/A-92371835 independently matches body dimensions.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Vornado 560 CR1-0276-06 medium air circulator US"
         }
       ],
       "faqs": [
@@ -92780,12 +93071,12 @@
       "title": "Desk Fans and Air Circulators UK: Directed Airflow and Room Circulation",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten UK desk fans and air circulators by base and sweep clearance, manual or automatic direction, remote/app controls and mains, integrated or replaceable battery.",
+      "summary": "Compare 12 UK desk fans and air circulators by clip or freestanding base, manual or automatic direction, remote/app controls and mains or battery format.",
       "seoTitle": "Desk Fans and Air Circulators UK: Directed Airflow and Room Circulation",
-      "seoDescription": "Compare UK Meaco, Dreo, Duux and Pro Breeze desk fans: size, tilt, dual-axis oscillation, controls and rechargeable, replaceable or mains power.",
+      "seoDescription": "Compare UK Meaco, Dreo, Duux, Igenix and Pro Breeze desk fans: size, clip or freestanding base, tilt, oscillation and controls.",
       "introduction": "This guide is for freestanding tabletop and small room circulators, rather than vertical tower fans, space heaters or air conditioning. It compares regional manufacturer specifications, not hands-on measurements. Select a fan for the space and controls you need rather than an unverified loudness or cooling claim.",
       "buyingChecklist": [
         "Measure the base and check unobstructed airflow.",
@@ -92867,6 +93158,19 @@
           "reference": {
             "label": "Duux UK Whisper Flex 2",
             "url": "https://duux.co.uk/product/whisper-flex-2-fan-black/"
+          }
+        },
+        {
+          "heading": "Desk clip or conventional oscillating base",
+          "body": "Pro Breeze PB-01 uses a clip and two speeds with manual tilt and rotation. Igenix DF1210 has a freestanding base, three speeds, adjustable tilt and left-right oscillation.",
+          "points": [
+            "Choose only maker-permitted surfaces and confirm available space; clip attachment is not a universal fit.",
+            "Choose the motion/control format rather than claims of cooling efficacy, noise, comfort or energy savings.",
+            "Exact PB-01 manual prohibits sleeping and unattended use; maintain prescribed 50 cm clearance on all sides."
+          ],
+          "reference": {
+            "label": "Igenix exact DF1210 maker specifications",
+            "url": "https://www.igenix.co.uk/products/12-inch-desk-fan-3-speed-white"
           }
         }
       ],
@@ -93034,6 +93338,40 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "uk_identifier": "Pro Breeze AirFlo Mini PB-F-28 UK"
+        },
+        {
+          "name": "Pro Breeze PB-01 6 inch mini clip fan",
+          "bestFor": "Clip-style desk fan with manually adjustable direction",
+          "pros": [
+            "Exact PB-01 manual specifies two speeds and 360° manual rotary joint",
+            "Manual tilt adjustment by screw; clip format. Exact published body dimensions conflict and are omitted."
+          ],
+          "cons": [
+            "Use only manufacturer-permitted stable surfaces and 50 cm clearance on all sides; no promise of fit or grip",
+            "Manual prohibits unattended operation, sleeping or near sleeping persons; not automatic oscillation"
+          ],
+          "verdict": "Clip-style desk fan with manually adjustable direction. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://m.media-amazon.com/images/I/B1obEfqpiXL.pdf#page=3",
+          "sourceNote": "Exact maker-branded PB-01 original user manual; B&Q exact regional product https://www.diy.com/departments/pro-breeze-6-mini-clip-fan-ultra-quiet-high-power/0619219495875_BQ.prd ; exact refurbished maker PB-01-UK https://probreeze.com/products/refurbished-6-mini-clip-fan-ultra-quiet-high-power (sold out refurbished). New PB-F-01 storefront is a different SKU. Published dimensions conflict, omit numeric body size. No stock or noise claim.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Pro Breeze PB-01 6 inch mini clip fan UK"
+        },
+        {
+          "name": "Igenix DF1210 12 inch oscillating desk fan",
+          "bestFor": "Conventional freestanding desk fan with three speed controls",
+          "pros": [
+            "Three speeds, adjustable tilt and left-right oscillation per maker",
+            "Approximate maker dimensions 47 × 34 × 23 cm H × W × D"
+          ],
+          "cons": [
+            "Larger standing body than compact desk models; compare full envelope",
+            "No remote or connected-control claim; no noise or cooling promise"
+          ],
+          "verdict": "Conventional freestanding desk fan with three speed controls. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.igenix.co.uk/products/12-inch-desk-fan-3-speed-white",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact UK independent E B Marsh and Son (Euronics) https://www.ebmarsh.com/product/igenix-12-desk-fan-white/p-1246 lists DF1210 and ordering; Purewell https://purewell.co.uk/igenix-df1210-white-142636.html exact seller and Carters Direct https://cartersdirect.co.uk/igenix-df1210.html order subject to manufacturer. Body depth rounding differs slightly, maker dimensions used. Black DF1210BL not counted separately.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Igenix DF1210 12 inch oscillating desk fan UK"
         }
       ],
       "faqs": [
@@ -143264,12 +143602,12 @@
       "title": "Best M.2 SSD Enclosures US & UK: NVMe vs SATA, 10/20/40 Gbps and Exact Fit",
       "category": "Storage & Backup",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare ten empty M.2 SSD enclosures for compatible NVMe and SATA drives by exact protocol, card length, keying, interface link rate, host and cable compatibility, and one- or two-drive design.",
+      "summary": "Compare thirteen empty M.2 SSD enclosures by exact NVMe or SATA protocol, card length, interface class, supported host and single- or multi-drive format.",
       "seoTitle": "Best M.2 SSD Enclosures US & UK: NVMe vs SATA, 10/20/40 Gbps and Exact Fit",
-      "seoDescription": "Choose an empty M.2 SSD enclosure: NVMe vs SATA, 2230–2280 lengths, USB 10/20/40 Gbps link support, cable types, thermal clearance and backups.",
+      "seoDescription": "Choose an empty M.2 SSD enclosure by NVMe or SATA protocol, 2230–2280 card lengths, exact host support and interface class; compare original and 80G OWC variants.",
       "introduction": "An empty M.2 enclosure is distinct from a factory-built external SSD. You provide a compatible drive. Begin with the drive protocol, exact physical card length, connector keying, controller and capacity, then check the host and cable actual supported link. Two drives with a similar notch need not use the same protocol. Manufacturer link rates are not independent measured file speeds. Back up important data before moving drives or initializing any storage.",
       "buyingChecklist": [
         "Check exact M.2 protocol: PCIe NVMe versus SATA AHCI; connector keying alone does not establish support.",
@@ -143317,6 +143655,19 @@
           "reference": {
             "label": "StarTech dual SATA model documentation",
             "url": "https://www.startech.com/en-us/products/sm22bu31c3r"
+          }
+        },
+        {
+          "heading": "Original Express 1M2 versus the 80G version and 2230-only format",
+          "body": "The empty original OWC Express 1M2 OWCUS4EXP1M2 lists NVMe 2230, 2242 and 2280 lengths. OWCUS4V2EXP1M2 is the distinct 80G USB4 model, listing 2242 and 2280 only. The Sabrent EC-NE30 is a narrow 2230-only NVMe enclosure. All are sold without a drive.",
+          "points": [
+            "Check physical length, NVMe protocol, connector, host and the maker power and system requirements before ordering.",
+            "Neither OWC enclosure is marketed here as a factory-built drive or guaranteed transfer-speed result. The maker notes restrictions for certain bus-powered-device combinations on selected Mac models.",
+            "Back up important data and follow the exact manufacturer owner guidance; no hardware servicing or drive-modification instructions here."
+          ],
+          "reference": {
+            "label": "OWC original exact diskless enclosure",
+            "url": "https://eshop.macsales.com/item/OWC/US4EXP1M2"
           }
         }
       ],
@@ -143499,6 +143850,60 @@
           "sourceNote": "Exact manufacturer or regional product evidence. ",
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Sabrent EC-SNVE Tool-Free M.2 SSD Enclosure US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC Express 1M2 OWCUS4EXP1M2 empty USB4 NVMe enclosure",
+          "bestFor": "Empty original USB4 model for one 2230, 2242 or 2280 PCIe NVMe drive",
+          "pros": [
+            "Maker lists M.2 NVMe 2230/2242/2280, single or double-sided",
+            "USB4 interface; external enclosure without SSD"
+          ],
+          "cons": [
+            "No SATA or 2260 fit claimed; no SSD supplied",
+            "Maker lists bus-power constraints including third bus-powered device on selected M4 Mac mini and M4 Max Mac Studio; verify exact host"
+          ],
+          "verdict": "Empty original USB4 model for one 2230, 2242 or 2280 PCIe NVMe drive. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://eshop.macsales.com/item/OWC/US4EXP1M2",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer general https://www.owc.com/solutions/express-1m2 ; US exact https://www.bhphotovideo.com/c/product/1801760-REG/owc_owcus4exp1m2_express_1m2_portable_nvme.html ; UK exact https://www.scan.co.uk/products/owc-express-1m2-storage-enclosure-usb4-40gb-s-bus-powered-aluminium-supports-nvme-m2-2230-2242-2280 .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OWC Express 1M2 OWCUS4EXP1M2 empty USB4 NVMe enclosure US",
+          "uk_identifier": "OWC Express 1M2 OWCUS4EXP1M2 empty USB4 NVMe enclosure UK"
+        },
+        {
+          "name": "OWC Express 1M2 80G OWCUS4V2EXP1M2 empty USB4 enclosure",
+          "bestFor": "Distinct 80G model for one 2242 or 2280 M.2 PCIe NVMe drive",
+          "pros": [
+            "Maker lists NVMe M.2 2242/2280, single or double-sided",
+            "USB4 80G model identifier; empty enclosure SKU"
+          ],
+          "cons": [
+            "Does not list 2230 support; PCIe Gen 5 drives require exact maker host power checks",
+            "Thunderbolt 3 support is Mac only with maker-specified system requirements; selected M4 Mac mini/M4 Max Mac Studio third bus-powered-device limitation"
+          ],
+          "verdict": "Distinct 80G model for one 2242 or 2280 M.2 PCIe NVMe drive. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://eshop.macsales.com/item/OWC/US4V2EXP1M2",
+          "sourceNote": "Exact manufacturer or regional product evidence. US exact https://www.bhphotovideo.com/c/product/1914383-REG/owc_owcus4v2exp1m2_express_1m2_80g_usb4.html ; UK exact diskless SKU https://www.awd-it.co.uk/owc-express-1m2-80g-usb4-80gb-s-nvme-m-2-ssd-enclosure-diskless-silver-owcus4v2exp1m2.html . No throughput claims. 80G is model/interface class, not measured performance.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "OWC Express 1M2 80G OWCUS4V2EXP1M2 empty USB4 enclosure US",
+          "uk_identifier": "OWC Express 1M2 80G OWCUS4V2EXP1M2 empty USB4 enclosure UK"
+        },
+        {
+          "name": "Sabrent EC-NE30 compact 2230 NVMe USB-C enclosure",
+          "bestFor": "Empty enclosure designed specifically for one 2230-length PCIe NVMe drive",
+          "pros": [
+            "M.2 2230 PCIe NVMe only; integrated USB-C connection",
+            "Aluminium and ABS construction; separate enclosure without SSD"
+          ],
+          "cons": [
+            "M.2 SATA not supported; no 2242 or 2280 compatibility claim",
+            "Not a complete external SSD or protective carrying case; confirm host supports external storage"
+          ],
+          "verdict": "Empty enclosure designed specifically for one 2230-length PCIe NVMe drive. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://sabrent.com/collections/nvme-enclosures/products/ec-ne30",
+          "sourceNote": "Exact manufacturer or regional product evidence. Independent US exact https://www.bhphotovideo.com/c/product/1831873-REG/sabrent_ec_ne30_usb_c_enclosure_for_m_2.html . UK current genuine independent local retailer not established, UK omitted.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Sabrent EC-NE30 compact 2230 NVMe USB-C enclosure US",
           "marketOnly": "us"
         }
       ],
@@ -144266,12 +144671,12 @@
       "title": "Best Camera Lens Pouches and Inserts US & UK: Actual Fit, Carry and Weather Resistance",
       "category": "Consumer Electronics",
       "publishedAt": "2027-01-01",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
-      "summary": "Compare twelve dedicated camera and lens pouches or compact inserts by actual internal dimensions, lens hood/cap clearance, horizontal or vertical access, dividers, carry options and weather resistance limits.",
+      "summary": "Compare 18 dedicated camera and lens pouches or compact inserts by documented internal dimensions, hood/cap clearance, modular belt attachment, adjustable insert depth, dividers and carry options.",
       "seoTitle": "Best Camera Lens Pouches and Inserts US & UK: Actual Fit, Carry and Weather Resistance",
-      "seoDescription": "Choose camera lens pouches and inserts by exact inner size, lens hood and cap clearance, padded or rigid construction, modular tabs and vertical or horizontal layouts.",
+      "seoDescription": "Compare camera and lens pouches and inserts by documented internal dimensions, hood clearance, modular belt mounting, adjustable dividers and actual bag fit considerations.",
       "introduction": "A separate protective pouch is not the same as a complete camera backpack. Begin with actual camera or lens dimensions, including caps, hood in the intended storage orientation, tripod collar or attached lens. Lens focal length does not determine pouch diameter. Compare padded textile, rigid shell or adjustable insert by access and the exact space in your host bag. No drop, water or independent protection tests are claimed.",
       "buyingChecklist": [
         "Measure widest point and length with caps, hood and accessories in the stored position; do not buy solely by focal length or camera category.",
@@ -144319,6 +144724,32 @@
           "reference": {
             "label": "Tenba vertical insert measurement",
             "url": "https://tenba.com/tenba-byob-10-dslr-backpack-insert-black/"
+          }
+        },
+        {
+          "heading": "Modular lens pouches: compare height and diameter together",
+          "body": "The Think Tank Lens Changer 35 V3.0 measures 22.4 cm high and 10.9 cm in diameter internally; the 50 V3.0 is shorter at 18.5 cm but wider at 11.4 cm. The 75 Pop Down V3.0 extends its internal height from 24.1 to 33 cm with a stated 11.4 cm diameter. Model numbering alone does not indicate height.",
+          "points": [
+            "Measure the actual lens, attached hood and collar, not focal length.",
+            "The 75 extension changes height rather than increasing the stated diameter.",
+            "All three are separate exact modular pouches; check the belt pack and pouch opening individually."
+          ],
+          "reference": {
+            "label": "Think Tank 75 exact expandable dimensions",
+            "url": "https://www.thinktankphoto.com/products/lens-changer-75-pop-down-v3-0"
+          }
+        },
+        {
+          "heading": "Rectangular camera inserts: same footprint, different depth",
+          "body": "Shimoda Medium Mirrorless V2 520-213 and Medium DSLR V2 520-214 both have a maker-listed internal 27 × 27 cm width/height. Their depths differ: 12 and 17 cm respectively, with external depths of 13 and 18 cm. The Small DSLR 520-091 instead has a 27 × 10.5 × 16 cm interior and a removable skin with adjustable strap. These are distinct geometries and carrying arrangements.",
+          "points": [
+            "Use both inner equipment-space dimensions and outer insert dimensions; dividers, openings and shape can reduce usable clearance.",
+            "Check the exact bag and revision before expecting a side opening to line up.",
+            "No assumed number of lenses, airline acceptance, weather seal or equipment-protection promise."
+          ],
+          "reference": {
+            "label": "Shimoda Medium DSLR V2 exact dimension table",
+            "url": "https://shimodadesigns.com/core-unit-medium-dslr-v2/"
           }
         }
       ],
@@ -144538,6 +144969,114 @@
           "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
           "us_identifier": "Lowepro ProTactic Lens Exchange 200 AW LP37178-PWW US",
           "marketOnly": "us"
+        },
+        {
+          "name": "Think Tank Lens Changer 35 V3.0 700055",
+          "bestFor": "Belt-system pouch with a taller, narrower circular cavity than the 50 V3.0",
+          "pros": [
+            "22.4 cm internal height × 10.9 cm internal diameter",
+            "Drawstring closure and separate stretch cap pocket; compatible maker modular belt or belt pack sold separately"
+          ],
+          "cons": [
+            "Measure the lens with the actual hood and caps; nominal lens type alone is not fit evidence",
+            "No verified retention, drop, theft or water protection; belt not included"
+          ],
+          "verdict": "Belt-system pouch with a taller, narrower circular cavity than the 50 V3.0. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.thinktankphoto.com/products/lens-changer-35-v3-0",
+          "sourceNote": "US manufacturer: https://www.thinktankphoto.com/products/lens-changer-35-v3-0; US independent retailer: https://www.bhphotovideo.com/c/product/1394380-REG/think_tank_photo_055_lens_changer_35_version.html/overview; UK manufacturer: https://www.thinktankphoto.com/products/lens-changer-35-v3-0; UK independent retailer: https://www.wexphotovideo.com/think-tank-lens-changer-35-v3-0-1663332/. Maker exact SKU 700055 and internal dimensions; UK Wex exact version current local listing. No reliance on generic manufacturer lens fit examples.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Think Tank Lens Changer 35 V3.0 700055 lens pouch US",
+          "uk_identifier": "Think Tank Lens Changer 35 V3.0 700055 lens pouch UK"
+        },
+        {
+          "name": "Think Tank Lens Changer 50 V3.0 700056",
+          "bestFor": "Shorter but wider circular cavity for a larger measured hood diameter",
+          "pros": [
+            "18.5 cm internal height × 11.4 cm internal diameter",
+            "Belt-system attachment, drawstring opening and stretch cap pocket"
+          ],
+          "cons": [
+            "Less internal height than 35 V3.0 despite larger model number; measure full lens length",
+            "Check actual belt or belt pack and opening; no rain or physical protection guarantee"
+          ],
+          "verdict": "Shorter but wider circular cavity for a larger measured hood diameter. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.thinktankphoto.com/products/lens-changer-50-v3-0",
+          "sourceNote": "US manufacturer: https://www.thinktankphoto.com/products/lens-changer-50-v3-0; US independent retailer: https://www.bhphotovideo.com/c/product/1394381-REG/think_tank_photo_056_lens_changer_50_version.html/overview; UK manufacturer: https://www.thinktankphoto.com/products/lens-changer-50-v3-0; UK independent retailer: https://www.cameraworld.co.uk/think-tank-lens-changer-50-v3-0.html. UK exact alternate product code 700056 https://harrisoncameras.co.uk/products/think-tank-lens-changer-50-v3-0-t056; current Castle listing https://www.castlecameras.co.uk/think-tank-lens-changer-50-v30/p5293. No assumption that a named zoom fits.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Think Tank Lens Changer 50 V3.0 700056 lens pouch US",
+          "uk_identifier": "Think Tank Lens Changer 50 V3.0 700056 lens pouch UK"
+        },
+        {
+          "name": "Think Tank Lens Changer 75 Pop Down V3.0 700057",
+          "bestFor": "Extendable internal height with maker modular belt mounting",
+          "pros": [
+            "24.1–33 cm maker internal height × 11.4 cm diameter",
+            "Pop Down extension, drawstring closure, separate cap pocket and grab handle"
+          ],
+          "cons": [
+            "Expansion changes length, not the specified diameter; examine hood, collar and pouch opening",
+            "Modular belt sold separately; no retention or equipment protection guarantee"
+          ],
+          "verdict": "Extendable internal height with maker modular belt mounting. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://www.thinktankphoto.com/products/lens-changer-75-pop-down-v3-0",
+          "sourceNote": "US manufacturer: https://www.thinktankphoto.com/products/lens-changer-75-pop-down-v3-0; US independent retailer: https://www.samys.com/p/Lens-Cases--Pouches/700057/Think-Tank-Photo-Lens-Changer-75-Pop-Down-V3.0-Black/201928.html; UK manufacturer: https://www.thinktankphoto.com/products/lens-changer-75-pop-down-v3-0; UK independent retailer: https://www.castlecameras.co.uk/think-tank-lens-changer-75-pop-down-v30/p5294. Maker exact SKU 700057. US alternate B&H https://www.bhphotovideo.com/c/product/1394382-REG/think_tank_photo_057_l_c_75_pop_down.html/accessories. UK alternate https://www.campkinscameras.com/think-tank-lens-changer-lc-75-pop-down-v3/. No fit promise for particular telephotos.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Think Tank Lens Changer 75 Pop Down V3.0 700057 expandable lens pouch US",
+          "uk_identifier": "Think Tank Lens Changer 75 Pop Down V3.0 700057 expandable lens pouch UK"
+        },
+        {
+          "name": "Shimoda Core Unit Small DSLR 520-091",
+          "bestFor": "Short-height rectangular core with removable storage skin",
+          "pros": [
+            "27 W × 10.5 H × 16 D cm inside; 29 W × 12 H × 17 D cm outside",
+            "Removable storage skin and adjustable strap described by maker"
+          ],
+          "cons": [
+            "Account for dividers and actual opening; no assumed lens count or bag fit",
+            "The skin is not an environmental seal; no carrying protection claims"
+          ],
+          "verdict": "Short-height rectangular core with removable storage skin. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://shimodadesigns.com/core-unit-small-dslr/",
+          "sourceNote": "US manufacturer: https://shimodadesigns.com/core-unit-small-dslr/; US independent retailer: https://www.bhphotovideo.com/c/product/1394909-REG/tenba_520_091_core_unit_small_parisian.html/overview; UK manufacturer: https://uk.shimodadesigns.com/shimoda-core-unit-small/; UK independent retailer: https://www.cliftoncameras.co.uk/shimoda-core-unit-small---parisian-nights. Manufacturer exact 520-091; UK alternate exact Wex https://www.wexphotovideo.com/shimoda-dslr-core-unit-small-3179402/. B&H URL uses tenba slug but current title and MFR brand/number explicitly Shimoda 520-091. Not the distinct 520-222 Small Mirrorless.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Shimoda Core Unit Small DSLR 520-091 camera insert US",
+          "uk_identifier": "Shimoda Core Unit Small DSLR 520-091 camera insert UK"
+        },
+        {
+          "name": "Shimoda Medium Mirrorless Core Unit V2 520-213",
+          "bestFor": "Medium square-section core with shallower 12 cm internal depth",
+          "pros": [
+            "27 W × 27 H × 12 D cm inside; 29 W × 29 H × 13 D cm outside",
+            "EVA dividers, removable skin and side opening described by maker"
+          ],
+          "cons": [
+            "Not equivalent to 520-214 deeper DSLR V2; verify rear and side access for exact outer bag",
+            "No implied fit for any camera or bag just from mirrorless label; no protection guarantee"
+          ],
+          "verdict": "Medium square-section core with shallower 12 cm internal depth. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://shimodadesigns.com/core-unit-medium-mirrorless-v2/",
+          "sourceNote": "US manufacturer: https://shimodadesigns.com/core-unit-medium-mirrorless-v2/; US independent retailer: https://www.bhphotovideo.com/c/product/1525378-REG/shimoda_designs_520_213_core_unit_medium_mirrorless.html/qa; UK manufacturer: https://uk.shimodadesigns.com/shimoda-core-unit-medium-mirrorless-v2/; UK independent retailer: https://www.wexphotovideo.com/shimoda-v2-mirrorless-core-unit-medium-3179400/. Maker US direct page out of stock but exact authorized B&H listing, UK Wex exact V2 medium mirrorless listing. Manufacturer named Action X30/X50 examples are not general bag-fit promises. Independent Glazer’s Seattle exact listing https://www.glazerscamera.com/collections/compact-pouches/products/shimoda-core-unit-med-v2-blue ; some retailer heights differ, use manufacturer dimensions and measure actual opening.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Shimoda Medium Mirrorless Core Unit V2 520-213 camera insert US",
+          "uk_identifier": "Shimoda Medium Mirrorless Core Unit V2 520-213 camera insert UK"
+        },
+        {
+          "name": "Shimoda Medium DSLR Core Unit V2 520-214",
+          "bestFor": "Medium square-section core with 17 cm internal depth",
+          "pros": [
+            "27 W × 27 H × 17 D cm inside; 29 W × 29 H × 18 D cm outside",
+            "EVA dividers, removable skin and side opening described by maker"
+          ],
+          "cons": [
+            "Same width and height as 520-213, but deeper body; check your own outer bag dimensions and access",
+            "Not an automatic fit for every Shimoda pack or any gripped DSLR; no impact or weather claim"
+          ],
+          "verdict": "Medium square-section core with 17 cm internal depth. Confirm exact regional model and manufacturer-listed compatibility or use limits; no stock or outcome guarantee.",
+          "source": "https://shimodadesigns.com/core-unit-medium-dslr-v2/",
+          "sourceNote": "US manufacturer: https://shimodadesigns.com/core-unit-medium-dslr-v2/; US independent retailer: https://www.bhphotovideo.com/c/product/1525379-REG/shimoda_designs_520_214_core_unit_medium_dslr.html/specs; UK manufacturer: https://uk.shimodadesigns.com/shimoda-core-unit-medium-dslr-v2/; UK independent retailer: https://www.wexphotovideo.com/shimoda-v2-dslr-core-unit-medium-3179403/. Exact US B&H current category and spec indexed availability; URL variants have conflicting inventory, no stock promise. UK maker/Wex exact 520-214. Current maker lists some specific side-access host bags, UK maker differs in breadth so do not imply general compatibility.",
+          "availabilityNote": "Exact tagged Amazon model searches for both markets, not confirmed direct listings, live stock or prices. Verify model, variant and seller before ordering.",
+          "us_identifier": "Shimoda Medium DSLR Core Unit V2 520-214 camera insert US",
+          "uk_identifier": "Shimoda Medium DSLR Core Unit V2 520-214 camera insert UK"
         }
       ],
       "faqs": [
@@ -166690,6 +167229,445 @@
         {
           "question": "Are these suitable as cutting guides?",
           "answer": "This guide covers passive pen-and-pencil drawing on paper only. It does not evaluate the products for cutting or any safety-critical measurement."
+        }
+      ]
+    },
+    {
+      "slug": "manual-garden-plant-labels-us-uk",
+      "title": "Manual Garden Plant Labels US & UK: Writing Space, Materials and Fixed Names",
+      "category": "Outdoor",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare eight garden plant label packs by writing surface, shape, material, length, included pencil and fixed-name versus blank label designs.",
+      "seoTitle": "Manual Garden Plant Labels US & UK: Writing Space, Materials and Fixed Names",
+      "seoDescription": "Compare US and UK garden plant labels: straight and T-shaped plastic tags, wood, bamboo-based, slate and metal nameplates. Check writing space and pack contents.",
+      "introduction": "Plant labels are passive markers for recording names, dates or garden notes. They are distinct from printed adhesive label makers and digging or watering tools. Compare blank tags with fixed-name markers by actual writing area, overall dimensions, material and supplied marking tool. The label records what you write; it does not independently identify a plant or establish a horticultural result. This is a source-based comparison, not testing of outdoor writing retention, weather resistance, lifetime, sustainability, legibility or plant outcomes.",
+      "buyingChecklist": [
+        "Decide whether you want a blank surface for several kinds of information or a fixed pre-embossed name.",
+        "Compare overall length with the visible writing area; the lower part of a marker is not the whole writing surface.",
+        "Check whether a pencil or pen is actually supplied and what the manufacturer recommends.",
+        "Count labels in one retail package, not the shipping case quantity.",
+        "Check care restrictions, and keep sharp-edged or pointed garden accessories away from children and pets."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Straight strip or a separate T-shaped writing face",
+          "body": "In the US the Luster Leaf 826 and 820 both have a nominal six-inch length, but 826 is a narrow strip supplied in a 25-label pack with a pencil and 820 is a T-shaped marker sold in a 10-label retail pack. The 782 is a separate ten-inch metal nameplate design.",
+          "points": [
+            "Overall length does not determine the visible writing area.",
+            "Manufacturer retail count takes precedence over conflicting seller titles or shipping case packs.",
+            "Check exact label profile and supplied pencil if you need space for dates or longer names."
+          ],
+          "reference": {
+            "label": "Luster Leaf exact manufacturer label catalogue",
+            "url": "https://www.lusterleaf.com/nav/labels.html"
+          }
+        },
+        {
+          "heading": "Compare materials and included writing tools",
+          "body": "US Luster Leaf 812 is a wooden label, while UK Burgon & Ball GES/PLABELS combines three beech label lengths. Haxnicks MARKER010101 is a bamboo-based marker pack. Garden Trading STSL02 is a slate tag supplied with a soapstone pencil.",
+          "points": [
+            "Wooden and slate surfaces have different care instructions; do not assume a marking tool suits every material.",
+            "The slate supplier limits the supplied soapstone writing to indoor or greenhouse use. Slate dimensions may vary, and the maker warns that impact can crack it.",
+            "No weather, compostability, permanent ink, corrosion or lifespan claims."
+          ],
+          "reference": {
+            "label": "Garden Trading exact STSL02 dimensions and care",
+            "url": "https://www.gardentrading.co.uk/products/set-of-six-plant-tags.html"
+          }
+        },
+        {
+          "heading": "Decide whether names need to change",
+          "body": "Burgon & Ball GSC/HERBLAB has six fixed embossed herb names. A blank marker lets you record custom names, varieties or dates, which may be useful when a fixed set does not cover the information you want.",
+          "points": [
+            "The six included names are basil, mint, parsley, rosemary, tarragon and thyme.",
+            "A physical marker is a record, not a plant identification test.",
+            "No use or environmental guarantee for ink, markings or embossed surfaces."
+          ],
+          "reference": {
+            "label": "Burgon & Ball exact fixed-name herb labels",
+            "url": "https://www.burgonandball.com/products/sophie-conran-metal-herb-labels"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Luster Leaf Rapiclip 826 six inch plastic plant labels with pencil 25 pack",
+          "bestFor": "Blank narrow plastic labels with a supplied pencil",
+          "pros": [
+            "25 labels and pencil per maker pack",
+            "6-inch nominal label length",
+            "Straight narrow plastic format"
+          ],
+          "cons": [
+            "Check actual exposed writing area; nominal length includes the lower portion",
+            "No weather, ink permanence or lifespan guarantee"
+          ],
+          "verdict": "Blank narrow plastic labels with a supplied pencil. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.lusterleaf.com/nav/labels.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer catalogue 826; independent US DoMyOwn exact https://www.domyown.com/luster-leaf-rapiclip-plant-labels-with-pencil-25-pack-p-9586.html and US Alaska Mill & Feed https://alaskamillandfeed.com/shop/254333/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Luster Leaf Rapiclip 826 six inch plastic plant labels with pencil 25 pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Luster Leaf Rapiclip 820 six inch plastic T plant labels 10 pack",
+          "bestFor": "Blank T-shaped plastic label rather than a straight narrow strip",
+          "pros": [
+            "T-shaped writing face",
+            "6-inch nominal length",
+            "10 labels per maker retail pack"
+          ],
+          "cons": [
+            "Some listings show conflicting quantities; verify retail package has 10 labels",
+            "No pen or weather guarantee"
+          ],
+          "verdict": "Blank T-shaped plastic label rather than a straight narrow strip. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.lusterleaf.com/nav/labels.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacturer 820; US Griffin exact retail 10 pack https://www.griffins.com/product/80140099 ; US Friedmans model 820 https://www.friedmanshome.com/t-label-plant-markers-457001012 ; US Outdoor Supply Hardware exact https://www.outdoorsupplyhardware.com/p/e1a9c98c-9018-469b-8a81-401f139194c2/1570967 . Manufacturer distinguishes retail ten labels from trade case of 12 packs.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Luster Leaf Rapiclip 820 six inch plastic T plant labels 10 pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Luster Leaf Rapiclip 812 six inch wood plant labels 24 pack",
+          "bestFor": "Blank wooden labels in one nominal size",
+          "pros": [
+            "Wooden label material",
+            "24 labels per maker pack",
+            "6-inch nominal length"
+          ],
+          "cons": [
+            "No pencil listed as supplied by manufacturer",
+            "No wood species, outdoor lifespan or compostability guarantee"
+          ],
+          "verdict": "Blank wooden labels in one nominal size. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.lusterleaf.com/nav/labels.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact manufacture 812, independent US Toledo Indoor Garden exact purchase https://toledoindoorgarden.com/products/luster-leaf-24pk-6-wood-plant-label ; US Friedmans https://www.friedmanshome.com/6-in-wood-plant-labels-457001083 and Rohrer Seeds https://rohrerseeds.com/collections/all-products/products/luster-leaf-6-wood-plant-labels-24-pk .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Luster Leaf Rapiclip 812 six inch wood plant labels 24 pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Luster Leaf Classic Impressions 782 ten inch zinc plant labels 10 pack",
+          "bestFor": "Taller metal nameplate-style labels with pencil",
+          "pros": [
+            "10-inch nominal height and ten-label pack",
+            "Zinc label faces and fixed-head design",
+            "Supplier identifies galvanized legs and included carbon pencil"
+          ],
+          "cons": [
+            "Not copper model 781",
+            "No weather, permanent writing or corrosion-resistance guarantee"
+          ],
+          "verdict": "Taller metal nameplate-style labels with pencil. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.lusterleaf.com/nav/labels.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker 782; US Bootstrap Farmer exact zinc selected variant https://www.bootstrapfarmer.com/products/luster-leaf-classic-impressions-garden-10-plant-labels-copper-or-zinc ; US River Country exact 782 purchase category https://rivercountry101.com/home-garden-planting-testers/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Luster Leaf Classic Impressions 782 ten inch zinc plant labels 10 pack US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Burgon & Ball GES/PLABELS mixed size beech plant labels 6 pack",
+          "bestFor": "Three lengths supplied together for different pots and notes",
+          "pros": [
+            "Two each of 10 cm, 15 cm and 20 cm lengths",
+            "Beech wood labels",
+            "Six blank labels total"
+          ],
+          "cons": [
+            "Check writing area rather than total label length",
+            "No guaranteed re-writability or lifespan in garden conditions"
+          ],
+          "verdict": "Three lengths supplied together for different pots and notes. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.burgonandball.com/products/plant-labels",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact 2026 catalogue https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/437072-BB-2026-HOME-AND-GARDEN-GIFT-CATALOGUE-web.pdf#page=31 ; independent UK Farrar https://www.farrar-tanner.co.uk/hardwood-planting-labels and Silver Pear https://silverpear.co.uk/product/home-and-garden-new/garden-and-outdoor/gardening-tools/essential-tools-plant-labels/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Burgon & Ball GES/PLABELS mixed size beech plant labels 6 pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Garden Trading STSL02 classic slate plant tags with soapstone pencil 6 pack",
+          "bestFor": "Long slate writing tags supplied with a soapstone pencil for indoor or greenhouse label writing",
+          "pros": [
+            "Six slate tags and soapstone pencil",
+            "Maker nominal dimensions 19.5 × 3 × 0.5 cm per tag",
+            "Cotton drawstring storage bag"
+          ],
+          "cons": [
+            "Handmade dimensions may vary; slate can crack if knocked or dropped",
+            "Retailer limits supplied soapstone writing to indoor or greenhouse use; no outdoor legibility promise"
+          ],
+          "verdict": "Long slate writing tags supplied with a soapstone pencil for indoor or greenhouse label writing. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.gardentrading.co.uk/products/set-of-six-plant-tags.html",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker STSL02 and independent UK Grant & Budds exact long variant https://grantandbudds.com/products/classic-plant-tags-with-pencil-set-of-6-slate-natural ; seller distinguishes short variant from STSL02 and specifies indoor/greenhouse soapstone writing.",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Garden Trading STSL02 classic slate plant tags with soapstone pencil 6 pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Burgon & Ball Sophie Conran GSC/HERBLAB galvanized herb labels 6 pack",
+          "bestFor": "Fixed pre-embossed herb names rather than blank writing tags",
+          "pros": [
+            "Galvanized steel with embossed names",
+            "Lists basil, mint, parsley, rosemary, tarragon and thyme",
+            "Nominal 8 × 13 cm per label"
+          ],
+          "cons": [
+            "Fixed names do not cover other herbs or varieties",
+            "No guaranteed fade, weather or corrosion resistance"
+          ],
+          "verdict": "Fixed pre-embossed herb names rather than blank writing tags. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.burgonandball.com/products/sophie-conran-metal-herb-labels",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker exact 2026 catalogue https://cdn.asp.events/CLIENT_Ascentia_4E961A52_5056_B739_54289B84DF34E888/sites/springfair-2024/media/libraries/exhibitor-brochures/437072-BB-2026-HOME-AND-GARDEN-GIFT-CATALOGUE-web.pdf#page=11 ; UK exact Hayloft https://hayloft.co.uk/metal-herb-labels-gsc-herblab-g-k38746 and YaYa21 exact https://yaya21.co.uk/product/burgon-ball-sophie-conran-galvanised-herb-labels/ .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Burgon & Ball Sophie Conran GSC/HERBLAB galvanized herb labels 6 pack UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Haxnicks MARKER010101 bamboo plant markers 3 pack",
+          "bestFor": "Small pack of blank bamboo-based markers for pencil or marker notes",
+          "pros": [
+            "Three markers per pack",
+            "Bamboo-based material",
+            "Maker describes a surface for pencil or marker writing"
+          ],
+          "cons": [
+            "No dimensions confirmed from cited maker product page",
+            "Maker direct item unavailable; verify independent seller. No compostability or lifespan claim."
+          ],
+          "verdict": "Small pack of blank bamboo-based markers for pencil or marker notes. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://www.haxnicks.co.uk/collections/sustainable-gardening-products/products/bamboo-plant-marker-3-pack",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker MARKER010101; exact independent UK Cowell’s https://www.cowellsgc.co.uk/product/bamboo-plant-markers-3-pack ; UK Agriframes https://www.agriframes.co.uk/collections/haxnicks/products/bamboo-plant-marker-3-pack . Maker blog explains same material family as bamboo pots/trays https://www.haxnicks.co.uk/blogs/grow-at-home/product-bite-bamboo-plant-markers .",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Haxnicks MARKER010101 bamboo plant markers 3 pack UK",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is a T-shaped label always larger than a straight one?",
+          "answer": "Not necessarily. Compare actual face dimensions and overall length; the shape changes the layout of the writing space."
+        },
+        {
+          "question": "Does a plant label identify the plant automatically?",
+          "answer": "No. These are blank or pre-named physical markers; they record information rather than independently identifying plants."
+        },
+        {
+          "question": "Can I assume garden label writing is permanent outdoors?",
+          "answer": "No. Check the exact maker guidance for the material and writing implement. The STSL02 supplier specifically limits the supplied soapstone writing to indoor or greenhouse use."
+        },
+        {
+          "question": "Are the Amazon links guaranteed in-stock listings?",
+          "answer": "No. They are tagged searches for documented models in the named market, not direct listing, seller, price or stock guarantees."
+        }
+      ]
+    },
+    {
+      "slug": "artist-paint-mixing-palettes-us-uk",
+      "title": "Artist Paint Mixing Palettes US & UK: Wells, Pads and Lidded Trays",
+      "category": "Home Office & Productivity",
+      "publishedAt": "2027-01-02",
+      "updatedAt": "2027-01-02",
+      "publicationStatus": "published",
+      "editorialStatus": "Approved for publication",
+      "summary": "Compare six passive artist paint-mixing palettes and one exact owner refill by open wells, folding or lidded trays, flat disposable pads and solid handheld surfaces.",
+      "seoTitle": "Artist Paint Mixing Palettes US & UK: Wells, Pads and Lidded Trays",
+      "seoDescription": "Compare six US and UK artist paint mixing palettes and one refill by wells, size, handheld or flat layout, closure and included sheets.",
+      "introduction": "A mixing palette is an empty surface or tray for ordinary decorative painting. It is different from a paper drawing template: it holds paint separately from the paper being decorated. Compare the named models by physical layout, documented dimensions, material, included accessories and whether a separate cover is supplied. A paint-specific paper or refill is not interchangeable with all other palette paper. This guide concerns supplies for hobby painting only, not paints, solvents, food use or technical applications.",
+      "buyingChecklist": [
+        "Choose a segmented well layout or an open flat area based on the number of separate mixtures desired.",
+        "Compare the overall size and the available table or storage space. The number of wells does not specify their individual volumes.",
+        "Check whether a lid, folding hinge or removable tray is actually included. A cover does not establish leakproof or paint preservation performance.",
+        "Compare disposable pad sheet counts and the exact replacement paper for reusable lidded systems.",
+        "Choose the exact regional model, size, material and manufacturer care instructions; paints and other equipment are separate unless listed."
+      ],
+      "showDecisionSections": true,
+      "decisionSections": [
+        {
+          "heading": "Lidded tray or replaceable mixing sheets?",
+          "body": "Masterson Handy #857 includes a tray, lid, sponge and five sheets. The exact 30-sheet refill is a separate owner purchase, not a complete palette. New Wave Grey Pad is a rectangular coated paper pad with 50 sheets; these are not equivalent to the specified Handy system paper.",
+          "points": [
+            "Count the included sheets and future refill pack separately.",
+            "Compare physical layout instead of assuming paint life, easy cleaning or savings."
+          ],
+          "reference": {
+            "label": "Masterson Handy manufacturer",
+            "url": "https://mastersonart.com/products/masterson-sta-wet-handy-palette"
+          }
+        },
+        {
+          "heading": "Open wells or folding wells?",
+          "body": "Daler-Rowney D803052001 has 12 wells around a central area and a thumb hole. Mijello MWP-3018 has 18 wells in a folding plastic format and a removable mixing tray.",
+          "points": [
+            "The number of wells is not individual well capacity.",
+            "A clip closure is a format feature, not a liquid containment guarantee."
+          ],
+          "reference": {
+            "label": "Daler-Rowney metal palette manufacturer",
+            "url": "https://daler-rowney.com/product/artists-metal-oval-palette/"
+          }
+        },
+        {
+          "heading": "Paper or solid handheld surface?",
+          "body": "New Wave Grey Pad rectangular paper includes 50 neutral grey sheets, while Easy View uses a solid grey acrylic surface and switchable thumb-hole gasket. Daler-Rowney D404210400 is a nominal A4 oil-specific parchment pad, not the blue acrylic-and-oil pad.",
+          "points": [
+            "Choose a tear-off sheet or reusable surface based on the intended purchase.",
+            "Check maker instructions for the intended materials and cleaning; no colour accuracy or durability guarantee."
+          ],
+          "reference": {
+            "label": "New Wave Grey Pad manufacturer",
+            "url": "https://newwaveart.com/products/grey-pad-rectangular-paper-palette"
+          }
+        }
+      ],
+      "products": [
+        {
+          "name": "Masterson Sta-Wet Handy Palette #857",
+          "bestFor": "Compact lidded palette with included sponge and sheets for acrylic painting.",
+          "pros": [
+            "Maker lists overall 7 × 8.5 × 1 in.",
+            "Five palette sheets, one sponge, tray and lid are supplied."
+          ],
+          "cons": [
+            "Specific compatible sheets and sponge are separate future purchases.",
+            "No promise about paint life, sealing or preservation."
+          ],
+          "verdict": "Compact lidded palette with included sponge and sheets for acrylic painting. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://mastersonart.com/products/masterson-sta-wet-handy-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact #857 maker host cross-reference https://mastersonart.com/products/easy-view-grey-acrylic-palette-6-75-x-8-4; Merri Artist lists #857 UPC738998085708 and current purchasable listing. Independent regional evidence: https://merriartist.com/products/me857",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Masterson Sta-Wet Handy Palette 857 US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Masterson Sta-Wet Handy Palette acrylic paper refill 30 sheets",
+          "bestFor": "Exact owner replacement sheets rather than another complete tray.",
+          "pros": [
+            "Manufacturer identifies this 30-sheet pack for the Handy Palette.",
+            "Blick identifies the same 8.5 × 7 in pack."
+          ],
+          "cons": [
+            "Sponge and tray are not included.",
+            "Do not substitute this for ordinary disposable palette pads or infer fit in other models."
+          ],
+          "verdict": "Exact owner replacement sheets rather than another complete tray. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://mastersonart.com/products/masterson-sta-wet-handy-palette-acrylic-paper-refill-30-sheets",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact host and pack size, independently listed D&K Outlet https://shop.dkoutlet.com/sta-wet-handy-palette-acrylic-paper-refills-white-8-5x7-in-30-sheets NWA8571. Independent regional evidence: https://www.dickblick.com/items/masterson-acrylic-film-8-5-x-7-30-sheets/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "Masterson Handy Palette 857 acrylic paper refill 30 sheets US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "New Wave Grey Pad rectangular 11 × 16 in paper palette",
+          "bestFor": "Flat neutral grey disposable sheets without a handheld hole.",
+          "pros": [
+            "Maker specifies 50 coated sheets, 11 × 16 in.",
+            "Rectangular pad is bound on three edges."
+          ],
+          "cons": [
+            "Finite sheets, so further sessions may require another pad.",
+            "No closure, wells or storage case included."
+          ],
+          "verdict": "Flat neutral grey disposable sheets without a handheld hole. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://newwaveart.com/products/grey-pad-rectangular-paper-palette",
+          "sourceNote": "Exact manufacturer or regional product evidence. Blick UPC853089004083, add to cart; model00402 listed by Michaels https://www.michaels.com/product/new-wave-palette-disposable-palette-grey-pad-rectangular-11-x-16-350653008126951433; name/size exact, not handheld variant. Independent regional evidence: https://www.dickblick.com/items/new-wave-palette-disposable-palette-grey-pad-rectangular-11-x-16/",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "New Wave Grey Pad rectangular 11 x 16 50 sheet paper palette US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "New Wave Easy View grey acrylic handheld 11 × 16 in palette",
+          "bestFor": "Solid grey handheld mixing surface with switchable thumb-hole gasket.",
+          "pros": [
+            "Maker specifies 11 × 16 × 0.13 in acrylic surface.",
+            "Silicone thumb-hole gasket is reversible for left/right handed orientation."
+          ],
+          "cons": [
+            "Separate storage container is not included.",
+            "No individual wells and no ergonomic or comfort guarantee."
+          ],
+          "verdict": "Solid grey handheld mixing surface with switchable thumb-hole gasket. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://mastersonart.com/products/easy-view-grey-acrylic-palette-hand-held",
+          "sourceNote": "Exact manufacturer or regional product evidence. Same exact maker New Wave page https://newwaveart.com/products/easy-view-grey-acrylic-palette-hand-held; Blick UPC853089004847; maker holder compatibility omitted because not needed. Independent regional evidence: https://www.dickblick.com/items/new-wave-easy-view-grey-acrylic-palette-handheld-11-x-16/ ; https://www.theartstorecny.com/easy-view-grey-acrylic-palette.html",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "us_identifier": "New Wave Easy View 11 x 16 grey acrylic handheld palette US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "Mijello Fusion 18 MWP-3018 blue folding palette",
+          "bestFor": "Folding 18-well plastic model with a removable mixing tray.",
+          "pros": [
+            "Maker lists MWP-3018 and 270 × 130 × 23 mm format.",
+            "Exact UK listings describe removable mixing tray and clip closure."
+          ],
+          "cons": [
+            "No leakproof or paint-life promise.",
+            "Confirm the 18-well variant rather than a larger Fusion palette."
+          ],
+          "verdict": "Folding 18-well plastic model with a removable mixing tray. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://mijello.com/160/?idx=54",
+          "sourceNote": "Exact manufacturer or regional product evidence. Maker listing title is 18 wells; official Mijello product catalogue https://www.jacksonsart.com/media/pdf/mijello_mission_gold_cc.pdf#page=15 names blue #92-WP3018B; T N Lawrence stock listing exact 18 well, London Graphics https://www.londongraphics.co.uk/mijello-18-well-folding-plastic-palette-blue exact MIJ-3018B. Bromleys inconsistent 19-well description omitted. Independent regional evidence: https://www.tnlawrence.com/mijello-18-well-folding-plastic-palette-blue ; https://www.jacksonsart.com/mijello-18-well-folding-plastic-palette-blue",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Mijello Fusion 18 MWP-3018 folding watercolour palette UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Daler-Rowney Artists’ Metal Oval Palette D803052001",
+          "bestFor": "Open 12-well metal layout with central mixing area and thumb hole.",
+          "pros": [
+            "Manufacturer specifies 12 × 18 cm oval format.",
+            "Twelve wells surround a central area; thumb hole is integrated."
+          ],
+          "cons": [
+            "Open format without a storage lid.",
+            "No corrosion, staining, cleaning performance or comfort claim."
+          ],
+          "verdict": "Open 12-well metal layout with central mixing area and thumb hole. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://daler-rowney.com/product/artists-metal-oval-palette/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Manufacturer 2020 catalogue code D803052001: https://www.sitaramstationers.com/wp-content/uploads/2022/05/Daler-Rowney-new-Catalogue-2020-EN-IT_compressed-1.pdf#page=142; First Stop exact SKU and current checkout listing. Independent regional evidence: https://firststopstationers.co.uk/products/daler-rowney-artists-metal-palette-oval",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Daler Rowney D803052001 metal oval 12 well artist palette UK",
+          "marketOnly": "uk"
+        },
+        {
+          "name": "Daler-Rowney A4 yellow tear-off oil palette D404210400",
+          "bestFor": "Nominal A4 yellow oil-paint parchment pad with thumb hole.",
+          "pros": [
+            "Manufacturer describes silicone-coated vegetable parchment sheets and three-edge binding.",
+            "Exact A4 code and 50 sheets documented in FILA list and regional seller."
+          ],
+          "cons": [
+            "Different from the blue acrylic-and-oil pad.",
+            "Seller description contains dimensions for the larger pad, so exact millimetres are omitted."
+          ],
+          "verdict": "Nominal A4 yellow oil-paint parchment pad with thumb hole. Verify exact local model and manufacturer use limitations; no stock or outcome guarantee.",
+          "source": "https://daler-rowney.com/product/artists-tear-off-palette/",
+          "sourceNote": "Exact manufacturer or regional product evidence. Exact maker catalogue code D404210400: https://www.sitaramstationers.com/wp-content/uploads/2022/05/Daler-Rowney-new-Catalogue-2020-EN-IT_compressed-1.pdf#page=142; FILA exact A4/50 sheets EAN5011385610307: https://www.fila.it/up/sites/12/DalerRowneyPreisliste2017.pdf#page=56; London Graphics exact SKU and shopping listing. Jackson’s awaiting-stock status not a purchase promise. Independent regional evidence: https://www.londongraphics.co.uk/daler-rowney-tear-off-palette-for-oil-painting-a4 ; https://www.jacksonsart.com/daler-rowney-tear-off-palette-for-oil-50-sheets-a4-yellow",
+          "availabilityNote": "Exact tagged regional Amazon model search, not a confirmed direct listing, current seller, stock or price.",
+          "uk_identifier": "Daler Rowney D404210400 A4 yellow tear off oil palette 50 sheets UK",
+          "marketOnly": "uk"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does every palette include paint?",
+          "answer": "No. These records are empty mixing surfaces, trays or replacement sheets. Check the exact package for included accessories."
+        },
+        {
+          "question": "Can ordinary palette paper replace Masterson Handy sheets?",
+          "answer": "The manufacturer specifies its compatible Handy palette paper for that system. A conventional disposable pad is a separate format, not a documented replacement."
+        },
+        {
+          "question": "Does a folding palette guarantee that paint cannot spill?",
+          "answer": "No. This comparison identifies the closure and physical format; it does not verify spill resistance or paint lifetime."
+        },
+        {
+          "question": "Are the UK and US models interchangeable?",
+          "answer": "Check the exact country listing, size and package. Avoid substituting variants simply because their names are similar."
         }
       ]
     }
