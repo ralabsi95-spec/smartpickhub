@@ -1,6 +1,16 @@
 // Pilot on guides with disclosed web / generative-AI impressions.
 // Each choice is a distinct buyer decision with exact catalogue model and primary source.
 const brief = {
+  "ethernet-cable-testers-us-uk": [
+    {"model": "Klein Tools LAN Scout Jr. 2 VDV526-200 (US)", "decision": "US LCD wiremap and split-pair indication", "detail": "Compare the exact documented wiremap display for authorized disconnected unpowered copper cabling; no throughput or certification claim."},
+    {"model": "Klein Tools Scout Pro 3 Starter Kit VDV501-851 (US)", "decision": "US exact starter kit and locators", "detail": "Check listed tester, five test/ID and five separate ID-only locator sets, not other PoE variants."},
+    {"model": "TREND Networks VDV II Plus R158008 (UK)", "decision": "UK additional length/fault display", "detail": "Compare the documented open/cut pair distance indication separately from Pro model features; no link certification or live testing."},
+  ],
+  "portable-folding-camping-tables-us-uk": [
+    {"model": "Helinox Table One (US)", "decision": "US mesh-top low table", "detail": "Compare the exact open size and specified mesh material; no tested load or suitability for hot cooking gear."},
+    {"model": "GCI Outdoor Compact Camp Table 20 (US)", "decision": "US fold-flat design", "detail": "Maker documents open and folded dimensions; check storage envelope and the intended use."},
+    {"model": "Outwell Canmore M 531191 (UK)", "decision": "UK roll-top table format", "detail": "Exact local SKU and current maker specifications; preorder observed, not a stock or fit promise."},
+  ],
   "adjustable-wrenches-spanners-us-uk": [
     {"model": "Crescent AC3PC 3-piece adjustable wrench set", "decision": "US smaller three-tool package", "detail": "Compare exact package contents and intended fastener geometry; not a torque rating."},
     {"model": "CHANNELLOCK 812PW reversible jaw adjustable wrench", "decision": "US reversible jaw design", "detail": "Compare maker nominal jaw capacity and documented orientations, no pressure or torque guarantee."},
