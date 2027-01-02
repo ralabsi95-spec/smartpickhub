@@ -7,7 +7,7 @@
     "identifierPolicy": "Identifiers are product/model search phrases, not ASINs. Affiliate links use marketplace search URLs unless an exact product ASIN and destination have been verified. Never invent ASINs, live prices, ratings, stock or seller claims.",
     "editorialPolicy": "Practical editorial guidance based on available manufacturer/product information. Keep claims proportionate to evidence; avoid hands-on testing claims, fabricated rankings, current price/availability claims, and unsafe electrical or compatibility advice. Minor regional differences do not block a guide; clearly material safety, voltage, plug, battery-platform or compatibility differences must not be misrepresented.",
     "publicationPolicy": "Guides remain draft until publicationStatus is explicitly set to published AND editorialStatus is Approved for publication. Preview builds are noindex and disallowed in robots.txt.",
-    "productCount": 5171,
+    "productCount": 5175,
     "marketPriority": "UK primary; US secondary where useful. No exhaustive UK/US SKU equivalence audit is required for launch.",
     "lastApproved": "2026-12-22"
   },
@@ -3543,7 +3543,7 @@
       "title": "How to Choose a Thunderbolt Hub or USB-C Dock: US & UK",
       "category": "Laptop Docks & Connectivity",
       "publishedAt": "2026-11-16",
-      "summary": "Compare 12 US/UK desk docking and Thunderbolt hub records by host protocol, native or DisplayLink displays, USB/Ethernet, conditional charging, mounting and OS support.",
+      "summary": "Compare 16 US/UK Thunderbolt hubs, desktop docks and compatible power parts by documented downstream ports, host protocol, displays, USB/Ethernet, conditional charging and OS support.",
       "introduction": "Start with the laptop port and your actual peripheral list: a Thunderbolt hub primarily expands compatible Thunderbolt/USB ports, while a full desktop dock commonly adds built-in video, Ethernet, audio and higher host charging. Neither guarantees capabilities the computer lacks. Choose a dock only after checking the laptop's exact USB-C capabilities. USB-C connector shape alone does not guarantee Thunderbolt, USB4, video output or high-wattage charging. Multi-monitor support also depends on the computer's processor, graphics architecture and operating system. Confirm the exact model revision and regional power supply before buying. This guide is based on manufacturer documentation, not hands-on testing.",
       "editorialStatus": "Approved for publication",
       "products": [
@@ -3766,6 +3766,78 @@
           "sourceNote": "Official CalDigit UK exact replacement supply.",
           "availabilityNote": "Exact regional model or accessory search, not a verified direct Amazon listing, current seller, stock or price. Confirm exact model and manufacturer compatibility.",
           "uk_identifier": "CalDigit TS4 230W replacement PSU UK"
+        },
+        {
+          "name": "CalDigit Element 5 E5 Thunderbolt 5 Hub",
+          "bestFor": "Compact multi-TB5 hub with USB ports",
+          "pros": [
+            "One TB5 host, three downstream TB5 (maker 15W each), three USB-A and two USB-C 10Gbps ports",
+            "Included external 180W power supply; maker host charging up to 90W"
+          ],
+          "cons": [
+            "USB 3 host connection does not expose Thunderbolt-only devices; check exact host and cable",
+            "No guaranteed display count, transfer rate or charging; external adapter needs space"
+          ],
+          "verdict": "Consider Element 5 when the documented extra downstream Thunderbolt and USB ports suit a compatible host; compare brick space and port allocation with your actual devices.",
+          "source": "https://us.caldigit.com/products/thunderbolt-5-element-5-hub",
+          "sourceNote": "Exact US/UK https://uk.caldigit.com/products/thunderbolt-5-element-5-hub maker packages; technical source https://www.caldigit.com/element-5-hub-support/. Host and downstream capabilities depend on actual negotiated protocol.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "CalDigit Element 5 E5 Thunderbolt 5 Hub US",
+          "uk_identifier": "CalDigit Element 5 E5 Thunderbolt 5 Hub UK"
+        },
+        {
+          "name": "Plugable TBT4-HUB3C Thunderbolt 4 Hub",
+          "bestFor": "Compact TB4/USB4 hub with named compatible supply",
+          "pros": [
+            "One host and three downstream TB4/USB4, maker up to 15W each; external 110W supply",
+            "Maker host charging up to 60W; included USB-C to HDMI adapter, not a native HDMI socket"
+          ],
+          "cons": [
+            "Older TB3 implementation may not support all downstream functions; check actual host and OS",
+            "Video depends on compatible computer/display/adapter; not a full Ethernet/SD dock"
+          ],
+          "verdict": "Choose if three downstream Thunderbolt ports and 60W-class host allocation fit your supported desk or travel setup; check regional power cord and actual charging requirement.",
+          "source": "https://plugable.com/products/tbt4-hub3c",
+          "sourceNote": "Exact manufacturer TBT4-HUB3C page, named US/UK destinations and power cable; display adapter included per maker. No independent test.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "Plugable TBT4-HUB3C Thunderbolt 4 Hub US",
+          "uk_identifier": "Plugable TBT4-HUB3C Thunderbolt 4 Hub UK"
+        },
+        {
+          "name": "Sonnet Echo 5 ECHO-HB5-T4 Thunderbolt 4 Hub (US)",
+          "bestFor": "US compact three-port TB4 hub with USB-A",
+          "pros": [
+            "Three downstream TB4 up to 15W each and one 10Gbps USB-A up to 7.5W",
+            "External 100W adapter, maker host up to 85W varies with overall usage; named OS/host requirements"
+          ],
+          "cons": [
+            "Maker current specs list macOS15+ and Windows11 25H2+; check exact supported host/OS",
+            "No guaranteed host charging, video or downstream bandwidth; UK package not verified"
+          ],
+          "verdict": "Consider this US hub when your supported host and existing peripherals match the three downstream ports and separate USB-A connection; verify current OS support and total power.",
+          "source": "https://www.sonnettech.com/product/echo5-thunderbolt4-hub/techspecs.html",
+          "sourceNote": "Exact manufacturer ECHO-HB5-T4 specifications; host allocation varies with other loads. No UK regional package claim.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "Sonnet Echo 5 ECHO-HB5-T4 Thunderbolt 4 Hub US",
+          "marketOnly": "us"
+        },
+        {
+          "name": "OWC Thunderbolt 5 Hub OWCTB5HUB5P (US)",
+          "bestFor": "US compact TB5 hub with conditional higher host power allocation",
+          "pros": [
+            "One TB5 host, three downstream TB5, one 10Gbps USB-A; external 180W supply",
+            "Maker host allocation 100–140W depending connected downstream load and negotiation"
+          ],
+          "cons": [
+            "Host may accept less, check PD profile/cable and actual laptop; no assured 140W",
+            "UK regional power package not verified, no claim of added display engines or guaranteed speed"
+          ],
+          "verdict": "Compare this US hub if your supported TB5 host needs three downstream ports and the documented dynamic charging allocation; do not assume the largest figure is always available.",
+          "source": "https://eshop.macsales.com/item/OWC/TB5HUB5P/",
+          "sourceNote": "Exact US maker OWCTB5HUB5P and manual https://eshop.macsales.com/manuals/owc-thunderbolt-5-hub-support-manual; conditional supply allocation, no per-port speed/charging guarantee.",
+          "availabilityNote": "Exact regional Amazon model search, not a verified direct listing, stock or price. Check exact host compatibility, regional supply and seller.",
+          "us_identifier": "OWC OWCTB5HUB5P Thunderbolt 5 Hub US",
+          "marketOnly": "us"
         }
       ],
       "buyingChecklist": [
@@ -3924,6 +3996,19 @@
           "reference": {
             "label": "CalDigit TS4 exact manufacturer model",
             "url": "https://www.caldigit.com/thunderbolt-station-4/"
+          }
+        },
+        {
+          "heading": "Choose a compact hub by downstream ports, charging and actual host",
+          "body": "For an actual Thunderbolt host with several Thunderbolt peripherals, start with the number of downstream Thunderbolt ports rather than the total advertised port count. Plugable TBT4-HUB3C and CalDigit Element 5 both document three downstream ports, but host power is listed up to 60W and 90W respectively, and both use external supplies (110W versus 180W). The US Sonnet Echo 5 lists up to85W subject to total usage, while OWC TB5 Hub’s 100–140W allocation depends on downstream load and negotiation. These are maker limits, not performance or charging results. If you need built-in Ethernet, card readers or display ports, compare a full dock such as TS4 instead.",
+          "points": [
+            "Check exact host Thunderbolt/USB4 support, OS and actual video capability; USB-C shape alone is not evidence.",
+            "Count compatible peripherals and actual downstream connections; external adapters may consume ports and power.",
+            "Compare host power limits, full power brick footprint and supported cable/device protocol, not a guaranteed charging rate or monitor count."
+          ],
+          "reference": {
+            "label": "CalDigit Element 5 exact technical support",
+            "url": "https://www.caldigit.com/element-5-hub-support/"
           }
         }
       ],
@@ -31885,7 +31970,7 @@
       "title": "Colour Product Label Printers UK & US: Inkjet, Custom Shapes and Bottle Labels",
       "category": "Printers & Office Equipment",
       "publishedAt": "2026-12-30",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "showDecisionSections": true,
@@ -32014,6 +32099,19 @@
           "reference": {
             "label": "Epson UK D6500Ae exact model",
             "url": "https://www.epson.co.uk/en_GB/products/printers/colour-label-printer/colorworks-d6500ae/p/51945"
+          }
+        },
+        {
+          "heading": "Wider colour artwork or peel-and-present labels?",
+          "body": "Epson CW-C6500A US gloss model states maximum 212 mm (8.34 in) print width on 25–216 mm media. The distinct UK CW-C6500Ae BK listing states 25.4–215.9 mm media width; confirm actual printable width in the exact regional specification. The CW-C6000P matte peel-and-present model lists maximum 108 mm print width, with UK 50–112 mm and US 50.8–112 mm media widths. Its peeler is a different workflow from the C6000A cross-cutter and the Primera contour-cutting model.",
+          "points": [
+            "Measure printed artwork and liner media separately; confirm actual margins and roll dimensions.",
+            "Select whether you need cut labels, peel-present labels or custom contours; no automatic applicator assumed.",
+            "Confirm compatible local pigment ink, liner and media, and sample labels in the actual use case. No cost, print speed or compliance promise."
+          ],
+          "reference": {
+            "label": "Epson US CW-C6500A gloss exact product",
+            "url": "https://epson.com/For-Work/Printers/Label/ColorWorks-CW-C6500A-Color-Inkjet-Label-Printer-with-Auto-Cutter-%28Gloss%29/p/C31CH77A9991"
           }
         }
       ],
@@ -32431,6 +32529,10 @@
         {
           "question": "What colour label printer should I choose for product labels rather than shipping labels?",
           "answer": "For full-colour branding, compare appropriate colour inkjet or other documented colour technologies using the actual label stock and artwork. An ordinary monochrome direct-thermal shipping printer darkens heat-sensitive stock and is a different tool. Decide desired print width, liner, cutter/peeler and driver, then compare exact models."
+        },
+        {
+          "question": "Should a professional colour label workflow use a wider printer or a peeler?",
+          "answer": "Choose by actual artwork width and how labels leave the machine. The Epson CW-C6500A US gloss specification lists up to 212 mm print and an auto cross-cutter; the CW-C6000P matte lists up to 108 mm print and a peeler for compatible media. Check exact regional print and liner limits, the needed output workflow and a sample before buying. Neither guarantees application speed or suitability."
         }
       ]
     },
@@ -56714,7 +56816,7 @@
       "title": "Best Water Softeners for Hard Water: UK Whole-Home Buying Guide",
       "category": "Home Comfort",
       "publishedAt": "2026-12-31",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "publicationStatus": "published",
       "editorialStatus": "Approved for publication",
       "summary": "Compare UK-market ion-exchange water softeners by measured hardness, capacity, service flow, regeneration, salt and qualified installation requirements.",
@@ -56792,6 +56894,19 @@
           "reference": {
             "label": "UK DWI hardness and treatment information",
             "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/"
+          }
+        },
+        {
+          "heading": "Harvey vs Kinetico: compare the named models, not brand claims",
+          "body": "HarveyArc and Kinetico Premier Compact are non-electric twin-cylinder/tank systems, but differ in cabinet and salt. HarveyArc lists W202 × D438 × H487 mm and Mini Curve 2.15 kg blocks; Premier Compact lists W219 × D468 × H498 mm and 4 kg rectangular block salt. Harvey describes 56 L/min peak for Arc; Kinetico lists 41 L/min HE and 51 L/min HF maximum for Compact. Peak versus maximum figures without identical pressure-drop conditions are not a defensible flow ranking. For larger systems, Harvey HVX lists W250 × D440 × H500 mm plus a separate six-block salt cabinet and 80 L/min peak; Kinetico Premier Plus lists W480 × D396 × H645 mm, approved tablet or Kinetico block salt, and its manual states 22.7 L/min at 1 bar pressure drop. These numbers use different conditions and cannot decide a brand winner.",
+          "points": [
+            "Compare exact cabinet dimensions and additional refill/service clearance with a qualified installer; do not assume a nominal cupboard fit.",
+            "Ask for a written site-specific assessment of actual measured hardness, simultaneous demand, dynamic supply conditions and acceptable pressure drop, using matched flow data.",
+            "Compare approved salt, installation/service quotation and maintenance terms. Retain separate drinking-water guidance; a softener does not make unsafe water drinkable."
+          ],
+          "reference": {
+            "label": "Kinetico Premier Plus exact installer manual, page 6",
+            "url": "https://www.kinetico.co.uk/app/uploads/2025/09/3046_PremierPlusXP-InstallManual_003.pdf#page=6"
           }
         }
       ],
@@ -57021,6 +57136,10 @@
         {
           "question": "Should softened water be used for drinking?",
           "answer": "The DWI advises keeping the kitchen drinking and cooking tap unsoftened. Follow relevant water authority guidance and consult a health professional for individual needs."
+        },
+        {
+          "question": "Is Harvey or Kinetico better for a mains-pressure home?",
+          "answer": "Neither is universally better. Choose the exact model using measured hardness, simultaneous demand, matched flow at stated pressure-drop conditions and cabinet/refill clearance from a qualified installer. Published peak, maximum and pressure-drop figures are not interchangeable. Compare approved salt, installation and service terms; no universal fit or pressure result is implied."
         }
       ]
     },

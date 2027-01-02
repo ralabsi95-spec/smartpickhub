@@ -44,9 +44,15 @@ const brief = {
     {model:'Klarstein Fruit Jerky Plus 9 10031936 food dehydrator', decision:'More nominal tray area', detail:'Nine trays instead of six; nominal similar tray width and depth. No tested usable load or speed claim; drip tray does not establish a herb sheet is included.'},
     {model:'Andrew James Digital Food Dehydrator (6 Stackable Trays)', decision:'Varying food thickness', detail:'Two tray heights per maker. Do not infer drying results or meat safety from the tray layout.'}
   ],
+  'thunderbolt-usb-c-docking-stations-us-uk': [
+    {model:'Plugable TBT4-HUB3C Thunderbolt 4 Hub', decision:'Compact Thunderbolt 4 hub', detail:'Three documented downstream TB4/USB4 ports and up to 60 W host charging; included USB-C to HDMI adapter, not a native HDMI socket. Verify host support.'},
+    {model:'CalDigit Element 5 E5 Thunderbolt 5 Hub', decision:'Compatible Thunderbolt 5 host', detail:'Three downstream TB5 ports, extra USB ports, external 180 W supply and up to 90 W host charging. Check host negotiation and actual peripherals.'},
+    {model:'CalDigit TS4 Thunderbolt 4 Dock', decision:'Full desk dock with built-in network and card reader', detail:'Maker lists 2.5 Gb Ethernet and SD/microSD, with up to 98 W host charging. A full dock solves a different need than a compact hub; verify host and displays.'}
+  ],
   'colour-product-label-printers-us-uk': [
     {model:'Epson ColorWorks CW-C4000e (UK) / CW-C4000 (US)', decision:'Four-inch-class colour product labels', detail:'Pigment ink and compatible label stock. Check actual print width, not only media width.'},
-    {model:'Primera LX610e (UK) / LX610 (US)', decision:'Custom shapes on compatible media', detail:'Integrated digital contour cutter; distinguish contour cutting from ordinary cross cutting.'}
+    {model:'Primera LX610e (UK) / LX610 (US)', decision:'Custom shapes on compatible media', detail:'Integrated digital contour cutter; distinguish contour cutting from ordinary cross cutting.'},
+    {model:'Epson ColorWorks CW-C6500Ae (UK) / CW-C6500A (US)', decision:'Wider colour artwork', detail:'US gloss model lists up to 212 mm print on 25–216 mm media. UK BK lists 25.4–215.9 mm media; verify exact printable width and local supplies.'}
   ],
   'integrated-fridge-freezers-uk-buying-guide': [
     {model:'Liebherr ICNb 5123 Plus NoFrost integrated fridge freezer', decision:'1772–1788 mm fixed-door niche', detail:'Automatic freezer defrost, 183.3 L fresh plus 69.9 L freezer. Verify installer drawings and panel limits.'},
